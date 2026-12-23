@@ -14,7 +14,8 @@ How a winner is found (per platform, never mixed):
 Follow-ups come from content/learn/map-candidates.json (kept by the map intelligence agent,
 .claude/agents/vice-replay-map-intelligence.md): same family, not already produced (episode database: slugs,
 titles and keywords), facts verified (status "verified" + 2+ source sites), relevant to the language, within budget
-(0 paid credits unless the owner said otherwise). Unverified ones are listed as "research next".
+(0 paid credits unless the owner said otherwise). Unverified ones are listed as "research next". A winner whose title
+matches no family gets no list, only a note to add one (Dec 23); "related_existing" names what we already made there.
 """
 import argparse
 import datetime as dt
@@ -85,6 +86,23 @@ def related(cand, index):
     return [slug for slug, head, script in index if any(re.search(r"\b" + re.escape(k), script) for k in _keys(cand))]
 
 
+def family_episodes(family, families, index, skip=None):
+    """Dec 23 (TOPIC-2): episodes whose slug or title is in the winner's family (what we already made there), so a
+    follow-up list never repeats them even when no candidate is listed yet."""
+    kws = [k.lower() for k in (families.get(family) or {}).get("keywords", [])] if family else []
+    return [slug for slug, head, _ in index if slug != skip and any(re.search(r"\b" + re.escape(k), head) for k in kws)]
+
+
+def follow_up_note(winner, ready, research):
+    if not winner.get("family"):
+        return ("no family matched this winner's title: add one (keywords) to map-candidates.json \"families\" and tag "
+                "its candidates; nothing is listed rather than unrelated topics")
+    if not ready and not research:
+        return (f"no open candidate in family '{winner['family']}': research new topics for it (map intelligence agent, "
+                "content/learn/map-candidates.json); the existing episodes listed are not follow-ups")
+    return ""
+
+
 from .sources import topic_readiness  # noqa: E402  (shared evidence rule)
 
 
@@ -96,6 +114,10 @@ def evaluate_follow_up(winner, candidates, index, budget_credits=0, lang="en"):
     """The directive's rule, on our data: only for a real winner; never a duplicate; verified facts; right audience;
     within budget. Returns (ready, research_next)."""
     if not winner.get("sufficient") or not winner.get("baseline") or winner.get("ratio", 0) < RATIO:
+        return [], []
+    if not winner.get("family"):
+        # Dec 23 (upgrade scan TOPIC-2): no family matched the winner's title, and None == None then let every
+        # family-less candidate through (the 10.1x PS5 SSD Short got 14 unrelated dec1/dec6 keys): no list at all
         return [], []
     ready, research = [], []
     for c in candidates:
@@ -359,12 +381,14 @@ def run(now=None):
         ready, research = evaluate_follow_up(w, cands.get("candidates", []), index, lang=w.get("lang") or "en")
         scored = sorted(((score_opportunity(opportunity_for(c, w, index)), c["key"]) for c in ready), reverse=True)
         ready = [next(c for c in ready if c["key"] == k) for _, k in scored]
+        rel = sorted({x for c in ready + research for x in related(c, index)})[:6]
+        fam = [x for x in family_episodes(w["family"], fams, index, skip=w.get("slug")) if x not in rel]
         rows.append({**w, "ready": [c["key"] for c in ready], "scores": {k: v for v, k in scored},
                      "research_next": [c["key"] for c in research],
                      "research_required": [{"key": c["key"], "eligibility": "RESEARCH_REQUIRED", "why": c.get("_why"),
                                             "potential_score": potential_score(opportunity_for(c, w, index))}
                                            for c in research],
-                     "related_existing": sorted({x for c in ready + research for x in related(c, index)})[:6]})
+                     "related_existing": (rel + fam)[:20], "note": follow_up_note(w, ready, research)})
     res = {"at": (now or _now()).isoformat(), "ratio_rule": RATIO, "winners": rows}
     OUT.write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
     return res
@@ -388,6 +412,10 @@ def main(argv=None):
                                                                 or "none"))
         print("  RESEARCH_REQUIRED (score is potential only, not producible): " + (", ".join(
             f"{r['key']} (potential {r['potential_score']}; {r['why']})" for r in w.get("research_required", [])) or "none"))
+        if w.get("related_existing"):
+            print("  Already made (never repeat): " + ", ".join(w["related_existing"]))
+        if w.get("note"):
+            print("  NOTE: " + w["note"])
 
 
 if __name__ == "__main__":

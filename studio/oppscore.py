@@ -10,7 +10,8 @@ history 20, usefulness 15, competition 10, website 5, monetization 5); tune them
 Every factor is 0..1 from OUR data, or None when we have no data: a None factor is left out and the score is
 re-weighted over what exists ("coverage" says how much of the weight had data). Never a made-up number.
 
-  search      YouTube search terms that brought us views (content/learn/search-terms.json; Spanish: growth-audit) +
+  search      YouTube search terms that brought us views (the newest of search-terms.json / analytics.json for
+              English, analytics-es.json for Spanish, growth-audit.json as the fallback) +
               Google/Bing autocomplete rank (latest content/learn/search-demand-*.md). No match = None (our data only
               covers top searches; absence isn't proof of zero demand).
   freshness   Google News headlines in the last 7 days mentioning the topic (free RSS), 0 = none found.
@@ -123,27 +124,119 @@ def website_factor(c, sc_pages, gaps):
     return round(min(1.0, 0.5 + imp / 400), 2)
 
 
-def covered_by(c, slugs, lang=None):
-    """An existing episode about the same topic (duplicate prevention): an explicit `covered_by` on the candidate
-    (a slug, or {"en": slug, "es": slug} per language), else a slug containing the topic's main word or its singular
-    (Dec 8: 'garages' missed gta6-garage-locations and 'vehicle-ownership' missed gta6-keep-stolen-car, so covered
-    topics were offered as READY)."""
+def episode_langs(root=None, es_uploads=None):
+    """Dec 23 (upgrade scan TOPIC-1): which channel language(s) each episode covers. A Spanish-only episode (es_only,
+    or a slug ending in -es) covers only 'es'; any other episode covers 'en', and 'es' too when it has a Spanish
+    render (short_es) or was uploaded to the Spanish channel. Before this a -es Short marked English topics COVERED
+    (radio-songs-list by gta6-bad-bunny-radio-es) and an English Short hid behind its Spanish twin."""
+    root = Path(root or ROOT / "episodes")
+    if es_uploads is None:
+        try:
+            data = json.loads((LEARN / "uploads-es.json").read_text())
+            es_uploads = {r.get("slug") for r in (data.values() if isinstance(data, dict) else ()) if isinstance(r, dict)}
+        except (OSError, ValueError):
+            es_uploads = set()
+    out = {}
+    for p in sorted(root.glob("*.json")):
+        try:
+            ep = json.loads(p.read_text())
+        except ValueError:
+            ep = {}
+        ep = ep if isinstance(ep, dict) else {}
+        if ep.get("es_only") is True or p.stem.endswith("-es"):
+            out[p.stem] = {"es"}
+        else:
+            out[p.stem] = {"en"} | ({"es"} if ep.get("short_es") or p.stem in es_uploads else set())
+    return out
+
+
+def _langs(slug, slugs):
+    if isinstance(slugs, dict):
+        return slugs.get(slug) or set()
+    return {"es"} if slug.endswith("-es") else {"en", "es"}  # a bare slug list: only the -es suffix is known
+
+
+VAGUE = GENERIC | {"howto", "spots", "spot", "guide", "stores", "store", "shops", "shop", "miami", "map", "mapa",
+                   "rare", "best", "list"}
+IDLIKE = re.compile(r"^(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)\d+$|^\d+$|^(?:lead|loc|en|es)$")  # dec1-lead-2, dec6-en-1: ids, not topics
+TEXT_STOP = {"what", "with", "your", "from", "that", "this", "after", "before", "does", "into", "only", "about",
+             "which", "when", "they", "their", "there", "angle", "starts", "start", "today", "chapter", "where", "cómo",
+             "dónde", "para", "están", "puede", "porque", "también", "cuál", "cheapest", "free", "easy", "many", "shown",
+             "open", "locations", "location", "every", "working", "gratis", "todos", "todas"}
+
+
+def _stems(w):
+    return [w] + ([w[:-1]] if len(w) >= 5 and w.endswith("s") else [])
+
+
+def _token_hit(w, slug):
+    toks = slug.split("-")
+    return any(s in toks or s + "s" in toks for s in _stems(w))
+
+
+def topic_words(c, lang=None):
+    """(words, from_key): the topic's own words. From its key (3+ letters, not generic, not an id like 'dec1-lead-2'),
+    else its keywords/search phrases (the most specific word, as before Dec 23), else its topic/title text (the
+    Spanish title only for Spanish rows)."""
+    words = [w for w in c.get("key", "").lower().split("-") if len(w) >= 3 and w not in VAGUE and not IDLIKE.match(w)]
+    if words:
+        return words, True
+    ps = phrases(c)
+    if ps:
+        return sorted({w for p in ps for w in re.findall(r"[a-zñ]{4,}", p) if w not in VAGUE},
+                      key=lambda w: (len(w), w))[-1:], True
+    keys = ("topic", "title_en") + (("title_es",) if lang != "en" else ())
+    text = " ".join(str(c.get(k) or "") for k in keys) or str(c.get("title_es") or "")
+    return sorted({w for w in re.findall(r"[a-záéíóúñü]{4,}", text.lower()) if w not in VAGUE | TEXT_STOP}), False
+
+
+def _hit(w, slug, loose):
+    """A topic word in an episode slug: a whole token (or its plural/singular); key words also match inside a token
+    (as before Dec 23), free-text words only at a token's start ('treasure' -> 'treasures', not 'station' -> 'playstation')."""
+    if _token_hit(w, slug):
+        return True
+    if len(w) < 4:
+        return False
+    if loose:
+        return any(t in slug for t in _stems(w))
+    return any(tok.startswith(t) for tok in slug.split("-") for t in _stems(w))
+
+
+def duplicate(c, slugs, lang=None):
+    """("COVERED", slug), ("POSSIBLE", slug) or (None, None) for the candidate in this language.
+    COVERED: an explicit `covered_by` (a slug, or {"en": slug, "es": slug}), or an episode of the same language whose
+    slug holds every word of the topic key (singulars too: Dec 8 'garages' vs gta6-garage-locations).
+    POSSIBLE (Dec 23, upgrade scan TOPIC-1): an episode of the same language shares only some of the words (jewelry-
+    store-rob-how vs gta6-sell-jewelry-where is SELLING, not robbing). Before, any shared word meant COVERED, which hid
+    real gaps; it is never READY either, so a real duplicate can't get through: someone checks it and records
+    covered_by, or `distinct_from: [slug]` when the episode is a different topic."""
     explicit = c.get("covered_by")
     if isinstance(explicit, dict):
         explicit = explicit.get(lang) if lang else next((v for v in explicit.values() if v), None)
     if explicit and explicit in slugs:
-        return explicit
-    vague = GENERIC | {"howto", "spots", "spot", "guide", "stores", "store", "shops", "shop", "miami", "map", "mapa",
-                       "rare", "best", "list"}
-    words = [w for w in c.get("key", "").split("-") if len(w) >= 4 and w not in vague]
-    if not words:  # fall back to the most specific keyword word
-        words = sorted({w for p in phrases(c) for w in re.findall(r"[a-zñ]{4,}", p) if w not in vague}, key=len)[-1:]
-    for w in words[:2]:
-        stems = [w] + ([w[:-1]] if len(w) >= 6 and w.endswith("s") else [])
-        hit = next((s for s in slugs if any(t in s for t in stems)), None)
-        if hit:
-            return hit
-    return None
+        return "COVERED", explicit
+    distinct = set(c.get("distinct_from") or [])
+    pool = [s for s in slugs if s not in distinct and (lang is None or lang in _langs(s, slugs))]
+    words, from_key = topic_words(c, lang)
+    if not words:
+        return None, None
+    if from_key:
+        strong = next((s for s in pool if all(_token_hit(w, s) for w in words)), None)
+        if strong:
+            return "COVERED", strong
+    best, hits = None, 0
+    for s in pool:  # the episode sharing the most (and longest) topic words
+        n = sum(len(w) for w in words if _hit(w, s, from_key))
+        if n > hits:
+            best, hits = s, n
+    return ("POSSIBLE", best) if best else (None, None)
+
+
+def covered_by(c, slugs, lang=None):
+    """An existing episode that already covers the topic in this language (duplicate prevention), else None.
+    A partial match is not a cover but is still held: see duplicate() and gate()."""
+    kind, slug = duplicate(c, slugs, lang)
+    return slug if kind == "COVERED" else None
 
 
 def gate(c, slugs=(), lang=None):
@@ -151,9 +244,12 @@ def gate(c, slugs=(), lang=None):
         return "PRODUCED"
     if c.get("needs_capture"):  # owner Dec 6: waits for the owner's own capture, never a research target or a dependency
         return "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)"
-    dup = covered_by(c, slugs, lang)
-    if dup:
+    kind, dup = duplicate(c, slugs, lang)
+    if kind == "COVERED":
         return f"COVERED by {dup} (only a genuinely new angle)"
+    if kind == "POSSIBLE":  # Dec 23 (TOPIC-1): held, never READY, until someone checks the episode
+        return (f"POSSIBLE DUPLICATE: check {dup} (shares the topic's words; record covered_by, or distinct_from if it "
+                "is a different topic, in map-candidates.json)")
     from .sources import topic_readiness  # owner Nov 29: fan wikis or a pile of source lines never make a topic ready
     state, why = topic_readiness(c)
     if state != "READY":
@@ -171,17 +267,41 @@ def score(factors, w):
     return round(100 * sum(w[k] * v for k, v in have.items()) / total), round(100 * total / sum(w.values()))
 
 
+def newest_search_terms(learn=None):
+    """Dec 23 (upgrade scan TOPIC-3): per language, the freshest YouTube search-terms list we store. Spanish came only
+    from growth-audit.json (Dec 9), so the channel's top Spanish searches since then ('lugares para meditar gta 6' 16,
+    'tommy vercetti' 13 in analytics-es.json, refreshed daily by studio.learn) counted as no data.
+    Returns ({lang: terms}, {lang: "file (date)"}); a language with no list stays [] (n/a in the score)."""
+    learn = Path(learn or LEARN)
+
+    def read(name):
+        try:
+            return json.loads((learn / name).read_text())
+        except (OSError, ValueError):
+            return {}
+    ga = read("growth-audit.json")
+    found = {"en": [], "es": []}
+    for lang, files in (("en", ("search-terms.json", "analytics.json")), ("es", ("analytics-es.json",))):
+        for f in files:
+            d = read(f)
+            terms = d.get("terms") if isinstance(d.get("terms"), list) else d.get("search_terms")
+            if isinstance(terms, list) and terms:
+                found[lang].append((str(d.get("to") or "")[:10], terms, f"{f} (to {d.get('to') or '?'})"))
+        g = ga.get(lang) if isinstance(ga.get(lang), dict) else {}
+        if isinstance(g.get("search_terms"), list) and g["search_terms"]:  # the fallback: listed last, loses ties
+            found[lang].append((str(g.get("at") or "")[:10], g["search_terms"], f"growth-audit.json ({str(g.get('at') or '?')[:10]})"))
+    yt, src = {}, {}
+    for lang, opts in found.items():
+        best = max(opts, key=lambda o: o[0], default=None)  # newest window end; ties keep the first listed
+        yt[lang], src[lang] = (best[1], best[2]) if best else ([], "none")
+    return yt, src
+
+
 def load_inputs():
-    yt = {"en": [], "es": []}
-    try:
-        yt["en"] = json.loads((LEARN / "search-terms.json").read_text()).get("terms", [])
-    except (OSError, ValueError):
-        pass
+    yt, _src = newest_search_terms()
     patterns = {}
     try:
         ga = json.loads((LEARN / "growth-audit.json").read_text())
-        st = ga.get("es", {}).get("search_terms")
-        yt["es"] = st if isinstance(st, list) else []
         patterns = {k: v.get("patterns") or {} for k, v in ga.items() if isinstance(v, dict)}
     except (OSError, ValueError):
         pass
@@ -223,13 +343,13 @@ def rank(candidates, inputs, fetch=news_count, w=None):
         backlog = json.loads((LEARN / "topic-backlog.json").read_text()).get("topics", {})
     except (OSError, ValueError):
         backlog = {}
-    slugs = sorted(p.stem for p in (ROOT / "episodes").glob("*.json"))
+    slugs = episode_langs()  # Dec 23 (TOPIC-1): slug -> the language(s) it covers, so duplicates are per language
     rows = []
     for c in candidates:
         if c.get("status") == "produced":
             continue
         fresh = freshness_factor(c, fetch)
-        for lang in ("en", "es"):
+        for lang in [x for x in ("en", "es") if x in (c.get("rank_langs") or ("en", "es"))]:
             f = {"search": search_factor(c, lang, yt, ac, backlog), "freshness": fresh,
                  "history": history_factor(c, lang, patterns), "usefulness": USEFUL.get(c.get("family"), 0.5),
                  "competition": None, "website": website_factor(c, sc, gaps),
@@ -347,11 +467,14 @@ def main(argv=None):
         print(json.dumps(evaluate(), indent=1, ensure_ascii=False))
         return
     m = json.loads((LEARN / "map-candidates.json").read_text())
-    cands = list(m.get("candidates", [])) + [dict(x, status=x.get("status", "idea")) for x in m.get("es_backlog", [])
-                                              if isinstance(x, dict) and x.get("key")]
+    # Dec 23 (TOPIC-1): the Spanish backlog is ranked for Spanish only (its English rows were 26 lines of noise)
+    cands = list(m.get("candidates", [])) + [dict(x, status=x.get("status", "idea"), rank_langs=["es"])
+                                              for x in m.get("es_backlog", []) if isinstance(x, dict) and x.get("key")]
     rows = rank(cands, load_inputs(), fetch=None if "--no-news" in argv else news_count)
+    search_src = newest_search_terms()[1]
     OUT.write_text(json.dumps({"at": dt.datetime.now().isoformat(timespec="minutes"), "weights": weights(),
-                               "rows": rows}, indent=1, ensure_ascii=False))
+                               "search_terms_from": search_src, "rows": rows}, indent=1, ensure_ascii=False))
+    print(f"YouTube search terms: EN {search_src['en']}; ES {search_src['es']}")
     print("| topic | lang | rank (score x coverage) | score | data coverage | gate | search | fresh | history | useful | web | money |")
     print("|---|---|---|---|---|---|---|---|---|---|---|---|")
     for r in rows:

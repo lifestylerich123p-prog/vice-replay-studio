@@ -131,3 +131,118 @@ def test_daily_reports_expired_item_and_spanish_label_from_sitecheck():
     whats = " | ".join(p["what"] for p in r["problems"])
     assert "expired dated item" in whats and "'Sources'" in whats
     assert r["daily"]["content_problems"] >= 2 and r["ok"]   # warnings: the site-check issue, not site-down
+
+
+# Dec 23 (upgrade scan MON-1): issues #7 and #9 were single 503s that cleared on the next run. One retry ~10 s later
+# (injected sleep: tests never wait) before anything counts; a URL that fails twice is still reported on the same run.
+def flaky(fail_times, status=503, base=None):
+    """site() where each path in fail_times answers `status` that many times, then normally."""
+    base = base or site()
+    left = dict(fail_times)
+    calls = []
+
+    def fetch(url, method="GET", timeout=20):
+        path = url.replace("https://vicereplay.com", "")
+        calls.append((path, method, timeout))
+        if left.get(path, 0) > 0:
+            left[path] -= 1
+            return status, 40, b"", url if status else "ConnectionResetError: reset"
+        return base(url, method, timeout)
+    fetch.calls = calls
+    return fetch
+
+
+def _sleeps():
+    waits = []
+    return waits, waits.append
+
+
+def test_quick_critical_503_once_recovers_as_info_not_a_problem():
+    waits, sleep = _sleeps()
+    f = flaky({"/": 1})
+    r = M.run("quick", f, sleep=sleep)
+    assert r["ok"] and not r["problems"]
+    assert r["info"] == ["/ recovered on retry (503, then 200)"]
+    assert waits == [M.RETRY_WAIT_S]
+    assert [c for c in f.calls if c[0] == "/"][-1][2] == M.RETRY_TIMEOUT_S   # the second try uses the shorter timeout
+
+
+def test_quick_critical_503_twice_is_reported_on_the_same_run():
+    waits, sleep = _sleeps()
+    r = M.run("quick", flaky({"/": 2}), sleep=sleep)
+    assert not r["ok"] and r["critical"] == 1 and "/ returned 503" in r["problems"][0]["what"]
+    assert r["info"] == [] and waits == [M.RETRY_WAIT_S]
+
+
+def test_one_wait_for_the_whole_batch_and_404_is_never_retried():
+    waits, sleep = _sleeps()
+    f = flaky({"/gear/": 1, "/es/": 1, "/progress/": 1})
+    r = M.run("quick", f, sleep=sleep)
+    assert r["ok"] and len(r["info"]) == 3 and waits == [M.RETRY_WAIT_S]
+    waits, sleep = _sleeps()
+    r = M.run("quick", site(down={"/gear/"}), sleep=sleep)
+    assert waits == [] and any("/gear/ returned 404" in p["what"] for p in r["problems"])
+
+
+def test_429_and_network_error_are_retried():
+    for status, label in ((429, "429"), (0, "network error")):
+        waits, sleep = _sleeps()
+        r = M.run("quick", flaky({"/es/progreso/": 1}, status=status), sleep=sleep)
+        assert r["ok"], status
+        assert r["info"] == [f"/es/progreso/ recovered on retry ({label}, then 200)"]
+
+
+def test_no_retry_once_the_run_is_out_of_time():
+    """A real outage of slow timeouts: the job (5 min) must still write the result and open the issue."""
+    waits, sleep = _sleeps()
+    now = [0.0]
+
+    def clock():
+        return now[0]
+
+    base = flaky({"/": 5})
+
+    def slow(url, method="GET", timeout=20):
+        now[0] += 20   # every request takes its whole timeout
+        return base(url, method, timeout)
+    r = M.run("quick", slow, sleep=sleep, clock=clock)
+    assert waits == [] and not r["ok"] and r["info"] == []
+
+
+def test_daily_sitemap_page_and_link_503_once_recover():
+    """Exactly issues #7 (a sitemap page) and #9 (an image): 503 once, 200 ten seconds later -> no issue."""
+    waits, sleep = _sleeps()
+    f = flaky({"/es/a/": 1, "/img/x.webp": 1})
+    r = M.run("daily", f, sleep=sleep, ssl_fn=lambda: 60, domain_fn=lambda: 300, hop=GOOD_HOP)
+    whats = " | ".join(p["what"] for p in r["problems"])
+    assert "sitemap page down" not in whats and "/img/x.webp" not in whats
+    assert "/es/a/ recovered on retry (503, then 200)" in r["info"]
+    assert "/img/x.webp recovered on retry (503, then 200)" in r["info"]
+    assert r["ok"]
+
+
+def test_daily_page_and_link_failing_twice_still_reported():
+    waits, sleep = _sleeps()
+    f = flaky({"/es/a/": 2, "/img/x.webp": 3})   # the image: HEAD 503, then retry HEAD 503 (+ GET fallback not needed)
+    r = M.run("daily", f, sleep=sleep, ssl_fn=lambda: 60, domain_fn=lambda: 300, hop=GOOD_HOP)
+    whats = " | ".join(p["what"] for p in r["problems"])
+    assert "sitemap page down: /es/a/ (503)" in whats
+    assert "broken internal link/image: /img/x.webp (503)" in whats
+    assert not r["ok"]
+
+
+def test_recovered_retry_does_not_open_the_site_check_issue():
+    """'info' is outside 'problems', so a run whose only event is a recovered retry leaves no issue open."""
+    state = {"open": [], "posts": 0}
+
+    def api(method, path, token, body=None):
+        if method == "GET":
+            return state["open"]
+        if method == "POST" and path.endswith("/issues"):
+            state["posts"] += 1
+        return {}
+    waits, sleep = _sleeps()
+    r = M.run("daily", flaky({"/es/a/": 1}), sleep=sleep, ssl_fn=lambda: 60, domain_fn=lambda: 300, hop=GOOD_HOP)
+    # the fake site's hreflang pair is deliberately unpaired (a warning): drop it to isolate the retry
+    r["problems"] = [p for p in r["problems"] if "hreflang" not in p["what"]]
+    assert r["info"] and M.sync_issue(r, "site-check", "o/r", "t", api) == "unchanged" and state["posts"] == 0

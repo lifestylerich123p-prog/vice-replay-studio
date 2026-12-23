@@ -41,7 +41,7 @@ eligible reserves per language, a deterministic publisher keeps both channels at
 | Runs during a Claude outage | Yes | Yes, if the Mac is awake at night | Covers about 2 days, then gaps |
 | YouTube keys stored | GitHub encrypted secrets in a **protected environment** (main branch only, never exposed to fork pull requests) | The Mac's keychain / a local .env (already the owner's machine) | Cloud environment only (as today) |
 | Security risk | New credential location; anyone who can push workflow code to main could read them (today: the owner + our sessions, who already hold them) | Lowest new exposure; depends on Mac hygiene (Mac Maintenance) | None new |
-| Reliability | High; GitHub can delay scheduled runs by minutes at peak, and disables schedules in repos idle 60 days | Depends on the Mac staying awake and online at 2-4 AM | Proven, but fails in any outage of more than about 2 days |
+| Reliability | Medium for the time of day: GitHub starts this repo's scheduled runs hours late and drops some (measured Dec 23, see "Measured timing" below; the Dec 20 guess here was "minutes at peak"); a run by hand (Run workflow) starts within seconds; schedules stop in repos idle 60 days | Depends on the Mac staying awake and online at 2-4 AM | Proven, but fails in any outage of more than about 2 days |
 | Toolchain | Install ffmpeg, Kokoro, Piper, fonts and the HD map per run (cached) | One-time install on the Mac | n/a |
 | Departments | Vice Replay Cloud Ops only | Touches Mac Maintenance (`audio-split-dec8`: separate departments) | n/a |
 
@@ -63,9 +63,56 @@ double-upload even if both run. Option B is a good second fallback if the owner 
   caps. TikTok stays manual; Instagram stays within 4/day.
 
 ## Decided (owner Dec 22): option A, built
-Asked "If Claude is down, which backup publisher should run: GitHub Actions or your Mac?", the owner answered "Do what you think best" (decision `backup-publisher-dec22`). Built the same day: `python -m studio.fallback should-run|run` and `.github/workflows/publish-fallback.yml` (daily 5:50 AM EST, protected `publishing` environment, keys as encrypted secrets, publishing job only while the repository variable `PUBLISH_FALLBACK` is `on`). It only runs on a day Claude's publish run left no log line AND took no publish lock (the lock hold is pushed before Claude's first upload, so a run that uploaded and then died before logging keeps it out); its own line is `publish-run-fallback` (needs_owner), so the ops heartbeat still reports Claude's missing run. Reviewed the same day by two independent reviewers (safety + does-it-run); their fixes: lock-history check, fresh ops-alerts from GitHub main, stop if main moves mid-run, upload record read from spend-run.json (spend exits 0 on a failed upload), strict re-check before a reserve is placed, a refused placement leaves reserves.json as it was, timeouts that SIGINT the whole process group (spend releases its lock), upload time under the lock lease, log line written even on a crash, model cache saved after failures. To turn it off: set `PUBLISH_FALLBACK` to `off` or disable the workflow (Actions > publish-fallback > Disable). Not covered by the fallback: first comments, Instagram, comment replies, reports, new Shorts (the reserves cover those days).
+Asked "If Claude is down, which backup publisher should run: GitHub Actions or your Mac?", the owner answered "Do what you think best" (decision `backup-publisher-dec22`). Built the same day: `python -m studio.fallback should-run|run` and `.github/workflows/publish-fallback.yml` (daily 5:50 AM EST, plus three retries since Dec 23: see "Measured timing", protected `publishing` environment, keys as encrypted secrets, publishing job only while the repository variable `PUBLISH_FALLBACK` is `on`). It only runs on a day Claude's publish run left no log line AND took no publish lock (the lock hold is pushed before Claude's first upload, so a run that uploaded and then died before logging keeps it out); its own line is `publish-run-fallback` (needs_owner), so the ops heartbeat still reports Claude's missing run. Reviewed the same day by two independent reviewers (safety + does-it-run); their fixes: lock-history check, fresh ops-alerts from GitHub main, stop if main moves mid-run, upload record read from spend-run.json (spend exits 0 on a failed upload), strict re-check before a reserve is placed, a refused placement leaves reserves.json as it was, timeouts that SIGINT the whole process group (spend releases its lock), upload time under the lock lease, log line written even on a crash, model cache saved after failures. To turn it off: set `PUBLISH_FALLBACK` to `off` or disable the workflow (Actions > publish-fallback > Disable). Not covered by the fallback: first comments, Instagram, comment replies, reports, new Shorts (the reserves cover those days).
 
-Timing limit (Dec 22 independent review): a slot less than 20 minutes away is held, never uploaded late, so the fallback (5:50 AM EST) must reach the 8:00 AM English upload by 7:40 AM ET; its `publish-run-fallback` line lists such a Short under held. From Dec 29 the gate also needs each claim's quoted pages read again within 2 days (config `fact_reread_gate_from`); the fallback's machine re-check reads them, so nothing changes for it.
+Timing limit (Dec 22 independent review): a slot less than 20 minutes away is held, never uploaded late, so a fallback run that still has to upload today's 8:00 AM English Short must reach it by 7:40 AM ET; its `publish-run-fallback` line lists such a Short under held. (On the first outage day that Short is normally already up: Claude's run uploads 48 h ahead. See "Measured timing".) From Dec 29 the gate also needs each claim's quoted pages read again within 2 days (config `fact_reread_gate_from`); the fallback's machine re-check reads them, so nothing changes for it.
+
+## Measured timing (Dec 23, upgrade scan CAL-2 / GHA-2 / GHA-1)
+The Dec 20 table said GitHub delays scheduled runs "by minutes at peak". This repo's own run history (read-only
+`gh api .../actions/runs`, Dec 1-22) says hours, and some runs never start:
+- site-daily (cron 10:41 UTC) started 0.6-2.3 h late on Dec 1-17, then at 16:29, 15:36, 15:51, 19:57 and 17:40 UTC on
+  Dec 18-22 (4.9-9.3 h late, 10:36 AM-2:57 PM ET).
+- Across all workflows, Dec 18-22, GitHub began 0, 1 and 0 scheduled runs in the 10, 11 and 12 UTC hours (about 70
+  cron slots fell in that window).
+- ops-heartbeat (3 crons a day) ran about twice a day, 3-9 h late; its morning runs landed at 16:50, 15:57, 16:13 and
+  20:20 UTC on Dec 18-21, none on Dec 22. site-functional ran 24 of 32 slots; site-uptime 73 of about 778 (about 9%),
+  with a 9.8 h gap on Dec 21.
+- Runs started by hand (workflow_dispatch) began their first job 2-11 s after creation (4 runs, Dec 22).
+- publish-fallback itself had run once (by hand, Dec 22); its publish job (render, QA, upload) had never run on GitHub.
+
+What that means for the backup (what it realistically saves):
+- Claude's 3:45 AM run uploads 48 h ahead, so on the FIRST outage day that day's four slots are normally already
+  scheduled on YouTube. A fallback run at any time that day (after 05:30 ET, before midnight ET), even 9 h late,
+  uploads the next day's four slots in time.
+- If every fallback start of a day is dropped (or fails), the next day's run must upload that day's own Shorts. Starting
+  5-9 h late (about 10:30 AM-3 PM ET), it loses the 8:00 AM English slot, loses the 12:30 PM Spanish slot unless it
+  starts before about noon, and reliably saves only the 6:00 PM English and 7:00 PM Spanish slots (the gate holds any
+  slot under 20 minutes away; nothing is posted late).
+- Reaching the 8:00 AM slot on such a day needs a trigger outside GitHub's scheduler: owner decision, $0 either way:
+  the owner's Mac running `gh workflow run publish-fallback.yml` at 5:50 AM ET, or a free external cron holding a
+  fine-grained token limited to Actions: write on this repo. Not built: it puts a credential or a job on a machine
+  outside Vice Replay Cloud Ops.
+
+Changed Dec 23 (no gate, slot, key or publishing rule changed):
+- Retries: publish-fallback also starts at 13:20, 16:20 and 19:20 UTC (8:20 AM, 11:20 AM, 2:20 PM EST; an hour later
+  in summer time), so at least one run per outage day is likelier. They protect against dropped runs, not lateness.
+- `studio.fallback should-run` refuses any start before Claude's publish-run deadline (05:30 ET, read from
+  config/operators.json like the ops heartbeat), unless forced by hand: a retry that GitHub starts after midnight ET,
+  or an early dispatch, can no longer start before Claude's 05:30 ET deadline (a Claude run still rendering after 05:30 without the lock is the same window as before). A second run on the same day stays a no-op: the
+  first run's upload step took the publish lock, and the lock history keeps every later run out.
+- Rehearsal: `.github/workflows/fallback-rehearsal.yml` (Sun + Wed 14:40 UTC, and by hand) repeats the publish job's
+  setup without keys, renders + QA-checks the next booked English and Spanish Short, re-renders the first reserve per
+  language, runs `studio.fallback dryrun --recheck` from GitHub's network, prints the minutes per step and saves the
+  model cache the publish job restores (only when complete; GitHub deletes a cache unused for 7 days). Problems open
+  ONE issue labelled `backup-rehearsal`. It never uploads, commits or pushes.
+- The publish job, the rehearsal and CI install the same hash-locked packages (`requirements-lock.txt`,
+  `pip install --require-hashes`; regenerate with pip-compile when requirements.txt changes).
+- Local measurement of the rehearsal (Dec 23, Claude's container, models already downloaded, no keys): render EN
+  2.0 min, QA 0.2 min, render ES 1.0 min, QA 0.2 min, each reserve re-render 1.5 min, `dryrun --days 4 --recheck`
+  0.2 min (109 of 120 quotes found; 3 Shorts would be HELD; it read the container's CACHED pages, so it says nothing about
+  the runner, which starts with an empty page cache); 6.6 min in all, plus about 1 min of package install
+  (fresh venv, hash-locked). GitHub's runner times come from the first rehearsal run (its run summary and the
+  `backup-rehearsal` issue); a cold first run also downloads about 1 GB of voices, speech models and HD pictures.
 
 ## Decision needed (owner) - ANSWERED Dec 22, kept for the record
 May the fallback store the YouTube EN + ES upload keys (and optionally the Instagram key) as GitHub encrypted secrets

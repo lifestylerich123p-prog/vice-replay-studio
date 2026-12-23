@@ -81,3 +81,47 @@ def test_patch_pages_behind_or_inconsistent(tmp_path):
     assert any("still calls 1.003 the latest" in w for w in patch_version_warnings(tmp_path))
     (g / "gta-6-notas-del-parche.json").write_text(json.dumps({"title": "GTA 6 1.003 notas"}))
     assert any("disagree" in w for w in patch_version_warnings(tmp_path))
+
+
+def test_live_reviewed_date_older_than_14_days_warns_with_what_to_reread(tmp_path):
+    """Dec 23 (upgrade scan WEB-LIVE-5): the News hub said 'Last reviewed December 7' above Dec 20 news and nothing
+    noticed. The warning names the re-read that must come before the date moves (never a mechanical bump)."""
+    import datetime as dt
+    from studio.site_stale import freshness, LIVE_REVIEW_DAYS
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "tools" / "site_guides.py").write_text('LIVE_REVIEWED = "2026-12-07"  # Dec 6 audit\n')
+    assert LIVE_REVIEW_DAYS == 14
+    assert freshness(tmp_path, today=dt.date(2026, 12, 21)) == []          # 14 days: still fine
+    warns = freshness(tmp_path, today=dt.date(2026, 12, 22))               # 15 days: warn
+    assert len(warns) == 1
+    w = warns[0]
+    assert "Last reviewed 2026-12-07" in w and "15 days ago" in w
+    assert "re-read the older site/live.json lines" in w and '"still"' in w and '"today"' in w and "prices" in w
+    assert "LIVE_REVIEWED" in w and "never a bump without the re-read" in w
+
+
+def test_live_reviewed_missing_or_unreadable_is_silent(tmp_path):
+    import datetime as dt
+    from studio.site_stale import freshness
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "tools" / "site_guides.py").write_text('LIVE_REVIEWED = LIVE_DATE  # not a literal\n')
+    assert freshness(tmp_path, today=dt.date(2027, 3, 1)) == []
+    assert freshness(tmp_path / "nothing-here", today=dt.date(2027, 3, 1)) == []
+
+
+def test_live_reviewed_impossible_date_warns_instead_of_raising(tmp_path):
+    """Review Dec 23: '2026-12-32' raised inside freshness(), and studio.doctor then dropped every freshness warning."""
+    import datetime as dt
+    from studio.site_stale import freshness
+    (tmp_path / "tools").mkdir()
+    (tmp_path / "tools" / "site_guides.py").write_text('LIVE_REVIEWED = "2026-12-32"\n')
+    assert freshness(tmp_path, today=dt.date(2026, 12, 23)) == [
+        "LIVE_REVIEWED '2026-12-32' in tools/site_guides.py is not a valid date"]
+
+
+def test_the_real_live_reviewed_constant_is_parsed():
+    """The regex must keep matching the line in tools/site_guides.py (else the check silently stops)."""
+    import re
+    from pathlib import Path
+    src = (Path(__file__).resolve().parent.parent / "tools" / "site_guides.py").read_text()
+    assert re.search(r'^LIVE_REVIEWED = "(\d{4}-\d{2}-\d{2})"', src, re.M)

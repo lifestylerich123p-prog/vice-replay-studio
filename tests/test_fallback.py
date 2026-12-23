@@ -181,6 +181,67 @@ class FallbackRunTest(unittest.TestCase):
         self.assertEqual(F.should_run(now, lock_reader=boom, alerts=self.alerts, stop={}, holds_reader=lambda: [])[::2],
                          (False, True))
 
+    def test_should_run_refuses_before_claudes_deadline_unless_forced(self):
+        """Dec 23 (upgrade scan CAL-2/GHA-2): a retry GitHub starts after midnight ET, yesterday's late run, or a manual
+        dispatch before 05:30 ET would race Claude's own 3:45 AM run (not logged or locked yet): never, unless forced."""
+        free = lambda root: ("", {})
+        none = lambda: []
+        self._alerts()
+        h, m = F.claude_deadline()
+        for hh, mm in ((0, 40), (3, 50), (4, 0), (h, m - 1) if m else (h - 1, 59)):
+            ok, why, alarm = F.should_run(dt.datetime(2026, 12, 22, hh, mm, tzinfo=F.ET), lock_reader=free,
+                                          alerts=self.alerts, stop={}, holds_reader=none)
+            self.assertEqual((ok, alarm), (False, False), (hh, mm))
+            self.assertIn(f"before Claude's publish-run deadline ({h:02d}:{m:02d} ET)", why)
+        at = dt.datetime(2026, 12, 22, h, m, tzinfo=F.ET)
+        self.assertTrue(F.should_run(at, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=none)[0])
+        early = dt.datetime(2026, 12, 22, 4, 0, tzinfo=F.ET)
+        self.assertTrue(F.should_run(early, force=True, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=none)[0])
+        # a UTC time is judged in ET: 09:20 UTC in winter is 4:20 AM EST, before the deadline
+        utc = dt.datetime(2026, 12, 22, 9, 20, tzinfo=dt.timezone.utc)
+        self.assertFalse(F.should_run(utc, lock_reader=free, alerts=self.alerts, stop={}, holds_reader=none)[0])
+        # the emergency stop is still reported first
+        self.assertIn("emergency stop", F.should_run(early, lock_reader=free, alerts=self.alerts, stop={"stopped": True},
+                                                     holds_reader=none)[1])
+
+    def test_the_deadline_is_the_heartbeats_own(self):
+        import json
+        import tempfile
+        ops = json.loads((ROOT / "config" / "operators.json").read_text())
+        by = next(j["by"] for j in ops["expected_jobs"] if j["job"] == "publish-run")
+        self.assertEqual(F.claude_deadline(), tuple(int(x) for x in by.split(":")))
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "config").mkdir()
+            self.assertEqual(F.claude_deadline(Path(d)), (5, 30))  # file missing: the constant
+            for body in ("not json", '{"expected_jobs": [{"job": "publish-run", "by": "25:99"}]}',
+                         '{"expected_jobs": [{"job": "nightly-prep", "by": "04:30"}]}'):
+                (Path(d) / "config" / "operators.json").write_text(body)
+                self.assertEqual(F.claude_deadline(Path(d)), (5, 30), body)
+            (Path(d) / "config" / "operators.json").write_text('{"expected_jobs": [{"job": "publish-run", "by": "06:15"}]}')
+            self.assertEqual(F.claude_deadline(Path(d)), (6, 15))
+
+    def test_a_second_run_the_same_day_after_a_fallback_upload_is_a_no_op(self):
+        """Dec 23 (retry crons): the fallback's own log line never counts as Claude's, but its upload step pushed a
+        lock hold, so every later start that day (a retry, a late duplicate) stays out."""
+        free = lambda root: ("", {})
+        self._alerts({"at": "2026-12-22T06:12:00-05:00", "job": F.FALLBACK_JOB, "by": F.FALLBACK_BY, "what": "ran"})
+        hist = lambda: ["2026-12-22T11:20:41+00:00\tpublish lock: free (spend upload)",
+                        "2026-12-22T11:05:02+00:00\tpublish lock: hold (spend upload)"]
+        for t in (dt.time(8, 25), dt.time(11, 30), dt.time(14, 40), dt.time(23, 50)):
+            ok, why, alarm = F.should_run(dt.datetime.combine(dt.date(2026, 12, 22), t, tzinfo=F.ET), lock_reader=free,
+                                          alerts=self.alerts, stop={}, holds_reader=hist)
+            self.assertEqual((ok, alarm), (False, False), t)
+            self.assertIn("06:05 ET", why)
+        # and the run itself then writes nothing (no second log line, no command)
+        from unittest import mock
+        before = self.alerts.read_text()
+        with mock.patch.object(F, "ALERTS", self.alerts):
+            code, s = F.run(dt.datetime(2026, 12, 22, 11, 30, tzinfo=F.ET), runner=lambda *a, **k: 1 / 0,
+                            gate=lambda now, force: F.should_run(now, force, lock_reader=free, alerts=self.alerts,
+                                                                 stop={}, holds_reader=hist))
+        self.assertEqual((code, s["ran"]), (0, False))
+        self.assertEqual(self.alerts.read_text(), before)
+
     def _episode(self, claims):
         import json
         root = Path(self.tmp.name)
@@ -618,6 +679,188 @@ class FallbackWorkflowTest(unittest.TestCase):
         runs = " ".join(st.get("run", "") for st in r["steps"])
         self.assertNotIn("${{", runs)  # values reach the script only through env (no expression injection)
         self.assertEqual(runs.strip(), "python3 -m studio.keycheck --issue")
+
+    def test_retry_crons_are_daily_and_all_after_claudes_deadline(self):
+        """Dec 23 (upgrade scan CAL-2/GHA-2): GitHub starts scheduled runs hours late or drops them, so the fallback has
+        retries; every one is a daily start after Claude's 05:30 ET deadline in winter AND summer time, on the same ET
+        day (should-run refuses anything earlier anyway)."""
+        _, wf = self.load("publish-fallback.yml")
+        crons = [c["cron"] for c in wf[True]["schedule"]]
+        self.assertEqual(crons[0], "50 10 * * *")
+        self.assertTrue(3 <= len(crons) <= 4, crons)
+        from zoneinfo import ZoneInfo
+        h, m = F.claude_deadline()
+        for c in crons:
+            minute, hour, dom, mon, dow = c.split()
+            self.assertEqual((dom, mon, dow), ("*", "*", "*"), c)
+            self.assertNotEqual(minute, "0", c)  # the top of the hour is the most delayed
+            for day in (dt.date(2027, 1, 15), dt.date(2027, 7, 15)):  # EST and EDT
+                local = dt.datetime.combine(day, dt.time(int(hour), int(minute)), tzinfo=dt.timezone.utc).astimezone(
+                    ZoneInfo("America/New_York"))
+                self.assertEqual(local.date(), day, c)
+                self.assertGreaterEqual((local.hour, local.minute), (h, m), (c, day))
+        self.assertEqual(len(set(crons)), len(crons))
+
+    @staticmethod
+    def _code(text):
+        return "\n".join(l for l in text.splitlines() if not l.lstrip().startswith("#"))
+
+    def test_rehearsal_holds_no_keys_and_never_publishes(self):
+        """Dec 23 (upgrade scan GHA-1/FALLBACK-1): the rehearsal names no environment, reads no secret, can't write code,
+        and runs no upload, booking, commit or push command."""
+        text, wf = self.load("fallback-rehearsal.yml")
+        code = self._code(text)
+        self.assertNotIn("secrets.", code)
+        self.assertNotIn("environment:", code)
+        for job in wf["jobs"].values():
+            self.assertNotIn("environment", job)
+        for bad in ("studio.fallback run", "studio.spend", "studio.release", "studio.ship", "youtube_es", "youtube_upload",
+                    "reserve place", "approvals evaluate", "studio.comments", "instagram", "git push", "git commit",
+                    "contents: write", "PUBLISH_FALLBACK", "--force"):
+            self.assertNotIn(bad, code)
+        self.assertEqual(wf["permissions"], {"contents": "read"})
+        self.assertEqual(set(wf["jobs"]), {"rehearse", "report"})
+        self.assertNotIn("permissions", wf["jobs"]["rehearse"])  # the workflow's read-only token
+        self.assertEqual(wf["jobs"]["report"]["permissions"], {"contents": "read", "issues": "write", "actions": "read"})
+        for job in wf["jobs"].values():
+            for st in job["steps"]:
+                if str(st.get("uses", "")).startswith("actions/checkout@"):
+                    self.assertIs(st["with"]["persist-credentials"], False)
+        runs = [st["run"] for st in wf["jobs"]["rehearse"]["steps"] if "run" in st]
+        self.assertIn('python -m studio.rehearsal run --github-output "$GITHUB_OUTPUT"', runs)
+        self.assertIn('python -m studio.rehearsal models-ready --fetch --github-output "$GITHUB_OUTPUT"', runs)
+        # at least twice a week (a cache unused for 7 days is deleted), outside the 10-13 UTC window, plus by hand
+        self.assertIn("workflow_dispatch", wf[True])
+        for c in [x["cron"] for x in wf[True]["schedule"]]:
+            minute, hour, _, _, dow = c.split()
+            self.assertFalse(10 <= int(hour) <= 13, c)
+            self.assertGreaterEqual(len(dow.split(",")), 2, c)
+
+    def test_rehearsal_report_job_takes_values_only_through_env(self):
+        _, wf = self.load("fallback-rehearsal.yml")
+        r = wf["jobs"]["report"]
+        self.assertTrue(r["if"].startswith("always()"))
+        runs = " ".join(st.get("run", "") for st in r["steps"])
+        self.assertNotIn("${{", runs)  # no expression injection: outputs reach the script only through env
+        self.assertEqual(runs.strip(), "python3 -m studio.rehearsal issue")
+        self.assertEqual(r["env"]["LINES"], "${{ needs.rehearse.outputs.lines }}")
+        self.assertEqual(r["env"]["RESULT"], "${{ needs.rehearse.result }}")
+        for st in wf["jobs"]["rehearse"]["steps"]:
+            self.assertNotIn("${{", st.get("run", ""), st.get("name"))
+
+    def test_rehearsal_repeats_the_publish_jobs_setup_and_feeds_its_cache(self):
+        """Same Python, ffmpeg and hash-locked install as the publish job; the same cache paths (the cache version is
+        a hash of them) and key; the publish job restores the rehearsal's copy by prefix; both save only a complete
+        set under the key computed at restore."""
+        _, pub = self.load("publish-fallback.yml")
+        _, reh = self.load("fallback-rehearsal.yml")
+        p, r = pub["jobs"]["publish"]["steps"], reh["jobs"]["rehearse"]["steps"]
+
+        def uses(steps, name):
+            return [st for st in steps if str(st.get("uses", "")).startswith(name)]
+
+        def run_with(steps, word):
+            return [st["run"] for st in steps if word in st.get("run", "")]
+        self.assertEqual(uses(p, "actions/setup-python@")[0], uses(r, "actions/setup-python@")[0])
+        self.assertEqual(run_with(p, "ffmpeg"), run_with(r, "ffmpeg"))
+        self.assertEqual(run_with(p, "pip install"), run_with(r, "pip install"))
+        (pr,), (rr,) = uses(p, "actions/cache/restore@"), uses(r, "actions/cache/restore@")
+        self.assertEqual(pr["uses"], rr["uses"])
+        self.assertEqual(pr["with"], rr["with"])
+        self.assertTrue(pr["with"]["key"].startswith(pr["with"]["restore-keys"]))
+        self.assertIn("hashFiles(", pr["with"]["key"])
+        (ps,), (rs,) = uses(p, "actions/cache/save@"), uses(r, "actions/cache/save@")
+        for save, restore in ((ps, pr), (rs, rr)):
+            self.assertEqual(save["with"]["path"], restore["with"]["path"])
+            self.assertEqual(save["with"]["key"], "${{ steps.cache.outputs.cache-primary-key }}")
+            self.assertIn("steps.ready.outputs.complete == 'yes'", save["if"])
+            self.assertIn("steps.cache.outputs.cache-hit != 'true'", save["if"])
+            self.assertIs(save["continue-on-error"], True)
+        for steps in (p, r):
+            self.assertEqual(next(st for st in steps if st.get("uses", "").startswith("actions/cache/restore@"))["id"], "cache")
+            ready = next(st for st in steps if st.get("id") == "ready")
+            self.assertTrue(ready["if"].startswith("always()"))
+            self.assertLess(steps.index(ready), steps.index(next(st for st in steps if st.get("uses", "").startswith(
+                "actions/cache/save@"))))
+
+    def test_secrets_appear_only_in_the_keys_and_publish_jobs(self):
+        import glob
+        for path in sorted(glob.glob(str(ROOT / ".github" / "workflows" / "*.yml"))):
+            name = Path(path).name
+            _, wf = self.load(name)
+            for job_id, job in wf["jobs"].items():
+                has = "secrets." in str(job)
+                allowed = (name, job_id) in {("backup-keycheck.yml", "keys"), ("publish-fallback.yml", "publish")}
+                self.assertTrue(allowed or not has, (name, job_id))
+            self.assertNotIn("secrets.", str({k: v for k, v in wf.items() if k != "jobs"}), name)
+
+    def test_installs_are_hash_locked_and_the_lock_covers_requirements(self):
+        """Dec 23 (upgrade scan GHA-3): the job holding the YouTube keys, its rehearsal and CI install exactly the
+        pinned, hashed set; requirements-lock.txt pins every requirement (regenerate it when requirements.txt
+        changes: the pip-compile command is in its header)."""
+        for name, job in (("publish-fallback.yml", "publish"), ("fallback-rehearsal.yml", "rehearse"), ("tests.yml", "pytest"),
+                          ("tests.yml", "site")):
+            _, wf = self.load(name)
+            pips = [st["run"] for st in wf["jobs"][job]["steps"] if "pip install" in st.get("run", "")]
+            self.assertEqual(len(pips), 1, name)
+            self.assertIn("--require-hashes -r requirements-lock.txt", pips[0], name)
+            self.assertNotIn("requirements.txt", pips[0], name)
+            py = next(st for st in wf["jobs"][job]["steps"] if str(st.get("uses", "")).startswith("actions/setup-python@"))
+            want = "vice-replay-studio/requirements-lock.txt" if job == "site" else "requirements-lock.txt"
+            self.assertEqual(py["with"].get("cache-dependency-path"), want, name)
+        lock = (ROOT / "requirements-lock.txt").read_text()
+        pins = dict(re.findall(r"^([A-Za-z0-9_.-]+)==([^ \\\n]+)", lock, re.M))
+        norm = lambda n: re.sub(r"[-_.]+", "-", n).lower()  # noqa: E731
+        pins = {norm(k): v for k, v in pins.items()}
+        blocks = re.split(r"\n(?=[A-Za-z0-9])", lock.split("\n", 6)[-1])
+        for b in blocks:
+            if re.match(r"[A-Za-z0-9]", b):
+                self.assertIn("--hash=sha256:", b, b[:60])
+        for line in (ROOT / "requirements.txt").read_text().splitlines():
+            line = line.split("#")[0].strip()
+            if not line:
+                continue
+            name = norm(re.split(r"[<>=!~ \[]", line)[0])
+            self.assertIn(name, pins, f"{name} is in requirements.txt but not pinned in requirements-lock.txt")
+            low = re.search(r">=\s*([0-9][0-9.]*)", line)
+            if low:
+                have = [int(x) for x in re.findall(r"\d+", pins[name])[:3]]
+                want = [int(x) for x in low.group(1).split(".") if x]
+                self.assertGreaterEqual(have[:len(want)], want, (name, pins[name], low.group(1)))
+
+    def test_ci_keeps_the_publish_jobs_layout_and_runs_the_site_tests_apart(self):
+        """Dec 23 (upgrade scan GHA-5): the pytest job stays what the publish job runs before uploading (the studio
+        alone, nothing else installed), so its green check still vouches for that step; the site job adds the public
+        website checkout (read-only, no credentials kept), builds it from the commit (never pushes) and runs the tests
+        that skip without it."""
+        _, wf = self.load("tests.yml")
+        self.assertEqual(wf["permissions"], {"contents": "read"})
+        py = wf["jobs"]["pytest"]
+        cos = [st for st in py["steps"] if str(st.get("uses", "")).startswith("actions/checkout@")]
+        self.assertEqual(len(cos), 1)
+        self.assertFalse({"repository", "path"} & set(cos[0].get("with") or {}))
+        self.assertFalse([st for st in py["steps"] if "setup-node" in str(st.get("uses", "")) or "playwright" in
+                          st.get("run", "")])
+        self.assertIn("python -m pytest tests -q", [st.get("run") for st in py["steps"]])
+        site = wf["jobs"]["site"]
+        self.assertEqual(site["defaults"]["run"]["working-directory"], "vice-replay-studio")
+        cos = [st["with"] for st in site["steps"] if str(st.get("uses", "")).startswith("actions/checkout@")]
+        self.assertEqual([(c.get("repository"), c["path"]) for c in cos],
+                         [(None, "vice-replay-studio"), ("lifestylerich123p-prog/vicereplay-site", "vicereplay-site")])
+        self.assertTrue(all(c["persist-credentials"] is False for c in cos))
+        runs = [st.get("run", "") for st in site["steps"]]
+        self.assertIn("python tools/site_guides.py", runs)
+        for bad in ("git push", "git commit", "studio.release", "gh ", "curl "):
+            self.assertFalse([r for r in runs if bad in r], bad)
+        pw = next(st for st in site["steps"] if "playwright@" in st.get("run", ""))
+        _, fn = self.load("site-functional.yml")
+        pinned = re.search(r"playwright@[\d.]+", " ".join(st.get("run", "") for st in fn["jobs"]["browser"]["steps"]))
+        self.assertIn(pinned.group(0), pw["run"])  # the same pinned browser stack as the live-site checks
+        self.assertEqual(pw["working-directory"], "${{ runner.temp }}")  # node_modules outside both checkouts
+        files = re.findall(r"tests/\S+\.py", next(r for r in runs if "pytest" in r))
+        self.assertGreaterEqual(len(files), 10)
+        for f in files:
+            self.assertTrue((ROOT / f).exists(), f)
 
     def test_publish_workflow_is_unchanged_apart_from_the_menu(self):
         text, wf = self.load("publish-fallback.yml")

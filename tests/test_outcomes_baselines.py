@@ -6,11 +6,13 @@ import unittest
 from pathlib import Path
 
 from studio import outcomes as O
+from tests.test_outcomes import current_web_store, fixture_web
 
 
 class Baselines(unittest.TestCase):
     def test_rows_cover_the_owner_list_and_name_their_source(self):
-        rows = O.scorecard()
+        with fixture_web(current_web_store()):   # Dec 23 (CAL-1): a fixture store, never the live, clock-aged one
+            rows = O.scorecard()
         names = " | ".join(r["outcome"] for r in rows)
         for want in ("English channel growth", "Spanish channel growth", "TikTok", "Instagram", "Organic search",
                      "Visits", "Guide engagement", "Tracker interactions", "Affiliate", "Operating costs",

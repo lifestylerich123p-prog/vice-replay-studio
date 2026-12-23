@@ -58,3 +58,34 @@ def test_family_and_matched_age_baseline():
     rows = op.youtube_winners(snap={"videos": vids}, hist=hist, ups={}, now=now)
     hot_row = next(r for r in rows if r["id"] == "hot")
     assert hot_row["sufficient"] and hot_row["baseline"] == 30 and hot_row["ratio"] == 20.0
+
+
+def test_winner_without_a_family_gets_no_unrelated_lists():
+    # Dec 23 (upgrade scan TOPIC-2): the 10.1x PS5 SSD Short had family None, and None == None let every family-less
+    # candidate through (14 unrelated dec1/dec6 keys as its research list)
+    loose = [{"key": "dec1-lead-1", "status": "READY"}, {"key": "dec6-en-1", "status": "RESEARCH_REQUIRED"},
+             {"key": "free-thing", "status": "verified", "sources": ["a https://game8.co/x", "b https://www.gtabase.com/y"]}]
+    win = {**WIN, "family": None}
+    assert op.evaluate_follow_up(win, CANDS + loose, INDEX) == ([], [])
+    assert "no family matched" in op.follow_up_note(win, [], [])
+    # a winner with a family still never picks up family-less candidates
+    ready, research = op.evaluate_follow_up(WIN, CANDS + loose, INDEX)
+    assert not {c["key"] for c in ready + research} & {"dec1-lead-1", "dec6-en-1", "free-thing"}
+    assert op.follow_up_note(WIN, ready, research) == ""
+
+
+def test_family_episodes_list_what_we_already_made():
+    fams = {"hardware": {"keywords": ["ps5", "ssd", "usb"]}}
+    index = [("gta6-ps5-ssd-install", "gta6 ps5 ssd install how to install an ssd in ps5", ""),
+             ("gta6-ps5-usb-make-room", "gta6 ps5 usb make room", ""), ("gta6-mask-where", "gta6 mask where", "")]
+    assert op.family_episodes("hardware", fams, index, skip="gta6-ps5-ssd-install") == ["gta6-ps5-usb-make-room"]
+    assert op.family_episodes(None, fams, index) == []
+    assert "no open candidate in family 'hardware'" in op.follow_up_note({"family": "hardware"}, [], [])
+
+
+def test_hardware_family_is_in_the_candidates_file():
+    fams = op.load_candidates()["families"]
+    assert {"ps5", "ssd", "usb", "xbox"} <= set(fams["hardware"]["keywords"])
+    assert "portal" not in fams["hardware"]["keywords"]          # an easter-egg word; 'playstation portal' instead
+    assert op.family_of("How to install an SSD in PS5 for GTA 6 gta6 ps5 ssd install", fams) == "hardware"
+    assert op.family_of("GTA 6 portal easter egg gta6 vercetti portal", fams) == "easter-eggs"

@@ -19,16 +19,19 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           sparse-checkout: |
             studio
             tools/functional_check.js
             config/perf-budgets.json
           sparse-checkout-cone-mode: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v5
         with:
-          node-version: "20"
+          package-manager-cache: false  # Dec 23: v5 caches by package.json packageManager; nothing to cache here
+          # Dec 23 (upgrade scan GHA-6/CAL-6): Node 20 reached end of life in April 2026; tools/functional_check.js
+          # passed all 10 checks on Node 22 locally (Dec 23). Actions moved to their Node 24 majors the same day.
+          node-version: "22"
       - name: Install Playwright (pinned) + Chromium
         run: |
           npm install --no-save --no-audit --no-fund playwright@1.49.1
@@ -38,7 +41,7 @@ jobs:
         run: node tools/functional_check.js --out functional-out
       - name: Keep screenshots of failures (7 days)
         if: steps.run.outcome == 'failure'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: functional-failures
           path: functional-out

@@ -158,6 +158,16 @@ def check_channel(tok):
     return cid
 
 
+def final_description(ep, es):
+    """The exact description this uploader sends for one Spanish Short (Dec 23, upgrade review: studio.desclinks checks
+    these links; the rendered -es.txt is the TikTok/Instagram caption, not what YouTube gets)."""
+    # Nov 26 (owner: connect Spanish videos with vicereplay.com): map Shorts point to the Spanish interactive map
+    has_map = any((x.get("chart_es") or x.get("chart") or {}).get("type") == "map" for x in ep.get("short") or [])
+    site = ("📍 Mapa interactivo de GTA 6 (todos los lugares): https://vicereplay.com/es/guias/mapa-gta-6/\n"
+            if has_map else "") + SITE_ES
+    return yt_safe((es.get("description") or "").strip() + f"\n\n{site}\n{EN_LINK}\n\n{NOT_AFFILIATED}")
+
+
 def jobs(ep, approved):
     """[(key, video name, es meta, pinned comment)] for the approved Shorts that have a Spanish title."""
     shorts = ([{"id": "", "es": ep.get("short_es"), "pinned_comment_es": ep.get("short_pinned_comment_es")
@@ -313,11 +323,7 @@ def main():
             continue
         when = a.at or (short_t if key == "short" else news_t if key == "news" else extra_time(day))
         publish_at = slot(day, when)
-        # Nov 26 (owner: connect Spanish videos with vicereplay.com): map Shorts point to the Spanish interactive map
-        has_map = any((x.get("chart_es") or x.get("chart") or {}).get("type") == "map" for x in ep.get("short") or [])
-        site = ("📍 Mapa interactivo de GTA 6 (todos los lugares): https://vicereplay.com/es/guias/mapa-gta-6/\n"
-                if has_map else "") + SITE_ES
-        desc = yt_safe((es.get("description") or "").strip() + f"\n\n{site}\n{EN_LINK}\n\n{NOT_AFFILIATED}")
+        desc = final_description(ep, es)
         # the topic's own Spanish tags first (es.tags / tags_es), then the channel basics (Nov 22: every Spanish
         # upload had the same 6 generic tags)
         tags = clean_tags(es.get("tags") or ep.get("tags_es"), base=TAGS_ES)

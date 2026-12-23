@@ -76,3 +76,129 @@ class CoveredByDec8(unittest.TestCase):
     def test_gate_reports_covered_for_the_language(self):
         c = {"key": "vehicle-ownership", "covered_by": {"en": "gta6-keep-stolen-car"}}
         self.assertTrue(o.gate(c, ["gta6-keep-stolen-car"], "en").startswith("COVERED by gta6-keep-stolen-car"))
+
+
+class LanguageAwareDuplicatesDec23(unittest.TestCase):
+    """Dec 23 (upgrade scan TOPIC-1): the only READY topic (safehouses EN) was already published as gta6-buy-houses,
+    a Spanish-only Short marked English topics COVERED, and a shared word ('jewelry') hid the robbery gap as COVERED.
+    Duplicates are now checked per language; a partial match is held as POSSIBLE DUPLICATE (never READY)."""
+    V = {"family": "money", "status": "verified", "claim_status": "community-found",
+         "sources": ["https://www.pcgamer.com/x", "https://games.gg/y"]}
+
+    def test_spanish_only_episode_never_covers_english(self):
+        slugs = {"gta6-bad-bunny-radio-es": {"es"}}
+        self.assertIsNone(o.covered_by({"key": "radio-songs-list"}, slugs, "en"))
+        self.assertFalse(o.gate(dict(self.V, key="radio-songs-list"), slugs, "en").startswith(("COVERED", "POSSIBLE")))
+        self.assertTrue(o.gate(dict(self.V, key="radio-songs-list"), slugs, "es").startswith("POSSIBLE DUPLICATE: check"))
+
+    def test_bare_slug_list_knows_the_es_suffix(self):
+        slugs = ["gta6-ocelot-jugular-es", "gta6-ocelot-jugular-where"]
+        self.assertEqual(o.covered_by({"key": "ocelot-jugular-where"}, slugs, "en"), "gta6-ocelot-jugular-where")
+        self.assertEqual(o.covered_by({"key": "ocelot-jugular-where"}, slugs, "es"), "gta6-ocelot-jugular-es")
+
+    def test_partial_match_is_held_not_ready_until_checked(self):
+        c = dict(self.V, key="jewelry-store-rob-how")
+        self.assertEqual(o.gate(c, []), "READY")                     # the same topic with nothing like it made
+        g = o.gate(c, ["gta6-sell-jewelry-where"], "en")
+        self.assertTrue(g.startswith("POSSIBLE DUPLICATE: check gta6-sell-jewelry-where"), g)
+        self.assertIsNone(o.covered_by(c, ["gta6-sell-jewelry-where"], "en"))
+        # a recorded check that the episode is a different topic releases it; an explicit cover still wins
+        self.assertEqual(o.gate(dict(c, distinct_from=["gta6-sell-jewelry-where"]), ["gta6-sell-jewelry-where"], "en"), "READY")
+        self.assertTrue(o.gate(dict(c, distinct_from=["gta6-sell-jewelry-where"], covered_by="gta6-sell-jewelry-where"),
+                               ["gta6-sell-jewelry-where"], "en").startswith("COVERED"))
+
+    def test_every_key_word_in_the_slug_is_a_cover(self):
+        self.assertTrue(o.gate(dict(self.V, key="bank-vault-how"), ["gta6-bank-vault-how"], "en").startswith("COVERED"))
+        self.assertTrue(o.gate(dict(self.V, key="fast-travel-skip"), ["gta6-fast-travel-skip"], "es").startswith("COVERED"))
+
+    def test_explicit_cover_for_english_houses(self):
+        c = dict(self.V, key="safehouses", covered_by={"es": "gta6-comprar-casas-es", "en": "gta6-buy-houses"})
+        slugs = {"gta6-buy-houses": {"en"}, "gta6-comprar-casas-es": {"es"}}
+        self.assertTrue(o.gate(c, slugs, "en").startswith("COVERED by gta6-buy-houses"))
+        self.assertTrue(o.gate(c, slugs, "es").startswith("COVERED by gta6-comprar-casas-es"))
+
+    def test_id_like_keys_match_on_their_topic_not_their_id(self):
+        # dec1-lead-1 was 'COVERED by gta6-vs-gta5-leads' through the word 'lead' of its id
+        c = {"key": "dec1-lead-1", "topic": "Kenton's treasures / sunken treasure hunt (new angle: metal detector)"}
+        kind, slug = o.duplicate(c, ["gta6-sunken-treasure", "gta6-vs-gta5-leads"], "en")
+        self.assertEqual((kind, slug), ("POSSIBLE", "gta6-sunken-treasure"))
+        self.assertEqual(o.duplicate({"key": "dec6-en-9", "topic": "zzz qqq"}, ["gta6-vs-gta5-leads"], "en"), (None, None))
+
+    def test_episode_langs(self):
+        import json
+        import tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d)
+            (p / "gta6-a-es.json").write_text(json.dumps({"title": "x"}))
+            (p / "gta6-b.json").write_text(json.dumps({"es_only": True, "short_title": "English words"}))
+            (p / "gta6-c.json").write_text(json.dumps({"title": "c", "short_es": {"title": "c es"}}))
+            (p / "gta6-d.json").write_text(json.dumps({"title": "d"}))
+            (p / "gta6-e.json").write_text(json.dumps({"title": "e", "es_only": False}))
+            got = o.episode_langs(p, es_uploads={"gta6-e"})
+        self.assertEqual(got, {"gta6-a-es": {"es"}, "gta6-b": {"es"}, "gta6-c": {"en", "es"}, "gta6-d": {"en"},
+                               "gta6-e": {"en", "es"}})
+
+    def test_spanish_backlog_is_ranked_for_spanish_only(self):
+        c = dict(self.V, key="dec1-es-9", topic="Lugares para pescar", rank_langs=["es"])
+        rows = o.rank([c], ({"en": [], "es": []}, {"en": [], "es": []}, [], [], {}), fetch=None)
+        self.assertEqual([r["lang"] for r in rows], ["es"])
+
+    def test_ranking_regressions_on_fixed_candidates(self):
+        """The Dec 22 ranking mistakes, on fixed copies of the candidates and episode languages (upgrade review Dec 23:
+        the first version read the live candidates file, so marking one produced would have failed the gate's suite)."""
+        cands = [
+            {"key": "safehouses", "keywords": ["buy a house", "buy houses", "casas", "comprar casas", "safehouse"],
+             "search": ["can you buy houses in gta 6"], "covered_by": {"es": "gta6-comprar-casas-es", "en": "gta6-buy-houses"}},
+            {"key": "go-to-jail", "keywords": ["jail", "busted", "cárcel"], "covered_by": {"en": "gta6-busted-what-you-lose"}},
+            {"key": "radio-songs-list", "keywords": ["radio", "songs", "canciones"]},
+            {"key": "jewelry-store-rob-how", "keywords": ["jewelry store", "joyería"], "distinct_from": ["gta6-sell-jewelry-where"]},
+            {"key": "dec1-lead-2", "topic": "Safes and safe cracking"},
+            {"key": "ocelot-jugular-where", "keywords": ["ocelot", "jugular", "bloodless jugular"]},
+        ]
+        slugs = {"gta6-buy-houses": {"en"}, "gta6-comprar-casas-es": {"es"}, "gta6-busted-what-you-lose": {"en"},
+                 "gta6-bad-bunny-radio-es": {"es"}, "gta6-sell-jewelry-where": {"en", "es"}, "gta6-vs-gta5-leads": {"en", "es"},
+                 "gta6-ocelot-jugular-es": {"es"}, "gta6-ocelot-jugular-where": {"en"}}
+        g = {c["key"]: o.gate(c, slugs, "en") for c in cands}
+        self.assertTrue(g["safehouses"].startswith("COVERED by gta6-buy-houses"), g["safehouses"])
+        self.assertTrue(g["go-to-jail"].startswith("COVERED by gta6-busted-what-you-lose"), g["go-to-jail"])
+        self.assertNotIn("gta6-bad-bunny-radio-es", g["radio-songs-list"])
+        self.assertNotIn("gta6-sell-jewelry-where", g["jewelry-store-rob-how"])
+        self.assertNotIn("gta6-vs-gta5-leads", g["dec1-lead-2"])
+        self.assertNotIn("-es ", g["ocelot-jugular-where"] + " ")
+        self.assertTrue(o.gate(cands[0], slugs, "es").startswith("COVERED by gta6-comprar-casas-es"))
+
+
+class FreshSearchTermsDec23(unittest.TestCase):
+    """Dec 23 (upgrade scan TOPIC-3): Spanish search terms came only from growth-audit.json (Dec 9); the newest list
+    (analytics-es.json, refreshed daily) wins, growth-audit stays the fallback."""
+
+    def _dir(self, files):
+        import json
+        import tempfile
+        from pathlib import Path
+        d = Path(tempfile.mkdtemp())
+        for name, data in files.items():
+            (d / name).write_text(json.dumps(data))
+        return d
+
+    def test_newest_list_per_language(self):
+        ga = {"es": {"at": "2026-12-09T18:14+00:00", "search_terms": [{"insightTrafficSourceDetail": "old", "views": 1}]},
+              "en": {"at": "2026-12-09T18:14+00:00", "search_terms": [{"insightTrafficSourceDetail": "old en", "views": 1}]}}
+        es = {"to": "2026-12-22", "search_terms": [{"insightTrafficSourceDetail": "lugares para meditar gta 6", "views": 16}]}
+        en = {"to": "2026-12-22", "terms": [{"insightTrafficSourceDetail": "gta 6 shoe store", "views": 65}]}
+        yt, src = o.newest_search_terms(self._dir({"growth-audit.json": ga, "analytics-es.json": es, "search-terms.json": en}))
+        self.assertEqual(yt["es"][0]["insightTrafficSourceDetail"], "lugares para meditar gta 6")
+        self.assertIn("analytics-es.json", src["es"])
+        self.assertEqual(yt["en"][0]["views"], 65)
+        old = dict(es, to="2026-12-01")
+        yt, src = o.newest_search_terms(self._dir({"growth-audit.json": ga, "analytics-es.json": old}))
+        self.assertEqual(yt["es"][0]["insightTrafficSourceDetail"], "old")       # the fresher fallback
+        self.assertIn("growth-audit.json", src["es"])
+        yt, src = o.newest_search_terms(self._dir({}))
+        self.assertEqual((yt, src), ({"en": [], "es": []}, {"en": "none", "es": "none"}))   # no data: n/a, not zero
+
+    def test_spanish_search_factor_uses_the_new_terms(self):
+        c = {"key": "meditation-spots", "keywords": ["meditar"], "search": ["lugares para meditar gta 6"]}
+        yt = {"en": [], "es": [{"insightTrafficSourceDetail": "lugares para meditar gta 6", "views": 16}]}
+        self.assertIsNotNone(o.search_factor(c, "es", yt, {"en": [], "es": []}))

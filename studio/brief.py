@@ -69,6 +69,7 @@ def lines(root=ROOT, now=None):
         from . import reserve
         if root == ROOT:
             out.append("- " + reserve.brief_line(root))
+            out.append("- " + reserve.runway_line(root))  # Dec 23 (upgrade scan RUNWAY-1): days of cover + first gap
     except Exception as e:  # the brief never fails
         out.append(f"- reserves: unavailable ({type(e).__name__})")
     try:  # weekly growth targets (owner Dec 8 'Growth-phase strategy accepted' #6; studio.targets)

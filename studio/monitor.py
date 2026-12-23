@@ -11,6 +11,8 @@ Standard library only (runs in GitHub Actions every 15 minutes, see .github/work
 plain user agent, read-only GETs. Writes content/learn/monitor.json (or --out). Exit 1 when something CRITICAL fails
 (home, map or progress page down, SSL < 7 days, domain < 14 days); warnings never fail the run. The GitHub issue (opened
 on failure, closed on recovery) is what emails the owner, so an outage is reported within ~15 minutes, once.
+Dec 23 (MON-1): a page or link that answers 0 / 429 / 5xx is tried once more ~10 s later before it counts; one that
+recovers is listed under "info" (never a problem), one that fails twice is reported on the same run.
 """
 import argparse
 import hashlib
@@ -41,6 +43,18 @@ SLOW_MS = 4000
 SSL_CRITICAL_DAYS, SSL_WARN_DAYS = 7, 21
 DOMAIN_CRITICAL_DAYS, DOMAIN_WARN_DAYS = 14, 45
 MAX_LINKS = 600
+# Dec 23 (upgrade scan MON-1): issues #7 and #9 (Dec 15, Dec 18) were single 503s from GitHub Pages that cleared by the
+# next run, yet each opened an issue (an owner email) for ~a day. A URL that fails with 0 / 429 / 5xx gets ONE more try
+# about RETRY_WAIT_S later (one wait per batch); failing twice is reported on the same run, as before. No retry once a
+# run has spent RETRY_BUDGET_S (a real outage of slow timeouts): the job limit (5 min quick, 15 min daily) must still
+# leave time to write the result and open the issue.
+RETRY_WAIT_S = 10
+RETRY_TIMEOUT_S = 10
+RETRY_BUDGET_S = {"quick": 150, "daily": 600}
+
+
+def retryable(status):
+    return status == 0 or status == 429 or status >= 500
 
 
 def fetch(url, method="GET", timeout=20):
@@ -55,6 +69,41 @@ def fetch(url, method="GET", timeout=20):
         return e.code, int((time.monotonic() - t0) * 1000), b"", url
     except Exception as e:  # noqa: BLE001 - timeouts, DNS, TLS: all mean "not reachable now"
         return 0, int((time.monotonic() - t0) * 1000), b"", f"{type(e).__name__}: {e}"[:160]
+
+
+class Retry:
+    """Dec 23 (upgrade scan MON-1): the second try for URLs that failed with a transient status. `again()` takes
+    {url: first result} (and the method each was fetched with), waits ONCE, re-fetches each retryable URL and returns
+    {url: second result}; a URL that recovers is noted in `recovered` (info, never a problem). `sleep` and `clock` are
+    injectable so tests never wait."""
+
+    def __init__(self, fetcher=fetch, sleep=time.sleep, clock=time.monotonic, budget_s=RETRY_BUDGET_S["quick"]):
+        self.fetcher, self.sleep, self.clock, self.budget_s = fetcher, sleep, clock, budget_s
+        self.t0 = clock()
+        self.recovered, self.waits = [], 0
+
+    def _late(self, extra=0):
+        return self.clock() - self.t0 + extra > self.budget_s
+
+    def again(self, first, methods=None):
+        todo = [u for u, r in first.items() if retryable(r[0])]
+        if not todo or self._late(RETRY_WAIT_S):
+            return {}
+        self.sleep(RETRY_WAIT_S)
+        self.waits += 1
+        out = {}
+        for u in todo:
+            if self._late():  # out of time mid-batch: the rest keep their first result (reported as failed)
+                break
+            method = (methods or {}).get(u, "GET")
+            r = self.fetcher(u, method, timeout=RETRY_TIMEOUT_S)
+            if method == "HEAD" and r[0] in (405, 403, 0):  # same HEAD -> GET fallback as the first try
+                r = self.fetcher(u, timeout=RETRY_TIMEOUT_S)
+            out[u] = r
+            if 200 <= r[0] < 400:
+                was = first[u][0] or "network error"
+                self.recovered.append(f"{urlparse(u).path or '/'} recovered on retry ({was}, then {r[0]})")
+        return out
 
 
 class _NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -99,10 +148,13 @@ def https_checks(hop=first_hop):
     return rows, problems
 
 
-def check_pages(fetcher=fetch):
+def check_pages(fetcher=fetch, retry=None):
     rows, problems = [], []
+    got = {SITE + path: fetcher(SITE + path) for path in CRITICAL_PATHS + OTHER_PATHS}
+    if retry:  # Dec 23 (MON-1): one more try ~10 s later for a 0/429/5xx before a page counts as down
+        got.update(retry.again(got))
     for path in CRITICAL_PATHS + OTHER_PATHS:
-        status, ms, body, final = fetcher(SITE + path)
+        status, ms, body, final = got[SITE + path]
         crit = path in CRITICAL_PATHS
         rows.append({"path": path, "status": status, "ms": ms, "bytes": len(body)})
         if status != 200:
@@ -155,8 +207,15 @@ class Links(HTMLParser):
                 self.links.add(v)
 
 
-def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
+def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop, retry=None):
     rows, problems = {}, []
+    retry = retry or Retry(fetcher, budget_s=RETRY_BUDGET_S["daily"])
+
+    def fetch_all(urls, methods=None):
+        """{url: result}, each 0/429/5xx tried once more (MON-1) before it counts."""
+        got = {u: fetcher(u, (methods or {}).get(u, "GET")) for u in urls}
+        got.update(retry.again(got, methods))
+        return got
     r2, p2 = https_checks(hop)
     rows.update(r2)
     problems += p2
@@ -178,13 +237,14 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
             problems.append({"level": "warn", "what": f"domain expires in {d} days"})
     except Exception as e:  # noqa: BLE001
         rows["domain_days_left"] = f"unavailable: {e}"[:120]
-    status, _, robots, _ = fetcher(SITE + "/robots.txt")
+    base = fetch_all([SITE + p for p in ("/robots.txt", "/sitemap.xml", "/sitemap-es.xml")])
+    status, _, robots, _ = base[SITE + "/robots.txt"]
     rtxt = robots.decode(errors="ignore")
     if status != 200 or "Sitemap:" not in rtxt or re.search(r"(?im)^disallow:\s*/\s*$", rtxt):
         problems.append({"level": "critical", "what": "robots.txt missing, without Sitemap lines, or blocking the whole site"})
     pages = []
     for sm in ("/sitemap.xml", "/sitemap-es.xml"):
-        status, _, body, _ = fetcher(SITE + sm)
+        status, _, body, _ = base[SITE + sm]
         try:
             urls = sitemap_urls(body) if status == 200 else []
         except ET.ParseError as e:
@@ -204,8 +264,9 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
     except Exception:  # noqa: BLE001 - the monitor keeps running even if the shared checker can't load
         content_problems = None
     stale = []
+    got = fetch_all(pages)
     for u in pages:
-        status, _, body, final = fetcher(u)
+        status, _, body, final = got[u]
         if status != 200:
             broken_pages.append(f"{urlparse(u).path} ({status or final})")
             continue
@@ -234,13 +295,17 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
     rows["mixed_content_pages"] = len(mixed)
     for u in mixed[:10]:
         problems.append({"level": "critical", "what": f"mixed content (an http:// resource on an https page): {u}"})
-    bad = []
+    bad, links, methods = [], {}, {}
     for t, src in sorted(targets.items())[:MAX_LINKS]:
         if t in pages:
             continue
-        status, _, _, final = fetcher(t, "HEAD")
-        if status in (405, 403, 0):  # some hosts refuse HEAD: confirm with GET
-            status, _, _, final = fetcher(t)
+        links[t] = fetcher(t, "HEAD")
+        methods[t] = "HEAD"
+        if links[t][0] in (405, 403, 0):  # some hosts refuse HEAD: confirm with GET
+            links[t], methods[t] = fetcher(t), "GET"
+    links.update(retry.again(links, methods))  # Dec 23 (MON-1): a 0/429/5xx link is tried once more first
+    for t, (status, _, _, final) in links.items():
+        src = targets[t]
         if status >= 400 or status == 0:
             bad.append(f"{urlparse(t).path} ({status or final}) linked from {src}")
     rows["internal_targets_checked"] = min(len(targets), MAX_LINKS)
@@ -262,14 +327,18 @@ def daily_checks(fetcher=fetch, ssl_fn=ssl_days, domain_fn=None, hop=first_hop):
     return rows, problems
 
 
-def run(mode="quick", fetcher=fetch, **kw):
-    rows, problems = check_pages(fetcher)
+def run(mode="quick", fetcher=fetch, sleep=time.sleep, clock=time.monotonic, **kw):
+    retry = Retry(fetcher, sleep, clock, RETRY_BUDGET_S.get(mode, RETRY_BUDGET_S["quick"]))
+    rows, problems = check_pages(fetcher, retry)
     out = {"t": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "mode": mode, "pages": rows}
     if mode == "daily":
-        d, p = daily_checks(fetcher, **kw)
+        d, p = daily_checks(fetcher, retry=retry, **kw)
         out["daily"] = d
         problems += p
     out["problems"] = problems
+    # Dec 23 (MON-1): what only passed on its second try, as info: NOT in "problems" (any problem keeps the site-check
+    # issue open, and a recovered URL must not open one), but kept so a URL that keeps needing a retry is visible
+    out["info"] = retry.recovered
     out["critical"] = sum(1 for p in problems if p["level"] == "critical")
     out["ok"] = out["critical"] == 0
     return out
@@ -288,7 +357,8 @@ def gh(method, path, token, body=None):
 ISSUE_TITLES = {"site-down": "site down", "site-check": "daily check problems",
                 "site-functional": "a feature is broken (browser test)",
                 "ops-heartbeat": "a scheduled job or handoff task did not run (studio.handoff heartbeat)",
-                "backup-keys": "it could not start on an outage day (switch or YouTube keys; studio.keycheck)"}
+                "backup-keys": "it could not start on an outage day (switch or YouTube keys; studio.keycheck)",
+                "backup-rehearsal": "the no-keys rehearsal of its render + QA chain failed (studio.rehearsal)"}
 
 
 UPDATE_ON_CHANGE = {"backup-keys"}  # labels whose open issue gets a comment when the problem list changes
@@ -357,6 +427,8 @@ def main(argv=None):
         print(f"  {k}: {v}")
     for p in res["problems"]:
         print(f"  [{p['level']}] {p['what']}")
+    for x in res.get("info") or []:
+        print(f"  [info] {x}")
     return 0 if res["ok"] else 1
 
 

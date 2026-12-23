@@ -75,20 +75,31 @@ def visits_and_referrals():
     from . import funnel
     f = funnel.funnel()
     p = f["period"]
+    affiliate = _row("Affiliate clicks -> orders -> commissions",
+                     f"{f['amazon'].get('clicks', NA)} clicks, {f['amazon'].get('ordered', NA)} ordered, "
+                     f"{f['amazon'].get('shipped', NA)} shipped, ${f['amazon'].get('earnings', NA)}",
+                     f["amazon"].get("source", NA), "ordered is never earnings; a commission is confirmed only by an Associates report")
+    if not p.get("days_stored"):
+        # Dec 23 (upgrade scan CAL-1): when the Cloudflare store has no day in the window (7+ days without the 1:05 PM
+        # refresh), period() sums nothing and every count came out 0: missing data is "unavailable", never 0
+        why = f"{NA} (no stored days in {f['window']}; refreshed by python -m studio.webstats in the 1:05 PM report)"
+        src = "Cloudflare Web Analytics (content/learn/web-daily.json)"
+        return [_row("Visits (arrivals)", why, src, "arrivals, not people"), _row("Referrals", why, src),
+                _row("Spanish page views", why, src), _row("Tracker interactions", why, src), affiliate]
+    # Dec 23 (CAL-1): a window with missing days says so, and the Spanish row names its window like the others
+    part = "" if p["days_stored"] == p["days"] else f"; only {p['days_stored']}/{p['days']} days stored"
     refs = ", ".join(f"{k} {v[1]}" for k, v in sorted(p["ref_groups"].items(), key=lambda kv: -kv[1][1]) if v[1])
     social = sum(p["ref_groups"].get(k, [0, 0])[1] for k in ("Instagram", "Facebook", "YouTube", "TikTok"))
+    spanish = p.get("spanish_page_views")
     return [
-        _row("Visits (arrivals)", f"{p['visits']} visits, {p['page_views']} page views ({f['window']})",
+        _row("Visits (arrivals)", f"{p['visits']} visits, {p['page_views']} page views ({f['window']}{part})",
              "Cloudflare Web Analytics, complete ET days", "arrivals, not people; owner/test visits included unless switched off"),
         _row("Referrals", refs or "none", "Cloudflare referrer groups",
              f"social/video referrals {social}; per-link likely-human clicks: python -m studio.webcampaigns"),
-        _row("Spanish page views", p.get("spanish_page_views", NA), "Cloudflare, /es/ paths", ""),
+        _row("Spanish page views", NA if spanish is None else f"{spanish} ({f['window']}{part})", "Cloudflare, /es/ paths", ""),
         _row("Tracker interactions", tracker_value(p),
              "feature counts /e/<name>/ (live since Nov 29 ~5:55 PM ET)", "once per page view; /e/test/ excluded"),
-        _row("Affiliate clicks -> orders -> commissions",
-             f"{f['amazon'].get('clicks', NA)} clicks, {f['amazon'].get('ordered', NA)} ordered, "
-             f"{f['amazon'].get('shipped', NA)} shipped, ${f['amazon'].get('earnings', NA)}",
-             f["amazon"].get("source", NA), "ordered is never earnings; a commission is confirmed only by an Associates report"),
+        affiliate,
     ]
 
 
@@ -125,8 +136,11 @@ def instagram_growth():
 
 
 def guide_engagement(days=7):
-    w = json.loads((LEARN / "web-daily.json").read_text())["days"]
+    from . import webstats
+    w = webstats.load()["days"]   # Dec 23 (CAL-1): the same store funnel reads, so a test can hand both one fixture
     done = sorted(k for k, v in w.items() if v.get("complete"))[-days:]
+    if not done:
+        return _row("Guide engagement", f"{NA} (no complete day stored)", "Cloudflare, complete ET days")
     en = es = 0
     for k in done:
         for path, n in (w[k].get("pages") or {}).items():

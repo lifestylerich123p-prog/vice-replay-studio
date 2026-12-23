@@ -29,7 +29,7 @@ jobs:
       env_switch: ${{ steps.view.outputs.env_switch }}
       secret_seen: ${{ steps.view.outputs.secret_seen }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           sparse-checkout: |
             studio/
@@ -45,7 +45,7 @@ jobs:
         run: |
           echo "env_switch=$SEEN" >> "$GITHUB_OUTPUT"
           echo "secret_seen=$AS_SECRET" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
       - name: Do the YouTube keys work, and which channel does each open? (uploads nothing; standard library only)
@@ -76,7 +76,7 @@ jobs:
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           sparse-checkout: studio
       - name: Switch + keys result; open or close the backup-keys issue (red run = something to fix)

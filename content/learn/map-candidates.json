@@ -96,6 +96,22 @@
     "dónde"
    ],
    "note": "interactive map tutorials, map how-tos"
+  },
+  "hardware": {
+   "keywords": [
+    "ps5",
+    "ssd",
+    "storage",
+    "usb",
+    "xbox",
+    "remote play",
+    "playstation portal",
+    "clip",
+    "screenshot",
+    "controller",
+    "almacenamiento"
+   ],
+   "note": "Dec 23 (upgrade scan TOPIC-2): console/storage how-tos (PS5 SSD/USB, clips, screenshots, Remote Play, Xbox storage). Before this the 10.1x PS5 SSD Short had no family and got unrelated follow-ups. 'playstation portal', not 'portal' (an easter-egg word)."
   }
  },
  "candidates": [
@@ -264,7 +280,7 @@
     "https://outputlag.com/guides/gta-6-safehouses/"
    ],
    "status": "verified",
-   "notes": "Dec 8: covered_by recorded (the duplicate check missed these slugs); safehouses EN is the only uncovered language (an English take on gta6-comprar-casas-es, same claims).",
+   "notes": "Dec 8: covered_by recorded (the duplicate check missed these slugs); safehouses EN is the only uncovered language (an English take on gta6-comprar-casas-es, same claims). Dec 23 (upgrade scan TOPIC-1): EN covered by gta6-buy-houses ('Can You Buy Houses in GTA 6? What You Can Own', uploaded to the English channel, uploads.json); the slug check missed it ('safehouse' vs 'buy-houses') and oppscore offered safehouses EN as the only READY topic.",
    "langs": [
     "en",
     "es"
@@ -288,7 +304,8 @@
     "next": "Spanish-first Short (proposal in content/learn/proposals.json, produce Nov 30) + garages section in the vehicle guides (done Nov 29)"
    },
    "covered_by": {
-    "es": "gta6-comprar-casas-es"
+    "es": "gta6-comprar-casas-es",
+    "en": "gta6-buy-houses"
    }
   },
   {
@@ -1835,7 +1852,11 @@
    },
    "added_on": "2026-12-01",
    "origin": "Map Intelligence 2.0 registry (content/learn/location-registry.json); competitor data never a source",
-   "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>"
+   "evidence_rule": "facts from the registry's verified facts only; python -m studio.locintel show <id>",
+   "covered_by": {
+    "es": "gta6-comprar-casas-es"
+   },
+   "covered_note": "Dec 23 (upgrade scan TOPIC-1): ES covered_by recorded from this topic's own line (ES already covered by gta6-comprar-casas-es, 'garajes y refugios'); EN is matched by gta6-garage-locations."
   },
   {
    "key": "dec1-loc-site-pins",
@@ -1941,8 +1962,11 @@
     "https://techwiser.com/gta-6-jewelry-store-robbery-guide-locations/"
    ],
    "status": "RESEARCH_REQUIRED",
-   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'rob jewelry store' d3 h6, one of the six top EN questions. Duplicate check 2026-12-07: gta6-sell-jewelry-where (EN tvpqPOgIyJY, ES) covers SELLING to Yasmani, not robbing; no robbery Short or guide. Search summaries only so far (not evidence): back entrance + alarm + mask; a Snap Gun from Yasmani (GameBrief only); payouts differ ($10k-25k ranges) = no figures; the 10-second alarm window is disputed between guides = cut. Unlock reportedly tied to a Chapter 3 Yasmani job: say 'later in the story' at most, no mission names. Next: read 2 independent guides directly (studio.sourcecheck quote), build the ledger, step-tutorial recipe (studio.formats); ES version links the ES jewelry-selling Short.",
-   "updated": "2026-12-07"
+   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'rob jewelry store' d3 h6, one of the six top EN questions. Duplicate check 2026-12-07: gta6-sell-jewelry-where (EN tvpqPOgIyJY, ES) covers SELLING to Yasmani, not robbing; no robbery Short or guide. Search summaries only so far (not evidence): back entrance + alarm + mask; a Snap Gun from Yasmani (GameBrief only); payouts differ ($10k-25k ranges) = no figures; the 10-second alarm window is disputed between guides = cut. Unlock reportedly tied to a Chapter 3 Yasmani job: say 'later in the story' at most, no mission names. Next: read 2 independent guides directly (studio.sourcecheck quote), build the ledger, step-tutorial recipe (studio.formats); ES version links the ES jewelry-selling Short. Dec 23 (upgrade scan TOPIC-1): distinct_from gta6-sell-jewelry-where records the Dec 7 duplicate check above (selling, not robbing), so the shared word 'jewelry' no longer hides this gap as COVERED.",
+   "updated": "2026-12-07",
+   "distinct_from": [
+    "gta6-sell-jewelry-where"
+   ]
   },
   {
    "key": "drift-how",
@@ -1990,8 +2014,11 @@
    "claim_status": "community-found",
    "sources": [],
    "status": "RESEARCH_REQUIRED",
-   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'go jail' d3 h3. Duplicate check 2026-12-07: nothing on arrests. No claim in the library (studio.sources lookup jail/busted = none). Research what 'busted' does (money/items lost: one jewelry guide says stash bags are lost when busted = single source) with 2 direct reads before any script.",
-   "updated": "2026-12-07"
+   "why": "content/learn/topic-backlog.json: YouTube suggestions on 3 days (Nov 29-Dec 1): 'go jail' d3 h3. Duplicate check 2026-12-07: nothing on arrests. No claim in the library (studio.sources lookup jail/busted = none). Research what 'busted' does (money/items lost: one jewelry guide says stash bags are lost when busted = single source) with 2 direct reads before any script. Dec 23 (upgrade scan TOPIC-1): EN covered by the reserve gta6-busted-what-you-lose (Dec 20; claims ledger 'Getting Busted takes all the cash you're carrying', 3 independent sources): research only a genuinely new angle. ES stays open (no Spanish render).",
+   "updated": "2026-12-07",
+   "covered_by": {
+    "en": "gta6-busted-what-you-lose"
+   }
   },
   {
    "key": "named-car-locations",
@@ -2356,7 +2383,8 @@
    ],
    "why_now": "Spanish demand on 2 days from 2 sources: YouTube suggest Nov 29 ('gta 6 se puede jugar en ps4 / play 4 / xbox one / pc / online / con amigos', topic-backlog.json) + Google/Bing Mexico Nov 30 ('gta 6 donde se podra jugar' 17, 'donde se puede jugar' 12, 'online tendra crossplay' 13: all GAP, search-demand-2026-11-30.md); Black Friday/holiday gift buyers with older consoles; no Spanish page or Short answers it",
    "needs": "free: Piper voice + lettering cards (official console names only, no console-maker logos); website pair /es/guias/ (site stream owns it)",
-   "folds_in": "'gta 6 preventa' (game is out since Nov 19; PC has no announced date, so no PC pre-order) and 'gta 6 online tendra crossplay' (Rockstar hasn't confirmed: one hedged line at most)"
+   "folds_in": "'gta 6 preventa' (game is out since Nov 19; PC has no announced date, so no PC pre-order) and 'gta 6 online tendra crossplay' (Rockstar hasn't confirmed: one hedged line at most)",
+   "family": "hardware"
   },
   {
    "added": "2026-11-30",
@@ -2404,7 +2432,7 @@
    "key": "dec1-es-1",
    "added": "2026-12-01",
    "topic": "El dinero del loro en GTA 6 (Exotic Animals Front, licorería Three Sheets, Key Lento)",
-   "status": "READY",
+   "status": "produced",
    "why": "GamesRadar+ and Game8 read directly (independent) agree: the operation is behind Three Sheets Liquor in Key Lento, it is guarded, the parrot reveals the cash, and the cash is in a vent by/behind the generator. Shacknews + both confirm the link to Shirley's rum errand. The AMOUNT conflicts (GamesRadar $1,263; Game8 gives only a $2,500-3,500 average for the whole operation; summaries said $1,300 / ~$1,500): never stated. Single-source and left out: 'from chapter 1' as a timing claim, the parrot's dialogue options, the exact corner of the generator.",
    "verified_facts": [
     "The operation (Exotic Animals Front) is behind the Three Sheets Liquor store in Key Lento.",
@@ -2434,13 +2462,15 @@
     "Las guías no coinciden en cuánto hay, así que no te prometemos cifra.",
     "¿Lo encontraste? Responde ✅ o 😭."
    ],
-   "category": "search-demand"
+   "category": "search-demand",
+   "slug": "gta6-dinero-del-loro-es",
+   "produced_note": "Dec 23 (upgrade scan TOPIC-1): uploaded to the Spanish channel as gta6-dinero-del-loro-es (content/learn/uploads-es.json); was still listed as RESEARCH_REQUIRED (status READY)."
   },
   {
    "key": "dec1-es-10",
    "added": "2026-12-01",
    "topic": "Carro de Paul Walker en GTA 6 (Maibatsu '97 Penumbra FF): dónde está y cómo sacarlo",
-   "status": "READY",
+   "status": "produced",
    "why": "5 independent publishers read directly today (VGC, Game8, Dexerto, GamesRadar+, Shacknews) agree on the car (green '97 Penumbra FF = Paul Walker's Eclipse tribute), the spot (garage of a house/villa in the middle of Vespucci Island, Rialto Islands, between Vice City and Vice Beach), how to take it (garage door, alarm, break the car window) and registering it at a Pay 'n' Spray. Matches our existing pin paul-walkers-car. The registration COST conflicts (Dexerto $6,750 vs GamesRadar 'for free') and the Slim Jim chapter is single-source: both are left out of the draft.",
    "verified_facts": [
     "The car is the Maibatsu '97 Penumbra FF, a green tribute to Paul Walker's (Brian O'Conner's) Mitsubishi Eclipse from the first Fast and Furious movie.",
@@ -2471,13 +2501,15 @@
     "Entra al garaje por la puerta, apaga la alarma, abre el portón y rompe la ventana del carro.",
     "Llévalo a un Pay 'n' Spray para registrarlo y quedártelo. ¿Ya lo tienes? Responde ✅ o 😭."
    ],
-   "category": "search-demand"
+   "category": "search-demand",
+   "slug": "gta6-carro-paul-walker-es",
+   "produced_note": "Dec 23 (upgrade scan TOPIC-1): uploaded to the Spanish channel as gta6-carro-paul-walker-es (content/learn/uploads-es.json); was still listed as RESEARCH_REQUIRED (status READY)."
   },
   {
    "key": "dec1-es-11",
    "added": "2026-12-01",
    "topic": "Cómo ponerte fuerte en GTA 6: qué da la fuerza, dónde entrenar, gimnasios y peso",
-   "status": "READY",
+   "status": "produced",
    "why": "Read directly: GTABase, Shacknews, GamesRadar+, PowerPyx (2 pages), Dexerto, Game8 (2 pages), Kotaku. Verified by 2+: Strength raises max health and Cardio max stamina; free equipment at Jason's house in Key Lento from chapter 1; finish the whole workout or lose the gains; protein afterwards speeds recovery; the same 9 named Vice City gyms in PowerPyx and Game8, Muscle Sands free in both; food/exercise change weight (Kotaku's Rockstar interview + GamesRadar). Single-source and left out: the free Starlet Motel gym in Gellhorn (Game8 only, so the 'gimnasio port gellhorn' phrase stays unanswered), the shared Jason/Lucía membership (Shacknews only), losing strength by missing windows (Game8 only). Cardio at home conflicts (PowerPyx says no cardio equipment; GTABase/Shacknews/Dexerto use the punching bag): not in the draft.",
    "verified_facts": [
     "Strength raises maximum health; Cardio raises maximum stamina.",
@@ -2517,13 +2549,15 @@
     "En Vice City hay nueve gimnasios, y Muscle Sands es gratis.",
     "Y ojo: lo que comes y el ejercicio cambian tu peso. ¿Quién entrena más, Jason o Lucía? Comenta."
    ],
-   "category": "search-demand"
+   "category": "search-demand",
+   "slug": "gta6-fuerza-gimnasios-es",
+   "produced_note": "Dec 23 (upgrade scan TOPIC-1): uploaded to the Spanish channel as gta6-fuerza-gimnasios-es (content/learn/uploads-es.json); was still listed as RESEARCH_REQUIRED (status READY)."
   },
   {
    "key": "dec1-es-2",
    "added": "2026-12-01",
    "topic": "Lugares para meditar en GTA 6: dónde están y para qué sirve",
-   "status": "READY",
+   "status": "produced",
    "why": "GTABase, PowerPyx, VGC, Game8 and GamesRadar+ read directly. Verified by 2+ each: meditation raises max Focus; it unlocks with Lucía after 'Down to Earth' (ch. 1) or 'Coffee Break' (ch. 2); the game counts 18 meditations (each spot twice, once per character); spot areas (Buckskin Swamp, Manifest Canyon, Emerald River/Camp Moonflower, Waning Sands, Moreau, near Tallaloko, Mount Kalaga); the final 'Ascent' spot on top of Mount Kalaga appears last and is done with both; 15 of 18 for 100%. The NUMBER OF SPOTS conflicts (VGC 9 dedicated, GTABase/PowerPyx/Game8 10, GamesRadar 11: they disagree on whether the tutorial meditations count), so the draft never states a spot count and the title drops '10'. Smooth Sand's area is named Capri (GTABase, PowerPyx) vs Belpoint (VGC, Game8): left out.",
    "verified_facts": [
     "Meditating raises the character's maximum Focus (Focus = slowing down time).",
@@ -2559,7 +2593,9 @@
     "El último aparece al final, en la cima del monte Kalaga, y ahí meditan los dos juntos.",
     "Para el cien por ciento bastan quince. ¿Cuántas llevas? Comenta."
    ],
-   "category": "search-demand"
+   "category": "search-demand",
+   "slug": "gta6-meditar-lugares-es",
+   "produced_note": "Dec 23 (upgrade scan TOPIC-1): uploaded to the Spanish channel as gta6-meditar-lugares-es (content/learn/uploads-es.json); was still listed as RESEARCH_REQUIRED (status READY)."
   },
   {
    "key": "dec1-es-4",
@@ -2600,13 +2636,17 @@
     "Y al apuntar con un arma con mira, también ves en primera persona.",
     "¿Quieres el modo completo? Comenta sí o no."
    ],
-   "category": "search-demand"
+   "category": "search-demand",
+   "covered_by": {
+    "es": "gta6-primera-persona-es"
+   },
+   "covered_note": "Dec 23 (upgrade scan TOPIC-1): episodes/gta6-primera-persona-es.json exists (not uploaded yet): a new Spanish Short on this would be a duplicate."
   },
   {
    "key": "dec1-es-5",
    "added": "2026-12-01",
    "topic": "Cómo subir la relación entre Jason y Lucía en GTA 6",
-   "status": "READY",
+   "status": "produced",
    "why": "VGC, GTABase, PC Gamer (Future) and Game8 read directly. Verified by 2+: 4 relationship levels; check it by holding right on the D-pad; it rises with greetings, holding hands, answering calls/texts, sports and robberies together; it falls by ignoring calls/messages, time apart and leaving your partner behind; a low relationship can recover. LEVEL NAMES conflict for level 2 ('Partners in Crime' VGC/PC Gamer vs 'Not So Hot' GTABase; Game8 shows both) and the Spanish in-game names are unverified, so no names on screen. Endings / break-up effects conflict (GTABase: can break up; VGC: can't entirely) and are late-story: excluded.",
    "verified_facts": [
     "Jason and Lucía's relationship has 4 levels.",
@@ -2639,7 +2679,9 @@
     "La baja ignorar llamadas, pasar mucho tiempo separados o dejar a tu pareja atrás.",
     "Si está baja, se recupera con detalles chicos. ¿En qué nivel van? Comenta."
    ],
-   "category": "search-demand"
+   "category": "search-demand",
+   "slug": "gta6-relacion-jason-lucia-es",
+   "produced_note": "Dec 23 (upgrade scan TOPIC-1): uploaded to the Spanish channel as gta6-relacion-jason-lucia-es (content/learn/uploads-es.json); was still listed as RESEARCH_REQUIRED (status READY)."
   },
   {
    "added": "2026-12-06",
@@ -2653,7 +2695,8 @@
    "slot": "first FREE Spanish slot only; never displace a booked Short",
    "evidence": "autocomplete Dec 6 (YouTube + Google ES): 'cuanto pesa gta 6 en ps5', 'cuanto pesa gta 6 en xbox series s', 'gta 6 espacio ps5'; topic-backlog 'cuanto-pesa' (2 sources)",
    "dec7": "Dec 7: PlayStation's own GTA VI page was read directly on Dec 6 ('clearing a minimum of 212GB', studio.sourcecheck grep; correction claim:gta6-install-size): wording 'PlayStation pide liberar al menos 212 GB' (never 'pesa 212 GB', Rockstar published no install size). Still needed: the Xbox figure from Xbox's own store page or support, read directly. Demand: 'cuanto pesa gta 6 en ps5' (topic-backlog Dec 6). Covered in EN (vJDnv7_7Hcs) and the ES 'sin espacio' Short wording, not as a Spanish search answer.",
-   "updated": "2026-12-07"
+   "updated": "2026-12-07",
+   "family": "hardware"
   },
   {
    "key": "dec6-es-1",
@@ -2734,8 +2777,10 @@
    "key": "dec7-es-bancos",
    "added": "2026-12-07",
    "topic": "Cómo robar bancos en GTA 6 (la bóveda)",
-   "status": "READY",
-   "why": "Spanish demand on its own evidence: 'gta 6 como robar bancos' is the first YouTube suggestion for 'gta 6 como' (topic-backlog 'robar bancos' d2 h4) and the ES channel has no robbery Short (duplicate check Dec 7: uploads-es.json). Facts = the bank-vault-how ledger (GTABase + PC Gamer, read directly; community-found): a Gruppe 6 armored-truck guard opens the big-bank vault, follow at a distance, 8 big banks; payout only as 'decenas de miles en billetes marcados'. Spanish hook/title/description written for Spanish speakers (Latin American wording: 'carro blindado', 'bóveda'), not a translation; title search phrase 'Cómo robar bancos en GTA 6', one hashtag. Rendered with the EN pilot episode gta6-bank-vault-how (text_es/chart_es); the Spanish director books its own slot."
+   "status": "produced",
+   "why": "Spanish demand on its own evidence: 'gta 6 como robar bancos' is the first YouTube suggestion for 'gta 6 como' (topic-backlog 'robar bancos' d2 h4) and the ES channel has no robbery Short (duplicate check Dec 7: uploads-es.json). Facts = the bank-vault-how ledger (GTABase + PC Gamer, read directly; community-found): a Gruppe 6 armored-truck guard opens the big-bank vault, follow at a distance, 8 big banks; payout only as 'decenas de miles en billetes marcados'. Spanish hook/title/description written for Spanish speakers (Latin American wording: 'carro blindado', 'bóveda'), not a translation; title search phrase 'Cómo robar bancos en GTA 6', one hashtag. Rendered with the EN pilot episode gta6-bank-vault-how (text_es/chart_es); the Spanish director books its own slot.",
+   "slug": "gta6-bank-vault-how",
+   "produced_note": "Dec 23 (upgrade scan TOPIC-1): uploaded to the Spanish channel as gta6-bank-vault-how (content/learn/uploads-es.json); was still listed as RESEARCH_REQUIRED (status READY)."
   },
   {
    "key": "dec7-es-joyeria",

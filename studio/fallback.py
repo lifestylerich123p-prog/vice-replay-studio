@@ -201,7 +201,7 @@ def eligible_reserves():
     out = {"en": set(), "es": set()}
     for k, probs in reserve.listing():
         slug, lang = k.rsplit(":", 1)
-        if lang in out and all(p == reserve.RESTORABLE for p in probs):
+        if lang in out and reserve.eligible(probs):  # Dec 23: a re-render of a consistent record counts too (RESERVE-1)
             out[lang].add(slug)
     return out
 
@@ -291,6 +291,24 @@ def claude_ran(day, path=None, text=None):
 
 
 LOCK_REF = "refs/remotes/origin/claude/publish-lock"
+# Dec 23 (upgrade scan CAL-2): Claude's publish run must have logged by this time (ET). The ops heartbeat's own
+# deadline (config/operators.json expected_jobs "publish-run") is read first; this is only the fallback for an
+# unreadable file. Before it, Claude's 3:45 AM run may still be working, so the fallback never starts then unless forced.
+CLAUDE_DEADLINE = "05:30"
+
+
+def claude_deadline(root=ROOT):
+    """(hour, minute) ET by which Claude's publish run logs: config/operators.json, else CLAUDE_DEADLINE."""
+    try:
+        jobs = json.loads((root / "config" / "operators.json").read_text()).get("expected_jobs") or []
+        by = next(j["by"] for j in jobs if isinstance(j, dict) and j.get("job") == "publish-run")
+        hh, mm = (int(x) for x in str(by).split(":"))
+        if 0 <= hh < 24 and 0 <= mm < 60:
+            return hh, mm
+    except (OSError, ValueError, AttributeError, KeyError, StopIteration, TypeError):
+        pass
+    hh, mm = (int(x) for x in CLAUDE_DEADLINE.split(":"))
+    return hh, mm
 
 
 def upload_holds(day, root=ROOT, reader=None):
@@ -332,6 +350,14 @@ def should_run(now=None, force=False, root=ROOT, lock_reader=None, alerts=None, 
     if st.get("stopped"):
         return False, f"emergency stop is on ({st.get('why') or 'no reason given'}): nothing uploaded", False
     if not force:
+        # Dec 23 (upgrade scan CAL-2/GHA-2): GitHub starts scheduled runs hours late, so a retry cron (or yesterday's
+        # late run, or a manual dispatch) can land between midnight and Claude's deadline, while Claude's own 3:45 AM
+        # run may be rendering and hasn't logged or locked yet. Never race it: wait for the deadline (forced = by hand)
+        hh, mm = claude_deadline(root)
+        local = now.astimezone(ET)
+        if (local.hour, local.minute) < (hh, mm):
+            return False, (f"{local:%H:%M} ET is before Claude's publish-run deadline ({hh:02d}:{mm:02d} ET): its 3:45 AM "
+                           "run may still be working, so the fallback stays out"), False
         line = claude_ran(day, text=_alerts_text(root, alerts))
         if line:
             return False, f"Claude's publish run logged today at {line.get('at')}: nothing to do", False

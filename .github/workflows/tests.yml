@@ -1,10 +1,20 @@
 # Runs the test suite on every push to main, so GitHub shows a green check (or a red X) for each commit.
+# Dec 23 (upgrade scan GHA-1/GHA-3): it installs the same hash-locked set as the backup publisher (requirements-lock.txt),
+# so CI tests what an outage-day run installs. The model cache step was removed: no test downloads a voice or speech
+# model here, so its paths never existed and nothing was ever saved (the rehearsal workflow renders with them).
+# The pytest job keeps the backup publisher's layout on purpose (studio checkout only, nothing else installed). Its
+# publish job runs this same suite (`studio.approvals tests`) before it uploads, but WITH the voice/speech models
+# restored, which un-skips a few model-gated tests: those run in the twice-weekly rehearsal
+# (.github/workflows/fallback-rehearsal.yml), not here. The site job (Dec 23, upgrade scan GHA-5) runs the website build + browser tests that
+# skip there.
 name: tests
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
+permissions:
+  contents: read
 concurrency:
   group: tests-${{ github.ref }}
   cancel-in-progress: true
@@ -13,21 +23,69 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.13"
           cache: pip
+          cache-dependency-path: requirements-lock.txt
       - name: Install ffmpeg
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - name: Cache the voice and speech models (Kokoro from GitHub releases, faster-whisper from Hugging Face)
-        uses: actions/cache@v4
-        with:
-          path: |
-            assets/voice
-            ~/.cache/huggingface
-          key: models-kokoro-v1.0-whisper-base-v1
-      - name: Install Python packages
-        run: pip install -r requirements.txt
+      - name: Install Python packages (hash-locked, the backup publisher's set)
+        run: pip install --require-hashes -r requirements-lock.txt
       - name: Run tests
         run: python -m pytest tests -q
+  site:
+    # Dec 23 (upgrade scan GHA-5): 30 website-build and 16 browser tests skip in the pytest job (no site checkout, no
+    # Playwright), so website build code was tested only by local releases. Here the public website repo sits next to
+    # the studio (read-only, no credentials kept), the site is built from THIS commit into that throwaway checkout
+    # (never pushed: a push and a site release can land minutes apart, so the published site can lag the code), and
+    # Playwright is site-functional's pinned version, installed outside both checkouts.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: vice-replay-studio
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: vice-replay-studio
+          persist-credentials: false
+      - uses: actions/checkout@v5
+        with:
+          repository: lifestylerich123p-prog/vicereplay-site
+          path: vicereplay-site
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: vice-replay-studio/requirements-lock.txt
+      - uses: actions/setup-node@v5
+        with:
+          package-manager-cache: false  # Dec 23: v5 caches by package.json packageManager; nothing to cache here
+          node-version: "22"
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Python packages (hash-locked)
+        run: pip install --require-hashes -r requirements-lock.txt
+      - name: Install Playwright (pinned, as in site-functional) + Chromium
+        working-directory: ${{ runner.temp }}
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@1.49.1
+          npx playwright install --with-deps chromium
+          echo "NODE_PATH=$PWD/node_modules" >> "$GITHUB_ENV"
+      - name: Build the website from this commit (throwaway checkout, never pushed)
+        run: python tools/site_guides.py
+      - name: Website build + browser tests (the ones that skip in the pytest job)
+        shell: bash
+        # Dec 23 (review): these tests skip cleanly when the site checkout, the build, the seed or Playwright is missing,
+        # so a broken setup would turn green with 0 of them run: a skip for one of those reasons fails the job
+        run: |
+          set -o pipefail
+          python -m pytest -q -rs tests/test_map_v2_build.py tests/test_map_v2_browser.py tests/test_affcount.py \
+            tests/test_owner_art.py tests/test_perf_budgets.py tests/test_promo.py tests/test_public_counts.py \
+            tests/test_search_index.py tests/test_siteapp.py tests/test_sitelinks.py tests/test_walkthrough.py | tee pytest.out
+          if grep -Eiq 'SKIPPED.*(site checkout|built site|seed the builds|playwright|chromium|node not installed|VR_SITE_SEED)' pytest.out; then
+            echo "::error::website tests skipped because the CI setup is missing a piece (see SKIPPED lines above)"; exit 1
+          fi

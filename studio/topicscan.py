@@ -52,35 +52,51 @@ def core(phrase):
     return " ".join(w for w in re.findall(r"[a-záéíóúñü0-9']+", phrase.lower()) if w not in GENERIC)
 
 
+BOTH = frozenset({"en", "es"})
+
+
 def known_text():
-    """Everything we already cover: episode slugs/titles, site guide slugs/titles, map pin names."""
+    """Everything we already cover, as (text, languages): episode slugs/titles, site guide slugs/titles, map pin names.
+    Dec 23 (upgrade scan TOPIC-1): each text carries the channel language(s) it covers (studio.oppscore.episode_langs:
+    a Spanish-only episode covers only Spanish), so an English question isn't 'covered' by a Spanish Short alone
+    ('meditate' was covered only through gta6-meditar-lugares-es, which has no English upload)."""
+    from .oppscore import episode_langs
+    langs = episode_langs(ROOT / "episodes")
     texts = []
     for f in (ROOT / "episodes").glob("*.json"):
         try:
             ep = json.loads(f.read_text())
         except ValueError:
             continue
-        texts.append(" ".join([f.stem.replace("-", " "), ep.get("short_title") or "", ep.get("title") or "",
-                               (ep.get("short_es") or {}).get("title") or ""]).lower())
+        texts.append((" ".join([f.stem.replace("-", " "), ep.get("short_title") or "", ep.get("title") or "",
+                                (ep.get("short_es") or {}).get("title") or ""]).lower(), frozenset(langs.get(f.stem) or BOTH)))
     for f in (ROOT / "site" / "guides").glob("*.json"):
         try:
             g = json.loads(f.read_text())
         except ValueError:
             continue
-        texts.append(" ".join([f.stem.replace("-", " "), g.get("title", ""), g.get("h1", "")]).lower())
+        lang = g.get("lang")
+        texts.append((" ".join([f.stem.replace("-", " "), g.get("title", ""), g.get("h1", "")]).lower(),
+                      frozenset({lang}) if lang in BOTH else BOTH))
     try:
         for p in json.loads((ROOT / "site" / "map-pins.json").read_text()).get("pins", []):
-            texts.append(" ".join([p.get("at", ""), p.get("en", {}).get("t", ""), p.get("es", {}).get("t", "")]).lower())
+            texts.append((" ".join([p.get("at", ""), p.get("en", {}).get("t", "")]).lower(), frozenset({"en"})))
+            texts.append((" ".join([p.get("at", ""), p.get("es", {}).get("t", "")]).lower(), frozenset({"es"})))
     except (OSError, ValueError):
         pass
     return texts
 
 
-def covered(c, texts):
+def covered(c, texts, langs=None):
+    """Covered when, in every language the question was seen in, one text holds all its words. A bare string in
+    `texts` counts for both languages (the pre-Dec 23 shape)."""
     words = [w for w in c.split() if len(w) > 2]
     if not words:
         return True  # nothing specific left: not a topic
-    return any(all(w in t or w.rstrip("s") in t for w in words) for t in texts)
+    pairs = [(t, BOTH) if isinstance(t, str) else (t[0], frozenset(t[1])) for t in texts]
+    need = [x for x in (langs or ()) if x in BOTH] or [None]
+    return all(any(all(w in t or w.rstrip("s") in t for w in words) for t, tl in pairs if lang is None or lang in tl)
+               for lang in need)
 
 
 def collect(fetch=suggest, pause=0.15):
@@ -103,13 +119,26 @@ def collect(fetch=suggest, pause=0.15):
     except (OSError, ValueError):
         pass
     for f in sorted(LEARN.glob("comment-insights-*.json"))[-1:]:
+        # Dec 23 (upgrade scan TOPIC-3): the newest file was re-read on every run, so its lines piled up one "day" per
+        # run (14 non-questions such as "who ate my fridge" RECURRING on 15 days). Each line now carries the file's own
+        # date (update() counts a file once) and must be a player question, like the suggestions
+        day = f.stem.split("comment-insights-")[-1]
         try:
             for q in json.loads(f.read_text()).get("questions", []):
                 txt = q if isinstance(q, str) else q.get("text", "")
-                found.append((txt[:120], "es" if re.search(r"[¿ñ]|dónde|cómo", txt) else "en", "competitor-comments"))
+                if QUESTION.search(txt):
+                    found.append((txt[:120], "es" if re.search(r"[¿ñ]|dónde|cómo", txt) else "en", "competitor-comments", day))
         except (OSError, ValueError, AttributeError):
             pass
     return found
+
+
+INSIGHTS = "competitor-comments"
+
+
+def _insight_files(t, dates):
+    """The comment-insights files a topic was seen in (topics stored before Dec 23: its days that are file dates)."""
+    return set(t.get("insight_files") or [d for d in t.get("days", []) if d in dates])
 
 
 def update(found, today=None, texts=None):
@@ -117,25 +146,36 @@ def update(found, today=None, texts=None):
     texts = texts if texts is not None else known_text()
     data = json.loads(OUT.read_text()) if OUT.exists() else {"topics": {}}
     topics = data["topics"]
-    for phrase, lang, src in found:
+    counted = set(data.get("insights_counted") or [])
+    for item in found:
+        phrase, lang, src = item[:3]
+        day = item[3] if len(item) > 3 else today  # Dec 23 (TOPIC-3): a comment-insights line keeps its file's date
+        if src == INSIGHTS and day in counted:
+            continue  # that file was already counted on an earlier run
         if SKIP.search(phrase) or not re.search(r"gta|grand theft", phrase, re.I) and src == "youtube-suggest":
             continue
         c = core(phrase)
-        if not c or covered(c, texts):
+        if not c or covered(c, texts, [lang]):  # Dec 23 (TOPIC-1): a gap only where this language has no answer
             continue
-        t = topics.setdefault(c, {"examples": [], "langs": [], "sources": [], "days": [], "first_seen": today,
+        t = topics.setdefault(c, {"examples": [], "langs": [], "sources": [], "days": [], "first_seen": day,
                                   "hits": {}})
         t.setdefault("hits", {})
-        t["hits"][today] = t["hits"].get(today, 0) + 1  # how many of today's lookups surfaced it (popularity proxy)
+        t["hits"][day] = t["hits"].get(day, 0) + 1  # how many of the day's lookups surfaced it (popularity proxy)
         if phrase not in t["examples"] and len(t["examples"]) < 5:
             t["examples"].append(phrase)
-        for k, v in (("langs", lang), ("sources", src), ("days", today)):
+        for k, v in (("langs", lang), ("sources", src), ("days", day)):
             if v not in t[k]:
                 t[k].append(v)
-        t["last_seen"] = today
+        if src == INSIGHTS:
+            t["insight_files"] = sorted(set(t.get("insight_files") or []) | {day})
+        t["last_seen"] = max(t.get("last_seen") or day, day)
         t["recurring"] = len(t["days"]) >= 2 or len(t["sources"]) >= 2
+    data["insights_counted"] = sorted(counted | {item[3] for item in found if len(item) > 3 and item[2] == INSIGHTS})
+    dates = {f.stem.split("comment-insights-")[-1] for f in LEARN.glob("comment-insights-*.json")} | set(data["insights_counted"])
     for c, t in topics.items():  # a topic we have since covered drops out of the open list
-        t["covered"] = covered(c, texts)
+        t["covered"] = covered(c, texts, t.get("langs"))
+        if set(t.get("sources") or []) == {INSIGHTS}:  # Dec 23 (TOPIC-3): one file is one sighting, however often read
+            t["recurring"] = len(_insight_files(t, dates)) >= 2
     data["updated"] = today
     OUT.write_text(json.dumps(data, indent=1, ensure_ascii=False))
     return data

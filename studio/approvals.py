@@ -504,6 +504,9 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
     if publish is not None:  # Dec 22 (audit PC-7): "now" counts against today's cap too (it skipped the cap before)
         day = (when or now).date().isoformat()
         d = store if store is not None else _load()
+        # Dec 23 (upgrade scan CAP-1): unbooked AUTO_APPROVED records count ON PURPOSE: youtube_upload --now, ship --upload
+        # and youtube_es --approve upload without reading approved_queue.json (tests/test_reserve_dec23.py pins it);
+        # reserves are evaluated at a far parking slot instead (python -m studio.reserve parking)
         same_day = [r for k, r in d.items() if r.get("platform") == platform and r.get("item") != "main" and r.get("state") in
                     ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED") and _day_of(r, now) == day
                     and k != key_of(slug, item, platform)]

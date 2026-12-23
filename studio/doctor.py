@@ -98,6 +98,16 @@ def map_gaps(items, load_episode, start, days=7):
     return [d for d in ((start + dt.timedelta(days=k)).isoformat() for k in range(days)) if d not in have]
 
 
+def desc_links(check=None):
+    """(level, line) of studio.desclinks for the health report: ok, warn or n/a (no site checkout); never raises."""
+    try:
+        from . import desclinks
+        res = (check or desclinks.check)()
+        return desclinks.summary(res)
+    except Exception as e:  # noqa: BLE001 - the health check must not crash
+        return "warn", f"Description-link check failed ({type(e).__name__}): python -m studio.desclinks"
+
+
 def _branch_in_main(sha, branch, main="origin/main"):
     """True when the helper branch's tip (sha from ls-remote) is already contained in main (merged under any title)."""
     import subprocess
@@ -322,6 +332,10 @@ def main():
             ok.append(f"Website check: {sc['pages']} pages, links/canonical/hreflang/sitemap/affiliate OK")
     except Exception:  # noqa: BLE001 - a missing site checkout must not break the health check
         pass
+    # 3a3. Dec 23 (upgrade scan WEB-VLINK-2): the vicereplay.com links in descriptions booked in the next 72 h are
+    # pages on the published site (four Spanish /v/<slug>-es/ links were 404s for days); a warning, never a block
+    level, msg = desc_links()
+    (ok if level == "ok" else warn).append(msg)
 
     # 3b. Did today's 5 AM daily run save its work? (Nov 21: its push got a 403 and nobody noticed for hours)
     try:

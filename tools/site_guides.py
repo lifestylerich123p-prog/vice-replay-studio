@@ -152,9 +152,16 @@ def _shop_pages():
 
 import datetime as _dt
 # Christmas 2026 campaign (owner Dec 2): a seasonal menu entry that removes itself after Jan 3 (no manual cleanup).
+# Dec 23 (review): the season ends on the ET date (a build after 7 PM ET on Jan 3 is already Jan 4 in UTC)
+from zoneinfo import ZoneInfo as _ZoneInfo  # noqa: E402
+SEASON_ON = _dt.datetime.now(_ZoneInfo("America/New_York")).date() <= _dt.date(2027, 1, 3)
 SEASON_NAV = ({"en": '<a href="/guides/gta-6-gift-guide/">🎁 Gifts</a>', "es": '<a href="/es/guias/regalos-gta-6/">🎁 Regalos</a>'}
-              if _dt.date.today() <= _dt.date(2027, 1, 3) else {"en": "", "es": ""})
+              if SEASON_ON else {"en": "", "es": ""})
 HOLIDAY_SLUGS = ("gta-6-gift-guide", "regalos-gta-6")  # Christmas 2026 campaign pages (owner Dec 2)
+# Dec 23 (upgrade scan CAL-3): after the season (same date as SEASON_NAV) the gift pages ("Gift Guide 2026", "Navidad
+# 2026") stop being PROMOTED: no related-guide card, no Spanish home "Lo más buscado" card. The pages, the guide hubs'
+# full lists, /gifts, /regalos and the /v/gifts-* links stay (10 public Shorts point to them).
+UNPROMOTED = () if SEASON_ON else HOLIDAY_SLUGS
 
 
 def shop_bg(slug):
@@ -1667,7 +1674,8 @@ ES_POPULAR = ["donde-se-puede-jugar-gta-6", "trucos-gta-6", "tiendas-de-ropa-gta
 ALT.update({"": "es/", "es/": ""})  # Dec 8 search audit: / and /es/ had no hreflang pair ("" = the hand-written English home)
 _es_by = {g[0]: g for g in GUIDES_ES}
 _es_pop = "".join(f'<a class="card pic" href="/es/guias/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(_es_by[s][1])}" '
-                  f'loading="lazy"><span><b>{html.escape(_es_by[s][1])}</b><small>{html.escape(_es_by[s][2])}</small></span></a>' for s in ES_POPULAR if s in _es_by)
+                  f'loading="lazy"><span><b>{html.escape(_es_by[s][1])}</b><small>{html.escape(_es_by[s][2])}</small></span></a>' for s in ES_POPULAR
+                  if s in _es_by and s not in UNPROMOTED)  # Dec 23 (CAL-3): "Navidad 2026" leaves after Jan 3
 page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en español: el mapa de Leonida con los lugares marcados, tu progreso, trucos, ropa, dinero, carros y en qué consolas se juega. Con fuentes y sin spoilers.",
      art_banner('GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es')
      + '<p class="lede">Respuestas rápidas y con fuentes para jugar GTA 6. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día.</p>'
@@ -1773,7 +1781,7 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <div class="cards">{"".join(f'<a class="card pic" href="/guides/{s_}/"><img src="/og/t/{s_}.webp" width="480" height="252" alt="{html.escape(t_)}" loading="lazy"><span><b>{html.escape(t_)}</b><small>{html.escape(d_)}</small></span></a>' for s_, t_, d_, _x in GUIDES[:4])}</div>
 <div class="btns" style="margin-top:12px"><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">▶️ Watch on YouTube<small>Daily GTA 6 Shorts and news</small><span aria-hidden="true">→</span></a></div>
 <div class="btns" style="margin-top:12px">
-<a class="item" href="/guides/gta-6-gift-guide/">🎁 GTA 6 gift guide<small>What to get a GTA 6 fan (PS5 and Xbox)</small><span aria-hidden="true">→</span></a>
+{'<a class="item" href="/guides/gta-6-gift-guide/">🎁 GTA 6 gift guide<small>What to get a GTA 6 fan (PS5 and Xbox)</small><span aria-hidden="true">→</span></a>' if SEASON_ON else ''}
 <a class="item" href="/guides/gta-6-ps5-pro-worth-it/">🎯 Is PS5 Pro worth it for GTA 6?<small>30 FPS everywhere: what the Pro actually changes</small><span aria-hidden="true">→</span></a>
 </div>
 {deals_html()}
@@ -2389,7 +2397,7 @@ def add_related():
             if not os.path.exists(f):
                 continue
             # Nov 24 review: shared words paired shoe stores with Game Awards; same topic first, never launch-week archive
-            pool = [o for o in info if o != slug and o not in ARCHIVE and o not in CANONICAL]
+            pool = [o for o in info if o != slug and o not in ARCHIVE and o not in CANONICAL and o not in UNPROMOTED]
             # Nov 29: guides of the same content cluster (content/learn/clusters.json) come first, then same topic,
             # then shared words, newest first
             mine = CLUSTERS.get(slug, set())
@@ -2411,6 +2419,34 @@ def add_related():
             open(f, "w").write(doc)
 
 
+# Dec 23 (upgrade scan WEB-404-4): GitHub Pages serves ONE /404.html for every missing path, so Spanish visitors (an
+# old /es/ link, a not-yet-published /v/<slug>-es/ counted link) got an English dead end. A path under /es/ or ending in
+# -es/ shows the Spanish copy and Spanish links instead. Same page and status (404, noindex): no redirect, so missing
+# pages stay visible to the monitor and studio.desclinks. Inline like the site's other scripts (no CSP on the site).
+NOTFOUND_ES = [("/es/guias/mapa-gta-6/", "🗺️ Mapa de GTA 6: los lugares marcados"),
+               ("/es/progreso/", "✅ Tu progreso del mapa"),
+               ("/es/guias/gta-6-lanzamiento-en-vivo/", "🔴 Noticias de GTA 6: en vivo"),
+               ("/es/guias/", "Todas las guías en español")]
+NOTFOUND_JS = ('<script>(function(){var d=document,p=location.pathname;if(!/^\\/es(\\/|$)|-es\\/?$/.test(p))return;'
+               'd.documentElement.lang="es";d.title="Página no encontrada · Vice Replay";'
+               'd.getElementById("nf-en").hidden=true;d.getElementById("nf-es").hidden=false;'
+               'var b=d.querySelector("nav .brand");if(b)b.href="/es/"})()</script>')
+
+
+def notfound_body(latest):
+    """The 404 page body: English (default) + Spanish (shown by NOTFOUND_JS on Spanish paths). `latest` = GUIDES rows."""
+    item = lambda href, text: f'<a class="item" href="{href}">{html.escape(text)}<span aria-hidden="true">→</span></a>'
+    en = "".join(item(f"/guides/{s}/", t) for s, t, _, _ in latest)
+    es = "".join(item(h, t) for h, t in NOTFOUND_ES)
+    return (f"""<div id="nf-en"><h1>This page went <span>off the map</span></h1>
+<p class="lede">The link is old or mistyped. Here's what's new on Vice Replay instead.</p>
+<div class="btns">{item("/guides/gta-6-launch-live/", "🔴 GTA 6 news: live updates")}{en}{item("/guides/", "All guides")}</div></div>
+<div id="nf-es" lang="es" hidden><h1>Esta página se salió <span>del mapa</span></h1>
+<p class="lede">El enlace es viejo o tiene un error. Esto es lo que hay en Vice Replay en español.</p>
+<div class="btns">{es}</div></div>
+""" + NOTFOUND_JS)
+
+
 def write_feeds_404_manifest():
     """Nov 24 upgrades: RSS feeds (EN /feed.xml, ES /es/feed.xml) so readers and aggregators can follow new guides,
     a branded 404 page (GitHub Pages serves /404.html) and a web app manifest (save-to-home-screen icon)."""
@@ -2430,11 +2466,8 @@ def write_feeds_404_manifest():
         open(os.path.join(SITE, path), "w").write(xml)
     feed(sorted(GUIDES, key=lambda g: g[3], reverse=True), "feed.xml", "Vice Replay: GTA 6 news and guides", DOMAIN + "/", "en")
     feed(sorted(GUIDES_ES, key=lambda g: g[3], reverse=True), "es/feed.xml", "Vice Replay en español: guías de GTA 6", DOMAIN + "/es/", "es")
-    latest = "".join(f'<a class="item" href="/guides/{s}/">{html.escape(t)}<span aria-hidden="true">→</span></a>'
-                     for s, t, _, _ in sorted(GUIDES, key=lambda g: g[3], reverse=True)[:6])
-    page("404/", "Page not found · Vice Replay", "This page went off the map.", f"""<h1>This page went <span>off the map</span></h1>
-<p class="lede">The link is old or mistyped. Here's what's new on Vice Replay instead.</p>
-<div class="btns"><a class="item" href="/guides/gta-6-launch-live/">🔴 GTA 6 news: live updates<span aria-hidden="true">→</span></a>{latest}<a class="item" href="/guides/">All guides<span aria-hidden="true">→</span></a></div>""")
+    page("404/", "Page not found · Vice Replay", "This page went off the map.",
+         notfound_body(sorted(GUIDES, key=lambda g: g[3], reverse=True)[:6]))
     d404 = os.path.join(SITE, "404")
     doc = open(os.path.join(d404, "index.html")).read()
     doc = doc.replace('content="index,follow,max-image-preview:large"', 'content="noindex"')

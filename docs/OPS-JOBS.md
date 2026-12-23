@@ -105,9 +105,10 @@ egamers, gamesradar, vgc, pcgamer, kotaku). Never retry a proxy-refused or bot-p
 only when no readable host states it. Standards never drop for access.
 **Reserves (durable, both languages):** `python -m studio.reserve register <slug> --lang es|en` records a produced, gate-qualified,
 unbooked Short in content/learn/reserves.json (episode hash, claims/evidence state, review record, assets, render command, artifact
-hash; no video files in git). `studio.reserve list` shows health (private/historical uploads never count). After a container reset:
-`studio.reserve restore <slug>` re-renders (about 2 min, free); the file is NOT byte-identical across fresh environments, so the exact new
-artifact is always re-evaluated by the gate. Replace a held/failed item with `python -m studio.reserve place <slug> --lang es --replace
+hash; no video files in git). `studio.reserve list` shows health (private/historical uploads never count). After a container reset
+nothing needs doing: `place` restores and evaluates the reserve itself (never restore by hand as a refill step; a hand `restore` that
+comes out different keeps the registered record, Dec 23). Renders are NOT byte-identical across environments, so the exact new
+artifact is always re-evaluated by the gate at the slot. Replace a held/failed item with `python -m studio.reserve place <slug> --lang es --replace
 <held-slug>`: verify, restore if needed, re-check quotes (one retry), take that exact slot, evaluate that exact artifact at that
 slot (AUTO_APPROVED, or only waiting for the 2-day fact recheck), ONE atomic queue write, read-back, journal in
 content/learn/reserve-journal.jsonl; interrupted runs re-run safely. Targets: 3 then 7 qualified reserves per language; EN and ES keep
@@ -116,7 +117,10 @@ separate records, slots, budgets and publishing authority.
 (`studio.reserve place --replace`), never a hedge past the gate. Owner involvement: none. A full calendar has no free slot: clear the failing item's
 lang slot in approved_queue.json first, then `place` the reserve (it lands in the freed slot). Reserves are producible episodes with a
 proposal in proposals.json, claims with no blockers, a render and a passing `approvals evaluate` (only the 2-day fact-window review
-remains until placed); renders live in output/ (not committed): re-render before placing if the container was reset.
+remains until placed); renders live in output/ (not committed): `place` restores and re-evaluates them itself. Evaluate an unbooked
+reserve only at its parking slot (`python -m studio.reserve parking <slug> --lang en|es` prints the command: a gate slot 45+ days
+ahead), never at a real near slot: the 2-a-day cap counts every AUTO_APPROVED record of a day, booked or not (Dec 21: an unbooked
+reserve approved on a booked day held both booked Shorts; Dec 23 upgrade scan CAP-1).
 
 ## map-v2-precheck (daily 11:17 AM ET, Dec 2-6 only) — ENDED; trigger deleted Dec 7 (owner Week 2 directive)
 `python -m studio.mapv2_release precheck` (5-15 min: full suite reuse, map tests, staging builds on/off, site check,
@@ -171,9 +175,12 @@ not yet booked; `python -m studio.reserve list --check` prints the count and exi
 render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
 **Owner Dec 20 (decision dec20-ops-directive):** reserves to 7, then toward 10 per language, English first; Dec 22-26
 coverage before anything else (open English slots on Dec 20 8 AM: Dec 23 8:00 AM, Dec 24 8:00 AM + 6:00 PM, Dec 25 6:00 PM,
-Dec 26 8:00 AM + 6:00 PM; a map/location Short each morning when a verified one exists). Reserve re-checks rewrite the
-episode's evidence dates, which makes the OTHER language's reserve record stale: re-render (deterministic, identical
-artifact), re-evaluate and re-register it before placing.
+Dec 26 8:00 AM + 6:00 PM; a map/location Short each morning when a verified one exists). A re-check that only rewrites
+the evidence stamps no longer makes the OTHER language's record stale (content hash, Dec 20), and a local render whose hash
+differs from a consistent record still counts as eligible (renders are NOT byte-identical across environments; Dec 23
+upgrade scan RESERVE-1): don't re-render, re-evaluate and re-register healthy reserves as a refill step (`place` restores
+and evaluates the exact new file at the slot). Re-register only after a real content change or when `list` shows FIX;
+`list` also prints each language's days of cover and first empty slot.
 3) `python -m studio.locintel daily` (toward 100 reliable map locations; never upgrade a status without explicit sources). **Paused in the worker since Dec 7** (statuses flipped between containers
 because each container can read different source pages; ops-alerts Dec 7 4:30 PM): it resumes here once quote_verified
 stamps are committed from one environment, so every container classifies alike.

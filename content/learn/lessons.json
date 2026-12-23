@@ -1487,8 +1487,13 @@
     "ref": "tests/test_outcomes.py::OrganicSearchSnapshotTest"
    },
    "measurement": "Scorecard never shows a 0 for a field the snapshot doesn't contain (test); snapshot age printed in every run.",
-   "repeats": [],
-   "status": "fixed"
+   "repeats": [
+    {
+     "date": "2026-12-23",
+     "evidence": "Dec 23 upgrade scan CAL-1: outcomes.visits_and_referrals printed '0 visits / 0 Spanish page views' for a 7-day window with no stored Cloudflare day (from Dec 30 if the 1:05 PM report stops); fixed to 'unavailable (no stored days ...)' with hermetic tests (L-test-live-data-now-window)"
+    }
+   ],
+   "status": "open"
   },
   {
    "id": "L-checked-after-render",
@@ -1785,6 +1790,30 @@
     "ref": "tests/test_reserve.py::UnreadableQuote::test_quotes_on_refused_pages_are_listed_by_claim"
    },
    "measurement": "reserve placements refused for a missing quote (reserve-journal 'abort' rows) per week; target 0 for reserves listed OK",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-test-live-data-now-window",
+   "date": "2026-12-23",
+   "areas": [
+    "operations",
+    "analytics"
+   ],
+   "title": "Scorecard tests read the live Cloudflare store through a now-relative window, so they would fail after 7 days without a refresh",
+   "what_happened": "Upgrade scan Dec 22-23 (CAL-1): tests/test_outcomes.py::test_every_row_names_its_source and tests/test_outcomes_baselines.py read content/learn/web-daily.json through funnel's 'last 7 complete ET days'. The store ends Dec 22; with the clock faked to Dec 30 or Jan 4 both failed ('0' == '0' : Spanish page views) because no stored day was in the window and visits_and_referrals() printed 0 visits / 0 Spanish page views.",
+   "expected": "A test that the publishing gate depends on gives the same result whatever the date; missing data reads 'unavailable', never 0.",
+   "evidence": "Scout run with time-machine: 1350 passed at real time, 2 failed at Dec 31 / Jan 1 / Jan 4; Dec 29 7 passed, Dec 30 2 failed. approvals.tests_ok() needs a pass on the current code within 36 h, studio.fallback step 0b and studio.release run the suite, so a 7-day Cloudflare gap (a long outage, the case the backup publisher exists for) would have held every new evaluation.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The two tests called scorecard() on live repo data whose usefulness depends on the clock (a window anchored to now), and period() returns 0 counts when no day in the window is stored."
+   },
+   "correction": "outcomes.visits_and_referrals() reports 'unavailable (no stored days in <window>)' for visits, referrals, Spanish page views and tracker interactions when the window has no stored day, notes 'only N/7 days stored' for a partial window, and the Spanish row names its window; guide_engagement() is unavailable with no complete day. Both tests now run on a fixture store (webstats.load + funnel patched), with Jan 4 / Dec 31 cases faked through funnel's now. Rule for new tests: never assert on live repo data read through a window relative to now; build a fixture or pass now.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_outcomes.py::Outcomes::test_no_stored_days_in_the_window_is_unavailable_not_zero"
+   },
+   "measurement": "tests/test_outcomes.py + tests/test_outcomes_baselines.py pass at real time and with the clock faked to 2027-01-04 09:00 ET; scorecard never shows 0 visits for a window with no stored day.",
    "repeats": [],
    "status": "fixed"
   }

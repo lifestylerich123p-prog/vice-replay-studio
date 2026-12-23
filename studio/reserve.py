@@ -4,16 +4,26 @@ container replacement and interrupted replacements; no large video files in GitH
 A reserve is a produced, gate-qualified Short that is NOT booked. What survives a container reset is a small record in
 content/learn/reserves.json (committed): the episode hash, the claims/evidence state (the evidence itself lives in the
 episode's claims ledger, quotes machine-checked), the review record, the exact required assets, the render command and
-the artifact hash. The render is deterministic (same code, voice, assets -> same sha256), so the artifact is
-reproduced, not stored; restore() re-renders and compares the hash.
+the artifact hash. The artifact is reproduced, not stored: restore() re-renders from the record and compares the hash.
+Renders are NOT always byte-identical across environments (Dec 23, upgrade scan RESERVE-1: restored_identical was False
+in 8 of 9 recorded restores; Spanish Piper renders differ per machine), so a re-render is never trusted on its hash:
+place() evaluates the exact new file at the exact slot before anything is booked. That is why a local render that differs
+from a CONSISTENT record (record artifact = the file the gate last evaluated, episode unchanged, no claim or quote
+problem) counts as eligible exactly like a missing one; an inconsistent record does not.
 
     python -m studio.reserve register <slug> [--lang es] [--frames-checked "who/what"]
     python -m studio.reserve list [--check]             # reserves with their health (private/historical uploads never count)
                                                         # + eligible count vs the rolling minimum (config reserve_minimum,
                                                         # 7 per language since owner Dec 8); --check exits 1 below it
+                                                        # + runway: days of cover and first empty slot per language
     python -m studio.reserve verify <slug> [--lang es]
+    python -m studio.reserve parking <slug> [--lang es] # the evaluate command for an UNBOOKED reserve (far parking slot)
     python -m studio.reserve restore <slug> [--lang es] # re-render from the record, compare the hash
     python -m studio.reserve place <slug> --lang es [--replace <held-slug>] [--slot "YYYY-MM-DD H:MM AM"]
+
+Evaluate an unbooked reserve only at its parking slot (a gate slot 45+ days ahead, `parking`), never at a real near
+slot: Dec 21, an unbooked reserve evaluated AUTO_APPROVED on a booked day counted toward the 2-a-day cap and held the two
+booked Shorts of that day (upgrade scan CAP-1, Dec 23).
 
 place() is the replacement procedure (no owner involvement): verify -> restore the artifact if missing -> re-check the
 facts (quotes + source policy) -> take the slot (the held item's, or the given one) -> evaluate that exact artifact at
@@ -132,7 +142,9 @@ def build_record(slug, lang, frames_checked=""):
                    "voice": (_load(ROOT / "config" / "channel.json", {}).get("voice_es" if lang == "es" else "voice")),
                    "code_hash": approvals.code_hash()},
         "artifact": ({"path": str(art.relative_to(ROOT)), "bytes": art.stat().st_size, "sha256": _sha(art),
-                      "duration_s": _duration(art), "stored": "not stored (deterministic render; hash proves it)"}
+                      "duration_s": _duration(art),
+                      # Dec 23 (upgrade scan RESERVE-1): renders are not byte-identical across environments
+                      "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"}
                      if art.exists() else None),
         "repro": [f"python -m studio.pronounce_check episodes/{slug}.json",
                   f"python -m studio.make_video episodes/{slug}.json --short" + (" --es" if lang == "es" else ""),
@@ -162,15 +174,55 @@ def register(slug, lang="es", frames_checked=""):
 
 
 NOT_EVALUATED = "not evaluated by the gate on this exact file"
+PARK_DAYS = 45  # Dec 23 (upgrade scan CAP-1): far beyond the booking horizon and the gate's 2-day fact window
+
+
+def parking_slot(lang, today=None, queue=None):
+    """Where to evaluate an UNBOOKED reserve: the first gate slot of the first day PARK_DAYS+ ahead with no `lang`
+    booking. Dec 23 (upgrade scan CAP-1): the 2-a-day cap counts every AUTO_APPROVED record of a day, booked or not,
+    because the manual and "now" uploaders (studio.youtube_upload / ship --upload / youtube_es --approve) upload any
+    AUTO_APPROVED record without reading the queue. So the cap stays strict, and reserves are kept off real days instead
+    (Dec 21: usb-make-room:en evaluated at a booked Dec 22 6 PM held save-clip). A slot this far out can only wait for
+    the 2-day fact re-check (NEEDS_REVIEW), so it never counts toward any day's cap; place() evaluates at the real slot."""
+    from . import quota
+    today = today or dt.datetime.now(approvals.ET).date()
+    q = queue if queue is not None else _load(QUEUE, {"items": []})
+    taken = {str(i[lang][0]) for i in q.get("items", []) if isinstance(i.get(lang), (list, tuple)) and i[lang]}
+    day = today + dt.timedelta(days=PARK_DAYS)
+    while day.isoformat() in taken:
+        day += dt.timedelta(days=1)
+    return day.isoformat(), quota.gate_slots(lang)[0]
 
 
 def _evaluate_cmd(slug, lang):
+    d, t = parking_slot(lang)
     return (f"python -m studio.approvals evaluate episodes/{slug}.json --platform {PLATFORM[lang]} "
-            f"--at \"YYYY-MM-DD H:MM AM\", then re-register")
+            f"--at \"{d} {t}\" (parking slot {PARK_DAYS}+ days ahead, never a real near slot), then re-register")
+
+
+RESTORABLE = "artifact missing: run restore"
+RERENDER = ("local render differs from the registered one (another environment's render): place() re-renders and "
+            "evaluates it at the slot; don't restore or re-register by hand")
+RESTORE_FIXES = (RESTORABLE, RERENDER)
+
+
+def eligible(probs):
+    """An eligible reserve: no problems, or only ones restore() fixes (place() evaluates the restored file at the slot)."""
+    return all(p in RESTORE_FIXES for p in probs)
+
+
+def consistent(rec, appr):
+    """Dec 23 (upgrade scan RESERVE-1): the record's artifact is the file the gate last evaluated, both in the record's
+    own review and in approvals.json now, with no gate blockers. Only then does a different local file mean "this
+    container rendered it again" rather than "nobody evaluated the registered file"."""
+    art = (rec.get("artifact") or {}).get("sha256")
+    last = ((rec.get("review") or {}).get("last_evaluate") or {}).get("video_sha256")
+    return bool(art) and art == last == appr.get("video_sha256") and not appr.get("blockers")
 
 
 def verify(slug, lang="es", store=None):
-    """Problems list (empty = healthy). Missing artifact is a problem restore() can fix."""
+    """Problems list (empty = healthy). A missing artifact (RESTORABLE) and a local render that differs from a
+    consistent record (RERENDER) are problems restore() fixes; place() then evaluates the new file at the slot."""
     store = store if store is not None else _load(STORE, {"reserves": {}})
     rec = (store.get("reserves") or {}).get(f"{slug}:{lang}")
     if not rec:
@@ -189,13 +241,18 @@ def verify(slug, lang="es", store=None):
                      "2 readable sources remain")
     art = artifact_path(slug, lang)
     if not art.exists():
-        probs.append("artifact missing: run restore")
+        probs.append(RESTORABLE)
     else:
         sha = _sha(art)
+        appr = _load(ROOT / "content" / "learn" / "approvals.json", {}).get(f"{slug}:short:{PLATFORM[lang]}") or {}
+        if rec.get("artifact") and sha != rec["artifact"]["sha256"] and not probs and consistent(rec, appr):
+            # Dec 23 (upgrade scan RESERVE-1): another container's render of a consistent record is restorable like a
+            # missing file (it counted as missing elsewhere and as FIX here, so the containers kept re-registering)
+            probs.append(RERENDER)
+            return probs
         if rec.get("artifact") and sha != rec["artifact"]["sha256"]:
             probs.append("artifact hash differs from the record: re-evaluate (the gate binds approval to the exact file)")
         # Dec 22 (audit Q6): the gate's last evaluation must be of THIS file, or the reserve never passed QA on it
-        appr = _load(ROOT / "content" / "learn" / "approvals.json", {}).get(f"{slug}:short:{PLATFORM[lang]}") or {}
         if appr.get("video_sha256") != sha:
             probs.append(f"{NOT_EVALUATED}: {_evaluate_cmd(slug, lang)}")
     return probs
@@ -240,6 +297,16 @@ def restore(slug, lang="es"):
                            restored=dt.datetime.now(approvals.ET).isoformat(timespec="seconds"), restored_identical=same)
     _atomic_write(STORE, store)
     return same
+
+
+def _put_back(op, before):
+    """Put a reserve record back as it was before this placement (no-op when unchanged or never registered)."""
+    if before is None:
+        return
+    store = _load(STORE, {"reserves": {}})
+    if store.setdefault("reserves", {}).get(op) != before:
+        store["reserves"][op] = before
+        _atomic_write(STORE, store)
 
 
 def _journal(op, phase, **kw):
@@ -324,15 +391,20 @@ def place(slug, lang="es", replace=None, slot=None):
         print(f"{op}: already on {list(slot)}; verifying read-back only")
     _journal(op, "start", slot=list(slot), replace=replace)
     probs = verify(slug, lang, store)
-    if any("artifact" in p for p in probs):
+    # Dec 23 (upgrade review): restore() writes the new local hash into the record; if placement stops before the gate
+    # evaluates that file, the record must go back to the registered, gate-evaluated one, or an eligible reserve turns
+    # into FIX (the same guard as fallback._keep_reserve_record for the backup's runs)
+    before = json.loads(json.dumps((store.get("reserves") or {}).get(op)))
+    if any("artifact" in p or p in RESTORE_FIXES for p in probs):
         same = restore(slug, lang)
         _journal(op, "restored", identical=same)
-        probs = verify(slug, lang, store)
+        probs = verify(slug, lang)  # Dec 23 (upgrade scan RESERVE-1): the record restore() just wrote, not the old copy
     probs = [p for p in probs if "artifact hash differs" not in p  # a re-render is re-evaluated below, not blocked
-             and not p.startswith(NOT_EVALUATED)
+             and p != RERENDER and not p.startswith(NOT_EVALUATED)
              and not p.startswith(UNREADABLE)]  # the live quote re-read below decides (the page may read again now)
     if probs:
         _journal(op, "abort", why=probs)
+        _put_back(op, before)
         raise SystemExit(f"{op}: not placeable: {probs}")
     ep_path = ROOT / "episodes" / f"{slug}.json"
     def requote(apply):
@@ -346,6 +418,7 @@ def place(slug, lang="es", replace=None, slot=None):
         ok, out = requote(False)
     if not ok:
         _journal(op, "abort", why="quote re-check failed twice")
+        _put_back(op, before)
         raise SystemExit(f"{op}: a source quote could not be re-found twice; fix or replace this reserve\n{out[-400:]}")
     requote(True)
     approvals.stamp_factcheck(str(ep_path), f"reserve placement {dt.date.today()}: source quotes re-found, source policy passes")
@@ -404,9 +477,6 @@ def listing(queue=None):
     return out
 
 
-RESTORABLE = "artifact missing: run restore"
-
-
 def minimum(root=ROOT):
     """Rolling minimum of eligible unbooked reserves per language (owner Dec 8 'Growth phase': 7 each),
     from config/channel.json reserve_minimum; 7 when the key is absent."""
@@ -414,11 +484,12 @@ def minimum(root=ROOT):
     return {lang: int(cfg.get(lang, 7)) for lang in ("en", "es")}
 
 
-def counts(rows=None, store=None, fast=False, queue=None):
-    """Eligible reserves per language. Eligible = no problems, or only a missing artifact (restore() rebuilds it
-    deterministically). fast=True (session brief) skips the claims/artifact checks and counts registered, unplaced,
-    not-uploaded records whose episode is unchanged."""
-    out = {"en": 0, "es": 0}
+def eligible_slugs(rows=None, store=None, fast=False, queue=None):
+    """{lang: {slug}} of eligible reserves. Eligible = no problems, or only ones restore() fixes: a missing artifact or
+    another container's render of a consistent record (Dec 23, upgrade scan RESERVE-1); renders are not byte-identical
+    across environments, so place() evaluates the restored file at the exact slot before booking. fast=True (session
+    brief) skips the claims/artifact checks: registered, unplaced, not-uploaded records whose episode is unchanged."""
+    out = {"en": set(), "es": set()}
     if fast:
         store = store if store is not None else _load(STORE, {"reserves": {}})
         taken = {lang: booked(lang, queue) for lang in out}
@@ -428,15 +499,20 @@ def counts(rows=None, store=None, fast=False, queue=None):
                 continue
             try:
                 if episode_hash(slug) == rec.get("episode_sha256") or content_hash(slug) == rec.get("episode_content_sha256"):
-                    out[lang] += 1
+                    out[lang].add(slug)
             except FileNotFoundError:
                 pass
         return out
     for k, probs in (rows if rows is not None else listing(queue)):
-        lang = k.rsplit(":", 1)[1]
-        if lang in out and all(p == RESTORABLE for p in probs):
-            out[lang] += 1
+        slug, lang = k.rsplit(":", 1)
+        if lang in out and eligible(probs):
+            out[lang].add(slug)
     return out
+
+
+def counts(rows=None, store=None, fast=False, queue=None):
+    """Eligible reserves per language (eligible_slugs, counted)."""
+    return {lang: len(s) for lang, s in eligible_slugs(rows, store, fast, queue).items()}
 
 
 def shortfall(have, need):
@@ -466,9 +542,69 @@ def brief_line(root=ROOT, now=None, check=None, max_age_h=12):
     return summary_line(counts(fast=True), need) + " [quick count, not fully checked: python -m studio.reserve list]"
 
 
+RUNWAY_DAYS = 60       # how far ahead the runway looks for the first empty slot
+RUNWAY_LOW_DAYS = 5    # below this many days of cover the line says LOW
+
+
+def runway(queue, registries, reserves, elig, now, times, days=RUNWAY_DAYS):
+    """Dec 23 (upgrade scan RUNWAY-1): per language {covered_slots, days_of_cover, first_gap}: booked slots ahead plus
+    eligible reserves filling the free slots in order, 2 slots a day. Offline and pure: the same timeline as
+    `studio.fallback dryrun` (counting only, no gate checks), so the two never disagree on what is covered."""
+    from . import fallback
+    tl = fallback.timeline(queue, registries, reserves, now.astimezone(approvals.ET).date(), days, now, times,
+                           {lang: set(elig.get(lang) or ()) for lang in ("en", "es")})
+    out = {}
+    for lang, rows in tl.items():
+        n, cover_days = fallback.cover(rows)
+        gap = next((r["slot"] for r in rows if r["kind"] == "gap"), None)
+        out[lang] = {"covered_slots": n, "days_of_cover": cover_days, "first_gap": gap,
+                     "reserves_used": sum(r["kind"] == "reserve" for r in rows)}
+    return out
+
+
+def runway_now(elig, now=None, root=ROOT):
+    """runway() from the files on disk (queue, upload registries, reserve records, gate slots)."""
+    from . import fallback
+    learn = root / "content" / "learn"
+    return runway(_load(learn / "approved_queue.json", {"items": []}),
+                  {"en": _load(learn / "uploads.json", {}), "es": _load(learn / "uploads-es.json", {})},
+                  _load(learn / "reserves.json", {"reserves": {}}), elig, now or dt.datetime.now(approvals.ET),
+                  fallback.slot_times(_load(root / "config" / "channel.json", {})))
+
+
+def runway_text(rw, days=RUNWAY_DAYS):
+    def one(lang):
+        r = rw[lang]
+        gap = r["first_gap"]
+        when = (dt.date.fromisoformat(gap[0]).strftime("%b %d") + f" {gap[1]}") if gap else f"none in {days} days"
+        return f"{lang.upper()} {r['days_of_cover']:g} days of cover (first gap {when})"
+    low = [lang.upper() for lang in ("en", "es") if rw[lang]["days_of_cover"] < RUNWAY_LOW_DAYS]
+    return ("reserve runway (booked + eligible reserves, 2 a day): " + " / ".join(one(lang) for lang in ("en", "es"))
+            + (f"  LOW: {', '.join(low)} under {RUNWAY_LOW_DAYS} days" if low else ""))
+
+
+def runway_line(root=ROOT, now=None, check=None, max_age_h=12):
+    """Session-brief line (never raises). The last full `list`'s eligible reserves when fresh, else the quick count's,
+    labelled like brief_line."""
+    try:
+        now = now or dt.datetime.now(approvals.ET)
+        rec = _load(check or CHECK, {})
+        tag = ""
+        try:
+            fresh = (now - dt.datetime.fromisoformat(rec["at"])).total_seconds() <= max_age_h * 3600
+            elig = rec["eligible"] if fresh else None
+        except (KeyError, ValueError, TypeError):
+            elig = None
+        if not isinstance(elig, dict):
+            elig, tag = eligible_slugs(fast=True), " [quick count]"
+        return runway_text(runway_now(elig, now, root)) + tag
+    except Exception as e:  # the brief never fails
+        return f"reserve runway: unavailable ({type(e).__name__})"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["register", "list", "verify", "restore", "place"])
+    ap.add_argument("cmd", choices=["register", "list", "verify", "parking", "restore", "place"])
     ap.add_argument("--check", action="store_true", help="with list: exit 1 when a language is below the minimum")
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--lang", default="es")
@@ -478,14 +614,25 @@ def main():
     a = ap.parse_args()
     if a.cmd == "list":
         rows = listing()
-        for k, probs in rows:
-            print(f"{'OK ' if not probs else 'FIX'} {k}" + ("" if not probs else "  " + "; ".join(probs)))
-        have, need = counts(rows), minimum()
+        for k, probs in rows:  # Dec 23 (upgrade scan RESERVE-1): FIX only for real problems, not ones place() restores
+            print(f"{'OK ' if eligible(probs) else 'FIX'} {k}" + ("" if not probs else
+                  ("  (counts; place() restores it: " + "; ".join(probs) + ")") if eligible(probs) else "  " + "; ".join(probs)))
+        elig = eligible_slugs(rows)
+        have, need = {lang: len(s) for lang, s in elig.items()}, minimum()
         print(summary_line(have, need))
+        try:  # Dec 23 (upgrade scan RUNWAY-1); a bad queue row must never stop the reserve check itself
+            print(runway_text(runway_now(elig)))
+        except Exception as e:
+            print(f"reserve runway: unavailable ({type(e).__name__})")
         _atomic_write(CHECK, {"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "have": have,
-                              "fix": [k for k, p in rows if p and not all(x == RESTORABLE for x in p)]})
+                              "fix": [k for k, p in rows if not eligible(p)],
+                              "eligible": {lang: sorted(s) for lang, s in elig.items()}})
         if a.check and shortfall(have, need):
             sys.exit(1)
+    elif a.cmd == "parking":  # Dec 23 (upgrade scan CAP-1): never evaluate an unbooked reserve at a real near slot
+        if "--lang" not in sys.argv:  # the shared default (es) would print a Spanish command for an English reserve
+            sys.exit("give --lang en|es")
+        print(_evaluate_cmd(a.slug, a.lang) if a.slug else " ".join(parking_slot(a.lang)))
     elif a.cmd == "register":
         r = register(a.slug, a.lang, a.frames_checked)
         print(f"registered {a.slug}:{a.lang} artifact {r['artifact']['sha256'][:12]} episode {r['episode_sha256'][:12]}")
@@ -494,7 +641,21 @@ def main():
         print("healthy" if not probs else "\n".join(probs))
         sys.exit(1 if probs else 0)
     elif a.cmd == "restore":
-        print("restored: identical artifact" if restore(a.slug, a.lang) else "restored: hash differs (re-evaluate before placing)")
+        op = f"{a.slug}:{a.lang}"
+        store = _load(STORE, {"reserves": {}})
+        before = json.loads(json.dumps((store.get("reserves") or {}).get(op)))
+        was_consistent = before is not None and consistent(before, _load(ROOT / "content" / "learn" / "approvals.json", {})
+                                                              .get(f"{a.slug}:short:{PLATFORM[a.lang]}") or {})
+        if restore(a.slug, a.lang):
+            print("restored: identical artifact")
+        elif was_consistent:
+            # Dec 23 (upgrade review): keep the registered, gate-evaluated hash; the new local file is a RERENDER that
+            # place() evaluates at the slot (writing the new hash here made an eligible reserve FIX)
+            _put_back(op, before)
+            print("restored: hash differs from the registered render; record kept (place() evaluates the new file at the slot)")
+        else:
+            print("restored: hash differs (re-evaluate at the parking slot before placing: python -m studio.reserve parking "
+                  f"{a.slug} --lang {a.lang})")
     else:
         from . import publock   # owner Dec 20: never book from a checkout behind GitHub main
         publock.require_fresh("python -m studio.reserve place")

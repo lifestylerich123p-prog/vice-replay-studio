@@ -7,6 +7,7 @@ costs, public video availability... Do not report scheduled publication as compl
 
 Each row is PASS / FAIL / WAIT (not due yet) / UNKNOWN (couldn't check), with the evidence. --offline skips YouTube
 reads (channel, publishAt, public). The cycle is OPERATIONAL only when every row is PASS for a day that had uploads.
+Report-only rows (WARN / n/a, Dec 23: site links in descriptions) are shown but never change the verdict.
 """
 import argparse
 import datetime as dt
@@ -178,7 +179,22 @@ def check(day, offline=False, now=None):
             f"balance {b.get('remaining')} {'VERIFIED' if b.get('verified') else 'UNVERIFIED'} (read {b.get('read_at')})")
     except Exception as e:  # noqa: BLE001
         add("generation cost", "UNKNOWN", f"credits summary failed: {str(e)[:80]}")
+
+    # 13 Dec 23 (upgrade scan WEB-VLINK-2): description links are pages on the published site (next 72 h from now).
+    # WARN / n/a never change the verdict: a site publish is the fix, the Short still goes out through the gate.
+    add(*desc_links_row(now))
     return rows
+
+
+def desc_links_row(now=None, check=None):
+    """("site links in descriptions", PASS | WARN | n/a, evidence): report-only, ignored by verdict()."""
+    try:
+        from . import desclinks
+        res = check() if check else desclinks.check(now=now)
+        level, msg = desclinks.summary(res, now)
+    except Exception as e:  # noqa: BLE001
+        level, msg = "warn", f"check failed: {type(e).__name__} (python -m studio.desclinks)"
+    return "site links in descriptions", {"ok": "PASS", "warn": "WARN"}.get(level, "n/a"), msg
 
 
 def verdict(rows):

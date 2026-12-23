@@ -94,6 +94,7 @@ def patch_version_warnings(root):
     return out
 
 
+LIVE_REVIEW_DAYS = 14  # Dec 23 (WEB-LIVE-5): the live hubs' "Last reviewed" date may be at most this old
 ENDED = re.compile(r"\b(?:offers?|deals?|sales?|ofertas?|descuentos?)\b[^.<]{0,100}?\b(?:ended on|ended nov|have all ended|are over|terminaron|se acabaron)", re.I)
 # Dec 22 (audit WEB-1): the Black Friday guide kept "reported on sale" lines and a removed Amazon link for a month
 # because it had no 'expires', and only guides with one were ever looked at. Sale wording now needs a re-check date.
@@ -105,10 +106,12 @@ SALE_WORDS = re.compile(r"\b(?:on\s+sale|black\s+friday|cyber\s+monday|doorbuste
 def freshness(studio_root, today=None, max_days=3):
     """Warnings for time-sensitive site content (Nov 24 owner: "monitor so this doesn't happen"):
     expired guides (`expires` in site/guides/*.json), guides with sale wording and no `expires`, deal prices checked
-    more than `max_days` ago (DEALS_CHECKED in tools/site_guides.py), a live-updates page with no new line for more than
-    `max_days`, and a Spanish live hub older than the English one."""
+    more than `max_days` ago (DEALS_CHECKED in tools/site_guides.py), live hubs whose "Last reviewed" date
+    (LIVE_REVIEWED) is more than LIVE_REVIEW_DAYS old, a live-updates page with no new line for more than `max_days`,
+    and a Spanish live hub older than the English one."""
     root = Path(studio_root)
-    today = today or dt.date.today()
+    from zoneinfo import ZoneInfo
+    today = today or dt.datetime.now(ZoneInfo("America/New_York")).date()  # Dec 23 (review): ET days, not UTC
     out = []
     for f in sorted((root / "site" / "guides").glob("*.json")):
         try:
@@ -130,6 +133,20 @@ def freshness(studio_root, today=None, max_days=3):
     checked = _month_day(m.group(1), today) if m else None
     if checked and (today - checked).days > max_days:
         out.append(f"deal prices last checked {m.group(1)} ({(today - checked).days} days ago): re-check DEALS in tools/site_guides.py")
+    # Dec 23 (upgrade scan WEB-LIVE-5): both live hubs print "Last reviewed <LIVE_REVIEWED>" (Dec 6 audit: an explicit
+    # date, never "every day"); nothing watched it, so by Dec 22 the News hub said Dec 7 above Dec 20 news. The date may
+    # only move after a real re-read of the older lines' time-bound wording, so the warning says what to re-read.
+    lr = re.search(r'^LIVE_REVIEWED = "(\d{4}-\d{2}-\d{2})"', src.read_text(), re.M) if src.exists() else None
+    if lr:
+        try:
+            age = (today - dt.date.fromisoformat(lr.group(1))).days
+        except ValueError:  # Dec 23 (review): '2026-12-32' must not silently drop every other freshness warning
+            age = None
+            out.append(f"LIVE_REVIEWED {lr.group(1)!r} in tools/site_guides.py is not a valid date")
+        if age is not None and age > LIVE_REVIEW_DAYS:
+            out.append(f"live hubs say 'Last reviewed {lr.group(1)}' ({age} days ago): re-read the older site/live.json "
+                       "lines (\"still\", \"today\", prices, EN + ES) and fix or date what changed, THEN set "
+                       "LIVE_REVIEWED in tools/site_guides.py to the day you re-read them (never a bump without the re-read)")
     out += patch_version_warnings(root)
     live = root / "site" / "live.json"
     if live.exists():
