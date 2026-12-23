@@ -2373,6 +2373,45 @@
     "gta6-remote-play-phone",
     "gta6-ps4-xbox-one-es"
    ]
+  },
+  {
+   "key": "dec23-street-art",
+   "added": "2026-12-23",
+   "family": "easter-eggs",
+   "lang": "en+es",
+   "topic": "GTA 6 street art collectibles (Ahol pieces): how many, where to find them, what you get",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Candidate format: numbered map series (one area per Short) + a checklist guide on the site."
+  },
+  {
+   "key": "dec23-book-swaps",
+   "added": "2026-12-23",
+   "family": "easter-eggs",
+   "lang": "en+es",
+   "topic": "GTA 6 book swap locations: how many, where they are, what the reward is",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Small set: one 'all locations' Short per language if 2+ guides agree on the full list. Dec 23 duplicate check: gta6-swap-plates-how is the licence-plate swap how-to, a different topic (shared word 'swap' only).",
+   "distinct_from": [
+    "gta6-swap-plates-how"
+   ]
+  },
+  {
+   "key": "dec23-unique-playlists",
+   "added": "2026-12-23",
+   "family": "easter-eggs",
+   "lang": "en+es",
+   "topic": "GTA 6 unique playlist collectibles: where to find each one (no music in our video)",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Audio rule: never play the game's radio or music; our narration and cards only. Check it is not a duplicate of the secret radio posters Short (gta6-secret-radio-posters): record covered_by or distinct_from."
+  },
+  {
+   "key": "dec23-1010-murals",
+   "added": "2026-12-23",
+   "family": "easter-eggs",
+   "lang": "en+es",
+   "topic": "GTA 6 1010 mural locations: where they are and what finding them does",
+   "status": "RESEARCH_REQUIRED",
+   "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Confirm what '1010' refers to in the guides before any title uses the name."
   }
  ],
  "spanish_seeds_2026_11_26": [
