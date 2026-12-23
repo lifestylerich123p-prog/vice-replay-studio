@@ -1816,6 +1816,30 @@
    "measurement": "tests/test_outcomes.py + tests/test_outcomes_baselines.py pass at real time and with the clock faked to 2027-01-04 09:00 ET; scorecard never shows 0 visits for a window with no stored day.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-gmail-connector-link-rewrite",
+   "date": "2026-12-23",
+   "areas": [
+    "promotion",
+    "website"
+   ],
+   "title": "A plain link in an email sent through the Gmail connector arrived as google.com/url redirect text",
+   "what_happened": "Dec 23 Take-Two follow-up: the two plain vicereplay.com links in the body were stored and sent as https://www.google.com/url?q=...&ust=... text (RAW sent copy); the Dec 20 draft made through the connector had the same rewrite",
+   "expected": "the recipient sees https://vicereplay.com exactly as written",
+   "evidence": "RAW of the sent message 2026-12-23 19:25 UTC; ust timestamp = send time + 24 h, so the rewrite happened at creation, not at reading; the quoted Nov 29 message (HTML anchors) was untouched",
+   "root_cause": {
+    "status": "suspected",
+    "text": "the connector turns bare URLs in a body into Google redirect links when it builds the message; anchors in HTML are left alone"
+   },
+   "correction": "not re-sent (a second email for a cosmetic link would look worse); recorded in docs/TAKE-TWO-PERMISSION-DRAFT.md and rights/licensing-requests.json",
+   "prevention": {
+    "kind": "process",
+    "ref": "docs/TAKE-TWO-PERMISSION-DRAFT.md (follow-up note: links as HTML anchors + read back the RAW sent copy)"
+   },
+   "measurement": "every outward email sent through a connector: RAW read-back shows no google.com/url in the new text",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

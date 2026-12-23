@@ -25,7 +25,11 @@
     "after": "about 14 business days",
     "due": "2026-12-17",
     "how": "main chat prepares a polite follow-up draft for owner review; never sent automatically; same thread, no new request",
-    "prepared": "2026-12-20: unsent Gmail draft in the original thread (business mailbox) + the text in docs/TAKE-TWO-PERMISSION-DRAFT.md"
+    "prepared": "2026-12-20: unsent Gmail draft in the original thread (business mailbox) + the text in docs/TAKE-TWO-PERMISSION-DRAFT.md",
+    "sent": "2026-12-23T14:25:15-05:00",
+    "sent_how": "reply in the original thread from the Vice Replay business Gmail to copyright@take2games.com, after the owner said 'Send the follow-up' (Dec 23); old unsent Dec 20 draft deleted so it cannot go out twice",
+    "sent_check": "before sending: thread had only our Nov 29 message, no reply, no bounce/delivery-failure mail since Nov 28; after sending: RAW sent copy read back (In-Reply-To set, To copyright@take2games.com); the Gmail connector rewrote the two plain vicereplay.com links into google.com/url redirect text; wording otherwise as approved",
+    "next": "a second follow-up only after owner review, not before about 14 business days (around Jan 13, 2027); never a new request"
    },
    "on_response": [
     "save the message and headers (owner forwards or pastes it; the sending mailbox isn't connected)",
@@ -35,7 +39,7 @@
     "never accept a paid licence, contract or financial commitment automatically",
     "recommend the smallest changes to comply"
    ],
-   "status_line": "Dec 20: business Gmail thread re-checked (read-only): still only our Nov 29 message, no reply from Take-Two. The follow-up (docs/TAKE-TWO-PERMISSION-DRAFT.md, end) is now ALSO saved as an UNSENT Gmail draft reply in that same thread, signature line '[Your name]' left for the owner: the owner reviews, edits and sends it themselves (owner Dec 20: 'Prepare the follow-up for my review. Do not send it or assume permission.'). Nothing sent by us; permission NOT granted; status pending."
+   "status_line": "Dec 23 2:25 PM ET: follow-up SENT in the same thread (owner: 'Send the follow-up'); permission NOT granted; status pending. Earlier: Dec 20: business Gmail thread re-checked (read-only): still only our Nov 29 message, no reply from Take-Two. The follow-up (docs/TAKE-TWO-PERMISSION-DRAFT.md, end) is now ALSO saved as an UNSENT Gmail draft reply in that same thread, signature line '[Your name]' left for the owner: the owner reviews, edits and sends it themselves (owner Dec 20: 'Prepare the follow-up for my review. Do not send it or assume permission.'). Nothing sent by us; permission NOT granted; status pending."
   }
  ],
  "commercial_baseline": {

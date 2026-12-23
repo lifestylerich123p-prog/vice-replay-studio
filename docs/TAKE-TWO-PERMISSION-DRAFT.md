@@ -1,6 +1,6 @@
 # Licensing / permission request to Take-Two
 
-**STATUS: SENT Nov 29, 2026 by the owner from the Vice Replay business Gmail — AWAITING RESPONSE.** Subject as sent:
+**STATUS: SENT Nov 29, 2026 by the owner from the Vice Replay business Gmail; FOLLOW-UP SENT Dec 23, 2026 2:25 PM ET (owner: "Send the follow-up") — AWAITING RESPONSE.** Subject as sent:
 "Licensing inquiry — GTA VI fan guides, videos, screenshots and interactive map" (owner confirmation; not inspected
 here). Permission granted: NO. Do not send again; follow-ups only through the draft at the end of this file, after owner
 review. Record: rights/licensing-requests.json. The text below is the final draft the owner sent (kept as the scope of
@@ -71,7 +71,7 @@ written answer is saved in content/legal.md.
 
 ---
 
-## Follow-up draft (for owner review around Dec 17 if there's no answer; NOT sent automatically)
+## Follow-up (SENT Dec 23, 2026 2:25 PM ET in the same thread, after the owner said "Send the follow-up"; do not send it again)
 
 **To:** copyright@take2games.com (reply in the same thread, from the Vice Replay business Gmail)
 **Subject:** Re: Licensing inquiry — GTA VI fan guides, videos, screenshots and interactive map
@@ -86,5 +86,14 @@ affiliate links. Until I hear from you, we're not adding any new commercial uses
 If there's a better contact or a form for this kind of request, please let me know.
 
 Thank you,
-[Your name]
-Vice Replay — vicereplay.com
+
+Vice Replay
+https://vicereplay.com
+YouTube: @ViceReplayTV-q8s
+Instagram: @vice.replaytv
+
+(As sent: the signature matches the owner's Nov 29 signature, so no personal name was added. Before sending, the thread
+had only our Nov 29 message: no reply, no bounce. The Gmail connector turned the two plain vicereplay.com links into
+google.com/url redirect text in the sent copy; wording otherwise as approved. Next emails: write links as HTML anchors
+and read the RAW sent copy back (lesson L-gmail-connector-link-rewrite). A second follow-up only after the owner reviews
+it, and not before about 14 business days.)

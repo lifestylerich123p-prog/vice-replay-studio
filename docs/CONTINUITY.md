@@ -596,3 +596,11 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     source or retire on time); KreekCraft campaign (paused, budget spent).
   - Owner questions (in the report and the reply, not decisions yet): Take-Two follow-up send; join the new $30,000 Lacy
     pool (ClipCircuit only); old Lacy pool payout/submissions; Foltyn/Swizztech campaigns; Gumroad text-only product.
+- Dec 23 2:25 PM ET: owner answered "Send the follow-up" -> Take-Two follow-up SENT (reply in the Nov 29 thread from the
+  business Gmail to copyright@take2games.com; thread had no reply and no bounce first; signature = the owner's Nov 29
+  signature, no personal name added; old Dec 20 draft deleted so it can't go twice). Permission NOT granted; the
+  licensing hold stays. The connector rewrote the 2 plain vicereplay.com links as google.com/url text (lesson
+  L-gmail-connector-link-rewrite; not re-sent). Next follow-up only after owner review, not before ~Jan 13, 2027.
+  Record: rights/licensing-requests.json follow_up. Do NOT ask the owner about this follow-up again.
+- Dec 23 2:30 PM ET: owner "continue to work automatically and send agent into github to see if there something else
+  there we can use" -> GitHub scan workflow (4 scouts + 4 adversarial verifiers, read-only, no workflow dispatch).
