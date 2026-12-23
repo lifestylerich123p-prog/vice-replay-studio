@@ -35,10 +35,10 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
-| 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | - |
+| 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | short: yIIm8_Cu-Uw |
 | 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open any store safe | - |
 | 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | - |
-| 2026-12-20 | gta6-pegassi-toros-where | Short | GTA 6 Pegassi Toros location: 3 spots (one is gold) | - |
+| 2026-12-20 | gta6-pegassi-toros-where | Short | GTA 6 Pegassi Toros location: 3 spots (one is gold) | short: awOx3dEkSpQ |
 | 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | - |
 | 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | short: Av7I7s4uOlk |
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | - |
@@ -53,7 +53,7 @@ Read this first instead of searching the repo.
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0, es short: Bg5xj3Lcfj0 |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | es short: W-UrZVaDJeg |
-| 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | short: 8S8uTKjHBv8 |
+| 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | short: 8S8uTKjHBv8, es short: 47b24g2QMa0 |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | short: S_R8CQMxDLw, es short: VxL5gzzwovA |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |

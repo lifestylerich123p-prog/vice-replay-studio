@@ -15553,7 +15553,7 @@
   "slug": "gta6-ps5-screenshot",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 22:39 ET",
@@ -15644,6 +15644,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-23 03:56 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-24 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -15652,9 +15682,9 @@
   ],
   "title": "Cómo tomar capturas de pantalla de GTA 6 en PS5 📸",
   "video": "output/gta6-ps5-screenshot/gta6-ps5-screenshot-short-es.mp4",
-  "duration": 28.1,
-  "spec_hash": "81781207762241c460bbfd9bd8ff5d89d3123e8b37b473f925945bce5ca135e3",
-  "evaluated_at": "2026-12-22 12:50 ET",
+  "duration": 27.5,
+  "spec_hash": "605f13f28e780ac945ebf1b761db45b329ac88e4d80345dc3768f2e655449229",
+  "evaluated_at": "2026-12-23 03:55 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -15662,8 +15692,9 @@
    "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "e571c29c9756871979ce8e00f00d3466ba90c096b6144c0492b50585322e6e43",
-  "evaluated_iso": "2026-12-22T12:49:36-05:00"
+  "video_sha256": "6d624fbf07bcfaf61e7adf6d16c61841c677943df4ddbe16ed17153abadf9b8a",
+  "evaluated_iso": "2026-12-23T03:55:31-05:00",
+  "video_id": "47b24g2QMa0"
  },
  "gta6-buy-houses:short:youtube-en": {
   "slug": "gta6-buy-houses",
@@ -16910,7 +16941,7 @@
   "slug": "gta6-pegassi-toros-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-20 08:16 ET",
@@ -16983,6 +17014,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-23 03:55 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-24 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -16992,25 +17053,24 @@
   "title": "GTA 6 Pegassi Toros location: 3 spots (one is gold) #GTA6 #Shorts",
   "video": "output/gta6-pegassi-toros-where/gta6-pegassi-toros-where-short.mp4",
   "duration": 25.4,
-  "spec_hash": "439b7cdf135c0813cd56d5fedafef40cdb451826bafe27be11273ccd61ffc054",
-  "evaluated_at": "2026-12-22 12:56 ET",
+  "spec_hash": "ae066b781cc0347791e6fec29208c6fa0c805a93a29a7a474cc0006d1843b025",
+  "evaluated_at": "2026-12-23 03:55 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 Pegassi Toros location: 3 spots (one is gold)' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 71 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3699470bf6735e908b30757153f0ca734bf4060b6300cc43cc1d197f4adf895a",
-  "evaluated_iso": "2026-12-22T12:56:25-05:00"
+  "evaluated_iso": "2026-12-23T03:55:00-05:00",
+  "video_id": "awOx3dEkSpQ"
  },
  "gta6-secret-radio-posters:short:youtube-en": {
   "slug": "gta6-secret-radio-posters",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-20 09:54 ET",
@@ -17083,6 +17143,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-23 03:58 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-23 03:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-23 03:58 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-23 03:58 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-24 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -17092,19 +17182,18 @@
   "title": "GTA 6 secret radio stations: all 5 poster locations #GTA6 #Shorts",
   "video": "output/gta6-secret-radio-posters/gta6-secret-radio-posters-short.mp4",
   "duration": 28.4,
-  "spec_hash": "32042ca70d9b65da1e641294a7d7f9568793cea6b4a1d93beee8a370c2f5c8c4",
-  "evaluated_at": "2026-12-22 12:55 ET",
+  "spec_hash": "e7f3f581eca066b2b3263acb0e3728775b5c4255420cd24e352a1811c2be10bc",
+  "evaluated_at": "2026-12-23 03:58 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "map: Short 'short' segment 1 has a stop at 59% of the height, under the captions; reorder or split the stops so each pin stays readable",
    "title: 'GTA 6 secret radio stations: all 5 poster locations' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "a12a0331906124b621915ae9c48b672fc359485c9c54f36446637206af59620b",
-  "evaluated_iso": "2026-12-22T12:55:14-05:00"
+  "evaluated_iso": "2026-12-23T03:58:06-05:00",
+  "video_id": "yIIm8_Cu-Uw"
  },
  "gta6-moses-sultan-free:short:youtube-en": {
   "slug": "gta6-moses-sultan-free",
@@ -19182,7 +19271,7 @@
   "slug": "gta6-ocelot-jugular-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-21 21:44 ET",
@@ -19237,6 +19326,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-23 04:00 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 04:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-23 04:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-23 04:00 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-23 04:00 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-24 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -19246,18 +19365,17 @@
   "title": "Dónde encontrar el Ocelot Jugular en GTA 6 (Belville) #GTA6",
   "video": "output/gta6-ocelot-jugular-es/gta6-ocelot-jugular-es-short-es.mp4",
   "duration": 29.1,
-  "spec_hash": "5abd7be4bccbaf26a7a400001467249eba436c394e61fafa6d51efa754af5eb8",
-  "evaluated_at": "2026-12-22 12:56 ET",
+  "spec_hash": "5221def93e5c0ff997abaac6cb1b7210613a6b8911da85be570321866f10ba08",
+  "evaluated_at": "2026-12-23 04:00 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "0c3674ecbd33ee7d0ad2b8ad4cddd843987ef84599552ca9bc2bc32e7b04b43e",
-  "evaluated_iso": "2026-12-22T12:55:50-05:00"
+  "video_sha256": "2b05fe1d391d51b1258d123dc7d631fd2e546ffd44c6f72d0154aeb142bd8b8e",
+  "evaluated_iso": "2026-12-23T04:00:04-05:00",
+  "video_id": "0xRtGN_YZik"
  },
  "gta6-pegassi-toros-es:short:youtube-es": {
   "slug": "gta6-pegassi-toros-es",
