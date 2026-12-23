@@ -1947,15 +1947,15 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-21T20:23:42-05:00",
-   "episode_sha256": "0aafc30a1c2c19e981fea198a80c91598139404c25eef8c0ec58b0076a914e8f",
+   "registered": "2026-12-23T10:15:02-05:00",
+   "episode_sha256": "4385a2dabc64984789e1e5bca1ea65bcbfe7070d203defcdbdfda1c36798df37",
    "episode_content_sha256": "82fc13a4755a6a2cee62586313d5022b6497db60845c472e486a247d88bf2d58",
    "claims": {
     "n": 6,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-21"
+     "2026-12-22"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/640145",
@@ -1965,17 +1965,18 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-21",
-    "factcheck_note": "Dec 21 ES director: ES version of verified EN reserve; 20/20 quotes re-read (VICE, GTA Base, Shacknews, Game8), corroborated",
+    "factcheck_date": "2026-12-22",
+    "factcheck_note": "Dec 22 ES director: claims re-read directly, no blockers",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+      "facts last re-checked 2026-12-22: re-check within 2 days of the slot",
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+     ],
+     "video_sha256": "1b19b2094d8d2f96dda5995a4bf80920d3005f0e6eb570ac3798b7d22813e121"
     },
-    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -1984,14 +1985,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
     "bytes": 8447914,
     "sha256": "1b19b2094d8d2f96dda5995a4bf80920d3005f0e6eb570ac3798b7d22813e121",
     "duration_s": 25.28,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
@@ -2004,7 +2005,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:remove advanced tracker",
-   "registered": "2026-12-20T11:48:03-05:00",
+   "registered": "2026-12-23T10:15:13-05:00",
    "episode_sha256": "c669e964926f8f4b4e216c4726ecd29afb70db1253d25ba4e4e03a74c00fea48",
    "episode_content_sha256": "5e1947c5948198c41cd12cb26fe95078d39b2b9d77e4df4927fb0082908d9278",
    "claims": {
@@ -2032,10 +2033,12 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-     ]
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98"
     },
-    "frames_checked": "main chat: check.jpg + first frame read Dec 20 (car photos only, no people/weapons, source line readable)"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -2043,14 +2046,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "6a646e8c436662ce83239bd82307301426d6a81181c7665b209f0e9345617362"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-advanced-tracker-remove/gta6-advanced-tracker-remove-short.mp4",
     "bytes": 8345511,
     "sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98",
     "duration_s": 23.07,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-advanced-tracker-remove.json",
@@ -2063,7 +2066,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:swap plates",
-   "registered": "2026-12-21T20:02:47-05:00",
+   "registered": "2026-12-23T10:15:23-05:00",
    "episode_sha256": "4391f64f5e7fe50b7fcb8297f4cd4afa53e8067ac5a688d7074d083804524d47",
    "episode_content_sha256": "d2c28f37fe6f9f1c28dd975fcbbe7f5ef39eafb759a72ae77331f2ac1a68024d",
    "claims": {
@@ -2095,9 +2098,10 @@
      "reviews": [
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+     ],
+     "video_sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770"
     },
-    "frames_checked": "Dec 21 main chat: 8-frame sheet read after swapping port-gellhorn-01 (excluded) for port-gellhorn-06; lettering readable, no black frames, no gun"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -2107,14 +2111,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-swap-plates-how/gta6-swap-plates-how-short.mp4",
     "bytes": 6723130,
     "sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770",
     "duration_s": 24.48,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-swap-plates-how.json",
@@ -2127,7 +2131,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:unlock hurricane + fix weather",
-   "registered": "2026-12-22T12:50:03-05:00",
+   "registered": "2026-12-23T10:15:34-05:00",
    "episode_sha256": "634f6b1875f0795bd73f3730c326a9b619bffbc293a68f8fa8e017640273a8c5",
    "episode_content_sha256": "34c10ad8dca4d0c7182a1ea31a6ff2f226747111c463f20e50955641d457c93a",
    "claims": {
@@ -2155,7 +2159,8 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ],
      "video_sha256": "d89180dd3c903e2be3bfe66642fd60fd5941fae3dd375febb5e91e6ebfca0fd7"
     },
@@ -2165,14 +2170,14 @@
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-hurricane-unlock/gta6-hurricane-unlock-short.mp4",
     "bytes": 7894349,
     "sha256": "d89180dd3c903e2be3bfe66642fd60fd5941fae3dd375febb5e91e6ebfca0fd7",
     "duration_s": 24.25,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-hurricane-unlock.json",
@@ -2237,7 +2242,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:go jail",
-   "registered": "2026-12-20T17:05:41-05:00",
+   "registered": "2026-12-23T10:15:45-05:00",
    "episode_sha256": "05cced889780450859bcf32b865c0f56420160906270eb0c4f63ab68c507a33a",
    "episode_content_sha256": "d30d4384ac43f2b8480335a73270287bc59cd18d47421503940f3beeca4b7e48",
    "claims": {
@@ -2266,10 +2271,12 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-     ]
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926"
     },
-    "frames_checked": "Dec 20: 8 frames read (first frame + one per card): first frame shows the full BUSTED = YOU LOSE list; no caption collisions after removing the trunk-card sub-line; trunk card on a driverless rear car shot, stash card on the safehouse photo; no gun, character close-up or violence on screen; headline not clipped, no black bars"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -2278,14 +2285,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "b8a5fcf14891d26acc05f21356d5dadefe1b933bfac38d73ab96b344c4ada8c8"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-busted-what-you-lose/gta6-busted-what-you-lose-short.mp4",
     "bytes": 8494280,
     "sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926",
     "duration_s": 23.17,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-busted-what-you-lose.json",
@@ -2572,7 +2579,12 @@
      "blockers": [],
      "reviews": [
       "facts last re-checked 2026-12-08: re-check within 2 days of the slot"
-     ]
+     ],
+     "video_sha256": "340f32b96cdeaec1c5fc934a2f09d0ccf50263f2b0db7ce088b57320726c87a7",
+     "video_sha256_backfilled": {
+      "at": "2026-12-23",
+      "from": "approvals.json evaluated_at 2026-12-21 08:53 ET, registered 2026-12-21T08:53:58-05:00"
+     }
     },
     "frames_checked": "Dec 21 main chat: ES contact sheet read (all Spanish, captions readable, pins correct)"
    },
@@ -3118,7 +3130,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:increase bank limit",
-   "registered": "2026-12-21T20:24:19-05:00",
+   "registered": "2026-12-23T10:15:54-05:00",
    "episode_sha256": "4309bcc89abcd71b609604377cb1ab086ca32d7f66ac7c5702c270b0ebf114b3",
    "episode_content_sha256": "ae4958d0555ede3e9dfb019a0d1dedd6079a010ba77aa002c697d9ec2a681e57",
    "claims": {
@@ -3148,9 +3160,10 @@
      "reviews": [
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+     ],
+     "video_sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c"
     },
-    "frames_checked": "Dec 21 night main chat: 8-frame sheet of the final render read (re-rendered with the final photo code; no excluded picture, captions readable, no black frames)"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -3162,14 +3175,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "1791273e7bcede2bd7e1df0dd58566d952e935f3c588c261a2fb5cd4fa21d76c"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-cant-deposit-money/gta6-cant-deposit-money-short.mp4",
     "bytes": 6696998,
     "sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c",
     "duration_s": 19.27,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-cant-deposit-money.json",
@@ -3182,7 +3195,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:lower your criminal profile",
-   "registered": "2026-12-21T21:19:59-05:00",
+   "registered": "2026-12-23T10:16:04-05:00",
    "episode_sha256": "0f9319a1cb5f0f56f389893132a0a9cfa4dcc6285123fd4691fc13b920ba907c",
    "episode_content_sha256": "ca774b75006f62aa824378e1c8ec7314e9542a270142662e56cad29d7aebc567",
    "claims": {
@@ -3208,11 +3221,12 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+     ],
+     "video_sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c"
     },
-    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -3225,14 +3239,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-criminal-profile-lower/gta6-criminal-profile-lower-short.mp4",
     "bytes": 7088520,
     "sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c",
     "duration_s": 19.04,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-criminal-profile-lower.json",
@@ -3314,7 +3328,7 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:open containers",
-   "registered": "2026-12-21T21:20:00-05:00",
+   "registered": "2026-12-23T10:16:14-05:00",
    "episode_sha256": "d77e306c5df277c0a8b4b80e2d6cf16fba78f3f819525256f867cd79ece87f8b",
    "episode_content_sha256": "5f576b4a084d77c2be5fd4bc1db957a87b1afed4afb9824d65d6d1baaf56a1c5",
    "claims": {
@@ -3339,11 +3353,12 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
       "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+     ],
+     "video_sha256": "824312299067e60a8133b6098b20fa2fac1b1ffe540b67c6d6d872b4b58f1ff4"
     },
-    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [
@@ -3353,14 +3368,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-scoop-containers/gta6-scoop-containers-short.mp4",
     "bytes": 6496441,
     "sha256": "824312299067e60a8133b6098b20fa2fac1b1ffe540b67c6d6d872b4b58f1ff4",
     "duration_s": 21.68,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-scoop-containers.json",
@@ -3556,7 +3571,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "en-thrax-location",
-   "registered": "2026-12-22T14:22:00-05:00",
+   "registered": "2026-12-23T10:16:51-05:00",
    "episode_sha256": "19ccd7158d11dd40035d6f3d6f5a85d3b07eb1b85579ec0df7c54e2df420b753",
    "episode_content_sha256": "834ef04e67c31b4c3110662c8b003a96611f315c6591af28b1c2103b92318720",
    "claims": {
@@ -3583,24 +3598,25 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-05: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-05: re-check within 2 days of the slot",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
      ],
      "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b"
     },
-    "frames_checked": "8 frames 1.7-26.2 s: EL THRAX 2 FORMAS REALES, Randy, Node, GRAFITIS DE NO FLUSHER, Starfish Island, end card; no chapter stated"
+    "frames_checked": null
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
    },
    "artifact": {
     "path": "output/gta6-thrax-location/gta6-thrax-location-short-es.mp4",
     "bytes": 9699893,
     "sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b",
     "duration_s": 27.91,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-thrax-location.json",

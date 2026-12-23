@@ -1,0 +1,38 @@
+{
+ "_note": "Which hosts the GitHub backup's runner could read in the backup rehearsals (python -m studio.rehearsal import-access). A host not listed was never tested: unknown, never assumed readable. Read by studio.preflight (advice only).",
+ "hosts": {
+  "game8.co": {
+   "found": null,
+   "pages": null,
+   "quotes": null,
+   "run": "file:run2-rehearse.log",
+   "status": "unreadable",
+   "statuses": {
+    "error-202": null
+   },
+   "tested": "2026-12-23"
+  },
+  "kotaku.com": {
+   "found": null,
+   "pages": null,
+   "quotes": null,
+   "run": "file:run2-rehearse.log",
+   "status": "unreadable",
+   "statuses": {
+    "bot-protected": null
+   },
+   "tested": "2026-12-23"
+  },
+  "www.videogameschronicle.com": {
+   "found": null,
+   "pages": null,
+   "quotes": null,
+   "run": "file:run2-rehearse.log",
+   "status": "unreadable",
+   "statuses": {
+    "bot-protected": null
+   },
+   "tested": "2026-12-23"
+  }
+ }
+}

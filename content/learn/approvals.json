@@ -17396,27 +17396,46 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 how to whistle at guards 😗 #GTA6 #Shorts",
   "video": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
   "duration": 25.3,
-  "spec_hash": "1a391b3eefae76b437fc80e61e87f2e6b6d84338dbace9e724572b94a47dddb5",
-  "evaluated_at": "2026-12-21 20:23 ET",
+  "spec_hash": "1e58ec70e2890a604295da5e8c68499c69bdf61e952635c82c8b6161eb632031",
+  "evaluated_at": "2026-12-23 10:15 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
+   "facts last re-checked 2026-12-22: re-check within 2 days of the slot",
    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "1b19b2094d8d2f96dda5995a4bf80920d3005f0e6eb570ac3798b7d22813e121"
+  "video_sha256": "1b19b2094d8d2f96dda5995a4bf80920d3005f0e6eb570ac3798b7d22813e121",
+  "evaluated_iso": "2026-12-23T10:14:51-05:00"
  },
  "gta6-advanced-tracker-remove:short:youtube-en": {
   "slug": "gta6-advanced-tracker-remove",
@@ -17441,26 +17460,46 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-29",
-   "6:00 PM"
+   "2027-02-06",
+   "8:00 AM"
   ],
   "title": "GTA 6 how to remove the Advanced Tracker 🚨 #GTA6 #Shorts",
   "video": "output/gta6-advanced-tracker-remove/gta6-advanced-tracker-remove-short.mp4",
   "duration": 23.1,
   "spec_hash": "187e76a4ebacfce8efd73f18f6696cfda74e13ff0bca78fc874de0c9f5926d42",
-  "evaluated_at": "2026-12-20 11:48 ET",
+  "evaluated_at": "2026-12-23 10:15 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 71 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98"
+  "video_sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98",
+  "evaluated_iso": "2026-12-23T10:15:02-05:00"
  },
  "gta6-swap-plates-how:short:youtube-en": {
   "slug": "gta6-swap-plates-how",
@@ -17503,17 +17542,35 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 how to swap plates (first one free) 🚘 #GTA6 #Shorts",
   "video": "output/gta6-swap-plates-how/gta6-swap-plates-how-short.mp4",
   "duration": 24.5,
   "spec_hash": "fde0a5ba779d8398ff1f17c9c5ee1d26a89f1c08b9b08319c22a12dc5390e437",
-  "evaluated_at": "2026-12-21 20:02 ET",
+  "evaluated_at": "2026-12-23 10:15 ET",
   "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
@@ -17523,7 +17580,8 @@
    "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770"
+  "video_sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770",
+  "evaluated_iso": "2026-12-23T10:15:13-05:00"
  },
  "gta6-hurricane-unlock:short:youtube-en": {
   "slug": "gta6-hurricane-unlock",
@@ -17566,20 +17624,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-31",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 how to unlock hurricanes 🌀 #GTA6 #Shorts",
   "video": "output/gta6-hurricane-unlock/gta6-hurricane-unlock-short.mp4",
   "duration": 24.3,
   "spec_hash": "18e9af6d96b08a018837ab1fe666ce1f05a8820215fa8aa7958872b352462d12",
-  "evaluated_at": "2026-12-22 12:47 ET",
+  "evaluated_at": "2026-12-23 10:15 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
@@ -17587,7 +17664,7 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "d89180dd3c903e2be3bfe66642fd60fd5941fae3dd375febb5e91e6ebfca0fd7",
-  "evaluated_iso": "2026-12-22T12:46:42-05:00"
+  "evaluated_iso": "2026-12-23T10:15:23-05:00"
  },
  "gta6-golf-where:short:youtube-en": {
   "slug": "gta6-golf-where",
@@ -17741,25 +17818,45 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2027-01-01",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 busted: what you lose 🚔 #GTA6 #Shorts",
   "video": "output/gta6-busted-what-you-lose/gta6-busted-what-you-lose-short.mp4",
   "duration": 23.2,
   "spec_hash": "6d69ee7660470b7917dda6ec272bef350d94e490cf39e0512e89f31e7a1ceac0",
-  "evaluated_at": "2026-12-20 17:05 ET",
+  "evaluated_at": "2026-12-23 10:15 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926"
+  "video_sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926",
+  "evaluated_iso": "2026-12-23T10:15:34-05:00"
  },
  "gta6-sell-watches:short:youtube-en": {
   "slug": "gta6-sell-watches",
@@ -19044,24 +19141,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:15 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 can't deposit money? Bank limit fix 🏦 #GTA6 #Shorts",
   "video": "output/gta6-cant-deposit-money/gta6-cant-deposit-money-short.mp4",
   "duration": 19.3,
   "spec_hash": "3ca00c25b740698877b8340b58621c3af68e4c37f4f325ae956f094adec701ab",
-  "evaluated_at": "2026-12-21 20:24 ET",
+  "evaluated_at": "2026-12-23 10:15 ET",
   "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [],
-  "video_sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c"
+  "video_sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c",
+  "evaluated_iso": "2026-12-23T10:15:45-05:00"
  },
  "gta6-criminal-profile-lower:short:youtube-en": {
   "slug": "gta6-criminal-profile-lower",
@@ -19086,24 +19202,43 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 how to lower your criminal profile 😇 #GTA6 #Shorts",
   "video": "output/gta6-criminal-profile-lower/gta6-criminal-profile-lower-short.mp4",
   "duration": 19.0,
   "spec_hash": "55e4ffb6b7e244ecae43504a57be6cee547073c58bdf972aebba6cd876766a34",
-  "evaluated_at": "2026-12-21 21:19 ET",
+  "evaluated_at": "2026-12-23 10:16 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [],
-  "video_sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c"
+  "video_sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c",
+  "evaluated_iso": "2026-12-23T10:15:55-05:00"
  },
  "gta6-red-hulk-where:short:youtube-en": {
   "slug": "gta6-red-hulk-where",
@@ -19224,20 +19359,38 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-29",
+   "2027-02-06",
    "8:00 AM"
   ],
   "title": "GTA 6 how to open containers (SCOOP) + cars inside 🔓 #GTA6 #Shorts",
   "video": "output/gta6-scoop-containers/gta6-scoop-containers-short.mp4",
   "duration": 21.7,
   "spec_hash": "a7f291bf3503d8f140625105283db75803a03a79a7e3edb68c78b4a4303117f4",
-  "evaluated_at": "2026-12-21 21:19 ET",
+  "evaluated_at": "2026-12-23 10:16 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
    "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
@@ -19245,7 +19398,8 @@
    "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "824312299067e60a8133b6098b20fa2fac1b1ffe540b67c6d6d872b4b58f1ff4"
+  "video_sha256": "824312299067e60a8133b6098b20fa2fac1b1ffe540b67c6d6d872b4b58f1ff4",
+  "evaluated_iso": "2026-12-23T10:16:04-05:00"
  },
  "gta6-contenedores-scoop-es:short:youtube-es": {
   "slug": "gta6-contenedores-scoop-es",
@@ -19930,26 +20084,46 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-05: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:16 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-05: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-31",
+   "2027-02-06",
    "12:30 PM"
   ],
   "title": "Dónde conseguir el Thrax (el Bugatti) en GTA 6 🏎️ #GTA6",
   "video": "output/gta6-thrax-location/gta6-thrax-location-short-es.mp4",
   "duration": 27.9,
   "spec_hash": "32f3bc2aa48a963f415e911261024e08d61f2f149bb39c1f2da4d254a354550a",
-  "evaluated_at": "2026-12-22 14:21 ET",
-  "evaluated_iso": "2026-12-22T14:21:36-05:00",
+  "evaluated_at": "2026-12-23 10:16 ET",
+  "evaluated_iso": "2026-12-23T10:16:33-05:00",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-05: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-05: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b"
+  "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b",
+  "sent_description_sha256": "4ac589190d7ede5d79e29a13e2c64433bed720cb6dac285aec2c830447d6c080"
  }
 }
