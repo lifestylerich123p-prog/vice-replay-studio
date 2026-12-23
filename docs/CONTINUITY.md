@@ -467,3 +467,44 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   - Dec 22 9:10 PM ET: owner moved it; backup-keycheck run 51225353936 GREEN (switch on as a repository variable,
     4 keys OK for both channels); issue #10 closed itself. OWNER-TODO #26 DONE + VERIFIED. From the next 5:50 AM EST
     run, publish-fallback starts only if Claude's 3:45 AM publish run left no publish-run line (should-run).
+- **Dec 23 ~midnight ET: upgrade scan + upgrades (owner Dec 22 night: "continue to find way to upgrade the system and
+  website, send the agent or any upgrade needed").** Scan workflow (5 scouts: year rollover, live website, growth data,
+  GitHub Actions, ops pipeline; 2 skeptics): 31 findings, all CONFIRMED (4 need the owner). Implementation workflow
+  (4 implementers on disjoint files + 4 reviewers), review fixes by the main chat, released c078144b (1471 tests
+  passed; CI pytest + new site job green, no Node 20 warnings). What changed and what NOT to redo:
+  - Backup publisher: new `.github/workflows/fallback-rehearsal.yml` (no keys; Sun + Wed 14:40 UTC + by hand) =
+    `python -m studio.rehearsal run`: render + QA next booked EN/ES Short, `studio.approvals tests` WITH the models,
+    dryrun --recheck, then reserve restore + QA (reserves.json put back). It saves the model cache (key
+    publish-models-v2-<hash>) that the publish job restores; one `backup-rehearsal` issue on problems. First run
+    dispatched Dec 23 ~12:15 AM ET (run 51245526565): read it before relying on the warm cache.
+    `fallback should-run` now refuses before 05:30 ET unless forced (so NEVER dispatch publish-fallback by hand to
+    test; it would still be a real run after 05:30); 3 retry crons (13:20/16:20/19:20 UTC); records pushed before the
+    cache save. GitHub starts this repo's scheduled runs hours late and drops some (measured Dec 18-22): the backup
+    covers the NEXT day's slots on the first outage day; the 8 AM slot needs a trigger outside GitHub (owner decision,
+    not built).
+  - Installs are hash-locked (requirements-lock.txt, 64 pins) in publish, rehearsal and CI. Changing requirements.txt
+    means regenerating the lock (pip-compile --generate-hashes, Python 3.13 Linux).
+  - All workflows on Node 24 majors (checkout v5, setup-python v6, cache v5, setup-node v5, upload-artifact v6).
+  - Reserves: RERENDER = a different local render of a CONSISTENT record (record sha = its review sha = approvals sha)
+    counts as eligible (this container said ES 3, the worker 7; now both 7). A hand `reserve restore` that differs keeps
+    the registered record; place() puts the record back on an abort before the gate. Unbooked reserves are evaluated
+    at a far parking slot (`python -m studio.reserve parking <slug> --lang en|es`); the 2-a-day cap stays STRICT on
+    purpose (youtube_upload --now / ship --upload / youtube_es --approve upload without the queue). 16 older
+    evaluations still sit on real slots (NEEDS_REVIEW; nothing re-evaluates unbooked records automatically): never
+    re-evaluate them at their stored slot. Runway line in `reserve list` + the brief: EN first gap Jan 4 8 AM, ES Jan 3
+    7 PM (Dec 23, booked through Dec 30 + reserves EN 8 / ES 7; Dec 31 still open).
+  - Topics: duplicates per language; new state "POSSIBLE DUPLICATE: check <slug>" (never READY; clear it with
+    covered_by, or distinct_from when it's a different topic). After the fix: 0 READY, top research targets EN
+    miami-la-perle, jewelry-store-rob-how, map-legend-howto, drift-how; ES jewelry-store-rob-how, map-legend-howto.
+  - Data: the scorecard says "unavailable (no stored days ...)" instead of 0 (lesson L-unavailable-shown-as-zero
+    repeat #1; new lesson L-test-live-data-now-window). Website: monitor retries once; LIVE_REVIEWED warning after 14
+    days (re-read the older live.json lines before bumping it); `python -m studio.desclinks` (doctor + cycle) checks
+    description links against the site (Spanish = what youtube_es sends: /es/ + the ES map; the /v/<slug>-es/ links
+    are only in the TikTok/IG captions); bilingual 404; gift promos + /links/ button stop after Jan 3 (ET date) on
+    the next site rebuild after that date.
+  - Not done (need the owner or later): an outside-GitHub trigger for the 8 AM slot; comment_insights cadence
+    (quota); Search Console refresh; Reel hosting moving off the site repo (needs a new upload credential); WebP lead
+    images (licensing safeguard regex must be extended first); the Dec 28 Max->Pro report has no Pro trial data;
+    youtube-es gate checks the rendered .txt while the uploader sends youtube_es.final_description (low risk: the
+    added lines are constants); vintage-stanier:es reserve has a hedging blocker; funnel/lessons lines can still
+    print 0 for a no-data window.
