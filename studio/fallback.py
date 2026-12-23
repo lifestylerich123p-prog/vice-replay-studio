@@ -189,7 +189,11 @@ def live_checks(tl, now, recheck=False):
                 from . import sourcecheck
                 rows_q = sourcecheck.verify_episode(r["slug"], apply=False)
                 missing = [x["url"] for x in rows_q if not x["found"]]
-                r["recheck"] = {"quotes": len(rows_q), "not_found": missing}
+                # Dec 23 (first GitHub rehearsal: 95 of 120 quotes found there, 109 here): say whether a page could not
+                # be read (blocked from that network) or was read without the quote (the page changed)
+                unreadable = {x["url"]: x.get("status") or "unknown" for x in rows_q
+                              if not x["found"] and x.get("status") != "readable"}
+                r["recheck"] = {"quotes": len(rows_q), "not_found": missing, "unreadable": unreadable}
                 if missing:
                     r["holds"].append(f"machine re-check would fail today: {len(missing)} of {len(rows_q)} quotes not "
                                       f"found ({missing[0]})")

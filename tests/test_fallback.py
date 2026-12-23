@@ -57,6 +57,25 @@ class TimelineTest(unittest.TestCase):
         self.assertEqual(F.cover(rows), (1, 0.5))
 
 
+class RecheckReportTest(unittest.TestCase):
+    def test_blocked_pages_are_told_apart_from_changed_pages(self):
+        """Dec 23 first GitHub rehearsal: 95 of 120 quotes found from GitHub's runner (109 here). The dry-run now says
+        which pages could not be read there, so a blocked site isn't mistaken for a page that changed."""
+        from unittest import mock
+        from studio import approvals, sourcecheck
+        rows = [{"url": "https://game8.co/a", "status": "blocked", "found": False},
+                {"url": "https://vgc.example/b", "status": "readable", "found": False},
+                {"url": "https://ok.example/c", "status": "readable", "found": True}]
+        tl = {"en": [{"kind": "booked", "slug": "gta6-ocelot-jugular-where", "slot": ["2026-12-24", "8:00 AM"]}]}
+        with mock.patch.object(approvals, "checks", return_value=([], [], {})), \
+             mock.patch.object(sourcecheck, "verify_episode", return_value=rows):
+            out = F.live_checks(tl, NOW, recheck=True)
+        rc = out["en"][0]["recheck"]
+        self.assertEqual(rc["not_found"], ["https://game8.co/a", "https://vgc.example/b"])
+        self.assertEqual(rc["unreadable"], {"https://game8.co/a": "blocked"})
+        self.assertTrue(out["en"][0]["holds"][-1].startswith("machine re-check would fail today: 2 of 3"))
+
+
 class ClassifyTest(unittest.TestCase):
     def test_routine_steps_vs_holds(self):
         steps, holds = F.classify(["no rendered video x-short.mp4", "sources: a claim is reported, not confirmed"],

@@ -29,6 +29,7 @@ import os
 import re
 import sys
 import time
+import urllib.parse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -146,7 +147,7 @@ def dryrun_summary(out):
         langs = res["langs"]
     except (ValueError, KeyError, TypeError):
         return [], [f"outage dry-run gave no readable result: {_tail(out)}"]
-    info, problems, quotes, missing = [], [], 0, 0
+    info, problems, quotes, missing, blocked, changed = [], [], 0, 0, {}, {}
     for lang, d in langs.items():
         rows = d.get("rows") or []
         info.append(f"dry-run {lang.upper()}: {d.get('covered_slots', 0)} slot(s) covered before the first gap/hold "
@@ -155,6 +156,13 @@ def dryrun_summary(out):
             rc = r.get("recheck") or {}
             quotes += int(rc.get("quotes") or 0)
             missing += len(rc.get("not_found") or [])
+            unread = rc.get("unreadable") or {}
+            for u in rc.get("not_found") or []:
+                h = urllib.parse.urlsplit(str(u)).hostname or str(u)
+                if u in unread:
+                    blocked.setdefault(h, set()).add(str(unread[u]))
+                else:
+                    changed[h] = changed.get(h, 0) + 1
             for h in r.get("holds") or []:
                 if str(h).startswith("check failed:"):
                     problems.append(f"the gate's checks crashed on the runner for {r.get('slug')}: {str(h)[:160]}")
@@ -162,6 +170,12 @@ def dryrun_summary(out):
                 info.append(f"  HOLD {' '.join(r.get('slot') or [])} {r.get('slug')}: {str(r['holds'][0])[:140]}")
     if quotes:
         info.append(f"machine re-check from GitHub's network: {quotes - missing} of {quotes} quotes found")
+        if blocked:
+            info.append("  pages GitHub's runner could not read: " + ", ".join(
+                f"{h} ({'/'.join(sorted(v))})" for h, v in sorted(blocked.items())))
+        if changed:
+            info.append("  pages read without the quote (changed since it was recorded? re-check them): " + ", ".join(
+                f"{h} x{n}" for h, n in sorted(changed.items())))
         if missing == quotes:
             problems.append(f"machine re-check: none of {quotes} quotes was found from GitHub's runner (sources "
                             "blocked from GitHub's network?): every booked Short would be HELD on an outage day")

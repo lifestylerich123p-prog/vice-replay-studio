@@ -272,6 +272,14 @@ class RunTest(unittest.TestCase):
         info, probs = R.dryrun_summary(part)
         self.assertEqual(probs, [])
         self.assertIn("machine re-check from GitHub's network: 3 of 4 quotes found", info)
+        # Dec 23: blocked pages and changed pages are told apart
+        both = json.dumps({"langs": {"en": {"covered_slots": 0, "days_of_cover": 0, "rows": [
+            {"slot": ["2026-12-24", "8:00 AM"], "slug": "d", "holds": ["machine re-check would fail today"],
+             "recheck": {"quotes": 5, "not_found": ["https://game8.co/a", "https://game8.co/b", "https://vgc.example/c"],
+                         "unreadable": {"https://game8.co/a": "blocked", "https://game8.co/b": "blocked"}}}]}}})
+        info, probs = R.dryrun_summary(both)
+        self.assertIn("  pages GitHub's runner could not read: game8.co (blocked)", info)
+        self.assertIn("  pages read without the quote (changed since it was recorded? re-check them): vgc.example x1", info)
         self.assertTrue(R.dryrun_summary("Traceback: boom")[1])
 
     def test_unreadable_queue_is_reported(self):

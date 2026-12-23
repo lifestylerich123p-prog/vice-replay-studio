@@ -113,6 +113,16 @@ Changed Dec 23 (no gate, slot, key or publishing rule changed):
   the runner, which starts with an empty page cache); 6.6 min in all, plus about 1 min of package install
   (fresh venv, hash-locked). GitHub's runner times come from the first rehearsal run (its run summary and the
   `backup-rehearsal` issue); a cold first run also downloads about 1 GB of voices, speech models and HD pictures.
+- First GitHub rehearsal (Dec 23, run 51245526565, cold: no model cache yet): RESULT OK, job 13 min. Checkout 0.6 min,
+  ffmpeg 0.2, locked install 0.3; render EN 2.5 min, QA 0.2, render ES 1.1, QA 0.3; test suite with the models 3.6 min
+  (1428 passed, 47 skipped); dry-run 0.2; reserve re-render EN 1.7 + QA 0.1, ES 1.8 + QA 0.2; 11.7 min of steps. Model
+  cache saved (~468 MB, key publish-models-v2-...). FINDING: from GitHub's network the machine re-check found 95 of 120
+  quotes (here 109 of 120), so on an outage starting that night the backup would HOLD all four EN Shorts of Dec 24-25
+  and three of the four ES ones (game8.co, videogameschronicle.com, xbox.com pages). The same Game8 page read from
+  Claude's container the same hour had both quotes, so the pages most likely refuse or vary for GitHub's runners; the
+  dry-run now says which pages could not be read there ("unreadable") versus read without the quote. HOLD is the
+  designed fail-safe (decision backup-publisher-dec22: every quote found, else HELD); any change to that rule is the
+  owner's decision.
 
 ## Decision needed (owner) - ANSWERED Dec 22, kept for the record
 May the fallback store the YouTube EN + ES upload keys (and optionally the Instagram key) as GitHub encrypted secrets
