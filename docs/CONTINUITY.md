@@ -460,3 +460,7 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     opened. Remaining owner action: the REPOSITORY variable PUBLISH_FALLBACK=on. When the owner says it's done, start
     backup-keycheck again (POST actions/workflows/backup-keycheck.yml/dispatches ref=main) and read the run: green
     closes #10 by itself.
+  - Dec 22 9 PM ET: owner said 'Switch added'; run 51221487531 still saw no repository variable. The check now says
+    WHERE the switch is (yes/no + on/other/empty only). Run 51223675993: PUBLISH_FALLBACK was saved as a SECRET (keys
+    still pass). Owner told: delete that secret, add it on the Variables tab under Repository variables. Then start
+    backup-keycheck again; green closes #10.
