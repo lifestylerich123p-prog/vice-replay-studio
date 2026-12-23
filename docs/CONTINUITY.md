@@ -623,3 +623,29 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   #29 main-branch ruleset, optional Search Console index-check credential. Rejected: SoundKit (its files tell agents
   to sign up for things), structured-data-validator, quicklink, semhash, lingua-py, kokoro-onnx timed export
   (changes audio), ClearerVoice. Do NOT re-scan GitHub for these same items.
+- Dec 23 ~4:40 PM ET: owner "VICE REPLAY — DAILY HOW-TO CONTENT EXPANSION" (permanent: one dedicated How-To Short a day
+  per system on top of the existing schedule, >= 7 ready How-To videos per system, fully automated, no spending, no
+  routine approvals) -> decision howto-daily-dec23 (decisions v66). Scope: Vice Replay EN + ES (What If Arena,
+  ClipCircuit and the other projects are not modified, standing rule). RESULT (released 8bdc9f65 + 4d4c275a, 1898
+  tests passed, gate test stamp current): config auto_publish(_es).howto_slots EN 12:00 PM / ES 4:00 PM ET (checked
+  against our own publish-hour data: our data can't separate nearby hours, spacing + Instagram + same-day
+  verification decided; re-check ES after Mexico's Mar 14 offset change), howto block (categories how-to + tutorial,
+  1 a day, reserve_minimum 7/7, since 2026-12-24). Gate: a How-To slot takes only a How-To through every check, an
+  empty slot otherwise; routine cap stays 2; long videos never there. Booking (schedule --kind howto, reserve.place),
+  backup publisher, uploader (+ EN Reel at slot+5), brief/doctor/status/cycle/mix/quota/calcheck all know the slot.
+  `python -m studio.howto status|plan|fill|learn` (fill books from tomorrow only, through reserve.place = gate at the
+  exact slot; learn = matched-age How-To readout + routine Shorts before/after the slot began, n < 5 preliminary).
+  Runs: 1:05 PM report (howto status + learn --save), 2:37 PM inventory + 10:23 AM ES director (How-To first when
+  short, then howto fill --days 3), 5:13 AM helper (one How-To when short). Two independent reviews; must-fixes applied
+  (fill never books today; How-To minimum 0 when off; slot strings normalised; malformed times dropped; topicscan +
+  oppscore `--help` no longer rewrite data, lesson L-topicscan-help-scans). Topics: 19 researched + adversarially
+  re-verified dossiers in content/learn/howto-topics.json (all FIX: produce only with `corrections`; Xbox auto-uploads
+  REJECTED for no demand), registered in map-candidates.json (family howto, rank_langs). Booked through the gate:
+  EN Dec 24 jewelry-store-rob-how, Dec 25 style-magazines-how (AUTO_APPROVED), Dec 26 pc-remote-play (waits for the
+  2-day fact re-check); ES Dec 24 jewelry-store-rob-how, Dec 25 style-magazines-how (AUTO_APPROVED), Dec 26
+  ps5-clips-to-phone (fact re-check). Produced 3 Spanish How-Tos (free Piper voice, QC passed, independent review):
+  gta6-correr-controles-es, gta6-guardar-dinero-banco-es, gta6-huracanes-desbloquear-es; How-To reserves EN 10 / ES 8.
+  Follow-ups (small, not urgent): studio.ship renders an unneeded English Short for es_only episodes and its check.jpg
+  skips -es renders; the QC rights row labels the Piper voice 'kokoro'; the ES numbered-guide suffix '(Guía No. n)' is
+  added by the ES director at booking (fill doesn't add it). Do NOT re-ask the owner about the How-To slot, its times
+  or the reserve minimum: they are decided (change numbers only in config/channel.json).
