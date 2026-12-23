@@ -2790,16 +2790,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-22T12:50:03-05:00",
-   "episode_sha256": "15a4f941c7e2649947f312a195dba3b8ab6d01dd129e4c4ae4b1b4ce58d41fd0",
+   "registered": "2026-12-23T10:29:13-05:00",
+   "episode_sha256": "781b3523acbd36867043b285fd28d777db521d4bc48a01f630182c8b2a45f26a",
    "episode_content_sha256": "a114702104315eb4e554170d6c3afdf7515f080bf8e7e7e048592bd59d03264f",
    "claims": {
     "n": 8,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-06",
-     "2026-12-21"
+     "2026-12-23"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/639186",
@@ -2823,30 +2822,30 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-01",
-    "factcheck_note": "Dec 1 direct-read audit: every claim's quotes found on the fetched pages (studio.sourcecheck); 2+ independent sources or official; corrections applied",
+    "factcheck_date": "2026-12-23",
+    "factcheck_note": "Dec 23 ES director: claims re-read directly, no blockers",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
      ],
      "video_sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 23 ES director: contact sheet read, Spanish, no clipping"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "b3896107db62b4eb0329b8d9356d4cd0a3d9701d31747fab34fbf9052b51e259"
+    "code_hash": "ae8283190ffa19d657fdf948ae8ea83b77235b51161f50d36758938924886a17"
    },
    "artifact": {
     "path": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
     "bytes": 28189022,
     "sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372",
     "duration_s": 26.77,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-3-lugares-secretos-es.json",
@@ -3374,15 +3373,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "backlog:estan contenedores",
-   "registered": "2026-12-21T21:20:00-05:00",
-   "episode_sha256": "c6cbac0256814da64086c83556612e267245c3a4b72e39cdf5c9714d4e47a62f",
-   "episode_content_sha256": "f85a33e5d875990b7773ed8f274e1d8b493edfe805b3ff0c92c7ae726474e026",
+   "registered": "2026-12-23T10:28:55-05:00",
+   "episode_sha256": "f4b99659fd62488adbfc24d213b756871df753b8b92d69915f3a2a935e7ee534",
+   "episode_content_sha256": "6b9d56e38a7a2b93fa0e648b1d1ff48121fb24c0bfe59ca7e43c0a37e7851ed8",
    "claims": {
     "n": 7,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-21"
+     "2026-12-23"
     ],
     "evidence_urls": [
      "https://www.dexerto.com/wikis/gta-6/best-scoop-containers/",
@@ -3393,17 +3392,17 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-21",
-    "factcheck_note": "Dec 21 night main chat: every ledger quote re-found on a live read (studio.sourcecheck episode), source policy passes; independent checker + fix passes in workflow",
+    "factcheck_date": "2026-12-23",
+    "factcheck_note": "Dec 23 ES director: claims re-read directly, no blockers",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-     ]
+      "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "fe8392bea113af1af66a46a15e655f15c1b3b8293cdf06b394a5ad1f9766b01d"
     },
-    "frames_checked": "Dec 21 night main chat: 10-frame sheet of the final render read (captions, map pins on printed labels, pictures in cardphotos.SAFE; mount-kalaga-02 doorway zoomed: news camera)"
+    "frames_checked": "Dec 23 ES director: contact sheet read, Spanish, no clipping"
    },
    "assets": {
     "official_photos_referenced": [
@@ -3413,14 +3412,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "1e72a374ac172e1853f28b34c2a0017359df05226a033a3cc1eb8f69c1b84c4f"
+    "code_hash": "ae8283190ffa19d657fdf948ae8ea83b77235b51161f50d36758938924886a17"
    },
    "artifact": {
     "path": "output/gta6-contenedores-scoop-es/gta6-contenedores-scoop-es-short-es.mp4",
-    "bytes": 16047372,
-    "sha256": "81865047f071ffd724c10874f3af5fce83dd81b73ce9d8d2a26cbb933aee1039",
-    "duration_s": 26.55,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 16079055,
+    "sha256": "fe8392bea113af1af66a46a15e655f15c1b3b8293cdf06b394a5ad1f9766b01d",
+    "duration_s": 26.45,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-contenedores-scoop-es.json",

@@ -8246,26 +8246,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-23 10:29 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
    "2026-12-31",
-   "12:30 PM"
+   "7:00 PM"
   ],
   "title": "3 lugares secretos de GTA 6 que quizás no viste #GTA6",
   "video": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
   "duration": 26.8,
-  "spec_hash": "5e16bfed85c240e475f6229dbc1e7a34008f2fed73a63ff5e3a2b9067c704c6a",
-  "evaluated_at": "2026-12-22 12:46 ET",
+  "spec_hash": "05e3b8557f489858872d857f0e2d9ecde8ebbd6aa2b0763678bfc3877a083172",
+  "evaluated_at": "2026-12-23 10:29 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-01: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372",
-  "evaluated_iso": "2026-12-22T12:45:49-05:00"
+  "evaluated_iso": "2026-12-23T10:28:56-05:00"
  },
  "gta6-black-bear-where:short:youtube-en": {
   "slug": "gta6-black-bear-where",
@@ -19252,27 +19270,45 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-23 10:28 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2026-12-29",
-   "12:30 PM"
+   "2026-12-31",
+   "7:00 PM"
   ],
   "title": "Dónde están los contenedores con carros en GTA 6 #GTA6",
   "video": "output/gta6-contenedores-scoop-es/gta6-contenedores-scoop-es-short-es.mp4",
-  "duration": 26.6,
-  "spec_hash": "a43e27f3a4b6356a81174a8af559881eb2777c9c23c0dd91b456132c87fdc582",
-  "evaluated_at": "2026-12-21 21:19 ET",
+  "duration": 26.4,
+  "spec_hash": "780843397df57b56996f66f140b3da5d61a363ea8d7a5892da02803cd93a8714",
+  "evaluated_at": "2026-12-23 10:28 ET",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6: where the SCOOP containers with cars are' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "81865047f071ffd724c10874f3af5fce83dd81b73ce9d8d2a26cbb933aee1039"
+  "video_sha256": "fe8392bea113af1af66a46a15e655f15c1b3b8293cdf06b394a5ad1f9766b01d",
+  "evaluated_iso": "2026-12-23T10:28:30-05:00"
  },
  "gta6-ocelot-jugular-es:short:youtube-es": {
   "slug": "gta6-ocelot-jugular-es",
