@@ -123,7 +123,10 @@ Changed Dec 23 (no gate, slot, key or publishing rule changed):
   dry-run now says which pages could not be read there ("unreadable") versus read without the quote. CONFIRMED by the
   second rehearsal (run 51249223297, warm cache, 12.5 min of steps, green): every missing quote is on a page GitHub's
   runner could not read: game8.co (HTTP 202 challenge), kotaku.com + videogameschronicle.com (bot-protected),
-  www.xbox.com (301); no page was read without its quote. HOLD is the
+  www.xbox.com (301); no page was read without its quote. Round 2 scan correction: the xbox.com Seagate product page
+  is RETIRED (301 without a Location header, an empty app shell, from every network), so it was not a GitHub block;
+  the Dec 25 Xbox storage Short now quotes Xbox Wire's 2020 guide for that claim (3/3 quotes found). The real
+  GitHub-side blocks are game8.co (87 of 481 quotes in the pipeline on Dec 23), kotaku.com and VGC. HOLD is the
   designed fail-safe (decision backup-publisher-dec22: every quote found, else HELD); any change to that rule is the
   owner's decision.
 

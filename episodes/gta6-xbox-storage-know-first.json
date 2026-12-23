@@ -137,11 +137,12 @@
      "quote": "USB 3.1 HDD/SSD Seagate Expansion Card Stores any Xbox game Yes Yes",
      "publisher": "Xbox Wire",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "67c240d37ec5460d"
+      "at": "2026-12-23",
+      "sha": "92adbe5dd02b1b5e",
+      "fetched": "2026-12-23T14:06:59Z"
      }
     }
    ]
@@ -168,17 +169,18 @@
      "quote": "Plays games optimized for Xbox Series X|S No Yes",
      "publisher": "Xbox Wire",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "67c240d37ec5460d"
+      "at": "2026-12-23",
+      "sha": "92adbe5dd02b1b5e",
+      "fetched": "2026-12-23T14:06:59Z"
      }
     }
    ]
   },
   {
-   "claim": "Xbox's product page says the Seagate Storage Expansion Card keeps the same peak speed and performance as the console's internal SSD",
+   "claim": "Xbox Wire's 2020 storage guide says the Seagate Storage Expansion Card delivers the exact same sustained performance as the console's internal SSD",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -190,27 +192,27 @@
    "confidence": "high",
    "evidence": [
     {
-     "url": "https://www.xbox.com/en-US/accessories/hard-drives/seagate-expansion-card",
+     "url": "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
      "type": "official",
-     "published": null,
+     "published": "2020-09-24",
      "checked": "direct",
-     "supports": "card keeps internal SSD performance",
-     "quote": "maintaining the same peak speed and performance as the console's internal SSD",
-     "publisher": "Xbox",
+     "supports": "card delivers the internal SSD's performance (Dec 23: the xbox.com product page was retired, no machine can read it)",
+     "quote": "The Seagate Expandable Storage Card was designed using the Xbox Velocity Architecture API to deliver the exact same consistent, sustained performance of our internal SSD",
+     "publisher": "Xbox Wire",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "9934c57ab73b596a"
+      "at": "2026-12-23",
+      "sha": "92adbe5dd02b1b5e",
+      "fetched": "2026-12-23T14:06:59Z"
      }
     }
    ]
   }
  ],
  "sources": [
-  "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
-  "https://www.xbox.com/en-US/accessories/hard-drives/seagate-expansion-card"
+  "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"
  ],
  "facts_note": "Dec 2 ops worker: official PlayStation support pages + Xbox Wire (2020) read directly, quotes machine-checked; no product names, prices or photos; current products verified separately (holiday-products.json, main chat).",
  "short_title": "Buying Xbox storage? Know this first #GTA6 #Shorts",

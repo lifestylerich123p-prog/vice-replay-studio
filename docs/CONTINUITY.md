@@ -480,7 +480,8 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     GitHub's network only 95 of 120 quotes were found (Game8, VGC, xbox.com), so the backup would HOLD most Dec 24-25
     Shorts on an outage day (fail-safe, by design; changing the rule is the owner's call). CONFIRMED by rehearsal
     51249223297 (green, warm cache): all misses are pages GitHub's runner can't read (game8 202, Kotaku + VGC
-    bot-protected, xbox.com 301); no page changed. Owner question pending: keep HOLD, or let the backup accept a quote
+    bot-protected); no page changed. (xbox.com was a retired product page, unreadable everywhere: Dec 23 the Dec 25
+    Xbox storage Short's claim 3 moved to Xbox Wire's 2020 guide, 3/3 quotes found, no blockers.) Owner question pending: keep HOLD, or let the backup accept a quote
     Claude's own 2:04 AM re-check verified within ~26 h when the page is blocked from GitHub (a gate rule change).
     `fallback should-run` now refuses before 05:30 ET unless forced (so NEVER dispatch publish-fallback by hand to
     test; it would still be a real run after 05:30); 3 retry crons (13:20/16:20/19:20 UTC); records pushed before the
