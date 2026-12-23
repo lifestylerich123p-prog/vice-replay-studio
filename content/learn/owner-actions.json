@@ -1093,6 +1093,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-23"
+  },
+  "pin:Av7I7s4uOlk": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on Av7I7s4uOlk",
+   "link": "https://studio.youtube.com/video/Av7I7s4uOlk/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Found the Jugular? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-23"
   }
  }
 }
