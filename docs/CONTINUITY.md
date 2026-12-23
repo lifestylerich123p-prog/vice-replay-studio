@@ -604,7 +604,7 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   Record: rights/licensing-requests.json follow_up. Do NOT ask the owner about this follow-up again.
 - Dec 23 2:30 PM ET: owner "continue to work automatically and send agent into github to see if there something else
   there we can use" -> GitHub scan workflow (4 scouts + 4 adversarial verifiers, read-only, no workflow dispatch).
-  RESULT (Dec 23 ~8:45 PM ET, released 3f45d385, 1825 tests passed): 7 finds CONFIRMED, 5 NEEDS_OWNER, 6 REJECTED.
+  RESULT (Dec 23 ~3:30 PM ET, released 3f45d385, 1825 tests passed): 7 finds CONFIRMED, 5 NEEDS_OWNER, 6 REJECTED.
   Built + independently reviewed (reviewer must-fixes applied): (1) exact Spanish caption timing from Piper's own
   phoneme alignments (piper-tts[alignment], onnx 1.24.0 + ml-dtypes 0.7.0 in the lock, hashes checked against PyPI;
   audio byte-identical to the old CLI path, real-voice test; any failure = Whisper timing as before; booked renders
