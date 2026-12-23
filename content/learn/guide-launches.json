@@ -1903,10 +1903,10 @@
   },
   {
    "id": "pc-guides-2026-12",
-   "published_at": null,
+   "published_at": "2026-12-23T11:38:00-05:00",
    "why": "Dec 23 PC coverage (owner decision pc-coverage-dec23): new EN platform guide (the English pair of /es/guias/donde-se-puede-jugar-gta-6/) and the corrected EN/ES PC guides and ES platform guide. Search demand ranks only (autocomplete), no volumes.",
    "release": {
-    "what": "studio.release site with the Dec 23 PC guide changes (not released yet)",
+    "what": "studio.release site 26c6bf37 (Dec 23 PC guide changes), live-checked",
     "on_done": "published_at = the site release time (ET); store the baseline first (--baseline pc-guides-2026-12 --end <day before>); 24 h / 72 h / 7 d / 28 d read out by the 1:05 PM report (--due --save); new pages are never judged before 28 d; nothing unavailable shown as 0; no affiliate links on these pages"
    },
    "pages": [
@@ -1938,7 +1938,185 @@
      "kind": "improved",
      "baseline": "see baseline_windows (store with --baseline pc-guides-2026-12 --end <day before the release> before it goes live)"
     }
-   ]
+   ],
+   "baseline_windows": {
+    "end": "2026-12-22",
+    "computed": "2026-12-23",
+    "pages": {
+     "/guides/where-can-you-play-gta-6/": {
+      "24 h": "unavailable (no complete day stored)",
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-21",
+       "complete_days": 2,
+       "affiliate_click_views": 0,
+       "partial": "2 of 3 days stored: not a full 3-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_links": "unavailable (referring-page rows not collected on 2 of 2 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-16..2026-12-21",
+       "complete_days": 6,
+       "affiliate_click_views": 0,
+       "partial": "6 of 7 days stored: not a full 7-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_links": "unavailable (referring-page rows not collected on 6 of 6 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-25..2026-12-21",
+       "complete_days": 27,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 13 of 27 days (count starts 2026-12-09)",
+       "partial": "27 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_links": "unavailable (referring-page rows not collected on 27 of 27 days)"
+      }
+     },
+     "/guides/gta-6-pc-release-date/": {
+      "24 h": "unavailable (no complete day stored)",
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-21",
+       "complete_days": 2,
+       "affiliate_click_views": 0,
+       "partial": "2 of 3 days stored: not a full 3-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_links": "unavailable (referring-page rows not collected on 2 of 2 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-16..2026-12-21",
+       "complete_days": 6,
+       "affiliate_click_views": 0,
+       "partial": "6 of 7 days stored: not a full 7-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_links": "unavailable (referring-page rows not collected on 6 of 6 days)"
+      },
+      "28 d": {
+       "page_views": 6,
+       "arrivals": 2,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-25..2026-12-21",
+       "complete_days": 27,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 13 of 27 days (count starts 2026-12-09)",
+       "partial": "27 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_links": "unavailable (referring-page rows not collected on 27 of 27 days)"
+      }
+     },
+     "/es/guias/gta-6-pc/": {
+      "24 h": "unavailable (no complete day stored)",
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-21",
+       "complete_days": 2,
+       "affiliate_click_views": 0,
+       "partial": "2 of 3 days stored: not a full 3-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_links": "unavailable (referring-page rows not collected on 2 of 2 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-16..2026-12-21",
+       "complete_days": 6,
+       "affiliate_click_views": 0,
+       "partial": "6 of 7 days stored: not a full 7-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_links": "unavailable (referring-page rows not collected on 6 of 6 days)"
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-25..2026-12-21",
+       "complete_days": 27,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 13 of 27 days (count starts 2026-12-09)",
+       "partial": "27 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_links": "unavailable (referring-page rows not collected on 27 of 27 days)"
+      }
+     },
+     "/es/guias/donde-se-puede-jugar-gta-6/": {
+      "24 h": "unavailable (no complete day stored)",
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-21",
+       "complete_days": 2,
+       "affiliate_click_views": 0,
+       "partial": "2 of 3 days stored: not a full 3-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 2 of 2 days)",
+       "from_links": "unavailable (referring-page rows not collected on 2 of 2 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-16..2026-12-21",
+       "complete_days": 6,
+       "affiliate_click_views": 0,
+       "partial": "6 of 7 days stored: not a full 7-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 6 of 6 days)",
+       "from_links": "unavailable (referring-page rows not collected on 6 of 6 days)"
+      },
+      "28 d": {
+       "page_views": 1,
+       "arrivals": 1,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-25..2026-12-21",
+       "complete_days": 27,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 13 of 27 days (count starts 2026-12-09)",
+       "partial": "27 of 28 days stored: not a full 28-day measurement",
+       "from_home": "unavailable (referring-page rows not collected on 27 of 27 days)",
+       "from_links": "unavailable (referring-page rows not collected on 27 of 27 days)"
+      }
+     }
+    }
+   }
   }
  ]
 }

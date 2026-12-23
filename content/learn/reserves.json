@@ -3761,6 +3761,74 @@
     "replaced": null,
     "at": "2026-12-22T14:22:53-05:00"
    }
+  },
+  "gta6-pc-remote-play:en": {
+   "slug": "gta6-pc-remote-play",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-23T11:39:20-05:00",
+   "episode_sha256": "79ff24714c10a311c6741191ddac90ab366ee07c8983d9768e9228d4a09fb27d",
+   "episode_content_sha256": "77f7e9c2c6af23b6fe56486837a79f800f8b47fb39d3b555c450c2774286b047",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/remote-play/",
+     "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/es-mx/remote-play/",
+     "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "https://www.rockstargames.com/VI",
+     "https://www.rockstargames.com/VI/out-now",
+     "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "https://www.xbox.com/es-MX/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ],
+     "video_sha256": "3177395bff28acd130e83f8cf36055ec6ca7acee0cf78e979a824c035b9a5762"
+    },
+    "frames_checked": "Dec 23 main chat: final frames read (hook, cloud card LISTED badges, ON PC end card), English, no clipping, no forbidden images"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/ambrosia-04.jpg",
+     "media/official/car-squalo-01.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "3375c4ea615ba1b172c58c9ae46b90dc3562cee0cf7e00e2a4bba32c6eb9d105"
+   },
+   "artifact": {
+    "path": "output/gta6-pc-remote-play/gta6-pc-remote-play-short.mp4",
+    "bytes": 8596624,
+    "sha256": "3177395bff28acd130e83f8cf36055ec6ca7acee0cf78e979a824c035b9a5762",
+    "duration_s": 26.31,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-pc-remote-play.json",
+    "python -m studio.make_video episodes/gta6-pc-remote-play.json --short",
+    "python -m studio.reserve verify gta6-pc-remote-play --lang en"
+   ]
   }
  }
 }

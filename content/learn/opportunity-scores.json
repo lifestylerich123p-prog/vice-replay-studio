@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T03:30",
+ "at": "2026-12-23T16:39",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -10,21 +10,25 @@
   "monetization": 5
  },
  "search_terms_from": {
-  "en": "search-terms.json (to 2026-12-22)",
-  "es": "analytics-es.json (to 2026-12-22)"
+  "en": "growth-audit.json (2026-12-23; growth audit 2026-12-23 14:43 UTC, 2 h old)",
+  "es": "growth-audit.json (2026-12-23; growth audit 2026-12-23 14:43 UTC, 2 h old)"
+ },
+ "history_from": {
+  "en": "growth-audit.json (growth audit 2026-12-23 14:43 UTC, 2 h old)",
+  "es": "growth-audit.json (growth audit 2026-12-23 14:43 UTC, 2 h old)"
  },
  "rows": [
   {
    "key": "miami-la-perle",
    "lang": "en",
-   "score": 77,
+   "score": 78,
    "coverage_pct": 85,
-   "rank_value": 65,
+   "rank_value": 66,
    "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": 0.8,
     "freshness": 1.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -35,14 +39,14 @@
   {
    "key": "vehicle-ownership",
    "lang": "en",
-   "score": 76,
+   "score": 78,
    "coverage_pct": 85,
-   "rank_value": 65,
+   "rank_value": 66,
    "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
     "freshness": 0.9,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -51,70 +55,16 @@
    "explore": false
   },
   {
-   "key": "ocelot-jugular-where",
-   "lang": "en",
-   "score": 70,
-   "coverage_pct": 85,
-   "rank_value": 60,
-   "gate": "COVERED by gta6-ocelot-jugular-where (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.7,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "ocelot-jugular-where",
-   "lang": "es",
-   "score": 71,
-   "coverage_pct": 85,
-   "rank_value": 60,
-   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.7,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "bank-vault-how",
-   "lang": "es",
-   "score": 70,
+   "lang": "en",
+   "score": 69,
    "coverage_pct": 85,
-   "rank_value": 60,
+   "rank_value": 59,
    "gate": "COVERED by gta6-bank-vault-how (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
     "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "bank-vault-how",
-   "lang": "en",
-   "score": 68,
-   "coverage_pct": 85,
-   "rank_value": 58,
-   "gate": "COVERED by gta6-bank-vault-how (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 1.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -125,33 +75,15 @@
   {
    "key": "go-to-jail",
    "lang": "en",
-   "score": 68,
+   "score": 69,
    "coverage_pct": 85,
-   "rank_value": 58,
+   "rank_value": 59,
    "gate": "COVERED by gta6-busted-what-you-lose (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
     "freshness": 1.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "safehouses",
-   "lang": "en",
-   "score": 67,
-   "coverage_pct": 85,
-   "rank_value": 57,
-   "gate": "COVERED by gta6-buy-houses (only a genuinely new angle)",
-   "factors": {
-    "search": 0.45,
-    "freshness": 1.0,
-    "history": 0.52,
-    "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -161,14 +93,14 @@
   {
    "key": "fishing-spots",
    "lang": "en",
-   "score": 67,
+   "score": 68,
    "coverage_pct": 85,
-   "rank_value": 57,
+   "rank_value": 58,
    "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
    "factors": {
     "search": 0.45,
     "freshness": 1.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -179,15 +111,33 @@
   {
    "key": "map-scale",
    "lang": "en",
-   "score": 67,
+   "score": 68,
    "coverage_pct": 85,
-   "rank_value": 57,
+   "rank_value": 58,
    "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
    "factors": {
     "search": 0.47,
     "freshness": 1.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "bank-vault-how",
+   "lang": "es",
+   "score": 68,
+   "coverage_pct": 85,
+   "rank_value": 58,
+   "gate": "COVERED by gta6-bank-vault-how (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 0.5,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -197,14 +147,14 @@
   {
    "key": "mask-shops",
    "lang": "en",
-   "score": 66,
+   "score": 68,
    "coverage_pct": 85,
-   "rank_value": 56,
+   "rank_value": 58,
    "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
    "factors": {
     "search": 0.38,
     "freshness": 1.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -213,8 +163,26 @@
    "explore": false
   },
   {
+   "key": "safehouses",
+   "lang": "en",
+   "score": 65,
+   "coverage_pct": 85,
+   "rank_value": 55,
+   "gate": "COVERED by gta6-buy-houses (only a genuinely new angle)",
+   "factors": {
+    "search": 0.45,
+    "freshness": 0.9,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "jewelry-store-rob-how",
-   "lang": "es",
+   "lang": "en",
    "score": 65,
    "coverage_pct": 85,
    "rank_value": 55,
@@ -222,8 +190,26 @@
    "factors": {
     "search": 0.8,
     "freshness": 0.8,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "ocelot-jugular-where",
+   "lang": "en",
+   "score": 64,
+   "coverage_pct": 85,
+   "rank_value": 54,
+   "gate": "COVERED by gta6-ocelot-jugular-where (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.4,
+    "history": 0.57,
+    "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -232,7 +218,7 @@
   },
   {
    "key": "jewelry-store-rob-how",
-   "lang": "en",
+   "lang": "es",
    "score": 63,
    "coverage_pct": 85,
    "rank_value": 54,
@@ -240,7 +226,7 @@
    "factors": {
     "search": 0.8,
     "freshness": 0.8,
-    "history": 0.52,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -249,250 +235,16 @@
    "explore": false
   },
   {
-   "key": "lucia-shoes",
+   "key": "ocelot-jugular-where",
    "lang": "es",
-   "score": 57,
+   "score": 62,
    "coverage_pct": 85,
-   "rank_value": 48,
-   "gate": "POSSIBLE DUPLICATE: check gta6-lucia-outfits (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "rank_value": 53,
+   "gate": "COVERED by gta6-ocelot-jugular-es (only a genuinely new angle)",
    "factors": {
     "search": 0.8,
-    "freshness": 0.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "mask-shops",
-   "lang": "es",
-   "score": 80,
-   "coverage_pct": 60,
-   "rank_value": 48,
-   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "buy-jewelry",
-   "lang": "es",
-   "score": 57,
-   "coverage_pct": 85,
-   "rank_value": 48,
-   "gate": "POSSIBLE DUPLICATE: check gta6-sell-jewelry-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "safehouses",
-   "lang": "es",
-   "score": 78,
-   "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-legend-howto",
-   "lang": "es",
-   "score": 55,
-   "coverage_pct": 85,
-   "rank_value": 47,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fishing-spots",
-   "lang": "es",
-   "score": 78,
-   "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "miami-la-perle",
-   "lang": "es",
-   "score": 78,
-   "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "RESEARCH_REQUIRED (status research)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "fast-travel-skip",
-   "lang": "es",
-   "score": 78,
-   "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "map-scale",
-   "lang": "es",
-   "score": 78,
-   "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "trunk-outfits",
-   "lang": "en",
-   "score": 55,
-   "coverage_pct": 85,
-   "rank_value": 47,
-   "gate": "POSSIBLE DUPLICATE: check gta6-lucia-outfits (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.0,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "buy-jewelry",
-   "lang": "en",
-   "score": 55,
-   "coverage_pct": 85,
-   "rank_value": 47,
-   "gate": "POSSIBLE DUPLICATE: check gta6-sell-jewelry-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.0,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "fast-travel-skip",
-   "lang": "en",
-   "score": 76,
-   "coverage_pct": 60,
-   "rank_value": 46,
-   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "vehicle-ownership",
-   "lang": "es",
-   "score": 77,
-   "coverage_pct": 60,
-   "rank_value": 46,
-   "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.9,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "garages",
-   "lang": "en",
-   "score": 53,
-   "coverage_pct": 85,
-   "rank_value": 45,
-   "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.0,
-    "history": 0.52,
+    "freshness": 0.4,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -503,14 +255,14 @@
   {
    "key": "sharks",
    "lang": "es",
-   "score": 65,
+   "score": 82,
    "coverage_pct": 60,
-   "rank_value": 39,
+   "rank_value": 49,
    "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
     "search": null,
     "freshness": 1.0,
-    "history": 0.5,
+    "history": 1.0,
     "usefulness": 0.6,
     "competition": null,
     "website": null,
@@ -519,17 +271,287 @@
    "explore": false
   },
   {
-   "key": "go-to-jail",
+   "key": "trunk-outfits",
+   "lang": "en",
+   "score": 56,
+   "coverage_pct": 85,
+   "rank_value": 48,
+   "gate": "POSSIBLE DUPLICATE: check gta6-lucia-outfits (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "buy-jewelry",
+   "lang": "en",
+   "score": 56,
+   "coverage_pct": 85,
+   "rank_value": 48,
+   "gate": "POSSIBLE DUPLICATE: check gta6-sell-jewelry-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "garages",
+   "lang": "en",
+   "score": 55,
+   "coverage_pct": 85,
+   "rank_value": 47,
+   "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "lucia-shoes",
    "lang": "es",
-   "score": 65,
+   "score": 55,
+   "coverage_pct": 85,
+   "rank_value": 47,
+   "gate": "POSSIBLE DUPLICATE: check gta6-lucia-outfits (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "mask-shops",
+   "lang": "es",
+   "score": 78,
    "coverage_pct": 60,
-   "rank_value": 39,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "rank_value": 47,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 1.0,
-    "history": 0.58,
-    "usefulness": 0.5,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "buy-jewelry",
+   "lang": "es",
+   "score": 55,
+   "coverage_pct": 85,
+   "rank_value": 47,
+   "gate": "POSSIBLE DUPLICATE: check gta6-sell-jewelry-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "fast-travel-skip",
+   "lang": "en",
+   "score": 77,
+   "coverage_pct": 60,
+   "rank_value": 46,
+   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "map-legend-howto",
+   "lang": "es",
+   "score": 53,
+   "coverage_pct": 85,
+   "rank_value": 45,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fishing-spots",
+   "lang": "es",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "COVERED by gta6-fishing-pays (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "miami-la-perle",
+   "lang": "es",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "RESEARCH_REQUIRED (status research)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "fast-travel-skip",
+   "lang": "es",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "map-scale",
+   "lang": "es",
+   "score": 75,
+   "coverage_pct": 60,
+   "rank_value": 45,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "vehicle-ownership",
+   "lang": "es",
+   "score": 74,
+   "coverage_pct": 60,
+   "rank_value": 44,
+   "gate": "COVERED by gta6-keep-stolen-car (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.9,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "safehouses",
+   "lang": "es",
+   "score": 72,
+   "coverage_pct": 60,
+   "rank_value": 43,
+   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.9,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "en",
+   "score": 71,
+   "coverage_pct": 60,
+   "rank_value": 43,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.68,
+    "usefulness": 0.6,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "pc-remote-play-how",
+   "lang": "es",
+   "score": 51,
+   "coverage_pct": 85,
+   "rank_value": 43,
+   "gate": "COVERED by gta6-pc-remote-play (only a genuinely new angle)",
+   "factors": {
+    "search": 0.6,
+    "freshness": 0.0,
+    "history": 0.65,
+    "usefulness": 1.0,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -539,14 +561,14 @@
   {
    "key": "map-legend-howto",
    "lang": "en",
-   "score": 45,
+   "score": 46,
    "coverage_pct": 85,
-   "rank_value": 38,
+   "rank_value": 39,
    "gate": "RESEARCH_REQUIRED (status idea)",
    "factors": {
     "search": 0.51,
     "freshness": 0.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -557,14 +579,14 @@
   {
    "key": "radio-songs-list",
    "lang": "en",
-   "score": 45,
+   "score": 46,
    "coverage_pct": 85,
-   "rank_value": 38,
+   "rank_value": 39,
    "gate": "POSSIBLE DUPLICATE: check gta6-secret-radio-posters (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": 0.8,
     "freshness": 0.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -575,14 +597,14 @@
   {
    "key": "lucia-shoes",
    "lang": "en",
-   "score": 45,
+   "score": 46,
    "coverage_pct": 85,
-   "rank_value": 38,
+   "rank_value": 39,
    "gate": "POSSIBLE DUPLICATE: check gta6-lucia-outfits (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": 0.45,
     "freshness": 0.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -593,14 +615,14 @@
   {
    "key": "drift-how",
    "lang": "en",
-   "score": 45,
+   "score": 46,
    "coverage_pct": 85,
-   "rank_value": 38,
+   "rank_value": 39,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": 0.8,
     "freshness": 0.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -611,14 +633,14 @@
   {
    "key": "named-car-locations",
    "lang": "en",
-   "score": 45,
+   "score": 46,
    "coverage_pct": 85,
-   "rank_value": 38,
+   "rank_value": 39,
    "gate": "POSSIBLE DUPLICATE: check gta6-rare-car-locations-guide (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": 0.8,
     "freshness": 0.0,
-    "history": 0.52,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -627,17 +649,17 @@
    "explore": false
   },
   {
-   "key": "sharks",
-   "lang": "en",
+   "key": "go-to-jail",
+   "lang": "es",
    "score": 62,
    "coverage_pct": 60,
    "rank_value": 37,
-   "gate": "RESEARCH_REQUIRED (status idea)",
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
     "freshness": 1.0,
-    "history": 0.42,
-    "usefulness": 0.6,
+    "history": 0.5,
+    "usefulness": 0.5,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -647,14 +669,14 @@
   {
    "key": "trunk-outfits",
    "lang": "es",
-   "score": 43,
+   "score": 41,
    "coverage_pct": 85,
-   "rank_value": 37,
+   "rank_value": 35,
    "gate": "POSSIBLE DUPLICATE: check gta6-lucia-outfits (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": 0.34,
     "freshness": 0.0,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -664,15 +686,15 @@
   },
   {
    "key": "clothing-stores",
-   "lang": "es",
-   "score": 57,
+   "lang": "en",
+   "score": 56,
    "coverage_pct": 60,
    "rank_value": 34,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.3,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -682,15 +704,15 @@
   },
   {
    "key": "clothing-stores",
-   "lang": "en",
-   "score": 55,
+   "lang": "es",
+   "score": 54,
    "coverage_pct": 60,
-   "rank_value": 33,
+   "rank_value": 32,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.3,
-    "history": 0.52,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -699,16 +721,16 @@
    "explore": false
   },
   {
-   "key": "rare-outfits",
-   "lang": "es",
+   "key": "magazine-styles",
+   "lang": "en",
    "score": 50,
    "coverage_pct": 60,
    "rank_value": 30,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "gate": "RESEARCH_REQUIRED (status researching)",
    "factors": {
     "search": null,
     "freshness": 0.1,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -719,14 +741,14 @@
   {
    "key": "magazine-styles",
    "lang": "es",
-   "score": 50,
+   "score": 48,
    "coverage_pct": 60,
-   "rank_value": 30,
+   "rank_value": 29,
    "gate": "RESEARCH_REQUIRED (status researching)",
    "factors": {
     "search": null,
     "freshness": 0.1,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -736,69 +758,105 @@
   },
   {
    "key": "rare-outfits",
-   "lang": "en",
-   "score": 48,
-   "coverage_pct": 60,
-   "rank_value": 29,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "tallaloko-knife",
-   "lang": "es",
-   "score": 48,
-   "coverage_pct": 60,
-   "rank_value": 29,
-   "gate": "RESEARCH_REQUIRED (status research)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "magazine-styles",
-   "lang": "en",
-   "score": 48,
-   "coverage_pct": 60,
-   "rank_value": 29,
-   "gate": "RESEARCH_REQUIRED (status researching)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.52,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "tallaloko-knife",
    "lang": "en",
    "score": 46,
    "coverage_pct": 60,
    "rank_value": 28,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "tallaloko-knife",
+   "lang": "en",
+   "score": 47,
+   "coverage_pct": 60,
+   "rank_value": 28,
    "gate": "RESEARCH_REQUIRED (status research)",
    "factors": {
     "search": null,
     "freshness": 0.1,
-    "history": 0.52,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "ghost-cat-tattoo",
+   "lang": "en",
+   "score": 46,
+   "coverage_pct": 60,
+   "rank_value": 28,
+   "gate": "POSSIBLE DUPLICATE: check gta6-tattoo-shops-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.57,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "tallaloko-knife",
+   "lang": "es",
+   "score": 45,
+   "coverage_pct": 60,
+   "rank_value": 27,
+   "gate": "RESEARCH_REQUIRED (status research)",
+   "factors": {
+    "search": null,
+    "freshness": 0.1,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "rare-outfits",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "hunting-spots",
+   "lang": "en",
+   "score": 44,
+   "coverage_pct": 60,
+   "rank_value": 26,
+   "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.57,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -809,32 +867,14 @@
   {
    "key": "ghost-cat-tattoo",
    "lang": "es",
-   "score": 47,
+   "score": 44,
    "coverage_pct": 60,
-   "rank_value": 28,
+   "rank_value": 26,
    "gate": "POSSIBLE DUPLICATE: check gta6-tattoo-shops-count-es (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": 0.0,
-    "history": 0.58,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "ghost-cat-tattoo",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 60,
-   "rank_value": 27,
-   "gate": "POSSIBLE DUPLICATE: check gta6-tattoo-shops-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": 0.0,
-    "history": 0.52,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -845,14 +885,14 @@
   {
    "key": "hunting-spots",
    "lang": "es",
-   "score": 44,
+   "score": 42,
    "coverage_pct": 60,
-   "rank_value": 26,
+   "rank_value": 25,
    "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.0,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -863,14 +903,32 @@
   {
    "key": "garages",
    "lang": "es",
-   "score": 44,
+   "score": 42,
    "coverage_pct": 60,
-   "rank_value": 26,
+   "rank_value": 25,
    "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.0,
-    "history": 0.58,
+    "history": 0.5,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "pc-remote-play-how",
+   "lang": "en",
+   "score": 41,
+   "coverage_pct": 60,
+   "rank_value": 25,
+   "gate": "COVERED by gta6-pc-remote-play (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.48,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
@@ -881,14 +939,14 @@
   {
    "key": "radio-songs-list",
    "lang": "es",
-   "score": 30,
+   "score": 28,
    "coverage_pct": 85,
-   "rank_value": 26,
+   "rank_value": 24,
    "gate": "POSSIBLE DUPLICATE: check gta6-bad-bunny-radio-es (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": 0.25,
     "freshness": 0.0,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -897,17 +955,17 @@
    "explore": false
   },
   {
-   "key": "hunting-spots",
+   "key": "dec6-en-2",
    "lang": "en",
-   "score": 42,
+   "score": 35,
    "coverage_pct": 60,
-   "rank_value": 25,
-   "gate": "COVERED by gta6-hunting-where (only a genuinely new angle)",
+   "rank_value": 21,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
-    "freshness": 0.0,
-    "history": 0.52,
-    "usefulness": 1.0,
+    "freshness": 0.1,
+    "history": 0.57,
+    "usefulness": 0.5,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -916,15 +974,15 @@
   },
   {
    "key": "dec1-en-1",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-thrax-location (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -934,15 +992,15 @@
   },
   {
    "key": "dec1-en-10",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-snap-gun-how-to (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -952,15 +1010,15 @@
   },
   {
    "key": "dec1-en-11",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-scuba-gear-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -970,15 +1028,15 @@
   },
   {
    "key": "dec1-en-2",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-sell-cars-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -988,15 +1046,15 @@
   },
   {
    "key": "dec1-en-4",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
-   "gate": "POSSIBLE DUPLICATE: check gta6-3-lugares-secretos-es (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "gate": "POSSIBLE DUPLICATE: check gta6-secret-radio-posters (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1006,15 +1064,15 @@
   },
   {
    "key": "dec1-en-6",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
-   "gate": "RESEARCH_REQUIRED (status READY)",
+   "gate": "POSSIBLE DUPLICATE: check gta6-gyms-free-cheapest (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1024,15 +1082,15 @@
   },
   {
    "key": "dec1-en-7",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-focus-how-to-raise (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1042,15 +1100,15 @@
   },
   {
    "key": "dec1-lead-1",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-sunken-treasure (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1060,15 +1118,15 @@
   },
   {
    "key": "dec1-lead-2",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
-   "gate": "POSSIBLE DUPLICATE: check gta6-cheat-codes-that-work (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "gate": "POSSIBLE DUPLICATE: check gta6-safe-codes-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1078,15 +1136,15 @@
   },
   {
    "key": "dec1-lead-3",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-trading-cards (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1096,15 +1154,15 @@
   },
   {
    "key": "dec1-lead-4",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "gate": "POSSIBLE DUPLICATE: check gta6-garage-locations (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1114,15 +1172,15 @@
   },
   {
    "key": "dec1-lead-5",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-moses-sultan-free (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1132,15 +1190,15 @@
   },
   {
    "key": "dec1-lead-6",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-bank-vault-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1150,15 +1208,15 @@
   },
   {
    "key": "dec1-loc-garages-en",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1168,15 +1226,15 @@
   },
   {
    "key": "dec1-loc-site-pins",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "RESEARCH_REQUIRED (status READY_AFTER_FREEZE)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1186,15 +1244,15 @@
   },
   {
    "key": "dec1-loc-shipwreck-en-es",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "RESEARCH_REQUIRED (status CANDIDATE)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1204,15 +1262,15 @@
   },
   {
    "key": "dec1-loc-cards-pawn",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-trading-cards (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1222,15 +1280,15 @@
   },
   {
    "key": "dec6-en-1",
-   "lang": "es",
-   "score": 48,
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "POSSIBLE DUPLICATE: check gta6-tree-effigies-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1241,14 +1299,374 @@
   {
    "key": "dec6-en-2",
    "lang": "es",
-   "score": 48,
+   "score": 32,
+   "coverage_pct": 60,
+   "rank_value": 19,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": null,
+    "freshness": 0.1,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec6-en-3",
+   "lang": "en",
+   "score": 47,
+   "coverage_pct": 40,
+   "rank_value": 19,
+   "gate": "POSSIBLE DUPLICATE: check gta6-sell-cars-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.57,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec6-en-4",
+   "lang": "en",
+   "score": 47,
    "coverage_pct": 40,
    "rank_value": 19,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.57,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-1",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-thrax-location (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-10",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-snap-gun-how-to (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-11",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-scuba-gear-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-2",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-sell-cars-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-4",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-3-lugares-secretos-es (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-6",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-en-7",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-focus-how-to-raise (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-1",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-sunken-treasure (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-2",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-cheat-codes-that-work (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-3",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-trading-cards (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-4",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-comprar-casas-es (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-5",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-moses-sultan-free (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-lead-6",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-bank-vault-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-garages-en",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-site-pins",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status READY_AFTER_FREEZE)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-shipwreck-en-es",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "RESEARCH_REQUIRED (status CANDIDATE)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec1-loc-cards-pawn",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-trading-cards (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "dec6-en-1",
+   "lang": "es",
+   "score": 44,
+   "coverage_pct": 40,
+   "rank_value": 18,
+   "gate": "POSSIBLE DUPLICATE: check gta6-tree-effigies-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1259,14 +1677,14 @@
   {
    "key": "dec6-en-3",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "POSSIBLE DUPLICATE: check gta6-sell-cars-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1277,50 +1695,14 @@
   {
    "key": "dec6-en-4",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "drift-how",
-   "lang": "es",
-   "score": 32,
-   "coverage_pct": 60,
-   "rank_value": 19,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": null,
-    "freshness": 0.0,
-    "history": 0.58,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "named-car-locations",
-   "lang": "es",
-   "score": 32,
-   "coverage_pct": 60,
-   "rank_value": 19,
-   "gate": "POSSIBLE DUPLICATE: check gta6-thrax-location (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": 0.0,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1331,32 +1713,14 @@
   {
    "key": "dec1-es-4",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "COVERED by gta6-primera-persona-es (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec6-es-1",
-   "lang": "es",
-   "score": 48,
-   "coverage_pct": 40,
-   "rank_value": 19,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1367,14 +1731,14 @@
   {
    "key": "dec6-es-2",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1385,14 +1749,14 @@
   {
    "key": "dec6-es-3",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "POSSIBLE DUPLICATE: check gta6-3-lugares-secretos-es (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1403,14 +1767,14 @@
   {
    "key": "dec6-es-4",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1421,14 +1785,14 @@
   {
    "key": "dec6-es-5",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1439,14 +1803,14 @@
   {
    "key": "dec6-es-6",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1457,14 +1821,14 @@
   {
    "key": "dec6-es-7",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1475,14 +1839,14 @@
   {
    "key": "dec6-es-8",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1493,14 +1857,14 @@
   {
    "key": "dec6-es-9",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "WAITS_FOR_CAPTURE (owner gameplay, rights/gameplay-shot-list.md)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1511,14 +1875,14 @@
   {
    "key": "dec7-es-joyeria",
    "lang": "es",
-   "score": 48,
+   "score": 44,
    "coverage_pct": 40,
-   "rank_value": 19,
+   "rank_value": 18,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
     "freshness": null,
-    "history": 0.58,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1527,16 +1891,34 @@
    "explore": false
   },
   {
-   "key": "dec1-en-1",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
+   "key": "drift-how",
+   "lang": "es",
+   "score": 29,
+   "coverage_pct": 60,
+   "rank_value": 17,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.5,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "named-car-locations",
+   "lang": "es",
+   "score": 29,
+   "coverage_pct": 60,
+   "rank_value": 17,
    "gate": "POSSIBLE DUPLICATE: check gta6-thrax-location (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
-    "freshness": null,
-    "history": 0.52,
+    "freshness": 0.0,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -1545,358 +1927,16 @@
    "explore": false
   },
   {
-   "key": "dec1-en-10",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-snap-gun-how-to (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-en-11",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-scuba-gear-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-en-2",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-sell-cars-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-en-4",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-secret-radio-posters (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-en-6",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-gyms-free-cheapest (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-en-7",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-focus-how-to-raise (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-lead-1",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-sunken-treasure (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-lead-2",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-safe-codes-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-lead-3",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-trading-cards (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-lead-4",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-garage-locations (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-lead-5",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-moses-sultan-free (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-lead-6",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-bank-vault-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-loc-garages-en",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "COVERED by gta6-garage-locations (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-loc-site-pins",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "RESEARCH_REQUIRED (status READY_AFTER_FREEZE)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-loc-shipwreck-en-es",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "RESEARCH_REQUIRED (status CANDIDATE)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec1-loc-cards-pawn",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-trading-cards (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec6-en-1",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-tree-effigies-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec6-en-2",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-garage-locations (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec6-en-3",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
-   "gate": "POSSIBLE DUPLICATE: check gta6-sell-cars-where (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.52,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec6-en-4",
-   "lang": "en",
-   "score": 45,
-   "coverage_pct": 40,
-   "rank_value": 18,
+   "key": "dec6-es-1",
+   "lang": "es",
+   "score": 29,
+   "coverage_pct": 60,
+   "rank_value": 17,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": null,
-    "freshness": null,
-    "history": 0.52,
+    "freshness": 0.0,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,

@@ -25,6 +25,7 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | - |
 | 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | - |
 | 2026-12-22 | gta6-scoop-containers | Short | GTA 6 how to open containers (SCOOP) + cars inside | - |
 | 2026-12-22 | gta6-red-hulk-where | Short | GTA 6 Red Hulk location: McKittrick Farm | - |
@@ -430,6 +431,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /es/guias/tienda-de-zapatos-gta-6/ | Tienda de zapatos de GTA 6: dónde comprar tenis (mapa) |
 | 2026-11-26 | /es/guias/tiendas-de-ropa-gta-6/ | Dónde comprar ropa en GTA 6: tiendas, máscaras y más |
 | 2026-11-19 | /es/guias/trucos-gta-6/ | Trucos de GTA 6: lo confirmado y lo que revisamos |
+| 2026-12-23 | /guides/where-can-you-play-gta-6/ | Where Can You Play GTA 6? PS4, Xbox One, PC and Cloud |
 | built-in | /guides/gta-6-unlock-time/ | GTA 6 Unlock Time: When You Can Play in Every Time Zone |
 | built-in | /guides/gta-6-new-zealand-trick/ | GTA 6 New Zealand Trick: Can You Play Early, and Is It Safe? |
 | built-in | /guides/gta-6-launch-checklist/ | GTA 6 Launch Checklist: Download Size, Price and What's Missing on Day One |
@@ -442,7 +444,7 @@ Read this first instead of searching the repo.
 | built-in | /guides/gta-6-launch-live/ | GTA 6 Live Updates: Patches, Records and News After Launch |
 | built-in | /es/guias/espacio-gta-6/ | ¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox |
 | built-in | /es/guias/hora-de-lanzamiento-gta-6/ | GTA 6: a qué hora se desbloquea en cada país |
-| built-in | /es/guias/gta-6-pc/ | GTA 6 en PC: sin fecha todavía (lo que se sabe) |
+| built-in | /es/guias/gta-6-pc/ | GTA 6 para PC o computadora: cuándo sale (lo que se sabe) |
 | built-in | /es/guias/gta-6-lanzamiento-en-vivo/ | GTA 6 en vivo: parches, récords y noticias tras el lanzamiento |
 
 ## Screenshot groups in media/official/

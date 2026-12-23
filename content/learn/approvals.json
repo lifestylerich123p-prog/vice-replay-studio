@@ -20125,5 +20125,98 @@
   ],
   "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b",
   "sent_description_sha256": "4ac589190d7ede5d79e29a13e2c64433bed720cb6dac285aec2c830447d6c080"
+ },
+ "gta6-pc-remote-play:short:youtube-es": {
+  "slug": "gta6-pc-remote-play",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 11:39 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "12:30 PM"
+  ],
+  "title": "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 2)",
+  "video": "output/gta6-pc-remote-play/gta6-pc-remote-play-short-es.mp4",
+  "duration": 28.6,
+  "spec_hash": "08627483455b7cdbc51408596c8ef47752f59dba7788b96726f4128311a1a10c",
+  "evaluated_at": "2026-12-23 11:39 ET",
+  "evaluated_iso": "2026-12-23T11:38:49-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'How to play GTA 6 on PC with your PS5 or Xbox 💻' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "4f8ad11f4010f39e806b25e13fc9fb600fbbe0cfb60c00b6656a652bd6a6834d",
+  "sent_description_sha256": "91de9b16b753c5d5d7a31bb614654c2d73d95082b8706b3863548995e2574b64"
+ },
+ "gta6-pc-remote-play:short:youtube-en": {
+  "slug": "gta6-pc-remote-play",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 11:39 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "8:00 AM"
+  ],
+  "title": "How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6",
+  "video": "output/gta6-pc-remote-play/gta6-pc-remote-play-short.mp4",
+  "duration": 26.3,
+  "spec_hash": "dd2d63ff4e97da6ca52094e8401ba5b6f44047f0b3c74938e6c88122ab30c49f",
+  "evaluated_at": "2026-12-23 11:39 ET",
+  "evaluated_iso": "2026-12-23T11:39:10-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'How to play GTA 6 on PC with your PS5 or Xbox 💻' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "3177395bff28acd130e83f8cf36055ec6ca7acee0cf78e979a824c035b9a5762"
  }
 }

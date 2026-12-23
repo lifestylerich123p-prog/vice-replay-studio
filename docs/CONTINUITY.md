@@ -515,3 +515,36 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
     youtube-es gate checks the rendered .txt while the uploader sends youtube_es.final_description (low risk: the
     added lines are constants); vintage-stanier:es reserve has a hedging blocker; funnel/lessons lines can still
     print 0 for a no-data window.
+- **Dec 23 morning ET: upgrade scan round 2 released + GTA 6 on PC (owner: "continue to find way to upgrade the system
+  and website"; then "Let's start checking computer gt6 and star basing our self on that as well" = decision
+  pc-coverage-dec23, v64).** Studio released 4dd145d8 (1713 passed), site 26c6bf37 (0 problems, live-checked).
+  - Round 2 (37 findings: 31 CONFIRMED, 4 REFUTED, 2 owner questions): backup publisher passes `--skip slug:platform`
+    and `--until` to both upload attempts, a failed re-check holds the twin channel, 202 = bot-protected, empty pages
+    never overwrite the cache, one retry for transient errors; `python -m studio.rehearsal import-access --run <id>`
+    after each Sunday/Wednesday rehearsal writes content/learn/backup-access.json (seeded Dec 23 from a failures-only
+    log, so "backup-checkable" reads unknown until the next full rehearsal Sun Dec 27 14:40 UTC). Gate: unbooked
+    reserve at a near slot = refuse/dry run; place() abort puts the record back (an upload-taken record says "check
+    approvals status/verify"); youtube-es checks the sent description; `reserve backfill-sha` applied (9 records).
+    Doctor: deal expiry SOON (7 d), dated claims, growth audit age; unavailable never 0; CI clock-shift jobs (+10/+40 d).
+    Site: sitemap/hreflang checks, Spanish feed, unescaped heading ids, jump links checked (ids + <a name> only).
+  - 11 unbooked NEEDS_REVIEW records whose render = the registered artifact were parked at 2027-02-06 and re-registered;
+    5 whose local render differs stay for place(). The ops ES director (old code, 10:28 AM) then evaluated
+    3-lugares-secretos-es + contenedores-scoop-es at Dec 31 7:00 PM WITHOUT booking them (NEEDS_REVIEW, can't upload
+    or count toward the cap); the rebase kept its newer records. From this release `approvals evaluate` refuses that
+    for an unbooked reserve: park instead (`python -m studio.reserve parking <slug> --lang es`).
+  - GTA 6 PC (research workflow 4 researchers + 4 skeptics + planner; implement 4 + 4 reviewers; fixes 4 + cross-check):
+    official status Dec 23 = Rockstar lists only PS5 + Xbox Series X|S; Take-Two's DMCA wording is legal wording, not
+    an announcement (Dec 22 notice changed it); GamesBeat "by end of March 2027" = anonymous report; PC Gamer/GamesRadar
+    November estimates = Nov 2027+. patchwatch (2:04 AM) now reads Rockstar's buy block + the Xbox Store cloud flags
+    into patches.json['pc'] (PC OFFICIAL CHANGE / PC LEAD / PC NOISE; docs/GTA6-PC-READINESS.md has the response
+    steps); the brief shows "PC status"; site_stale flags the PC status pages after 7/14 days. Guides refreshed (EN PC,
+    ES PC, ES donde-se-puede-jugar) + NEW /guides/where-can-you-play-gta-6/ (launch batch pc-guides-2026-12,
+    published 11:38 AM ET, baseline stored, IndexNow 200). Short gta6-pc-remote-play (official sources only, 24/24
+    quotes): ES booked Dec 31 12:30 PM as Guía No. 2 (guias-es.json), NEEDS_REVIEW until the 2-day fact re-check; EN =
+    reserve (EN 9 / ES 7). Never name/link the unofficial port projects; piracy/no-console intents are filtered in
+    topicscan/search_demand. Polygon's Dec 22 "officially expands" headline is unread (polygon.com not allowed); no
+    official page changed.
+  - Owner questions (not asked again until answered): F8 (should the backup accept quotes from pages GitHub can't
+    read? default HOLD), TB-6 (Razer/rights expiry by UTC or ET date), an official PC announcement as one timely Short
+    through the gate, CLAUDE.md "Add each newly approved Short" vs book-then-evaluate wording; old patches.json lines
+    naming an unofficial project stay in public git history (removal = history rewrite, owner's call).
