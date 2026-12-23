@@ -668,6 +668,57 @@
    "why": "las guías posteriores al lanzamiento dan cinco niveles: Professional, Hardened, Violent, Psycho, Irredeemable",
    "evidence": "Dec 21 night: gta6-criminal-profile-lower claims ledger, 35/35 quotes re-found directly (PowerPyx, GTA Base, Game8, Dexerto); both guide pages corrected Dec 21",
    "checked": "2026-12-21"
+  },
+  {
+   "phrase": "no performance mode before a PC version",
+   "variants": [
+    "performance mode isn't coming before a PC version"
+   ],
+   "status": "cut",
+   "from": "site guides gta-6-ps5-pro-worth-it (lede + FAQ)",
+   "claim": "Rockstar said GTA 6 gets no performance mode on PS5 Pro before a PC version",
+   "why": "unverifiable: the only sources for tying a performance mode to a PC version are HotHardware and Notebookcheck (proxy-refused / bot-protected here, so never read directly), and neither directly read Rockstar quote mentions PC: Rockstar's technology production director told Kotaku the PS5 Pro's CPU 'is not powerful enough to run the game's complex simulation at higher frame rates' (PC Gamer, 2026-11-18). The 'wait for PC' framing is outlets' own commentary",
+   "evidence": "Dec 23 PC coverage research + skeptic (official-status-9 CONFIRMED as an audit finding): https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/ read directly (the CPU quote, no PC clause); hothardware.com proxy-refused, notebookcheck.net HTTP 403. Reword to the Chambers quote; restore the clause only if a readable source states it (as reported)",
+   "checked": "2026-12-23"
+  },
+  {
+   "phrase": "sin modo rendimiento antes de la versión de PC",
+   "variants": [
+    "no llegará antes de una versión de PC"
+   ],
+   "status": "cut",
+   "from": "site guides ps5-pro-gta-6-vale-la-pena (lede + FAQ)",
+   "claim": "Rockstar dijo que no habrá modo rendimiento en PS5 Pro antes de una versión de PC",
+   "why": "same as above (Spanish wording): unverifiable: the only sources for tying a performance mode to a PC version are HotHardware and Notebookcheck (proxy-refused / bot-protected here, so never read directly), and neither directly read Rockstar quote mentions PC: Rockstar's technology production director told Kotaku the PS5 Pro's CPU 'is not powerful enough to run the game's complex simulation at higher frame rates' (PC Gamer, 2026-11-18). The 'wait for PC' framing is outlets' own commentary",
+   "evidence": "Dec 23 PC coverage research + skeptic (official-status-9 CONFIRMED as an audit finding): https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/ read directly (the CPU quote, no PC clause); hothardware.com proxy-refused, notebookcheck.net HTTP 403. Reword to the Chambers quote; restore the clause only if a readable source states it (as reported)",
+   "checked": "2026-12-23"
+  },
+  {
+   "phrase": "Xbox Wire solo nombra Xbox One y Xbox Series X|S",
+   "status": "superseded",
+   "from": "site guides donde-se-puede-jugar-gta-6 (sections[1], Xbox cloud bullet; Nov 30 wording)",
+   "claim": "Xbox Cloud Gaming para GTA 6 solo funciona en consolas Xbox (Xbox One y Xbox Series X|S)",
+   "why": "Xbox Wire (2026-12-08) added select Samsung Smart TVs (2021 or newer) without a console, and the Xbox Store lists cloud play on supported Smart TVs and Xbox consoles; availability varies by market and device",
+   "evidence": "Dec 23 direct reads: https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/ 'without a console on a Samsung Smart TV through XBOX Cloud Gaming' + 'The XBOX app is available on select Samsung Smart TVs released from 2021 onward.'; https://www.xbox.com/es-MX/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017 'Jugar con Cloud Gaming en Smart TV compatibles Cloud Gaming en consolas XBOX'",
+   "checked": "2026-12-23"
+  },
+  {
+   "phrase": "GTA 6 launches November 19, 2026",
+   "status": "superseded",
+   "from": "tools/site_guides.py EN PC guide /guides/gta-6-pc-release-date/ (FAQ 'Is GTA 6 on PC?', visible page + JSON-LD)",
+   "claim": "GTA 6 launches November 19, 2026 (pre-launch future tense)",
+   "why": "pre-launch tense: GTA 6 launched on November 19, 2026; write 'launched November 19, 2026'",
+   "evidence": "https://www.rockstargames.com/VI/out-now (2026-11-19) 'Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.' (read directly Dec 23, PC coverage research)",
+   "checked": "2026-12-23"
+  },
+  {
+   "phrase": "Some outlets also read Take-Two's financial outlook",
+   "status": "cut",
+   "from": "tools/site_guides.py EN PC guide /guides/gta-6-pc-release-date/ ('What's reported: early 2027')",
+   "claim": "Some outlets read Take-Two's financial outlook as a hint at an early-2027 PC release",
+   "why": "unsourced: no outlet is named and nothing in the page's sources or the Dec 23 research supports it",
+   "evidence": "Dec 23 PC coverage research + skeptic: the line names no outlet; the GamesBeat early-2027 report is covered instead by VICE (2026-12-20, read directly), labelled as an anonymous-source report Rockstar never committed to",
+   "checked": "2026-12-23"
   }
  ]
 }

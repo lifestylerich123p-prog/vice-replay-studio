@@ -1922,7 +1922,18 @@
    "added": "2026-12-06",
    "topic": "GTA 6 free car + garage (Chapter 3 laptop password)",
    "status": "RESEARCH_REQUIRED",
-   "why": "English outlier 6.2x (6.8K/day); same facts as dec6-es-1, verify once for both languages. Duplicate check: see dec6-es-1. Needs: see dec6-es-1. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+   "why": "English outlier 6.2x (6.8K/day); same facts as dec6-es-1, verify once for both languages. Duplicate check: see dec6-es-1. Needs: see dec6-es-1. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups).",
+   "priority": 1,
+   "search": [
+    "gta 6 laptop password",
+    "gta 6 computer password"
+   ],
+   "keywords": [
+    "laptop password",
+    "computer password"
+   ],
+   "priority_note": "Dec 23 (PC coverage research, free autocomplete, ranks only): 'gta 6 laptop password' and 'gta 6 computer password' are #1 on Google and YouTube; ES Google MX shows 'contraseña computadora' plus a character-name and a 'capítulo 3' variant (GAP on our site). This is the IN-GAME laptop password, not GTA 6 on PC: never file it under the PC topics. Raised to priority 1 for the map intelligence agent; status stays RESEARCH_REQUIRED until the 2+ source check below passes. Spoiler check before any script: Chapter 3 and the character name stay out of titles and thumbnails (no story detail beyond a chapter number); compare with the giant-crab 'CLEAVES' password so the two answers are never mixed up.",
+   "updated": "2026-12-23"
   },
   {
    "key": "dec6-en-3",
@@ -2280,6 +2291,88 @@
    ],
    "website_guide": "site/guides/gta-6-stolen-cars-guide.json + site/guides/carros-robados-gta-6.json (Randy's Wish List section); pins in site/map-pins.json once Casanova/Starfish Island are in PLACES",
    "produced_en": "EN produced: episodes/gta6-pegassi-toros-where.json (Dec 20, booked EN Dec 24 8:00 AM, map spot #27, route-card variant; 3 spots: Casanova Island gold Lustrous Toros, Starfish Island, Southside showrooms). ES version still open: READY for the Spanish director."
+  },
+  {
+   "key": "pc-remote-play-how",
+   "family": "platform",
+   "lang": "en+es",
+   "title_en": "How to play GTA 6 on PC with your PS5 or Xbox Series X|S",
+   "title_es": "Cómo jugar GTA 6 en PC con Xbox o PS5",
+   "search": [
+    "how to play gta 6 on pc",
+    "how to play gta 6 on pc with xbox",
+    "gta 6 remote play pc",
+    "como jugar gta 6 en pc",
+    "como jugar gta 6 en pc con xbox"
+   ],
+   "keywords": [
+    "play gta 6 on pc",
+    "remote play pc",
+    "remote play on pc",
+    "jugar gta 6 en pc",
+    "jugar en pc"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation (official)",
+     "quote": "Grand Theft Auto VI is only playable on PlayStation 5 consoles.",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "From the home screen, select Settings > System > Remote Play , and then turn on Enable Remote Play .",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "publisher": "PlayStation México Soporte (official)",
+     "quote": "selecciona Configuración > Sistema > Uso a distancia y, luego, habilita Activar el Uso a distancia",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "publisher": "PlayStation México (official)",
+     "quote": "Compatible con el Uso a distancia",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "publisher": "Xbox Wire (official, 2026-11-23)",
+     "quote": "From your XBOX Series X|S, go to Settings -> Devices & connections -> Remote features",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "publisher": "Xbox Store (official)",
+     "quote": "Play with Cloud Gaming on Supported Smart TV Cloud Gaming on XBOX Consoles",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    },
+    {
+     "url": "https://www.xbox.com/es-MX/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "publisher": "Xbox Store México (official)",
+     "quote": "Jugar con Cloud Gaming en Smart TV compatibles Cloud Gaming en consolas XBOX",
+     "checked": "2026-12-23",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-23)"
+    }
+   ],
+   "status": "verified",
+   "why": "Owner Dec 23: track GTA 6 on PC (decision pc-coverage-dec23; allowed formats only: how-to / where-to / explainer, never generic news). Demand (free autocomplete Dec 23, ranks only, volumes unavailable): EN Google completions 'how to play gta 6 on pc' (with xbox / from xbox / with ps5); 'gta 6 remote play pc' Bing #3, YouTube #1 for 'gta 6 remote play'; ES Google/YouTube completions 'como jugar gta 6 en pc' (con xbox / desde xbox). Facts all official and read directly Dec 23: no PC version (PlayStation / Rockstar list PS5 + Xbox Series X|S only); the only official way on a PC is Remote Play from your own console (PS Remote Play app on Windows 10/11 or Mac from a PS5; Xbox app on PC from an Xbox Series X|S), and you need your own copy of GTA 6 for that console (Xbox Wire: 'a copy of Grand Theft Auto VI from the XBOX Store is required'; never say discs don't work: unverified either way); Xbox lists cloud play only on supported smart TVs and Xbox consoles, an ABSENCE of PC, not a statement: re-read both store pages on upload day. Duplicate check Dec 23: gta6-remote-play-phone (EN+ES, Dec 2) narrates phones and has one 'PC / laptop: XBOX APP' card (distinct_from records it); gta6-ps4-xbox-one-es is Xbox One cloud + PS4; this topic adds the PS5 menu path, the PS Remote Play PC app + USB controller, the Xbox console + PC-app path and the store's cloud device list. Episode in production: gta6-pc-remote-play (EN + short_es): record the prediction first (python -m studio.oppscore record pc-remote-play-how gta6-pc-remote-play --lang en|es); run vice QC fingerprints and a side-by-side read against the phone Short, and drop the EN Short if more than about two lines overlap. Titles and descriptions never use piracy, free-copy or no-console wording (studio.topicscan SKIP); no affiliate links (licensing hold); Spanish Xbox menu labels unverified: show Xbox Wire's English path.",
+   "updated": "2026-12-23",
+   "distinct_from": [
+    "gta6-remote-play-phone",
+    "gta6-ps4-xbox-one-es"
+   ]
   }
  ],
  "spanish_seeds_2026_11_26": [
@@ -2703,7 +2796,12 @@
    "added": "2026-12-06",
    "topic": "Contraseña del portátil: coche y garaje gratis en GTA 6",
    "status": "RESEARCH_REQUIRED",
-   "why": "Spanish outlier 14x its channel (4,090 views/day, 1K-subscriber channel); the same reward topic is an English outlier (6.8K/day). Duplicate check: not covered: garages (gta6-comprar-casas-es), Ultimate Edition cars and keeping a stolen car are different topics. Needs: which laptop/where, which password source, which car and which garage, chapter gate (number only), whether 1.003 changed it. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups)."
+   "why": "Spanish outlier 14x its channel (4,090 views/day, 1K-subscriber channel); the same reward topic is an English outlier (6.8K/day). Duplicate check: not covered: garages (gta6-comprar-casas-es), Ultimate Edition cars and keeping a stolen car are different topics. Needs: which laptop/where, which password source, which car and which garage, chapter gate (number only), whether 1.003 changed it. Lead from a competitor outlier (owner Dec 6 priorities: verified reward-based Spanish Shorts, trophy tutorials, useful discoveries). Competitor videos are leads, never a source (decision competitor-leads-only). Before production: python -m studio.sources lookup <words>; 2+ independent sources with at least one read DIRECTLY (gameplay-evidence-direct); re-check against Title Update 1.003 (Nov 30) since it may have changed the mechanic; duplicate check (episodes, uploads, site guides); no story detail beyond a chapter number; visual rules unchanged (cards on official pictures, no guns, no character close-ups).",
+   "search": [
+    "gta 6 contraseña computadora"
+   ],
+   "priority_note": "Dec 23 (PC coverage research, free autocomplete, ranks only): Google MX shows 'gta 6 contraseña computadora' (GAP on our site; studio.search_demand keeps password searches out of the computadora->pc fold); ranks and the English twin in dec6-en-2. This is the IN-GAME laptop password, not GTA 6 on PC: never file it under the PC topics. Status stays RESEARCH_REQUIRED until the 2+ source check above passes. No character name or chapter in titles or thumbnails.",
+   "updated": "2026-12-23"
   },
   {
    "key": "dec6-es-2",

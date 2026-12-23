@@ -59,6 +59,22 @@ class SearchCoverage(unittest.TestCase):
         self.assertEqual(sd.query_lang("gta 6 donde se podra jugar", "es"), "es")
         self.assertEqual(sd.query_lang("gta 6 cuándo sale", "en"), "es")
 
+    def test_pc_seeds_and_computadora_means_pc(self):
+        # Dec 23 (owner: track GTA 6 on PC, decision pc-coverage-dec23)
+        self.assertIn("gta 6 pc", sd.SEEDS["en"])
+        self.assertIn("gta 6 para pc", sd.SEEDS["es"])
+        self.assertEqual(sd.tokens("computadora computadoras PC", "es"), {"pc"})
+        pages = [page("/es/guias/gta-6-pc/", "es", "GTA 6 en PC: ¿cuándo sale?"),
+                 page("/guides/gta-6-pc-release-date/", "en", "GTA 6 PC release date")]
+        for q in ("gta 6 computadora", "gta 6 para computadora", "gta 6 en pc"):
+            c = sd.classify(q, pages, "es")
+            self.assertEqual((c["verdict"], c["page"]), ("COVERED", "/es/guias/gta-6-pc/"), q)
+        self.assertEqual(sd.classify("gta 6 computer", pages, "en")["verdict"], "GAP")   # Spanish synonym only
+        # a password search is the IN-GAME laptop, never GTA 6 on PC: it stays a GAP (map-candidate route)
+        for q in ("gta 6 contraseña computadora", "gta 6 contrasena de la computadora", "gta 6 clave computadora"):
+            self.assertEqual(sd.classify(q, pages, "es")["verdict"], "GAP", q)
+        self.assertEqual(sd.tokens("contraseña computadora", "es"), {"contrasena", "computadora"})
+
 
 if __name__ == "__main__":
     unittest.main()

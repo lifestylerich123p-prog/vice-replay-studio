@@ -123,7 +123,10 @@ def run(today=None, with_autocomplete=False):
     search_phrases = [t.get("insightTrafficSourceDetail", "") for t in terms if (t.get("views") or 0) >= 20]
     bl = _load(LEARN / "topic-backlog.json", {})
     rec_src = bl.get("topics", bl) if isinstance(bl, dict) else {}
-    recurring = [k for k, v in (rec_src.items() if isinstance(rec_src, dict) else []) if isinstance(v, dict) and v.get("recurring")]
+    # Dec 23 (pc-coverage-dec23 review): a never_promote topic (scam / piracy / no-console intent such as "free ps5")
+    # is never a player question, so it never tags a booked Short "search-driven" (as in topicscan.main / oppscore)
+    recurring = [k for k, v in (rec_src.items() if isinstance(rec_src, dict) else [])
+                 if isinstance(v, dict) and v.get("recurring") and not v.get("never_promote")]
     cluster_of = {}
     for name, c in (_load(LEARN / "clusters.json", {}).get("clusters") or {}).items():
         if isinstance(c, dict):

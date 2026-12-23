@@ -3266,5 +3266,159 @@
   "terms": {
    "Vice Beach": true
   }
+ },
+ "6d59b29e359468cc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA 6 no tiene versión de PC.",
+  "heard": "que te haces no tiene versión de PC.",
+  "match": 0.67,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "c6e986851368cfcd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pero tu PC sí puede jugarlo desde tu consola.",
+  "heard": "Pero tu PC sí puede jugarlo desde tu consola.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "84e874af60367b6b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En pe ese cinco: Configuración, Sistema, Uso a distancia, y actívalo.",
+  "heard": "en PS5, configuración, sistema, uso a distancia y activalo.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "87ecdd5091864a83": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la PC, abre PS Remote Play y conecta tu control por USB.",
+  "heard": "En la PC, abre PS Remote Play y conecta tu control por USB.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "dc3ebf95fcdbdc7d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Équisbox Series, activa Remote Play y usa la app de Équisbox en la PC.",
+  "heard": "En Xbox Series, activa Remote Play y divusa la app de Xbox en la PC.",
+  "match": 0.93,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "16271df28d95813a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La nube de Équisbox aparece solo en Smart TV y consolas, no en PC.",
+  "heard": "La nube de Xboxa parece solo en Smart TV y Consolas, no empecé.",
+  "match": 0.74,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "9eede70efe4963a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Necesitas tu propia consola y el juego.",
+  "heard": "Necesitas tu propia consola y el juego.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d0d691a9f21f6366": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hoy GTA 6 no tiene versión de PC.",
+  "heard": "Oigete A6 no tiene versión de PC.",
+  "match": 0.67,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "f81448ae8d8bd11e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Équisbox Series, activa Remote Play y abre la app de Équisbox en la PC.",
+  "heard": "En Xbox Series, activa Remote Play y abre la app de Xbox en la PC.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "9a7cc95dd2c33b7f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nube de Équisbox: solo en Smart TV y consolas, no en la PC.",
+  "heard": "nube de Xbox, solo en Smart TV y consolas, no en la PC.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "9196c861e2dda5d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No hay versión de GTA seis para PC.",
+  "heard": "No hay versión de GTA VI para PC.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "5fbd4017e1ac88da": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En PC, abre PS Remote Play y conecta tu control por USB.",
+  "heard": "Empecé, abre PS Remote Play y conecta tu control por USB.",
+  "match": 0.87,
+  "terms": {
+   "Remote Play": true,
+   "PS Remote Play": true
+  }
+ },
+ "e36238cd851ae077": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Équisbox muestra la nube solo en Smart TV y consolas, no en PC.",
+  "heard": "Xbox muestra la nube solo en Smart TV y consolas, no empecé.",
+  "match": 0.88,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "dc175864893c21f8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En PC necesitas tu propia consola y el juego.",
+  "heard": "Empecé, necesitas tu propia consola y el juego.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "ba79a41379375031": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la PC, abre PS Remote Play y conecta tu control.",
+  "heard": "En la PC, abre PS Remote Play y conecta tu control.",
+  "match": 1.0,
+  "terms": {
+   "Remote Play": true,
+   "PS Remote Play": true
+  }
+ },
+ "b8add90e80b23af3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Équisbox muestra la nube solo en Smart TV y consolas, no en la PC.",
+  "heard": "Xbox muestra la nube solo en Smart TV y consolas, no en la PC.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "5e0d473bb0c46411": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la PC necesitas tu propia consola y el juego.",
+  "heard": "En la PC necesitas tu propia consola y el juego.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ced1a1278319bd49": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En pe ese cinco: Configuración, Sistema, Uso a distancia, actívalo.",
+  "heard": "En PS5, configuración, sistema, uso a distancia, activalo.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
  }
 }

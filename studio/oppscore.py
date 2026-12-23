@@ -16,7 +16,7 @@ re-weighted over what exists ("coverage" says how much of the weight had data). 
               covers top searches; absence isn't proof of zero demand).
   freshness   Google News headlines in the last 7 days mentioning the topic (free RSS), 0 = none found.
   history     this channel's median views for the topic's category (studio.growth patterns) vs the channel median.
-  usefulness  heuristic by family (where/how answers 1.0, creatures/secrets 0.6): labelled as a heuristic.
+  usefulness  heuristic by family (where/how answers and platform how-tos 1.0, creatures/secrets 0.6): a heuristic.
   competition None until the Sunday scout records coverage per topic.
   website     a Search Console page about the topic has impressions (0.5-1.0) or autocomplete marks it a GAP (1.0).
   monetization relevant gear/hardware topics 1.0, shopping/vehicles 0.3, else 0 (affiliate rules still apply).
@@ -37,11 +37,15 @@ LEARN = ROOT / "content" / "learn"
 OUT = LEARN / "opportunity-scores.json"
 DEFAULT_W = {"search": 25, "freshness": 20, "history": 20, "usefulness": 15, "competition": 10, "website": 5,
              "monetization": 5}
+# Dec 23 (owner: track GTA 6 on PC, decision pc-coverage-dec23): "platform" = how to play GTA 6 on a device it isn't
+# sold for (PC, by Remote Play from your own console): a tutorial, fully useful, no monetization weight (no gear angle,
+# no affiliate links during the licensing hold). Never "hardware", which scores as a ranking with monetization 1.0
 USEFUL = {"shopping": 1.0, "vehicles": 1.0, "money": 1.0, "map": 1.0, "activities": 1.0, "hardware": 1.0,
-          "creatures": 0.6, "secrets": 0.6, "news": 0.2}
-MONEY = {"hardware": 1.0, "gear": 1.0, "shopping": 0.3, "vehicles": 0.3}
+          "platform": 1.0, "creatures": 0.6, "secrets": 0.6, "news": 0.2}
+MONEY = {"hardware": 1.0, "gear": 1.0, "shopping": 0.3, "vehicles": 0.3, "platform": 0.0}
 CATEGORY = {"shopping": "location", "vehicles": "location", "money": "location", "activities": "tutorial",
-            "creatures": "secrets", "secrets": "secrets", "hardware": "ranking", "map": "location"}
+            "creatures": "secrets", "secrets": "secrets", "hardware": "ranking", "map": "location",
+            "platform": "tutorial"}
 
 
 def weights():
@@ -76,7 +80,8 @@ def search_factor(c, lang, yt_terms, autocomplete, backlog=None):
     views = sum(r.get("views", 0) for r in yt_terms.get(lang, []) if _match(r.get("insightTrafficSourceDetail", ""), ps))
     ac = max([s for q, s in autocomplete.get(lang, []) if _match(q, ps)] or [0])
     # YouTube search suggestions from studio.topicscan: players typing this question (more days/hits = stronger)
-    bl = [t for core_, t in (backlog or {}).items() if lang in t.get("langs", []) and
+    # Dec 23 (pc-coverage-dec23): a topic marked never_promote (scam / piracy / no-console intent) is never demand
+    bl = [t for core_, t in (backlog or {}).items() if lang in t.get("langs", []) and not t.get("never_promote") and
           any(_match(e, ps) for e in t.get("examples", []) + [core_])]
     sug = max([min(0.8, 0.4 + 0.1 * (len(t.get("days", [])) - 1) + 0.05 * sum(t.get("hits", {}).values()))
                for t in bl] or [0])

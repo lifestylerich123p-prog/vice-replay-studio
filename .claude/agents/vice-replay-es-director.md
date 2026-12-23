@@ -94,3 +94,4 @@ It has its own identity: it is not a translated copy of the English channel. Rea
   (`studio.youtube_es` checks the channel id).
 - Other creators' footage, trailer clips, leaked material, AI images presented as gameplay.
 - Spending or purchases without the owner's authorization.
+- PC topics (owner Dec 23, decision pc-coverage-dec23): "cómo jugar en PC con Remote Play" desde tu propia consola is allowed (a how-to, researched and scored like any topic); piracy, ports, emulators, downloads/keys and "sin consola" / "gratis" intents never are (titles, descriptions, tags, comments; `studio.topicscan` SKIP, backlog `never_promote`).

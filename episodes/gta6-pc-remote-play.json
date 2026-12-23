@@ -1,0 +1,895 @@
+{
+ "recipe": "step-tutorial",
+ "series": "How To",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "pc",
+ "mood": "hype",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on vetted official photos, explicit per card; none of the phone Short's photos or cards)",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_playlist": "GTA 6 Shorts",
+ "slug": "gta6-pc-remote-play",
+ "title": "How to play GTA 6 on PC with your PS5 or Xbox",
+ "short_title": "How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6",
+ "short_title_options": [
+  "How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6",
+  "How to play GTA 6 on PC: Remote Play from PS5 or Xbox",
+  "GTA 6 on PC: play it from your own PS5 or Xbox",
+  "GTA 6 Remote Play on PC: PS5 and Xbox steps"
+ ],
+ "title_rule": "Dec 23 (decision pc-coverage-dec23 + PC plan section 2a): starts with the search phrase 'how to play gta 6 on pc', mentions GTA 6, one emoji + one hashtag, under 60 characters; no piracy search wording (plan section 5 list)",
+ "short_description": "How to play GTA 6 on PC: there is no PC version of GTA 6. Rockstar lists it for PlayStation 5 and Xbox Series X|S. What works on a PC today is Remote Play from your own console.\n\nPS5: on the console, Settings > System > Remote Play > turn on Enable Remote Play. On a Windows 10/11 PC or a Mac, open the PS Remote Play app and connect a DualSense or DUALSHOCK 4 controller with a USB cable (PlayStation Support). PlayStation's GTA VI page lists Remote Play as supported.\nXbox Series X|S: on the console, Settings > Devices & connections > Remote features > Enable remote features. On your PC, open the Xbox app, click your profile icon, go to Accessories & remote play and select Remote play (Xbox Wire, Nov 23).\nCloud: Xbox's store lists GTA 6 cloud play on supported smart TVs and Xbox consoles, not on PC.\nOn PC, you need your own console and the game.\n\nSources: Rockstar Games (GTA VI page), PlayStation (GTA VI page, PS Remote Play page, PlayStation Support), Xbox Wire (Nov 23, 2026), Xbox Store (GTA VI listing). Not affiliated with Rockstar Games, Take-Two, Sony or Microsoft.\n\nFull PC guide: https://vicereplay.com/v/gta6-pc-remote-play/",
+ "pinned_comment": "Got it running on your PC? Reply ✅ — or 😭",
+ "short_pinned_comment_es": "¿Ya lo tienes en tu PC? Responde ✅ — o 😭",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts; PC plan: moderate unofficial links in replies and never answer with them",
+ "tags": [
+  "how to play GTA 6 on PC",
+  "GTA 6 PC",
+  "GTA 6 Remote Play PC",
+  "GTA 6 PS Remote Play",
+  "GTA 6 Xbox Remote Play",
+  "GTA 6 Xbox app PC",
+  "GTA 6 on PC with Xbox",
+  "GTA 6 on PC with PS5",
+  "GTA 6 Xbox Cloud Gaming PC",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips",
+  "#remoteplay"
+ ],
+ "sources": [
+  "Rockstar Games - Grand Theft Auto VI (\"Buy Now PlayStation 5 Xbox Series X|S\"): https://www.rockstargames.com/VI",
+  "Rockstar Games - Grand Theft Auto VI Out Now, Nov 19, 2026 (\"now available worldwide for PlayStation 5 and XBOX Series X|S\"): https://www.rockstargames.com/VI/out-now",
+  "PlayStation - Grand Theft Auto VI (\"only playable on PlayStation 5 consoles\"; \"Remote Play supported\"): https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "PlayStation - PS Remote Play: https://www.playstation.com/en-us/remote-play/",
+  "PlayStation Support - PS Remote Play on PC and Mac: https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+  "Xbox Wire, Nov 23, 2026 - How to Play Grand Theft Auto VI in the Cloud and with Remote Play: https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+  "Xbox Store - Grand Theft Auto VI (cloud play listed on supported smart TVs and Xbox consoles): https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017"
+ ],
+ "facts_note": "Dec 23 (PC plan section 2, decision pc-coverage-dec23): every claim is Rockstar's, PlayStation's or Xbox's own text, read directly on Dec 23 with machine-checked quotes (studio.sourcecheck; footnote-free sub-quotes). EN and ES Xbox steps come from Xbox Wire (English only: no es-MX post found), so the Spanish card shows the English menu path marked as such. The cloud line is an ABSENCE on the store listing (PC not listed), worded 'lists it only for', never 'Xbox says no PC'; re-read the Xbox Store listings within 2 days of upload (Samsung TVs were added Dec 8). PlayStation México lists no cloud streaming for GTA 6, so no cloud promise in Spanish beyond the Xbox México listing. Never: a PC release date, rumors or estimates, PC requirements, store pages we could not check, legal notices or unofficial builds. If an official PC announcement lands before upload, stop and re-plan.",
+ "site_target": "/guides/gta-6-pc-release-date/",
+ "site_target_es": "/es/guias/gta-6-pc/",
+ "site_target_why": "Dec 23 (review fix): each Short carries its own counted link, typed into its description: EN https://vicereplay.com/v/gta6-pc-remote-play/ -> /guides/gta-6-pc-release-date/, ES https://vicereplay.com/v/gta6-pc-remote-play-es/ -> /es/guias/gta-6-pc/ (the /v/<slug>/ pages that `studio.sitelinks build` makes for every Short with a site_target), so make_video adds no 'interactive map' line. No affiliate links (licensing hold). Those /v/ pages and the refreshed PC guides go live only with the next site release: book either Short only after that release.",
+ "slot_note": "PC plan section 2: EN = reserve (not Dec 31 6 PM: Dec 28-30 6 PM are device how-tos); ES = suggested Dec 31 12:30 PM through the youtube-es gate. The main chat books and runs the gate.",
+ "es_guide_note": "Spanish title uses the numbered-guides experiment es-guia-numerada-2026-12: next free number in content/learn/guias-es.json on Dec 23 = 2 (the main chat adds the row when it books it).",
+ "first_frame": "payoff frame: 'NO PC VERSION / PLAY IT FROM YOUR CONSOLE' lettering over the finished ON YOUR PC TODAY route list (PS5: PS Remote Play app YES · Xbox Series X|S: Xbox app YES · Cloud on PC NOT LISTED) on the official Vice City night skyline (vice-city-27); not the phone Short's 'NO PHONE VERSION / STREAM IT' opener",
+ "first_frame_es": "payoff frame: 'EN PC: / CON TU CONSOLA SÍ' lettering over the finished EN TU PC HOY route list (PS5: app PS Remote Play SÍ · Xbox Series: app de Xbox SÍ · Nube en PC NO APARECE) on the official Vice City night skyline (vice-city-27)",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "myth-reality",
+ "short": [
+  {
+   "headline": "NO PC VERSION",
+   "headline_es": "EN PC, CON TU CONSOLA",
+   "text": "No PC version of GTA 6.",
+   "text_es": "No hay versión de GTA seis para PC.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO PC VERSION",
+     "PLAY IT FROM YOUR CONSOLE"
+    ],
+    "pink": [
+     "PLAY IT FROM YOUR CONSOLE"
+    ],
+    "seed": 341,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN PC:",
+     "CON TU CONSOLA SÍ"
+    ],
+    "pink": [
+     "CON TU CONSOLA SÍ"
+    ],
+    "seed": 341,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2 WAYS ON PC",
+   "headline_es": "2 FORMAS EN PC",
+   "text": "But your PC can play it from your own console.",
+   "text_es": "Pero tu PC sí puede jugarlo desde tu consola.",
+   "chart": {
+    "type": "list",
+    "title": "ON YOUR PC TODAY",
+    "items": [
+     [
+      "PS5: PS Remote Play app",
+      "YES"
+     ],
+     [
+      "Xbox Series: Xbox app",
+      "YES"
+     ],
+     [
+      "Cloud on PC",
+      "NOT LISTED"
+     ]
+    ],
+    "src": "PlayStation · Xbox",
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "EN TU PC HOY",
+    "items": [
+     [
+      "PS5: app PS Remote Play",
+      "SÍ"
+     ],
+     [
+      "Xbox Series: app de Xbox",
+      "SÍ"
+     ],
+     [
+      "Nube en PC",
+      "NO APARECE"
+     ]
+    ],
+    "src": "PlayStation · Xbox",
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PS5 STEP 1",
+   "headline_es": "PS5 PASO 1",
+   "text": "PS5: Settings, System, Remote Play, turn it on.",
+   "text_es": "En PS5: Configuración, Sistema, Uso a distancia, actívalo.",
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "PS5: Remote Play on",
+    "sub": "Settings > System > Remote Play > Enable Remote Play",
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "PS5: Uso a distancia",
+    "sub": "Configuración > Sistema > Uso a distancia > Activar",
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PS5 STEP 2",
+   "headline_es": "PS5 PASO 2",
+   "text": "On PC, open the PS Remote Play app and plug in your controller.",
+   "text_es": "En la PC, abre PS Remote Play y conecta tu control.",
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "PC: PS Remote Play app",
+    "sub": "Windows 10/11 or Mac · controller on a USB cable",
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "PC: app PS Remote Play",
+    "sub": "Windows 10/11 o Mac · control con cable USB",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "XBOX SERIES X|S",
+   "headline_es": "XBOX SERIES X|S",
+   "text": "Xbox Series X or S: turn on remote features, then the Xbox app on PC.",
+   "text_es": "En Xbox Series, activa Remote Play y abre la app de Xbox en la PC.",
+   "chart": {
+    "type": "text",
+    "text": "Xbox: remote features on, then the Xbox app on PC",
+    "pink": [
+     "remote",
+     "features",
+     "Xbox",
+     "app"
+    ],
+    "sub": "Profile > Accessories & remote play",
+    "src": "Xbox Wire, Nov 23",
+    "seed": 342,
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Xbox: activa Remote Play y abre la app de Xbox en la PC",
+    "pink": [
+     "Remote",
+     "Play",
+     "app"
+    ],
+    "sub": "Menú en inglés: Remote features",
+    "src": "Xbox Wire, 23 de noviembre",
+    "seed": 342,
+    "bg": "photo:media/official/mount-kalaga-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CLOUD ON PC?",
+   "headline_es": "¿NUBE EN PC?",
+   "text": "Cloud? Xbox lists it only for smart TVs and consoles, not PC.",
+   "text_es": "Xbox muestra la nube solo en Smart TV y consolas, no en la PC.",
+   "chart": {
+    "type": "list",
+    "title": "XBOX CLOUD: GTA 6",
+    "items": [
+     [
+      "Supported smart TVs",
+      "LISTED"
+     ],
+     [
+      "Xbox consoles",
+      "LISTED"
+     ],
+     [
+      "PC",
+      "NOT LISTED"
+     ]
+    ],
+    "good": [
+     "listed"
+    ],
+    "src": "Xbox Store, Dec 23",
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "NUBE DE XBOX: GTA 6",
+    "items": [
+     [
+      "Smart TV compatibles",
+      "APARECE"
+     ],
+     [
+      "Consolas Xbox",
+      "APARECE"
+     ],
+     [
+      "PC",
+      "NO APARECE"
+     ]
+    ],
+    "good": [
+     "aparece"
+    ],
+    "src": "Xbox Store México, 23 de diciembre",
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ON PC",
+   "headline_es": "EN PC",
+   "text": "On PC, you need your own console and the game.",
+   "text_es": "En la PC necesitas tu propia consola y el juego.",
+   "chart": {
+    "type": "list",
+    "title": "YOU NEED",
+    "items": [
+     [
+      "Your own PS5 or Xbox Series",
+      "YES"
+     ],
+     [
+      "GTA 6 on that console",
+      "YES"
+     ]
+    ],
+    "bg": "photo:media/official/car-squalo-01.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "NECESITAS",
+    "items": [
+     [
+      "Tu PS5 o Xbox Series",
+      "SÍ"
+     ],
+     [
+      "GTA 6 en esa consola",
+      "SÍ"
+     ]
+    ],
+    "bg": "photo:media/official/car-squalo-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6 has no PC version: it is sold for PS5 and Xbox Series X|S only",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "No PC version",
+    "PS5 or Xbox"
+   ],
+   "keywords_es": [
+    "No hay versión de GTA seis para PC"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "an inference from the official platform lists (no PC platform), worded 'no PC version' (today), never 'ruled out' or a release date",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Rockstar's GTA VI page lists only PlayStation 5 and Xbox Series X|S to buy",
+     "quote": "Buy Now PlayStation 5 Xbox Series X|S",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "81590354f32ef48e",
+      "fetched": "2026-12-23T15:33:17Z"
+     }
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/out-now",
+     "type": "official",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Rockstar: available worldwide for PlayStation 5 and Xbox Series X|S",
+     "quote": "Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S.",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "ea12988fe3d2d5af",
+      "fetched": "2026-12-23T14:49:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation: only playable on PS5 consoles",
+     "quote": "Grand Theft Auto VI is only playable on PlayStation 5 consoles.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a4c4f0334a574cb9",
+      "fetched": "2026-12-23T15:20:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation México: solo se puede jugar en consolas PS5 (es)",
+     "quote": "Grand Theft Auto VI solo se puede jugar en consolas PlayStation 5.",
+     "publisher": "PlayStation México",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "e0e135202bafbf2e",
+      "fetched": "2026-12-23T15:19:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 6 supports PS Remote Play",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Remote Play"
+   ],
+   "keywords_es": [
+    "Uso a distancia",
+    "Remote Play"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI page: Remote Play supported",
+     "quote": "Remote Play supported",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a4c4f0334a574cb9",
+      "fetched": "2026-12-23T15:20:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI (México): compatible con el Uso a distancia (es)",
+     "quote": "Compatible con el Uso a distancia",
+     "publisher": "PlayStation México",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "e0e135202bafbf2e",
+      "fetched": "2026-12-23T15:19:45Z"
+     }
+    }
+   ],
+   "limitations": "PlayStation's GTA VI page names no devices; the PC/Mac part rests on PlayStation's own PS Remote Play pages; not tested by us"
+  },
+  {
+   "claim": "PS5 step: Settings > System > Remote Play > Enable Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings, System, Remote Play"
+   ],
+   "keywords_es": [
+    "Configuración, Sistema, Uso a distancia"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the PS5 menu path, in PlayStation's words",
+     "quote": "From the home screen, select Settings > System > Remote Play , and then turn on Enable Remote Play .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6158b3d07956bb42",
+      "fetched": "2026-12-23T14:46:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the PS5 menu path with Sony's es-MX labels (es)",
+     "quote": "selecciona Configuración > Sistema > Uso a distancia y, luego, habilita Activar el Uso a distancia",
+     "publisher": "PlayStation México Soporte",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "f43908072ea094f5",
+      "fetched": "2026-12-23T15:20:22Z"
+     }
+    }
+   ],
+   "limitations": "menu labels as PlayStation Support shows them on Dec 23 (EN + es-MX); not tested on our own console"
+  },
+  {
+   "claim": "On a Windows 10/11 PC or a Mac, the PS Remote Play app plays your PS5 games; PlayStation lists a USB cable to connect the controller",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS Remote Play app",
+    "plug in your controller"
+   ],
+   "keywords_es": [
+    "PS Remote Play",
+    "conecta tu control"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "worded 'plug in your controller' / 'conecta tu control' (Sony lists a USB cable; the cards show it); never 'USB only'",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "desktops and laptops with the PS Remote Play app play Remote Play games",
+     "quote": "Desktop or laptops with the PS Remote Play app installed can play Remote Play games",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eaa4308ce5dfc6b3",
+      "fetched": "2026-12-23T15:20:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Windows PC and Mac: Remote Play with a DUALSHOCK 4, DualSense or DualSense Edge controller (the controllers the EN description names)",
+     "quote": "using a DUALSHOCK 4, DualSense or DualSense Edge wireless controller",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eaa4308ce5dfc6b3",
+      "fetched": "2026-12-23T15:20:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Windows 10 or 11 requirement",
+     "quote": "Windows OS: Windows 10 (64 bit) or Windows 11",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6158b3d07956bb42",
+      "fetched": "2026-12-23T14:46:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "USB cable for the controller",
+     "quote": "USB cable to connect your controller to your Windows PC or Mac.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6158b3d07956bb42",
+      "fetched": "2026-12-23T14:46:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Windows 10 u 11 (es)",
+     "quote": "SO: Windows 10 (64 bits) o Windows 11",
+     "publisher": "PlayStation México Soporte",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "f43908072ea094f5",
+      "fetched": "2026-12-23T15:20:22Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cable USB para el control (es)",
+     "quote": "Cable USB para conectar tu control a una Mac o PC con Windows.",
+     "publisher": "PlayStation México Soporte",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "f43908072ea094f5",
+      "fetched": "2026-12-23T15:20:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Xbox Series X|S step: Settings > Devices & connections > Remote features > Enable remote features",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "remote features",
+    "Xbox Series X or S"
+   ],
+   "keywords_es": [
+    "activa Remote Play",
+    "En Xbox Series"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Xbox Wire is English only; the Spanish card shows the English menu path marked as such (Spanish menu labels unverified)",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "the console path for GTA VI Remote Play",
+     "quote": "From your XBOX Series X|S, go to Settings -> Devices & connections -> Remote features",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "186c6b362c9f9adf",
+      "fetched": "2026-12-23T15:20:48Z"
+     }
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "the checkbox name",
+     "quote": "Enable remote features",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "186c6b362c9f9adf",
+      "fetched": "2026-12-23T15:20:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On PC: open the Xbox app, profile icon > Accessories & remote play > Remote play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Xbox app on PC"
+   ],
+   "keywords_es": [
+    "app de Xbox en la PC"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "the PC app step",
+     "quote": "Open the XBOX on PC app, click on your profile icon in the top right",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "186c6b362c9f9adf",
+      "fetched": "2026-12-23T15:20:48Z"
+     }
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "the PC app menu name",
+     "quote": "Accessories & remote play",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "186c6b362c9f9adf",
+      "fetched": "2026-12-23T15:20:48Z"
+     }
+    },
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Remote Play from Xbox Series X|S reaches laptops and PCs",
+     "quote": "laptops, PCs, or even a handheld gaming PC like the XBOX ROG Ally",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "186c6b362c9f9adf",
+      "fetched": "2026-12-23T15:20:48Z"
+     }
+    }
+   ],
+   "limitations": "menu names from Xbox Wire (Nov 23, English only); the Xbox PC app layout can change; not tested by us"
+  },
+  {
+   "claim": "Xbox's store lists GTA 6 cloud play only on supported smart TVs and Xbox consoles (PC not listed)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "smart TVs and consoles"
+   ],
+   "keywords_es": [
+    "Smart TV y consolas"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "an ABSENCE on the store listing, worded 'lists it only for', never 'Xbox says no PC'; can change overnight (Samsung TVs added Dec 8): re-read both store listings within 2 days of upload; ES worded 'Xbox muestra la nube solo en...', badges APARECE / NO APARECE (never SÍ: Smart TV availability in MX/ES is not verified)",
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the store's play-with-cloud list: supported smart TVs and Xbox consoles, no PC",
+     "quote": "Play with Cloud Gaming on Supported Smart TV Cloud Gaming on XBOX Consoles XBOX Series X|S",
+     "publisher": "Xbox Store",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "e6d9d764528ddda2",
+      "fetched": "2026-12-23T15:33:18Z"
+     }
+    },
+    {
+     "url": "https://www.xbox.com/es-MX/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Xbox Store México: Cloud Gaming en Smart TV compatibles y consolas Xbox (es)",
+     "quote": "Jugar con Cloud Gaming en Smart TV compatibles Cloud Gaming en consolas XBOX XBOX Series X|S",
+     "publisher": "Xbox Store México",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "ff6e1d1f51abe8d5",
+      "fetched": "2026-12-23T15:19:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Remote Play needs your own console and the game",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "your own console and the game"
+   ],
+   "keywords_es": [
+    "tu propia consola y el juego"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "worded 'On PC, you need your own console and the game' / 'En la PC necesitas tu propia consola y el juego' (scoped to PC: Xbox cloud on supported TVs needs no console); never implies that disc copies fail (untested)",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Xbox: a copy of the game is required for these features",
+     "quote": "a copy of Grand Theft Auto VI from the XBOX Store is required",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "186c6b362c9f9adf",
+      "fetched": "2026-12-23T15:20:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation: a console is required to stream your games",
+     "quote": "console is required to stream your games to other devices",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eaa4308ce5dfc6b3",
+      "fetched": "2026-12-23T15:20:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation México: se requiere una consola (es)",
+     "quote": "Se requiere una consola PS4 o PS5 para transmitir tus juegos en otros dispositivos compatibles.",
+     "publisher": "PlayStation México",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "451aa293e8eb4fdf",
+      "fetched": "2026-12-23T14:46:57Z"
+     }
+    }
+   ]
+  }
+ ],
+ "claim_status": "confirmed",
+ "claim_note": "Every claim is Rockstar's, PlayStation's or Xbox's own published text, read directly on Dec 23 (PC plan sources S1-S13 + S6/S7); 'no PC version' is an inference from the official platform lists and the cloud line is an absence on the store listing.",
+ "short_es": {
+  "title": "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 2)",
+  "title_options": [
+   "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 2)",
+   "Cómo jugar GTA 6 en PC desde tu Xbox o PS5 (Guía No. 2)"
+  ],
+  "description": "Cómo jugar GTA 6 en PC: GTA 6 no tiene versión de PC. Rockstar solo lo muestra para PlayStation 5 y Xbox Series X|S. Lo que sí funciona hoy en una PC es el Uso a distancia (Remote Play) desde tu propia consola.\n\nPS5: en la consola, Configuración > Sistema > Uso a distancia > Activar el Uso a distancia. En una PC con Windows 10/11 o una Mac, abre la app PS Remote Play y conecta tu control con un cable USB (Soporte de PlayStation). La página de GTA VI de PlayStation México dice que es compatible con el Uso a distancia.\nXbox Series X|S: en la consola, Settings > Devices & connections > Remote features > Enable remote features (menú en inglés, según Xbox Wire). En la PC, abre la app de Xbox, haz clic en tu perfil, ve a Accessories & remote play y elige Remote play.\nNube: la tienda de Xbox México muestra GTA 6 en la nube solo en Smart TV compatibles y consolas Xbox, no en PC.\nEn PC necesitas tu propia consola y el juego.\n\nFuentes: Rockstar Games (página de GTA VI), PlayStation México (página de GTA VI y Soporte), Xbox Wire (23 de noviembre de 2026), tienda de Xbox México. Vice Replay es un canal de fans, no afiliado con Rockstar Games, Take-Two, Sony ni Microsoft.\n\nGuía completa de GTA 6 en PC: https://vicereplay.com/v/gta6-pc-remote-play-es/",
+  "tags": [
+   "como jugar GTA 6 en PC",
+   "GTA 6 PC",
+   "GTA 6 en PC con Xbox",
+   "GTA 6 Uso a distancia",
+   "GTA 6 Remote Play PC",
+   "GTA 6 español"
+  ]
+ },
+ "history": [
+  {
+   "at": "2026-12-23",
+   "what": "new EN + ES PC Remote Play step tutorial from the PC plan section 2 (decision pc-coverage-dec23); not booked"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "Spanish hook moved 'GTA seis' mid-sentence (dictionary rule: Whisper misheard 'GTA 6' at the start of a line twice); 'Remote Play' / 'PS Remote Play' heard right, recorded in pronunciation-es.json"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "review fixes: ES cloud line hedged ('Xbox muestra la nube solo en Smart TV y consolas, no en la PC', badges APARECE / NO APARECE); closing line scoped to PC (ON PC / EN PC headlines; ES spoken 'En la PC necesitas...'); counted /v/ link typed into both descriptions (no 'interactive map' line); ES not-affiliated line once; controller evidence added to claim 4. Piper 'en PC' was heard as 'empecé' in 3 of 3 lines, 'en la PC' right, so the Spanish lines say 'en la PC' (pronunciation-es.json); ES PS5 PC line drops 'por USB' (the card shows the USB cable, like the EN 'plug in your controller') and the PS5 line drops 'y' (like the EN 'turn it on') to stay at 75 words; EN + ES re-rendered"
+  }
+ ]
+}

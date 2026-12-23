@@ -15,8 +15,8 @@ import re
 import sys
 from pathlib import Path
 
-STALE = re.compile(
-    r"comes out on|launches on November 19|will (?:be )?(?:released|launch|come out) on November|"
+STALE = re.compile(  # Dec 23 (PC plan): "launches November 19" without "on" too (the EN PC guide's FAQ said it)
+    r"comes out on|launches (?:on )?November 19|will (?:be )?(?:released|launch|come out) on November|"
     r"updated every day of launch week|everything you need for launch week|what you need for launch week|"
     r"before launch makes|sale el (?:jueves )?19 de noviembre|saldr[áa] el|"
     r"actualizado cada d[ií]a de la semana de lanzamiento|todo lo de la semana de lanzamiento", re.I)
@@ -116,13 +116,100 @@ SALE_WORDS = re.compile(r"\b(?:on\s+sale|black\s+friday|cyber\s+monday|doorbuste
                         r"en\s+oferta|rebajad[oa]s?|rebajas)\b", re.I)
 
 
+# Dec 23 (decision pc-coverage-dec23): pages that say where GTA 6 can be played go out of date without a patch (Xbox
+# added Samsung TVs on Dec 8; a PC announcement can land any day). Their declared "modified" date may be at most this
+# many days old: slug -> (page, days). A page moves only after a re-read of the official platform pages.
+STATUS_PAGES = {"gta-6-pc-release-date": ("/guides/gta-6-pc-release-date/", 7),
+                "gta-6-pc": ("/es/guias/gta-6-pc/", 7),
+                "donde-se-puede-jugar-gta-6": ("/es/guias/donde-se-puede-jugar-gta-6/", 14),
+                "where-can-you-play-gta-6": ("/guides/where-can-you-play-gta-6/", 14)}  # the EN pair (Dec 23)
+_ES_MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre",
+              "noviembre", "diciembre"]
+_ISO = r"\d{4}-\d{2}-\d{2}"
+
+
+def _shown_date(text):
+    """The visible "Updated November 26, 2026" / "Actualizado el 26 de noviembre de 2026" line as an ISO date (the
+    same rule as visible_date() in tools/site_guides.py, which guide() uses when it is newer than `modified`)."""
+    m = re.search(r'<p class="meta">(?:Updated|Actualizado el) ([^·<]+?)\s*·', text or "")
+    if not m:
+        return None
+    t = m.group(1).strip()
+    es = re.match(r"(\d{1,2}) de (\w+) de (\d{4})$", t)
+    try:
+        if es:
+            return f"{es.group(3)}-{_ES_MONTHS.index(es.group(2).lower()) + 1:02d}-{int(es.group(1)):02d}"
+        return dt.datetime.strptime(t, "%B %d, %Y").date().isoformat()
+    except ValueError:
+        return None
+
+
+def page_modified(studio_root, slug):
+    """(source, ISO date or None) for a guide's declared modified date, read-only. site/guides/<slug>.json: its
+    "modified" (else "date"). A guide("<slug>", ...) call in tools/site_guides.py: the later of its modified= value
+    (a literal or a NAME = "YYYY-MM-DD" constant; else the publish date) and the visible "Updated ..." line, as guide()
+    decides. (None, None) when neither source has the page (a test root, another checkout)."""
+    root = Path(studio_root)
+    j = root / "site" / "guides" / f"{slug}.json"
+    if j.exists():
+        try:
+            g = json.loads(j.read_text())
+        except ValueError:
+            return str(j.relative_to(root)), None
+        return str(j.relative_to(root)), (g.get("modified") or g.get("date")) if isinstance(g, dict) else None
+    src = root / "tools" / "site_guides.py"
+    text = src.read_text() if src.exists() else ""
+    m = re.search(rf'^guide\("{re.escape(slug)}",', text, re.M)
+    if not m:
+        return None, None
+    nxt = re.search(r"^(?:guide\(|def |[A-Z_][A-Z0-9_]* = )", text[m.end():], re.M)
+    seg = text[m.end(): m.end() + (nxt.start() if nxt else len(text))]
+    mod = re.search(rf'\bmodified=(?:"({_ISO})"|([A-Z_][A-Z0-9_]*))', seg)
+    declared = None
+    if mod and mod.group(1):
+        declared = mod.group(1)
+    elif mod:
+        c = re.search(rf'^{mod.group(2)} = "({_ISO})"', text, re.M)
+        declared = c.group(1) if c else None
+    if not declared:
+        d = re.search(rf'"({_ISO})",\s*f?"""', seg)
+        declared = d.group(1) if d else None
+    shown = _shown_date(seg)
+    best = max(x for x in (declared, shown) if x) if (declared or shown) else None
+    return "tools/site_guides.py", best
+
+
+def status_page_warnings(studio_root, today=None):
+    """Platform-status pages (STATUS_PAGES) whose declared modified date is older than their limit. Pages that neither
+    source holds are skipped (test roots); a page whose date can't be read is a warning, never a pass."""
+    today = _today_et(today)
+    out = []
+    for slug, (page, days) in STATUS_PAGES.items():
+        src, day = page_modified(studio_root, slug)
+        if src is None:
+            continue
+        try:
+            age = (today - dt.date.fromisoformat(str(day))).days
+        except ValueError:
+            out.append(f"status page {page} ({src}): no readable modified date ({day!r}); add one after re-reading the "
+                       "official platform pages")
+            continue
+        if age > days:
+            out.append(f"status page {page} last modified {day} ({age} days ago; at most {days} for a page that says "
+                       "where GTA 6 can be played): re-read Rockstar's GTA VI page, PlayStation, the Xbox Store and "
+                       f"Xbox Wire, fix what changed, THEN set its modified date ({src}; never a bump without the "
+                       "re-read)")
+    return out
+
+
 def freshness(studio_root, today=None, max_days=3):
     """Warnings for time-sensitive site content (Nov 24 owner: "monitor so this doesn't happen"):
     expired guides (`expires` in site/guides/*.json), guides with sale wording and no `expires`, deal prices checked
     more than `max_days` ago (DEALS_CHECKED in tools/site_guides.py), live hubs whose "Last reviewed" date
     (LIVE_REVIEWED) is more than LIVE_REVIEW_DAYS old, a live-updates page with no new line for more than
-    LIVE_MAX_DAYS (a line every day), and a Spanish live hub older than the English one. Guides about to expire are
-    listed by expiring_soon(), dated window claims by dated_claims()."""
+    LIVE_MAX_DAYS (a line every day), a Spanish live hub older than the English one, and platform-status pages
+    (STATUS_PAGES, Dec 23) older than their limit. Guides about to expire are listed by expiring_soon(), dated window
+    claims by dated_claims()."""
     root = Path(studio_root)
     from zoneinfo import ZoneInfo
     today = today or dt.datetime.now(ZoneInfo("America/New_York")).date()  # Dec 23 (review): ET days, not UTC
@@ -167,6 +254,7 @@ def freshness(studio_root, today=None, max_days=3):
                        "lines (\"still\", \"today\", prices, EN + ES) and fix or date what changed, THEN set "
                        "LIVE_REVIEWED in tools/site_guides.py to the day you re-read them (never a bump without the re-read)")
     out += patch_version_warnings(root)
+    out += status_page_warnings(root, today)  # Dec 23 (decision pc-coverage-dec23): PC / where-to-play pages
     live = root / "site" / "live.json"
     if live.exists():
         items = json.loads(live.read_text())
@@ -213,7 +301,10 @@ def expiring_soon(studio_root, today=None, days=EXPIRY_SOON_DAYS):
 # day (SOON) and after it (OLD). Add a rule when the site quotes another dated window.
 DATED = [
     (re.compile(r"\bearly 2027\b|principios de 2027|\bQ1 2027\b|"
-                r"(?:January|enero)\W{0,3}(?:to|and|through|a|y|-)?\W{0,3}(?:March|marzo)(?: de)? 2027", re.I), "2027-03-31"),
+                r"(?:January|enero)\W{0,3}(?:to|and|through|a|y|-)?\W{0,3}(?:March|marzo)(?: de)? 2027|"
+                # Dec 23 (PC plan wording in tools/site_guides.py): "before the end of March 2027", "antes de que
+                # termine marzo de 2027", "fin / finales de marzo de 2027"
+                r"\bend of March 2027\b|(?:termine|\bfin(?:ales)? de) marzo de 2027", re.I), "2027-03-31"),
     (re.compile(r"(?:November|noviembre)(?: de)? 2027", re.I), "2027-11-30"),
     (re.compile(r"sometime in 2027|expected (?:sometime )?(?:in|until) 2027|\blate 2027\b|finales de 2027|"
                 r"se espera[^.]{0,20}2027|en alg[uú]n momento de 2027", re.I), "2027-12-31"),

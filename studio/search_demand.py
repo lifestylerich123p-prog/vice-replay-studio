@@ -27,10 +27,11 @@ SEEDS = {
     "en": ["gta 6", "gta 6 how", "gta 6 how to", "is gta 6", "does gta 6", "can you", "gta 6 best", "gta 6 where",
            "gta 6 when", "gta 6 why", "gta 6 what", "gta 6 cheats", "gta 6 money", "gta 6 map", "gta 6 ps5",
            "gta 6 online", "gta 6 price", "gta 6 update", "gta 6 how to get", "gta 6 how to make", "gta 6 where to find",
-           "gta 6 where is", "gta 6 can you", "gta 6 is there", "gta 6 how many", "gta 6 radio", "gta 6 secret", "gta 6 easter egg"] + [f"gta 6 {c}" for c in string.ascii_lowercase],
+           "gta 6 where is", "gta 6 can you", "gta 6 is there", "gta 6 how many", "gta 6 radio", "gta 6 secret", "gta 6 easter egg",
+           "gta 6 pc"] + [f"gta 6 {c}" for c in string.ascii_lowercase],
     "es": ["gta 6", "gta 6 como", "gta 6 cuando", "gta 6 donde", "gta 6 trucos", "gta 6 dinero", "gta 6 mapa",
-           "gta 6 precio", "gta 6 online", "gta 6 mejor"] + [f"gta 6 {c}" for c in "abcdefghilmnopqrstv"],
-}
+           "gta 6 precio", "gta 6 online", "gta 6 mejor", "gta 6 para pc"] + [f"gta 6 {c}" for c in "abcdefghilmnopqrstv"],
+}  # Dec 23 (owner: track GTA 6 on PC, decision pc-coverage-dec23): fixed PC seeds "gta 6 pc" / "gta 6 para pc"
 STOP = {"gta", "6", "vi", "the", "a", "in", "to", "is", "of", "for", "and", "on", "how", "what", "when", "where", "does",
         "can", "you", "de", "el", "la", "en", "y", "como", "cuando", "donde", "que", "para", "con", "los", "las", "un",
         "una", "es", "6?", "do", "i", "my", "it", "are", "with", "game"}
@@ -90,7 +91,9 @@ SYNONYMS = {
            "mapa": "map", "ubicacion": "where", "ubicaciones": "where", "encontrar": "where", "conseguir": "get",
            "obtener": "get", "robados": "stolen", "robado": "stolen", "robar": "steal", "vender": "sell",
            "venta": "sell", "tienda": "store", "tiendas": "store", "ropa": "clothes", "zapatos": "shoes",
-           "tenis": "shoes", "tatuaje": "tattoo", "tatuajes": "tattoo", "cajero": "atm", "cajeros": "atm"},
+           "tenis": "shoes", "tatuaje": "tattoo", "tatuajes": "tattoo", "cajero": "atm", "cajeros": "atm",
+           # Dec 23 (pc-coverage-dec23): Mexico searches "gta 6 computadora"; our page says PC (/es/guias/gta-6-pc/)
+           "computadora": "pc"},
     "en": {"cars": "car", "vehicle": "car", "vehicles": "car", "garages": "garage", "cheats": "cheat",
            "codes": "cheat", "code": "cheat", "houses": "house", "property": "house", "properties": "house",
            "find": "where", "location": "where", "locations": "where", "stores": "store", "shop": "store",
@@ -105,10 +108,18 @@ def fold(text):
     return "".join(c for c in t if not unicodedata.combining(c))
 
 
+# Dec 23 (pc-coverage-dec23): a Spanish text that asks for a password ("gta 6 contraseña computadora") means the
+# IN-GAME laptop, never GTA 6 on PC, so its "computadora" is not folded to "pc" (it stays a GAP / map-candidate route)
+PASSWORD_WORDS = {"contrasena", "contrasenas", "clave", "claves", "password", "passwords"}
+
+
 def tokens(text, lang):
     syn = SYNONYMS.get(lang, {})
+    words = re.findall(r"[a-z0-9$]+", fold(text))
+    if lang == "es" and PASSWORD_WORDS & set(words):
+        syn = {k: v for k, v in syn.items() if v != "pc"}
     out = set()
-    for w in re.findall(r"[a-z0-9$]+", fold(text)):
+    for w in words:
         w = syn.get(w, w)
         if lang == "en" and len(w) > 3 and w.endswith("s") and not w.endswith("ss"):
             w = syn.get(w[:-1], w[:-1])

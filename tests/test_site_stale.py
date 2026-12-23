@@ -214,14 +214,17 @@ def test_dated_rules_catch_the_sites_wordings():
     def end(s):
         return next((e for rx, e in DATED if rx.search(s)), None)
     for s in ("Early 2027 Only Reported", "between January and March 2027", "enero-marzo de 2027",
-              "un reporte habla de principios de 2027", "PC reportedly targets Q1 2027"):
+              "un reporte habla de principios de 2027", "PC reportedly targets Q1 2027",
+              # Dec 23 (PC plan wording, tools/site_guides.py): the new FAQ answers must not outlive the window
+              "a PC version before the end of March 2027", "antes de que termine marzo de 2027",
+              "para fin de marzo de 2027", "a finales de marzo de 2027"):
         assert end(s) == "2027-03-31", s
     assert end("doesn't expect the PC version before November 2027") == "2027-11-30"
     assert end("no espera la versión de PC antes de noviembre de 2027") == "2027-11-30"
     for s in ("it's expected sometime in 2027", "GTA Online isn't expected until 2027", "expected in 2027",
               "PC Gamer expects late 2027 or later", "se espera para 2027"):
         assert end(s) == "2027-12-31", s
-    for s in ("en 2027", "the '2027' talk", "Twitch's CEO said 2027"):
+    for s in ("en 2027", "the '2027' talk", "Twitch's CEO said 2027", "marzo de 2027 fue", "the end of 2027"):
         assert end(s) is None, s
 
 
@@ -259,3 +262,109 @@ def test_cli_missing_checkout_says_not_run_and_exits_1(tmp_path, capsys):
     out = capsys.readouterr().out
     assert "0 stale phrase(s), 2 freshness warning(s), 0 due soon" in out  # expired guide + dated claim past its window
     assert "OLD dated claim past its window on guides/pc/: 'early 2027'" in out
+
+
+def test_launches_november_19_without_on_is_stale(tmp_path):
+    """Dec 23 (PC plan): the EN PC guide's FAQ said "GTA 6 launches November 19, 2026" and the regex wanted "on"."""
+    _page(tmp_path, "guides/pc", "<p>Not at launch. GTA 6 launches November 19, 2026 on PS5 and Xbox Series X|S.</p>")
+    _page(tmp_path, "guides/old", "<p>GTA 6 launches on November 19.</p>")
+    _page(tmp_path, "guides/now", "<p>GTA 6 launched November 19, 2026 on PS5 and Xbox Series X|S only.</p>")
+    assert {p for p, _ in scan(tmp_path)} == {"guides/pc/", "guides/old/"}
+
+
+_PC_SRC = '''LIVE_DATE = "2026-12-20"
+guide("gta-6-pc-release-date", "Is GTA 6 on PC?",
+ "No.",
+ "2026-11-17", f"""<h1>GTA 6 on PC</h1>
+<p class="meta">Updated December 2, 2026 · Vice Replay</p>
+<p>Body</p>""", modified="2026-11-26")
+
+guide("gta-6-pc", "GTA 6 en PC",
+ "No.",
+ "2026-11-18", f"""<h1>GTA 6 en PC</h1>
+<p class="meta">Actualizado el 1 de diciembre de 2026 · Vice Replay</p>
+<p>Cuerpo</p>""", lang="es", modified=LIVE_DATE)
+
+guide("gta-6-other", "Other", "x", "2026-12-22", f"""<p>x</p>""", modified="2026-12-22")
+'''
+
+
+def _status_root(tmp_path, where_modified="2026-12-01"):
+    import json
+    (tmp_path / "tools").mkdir(exist_ok=True)
+    (tmp_path / "tools" / "site_guides.py").write_text(_PC_SRC)
+    g = tmp_path / "site" / "guides"
+    g.mkdir(parents=True, exist_ok=True)
+    (g / "donde-se-puede-jugar-gta-6.json").write_text(json.dumps(
+        {"slug": "donde-se-puede-jugar-gta-6", "date": "2026-11-30", "modified": where_modified}))
+    return tmp_path
+
+
+def test_status_pages_read_the_date_guide_shows(tmp_path):
+    """Dec 23 (decision pc-coverage-dec23): the later of modified= (literal or constant) and the visible date line,
+    like guide(); the JSON guide's "modified"; nothing for a page neither source has."""
+    from studio.site_stale import page_modified
+    root = _status_root(tmp_path)
+    assert page_modified(root, "gta-6-pc-release-date") == ("tools/site_guides.py", "2026-12-02")  # visible is newer
+    assert page_modified(root, "gta-6-pc") == ("tools/site_guides.py", "2026-12-20")               # NAME = "date"
+    assert page_modified(root, "donde-se-puede-jugar-gta-6") == ("site/guides/donde-se-puede-jugar-gta-6.json",
+                                                                 "2026-12-01")
+    assert page_modified(root, "gta-6-missing") == (None, None)
+
+
+def test_status_pages_older_than_their_limit_warn(tmp_path):
+    import datetime as dt
+    from studio.site_stale import STATUS_PAGES, freshness
+    assert {k: v[1] for k, v in STATUS_PAGES.items()} == {"gta-6-pc-release-date": 7, "gta-6-pc": 7,
+                                                          "donde-se-puede-jugar-gta-6": 14,
+                                                          "where-can-you-play-gta-6": 14}
+    assert STATUS_PAGES["where-can-you-play-gta-6"][0] == "/guides/where-can-you-play-gta-6/"
+    root = _status_root(tmp_path)
+    assert freshness(root, today=dt.date(2026, 12, 9)) == []  # EN 7 days, ES 0 (Dec 20 is later), where-to-play 8
+    warns = freshness(root, today=dt.date(2026, 12, 10))
+    assert len(warns) == 1 and warns[0].startswith("status page /guides/gta-6-pc-release-date/ last modified "
+                                                   "2026-12-02 (8 days ago; at most 7")
+    assert "re-read Rockstar's GTA VI page, PlayStation, the Xbox Store and Xbox Wire" in warns[0]
+    assert "never a bump without the re-read" in warns[0]
+    warns = freshness(root, today=dt.date(2026, 12, 28))
+    assert [w.split()[2] for w in warns] == ["/guides/gta-6-pc-release-date/", "/es/guias/gta-6-pc/",
+                                             "/es/guias/donde-se-puede-jugar-gta-6/"]
+    assert "(27 days ago; at most 14" in warns[2] and "site/guides/donde-se-puede-jugar-gta-6.json" in warns[2]
+
+
+def test_status_page_without_a_readable_date_warns_never_passes(tmp_path):
+    import datetime as dt
+    from studio.site_stale import freshness
+    root = _status_root(tmp_path, where_modified="2026-13-40")
+    warns = freshness(root, today=dt.date(2026, 12, 3))
+    assert warns == ["status page /es/guias/donde-se-puede-jugar-gta-6/ (site/guides/donde-se-puede-jugar-gta-6.json): "
+                     "no readable modified date ('2026-13-40'); add one after re-reading the official platform pages"]
+
+
+def test_dated_claims_catch_the_new_pc_faq_wording_once_march_ends(tmp_path):
+    """Dec 23 (PC plan): the EN + ES PC FAQ answers now say "before the end of March 2027" / "antes de que termine marzo
+    de 2027"; once those are the only dated phrases left, they must still be flagged after Mar 31, 2027."""
+    import datetime as dt
+    from studio.site_stale import dated_claims
+    _dated_page(tmp_path, "guides/gta-6-pc-release-date", "<p>GamesBeat reported a PC version before the end of "
+                "March 2027 (not confirmed).</p>")
+    _dated_page(tmp_path, "es/guias/gta-6-pc", "<p>GamesBeat habló de una versión de PC antes de que termine marzo de "
+                "2027 (sin confirmar).</p>")
+    assert dated_claims(tmp_path, dt.date(2026, 12, 23)) == []
+    old = dated_claims(tmp_path, dt.date(2027, 4, 1))
+    assert {lvl for lvl, _ in old} == {"OLD"} and len(old) == 2
+    got = " | ".join(w for _, w in old)
+    assert "on guides/gta-6-pc-release-date/: 'end of March 2027' (the window ended 2027-03-31)" in got
+    assert "on es/guias/gta-6-pc/: 'termine marzo de 2027' (the window ended 2027-03-31)" in got
+
+
+def test_the_real_status_pages_are_found_with_a_date():
+    """The parsers must keep finding the status pages in this repo (else the check silently stops)."""
+    import datetime as dt
+    from pathlib import Path
+    from studio.site_stale import STATUS_PAGES, page_modified
+    root = Path(__file__).resolve().parent.parent
+    for slug in STATUS_PAGES:
+        src, day = page_modified(root, slug)
+        assert src, slug
+        assert dt.date.fromisoformat(day), slug

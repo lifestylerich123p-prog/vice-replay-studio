@@ -85,6 +85,10 @@ def lines(root=ROOT, now=None):
             out.append("- " + targets.brief_line())
     except Exception as e:  # the brief never fails
         out.append(f"- weekly targets: unavailable ({type(e).__name__})")
+    try:  # Dec 23 (decision pc-coverage-dec23): GTA 6 on PC, from the nightly patchwatch read
+        out.append("- " + pc_line(root, now))
+    except Exception as e:  # the brief never fails
+        out.append(f"- PC status: unavailable ({type(e).__name__})")
     pend = tasks.pending(path=learn / "task-ledger.json")
     out.append(f"- unfinished tasks: {len(pend)}" + ("".join(f"\n    {t.get('status')}: {k}" for k, t in pend[:6])))
     corr = [json.loads(x) for x in (learn / "corrections-log.jsonl").read_text().splitlines() if x.strip()] \
@@ -116,6 +120,60 @@ def lines(root=ROOT, now=None):
         out.append(f"- safety rails: unchecked ({type(e).__name__})")
     out.append("- rule: don't redo finished work (python -m studio.tasks pending); wake-ups: python -m studio.wakeup")
     return out
+
+
+def pc_line(root=ROOT, now=None):
+    """Dec 23 (decision pc-coverage-dec23): one line from the 2:04 AM read of Rockstar's GTA VI page and the Xbox Store
+    (studio.patchwatch, saved as content/learn/patches.json["pc"]). Only what that read found: no record, an unreadable
+    file, a failed read or an unknown status say "unavailable", never a remembered or typed value. A read older than
+    yesterday is marked with its age; after 3:00 AM ET, a read from before tonight's 2:04 AM run says that run's read
+    is missing (Dec 23 review: a missed night went unflagged until it was 2 days old). Leads from the official pages
+    and tonight's new headline leads are counted (never facts: python -m studio.patchwatch prints them)."""
+    now = now or dt.datetime.now(ET)
+    now = now.replace(tzinfo=ET) if now.tzinfo is None else now.astimezone(ET)
+    store = _load(Path(root) / "content" / "learn" / "patches.json", {})
+    rec = store.get("pc") if isinstance(store, dict) else None
+    if not isinstance(rec, dict) or not rec.get("status"):
+        return "PC status: unavailable (no patchwatch PC read in content/learn/patches.json)"
+    day = str(rec.get("checked") or "")[:10]
+    try:
+        age = (now.date() - dt.date.fromisoformat(day)).days
+    except ValueError:
+        return "PC status: unavailable (the PC read has no valid date)"
+    old = f", {age} d old: python -m studio.patchwatch" if age > 1 else ""
+    if not old and _missed_nightly(rec.get("checked"), age, now):
+        old = ", missed tonight's 2:04 AM read: python -m studio.patchwatch"
+    n_page = len(rec["leads"]) if isinstance(rec.get("leads"), list) else 0
+    n_head = len(rec["headline_leads"]) if isinstance(rec.get("headline_leads"), list) else 0
+    counts = [f"{n_page} official-page"] * bool(n_page) + [f"{n_head} headline (not facts)"] * bool(n_head)
+    leads = f"; leads to verify: {', '.join(counts)}" if counts else ""
+    st = rec["status"]
+    if st == "no change":
+        return f"PC status: no change (read {day}{old}){leads}"
+    if st == "change":
+        what = "; ".join(str(c) for c in rec.get("changes") or [])[:160]
+        return (f"PC status: CHANGE (read {day}{old}): {what} -> re-read the official pages (docs/GTA6-PC-READINESS.md)"
+                + leads)
+    if st == "unavailable":
+        last = rec.get("last_ok") if isinstance(rec.get("last_ok"), dict) else {}
+        return (f"PC status: unavailable (tried {day}{old})"
+                + (f"; last complete read {last['date']}: {last.get('status')}" if last.get("date") else "") + leads)
+    return f"PC status: unavailable (unknown status {str(st)[:30]!r})"
+
+
+def _missed_nightly(checked, age, now):
+    """True after 3:00 AM ET when the newest PC read is older than tonight's 2:04 AM nightly-prep run. A read stamped
+    with a day only counts as missed from the next day (its time is unknown)."""
+    if now < now.replace(hour=3, minute=0, second=0, microsecond=0):
+        return False  # tonight's run may still be going
+    try:
+        when = dt.datetime.fromisoformat(str(checked)) if len(str(checked)) > 10 else None
+    except ValueError:
+        when = None
+    if when is None:
+        return age >= 1
+    when = when.replace(tzinfo=ET) if when.tzinfo is None else when.astimezone(ET)
+    return when < now.replace(hour=2, minute=4, second=0, microsecond=0)
 
 
 def rails(root=ROOT):

@@ -21,8 +21,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
 OUT = LEARN / "topic-backlog.json"
-SEEDS = {"en": ["gta 6 where is", "gta 6 how to", "gta 6 how do you", "gta 6 can you", "gta 6 location"],
-         "es": ["gta 6 donde esta", "gta 6 como", "gta 6 se puede", "gta 6 donde encontrar", "gta 6 ubicacion"]}
+# Dec 23 (owner: track GTA 6 on PC, decision pc-coverage-dec23): the PC how-to questions ("how to play gta 6 on pc",
+# Remote Play from your own console); allowed formats only, so the piracy/port intents are filtered in SKIP below.
+# The Remote Play seeds start with a question word: collect() keeps only QUESTION matches, and completions of a bare
+# "gta 6 remote play" ("... pc", "... lag") almost never contain one
+SEEDS = {"en": ["gta 6 where is", "gta 6 how to", "gta 6 how do you", "gta 6 can you", "gta 6 location",
+                "how to play gta 6 on pc", "how to remote play gta 6", "can you remote play gta 6"],
+         "es": ["gta 6 donde esta", "gta 6 como", "gta 6 se puede", "gta 6 donde encontrar", "gta 6 ubicacion",
+                "como jugar gta 6 en pc"]}
 EXPAND = {"en": ["gta 6 where is", "gta 6 how to"], "es": ["gta 6 donde esta", "gta 6 como"]}
 SKIP = re.compile(r"leak|filtrad|vazam|gta 5|gta v\b|gta online|shark card|money glitch|mod menu|download|descargar|"
                   r"release date|fecha de lanzamiento|price|precio|trailer|pc version|"
@@ -31,11 +37,30 @@ SKIP = re.compile(r"leak|filtrad|vazam|gta 5|gta v\b|gta online|shark card|money
                   # news / pre-launch speculation, not player questions
                   r"delay|retras|pre.?order|preorder|reserv|\bwill\b|\brdr\s?2\b|red dead|announce|"
                   # advertiser-unfriendly or off-limits topics
-                  r"drug|droga|cheat on|porn|nude|desnud|strip", re.I)
+                  r"drug|droga|cheat on|porn|nude|desnud|strip|"
+                  # Dec 23 (pc-coverage-dec23): unofficial PC ports, emulators, piracy, scam launchers and "no console /
+                  # free" intents are never content. Never a bare free/key/download (in-game "free garage", "key
+                  # location"), and narrowed where a plain word is also in-game: Port Gellhorn is a Leonida place,
+                  # "crack the vault/safe" is a heist step, "recompensa" is a reward, "several"/"primavera" hold "vera"
+                  r"\bemula|vodka|\bports?\b(?!\s+gellhorn)|\brecomp(?!ens)|"
+                  r"\bcrack(?:ed|s)?\s+(?:gta|grand theft|pc|version|download|status)\b|"
+                  r"\b(?:pc|gta ?(?:6|vi))\s+crack(?:ed)?\b(?!\s+(?:the|a|an|vault|safe)\b)|\bcracked\b|"
+                  r"torrent|repack|fitgirl|cyber ?leek|pivigames|\bapk\b|without (a )?console|sin consola|"
+                  r"sin (la )?(ps5|xbox)|\bpc\b.*\b(free|gratis)\b|\b(free|gratis)\b.*\bpc\b|requirements? (leak|prediction)|"
+                  r"americas launcher|\bvey?ra\b|\bvieyra\b|mapcity|"
+                  # Dec 23 review: no-console variants (EN like ES), installing on PC, "get/play GTA 6 for free" (never
+                  # "free roam", "free car" or "dinero gratis"), unofficial streaming clients/capture apps, the Spanish
+                  # crack forms. "gta 6 how to install", "ps5 ssd install" and "install mods" stay allowed
+                  r"without (?:a |the |your |an )?(?:console|ps5|xbox|playstation)\b|\binstal(?:l|ar)\w*\b.*\bpc\b|"
+                  r"\bpc\b.*\binstal(?:l|ar)\w*|"
+                  r"\b(?:get|play|download|tener|conseguir|jugar)\s+gta ?(?:6|vi)\s+(?:for free|free(?!\s+roam)|gratis)\b|"
+                  r"\bgta ?(?:6|vi)\s+(?:for free|gratis)\b|chiaki|cyberlink|capturadora|pengvin|\blarp\b|crackea", re.I)
 QUESTION = re.compile(r"\bwhere\b|\bhow (to|do)\b|\bcan you\b|\blocation\b|d[oó]nde|c[oó]mo (se |conseguir|"
-                      r"hacer|ganar|encontrar|comprar|robar|vender|desbloquear|entrar|subir|cambiar|guardar|pasar)|"
+                      r"hacer|ganar|encontrar|comprar|robar|vender|desbloquear|entrar|subir|cambiar|guardar|pasar|jugar)|"
                       r"se puede|ubicaci[oó]n", re.I)
-GENERIC = {"gta", "6", "vi", "where", "is", "how", "to", "do", "you", "can", "the", "a", "in", "de", "en", "el", "la",
+# Dec 23 (pc-coverage-dec23): "gta6" is as generic as "gta 6" ("how to play gta6 on pc" = "play pc"); "pc" is the one
+# short token kept (it used to drop out as a 2-letter word, leaving "play" covered by any Remote Play text)
+GENERIC = {"gta", "gta6", "6", "vi", "where", "is", "how", "to", "do", "you", "can", "the", "a", "in", "de", "en", "el", "la",
            "los", "las", "donde", "dónde", "esta", "está", "como", "cómo", "se", "puede", "encontrar", "ubicacion",
            "ubicación", "location", "find", "get", "un", "una", "y", "and", "of", "on", "for", "con", "para", "i"}
 
@@ -87,16 +112,33 @@ def known_text():
     return texts
 
 
+SHORT = {"pc"}  # Dec 23 (pc-coverage-dec23): short words that are topics; matched as whole words only ("npc" isn't "pc")
+
+
+def _has(w, t):
+    stem = w.rstrip("s")
+    if w in SHORT or stem in SHORT:  # "pc" / "pcs": whole words, never inside "npc"
+        return any(re.search(r"(?<![a-z0-9])" + re.escape(x) + r"(?![a-z0-9])", t) for x in {w, stem})
+    return w in t or stem in t
+
+
 def covered(c, texts, langs=None):
     """Covered when, in every language the question was seen in, one text holds all its words. A bare string in
     `texts` counts for both languages (the pre-Dec 23 shape)."""
-    words = [w for w in c.split() if len(w) > 2]
+    words = [w for w in c.split() if len(w) > 2 or w in SHORT]
     if not words:
         return True  # nothing specific left: not a topic
     pairs = [(t, BOTH) if isinstance(t, str) else (t[0], frozenset(t[1])) for t in texts]
     need = [x for x in (langs or ()) if x in BOTH] or [None]
-    return all(any(all(w in t or w.rstrip("s") in t for w in words) for t, tl in pairs if lang is None or lang in tl)
+    return all(any(all(_has(w, t) for w in words) for t, tl in pairs if lang is None or lang in tl)
                for lang in need)
+
+
+def promotable(t):
+    """Dec 23 (pc-coverage-dec23): a backlog topic marked "never_promote" (a reason string: scam, piracy or no-console
+    intents such as "install vodka" or "free ps5") stays in the file as a record but is never listed as an open
+    question, so it never moves to map-candidates.json, however often it recurs."""
+    return not t.get("never_promote")
 
 
 def collect(fetch=suggest, pause=0.15):
@@ -183,11 +225,13 @@ def update(found, today=None, texts=None):
 
 def main(argv=None):
     data = update(collect())
-    open_ = {c: t for c, t in data["topics"].items() if not t.get("covered")}
+    open_ = {c: t for c, t in data["topics"].items() if not t.get("covered") and promotable(t)}
     today = data["updated"]
     rec = sorted(open_.items(), key=lambda kv: (-int(kv[1].get("recurring", False)), -kv[1].get("hits", {}).get(today, 0),
                                                 -len(kv[1]["days"]), -len(kv[1]["sources"])))
-    print(f"Backlog: {len(open_)} uncovered topics ({sum(1 for t in open_.values() if t.get('recurring'))} recurring)")
+    never = sum(1 for t in data["topics"].values() if not promotable(t))
+    print(f"Backlog: {len(open_)} uncovered topics ({sum(1 for t in open_.values() if t.get('recurring'))} recurring)"
+          + (f"; {never} marked never_promote (not listed)" if never else ""))
     for c, t in rec[:25]:
         print(f"{'RECURRING ' if t.get('recurring') else ''}{c} [{'/'.join(t['langs'])}; seen {t.get('hits', {}).get(today, 0)}x today; "
               f"{', '.join(t['sources'])}; "

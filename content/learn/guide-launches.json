@@ -1900,6 +1900,45 @@
     "72 h",
     "7 d"
    ]
+  },
+  {
+   "id": "pc-guides-2026-12",
+   "published_at": null,
+   "why": "Dec 23 PC coverage (owner decision pc-coverage-dec23): new EN platform guide (the English pair of /es/guias/donde-se-puede-jugar-gta-6/) and the corrected EN/ES PC guides and ES platform guide. Search demand ranks only (autocomplete), no volumes.",
+   "release": {
+    "what": "studio.release site with the Dec 23 PC guide changes (not released yet)",
+    "on_done": "published_at = the site release time (ET); store the baseline first (--baseline pc-guides-2026-12 --end <day before>); 24 h / 72 h / 7 d / 28 d read out by the 1:05 PM report (--due --save); new pages are never judged before 28 d; nothing unavailable shown as 0; no affiliate links on these pages"
+   },
+   "pages": [
+    {
+     "path": "/guides/where-can-you-play-gta-6/",
+     "lang": "en",
+     "kind": "new",
+     "baseline": {
+      "page_views_7d_before": "page did not exist",
+      "search_28d_before": "page did not exist",
+      "window": "the 7 complete ET days before the release (store with --baseline pc-guides-2026-12 --end <day before>)"
+     }
+    },
+    {
+     "path": "/guides/gta-6-pc-release-date/",
+     "lang": "en",
+     "kind": "improved",
+     "baseline": "see baseline_windows (store with --baseline pc-guides-2026-12 --end <day before the release> before it goes live)"
+    },
+    {
+     "path": "/es/guias/gta-6-pc/",
+     "lang": "es",
+     "kind": "improved",
+     "baseline": "see baseline_windows (store with --baseline pc-guides-2026-12 --end <day before the release> before it goes live)"
+    },
+    {
+     "path": "/es/guias/donde-se-puede-jugar-gta-6/",
+     "lang": "es",
+     "kind": "improved",
+     "baseline": "see baseline_windows (store with --baseline pc-guides-2026-12 --end <day before the release> before it goes live)"
+    }
+   ]
   }
  ]
 }

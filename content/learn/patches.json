@@ -19,6 +19,9 @@
   "title update 930"
  ],
  "headlines": [
+  "GTA 6 Update 1.003.001 Patch Notes and All Fixes Explanation",
+  "GTA 6 Update Pace Slows After Initial Patch Surge",
+  "GTA 6 Updates Slow Down After Just Three Post-Launch Patches",
   "GTA 6 update fixes broken autosaves and story calls, while tackling crashes on PS5 and Xbox",
   "GTA 6 update fixes broken story missions, autosave problems and character model glitches",
   "GTA 6 update fixes crashes, Xbox frame-rate issue and major bugs",
@@ -131,7 +134,6 @@
   "GTA VI Wall Clip Glitch Patched: Update 1.003.001 Fixes Phone Clipping, Free Thrax and Mandy's House Routes",
   "GTA VI gets first post-launch patch, fixing weather and autosave issues",
   "GTA VI just got a gigantic update with all kinds of fixes",
-  "GTA VI on PC has received the VODKA v0.7.7 patch with video memory optimization for 8 GB. GPU",
   "GTA VI online mode reportedly won't launch until summer 2027",
   "GTA VI patch notes: All the key fixes in update 1.003.001",
   "GTA VI received a new patch. Rockstar fixed major bugs",
@@ -161,7 +163,6 @@
   "Grand Theft Auto VI Update 1.0.3.0 Rolling Out in Stages on PS5",
   "Grand Theft Auto VI Update 1.003.001 Brings Fixes For Mission Progression Blockers - Full Patch Notes Listed",
   "Grand Theft Auto VI Update 930.087.001 Patch Notes Revealed",
-  "Grand Theft Auto VI on PC has received a patch from MackarelGhost for the CNF build.",
   "Grand Theft Auto VI: New Update Fixes Visual Bugs, Framerate Issues, Dynamic Weather Problems, And More",
   "Here are the patch notes for GTA 6 Update 01.002.002",
   "How To Fix The GTA VI Weather Bug And Make It Rain",
@@ -218,7 +219,6 @@
   "Players Report GTA 6 Graphics Drop After Patch",
   "Players found GTA 6's 1.003.000 update removed the robbery Threaten cooldown and let Photo Studio zoom closer, neither in the patch notes",
   "Players have found a simple way to fix a weather bug in GTA 6 on the PlayStation 5 console.",
-  "Players return to GTA 5, with GTA 6 Online and PC port release date uncertain",
   "Players suspect Rockstar Games of secretly downgrading GTA 6 graphics after the release of the first patch.",
   "Possible GTA 6 Online Feature Surfaces in Single-Player Police Dispatch Audio",
   "RUMOR: When can we expect GTA 6 Online to launch in 2027?",
@@ -279,6 +279,7 @@
   "Rockstar's new GTA VI patch fixes more than 100 bugs on PS5 and Xbox",
   "Rockstar’s Major GTA VI Update Fixes Xbox Framerate Glitch and Game-Breaking Bugs",
   "Rumor: GTA VI Online Won’t Launch Until Summer 2027",
+  "Sideways Expansion, Story DLC, PC Release, and Online — What to Expect from GTA 6 in 2027?",
   "Some PS5 players are noticing worse visuals in GTA 6 after the latest patch",
   "Someone Claims to Have Another Fix for GTA VI’s Broken Weather System",
   "Sony Releases PS5 Update 26.08-14.40.00 Amid GTA 6 Security Concerns",
@@ -296,13 +297,12 @@
   "Today’s GTA 6 Title Update—Full Patch Notes, Fixes, and File Size, Explained",
   "Topless Lucia Is Back: New GTA 6 Glitches Beat Rockstar’s Patches",
   "UFC 6 Update 1.007.002 Strikes Out on November 23",
-  "Unofficial GTA VI PC layer Vodka 0.8 adds PS5 Pro profile and fixes",
-  "VODKA 0.7.1 for GTA 6 on PC received a Linux launcher and graphics fixes.",
   "Valor Mortis Update 1.007 Released on November 23 Adjusts Item Prices",
   "What does the new GTA 6 update fix? Crashes, autosaves and stuck story calls in patch 01.002.002",
   "What's in GTA VI update version 1.0.3.1? GTA 6 December 8 patch notes (1.003.001 on PS5)",
   "What's new in GTA 6 update? December 8th patch notes & more details",
   "When Does GTA 6 Online Launch? Everything We Know So Far",
+  "When Is GTA 6 Coming Out on PC? Everything We Know So Far",
   "When Will GTA 6 Online Come Out? GTA 6 Online Release Date Polymarket & Kalshi Odds",
   "When Will GTA 6 Online Come Out? GTA 6 Online Release Date Polymarket Odds Update",
   "When Will GTA 6 Online Come Out? Polymarket Odds for the GTA 6 Online Release Date",
@@ -318,8 +318,79 @@
   "gta 6 online Leak Reveals Crossplay and New Co-Op Missions",
   "‘GTA 6 Online’ unlikely to launch before next summer, says new report",
   "‘Grand Theft Auto VI’ Gets a Big Update to Fix Bugs, Graphics Issues, and… Uncontrollable Sweating",
-  "“I’m Definitely Going to Be Playing GTA 6 Online”: Nick Eh 30 Confirms He Will Return for the Online Mode"
+  "“I’m Definitely Going to Be Playing GTA 6 Online”: Nick Eh 30 Confirms He Will Return for the Online Mode",
+  "GTA 6 New Update 930.087.001 Patch Notes",
+  "GTA 6 Falling Through the Map When Using the Phone? Update Fix",
+  "GTA 6 The Cartel Heist Explosive Bags Missing After Dying? Fix and Checks",
+  "GTA 6 Online Release Date: 6+ Months Away?",
+  "GTA 6 Online release window reportedly revealed, and fans could be waiting months",
+  "GTA 6 Online Summer 2027: 4 Claims, 0 Confirmed by Rockstar",
+  "GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscription on release date",
+  "GTA 6 Online Leak Reveals PS5 and Xbox Crossplay, Gambling, and Subscription Plans",
+  "GTA 6 Online release date: summer 2027 or later?",
+  "GTA 6 Online Leaks Point to Major Multiplayer Overhaul and 2027 Launch",
+  "GTA 6 Online Release Date: The Wait May Run to Summer 2027",
+  "GTA 6 Online Xbox Build Datamine Leaks Reveal New Premium Currency, Cross Play and More",
+  "GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” everything",
+  "Dataminer Reveals Possible GTA VI Online Details: Crossplay, Premium Currency, and Co-op Missions",
+  "GTA 6 Online New Possible Details Revealed by the Xbox Series Game Files",
+  "GTA 6 Online Leak Reveals New Details About Online Vice City!",
+  "GTA 6 Online leak reveals possible new multiplayer features",
+  "GTA 6 Online Leak Reveals Cross-Play and Co-Op Missions Details",
+  "GTA 6 Release Date: Platforms, Price and PC Status",
+  "GTA 6 PC Release Date May Be Sooner Than Any Of Us Expected",
+  "How to fix GTA 6’s annoying input delay on Xbox and PlayStation",
+  "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027."
  ],
- "checked": "2026-12-23T07:04",
- "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged."
+ "checked": "2026-12-23T16:04",
+ "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
+ "pc": {
+  "checked": "2026-12-23T11:04-05:00",
+  "rockstar_platforms": [
+   "PlayStation 5",
+   "Xbox Series X|S"
+  ],
+  "xbox_cloud_flags": [
+   "CloudStreamableOnSamsungTV",
+   "CloudStreamableOnConsole",
+   "XboxSeriesX"
+  ],
+  "xbox_play_with": "Cloud Gaming on Supported Smart TV Cloud Gaming on XBOX Consoles XBOX Series X|S",
+  "status": "no change",
+  "changes": [],
+  "leads": [],
+  "problems": [],
+  "rockstar_read": "2026-12-23",
+  "xbox_read": "2026-12-23",
+  "last_ok": {
+   "date": "2026-12-23",
+   "status": "no change",
+   "rockstar_platforms": [
+    "PlayStation 5",
+    "Xbox Series X|S"
+   ],
+   "xbox_cloud_flags": [
+    "CloudStreamableOnSamsungTV",
+    "CloudStreamableOnConsole",
+    "XboxSeriesX"
+   ]
+  },
+  "headline_leads": [
+   {
+    "title": "GTA 6 Release Date: Platforms, Price and PC Status",
+    "source": "Digital Boom",
+    "date": "2026-12-16"
+   },
+   {
+    "title": "GTA 6 PC Release Date May Be Sooner Than Any Of Us Expected",
+    "source": "ScreenRant",
+    "date": "2026-12-17"
+   },
+   {
+    "title": "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
+    "source": "GameGPU",
+    "date": "2026-12-23"
+   }
+  ]
+ }
 }

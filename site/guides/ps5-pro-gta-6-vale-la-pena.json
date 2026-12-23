@@ -11,7 +11,7 @@
   "¿VALE LA PENA?",
   "vice-city-21.jpg"
  ],
- "lede": "Respuesta corta: <b>la PS5 Pro es el mejor lugar para jugar GTA 6, pero no da 60 FPS.</b> Todas las consolas lo corren a 30 FPS. Aquí está lo que cambia la Pro según las pruebas de Digital Foundry, y una comparación con la PS5 normal con datos de las páginas oficiales de Sony. <i>Actualizado el 30 de nov.: tabla PS5 vs PS5 Pro y qué vale la pena comprar si te quedas con tu PS5. La página oficial de Sony marca GTA VI como PS5 Pro Enhanced (PSSR y sombras con trazado de rayos); Rockstar sigue en 30 FPS, sin modo rendimiento antes de la versión de PC.</i>",
+ "lede": "Respuesta corta: <b>la PS5 Pro es el mejor lugar para jugar GTA 6, pero no da 60 FPS.</b> Todas las consolas lo corren a 30 FPS. Aquí está lo que cambia la Pro según las pruebas de Digital Foundry, y una comparación con la PS5 normal con datos de las páginas oficiales de Sony. <i>Actualizado el 23 de dic.: la cita de Rockstar sobre los 30 FPS ahora viene de PC Gamer. Actualizado el 30 de nov.: tabla PS5 vs PS5 Pro y qué vale la pena comprar si te quedas con tu PS5. La página oficial de Sony marca GTA VI como PS5 Pro Enhanced (PSSR y sombras con trazado de rayos); Rockstar sigue en 30 FPS: su director de producción técnica dijo que la CPU de la PS5 Pro \"no es lo bastante potente para mover la compleja simulación del juego a más cuadros por segundo\" (traducido; Kotaku, citado por PC Gamer).</i>",
  "verdict": {
   "title": "Veredicto rápido",
   "items": [
@@ -97,7 +97,7 @@
   ],
   [
    "¿Habrá un parche de 60 FPS para GTA 6 en PS5 Pro?",
-   "No está previsto. El 18 de noviembre, el director de producción técnica de Rockstar le dijo a Kotaku que la CPU de la PS5 Pro no puede mover la simulación de GTA 6 a 60 FPS y que un modo de rendimiento no llegará antes de una versión de PC (según HotHardware y Notebookcheck). Los rumores de una actualización a 60 FPS no se cumplieron."
+   "Rockstar no lo ha anunciado. El 18 de noviembre, el director de producción técnica de Rockstar, Marc Chambers, le dijo a Kotaku que la CPU de la PS5 Pro no es lo bastante potente para mover la compleja simulación del juego a más cuadros por segundo (según PC Gamer). Los rumores de una actualización a 60 FPS no se cumplieron."
   ],
   [
    "¿En qué consola corre peor GTA 6?",
@@ -115,6 +115,10 @@
   [
    "TechRadar: Rockstar confirms 30fps limit",
    "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit"
+  ],
+  [
+   "PC Gamer (18 nov.): el director de producción técnica de Rockstar a Kotaku sobre la CPU de la PS5 Pro",
+   "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/"
   ],
   [
    "GTABoom: Digital Foundry on PS5 Pro",
@@ -189,5 +193,5 @@
    "https://www.samsung.com/us/memory-storage/nvme-ssd/990-pro-w-heatsink-pcie-4-0-nvme-ssd-1tb-sku-mz-v9p1t0cw/"
   ]
  ],
- "modified": "2026-12-01"
+ "modified": "2026-12-23"
 }

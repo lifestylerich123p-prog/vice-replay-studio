@@ -35,12 +35,20 @@
     "checked": "2026-11-28"
    },
    {
-    "tier": "official",
+    "tier": "secondary",
     "source": "Rockstar via Kotaku (Marc Chambers, technology production director), as reported by TechRadar / PC Gamer",
     "url": "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit",
-    "supports": "30 FPS target on all consoles; CPU limit; no performance mode before PC",
-    "access": "secondary report of an official statement",
-    "checked": "2026-11-28"
+    "supports": "30 FPS target on all consoles; PS5 Pro CPU limit (Marc Chambers to Kotaku, as reported)",
+    "access": "secondary report of an official statement; Dec 23: re-tiered from official (we read the press reports, not Rockstar's own words) and the 'no performance mode before PC' support removed (HotHardware/Notebookcheck unreadable from our environment; PC Gamer's report doesn't say it)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "PC Gamer (Morgan Park, Nov 18, 2026) quoting Kotaku: Rockstar's technology production director on the PS5 Pro",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/",
+    "supports": "the PS5 Pro's CPU \"is not powerful enough to run the game’s complex simulation at higher frame rates\" (quote read directly)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
    },
    {
     "tier": "testing",
@@ -325,6 +333,167 @@
     "supports": "NOT USED: retrieval fees reported from $100 to $900 and Premium $12,000 vs $12,500; no number printed until the owner's capture (G5/G8)",
     "access": "search summary only (page reads blocked from our environment, Nov 29); not first-hand testing",
     "checked": "2026-11-29"
+   }
+  ],
+  "pc-status": [
+   {
+    "tier": "official",
+    "source": "Rockstar Games: Grand Theft Auto VI",
+    "url": "https://www.rockstargames.com/VI",
+    "supports": "buy block lists PlayStation 5 and Xbox Series X|S only; newest featured GTA VI Newswire post Dec 11 (no PC post)",
+    "access": "read directly Dec 23 (JavaScript page: only ~2.6 KB of text comes through)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "Rockstar Games: GTA VI Out Now (Nov 19)",
+    "url": "https://www.rockstargames.com/VI/out-now",
+    "supports": "\"now available worldwide for PlayStation 5 and XBOX Series X|S\"",
+    "access": "read directly Dec 23 (planning workflow)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "PlayStation: Grand Theft Auto VI",
+    "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+    "supports": "\"only playable on PlayStation 5 consoles\"; \"Remote Play supported\"; cloud streaming on PS5 and PS Portal only with Premium",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "PlayStation México: Grand Theft Auto VI",
+    "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+    "supports": "\"solo se puede jugar en consolas PlayStation 5\"; \"Compatible con el Uso a distancia\" (no cloud line on this page)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "Xbox: Grand Theft Auto VI",
+    "url": "https://www.xbox.com/en-US/games/grand-theft-auto-vi",
+    "supports": "available on Xbox Series X and Xbox Series S; not in Game Pass; \"a single-player experience\" (the page's 'Windows 10/11' text is template filler: never cite it)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "Xbox Store (US and Mexico): Grand Theft Auto VI",
+    "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+    "supports": "cloud listed only on supported smart TVs and Xbox consoles (an absence for PC, not a 'no PC' statement: re-check before each use); es-MX store says the same",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "Xbox Wire, Nov 23, 2026: GTA VI on Xbox Cloud Gaming and Remote Play",
+    "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+    "supports": "console path Settings -> Devices & connections -> Remote features; Xbox app on PC: profile > Accessories & remote play > Remote play; a copy from the Xbox Store is required",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "Xbox Wire, Dec 8, 2026: GTA VI on Samsung Smart TVs",
+    "url": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+    "supports": "play without a console on select Samsung Smart TVs from 2021 onward; owners don't buy it again; may vary by market and device",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "PlayStation Support: PS Remote Play on Windows PC and Mac (en-US, es-MX)",
+    "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+    "supports": "Windows 10 (64 bit) or Windows 11; Settings > System > Remote Play > Enable Remote Play; USB cable for the controller; 5 Mbps (15 Mbps best)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "official",
+    "source": "Take-Two DMCA notices (Nov 24; Dec 1, 3, 15 and 22, 2026)",
+    "supports": "legal wording only, NOT an announcement: an unauthorized PC build 'prior to Take-Two's commercial release' (Dec 1-15); Dec 22: 'prior to any official, authorized commercial release for the platform'; ports allegedly built from leaked Xbox / PS5 builds (Take-Two allegation)",
+    "access": "read directly Dec 23. NEVER link them or name what they list (third-party projects and usernames); cite GamesRadar / PC Gamer for the wording",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "GamesRadar+, Dec 2, 2026: takedown notices mention a PC commercial release",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+    "supports": "quotes the notice wording (the citable link for it)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "PC Gamer (Jody Macgregor), Dec 3, 2026",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+    "supports": "quotes the notice wording; its 'undeniable statement' reading is the outlet's interpretation",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "VICE (Brent Koepp), Dec 20, 2026",
+    "url": "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
+    "supports": "GamesBeat (Oct 2026, four anonymous sources): PC before the end of March 2027, never committed to by Rockstar; the DualSense podcast rumor didn't mention GTA 6; GTA V 19 months / RDR2 12 months to PC",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "VICE (Brent Koepp), Dec 10, 2026",
+    "url": "https://www.vice.com/en/article/gta-6-online-release-date-rumors/",
+    "supports": "no Steam listing or system requirements shared; no multiplayer mode announced",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "PC Gamer (Andy Chalk) quoting Bloomberg, May 4, 2026",
+    "url": "https://www.pcgamer.com/gaming-industry/pc-players-arent-grand-theft-auto-6s-core-audience-take-two-ceo-says-and-thats-why-we-have-to-wait-for-it/",
+    "supports": "Zelnick: Rockstar \"always starts on console\"",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "PC Gamer (Andy Chalk), Sep 18, 2026",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/the-pc-platform-is-becoming-more-and-more-important-take-two-chief-says-as-we-continue-to-wonder-when-were-going-to-get-gta-6/",
+    "supports": "Zelnick: \"the PC platform is becoming more and more important to our company over time\"",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "Dexerto (James Busby), Dec 9, 2026",
+    "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
+    "supports": "the SteamDB 'test app' listings link back to GTA 5 (a rumor that isn't evidence)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "secondary",
+    "source": "Dexerto quoting Matthew Ball's X post, Oct 7, 2026",
+    "url": "https://www.dexerto.com/gta/xbox-confirms-gta-6-wont-stream-on-pc-3416221/",
+    "supports": "pre-launch: the game 'will not be streaming exclusively or to PC' (background only, never a current official statement)",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "speculation",
+    "source": "PC Gamer (Lauren Morton), updated Nov 20, 2026: GTA 6 PC release date",
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/",
+    "supports": "ESTIMATE: likely not before November 2027; history: RDR2's PC version came with about a month's notice",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
+   },
+   {
+    "tier": "speculation",
+    "source": "GamesRadar+ (Iain Wilson), updated Nov 25, 2026: GTA 6 PC release date",
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-release-date/",
+    "supports": "ESTIMATE: not before November 2027, could slip into 2028",
+    "access": "read directly Dec 23 (studio.sourcecheck, quote found)",
+    "checked": "2026-12-23"
    }
   ]
  },

@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 63,
+ "version": 64,
  "updated": "2026-12-23",
- "sha": "1cccb2aaca17",
+ "sha": "45788faf9ce0",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1099,7 +1099,13 @@
    "enforced_by": [
     "CLAUDE.md",
     "studio/sources.py",
-    "content/learn/source-policy.json"
+    "content/learn/source-policy.json",
+    "studio/patchwatch.py",
+    "studio/topicscan.py",
+    "studio/site_stale.py",
+    "studio/brief.py",
+    "content/learn/gta6-pc-readiness.json",
+    "tests/test_pc_readiness.py"
    ]
   }
  ],
@@ -1418,6 +1424,11 @@
    "version": 63,
    "date": "2026-12-23",
    "why": "pc-coverage-dec23: owner Dec 23 asked to start tracking GTA 6 PC and make PC content too"
+  },
+  {
+   "version": 64,
+   "date": "2026-12-23",
+   "why": "pc-coverage-dec23 enforced_by: patchwatch PC watch, topicscan filters, site_stale status pages, brief PC line, PC readiness record + test"
   }
  ],
  "events": []

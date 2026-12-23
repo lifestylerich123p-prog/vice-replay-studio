@@ -540,6 +540,22 @@
      "heard_right": 1,
      "heard_as": "GTA 6",
      "how": "pronounce_check --whisper gta6-con-amigos-es"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "GTA 6 (first words of a line)",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "que te haces / Oigete A6 (with 'Hoy' before it)",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "No hay versión de GTA seis para PC. (mid-sentence, number as a word)",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "GTA VI",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
     }
    ],
    "note": "write 'GTA seis' (number as a word) in Spanish narration; Dec 1: avoid starting a line with it (Whisper heard 'que te hacéis' twice); put a word before it ('En GTA seis…')"
@@ -738,6 +754,98 @@
    ],
    "note": "Dec 1: Piper reads it as a word; say 'descarga para celular' in narration, keep APK on the card",
    "use_instead": "descarga para celular"
+  },
+  {
+   "word": "Remote Play",
+   "kind": "proper name",
+   "status": "as written",
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "variant": "activa Remote Play (mid-sentence)",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "Remote Play",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "abre PS Remote Play (mid-sentence)",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "PS Remote Play",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    }
+   ],
+   "note": "heard right as written in 2 lines; Sony's Spanish name is 'Uso a distancia' (say both when it helps search)"
+  },
+  {
+   "word": "PS Remote Play",
+   "kind": "proper name",
+   "status": "as written",
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "variant": "En la PC, abre PS Remote Play y conecta tu control por USB.",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "PS Remote Play",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "En la PC, abre PS Remote Play y conecta tu control.",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "PS Remote Play",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    }
+   ],
+   "note": "the app's name; heard right as written (2 lines, match 1.0)"
+  },
+  {
+   "word": "en PC",
+   "kind": "problem phrase (runs together as 'empecé', 'I started')",
+   "status": "safe wording",
+   "use_instead": [
+    "en la PC"
+   ],
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "variant": "En PC, abre PS Remote Play y conecta tu control por USB. (start of a line)",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "Empecé, abre PS Remote Play...",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "..., no en PC. (end of a line, 2 different lines)",
+     "takes": 2,
+     "heard_right": 0,
+     "heard_as": "no empecé (both lines)",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "En PC necesitas tu propia consola y el juego.",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "Empecé, necesitas tu propia consola y el juego.",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "en la PC (safe wording, 4 lines: start, middle and end of a line)",
+     "takes": 4,
+     "heard_right": 4,
+     "heard_as": "en la PC (match 1.0 in all 4)",
+     "how": "Piper es_MX-claude-high, studio.pronounce_check --whisper on gta6-pc-remote-play (Whisper small)"
+    }
+   ],
+   "round_closed": true,
+   "note": "Dec 23: say 'en la PC' in Piper narration (also the usual Latin American form); 'para PC' and 'tu PC' were heard right. Cards, headlines ('EN PC') and descriptions may keep 'en PC'."
   }
  ]
 }

@@ -1,0 +1,218 @@
+{
+ "_about": "Owner Dec 23 (decision pc-coverage-dec23): GTA 6 on PC readiness. INTERNAL record of what is official, what is only reported or estimated, which of our pages and published videos state PC facts, and what the nightly monitor reads. The repo is public, so this file holds only public facts, our own page paths and episode slugs. Nothing here is a PC announcement. A statement moves to status 'official' only after Rockstar, Take-Two, PlayStation or Xbox is read directly (source-policy class 'official'); tests/test_pc_readiness.py enforces it. Procedure: docs/GTA6-PC-READINESS.md.",
+ "checked": "2026-12-23",
+ "pc_version": "not announced",
+ "monitor": {
+  "tool": "python -m studio.patchwatch (2:04 AM nightly prep, step 0)",
+  "saved_as": "content/learn/patches.json \"pc\" (studio.brief prints one line from it: a missed 2:04 AM read is flagged, leads are counted)",
+  "reads": [
+   "https://www.rockstargames.com/VI",
+   "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017"
+  ],
+  "rule": "Rockstar: platform names (whole words) inside the buy block only. Xbox: GTA VI's own availableOn flags from the store's embedded product data, never the page text (the store menus and the Xbox FAQ page show 'Windows' / 'XBOX on PC' on every game). A failed read is 'unavailable', never 'no change'."
+ },
+ "statements": [
+  {
+   "key": "platforms-rockstar",
+   "claim": "Rockstar's GTA VI page lists only PlayStation 5 and Xbox Series X|S in its buy section.",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.rockstargames.com/VI",
+   "quote": "Buy Now PlayStation 5 Xbox Series X|S",
+   "monitored": true,
+   "wording": "Say 'Rockstar lists only PS5 and Xbox Series X|S'. We could not read the Steam, Epic or Rockstar Store pages, so never say 'there is no Steam page'."
+  },
+  {
+   "key": "platforms-out-now",
+   "claim": "Rockstar's Nov 19 post says GTA VI is available worldwide for PlayStation 5 and Xbox Series X|S.",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.rockstargames.com/VI/out-now",
+   "quote": "Grand Theft Auto VI is now available worldwide for PlayStation 5 and XBOX Series X|S."
+  },
+  {
+   "key": "playstation-ps5-only",
+   "claim": "PlayStation says GTA VI is only playable on PS5 consoles and supports Remote Play (Spanish page: 'solo se puede jugar en consolas PlayStation 5', 'Compatible con el Uso a distancia').",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+   "quote": "Grand Theft Auto VI is only playable on PlayStation 5 consoles.",
+   "also": ["https://www.playstation.com/es-mx/games/grand-theft-auto-vi/"],
+   "wording": "Store footnote-free sub-quotes: footnote markers break exact matches on PlayStation pages."
+  },
+  {
+   "key": "playstation-cloud",
+   "claim": "PlayStation lists GTA VI cloud streaming only on PS5 and PS Portal, with PS Plus Premium. The PlayStation Mexico page shows no cloud line.",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+   "quote": "PS5 and PS Portal cloud streaming supported only with Premium subscription",
+   "wording": "'Not on PC' is an absence from the list, not a sentence that says so. Never promise cloud play to the Spanish audience."
+  },
+  {
+   "key": "xbox-series-only",
+   "claim": "Xbox's GTA VI page names Xbox Series X and Xbox Series S, says GTA VI is not in Game Pass and calls it a single-player experience.",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.xbox.com/en-US/games/grand-theft-auto-vi",
+   "quote": "Grand Theft Auto VI is available on XBOX Series X and XBOX Series S.",
+   "wording": "That page also shows 'Windows 10/11' text: template filler, never cite it and never read it as a platform signal."
+  },
+  {
+   "key": "xbox-cloud-devices",
+   "claim": "The Xbox Store lists GTA VI cloud play only on supported smart TVs and Xbox consoles (store data: availableOn CloudStreamableOnSamsungTV, CloudStreamableOnConsole, XboxSeriesX; no XCloud, PC or Handheld flag).",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+   "quote": "Play with Cloud Gaming on Supported Smart TV Cloud Gaming on XBOX Consoles XBOX Series X|S",
+   "also": ["https://www.xbox.com/es-MX/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017",
+            "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/"],
+   "monitored": true,
+   "wording": "An absence that can change overnight (Samsung TVs were added Dec 8): re-read on the day of any upload."
+  },
+  {
+   "key": "remote-play-playstation",
+   "claim": "From your own PS5, the PS Remote Play app plays on a Windows 10/11 PC or a Mac (Settings > System > Remote Play > Enable Remote Play; controller by USB cable).",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+   "quote": "Windows OS: Windows 10 (64 bit) or Windows 11",
+   "also": ["https://www.playstation.com/en-us/remote-play/",
+            "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/"],
+   "wording": "Say 'plug in your controller', never 'USB only'."
+  },
+  {
+   "key": "remote-play-xbox",
+   "claim": "From your own Xbox Series X|S, Remote Play works through the Xbox app on PC; a copy of GTA VI from the Xbox Store is required.",
+   "status": "official",
+   "read_directly": true,
+   "read_on": "2026-12-23",
+   "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+   "quote": "a copy of Grand Theft Auto VI from the XBOX Store is required",
+   "wording": "Xbox Wire is English only: the Spanish Xbox menu names are unverified, so show the English path."
+  },
+  {
+   "key": "no-steam-listing-or-specs",
+   "claim": "Rockstar has not shared a Steam listing or PC system requirements.",
+   "status": "reported",
+   "url": "https://www.vice.com/en/article/gta-6-online-release-date-rumors/",
+   "wording": "Attribute it (VICE, Dec 10). Any 'GTA 6 PC requirements' table is a guess: never publish one."
+  },
+  {
+   "key": "takedown-notice-wording",
+   "claim": "Take-Two's December takedown notices against unofficial PC projects say those projects aim for a PC build 'prior to Take-Two's commercial release'; the Dec 22 notice says 'prior to any official, authorized commercial release for the platform' instead.",
+   "status": "official-legal-wording",
+   "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+   "wording": "Legal wording, not an announcement: no date, store or price. Cite GamesRadar or PC Gamer for the wording; never link the notices themselves (they list project repositories and usernames) and never name a project or person."
+  },
+  {
+   "key": "built-from-leaked-builds",
+   "claim": "Take-Two alleges the unofficial PC projects are built from leaked console builds (an Xbox Series build in its Nov 24 notice; Xbox and PS5 builds in December).",
+   "status": "allegation",
+   "wording": "Say 'Take-Two says'. Any GTA 6 PC download, key or 'port' is unofficial. No link, no names."
+  },
+  {
+   "key": "gamesbeat-march-2027",
+   "claim": "GamesBeat reported in October 2026, citing four anonymous industry sources, that Rockstar aimed to bring GTA 6 to PC by the end of March 2027; Rockstar has never publicly committed to that window.",
+   "status": "reported",
+   "url": "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
+   "wording": "One anonymous-source report: always 'reported', with 'Rockstar hasn't confirmed it'. studio.site_stale flags 'early 2027', 'end of March 2027' and 'termine / fin de marzo de 2027' wording near and after Mar 31, 2027."
+  },
+  {
+   "key": "estimates-late-2027",
+   "claim": "PC Gamer and GamesRadar estimate no PC version before November 2027, possibly 2028 or later.",
+   "status": "estimate",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/",
+   "also": ["https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-release-date/"],
+   "wording": "The outlets' own estimates, written before December: 'PC Gamer expects', never a date."
+  },
+  {
+   "key": "history",
+   "claim": "GTA V reached PC 19 months after its console launch and Red Dead Redemption 2 12 months after; RDR2's PC version was confirmed about a month ahead.",
+   "status": "reported",
+   "url": "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
+   "also": ["https://www.pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/"],
+   "wording": "History, not a prediction for GTA 6."
+  },
+  {
+   "key": "take-two-ceo",
+   "claim": "Take-Two's CEO said in May 2026 that Rockstar 'always starts on console' and in September that 'the PC platform is becoming more and more important'.",
+   "status": "reported",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/the-pc-platform-is-becoming-more-and-more-important-take-two-chief-says-as-we-continue-to-wonder-when-were-going-to-get-gta-6/",
+   "also": ["https://www.pcgamer.com/gaming-industry/pc-players-arent-grand-theft-auto-6s-core-audience-take-two-ceo-says-and-thats-why-we-have-to-wait-for-it/"],
+   "wording": "Quotes via PC Gamer (and Bloomberg): attribute them; neither is a PC announcement."
+  },
+  {
+   "key": "steamdb-test-apps",
+   "claim": "Rockstar 'test apps' on SteamDB were read as a GTA 6 PC sign; the listings link back to GTA 5.",
+   "status": "rumor",
+   "url": "https://www.dexerto.com/gta/gta-6-pc-speculation-picks-up-after-rockstar-test-apps-appear-on-steam-3435338/",
+   "wording": "Not evidence of anything: never content."
+  },
+  {
+   "key": "dualsense-podcast",
+   "claim": "A podcast tip about DualSense marketing on PC was read as a GTA 6 PC date; its sources did not mention GTA 6.",
+   "status": "rumor",
+   "url": "https://www.vice.com/en/article/gta-6-pc-release-date-ps5-controller-rumor/",
+   "wording": "Not evidence of anything: never content."
+  }
+ ],
+ "pages": [
+  {"page": "/guides/gta-6-pc-release-date/", "lang": "en", "source": "tools/site_guides.py", "slug": "gta-6-pc-release-date", "max_age_days": 7,
+   "states": "the full PC status: platforms, notice wording, reported window, estimates, Remote Play, FAQ"},
+  {"page": "/es/guias/gta-6-pc/", "lang": "es", "source": "tools/site_guides.py", "slug": "gta-6-pc", "max_age_days": 7,
+   "states": "the same in Spanish"},
+  {"page": "/es/guias/donde-se-puede-jugar-gta-6/", "lang": "es", "source": "site/guides/donde-se-puede-jugar-gta-6.json", "slug": "donde-se-puede-jugar-gta-6", "max_age_days": 14,
+   "states": "platform table incl. PC, cloud devices, Remote Play"},
+  {"page": "/guides/where-can-you-play-gta-6/", "lang": "en", "source": "site/guides/where-can-you-play-gta-6.json", "slug": "where-can-you-play-gta-6", "max_age_days": 14,
+   "states": "the English pair of donde-se-puede-jugar: PS5 + Xbox Series X|S, cloud on Xbox One and some Samsung TVs, PC only by Remote Play"},
+  {"page": "/guides/gta-6-vs-gta-5/", "lang": "en", "source": "site/guides/gta-6-vs-gta-5.json", "slug": "gta-6-vs-gta-5",
+   "states": "no PC version at launch; the reported PC window"},
+  {"page": "/guides/gta-6-patch-notes/", "lang": "en", "source": "site/guides/gta-6-patch-notes.json", "slug": "gta-6-patch-notes",
+   "states": "'PC still has no official date'"},
+  {"page": "/es/guias/gta-6-notas-del-parche/", "lang": "es", "source": "site/guides/gta-6-notas-del-parche.json", "slug": "gta-6-notas-del-parche",
+   "states": "'PC sigue sin fecha oficial'"},
+  {"page": "/guides/gta-6-launch-live/", "lang": "en", "source": "tools/site_guides.py", "slug": "gta-6-launch-live",
+   "states": "the PC line in the live hub"},
+  {"page": "/es/guias/gta-6-lanzamiento-en-vivo/", "lang": "es", "source": "tools/site_guides.py", "slug": "gta-6-lanzamiento-en-vivo",
+   "states": "the PC line in the Spanish live hub"},
+  {"page": "/guides/gta-6-launch-checklist/", "lang": "en", "source": "tools/site_guides.py", "slug": "gta-6-launch-checklist",
+   "states": "'No PC version at launch'"},
+  {"page": "/guides/gta-6-gift-guide/", "lang": "en", "source": "site/guides/gta-6-gift-guide.json", "slug": "gta-6-gift-guide",
+   "states": "'no PS4 or PC version yet'"},
+  {"page": "/guides/gta-6-deals/", "lang": "en", "source": "site/guides/gta-6-deals.json", "slug": "gta-6-deals",
+   "states": "scam red flags: 'A PC or phone download: GTA 6 is only on PS5 and Xbox Series X|S'"},
+  {"page": "/es/guias/ofertas-gta-6/", "lang": "es", "source": "site/guides/ofertas-gta-6.json", "slug": "ofertas-gta-6",
+   "states": "the same red flag in Spanish: 'una descarga para PC o celular (GTA 6 solo está en PS5 y Xbox Series X|S)'"},
+  {"page": "/es/guias/trucos-gta-6/", "lang": "es", "source": "site/guides/trucos-gta-6.json", "slug": "trucos-gta-6",
+   "states": "'¿Trucos para PS4, Xbox One o PC?': 'GTA 6 solo salió en PS5 y Xbox Series X|S'"},
+  {"page": "/guides/gta-6-ps5-pro-worth-it/", "lang": "en", "source": "site/guides/gta-6-ps5-pro-worth-it.json", "slug": "gta-6-ps5-pro-worth-it",
+   "states": "a performance-mode-before-PC sentence that could not be verified (to be cut; content/learn/cut-claims.json)"},
+  {"page": "/es/guias/ps5-pro-gta-6-vale-la-pena/", "lang": "es", "source": "site/guides/ps5-pro-gta-6-vale-la-pena.json", "slug": "ps5-pro-gta-6-vale-la-pena",
+   "states": "the same sentence in Spanish (to be cut)"},
+  {"page": "Spanish FAQ block (_ES_FAQ, shown on Spanish pages)", "lang": "es", "source": "tools/site_guides.py", "symbol": "_ES_FAQ",
+   "states": "'Todavía no hay versión para PC'"}
+ ],
+ "episodes": [
+  {"slug": "gta6-trivia-night", "lang": "en", "public": true,
+   "states": "a 'PC + DLC?' card: the GamesBeat report of early 2027 (reported, not confirmed)"},
+  {"slug": "gta6-remote-play-phone", "lang": "en+es", "public": true,
+   "states": "a 'PC / laptop: Xbox app' card and the Xbox Remote Play claim"},
+  {"slug": "gta6-ps4-xbox-one-es", "lang": "es", "public": true,
+   "states": "the platform list as of Nov 30 (PS5 + Xbox Series X|S; Xbox One by cloud only)"},
+  {"slug": "gta6-3-days", "lang": "en", "public": true,
+   "states": "'There is no PC version at launch, and no PC date has been announced yet' and a 'No PC. No Online.' card"}
+ ],
+ "planned_episodes": [
+  {"slug": "gta6-pc-remote-play", "lang": "en+es",
+   "states": "PC Remote Play from your own PS5 or Xbox Series X|S; cloud listed on TVs and consoles only",
+   "note": "move it to 'episodes' once it is public"}
+ ]
+}

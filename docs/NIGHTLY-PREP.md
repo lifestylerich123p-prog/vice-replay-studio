@@ -17,6 +17,19 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
    listed Short due in the next 2 days or guide, check whether a claim it makes is no longer true. Changed: cut or correct
    the claim (re-render, vice publish), add its phrase to content/learn/cut-claims.json with the reason, evidence and date,
    and note the guide for the 1 PM run to fix; unchanged: say so in one line. QUIET = continue.
+   **PC lines** (owner Dec 23, decision pc-coverage-dec23; docs/GTA6-PC-READINESS.md), all report-only, copied into the
+   ops-alerts line:
+   - `PC STATUS (official, read <date>): ...` (Rockstar's buy block and Xbox's cloud flags as before) = QUIET.
+   - `PC OFFICIAL CHANGE: ...` = re-read Rockstar's GTA VI page, the PlayStation and Xbox GTA VI pages and the Xbox
+     Store listing directly (`python -m studio.sourcecheck grep`), list the tracked pages and episodes in
+     content/learn/gta6-pc-readiness.json, and send ONE owner line. No Short and no page edit in this run; nothing is
+     stated as a fact until verified.
+   - `PC STATUS: unavailable (...)` = a read failed: say so, never "no change"; the 1 PM run reads the pages by hand.
+   - `PC LEAD (...)` = a headline (or a Rockstar-page hint), never a fact: report it; the main chat verifies on
+     Rockstar's / Take-Two's own pages first. Never state it, never book anything from it. Each headline prints once
+     (the night it first appears), so a lead missing from tonight's output was reported on an earlier night.
+   - `PC NOISE: n ...` = QUIET (unofficial-port, takedown, piracy and scam/download headlines): never content; never
+     name, link or quote those headlines anywhere.
 1. **FACT RE-CHECKS** for the next 2 days' Shorts on BOTH channels (while `python -m studio.spend horizon` shows a
    temporary override, every Short booked up to that time: the 3:45 AM run uploads them a day earlier. Concretely,
    owner decision v56: the Dec 17 run re-checks Dec 18 leftovers + Dec 19, the Dec 18 run Dec 20; skip ones already

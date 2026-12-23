@@ -83,5 +83,25 @@ class RelatedRows(unittest.TestCase):
         self.assertTrue(re.search(r'<div class="related"><h2>Related guides</h2><p class="arch">.*?<div class="cards">', d))
 
 
+class TopicRules(unittest.TestCase):
+    """Dec 23 (PC review): the platform pair matched "where" first and was filed under "Map & locations"."""
+
+    def _topic(self):
+        tree = ast.parse(SRC)
+        code = [ast.get_source_segment(SRC, n) for n in tree.body
+                if (isinstance(n, ast.FunctionDef) and n.name == "topic")
+                or (isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) == "TOPIC_RULES")]
+        ns = {"_re": re, "re": re, "ARCHIVE": set()}
+        exec("\n\n".join(code), ns)
+        return ns["topic"]
+
+    def test_platform_pair_is_tech_and_map_slugs_stay_map(self):
+        topic = self._topic()
+        self.assertEqual(topic("where-can-you-play-gta-6"), "tech")
+        self.assertEqual(topic("donde-se-puede-jugar-gta-6"), "tech")
+        self.assertEqual(topic("gta-6-where-is-the-shoe-store"), "map")  # control
+
+
 if __name__ == "__main__":
     unittest.main()
+

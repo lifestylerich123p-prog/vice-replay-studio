@@ -1246,6 +1246,25 @@
    "http": 0,
    "tested": "2026-12-23",
    "server": null
+  },
+  "polygon.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-23",
+   "server": null,
+   "via": "www.polygon.com"
+  },
+  "www.collider.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.bing.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
   }
  },
  "owner_change": {

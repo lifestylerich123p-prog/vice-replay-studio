@@ -165,6 +165,43 @@ class LanguageAwareDuplicatesDec23(unittest.TestCase):
         self.assertTrue(o.gate(cands[0], slugs, "es").startswith("COVERED by gta6-comprar-casas-es"))
 
 
+class PlatformFamilyDec23(unittest.TestCase):
+    """Dec 23 (owner: track GTA 6 on PC, decision pc-coverage-dec23): a PC Remote Play how-to scores as a tutorial,
+    fully useful, with no monetization weight; never as "hardware" (a ranking with monetization 1.0)."""
+
+    PC = {"key": "pc-remote-play-how", "family": "platform", "status": "RESEARCH_REQUIRED",
+          "search": ["how to play gta 6 on pc", "como jugar gta 6 en pc"], "keywords": ["remote play pc"]}
+
+    def test_platform_family_tables(self):
+        self.assertEqual(o.USEFUL["platform"], 1.0)
+        self.assertEqual(o.MONEY["platform"], 0.0)
+        self.assertEqual(o.CATEGORY["platform"], "tutorial")
+        self.assertEqual(o.CATEGORY["platform"], o.CATEGORY["activities"])
+        self.assertNotEqual(o.CATEGORY["platform"], o.CATEGORY["hardware"])
+
+    def test_platform_row_scores_as_a_tutorial_with_no_money(self):
+        patterns = {"en": {"category": {"tutorial": {"views": 400, "n": 5}, "ranking": {"views": 100, "n": 5},
+                                        "location": {"views": 200, "n": 5}}}}
+        rows = o.rank([self.PC], ({"en": [], "es": []}, {"en": [], "es": []}, [], [], patterns), fetch=None)
+        en = next(r for r in rows if r["lang"] == "en")
+        self.assertEqual(en["factors"]["usefulness"], 1.0)
+        self.assertEqual(en["factors"]["monetization"], 0.0)
+        self.assertEqual(en["factors"]["history"], o.history_factor(dict(self.PC, family="activities"), "en", patterns))
+        self.assertNotEqual(en["factors"]["history"], o.history_factor(dict(self.PC, family="hardware"), "en", patterns))
+        hw = next(r for r in o.rank([dict(self.PC, family="hardware")], ({"en": [], "es": []}, {"en": [], "es": []},
+                                                                          [], [], patterns), fetch=None) if r["lang"] == "en")
+        self.assertEqual(hw["factors"]["monetization"], 1.0)   # why the PC how-to must never be filed as hardware
+
+    def test_never_promote_backlog_topics_are_not_demand(self):
+        c = {"key": "free-ps5", "search": ["gta 6 free ps5"], "keywords": ["free on ps5"]}
+        bl = {"free ps5": {"langs": ["en"], "examples": ["how do you get gta 6 for free on ps5"], "days": ["d1", "d2"],
+                           "hits": {"d1": 1, "d2": 1}}}
+        none = {"en": [], "es": []}
+        self.assertEqual(o.search_factor(c, "en", none, none, bl), 0.6)
+        bl["free ps5"]["never_promote"] = "scam intent"
+        self.assertIsNone(o.search_factor(c, "en", none, none, bl))
+
+
 class FreshSearchTermsDec23(unittest.TestCase):
     """Dec 23 (upgrade scan TOPIC-3): Spanish search terms came only from growth-audit.json (Dec 9); the newest list
     (analytics-es.json, refreshed daily) wins, growth-audit stays the fallback."""

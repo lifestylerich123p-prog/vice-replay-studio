@@ -116,6 +116,7 @@ artifact is always re-evaluated by the gate at the slot. Replace a held/failed i
 slot (AUTO_APPROVED, or only waiting for the 2-day fact recheck), ONE atomic queue write, read-back, journal in
 content/learn/reserve-journal.jsonl; interrupted runs re-run safely. Targets: 3 then 7 qualified reserves per language; EN and ES keep
 separate records, slots, budgets and publishing authority.
+**PC topics (owner Dec 23, decision pc-coverage-dec23; both directors):** GTA 6 on PC is researched and scored like any topic (`studio.oppscore` family `platform`), allowed formats only (how-to / where-to / explainer): "how to play GTA 6 on PC" / "cómo jugar en PC con Remote Play" from your own console is allowed; piracy, unofficial ports, emulators, downloads/keys and "sin consola" / "gratis" (free copy, no console) intents never are, in titles, descriptions, tags, comments or the site (`studio.topicscan` SKIP, backlog `never_promote`); no generic PC news Shorts, no affiliate links during the licensing hold.
 **Held items:** each carries a `fix_by`; the 2:37 PM inventory run replaces one still unfixed on that date with a qualified reserve
 (`studio.reserve place --replace`), never a hedge past the gate. Owner involvement: none. A full calendar has no free slot: clear the failing item's
 lang slot in approved_queue.json first, then `place` the reserve (it lands in the freed slot). Reserves are producible episodes with a

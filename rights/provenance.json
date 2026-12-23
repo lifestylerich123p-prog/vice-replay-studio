@@ -1137,7 +1137,9 @@
   {
    "file": "media/official/ambrosia-04.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-pc-remote-play"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -1424,7 +1426,8 @@
    "file": "media/official/car-squalo-01.jpg",
    "exists": true,
    "episodes": [
-    "gta6-beginner-tips-nobody-tells-you"
+    "gta6-beginner-tips-nobody-tells-you",
+    "gta6-pc-remote-play"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -2663,6 +2666,7 @@
     "gta6-hunting-where",
     "gta6-map-quiz-places",
     "gta6-ninja-turtles-where",
+    "gta6-pc-remote-play",
     "gta6-red-hulk-where"
    ],
    "rights_id": "rockstar-official-screens",
@@ -3247,6 +3251,7 @@
     "gta6-criminal-profile-lower",
     "gta6-fast-travel-skip",
     "gta6-ghost-ship-where",
+    "gta6-pc-remote-play",
     "gta6-rare-car-locations-guide",
     "gta6-sahara-arena-where",
     "gta6-shops-guide",
@@ -3491,6 +3496,7 @@
     "gta6-comprar-casas-es",
     "gta6-criminal-profile-lower",
     "gta6-gyms-free-cheapest",
+    "gta6-pc-remote-play",
     "gta6-silent-hill-hotel",
     "gta6-skip-time-sleep",
     "gta6-trivia-night"
@@ -3540,6 +3546,7 @@
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
     "gta6-gyms-free-cheapest",
+    "gta6-pc-remote-play",
     "gta6-ps4-xbox-one-es",
     "gta6-skip-time-sleep",
     "gta6-switch-characters-how",
