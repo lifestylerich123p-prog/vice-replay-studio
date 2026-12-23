@@ -604,3 +604,21 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   Record: rights/licensing-requests.json follow_up. Do NOT ask the owner about this follow-up again.
 - Dec 23 2:30 PM ET: owner "continue to work automatically and send agent into github to see if there something else
   there we can use" -> GitHub scan workflow (4 scouts + 4 adversarial verifiers, read-only, no workflow dispatch).
+  RESULT (Dec 23 ~8:45 PM ET, released 3f45d385, 1825 tests passed): 7 finds CONFIRMED, 5 NEEDS_OWNER, 6 REJECTED.
+  Built + independently reviewed (reviewer must-fixes applied): (1) exact Spanish caption timing from Piper's own
+  phoneme alignments (piper-tts[alignment], onnx 1.24.0 + ml-dtypes 0.7.0 in the lock, hashes checked against PyPI;
+  audio byte-identical to the old CLI path, real-voice test; any failure = Whisper timing as before; booked renders
+  untouched, new timing only on the next render); (2) `python -m studio.audiosec audit-lock` (both hash locks vs PyPI
+  advisories; 8 advisories, all recorded as accepted risks with recheck_by: setuptools audio venv (carried over),
+  Pillow ImageMath (no fix released, never called), soupsieve selectors (never called; upgrade to 4.1.6+ at the next
+  pip-compile); doctor warns on stale/partial/unaccepted; Mondays in OPS-JOBS); (3) `python -m studio.reach`
+  (YouTube Reporting API reach impressions/CTR per video, EN + ES via the ES guard; report-only; the API is NOT
+  enabled in the Google Cloud project = owner step OWNER-TODO #27, then `studio.reach setup`); (4) weekly report-only
+  lychee source-link check (.github/workflows/site-sources.yml, Mondays 09:17 UTC, never dispatched by us; refuses
+  to run without site/affiliates.json so tracking links are never requested); (5) 4 research-only collectible leads
+  in map-candidates.json (street art, book swaps, unique playlists, 1010 murals; lead only, verify from original
+  guides). Deferred: Instagram temp files -> release assets (changes the working IG path), model2vec (low value).
+  Owner items: #27 Reporting API, #28 TikTok file storage (~2.2 GB of MP4 history in 3 branches; keep or move),
+  #29 main-branch ruleset, optional Search Console index-check credential. Rejected: SoundKit (its files tell agents
+  to sign up for things), structured-data-validator, quicklink, semhash, lingua-py, kokoro-onnx timed export
+  (changes audio), ClearerVoice. Do NOT re-scan GitHub for these same items.
