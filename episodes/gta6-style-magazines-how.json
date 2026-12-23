@@ -1,0 +1,837 @@
+{
+ "title": "How to unlock new hairstyles in GTA 6",
+ "slug": "gta6-style-magazines-how",
+ "recipe": "step-tutorial",
+ "series": "How To",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "character-customization",
+ "mood": "bright",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on vetted official photos from cardphotos.SAFE, explicit per card; Rockstar's official map for the Hamlet example; no character close-ups)",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_playlist": "GTA 6 Shorts",
+ "claim_status": "community-found",
+ "claim_note": "Style magazine mechanics from post-launch guides read directly (research + adversarial verification Dec 23, workflow growth-shorts-dec23): PowerPyx, GTA Base, Dexerto, Game8, Shacknews, The Click. Only CONFIRMED / NARROW claims in the verifier's wording.",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "payoff frame: '45 MAGAZINES / NEW LOOKS' lettering over the finished 45 STYLE MAGAZINES list (Jason: hair + beards 13 · Lucia: hair + makeup 15 · Tattoos 17) on the official Stock 305 shop photo (stock-305-03)",
+ "first_frame_es": "payoff frame: '45 REVISTAS / LOOKS NUEVOS' over the finished 45 REVISTAS list (Jason: pelo y barba 13 · Lucía: pelo y maquillaje 15 · Tatuajes 17) on stock-305-03",
+ "short_title": "How to unlock new hairstyles in GTA 6 💇 #GTA6",
+ "short_title_options": [
+  "How to unlock new hairstyles in GTA 6 💇 #GTA6",
+  "GTA 6 style magazines: unlock hair, makeup, tattoos #GTA6",
+  "GTA 6 hairstyle magazines: scan them with WAiNK #GTA6"
+ ],
+ "title_rule": "Dec 23: starts with the search phrase 'how to unlock hairstyles in gta 6' (map-candidates magazine-styles phrases: 'gta 6 hairstyle magazines', 'gta 6 tattoo unlocks'), mentions GTA 6, one emoji + one hashtag, under 60 characters",
+ "short_description": "How to unlock new hairstyles in GTA 6: style magazines unlock new looks, and you scan them with the WAiNK phone app instead of picking them up (hold Up on the D-pad to open WAiNK). Jason's magazines unlock hairstyles and beards, Lucia's unlock hairstyles and makeup, and tattoo magazines unlock tattoos. A scan only unlocks the look: you still buy it at a hair salon, and tattoos at a tattoo studio. Guides list 45 style magazines: 13 for Jason, 15 for Lucia and 17 for tattoos. They count toward Discovered Styles: 100% needs any 70 of the 79, and 34 of those are watches. Examples: the Gothic Garnet makeup magazine for Lucia is in Hamlet, and guides place the Van Dyke beard magazine for Jason in Vice City's Decor District.\n\nSources: PowerPyx, GTA Base, Dexerto, Game8, Shacknews, The Click (guides, read Dec 23, 2026). Fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Found a style magazine yet? Reply ✅ — or 😭",
+ "short_pinned_comment_es": "¿Ya encontraste una revista? Responde ✅ — o 😭",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "tags": [
+  "how to unlock hairstyles GTA 6",
+  "GTA 6 hairstyle magazines",
+  "GTA 6 style magazines",
+  "GTA 6 tattoo magazines",
+  "GTA 6 makeup",
+  "GTA 6 WAiNK",
+  "GTA 6 Discovered Styles",
+  "GTA 6 Gothic Garnet",
+  "GTA 6 Van Dyke",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "sources": [
+  "PowerPyx - GTA 6 All Styles Locations: https://www.powerpyx.com/gta-6-all-styles-locations/",
+  "GTA Base - GTA 6 map, Style Magazine: https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+  "Dexerto - GTA 6 hairstyles: https://www.dexerto.com/wikis/gta-6/hairstyles/",
+  "Dexerto - GTA 6 Van Dyke: https://www.dexerto.com/wikis/gta-6/hairstyles/van-dyke/",
+  "Game8 - GTA 6 style magazines: https://game8.co/games/GTA-6/archives/641960",
+  "Shacknews - GTA 6 PS5 controls: https://www.shacknews.com/article/151396/gta6-ps5-controls",
+  "The Click - GTA 6 Discovered Styles locations: https://www.theclick.gg/gta-6-discovered-styles-locations/"
+ ],
+ "facts_note": "Dec 23 (workflow growth-shorts-dec23, howto cluster): researcher + adversarial verifier re-read every quote on readable hosts. Used: M1-M8 (M6 and M8 NARROW, verifier wording; M5 and M6 in the description only). Cut: prices ($50 Van Dyke Dexerto-only, $160 Gothic Garnet Game8-only), the scan button R1/RB and 'hold to scan' (TheClick only), the 'missable / Jason's house' note (eGamers only), the Van Dyke landmark (one origin). Map: Hamlet is printed on Rockstar's map: a search circle (area style), no pin added to site/map-pins.json (main chat's step if wanted). Duplicates: no magazine/hairstyle Short exists; gta6-waink-app (paused) covers landmark scans; gta6-barber-shop-where covers salon locations. Demand: map-candidates phrases ('gta 6 hairstyle magazines', 'gta 6 tattoo magazine locations', 'gta 6 tattoo unlocks'); search volume unmeasured (oppscore EN 50 / ES 48): a lower-demand GO than the jewelry how-to.",
+ "spare_note": "SPARE (Dec 23): not booked; the main chat books it, runs studio.approvals evaluate and oppscore record (key magazine-styles).",
+ "short": [
+  {
+   "headline": "45 STYLE MAGAZINES",
+   "headline_es": "45 REVISTAS DE ESTILO",
+   "text": "GTA 6 style magazines unlock new hairstyles, makeup and tattoos.",
+   "text_es": "Las revistas de estilo de GTA seis desbloquean peinados, maquillaje y tatuajes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "45 MAGAZINES",
+     "NEW LOOKS"
+    ],
+    "pink": [
+     "NEW LOOKS"
+    ],
+    "seed": 529,
+    "bg": "photo:media/official/stock-305-03.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "45 REVISTAS",
+     "LOOKS NUEVOS"
+    ],
+    "pink": [
+     "LOOKS NUEVOS"
+    ],
+    "seed": 529,
+    "bg": "photo:media/official/stock-305-03.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHAT THEY UNLOCK",
+   "headline_es": "QUÉ DESBLOQUEAN",
+   "text": "Guides list forty five: thirteen for Jason, fifteen for Lucia, seventeen for tattoos.",
+   "text_es": "Según las fuentes son 45: 13 de Jason, 15 de Lucía y 17 de tatuajes.",
+   "chart": {
+    "type": "list",
+    "title": "45 STYLE MAGAZINES",
+    "items": [
+     [
+      "Jason: hair + beards",
+      "13"
+     ],
+     [
+      "Lucia: hair + makeup",
+      "15"
+     ],
+     [
+      "Tattoos",
+      "17"
+     ]
+    ],
+    "src": "GTA Base · PowerPyx",
+    "bg": "photo:media/official/stock-305-03.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "45 REVISTAS",
+    "items": [
+     [
+      "Jason: pelo y barba",
+      "13"
+     ],
+     [
+      "Lucía: pelo y maquillaje",
+      "15"
+     ],
+     [
+      "Tatuajes",
+      "17"
+     ]
+    ],
+    "src": "GTA Base · PowerPyx",
+    "bg": "photo:media/official/stock-305-03.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "headline_es": "PASO 1",
+   "text": "Hold Up on the D-pad to open WAiNK, then scan the magazine.",
+   "text_es": "Mantén arriba en la cruceta para abrir la app y escanea la revista.",
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Scan it with WAiNK",
+    "sub": "Hold Up on the D-pad",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Escanéala con WAiNK",
+    "sub": "Mantén arriba en la cruceta",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "headline_es": "PASO 2",
+   "text": "The scan only unlocks the look: buy it at a hair salon or tattoo studio.",
+   "text_es": "El escaneo solo desbloquea el estilo: luego lo compras en un salón o estudio de tatuajes.",
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Buy the look",
+    "sub": "Hair salon · tattoo studio",
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Compra el estilo",
+    "sub": "Salón de belleza · estudio de tatuajes",
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EXAMPLE: HAMLET",
+   "headline_es": "EJEMPLO: HAMLET",
+   "text": "Example: the Gothic Garnet makeup magazine for Lucia is in Hamlet.",
+   "text_es": "Ejemplo: en Hamlet hay una revista de maquillaje de Lucía.",
+   "chart": {
+    "type": "map",
+    "style": "area",
+    "at": "Hamlet",
+    "r": 0.03,
+    "label": "Gothic Garnet magazine",
+    "to": 0.18
+   },
+   "chart_es": {
+    "type": "map",
+    "style": "area",
+    "at": "Hamlet",
+    "r": 0.03,
+    "label": "Revista Gothic Garnet",
+    "to": 0.18,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "WHICH LOOK FIRST?",
+   "headline_es": "¿CUÁL PRIMERO?",
+   "text": "Which look are you unlocking first? Tell me, because",
+   "text_es": "¿Cuál vas a desbloquear primero? Dímelo abajo, porque",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH LOOK",
+     "FIRST?"
+    ],
+    "pink": [
+     "FIRST?"
+    ],
+    "seed": 529,
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL VAS",
+     "PRIMERO?"
+    ],
+    "pink": [
+     "PRIMERO?"
+    ],
+    "seed": 529,
+    "bg": "photo:media/official/leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Style magazines aren't picked up: you scan them with the WAiNK phone app",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "scan the magazine",
+    "WAiNK"
+   ],
+   "keywords_es": [
+    "escanea la revista",
+    "WAiNK"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "The Magazines must be scanned with the Waink App",
+     "quote": "The Magazines must be scanned with the Waink App",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d2be381befab8fde",
+      "fetched": "2026-12-23T17:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Style magazines are scanned rather than read",
+     "quote": "Style magazines are scanned rather than read",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Unique hairstyles, facial hair and makeup in GTA 6 come from style magazines you scan with the WAiNK app.",
+     "quote": "Unique hairstyles, facial hair and makeup in GTA 6 come from style magazines you scan with the WAiNK app.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "828d8fb1b653907f",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641960",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Found across Leonida are style magazines you can scan using the WAiNK app.",
+     "quote": "Found across Leonida are style magazines you can scan using the WAiNK app.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1cf6a5668560cdb5",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): CONFIRMED."
+  },
+  {
+   "claim": "Jason's magazines unlock hairstyles and beards, Lucia's unlock hairstyles and makeup, and tattoo magazines unlock tattoos",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "hairstyles, makeup and tattoos"
+   ],
+   "keywords_es": [
+    "peinados, maquillaje y tatuajes"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Jason Styles unlock new Hair and Beards for Jason. Lucia Styles unlock new Hair and Makeup for Lucia.",
+     "quote": "Jason Styles unlock new Hair and Beards for Jason. Lucia Styles unlock new Hair and Makeup for Lucia.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d2be381befab8fde",
+      "fetched": "2026-12-23T17:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Tattoo Styles unlock new Tattoos at Tattoo Studios for both characters.",
+     "quote": "Tattoo Styles unlock new Tattoos at Tattoo Studios for both characters.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d2be381befab8fde",
+      "fetched": "2026-12-23T17:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "the fashion and beauty magazines to scan for new hairstyles, make-up and tattoos",
+     "quote": "the fashion and beauty magazines to scan for new hairstyles, make-up and tattoos",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Unique hairstyles, facial hair and makeup in GTA 6 come from style magazines you scan with the WAiNK app.",
+     "quote": "Unique hairstyles, facial hair and makeup in GTA 6 come from style magazines you scan with the WAiNK app.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "828d8fb1b653907f",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): CONFIRMED."
+  },
+  {
+   "claim": "A scan only unlocks the look: you still buy it at a hair salon, and tattoos at a tattoo studio",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "only unlocks the look",
+    "tattoo studio"
+   ],
+   "keywords_es": [
+    "solo desbloquea el estilo",
+    "estudio de tatuajes"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641960",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Doing so will unlock special new makeup styles for Lucia, which can then be purchased from any salon.",
+     "quote": "Doing so will unlock special new makeup styles for Lucia, which can then be purchased from any salon.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1cf6a5668560cdb5",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/van-dyke/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Scan the magazine with the WAiNK app to unlock the Van Dyke, then buy it at any barber",
+     "quote": "Scan the magazine with the WAiNK app to unlock the Van Dyke, then buy it at any barber",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "8ddb27652967833f",
+      "fetched": "2026-12-23T17:50:06Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "each one unlocks new looks for Jason and Lucia at Hair & Beauty salons and Tattoo studios",
+     "quote": "each one unlocks new looks for Jason and Lucia at Hair & Beauty salons and Tattoo studios",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-discovered-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "You still have to pay to apply a design; the collectible unlocks the option rather than changing your appearance automatically.",
+     "quote": "You still have to pay to apply a design; the collectible unlocks the option rather than changing your appearance automatically.",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "56d84fbfce902e71",
+      "fetched": "2026-12-23T17:50:07Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): CONFIRMED. No prices (each figure is single-source)."
+  },
+  {
+   "claim": "Guides list 45 style magazines: 13 for Jason, 15 for Lucia and 17 for tattoos",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "forty five",
+    "thirteen for Jason"
+   ],
+   "keywords_es": [
+    "son 45",
+    "13 de Jason"
+   ],
+   "wording": "reported",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "There are currently 45 places listed in the Style Magazine category.",
+     "quote": "There are currently 45 places listed in the Style Magazine category.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "13 Jason’s Magazine Styles 15 Lucia’s Magazine Styles 17 Magazine Tattoos",
+     "quote": "13 Jason’s Magazine Styles 15 Lucia’s Magazine Styles 17 Magazine Tattoos",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d2be381befab8fde",
+      "fetched": "2026-12-23T17:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-discovered-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "All 45 magazine locations are now covered across our three dedicated guides.",
+     "quote": "All 45 magazine locations are now covered across our three dedicated guides.",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "56d84fbfce902e71",
+      "fetched": "2026-12-23T17:50:07Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): CONFIRMED; said as 'guides list' / 'según las fuentes'."
+  },
+  {
+   "claim": "They count toward Discovered Styles: 100% needs any 70 of the 79, and 34 of those are watches",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Discovered Styles"
+   ],
+   "keywords_es": [
+    "Estilos descubiertos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "There are 79 Discoverable Styles in GTA 6 (13 Jason Styles, 15 Lucia Styles, 17 Tattoo Styles, 34 Luxury Watches). Finding any 70 Styles is needed for the 100% Completion Checklist",
+     "quote": "There are 79 Discoverable Styles in GTA 6 (13 Jason Styles, 15 Lucia Styles, 17 Tattoo Styles, 34 Luxury Watches). Finding any 70 Styles is needed for the 100% Completion Checklist",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d2be381befab8fde",
+      "fetched": "2026-12-23T17:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "70 of the 79 are needed for the 100% checklist",
+     "quote": "70 of the 79 are needed for the 100% checklist",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): CONFIRMED; never say or imply '79 magazines' (34 of the 79 are watches). Description only."
+  },
+  {
+   "claim": "Example: guides place the Van Dyke beard magazine for Jason in Vice City's Decor District",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "Van Dyke",
+    "Decor District"
+   ],
+   "keywords_es": [
+    "Van Dyke",
+    "Decor District"
+   ],
+   "wording": "reported",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "#26 Styling Magazine: Van Dyke (Jason) Decor District",
+     "quote": "#26 Styling Magazine: Van Dyke (Jason) Decor District",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/van-dyke/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Head to the Decor District in Vice City",
+     "quote": "Head to the Decor District in Vice City",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "8ddb27652967833f",
+      "fetched": "2026-12-23T17:50:06Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): NARROW: district only (the landmark wording is shared by both pages: one origin). Decor District is not printed on Rockstar's map: no pin. Description only."
+  },
+  {
+   "claim": "Example: the Gothic Garnet makeup magazine for Lucia is in Hamlet",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "Gothic Garnet",
+    "Hamlet"
+   ],
+   "keywords_es": [
+    "Gothic Garnet",
+    "Hamlet"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "#6 Styling Magazine: Gothic Garnet (Lucia make-up) Hamlet",
+     "quote": "#6 Styling Magazine: Gothic Garnet (Lucia make-up) Hamlet",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "feaf9997da1893fd",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641960",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Scan the magazine inside the Sequioa Theater in Hamlet.",
+     "quote": "Scan the magazine inside the Sequioa Theater in Hamlet.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1cf6a5668560cdb5",
+      "fetched": "2026-12-23T17:50:05Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): CONFIRMED for 'Hamlet' only (the two pages give different landmarks): the map card shows a search circle on Rockstar's printed 'Hamlet' label, not an exact pin."
+  },
+  {
+   "claim": "Hold Up on the D-pad to open WAiNK, then scan the magazine",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "D-pad"
+   ],
+   "keywords_es": [
+    "cruceta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Waink App Hold D-pad Up",
+     "quote": "Waink App Hold D-pad Up",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "838dfa9b396000be",
+      "fetched": "2026-12-23T17:50:07Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-discovered-styles-locations/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "hold Up on the D-pad to bring up WAiNK and aim at the magazine.",
+     "quote": "hold Up on the D-pad to bring up WAiNK and aim at the magazine.",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "56d84fbfce902e71",
+      "fetched": "2026-12-23T17:50:07Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (read directly Dec 23, 2026, quotes machine-checked); not tested by us; no patch version stated. Verifier (Dec 23): NARROW: opening WAiNK only; the scan button and 'hold to scan' are single-source (left out). Default controls (Shacknews PS5 table)."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "Prices of unlocked looks ($50 Van Dyke, $160 Gothic Garnet)",
+   "why": "single-source each (Dexerto / Game8)",
+   "keywords": [
+    "$50",
+    "$160",
+    "50 dólares",
+    "160 dólares"
+   ]
+  },
+  {
+   "claim": "The scan button (R1 / RB) and hold-to-scan",
+   "why": "TheClick only",
+   "keywords": [
+    "hold R1",
+    "R1 on PlayStation",
+    "mantén R1"
+   ]
+  },
+  {
+   "claim": "Some magazines are missable",
+   "why": "single-source (eGamers)",
+   "keywords": [
+    "missable",
+    "perdible"
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Cómo desbloquear peinados en GTA 6 #GTA6",
+  "title_options": [
+   "Cómo desbloquear peinados en GTA 6 #GTA6",
+   "Cómo desbloquear peinados y tatuajes en GTA 6 #GTA6"
+  ],
+  "description": "Cómo desbloquear peinados en GTA 6: las revistas de estilo desbloquean looks nuevos, y no se recogen: se escanean con la app WAiNK del teléfono (mantén arriba en la cruceta para abrirla). Las revistas de Jason desbloquean peinados y barbas; las de Lucía, peinados y maquillaje; y las de tatuajes, tatuajes. El escaneo solo desbloquea el estilo: después lo compras en un salón de belleza, y los tatuajes en un estudio de tatuajes. Según las fuentes hay 45 revistas: 13 de Jason, 15 de Lucía y 17 de tatuajes. Cuentan para Estilos descubiertos: para el 100 % necesitas 70 de los 79, y 34 de esos son relojes. Ejemplos: la revista del maquillaje Gothic Garnet de Lucía está en Hamlet, y según las fuentes la de la barba Van Dyke de Jason está en el Decor District de Vice City.\n\nFuentes: PowerPyx, GTA Base, Dexerto, Game8, Shacknews, The Click (leídas el 23 de diciembre de 2026). Canal de fans, sin relación con Rockstar Games ni Take-Two.",
+  "tags": [
+   "como desbloquear peinados GTA 6",
+   "revistas de estilo GTA 6",
+   "peinados GTA 6",
+   "tatuajes GTA 6",
+   "maquillaje GTA 6",
+   "GTA 6 WAiNK",
+   "GTA 6 en español"
+  ]
+ },
+ "history": [
+  {
+   "at": "2026-12-23",
+   "what": "new EN + ES step tutorial (workflow growth-shorts-dec23, howto cluster, verified claims only); spare, not booked"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "Spanish lines tuned after the Whisper check (bounded test, 7 variants): Piper spells 'WAiNK' letter by letter ('W, I, NK'; also in the cached No Flusher lines), so the narration says 'abrir la app' and the card keeps the name; 'Gothic Garnet' was heard 'Cotik Internet', so the name stays on the map card and the line says 'en Hamlet hay una revista de maquillaje de Lucía' (1.0); the magazine counts are written as digits (heard 1.0; spelled-out numbers scored 0.6); closing 'Dímelo abajo, porque' (0.82)"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "frame check: the STEP 1 card's 9:16 crop of leonida-keys-02 centred an NPC on a scooter; swapped to vice-city-10 (towers), EN + ES re-rendered"
+  }
+ ]
+}

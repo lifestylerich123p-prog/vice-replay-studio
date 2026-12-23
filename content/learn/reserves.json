@@ -3829,6 +3829,526 @@
     "python -m studio.make_video episodes/gta6-pc-remote-play.json --short",
     "python -m studio.reserve verify gta6-pc-remote-play --lang en"
    ]
+  },
+  "gta6-jewelry-store-rob-how:en": {
+   "slug": "gta6-jewelry-store-rob-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:03:39-05:00",
+   "episode_sha256": "7fb57efead84ccee7a7328520328e8157377a8d573ccb9ba806013e55c969ecd",
+   "episode_content_sha256": "29e22ff2ba7cb5b1110f869deb4f2e50b7ce320b55b65cf721c85d75333700a8",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638730",
+     "https://game8.co/games/GTA-6/archives/639589",
+     "https://www.dexerto.com/wikis/gta-6/heist-tips/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "https://www.powerpyx.com/gta-6-all-robbery-types/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "e2ca18ed565f50770e33435a215c206b7edaa30969491d5a3981042c1e2e1d79"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), en language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-jewelry-store-rob-how/gta6-jewelry-store-rob-how-short.mp4",
+    "bytes": 8682153,
+    "sha256": "e2ca18ed565f50770e33435a215c206b7edaa30969491d5a3981042c1e2e1d79",
+    "duration_s": 25.73,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-jewelry-store-rob-how.json",
+    "python -m studio.make_video episodes/gta6-jewelry-store-rob-how.json --short",
+    "python -m studio.reserve verify gta6-jewelry-store-rob-how --lang en"
+   ]
+  },
+  "gta6-jewelry-store-rob-how:es": {
+   "slug": "gta6-jewelry-store-rob-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:03:56-05:00",
+   "episode_sha256": "7fb57efead84ccee7a7328520328e8157377a8d573ccb9ba806013e55c969ecd",
+   "episode_content_sha256": "29e22ff2ba7cb5b1110f869deb4f2e50b7ce320b55b65cf721c85d75333700a8",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638730",
+     "https://game8.co/games/GTA-6/archives/639589",
+     "https://www.dexerto.com/wikis/gta-6/heist-tips/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fences/",
+     "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "https://www.gtabase.com/gta-6/map/?feature=smash-n-grab",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "https://www.powerpyx.com/gta-6-all-robbery-types/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "9bbd95cdb876f86784f6d56ca25518f1442d9c6e403c3a0d84bf2d4862587c26"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), es language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-jewelry-store-rob-how/gta6-jewelry-store-rob-how-short-es.mp4",
+    "bytes": 9557850,
+    "sha256": "9bbd95cdb876f86784f6d56ca25518f1442d9c6e403c3a0d84bf2d4862587c26",
+    "duration_s": 30.47,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-jewelry-store-rob-how.json",
+    "python -m studio.make_video episodes/gta6-jewelry-store-rob-how.json --short --es",
+    "python -m studio.reserve verify gta6-jewelry-store-rob-how --lang es"
+   ]
+  },
+  "gta6-style-magazines-how:en": {
+   "slug": "gta6-style-magazines-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:04:06-05:00",
+   "episode_sha256": "f32f66e073830806c56a4664d50d1d47da92d29e07995f577e19cd6427a1db6b",
+   "episode_content_sha256": "8bbcbf3a09187b0a28fd839bb4dc414ead1d85c9a7a7cb1b542d487be661a1f5",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/641960",
+     "https://www.dexerto.com/wikis/gta-6/hairstyles/",
+     "https://www.dexerto.com/wikis/gta-6/hairstyles/van-dyke/",
+     "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+     "https://www.theclick.gg/gta-6-discovered-styles-locations/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "ed7809a0de416c3f009d88cb95800e76f948f9d16cfde2c16d9e50bf3e878b68"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), en language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-01.jpg",
+     "media/official/stock-305-03.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-26.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-style-magazines-how/gta6-style-magazines-how-short.mp4",
+    "bytes": 14757863,
+    "sha256": "ed7809a0de416c3f009d88cb95800e76f948f9d16cfde2c16d9e50bf3e878b68",
+    "duration_s": 26.86,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-style-magazines-how.json",
+    "python -m studio.make_video episodes/gta6-style-magazines-how.json --short",
+    "python -m studio.reserve verify gta6-style-magazines-how --lang en"
+   ]
+  },
+  "gta6-style-magazines-how:es": {
+   "slug": "gta6-style-magazines-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:04:24-05:00",
+   "episode_sha256": "f32f66e073830806c56a4664d50d1d47da92d29e07995f577e19cd6427a1db6b",
+   "episode_content_sha256": "8bbcbf3a09187b0a28fd839bb4dc414ead1d85c9a7a7cb1b542d487be661a1f5",
+   "claims": {
+    "n": 8,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/641960",
+     "https://www.dexerto.com/wikis/gta-6/hairstyles/",
+     "https://www.dexerto.com/wikis/gta-6/hairstyles/van-dyke/",
+     "https://www.gtabase.com/gta-6/map/?feature=style-magazine",
+     "https://www.powerpyx.com/gta-6-all-styles-locations/",
+     "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+     "https://www.theclick.gg/gta-6-discovered-styles-locations/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "bf6a44c61580de0f4e07837c1565b946fd31cd8fd384672a7910a38e3c27e228"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), es language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-01.jpg",
+     "media/official/stock-305-03.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-26.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-style-magazines-how/gta6-style-magazines-how-short-es.mp4",
+    "bytes": 15483135,
+    "sha256": "bf6a44c61580de0f4e07837c1565b946fd31cd8fd384672a7910a38e3c27e228",
+    "duration_s": 29.84,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-style-magazines-how.json",
+    "python -m studio.make_video episodes/gta6-style-magazines-how.json --short --es",
+    "python -m studio.reserve verify gta6-style-magazines-how --lang es"
+   ]
+  },
+  "gta6-ps5-redeem-code:en": {
+   "slug": "gta6-ps5-redeem-code",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:04:33-05:00",
+   "episode_sha256": "acab6ccbbc6926985a062f0815dd62131b77c0d2ae1c07d72a20e6875b6e21d5",
+   "episode_content_sha256": "596916e3f6e435b7286f3778eabbd78af6d3f3200d6e49cbc12f2e9ddc5b2405",
+   "claims": {
+    "n": 10,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+     "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "71b1d22cad06d39ea7224074a785b073374d8648a124fe22964fc8d6d8935d57"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), en language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/ambrosia-04.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/postcard-vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-15.jpg",
+     "media/official/vice-city-26.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short.mp4",
+    "bytes": 9744889,
+    "sha256": "71b1d22cad06d39ea7224074a785b073374d8648a124fe22964fc8d6d8935d57",
+    "duration_s": 25.79,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-redeem-code.json",
+    "python -m studio.make_video episodes/gta6-ps5-redeem-code.json --short",
+    "python -m studio.reserve verify gta6-ps5-redeem-code --lang en"
+   ]
+  },
+  "gta6-ps5-redeem-code:es": {
+   "slug": "gta6-ps5-redeem-code",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:04:50-05:00",
+   "episode_sha256": "acab6ccbbc6926985a062f0815dd62131b77c0d2ae1c07d72a20e6875b6e21d5",
+   "episode_content_sha256": "596916e3f6e435b7286f3778eabbd78af6d3f3200d6e49cbc12f2e9ddc5b2405",
+   "claims": {
+    "n": 10,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+     "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "7b58e205c4b9abdbbf0c855a951e7f7f795be93472a4e54a975c244341338a05"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), es language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/ambrosia-04.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/postcard-vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-15.jpg",
+     "media/official/vice-city-26.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short-es.mp4",
+    "bytes": 11973530,
+    "sha256": "7b58e205c4b9abdbbf0c855a951e7f7f795be93472a4e54a975c244341338a05",
+    "duration_s": 34.57,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-redeem-code.json",
+    "python -m studio.make_video episodes/gta6-ps5-redeem-code.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-redeem-code --lang es"
+   ]
+  },
+  "gta6-ps5-download-rest-mode:en": {
+   "slug": "gta6-ps5-download-rest-mode",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:05:00-05:00",
+   "episode_sha256": "c79af029d38d32570a75f563135c586e1fdb219ac7e1d5cff146558e56356275",
+   "episode_content_sha256": "dd2ce5f7864c677644833dba63534543ec5ffa6b33f3902895e488ea293b5861",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+     "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "https://www.playstation.com/es-mx/support/hardware/automatic-updates-playstation/",
+     "https://www.playstation.com/es-mx/support/hardware/power-saving/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "21e87d2e0d498078dee621f6d754a574cab28a3f610360d7b109039c3024ca26"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), en language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-squalo-01.jpg",
+     "media/official/grassrivers-05.jpg",
+     "media/official/leonida-keys-01.jpg",
+     "media/official/port-gellhorn-06.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-download-rest-mode/gta6-ps5-download-rest-mode-short.mp4",
+    "bytes": 9636976,
+    "sha256": "21e87d2e0d498078dee621f6d754a574cab28a3f610360d7b109039c3024ca26",
+    "duration_s": 27.5,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-download-rest-mode.json",
+    "python -m studio.make_video episodes/gta6-ps5-download-rest-mode.json --short",
+    "python -m studio.reserve verify gta6-ps5-download-rest-mode --lang en"
+   ]
+  },
+  "gta6-ps5-download-rest-mode:es": {
+   "slug": "gta6-ps5-download-rest-mode",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-23T13:05:18-05:00",
+   "episode_sha256": "c79af029d38d32570a75f563135c586e1fdb219ac7e1d5cff146558e56356275",
+   "episode_content_sha256": "dd2ce5f7864c677644833dba63534543ec5ffa6b33f3902895e488ea293b5861",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+     "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "https://www.playstation.com/es-mx/support/hardware/automatic-updates-playstation/",
+     "https://www.playstation.com/es-mx/support/hardware/power-saving/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+     ],
+     "video_sha256": "8abd8780cafe2f4c643c267203ab5e78802572a3709a5f3b25dc2c228ba1bb39"
+    },
+    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), es language, no clipping, no forbidden images; producer agent read 8-16 frames"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-squalo-01.jpg",
+     "media/official/grassrivers-05.jpg",
+     "media/official/leonida-keys-01.jpg",
+     "media/official/port-gellhorn-06.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-download-rest-mode/gta6-ps5-download-rest-mode-short-es.mp4",
+    "bytes": 11948224,
+    "sha256": "8abd8780cafe2f4c643c267203ab5e78802572a3709a5f3b25dc2c228ba1bb39",
+    "duration_s": 34.45,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-download-rest-mode.json",
+    "python -m studio.make_video episodes/gta6-ps5-download-rest-mode.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-download-rest-mode --lang es"
+   ]
   }
  }
 }

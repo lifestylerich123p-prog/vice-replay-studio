@@ -199,7 +199,7 @@ said where the store is).
   comments"): no subtitle files on Shorts (`shorts_subtitles` in config/channel.json), keep reads lean. Nightly: 2:04 AM
   ET fact re-checks + comment answers on both channels (`studio.replies list` / `list --es`); 3:45 AM ET
   `python -m studio.spend upload` puts gate-approved Shorts from `content/learn/approved_queue.json` up early, scheduled
-  for their slots. Every scheduled job is listed in docs/AUTOMATION.md. Add each newly approved Short to approved_queue.json.
+  for their slots. Every scheduled job is listed in docs/AUTOMATION.md. Book each new Short in approved_queue.json first, then evaluate it at that slot.
 - **Status**: `python -m studio.status` = one screen (health, YouTube schedule + views, free slots + quota, Instagram
   posted/next, campaigns + clip views); use it for "how are we doing?". `python -m studio.quota`: YouTube units left
   today (learned limit, resets 3 AM ET) and free posting slots for 3 days (the gate's slots from config/channel.json).

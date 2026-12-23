@@ -1570,11 +1570,11 @@
    ],
    "en": {
     "t": "Thrax: Randy's job (Dalton Island Club)",
-    "d": "After you deliver cars from his Wish List, Randy sends you to steal a Thrax at the Dalton Island Club. No road: ferry, boat or helicopter. Guides disagree on the chapter (GTABase: 3, PowerPyx: 4)."
+    "d": "Once you've delivered every car on Randy's Wish List and done his Mamba GT job, Randy sends you to steal a Thrax at the Dalton Island Club. No road: ferry, boat or helicopter. Guides disagree on the chapter (GTABase: 3, PowerPyx: 4)."
    },
    "es": {
     "t": "Thrax: encargo de Randy (Dalton Island Club)",
-    "d": "Después de entregar autos de su lista de deseos, Randy te manda a robar un Thrax en el Dalton Island Club. No hay carretera: ferry, barco o helicóptero. Las guías no coinciden en el capítulo (GTABase: 3, PowerPyx: 4)."
+    "d": "Cuando ya entregaste todos los autos de la lista de deseos de Randy y su encargo del Mamba GT, Randy te manda a robar un Thrax en el Dalton Island Club. No hay carretera: ferry, barco o helicóptero. Las guías no coinciden en el capítulo (GTABase: 3, PowerPyx: 4)."
    },
    "aliases": [
     "thrax",
@@ -1597,11 +1597,11 @@
    ],
    "en": {
     "t": "Andrew Node's Thrax",
-    "d": "The faster Thrax. Scan the 10 No Flusher tags around Vice Beach with the WAiNK app, then use keypad code 8554013: the car is at Node's mansion on Starfish Island."
+    "d": "The faster Thrax. Scan the 10 No Flusher tags around Vice Beach with the WAiNK app: they lead to a locked hideout garage (keypad code 8554013), and the clues inside point to the car at Node's mansion on Starfish Island."
    },
    "es": {
     "t": "El Thrax de Andrew Node",
-    "d": "El Thrax más rápido. Escanea los 10 grafitis No Flusher en Vice Beach con la app WAiNK y usa el código 8554013: el auto está en la mansión de Node en Starfish Island."
+    "d": "El Thrax más rápido. Escanea los 10 grafitis No Flusher en Vice Beach con la app WAiNK: te llevan a un garaje escondido (código 8554013) y las pistas de adentro te llevan al auto en la mansión de Node en Starfish Island."
    },
    "aliases": [
     "thrax",
@@ -1610,6 +1610,42 @@
    ],
    "videos": [
     "gta6-rare-car-locations-guide"
+   ]
+  },
+  {
+   "id": "pink-growler-free-garage",
+   "cat": "cars",
+   "at": "La Perle",
+   "dx": -0.002,
+   "dy": 0.007,
+   "src": [
+    "VICE",
+    "GTABase",
+    "Game8",
+    "PowerPyx",
+    "Dexerto",
+    "The Click",
+    "GamesRadar+"
+   ],
+   "en": {
+    "t": "Free garage + pink Growler (laptop password)",
+    "d": "Laptop password: Muffins, Queen, 15 (the laptop is in your Chapter 3 safehouse bedroom). The message from Unknown gives garage code 92665. The garage is next to Auntie's Place in La Perle: look for the pink bow by the door. Inside is a pink Pfister Growler, and the garage is yours for free. Guides say it's missable after Chapter 3."
+   },
+   "es": {
+    "t": "Garaje gratis + Growler rosa (contraseña)",
+    "d": "Contraseña de la computadora: Muffins, Queen, 15 (está en el cuarto de tu refugio del capítulo 3). El mensaje de Unknown da el código del garaje: 92665. El garaje está junto a Auntie's Place en La Perle: busca el moño rosa junto a la puerta. Adentro hay un Pfister Growler rosa y el garaje es tuyo gratis. Según las fuentes, se pierde después del capítulo 3."
+   },
+   "aliases": [
+    "laptop password",
+    "computer password",
+    "pink porsche",
+    "growler",
+    "92665",
+    "contraseña computadora",
+    "carro rosa"
+   ],
+   "videos": [
+    "gta6-laptop-password-garage"
    ]
   }
  ]

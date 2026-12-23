@@ -1,0 +1,954 @@
+{
+ "recipe": "step-tutorial",
+ "series": "How To",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "hardware",
+ "mood": "bright",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on vetted official photos, explicit per card; no PlayStation UI, logos or console photos)",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_playlist": "GTA 6 Shorts",
+ "slug": "gta6-ps5-download-rest-mode",
+ "title": "How to download GTA 6 in rest mode on PS5",
+ "short_title": "How to download GTA 6 in rest mode on PS5 🌙",
+ "short_title_options": [
+  "How to download GTA 6 in rest mode on PS5 🌙",
+  "GTA 6 download stuck on PS5: PlayStation's fix",
+  "How to let GTA 6 download overnight on PS5"
+ ],
+ "title_rule": "Dec 23 hardware spares: starts with the search phrase 'how to download gta 6 ... rest mode ps5' (YouTube autocomplete Dec 23: 'gta 6 download in rest mode ps5', 'gta 6 not downloading ps5', 'gta 6 download stuck'), mentions GTA 6, one emoji, under 60 characters; never 'faster'",
+ "short_description": "How to download GTA 6 in rest mode on PS5, in PlayStation's own steps from its GTA VI support page:\n1. Settings > Saved Data and Game/App Settings > Automatic Updates: turn on Auto-Install in Rest Mode.\n2. Settings > System > Power Saving > Features Available in Rest Mode: turn on Stay Connected to the Internet (rest-mode downloads need it).\n3. Press the PS button to open the control center, then Power > Enter Rest Mode (you can also press the power button once).\n\nDownload not moving? Open Downloads/Uploads from the control center and select GTA VI. If it's listed but not downloading, select Pause, then Resume. Still not starting? Select the download, Cancel and Delete, go back to Game Library and download GTA VI again.\nLast checks: you're signed in to the account that ordered GTA VI or entered the Code-In-Box code, the PS5 is online, there's enough storage space and the system software is up to date. Check free space in Settings > Storage: PlayStation says to clear at least 212 GB on a PS5.\nFor updates: if you don't want your suspended game closed, turn on only Auto-Download. The update downloads in rest mode, and you choose whether to install it when you resume.\n\nSources: PlayStation Support (GTA VI support page, automatic updates, power saving) and PlayStation's GTA VI page, read Dec 23, 2026. Cards: our lettering on official Rockstar screenshots; no PlayStation screens.\nNot affiliated with Rockstar Games, Take-Two or Sony Interactive Entertainment.",
+ "pinned_comment": "Downloading GTA 6 tonight? Reply ✅ — or 😭 if it's stuck",
+ "short_pinned_comment_es": "¿Ya se descarga tu GTA 6? Responde ✅ — o 😭 si no avanza",
+ "comment_rule": "Nov 26 owner 'DO IT': one-tap comment prompts",
+ "tags": [
+  "how to download GTA 6 in rest mode PS5",
+  "GTA 6 rest mode download",
+  "GTA 6 download stuck PS5",
+  "GTA 6 not downloading PS5",
+  "GTA 6 queued for download",
+  "GTA 6 PS5 download",
+  "PS5 rest mode download",
+  "GTA 6 212 GB",
+  "GTA 6 PS5",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#ps5",
+  "#gta6tips"
+ ],
+ "sources": [
+  "PlayStation Support - Grand Theft Auto VI support (Download GTAVI checklist): https://www.playstation.com/en-us/support/games/gta-vi-support/",
+  "PlayStation Support - Automatic updates on PlayStation consoles: https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+  "PlayStation Support - Power saving and rest mode: https://www.playstation.com/en-us/support/hardware/power-saving/",
+  "PlayStation - Grand Theft Auto VI (pre-load: clear a minimum of 212GB): https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "PlayStation Support México - soporte de GTA VI: https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+  "PlayStation Support México - actualizaciones automáticas: https://www.playstation.com/es-mx/support/hardware/automatic-updates-playstation/",
+  "PlayStation Support México - ahorro de energía: https://www.playstation.com/es-mx/support/hardware/power-saving/",
+  "PlayStation México - Grand Theft Auto VI: https://www.playstation.com/es-mx/games/grand-theft-auto-vi/"
+ ],
+ "claims": [
+  {
+   "claim": "A PS5 can download GTA 6 in rest mode: PlayStation's 'Download GTAVI' checklist turns on Auto-Install in Rest Mode and Stay Connected to the Internet, then puts the console in rest mode",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "in rest mode",
+    "two settings"
+   ],
+   "keywords_es": [
+    "modo de reposo",
+    "dos ajustes"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own GTA VI checklist (Sony; es-MX is a translation; one independent source, official confirms alone); never 'faster', never a download time; not tested on our own console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page, 'Download GTAVI' section intro",
+     "quote": "To be ready to play GTAVI, check that the following settings are enabled on your PS5 console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "automatic updates page: downloads in rest mode",
+     "quote": "If you want automatic downloads or updates to happen while in rest mode, set your PS5 console to Stay Connected to the Internet .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6ca7c54e2799f791",
+      "fetched": "2026-12-23T17:22:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition, for the Spanish Short",
+     "quote": "Para estar listo para jugar GTA VI, comprueba que la siguiente configuración esté activada en tu consola PS5.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings > Saved Data and Game/App Settings > Automatic Updates: turn on Auto-Install in Rest Mode",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Auto-Install in Rest Mode",
+    "Automatic Updates"
+   ],
+   "keywords_es": [
+    "Instalación automática",
+    "Actualizaciones automáticas"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "menu names as PlayStation Support shows them on Dec 23 (EN + es-MX)",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page, Auto-download step",
+     "quote": "Go to Settings > Saved Data and Game/App Settings > Automatic Updates . Turn on Auto-Install in Rest Mode .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "automatic updates page",
+     "quote": "Turn on Auto-Download or Auto-Install in Rest Mode .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6ca7c54e2799f791",
+      "fetched": "2026-12-23T17:22:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Ve a Configuración > Datos guardados y configuraciones de juegos y aplicaciones > Actualizaciones automáticas . Activa Instalación automática en el modo de reposo .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings > System > Power Saving > Features Available in Rest Mode: turn on Stay Connected to the Internet; rest-mode downloads need it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Stay Connected to the Internet",
+    "Power Saving"
+   ],
+   "keywords_es": [
+    "Mantenerse conectado a Internet",
+    "Ahorro de energía"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "menu names as PlayStation Support shows them on Dec 23 (EN + es-MX)",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page, Stay Connected step",
+     "quote": "Go to your home screen and select Settings > System > Power Saving > Features Available in Rest Mode . Select Stay Connected to the Internet to turn on the setting.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "why: rest-mode downloads need it",
+     "quote": "If you want automatic downloads or updates to happen while in rest mode, set your PS5 console to Stay Connected to the Internet .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6ca7c54e2799f791",
+      "fetched": "2026-12-23T17:22:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Ve a la pantalla de inicio y selecciona Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo . Selecciona Mantenerse conectado a Internet para activar la configuración.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Put the PS5 in rest mode: PS button (control center) > Power > Enter Rest Mode, or press the power button once",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS button",
+    "Enter Rest Mode"
+   ],
+   "keywords_es": [
+    "botón PS",
+    "Entrar en modo de reposo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "es-MX menu says 'Alimentación' on the GTA VI support page (the power-saving page says 'Poder'); the Spanish Short uses the GTA VI page's word",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page, rest mode step",
+     "quote": "Go to the control center and select Power > Enter Rest Mode .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "power saving page",
+     "quote": "Press the PS button on your controller to open the control center. Select Power > Enter Rest Mode . You can also press the power button once.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6198eb595a1b7c03",
+      "fetched": "2026-12-23T17:22:30Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Ve al centro de control y selecciona Alimentación > Entrar en modo de reposo .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX power saving page",
+     "quote": "Presiona el botón PS de tu control para abrir el centro de control.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "928fed50d7649adf",
+      "fetched": "2026-12-23T17:24:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "If GTA VI is listed in Downloads/Uploads but not downloading, select Pause, then Resume",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pause",
+    "Resume"
+   ],
+   "keywords_es": [
+    "Pausar",
+    "Reanudar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's GTA VI 'Check your download has started' section",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page",
+     "quote": "Open Downloads/Uploads from the control center. Select the GTAVI download. If GTAVI appears in Downloads/Uploads but is not downloading: Select Pause . Select Resume .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Abre Descargas/cargas desde el centro de control. Selecciona la descarga de GTA VI. Si GTA VI aparece en Descargas/cargas, pero no se está descargando: Selecciona Pausar . Selecciona Reanudar .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "If the download still does not start: select it in Downloads/Uploads, Cancel and Delete, return to Game Library and download GTA VI again",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cancel and Delete",
+    "Game Library"
+   ],
+   "keywords_es": [
+    "Cancelar y Eliminar",
+    "Biblioteca de juegos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "on the card and in the description",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page",
+     "quote": "If the download still does not start: Select the GTAVI download in Downloads/Uploads . Select Cancel and Delete . Return to Game Library . Download GTAVI.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Si la descarga sigue sin iniciarse: Selecciona la descarga de GTA VI en Descargas/cargas . Selecciona Cancelar y Eliminar . Vuelve a Biblioteca de juegos .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Last checks: signed in to the account that ordered GTA VI or entered the Code-In-Box code, PS5 online, enough storage, system software up to date",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "system software",
+    "signed in"
+   ],
+   "keywords_es": [
+    "software del sistema"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "description only",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page",
+     "quote": "You're signed in to the account that was used to order GTAVI or enter the GTAVI Physical (Code-In-Box) code. Your PS5 console is connected to the internet. There is enough storage space available. Your system software is up to date.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Iniciaste sesión en la cuenta que se utilizó para comprar GTA VI o que ingresaste el código de GTA VI físico (código en caja). Tu consola PS5 está conectada a Internet. Hay suficiente espacio de almacenamiento disponible.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PlayStation says to clear at least 212 GB of storage on a PS5; check free space in Settings > Storage",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "212",
+    "at least 212"
+   ],
+   "keywords_es": [
+    "212",
+    "al menos 212"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's pre-load paragraph says 'clearing a minimum of 212GB'; said 'at least 212 GB', never 'up to' (cut-claims.json); attributed to PlayStation; patches can change the total; Rockstar has published no install size",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation's GTA VI page, pre-load step",
+     "quote": "Get ready by clearing a minimum of 212GB of storage space on your PlayStation 5.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a4c4f0334a574cb9",
+      "fetched": "2026-12-23T17:22:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI support page, storage",
+     "quote": "To check how much free storage space you have, go to the home screen and select Settings > Storage .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX GTA VI page",
+     "quote": "Prepárate liberando un mínimo de 212 GB de espacio de almacenamiento en tu PlayStation 5.",
+     "publisher": "PlayStation México",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "e0e135202bafbf2e",
+      "fetched": "2026-12-23T15:19:45Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Para comprobar cuánto espacio de almacenamiento libre tienes, ve a la pantalla de inicio y selecciona Configuración > Almacenamiento .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "For updates: to keep a suspended game open, turn on only Auto-Download; the update downloads in rest mode and you choose whether to install it when you resume",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "suspended game",
+    "only Auto-Download"
+   ],
+   "keywords_es": [
+    "juego suspendido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "description only; covers updates, not the first download",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "automatic updates page",
+     "quote": "When you don't want to close your suspended game, only turn on Auto-Download . Only the download is automatic in rest mode. When you resume your game, you can choose whether or not to install the update.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6ca7c54e2799f791",
+      "fetched": "2026-12-23T17:22:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/automatic-updates-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX automatic updates page",
+     "quote": "Cuando no quieras cerrar tu juego suspendido, solo activa Descarga automática . Solo la descarga es automática en modo de reposo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d1d169b5b82c55ed",
+      "fetched": "2026-12-23T17:22:26Z"
+     }
+    }
+   ]
+  }
+ ],
+ "claim_status": "confirmed",
+ "claim_note": "Every claim is PlayStation's own text (EN + es-MX), read directly on Dec 23 and re-read by the verifier with --refresh. One independent source (Sony); source-policy class 'official' confirms alone.",
+ "facts_note": "Dec 23 (growth workflow, hardware cluster; verifier GO, r9 NARROW): never 'faster', never a download time, never 'up to 212' (cut claim; say 'at least 212 GB', attributed); don't chain 'redeem on the web, then it downloads by itself in rest mode' (Sony limits remote downloads to PlayStation App / PS Store purchases and pre-orders, so r9 is left out); no 'hold the power button' advice. Re-read the PlayStation pages within 2 days of upload.",
+ "first_frame": "payoff frame: '2 SETTINGS / THEN REST MODE' lettering over the finished DOWNLOAD IN REST MODE list (Auto-Install ON · Stay Connected ON · Enter Rest Mode GO) on the official Vice City night photo (vice-city-08)",
+ "first_frame_es": "payoff frame: '2 AJUSTES / Y A REPOSO' over the finished DESCARGA EN REPOSO list (Instalación automática SÍ · Mantenerse conectado SÍ · Modo de reposo LISTO) on vice-city-08",
+ "hook_type": "immediate-answer",
+ "short": [
+  {
+   "headline": "2 SETTINGS, THEN REST",
+   "headline_es": "2 AJUSTES Y A REPOSO",
+   "text": "Your PS5 can download GTA 6 in rest mode.",
+   "text_es": "Tu PlayStation 5 puede descargar GTA seis en modo de reposo.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2 SETTINGS",
+     "THEN REST MODE"
+    ],
+    "pink": [
+     "THEN REST MODE"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2 AJUSTES",
+     "Y A REPOSO"
+    ],
+    "pink": [
+     "Y A REPOSO"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "REST-MODE DOWNLOAD",
+   "headline_es": "DESCARGA EN REPOSO",
+   "text": "Two settings, then rest.",
+   "text_es": "Dos ajustes, y luego a reposo.",
+   "chart": {
+    "type": "list",
+    "title": "DOWNLOAD IN REST MODE",
+    "items": [
+     [
+      "Auto-Install",
+      "ON"
+     ],
+     [
+      "Stay Connected",
+      "ON"
+     ],
+     [
+      "Enter Rest Mode",
+      "GO"
+     ]
+    ],
+    "good": [
+     "on",
+     "go"
+    ],
+    "src": "PlayStation Support",
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "DESCARGA EN REPOSO",
+    "items": [
+     [
+      "Instalación automática",
+      "SÍ"
+     ],
+     [
+      "Mantenerse conectado",
+      "SÍ"
+     ],
+     [
+      "Modo de reposo",
+      "LISTO"
+     ]
+    ],
+    "good": [
+     "sí",
+     "listo"
+    ],
+    "src": "Soporte de PlayStation",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "headline_es": "PASO 1",
+   "text": "Turn on Auto-Install in Rest Mode, under Automatic Updates.",
+   "text_es": "Activa Instalación automática en el modo de reposo, en Actualizaciones automáticas.",
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Auto-Install in Rest Mode",
+    "sub": "Settings > Saved Data and Game/App Settings > Automatic Updates",
+    "bg": "photo:media/official/car-squalo-01.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Instalación automática",
+    "sub": "Configuración > Datos guardados... > Actualizaciones automáticas",
+    "bg": "photo:media/official/car-squalo-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "headline_es": "PASO 2",
+   "text": "Then, in Power Saving, turn on Stay Connected to the Internet.",
+   "text_es": "Luego, en Ahorro de energía, activa Mantenerse conectado a Internet.",
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Stay Connected to the Internet",
+    "sub": "Settings > System > Power Saving",
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Mantenerse conectado",
+    "sub": "Configuración > Sistema > Ahorro de energía",
+    "bg": "photo:media/official/leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "headline_es": "PASO 3",
+   "text": "Press the PS button, then Power, Enter Rest Mode.",
+   "text_es": "Pulsa el botón PS, ve a Alimentación y Entrar en modo de reposo.",
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Enter Rest Mode",
+    "sub": "PS button > Power > Enter Rest Mode",
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Modo de reposo",
+    "sub": "Botón PS > Alimentación > Entrar en modo de reposo",
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STUCK?",
+   "headline_es": "¿NO AVANZA?",
+   "text": "Not moving? In Downloads/Uploads, select GTA VI, then Pause and Resume.",
+   "text_es": "¿No avanza? Abre Descargas, elige GTA seis y pulsa Pausar y luego Reanudar.",
+   "chart": {
+    "type": "list",
+    "title": "DOWNLOAD STUCK?",
+    "items": [
+     [
+      "Downloads/Uploads",
+      "GTA VI"
+     ],
+     [
+      "Not moving",
+      "PAUSE > RESUME"
+     ],
+     [
+      "Still stuck",
+      "CANCEL > AGAIN"
+     ]
+    ],
+    "src": "PlayStation Support",
+    "bg": "photo:media/official/grassrivers-05.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "¿NO AVANZA?",
+    "items": [
+     [
+      "Descargas/cargas",
+      "GTA VI"
+     ],
+     [
+      "No avanza",
+      "PAUSAR > REANUDAR"
+     ],
+     [
+      "Sigue igual",
+      "CANCELAR > OTRA VEZ"
+     ]
+    ],
+    "src": "Soporte de PlayStation",
+    "bg": "photo:media/official/grassrivers-05.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SPACE",
+   "headline_es": "ESPACIO",
+   "text": "And PlayStation says to clear at least 212 gigabytes.",
+   "text_es": "Y PlayStation dice que liberes al menos 212 GB.",
+   "chart": {
+    "type": "text",
+    "text": "Clear at least 212 GB",
+    "pink": [
+     "212",
+     "GB"
+    ],
+    "sub": "Check it: Settings > Storage",
+    "src": "PlayStation",
+    "seed": 372,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Libera al menos 212 GB",
+    "pink": [
+     "212",
+     "GB"
+    ],
+    "sub": "Revísalo: Configuración > Almacenamiento",
+    "src": "PlayStation México",
+    "seed": 372,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR TURN",
+   "headline_es": "TU TURNO",
+   "text": "Downloading tonight? Comment yes.",
+   "text_es": "¿Ya se descarga? Comenta que sí.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DOWNLOADING?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA DESCARGA?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "short_es": {
+  "title": "Cómo descargar GTA 6 en modo reposo en PS5 🌙",
+  "title_options": [
+   "Cómo descargar GTA 6 en modo reposo en PS5 🌙",
+   "GTA 6 no descarga en PS5: qué hacer según PlayStation"
+  ],
+  "description": "Cómo descargar GTA 6 en modo de reposo en PS5, con los pasos de la página de soporte de GTA VI de PlayStation:\n1. Configuración > Datos guardados y configuraciones de juegos y aplicaciones > Actualizaciones automáticas: activa Instalación automática en el modo de reposo.\n2. Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo: activa Mantenerse conectado a Internet (sin eso no descarga en reposo).\n3. Pulsa el botón PS para abrir el centro de control y selecciona Alimentación > Entrar en modo de reposo.\n\n¿La descarga no avanza? Abre Descargas/cargas desde el centro de control y selecciona GTA VI. Si aparece pero no se está descargando, selecciona Pausar y luego Reanudar. ¿Sigue sin empezar? Selecciona la descarga, Cancelar y Eliminar, vuelve a Biblioteca de juegos y descarga GTA VI otra vez.\nÚltimas revisiones: iniciaste sesión en la cuenta que compró GTA VI o canjeó el código (código en caja), la PS5 está conectada a Internet y hay suficiente espacio. Revisa el espacio en Configuración > Almacenamiento: PlayStation dice que liberes al menos 212 GB en la PS5.\nPara actualizaciones: si no quieres que se cierre tu juego suspendido, activa solo Descarga automática. Solo la descarga es automática en modo de reposo.\n\nFuentes: Soporte de PlayStation México (soporte de GTA VI, actualizaciones automáticas, ahorro de energía) y la página de GTA VI de PlayStation México, consultadas el 23 de diciembre de 2026. Tarjetas: nuestras letras sobre capturas oficiales de Rockstar; sin pantallas de PlayStation.\nVice Replay es un canal de fans, no afiliado con Rockstar Games, Take-Two ni Sony.",
+  "tags": [
+   "cómo descargar GTA 6 en modo reposo",
+   "descargar GTA 6 en modo reposo PS5",
+   "GTA 6 no descarga PS5",
+   "GTA 6 descarga PS5",
+   "modo reposo PS5",
+   "GTA 6 212 GB",
+   "GTA 6 español"
+  ]
+ },
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "hardware family follow-up (the PS5 SSD how-to ran 7.7x its baseline); pairs with gta6-ps5-redeem-code (unbox, redeem, let it download overnight)"
+ },
+ "spare_note": "Dec 23 growth workflow: SPARE, not booked (no approved_queue / guias-es entry). The main chat books it and runs the gate; a Spanish numbered-guide title gets its '(Guía No. n)' when booked.",
+ "history": [
+  {
+   "at": "2026-12-23",
+   "what": "new EN + ES step tutorial from the growth workflow's hardware research + verification (topic gta6-ps5-download-rest-mode: GO; r9 NARROW and left out); not booked"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "ES hook: 'Tu PS5' was heard 'P-SX-5' (respelling 'pe ese cinco'); 'Tu consola PS5' / 'La PS5' heard 'PEG S5'; 'Tu PlayStation 5' heard right (0.91), so the Spanish hook says PlayStation 5. EN step 2 trimmed to 11 words (card length)"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "frame check: EN step 2 path line shrank to ~20 px; shortened to 'Settings > System > Power Saving' (full path stays in the description) and the EN Short re-rendered"
+  }
+ ]
+}

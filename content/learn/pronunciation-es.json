@@ -846,6 +846,35 @@
    ],
    "round_closed": true,
    "note": "Dec 23: say 'en la PC' in Piper narration (also the usual Latin American form); 'para PC' and 'tu PC' were heard right. Cards, headlines ('EN PC') and descriptions may keep 'en PC'."
+  },
+  {
+   "word": "Unknown",
+   "kind": "proper name (English: an in-game message sender)",
+   "status": "safe wording",
+   "use_instead": [
+    "del desconocido",
+    "de un desconocido"
+   ],
+   "tests": [
+    {
+     "date": "2026-12-23",
+     "variant": "as written + respellings 'Anóun', 'Ennóun', 'An nóun' ('Lee el mensaje de ...')",
+     "takes": 8,
+     "heard_right": 0,
+     "heard_as": "un gnome / Anunn / NUN / Anunn",
+     "how": "Piper es_MX-claude-high, make_video.tts + local Whisper small, 2 takes per variant (gta6-laptop-password-garage)"
+    },
+    {
+     "date": "2026-12-23",
+     "variant": "Lee el mensaje del desconocido (safe wording)",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "del desconocido",
+     "how": "Piper es_MX-claude-high, make_video.tts + local Whisper small (gta6-laptop-password-garage)"
+    }
+   ],
+   "round_closed": true,
+   "note": "Dec 23: narration says 'del desconocido'; cards and descriptions keep the in-game name 'Unknown'."
   }
  ]
 }

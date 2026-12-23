@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T16:39",
+ "at": "2026-12-23T17:15",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -10,12 +10,12 @@
   "monetization": 5
  },
  "search_terms_from": {
-  "en": "growth-audit.json (2026-12-23; growth audit 2026-12-23 14:43 UTC, 2 h old)",
-  "es": "growth-audit.json (2026-12-23; growth audit 2026-12-23 14:43 UTC, 2 h old)"
+  "en": "growth-audit.json (2026-12-23; growth audit 2026-12-23 14:43 UTC, 3 h old)",
+  "es": "growth-audit.json (2026-12-23; growth audit 2026-12-23 14:43 UTC, 3 h old)"
  },
  "history_from": {
-  "en": "growth-audit.json (growth audit 2026-12-23 14:43 UTC, 2 h old)",
-  "es": "growth-audit.json (growth audit 2026-12-23 14:43 UTC, 2 h old)"
+  "en": "growth-audit.json (growth audit 2026-12-23 14:43 UTC, 3 h old)",
+  "es": "growth-audit.json (growth audit 2026-12-23 14:43 UTC, 3 h old)"
  },
  "rows": [
   {
@@ -163,6 +163,24 @@
    "explore": false
   },
   {
+   "key": "jewelry-store-rob-how",
+   "lang": "en",
+   "score": 67,
+   "coverage_pct": 85,
+   "rank_value": 57,
+   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
+   "factors": {
+    "search": 0.8,
+    "freshness": 0.9,
+    "history": 0.57,
+    "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "safehouses",
    "lang": "en",
    "score": 65,
@@ -182,15 +200,15 @@
   },
   {
    "key": "jewelry-store-rob-how",
-   "lang": "en",
+   "lang": "es",
    "score": 65,
    "coverage_pct": 85,
    "rank_value": 55,
    "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
    "factors": {
     "search": 0.8,
-    "freshness": 0.8,
-    "history": 0.57,
+    "freshness": 0.9,
+    "history": 0.5,
     "usefulness": 0.5,
     "competition": null,
     "website": null,
@@ -217,24 +235,6 @@
    "explore": false
   },
   {
-   "key": "jewelry-store-rob-how",
-   "lang": "es",
-   "score": 63,
-   "coverage_pct": 85,
-   "rank_value": 54,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": 0.8,
-    "freshness": 0.8,
-    "history": 0.5,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "ocelot-jugular-where",
    "lang": "es",
    "score": 62,
@@ -246,24 +246,6 @@
     "freshness": 0.4,
     "history": 0.5,
     "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "sharks",
-   "lang": "es",
-   "score": 82,
-   "coverage_pct": 60,
-   "rank_value": 49,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 1.0,
-    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0
@@ -523,24 +505,6 @@
    "explore": false
   },
   {
-   "key": "sharks",
-   "lang": "en",
-   "score": 71,
-   "coverage_pct": 60,
-   "rank_value": 43,
-   "gate": "RESEARCH_REQUIRED (status idea)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.68,
-    "usefulness": 0.6,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "pc-remote-play-how",
    "lang": "es",
    "score": 51,
@@ -667,6 +631,24 @@
    "explore": false
   },
   {
+   "key": "pc-remote-play-how",
+   "lang": "en",
+   "score": 42,
+   "coverage_pct": 85,
+   "rank_value": 36,
+   "gate": "COVERED by gta6-pc-remote-play (only a genuinely new angle)",
+   "factors": {
+    "search": 0.45,
+    "freshness": 0.0,
+    "history": 0.48,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "trunk-outfits",
    "lang": "es",
    "score": 41,
@@ -735,6 +717,24 @@
     "competition": null,
     "website": null,
     "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "es",
+   "score": 72,
+   "coverage_pct": 40,
+   "rank_value": 29,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 1.0,
+    "usefulness": 0.6,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
    },
    "explore": false
   },
@@ -919,24 +919,6 @@
    "explore": false
   },
   {
-   "key": "pc-remote-play-how",
-   "lang": "en",
-   "score": 41,
-   "coverage_pct": 60,
-   "rank_value": 25,
-   "gate": "COVERED by gta6-pc-remote-play (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.0,
-    "history": 0.48,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "radio-songs-list",
    "lang": "es",
    "score": 28,
@@ -948,6 +930,24 @@
     "freshness": 0.0,
     "history": 0.5,
     "usefulness": 0.5,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "sharks",
+   "lang": "en",
+   "score": 56,
+   "coverage_pct": 40,
+   "rank_value": 22,
+   "gate": "RESEARCH_REQUIRED (status idea)",
+   "factors": {
+    "search": null,
+    "freshness": null,
+    "history": 0.68,
+    "usefulness": 0.6,
     "competition": null,
     "website": null,
     "monetization": 0.0

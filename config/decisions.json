@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 64,
+ "version": 65,
  "updated": "2026-12-23",
- "sha": "45788faf9ce0",
+ "sha": "103cd7f9a035",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1107,6 +1107,21 @@
     "content/learn/gta6-pc-readiness.json",
     "tests/test_pc_readiness.py"
    ]
+  },
+  {
+   "id": "growth-autonomy-dec23",
+   "project": "vice-replay",
+   "since": "2026-12-23",
+   "source": "owner Dec 23 (main chat): 'Continue work automatically and take decisions that will grown channel I approve'",
+   "scope": "Permanent until the owner changes it; EN + ES; keeps every gate, fact-check, source, rights, licensing, spending, affiliate, security and publishing rule (an approval to decide is never an approval to weaken a check)",
+   "rule": "The main chat continues without waiting and makes the growth decisions itself (topics, formats, follow-ups, bookings in free slots, reserves, website guides, internal links, experiments), recorded in CONTINUITY and the daily report. Open questions decided Dec 23: (1) F8: the backup publisher keeps HOLDING a Short whose quote it cannot read (no weaker machine check); instead new claims get a second quote from a page GitHub's network can read where one exists; (2) TB-6: expiry dates keep the stricter basis already in code (the earlier instant wins); (3) an OFFICIAL Rockstar/Take-Two PC announcement may get one timely EN + ES Short (what's official + how to get it, no rumors) in a free slot through every normal check, like the Game Awards exception; (4) no git history rewrite for old patches.json headline lines (force-push stays forbidden); current files never name unofficial projects; (5) a new Short is booked in approved_queue.json first, then evaluated at that slot.",
+   "enforced_by": [
+    "CLAUDE.md",
+    "docs/CONTINUITY.md",
+    "studio/approvals.py",
+    "studio/fallback.py",
+    "studio/patchwatch.py"
+   ]
   }
  ],
  "changelog": [
@@ -1429,6 +1444,11 @@
    "version": 64,
    "date": "2026-12-23",
    "why": "pc-coverage-dec23 enforced_by: patchwatch PC watch, topicscan filters, site_stale status pages, brief PC line, PC readiness record + test"
+  },
+  {
+   "version": 65,
+   "date": "2026-12-23",
+   "why": "owner Dec 23 growth-autonomy-dec23: continue automatically, decide growth moves; F8/TB-6/PC-announcement/history/booking questions decided"
   }
  ],
  "events": []

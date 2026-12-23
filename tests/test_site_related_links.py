@@ -101,6 +101,13 @@ class TopicRules(unittest.TestCase):
         self.assertEqual(topic("donde-se-puede-jugar-gta-6"), "tech")
         self.assertEqual(topic("gta-6-where-is-the-shoe-store"), "map")  # control
 
+    def test_rare_car_pair_is_map(self):
+        # Dec 23: the rare-car locations pair matched no rule and was filed under "News & numbers"
+        topic = self._topic()
+        self.assertEqual(topic("gta-6-rare-car-locations"), "map")
+        self.assertEqual(topic("carros-raros-gta-6"), "map")
+        self.assertEqual(topic("gta-6-stolen-cars-guide"), "news")  # unchanged: only the new pair moves
+
 
 if __name__ == "__main__":
     unittest.main()

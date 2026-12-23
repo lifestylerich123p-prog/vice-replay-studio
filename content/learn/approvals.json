@@ -8264,26 +8264,46 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-23 13:09 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:09 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:09 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-23: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
-   "2026-12-31",
-   "7:00 PM"
+   "2027-02-06",
+   "12:30 PM"
   ],
   "title": "3 lugares secretos de GTA 6 que quizás no viste #GTA6",
   "video": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
   "duration": 26.8,
   "spec_hash": "05e3b8557f489858872d857f0e2d9ecde8ebbd6aa2b0763678bfc3877a083172",
-  "evaluated_at": "2026-12-23 10:29 ET",
+  "evaluated_at": "2026-12-23 13:09 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-23: re-check within 2 days of the slot",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372",
-  "evaluated_iso": "2026-12-23T10:28:56-05:00"
+  "evaluated_iso": "2026-12-23T13:09:06-05:00",
+  "sent_description_sha256": "c14e80144bd5a6cb1f8326faa6132f7fb1be121dfdb2063237709eef4d177e57"
  },
  "gta6-black-bear-where:short:youtube-en": {
   "slug": "gta6-black-bear-where",
@@ -20225,5 +20245,462 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3177395bff28acd130e83f8cf36055ec6ca7acee0cf78e979a824c035b9a5762"
+ },
+ "gta6-laptop-password-garage:short:youtube-en": {
+  "slug": "gta6-laptop-password-garage",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:03 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 laptop password + pink car garage 💻 #GTA6 #Shorts",
+  "video": "output/gta6-laptop-password-garage/gta6-laptop-password-garage-short.mp4",
+  "duration": 24.6,
+  "spec_hash": "1f74613363e9f054b4bf6566d43377e61ce9ce3d23fbb972d0a20637c6c3fae1",
+  "evaluated_at": "2026-12-23 13:03 ET",
+  "evaluated_iso": "2026-12-23T13:02:53-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "8bc955f66f1ac16d60e67e7830adb65fe64aa48b98fd57129bd2ddea03a8daa4"
+ },
+ "gta6-laptop-password-garage:short:youtube-es": {
+  "slug": "gta6-laptop-password-garage",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:03 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "7:00 PM"
+  ],
+  "title": "Contraseña de la computadora en GTA 6: carro rosa gratis 💻 #GTA6",
+  "video": "output/gta6-laptop-password-garage/gta6-laptop-password-garage-short-es.mp4",
+  "duration": 33.4,
+  "spec_hash": "a8e62b5a8082a3373ae9f460a21d0f16408749831dfeb148d6abb928994af835",
+  "evaluated_at": "2026-12-23 13:03 ET",
+  "evaluated_iso": "2026-12-23T13:03:03-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "video_sha256": "d4827332351efbb1f984644dc89ebd925704146229db0c9964e084b5b6b332a3",
+  "sent_description_sha256": "459474b78d8592f3ab6562f21ec963589630f376ee1fb44cc2e6e15ac494ab7b"
+ },
+ "gta6-jewelry-store-rob-how:short:youtube-en": {
+  "slug": "gta6-jewelry-store-rob-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:03 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 how to rob a jewelry store 💎 #GTA6",
+  "video": "output/gta6-jewelry-store-rob-how/gta6-jewelry-store-rob-how-short.mp4",
+  "duration": 25.7,
+  "spec_hash": "3ce4f1740e4caa524fc27e2e4502372fe0a44b8a6b31cd79ab66999fd104f755",
+  "evaluated_at": "2026-12-23 13:03 ET",
+  "evaluated_iso": "2026-12-23T13:03:30-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "e2ca18ed565f50770e33435a215c206b7edaa30969491d5a3981042c1e2e1d79"
+ },
+ "gta6-jewelry-store-rob-how:short:youtube-es": {
+  "slug": "gta6-jewelry-store-rob-how",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:03 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:03 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo robar una joyería en GTA 6 #GTA6",
+  "video": "output/gta6-jewelry-store-rob-how/gta6-jewelry-store-rob-how-short-es.mp4",
+  "duration": 30.5,
+  "spec_hash": "741382a505d4f13bd58011a7ae2e395f65d84db2a95fbaa9d4f14bf487446e31",
+  "evaluated_at": "2026-12-23 13:03 ET",
+  "evaluated_iso": "2026-12-23T13:03:39-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "9bbd95cdb876f86784f6d56ca25518f1442d9c6e403c3a0d84bf2d4862587c26",
+  "sent_description_sha256": "a5c6c01e98d61c90e535e8ac3e9f0a71e77b6878908504bd9b75c90113dc282e"
+ },
+ "gta6-style-magazines-how:short:youtube-en": {
+  "slug": "gta6-style-magazines-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:04 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "8:00 AM"
+  ],
+  "title": "How to unlock new hairstyles in GTA 6 💇 #GTA6",
+  "video": "output/gta6-style-magazines-how/gta6-style-magazines-how-short.mp4",
+  "duration": 26.9,
+  "spec_hash": "8a0f2b5a51f126f54d81c14f1e10251c1a39b5c2de11c1dc322a04ecb70252b0",
+  "evaluated_at": "2026-12-23 13:04 ET",
+  "evaluated_iso": "2026-12-23T13:03:56-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "ed7809a0de416c3f009d88cb95800e76f948f9d16cfde2c16d9e50bf3e878b68"
+ },
+ "gta6-style-magazines-how:short:youtube-es": {
+  "slug": "gta6-style-magazines-how",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:04 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo desbloquear peinados en GTA 6 #GTA6",
+  "video": "output/gta6-style-magazines-how/gta6-style-magazines-how-short-es.mp4",
+  "duration": 29.8,
+  "spec_hash": "13b2ea0a10160a0d8d7300815c03a334fbd3904085db72e84853be5409769a42",
+  "evaluated_at": "2026-12-23 13:04 ET",
+  "evaluated_iso": "2026-12-23T13:04:06-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "bf6a44c61580de0f4e07837c1565b946fd31cd8fd384672a7910a38e3c27e228",
+  "sent_description_sha256": "0cd1b1e34546ac1ebaa3d1d6071fa069aa51bdc9ab89588a3cd571eddcb9fd3c"
+ },
+ "gta6-ps5-redeem-code:short:youtube-en": {
+  "slug": "gta6-ps5-redeem-code",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:04 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "8:00 AM"
+  ],
+  "title": "How to redeem your GTA 6 code on PS5 🎁",
+  "video": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short.mp4",
+  "duration": 25.8,
+  "spec_hash": "163fda9347df5ac790952aa43bb56199df4c055d843e4621bca390fc8417ec3b",
+  "evaluated_at": "2026-12-23 13:04 ET",
+  "evaluated_iso": "2026-12-23T13:04:24-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "71b1d22cad06d39ea7224074a785b073374d8648a124fe22964fc8d6d8935d57"
+ },
+ "gta6-ps5-redeem-code:short:youtube-es": {
+  "slug": "gta6-ps5-redeem-code",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:04 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo canjear el código de GTA 6 en PS5 🎁",
+  "video": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short-es.mp4",
+  "duration": 34.6,
+  "spec_hash": "deca6c517f27673da0cf2e7ea7e811c7a273869bd163d8ad1b2c98eac17716d6",
+  "evaluated_at": "2026-12-23 13:04 ET",
+  "evaluated_iso": "2026-12-23T13:04:34-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "7b58e205c4b9abdbbf0c855a951e7f7f795be93472a4e54a975c244341338a05",
+  "sent_description_sha256": "6d6251a6bfb515112908320d908a801f73211ae4e274cefe68c0e802a5f34cb7"
+ },
+ "gta6-ps5-download-rest-mode:short:youtube-en": {
+  "slug": "gta6-ps5-download-rest-mode",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:05 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:05 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:05 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "8:00 AM"
+  ],
+  "title": "How to download GTA 6 in rest mode on PS5 🌙",
+  "video": "output/gta6-ps5-download-rest-mode/gta6-ps5-download-rest-mode-short.mp4",
+  "duration": 27.5,
+  "spec_hash": "412fb3c59b47b7f71f9c0b5230b12ab249e1f54665b57140a873f03c700c8340",
+  "evaluated_at": "2026-12-23 13:05 ET",
+  "evaluated_iso": "2026-12-23T13:04:50-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "21e87d2e0d498078dee621f6d754a574cab28a3f610360d7b109039c3024ca26"
+ },
+ "gta6-ps5-download-rest-mode:short:youtube-es": {
+  "slug": "gta6-ps5-download-rest-mode",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:05 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:05 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:05 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo descargar GTA 6 en modo reposo en PS5 🌙",
+  "video": "output/gta6-ps5-download-rest-mode/gta6-ps5-download-rest-mode-short-es.mp4",
+  "duration": 34.4,
+  "spec_hash": "9bd4fff5a8d9cc946bb7d1e0a998ad23948fe2ea014cf57758b364e6a8f4c896",
+  "evaluated_at": "2026-12-23 13:05 ET",
+  "evaluated_iso": "2026-12-23T13:05:00-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [
+   "views: Short 'short' is 66 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "video_sha256": "8abd8780cafe2f4c643c267203ab5e78802572a3709a5f3b25dc2c228ba1bb39",
+  "sent_description_sha256": "a5028bd68cb39d67c8421972af40bf0e18d1316aa0498d6984e29c9d35812e1f"
  }
 }

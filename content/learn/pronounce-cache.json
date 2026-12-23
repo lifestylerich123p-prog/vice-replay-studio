@@ -3420,5 +3420,585 @@
   "terms": {
    "PS5": true
   }
+ },
+ "c01e6fe44f0d153a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Pléisteishon, el GTA seis con código en caja no trae disco.",
+  "heard": "Según PlayStation, el GTA 6 con código encaja en otra disco.",
+  "match": 0.7,
+  "terms": {
+   "PlayStation": true,
+   "GTA": true
+  }
+ },
+ "331aaadd5616bbec": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo un código. Así se canjea en pe ese cinco.",
+  "heard": "solo un código, así se canjea en p s5.",
+  "match": 0.82,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "a05dbb774b1f1a78": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre Pléisteishon Store y pulsa triángulo.",
+  "heard": "Abre Plays de Sonstore y pulsa Tridángulo.",
+  "match": 0.46,
+  "terms": {
+   "PlayStation": false
+  }
+ },
+ "6989efbb05728551": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elige Más, los tres puntos, y luego Canjear códigos.",
+  "heard": "Elige más los tres puntos y luego canjear códigos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1923f48032cdd364": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Escribe el código con cuidado y selecciona Canjear.",
+  "heard": "Escribe el código con cuidado y selecciona Canjear.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ef306c5a12cbea2c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Selecciona Descargar, o descárgalo más tarde.",
+  "heard": "Selecciona Descartar o Descarga lo más tarde.",
+  "match": 0.62,
+  "terms": {}
+ },
+ "ecbe31f32be89186": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Usa la cuenta correcta: Pléisteishon no puede pasar contenido de una cuenta a otra.",
+  "heard": "Usa la cuenta correcta, playstation no puede pasar contenido de una cuenta a otra.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "4b3a5e16e04ff78d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y el código debe ser de la región de tu cuenta.",
+  "heard": "y el código debe ser de la región de tu cuenta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1eac9625ca3cc087": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya se está descargando? Comenta sí.",
+  "heard": "Ya se está descardando, comenta así.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "61c01c0b08eebe58": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Pléisteishon, la versión con código en caja de GTA seis viene sin disco.",
+  "heard": "Según PlayStation, la versión con código en caja de GTA VI viene sin disco.",
+  "match": 0.93,
+  "terms": {
+   "PlayStation": true,
+   "GTA": true
+  }
+ },
+ "dc1bdefe511fb542": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Pléisteishon, el GTA seis con código en caja no incluye disco.",
+  "heard": "Según playstation, el GTA 6 con código en caja no incluye disco.",
+  "match": 0.92,
+  "terms": {
+   "PlayStation": true,
+   "GTA": true
+  }
+ },
+ "dd9308548c8cb1df": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre la tienda de Pléisteishon y pulsa el botón triángulo.",
+  "heard": "Abre la tienda de PlayStation y pulsa el botón Tridánculo.",
+  "match": 0.9,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "2d00ed3e01a58a22": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra a Pléisteishon Store y presiona el botón triángulo.",
+  "heard": "Entra a Pleste Sonstore y presiona el botón Tridángulo.",
+  "match": 0.67,
+  "terms": {
+   "PlayStation": false
+  }
+ },
+ "9c6edbf1cf69bc3e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Selecciona Descargar para empezar, o hazlo más tarde.",
+  "heard": "Selecciona Descargar para empezar o hazlo más tarde.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a6545fb62593c44e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elige Descargar ahora, o descarga después.",
+  "heard": "Elige descargar ahora o descarra después.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "99a90e9aaf5e2647": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya se descarga? Escribe sí en los comentarios.",
+  "heard": "Ya se descarga, escribe, sigue en los comentarios.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "695b3612f3abfd15": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya lo estás bajando? Escribe sí en los comentarios.",
+  "heard": "Ya lo estás bajando, escribe y sigue en los comentarios.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "1b74eae0b4313d6f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre la tienda de Pléisteishon y pulsa el triángulo.",
+  "heard": "Abre la tienda de PlayStation y pulsa el tridángulo.",
+  "match": 0.89,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "0570ab40d156c6dd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre la tienda de Pléisteishon y pulsa el botón del triángulo.",
+  "heard": "Abre la tienda de PlayStation y pulsa el botón del tridángulo.",
+  "match": 0.91,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "02b3f1161b56ede2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la tienda de Pléisteishon, pulsa triángulo para abrir el menú.",
+  "heard": "En la tienda de PlayStation, pulsa Tridángulo para abrir el menú.",
+  "match": 0.91,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "fcca59ae703e0a92": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre la tienda de Pléisteishon. Pulsa el botón de triángulo.",
+  "heard": "Abre la tienda de PlayStation, pulsa el botón de tridángulo.",
+  "match": 0.9,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "67704bfe2143afd1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya se descarga? Comenta que sí.",
+  "heard": "Ya se descarga. Comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7fb774b7028060b3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya lo tienes descargando? Deja un sí en los comentarios.",
+  "heard": "Ya lo tienes descargando. Deja un silla en los comentarios.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "e286447bbaa75fbb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya se descarga? Responde sí.",
+  "heard": "Ya se descarga, desponde sí.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "f55c903fae29d0d8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para robar joyerías en GTA seis sin ruido: entra por atrás.",
+  "heard": "Para robar joyerías en GTA 6 incluido, entra por atrás.",
+  "match": 0.76,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "be58218105000317": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Se desbloquean en el capítulo tres, tras los trabajos de Yasmani.",
+  "heard": "se desbloquean en el capítulo 3, tras los trabajos de Yasmine.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "c405d966b0fd5c06": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahí consigues la Snap Gun: úsala en la puerta trasera.",
+  "heard": "Ahí consigues, la Snap Boon usa la de la puerta trasera.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "49b6cb062e53d147": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro, normalmente puedes desactivar la alarma y destruir las grabaciones.",
+  "heard": "Adentro normalmente puedes desactivar la alarma y destruir las grabaciones.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2efd57710cf978d7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El código de la caja fuerte suele estar en la oficina.",
+  "heard": "El código de la caja fuerte suele estar en la oficina.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8b1542c9d73ce401": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre la caja fuerte, rompe las vitrinas: las vitrinas solas no bastan.",
+  "heard": "Abre la caja fuerte, prompe las vitrinas, las vitrinas solas no bastan.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "33b443b65dc32de8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Véndele a un perista: Yasmani paga más. ¿Te salió?",
+  "heard": "Véndole a un perista. Yasmani para más. Esalió.",
+  "match": 0.59,
+  "terms": {}
+ },
+ "86039e4991fd9c10": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahí consigues la Snap Gun. Úsala en la puerta trasera.",
+  "heard": "Hey, con sides, la Snapgun, úsala, en la puerta trasera.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "cb9415648019060b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahí te dan la Snap Gun: con ella abres la puerta trasera.",
+  "heard": "Ahí te dan la snap boon, con ella, abres la puerta trasera.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "bcb5fcb2407968b3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con eso tienes la Snap Gun: úsala en la puerta de atrás.",
+  "heard": "Con eso tienes la snap boon, úsala en la puerta de atrás.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "0c5eca62fc87a093": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Véndelas a un perista: Yasmani es el que mejor paga.",
+  "heard": "Vendelas a un perista, Yasmani es el que mejor paga.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "34eae7b27a2f7438": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego véndelas a un perista: Yasmani paga mejor. ¿Te salió?",
+  "heard": "Luego, Vendelaza, un perista, yasmanipada mejor, que salió.",
+  "match": 0.56,
+  "terms": {}
+ },
+ "f469f12244f09ec8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para robar joyerías en GTA seis sin hacer ruido, entra por atrás.",
+  "heard": "Para robar joyerías en GTA 6 sin hacer ruido, entra por atrás.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "f94b8387a68c8887": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para robar joyerías en GTA seis en silencio: entra por atrás.",
+  "heard": "Para robar joyerías en GTA VI en silencio, entra por atrás.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "c4b1077fc19e3f84": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Se abren en el capítulo tres, tras los trabajos de Yasmani.",
+  "heard": "Se abren en el capítulo 3, tras los trabajos de Yasmani.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "61fc5ffd67e2749f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vende las joyas a un perista: Yasmani es el que mejor paga.",
+  "heard": "Vende las joyas a un perista. Yassmani es el que mejor paga.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "25fdaca346bd98ec": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La contraseña de la computadora en GTA 6 es Muffins, Queen, quince.",
+  "heard": "La contraseña de la computadora en GTA 6 es Muffins, Ken, 15.",
+  "match": 0.83,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "f0af737905141db0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Te lleva a un garaje gratis en La Perle, en Váis Síti.",
+  "heard": "te lleva a un caraje gratis en la perle, en Vice City.",
+  "match": 0.92,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "b8ae568b498870e5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desbloquéala en el cuarto de tu refugio del capítulo 3.",
+  "heard": "Desbloqueala en el cuarto de tu refugio del capítulo 3.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "857e982784ce6f4a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lee el mensaje del desconocido: código nueve, dos, seis, seis, cinco.",
+  "heard": "Le el mensaje del desconocido, código 9 -2 -6 -6 -5.",
+  "match": 0.45,
+  "terms": {}
+ },
+ "73655526656ba723": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está junto a Auntie's Place, con un moño rosa.",
+  "heard": "está junto a un displace con un moño rosa.",
+  "match": 0.74,
+  "terms": {}
+ },
+ "7fb51f9099671472": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro hay un carro rosa, y el garaje queda para ti.",
+  "heard": "Adentro hay un carro rosa y el garaje queda para ti.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f88ff27f8b20f960": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sácalo en el capítulo 3: según las fuentes, después se pierde.",
+  "heard": "Sácalo en el capítulo 3, según las fuentes, después se pierde.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3bc0002aa7021085": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya tienes el carro rosa? Comenta que sí.",
+  "heard": "Ya tienes el carro rosa. Comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8d41d9d034501021": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu pe ese cinco puede descargar GTA seis en modo de reposo.",
+  "heard": "Tu P -SX -5 puede descargar GTA VI en modo de reposo.",
+  "match": 0.73,
+  "terms": {
+   "PS5": false,
+   "GTA": true
+  }
+ },
+ "6942ec01e10a232b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dos ajustes, y luego a reposo.",
+  "heard": "dos ajustes y luego a reposo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "267eef0c25f74481": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Activa Instalación automática en el modo de reposo, en Actualizaciones automáticas.",
+  "heard": "Activa instalación automática en el modo de reposo, en actualizaciones automáticas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "02fa2036b3f8eb74": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego, en Ahorro de energía, activa Mantenerse conectado a Internet.",
+  "heard": "Luego, en ahorro de energía activa mantenerse conectado a Internet.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "104fe7d723163716": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pulsa el botón PS, ve a Alimentación y Entrar en modo de reposo.",
+  "heard": "Pulsa el botón PS de Alimentación y entrar en modo de reposo.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "177babc960c1d355": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No avanza? Abre Descargas, elige GTA seis y pulsa Pausar y luego Reanudar.",
+  "heard": "No avanza, abre descarras, elige GTA 6 y pulsa pausar y luego reanudar.",
+  "match": 0.85,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "fd8d653cf6ed6796": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y Pléisteishon dice que liberes al menos 212 GB.",
+  "heard": "y PlayStation dice que liberes al menos 212 GB.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "37e1df1340bf57b4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu consola pe ese cinco puede descargar GTA seis en modo de reposo.",
+  "heard": "Tu consola PEG -S5 puede descargar GTA VI en modo de reposo.",
+  "match": 0.78,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "b28c814c514e5a35": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La pe ese cinco puede descargar GTA seis en modo de reposo.",
+  "heard": "La PEG S5 puede descargar GTA VI en modo de reposo.",
+  "match": 0.76,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "cd28c66dceea3ac1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Puedes descargar GTA seis con la pe ese cinco en modo de reposo.",
+  "heard": "Puedes descargar GTA 6 con la PGS 5 en modo de reposo.",
+  "match": 0.78,
+  "terms": {
+   "PS5": false,
+   "GTA": true
+  }
+ },
+ "9882f4f1ad909a77": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu Pléisteishon 5 puede descargar GTA seis en modo de reposo.",
+  "heard": "Tu PlayStation 5 puede descargar GTA VI en modo de reposo.",
+  "match": 0.91,
+  "terms": {
+   "PlayStation": true,
+   "GTA": true
+  }
+ },
+ "d60ec58b415f3531": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las revistas de estilo de GTA seis desbloquean peinados, maquillaje y tatuajes.",
+  "heard": "Las revistas de estilo de GTA VI desbloquean peinados, maquillaje y tapuajes.",
+  "match": 0.83,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "256271d7002d16a9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes son cuarenta y cinco: trece de Yéison, quince de Lucía, diecisiete de tatuajes.",
+  "heard": "Según las fuentes son 45, 13 de Jason, 15 de Lucía, 17 de Tapuajes.",
+  "match": 0.6,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "4ba41d06cae7f826": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén arriba en la cruceta para abrir WAiNK y escanea la revista.",
+  "heard": "Mantén arriba en la cruzeta para abrir W, I, NK y escanea la revista.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "264b9cb53bec80ae": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El escaneo solo desbloquea el estilo: luego lo compras en un salón o estudio de tatuajes.",
+  "heard": "El escaneo solo desbloquea el estilo, luego lo compras en un salón o estudio de tapuajes.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "86edba425311d48a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ejemplo: la revista del maquillaje Gothic Garnet de Lucía está en Jámlet.",
+  "heard": "Ejemplo, la revista del maquillaje Cotik Internet de Lucila está en Hamlet.",
+  "match": 0.75,
+  "terms": {
+   "Hamlet": true,
+   "Lucia": true
+  }
+ },
+ "15350e16b6f40da7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál vas a desbloquear primero? Dímelo, porque",
+  "heard": "¿Cuál vas a desbloquear primero? Dínelo, ¿por qué?",
+  "match": 0.67,
+  "terms": {}
+ },
+ "36c4a55205b0f4d2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes son 45: 13 de Yéison, 15 de Lucía y 17 de tatuajes.",
+  "heard": "Según las fuentes son 45, 13 de Jason, 15 de Lucía y 17 de Tatuajes.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "a9ebac8b9b0da79b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes hay cuarenta y cinco: trece de Yéison, quince de Lucía y diecisiete de tatuajes.",
+  "heard": "Según las fuentes I -45, 13 de Jason, 15 de Lucía y 17 de tatuajes.",
+  "match": 0.62,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "154396b97a2c5264": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén arriba en la cruceta para abrir la app y escanea la revista.",
+  "heard": "Mantén arriba en la cruzeta para abrirla, app y escanea la revista.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "09623fe46bfc635f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén arriba en la cruceta para abrir Waink y escanea la revista.",
+  "heard": "Mantén arriba en la cruzeta para abrir Wink y escanea la revista.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "09a81b44aff1e939": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ejemplo: una revista de maquillaje de Lucía está en Jámlet.",
+  "heard": "Ejemplo, una revista de maquillaje de Lucila está en Hamlet.",
+  "match": 0.9,
+  "terms": {
+   "Hamlet": true,
+   "Lucia": true
+  }
+ },
+ "0958d8c0670f9e03": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ejemplo: en Jámlet hay una revista de maquillaje de Lucía.",
+  "heard": "Ejemplo, en Hamlet hay una revista de maquillaje de Lucía.",
+  "match": 1.0,
+  "terms": {
+   "Hamlet": true,
+   "Lucia": true
+  }
+ },
+ "c0af5cc4c90a5290": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál vas a desbloquear primero? Dímelo abajo, porque",
+  "heard": "¿Cuál vas a desbloquear primero? Dímelo abajo, ¿por qué?",
+  "match": 0.82,
+  "terms": {}
  }
 }

@@ -124,19 +124,19 @@
   "beebom.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.sportskeeda.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.thegamer.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "mobalytics.gg": {
@@ -376,7 +376,7 @@
   "support.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-02",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.playstation.com": {
@@ -460,7 +460,7 @@
   "allthings.how": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "gtaintel.com": {
@@ -508,7 +508,7 @@
   "techwiser.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-05",
+   "tested": "2026-12-23",
    "server": null
   },
   "kicksandgrips.com": {
@@ -657,7 +657,7 @@
   "manuals.playstation.net": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-07",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.pcgamesn.com": {
@@ -699,7 +699,7 @@
   "www.gtaboss.gg": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.spanishdict.com": {
@@ -955,7 +955,7 @@
   "alcasthq.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-20",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.itechpost.com": {
@@ -1057,7 +1057,7 @@
   "itemlevel.net": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "gameboost.com": {
@@ -1261,6 +1261,24 @@
    "server": null
   },
   "www.bing.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "gamerant.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "gta6intel.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "blog.playstation.com": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-23",

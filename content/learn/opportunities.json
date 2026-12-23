@@ -1,128 +1,49 @@
 {
- "at": "2026-12-22T19:37:44.769586+00:00",
+ "at": "2026-12-23T17:06:10.440615+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
    "id": "Vdiky02PsqY",
    "title": "How to install an SSD in PS5 for GTA 6 🔧",
-   "age_h": 44.6,
+   "age_h": 66.1,
    "views": 594,
    "format": "other",
    "slug": "gta6-ps5-ssd-install",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 591,
-   "baseline": 58.5,
-   "baseline_n": 6,
+   "baseline": 77,
+   "baseline_n": 5,
    "baseline_group": "same format",
-   "ratio": 10.1,
-   "family": null,
+   "ratio": 7.7,
+   "family": "hardware",
    "ready": [],
    "scores": {},
-   "research_next": [
-    "dec1-lead-1",
-    "dec1-lead-2",
-    "dec1-lead-3",
-    "dec1-lead-4",
-    "dec1-lead-5",
-    "dec1-lead-6",
-    "dec1-loc-garages-en",
-    "dec1-loc-site-pins",
-    "dec1-loc-shipwreck-en-es",
-    "dec1-loc-cards-pawn",
-    "dec6-en-1",
-    "dec6-en-2",
-    "dec6-en-3",
-    "dec6-en-4"
+   "research_next": [],
+   "research_required": [],
+   "related_existing": [
+    "gta6-cheat-codes-that-work",
+    "gta6-no-60fps-ps5-pro",
+    "gta6-pc-remote-play",
+    "gta6-portal-necesita-ps5-es",
+    "gta6-portal-needs-ps5",
+    "gta6-ps4-xbox-one-es",
+    "gta6-ps5-backup-usb",
+    "gta6-ps5-clips-to-phone",
+    "gta6-ps5-pro-worth-it-buy",
+    "gta6-ps5-save-clip",
+    "gta6-ps5-screenshot",
+    "gta6-ps5-ssd-equivocado-es",
+    "gta6-ps5-ssd-wrong-buy",
+    "gta6-ps5-usb-make-room",
+    "gta6-remote-play-phone",
+    "gta6-storage-full",
+    "gta6-vs-gta5-fps",
+    "gta6-xbox-almacenamiento-es",
+    "gta6-xbox-storage-know-first"
    ],
-   "research_required": [
-    {
-     "key": "dec1-lead-1",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-lead-2",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-lead-3",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status HOLD",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-lead-4",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-lead-5",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-lead-6",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-loc-garages-en",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-loc-site-pins",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY_AFTER_FREEZE",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-loc-shipwreck-en-es",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status CANDIDATE",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec1-loc-cards-pawn",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status READY",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec6-en-1",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec6-en-2",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec6-en-3",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.588
-    },
-    {
-     "key": "dec6-en-4",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status RESEARCH_REQUIRED",
-     "potential_score": 0.588
-    }
-   ],
-   "related_existing": []
+   "note": "no open candidate in family 'hardware': research new topics for it (map intelligence agent, content/learn/map-candidates.json); the existing episodes listed are not follow-ups"
   }
  ]
 }

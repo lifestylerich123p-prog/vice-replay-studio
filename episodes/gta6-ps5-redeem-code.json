@@ -1,0 +1,1005 @@
+{
+ "recipe": "step-tutorial",
+ "series": "How To",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "hardware",
+ "mood": "bright",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on vetted official photos, explicit per card; no PlayStation UI, logos or console photos)",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_playlist": "GTA 6 Shorts",
+ "slug": "gta6-ps5-redeem-code",
+ "title": "How to redeem your GTA 6 code on PS5",
+ "short_title": "How to redeem your GTA 6 code on PS5 🎁",
+ "short_title_options": [
+  "How to redeem your GTA 6 code on PS5 🎁",
+  "GTA 6 code in the box: how to redeem it on PS5",
+  "How to download GTA 6 on PS5 with the box code"
+ ],
+ "title_rule": "Dec 23 hardware spares: starts with the search phrase 'how to redeem gta 6 code' (YouTube autocomplete Dec 23: '...on playstation', '...in box', '...on ps5 not working'), mentions GTA 6, one emoji, under 60 characters; never 'every box' or 'no disc version'",
+ "short_description": "How to redeem your GTA 6 code on PS5. PlayStation says the PS5 physical (Code-In-Box) version of GTA 6 has only a download code inside the box. A disc is not included.\n\nOn PS5: open PlayStation Store, press the triangle button to open the menu, select … (More) > Redeem Code, enter the code carefully and select Redeem, then select Download (you can also download later).\nNo console handy? Sign in on PlayStation's website, select your avatar at the top, choose Redeem Code and enter your code. The PlayStation App has Redeem Code in its PS Store menu too.\n\nIf it doesn't work:\n- Redeem it on the right account: PlayStation can't move content between accounts.\n- The code has to match your account's region. If it says the code is incorrect or no longer valid, check that GTA VI codes are live in your country or region.\n- 'Already used'? Each code works once. Check Order History on your account to see whether GTA VI was already redeemed. If not, contact the store you bought it from.\n- Code damaged or missing from the box? Contact the store you bought it from.\n\nSource: PlayStation Support (GTA VI support page, GTA VI code help, Redeem a PlayStation Store voucher), read Dec 23, 2026. Cards: our lettering on official Rockstar screenshots; no PlayStation screens.\nNot affiliated with Rockstar Games, Take-Two or Sony Interactive Entertainment.",
+ "pinned_comment": "Got your GTA 6 code working? Reply ✅ — or 😭",
+ "short_pinned_comment_es": "¿Ya canjeaste tu código de GTA 6? Responde ✅ — o 😭",
+ "comment_rule": "Nov 26 owner 'DO IT': one-tap comment prompts; never ask viewers to post their codes (moderate any comment that shows one)",
+ "tags": [
+  "how to redeem GTA 6 code on PS5",
+  "GTA 6 code in box",
+  "GTA 6 redeem code PS5",
+  "GTA 6 PS5 code",
+  "GTA 6 code not working PS5",
+  "GTA 6 Code-In-Box",
+  "how to download GTA 6 on PS5 with code",
+  "GTA 6 physical copy code",
+  "GTA 6 PS5",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#ps5",
+  "#gta6tips"
+ ],
+ "sources": [
+  "PlayStation Support - Grand Theft Auto VI support (Code-In-Box; download steps): https://www.playstation.com/en-us/support/games/gta-vi-support/",
+  "PlayStation Support - Grand Theft Auto VI code help: https://www.playstation.com/en-us/support/games/gta-vi-code/",
+  "PlayStation Support - How to redeem a PlayStation Store voucher code: https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+  "PlayStation Support México - soporte de GTA VI: https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+  "PlayStation Support México - ayuda con el código de GTA VI: https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+  "PlayStation Support México - cómo canjear un código de cupón: https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/"
+ ],
+ "claims": [
+  {
+   "claim": "The PS5 physical (Code-In-Box) version of GTA 6 contains only a download code; no disc is included in the box",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Code-In-Box",
+    "no disc"
+   ],
+   "keywords_es": [
+    "código en caja",
+    "sin disco"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "verifier NARROW (Dec 23): scoped to PlayStation's Code-In-Box version and attributed to Sony ('Sony says'); never 'every box' or 'GTA 6 has no disc version'; the December disc-version rumor is not mentioned; one independent source (Sony; es-MX is a translation), official confirms alone (source-policy)",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation's GTA VI support page, editions section",
+     "quote": "Physical (Code-In-Box) versions will only contain a game download code inside the box to support pre-load. A disc will not be included in the box.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "2bf694a84742a1e5",
+      "fetched": "2026-12-23T17:22:21Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition of the same page, for the Spanish Short",
+     "quote": "Las versiones físicas (código en caja) solo incluirán un código de descarga del juego dentro de la caja para admitir la precarga. No se incluirá un disco en la caja.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "65c6e9ab9e9c848e",
+      "fetched": "2026-12-23T17:22:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On PS5, go to PlayStation Store and press the triangle button to open the menu",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PlayStation Store",
+    "triangle"
+   ],
+   "keywords_es": [
+    "tienda de PlayStation",
+    "triángulo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's general voucher steps (PS5 console section); the GTA VI code page calls the box code 'this voucher'; menu names as shown Dec 23, not tested on our own console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 console: Redeem a voucher",
+     "quote": "Go to PlayStation Store and then press the triangle button to access the menu.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition, PS5 console section",
+     "quote": "Ve a PlayStation Store y, luego, pulsa el botón triángulo para acceder al menú.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Select ... (More) > Redeem Code",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Redeem Code",
+    "three dots"
+   ],
+   "keywords_es": [
+    "Canjear códigos",
+    "tres puntos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "menu names as PlayStation Support shows them on Dec 23 (EN + es-MX)",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 console section",
+     "quote": "Select … (More) > Redeem Code .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX PS5 console section",
+     "quote": "Selecciona … (Más) > Canjear códigos .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Enter the code carefully and select Redeem",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "code carefully",
+    "select Redeem"
+   ],
+   "keywords_es": [
+    "con cuidado",
+    "Canjear"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "no digit count said or shown: the 12-digit rule is on Sony's general voucher page, the GTA VI code page only says 'Enter your code' (verifier c4); 'Redeem' is the PS5 console button (web and app say 'Continue')",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 console section",
+     "quote": "Carefully enter the 12-digit code and select Redeem .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX PS5 console section",
+     "quote": "Ingresa el código de 12 dígitos cuidadosamente y selecciona Canjear .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI code help page: the GTA VI code is entered the same way",
+     "quote": "Enter your code.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d15d9d68b47ee3c1",
+      "fetched": "2026-12-23T17:21:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "After redeeming on PS5, select Download to start downloading (you can also download later)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Download",
+    "download it later"
+   ],
+   "keywords_es": [
+    "Descargar",
+    "se descarga",
+    "más tarde"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PS5 console section of the voucher page",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 console section",
+     "quote": "Select Download to start downloading ( you can also download later ).",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX PS5 console section",
+     "quote": "Selecciona Descargar para iniciar el proceso ( también puedes realizar la descarga más tarde )",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "No console handy: sign in on PlayStation's website, select your avatar, choose Redeem Code and enter the code; the PlayStation App has Redeem Code in its PS Store menu",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "avatar",
+    "PlayStation App"
+   ],
+   "keywords_es": [
+    "avatar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "description only",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI code help page: how to use your Code-In-Box",
+     "quote": "Sign in and select your avatar at the top of this page. Select Redeem Code from the drop-down menu. Enter your code.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d15d9d68b47ee3c1",
+      "fetched": "2026-12-23T17:21:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition",
+     "quote": "Inicia sesión y selecciona tu avatar en la parte superior de esta página. Selecciona Canjear códigos en el menú desplegable. Introduce tu código.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "899043a8236024e8",
+      "fetched": "2026-12-23T17:21:07Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation App section",
+     "quote": "Select the PS Store icon and then select the menu icon from the right side of the screen. Select Redeem Code .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Redeem the code on the correct account: content can't be transferred between PlayStation accounts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "right account",
+    "between accounts"
+   ],
+   "keywords_es": [
+    "cuenta correcta",
+    "una cuenta a otra"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's voucher page; the GTA VI code page's 'Wrong account' section says the same",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "voucher restrictions",
+     "quote": "It isn't possible to transfer funds or content between accounts, so make sure to redeem your code on the correct account.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX voucher restrictions",
+     "quote": "No es posible transferir fondos ni contenido entre cuentas, así que asegúrate de canjear tu código en la cuenta correcta.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The code has to be for the same region as your account; if it says the code is incorrect or no longer valid, check that GTA VI codes are live in your country or region",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "region",
+    "account's region"
+   ],
+   "keywords_es": [
+    "región",
+    "región de tu cuenta"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "voucher rule + the GTA VI code page's error help",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "voucher restrictions",
+     "quote": "The voucher code needs to be for the same region as your account.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI code page, error 'The code is incorrect or is no longer valid'",
+     "quote": "Check that GTAVI codes are live in your country or region.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d15d9d68b47ee3c1",
+      "fetched": "2026-12-23T17:21:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX voucher restrictions",
+     "quote": "El código de cupón debe ser para la misma región a la que pertenece tu cuenta.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX GTA VI code page",
+     "quote": "Comprueba que los códigos de GTA VI estén activos en tu país o región.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "899043a8236024e8",
+      "fetched": "2026-12-23T17:21:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Each code works once; for 'already used', check Order History to see whether GTA VI was already redeemed, otherwise contact the retailer",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "Order History",
+    "already used"
+   ],
+   "keywords_es": [
+    "Historial de pedidos",
+    "ya se usó"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "description only",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "voucher restrictions",
+     "quote": "Voucher codes can only be used once.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "dd996b97f7942740",
+      "fetched": "2026-12-23T17:21:08Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI code page, 'Code has already been used'",
+     "quote": "Select Order History from the drop-down menu. Check that your GTAVI download was successful.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d15d9d68b47ee3c1",
+      "fetched": "2026-12-23T17:21:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/store/redeem-ps-store-voucher-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX voucher restrictions",
+     "quote": "Los códigos de cupón se pueden utilizar una sola vez.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "33eaac2ffed570d1",
+      "fetched": "2026-12-23T17:21:06Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX GTA VI code page",
+     "quote": "Selecciona Historial de pedidos en el menú desplegable. Comprueba que tu descarga de GTA VI se realizó correctamente.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "899043a8236024e8",
+      "fetched": "2026-12-23T17:21:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Code damaged or missing: contact the retailer",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "damaged",
+    "missing from the box"
+   ],
+   "keywords_es": [
+    "dañado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "description only",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "GTA VI code page",
+     "quote": "Is your code damaged or missing? Please contact the retailer for help.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d15d9d68b47ee3c1",
+      "fetched": "2026-12-23T17:21:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/gta-vi-code/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX GTA VI code page",
+     "quote": "¿Tu código está dañado o no está presente? Comunícate con el distribuidor para obtener ayuda.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "899043a8236024e8",
+      "fetched": "2026-12-23T17:21:07Z"
+     }
+    }
+   ]
+  }
+ ],
+ "claim_status": "confirmed",
+ "claim_note": "Every claim is PlayStation Support's own text (EN + es-MX), read directly on Dec 23 and re-read by the verifier with --refresh. One independent source (Sony); source-policy class 'official' confirms alone. The Code-In-Box line is the verifier's NARROW wording (scoped + attributed).",
+ "facts_note": "Dec 23 (growth workflow, hardware cluster; verifier GO, c1 NARROW, x4 REFUTED): steps are PlayStation's general PS5 voucher steps (console section), which the GTA VI code page calls 'this voucher'. Never: 'every box', 'GTA 6 has no disc version', the December disc-version rumor, a digit count for the GTA code, what comes in the Xbox box, the child-account age workaround or the Ultimate Edition QR upsell. Re-read the three PlayStation pages within 2 days of upload.",
+ "first_frame": "payoff frame: 'CODE-IN-BOX / NO DISC / JUST A CODE' lettering over the finished REDEEM ON PS5 list (1. PS Store TRIANGLE · 2. More REDEEM CODE · 3. Your code REDEEM · 4. GTA VI DOWNLOAD) on the official Vice City towers photo (vice-city-10)",
+ "first_frame_es": "payoff frame: 'CÓDIGO EN CAJA / SIN DISCO / SOLO UN CÓDIGO' over the finished CANJEAR EN PS5 list (1. Tienda TRIÁNGULO · 2. Más CANJEAR · 3. Tu código CANJEAR · 4. GTA VI DESCARGAR) on vice-city-10",
+ "hook_type": "immediate-answer",
+ "short": [
+  {
+   "headline": "REDEEM IN 4 STEPS",
+   "headline_es": "CANJÉALO EN 4 PASOS",
+   "text": "Sony says the GTA 6 Code-In-Box has no disc.",
+   "text_es": "Según PlayStation, la versión con código en caja de GTA seis viene sin disco.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CODE-IN-BOX",
+     "NO DISC",
+     "JUST A CODE"
+    ],
+    "pink": [
+     "JUST A CODE"
+    ],
+    "seed": 361,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CÓDIGO EN CAJA",
+     "SIN DISCO",
+     "SOLO UN CÓDIGO"
+    ],
+    "pink": [
+     "SOLO UN CÓDIGO"
+    ],
+    "seed": 361,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "REDEEM ON PS5",
+   "headline_es": "CANJEAR EN PS5",
+   "text": "Just a code. Here's how to redeem it on PS5.",
+   "text_es": "Solo un código. Así se canjea en PS5.",
+   "chart": {
+    "type": "list",
+    "title": "REDEEM ON PS5",
+    "items": [
+     [
+      "1. PS Store",
+      "TRIANGLE"
+     ],
+     [
+      "2. More",
+      "REDEEM CODE"
+     ],
+     [
+      "3. Your code",
+      "REDEEM"
+     ],
+     [
+      "4. GTA VI",
+      "DOWNLOAD"
+     ]
+    ],
+    "good": [
+     "triangle",
+     "redeem code",
+     "redeem",
+     "download"
+    ],
+    "src": "PlayStation Support",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "CANJEAR EN PS5",
+    "items": [
+     [
+      "1. Tienda",
+      "TRIÁNGULO"
+     ],
+     [
+      "2. Más",
+      "CANJEAR"
+     ],
+     [
+      "3. Tu código",
+      "CANJEAR"
+     ],
+     [
+      "4. GTA VI",
+      "DESCARGAR"
+     ]
+    ],
+    "good": [
+     "triángulo",
+     "canjear",
+     "descargar"
+    ],
+    "src": "Soporte de PlayStation",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "headline_es": "PASO 1",
+   "text": "Open PlayStation Store and press triangle.",
+   "text_es": "Abre la tienda de PlayStation y pulsa el botón triángulo.",
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "PlayStation Store",
+    "sub": "Press TRIANGLE to open the menu",
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Abre la tienda",
+    "sub": "Pulsa TRIÁNGULO para abrir el menú",
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "headline_es": "PASO 2",
+   "text": "Select More, the three dots, then Redeem Code.",
+   "text_es": "Elige Más, los tres puntos, y luego Canjear códigos.",
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "More > Redeem Code",
+    "sub": "More = the three dots (…)",
+    "bg": "photo:media/official/vice-city-15.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Más > Canjear códigos",
+    "sub": "Más = los tres puntos (…)",
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "headline_es": "PASO 3",
+   "text": "Enter the code carefully, then select Redeem.",
+   "text_es": "Escribe el código con cuidado y selecciona Canjear.",
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "Enter your code",
+    "sub": "Carefully, then select Redeem",
+    "bg": "photo:media/official/postcard-vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "Escribe tu código",
+    "sub": "Con cuidado, luego Canjear",
+    "bg": "photo:media/official/postcard-vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 4",
+   "headline_es": "PASO 4",
+   "text": "Select Download, or download it later.",
+   "text_es": "Selecciona Descargar para empezar, o hazlo más tarde.",
+   "chart": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Download",
+    "sub": "Now, or download it later",
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Descargar",
+    "sub": "Ahora o más tarde",
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "RIGHT ACCOUNT",
+   "headline_es": "CUENTA CORRECTA",
+   "text": "Use the right account: PlayStation can't move content between accounts.",
+   "text_es": "Usa la cuenta correcta: PlayStation no puede pasar contenido de una cuenta a otra.",
+   "chart": {
+    "type": "text",
+    "text": "Redeem it on the RIGHT account",
+    "pink": [
+     "RIGHT",
+     "account"
+    ],
+    "sub": "Content can't move between accounts",
+    "src": "PlayStation Support",
+    "seed": 362,
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Canjéalo en la cuenta CORRECTA",
+    "pink": [
+     "CORRECTA"
+    ],
+    "sub": "El contenido no pasa de una cuenta a otra",
+    "src": "Soporte de PlayStation",
+    "seed": 362,
+    "bg": "photo:media/official/mount-kalaga-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SAME REGION",
+   "headline_es": "MISMA REGIÓN",
+   "text": "And the code must match your account's region.",
+   "text_es": "Y el código debe ser de la región de tu cuenta.",
+   "chart": {
+    "type": "text",
+    "text": "Code region = your account's region",
+    "pink": [
+     "region"
+    ],
+    "sub": "Error? Check GTA VI codes are live in your country",
+    "src": "PlayStation Support",
+    "seed": 363,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Región del código = región de tu cuenta",
+    "pink": [
+     "región"
+    ],
+    "sub": "¿Error? Códigos de GTA VI: ¿activos en tu país?",
+    "src": "Soporte de PlayStation",
+    "seed": 363,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR TURN",
+   "headline_es": "TU TURNO",
+   "text": "Downloading yet? Comment yes.",
+   "text_es": "¿Ya se descarga? Comenta que sí.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DOWNLOADING?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 361,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA DESCARGA?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 361,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "short_es": {
+  "title": "Cómo canjear el código de GTA 6 en PS5 🎁",
+  "title_options": [
+   "Cómo canjear el código de GTA 6 en PS5 🎁",
+   "Cómo descargar GTA 6 en PS5 con el código de la caja"
+  ],
+  "description": "Cómo canjear el código de GTA 6 en PS5. Según PlayStation, la versión física (código en caja) de GTA 6 para PS5 solo trae un código de descarga dentro de la caja. No incluye disco.\n\nEn la PS5: abre PlayStation Store, pulsa triángulo para abrir el menú, selecciona … (Más) > Canjear códigos, escribe con cuidado el código de la caja y selecciona Canjear. Luego selecciona Descargar para empezar, o descárgalo más tarde.\n¿No tienes la consola a mano? Inicia sesión en la web de PlayStation, selecciona tu avatar arriba, elige Canjear códigos e introduce tu código.\n\nSi no funciona:\n- Canjéalo en la cuenta correcta: PlayStation no puede pasar contenido de una cuenta a otra.\n- El código debe ser de la misma región que tu cuenta. Si dice que es incorrecto o ya no es válido, revisa que los códigos de GTA VI estén activos en tu país o región.\n- ¿Dice que ya se usó? Cada código sirve una vez. Revisa tu Historial de pedidos para ver si GTA VI ya se canjeó; si no, comunícate con la tienda donde lo compraste.\n- ¿Código dañado o no viene en la caja? Comunícate con la tienda donde lo compraste.\n\nFuente: Soporte de PlayStation México (soporte de GTA VI, ayuda con el código de GTA VI, cómo canjear un cupón de PlayStation Store), consultado el 23 de diciembre de 2026. Tarjetas: nuestras letras sobre capturas oficiales de Rockstar; sin pantallas de PlayStation.\nVice Replay es un canal de fans, no afiliado con Rockstar Games, Take-Two ni Sony.",
+  "tags": [
+   "cómo canjear código GTA 6 PS5",
+   "canjear código GTA 6",
+   "código GTA 6 caja",
+   "descargar GTA 6 con código",
+   "GTA 6 código en caja",
+   "GTA 6 PS5 código",
+   "GTA 6 español"
+  ]
+ },
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "hardware family follow-up (the PS5 SSD how-to ran 7.7x its baseline); timed for boxed copies unwrapped Dec 25"
+ },
+ "spare_note": "Dec 23 growth workflow: SPARE, not booked (no approved_queue / guias-es entry). The main chat books it and runs the gate; a Spanish numbered-guide title gets its '(Guía No. n)' when booked.",
+ "history": [
+  {
+   "at": "2026-12-23",
+   "what": "new EN + ES step tutorial from the growth workflow's hardware research + verification (topic gta6-ps5-redeem-code: GO; c1 NARROW to Code-In-Box + 'Sony says'; x4 REFUTED, Xbox box contents never said); not booked"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "ES narration (pronounce_check --whisper, 2 bounded rounds): 'no trae disco' heard 'en otra disco' -> 'viene sin disco'; 'PlayStation Store' heard 'Plays de Sonstore' -> 'la tienda de PlayStation' (card 'Abre la tienda': the gate reads 'Store' as English); 'descárgalo' heard 'Descartar' -> 'para empezar, o hazlo más tarde'; CTA 'Comenta sí' heard 'así' -> 'Comenta que sí'; 'triángulo' is heard 'tridángulo' in every variant (near miss, same meaning; the card shows TRIÁNGULO)"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "frame check: the Spanish SAME REGION card's sub line ran off both edges; shortened to '¿Error? Códigos de GTA VI: ¿activos en tu país?' and the ES Short re-rendered"
+  }
+ ]
+}

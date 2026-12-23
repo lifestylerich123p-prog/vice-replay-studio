@@ -825,7 +825,7 @@
    ]
   },
   {
-   "claim": "After you deliver cars from his Wish List, Randy sends you to steal a Thrax at the Dalton Island Club",
+   "claim": "Once you've delivered every car on Randy's Wish List and done his Mamba GT job, Randy sends you to steal a Thrax at the Dalton Island Club",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -834,22 +834,6 @@
    "wording": "fact",
    "confidence": "medium",
    "evidence": [
-    {
-     "url": "https://game8.co/games/GTA-6/archives/639481",
-     "type": "guide",
-     "published": "2026-11-23 (updated 2026-12-01)",
-     "checked": "direct",
-     "supports": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
-     "quote": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
-     "publisher": "Game8 (Game8 Inc.)",
-     "copies": null,
-     "accessed": "2026-12-20",
-     "support": "explicit",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "bc68e4fc5e11861f"
-     }
-    },
     {
      "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
      "type": "guide",
@@ -913,6 +897,30 @@
       "at": "2026-12-20",
       "sha": "bc68e4fc5e11861f"
      }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "accessed 2026-12-23",
+     "checked": "direct",
+     "supports": "Mansion Thrax : once all 15 cars are delivered, steal a Truffade Thrax from a spa guest on Dalton Island",
+     "quote": "Mansion Thrax : once all 15 cars are delivered, steal a Truffade Thrax from a spa guest on Dalton Island",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23"
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "After delivering all other cars to Randy",
+     "quote": "After delivering all other cars to Randy",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23"
     }
    ],
    "reused_from": "gta6-thrax-location",
@@ -1284,6 +1292,54 @@
      }
     }
    ]
+  },
+  {
+   "claim": "Cars with an Advanced Tracker can only be registered after you deliver a Mamba GT for Randy",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Mamba GT"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "accessed 2026-12-23",
+     "checked": "direct",
+     "supports": "Completing it unlocks registering and selling cars with an Advanced Tracker.",
+     "quote": "Completing it unlocks registering and selling cars with an Advanced Tracker.",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23"
+    },
+    {
+     "url": "https://www.shacknews.com/article/151427/disable-vehicle-trackers-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "he’ll call you in-game to let you know that Pay ‘n’ Spray locations will now purchase cars with Advanced trackers",
+     "quote": "he’ll call you in-game to let you know that Pay ‘n’ Spray locations will now purchase cars with Advanced trackers",
+     "publisher": "Shacknews (Gamerhub)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23"
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-advanced-tracker-removal/",
+     "type": "guide",
+     "published": "accessed 2026-12-23",
+     "checked": "direct",
+     "supports": "the way to keep it is to register it at a Pay ’n’ Spray after the Mamba GT job and Randy’s call",
+     "quote": "the way to keep it is to register it at a Pay ’n’ Spray after the Mamba GT job and Randy’s call",
+     "publisher": "VICE (Brent Koepp)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23"
+    }
+   ]
   }
  ],
  "segments": [
@@ -1420,8 +1476,8 @@
   {
    "headline": "KEEP YOUR SPEED UP",
    "chapter": false,
-   "text": "Once you're in, keep your speed up: the Toros has an Advanced Tracker. Want to keep it? Registering it costs about $29,900.",
-   "say": "Once you're in, keep your speed up: the Toros has an Advanced Tracker. Want to keep it? Registering it costs about twenty-nine thousand, nine hundred dollars.",
+   "text": "Once you're in, keep your speed up: the Toros has an Advanced Tracker. Want to keep it? Registering it costs about $29,900, but guides say cars with an Advanced Tracker can only be registered after you deliver a Mamba GT for Randy.",
+   "say": "Once you're in, keep your speed up: the Toros has an Advanced Tracker. Want to keep it? Registering it costs about twenty-nine thousand, nine hundred dollars, but guides say cars with an Advanced Tracker can only be registered after you deliver a Mamba GT for Randy.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -1431,7 +1487,7 @@
     "pink": [
      "ADVANCED TRACKER"
     ],
-    "sub": "register it: about $29,900",
+    "sub": "register: ~$29,900, after the Mamba GT job",
     "seed": 921,
     "bg": "photo:media/official/vice-city-08.jpg",
     "sub_in_card": true
@@ -1441,7 +1497,7 @@
   {
    "headline": "THRAX · WAY 1",
    "chapter": "Truffade Thrax, way 1: Randy's job",
-   "text": "Now the Thrax. Way one: after you deliver cars from his Wish List, Randy sends you to steal a Thrax at the Dalton Island Club. Dalton Island has no road, so take the ferry, a boat or a helicopter. Guides disagree on which chapter this opens in.",
+   "text": "Now the Thrax. Way one: once you've delivered every car on Randy's Wish List and done his Mamba GT job, Randy sends you to steal a Thrax at the Dalton Island Club. Dalton Island has no road, so take the ferry, a boat or a helicopter. Guides disagree on which chapter this opens in.",
    "chart": {
     "type": "map",
     "at": "Dalton Island",

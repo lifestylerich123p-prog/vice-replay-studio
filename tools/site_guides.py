@@ -589,7 +589,8 @@ MODIFIED = {}
 TOPIC_RULES = [  # first match wins; slugs in EN and ES
     # Dec 23 (PC review): the platform pair is tech, not map ("where" would file the EN half under Map & locations)
     ("tech", ("where-can-you-play", "donde-se-puede-jugar")),
-    ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places")),
+    # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
+    ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros")),
     ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "price", "precio", "physical", "ultimate-edition")),
     ("tips", ("tips", "consejos", "beginner", "principiantes", "criminal", "perfil", "cheats", "trucos", "how-to", "trophies",
               "darts", "dardos", "online")),
