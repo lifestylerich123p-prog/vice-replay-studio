@@ -4000,5 +4000,70 @@
   "heard": "¿Cuál vas a desbloquear primero? Dímelo abajo, ¿por qué?",
   "match": 0.82,
   "terms": {}
+ },
+ "3ea8f7ef3d9f9c47": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una copia de GTA seis, y todos en tu pe ese cinco juegan.",
+  "heard": "una copia de GTA 6 y todos en tu P -S5 juegan.",
+  "match": 0.78,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "d4a64b70f37afcce": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Configuración, Usuarios y cuentas, Otros, Uso compartido. Elige Activar.",
+  "heard": "Configuración usuarios y cuentas, otros, uso compartido. Elige activar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a57a34ffe9d27c46": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En tu primera pe ese cinco ya viene activado.",
+  "heard": "En tu primera P, ese 5 ya viene activado.",
+  "match": 0.75,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "5db6d1e65fb76589": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y funciona incluso sin conexión.",
+  "heard": "y funciona incluso sin conexión.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c42bd146681ff133": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una pe ese cinco a la vez: desactívalo en la anterior.",
+  "heard": "Un apel S5 a la vez, desactívalo en la anterior.",
+  "match": 0.74,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "6e2688e612b24143": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Candado? Revisa que el dueño lo activó.",
+  "heard": "Candado, te dice que el dueño lo activó.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "1c9597de14e6dd99": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Compartes tu pe ese cinco? Comenta que sí.",
+  "heard": "Compartes tu PS5. Comenta que sí.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "b9d5ac0027db401e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ves un candado? El dueño debe activarlo.",
+  "heard": "ves un candado, el dueño debe activarlo.",
+  "match": 1.0,
+  "terms": {}
  }
 }

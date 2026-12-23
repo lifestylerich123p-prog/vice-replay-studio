@@ -20738,5 +20738,92 @@
   ],
   "video_sha256": "8abd8780cafe2f4c643c267203ab5e78802572a3709a5f3b25dc2c228ba1bb39",
   "sent_description_sha256": "a5028bd68cb39d67c8421972af40bf0e18d1316aa0498d6984e29c9d35812e1f"
+ },
+ "gta6-ps5-console-sharing:short:youtube-en": {
+  "slug": "gta6-ps5-console-sharing",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:53 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "8:00 AM"
+  ],
+  "title": "How to share GTA 6 on your PS5 with family 🎮",
+  "video": "output/gta6-ps5-console-sharing/gta6-ps5-console-sharing-short.mp4",
+  "duration": 20.6,
+  "spec_hash": "d26badc70066005038a270238ab338f1a72332242cf5e4fd2f040d359cbe525c",
+  "evaluated_at": "2026-12-23 13:53 ET",
+  "evaluated_iso": "2026-12-23T13:53:47-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [],
+  "video_sha256": "f091590c6c9e46ce2834b3f125e6602e87bffc9fc032eafcd5a96eaf769834f7"
+ },
+ "gta6-ps5-console-sharing:short:youtube-es": {
+  "slug": "gta6-ps5-console-sharing",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 13:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 13:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 13:54 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "¿Se puede compartir GTA 6 en PS5? Así se activa 🎮",
+  "video": "output/gta6-ps5-console-sharing/gta6-ps5-console-sharing-short-es.mp4",
+  "duration": 25.2,
+  "spec_hash": "f31b225605120148151e552164c247c1802622bca715843740993c64d5a477a2",
+  "evaluated_at": "2026-12-23 13:54 ET",
+  "evaluated_iso": "2026-12-23T13:53:54-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+  ],
+  "advice": [],
+  "video_sha256": "a15260b3d82d4248e3acaf92ccd4fbdec42fddf62e171da59bb6100df564c34c",
+  "sent_description_sha256": "4cc93d1609b57b57dcde9d5747e06b0de27ef263c69f0984942794cb645d158a"
  }
 }

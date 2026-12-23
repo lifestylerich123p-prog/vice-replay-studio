@@ -23,7 +23,7 @@ DEALS_CHECKED = "Dec 20"  # Dec 20 review: list re-read, no typed prices or sale
 # Dec 6 (owner website audit #2, "verify current offers before recommending purchases"): every DEALS listing re-read on
 # amazon.com: DualSense, PULSE headset and GTA 6 for PS5 sold by Amazon.com and in stock; the Samsung 990 PRO 1 TB
 # listing's buy box moved to a third-party seller at a price far above its Nov 30 level, so it left this list
-LIVE_REVIEWED = "2026-12-07"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day")
+LIVE_REVIEWED = "2026-12-23"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day"). Dec 23 re-read: dated lines kept; Nov 17 cheats line updated (guides now report post-story cheats); Nov 30 Vintage Pack line still true (Rockstar page read Dec 23)
 # Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
 # Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
 DEALS = [("🎮 PS5 DualSense controller (Midnight Black)", "see today's price on Amazon", "https://www.amazon.com/dp/B0FY6Y9WZT"),

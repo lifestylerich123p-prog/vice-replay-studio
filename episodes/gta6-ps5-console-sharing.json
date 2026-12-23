@@ -1,0 +1,760 @@
+{
+ "recipe": "step-tutorial",
+ "series": "How To",
+ "format": "tutorial",
+ "category": "tutorial",
+ "cluster": "hardware",
+ "mood": "bright",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": false,
+ "style": "vice (lettering cards on vetted official photos, explicit per card; no PlayStation UI, logos or console photos)",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_playlist": "GTA 6 Shorts",
+ "slug": "gta6-ps5-console-sharing",
+ "title": "How to share GTA 6 on your PS5 with family",
+ "short_title": "How to share GTA 6 on your PS5 with family 🎮",
+ "short_title_options": [
+  "How to share GTA 6 on your PS5 with family 🎮",
+  "GTA 6 game share on PS5: turn on this setting",
+  "Play GTA 6 offline on a shared PS5: 1 setting"
+ ],
+ "title_rule": "Dec 23 niche research: answers 'gta 6 game share ps5' (EN autocomplete, one day) and the ES backlog question 'se puede compartir gta 6' (16 days RECURRING) with PlayStation's official Console Sharing and Offline Play; starts with the search phrase, mentions GTA 6, one emoji, under 60 characters; never advise signing in with someone else's account or 'two consoles'",
+ "short_description": "How to share GTA 6 on your PS5 with family: PlayStation calls it Console Sharing and Offline Play. With it on, anyone who uses your PS5 can play your games, GTA 6 included, even when the console is offline.\n\nTurn it on: Settings > Users and Accounts > Other > Console Sharing and Offline Play > Enable. It's already on for the first PS5 you signed in to PlayStation with.\n- It works on one PS5 at a time. New PS5? Turn it off on your previous console first.\n- Padlock next to the game? PlayStation says it can be a license or network issue. If someone else owns the game, they need this setting turned on.\n\nSource: PlayStation Support (How to turn on PS5 Console Sharing and Offline Play) and PlayStation's GTA VI page, read Dec 23, 2026. Cards: our lettering on official Rockstar screenshots; no PlayStation screens.\nNot affiliated with Rockstar Games, Take-Two or Sony Interactive Entertainment.",
+ "pinned_comment": "Sharing GTA 6 on your PS5? Reply ✅ — or 😭",
+ "short_pinned_comment_es": "¿Compartes GTA 6 en tu PS5? Responde ✅ — o 😭",
+ "comment_rule": "one-tap comment prompt; never ask viewers to post account details, and never suggest sharing a sign-in",
+ "tags": [
+  "how to share GTA 6 on PS5",
+  "GTA 6 game share PS5",
+  "GTA 6 console sharing",
+  "GTA 6 offline play PS5",
+  "GTA 6 family PS5",
+  "GTA 6 padlock PS5",
+  "GTA 6 PS5",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#ps5",
+  "#gta6tips"
+ ],
+ "sources": [
+  "PlayStation Support - How to turn on PS5 Console Sharing and Offline Play: https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+  "PlayStation - Grand Theft Auto VI (PS5 page, licence text): https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "Soporte de PlayStation México - Uso compartido de consola y juego offline en PS5: https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+  "PlayStation México - Grand Theft Auto VI: https://www.playstation.com/es-mx/games/grand-theft-auto-vi/"
+ ],
+ "claims": [
+  {
+   "claim": "With Console Sharing and Offline Play on, anyone who uses your PS5 can play your games, even when the console is offline",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "everyone on your PS5",
+    "offline"
+   ],
+   "keywords_es": [
+    "todos en tu PS5",
+    "sin conexión"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's general PS5 feature; official confirms alone (source-policy); es-MX is a translation of the same page",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PS5 Console Sharing and Offline Play support page, 'What is' section",
+     "quote": "anyone who uses your PS5 console can: Play your games and media even when the console is offline",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX edition of the same page, for the Spanish Short",
+     "quote": "cualquier persona que utilice tu consola PS5 puede hacer lo siguiente: Jugar tus juegos y reproducir contenido multimedia incluso cuando la consola esté offline",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA VI on PS5 can be played on the main PS5 linked to your account through the Console Sharing and Offline Play setting",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "one copy of GTA 6"
+   ],
+   "keywords_es": [
+    "una copia de GTA seis"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's GTA VI store page licence text; we never advise signing in with someone else's account",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "PlayStation's GTA VI page, licence text: '(through the Console Sharing and Offline Play setting)'",
+     "quote": "You can download and play this content on the main PS5 console associated with your account",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a4c4f0334a574cb9",
+      "fetched": "2026-12-23T17:22:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX GTA VI page, same licence text",
+     "quote": "Puedes descargar y reproducir este contenido en la consola PS5 principal asociada a tu cuenta",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "e0e135202bafbf2e",
+      "fetched": "2026-12-23T15:19:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "To turn it on: Settings > Users and Accounts > Other > Console Sharing and Offline Play, then select Enable",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Users and Accounts",
+    "Enable"
+   ],
+   "keywords_es": [
+    "Usuarios y cuentas",
+    "Activar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "menu path as PlayStation Support writes it (Dec 23); system software menus can change",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page steps",
+     "quote": "Go to Settings > Users and Accounts > Other > Console Sharing and Offline Play",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page steps",
+     "quote": "Select Enable or Disable",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX steps (the page prints 'Configuració n' with a stray space, so the quote starts after it)",
+     "quote": "Usuarios y cuentas > Otros > Uso compartido de consola y juego offline",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX steps",
+     "quote": "Selecciona Activar o Desactivar",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is already on for the first PS5 you signed in to PlayStation with",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "first PS5"
+   ],
+   "keywords_es": [
+    "primera PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "official wording: 'automatically allowed' on that console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page: 'Console Sharing and Offline Play is automatically allowed on the PS5 console you've used to sign in to PlayStation for the first time'",
+     "quote": "is automatically allowed on the PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "same sentence, second half",
+     "quote": "used to sign in to PlayStation for the first time",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX same sentence",
+     "quote": "permitido automáticamente en la primera consola PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It works on one PS5 at a time; for a new PS5, turn it off on the previous console first",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "one PS5 at a time",
+    "old one"
+   ],
+   "keywords_es": [
+    "una PS5 a la vez",
+    "anterior"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "official limits section",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page, limits",
+     "quote": "You can turn on Console Sharing and Offline Play on one PS5 console at a time",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page, steps",
+     "quote": "turn it off on your previous console to activate a new PS5 console",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX limits",
+     "quote": "Puedes activar el Uso compartido de consola y juego offline en una consola PS5 a la vez",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX steps",
+     "quote": "desactívalo en la consola anterior para activar una nueva consola PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A padlock next to a game can mean a licence or network issue; if someone else owns the game, they must have Console Sharing and Offline Play turned on",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "padlock"
+   ],
+   "keywords_es": [
+    "candado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's troubleshooting text; 'can be', never a diagnosis",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page troubleshooting",
+     "quote": "If you're seeing a padlock icon next to a game, it could be because of license or network issues",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "support page troubleshooting",
+     "quote": "If the game is owned by someone else who shares the console, make sure they have turned on Console Sharing and Offline Play",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d5a6b36173d21237",
+      "fetched": "2026-12-23T18:46:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX troubleshooting",
+     "quote": "Si ves un ícono de candado junto a un juego, podría deberse a problemas de licencia o de red",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "es-MX troubleshooting",
+     "quote": "Si el juego es propiedad de otra persona que comparte la consola, asegúrate de que la opción Uso compartido de consola y juego offline esté activada",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "86114604b158b289",
+      "fetched": "2026-12-23T18:46:28Z"
+     }
+    }
+   ]
+  }
+ ],
+ "claim_status": "confirmed",
+ "claim_note": "every claim from PlayStation's own pages (official confirms alone, source-policy); es-MX pages are translations of the same Sony pages, not independent sources",
+ "facts_note": "Dec 23 (niche/profit research, checker VERIFIED official pages): Console Sharing and Offline Play is PlayStation's own feature for everyone on ONE console. Never: 'gameshare on two consoles', signing in with someone else's account, Xbox details (no support.xbox.com read), 'licence check' (the page says 'license or network issues'), any count of users. Re-check the two PlayStation pages within 2 days of upload.",
+ "first_frame": "payoff frame: 'ONE COPY / EVERYONE ON / YOUR PS5 PLAYS' lettering on the official Vice City photo (vice-city-01), then the 3-step path list",
+ "first_frame_es": "payoff frame: 'UNA COPIA / TODOS EN / TU PS5 JUEGAN' on vice-city-01, then the 3-step list",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "site_target": "/guides/where-can-you-play-gta-6/",
+ "site_target_es": "/es/guias/donde-se-puede-jugar-gta-6/",
+ "short": [
+  {
+   "headline": "ONE COPY, WHOLE PS5",
+   "headline_es": "UNA COPIA, TODA LA PS5",
+   "text": "One copy of GTA 6, and everyone on your PS5 plays.",
+   "text_es": "Una copia de GTA seis, y todos en tu PS5 juegan.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE COPY",
+     "EVERYONE ON",
+     "YOUR PS5 PLAYS"
+    ],
+    "pink": [
+     "YOUR PS5 PLAYS"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNA COPIA",
+     "TODOS EN",
+     "TU PS5 JUEGAN"
+    ],
+    "pink": [
+     "TU PS5 JUEGAN"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TURN IT ON",
+   "headline_es": "ACTÍVALO",
+   "text": "Settings, Users and Accounts, Other, Console Sharing. Select Enable.",
+   "text_es": "Configuración, Usuarios y cuentas, Otros, Uso compartido. Elige Activar.",
+   "chart": {
+    "type": "list",
+    "title": "CONSOLE SHARING",
+    "items": [
+     [
+      "1. Settings",
+      "USERS AND ACCOUNTS"
+     ],
+     [
+      "2. Other",
+      "CONSOLE SHARING"
+     ],
+     [
+      "3. Select",
+      "ENABLE"
+     ]
+    ],
+    "good": [
+     "users and accounts",
+     "console sharing",
+     "enable"
+    ],
+    "src": "PlayStation Support",
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "USO COMPARTIDO",
+    "items": [
+     [
+      "1. Configuración",
+      "USUARIOS Y CUENTAS"
+     ],
+     [
+      "2. Otros",
+      "USO COMPARTIDO"
+     ],
+     [
+      "3. Elige",
+      "ACTIVAR"
+     ]
+    ],
+    "good": [
+     "usuarios y cuentas",
+     "uso compartido",
+     "activar"
+    ],
+    "src": "Soporte de PlayStation",
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FIRST PS5",
+   "headline_es": "PRIMERA PS5",
+   "text": "Your first PS5 already has it on.",
+   "text_es": "En tu primera PS5 ya viene activado.",
+   "chart": {
+    "type": "text",
+    "text": "Your FIRST PS5: already on",
+    "pink": [
+     "FIRST"
+    ],
+    "sub": "The one you first signed in on",
+    "src": "PlayStation Support",
+    "seed": 372,
+    "bg": "photo:media/official/leonida-keys-02.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Tu PRIMERA PS5: ya activado",
+    "pink": [
+     "PRIMERA"
+    ],
+    "sub": "La primera en la que iniciaste sesión",
+    "src": "Soporte de PlayStation",
+    "seed": 372,
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EVEN OFFLINE",
+   "headline_es": "SIN CONEXIÓN",
+   "text": "It even works offline.",
+   "text_es": "Y funciona incluso sin conexión.",
+   "chart": {
+    "type": "text",
+    "text": "Works even OFFLINE",
+    "pink": [
+     "OFFLINE"
+    ],
+    "sub": "Console Sharing and Offline Play",
+    "src": "PlayStation Support",
+    "seed": 373,
+    "bg": "photo:media/official/ambrosia-02.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "Incluso SIN CONEXIÓN",
+    "pink": [
+     "SIN CONEXIÓN"
+    ],
+    "sub": "Uso compartido de consola y juego offline",
+    "src": "Soporte de PlayStation",
+    "seed": 373,
+    "bg": "photo:media/official/ambrosia-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ONE PS5 AT A TIME",
+   "headline_es": "UNA PS5 A LA VEZ",
+   "text": "One PS5 at a time: turn it off on the old one.",
+   "text_es": "Una PS5 a la vez: desactívalo en la anterior.",
+   "chart": {
+    "type": "text",
+    "text": "ONE PS5 at a time",
+    "pink": [
+     "ONE PS5"
+    ],
+    "sub": "New PS5? Turn it off on the old one first",
+    "src": "PlayStation Support",
+    "seed": 374,
+    "bg": "photo:media/official/leonida-keys-06.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "UNA PS5 a la vez",
+    "pink": [
+     "UNA PS5"
+    ],
+    "sub": "¿PS5 nueva? Desactívalo en la anterior",
+    "src": "Soporte de PlayStation",
+    "seed": 374,
+    "bg": "photo:media/official/leonida-keys-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PADLOCK?",
+   "headline_es": "¿CANDADO?",
+   "text": "Padlock? Check the owner turned it on.",
+   "text_es": "¿Ves un candado? El dueño debe activarlo.",
+   "chart": {
+    "type": "text",
+    "text": "Padlock on the game?",
+    "pink": [
+     "Padlock"
+    ],
+    "sub": "License or network issue: owner turns this on",
+    "src": "PlayStation Support",
+    "seed": 375,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "chart_es": {
+    "type": "text",
+    "text": "¿Candado en el juego?",
+    "pink": [
+     "Candado"
+    ],
+    "sub": "Licencia o red: que el dueño lo active",
+    "src": "Soporte de PlayStation",
+    "seed": 375,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR TURN",
+   "headline_es": "TU TURNO",
+   "text": "Sharing your PS5? Comment yes.",
+   "text_es": "¿Compartes tu PS5? Comenta que sí.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SHARING IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LA COMPARTES?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 371,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "short_es": {
+  "title": "¿Se puede compartir GTA 6 en PS5? Así se activa 🎮",
+  "title_options": [
+   "¿Se puede compartir GTA 6 en PS5? Así se activa 🎮",
+   "Cómo compartir GTA 6 en tu PS5 con tu familia"
+  ],
+  "description": "Cómo compartir GTA 6 en tu PS5: PlayStation lo llama Uso compartido de consola y juego offline. Con esta opción activada, cualquier persona que use tu PS5 puede jugar tus juegos, GTA 6 incluido, incluso cuando la consola está sin conexión.\n\nActívalo: Configuración > Usuarios y cuentas > Otros > Uso compartido de consola y juego offline > Activar. Ya viene activado en la primera PS5 con la que iniciaste sesión en PlayStation.\n- Funciona en una PS5 a la vez. ¿PS5 nueva? Desactívalo primero en la consola anterior.\n- ¿Candado junto al juego? Según PlayStation, puede ser un problema de licencia o de red. Si el juego es de otra persona, esa persona debe tener esta opción activada.\n\nFuente: Soporte de PlayStation México (Cómo activar el Uso compartido de consola y juego offline en PS5) y la página de GTA VI de PlayStation, consultadas el 23 de diciembre de 2026. Tarjetas: nuestras letras sobre capturas oficiales de Rockstar; sin pantallas de PlayStation.\nVice Replay es un canal de fans, no afiliado con Rockstar Games, Take-Two ni Sony.",
+  "tags": [
+   "se puede compartir GTA 6",
+   "compartir GTA 6 PS5",
+   "uso compartido de consola GTA 6",
+   "GTA 6 sin conexión PS5",
+   "GTA 6 candado PS5",
+   "GTA 6 PS5",
+   "GTA 6 español"
+  ]
+ },
+ "experiment": {
+  "name": "holiday-gear-howto",
+  "note": "hardware family how-to (the PS5 SSD how-to ran 7.7x a small matched baseline, n=5); for consoles shared after Christmas"
+ },
+ "spare_note": "Dec 23 niche research: SPARE, not booked. Every EN/ES slot through Dec 31 is booked; the main chat places it from the reserve list (2-day fact re-check at the slot).",
+ "history": [
+  {
+   "at": "2026-12-23",
+   "what": "new EN + ES step tutorial from the Dec 23 niche/profit research (checker: PlayStation Console Sharing path VERIFIED on the official page; 'license or network issues' wording corrected); duplicate check: no Short or guide covers console sharing in either language"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "ES narration (pronounce_check --whisper): '¿Candado? Revisa que el dueño lo activó' heard 'te dice que...' -> '¿Ves un candado? El dueño debe activarlo.'; 'PS5' heard 'P, ese 5' / 'apel S5' = the dictionary's 'pe ese cinco' respelling (same sound, no change)"
+  }
+ ]
+}

@@ -575,3 +575,24 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   - Long guide gta6-rare-car-locations-guide (Dec 26 7:00 AM, not uploaded): Toros registration needs the Mamba GT
     job; Thrax way 1 wording; description fixed; counted link now opens the new rare-car guide; 61/61 quotes stamped.
     Re-rendered Dec 23; needs a NEW independent review on the exact file, then the Dec 24 fact re-check and evaluate.
+- **Dec 23 evening ET: long guide reviewed + owner "Also look for think that are working on our niche and if possible
+  implement also find way to make profit"** (niche/profit research workflow: 3 researchers + 1 checker; the full
+  report with ranked topics and owner questions is PRIVATE in Drive Creator HQ, "Vice Replay - Niche + profit research
+  (Dec 23, 2026, verified)"):
+  - Long guide gta6-rare-car-locations-guide: second fix round (Thrax way 2 = locked garage, keypad 8554013, clues
+    show the car; closing line names the rare-car guide; Mamba GT quotes; Shacknews) re-rendered, sha 88762c89; a
+    NEW fresh-context review PASSED on that exact file (no must-fix; should-fix left for a later re-render: 2 extra
+    quotes for claim 22, 2 source URLs, pin 4 under the source bar). longform check: only the Dec 24 fact re-check +
+    tests left. Site released 5c8f02a8; launch batch rare-cars-2026-12 + baseline; IndexNow 200.
+  - Implemented (allowed now): NEW EN + ES reserve gta6-ps5-console-sharing (PlayStation's Console Sharing and Offline
+    Play; 19/19 official quotes; QA clean; parking-slot gate NEEDS_REVIEW only for fact re-check + tests; registered;
+    answers the 16-day ES question "se puede compartir"; never two-console gamesharing or shared sign-ins); the same
+    answer as a FAQ on /guides/where-can-you-play-gta-6/ + /es/guias/donde-se-puede-jugar-gta-6/ (non-affiliate);
+    live.json re-read (Nov 17 cheats line dated update) + LIVE_REVIEWED 2026-12-23; Dec 19-21 automated loader recorded
+    in web-sweeps.json (189 loads, lower bound, re-counted from raw rows); 1,318 unlogged research API units added to
+    quota.json. Reserves EN 13 / ES 12.
+  - Not done, with reason: Toros ES "Urus" retitle (unsourced real-brand comparison on a gate-approved item; autocomplete
+    evidence only); deal re-check (Amazon bot-protected from here; deal pages expire Dec 29-30: re-check from a readable
+    source or retire on time); KreekCraft campaign (paused, budget spent).
+  - Owner questions (in the report and the reply, not decisions yet): Take-Two follow-up send; join the new $30,000 Lacy
+    pool (ClipCircuit only); old Lacy pool payout/submissions; Foltyn/Swizztech campaigns; Gumroad text-only product.

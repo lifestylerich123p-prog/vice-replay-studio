@@ -229,3 +229,5 @@
 {"at": "2026-12-23T17:57:55+00:00", "slug": "gta6-ps5-download-rest-mode", "pass": true, "blockers": []}
 {"at": "2026-12-23T18:00:18+00:00", "slug": "gta6-style-magazines-how", "pass": true, "blockers": []}
 {"at": "2026-12-23T18:31:18+00:00", "slug": "gta6-rare-car-locations-guide", "pass": true, "blockers": []}
+{"at": "2026-12-23T18:49:33+00:00", "slug": "gta6-ps5-console-sharing", "pass": false, "blockers": ["QA: views: Short 'short' is 112 words (~41 s). Cut it to one fact in 13-20 s (about 35-55 words): our real-moment clips held 86-92% at 13-17 s, our ~30 s explai"]}
+{"at": "2026-12-23T18:50:04+00:00", "slug": "gta6-ps5-console-sharing", "pass": true, "blockers": []}
