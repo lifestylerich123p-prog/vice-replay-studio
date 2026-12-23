@@ -25,7 +25,13 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | - |
+| 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | - |
+| 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |
+| 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | - |
 | 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | - |
+| 2026-12-23 | gta6-laptop-password-garage | Short | GTA 6 laptop password: free pink car and garage | - |
+| 2026-12-23 | gta6-jewelry-store-rob-how | Short | GTA 6 how to rob a jewelry store | - |
 | 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | - |
 | 2026-12-22 | gta6-scoop-containers | Short | GTA 6 how to open containers (SCOOP) + cars inside | - |
 | 2026-12-22 | gta6-red-hulk-where | Short | GTA 6 Red Hulk location: McKittrick Farm | - |
@@ -365,6 +371,7 @@ Read this first instead of searching the repo.
 ## Website guides
 | Date | Page | Title |
 |---|---|---|
+| 2026-12-23 | /es/guias/carros-raros-gta-6/ | Carros raros en GTA 6: dónde encontrar el Toros, el Thrax y el Jugular |
 | 2026-11-29 | /es/guias/carros-robados-gta-6/ | Carros robados en GTA 6: cómo registrarlos y venderlos |
 | 2026-11-24 | /es/guias/como-ganar-dinero-gta-6/ | Cómo ganar dinero rápido en GTA 6: las mejores formas |
 | 2026-11-24 | /es/guias/como-hacer-gta-6/ | GTA 6 cómo hacer: cambiar personaje, llaves, depósito y policía |
@@ -408,6 +415,7 @@ Read this first instead of searching the repo.
 | 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 gana el Juego del Año en The Game Awards 2026 |
 | 2026-11-19 | /guides/gta-6-ps5-pro-worth-it/ | Is PS5 Pro Worth It for GTA 6? FPS, PSSR and Who Should Buy |
 | 2026-11-24 | /guides/gta-6-radio-stations/ | GTA 6 Radio Stations: Every Station and Its Hosts (V-Rock, Flash FM and More) |
+| 2026-12-23 | /guides/gta-6-rare-car-locations/ | GTA 6 Rare Car Locations: Toros, Thrax, Jugular, Banshee, Stanier |
 | 2026-11-24 | /es/guias/gta-6-records-streaming/ | GTA 6 en directo: los streamers más vistos y todos los récords |
 | 2026-11-24 | /guides/gta-6-shoe-stores/ | GTA 6 Shoe Store: Where to Buy Shoes (Map) |
 | 2026-11-30 | /guides/gta-6-shopping-guide/ | GTA 6 Shopping Guide: Every Store Type and Where to Go |

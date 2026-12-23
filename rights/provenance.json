@@ -1111,7 +1111,9 @@
   {
    "file": "media/official/ambrosia-02.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-ps5-console-sharing"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -2299,6 +2301,7 @@
     "gta6-launch-day-survival-guide",
     "gta6-mask-where",
     "gta6-new-zealand-trick",
+    "gta6-ps5-console-sharing",
     "gta6-skip-time-sleep",
     "gta6-this-week-launch",
     "houser-launch-statement"
@@ -2366,7 +2369,8 @@
    "file": "media/official/leonida-keys-06.jpg",
    "exists": true,
    "episodes": [
-    "gta6-black-panther-where"
+    "gta6-black-panther-where",
+    "gta6-ps5-console-sharing"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -3185,6 +3189,7 @@
     "gta6-physical-edition-no-disc",
     "gta6-primera-persona-es",
     "gta6-ps4-xbox-one-es",
+    "gta6-ps5-console-sharing",
     "gta6-rare-car-locations-guide",
     "gta6-remote-play-phone",
     "gta6-stream-wars",
@@ -3265,6 +3270,7 @@
     "gta6-ghost-ship-where",
     "gta6-jewelry-store-rob-how",
     "gta6-pc-remote-play",
+    "gta6-ps5-console-sharing",
     "gta6-ps5-download-rest-mode",
     "gta6-rare-car-locations-guide",
     "gta6-sahara-arena-where",
@@ -3520,6 +3526,7 @@
     "gta6-gyms-free-cheapest",
     "gta6-jewelry-store-rob-how",
     "gta6-pc-remote-play",
+    "gta6-ps5-console-sharing",
     "gta6-silent-hill-hotel",
     "gta6-skip-time-sleep",
     "gta6-trivia-night"
