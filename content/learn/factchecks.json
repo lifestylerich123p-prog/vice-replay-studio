@@ -280,8 +280,8 @@
   "note": "reserve placement 2026-12-22: source quotes re-found, source policy passes"
  },
  "gta6-ps5-screenshot": {
-  "date": "2026-12-22",
-  "note": "Dec 22 ops worker: claims re-read directly via sourcecheck --apply, all quotes found, no blockers"
+  "date": "2026-12-23",
+  "note": "Dec 23 ops worker: claims re-read directly (sourcecheck --apply), no blockers; secret-radio Vault claim re-quoted from PowerPyx (Kotaku/VGC bot-protected)"
  },
  "gta6-buy-houses": {
   "date": "2026-12-13",
@@ -390,5 +390,17 @@
  "gta6-moses-sultan-free": {
   "date": "2026-12-22",
   "note": "reserve placement 2026-12-22: source quotes re-found, source policy passes"
+ },
+ "gta6-pegassi-toros-where": {
+  "date": "2026-12-23",
+  "note": "Dec 23 ops worker: claims re-read directly (sourcecheck --apply), no blockers; secret-radio Vault claim re-quoted from PowerPyx (Kotaku/VGC bot-protected)"
+ },
+ "gta6-secret-radio-posters": {
+  "date": "2026-12-23",
+  "note": "Dec 23 ops worker: claims re-read directly (sourcecheck --apply), no blockers; secret-radio Vault claim re-quoted from PowerPyx (Kotaku/VGC bot-protected)"
+ },
+ "gta6-ocelot-jugular-es": {
+  "date": "2026-12-23",
+  "note": "Dec 23 ops worker: claims re-read directly (sourcecheck --apply), no blockers; secret-radio Vault claim re-quoted from PowerPyx (Kotaku/VGC bot-protected)"
  }
 }
