@@ -7,16 +7,26 @@
    "step": "topic",
    "message": "Dec 23: topicscan + locintel daily + re-verify (renders in progress)",
    "files": 8
+  },
+  {
+   "at": "2026-12-23T10:34:26.932833+00:00",
+   "step": "render",
+   "message": "Dec 23: rendered banshee + ps5-backup-usb (EN Dec 29) and ES ultimate-cars, black-bear, scuba, moses-sultan (Dec 28-29)",
+   "files": 5
   }
  ],
  "files": {
   "content/learn/location-registry.json": "0aa2f960b2cc1d27bfd804228b74d5980e5289bca6688bdfaf4f8f1d89da6a4d",
   "content/learn/locintel-changes.jsonl": "ca5cb906668e31017ecc25b5f94adfae8c0f5acebac3097724f65986406ba4c3",
   "content/learn/locintel-state.json": "fe680a83d062988f8e6f83c7deec02f9bdf95c236142f4b7f67e88ca54615e0c",
-  "content/learn/preflight-log.jsonl": "633bc202b3814f0703c979f86ac77f8816718249b25f25bd68ee03bec507be30",
+  "content/learn/preflight-log.jsonl": "33d2ba0af06491467e2b7a35f5ef0ece7d04d809ad8b6c6526faebb0ed9d7b88",
   "content/learn/source-reads.jsonl": "01c9b90a78d639d5deaf932babf465833366504a887c176ce50dfd642ba97e1c",
   "content/learn/topic-backlog.json": "38aef853294ba43b100c363086888f83ed45e8037b39d0db8fcb4d5dc97bfe6c",
   "content/research/2026-12-01/locations/loc-c03.json": "011441593ea22642ca42ec098731f95fed22c38c05208e97060f41d476d3e394",
-  "content/research/2026-12-01/locations/loc-c06.json": "47bbc792f3bd5ca9796ea6f60708cb6fa0e02394f94eca92cd0675fbe9b42bfc"
+  "content/research/2026-12-01/locations/loc-c06.json": "47bbc792f3bd5ca9796ea6f60708cb6fa0e02394f94eca92cd0675fbe9b42bfc",
+  "content/INDEX.md": "19508ea72ddcd1e3f8394ab2fa25ca5d09ffd89f7916644e1ef026d1056353f1",
+  "content/learn/quota.json": "42b066b81bd1a72f0dea5070e2a482dfb5a175b1518bef353c1ef12b98e8f4c6",
+  "content/runs/daily-2026-12-23-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "60eec5ee31d54b6a4e638077087bd879dc3892b8b4b4124627ca858e66a468e9"
  }
 }
