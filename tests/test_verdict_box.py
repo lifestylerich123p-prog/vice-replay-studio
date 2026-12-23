@@ -9,8 +9,17 @@ ROOT = Path(__file__).resolve().parents[1]
 GUIDES = sorted((ROOT / "site" / "guides").glob("*.json"))
 
 
-def _anchor(h):  # same rule as tools/site_guides.py _anchor
-    return re.sub(r"[^a-z0-9áéíóúñ]+", "-", re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
+def _site_def(name, **ns):
+    """A function from tools/site_guides.py WITHOUT running the file (importing it builds the whole site)."""
+    import ast
+    src = (ROOT / "tools" / "site_guides.py").read_text()
+    node = next(n for n in ast.parse(src).body if isinstance(n, ast.FunctionDef) and n.name == name)
+    exec(ast.get_source_segment(src, node), ns)
+    return ns[name]
+
+
+# Dec 23 (upgrade scan round 2 SEO-3): the real rule, not a copy that could drift from it
+_anchor = _site_def("_anchor", _re=re, html=__import__("html"))
 
 
 class VerdictBox(unittest.TestCase):
@@ -48,6 +57,29 @@ class VerdictBox(unittest.TestCase):
             other = pair.rstrip("/").split("/")[-1]
             if other in pairs:
                 self.assertEqual(n, pairs[other][1], f"{slug} and {other} should give the same verdict")
+
+
+class HeadingIds(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 SEO-3): heading ids came from the escaped text ("dexter-x27-s-apartment",
+    "...-quot-4k-quot"); they now come from the text, and the one hand-written jump link follows the new id."""
+    def test_ids_from_text_not_entities(self):
+        self.assertEqual(_anchor("Dexter&#x27;s apartment"), "dexter-s-apartment")
+        self.assertEqual(_anchor("Native vs upscaled: what &quot;4K&quot; means here"), "native-vs-upscaled-what-4k-means-here")
+        self.assertEqual(_anchor("Tips &amp; <b>tricks</b>"), "tips-tricks")
+        self.assertEqual(_anchor("Resolución nativa o escalada: ¿qué significa &quot;4K&quot;?"),
+                         "resolución-nativa-o-escalada-qué-significa-4k")
+        self.assertEqual(_anchor("A &lt;b&gt; tag"), "a-b-tag")  # tags stripped before entities are decoded
+
+    def test_no_hand_written_jump_link_uses_an_entity_slug(self):
+        src = (ROOT / "tools" / "site_guides.py").read_text()
+        self.assertEqual(re.findall(r'href="#[^"]*-(?:x27|quot|amp)(?:-[^"]*)?"', src), [])
+
+    def test_ps5_pro_jump_link_matches_its_heading(self):
+        import html
+        g = json.loads((ROOT / "site" / "guides" / "gta-6-ps5-pro-worth-it.json").read_text())
+        head = next(h for h, _ in g["sections"] if h.startswith("Keeping your PS5?"))
+        src = (ROOT / "tools" / "site_guides.py").read_text()
+        self.assertIn(f'href="#{_anchor(html.escape(head))}"', src)
 
 
 if __name__ == "__main__":

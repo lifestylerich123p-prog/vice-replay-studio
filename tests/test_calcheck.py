@@ -1,6 +1,8 @@
 """Phase 5 #1: dates, weekdays, slots and time zones in the queue are checked mechanically."""
 import datetime as dt
 
+import pytest
+
 from studio import calcheck
 
 NOW = dt.datetime(2026, 11, 26, 15, 0, tzinfo=calcheck.ET)
@@ -25,3 +27,67 @@ def test_gate_slot_mismatch_is_flagged():
     store = {"x:short:youtube-en": {"state": "AUTO_APPROVED", "publish": ["2026-11-29", "8:00 AM"]}}
     problems, _ = calcheck.check(queue=q, store=store, now=NOW)
     assert any("gate approved" in p for p in problems)
+
+
+# Dec 23 (upgrade scan round 2 TB-1): weekday notes in every month, the year taken from the item's own slot.
+# Hermetic: plan slots and the upload registries are stubbed (no config or content/learn reads).
+
+
+@pytest.fixture
+def hermetic(monkeypatch, tmp_path):
+    from studio import approvals
+    slots = {"youtube-en": ["8:00 AM", "6:00 PM"], "youtube-es": ["12:30 PM", "7:00 PM"]}
+    monkeypatch.setattr(approvals, "auto_cfg", lambda plat: {"slots": slots[plat]})
+    monkeypatch.setattr(calcheck, "ROOT", tmp_path)   # no uploads.json / uploads-es.json there
+
+
+def _notes(items, now):
+    problems, _ = calcheck.check(queue={"items": items}, store={}, now=now)
+    return [p for p in problems if "note '" in p]
+
+
+def test_right_label_in_late_2027_is_not_flagged(hermetic):   # Nov 26, 2027 is a Friday
+    now = dt.datetime(2027, 11, 20, 9, 0, tzinfo=calcheck.ET)
+    assert _notes([{"slug": "a", "en": ["2027-11-26", "8:00 AM"], "note": "posts Fri Nov 26"}], now) == []
+
+
+def test_wrong_label_in_march_is_flagged(hermetic):   # Mar 15, 2027 is a Monday (March was never checked)
+    now = dt.datetime(2027, 3, 1, 9, 0, tzinfo=calcheck.ET)
+    got = _notes([{"slug": "b", "en": ["2027-03-15", "8:00 AM"], "note": "posts Sun Mar 15"}], now)
+    assert len(got) == 1 and "Mar 15 is a Mon" in got[0]
+
+
+def test_past_2026_notes_keep_their_year_when_checked_later(hermetic):
+    now = dt.datetime(2027, 12, 1, 9, 0, tzinfo=calcheck.ET)
+    items = [{"slug": "c", "en": ["2026-11-28", "8:00 AM"], "note": "went out Sat Nov 28"},
+             {"slug": "d", "es": ["2026-12-30", "12:30 PM"], "why": "moved from Wed Dec 30 to Sat Jan 2"}]   # Jan 2 2027 = Sat
+    assert _notes(items, now) == []
+
+
+def test_2026_cases_unchanged(hermetic):
+    items = [{"slug": "x", "en": ["2026-11-30", "8:00 AM"], "note": "moved to Sun Nov 30"},
+             {"slug": "y", "en": ["2027-01-04", "8:00 AM"], "note": "Sun Jan 4"},
+             {"slug": "z", "en": ["2026-12-26", "8:00 AM"], "note": "Sat Dec 26, then Mon Jan 4"}]
+    got = _notes(items, NOW)
+    assert len(got) == 2 and "Nov 30 is a Mon" in got[0] and "Jan 4 is a Mon" in got[1]
+
+
+def test_item_without_a_slot_reads_notes_against_today(hermetic):
+    now = dt.datetime(2027, 5, 10, 9, 0, tzinfo=calcheck.ET)
+    assert _notes([{"slug": "n", "note": "maybe Thu May 13"}], now) == []           # May 13, 2027 is a Thursday
+    assert "May 13 is a Thu" in _notes([{"slug": "n", "note": "maybe Wed May 13"}], now)[0]
+
+
+def test_impossible_date_is_a_problem_not_a_crash(hermetic):
+    got = _notes([{"slug": "p", "en": ["2026-11-30", "8:00 AM"], "note": "Mon Nov 31"},
+                  {"slug": "q", "en": ["2026-11-30", "8:00 AM"], "note": "Mon Feb 29"}], NOW)   # 2025-2027: no Feb 29
+    assert len(got) == 2 and all("not a real date" in g for g in got)
+    # a leap year within reach of the slot is a real date: Feb 29, 2028 is a Tuesday
+    assert _notes([{"slug": "r", "en": ["2028-02-20", "8:00 AM"], "note": "Tue Feb 29"}],
+                  dt.datetime(2028, 2, 1, tzinfo=calcheck.ET)) == []
+
+
+def test_explicit_year_override():
+    assert calcheck.note_date(1, 4, dt.date(2026, 12, 1)) == dt.date(2027, 1, 4)    # nearest the anchor
+    assert calcheck.note_date(1, 4, dt.date(2026, 12, 1), year=2026) == dt.date(2026, 1, 4)
+    assert calcheck.note_date(11, 31, dt.date(2026, 12, 1)) is None

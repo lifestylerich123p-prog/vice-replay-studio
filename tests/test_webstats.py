@@ -190,5 +190,69 @@ class Campaigns(unittest.TestCase):
         self.assertIn("so far", webcampaigns.lines(res)[0])
 
 
+
+class PartialAndEmptyWindows(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 DH-3): a window whose last day was read at 1:13 PM was called "last 7 complete days
+    ... [only 7/7 days stored]" and compared week on week (+82%); an empty store printed "0 page views, 0 visits"."""
+    NOW = dt.datetime(2026, 12, 23, 14, 40, tzinfo=dt.timezone.utc)   # 9:40 AM ET: Dec 22 still as read at 1:13 PM
+
+    def day(self, d, complete=True):
+        end = "23:59" if complete else "13:13"
+        return {"window_et": [f"{d}T00:00-05:00", f"{d}T{end}-05:00"], "complete": complete,
+                "read_at_et": f"{d}T{end}-05:00", "exact": True, "page_views": 50, "visits": 40, "bot_page_views": 0,
+                "pages": {"/es/guias/mapa-gta-6/": [5, 5]}, "refs": {"": [40, 40]}, "clicks": [], "funnel": [], "events": []}
+
+    def store(self, partial_last):
+        last = dt.date(2026, 12, 22)
+        return {"days": {(last - dt.timedelta(days=i)).isoformat(): self.day((last - dt.timedelta(days=i)).isoformat(),
+                                                                              complete=not (partial_last and i == 0))
+                         for i in range(14)}}
+
+    def lines(self, st):
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d, \
+                mock.patch.object(webstats, "SWEEPS", Path(d) / "none.json"):   # no live sweeps file
+            return "\n".join(webstats.report_lines(st, now=self.NOW))
+
+    def test_partial_day_is_named_and_not_compared(self):
+        p = webstats.period(self.store(True), dt.date(2026, 12, 16), dt.date(2026, 12, 22))
+        self.assertEqual(p["partial_days"], [["2026-12-22", "2026-12-22T13:13-05:00"]])
+        self.assertEqual(webstats.window_note(p), "; 2026-12-22 still partial (read 1:13 PM ET)")
+        text = self.lines(self.store(True))
+        self.assertIn("Website, last 7 days ET (Dec 16-Dec 22): 350 page views", text)
+        self.assertIn("[2026-12-22 still partial (read 1:13 PM ET)]", text)
+        self.assertNotIn("7/7 days stored", text)
+        self.assertNotIn("last 7 complete days", text)
+        self.assertIn("change not computed (a partial or missing day is never compared with complete days", text)
+        self.assertNotIn("change +", text)
+
+    def test_complete_window_is_compared_as_before(self):
+        text = self.lines(self.store(False))
+        self.assertIn("last 7 complete days ET (Dec 16-Dec 22)", text)
+        self.assertIn("change +0% page views, +0% visits", text)
+        self.assertEqual(webstats.window_note(webstats.period(self.store(False), dt.date(2026, 12, 16),
+                                                              dt.date(2026, 12, 22))), "")
+
+    def test_previous_window_with_gaps_names_the_gap_not_the_data_start(self):
+        """Dec 23 (round 2 review, DH-3-b): a previous window after Nov 18 with missing days said "data starts Nov 18"."""
+        st = self.store(False)
+        for i in range(9, 14):                                  # Dec 9..13 missing: Dec 14-15 left in Dec 9..15
+            st["days"].pop((dt.date(2026, 12, 22) - dt.timedelta(days=i)).isoformat())
+        text = self.lines(st)
+        self.assertIn("Previous 7 days (Dec 9-Dec 15): not comparable (only 2/7 days stored; refreshed by python -m "
+                      "studio.webstats in the 1:05 PM report)", text)
+        self.assertNotIn("data starts", text)
+
+    def test_no_stored_day_is_unavailable_not_zero(self):
+        text = self.lines({"days": {}})
+        self.assertIn("Website, last 7 days ET (Dec 16-Dec 22): unavailable (no stored days in 2026-12-16..2026-12-22 ET; "
+                      "refreshed by python -m studio.webstats in the 1:05 PM report)", text)
+        self.assertNotIn("0 page views", text)
+        self.assertNotIn("Visits by source", text)
+        self.assertNotIn("Spanish pages: 0", text)
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -144,10 +144,15 @@ def yt_window(store, lang, field, first, last):
 
 
 def cohort(audit, lang, field, first, last, now=None):
+    from .outcomes import growth_age
     a = (audit or {}).get(lang) or {}
     if not a.get("shorts"):
         return _m(None, False, first, last, "growth audit unavailable")
-    at = dt.datetime.fromisoformat(a["at"])
+    age = growth_age(a, now)   # Dec 23 (upgrade scan round 2 DH-4): the audit's age, STALE past outcomes.GROWTH_MAX_AGE_H
+    if age["age_h"] is None:   # no readable "at": the Shorts' ages can't be known, so never complete
+        return _m(None, False, first, last, age["label"])
+    at = dt.datetime.fromisoformat(str(a["at"]).replace("Z", "+00:00"))
+    at = at if at.tzinfo else at.replace(tzinfo=dt.timezone.utc)
     rows = [s for s in a["shorts"]
             if first <= dt.datetime.fromisoformat(s["published"]).astimezone(ET).date() <= last]
     vals = [s[field] for s in rows if s.get(field) is not None]
@@ -155,8 +160,13 @@ def cohort(audit, lang, field, first, last, now=None):
     complete = at >= end + dt.timedelta(hours=72) if field == "at_72h" else at >= end + dt.timedelta(hours=48)
     val = round(statistics.median(vals), 1) if vals else None
     note = f"n={len(vals)} of {len(rows)} public Shorts in the audit" + ("; n<5: preliminary" if len(vals) < 5 else "")
-    if not complete:
+    if not complete and age["stale"]:
+        # Dec 23 (DH-4): a Dec 9 audit kept every later week PENDING as "too early"; the cause is the old audit
+        note += f"; {age['label']}: the week's Shorts can't be scored until it is refreshed"
+    elif not complete:
         note += f"; audit at {a['at'][:16]}Z is too early for every Short to reach its age"
+    elif age["stale"]:
+        note += f"; {age['label']}"
     return _m(val, complete and bool(vals), first, last, note)
 
 
@@ -174,8 +184,8 @@ def web(wstore, key, first, last):
     else:
         v = p["spanish_page_views"]
     note = "estimates (Cloudflare samples); visits are arrivals, not people"
-    if not p["complete"]:
-        note += f"; {p['days_stored']}/{p['days']} days stored or a day still partial"
+    if not p["complete"]:   # Dec 23 (upgrade scan round 2 DH-3): name the missing / partial days, not "or"
+        note += webstats.window_note(p) or f"; {p['days_stored']}/{p['days']} days stored or a day still partial"
     return _m(v, p["complete"], first, last, note)
 
 
@@ -274,14 +284,15 @@ def fetch_site(store, api=None, repo="lifestylerich123p-prog/vice-replay-studio"
     return f"{len(issues)} monitor issues on record, {len(runs)} recent uptime runs"
 
 
-def measure(key, first, last, ctx):
+def measure(key, first, last, ctx, now=None):
+    # Dec 23 (round 2 review, DH-4-b): `now` reaches cohort(), so the audit's STALE label follows the caller's clock
     if key.startswith("yt_") and "cohort" not in key:
         lang = key.split("_")[1]
         field = "search" if "search" in key else ("subs_net" if "subs" in key else "views")
         return yt_window(ctx["store"], lang, field, first, last)
     if "cohort" in key:
         lang = key.split("_")[1]
-        return cohort(ctx["audit"], lang, "at_72h" if key.endswith("72h") else "avg_pct", first, last)
+        return cohort(ctx["audit"], lang, "at_72h" if key.endswith("72h") else "avg_pct", first, last, now=now)
     if key.startswith("web_"):
         return web(ctx["web"], key, first, last)
     if key.startswith("amz_"):
@@ -294,8 +305,10 @@ def measure(key, first, last, ctx):
 
 
 # ---- baselines + targets --------------------------------------------------------------------------------------------
-def baseline(key, week, ctx):
-    """The latest complete 7 days before `week` that the metric's source has, or the channel median for floors."""
+def baseline(key, week, ctx, now=None):
+    """The latest complete 7 days before `week` that the metric's source has, or the channel median for floors.
+    Dec 23 (round 2 review, DH-4-b): `now` reaches growth_age() / cohort(), so set_targets(week, ctx, now) labels the
+    audit's age against the clock it was given, not the wall clock."""
     area, kind, _label, _src = METRICS[key]
     prev = week - dt.timedelta(days=7)
     if key.startswith("yt_") and "cohort" not in key:
@@ -304,20 +317,23 @@ def baseline(key, week, ctx):
         if not through:
             return None, "no Analytics data stored"
         last = min(_d(through), week - dt.timedelta(days=1))
-        m = measure(key, last - dt.timedelta(days=6), last, ctx)
+        m = measure(key, last - dt.timedelta(days=6), last, ctx, now=now)
         return (m["value"], m["window"]) if m["complete"] else (None, m["note"])
     if "cohort" in key:
+        from .outcomes import growth_age
         lang = key.split("_")[1]
-        med = ((ctx["audit"] or {}).get(lang) or {}).get("medians") or {}
+        a = (ctx["audit"] or {}).get(lang) or {}
+        med = a.get("medians") or {}
         v = med.get("at_72h" if key.endswith("72h") else "avg_pct")
-        return (v, f"channel median of public Shorts (audit {((ctx['audit'] or {}).get(lang) or {}).get('at', '')[:10]})"
-                ) if v is not None else (None, "channel median unavailable")
+        # Dec 23 (upgrade scan round 2 DH-4): the baseline names its audit's age and says STALE past 48 h
+        return (v, f"channel median of public Shorts ({growth_age(a, now)['label']})") if v is not None else (
+            None, "channel median unavailable")
     if kind == "level":
         snaps = sorted(ctx["store"].get("ig_followers") or [])
         return (snaps[-1][1], f"reading {snaps[-1][0][:16]}") if snaps else (None, "no follower reading")
     if kind in ("milestone", "guard"):
         return 1, "must be done / true this week"
-    m = measure(key, prev, week - dt.timedelta(days=1), ctx)
+    m = measure(key, prev, week - dt.timedelta(days=1), ctx, now=now)
     if key.startswith("amz_") and m["value"] is None:
         return None, m["note"]
     return (m["value"], m["window"]) if m["complete"] else (None, m["note"] or "previous week incomplete")
@@ -339,7 +355,7 @@ def set_targets(week, ctx, now=None):
     for key, (area, kind, label, src) in METRICS.items():
         if key == "longform" and not c.get("longform_slug"):
             continue
-        b, where = baseline(key, week, ctx)
+        b, where = baseline(key, week, ctx, now=now)
         rate, step = c["rates"].get(key, 0.10), c["min_step"].get(key, 1)
         out[key] = {"area": area, "kind": kind, "label": label, "source": src, "baseline": b, "baseline_from": where,
                     "rate": rate if kind in ("flow", "level") else None, "target": target_for(kind, b, rate, step)}
@@ -357,7 +373,7 @@ def review(week, ctx, now=None):
     last = week + dt.timedelta(days=6)
     res = {}
     for key, t in rec["targets"].items():
-        m = measure(key, week, last, ctx)
+        m = measure(key, week, last, ctx, now=now)
         res[key] = {**m, "target": t["target"], "status": status(t["kind"], m["value"], t["target"], m["complete"])}
     rec["result"] = res
     rec["reviewed_at"] = (now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="minutes")

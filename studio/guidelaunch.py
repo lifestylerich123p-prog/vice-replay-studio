@@ -69,7 +69,14 @@ def page_window(web, path, first, last):
                 from_links += row[4] if refpath == "/links/" else 0        # bio link page -> this page
             if refpath == path and ("map" in dest or "mapa" in dest or "progress" in dest or "progreso" in dest):
                 to_map += row[4]
-    out = {"page_views": pv, "arrivals": arr, "internal_arrivals": internal, "from_video_links": from_videos, "to_map_or_tracker": to_map,
+    # referring-page rows exist only for pages in studio.webstats FUNNEL_PATHS, on days read after the page joined it
+    # (stored per day as funnel_paths); a day without them makes the count unavailable, never 0
+    missing = [k for k in days if path not in (web[k].get("funnel_paths") or [])]
+    why = f"unavailable (referring-page rows not collected on {len(missing)} of {len(days)} days)"
+    # Dec 23 (upgrade scan round 2 DH-2): internal arrivals and video-link arrivals come from the same referring-page rows
+    # as from_home/from_links, so a page outside FUNNEL_PATHS printed a false 0 for them; now the same "unavailable"
+    out = {"page_views": pv, "arrivals": arr, "internal_arrivals": why if missing else internal,
+           "from_video_links": why if missing else from_videos, "to_map_or_tracker": to_map,
            "days": f"{days[0]}..{days[-1]}", "complete_days": len(days)}
     # Dec 8 (owner, Amazon monetization recovery): page views on THIS page with an affiliate-link click (our count from
     # /e/aff/ + /e/affrz/, not Amazon's; never revenue). Days before the count went live: not measured, never 0.
@@ -85,15 +92,24 @@ def page_window(web, path, first, last):
     span = (dt.date.fromisoformat(last) - dt.date.fromisoformat(first)).days + 1
     if len(days) < span:   # e.g. the 30-day window before Dec 5 has 18 days (website data starts Nov 18)
         out["partial"] = f"{len(days)} of {span} days stored: not a full {span}-day measurement"
-    # referring-page rows exist only for pages in studio.webstats FUNNEL_PATHS, on days read after the page joined it
-    # (stored per day as funnel_paths); a day without them makes the count unavailable, never 0
-    missing = [k for k in days if path not in (web[k].get("funnel_paths") or [])]
     if not missing:
         out.update({"from_home": from_home, "from_links": from_links})
     else:
-        why = f"unavailable (referring-page rows not collected on {len(missing)} of {len(days)} days)"
         out.update({"from_home": why, "from_links": why})
     return out
+
+
+def shown_baseline(base):
+    """Dec 23 (upgrade scan round 2 DH-2): a stored baseline window from before the DH-2 fix may hold 0 internal / video
+    arrivals next to an "unavailable" from_home; all four come from the same referring-page rows, so the readout shows
+    them as that same "unavailable". A display copy only: stored numbers are never replaced (owner Dec 6, Impl 002.3)."""
+    if not isinstance(base, dict) or not str(base.get("from_home", "")).startswith("unavailable"):
+        return base
+    shown = dict(base)
+    for k in ("internal_arrivals", "from_video_links"):
+        if isinstance(shown.get(k), (int, float)):
+            shown[k] = base["from_home"]
+    return shown
 
 
 def checkpoints(batch):
@@ -277,6 +293,7 @@ def main(argv=None):
                     continue
                 for r in rows:
                     c, base = r["checkpoints"][name], ((b.get("baseline_windows") or {}).get("pages") or {}).get(r["path"], {}).get(name)
+                    base = shown_baseline(base)   # Dec 23 (upgrade scan round 2 DH-2): display copy, the store is untouched
                     lines.append(f"{b['id']} {name} [{r['lang']}] {r['path']}: {json.dumps(c, ensure_ascii=False)} | before: "
                                  f"{json.dumps(base, ensure_ascii=False) if base else 'no baseline stored'}")
                     if isinstance(c, dict) and "search" in c:   # Impl 002.3: the layers, each on its own

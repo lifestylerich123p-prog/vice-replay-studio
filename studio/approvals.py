@@ -24,6 +24,8 @@ description, pinned comment, series number or a voice file and it must be evalua
 Two upload failures in a row switch auto-publishing off and tell the owner (directive section 7).
 
     python -m studio.approvals evaluate episodes/<slug>.json --at "2026-11-28 8:00 AM"
+        # Dec 23: at a Short slot under 45 days ahead that the item doesn't hold in approved_queue.json it is a dry run
+        # (nothing written, exit 1): book it first, or evaluate an unbooked reserve at `studio.reserve parking`
     python -m studio.approvals factcheck episodes/<slug>.json --note "re-checked: GTABase + Game8 still agree"
     python -m studio.approvals tests            # run the suite now and record the result
     python -m studio.approvals status           # every video's state
@@ -49,6 +51,8 @@ TESTS = ROOT / "content" / "learn" / "tests_status.json"
 FACTS = ROOT / "content" / "learn" / "factchecks.json"  # {slug: {"date", "note"}}: kept outside the episode so a
 # re-check doesn't make the rendered video look older than its episode
 CONFIG = ROOT / "config" / "channel.json"
+# Dec 23 (upgrade scan round 2 GH-1, GH-6): the bookings the evaluate command and verify read (tests point it elsewhere)
+QUEUE = ROOT / "content" / "learn" / "approved_queue.json"
 ET = ZoneInfo("America/New_York")
 PLATFORMS = ("youtube-en", "youtube-es", "instagram")
 ALLOWED = {
@@ -184,6 +188,22 @@ def spec_hash(ep, item, platform=None):
     audio = sorted(set(re.findall(r'"audio(?:_es)?": "([^"]+)"', json.dumps(spec))))
     blob = json.dumps({"spec": spec, "audio": {a: _file_hash(a) for a in audio}}, sort_keys=True, ensure_ascii=False)
     return hashlib.sha256(blob.encode()).hexdigest()
+
+
+def sent_description_sha256(desc, lang="es"):
+    """Dec 23 (upgrade scan round 2 GH-4): fingerprint of the description YouTube really gets for `desc` (what
+    studio.youtube_upload.upload sends: the subscribe line after the first paragraph, YouTube-safe characters, the first
+    4,900 characters). evaluate() stores it for the Spanish channel; require(description=...) compares it."""
+    from .youtube_upload import with_subscribe, yt_safe
+    return hashlib.sha256(yt_safe(with_subscribe(desc or "", lang))[:4900].encode()).hexdigest()
+
+
+def es_upload_meta(ep, item="short"):
+    """The Spanish title/description block studio.youtube_es.jobs() uploads for one item: short_es for the main Short,
+    shorts[].es for an extra one (never the episode-level `es`, which the uploader doesn't send)."""
+    if item == "short":
+        return ep.get("short_es") or {}
+    return next((x.get("es") for x in ep.get("shorts", []) if x.get("id") == item), None) or {}
 
 
 def code_hash():
@@ -581,6 +601,27 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         unclear = piper_unclear(segs, ep.get("voice_es") or cfg_voice)   # lesson L-piper-guias (Nov 30)
         if unclear:
             block.append("Spanish narration the free voice can't say clearly: " + "; ".join(unclear[:2]))
+        # Dec 23 (upgrade scan round 2 GH-4): the rendered -es.txt (checked below) is the TikTok/Instagram caption;
+        # YouTube gets studio.youtube_es.final_description() + the subscribe line. That text is scanned TOO (never
+        # instead) and bound to the approval: require(description=...) refuses any other text until evaluated again.
+        try:
+            from . import affscan, youtube_es
+            from .youtube_upload import with_subscribe
+            sent_desc = youtube_es.final_description(ep, es_upload_meta(ep, item))
+            sent = with_subscribe(sent_desc, "es")
+        except Exception as e:  # noqa: BLE001 - a text the gate can't build is never approved
+            block.append(f"sent description: could not be built ({type(e).__name__}): nothing is approved unchecked")
+        else:
+            aff = affscan.gate_problem(sent, "es")
+            if aff:
+                block.append("sent description: " + aff)
+            block.extend(f"sent description: cut claim {ph!r} (content/learn/cut-claims.json)"
+                         for ph in sources.cut_hits(sent))
+            for c in ep.get("claims_removed") or []:
+                hit = sources._claim_hit(c, sent)
+                if hit:
+                    block.append(f"sent description: removed claim {c.get('claim')!r} (keyword {hit!r})")
+            info["sent_description_sha256"] = sent_description_sha256(sent_desc, "es")
     emo = emoji_on_card(segments(ep, item))  # lesson L-emoji-on-card (Dec 7): empty boxes on screen
     if emo:
         block.append("emoji on a card (the card fonts have no emoji glyphs; write the words): " + "; ".join(emo[:3]))
@@ -671,6 +712,9 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
                 "blockers": block, "reviews": review, "advice": info.get("advice", [])})
     if info.get("video"):
         rec["video_sha256"] = _file_hash(info["video"])
+    if platform == "youtube-es" and item != "main":
+        # Dec 23 (upgrade scan round 2 GH-4): the exact description youtube_es sends (None = none could be built)
+        rec["sent_description_sha256"] = info.get("sent_description_sha256")
     if block:
         transition(rec, "BLOCKED", "; ".join(block)[:200])
     elif review:
@@ -685,8 +729,9 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
     return rec
 
 
-def require(slug, item, platform, title=None, publish=None, video=None, ep=None, now=None, store=None):
-    """What every uploader asks right before sending. Returns the record or raises Blocked."""
+def require(slug, item, platform, title=None, publish=None, video=None, ep=None, now=None, store=None, description=None):
+    """What every uploader asks right before sending. Returns the record or raises Blocked. `description`: the text the
+    Spanish uploader is about to send (before the subscribe line); it must be the one the gate checked."""
     d = store if store is not None else _load()
     rec = d.get(key_of(slug, item, platform))
     cfg = auto_cfg(platform)
@@ -721,6 +766,15 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
         if store is None:
             _save(d)
         raise Blocked(f"{slug} ({item}): the video file differs from the one that passed QA (SHA-256): evaluate again")
+    if description is not None and platform == "youtube-es" and \
+            rec.get("sent_description_sha256") != sent_description_sha256(description, "es"):
+        # Dec 23 (upgrade scan round 2 GH-4): a code change to final_description / SITE_ES / NOT_AFFILIATED / SUBSCRIBE
+        # after the evaluation changed what is posted without a new check; a record without the hash (evaluated before
+        # Dec 23) is evaluated again too (fail closed; studio.spend evaluates right before every upload anyway)
+        transition(rec, "NEEDS_REVIEW", "the description to send differs from the one the gate checked")
+        if store is None:
+            _save(d)
+        raise Blocked(f"{slug} ({item}): the description YouTube would get is not the one the gate checked: evaluate again")
     if title is not None and title.strip() != (rec.get("title") or "").strip():
         raise Blocked(f"title {title!r} differs from the checked {rec.get('title')!r}")
     if publish is not None and str(publish if publish == "now" else list(publish)) != str(rec.get("publish")):
@@ -870,6 +924,36 @@ def recovery_hold(r, v, now):
     return None
 
 
+def queue_holds(queue=None):
+    """Dec 23 (upgrade scan round 2 GH-6): {(slug, item, platform): hold} for the queue's deliberate holds
+    (`en_held` / `es_held` with a reason and the slot it was taken off)."""
+    if queue is None:
+        try:
+            queue = json.loads(QUEUE.read_text())
+        except (OSError, ValueError):
+            queue = {}
+    out = {}
+    for i in queue.get("items") or []:
+        for lang, plat in (("en", "youtube-en"), ("es", "youtube-es")):
+            h = i.get(f"{lang}_held") if isinstance(i, dict) else None
+            if isinstance(h, dict) and str(h.get("why") or "").strip() and h.get("slot"):
+                out[(i.get("slug"), i.get("item", "short"), plat)] = h
+    return out
+
+
+def held_on_purpose(r, kind, holds):
+    """The queue hold that explains a NOT PUBLIC result, or None: only a private video with no publish time
+    ("unscheduled"), only for the exact slot the hold took it off. Anything else YouTube shows is reported as before."""
+    h = holds.get((r.get("slug"), r.get("item", "short"), r.get("platform")))
+    if kind != "unscheduled" or not h:
+        return None
+    try:
+        same = _when(tuple(h["slot"])) == _when(tuple(r.get("publish") or ()))
+    except (TypeError, ValueError):
+        return None
+    return h if same else None
+
+
 def verify(now=None, fix=False):
     """Directive section 6: never report a video as published without checking the platform. SCHEDULED videos whose
     slot passed are looked up on YouTube; public ones become PUBLISHED. Not public: diagnosed from YouTube's fields;
@@ -905,6 +989,7 @@ def verify(now=None, fix=False):
         res, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet&id={ids}", tok)
         live.update({v["id"]: v for v in res.get("items", [])})
         toks[plat] = tok
+    holds, by_design = queue_holds(), []
     for k, r in due.items():
         v = live.get(r["video_id"])
         status = (v or {}).get("status", {}).get("privacyStatus")
@@ -912,6 +997,13 @@ def verify(now=None, fix=False):
                  "slot": " ".join(r.get("publish") or [])}
         if status != "public":
             kind, why = diagnose(v, now)
+            hold = held_on_purpose(r, kind, holds)
+            if hold:
+                # Dec 23 (upgrade scan round 2 GH-6): taken off its slot on purpose (approved_queue *_held) and YouTube
+                # confirms it is private with no publish time: one summary line, no NOT PUBLIC line or log row every
+                # run, and the record is left exactly as it is (only YouTube's own answer can change it)
+                by_design.append(f"{r['video_id']} ({str(hold.get('why'))[:70]})")
+                continue
             entry.update(result="NOT PUBLIC", kind=kind, why=why)
             hold = recovery_hold(r, v, now) if fix and kind == "missed-schedule" else None
             if hold:
@@ -934,8 +1026,47 @@ def verify(now=None, fix=False):
             lines.append(f"! NOT PUBLIC ({entry.get('kind')}): {r.get('title')} ({r['video_id']}): {entry.get('why')}")
         with open(VERIFY_LOG, "a") as fh:
             fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+    if by_design:
+        lines.append(f"{len(by_design)} held private by design (approved_queue.json en_held/es_held; YouTube: private, no "
+                     f"publish time): {'; '.join(by_design)}: not public on purpose, record unchanged")
     _save(d)
     return lines
+
+
+def unbooked_near(slug, item, platform, at, today=None, queue=None):
+    """Dec 23 (upgrade scan round 2 GH-1): why the evaluate command must not write a record at `at`, or ''. A Short
+    evaluated at a real slot (less than reserve.PARK_DAYS days ahead, or passed) that its item doesn't hold in
+    approved_queue.json is a stray: approved, it counts toward that day's 2-a-day cap and the manual uploaders can send
+    it. `--at now` (its own NOW_WINDOW), a record with no slot, long videos (item main) and other platforms are left to
+    the gate as before. Calendar days in ET, so the parking slot itself (exactly PARK_DAYS ahead) is allowed."""
+    if at in (None, "now") or item == "main" or platform not in ("youtube-en", "youtube-es"):
+        return ""
+    from . import reserve
+    try:
+        slot = reserve.norm_slot(at)
+    except (TypeError, ValueError):
+        return ""  # evaluate() itself refuses a slot that doesn't parse
+    today = today or dt.datetime.now(ET).date()
+    days = (dt.date.fromisoformat(slot[0]) - today).days
+    if days >= reserve.PARK_DAYS:
+        return ""
+    if queue is None:
+        try:
+            queue = json.loads(QUEUE.read_text())
+        except (OSError, ValueError):
+            queue = {}
+    lang = "es" if platform == "youtube-es" else "en"
+    for i in queue.get("items") or []:
+        if i.get("slug") == slug and i.get("item", "short") == item and i.get(lang):
+            try:
+                if reserve.norm_slot(i[lang]) == slot:
+                    return ""
+            except (TypeError, ValueError):
+                continue
+    # Dec 23 (round 2 review): a passed slot read "that slot is -3 day(s) away"
+    when = (f"slot has passed ({slot[0]})" if days < 0 else f"slot is {days} day(s) away (under {reserve.PARK_DAYS})")
+    return (f"{slug} ({item}) does not hold the {lang.upper()} slot {slot[0]} {slot[1]} in approved_queue.json, and that "
+            f"{when}")
 
 
 def stamp_factcheck(ep_path, note):
@@ -960,12 +1091,26 @@ def main():
     a = ap.parse_args()
     if a.cmd == "evaluate":
         at = "now" if a.at == "now" else (tuple(a.at.split(" ", 1)) if a.at else None)
+        slug = json.loads(Path(a.target).read_text())["slug"]
         if at is None:  # Dec 6: a diagnostic evaluate without --at erased the booked slot (lesson L-evaluate-keeps-slot)
-            slug = json.loads(Path(a.target).read_text())["slug"]
             booked = (_load().get(key_of(slug, a.item, a.platform)) or {}).get("publish")
             if isinstance(booked, list) and len(booked) == 2:
                 at = tuple(booked)
-                print(f"no --at: evaluating at the booked slot {booked[0]} {booked[1]}")
+                print(f"no --at: evaluating at the record's slot {booked[0]} {booked[1]}")
+        stray = unbooked_near(slug, a.item, a.platform, at)
+        if stray:
+            # Dec 23 (upgrade scan round 2 GH-1): 16 unbooked reserve records sat on real Dec 28-Jan 1 slots; one
+            # diagnostic evaluate near the slot could approve one there (the Dec 21 CAP-1 hold). A dry run instead:
+            # the same checks, nothing written to approvals.json, exit 1
+            block, review, _ = checks(a.target, a.item, a.platform, at)
+            verdict = "BLOCKED" if block else "NEEDS_REVIEW" if review else "AUTO_APPROVED"
+            print(f"DRY RUN: {stray}. Nothing written; the gate would say {verdict}")
+            for x in block + review:
+                print("  -", x)
+            lang = "es" if a.platform == "youtube-es" else "en"
+            sys.exit(f"not evaluated at a slot the item doesn't hold: book it first (approved_queue.json, or python -m "
+                     f"studio.reserve place {slug} --lang {lang} --slot \"<slot>\"), or for an unbooked reserve use its "
+                     f"parking slot: python -m studio.reserve parking {slug} --lang {lang}")
         try:
             r = evaluate(a.target, a.item, a.platform, at)
         except Blocked as e:

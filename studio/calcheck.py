@@ -20,8 +20,11 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 ET = ZoneInfo("America/New_York")
 QUEUE = ROOT / "content" / "learn" / "approved_queue.json"
-WEEKDAY_NOTE = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.? (Nov|Dec|Jan|Feb) (\d{1,2})\b")
-MONTHS = {"Nov": 11, "Dec": 12, "Jan": 1, "Feb": 2}
+# Dec 23 (upgrade scan round 2 TB-1): all 12 months (was Nov-Feb only, so notes from March 2027 went unchecked); the
+# year comes from the item's own slot (note_date), not a hard-coded 2026
+_MON = ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+WEEKDAY_NOTE = re.compile(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)[a-z]*\.? (" + "|".join(_MON) + r") (\d{1,2})\b")
+MONTHS = {m: i for i, m in enumerate(_MON, 1)}
 
 
 def label(date_s):
@@ -35,7 +38,31 @@ def to_utc(date_s, time_s):
     return local.astimezone(dt.timezone.utc)
 
 
-def check(queue=None, store=None, now=None, year=2026):
+def _anchor(it, now):
+    """The item's earliest parseable slot date (EN or ES), else today: the date a year-less note is read against."""
+    days = []
+    for lang in ("en", "es"):
+        try:
+            days.append(dt.date.fromisoformat(it[lang][0]))
+        except (KeyError, TypeError, IndexError, ValueError):
+            pass
+    return min(days) if days else now.date()
+
+
+def note_date(mon, day, anchor, year=None):
+    """Dec 23 (upgrade scan round 2 TB-1): the real date a note's "Nov 26" means: the candidate in the anchor's year or
+    the year before/after nearest the anchor (an item's slot), or in `year` when given. None if it is no real date
+    ("Nov 31", or "Feb 29" with no leap year in range)."""
+    cands = []
+    for y in ((year,) if year else (anchor.year - 1, anchor.year, anchor.year + 1)):
+        try:
+            cands.append(dt.date(y, mon, day))
+        except ValueError:
+            pass
+    return min(cands, key=lambda c: abs((c - anchor).days)) if cands else None
+
+
+def check(queue=None, store=None, now=None, year=None):
     from . import approvals
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     store = store if store is not None else approvals._load()
@@ -74,12 +101,16 @@ def check(queue=None, store=None, now=None, year=2026):
                                 f"({rec['state']}): evaluate again before the upload")
             if future:
                 rows.append((when, lang, it["slug"], label(s[0]), s[1], to_utc(*s).strftime("%Y-%m-%d %H:%M UTC")))
+        anchor = _anchor(it, now)
         for k, v in it.items():
             if isinstance(v, str):
                 for m in WEEKDAY_NOTE.finditer(v):
                     wd, mon, day = m.group(1), MONTHS[m.group(2)], int(m.group(3))
-                    y = year + (1 if mon < 6 and year == 2026 else 0)
-                    real = dt.date(y, mon, day).strftime("%a")
+                    d = note_date(mon, day, anchor, year)
+                    if d is None:   # Dec 23 (upgrade scan round 2 TB-1): "Mon Nov 31" crashed the whole check
+                        problems.append(f"{it['slug']}: note '{m.group(0)}' in \"{k}\": not a real date")
+                        continue
+                    real = d.strftime("%a")
                     if real != wd[:3]:
                         problems.append(f"{it['slug']}: note '{m.group(0)}' in \"{k}\": {m.group(2)} {day} is a {real}")
     return problems, sorted(rows)

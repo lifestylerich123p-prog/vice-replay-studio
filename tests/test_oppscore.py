@@ -53,10 +53,6 @@ class Predictions(unittest.TestCase):
         self.assertTrue(r2["en"]["verdict"].startswith("insufficient"))
 
 
-if __name__ == "__main__":
-    unittest.main()
-
-
 class CoveredByDec8(unittest.TestCase):
     """Dec 8: covered topics were offered as READY ('garages' vs gta6-garage-locations, 'vehicle-ownership' vs
     gta6-keep-stolen-car); singular stems and an explicit per-language covered_by now catch them."""
@@ -202,3 +198,97 @@ class FreshSearchTermsDec23(unittest.TestCase):
         c = {"key": "meditation-spots", "keywords": ["meditar"], "search": ["lugares para meditar gta 6"]}
         yt = {"en": [], "es": [{"insightTrafficSourceDetail": "lugares para meditar gta 6", "views": 16}]}
         self.assertIsNotNone(o.search_factor(c, "es", yt, {"en": [], "es": []}))
+
+
+class EvaluateHonestyDec23(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 DH-4): evaluate() paired a re-recorded topic twice, turned missing scores/factors into
+    0 (against its own "n/a, not counted as zero" rule) and said nothing about a growth audit frozen at Dec 9 that
+    didn't hold 4 of the 6 uploaded predictions."""
+    NOW = __import__("datetime").datetime(2026, 12, 23, 14, 0, tzinfo=__import__("datetime").timezone.utc)
+
+    def setUp(self):
+        import tempfile
+        from pathlib import Path
+        self._acc = o.ACC
+        tmp = tempfile.TemporaryDirectory()                # Dec 23 (round 2 review): removed after each test
+        self.addCleanup(tmp.cleanup)
+        self.tmp = Path(tmp.name)
+        o.ACC = self.tmp / "acc.json"                      # never the live prediction-accuracy.json
+
+    def tearDown(self):
+        o.ACC = self._acc
+
+    def data(self, n=10):
+        preds = [{"at": "2026-12-01T10:00", "lang": "en", "slug": f"s{i}", "score": i * 10,
+                  "factors": {"search": i / 10 if i >= 3 else None, "history": None, "usefulness": 1.0}} for i in range(n)]
+        audit = {"en": {"at": "2026-12-22T18:00+00:00", "shorts": [{"id": f"v{i}", "at_72h": i * 100} for i in range(n)]},
+                 "es": {"at": "2026-12-22T18:00+00:00", "shorts": []}}
+        regs = {"en": {f"v{i}": {"slug": f"s{i}"} for i in range(n)}, "es": {}}
+        return preds, audit, regs
+
+    def test_factor_is_correlated_only_where_it_exists(self):
+        preds, audit, regs = self.data(11)
+        r = o.evaluate(preds, audit, regs, now=self.NOW)["en"]
+        self.assertEqual(r["n"], 11)
+        self.assertEqual(r["factors_n"], {"search": 8, "usefulness": 11})   # 3 pairs without search are left out
+        self.assertEqual(r["factors_vs_views_72h"]["search"], 1.0)
+        self.assertNotIn("history", r["factors_vs_views_72h"])            # no data at all: not a factor of zeros
+        preds, audit, regs = self.data(10)                                # search on 7 pairs only: below MIN_N
+        r = o.evaluate(preds, audit, regs, now=self.NOW)["en"]
+        self.assertEqual(r["factors_vs_views_72h"]["search"], "n<8")
+
+    def test_missing_score_is_left_out_and_duplicates_count_once(self):
+        preds, audit, regs = self.data(9)
+        preds[0] = dict(preds[0], score=None)
+        preds.append(dict(preds[5], at="2026-12-02T10:00", score=55))     # s5 re-recorded: the latest one counts
+        r = o.evaluate(preds, audit, regs, now=self.NOW)["en"]
+        self.assertEqual((r["n"], r["score_missing"]), (8, 1))
+        self.assertTrue(r["verdict"].startswith("exploratory"))
+        self.assertFalse(r["audit_stale"])
+
+    def test_stale_audit_and_uploads_it_lacks_are_reported(self):
+        preds, audit, regs = self.data(3)
+        regs["en"]["v9"] = {"slug": "gta6-new"}
+        preds.append({"at": "2026-12-15T10:00", "lang": "en", "slug": "gta6-new", "score": 70, "factors": {}})
+        audit = {"en": dict(audit["en"], at="2026-12-09T18:14+00:00"), "es": {}}
+        r = o.evaluate(preds, audit, regs, now=self.NOW)
+        en = r["en"]
+        self.assertEqual((en["uploaded_not_in_audit"], en["uploaded_not_in_audit_slugs"]), (1, ["gta6-new"]))
+        self.assertTrue(en["audit_stale"])
+        self.assertEqual(en["audit_at"], "2026-12-09T18:14+00:00")
+        self.assertIn("1 uploaded prediction(s) aren't in the growth audit; growth audit 2026-12-09 18:14 UTC, 13.8 d old: "
+                      "STALE", en["verdict"])
+        self.assertIn("python -m studio.growth", en["verdict"])
+        self.assertEqual(r["es"]["audit_at"], "unknown")                   # no "at": said, never a crash
+
+    def test_insufficient_verdict_names_a_stale_audit_whatever_the_cause(self):
+        """Dec 23 (round 2 review, DH-4-a): a stale audit holding every uploaded prediction (too few pairs) was a plain
+        'insufficient'; a fresh audit missing a new upload says so without calling the audit stale."""
+        preds, audit, regs = self.data(3)
+        stale = {"en": dict(audit["en"], at="2026-12-09T18:14+00:00"), "es": {}}
+        en = o.evaluate(preds, stale, regs, now=self.NOW)["en"]
+        self.assertEqual(en["uploaded_not_in_audit"], 0)
+        self.assertTrue(en["verdict"].startswith("insufficient (n=3 < 8)"), en["verdict"])
+        self.assertIn("13.8 d old: STALE", en["verdict"])
+        self.assertIn("python -m studio.growth", en["verdict"])
+        self.assertNotIn("aren't in the growth audit", en["verdict"])
+        regs["en"]["v9"] = {"slug": "gta6-new"}
+        preds.append({"at": "2026-12-22T10:00", "lang": "en", "slug": "gta6-new", "score": 70, "factors": {}})
+        en = o.evaluate(preds, audit, regs, now=self.NOW)["en"]                # audit 20 h old: current
+        self.assertIn("1 uploaded prediction(s) aren't in the growth audit yet", en["verdict"])
+        self.assertNotIn("STALE", en["verdict"])
+
+    def test_history_source_names_the_audit_age(self):
+        import json
+        d = self.tmp / "learn"
+        d.mkdir()
+        (d / "growth-audit.json").write_text(json.dumps({"en": {"at": "2026-12-09T18:14+00:00"}, "es": {}}))
+        src = o.history_source(d, now=self.NOW)
+        self.assertIn("13.8 d old: STALE", src["en"])
+        self.assertIn("date unknown", src["es"])
+        self.assertTrue(o.history_source(self.tmp)["en"].startswith("unavailable"))   # no growth-audit.json there
+
+
+# Dec 23 (round 2 review, TEST-a): the guard comes last, so running this file directly runs every class
+if __name__ == "__main__":
+    unittest.main()

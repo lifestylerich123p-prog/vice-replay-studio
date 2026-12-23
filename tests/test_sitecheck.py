@@ -1,4 +1,5 @@
 import json
+import shutil
 import tempfile
 import unittest
 from pathlib import Path
@@ -6,6 +7,18 @@ from pathlib import Path
 from studio.sitecheck import check_pins, check_site
 
 D = "https://vicereplay.com"
+_TMP = []  # Dec 23 (round 2 review): temp sites were left in /tmp on every run; removed in tearDownModule
+
+
+def _mkdtemp():
+    d = tempfile.mkdtemp(prefix="vr-sitecheck-")
+    _TMP.append(d)
+    return d
+
+
+def tearDownModule():
+    while _TMP:
+        shutil.rmtree(_TMP.pop(), ignore_errors=True)
 
 
 def page(title, canon, extra="", alts=""):
@@ -17,7 +30,7 @@ def page(title, canon, extra="", alts=""):
 
 class SiteCheck(unittest.TestCase):
     def build(self, pages, sitemap):
-        tmp = Path(tempfile.mkdtemp())
+        tmp = Path(_mkdtemp())
         for path, doc in pages.items():
             f = tmp / path.lstrip("/") / "index.html" if path.endswith("/") else tmp / path.lstrip("/")
             f.parent.mkdir(parents=True, exist_ok=True)
@@ -81,7 +94,7 @@ class SiteCheck(unittest.TestCase):
 
     def test_cut_claim_on_site_is_a_problem(self):
         import studio.sitecheck as sc
-        tmp = Path(tempfile.mkdtemp())
+        tmp = Path(_mkdtemp())
         (tmp / "content" / "learn").mkdir(parents=True)
         (tmp / "content" / "learn" / "cut-claims.json").write_text(json.dumps({"claims": [{"phrase": "Benny Moré"}]}))
         site = self.build({"/": page("Home", "/", "<p>On the radio: Benny Mor&eacute;</p>")}, ["/"])
@@ -95,7 +108,7 @@ class SiteCheck(unittest.TestCase):
     def test_cut_claim_variant_on_site_is_a_problem(self):
         # Dec 7: the cut Moses claim was live only in other words ("right next to his garage", "junto a su taller")
         import studio.sitecheck as sc
-        tmp = Path(tempfile.mkdtemp())
+        tmp = Path(_mkdtemp())
         (tmp / "content" / "learn").mkdir(parents=True)
         (tmp / "content" / "learn" / "cut-claims.json").write_text(json.dumps({"claims": [
             {"phrase": "stolen too close to his garage", "variants": ["junto a su taller", ""]}]}))
@@ -110,7 +123,7 @@ class SiteCheck(unittest.TestCase):
 
     def cut_problems(self, claims, pages, extra=None):
         import studio.sitecheck as sc
-        tmp = Path(tempfile.mkdtemp())
+        tmp = Path(_mkdtemp())
         (tmp / "content" / "learn").mkdir(parents=True)
         (tmp / "content" / "learn" / "cut-claims.json").write_text(json.dumps({"claims": claims}, ensure_ascii=False))
         site = self.build(pages, list(pages))
@@ -156,7 +169,7 @@ class SiteCheck(unittest.TestCase):
         self.assertIn("'storm drain' on /feed.xml", got)
 
     def test_pins_need_two_sources_unless_official(self):
-        f = Path(tempfile.mkdtemp()) / "pins.json"
+        f = Path(_mkdtemp()) / "pins.json"
         f.write_text(json.dumps({"cats": [{"id": "eggs"}, {"id": "places"}], "pins": [
             {"cat": "places", "at": "Vice City", "src": ["Rockstar Games"], "en": {"t": "Vice City"}, "es": {"t": "VC"}},
             {"cat": "eggs", "at": "G7", "src": ["one guide"], "en": {"t": "Egg"}, "es": {"t": "Huevo"}},
@@ -179,6 +192,151 @@ class SiteCheck(unittest.TestCase):
         self.assertIn("weakly linked page (1 internal link in): /guides/b/", text)
         self.assertNotIn("page ( ", text)
         self.assertFalse(any(u == "/" for _, u in r["weakly_linked"]))
+
+
+# a map page as the site build writes it: the map div + its own pin data, which vr-map(-v2).js reads for #<pin id>
+MAP_PAGE = ('<div id="vrmap"></div><h2 id="how-to-use">How</h2><script type="application/json" id="vrpins">'
+            + json.dumps({"lang": "en", "pins": [{"n": 1, "id": "crab"}, {"n": 2, "id": "ufo-abduction", "old": ["ufo"]}]})
+            + '</script><script src="/js/vr-map-v2.js" defer></script>')
+
+
+class RoundTwoSeo(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 SEO-1/3/4/6): weak links without the language switcher, #fragment targets,
+    no description noise on noindex pages, both sitemaps list only indexable self-canonical pages, hreflang pairs
+    name themselves and an x-default."""
+    def build(self, pages, sitemap, sitemap_es=None, extra=None):
+        site = SiteCheck().build(pages, sitemap)
+        if sitemap_es is not None:
+            (site / "sitemap-es.xml").write_text("".join(f"<url><loc>{D}{u}</loc></url>" for u in sitemap_es))
+        for rel, body in (extra or {}).items():
+            (site / rel).parent.mkdir(parents=True, exist_ok=True)
+            (site / rel).write_text(body)
+        return site
+
+    @staticmethod
+    def pair(en, es, x_default=True, self_ref=True):
+        out = (f'<link rel="alternate" hreflang="en" href="{D}{en}">' if self_ref else "") + \
+              f'<link rel="alternate" hreflang="es" href="{D}{es}">'
+        return out + (f'<link rel="alternate" hreflang="x-default" href="{D}{en}">' if x_default else "")
+
+    def test_language_switcher_is_not_a_link_in(self):
+        # SEO-1: /answers/ = {hub, its ES pair}: the ES page's EN/ES switcher link made it look linked (3 links in)
+        alts = self.pair("/answers/", "/es/respuestas/")
+        site = self.build({"/": page("Home", "/", '<a href="/answers/">a</a><a href="/guides/b/">b</a>'),
+                           "/answers/": page("A", "/answers/", '<a href="/es/respuestas/" hreflang="es">ES</a>', alts),
+                           "/es/respuestas/": page("R", "/es/respuestas/", '<a href="/answers/" hreflang="en">EN</a>', alts),
+                           "/guides/b/": page("B", "/guides/b/", '<a href="/answers/">q</a>')},
+                          ["/", "/answers/", "/es/respuestas/", "/guides/b/"], ["/es/respuestas/"])
+        text = " | ".join(check_site(site)["warnings"])
+        self.assertIn("weakly linked page (2 internal links in): /answers/", text)  # / and /guides/b/, not the pair
+        self.assertIn("orphan page (0 internal links in): /es/respuestas/", text)
+
+    def test_noindex_page_needs_no_description(self):
+        # SEO-4: 19 of 28 warnings were the noindex /e/ event stubs
+        nodesc = lambda d: d.replace('<meta name="description" content="d">', "")
+        robots = '<meta name="robots" content="noindex,nofollow">'
+        site = self.build({"/": page("Home", "/", '<a href="/guides/a/">a</a>'),
+                           "/e/aff/": nodesc(page("E", "/privacy/", alts=robots)), "/privacy/": page("P", "/privacy/"),
+                           "/guides/a/": nodesc(page("A", "/guides/a/"))}, ["/", "/privacy/", "/guides/a/"])
+        text = " | ".join(check_site(site)["warnings"])
+        self.assertIn("no meta description on /guides/a/", text)
+        self.assertNotIn("no meta description on /e/aff/", text)
+
+    def test_jump_links_must_reach_an_id(self):
+        # SEO-3: ids were made from escaped text (x27) and nothing checked #fragments
+        body = ('<a href="/guides/b/#present">ok</a><a href="/guides/b/#missing">bad</a><a href="#here">same ok</a>'
+                '<a href="#gone">same bad</a><a href="#top">top</a><a href="#">empty</a>'
+                '<a href="/guides/map/#crab" data-pin="crab">map</a><a href="/gear/#ps5">advisor</a>'
+                '<a href="/es/guias/c/#resoluci%C3%B3n">accent</a><h2 id="here">x</h2>')
+        site = self.build({"/": page("Home", "/", '<a href="/guides/a/">a</a>'),
+                           "/guides/a/": page("A", "/guides/a/", body),
+                           "/guides/b/": page("B", "/guides/b/", '<h2 id="present">p</h2>'),
+                           "/guides/map/": page("M", "/guides/map/", MAP_PAGE),
+                           "/gear/": page("G", "/gear/", '<script src="/js/gear-advisor.js" defer></script>'),
+                           "/es/guias/c/": page("C", "/es/guias/c/", '<h2 id="resolución">r</h2>')},
+                          ["/", "/guides/a/", "/guides/b/", "/guides/map/", "/gear/", "/es/guias/c/"],
+                          extra={"js/gear-advisor.js": "", "js/vr-map-v2.js": "",
+                                 "js/search-en.json": json.dumps({"items": [
+                                     ["answer", "A", "q", "/guides/b/#present", "a"],
+                                     ["answer", "A", "q", "/guides/b/#nope", "a"],
+                                     ["spot", "S", "crab", "/guides/map/#crab", ""]]})})
+        warns = [w for w in check_site(site)["warnings"] if w.startswith("broken jump link")]
+        self.assertEqual(sorted(warns), sorted([
+            "broken jump link /guides/a/ -> #gone: no id 'gone' on /guides/a/",
+            "broken jump link /guides/a/ -> /guides/b/#missing: no id 'missing' on /guides/b/",
+            "broken jump link /js/search-en.json -> /guides/b/#nope: no id 'nope' on /guides/b/"]))
+
+    def test_meta_names_are_not_jump_targets(self):
+        # Dec 23 (round 2 review): <meta name="viewport"> is not a jump target; an <a name> anchor is
+        body = '<a href="/guides/b/#viewport">bad</a><a href="/guides/b/#old-anchor">ok</a>'
+        site = self.build({"/": page("Home", "/", '<a href="/guides/a/">a</a>'),
+                           "/guides/a/": page("A", "/guides/a/", body),
+                           "/guides/b/": page("B", "/guides/b/", '<a name="old-anchor"></a><p>b</p>')},
+                          ["/", "/guides/a/", "/guides/b/"])
+        warns = [w for w in check_site(site)["warnings"] if w.startswith("broken jump link")]
+        self.assertEqual(warns, ["broken jump link /guides/a/ -> /guides/b/#viewport: no id 'viewport' on /guides/b/"])
+
+    def test_map_pages_exempt_only_their_pin_ids(self):
+        # Dec 23 (round 2 review): the whole map page was exempt, so a broken heading jump into it was never reported
+        body = ('<a href="/guides/map/#crab">pin</a><a href="/guides/map/#ufo">old pin id</a>'
+                '<a href="/guides/map/#how-to-use">heading</a><a href="/guides/map/#missing-heading">bad heading</a>'
+                '<a href="/guides/nodata/#crab">pin, no pin data</a><a href="/gear/#xsx">advisor</a>')
+        site = self.build({"/": page("Home", "/", '<a href="/guides/a/">a</a>'),
+                           "/guides/a/": page("A", "/guides/a/", body),
+                           "/guides/map/": page("M", "/guides/map/", MAP_PAGE + '<a href="#gone-h2">same page</a>'),
+                           "/guides/nodata/": page("N", "/guides/nodata/", '<div id="vrmap"></div>'),
+                           "/gear/": page("G", "/gear/", '<script src="/js/gear-advisor.js" defer></script>')},
+                          ["/", "/guides/a/", "/guides/map/", "/guides/nodata/", "/gear/"],
+                          extra={"js/gear-advisor.js": "", "js/vr-map-v2.js": ""})
+        warns = [w for w in check_site(site)["warnings"] if w.startswith("broken jump link")]
+        self.assertEqual(sorted(warns), sorted([
+            "broken jump link /guides/a/ -> /guides/map/#missing-heading: no id 'missing-heading' on /guides/map/",
+            "broken jump link /guides/a/ -> /guides/nodata/#crab: no id 'crab' on /guides/nodata/",
+            "broken jump link /guides/map/ -> #gone-h2: no id 'gone-h2' on /guides/map/"]))
+
+    def test_sitemaps_list_only_indexable_self_canonical_pages(self):
+        # SEO-6: a noindex page, a redirect stub or a page canonicalised elsewhere in a sitemap passed every check
+        robots = '<meta name="robots" content="noindex">'
+        stub = '<meta http-equiv="refresh" content="0;url=/progress/">'
+        site = self.build({"/": page("Home", "/", '<a href="/guides/a/">a</a><a href="/guides/dup/">d</a>'),
+                           "/guides/a/": page("A", "/guides/a/"), "/guides/dup/": page("Dup", "/guides/a/"),
+                           "/gifts/": page("G", "/gifts/", alts=robots), "/track/": page("T", "/progress/", alts=stub),
+                           "/progress/": page("P", "/progress/"),
+                           "/es/guias/a/": page("A es", "/es/guias/a/"), "/es/guias/b/": page("B es", "/es/guias/b/")},
+                          ["/", "/guides/a/", "/guides/dup/", "/gifts/", "/track/", "/progress/", "/es/guias/a/",
+                           "/es/guias/b/"], ["/es/guias/a/", "/guides/a/", "/es/guias/gone/"])
+        r = check_site(site)
+        text = " | ".join(r["warnings"])
+        self.assertIn("sitemap.xml lists /guides/dup/, whose canonical is /guides/a/", text)
+        self.assertIn("sitemap.xml lists a noindex page: /gifts/", text)
+        self.assertIn("sitemap.xml lists a redirect stub: /track/", text)
+        self.assertIn("sitemap-es.xml lists a page outside /es/: /guides/a/", text)
+        self.assertIn("indexable Spanish page not in sitemap-es.xml: /es/guias/b/", text)
+        self.assertIn("sitemap-es.xml lists a missing page: https://vicereplay.com/es/guias/gone/", " | ".join(r["problems"]))
+        self.assertNotIn("lists a noindex page: /guides/a/", text)
+        self.assertFalse([w for w in r["warnings"] if "sitemap" in w and "/progress/" in w])  # self-canonical: fine
+
+    def test_sitemap_es_missing_is_a_warning_when_there_are_spanish_pages(self):
+        site = self.build({"/": page("Home", "/", '<a href="/es/">es</a>'), "/es/": page("Inicio", "/es/")}, ["/", "/es/"])
+        self.assertIn("sitemap-es.xml missing", " | ".join(check_site(site)["warnings"]))
+        en_only = self.build({"/": page("Home", "/")}, ["/"])
+        self.assertNotIn("sitemap-es.xml", " | ".join(check_site(en_only)["warnings"]))
+
+    def test_hreflang_pair_names_itself_and_an_x_default(self):
+        good, no_x, no_self = self.pair("/guides/a/", "/es/guias/a/"), self.pair("/guides/b/", "/es/guias/b/", x_default=False), \
+            self.pair("/guides/c/", "/es/guias/c/", self_ref=False)
+        pages = {"/guides/a/": page("A", "/guides/a/", alts=good), "/es/guias/a/": page("Aes", "/es/guias/a/", alts=good),
+                 "/guides/b/": page("B", "/guides/b/", alts=no_x), "/es/guias/b/": page("Bes", "/es/guias/b/", alts=no_x),
+                 "/guides/c/": page("C", "/guides/c/", alts=no_self), "/es/guias/c/": page("Ces", "/es/guias/c/", alts=no_self)}
+        site = self.build(pages, list(pages), [u for u in pages if u.startswith("/es/")])
+        r = check_site(site)
+        text = " | ".join(r["warnings"])
+        self.assertIn("hreflang on /guides/b/ has no x-default", text)
+        self.assertIn("hreflang on /es/guias/b/ has no x-default", text)
+        self.assertIn("hreflang on /guides/c/ doesn't name the page itself", text)
+        self.assertNotIn("hreflang on /guides/a/", text)
+        self.assertNotIn("hreflang on /es/guias/a/", text)
+        self.assertNotIn("hreflang on /es/guias/c/", text)  # the ES page of pair c names itself
 
 
 class LicensingHold(unittest.TestCase):
@@ -349,7 +507,7 @@ class AuditRecurrenceTest(unittest.TestCase):
 
     def test_sitemap_and_visible_dates(self):
         from studio.sitecheck import date_problems
-        tmp = Path(tempfile.mkdtemp())
+        tmp = Path(_mkdtemp())
         doc = ('<p class="meta">Updated December 6, 2026 · By the Vice Replay team</p>'
                '<script type="application/ld+json">{"dateModified": "2026-12-01"}</script>')
         (tmp / "sitemap.xml").write_text(f"<url><loc>{D}/guides/a/</loc><lastmod>2026-11-30</lastmod></url>"

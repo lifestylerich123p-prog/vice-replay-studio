@@ -113,21 +113,31 @@ def cut_claims():
     return f"{len(items)} claims cut after production (content/learn/cut-claims.json)"
 
 
-def subscriber_conversion():
-    g = json.loads((LEARN / "growth-audit.json").read_text())
-    vals = []
+def subscriber_conversion(g=None, now=None):
+    from .outcomes import growth_age   # Dec 23 (upgrade scan round 2 DH-4): the audit's age, STALE past 48 h
+    g = g if g is not None else json.loads((LEARN / "growth-audit.json").read_text())
+    vals, ages = [], []
     for lang in ("en", "es"):
         med = ((g.get(lang) or {}).get("medians") or {}).get("subs_per_1k")
         vals.append(f"{lang.upper()} {med if med is not None else NA}")
-    return "median subs per 1,000 engaged views per Short (studio.growth): " + ", ".join(vals)
+        ages.append(growth_age(g.get(lang), now)["label"])
+    if ages[0] == ages[1]:   # one audit run for both channels: say its age once
+        return f"median subs per 1,000 engaged views per Short (studio.growth): {', '.join(vals)} ({ages[0]})"
+    return "median subs per 1,000 engaged views per Short (studio.growth): " + ", ".join(
+        f"{v} ({a})" for v, a in zip(vals, ages))
 
 
-def website_conversion():
-    from . import funnel
-    f = funnel.funnel()
-    ev = sum((f["period"].get("events") or {}).values())
-    return (f"{f['window']}: {f['visits']} visits -> {f['buying_guide_page_views']} buying-guide page views; "
-            f"feature counts {ev if ev else 'not measured before Nov 29 evening'}")
+def website_conversion(f=None):
+    from . import funnel, webstats
+    f = f or funnel.funnel()
+    p = f["period"]
+    if not p.get("days_stored"):
+        # Dec 23 (upgrade scan round 2 DH-3): no stored Cloudflare day in the window printed "0 visits": unavailable
+        return webstats.no_days_text(f["window"])
+    ev = sum((p.get("events") or {}).values())
+    # Dec 23 (DH-3): after Nov 29 an empty window is a measured "0 counted", not "not measured"; partial days are named
+    return (f"{f['window']}{webstats.window_note(p)}: {f['visits']} visits -> {f['buying_guide_page_views']} buying-guide "
+            f"page views; feature counts {ev if ev else webstats.tracker_value(p)}")
 
 
 def experiments(reg=None):

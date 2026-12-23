@@ -98,6 +98,75 @@ def map_gaps(items, load_episode, start, days=7):
     return [d for d in ((start + dt.timedelta(days=k)).isoformat() for k in range(days)) if d not in have]
 
 
+def readiness_lines(late):
+    """(bad, warn) health lines for readiness.problems() rows. Dec 23 (upgrade scan round 2 GH-5): a long video whose
+    local file isn't the one the independent review passed is a WARNING with the right fix (re-rendering makes yet
+    another unreviewed file; studio.longform holds the video either way), a long video missing here stays red with the
+    same advice; a missing Spanish render says to run the pronunciation check first (CLAUDE.md: before every Spanish
+    render). Every other problem stays red: re-render it."""
+    bad, warn = [], []
+    for w, s, it, lang, msg in late:
+        head = f"Booked {lang.upper()} {it} {s} ({w:%a %-I:%M %p})"
+        # Dec 23 (round 2 review): the exact two readiness messages (studio/readiness.py), not any text with "review":
+        # a future failing QC check named "... review" must stay red
+        if it == "main" and (msg.startswith("local render is not the reviewed file")
+                             or msg == "no independent long-form review recorded"):
+            warn.append(f"{head}: {msg}. Don't re-render: run its publish from the container that holds the reviewed "
+                        f"file, or get a new independent check (python -m studio.longform review); it is held until then")
+        elif it == "main" and msg == "not rendered":  # stays red; a new render needs a new independent check too
+            bad.append(f"{head} isn't ready: {msg} here. Run its publish from the container that holds the reviewed "
+                       f"file, or re-render it and get a new independent check (python -m studio.longform review)")
+        elif lang == "es" and it == "short" and msg == "not rendered":
+            bad.append(f"{head} isn't ready: {msg}. Render it now: python -m studio.pronounce_check episodes/{s}.json "
+                       f"--whisper, then python -m studio.make_video episodes/{s}.json --short --es, then read its "
+                       f"check frames")
+        else:
+            bad.append(f"{head} isn't ready: {msg}. Re-render it now")
+    return bad, warn
+
+
+def site_soon_lines(root=ROOT, site_dir=None, today=None):
+    """Dec 23 (round 2 review, DH-7/TB-2): warning lines for deal guides whose `expires` is within 7 days and for built
+    pages stating a dated window near or past its end (studio.site_stale.expiring_soon / dated_claims); no scheduled
+    job ran site_stale, so these reached nobody. Never raises: a failing check says unavailable, a missing site
+    checkout says the dated-claim check did not run (never a silent 0)."""
+    out = []
+    try:
+        from .site_stale import dated_claims, expiring_soon
+    except Exception as e:  # noqa: BLE001 - the health check must not crash
+        return [f"Website (soon): deal-expiry and dated-claim checks unavailable ({type(e).__name__})"]
+    try:
+        out += ["Website (soon): " + w for w in expiring_soon(root, today)]
+    except Exception as e:  # noqa: BLE001
+        out.append(f"Website (soon): deal-expiry check unavailable ({type(e).__name__})")
+    site_dir = Path(site_dir) if site_dir else Path(root).parent / "vicereplay-site"
+    if not site_dir.is_dir():
+        out.append(f"Website: dated-claim check not run (site checkout not found: {site_dir})")
+        return out
+    try:
+        out += [("Website (soon): " if lvl == "SOON" else "Website: ") + w for lvl, w in dated_claims(site_dir, today)]
+    except Exception as e:  # noqa: BLE001
+        out.append(f"Website: dated-claim check unavailable ({type(e).__name__})")
+    return out
+
+
+def growth_audit_line(now=None, path=None):
+    """Dec 23 (round 2 review, DH-4): (level, line) from studio.cycle's growth-audit age row: ok when fresh, warn when
+    stale (the audit sat at Dec 9 for two weeks while every reader showed it as current) or unavailable. Report only,
+    never raises, never green for unreadable data."""
+    try:
+        from . import cycle
+        _, status, ev = cycle.growth_audit_row(now, path)
+    except Exception as e:  # noqa: BLE001 - the health check must not crash
+        return "warn", f"Growth audit age: unavailable ({type(e).__name__})"
+    if status == "PASS":
+        return "ok", f"Growth audit fresh: {ev}"
+    if status == "WARN":
+        return "warn", (f"Growth audit STALE: {ev}: python -m studio.growth (1:05 PM report) refreshes "
+                        "content/learn/growth-audit.json; until then outcomes/targets/oppscore read it as stale")
+    return "warn", f"Growth audit age: {ev}"
+
+
 def desc_links(check=None):
     """(level, line) of studio.desclinks for the health report: ok, warn or n/a (no site checkout); never raises."""
     try:
@@ -167,12 +236,24 @@ def main():
     try:
         from . import readiness
         late = readiness.problems(hours=48)
-        for w, s, it, lang, msg in late:
-            bad.append(f"Booked {lang.upper()} {it} {s} ({w:%a %-I:%M %p}) isn't ready: {msg}. Re-render it now")
+        b, w_ = readiness_lines(late)
+        bad += b
+        warn += w_
         if not late:
             ok.append("Every video booked in the next 48 h is rendered and passed its checks")
     except Exception as e:  # noqa: BLE001 - the health check must not crash
         warn.append(f"Readiness check failed: {type(e).__name__}")
+    # 1c2. Dec 23 (upgrade scan round 2 GH-1): gate records on a near slot their Short doesn't hold (a stray approval
+    # counts toward that day's 2-a-day cap and the manual uploaders can send it); report only
+    try:
+        from . import reserve
+        level, msg = reserve.strays_now()
+        {"ok": ok, "warn": warn, "bad": bad}.get(level, warn).append(msg)
+    except Exception as e:  # noqa: BLE001 - the health check must not crash
+        warn.append(f"Unbooked gate-record check failed: {type(e).__name__}")
+    # 1b0. Dec 23 (round 2 review, DH-4): the growth audit's age (studio.cycle's row), report only
+    level, msg = growth_audit_line()
+    (ok if level == "ok" else warn).append(msg)
     # 1b. The learner (Nov 23: it went 2 days without a refresh when the daily runs couldn't push)
     snap = LEARN / "channel.json"
     if snap.exists():
@@ -308,6 +389,9 @@ def main():
     if not any("vicereplay.com" in b for b in bad):
         ok.append("Website is up")
     # 3a. Pre-launch wording left on the site ("comes out on November 19"...; owner Nov 24: "things are out of date")
+    # Dec 23 (round 2 review, DH-7/TB-2): deal guides expiring within 7 days + dated windows (never raises); first
+    # and outside the try below, so a broken live.json in freshness() can't skip them silently
+    warn += site_soon_lines(ROOT)
     try:
         from .site_stale import freshness, scan
         for w in freshness(ROOT):
@@ -317,6 +401,8 @@ def main():
             pages = sorted({p for p, _ in stale})
             warn.append(f"Website: {len(pages)} page(s) still use pre-launch wording ({', '.join(pages[:3])}): "
                         "fix in tools/site_guides.py or add a NOTICES note (python -m studio.site_stale lists them)")
+    except FileNotFoundError as e:  # Dec 23 (round 2 review): say the wording check did not run, never a silent 0
+        warn.append(f"Website: {e}: pre-launch wording check NOT run")
     except Exception:  # noqa: BLE001 - a missing site checkout must not break the health check
         pass
     # 3a2. Built-site audit (owner Nov 28 #7): broken links, canonical/hreflang/sitemap, affiliate tags + disclosure,

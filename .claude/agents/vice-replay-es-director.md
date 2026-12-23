@@ -77,7 +77,12 @@ It has its own identity: it is not a translated copy of the English channel. Rea
 7. Publishing is automatic and only through the gate: the 3:45 AM run evaluates platform `youtube-es`
    (Spanish render + Spanish title, facts, QA, duplicates, destination channel check in `studio.youtube_es`).
    Check a single video: `python -m studio.approvals evaluate episodes/<slug>.json --platform youtube-es --at
-   "YYYY-MM-DD 12:30 PM"`. Emergency stop: `python -m studio.approvals pause "why" --platform youtube-es`.
+   "YYYY-MM-DD 12:30 PM"` ONLY at a slot the item already holds in approved_queue.json (book first). An unbooked
+   reserve is evaluated at its parking slot (45+ days ahead), never at a real near slot: run `python -m studio.reserve
+   parking <slug> --lang es` and use the command it prints (Dec 23, GH-1: an unbooked approval on a real day counts
+   toward that day's 2-a-day cap and can hold the booked Shorts; at any other slot under 45 days the command is a
+   dry run that writes nothing).
+   Emergency stop: `python -m studio.approvals pause "why" --platform youtube-es`.
 8. Comments: answer Spanish comments in Spanish (`python -m studio.replies list --es`, rules in
    `.claude/commands/auto-replies.md`).
 9. Learn: after 24 h / 72 h / 7 days compare Spanish videos by format and slot (`python -m studio.status` Spanish

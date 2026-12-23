@@ -473,6 +473,13 @@ def baseline(slug, lang, now=None, analytics=None, snaps=None, n=5, length=None,
     not attributable to one Short (Shorts links aren't clickable; /map and /mapa are shared), so they stay a separate
     line (python -m studio.webstats), never a per-Short number."""
     now = now or dt.datetime.now(ET)
+    # Dec 23 (round 2 review, DH-4): the comparables are picked from growth-audit.json (which Shorts are public, when
+    # they went out), so the baseline names that audit's date and age, STALE past outcomes.GROWTH_MAX_AGE_H: Shorts
+    # published after it can't be comparables, and a frozen audit must never pass for the channel's current list
+    from .outcomes import growth_age
+    if kw.get("audit") is None:
+        kw["audit"] = _load("growth-audit.json").get(lang) or {}
+    age = growth_age(kw["audit"], now)
     comp, ln = comparables(slug, lang, now, n=n, length=length, **kw)
     rows = []
     for c in comp:
@@ -492,7 +499,10 @@ def baseline(slug, lang, now=None, analytics=None, snaps=None, n=5, length=None,
         pilot = {"video": vid, "published": published.isoformat(),
                  "ages": measure(vid, published, now, snaps=snaps, analytics=analytics)}
     return {"slug": slug, "lang": lang, "length_s": ln, "n": len(rows), "computed": now.isoformat(timespec="minutes"),
-            "pilot": pilot, "rows": rows, "medians": med, "stayed_to_watch": "Studio only (owner /stats screenshot)",
+            "comparables_from": f"growth-audit.json ({age['label']})" + (
+                "; Shorts published after it can't be picked until it is refreshed" if age["stale"] else ""),
+            "audit_stale": age["stale"], "pilot": pilot, "rows": rows, "medians": med,
+            "stayed_to_watch": "Studio only (owner /stats screenshot)",
             "map_arrivals": "not attributable per Short: website arrivals reported separately (studio.webstats)",
             "verdict_rule": f"fewer than {PRELIM_N} comparables = no baseline; one pilot vs a median is a reading, not a result"}
 
@@ -531,6 +541,7 @@ def main(argv=None):
             print(f"(note: {fn.unavailable}; engaged views, % viewed and subscribers are unavailable this run)")
         b = baseline(a.baseline, a.lang, analytics=fn, length=a.length)
         print(f"== baseline for {a.baseline} ({a.lang}, {b['length_s']} s): {b['n']} comparable location Shorts")
+        print(f"  comparables picked from {b['comparables_from']}")   # Dec 23 (round 2 review, DH-4): the audit's age
         for r in b["rows"]:
             print(f"  {r['published'][:10]} {r['slug']} ({r['length_s']} s): " + " | ".join(
                 f"{h}h " + ("-" if r["ages"][h].get("status") else f"{r['ages'][h].get('views')}v, "

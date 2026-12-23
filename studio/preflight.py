@@ -49,7 +49,7 @@ def wants_spanish(ep):
 
 def check(ep, langs=("en", "es"), today=None):
     """(blockers, advice): what the gate would hold on this script, before rendering it."""
-    from . import approvals, sources
+    from . import approvals, sourcecheck, sources
     from .vice import viewcheck
     today = today or dt.date.today()
     block, advice = [], []
@@ -63,6 +63,15 @@ def check(ep, langs=("en", "es"), today=None):
         sv = sources.evaluate(ep)  # unsupported / over-confident / cut / removed claims, wording vs evidence
         block += ["claims: " + b for b in sv["blockers"]]
         advice += ["claims: " + a for a in sv["advice"][:5]]
+        # Dec 23 (upgrade scan round 2 F5-production-backup-signal): ADVICE only, never a blocker and no instruction to
+        # change a source: quotes on hosts the GitHub backup's runner could not read in its rehearsals (that backup
+        # holds such a Short whenever it must re-check the facts itself); no rehearsal data = "unknown", never "0"
+        try:
+            line = sourcecheck.backup_line(ep)
+        except Exception as e:  # noqa: BLE001 - advice must never stop the check
+            line = f"backup: unknown (the rehearsal readability check failed: {type(e).__name__})"
+        if line:
+            advice.append(line)
         if "es" in langs and wants_spanish(ep):
             # Dec 22 (audit F7): a Spanish line that matches none of its claim's keywords is never hedge-checked or
             # removed-claim-checked ("Key Cloner" vs "clonador de llaves"): a hedged material claim needs keywords_es

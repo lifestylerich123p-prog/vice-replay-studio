@@ -7,7 +7,8 @@ costs, public video availability... Do not report scheduled publication as compl
 
 Each row is PASS / FAIL / WAIT (not due yet) / UNKNOWN (couldn't check), with the evidence. --offline skips YouTube
 reads (channel, publishAt, public). The cycle is OPERATIONAL only when every row is PASS for a day that had uploads.
-Report-only rows (WARN / n/a, Dec 23: site links in descriptions) are shown but never change the verdict.
+Report-only rows (WARN / n/a, Dec 23: site links in descriptions, growth audit age) are shown but never change the
+verdict.
 """
 import argparse
 import datetime as dt
@@ -170,20 +171,63 @@ def check(day, offline=False, now=None):
     add("analytics", "PASS" if age < 26 else "FAIL", f"analytics.json refreshed {age:.0f} h ago (python -m studio.learn --mine)")
 
     # 11 costs: Everygen spends recorded for Vice Replay that day
-    try:
-        from . import credits
-        s = credits.summary()
-        vr = [x for x in s.get("spends", []) if str(x.get("at", "")).startswith(day) and x.get("project", "vice-replay") == "vice-replay"]
-        b = s.get("balance") or {}
-        add("generation cost", "PASS", f"{sum(x.get('credits', 0) for x in vr)} Everygen credits for Vice Replay on {day}; "
-            f"balance {b.get('remaining')} {'VERIFIED' if b.get('verified') else 'UNVERIFIED'} (read {b.get('read_at')})")
-    except Exception as e:  # noqa: BLE001
-        add("generation cost", "UNKNOWN", f"credits summary failed: {str(e)[:80]}")
+    add(*cost_row(day))
 
     # 13 Dec 23 (upgrade scan WEB-VLINK-2): description links are pages on the published site (next 72 h from now).
     # WARN / n/a never change the verdict: a site publish is the fix, the Short still goes out through the gate.
     add(*desc_links_row(now))
+    # 14 Dec 23 (upgrade scan round 2 DH-4): growth-audit.json age (report-only, like the row above)
+    add(*growth_audit_row(now))
     return rows
+
+
+def cost_row(day, s=None):
+    """("generation cost", PASS | UNKNOWN, evidence): Vice Replay's Everygen spends on the ET `day`.
+    Dec 23 (upgrade scan round 2 DH-1): the row read s["spends"] / x["at"], which credits.summary() never returns, so it
+    printed "0 credits, PASS" whatever was spent. It now reads the claim ledger's spends (s["ledger"]["spends"], UTC "t"
+    converted to ET days); an unreachable or unreadable ledger is UNKNOWN (unavailable), never 0 credits.
+    Dec 23 (round 2 review): the UNKNOWN-on-unreachable path relies on credits.summary() always setting a NON-EMPTY
+    ledger_error when the ledger fetch fails (credits.py DH-5: `str(e) or type(e).__name__`; before it, an exception
+    without a message left ledger_error "" and rows [], read here as "0 credits, PASS"): release DH-1 with DH-5."""
+    from . import credits
+    try:
+        s = s if s is not None else credits.summary()
+    except Exception as e:  # noqa: BLE001
+        return "generation cost", "UNKNOWN", f"unavailable (credits summary failed: {type(e).__name__}: {str(e)[:80]})"
+    if s.get("ledger_error"):
+        return "generation cost", "UNKNOWN", f"unavailable (claim ledger unreachable: {str(s['ledger_error'])[:80]})"
+    try:
+        et_day = lambda t: credits._ts(t).astimezone(ET).date().isoformat()  # noqa: E731
+        led = s["ledger"]
+        vr = [x for x in led["spends"] if et_day(x["t"]) == day and x.get("project", "vice-replay") == "vice-replay"]
+        opened = [c for c in led.get("pending", []) if et_day(c["since"]) == day]
+        ev = (f"{sum(x['credits'] for x in vr)} Everygen credits for Vice Replay on {day} (claim ledger, ET day)"
+              + (": " + ", ".join(f"{x['job']} {x['credits']}" for x in vr) if vr else "")
+              + (f"; {len(opened)} claim(s) opened that day not closed yet, not counted (all projects): "
+                 + ", ".join(f"{c['job']} {c['credits']} cr" for c in opened) if opened else ""))
+    except Exception as e:  # noqa: BLE001
+        return "generation cost", "UNKNOWN", f"unavailable (claim ledger unreadable: {type(e).__name__}: {str(e)[:80]})"
+    # Dec 23 (round 2 review, DH-1-a): the balance line in its own try, built without the audit / reconcile lines, so a
+    # formatting error further down credits.lines() is never reported as an unreadable ledger (the count above was read)
+    try:
+        bal = credits.lines({**s, "audit": None, "reconcile": []})[0]
+    except Exception as e:  # noqa: BLE001
+        bal = f"Everygen balance line unavailable ({type(e).__name__}: {str(e)[:60]}; python -m studio.credits show)"
+    return "generation cost", "PASS", f"{ev}; {bal}"
+
+
+def growth_audit_row(now=None, path=None):
+    """("growth audit age", PASS | WARN | n/a, evidence): report-only, ignored by verdict(). Dec 23 (DH-4): the audit
+    stayed at Dec 9 for two weeks and every reader showed it as current; WARN past outcomes.GROWTH_MAX_AGE_H (48 h:
+    studio.growth runs in the 1:05 PM report, so one missed run is tolerated)."""
+    try:
+        from .outcomes import growth_age
+        g = json.loads(Path(path or LEARN / "growth-audit.json").read_text())
+        ages = {lang: growth_age(g.get(lang), now) for lang in ("en", "es")}
+    except Exception as e:  # noqa: BLE001
+        return "growth audit age", "n/a", f"unavailable (growth-audit.json unreadable: {type(e).__name__})"
+    return ("growth audit age", "WARN" if any(a["stale"] for a in ages.values()) else "PASS",
+            "; ".join(f"{lang.upper()} {a['label']}" for lang, a in ages.items()))
 
 
 def desc_links_row(now=None, check=None):

@@ -139,8 +139,13 @@ disclosure before the first link on every page (studio.sitecheck enforces it).
   Build them only with a permitted, live price source.
 - Earnings: `python -m studio.revenue report` shows Razer clicks/conversions/approved/pending and Amazon
   clicks/orders/shipped/earnings from imported official exports only, and "Not available" until one is imported.
-  The site itself has no click tracking (Cloudflare's free beacon counts page views only); links aren't cloaked or
-  redirected through our own domain.
+  On-page count (Dec 23, round 2 review: this line used to say the site has no click tracking, untrue since Dec 8):
+  since 2026-12-09 (the first complete ET day with it live) pages with affiliate links count THAT an Amazon (/e/aff/)
+  or Razer (/e/affrz/) link was clicked, at most once per page view per merchant, by loading that blank counted page
+  (a Cloudflare Web Analytics page view, `studio/sitelinks.py` AFF_COUNT_JS); off with "don't count my visits".
+  It is our count of page views with an affiliate-link click, not Amazon's clicks and never revenue; earlier days are
+  "not measured", never 0 (`python -m studio.funnel`, `python -m studio.revenue report`).
+  The links themselves stay direct merchant links: not cloaked, not redirected through our own domain.
 
 ## Candidate affiliate programs (Nov 29 research; nothing applied for)
 Full table, sources and basis: docs/AFFILIATE-PROGRAMS-2026-11-29.md. Every term there is from search summaries (no

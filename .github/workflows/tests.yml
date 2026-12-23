@@ -89,3 +89,55 @@ jobs:
           if grep -Eiq 'SKIPPED.*(site checkout|built site|seed the builds|playwright|chromium|node not installed|VR_SITE_SEED)' pytest.out; then
             echo "::error::website tests skipped because the CI setup is missing a piece (see SKIPPED lines above)"; exit 1
           fi
+  pytest-clockshift:
+    # Dec 23 (upgrade scan round 2 TB-3): the same suite with the clock shifted ahead, so a time bomb (a fixed date in a
+    # test, a window over live data) turns this job red weeks before the day it would break the real run; round 1's
+    # Dec 30 failure was found by hand. tools/clockshift/sitecustomize.py (stdlib only) does nothing unless FAKE_NOW is
+    # set. It runs in this workflow, on the same pushes, so it shares the run's concurrency group and never cancels (or
+    # is cancelled by) the pytest job. Limits (see the shim's docstring): file mtimes are not shifted, child Pythons
+    # restart at FAKE_NOW, and clocks outside Python (git, SQLite, ffmpeg, node) stay real.
+    # Dec 23 (round 2 review, TB-3a): two offsets, as the finding proposed. +10 days catches a bomb inside the next few
+    # weeks that is gone again by +40 (a first-week-of-January window, a 7-14 day override expiry); +40 days looks
+    # further ahead. fail-fast off: one red leg never cancels the other, so each offset reports on its own.
+    strategy:
+      fail-fast: false
+      matrix:
+        offset: ["+10 days", "+40 days"]
+    name: pytest-clockshift (${{ matrix.offset }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Install Python packages (hash-locked, the backup publisher's set)
+        run: pip install --require-hashes -r requirements-lock.txt
+      - name: Shift the clock ${{ matrix.offset }} ahead (absolute PYTHONPATH, so subprocesses in other folders keep it)
+        env:
+          OFFSET: ${{ matrix.offset }}
+        run: |
+          echo "FAKE_NOW=$(TZ=America/New_York date -d "$OFFSET" --iso-8601=seconds)" >> "$GITHUB_ENV"
+          echo "PYTHONPATH=$GITHUB_WORKSPACE/tools/clockshift" >> "$GITHUB_ENV"
+      - name: Check the shift is active (a bad FAKE_NOW or a missing shim fails here, never a silent real-time run)
+        run: |
+          python - <<'PY'
+          import datetime as dt, os, sitecustomize
+          fake = dt.datetime.fromisoformat(os.environ["FAKE_NOW"])
+          now = dt.datetime.now(dt.timezone.utc)
+          assert getattr(sitecustomize, "CLOCKSHIFT_DELTA", None), "tools/clockshift/sitecustomize.py is not loaded"
+          assert fake <= now < fake + dt.timedelta(minutes=5), (fake, now)
+          print("clock shifted to", now.isoformat(timespec="seconds"), "UTC")
+          PY
+      - name: Run tests with the shifted clock
+        shell: bash
+        run: |
+          set -o pipefail
+          python -m pytest tests -q -rs | tee pytest.out
+          if grep -Eq 'SKIPPED.*FAKE_NOW not set' pytest.out; then
+            echo "::error::the clock-shift probe (tests/test_clockshift.py) was skipped: the suite ran at real time"; exit 1
+          fi

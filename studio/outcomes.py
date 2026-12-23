@@ -18,7 +18,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import lessons
+from . import lessons, webstats
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
@@ -59,16 +59,9 @@ def organic_search():
                 "Search Console lags ~2 days; 0 Spanish impressions = none yet, not proof of non-indexing")
 
 
-COUNTING_STARTED = "2026-11-29"   # feature counts went live Nov 29 ~5:55 PM ET (docs/PRIVACY-FEATURE-COUNTS.md)
-
-
-def tracker_value(p):
-    """Feature counts for the window, or 'not measured' when the window ends before counting began (never a zero)."""
-    if p.get("last", "") < COUNTING_STARTED or p.get("events") is None:
-        return f"not measured in this window (counting started {COUNTING_STARTED} evening)"
-    ev = p["events"]
-    partial = " (window starts before counting began: partial)" if p.get("first", "") < COUNTING_STARTED else ""
-    return (", ".join(f"{k} {v}" for k, v in sorted(ev.items())) or "0 counted") + partial
+# Dec 23 (upgrade scan round 2 DH-3): moved to studio.webstats so funnel and lessons share it; the names stay here
+COUNTING_STARTED = webstats.COUNTING_STARTED
+tracker_value = webstats.tracker_value
 
 
 def visits_and_referrals():
@@ -82,36 +75,73 @@ def visits_and_referrals():
     if not p.get("days_stored"):
         # Dec 23 (upgrade scan CAL-1): when the Cloudflare store has no day in the window (7+ days without the 1:05 PM
         # refresh), period() sums nothing and every count came out 0: missing data is "unavailable", never 0
-        why = f"{NA} (no stored days in {f['window']}; refreshed by python -m studio.webstats in the 1:05 PM report)"
+        why = webstats.no_days_text(f["window"])   # Dec 23 (round 2 DH-3): one wording with funnel and lessons
         src = "Cloudflare Web Analytics (content/learn/web-daily.json)"
         return [_row("Visits (arrivals)", why, src, "arrivals, not people"), _row("Referrals", why, src),
                 _row("Spanish page views", why, src), _row("Tracker interactions", why, src), affiliate]
     # Dec 23 (CAL-1): a window with missing days says so, and the Spanish row names its window like the others
-    part = "" if p["days_stored"] == p["days"] else f"; only {p['days_stored']}/{p['days']} days stored"
+    # Dec 23 (round 2 DH-3): ...and a stored day that is still partial (read before its day ended) is named too
+    part = webstats.window_note(p)
+    src = "Cloudflare Web Analytics, " + ("complete ET days" if p["complete"] else "ET days, not all complete (see the value)")
     refs = ", ".join(f"{k} {v[1]}" for k, v in sorted(p["ref_groups"].items(), key=lambda kv: -kv[1][1]) if v[1])
     social = sum(p["ref_groups"].get(k, [0, 0])[1] for k in ("Instagram", "Facebook", "YouTube", "TikTok"))
     spanish = p.get("spanish_page_views")
     return [
         _row("Visits (arrivals)", f"{p['visits']} visits, {p['page_views']} page views ({f['window']}{part})",
-             "Cloudflare Web Analytics, complete ET days", "arrivals, not people; owner/test visits included unless switched off"),
-        _row("Referrals", refs or "none", "Cloudflare referrer groups",
+             src, "arrivals, not people; owner/test visits included unless switched off"),
+        # Dec 23 (round 2 review, DH-3-a): Referrals and Tracker sum the same window, so they name it and its
+        # missing / partial days too, like the Visits and Spanish rows
+        _row("Referrals", f"{refs or 'none'} ({f['window']}{part})", "Cloudflare referrer groups",
              f"social/video referrals {social}; per-link likely-human clicks: python -m studio.webcampaigns"),
         _row("Spanish page views", NA if spanish is None else f"{spanish} ({f['window']}{part})", "Cloudflare, /es/ paths", ""),
-        _row("Tracker interactions", tracker_value(p),
+        _row("Tracker interactions", f"{tracker_value(p)} ({f['window']}{part})",
              "feature counts /e/<name>/ (live since Nov 29 ~5:55 PM ET)", "once per page view; /e/test/ excluded"),
         affiliate,
     ]
 
 
-def channel_growth(lang):
-    g = json.loads((LEARN / "growth-audit.json").read_text())[lang]
+# Dec 23 (upgrade scan round 2 DH-4): growth-audit.json is rewritten by python -m studio.growth in the 1:05 PM report
+# (docs/AUTOMATION.md), so a current audit is under 24 h old; 48 h allows one missed daily run. Older = STALE: every
+# reader (outcomes, lessons, targets, oppscore, cycle) shows the audit's date and age and never presents it as current.
+GROWTH_MAX_AGE_H = 48
+GROWTH_REFRESH = "python -m studio.growth"
+
+
+def growth_age(g, now=None):
+    """Age of one language block of growth-audit.json: {"at", "age_h", "stale", "label"}. No readable "at" = stale."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    at = (g or {}).get("at") if isinstance(g, dict) else None
+    try:
+        t = dt.datetime.fromisoformat(str(at).replace("Z", "+00:00"))
+        t = t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+    except ValueError:
+        return {"at": at, "age_h": None, "age": "unknown", "stale": True,
+                "label": f"growth audit date unknown: STALE, not current (refresh with {GROWTH_REFRESH})"}
+    age_h = (now - t).total_seconds() / 3600
+    age = f"{age_h:.0f} h" if age_h < 48 else f"{age_h / 24:.1f} d"
+    stale = age_h > GROWTH_MAX_AGE_H
+    return {"at": at, "age_h": round(age_h, 1), "age": age, "stale": stale,
+            "label": f"growth audit {t.astimezone(dt.timezone.utc):%Y-%m-%d %H:%M} UTC, {age} old"
+                     + (f": STALE, not current (over {GROWTH_MAX_AGE_H} h; refresh with {GROWTH_REFRESH})" if stale else "")}
+
+
+def channel_growth(lang, audit=None, now=None):
+    g = (audit if audit is not None else json.loads((LEARN / "growth-audit.json").read_text()))[lang]
     med = (g.get("medians") or {}).get("views")
     name = "English channel" if lang == "en" else "Spanish channel"
+    age = growth_age(g, now)
+    # Dec 23 (DH-4): a stale audit's "views 24 h / 7 d" are windows ending at the audit, not now: unavailable (stricter
+    # than labelling them); levels (subscribers, totals, medians) stay, dated "as of" the audit
+    def win(k):
+        if age["stale"]:
+            return f"{NA} (audit {age['age']} old)"
+        return NA if g.get(k) is None else g.get(k)
     return _row(f"{name} growth",
-                f"{g.get('subscribers', NA)} subscribers; views 24 h {g.get('views_24h') if g.get('views_24h') is not None else NA}, "
-                f"7 d {g.get('views_7d') if g.get('views_7d') is not None else NA}; total {g.get('total_views', NA)}; "
+                ("" if not age["stale"] else f"STALE, as of {str(age['at'] or '?')[:10]} ({age['age']} old): ")
+                + f"{g.get('subscribers', NA)} subscribers; views 24 h {win('views_24h')}, "
+                f"7 d {win('views_7d')}; total {g.get('total_views', NA)}; "
                 f"median views per public Short (48 h+) {med if med is not None else NA}",
-                f"studio.growth ({g.get('at', '?')})", "YouTube Data/Analytics API; views are views, not people")
+                f"studio.growth ({g.get('at', '?')}; {age['label']})", "YouTube Data/Analytics API; views are views, not people")
 
 
 def tiktok_growth():

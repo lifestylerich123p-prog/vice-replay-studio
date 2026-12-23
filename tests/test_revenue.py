@@ -72,5 +72,54 @@ class RevenueTest(unittest.TestCase):
                 self.assertTrue(it.get("basis"), f"{it['item']}: an amount needs a basis (bill/statement)")
 
 
+class SiteClickCount(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 DH-8): the report showed the on-page affiliate click count (live since Dec 9) as
+    "Not available (the site has no click tracking)". Synthetic stores, fixed clock; never the live store."""
+    NOW = dt.datetime(2026, 12, 23, 14, 40, tzinfo=dt.timezone.utc)   # last complete ET day: Dec 22
+
+    def _store(self, days):
+        return {"days": {d: {"complete": True, "events": ev} for d, ev in days.items()}}
+
+    def test_measured_days_are_counted_and_labelled(self):
+        st = self._store({"2026-12-21": [["2026-12-21T15:00:00Z", "/e/aff/", "/gear/", 1]],
+                          "2026-12-22": [["2026-12-22T15:00:00Z", "/e/affrz/", "/gear/", 2]],
+                          "2026-12-15": [["2026-12-15T15:00:00Z", "/e/aff/", "/gear/", 9]]})   # outside the 7 days
+        line = revenue.site_clicks_line(st, self.NOW)
+        self.assertIn("Amazon 1, Razer 2", line)
+        self.assertIn("2026-12-21..2026-12-22; 2 of 7 complete days measured", line)
+        self.assertIn("never revenue", line)
+        self.assertIn("not Amazon's clicks", line)
+        self.assertNotIn("no click tracking", line)
+
+    def test_no_measured_day_is_not_measured_never_zero(self):
+        line = revenue.site_clicks_line({"days": {"2026-12-20": {"complete": True}}}, self.NOW)   # read without events
+        self.assertIn("not measured yet", line)
+        self.assertNotIn("Amazon 0", line)
+        early = revenue.site_clicks_line({"days": {}}, dt.datetime(2026, 12, 5, 15, 0, tzinfo=dt.timezone.utc))
+        self.assertIn("not measured (the on-page affiliate click count starts 2026-12-09)", early)
+
+    def test_unreadable_store_is_unavailable(self):
+        self.assertIn("): not measured yet", revenue.site_clicks_line({"days": None}, self.NOW))   # empty days: not 0
+        from unittest import mock
+        from studio import webstats
+        with mock.patch.object(webstats, "load", side_effect=ValueError("broken json")):
+            self.assertEqual(revenue.site_clicks_line(None, self.NOW),
+                             "Clicks counted on vicereplay.com itself: unavailable (ValueError)")
+
+    def test_report_uses_the_count(self):
+        from unittest import mock
+        from studio import webstats
+        st = self._store({"2026-12-22": [["2026-12-22T15:00:00Z", "/e/aff/", "/guides/gta-6-pc-specs/", 3]]})
+        with mock.patch.object(webstats, "load", return_value=st), \
+                mock.patch.object(revenue, "impact_summary", return_value=None), \
+                mock.patch.object(revenue, "summary", return_value=None), \
+                mock.patch.object(revenue, "latest_snapshot", return_value=None), \
+                mock.patch.object(revenue, "expenses", return_value=None):
+            out = revenue.report(now=self.NOW)
+        self.assertIn("Clicks counted on vicereplay.com itself (2026-12-22..2026-12-22; 1 of 7 complete days measured)", out)
+        self.assertIn("Amazon 3, Razer 0", out)
+        self.assertNotIn("no click tracking", out)
+
+
 if __name__ == "__main__":
     unittest.main()

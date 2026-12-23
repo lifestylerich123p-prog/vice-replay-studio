@@ -25,6 +25,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SNAPS = ROOT / "content" / "learn" / "credits.jsonl"
 VERIFIED_H = 24
+# Dec 23 (upgrade scan round 2 DH-5): the monthly plan credits reset on this day (content/learn/everygen-audit.json
+# plan_cycle._note: "500 plan credits per month, reset on the 12th"). A reading from before a reset is no basis for an
+# estimate: the plan part changed by an amount nobody has read.
+PLAN_RESET_DAY = 12
+LEDGER_DOWN = "unavailable (claim ledger unreachable)"
 
 
 def _now():
@@ -45,6 +50,62 @@ def snapshots(path=None):
             except ValueError:
                 pass
     return sorted(out, key=lambda r: r["t"])
+
+
+def _refilled(r):
+    """Dec 23 (round 2 review, DH-5a): the reading itself shows a full plan: subscription_remaining == subscription_max
+    > 0 (or, when the remaining part wasn't reported, subscription_used == 0). Read before the reset, that plan had
+    nothing to refill; read after it, the reset is already in the number: either way the reading stays a basis."""
+    mx = (r or {}).get("subscription_max")
+    if not mx:
+        return False
+    rem = r.get("subscription_remaining")
+    return rem == mx if rem is not None else r.get("subscription_used") == 0
+
+
+def plan_reset_since(snaps, read_at, now):
+    """Dec 23 (upgrade scan round 2 DH-5): the first plan-credit reset day (UTC date) on or after the reading's day and
+    on or before today, or None. Only when the account has a plan: the newest reading that reports subscription_max says
+    more than 0. A reading taken ON the 12th counts (its time against the reset's is unknown): the stricter choice,
+    unless that reading itself shows a full plan (_refilled; round 2 review DH-5a), so a fresh post-reset reading on the
+    12th isn't UNVERIFIED until the 13th; the next reset is then next month's."""
+    plan = next((x for x in reversed(snaps) if x.get("subscription_max") is not None), None)
+    if not plan or not plan["subscription_max"]:
+        return None
+    start = _ts(read_at).astimezone(dt.timezone.utc).date()
+    nxt = (start.replace(day=1) + dt.timedelta(days=32)).replace(day=PLAN_RESET_DAY)
+    day = start.replace(day=PLAN_RESET_DAY) if start.day <= PLAN_RESET_DAY else nxt
+    if day == start and _refilled(next((x for x in reversed(snaps) if x.get("t") == read_at), None)):
+        day = nxt
+    return day if day <= now.astimezone(dt.timezone.utc).date() else None
+
+
+def _reset_why(reset, read_at):
+    if reset == _ts(read_at).astimezone(dt.timezone.utc).date():
+        return f"the plan's monthly credit reset falls on {reset}, the day of the last reading (before or after it: unknown)"
+    return f"plan credits reset on {reset} since the last reading"
+
+
+def _age(age_h):
+    return f"{age_h:.0f} h old" if age_h < 48 else f"{age_h / 24:.0f} d old"
+
+
+def brief_line(snaps, now=None):
+    """Dec 23 (upgrade scan round 2 DH-5): the session brief's Everygen line, VERIFIED/UNVERIFIED with the reading's date
+    (CLAUDE.md: "verified balance or UNVERIFIED, never an estimate as fact"). Local only: the claim ledger is a git fetch
+    that can outlast the SessionStart hook's timeout, so paid calls since the reading are left to `studio.credits show`."""
+    now = now or _now()
+    if not snaps:
+        return "Everygen: UNVERIFIED, no provider reading recorded (python -m studio.credits record ...)"
+    last = snaps[-1]
+    age_h = (now - _ts(last["t"])).total_seconds() / 3600
+    reset = plan_reset_since(snaps, last["t"], now)
+    when = f"{str(last['t'])[:16]}Z"
+    if age_h <= VERIFIED_H and not reset:
+        return (f"Everygen: {last['remaining']} credits at a provider reading {when} ({_age(age_h)}; VERIFIED only if no "
+                f"paid call followed it: python -m studio.credits show)")
+    return (f"Everygen: UNVERIFIED (last provider reading {last['remaining']} on {when}, {_age(age_h)}"
+            + (f"; {_reset_why(reset, last['t'])}" if reset else "") + "; python -m studio.credits show)")
 
 
 def record(remaining, purchased=None, sub_remaining=None, sub_used=None, sub_max=None, note="", path=None, t=None):
@@ -141,7 +202,7 @@ def summary(rows=None, snaps=None, now=None):
         try:
             _, rows = everygen_claim.fetch_ledger()
         except Exception as e:  # GitHub out: say so, never guess
-            rows, err = [], str(e)
+            rows, err = [], str(e) or type(e).__name__   # Dec 23 (upgrade scan round 2 DH-5): no message = still down
         else:
             err = ""
     else:
@@ -151,14 +212,28 @@ def summary(rows=None, snaps=None, now=None):
     # Phase 4: the reading every paid claim must carry is a verified provider reading too
     snaps = sorted(snaps + [x for x in led["readings"] if x["t"] not in {y["t"] for y in snaps}], key=lambda r: r["t"])
     last = snaps[-1] if snaps else None
-    bal = {"verified": False, "remaining": None, "read_at": None, "spent_since": 0, "estimate": None}
+    # Dec 23 (round 2 review, DH-5b): spent_since starts as None (no reading = nothing to count from), and an
+    # unreachable ledger is LEDGER_DOWN with or without a reading, so `credits show --json` never prints a 0 for it
+    bal = {"verified": False, "remaining": None, "read_at": None, "spent_since": LEDGER_DOWN if err else None,
+           "estimate": None}
     if last:
         age_h = (now - _ts(last["t"])).total_seconds() / 3600
         since = sum(s["credits"] for s in led["spends"] if _ts(s["t"]) > _ts(last["t"]))
-        bal.update(read_at=last["t"], age_h=round(age_h, 1), spent_since=since,
+        bal.update(read_at=last["t"], age_h=round(age_h, 1), spent_since=since, last_reading=last["remaining"],
                    subscription=last.get("subscription_remaining"), purchased=last.get("purchased_remaining"))
-        if age_h <= VERIFIED_H and since == 0:
+        # Dec 23 (upgrade scan round 2 DH-5): an unreachable ledger is not "0 spends", and a plan reset since the reading
+        # leaves no basis for an estimate; both mean no number (and never VERIFIED: the stricter choice)
+        reset = plan_reset_since(snaps, last["t"], now)
+        why = ([f"ledger spends since the last reading {LEDGER_DOWN}"] if err else []) + \
+            ([_reset_why(reset, last["t"])] if reset else [])
+        if err:
+            bal["spent_since"] = LEDGER_DOWN
+        if reset:
+            bal["plan_reset"] = reset.isoformat()
+        if age_h <= VERIFIED_H and since == 0 and not why:
             bal.update(verified=True, remaining=last["remaining"])
+        elif why:
+            bal["estimate_why"] = "; ".join(why)
         else:
             bal["estimate"] = last["remaining"] - since
     try:
@@ -166,8 +241,11 @@ def summary(rows=None, snaps=None, now=None):
     except Exception as e:  # noqa: BLE001 - a broken audit file is reported, never hides the balance
         au = {"closes": False, "problems": [f"audit unreadable: {e}"], "spent_since_start": 0, "start": "?",
               "end": "?", "by_project": {}, "plan": [], "failed": "?", "open": []}
-    return {"balance": bal, "ledger": led, "reconcile": reconcile(snaps, led["spends"]), "ledger_error": err,
-            "audit": au}
+    rec = reconcile(snaps, led["spends"])
+    if err:  # Dec 23 (upgrade scan round 2 DH-5): reconciling against an empty list said "matches the ledger"
+        for r in rec:
+            r.update(ledger_spent=LEDGER_DOWN, unexplained=None, note=LEDGER_DOWN)
+    return {"balance": bal, "ledger": led, "reconcile": rec, "ledger_error": err, "audit": au}
 
 
 AUDIT = ROOT / "content" / "learn" / "everygen-audit.json"
@@ -209,15 +287,23 @@ def lines(s):
     if b["verified"]:
         out.append(f"Everygen: {b['remaining']} credits VERIFIED (provider reading {b['read_at']}, "
                    f"{b.get('purchased')} purchased + {b.get('subscription')} plan)")
+    elif b["read_at"] and b.get("estimate") is None:   # Dec 23 (upgrade scan round 2 DH-5): no basis for a number
+        out.append(f"Everygen: UNVERIFIED, no estimate ({b.get('estimate_why')}). Last provider reading {b['read_at']} "
+                   f"({b['age_h']} h ago): {b.get('last_reading')} credits then; the balance is unknown until "
+                   "get_credit_balance is read and recorded")
     elif b["read_at"]:
         out.append(f"Everygen: UNVERIFIED. Last provider reading {b['read_at']} ({b['age_h']} h ago); ledger spends since "
                    f"then {b['spent_since']} -> ESTIMATE {b['estimate']} (read get_credit_balance and record it)")
     else:
         out.append("Everygen: UNVERIFIED, no provider reading recorded (python -m studio.credits record ...)")
-    month = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
-    today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
-    out.append(f"  Shared ledger (all projects): today {led['per_day'].get(today, 0)}, this month "
-               f"{led['per_month'].get(month, 0)} credits; {len(led['spends'])} paid requests logged")
+    if s["ledger_error"]:   # Dec 23 (upgrade scan round 2 DH-5): said first, and nothing below reads it as 0
+        out.append(f"  ledger unreachable: {s['ledger_error'][:100]}")
+        out.append(f"  Shared ledger (all projects): today, this month and paid requests {LEDGER_DOWN}")
+    else:
+        month = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
+        today = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+        out.append(f"  Shared ledger (all projects): today {led['per_day'].get(today, 0)}, this month "
+                   f"{led['per_month'].get(month, 0)} credits; {len(led['spends'])} paid requests logged")
     if led["per_episode"]:
         top = sorted(led["per_episode"].items(), key=lambda x: -x[1])[:5]
         out.append("  per episode: " + ", ".join(f"{k} {v}" for k, v in top))
@@ -231,9 +317,8 @@ def lines(s):
         out.append(f"  released/failed {f['job']} ({f['reason'][:60]})")
     for r in s["reconcile"][-2:]:
         out.append(f"  reconcile {r['from'][:16]} -> {r['to'][:16]}: balance -{r['balance_drop']}, ledger "
-                   f"{r['ledger_spent']}: {r['note']}")
-    if s["ledger_error"]:
-        out.append(f"  ledger unreachable: {s['ledger_error'][:100]}")
+                   f"{r['ledger_spent']}: {r['note']}" if r.get("note") != LEDGER_DOWN else
+                   f"  reconcile {r['from'][:16]} -> {r['to'][:16]}: balance -{r['balance_drop']}, ledger {LEDGER_DOWN}")
     au = s.get("audit")
     if au:
         out.append(f"  provider-history audit ({au['start'][:10]} -> {au['end'][:10]}): "

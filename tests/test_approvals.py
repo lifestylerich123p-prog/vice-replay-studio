@@ -21,7 +21,10 @@ def world(tmp_path, monkeypatch):
     monkeypatch.setattr(ap, "TESTS", tmp_path / "tests_status.json")
     monkeypatch.setattr(ap, "FACTS", tmp_path / "factchecks.json")
     monkeypatch.setattr(ap, "CONFIG", tmp_path / "channel.json")
+    monkeypatch.setattr(ap, "QUEUE", tmp_path / "content" / "learn" / "approved_queue.json")
     (tmp_path / "content" / "learn").mkdir(parents=True)
+    # Dec 23 (upgrade scan round 2 GH-1): the Short holds its slot (the evaluate command only writes at a booked slot)
+    ap.QUEUE.write_text(json.dumps({"items": [{"slug": "gta6-x", "item": "short", "en": list(SLOT)}]}))
     (tmp_path / "content" / "learn" / "uploads.json").write_text("{}")
     ap.CONFIG.write_text(json.dumps({"auto_publish": {"on": True, "max_per_day": 2},
                                      "auto_publish_es": {"on": True, "max_per_day": 2}}))

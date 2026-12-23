@@ -73,7 +73,10 @@ Work as `.claude/agents/vice-replay-es-director.md` with its rules unchanged (pe
 --lang es`; one Spanish YouTube research search; backlog in map-candidates.json es_backlog; keep the Spanish line-up 5 days
 ahead only with verified topics through the gate: claims ledger with EXPLICIT quotes (studio.sources), Piper voice +
 `python -m studio.pronounce_check <ep> --whisper`, `python -m studio.make_video <ep> --short --es`, frames checked,
-`python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"`; never filler; no paid voices).
+book first (approved_queue.json `"es"`, or, for a registered reserve, `python -m studio.reserve place <slug> --lang es --slot "<date> <time>"`), then
+`python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"` only at the slot it holds; evaluate an
+unbooked reserve at `python -m studio.reserve parking <slug> --lang es` (Dec 23 (round 2 review): at any other slot under
+45 days the evaluate is a dry run that writes nothing and exits 1); never filler; no paid voices).
 Also read content/learn/semantic-fixes.json and do the Spanish items due soonest, and keep at least 3 (target 7)
 gate-qualified Spanish Shorts in reserve (not booked), produced only from verified topics. Results -> ops-alerts.jsonl (one line).
 **Owner Dec 20 (decision dec20-ops-directive):** (a) reserves back to 7, then toward 10 Spanish Shorts; (b) Dec 22-26

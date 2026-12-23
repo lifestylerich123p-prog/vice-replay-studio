@@ -2,6 +2,7 @@
 exports of every table (reports/exports/<date>/). Reads the latest audit/discover/scan outputs; free."""
 import csv
 import json
+import re
 from pathlib import Path
 
 from . import db
@@ -14,6 +15,17 @@ TABLES = ["channel_snapshots", "metric_snapshots", "competitor_channels", "compe
 def latest(pattern):
     files = sorted(ROOT.glob(pattern))
     return json.loads(files[-1].read_text()) if files else None
+
+
+def pending_rows(lines):
+    """Tracker rows (a YYYY-MM-DD date in the first cell) with an empty 'Submitted at' cell. Dec 23 (upgrade scan round
+    2 TB-4): was `startswith("| 2026")`, so rows from 2027 never counted, and a short row raised IndexError."""
+    out = []
+    for line in lines:
+        cells = [c.strip() for c in line.split("|")]
+        if len(cells) > 8 and re.fullmatch(r"\d{4}-\d{2}-\d{2}", cells[1]) and cells[7] == "":
+            out.append(line)
+    return out
 
 
 def export(con, day):
@@ -74,7 +86,7 @@ def run():
     rights = db.rows(con, "SELECT id, status, destinations_allowed FROM rights")
     L += ["", "## Rights registry", ""] + [f"- {r['id']}: {r['status']} for {r['destinations_allowed']}" for r in rights]
     tracker = (ROOT / "content" / "campaigns" / "tracker.md").read_text().splitlines()
-    pending = [l for l in tracker if l.startswith("| 2026") and l.split("|")[7].strip() == ""]
+    pending = pending_rows(tracker)
     L += ["", "## Campaigns", "", f"Pending submissions in tracker.md (no 'Submitted at'): {len(pending)}",
           "Verified payouts: " + (", ".join(f"{r['campaign']} {r['status']} ${r['usd']:.2f}" for r in db.rows(
               con, "SELECT campaign, status, SUM(amount_usd) usd FROM payouts GROUP BY campaign, status")) or "none recorded ($0 received)")]

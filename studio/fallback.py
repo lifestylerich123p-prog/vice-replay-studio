@@ -32,6 +32,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -193,10 +194,55 @@ def live_checks(tl, now, recheck=False):
                 # be read (blocked from that network) or was read without the quote (the page changed)
                 unreadable = {x["url"]: x.get("status") or "unknown" for x in rows_q
                               if not x["found"] and x.get("status") != "readable"}
-                r["recheck"] = {"quotes": len(rows_q), "not_found": missing, "unreadable": unreadable}
-                if missing:
+                # Dec 23 (upgrade scan round 2 F4): every page's status from this network, with its quotes found, so
+                # the rehearsal can report per-host readability (successes too, not only failures)
+                read = {}
+                for x in rows_q:
+                    d = read.setdefault(x["url"], {"status": x.get("status") or "unknown", "quotes": 0, "found": 0})
+                    d["quotes"] += 1
+                    d["found"] += 1 if x["found"] else 0
+                # Dec 23 (upgrade scan round 2 F2): the HOLD only where run() does the machine re-check: always before
+                # placing a reserve, for a booked Short only when its 2-day fact re-check is due (else run() leaves it
+                # to the gate, so the miss is reported as information)
+                due = r["kind"] == "reserve" or STEPS[0][1] in r["steps"]
+                r["recheck"] = {"quotes": len(rows_q), "not_found": missing, "unreadable": unreadable, "read": read,
+                                "due": due}
+                if missing and due:
                     r["holds"].append(f"machine re-check would fail today: {len(missing)} of {len(rows_q)} quotes not "
                                       f"found ({missing[0]})")
+    if recheck:
+        twin_holds(tl)
+    return tl
+
+
+TWIN_PREFIX = "held with its twin: "
+
+
+def twin_holds(tl, window_h=None):
+    """Dec 23 (round 2 review, F2-dryrun-twin-mismatch): run() holds an episode on BOTH channels when one channel's
+    machine re-check fails (shared evidence), so the dry-run holds the other channel's booked row too (when the two
+    slots are within the upload horizon of each other), instead of counting it as covered."""
+    if window_h is None:
+        from .spend import HORIZON_H
+        window_h = HORIZON_H
+    fails = [(lang, r) for lang, rows in tl.items() for r in rows
+             if r["kind"] in ("booked", "reserve") and (r.get("recheck") or {}).get("due")
+             and r["recheck"].get("not_found")]
+    for lang, r in fails:
+        rc = r["recheck"]
+        for other, rows in tl.items():
+            if other == lang:
+                continue
+            for t in rows:
+                if t["kind"] != "booked" or t["slug"] != r["slug"]:
+                    continue
+                if abs(slot_dt(*t["slot"]) - slot_dt(*r["slot"])) > dt.timedelta(hours=window_h):
+                    continue
+                holds = t.setdefault("holds", [])
+                if any(h.startswith(("machine re-check would fail today", TWIN_PREFIX)) for h in holds):
+                    continue
+                holds.append(f"{TWIN_PREFIX}machine re-check would fail today on its {lang.upper()} {r['kind']} row "
+                             f"{' '.join(r['slot'])} ({len(rc['not_found'])} of {rc.get('quotes')} quotes not found)")
     return tl
 
 
@@ -240,6 +286,11 @@ def report(res):
                 line += "\n      HOLD: " + "\n      HOLD: ".join(h[:150] for h in r["holds"])
             elif r.get("steps"):
                 line += "\n      steps: " + "; ".join(r["steps"])
+            rc = r.get("recheck") or {}
+            twin = any(h.startswith(TWIN_PREFIX) for h in r.get("holds") or [])  # Dec 23 (round 2 review): held anyway
+            if rc.get("not_found") and not rc.get("due") and not twin:  # Dec 23 (round 2 F2): reported, not a hold
+                line += (f"\n      info: {len(rc['not_found'])} of {rc.get('quotes')} quotes not found today; no "
+                         "machine re-check is due for it, so the gate decides")
             lines.append(line)
     return "\n".join(lines)
 
@@ -383,10 +434,19 @@ def should_run(now=None, force=False, root=ROOT, lock_reader=None, alerts=None, 
     return True, "forced by hand" if force else "Claude's publish run left no log line and took no lock today", False
 
 
-def machine_recheck(slug, verify=None, root=ROOT, apply=True):
+# Dec 23 (upgrade scan round 2 F7-transient-retry): page reads worth ONE more try after RETRY_S seconds: a timeout
+# (curl 28), no answer (0), DNS (6), an empty reply (52), a server error (5xx). Never a block (bot-protected,
+# login-required, not-found, 202, 3xx, proxy-refused, empty-page) and never a page read without the quote.
+TRANSIENT = re.compile(r"error-(0|6|28|52|5\d\d)")
+RETRY_S = 30
+
+
+def machine_recheck(slug, verify=None, root=ROOT, apply=True, sleep=None):
     """The fallback's fact re-check: every claim needs a quoted source, and every quote must be found on the page read
     just now. (ok, note or reason). Only a full pass writes anything (so a site that blocks GitHub's machines never
-    downgrades our evidence), and apply=False writes nothing at all; stricter than the Claude run, never looser."""
+    downgrades our evidence), and apply=False writes nothing at all; stricter than the Claude run, never looser.
+    When every miss is a transient read error, the whole check runs once more after RETRY_S seconds (as studio.reserve
+    place recovers once) and passes only if that second pass finds every quote."""
     if verify is None:
         from . import sourcecheck
         verify = sourcecheck.verify_episode
@@ -404,9 +464,16 @@ def machine_recheck(slug, verify=None, root=ROOT, apply=True):
     missing = [r for r in rows if not r.get("found")]
     if not rows:
         return False, "no quotes to re-check"
+    retried = False
+    if missing and all(TRANSIENT.fullmatch(str(r.get("status") or "")) for r in missing):
+        (sleep or time.sleep)(RETRY_S)  # Dec 23 (upgrade scan round 2 F7): once, only when every miss is transient
+        rows, retried = verify(slug, apply=False, refresh=True), True
+        missing = [r for r in rows if not r.get("found")]
+        if not rows:
+            return False, "no quotes to re-check (second read)"
     if missing:
-        return False, (f"{len(missing)} of {len(rows)} quotes not found on the live page ({missing[0].get('url')}): "
-                       "held for Claude's next run")
+        return False, (f"{len(missing)} of {len(rows)} quotes not found on the live page ({missing[0].get('url')}"
+                       f"{f', {RETRY_S} s retry included' if retried else ''}): held for Claude's next run")
     if apply:
         verify(slug, apply=True, refresh=False)  # records the pass (pages already read just now)
     return True, (f"fallback machine re-check ({FALLBACK_BY}, no AI): {len(rows)}/{len(rows)} quotes re-found on pages "
@@ -502,7 +569,8 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
     from . import approvals, publock, spend
     fresh = fresh or (lambda: publock.fresh(ROOT))
     log, held, stamped, placed, failed, notes = [], [], [], [], [], []
-    uploaded, up_held = [], []
+    uploaded, up_held, skip = [], [], set()  # skip: Dec 23 (upgrade scan round 2 F2), see step 2
+    until_s = None  # Dec 23 (round 2 review, F2-horizon-edge-window): the end of steps 1-2's window, see step 3
     summary = {"ran": True, "why": why}
 
     def still_ours(step):
@@ -513,6 +581,28 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
 
     try:
         horizon_h = horizon_h if horizon_h is not None else spend.horizon_hours(now)
+        # Dec 23 (round 2 review, F2-horizon-edge-window): steps 1-2 cover slots up to run start + horizon (due_rows);
+        # spend starts later (verify, tests, placements, a first attempt) and would count its own 48 h from then. It
+        # gets this end as --until, so a slot past it is `later` there, never uploaded without this run's re-check.
+        until_s = ((now if now.tzinfo else now.replace(tzinfo=ET)) + dt.timedelta(hours=horizon_h)).isoformat(
+            timespec="seconds")
+        # Dec 23 (round 2 review, F2-twin-hold-reason-missing-in-alert): a failed machine re-check (a reserve in step 1
+        # or a booked Short in step 2) holds the episode's other channel too (its evidence is shared): skipped in spend
+        # and listed as HELD with the reason, so the alert never shows it under the gate's label
+        failed_recheck = {}
+
+        def hold_twins(slug, lang, note, rows_by_lang=None):
+            failed_recheck.setdefault(slug, note)
+            for other, platform in PLATFORM.items():
+                if other == lang:
+                    continue
+                skip.add(f"{slug}:{platform}")
+                rows_o = (rows_by_lang if rows_by_lang is not None else due_rows(now, horizon_h)).get(other) or []
+                for t in rows_o:
+                    if t["kind"] == "booked" and t["slug"] == slug:
+                        held.append({"lang": other, "slot": t["slot"], "slug": slug,
+                                     "why": "held with its twin: " + note})
+
         # 0. verified-public check of passed slots (recovery_hold only; never a re-upload)
         if not still_ours("approvals verify --fix"):
             raise StopIteration
@@ -533,9 +623,13 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
                     if r["kind"] != "reserve":
                         continue
                     row = {"lang": lang, "slot": r["slot"], "slug": r["slug"]}
+                    if r["slug"] in failed_recheck:  # Dec 23 (round 2 review): its twin's re-check failed: not read
+                        held.append(row | {"why": "reserve not placed: held with its twin: " + failed_recheck[r["slug"]]})
+                        continue
                     good, note = recheck(r["slug"], apply=False)
                     if not good:
                         held.append(row | {"why": "reserve not placed: " + note})
+                        hold_twins(r["slug"], lang, note)  # Dec 23 (round 2 review): its booked twin is held too
                         continue
                     before = (_read("reserves").get("reserves") or {}).get(f"{r['slug']}:{lang}")
                     code, out = _sh(["studio.reserve", "place", r["slug"], "--lang", lang, "--slot",
@@ -549,29 +643,43 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
         checks = checks or (lambda ep, lang, slot: approvals.checks(ep, "short", PLATFORM[lang], tuple(slot), now,
                                                                      run_gate=False))
         stamp = stamp or approvals.stamp_factcheck
-        for lang, rows in due_rows(now, horizon_h).items():
+        # Dec 23 (upgrade scan round 2 F2-rule-not-binding-from-dec29): what step 2 holds is handed to step 3 as
+        # --skip slug:platform, so studio.spend never evaluates or uploads it. Without this, from Dec 29
+        # (fact_reread_gate_from) spend's own page re-read + the gate's per-claim rule (2 fresh quotes) could upload a
+        # Short this re-check held (backup rule, decision backup-publisher-dec22: every quote found, else HELD).
+        # Stricter choice: a failed machine re-check holds the episode on BOTH channels (its evidence is shared).
+        booked_due = due_rows(now, horizon_h)
+        for lang, rows in booked_due.items():
             for r in rows:
                 if r["kind"] != "booked":
+                    continue
+                if f"{r['slug']}:{PLATFORM[lang]}" in skip:  # Dec 23 (round 2 review): already HELD with its twin
                     continue
                 ep = ROOT / "episodes" / f"{r['slug']}.json"
                 try:
                     block, review, _ = checks(ep, lang, r["slot"])
                 except Exception as e:  # report, never guess
                     held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": f"check failed: {e}"})
+                    skip.add(f"{r['slug']}:{PLATFORM[lang]}")
                     continue
                 if not any(FACT_STEP.search(m) for m in list(block) + list(review)):
                     continue
+                # (its twin's failed re-check put this channel in `skip` above, so it is never read again)
                 good, note = recheck(r["slug"])
                 if good:
                     stamp(ep, note)
                     stamped.append(r["slug"])
                 else:
                     held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": note})
+                    skip.add(f"{r['slug']}:{PLATFORM[lang]}")
+                    hold_twins(r["slug"], lang, note, booked_due)
         # 3. the same upload command as the 3:45 AM run (gate, render, tests, duplicates, lock, stale-checkout refusal);
         #    resumed once when it stopped on its time budget. Its record (not its exit code) says what happened.
+        #    Dec 23 (round 2 review, F2-horizon-edge-window): --until bounds spend's horizon by steps 1-2's window
+        skip_args = [x for k in sorted(skip) for x in ("--skip", k)]
         for attempt in (1, 2):
-            code, out = _sh(["studio.spend", "upload", "--budget-min", str(budget_min)], runner, log,
-                            timeout=UPLOAD_TIMEOUT_MIN * 60)
+            code, out = _sh(["studio.spend", "upload", "--budget-min", str(budget_min), "--until", until_s] + skip_args,
+                            runner, log, timeout=UPLOAD_TIMEOUT_MIN * 60)
             rec = last_spend_run(progress, now.astimezone(ET).date())
             uploaded += [u for u in rec.get("uploaded") or [] if u not in uploaded]
             up_held += [h for h in rec.get("held") or [] if h not in up_held]
@@ -591,14 +699,18 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
         failed.append(f"fallback crashed: {type(e).__name__}: {str(e)[:200]}")
     finally:
         summary.update({"stamped": stamped, "placed": placed, "held": held, "uploaded": uploaded,
-                        "upload_held": up_held, "failed_steps": failed, "notes": notes})
+                        "upload_held": up_held, "failed_steps": failed, "notes": notes, "skip": sorted(skip),
+                        "until": until_s})
+        # Dec 23 (round 2 review): spend lists the --skip channels among its held ones; they are already under HELD
+        # with this run's reason, so "gate held at upload" names only what the gate itself held
+        gate_held = [h for h in up_held if str(h) not in skip]
         if write_alert:
             what = (f"Claude's 3:45 AM publish run left no log line and took no publish lock today, so the GitHub "
                     f"Actions fallback ran it ({why}). Uploaded (scheduled, not yet public): {', '.join(uploaded) or 'none'}. "
                     f"Facts machine-re-checked + stamped: {', '.join(stamped) or 'none due'}. Reserves placed: "
                     f"{', '.join(p['slug'] + ' ' + ' '.join(p['slot']) for p in placed) or 'none'}. HELD: "
                     f"{'; '.join(h['slug'] + ' ' + ' '.join(h['slot']) + ': ' + h['why'][:120] for h in held) or 'none'}"
-                    f"{'; gate held at upload: ' + ', '.join(map(str, up_held)) if up_held else ''}. "
+                    f"{'; gate held at upload: ' + ', '.join(map(str, gate_held)) if gate_held else ''}. "
                     f"Failed: {', '.join(failed) or 'none'}. {' '.join(notes)}").strip()
             line = {"at": now.isoformat(timespec="seconds"), "job": FALLBACK_JOB, "by": FALLBACK_BY, "what": what,
                     "needs_owner": True}

@@ -317,7 +317,30 @@ def expenses(path=None):
     return out
 
 
-def report():
+def site_clicks_line(store=None, now=None):
+    """Dec 23 (upgrade scan round 2 DH-8): the on-page affiliate click count (live since sitelinks.AFF_COUNT_SINCE, Dec 9)
+    over the last 7 complete ET days, as studio.funnel reads it. It said "the site has no click tracking". Our count of
+    page views with an affiliate-link click, not Amazon's clicks, never revenue; a day not measured is never 0."""
+    head = "Clicks counted on vicereplay.com itself"
+    try:
+        from . import funnel, webstats
+        from .sitelinks import AFF_COUNT_SINCE
+        store = store if store is not None else webstats.load()
+        days = store.get("days") or {}
+        end = webstats.last_complete(store, now)
+        first, last = (end - dt.timedelta(days=6)).isoformat(), end.isoformat()
+        sa = funnel.site_affiliate_clicks(days, first, last)
+        n = sum(1 for k, d in days.items() if max(first, AFF_COUNT_SINCE) <= k <= last and d.get("complete") and "events" in d)
+    except Exception as e:  # noqa: BLE001 - the report never fails on this line
+        return f"{head}: unavailable ({type(e).__name__})"
+    if isinstance(sa, str):
+        return f"{head} ({first}..{last}): {sa}"
+    return (f"{head} ({sa['days']}; {n} of 7 complete days measured" + (f"; {sa['partial']}" if sa.get("partial") else "")
+            + f"): Amazon {sa['amazon']}, Razer {sa['razer']}: our count of page views with an affiliate-link click "
+            "(not Amazon's clicks, never revenue; per page: python -m studio.funnel)")
+
+
+def report(now=None):
     """One line per merchant; "Not available" whenever no official export was imported (never 0 by default)."""
     na = "Not available"
     show = lambda v, money=False: na if v is None else (f"${v:,.2f}" if money else f"{v:,}")
@@ -353,8 +376,7 @@ def report():
         lines.append(f"  {a['dates'][0] if a['dates'] else '?'}..{a['dates'][1] if a['dates'] else '?'}: clicks "
                      f"{show(a['clicks'])} · ordered {show(a['ordered'])} · shipped {show(a['shipped'])} · returns "
                      f"{show(a['returned'])} · verified earnings {show(a['verified_earnings_usd'], True)}")
-    lines.append(f"Clicks counted on vicereplay.com itself: {na} (the site has no click tracking; the networks' "
-                 "own reports are the source)")
+    lines.append(site_clicks_line(now=now))   # Dec 23 (upgrade scan round 2 DH-8): was "the site has no click tracking"
     e = expenses()
     lines.append("Operating expenses (kept apart from revenue; content/monetization/operating-costs.json)")
     if not e:

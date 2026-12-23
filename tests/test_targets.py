@@ -214,5 +214,75 @@ class Store(unittest.TestCase):
         self.assertIn("weekly targets", t.brief_line(st, now=dt.datetime(2026, 12, 9, tzinfo=dt.timezone.utc)))
 
 
+class CohortAuditAge(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 DH-4): with growth-audit.json frozen at Dec 9, every later week's quality lines stayed
+    PENDING as "too early"; the note now names the audit's age and says STALE past 48 h (scoring rules unchanged)."""
+    SHORTS = [{"id": f"v{i}", "published": f"2026-12-0{i + 1}T12:00:00+00:00", "at_72h": 100 + i, "avg_pct": 60}
+              for i in range(5)]
+    WK = (dt.date(2026, 11, 30), dt.date(2026, 12, 6))
+
+    def audit(self, at):
+        return {"en": {"at": at, "shorts": self.SHORTS, "medians": {"at_72h": 272.0}}}
+
+    def test_stale_audit_says_so_instead_of_too_early(self):
+        now = dt.datetime(2026, 12, 23, 14, 0, tzinfo=dt.timezone.utc)
+        m = t.cohort(self.audit("2026-12-09T18:14+00:00"), "en", "at_72h", *self.WK, now=now)
+        self.assertFalse(m["complete"])                              # Dec 9 is under 72 h after the week: still PENDING
+        self.assertIn("13.8 d old: STALE", m["note"])
+        self.assertIn("refresh with python -m studio.growth", m["note"])
+        self.assertNotIn("too early", m["note"])
+
+    def test_fresh_but_early_audit_keeps_too_early(self):
+        now = dt.datetime(2026, 12, 9, 20, 0, tzinfo=dt.timezone.utc)
+        m = t.cohort(self.audit("2026-12-09T18:14+00:00"), "en", "at_72h", *self.WK, now=now)
+        self.assertIn("too early", m["note"])
+        self.assertNotIn("STALE", m["note"])
+
+    def test_complete_week_from_a_late_audit_is_scored_and_dated(self):
+        now = dt.datetime(2026, 12, 23, 14, 0, tzinfo=dt.timezone.utc)
+        m = t.cohort(self.audit("2026-12-12T18:14+00:00"), "en", "at_72h", *self.WK, now=now)
+        self.assertTrue(m["complete"])
+        self.assertEqual(m["value"], 102)
+        self.assertIn("STALE", m["note"])                            # the value stands; its age is still stated
+
+    def test_missing_audit_date_is_never_complete(self):
+        m = t.cohort({"en": {"shorts": self.SHORTS}}, "en", "at_72h", *self.WK)
+        self.assertFalse(m["complete"])
+        self.assertIsNone(m["value"])
+        self.assertIn("date unknown", m["note"])
+
+    def test_floor_baseline_names_the_audit_age(self):
+        ctx = {"audit": self.audit("2026-12-09T18:14+00:00"), "store": {}, "cfg": t.DEFAULT_CFG, "root": ROOT}
+        b, where = t.baseline("yt_en_cohort_72h", dt.date(2026, 12, 21), ctx)
+        self.assertEqual(b, 272.0)
+        self.assertIn("growth audit 2026-12-09 18:14 UTC", where)
+        self.assertIn("STALE", where)
+
+    def test_given_now_reaches_the_audit_age(self):
+        """Dec 23 (round 2 review, DH-4-b): baseline()/measure() dropped `now`, so set_targets/review labelled the
+        audit's age by the wall clock. With now 20 h after the audit it is current; 14 d after, STALE."""
+        ctx = {"audit": self.audit("2026-12-09T18:14+00:00"), "store": {}, "cfg": t.DEFAULT_CFG, "root": ROOT}
+        early = dt.datetime(2026, 12, 10, 14, 14, tzinfo=dt.timezone.utc)
+        _, where = t.baseline("yt_en_cohort_72h", dt.date(2026, 12, 14), ctx, now=early)
+        self.assertIn("20 h old", where)
+        self.assertNotIn("STALE", where)
+        m = t.measure("yt_en_cohort_72h", *self.WK, ctx, now=early)
+        self.assertNotIn("STALE", m["note"])
+        late = dt.datetime(2026, 12, 23, 14, 0, tzinfo=dt.timezone.utc)
+        self.assertIn("13.8 d old: STALE", t.measure("yt_en_cohort_72h", *self.WK, ctx, now=late)["note"])
+
+
+class WebWindowNote(unittest.TestCase):
+    def test_partial_day_is_named(self):
+        st = web_store(WEEK, 7)
+        st["days"][(WEEK + dt.timedelta(days=6)).isoformat()]["complete"] = False
+        m = t.web(st, "web_es", WEEK, WEEK + dt.timedelta(days=6))
+        self.assertFalse(m["complete"])
+        self.assertIn("2026-12-13 still partial (read 3:00 AM ET)", m["note"])
+        m = t.web(web_store(WEEK, 3), "web_es", WEEK, WEEK + dt.timedelta(days=6))
+        self.assertIn("only 3/7 days stored", m["note"])
+
+
+# Dec 23 (round 2 review, TEST-a): the guard comes last, so running this file directly runs every class
 if __name__ == "__main__":
     unittest.main()

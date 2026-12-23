@@ -449,5 +449,218 @@ class ModelsTest(unittest.TestCase):
             self.assertTrue((ROOT / f).exists(), f)
 
 
+class AccessTest(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 F4/F5): the rehearsal prints one GITHUB_ACCESS line (per-host page reads from
+    GitHub's network, successes too) that Claude imports from the public job log into sourcecheck.BACKUP_ACCESS; a host
+    no rehearsal tested stays absent (untested), and the workflow itself writes nothing."""
+    DRY = json.dumps({"langs": {
+        "en": {"covered_slots": 1, "days_of_cover": 0.5, "rows": [
+            {"slot": ["2026-12-24", "8:00 AM"], "slug": "a", "kind": "booked", "holds": [],
+             "recheck": {"quotes": 4, "not_found": ["https://game8.co/x", "https://game8.co/x"],
+                         "unreadable": {"https://game8.co/x": "bot-protected"},
+                         "read": {"https://game8.co/x": {"status": "bot-protected", "quotes": 2, "found": 0},
+                                  "https://www.gtabase.com/y": {"status": "readable", "quotes": 2, "found": 2}}}}]},
+        "es": {"covered_slots": 0, "days_of_cover": 0, "rows": [
+            {"slot": ["2026-12-24", "7:00 PM"], "slug": "a-es", "kind": "booked", "holds": [],
+             "recheck": {"quotes": 2, "not_found": [],
+                         "read": {"https://www.gtabase.com/y": {"status": "readable", "quotes": 1, "found": 1},
+                                  "https://www.gtabase.com/z": {"status": "error-28", "quotes": 1, "found": 0}}}}]}}},
+        indent=1)
+
+    def test_host_access_counts_pages_and_quotes_per_host(self):
+        acc = R.host_access("noise first\n" + self.DRY)
+        self.assertEqual(acc["game8.co"], {"urls": 1, "readable": 0, "statuses": {"bot-protected": 1}, "quotes": 2,
+                                           "found": 0})
+        self.assertEqual(acc["www.gtabase.com"], {"urls": 2, "readable": 1, "statuses": {"readable": 2, "error-28": 1},
+                                                  "quotes": 4, "found": 3})
+        self.assertEqual(R.host_access("Traceback: boom"), {})
+
+    def test_dead_pages_are_page_facts_never_host_blocks(self):
+        """Dec 23 (round 2 review, F4F5-dead-pages-count-as-host-block): a 404 / unfollowed 3xx page is dead the same way
+        from any network. It is counted apart (dead), never against its host: an xbox.com error-301 page next to a
+        readable xbox.com page gives readable 1/1, and a host known only from dead pages stays untested."""
+        dry = json.dumps({"langs": {"en": {"rows": [
+            {"slot": ["2026-12-24", "8:00 AM"], "slug": "a", "kind": "booked", "holds": [], "recheck": {"read": {
+                "https://www.xbox.com/en-US/old": {"status": "error-301", "quotes": 1, "found": 0},
+                "https://www.xbox.com/en-US/games/gta-vi": {"status": "readable", "quotes": 2, "found": 2},
+                "https://gone.example/x": {"status": "not-found", "quotes": 1, "found": 0},
+                "https://mixed.example/y": {"status": "error-301", "quotes": 1, "found": 0}}}},
+            {"slot": ["2026-12-24", "6:00 PM"], "slug": "b", "kind": "booked", "holds": [], "recheck": {"read": {
+                "https://mixed.example/y": {"status": "bot-protected", "quotes": 1, "found": 0}}}}]}}})
+        acc = R.host_access(dry)
+        self.assertEqual(acc["www.xbox.com"], {"urls": 1, "readable": 1, "statuses": {"readable": 1}, "quotes": 2,
+                                               "found": 2, "dead": 1, "dead_statuses": {"error-301": 1}})
+        self.assertEqual(acc["gone.example"], {"urls": 0, "readable": 0, "statuses": {}, "quotes": 0, "found": 0,
+                                               "dead": 1, "dead_statuses": {"not-found": 1}})
+        # a page dead in one read and blocked in another is not dead everywhere: it counts against its host
+        self.assertEqual((acc["mixed.example"]["urls"], acc["mixed.example"]["readable"]), (1, 0))
+        parsed = R.parse_access(R.access_line(acc, "2026-12-27T14:52+00:00"))
+        cur = R.merge_access(None, parsed, "9")
+        self.assertEqual((cur["hosts"]["www.xbox.com"]["status"], cur["hosts"]["www.xbox.com"]["pages"]),
+                         ("readable", "1/1"))
+        self.assertNotIn("gone.example", cur["hosts"])    # untested, never "blocked"
+        self.assertEqual(cur["hosts"]["mixed.example"]["status"], "blocked")
+        md = R._access_md(acc)
+        self.assertIn("| www.xbox.com | 1/1 | 2/2 | readable x1; dead pages x1 (error-301 x1) |", md)
+        self.assertIn("| gone.example | 0/0 | 0/0 | dead pages x1 (not-found x1) |", md)
+
+    def test_the_run_2_legacy_line_never_imports_a_dead_page_as_a_blocked_host(self):
+        """Dec 23 (round 2 review): the second rehearsal's failures-only line (job log of Dec 23) imports game8.co,
+        kotaku.com and www.videogameschronicle.com, but not www.xbox.com (error-301: a dead page from any network)."""
+        log = ("2026-12-23T04:55:19.2155306Z   pages GitHub's runner could not read: game8.co (error-202), kotaku.com "
+               "(bot-protected), www.videogameschronicle.com (bot-protected), www.xbox.com (error-301)\n")
+        parsed = R.parse_access(log)
+        self.assertEqual(sorted(parsed["hosts"]), ["game8.co", "kotaku.com", "www.videogameschronicle.com"])
+        self.assertIsNone(R.parse_access("2026-12-23T04:55:19Z   pages GitHub's runner could not read: "
+                                         "www.xbox.com (error-301), gone.example (not-found)\n"))  # nothing to import
+
+    def test_a_failures_only_line_never_replaces_same_day_per_page_counts(self):
+        """Dec 23 (round 2 review, F5-legacy-unreadable-overclaims): importing an older-format log after a complete one
+        of the same day keeps the per-page counts; a newer failures-only line still replaces older counts."""
+        old = {"hosts": {"kotaku.com": {"status": "partial", "pages": "2/3", "statuses": {"readable": 2},
+                                        "tested": "2026-12-23", "run": "7"}}}
+        legacy = R.parse_access("2026-12-23T04:55:19Z   pages GitHub's runner could not read: kotaku.com "
+                                "(bot-protected)\n")
+        self.assertEqual(R.merge_access(json.loads(json.dumps(old)), legacy, "8")["hosts"]["kotaku.com"]["pages"],
+                         "2/3")
+        newer = R.parse_access("2026-12-24T04:55:19Z   pages GitHub's runner could not read: kotaku.com "
+                               "(bot-protected)\n")
+        self.assertEqual(R.merge_access(json.loads(json.dumps(old)), newer, "9")["hosts"]["kotaku.com"]["status"],
+                         "unreadable")
+
+    def test_the_line_round_trips_through_a_github_log_and_merges(self):
+        acc = R.host_access(self.DRY)
+        line = R.access_line(acc, "2026-12-27T14:52+00:00")
+        self.assertNotIn("\n", line)
+        log = ("\ufeff2026-12-27T14:40:01.1Z Current runner version\n"
+               f"2026-12-27T14:52:10.2Z {line}\n2026-12-27T14:52:10.3Z RESULT: OK\n")
+        parsed = R.parse_access(log)
+        self.assertEqual((parsed["at"], parsed["complete"], parsed["hosts"]), ("2026-12-27T14:52+00:00", True, acc))
+        old = {"hosts": {"kotaku.com": {"status": "unreadable", "tested": "2026-12-23"},
+                         "www.gtabase.com": {"status": "readable", "tested": "2026-12-30"}}}
+        cur = R.merge_access(old, parsed, "123")
+        self.assertEqual(cur["hosts"]["game8.co"], {"status": "blocked", "pages": "0/1",
+                                                    "statuses": {"bot-protected": 1}, "quotes": 2, "found": 0,
+                                                    "tested": "2026-12-27", "run": "123"})
+        self.assertEqual(cur["hosts"]["kotaku.com"]["tested"], "2026-12-23")   # not tested this time: kept as it was
+        self.assertEqual(cur["hosts"]["www.gtabase.com"]["tested"], "2026-12-30")  # newer data never overwritten
+        fresh = R.merge_access(None, parsed, "123")
+        self.assertEqual(fresh["hosts"]["www.gtabase.com"]["status"], "partial")
+        self.assertEqual(fresh["hosts"]["www.gtabase.com"]["pages"], "1/2")
+        self.assertEqual(set(fresh["hosts"]), {"game8.co", "www.gtabase.com"})  # nothing else: untested stays absent
+
+    def test_the_older_failures_only_line_imports_as_unreadable(self):
+        log = ("2026-12-23T04:55:19.2154555Z machine re-check from GitHub's network: 95 of 120 quotes found\n"
+               "2026-12-23T04:55:19.2155306Z   pages GitHub's runner could not read: game8.co (error-202), kotaku.com "
+               "(bot-protected), www.videogameschronicle.com (bot-protected)\n")
+        parsed = R.parse_access(log)
+        self.assertFalse(parsed["complete"])
+        self.assertEqual(sorted(parsed["hosts"]), ["game8.co", "kotaku.com", "www.videogameschronicle.com"])
+        cur = R.merge_access(None, parsed, "1001")
+        self.assertEqual(cur["hosts"]["game8.co"], {"status": "unreadable", "pages": None,
+                                                    "statuses": {"error-202": None}, "quotes": None, "found": None,
+                                                    "tested": "2026-12-23", "run": "1001"})
+        self.assertIsNone(R.parse_access("nothing here\n"))
+        # a newer full line in the same log wins over the old line
+        both = log + "2026-12-23T05:00:00.0Z " + R.access_line(R.host_access(self.DRY), "2026-12-23T05:00+00:00")
+        self.assertTrue(R.parse_access(both)["complete"])
+
+    def test_import_access_writes_only_the_access_file_and_feeds_preflight(self):
+        from studio import sourcecheck
+        with tempfile.TemporaryDirectory() as d:
+            dest, log = Path(d) / "backup-access.json", Path(d) / "job.log"
+            log.write_text("2026-12-27T14:52:10.2Z " + R.access_line(R.host_access(self.DRY), "2026-12-27T14:52+00:00"))
+            buf = io.StringIO()
+            with mock.patch.object(sourcecheck, "BACKUP_ACCESS", dest), contextlib.redirect_stdout(buf):
+                self.assertEqual(R.main(["import-access", "--file", str(log)]), 0)
+                ep = {"claims": [{"claim": "c", "evidence": [{"url": "https://game8.co/x", "quote": "q" * 20}]}]}
+                line = sourcecheck.backup_line(ep)
+            self.assertIn("game8.co", buf.getvalue())
+            self.assertEqual(json.loads(dest.read_text())["hosts"]["game8.co"]["run"], "file:job.log")
+            self.assertIn("HOLDS it: 1 of 1 quotes", line)
+            log.write_text("no marker\n")
+            with mock.patch.object(sourcecheck, "BACKUP_ACCESS", Path(d) / "other.json"), \
+                 contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(R.main(["import-access", "--file", str(log)]), 1)
+            self.assertFalse((Path(d) / "other.json").exists())
+            with contextlib.redirect_stdout(io.StringIO()):
+                self.assertEqual(R.main(["import-access"]), 2)
+
+    def test_the_job_log_is_read_from_the_public_api_without_a_token(self):
+        seen = []
+
+        def get(url):
+            seen.append(url)
+            if url.endswith("/jobs?per_page=30"):
+                return json.dumps({"jobs": [{"name": "report", "id": 1}, {"name": "rehearse", "id": 77}]})
+            return "log text"
+        self.assertEqual(R._job_log("5", "o/r", get), "log text")
+        self.assertEqual(seen, ["https://api.github.com/repos/o/r/actions/runs/5/jobs?per_page=30",
+                                "https://api.github.com/repos/o/r/actions/jobs/77/logs"])
+        with self.assertRaises(LookupError):
+            R._job_log("5", "o/r", lambda url: json.dumps({"jobs": []}))
+        with self.assertRaises(ValueError):
+            R._job_log("5; rm", "o/r", get)  # the run id is a number, never text put into a URL
+
+    def test_the_dry_runs_own_rows_feed_the_marker_the_import_and_the_preflight_line(self):
+        """The formats can't drift apart: fallback.live_checks' recheck rows -> host_access -> marker -> import ->
+        sourcecheck.backup_line."""
+        from studio import approvals, sourcecheck
+        rows = [{"url": "https://game8.co/a", "status": "bot-protected", "found": False},
+                {"url": "https://www.gtabase.com/b", "status": "readable", "found": True}]
+        tl = {"en": [{"kind": "reserve", "slug": "stub-episode", "slot": ["2026-12-24", "8:00 AM"]}],
+              "es": []}
+        # Dec 23 (round 2 review, tests-depend-on-real-episode): a stub episode in a temp ROOT, never a real one
+        with tempfile.TemporaryDirectory() as d:
+            (Path(d) / "episodes").mkdir()
+            (Path(d) / "episodes" / "stub-episode.json").write_text("{}")
+            with mock.patch.object(F, "ROOT", Path(d)), \
+                 mock.patch.object(approvals, "checks", return_value=([], [], {})), \
+                 mock.patch.object(sourcecheck, "verify_episode", return_value=rows):
+                tl = F.live_checks(tl, NOW, recheck=True)
+        out = "log line\n" + json.dumps({"langs": {lang: {"rows": r, "covered_slots": 0, "days_of_cover": 0}
+                                                   for lang, r in tl.items()}}, indent=1)
+        acc = R.host_access(out)
+        self.assertEqual({h: (x["readable"], x["urls"]) for h, x in acc.items()},
+                         {"game8.co": (0, 1), "www.gtabase.com": (1, 1)})
+        with tempfile.TemporaryDirectory() as d:
+            dest = Path(d) / "backup-access.json"
+            R.import_access("2026-12-27T14:52:10.2Z " + R.access_line(acc, "2026-12-27T14:52+00:00"), "9", dest)
+            ep = {"claims": [{"claim": "c", "evidence": [{"url": "https://game8.co/z", "quote": "q" * 20},
+                                                         {"url": "https://www.gtabase.com/y", "quote": "r" * 20}]}]}
+            line = sourcecheck.backup_line(ep, path=dest)
+        self.assertEqual(line, "backup: if the GitHub backup has to re-check this Short's facts on an outage day, it "
+                               "HOLDS it: 1 of 2 quotes are on hosts its runner could not read in the rehearsals: "
+                               "game8.co x1 (bot-protected, tested 2026-12-27)")
+
+    def test_run_prints_the_marker_outside_the_step_tail_and_the_summary_table(self):
+        root = Path(tempfile.mkdtemp())
+        ticks = iter(range(0, 10_000, 90))
+        with contextlib.redirect_stdout(io.StringIO()):
+            res = R.run(FakeRunner(root, dry=self.DRY), NOW, {"en": "a", "es": "b"}, {"en": None, "es": None}, root,
+                        wall=lambda: 0.0, clock=lambda: next(ticks))
+        self.assertEqual(sorted(res["access"]), ["game8.co", "www.gtabase.com"])
+        self.assertIn("  hosts whose every quoted page GitHub's runner read: 0 of 2 (GITHUB_ACCESS line in the job log: "
+                      "python -m studio.rehearsal import-access --run <id>)", res["info"])
+        with tempfile.TemporaryDirectory() as d:
+            summ = Path(d) / "summary.md"
+            buf = io.StringIO()
+            with mock.patch.object(R, "run", return_value=res), contextlib.redirect_stdout(buf), \
+                 mock.patch.dict("os.environ", {"GITHUB_STEP_SUMMARY": str(summ)}, clear=True):
+                R.main(["run", "--github-output", str(Path(d) / "out")])
+            marks = [ln for ln in buf.getvalue().splitlines() if ln.startswith(R.ACCESS_MARK + " ")]
+            self.assertEqual(len(marks), 1)
+            self.assertEqual(R.parse_access(marks[0])["hosts"], res["access"])
+            self.assertNotIn(R.ACCESS_MARK + " {", (Path(d) / "out").read_text())  # not in the issue's lines
+            self.assertIn("| www.gtabase.com | 1/2 | 3/4 | error-28 x1, readable x2 |", summ.read_text())
+        # no per-page data (an older dry-run, or a failed one): no marker at all, never an empty import
+        res2 = dict(res, access={})
+        buf = io.StringIO()
+        with mock.patch.object(R, "run", return_value=res2), contextlib.redirect_stdout(buf), \
+             mock.patch.dict("os.environ", {}, clear=True):
+            R.main(["run"])
+        self.assertFalse([ln for ln in buf.getvalue().splitlines() if ln.startswith(R.ACCESS_MARK + " ")])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -125,3 +125,137 @@ def test_the_real_live_reviewed_constant_is_parsed():
     from pathlib import Path
     src = (Path(__file__).resolve().parent.parent / "tools" / "site_guides.py").read_text()
     assert re.search(r'^LIVE_REVIEWED = "(\d{4}-\d{2}-\d{2})"', src, re.M)
+
+
+def test_live_updates_need_a_line_every_day(tmp_path):
+    """Dec 23 (upgrade scan round 2 DH-7): CLAUDE.md wants a site/live.json line every day; the 3-day deal threshold
+    kept a 3-day-old newest line silent. Older than yesterday (ET) warns."""
+    import datetime as dt
+    import json
+    from studio.site_stale import freshness, LIVE_MAX_DAYS
+    assert LIVE_MAX_DAYS == 1
+    (tmp_path / "site").mkdir()
+    live = tmp_path / "site" / "live.json"
+    today = dt.date(2026, 12, 23)
+    live.write_text(json.dumps([{"time": "Dec 21, 9 AM ET", "html": "x"}]))
+    warns = freshness(tmp_path, today=today)
+    assert len(warns) == 1 and warns[0].startswith("live updates page: newest line is from Dec 21") and "2 days ago" in warns[0]
+    live.write_text(json.dumps([{"time": "Dec 22, 9 AM ET", "html": "x"}]))
+    assert freshness(tmp_path, today=today) == []
+    live.write_text(json.dumps([{"time": "Dec 23, 9 AM ET", "html": "x"}]))
+    assert freshness(tmp_path, today=today) == []
+
+
+def test_deal_guides_expiring_within_a_week_are_listed_separately(tmp_path):
+    """Dec 23 (upgrade scan round 2 DH-7): the deal guides expired Dec 27 / Dec 29, over Christmas, and the first warning
+    came only once they were past. expiring_soon() lists them a week ahead; freshness() keeps only the expired one."""
+    import datetime as dt
+    import json
+    from studio.site_stale import expiring_soon, freshness, EXPIRY_SOON_DAYS
+    assert EXPIRY_SOON_DAYS == 7
+    g = tmp_path / "site" / "guides"
+    g.mkdir(parents=True)
+    for slug, exp in (("soon", "2026-12-25"), ("edge", "2026-12-30"), ("today", "2026-12-23"), ("later", "2027-01-10"),
+                      ("past", "2026-12-20"), ("none", None), ("bad", "2026-13-40")):
+        (g / f"{slug}.json").write_text(json.dumps({"slug": slug, **({"expires": exp} if exp else {})}))
+    today = dt.date(2026, 12, 23)
+    soon = expiring_soon(tmp_path, today=today)
+    assert [w.split()[1] for w in soon] == ["edge", "soon", "today"]  # sorted by file name
+    assert "expires 2026-12-25 (in 2 days)" in soon[1] and "re-check its deals before then" in soon[1]
+    assert "expires 2026-12-30 (in 7 days)" in soon[0] and "(today)" in soon[2]
+    fresh = freshness(tmp_path, today=today)
+    assert any("guide past expired on 2026-12-20" in w for w in fresh)
+    assert any("guide bad has an invalid 'expires' date '2026-13-40'" in w for w in fresh)  # was a ValueError
+    assert not any("soon" in w or "edge" in w for w in fresh)  # report-only: never an OLD line
+
+
+def _dated_page(root, rel, body):
+    d = root / rel
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(f"<html><body><main>{body}</main></body></html>")
+
+
+def test_dated_window_claims_warn_30_days_ahead_and_once_passed(tmp_path):
+    """Dec 23 (upgrade scan round 2 TB-2): 'early 2027' (PC) and 'sometime in 2027' (GTA Online) had no check for when
+    the window passes. SOON within 30 days of the window's last day, OLD after it; cited article titles never count."""
+    import datetime as dt
+    from studio.site_stale import dated_claims, DATED_SOON_DAYS
+    assert DATED_SOON_DAYS == 30
+    sources = ('<div class="sources"><h2 id="sources">Sources</h2><ul class="list"><li><a href="https://x.test/">'
+               'PC reportedly targets Q1 2027</a></li><li><a href="https://y.test/">multiplayer expected in 2027</a>'
+               '</li></ul></div>')
+    _dated_page(tmp_path, "guides/pc", "<p>A report says early 2027; another says Early 2027 too.</p>" + sources)
+    _dated_page(tmp_path, "es/guias/pc", '<div class="note update">Nota</div><p>Un reporte habla de principios de '
+                "2027 (enero-marzo de 2027).</p>")
+    _dated_page(tmp_path, "guides/online", "<p>GTA Online is expected sometime in 2027.</p>")
+    _dated_page(tmp_path, "guides/clean", "<p>Sale en 2027 algo; the 2027 talk.</p>" + sources)
+    assert dated_claims(tmp_path, dt.date(2026, 12, 23)) == []
+    assert dated_claims(tmp_path, dt.date(2027, 2, 28)) == []  # 31 days before the end of March
+    soon = dated_claims(tmp_path, dt.date(2027, 3, 1))
+    assert {lvl for lvl, _ in soon} == {"SOON"}
+    got = sorted(w for _, w in soon)
+    assert len(got) == 3, got  # one line per phrase per page ("early 2027" twice on one page = once)
+    assert "on guides/pc/: 'early 2027' (ends 2027-03-31, in 30 days)" in " | ".join(got)
+    assert "'principios de 2027'" in " | ".join(got) and "'enero-marzo de 2027'" in " | ".join(got)  # note pages too
+    assert dated_claims(tmp_path, dt.date(2027, 3, 31))[0][0] == "SOON"  # the window's last day
+    old = dated_claims(tmp_path, dt.date(2027, 4, 1))
+    assert {lvl for lvl, _ in old} == {"OLD"} and len(old) == 3
+    assert "the window ended 2027-03-31" in old[0][1]
+    assert not any("Q1 2027" in w or "guides/clean/" in w for _, w in dated_claims(tmp_path, dt.date(2028, 1, 1)))
+    online = [w for _, w in dated_claims(tmp_path, dt.date(2027, 12, 15)) if "guides/online/" in w]
+    assert online == ["dated claim near its window's end on guides/online/: 'expected sometime in 2027' "
+                      "(ends 2027-12-31, in 16 days): re-check it before then"]
+    assert any("guides/online/" in w for lvl, w in dated_claims(tmp_path, dt.date(2028, 1, 1)) if lvl == "OLD")
+
+
+def test_dated_rules_catch_the_sites_wordings():
+    """The phrases the site uses today (tools/site_guides.py, site/guides/*.json), EN + ES."""
+    from studio.site_stale import DATED
+    def end(s):
+        return next((e for rx, e in DATED if rx.search(s)), None)
+    for s in ("Early 2027 Only Reported", "between January and March 2027", "enero-marzo de 2027",
+              "un reporte habla de principios de 2027", "PC reportedly targets Q1 2027"):
+        assert end(s) == "2027-03-31", s
+    assert end("doesn't expect the PC version before November 2027") == "2027-11-30"
+    assert end("no espera la versión de PC antes de noviembre de 2027") == "2027-11-30"
+    for s in ("it's expected sometime in 2027", "GTA Online isn't expected until 2027", "expected in 2027",
+              "PC Gamer expects late 2027 or later", "se espera para 2027"):
+        assert end(s) == "2027-12-31", s
+    for s in ("en 2027", "the '2027' talk", "Twitch's CEO said 2027"):
+        assert end(s) is None, s
+
+
+def test_missing_site_checkout_raises_never_zero(tmp_path):
+    """Dec 23 (round 2 review): a missing site folder read as '0 stale / 0 dated claims' (rglob of nothing)."""
+    import datetime as dt
+    import pytest
+    from studio.site_stale import dated_claims
+    gone = tmp_path / "no-site"
+    with pytest.raises(FileNotFoundError, match="site checkout not found"):
+        dated_claims(gone, dt.date(2027, 4, 1))
+    with pytest.raises(FileNotFoundError, match="site checkout not found"):
+        scan(gone)
+
+
+def test_cli_missing_checkout_says_not_run_and_exits_1(tmp_path, capsys):
+    """Dec 23 (round 2 review): `python -m studio.site_stale <missing dir>` printed '0 stale phrase(s)' with exit 0.
+    Studio-side lines (expiring guides) still print; the stale/dated part says it was NOT run."""
+    import datetime as dt
+    import json
+    from studio.site_stale import main
+    root = tmp_path / "studio"
+    (root / "site" / "guides").mkdir(parents=True)
+    (root / "site" / "guides" / "d.json").write_text(json.dumps({"slug": "d", "expires": "2026-12-27"}))
+    gone = tmp_path / "no-site"
+    assert main([str(gone)], root=root, today=dt.date(2026, 12, 23)) == 1
+    out = capsys.readouterr().out
+    assert f"site checkout not found: {gone}: stale/dated checks NOT run" in out
+    assert "SOON guide d expires 2026-12-27 (in 4 days)" in out
+    assert "0 stale phrase(s)" not in out
+    assert "stale phrases + dated claims: unavailable (site checkout not found)" in out
+    site = tmp_path / "site"
+    _page(site, "guides/pc", "<p>The PC version is reported for early 2027.</p>")
+    assert main([str(site)], root=root, today=dt.date(2027, 4, 1)) == 0
+    out = capsys.readouterr().out
+    assert "0 stale phrase(s), 2 freshness warning(s), 0 due soon" in out  # expired guide + dated claim past its window
+    assert "OLD dated claim past its window on guides/pc/: 'early 2027'" in out

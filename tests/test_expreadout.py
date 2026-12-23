@@ -72,9 +72,6 @@ class Verdict(unittest.TestCase):
         self.assertEqual(ex.summarize(rows)["variant"]["n"], 4)
 
 
-if __name__ == "__main__":
-    unittest.main()
-
 
 class Ages(unittest.TestCase):
     def test_readout_covers_24h_72h_7d_and_28d(self):  # owner Dec 1 (Autopilot #7)
@@ -425,3 +422,43 @@ class CheckerDec21(unittest.TestCase):
                                "F", (), {"__call__": lambda self, *a: {}, "daily": lambda self, *a: 1100})())}},
                           {"date": "d", "arm": "control", "video": "B", "pair": "valid", "ages": {168: {"views": 100}}}])
         self.assertEqual(s["pairs_168h"], 0)  # the contradicted cell never enters a matched pair
+
+
+class PilotBaselineAuditAge(unittest.TestCase):
+    """Dec 23 (round 2 review, DH-4): comparables come from growth-audit.json, which stayed at Dec 9 for two weeks; the
+    baseline now names the audit's date and age and says STALE past 48 h. Temp LEARN folder: no live files."""
+    NOW = dt.datetime(2026, 12, 23, 10, 0, tzinfo=ET)
+
+    def run_baseline(self, audit_file=None, **kw):
+        import json
+        import tempfile
+        from pathlib import Path
+        from unittest import mock
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(ex, "LEARN", Path(d)):
+            if audit_file is not None:
+                (Path(d) / "growth-audit.json").write_text(json.dumps(audit_file))
+            return ex.baseline("pilot", "en", now=self.NOW, snaps=[], length=17.0, reg={},
+                               lengths=lambda s, l: None, loc=lambda s, l: True, **kw)
+
+    def test_stale_audit_is_named_with_its_age(self):
+        b = self.run_baseline({"en": {"at": "2026-12-09T18:14+00:00", "shorts": []}})
+        self.assertTrue(b["audit_stale"])
+        self.assertIn("growth-audit.json (growth audit 2026-12-09 18:14 UTC, 13.9 d old: STALE", b["comparables_from"])
+        self.assertIn("python -m studio.growth", b["comparables_from"])
+        self.assertIn("Shorts published after it can't be picked", b["comparables_from"])
+
+    def test_fresh_audit_passed_in_is_dated_not_stale(self):
+        b = self.run_baseline(audit={"at": "2026-12-23T13:05+00:00", "shorts": []})
+        self.assertFalse(b["audit_stale"])
+        self.assertIn("2 h old", b["comparables_from"])
+        self.assertNotIn("STALE", b["comparables_from"])
+
+    def test_missing_audit_is_unknown_and_stale(self):
+        b = self.run_baseline()
+        self.assertTrue(b["audit_stale"])
+        self.assertIn("date unknown", b["comparables_from"])
+
+
+# Dec 23 (round 2 review, TEST-a): the guard comes last, so running this file directly runs every class
+if __name__ == "__main__":
+    unittest.main()

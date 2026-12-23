@@ -251,3 +251,123 @@ def test_f3_pages_are_read_again_only_for_slots_the_stricter_gate_checks(monkeyp
         raise OSError("proxy")
     monkeypatch.setattr(sourcecheck, "stale_claims", lambda ep, day: ["claim 1: stale"])
     assert spend.reread_pages(it, True, False, boom, cfg) is None          # a failed read never stops the run
+
+
+# --- Dec 23 (upgrade scan round 2 F2-rule-not-binding-from-dec29): the backup's holds reach spend as --skip ---
+
+def test_f2_a_skipped_channel_is_held_and_never_rendered_reread_evaluated_or_uploaded(monkeypatch, tmp_path):
+    """studio.fallback run passes what its machine re-check held as --skip slug:platform; spend lists it as held with
+    the reason and never evaluates it, so the gate's per-claim rule can't upload what the every-quote rule held."""
+    from studio import approvals
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg)
+    evaluated, rereads = [], []
+    real = approvals.evaluate
+    monkeypatch.setattr(approvals, "evaluate", lambda ep, item, platform, *a, **k: evaluated.append(
+        (ep.stem, platform)) or real(ep, item, platform, *a, **k))
+    monkeypatch.setattr(spend, "reread_pages", lambda it, ne, ns, reread=None: rereads.append((it["slug"], ne, ns)))
+    twin = {"slug": "twin", "item": "short", "en": ["2026-11-30", "8:00 AM"], "es": ["2026-11-30", "8:00 AM"]}
+    items = [(EN_ONLY[0], True, False), (twin, True, True)]
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=items,
+                     skip={"tomorrow-en:youtube-en", "twin:youtube-es"})
+    assert evaluated == [("twin", "youtube-en")]                       # the skipped channels never reach the gate
+    assert rereads == [("twin", True, False)]                          # nor the page re-read
+    assert ["render", "tomorrow-en"] not in calls
+    assert r["held"] == ["tomorrow-en:youtube-en", "twin:youtube-es"]
+    assert r["uploaded"] == ["twin:youtube-en"]
+    up = [c for c in calls if "--upload" in c or "--approve" in c]
+    assert len(up) == 1 and "episodes/twin.json" in up[0] and "--no-es-upload" in up[0]  # English alone, not both
+    prog = __import__("json").loads((tmp_path / "spend-run.json").read_text())
+    assert prog["done"] == {"twin:youtube-en": "uploaded"}
+
+
+def test_f2_without_skip_nothing_changes(monkeypatch, tmp_path):
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg)
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(EN_ONLY[0], True, False)])
+    assert r["uploaded"] == ["tomorrow-en:youtube-en"] and r["held"] == []
+
+
+def test_f2_a_skipped_item_waiting_for_units_says_the_real_reason(monkeypatch, tmp_path, capsys):
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg)
+    monkeypatch.setattr(spend, "es_review", lambda: [])
+    monkeypatch.setattr(spend, "pending", lambda: _items(reg))
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, skip={"tomorrow-en:youtube-en"})  # 0 units left in _sim
+    out = capsys.readouterr().out
+    assert "! hold tomorrow-en youtube-en (BACKUP RE-CHECK)" in out and "! hold today-es youtube-es (QUOTA)" in out
+    assert set(r["held"]) == {"today-es:youtube-es", "tomorrow-en:youtube-en"} and r["uploaded"] == []
+
+
+def test_f2_skip_flags_parse_and_round_trip_from_the_fallback_command():
+    from studio import fallback
+    cmd = ["studio.spend", "upload", "--budget-min", "20", "--skip", "bad:youtube-en", "--skip", "bad:youtube-es"]
+    assert spend._skips(cmd) == {"bad:youtube-en", "bad:youtube-es"}
+    assert spend._skips(["upload", "--budget-min", "20"]) == set()
+    assert spend._budget(cmd) == 20.0
+    import pytest
+    for bad in (["upload", "--skip"], ["upload", "--skip", "--budget-min", "20"], ["upload", "--skip", "noplatform"]):
+        with pytest.raises(SystemExit):
+            spend._skips(bad)
+    # the command studio.fallback run builds (tests/test_fallback.py asserts it) parses back to its held channels
+    built = "studio.spend upload --budget-min 20 --skip boom:youtube-es --skip late:youtube-en --skip late:youtube-es"
+    assert spend._skips(built.split()) == {"boom:youtube-es", "late:youtube-en", "late:youtube-es"}
+    assert set(fallback.PLATFORM.values()) == {"youtube-en", "youtube-es"}  # the platform names spend's keys use
+
+
+# --- Dec 23 (round 2 review, F2-horizon-edge-window): the backup run bounds spend's horizon with --until ---
+
+def test_until_ends_the_horizon_and_a_slot_past_it_is_later(monkeypatch, tmp_path):
+    """studio.fallback run re-checks booked slots up to its own start + 48 h and passes that end as --until; spend
+    starts later, so without it a slot just past that end entered spend's 48 h unchecked. Past --until = `later`:
+    never rendered, re-read, evaluated or uploaded."""
+    from studio import approvals
+    reg = set()
+    calls, run = _gate(monkeypatch, tmp_path, reg)
+    evaluated = []
+    real = approvals.evaluate
+    monkeypatch.setattr(approvals, "evaluate", lambda ep, item, platform, *a, **k: evaluated.append(
+        (ep.stem, platform)) or real(ep, item, platform, *a, **k))
+    monkeypatch.setattr(spend, "reread_pages", lambda *a, **k: None)
+    et = spend.quota.ET
+    it = EN_ONLY[0]                                           # 2026-11-30 8:00 AM, inside NOW + 48 h
+    until = _dt.datetime(2026, 11, 30, 7, 59, tzinfo=et)       # ...but past the backup's checked window
+    assert spend.due(it, True, False, NOW, 48) == (True, False)
+    assert spend.due(it, True, False, NOW, 48, until) == (False, False)
+    assert spend.due(it, True, False, NOW, 48, until + _dt.timedelta(minutes=1)) == (True, False)
+    assert spend.due(it, True, False, NOW, 12, until + _dt.timedelta(days=5)) == (False, False)  # never widens
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(it, True, False)], until=until)
+    assert r["later"] == 1 and r["uploaded"] == [] and r["held"] == []
+    assert calls == [] and evaluated == []
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(it, True, False)],
+                     until=until + _dt.timedelta(minutes=1))
+    assert r["uploaded"] == ["tomorrow-en:youtube-en"] and evaluated == [("tomorrow-en", "youtube-en")]
+
+
+def test_until_flag_parsing_refuses_anything_unclear():
+    import pytest
+    et_off = _dt.timezone(_dt.timedelta(hours=-5))
+    assert spend._until(["upload", "--budget-min", "20"]) is None
+    assert spend._until(["upload", "--until", "2026-12-24T05:50:00-05:00"]) == _dt.datetime(2026, 12, 24, 5, 50,
+                                                                                         tzinfo=et_off)
+    two = ["upload", "--until", "2026-12-24T05:50:00-05:00", "--until", "2026-12-24T04:00:00-05:00"]
+    assert spend._until(two) == _dt.datetime(2026, 12, 24, 4, 0, tzinfo=et_off)   # the narrower window wins
+    for bad in (["upload", "--until"], ["upload", "--until", "--skip"], ["upload", "--until", "tomorrow"],
+                ["upload", "--until", "2026-12-24T05:50:00"]):            # no offset: ambiguous, refused
+        with pytest.raises(SystemExit):
+            spend._until(bad)
+    # parsed before the lock and the freshness check, like --skip (a bad flag takes nothing)
+    src = (spend.ROOT / "studio" / "spend.py").read_text()
+    main = src[src.index('if __name__ == "__main__":'):]
+    assert main.index("_until(a)") < main.index("publock.require_fresh(") < main.index("publock.acquire(")
+    assert "until=until" in main
+
+
+def test_skip_platform_must_be_a_known_channel():
+    """Dec 23 (round 2 review, F2-skip-platform-not-validated): a typo or a renamed platform would match nothing and
+    silently drop the hold (fail open), so it is refused."""
+    import pytest
+    for bad in ("x:youtube", "x:youtube-EN", ":youtube-en", "x:tiktok"):
+        with pytest.raises(SystemExit):
+            spend._skips(["upload", "--skip", bad])
+    assert spend._skips(["upload", "--skip", "gta6-a:b:youtube-es"]) == {"gta6-a:b:youtube-es"}  # last ':' splits

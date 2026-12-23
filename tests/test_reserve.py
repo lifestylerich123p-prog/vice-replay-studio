@@ -302,6 +302,7 @@ class PlaceWritesTheFreshQueue(unittest.TestCase):
 
         with mock.patch.object(reserve, "QUEUE", queue), mock.patch.object(reserve, "STORE", store), \
              mock.patch.object(reserve, "JOURNAL", d / "journal.jsonl"), \
+             mock.patch.object(reserve.approvals, "STORE", d / "approvals.json"), \
              mock.patch.object(reserve, "verify", verify), mock.patch.object(reserve, "restore", restore), \
              mock.patch.object(reserve, "uploaded", lambda lang: set()), \
              mock.patch.object(reserve.subprocess, "run",
@@ -363,3 +364,17 @@ class UnreadableQuote(unittest.TestCase):
         import inspect
         src = inspect.getsource(reserve.place)
         self.assertIn("not p.startswith(UNREADABLE)", src)
+
+    def test_gone_pages_count_like_refused_ones(self):
+        """Dec 23 (upgrade scan round 2 F1-xbox-dead-source): the retired xbox.com Seagate page answered 301 with no
+        Location (error-301) and no machine can read the quote; a 404, a 202 or an empty 2xx page is gone the same way."""
+        gone = ("not-found", "error-301", "error-302", "error-202", "error-200", "empty-page", "error-410")
+        for st in gone:
+            out = reserve.unreadable_quotes(self.EP, cache_status=lambda url, st=st: st)
+            self.assertEqual(len(out), 4, (st, out))  # every quoted URL; the unquoted pcgamer one never counts
+            self.assertTrue(all(f"({st})" in x for x in out), out)
+
+    def test_transient_or_our_network_problems_are_left_to_the_live_reread(self):
+        for st in ("readable", "proxy-refused", "error-28", "error-0", "error-6", "error-503", "error-500", None):
+            self.assertEqual(reserve.unreadable_quotes(self.EP, cache_status=lambda url, st=st: st), [], st)
+        self.assertFalse(reserve.refused_status("error-2020"))

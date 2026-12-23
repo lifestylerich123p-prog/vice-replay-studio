@@ -86,3 +86,38 @@ def test_hedged_claim_needs_spanish_keywords_before_the_render():
     fact = _ep(short=segs, short_es=ep["short_es"], claims=[dict(claim, wording="fact")])
     block, advice = preflight.check(fact, ("en", "es"), today=OLD)
     assert not any("keywords_es" in b for b in block) and any("keywords_es" in a for a in advice)
+
+
+def test_backup_readability_is_advice_never_a_blocker(monkeypatch, tmp_path):
+    """Dec 23 (upgrade scan round 2 F5-production-backup-signal): quotes on hosts the GitHub backup's runner could not
+    read in its rehearsals are reported as ADVICE (that backup holds such a Short when it must re-check the facts
+    itself); the blockers are identical with or without it; no rehearsal data says "unknown", never "0"."""
+    from studio import sourcecheck
+    monkeypatch.setattr(sources, "evaluate", lambda ep: {"claims": [], "blockers": [], "advice": []})
+    claims = [{"claim": "x", "evidence": [{"url": "https://game8.co/games/GTA-6/archives/1", "quote": "q" * 20},
+                                          {"url": "https://www.gtabase.com/a", "quote": "r" * 20}]}]
+    ep = _ep(claims=claims)
+    acc = tmp_path / "backup-access.json"
+    acc.write_text(json.dumps({"hosts": {"game8.co": {"status": "blocked", "pages": "0/4",
+                                                      "statuses": {"error-202": 4}, "tested": "2026-12-23"},
+                                         "www.gtabase.com": {"status": "readable", "pages": "2/2",
+                                                             "statuses": {"readable": 2}, "tested": "2026-12-23"}}}))
+    monkeypatch.setattr(sourcecheck, "BACKUP_ACCESS", acc)
+    block, advice = preflight.check(ep, ("en",), today=NOW)
+    line = [a for a in advice if a.startswith("backup: ")]
+    assert line == ["backup: if the GitHub backup has to re-check this Short's facts on an outage day, it HOLDS it: "
+                    "1 of 2 quotes are on hosts its runner could not read in the rehearsals: game8.co x1 (error-202, "
+                    "tested 2026-12-23)"]
+    assert not any(b.startswith("backup") for b in block)
+    monkeypatch.setattr(sourcecheck, "BACKUP_ACCESS", tmp_path / "missing.json")
+    block2, advice2 = preflight.check(ep, ("en",), today=NOW)
+    assert block2 == block
+    assert [a for a in advice2 if a.startswith("backup: ")][0].startswith("backup: unknown whether the GitHub backup "
+                                                                          "could re-read this Short's 2 quote(s)")
+
+    def boom(ep):
+        raise TypeError("bad file")
+    monkeypatch.setattr(sourcecheck, "backup_line", boom)
+    block3, advice3 = preflight.check(ep, ("en",), today=NOW)
+    assert block3 == block
+    assert "backup: unknown (the rehearsal readability check failed: TypeError)" in advice3

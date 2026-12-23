@@ -379,6 +379,12 @@ def disclose_first(body, lang="en"):
     return body[:at] + line + body[at:]
 
 
+# Dec 23 (upgrade scan round 2 SEO-2): each language's pages advertise their own RSS feed (all 42 Spanish pages pointed
+# feed readers at the English /feed.xml); write_feeds_404_manifest writes both with these titles
+FEEDS = {"en": ("/feed.xml", "Vice Replay: GTA 6 news and guides"),
+         "es": ("/es/feed.xml", "Vice Replay en español: guías de GTA 6")}
+
+
 def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=None):
     body = disclose_first(light_maps(body), lang)
     if lang == "es":  # Dec 6 audit #5: shared helpers write English labels; Spanish pages get Spanish ones
@@ -423,7 +429,7 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
 <meta property="og:url" content="{url}"><meta property="og:site_name" content="Vice Replay"><meta property="og:locale" content="{"es_MX" if lang == "es" else "en_US"}"><meta property="og:image" content="{image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{html.escape(title)}"><meta name="twitter:description" content="{html.escape(tag_desc(desc, 200))}"><meta name="twitter:image" content="{image}">
 <meta name="theme-color" content="#0d0717">
-<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="Vice Replay: GTA 6 news and guides" href="/feed.xml">
+<link rel="icon" href="/favicon.png"><link rel="apple-touch-icon" href="/favicon.png"><link rel="manifest" href="/site.webmanifest"><link rel="alternate" type="application/rss+xml" title="{html.escape(FEEDS["es" if lang == "es" else "en"][1])}" href="{FEEDS["es" if lang == "es" else "en"][0]}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;700;800&display=swap">
 <style>{CSS}</style>{ld}
 </head>
@@ -790,8 +796,10 @@ def with_watch(slug, body, lang):
 
 
 def _anchor(h):
-    """The id an h2 gets in the 'On this page' jump list (h = the heading as it appears in the page, escaped)."""
-    return _re.sub(r"[^a-z0-9áéíóúñ]+", "-", _re.sub(r"<[^>]+>", "", h).lower()).strip("-")[:60]
+    """The id an h2 gets in the 'On this page' jump list (h = the heading as it appears in the page, escaped).
+    Dec 23 (upgrade scan round 2 SEO-3): made from the heading's TEXT (entities decoded), so "Dexter&#x27;s apartment"
+    gives "dexter-s-apartment", not "dexter-x27-s-apartment" (25 pages had x27/quot ids)."""
+    return _re.sub(r"[^a-z0-9áéíóúñ]+", "-", html.unescape(_re.sub(r"<[^>]+>", "", h)).lower()).strip("-")[:60]
 
 
 def verdict_box(g):
@@ -2391,6 +2399,17 @@ def add_related():
     def words(t):
         return {w for w in _re.findall(r"[a-záéíóúñ0-9]+", t.lower()) if w not in stop and len(w) > 2}
     for items, base, heading in ((GUIDES, "guides", "Related guides"), (GUIDES_ES, "es/guias", "Guías relacionadas")):
+        # Dec 23 (upgrade scan round 2 SEO-1): the quick-answers page and the /map/<category>/ pages had no link from any
+        # guide (only the hubs and their own language pair). A text row: every guide links the answers page, map-topic
+        # guides the category pages (the two map guides already list them). Only pages this build makes.
+        lang = "es" if base.startswith("es") else "en"
+        ask = ""
+        if ANSWERS_LASTMOD:
+            ask = (f'<p class="arch"><a href="/{ASK_PAGES[lang]}">Respuestas rápidas</a>: dónde está, cómo se hace y qué '
+                   'consola, con fuentes.</p>' if lang == "es" else
+                   f'<p class="arch"><a href="/{ASK_PAGES[lang]}">Quick answers</a>: what our Shorts showed, written out '
+                   'with sources.</p>')
+        cats = _mapv2.category_links(_map_v2_categories(), lang) if MAP_V2 else ""
         info = {s_: (t_, d_, dt_, words(t_ + " " + d_)) for s_, t_, d_, dt_ in items}
         for slug, (title, desc, date, w) in info.items():
             f = os.path.join(SITE, base, slug, "index.html")
@@ -2412,7 +2431,8 @@ def add_related():
                     arch = (f'<p class="arch"><b>{label}:</b> ' + " · ".join(
                         f'<a href="/{base}/{o}/">{html.escape(info[o][0])}</a>' for o in sib) + "</p>")
             # the archive row sits BEFORE the cards so the box still ends with "</div></div>" (the strip regex relies on it)
-            box = f'<div class="related"><h2>{heading}</h2>{arch}<div class="cards">{cards}</div></div>'
+            rows = ask + (cats if topic(slug) == "map" and slug not in ("gta-6-map-leonida-places", "mapa-gta-6") else "")
+            box = f'<div class="related"><h2>{heading}</h2>{arch}{rows}<div class="cards">{cards}</div></div>'
             doc = open(f).read()
             doc = _re.sub(r'<div class="related">.*?</div></div>', "", doc, flags=_re.S)
             doc = doc.replace("</main>", box + "\n</main>", 1)
@@ -2464,8 +2484,8 @@ def write_feeds_404_manifest():
                + "".join(rows) + "</channel></rss>\n")
         os.makedirs(os.path.dirname(os.path.join(SITE, path)) or SITE, exist_ok=True)
         open(os.path.join(SITE, path), "w").write(xml)
-    feed(sorted(GUIDES, key=lambda g: g[3], reverse=True), "feed.xml", "Vice Replay: GTA 6 news and guides", DOMAIN + "/", "en")
-    feed(sorted(GUIDES_ES, key=lambda g: g[3], reverse=True), "es/feed.xml", "Vice Replay en español: guías de GTA 6", DOMAIN + "/es/", "es")
+    feed(sorted(GUIDES, key=lambda g: g[3], reverse=True), "feed.xml", FEEDS["en"][1], DOMAIN + "/", "en")  # Dec 23 (upgrade scan round 2 SEO-2): same titles as the <link>
+    feed(sorted(GUIDES_ES, key=lambda g: g[3], reverse=True), "es/feed.xml", FEEDS["es"][1], DOMAIN + "/es/", "es")
     page("404/", "Page not found · Vice Replay", "This page went off the map.",
          notfound_body(sorted(GUIDES, key=lambda g: g[3], reverse=True)[:6]))
     d404 = os.path.join(SITE, "404")
@@ -2541,11 +2561,17 @@ verification_tags()
 try:
     import sys as _sys
     _sys.path.insert(0, STUDIO)
-    from studio.site_stale import scan as _stale_scan, freshness as _fresh
+    from studio.site_stale import scan as _stale_scan, freshness as _fresh, dated_claims as _dated, expiring_soon as _soon
     for _pg, _ctx in _stale_scan(SITE):
         print(f"STALE {_pg}: ...{_ctx}...")
     for _w in _fresh(STUDIO):
         print("OLD", _w)
+    # Dec 23 (upgrade scan round 2 TB-2 + DH-7): dated window claims ("early 2027") past or near their end, deal guides
+    # that expire within a week (report-only, like the lines above)
+    for _lvl, _w in _dated(SITE):
+        print(_lvl, _w)
+    for _w in _soon(STUDIO):
+        print("SOON", _w)
 except Exception as _e:  # the check must never break a build
     print("stale check skipped:", _e)
 
@@ -2969,7 +2995,7 @@ QUICK_PICKS = {
     "guides/gta-6-ps5-pro-worth-it/": ("en", "verdict", "Keeping your PS5? The upgrade that fixes a real problem",
         "GTA 6 targets 30 FPS on every console. If your console is full, <b>that's</b> the problem worth fixing: free fixes first, then an M.2 NVMe SSD (PCIe Gen4) with a heatsink, Sony's rule for every PS5.",
         [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)")],
-        '<a href="#keeping-your-ps5-what-x27-s-worth-buying-and-what-isn-x27-t">What else is (and isn\'t) worth buying ↓</a>'),
+        '<a href="#keeping-your-ps5-what-s-worth-buying-and-what-isn-t">What else is (and isn\'t) worth buying ↓</a>'),  # Dec 23 (upgrade scan round 2 SEO-3): the h2's new id (was ...what-x27-s...isn-x27-t)
     "gear/": ("en", "disclosure", "Most asked: the short list",
         "What people ask us about most. Each pick is explained further down the page.",
         [(QP_SSD, "PS5 full: Samsung 990 PRO with Heatsink 1 TB SSD"), (QP_XBOX, "Xbox full: SanDisk Optimus GX C50 2 TB expansion card"),

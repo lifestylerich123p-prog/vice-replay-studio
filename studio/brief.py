@@ -72,6 +72,13 @@ def lines(root=ROOT, now=None):
             out.append("- " + reserve.runway_line(root))  # Dec 23 (upgrade scan RUNWAY-1): days of cover + first gap
     except Exception as e:  # the brief never fails
         out.append(f"- reserves: unavailable ({type(e).__name__})")
+    # Dec 23 (round 2 review, F5): how many of the next 7 days' booked + reserve Shorts the GitHub backup could re-check
+    # itself (rehearsal host readability); "unavailable" when content/learn/backup-access.json is missing; never raises
+    try:
+        from . import reserve
+        out.append("- " + reserve.backup_checkable_line(root, now))
+    except Exception as e:  # the brief never fails
+        out.append(f"- backup-checkable: unavailable ({type(e).__name__})")
     try:  # weekly growth targets (owner Dec 8 'Growth-phase strategy accepted' #6; studio.targets)
         if root == ROOT:
             from . import targets
@@ -84,11 +91,15 @@ def lines(root=ROOT, now=None):
         if (learn / "corrections-log.jsonl").exists() else []
     if corr:
         out.append("- recent corrections: " + "; ".join(f"{c.get('fact')} -> {str(c.get('to'))[:50]}" for c in corr[-3:]))
-    cred = [json.loads(x) for x in (learn / "credits.jsonl").read_text().splitlines() if x.strip()] \
-        if (learn / "credits.jsonl").exists() else []
-    if cred:
-        c = cred[-1]
-        out.append(f"- Everygen: {c.get('remaining')} credits (read {str(c.get('t'))[:16]}Z); additional spending $0")
+    # Dec 23 (upgrade scan round 2 DH-5): the last reading was printed as a plain balance ("56 credits", 15 days old,
+    # across a plan reset); now VERIFIED/UNVERIFIED with its date, as CLAUDE.md requires. Local only: credits.summary()
+    # would fetch the claim ledger (git, retries ~30 s), longer than the SessionStart hook's timeout.
+    try:
+        if (learn / "credits.jsonl").exists():
+            from . import credits
+            out.append(f"- {credits.brief_line(credits.snapshots(learn / 'credits.jsonl'), now)}; additional spending $0")
+    except Exception as e:  # the brief never fails
+        out.append(f"- Everygen: unavailable ({type(e).__name__})")
     todo = root / "docs" / "OWNER-TODO.md"
     if todo.exists():
         n = len(re.findall(r"^#{2,3} \d+\.", todo.read_text(), re.M))

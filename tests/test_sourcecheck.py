@@ -266,3 +266,160 @@ class EasternTime(unittest.TestCase):
         self.assertEqual(sourcecheck.today(dt.datetime(2027, 3, 15, 4, 30, tzinfo=utc)), "2027-03-15")  # 00:30 EDT
         self.assertEqual(sourcecheck.today(dt.datetime(2026, 12, 22, 4, 30, tzinfo=utc)), "2026-12-21")  # 23:30 EST
         self.assertEqual(sourcecheck.read_day({"at": "2027-03-15T04:30:00Z"}), "2027-03-15")
+
+
+class ChallengePages(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 F3-classify-202): Game8 answered GitHub's runner with 202 challenge pages. A 202,
+    a 204, or a 2xx page whose text is empty or tiny is not 'readable' (it is reported as blocked, not as a page read
+    without the quote), and it never replaces a good cached copy."""
+    WAF = ("<html><head><title>Human verification</title><script>" + "a" * 900 + "</script></head>"
+           "<body><noscript>JavaScript is required</noscript></body></html>")
+
+    def test_classify(self):
+        self.assertEqual(sourcecheck.classify(202, "x" * 2000), "bot-protected")
+        self.assertEqual(sourcecheck.classify(202, self.WAF), "bot-protected")
+        self.assertEqual(sourcecheck.classify(202, "x" * 100), "bot-protected")
+        self.assertNotEqual(sourcecheck.classify(204, "x" * 600), "readable")
+        self.assertEqual(sourcecheck.classify(203, "x" * 600), "readable")
+        self.assertEqual(sourcecheck.classify(200, "x" * 2000), "readable")
+        self.assertEqual(sourcecheck.classify(200, "x" * 100), "error-200")
+
+    def setUp(self):
+        self.root = Path(tempfile.mkdtemp())
+        for name, value in (("ROOT", self.root), ("CACHE", self.root / "output" / "source-cache"),
+                            ("READS", self.root / "reads.jsonl")):
+            p = mock.patch.object(sourcecheck, name, value)
+            p.start()
+            self.addCleanup(p.stop)
+        self.url = "https://game8.co/games/GTA-6/archives/1"
+
+    def test_an_empty_2xx_page_never_replaces_the_good_cached_copy(self):
+        good = "<html><body><p>" + "The fox appears after the clue text from Bret. " * 20 + "</p></body></html>"
+        with mock.patch.object(sourcecheck, "fetch_raw", return_value=(200, good, 0)):
+            rec = sourcecheck.fetch(self.url, refresh=True)
+        self.assertEqual(rec["status"], "readable")
+        cached = sourcecheck._cache_path(self.url)
+        before = cached.read_text()
+        with mock.patch.object(sourcecheck, "fetch_raw", return_value=(200, self.WAF, 0)):
+            rec = sourcecheck.fetch(self.url, refresh=True)
+        self.assertEqual(rec["status"], "empty-page")
+        self.assertEqual(rec["title"], "Human verification")
+        for k in ("chars", "sha", "path"):
+            self.assertNotIn(k, rec)
+        self.assertEqual(cached.read_text(), before)  # the good copy stays
+        with mock.patch.object(sourcecheck, "fetch_raw", side_effect=AssertionError("no network")):
+            rec2, txt = sourcecheck.page_text(self.url)   # never served as current text
+        self.assertEqual((rec2["status"], txt), ("empty-page", ""))
+        log = [json.loads(x) for x in (self.root / "reads.jsonl").read_text().splitlines()]
+        self.assertEqual([x["status"] for x in log], ["readable", "empty-page"])
+
+    def test_a_202_is_blocked_and_writes_no_text(self):
+        with mock.patch.object(sourcecheck, "fetch_raw", return_value=(202, "x" * 5000, 0)):
+            rec = sourcecheck.fetch(self.url, refresh=True)
+        self.assertEqual(rec["status"], "bot-protected")
+        self.assertFalse(sourcecheck._cache_path(self.url).exists())
+
+
+class OneReadPerUrl(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 F6-one-read-per-url): a page quoted N times is read once per verify call, with the
+    same found flags and the same recorded result as before."""
+
+    def test_one_read_per_url_per_call(self):
+        root = Path(tempfile.mkdtemp())
+        (root / "episodes").mkdir()
+        q1, q2, q3 = "the fox appears after the clue text", "Bret texts you a clue about it", "this is not on the page"
+        ev = lambda url, q: {"url": url, "checked": "search-summary", "quote": q}  # noqa: E731
+        ep = {"slug": "s", "claims": [{"claim": "a", "evidence": [ev("https://a.example/1", q1), ev("https://b.example/2", q1)]},
+                                      {"claim": "b", "evidence": [ev("https://a.example/1", q2), ev("https://a.example/1", q3)]}]}
+        (root / "episodes" / "s.json").write_text(json.dumps(ep))
+        page = "Guide: the fox appears after the clue text. Later, Bret texts you a clue about it."
+        calls = []
+
+        def pt(url, refresh=False):
+            calls.append((url, refresh))
+            return {"status": "readable", "sha": "h", "at": "2026-12-23T08:00:00Z"}, page
+        for refresh in (True, False):
+            calls.clear()
+            with mock.patch.object(sourcecheck, "page_text", side_effect=pt):
+                rows = sourcecheck.verify_episode("s", apply=True, root=root, refresh=refresh)
+            self.assertEqual(calls, [("https://a.example/1", refresh), ("https://b.example/2", refresh)])
+            self.assertEqual([r["found"] for r in rows], [True, True, True, False])
+        got = json.loads((root / "episodes" / "s.json").read_text())["claims"]
+        self.assertEqual(got[1]["evidence"][0]["quote_verified"]["fetched"], "2026-12-23T08:00:00Z")
+        self.assertIs(got[1]["evidence"][1]["quote_verified"], False)
+        # a second call reads the page again (nothing is kept between calls)
+        with mock.patch.object(sourcecheck, "page_text", side_effect=pt):
+            sourcecheck.verify_episode("s", root=root, refresh=True)
+        self.assertEqual(len(calls), 4)
+
+
+class BackupLine(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 F5-production-backup-signal): an informational line about the quotes the GitHub
+    backup could not re-read in its rehearsals. Missing data = "unknown", never "0"; an untested host is never OK."""
+
+    def ep(self, *urls):
+        return {"slug": "s", "claims": [{"claim": "c", "evidence": [{"url": u, "quote": "q" * 20} for u in urls]},
+                                        {"claim": "d", "evidence": [{"url": "https://nq.example/x"}]}]}
+
+    def access(self, hosts):
+        d = Path(tempfile.mkdtemp()) / "backup-access.json"
+        d.write_text(json.dumps({"hosts": hosts}))
+        return d
+
+    def test_missing_file_is_unknown_never_zero(self):
+        line = sourcecheck.backup_line(self.ep("https://game8.co/a"), path=Path(tempfile.mkdtemp()) / "none.json")
+        self.assertTrue(line.startswith("backup: unknown whether the GitHub backup could re-read this Short's 1 quote"))
+        self.assertNotIn(" 0 ", line)
+        bad = self.access({})
+        bad.write_text("{not json")
+        self.assertIn("unknown", sourcecheck.backup_line(self.ep("https://game8.co/a"), path=bad))
+        self.assertIsNone(sourcecheck.backup_line({"claims": [{"claim": "c", "evidence": [{"url": "https://x/1"}]}]}))
+
+    def test_blocked_partial_untested_and_readable_hosts(self):
+        path = self.access({
+            "game8.co": {"status": "blocked", "pages": "0/5", "statuses": {"error-202": 14}, "tested": "2026-12-23"},
+            "www.gtabase.com": {"status": "readable", "pages": "3/3", "statuses": {"readable": 3}, "tested": "2026-12-23"},
+            "kotaku.com": {"status": "unreadable", "pages": None, "statuses": {"bot-protected": None},
+                           "tested": "2026-12-20"},
+            "www.powerpyx.com": {"status": "partial", "pages": "2/3", "statuses": {"readable": 2, "error-28": 1},
+                                 "tested": "2026-12-23"}})
+        ep = self.ep("https://game8.co/a", "https://game8.co/b", "https://www.gtabase.com/c", "https://kotaku.com/d",
+                     "https://www.powerpyx.com/e", "https://www.shacknews.com/f")
+        line = sourcecheck.backup_line(ep, path=path)
+        self.assertTrue(line.startswith("backup: if the GitHub backup has to re-check this Short's facts on an outage "
+                                        "day, it HOLDS it: 2 of 6 quotes are on hosts its runner could not read in the "
+                                        "rehearsals: game8.co x2 (error-202, tested 2026-12-23); "), line)
+        self.assertIn("; 1 of 6 quotes are on hosts its runner read only partly (it may HOLD it): www.powerpyx.com x1 "
+                      "(2/3 pages read, tested 2026-12-23); ", line)
+        # Dec 23 (round 2 review, F5-legacy-unreadable-overclaims): an older failures-only line shows one failed page,
+        # the rest unknown: "may HOLD it", never the certain "HOLDS it"
+        self.assertIn("; 1 of 6 quotes are on hosts where an older failures-only rehearsal line shows a page its runner "
+                      "could not read (unknown for other pages: it may HOLD it): kotaku.com x1 (bot-protected, tested "
+                      "2026-12-20); ", line)
+        self.assertIn("1 of 6 quotes are on hosts no rehearsal recorded as readable (untested, or an older "
+                      "failures-only import: unknown whether the backup can read them): www.shacknews.com x1", line)
+        self.assertNotIn("gtabase", line)
+        for word in ("replace", "drop", "remove", "instead"):
+            self.assertNotIn(word, line)  # information only: no instruction to change a verified source
+        ok = sourcecheck.backup_line(self.ep("https://www.gtabase.com/c"), path=path)
+        self.assertEqual(ok, "backup: all 1 quotes are on hosts the GitHub backup's runner read in the rehearsals "
+                             "(each quote must still be found on its page)")
+        only_new = sourcecheck.backup_line(self.ep("https://egamers.io/x"), path=path)
+        self.assertTrue(only_new.startswith("backup: 1 of 1 quotes are on hosts no rehearsal recorded as readable"),
+                        only_new)
+
+    def test_a_host_known_only_from_dead_pages_is_untested_never_blocked(self):
+        """Dec 23 (round 2 review, F4F5-dead-pages-count-as-host-block): a 404 or an unfollowed redirect is dead from any
+        network: a fact about that page, never a reason to say the backup HOLDS a Short quoting another page there."""
+        self.assertTrue(sourcecheck.dead_page({"error-301": None}))
+        self.assertTrue(sourcecheck.dead_page(["not-found", "error-308"]))
+        for live in ([], {"error-301": 1, "bot-protected": 1}, ["error-202"], ["error-3010"], ["readable"],
+                     ["error-28"]):
+            self.assertFalse(sourcecheck.dead_page(live), live)
+        path = self.access({"www.xbox.com": {"status": "unreadable", "pages": None, "statuses": {"error-301": None},
+                                             "tested": "2026-12-23"},
+                            "game8.co": {"status": "blocked", "pages": "0/1", "statuses": {"error-202": 2},
+                                         "tested": "2026-12-23"}})
+        line = sourcecheck.backup_line(self.ep("https://www.xbox.com/en-US/games/gta-vi"), path=path)
+        self.assertTrue(line.startswith("backup: 1 of 1 quotes are on hosts no rehearsal recorded as readable"), line)
+        self.assertNotIn("HOLD", line)

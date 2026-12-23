@@ -15,6 +15,10 @@ secrets, a read-only token) and runs:
                                                            # there? (--fetch downloads what's missing, same code/URLs)
     python -m studio.rehearsal issue                       # report job (no keys): result -> ONE issue labelled
                                                            # backup-rehearsal, closed by the next clean run
+    python -m studio.rehearsal import-access --run <id> | --file <log>   # CLAUDE'S side (Dec 23, upgrade scan round
+                                                           # 2 F4/F5): the run's GITHUB_ACCESS line (per-host page
+                                                           # reads from GitHub's network, public job log, no token)
+                                                           # -> content/learn/backup-access.json (preflight advice)
 
 It never uploads, books, places, commits or pushes: every command is a render, a QA check or a read-only dry-run, and
 the workflow's token can't write code. What it changes on the runner (renders, drafts, the reserve record a re-render
@@ -182,6 +186,176 @@ def dryrun_summary(out):
     return info, problems
 
 
+# ---------------------------------------------------------------- Dec 23 (upgrade scan round 2 F4/F5): per-host access
+# The dry-run's re-check reads every quoted page of the window from GitHub's network. `host_access` counts, per host,
+# the pages read and the quotes found (successes too); `run` prints them as ONE marker line in the job log, outside the
+# truncated step output. The job log of this public repo can be read without a token, so a later Claude run imports it
+# (`import-access`) into sourcecheck.BACKUP_ACCESS, which studio.preflight's advice reads. The workflow writes nothing.
+ACCESS_MARK = "GITHUB_ACCESS"
+# The rehearsal's older human line (failures only), still importable from the first two runs' logs
+LEGACY_UNREADABLE = re.compile(r"pages GitHub's runner could not read: (.+)$")
+
+
+def host_access(out):
+    """{host: {urls, readable, statuses {status: reads}, quotes, found[, dead, dead_statuses]}} from `studio.fallback
+    dryrun --json` (its rows' recheck "read"); a page counts readable only when every read of it was. {} when there is
+    nothing to count. Dec 23 (round 2 review, F4F5-dead-pages-count-as-host-block): a page whose every read was a
+    dead-page status (sourcecheck.DEAD_PAGE: 404 / unfollowed 3xx, the same from any network) is a fact about that page,
+    not about the host: counted apart as `dead` and left out of urls/readable/statuses/quotes/found."""
+    from .sourcecheck import dead_page
+    start = 0 if out.startswith("{") else out.find("\n{\n") + 1
+    try:
+        langs = json.loads(out[start:out.rfind("}") + 1])["langs"]
+    except (ValueError, KeyError, TypeError):
+        return {}
+    pages, agg = {}, {}
+    for d in langs.values():
+        for r in d.get("rows") or []:
+            for url, x in ((r.get("recheck") or {}).get("read") or {}).items():
+                h = urllib.parse.urlsplit(str(url)).netloc.lower() or str(url)
+                pages.setdefault(h, {}).setdefault(url, []).append(x)
+    for h, urls in pages.items():
+        a = agg[h] = {"urls": 0, "readable": 0, "statuses": {}, "quotes": 0, "found": 0}
+        for reads in urls.values():
+            sts = [str(x.get("status") or "unknown") for x in reads]
+            if dead_page(sts):
+                a["dead"] = a.get("dead", 0) + 1
+                ds = a.setdefault("dead_statuses", {})
+                for st in sts:
+                    ds[st] = ds.get(st, 0) + 1
+                continue
+            a["urls"] += 1
+            a["readable"] += set(sts) == {"readable"}
+            for st, x in zip(sts, reads):
+                a["statuses"][st] = a["statuses"].get(st, 0) + 1
+                a["quotes"] += int(x.get("quotes") or 0)
+                a["found"] += int(x.get("found") or 0)
+    return agg
+
+
+def access_line(access, at):
+    """The marker line: GITHUB_ACCESS {"v": 1, "at": ..., "hosts": {...}} (compact JSON, one line)."""
+    return f"{ACCESS_MARK} " + json.dumps({"v": 1, "at": at, "hosts": access}, separators=(",", ":"), sort_keys=True)
+
+
+def parse_access(text):
+    """The newest marker in a job log (GitHub's timestamp prefixes allowed) -> {"at", "hosts", "complete": True}; else
+    the older failures-only line -> {"at" (the log line's day), "hosts" {host: {"statuses"}}, "complete": False}; else
+    None."""
+    found = legacy = None
+    for ln in (text or "").splitlines():
+        ln = ln.lstrip("\ufeff")
+        stamp = re.match(r"(\d{4}-\d\d-\d\dT[\d:.]+Z) ", ln)
+        body = ln[stamp.end():] if stamp else ln
+        if body.startswith(ACCESS_MARK + " "):
+            try:
+                d = json.loads(body[len(ACCESS_MARK) + 1:])
+            except ValueError:
+                continue
+            if isinstance(d, dict) and isinstance(d.get("hosts"), dict):
+                found = {"at": str(d.get("at") or (stamp.group(1) if stamp else "")), "hosts": d["hosts"],
+                         "complete": True}
+            continue
+        m = LEGACY_UNREADABLE.search(body)
+        if m:
+            from .sourcecheck import dead_page
+            hosts = {}
+            for part in m.group(1).split(", "):
+                hm = re.match(r"(\S+) \(([^)]*)\)$", part.strip())
+                if hm:
+                    sts = [s for s in hm.group(2).split("/") if s]
+                    if dead_page(sts):  # Dec 23 (round 2 review): a dead page (404/3xx) says nothing about its host
+                        continue
+                    hosts[hm.group(1)] = {"statuses": {s: None for s in sts}}
+            if hosts:
+                legacy = {"at": stamp.group(1) if stamp else "", "hosts": hosts, "complete": False}
+    return found or legacy
+
+
+def merge_access(cur, parsed, run=""):
+    """sourcecheck.BACKUP_ACCESS with one rehearsal's hosts merged in: a host's entry is replaced only by data at least
+    as new; hosts the rehearsal didn't test keep their entry (or stay absent: untested, never assumed readable).
+    Status: readable (every page read) / partial (some) / blocked (none) / unreadable (old failures-only line: at
+    least one page could not be read, how many were read is unknown)."""
+    cur = cur if isinstance(cur, dict) and isinstance(cur.get("hosts"), dict) else {"hosts": {}}
+    tested = str(parsed.get("at") or "")[:10] or None
+    for h, x in parsed["hosts"].items():
+        if parsed.get("complete"):
+            n, k = int(x.get("urls") or 0), int(x.get("readable") or 0)
+            if not n:  # nothing read, or (Dec 23, round 2 review) only dead pages: the host stays untested
+                continue
+            entry = {"status": "readable" if k == n else "partial" if k else "blocked", "pages": f"{k}/{n}",
+                     "statuses": x.get("statuses") or {}, "quotes": x.get("quotes"), "found": x.get("found")}
+        else:
+            entry = {"status": "unreadable", "pages": None, "statuses": x.get("statuses") or {}, "quotes": None,
+                     "found": None}
+        old = cur["hosts"].get(h) or {}
+        if old.get("tested") and tested and old["tested"] > tested:
+            continue  # an older log never overwrites newer data
+        if old.get("pages") and not parsed.get("complete") and old.get("tested") and tested and old["tested"] >= tested:
+            continue  # Dec 23 (round 2 review): a failures-only line never replaces per-page counts from the same day
+        cur["hosts"][h] = dict(entry, tested=tested, run=str(run or ""))
+    cur["_note"] = ("Which hosts the GitHub backup's runner could read in the backup rehearsals (python -m "
+                    "studio.rehearsal import-access). A host not listed was never tested: unknown, never assumed "
+                    "readable. Read by studio.preflight (advice only).")
+    return cur
+
+
+def _job_log(run_id, repo, get=None):
+    """The rehearse job's log of a run of this public repo, read without a token (GitHub's public Actions API)."""
+    if get is None:
+        import urllib.request
+
+        def get(url):
+            req = urllib.request.Request(url, headers={"Accept": "application/vnd.github+json",
+                                                       "User-Agent": "studio-rehearsal-import"})
+            with urllib.request.urlopen(req, timeout=60) as r:  # the logs URL redirects to a signed download
+                return r.read().decode("utf-8", "replace")
+    jobs = json.loads(get(f"https://api.github.com/repos/{repo}/actions/runs/{int(run_id)}/jobs?per_page=30"))
+    job = next((j for j in jobs.get("jobs") or [] if j.get("name") == "rehearse"), None)
+    if not job:
+        raise LookupError(f"run {run_id} has no rehearse job")
+    return get(f"https://api.github.com/repos/{repo}/actions/jobs/{int(job['id'])}/logs")
+
+
+def _repo(root=ROOT):
+    """owner/name from GITHUB_REPOSITORY or this checkout's github.com remote, else None."""
+    if os.environ.get("GITHUB_REPOSITORY"):
+        return os.environ["GITHUB_REPOSITORY"]
+    import subprocess
+    r = subprocess.run(["git", "-C", str(root), "remote", "get-url", "origin"], capture_output=True, text=True)
+    m = re.search(r"github\.com[:/]([\w.-]+/[\w.-]+?)(?:\.git)?/?$", (r.stdout or "").strip())
+    return m.group(1) if m else None
+
+
+def import_access(text, run="", path=None):
+    """Parse a job log and merge it into sourcecheck.BACKUP_ACCESS. Returns (written dict, parsed) or (None, None)."""
+    from . import sourcecheck
+    parsed = parse_access(text)
+    if not parsed:
+        return None, None
+    path = Path(path or sourcecheck.BACKUP_ACCESS)
+    try:
+        cur = json.loads(path.read_text())
+    except (OSError, ValueError):
+        cur = None
+    cur = merge_access(cur, parsed, run)
+    path.write_text(json.dumps(cur, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+    return cur, parsed
+
+
+def _access_md(access):
+    rows = ["### Readability from GitHub's runner (outage dry-run re-check)", "", "| host | pages read | quotes found | "
+            "statuses |", "|---|---|---|---|"]
+    for h, x in sorted(access.items()):
+        st = ", ".join(f"{k} x{v}" for k, v in sorted(x["statuses"].items()))
+        if x.get("dead"):  # Dec 23 (round 2 review): dead pages (404/3xx) shown apart, not counted against the host
+            st += ("; " if st else "") + f"dead pages x{x['dead']} (" + ", ".join(
+                f"{k} x{v}" for k, v in sorted((x.get("dead_statuses") or {}).items())) + ")"
+        rows.append(f"| {h} | {x['readable']}/{x['urls']} | {x['found']}/{x['quotes']} | {st} |")
+    return "\n".join(rows) + "\n"
+
+
 def _step(name, cmd, runner, timeout_min, clock):
     t0 = clock()
     r = runner([sys.executable, "-m", *cmd], cwd=ROOT, capture_output=True, text=True, timeout=int(timeout_min * 60))
@@ -196,7 +370,7 @@ def run(runner=None, now=None, picks=None, reserves=None, root=ROOT, wall=time.t
     if runner is None:
         from . import fallback
         runner = fallback._group_run
-    steps, problems, info = [], [], []
+    steps, problems, info, access = [], [], [], {}
     if picks is None:
         try:
             picks = pick(now, root)
@@ -250,6 +424,12 @@ def run(runner=None, now=None, picks=None, reserves=None, root=ROOT, wall=time.t
         lines, probs = dryrun_summary(out)
         info += lines
         problems += probs
+        access = host_access(out)  # Dec 23 (upgrade scan round 2 F4): per-host successes too, for the import
+        if access:
+            full = sorted(h for h, x in access.items() if x["urls"] and x["readable"] == x["urls"])
+            live = [h for h, x in access.items() if x["urls"]]  # Dec 23 (round 2 review): dead-page-only hosts apart
+            info.append(f"  hosts whose every quoted page GitHub's runner read: {len(full)} of {len(live)} "
+                        f"({ACCESS_MARK} line in the job log: python -m studio.rehearsal import-access --run <id>)")
     store = Path(root) / "content" / "learn" / "reserves.json"
     try:
         kept = store.read_bytes()
@@ -290,7 +470,8 @@ def run(runner=None, now=None, picks=None, reserves=None, root=ROOT, wall=time.t
         except OSError:
             pass
     return {"ok": not problems, "problems": problems, "info": info, "steps": steps, "picks": picks,
-            "reserves": reserves}
+            "reserves": reserves, "access": access,
+            "at": (now or dt.datetime.now(dt.timezone.utc)).astimezone(dt.timezone.utc).isoformat(timespec="minutes")}
 
 
 def lines_of(res):
@@ -463,18 +644,56 @@ def _write_output(path, items):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.rehearsal", description=__doc__.split("\n")[0],
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["run", "models-ready", "issue"])
+    ap.add_argument("cmd", choices=["run", "models-ready", "issue", "import-access"])
     ap.add_argument("--github-output", help="run/models-ready: hand the result to the next job (GitHub Actions)")
     ap.add_argument("--fetch", action="store_true", help="models-ready: download what's missing first")
+    ap.add_argument("--run", dest="run_id", help="import-access: a fallback-rehearsal run id (its public job log)")
+    ap.add_argument("--file", help="import-access: a saved job log instead of --run")
+    ap.add_argument("--repo", help="import-access --run: owner/name (default: GITHUB_REPOSITORY or the git remote)")
     a = ap.parse_args(argv)
     env = os.environ
+    if a.cmd == "import-access":  # Dec 23 (upgrade scan round 2 F4/F5): Claude's side, never run by the workflow
+        if bool(a.run_id) == bool(a.file):
+            print("import-access needs exactly one of --run <id> or --file <log>")
+            return 2
+        try:
+            if a.file:
+                text = Path(a.file).read_text(errors="replace")
+            else:
+                repo = a.repo or _repo()
+                if not repo:
+                    print("import-access: unavailable (no --repo and no github.com remote to read the run from)")
+                    return 1
+                text = _job_log(a.run_id, repo)
+        except Exception as e:  # noqa: BLE001 - say why, write nothing
+            print(f"import-access: unavailable (the job log could not be read: {type(e).__name__}: {str(e)[:160]})")
+            return 1
+        cur, parsed = import_access(text, a.run_id or f"file:{Path(a.file).name}")
+        if cur is None:
+            print(f"import-access: no {ACCESS_MARK} line (and no older 'could not read' line) in that log: nothing "
+                  "written")
+            return 1
+        from . import sourcecheck
+        kind = "per-host counts" if parsed["complete"] else "failures only (older log: other hosts stay untested)"
+        dest = sourcecheck.BACKUP_ACCESS
+        print(f"imported {len(parsed['hosts'])} host(s) from the rehearsal of {parsed['at'][:10] or '?'} ({kind}) "
+              f"into {dest.relative_to(ROOT) if dest.is_relative_to(ROOT) else dest}:")
+        for h in sorted(parsed["hosts"]):
+            x = cur["hosts"].get(h) or {}
+            print(f"  {h:32} {x.get('status')} pages {x.get('pages') or 'unknown'} "
+                  f"{'/'.join(sorted(x.get('statuses') or {}))}")
+        return 0
     if a.cmd == "run":
         res = run()
         lines = lines_of(res)
         print("\n".join(lines))
+        if res.get("access"):  # Dec 23 (upgrade scan round 2 F4): one line of its own, never cut by a step tail
+            print(access_line(res["access"], res.get("at")), flush=True)
         if env.get("GITHUB_STEP_SUMMARY"):
             with open(env["GITHUB_STEP_SUMMARY"], "a") as f:
                 f.write(_summary_md(lines))
+                if res.get("access"):
+                    f.write(_access_md(res["access"]))
         if a.github_output:  # the report job decides red/green, so this step stays green and hands over its result
             _write_output(a.github_output, [("ok", "true" if res["ok"] else "false"), ("lines", lines)])
             return 0

@@ -3,6 +3,8 @@ comments").
 
     python -m studio.spend           # plan: units left today, which approved Shorts fit, how many comments wait
     python -m studio.spend upload    # MAIN CHAT: upload the approved Shorts due within 48 h, earliest slot first
+                                     # (--skip slug:platform, repeatable: held, never evaluated; the backup run's holds)
+                                     # (--until <ISO time+offset>: the horizon ends there; the backup run's window)
     python -m studio.spend regen     # optional, idle time: re-render later Shorts whose episode changed (no uploads)
     python -m studio.spend horizon   # the current upload horizon (48 h, or a temporary owner override up to 72 h)
 
@@ -273,9 +275,13 @@ def _registered(it, platform):
     return (it["slug"], it.get("item", "short")) in _registry(name)
 
 
-def due(it, ne, ns, now, horizon_h=HORIZON_H):
-    """(needs_en, needs_es) narrowed to the channels whose slot falls within the horizon (past slots count: late)."""
+def due(it, ne, ns, now, horizon_h=HORIZON_H, until=None):
+    """(needs_en, needs_es) narrowed to the channels whose slot falls within the horizon (past slots count: late).
+    `until` (an aware datetime) ends the horizon earlier: Dec 23 (round 2 review, F2-horizon-edge-window), the backup
+    run passes the end of the window its machine re-check covered, so a slot just past it is `later`, never uploaded."""
     lim = now + dt.timedelta(hours=horizon_h)
+    if until is not None:
+        lim = min(lim, until)
     return (bool(ne and it.get("en") and _slot(it["en"]) <= lim), bool(ns and it.get("es") and _slot(it["es"]) <= lim))
 
 
@@ -367,13 +373,26 @@ def reread_pages(it, ne, ns, reread=None, config=None):
     return found, total
 
 
+# Dec 23 (upgrade scan round 2 F2-rule-not-binding-from-dec29): why a --skip item is held (the GitHub backup's run)
+SKIP_WHY = ("the backup's machine re-check held it (every quote must be found on the live page, decision "
+            "backup-publisher-dec22): never evaluated or uploaded in this run")
+
+
 def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None,
-           guard=None, reread=None):
+           guard=None, reread=None, skip=None, until=None):
+    """`skip` = {"slug:platform"} the caller's own check held (studio.fallback run): never rendered, re-read,
+    evaluated or uploaded here, only listed as held. `until` (aware datetime, studio.fallback run's --until) ends the
+    horizon at the end of the window the caller's own re-check covered; anything later counts as `later`."""
+    skip = set(skip or ())
     now, t0 = now or dt.datetime.now(quota.ET), clock()
     if horizon_h is None:
         horizon_h = horizon_hours(now)
         if horizon_h != HORIZON_H:
             print(f"upload horizon {horizon_h} h (temporary owner override in config/channel.json upload_horizon_override)")
+    if until is not None and until < now + dt.timedelta(hours=horizon_h):
+        # Dec 23 (round 2 review, F2-horizon-edge-window): the backup's step 2 re-checked slots up to `until` only
+        print(f"upload horizon ends at {until.astimezone(quota.ET):%a %b %d %I:%M %p} ET (--until: the end of the window "
+              "the backup run's machine re-check covered)")
     prog = _progress(now)
     this = {"started": now.strftime("%H:%M ET"), "uploaded": [], "held": [], "later": 0, "stopped_before": None}
     prog["runs"].append(this)
@@ -397,17 +416,33 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
     if items is None:
         items, waiting, left = plan(with_rest=True)
         for it, ne, ns in waiting:  # Dec 22 (audit PC-8): a due Short the local unit estimate leaves out is reported
-            for lang, need, platform in zip(("en", "es"), due(it, ne, ns, now, horizon_h), ("youtube-en", "youtube-es")):
+            for lang, need, platform in zip(("en", "es"), due(it, ne, ns, now, horizon_h, until),
+                                            ("youtube-en", "youtube-es")):
                 if need:
                     why = (f"waits for YouTube units (~{left:,} left today by the local estimate, which other runs' "
                            f"calls make a floor; python -m studio.quota)")
-                    print(f"! hold {it['slug']} {platform} (QUOTA): {why}")
+                    if f"{it['slug']}:{platform}" in skip:  # Dec 23 (upgrade scan round 2 F2): the real reason
+                        why = SKIP_WHY
+                    print(f"! hold {it['slug']} {platform} ({'BACKUP RE-CHECK' if why == SKIP_WHY else 'QUOTA'}): {why}")
                     held.append((dict(it, en=it[lang]), why))
                     this["held"].append(f"{it['slug']}:{platform}")
     for it, ne, ns in items:
-        ne, ns = due(it, ne, ns, now, horizon_h)
+        ne, ns = due(it, ne, ns, now, horizon_h, until)  # Dec 23 (round 2 review): bounded by --until when given
         if not (ne or ns):
             this["later"] += 1  # booked beyond the horizon: its own run renders/evaluates it (owner Nov 29)
+            continue
+        # Dec 23 (upgrade scan round 2 F2): a channel the backup's own re-check held is dropped here, before any render,
+        # page re-read, booking guard or gate evaluation (the per-claim gate rule must never upload what it held)
+        for lang, need, platform in (("en", ne, "youtube-en"), ("es", ns, "youtube-es")):
+            if need and f"{it['slug']}:{platform}" in skip:
+                print(f"! hold {it['slug']} {platform} (BACKUP RE-CHECK): {SKIP_WHY}")
+                held.append((dict(it, en=it[lang]), SKIP_WHY))
+                this["held"].append(f"{it['slug']}:{platform}")
+                if lang == "en":
+                    ne = False
+                else:
+                    ns = False
+        if not (ne or ns):
             continue
         if budget_min and (clock() - t0) / 60 >= budget_min:
             print(f"TIME BUDGET ({budget_min} min): stopped before {it['slug']}; run `python -m studio.spend upload` again "
@@ -492,7 +527,8 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
     _save_progress(prog)
     if held:
         print(f"\nHELD FOR REVIEW ({len(held)}): " + "; ".join(f"{h['slug']} {' '.join(h['en'])}" for h, _ in held))
-    print(f"later Shorts skipped (booked beyond {horizon_h} h): {this['later']}")
+    print(f"later Shorts skipped (booked beyond {horizon_h} h{' or past --until' if until is not None else ''}): "
+          f"{this['later']}")
     if stopped:
         return this
     # Nov 24: the backup titles (option 2, a "catch" angle on the map Shorts) were never used because nothing ran the
@@ -516,16 +552,56 @@ def _budget(argv):
     return BUDGET_MIN
 
 
+SKIP_PLATFORMS = ("youtube-en", "youtube-es")
+
+
+def _skips(argv):
+    """Dec 23 (upgrade scan round 2 F2): every `--skip slug:platform` (repeatable; studio.fallback run passes them)."""
+    out = set()
+    for i, x in enumerate(argv):
+        if x == "--skip":
+            if i + 1 >= len(argv) or argv[i + 1].startswith("--") or ":" not in argv[i + 1]:
+                raise SystemExit("--skip needs slug:platform (e.g. gta6-x:youtube-en)")
+            # Dec 23 (round 2 review): a typo or renamed platform would match nothing and silently drop the hold
+            slug, _, platform = argv[i + 1].rpartition(":")
+            if not slug or platform not in SKIP_PLATFORMS:
+                raise SystemExit(f"--skip {argv[i + 1]!r}: needs slug:platform with platform one of "
+                                 f"{', '.join(SKIP_PLATFORMS)}")
+            out.add(argv[i + 1])
+    return out
+
+
+def _until(argv):
+    """Dec 23 (round 2 review, F2-horizon-edge-window): `--until <ISO time with UTC offset>` (studio.fallback run passes
+    the end of its machine re-check window). None when absent; malformed, missing its value or without an offset =
+    SystemExit (before the lock). Given twice, the earlier time wins (the narrower window)."""
+    out = None
+    for i, x in enumerate(argv):
+        if x == "--until":
+            v = argv[i + 1] if i + 1 < len(argv) else ""
+            try:
+                t = dt.datetime.fromisoformat(v)
+            except ValueError:
+                raise SystemExit(f"--until needs an ISO time with a UTC offset (e.g. 2026-12-24T05:50:00-05:00), "
+                                 f"got {v!r}") from None
+            if t.tzinfo is None:
+                raise SystemExit(f"--until {v!r}: needs a UTC offset (e.g. -05:00)")
+            out = t if out is None else min(out, t)
+    return out
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["upload"]:
         # owner Dec 20 (lesson L-worker-stale-queue-dec20): never from a checkout behind GitHub main, never two upload
         # runs at once across containers, and a slot re-booked elsewhere during the run is held (studio/publock.py)
         from . import publock
+        skips = _skips(a)  # Dec 23 (upgrade scan round 2 F2): parsed before the lock, so a bad flag takes nothing
+        until = _until(a)  # Dec 23 (round 2 review, F2-horizon-edge-window): likewise before the lock
         publock.require_fresh("python -m studio.spend upload")
         publock.acquire("spend upload")
         try:
-            upload(budget_min=_budget(a), guard=publock.QueueGuard())
+            upload(budget_min=_budget(a), guard=publock.QueueGuard(), skip=skips, until=until)
         finally:
             publock.release()
     elif a[:1] == ["regen"]:

@@ -35,9 +35,11 @@ the final mix (warning + human listen if missed), Spanish "sin cuenta"/"cincuent
   word drifts in a music mix; the voice-track check passes).
 
 ## Publishing
-The owner chose to post these two directly (Nov 29). The gate path still works for future promos: `python -m
-studio.approvals evaluate episodes/<slug>.json --at "<free slot>"`; English slots are booked through Dec 18 and a promo
-never displaces an approved, numbered Short.
+The owner chose to post these two directly (Nov 29). The gate path still works for future promos: book the free slot
+in approved_queue.json first, then `python -m studio.approvals evaluate episodes/<slug>.json --at "<booked slot>"`
+(Dec 23 (round 2 review): at a slot under 45 days that the promo doesn't hold, the evaluate is a dry run that writes
+nothing; a registered reserve can instead be booked with `python -m studio.reserve place <slug> --lang en --slot "<slot>"`).
+A promo never displaces an approved, numbered Short.
 
 ## Measurement
 Shorts description links aren't clickable: clickable routes are profile links (/v/channel-progress/, /v/ig/, /v/tt/,

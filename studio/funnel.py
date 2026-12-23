@@ -49,8 +49,8 @@ def site_affiliate_clicks(days, first, last):
     if last < AFF_COUNT_SINCE:
         return f"not measured (the on-page affiliate click count starts {AFF_COUNT_SINCE})"
     keys = [k for k in sorted(days) if max(first, AFF_COUNT_SINCE) <= k <= last and days[k].get("complete") and "events" in days[k]]
-    if not keys:
-        return f"not measured yet (no complete day since {AFF_COUNT_SINCE})"
+    if not keys:   # Dec 23 (round 2 review, DH-3-b): it said "no complete day since Dec 9", false once days were stored
+        return f"not measured yet (no complete stored day with the click count in {max(first, AFF_COUNT_SINCE)}..{last})"
     out = {"amazon": 0, "razer": 0, "by_page": {}, "days": f"{keys[0]}..{keys[-1]}"}
     for k in keys:
         for _h, path, rp, n in days[k].get("events") or []:
@@ -103,16 +103,27 @@ def goals(f):
                                                          or "/canal-es-" in c[1])
     tracker = sum(p["pages"].get(x, [0, 0])[0] for x in ("/progress/", "/es/progreso/"))
     earn = f["amazon"].get("earnings")
+    commission = ("First verified affiliate commission", "not yet" if not earn else f"${earn:,.2f} ({f['amazon']['source']})")
+    if not p.get("days_stored"):
+        # Dec 23 (upgrade scan round 2 DH-3): no stored Cloudflare day in the window printed "0 (0%)": unavailable, never 0
+        na = webstats.no_days_text(f["window"])
+        return [(k, na) for k in ("500 weekly page views", "300 weekly visits", "Spanish discovery",
+                                  "Measurable YouTube website referrals", "Useful tracker interactions")] + [commission]
+    ev = p.get("events") or {}
+    if ev:
+        tr = (f"{sum(ev.values())} feature counts (" + ", ".join(f"{k.strip('/').split('/')[-1]} {v}" for k, v in sorted(ev.items()))
+              + f"); tracker page views {tracker}")
+    elif p["last"] < webstats.COUNTING_STARTED:
+        tr = f"not measured before Nov 29 evening (feature counts start then); tracker page views {tracker}"
+    else:   # Dec 23 (DH-3): a window after counting began with no event is a measured 0, not "not measured"
+        tr = f"{webstats.tracker_value(p)}; tracker page views {tracker}"
     return [
         ("500 weekly page views", f"{f['page_views']} ({f['page_views'] / GOALS['weekly_page_views']:.0%})"),
         ("300 weekly visits", f"{f['visits']} ({f['visits'] / GOALS['weekly_visits']:.0%})"),
         ("Spanish discovery", f"{p['spanish_page_views']} Spanish page views (Search Console Spanish impressions: see the report)"),
         ("Measurable YouTube website referrals", f"{yt} (YouTube referrer visits + YouTube campaign/channel link clicks)"),
-        ("Useful tracker interactions", (lambda ev: (f"{sum(ev.values())} feature counts ("
-                                                    + ", ".join(f"{k.strip('/').split('/')[-1]} {v}" for k, v in sorted(ev.items()))
-                                                    + f"); tracker page views {tracker}") if ev else
-                                                   f"not measured before Nov 29 evening (feature counts start then); tracker page views {tracker}")(p.get("events") or {})),
-        ("First verified affiliate commission", "not yet" if not earn else f"${earn:,.2f} ({f['amazon']['source']})"),
+        ("Useful tracker interactions", tr),
+        commission,
     ]
 
 
@@ -128,18 +139,29 @@ def lines(f=None):
         + (", ".join(f"{pg} {v['amazon'] + v['razer']}" for pg, v in sorted(sa["by_page"].items(), key=lambda x: -(x[1]['amazon'] + x[1]['razer']))[:5]) or "none")
         + "; our count, not Amazon's, never revenue)")
     yt = f["from_youtube"]
-    L = [f"Funnel, video -> site ({f['window']}): {yt['referrer_visits']} visits with a YouTube referrer + "
+    amazon_line = (f"Funnel, Amazon side ({a['source']}): affiliate clicks {show(a.get('clicks'))} -> ordered {show(a.get('ordered'))} -> "
+                   f"shipped {show(a.get('shipped'))} -> earnings {show(a.get('earnings'), True)} (ordered items are not earnings)")
+    p = f["period"]
+    if not p.get("days_stored"):
+        # Dec 23 (upgrade scan round 2 DH-3): no stored Cloudflare day in the window: every website-side count is
+        # unavailable (it printed "0 visits", "0 taps" and "0 (0%)"); the Amazon side has its own source and stays
+        na = webstats.no_days_text(f["window"])
+        return [f"Funnel, video -> site: {na}", f"Funnel, all counted /v/ links: {na}", f"Funnel, website side: {na}",
+                f"Funnel, on-site affiliate clicks: {sa_txt}", amazon_line,
+                "Milestones (experimental): " + "; ".join(f"{k}: {v}" for k, v in goals(f))]
+    win = f["window"] + webstats.window_note(p)   # Dec 23 (DH-3): missing or partial days are named, never "complete"
+    L = [f"Funnel, video -> site ({win}): {yt['referrer_visits']} visits with a YouTube referrer + "
          f"{yt['counted_link_clicks']} clicks on our counted video/channel links (/v/...); YouTube views: studio.learn / Studio",
-         f"Funnel, all counted /v/ links ({f['window']}): {max(f['video_link_taps']['redirect_loads'], f['video_link_taps']['arrivals_from_v_links'])} taps "
+         f"Funnel, all counted /v/ links ({win}): {max(f['video_link_taps']['redirect_loads'], f['video_link_taps']['arrivals_from_v_links'])} taps "
          f"(larger of {f['video_link_taps']['redirect_loads']} redirect loads and {f['video_link_taps']['arrivals_from_v_links']} arrivals they sent; "
          "taps, not people)",
-         f"Funnel, website side ({f['window']}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
+         f"Funnel, website side ({win}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
          f"{f['buying_guide_page_views']} buying-guide page views ({f['buying_guide_count']} guides with affiliate links: {top}); "
          f"home + links pages, which also carry a few picks: {f['hub_page_views_with_picks']} page views",
          f"Funnel, on-site affiliate clicks: {sa_txt}",
-         f"Funnel, Amazon side ({a['source']}): affiliate clicks {show(a.get('clicks'))} -> ordered {show(a.get('ordered'))} -> "
-         f"shipped {show(a.get('shipped'))} -> earnings {show(a.get('earnings'), True)} (ordered items are not earnings)",
-         "Milestones (experimental, last 7 complete days): " + "; ".join(f"{k}: {v}" for k, v in goals(f))]
+         amazon_line,
+         ("Milestones (experimental, last 7 complete days): " if p["complete"] else f"Milestones (experimental, {win}): ")
+         + "; ".join(f"{k}: {v}" for k, v in goals(f))]
     return L
 
 

@@ -88,6 +88,8 @@ class LocalRenderDiffers(unittest.TestCase):
             with mock.patch.object(reserve, "listing", lambda queue=None: rows), mock.patch.object(reserve, "CHECK", check), \
                  mock.patch.object(reserve, "runway_now", lambda elig, now=None, root=None: rw), \
                  mock.patch.object(reserve, "minimum", lambda root=None: {"en": 0, "es": 0}), \
+                 mock.patch.object(reserve, "strays_now", lambda: ("warn", "TEST STRAYS LINE")), \
+                 mock.patch.object(reserve, "backup_listing", lambda rows: ({}, "backup-checkable reserves: TEST")), \
                  mock.patch.object(sys, "argv", ["reserve", "list"]), \
                  mock.patch("sys.stdout", new_callable=io.StringIO) as out:
                 reserve.main()
@@ -96,6 +98,7 @@ class LocalRenderDiffers(unittest.TestCase):
         self.assertTrue(printed[0].startswith("OK  a:es  (counts; place() restores it"), printed[0])
         self.assertTrue(printed[3].startswith("FIX d:es"), printed[3])
         self.assertIn("reserve runway", out.getvalue())
+        self.assertIn("WARN TEST STRAYS LINE", out.getvalue())  # Dec 23 (round 2 GH-1): report only
         self.assertEqual(saved["have"], {"en": 0, "es": 3})
         self.assertEqual(saved["fix"], ["d:es"])
         self.assertEqual(saved["eligible"], {"en": [], "es": ["a", "b", "c"]})

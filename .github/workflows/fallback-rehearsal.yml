@@ -11,6 +11,9 @@
 # models-ready): a cache key is written once and never overwritten, and GitHub deletes a cache unused for 7 days, so it
 # runs twice a week (GitHub starts this repo's scheduled runs hours late or drops some: Run workflow works any time).
 # A problem opens ONE issue labelled backup-rehearsal (closed again by the next clean run).
+# Dec 23 (upgrade scan round 2 F4): the run step's log carries one GITHUB_ACCESS line (per-host page reads from GitHub's
+# network); Claude imports it from the public job log (python -m studio.rehearsal import-access --run <id>). This
+# workflow itself still writes nothing to the repo and holds no token beyond its read-only one.
 name: fallback-rehearsal
 on:
   schedule:

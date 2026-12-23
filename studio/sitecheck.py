@@ -6,7 +6,10 @@
 
 Checks: internal links and images resolve; one canonical per page and its target exists; hreflang targets exist and
 point back; sitemap URLs exist and every indexable page is listed; title, meta description and viewport present, no
-duplicate titles; JSON-LD parses; Amazon links are direct amazon.com links with tag vicereplay-20 on a page carrying
+duplicate titles. Dec 23 (upgrade scan round 2): #fragment jump links reach an id (SEO-3); sitemap.xml + sitemap-es.xml
+list only indexable, self-canonical pages, and a language pair names itself and an x-default (SEO-6, warnings); the
+EN/ES switcher link doesn't count as a link in (SEO-1); noindex pages need no description (SEO-4). Also: JSON-LD
+parses; Amazon links are direct amazon.com links with tag vicereplay-20 on a page carrying
 the disclosure; target=_blank links have rel=noopener; scripts only from our site or Cloudflare's beacon; no
 secret-looking strings in published files; no claim a video fact-check cut (content/learn/cut-claims.json); site checkout clean (rollback = its git history); map pins use a known
 category and 2+ sources unless the place is printed on Rockstar's official map. Dec 6 independent audit (owner, "prevent
@@ -17,6 +20,7 @@ checks run on the live time-sensitive pages (--live) and on every public sitemap
 Freshness of data files (pre-launch wording, deal re-check age, expired deal pages) stays in studio.site_stale.
 Result: content/learn/sitecheck.json (the daily report reads it).
 """
+import functools
 import html
 import json
 import os
@@ -396,6 +400,25 @@ def public_data(site):
     return out
 
 
+@functools.lru_cache(maxsize=8)
+def _pin_ids(doc):
+    """Dec 23 (round 2 review): the #fragments a map page's script resolves: the ids (and `old` aliases) of the pins in
+    the page's own pin data (<script id="vrpins">, built from site/map-pins.json; vr-map.js and vr-map-v2.js read
+    exactly this). No map or unreadable pin data = none resolve (the script stops), so those links are reported."""
+    if 'id="vrmap"' not in doc:
+        return frozenset()
+    m = re.search(r'<script[^>]*\bid="vrpins"[^>]*>(.*?)</script>', doc, re.S)
+    try:
+        pins = json.loads(m.group(1)).get("pins", []) if m else []
+    except (ValueError, AttributeError):
+        return frozenset()
+    out = set()
+    for p in pins if isinstance(pins, list) else []:
+        if isinstance(p, dict):
+            out.update(str(i) for i in [p.get("id")] + list(p.get("old") or []) if i)
+    return frozenset(out)
+
+
 def check_site(site=SITE, today=None):
     problems, warnings = [], []
     pages = {}
@@ -411,9 +434,18 @@ def check_site(site=SITE, today=None):
     inbound = {}  # Nov 29: internal links pointing at each page (orphans / weakly linked pages)
     alts = {}
     indexable = set()
+    # Dec 23 (upgrade scan round 2 SEO-3): ids per page and every jump link (#fragment), checked after the loop;
+    # SEO-6: which pages are noindex or redirect stubs, for the sitemap entries
+    ids, jumps, noindexed, stubs = {}, [], set(), set()
     for url, doc in pages.items():
         redirect = url.startswith("/v/") or 'http-equiv="refresh"' in doc
         noindex = re.search(r'<meta name="robots" content="[^"]*noindex', doc) is not None
+        if redirect:
+            stubs.add(url)
+        if noindex:
+            noindexed.add(url)
+        # Dec 23 (round 2 review): browsers jump only to an id or an <a name> anchor, never to <meta name> or inputs
+        ids[url] = {html.unescape(i) for i in re.findall(r'\sid="([^"]+)"', doc) + re.findall(r'<a\s[^>]*\bname="([^"]+)"', doc)}
         if not redirect and not noindex:  # Nov 29 Spanish discovery audit: the page's language matches its section
             lang = (re.search(r'<html lang="([^"]+)"', doc) or [None, ""])[1]
             if not lang.startswith("es" if url.startswith("/es/") or url == "/es" else "en"):
@@ -427,6 +459,10 @@ def check_site(site=SITE, today=None):
                 key = key if key.endswith("/") or "." in key.rsplit("/", 1)[-1] else key + "/"
                 if key != url:
                     inbound.setdefault(key, set()).add(url)
+                if "#" in path:
+                    jumps.append((url, href, key or url, path.split("#", 1)[1]))
+            elif attr == "href" and html.unescape(href.strip()).startswith("#") and len(href.strip()) > 1:
+                jumps.append((url, href, url, html.unescape(href.strip())[1:]))  # a jump within the same page
         for mname, host, tag in _merchant_links(doc):  # Nov 29: Razer stays off until its Impact agreement is verified
             info = _merchants().get(mname) or {}
             if not info.get("enabled"):
@@ -501,7 +537,9 @@ def check_site(site=SITE, today=None):
             titles.setdefault(title, []).append(url)
             if len(title) > 70:
                 warnings.append(f"title over 70 characters on {url} ({len(title)})")
-        if not re.search(r'<meta name="description" content="[^"]+', doc):
+        # Dec 23 (upgrade scan round 2 SEO-4): a noindex page (the /e/ event stubs) never shows in search results, so a
+        # missing description there is noise (19 of 28 warnings); indexable pages are checked as before
+        if not noindex and not re.search(r'<meta name="description" content="[^"]+', doc):
             warnings.append(f"no meta description on {url}")
         cs = re.findall(r'<link rel="canonical" href="([^"]+)"', doc)
         if len(cs) != 1:
@@ -515,7 +553,10 @@ def check_site(site=SITE, today=None):
             indexable.add(url)
     weak = []
     for u in sorted(indexable):
-        n = len({src for src in inbound.get(u, set()) if not src.startswith("/v/")})
+        # Dec 23 (upgrade scan round 2 SEO-1): the page's own language pair (its hreflang targets: the EN/ES switcher
+        # link) doesn't count as a link in; /answers/ and the /map/<category>/ pages passed only because of it
+        own = {h[len(DOMAIN):] or "/" for _, h in alts.get(u, []) if h.startswith(DOMAIN)}
+        n = len({src for src in inbound.get(u, set()) if not src.startswith("/v/") and src not in own})
         if u != "/" and n <= 2:
             weak.append((n, u))
             warnings.append(f"{'orphan' if n == 0 else 'weakly linked'} page ({n} internal link{'s' if n != 1 else ''} in): {u}")
@@ -536,18 +577,72 @@ def check_site(site=SITE, today=None):
     for home, other in (("/", "/es/"), ("/es/", "/")):  # Dec 8 search audit: the homepages had no hreflang pair
         if home in alts and other in alts and not any(lang != "x-default" and h == DOMAIN + other for lang, h in alts[home]):
             problems.append(f"homepage {home} has no hreflang link to {other}")
-    sm = site / "sitemap.xml"
+    # Dec 23 (upgrade scan round 2 SEO-6): an indexable page in a language pair names itself and an x-default too
+    # (Google ignores a cluster without the self-reference); page() writes all three today, this keeps it that way
+    for url in sorted(u for u in alts if u in indexable and alts[u]):
+        if not any(lang == "x-default" for lang, _ in alts[url]):
+            warnings.append(f"hreflang on {url} has no x-default")
+        if not any(lang != "x-default" and h == DOMAIN + url for lang, h in alts[url]):
+            warnings.append(f"hreflang on {url} doesn't name the page itself")
+    # Dec 23 (upgrade scan round 2 SEO-3): a jump link (#id) whose target page has no such id opens at the top. Pages
+    # whose script reads the hash resolve it themselves: on the map pages (id="vrmap") only pin ids (_pin_ids), on the
+    # gear advisor its platform keys; "#top" is the top by the HTML standard.
+    for f in sorted(site.glob("js/search-*.json")):  # the search results link answers (#faq, #<slug>) and map pins too
+        try:
+            items = json.loads(f.read_text()).get("items", [])
+        except (ValueError, AttributeError):
+            continue
+        for it in items:
+            u = it[3] if isinstance(it, list) and len(it) > 3 and isinstance(it[3], str) else ""
+            if u.startswith("/") and "#" in u:
+                jumps.append((url_of(str(f.relative_to(site))), u, urllib.parse.unquote(u.split("#")[0].split("?")[0]),
+                              u.split("#", 1)[1]))
+    seen = set()
+    for url, href, target, frag in jumps:
+        frag = urllib.parse.unquote(frag)
+        doc = pages.get(target)
+        if (url, href) in seen or doc is None or not frag or frag.lower() == "top" or frag in ids.get(target, ()):
+            continue
+        seen.add((url, href))
+        # Dec 23 (round 2 review): the whole map page was exempt, so a broken heading jump (#some-h2) into the map
+        # guides was never reported; now only the pin ids its script resolves are
+        if "gear-advisor.js" in doc or frag in _pin_ids(doc):
+            continue
+        warnings.append(f"broken jump link {url} -> {href}: no id {frag!r} on {target}")
     listed = set()
-    if not sm.exists():
-        problems.append("sitemap.xml missing")
-    else:
+    for name in ("sitemap.xml", "sitemap-es.xml"):  # Dec 23 (upgrade scan round 2 SEO-6): the Spanish sitemap too
+        sm = site / name
+        if not sm.exists():
+            if name == "sitemap.xml":
+                problems.append("sitemap.xml missing")
+            elif any(u.startswith("/es/") for u in indexable):
+                warnings.append("sitemap-es.xml missing (the Spanish sitemap submitted in Search Console)")
+            continue
+        here = set()
         for loc in re.findall(r"<loc>(.*?)</loc>", sm.read_text()):
             path = loc.strip()[len(DOMAIN):] or "/"
-            listed.add(path)
+            here.add(path)
             if not exists(site, path):
-                problems.append(f"sitemap lists a missing page: {loc}")
-        for url in sorted(indexable - listed):
-            warnings.append(f"indexable page not in sitemap.xml: {url}")
+                problems.append(f"sitemap lists a missing page: {loc}" if name == "sitemap.xml"
+                                else f"{name} lists a missing page: {loc}")
+                continue
+            # SEO-6: a listed page must be one search engines may index, under its own URL
+            key = path if path in pages else (path.rstrip("/") + "/" if path.rstrip("/") + "/" in pages else None)
+            if key in stubs:
+                warnings.append(f"{name} lists a redirect stub: {path}")
+            elif key in noindexed:
+                warnings.append(f"{name} lists a noindex page: {path}")
+            elif key and canon.get(key) != key:
+                warnings.append(f"{name} lists {path}, whose canonical is {canon.get(key) or 'missing'}")
+            if name == "sitemap-es.xml" and not path.startswith("/es/"):
+                warnings.append(f"sitemap-es.xml lists a page outside /es/: {path}")
+        if name == "sitemap.xml":
+            listed = here
+            for url in sorted(indexable - listed):
+                warnings.append(f"indexable page not in sitemap.xml: {url}")
+        else:
+            for url in sorted(u for u in indexable - here if u.startswith("/es/")):
+                warnings.append(f"indexable Spanish page not in sitemap-es.xml: {url}")
     cut = ROOT / "content" / "learn" / "cut-claims.json"  # claims a video fact-check had to drop
     # the phrase plus its recorded paraphrases/translations ("variants"): a page can carry the cut claim in other words
     # (Dec 7: the Moses line was live as "right next to his garage" / "junto a su taller", never as the key phrase)

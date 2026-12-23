@@ -160,7 +160,8 @@ def check_channel(tok):
 
 def final_description(ep, es):
     """The exact description this uploader sends for one Spanish Short (Dec 23, upgrade review: studio.desclinks checks
-    these links; the rendered -es.txt is the TikTok/Instagram caption, not what YouTube gets)."""
+    these links; the rendered -es.txt is the TikTok/Instagram caption, not what YouTube gets). Dec 23 (upgrade scan
+    round 2 GH-4): the youtube-es gate scans this text too and binds it to the approval (approvals.require)."""
     # Nov 26 (owner: connect Spanish videos with vicereplay.com): map Shorts point to the Spanish interactive map
     has_map = any((x.get("chart_es") or x.get("chart") or {}).get("type") == "map" for x in ep.get("short") or [])
     site = ("📍 Mapa interactivo de GTA 6 (todos los lugares): https://vicereplay.com/es/guias/mapa-gta-6/\n"
@@ -330,7 +331,9 @@ def main():
         # Owner Nov 26: Vice Replay en Español publishes on its own, ONLY through the publishing gate (studio/approvals.py)
         approvals.reconcile(slug, key, "youtube-es")
         try:
-            approvals.require(slug, key, "youtube-es", title=title, video=video, publish=(day.isoformat(), when))
+            # Dec 23 (upgrade scan round 2 GH-4): the description sent must be the one the gate checked
+            approvals.require(slug, key, "youtube-es", title=title, video=video, publish=(day.isoformat(), when),
+                              description=desc)
         except approvals.Blocked as e:
             print(f"BLOCKED {key} (es): {e}")
             continue

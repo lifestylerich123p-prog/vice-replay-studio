@@ -1,5 +1,5 @@
 {
- "_note": "One test per host (python -m studio.sourcecheck access). readable = pages load as text; bot-protected = the SITE's own bot check (e.g. Cloudflare 403), not our network policy: never worked around, use another source; proxy-refused = this environment's network policy.",
+ "_note": "One test per host (python -m studio.sourcecheck access). readable = pages load as text; bot-protected = the SITE's own bot check (e.g. Cloudflare 403, or a 202 challenge/queue page), not our network policy: never worked around, use another source; empty-page (page reads only) = a 2xx page with almost no text (JS shell or challenge), nothing to quote; proxy-refused = this environment's network policy.",
  "hosts": {
   "www.gtabase.com": {
    "status": "readable",
@@ -34,19 +34,19 @@
   "www.gamespot.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-10",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.ign.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.dexerto.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.videogameschronicle.com": {
@@ -58,13 +58,13 @@
   "www.pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.tweaktown.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-06",
+   "tested": "2026-12-23",
    "server": null
   },
   "kotaku.com": {
@@ -82,7 +82,7 @@
   "www.shacknews.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.destructoid.com": {
@@ -94,31 +94,31 @@
   "www.polygon.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-10",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.eurogamer.net": {
-   "status": "readable",
-   "http": 200,
-   "tested": "2026-12-01",
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-23",
    "server": null
   },
   "games.gg": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.notebookcheck.net": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-01",
+   "tested": "2026-12-23",
    "server": null
   },
   "support.rockstargames.com": {
    "status": "error-92",
    "http": 0,
-   "tested": "2026-12-20",
+   "tested": "2026-12-23",
    "server": null
   },
   "beebom.com": {
@@ -166,7 +166,7 @@
   "insider-gaming.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.redbull.com": {
@@ -256,7 +256,7 @@
   "www.rockstargames.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "en.wikipedia.org": {
@@ -382,7 +382,7 @@
   "www.playstation.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-14",
+   "tested": "2026-12-23",
    "server": null
   },
   "affiliate-program.amazon.com": {
@@ -418,7 +418,7 @@
   "www.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-14",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.razer.com": {
@@ -430,7 +430,7 @@
   "store.rockstargames.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.samsung.com": {
@@ -472,7 +472,7 @@
   "www.vice.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "mixed-news.com": {
@@ -575,7 +575,7 @@
   "github.com": {
    "status": "error-400",
    "http": 400,
-   "tested": "2026-12-06",
+   "tested": "2026-12-23",
    "server": null
   },
   "mashable.com": {
@@ -693,7 +693,7 @@
   "www.keengamer.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "www.gtaboss.gg": {
@@ -967,7 +967,7 @@
   "www.gamebrief.net": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "nerdschalk.com": {
@@ -997,7 +997,7 @@
   "screenrant.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "dotesports.com": {
@@ -1033,7 +1033,7 @@
   "www.gtaboom.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-23",
    "server": null
   },
   "gameshorizon.com": {
@@ -1072,6 +1072,180 @@
    "tested": "2026-12-22",
    "server": null,
    "via": "www.videogameschronicle.com"
+  },
+  "www.take2games.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "ir.take2games.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "store.steampowered.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "store.epicgames.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "gamesbeat.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "venturebeat.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.techradar.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "hothardware.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.sec.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "hypebeast.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "openworldwatch.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "tech.yahoo.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.cnbc.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.pcmag.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.bitdefender.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.dsogaming.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.tomshardware.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.rockpapershotgun.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "seekingalpha.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.techpowerup.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.financialcontent.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "finviz.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.businesswire.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "vgtimes.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "www.nasdaq.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "finance.yahoo.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "steamdb.info": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "decrypt.co": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
+  },
+  "gurugamer.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-23",
+   "server": null
   }
  },
  "owner_change": {

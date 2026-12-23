@@ -292,12 +292,48 @@ def period(store, first, last):
             if path != "/e/test/":                      # our own end-to-end checks
                 out["events"][path] = out["events"].get(path, 0) + n
     out["spanish_page_views"] = sum(pv for p, (pv, _) in out["pages"].items() if p.startswith("/es/"))
+    # Dec 23 (upgrade scan round 2 DH-3): which stored days are still partial (read before their day ended), so a
+    # window that holds one says so instead of being labelled "complete days"
+    out["partial_days"] = [[(first + dt.timedelta(days=i)).isoformat(), d.get("read_at_et")]
+                           for i, d in enumerate(days) if d and not d.get("complete")]
     out["redirect_clicks"] = sum(c[3] for c in out["clicks"])
     # Dec 8 (Amazon zero-clicks audit): the 600 ms /v/ redirect often leaves before its own page view is reported, so
     # the pages it opens (funnel rows whose referring path is /v/...) count more of those taps: 92 vs 33 to Dec 8
     out["v_referred_page_views"] = sum(r[4] for d in have for r in d.get("funnel", [])
                                        if (r[3] or "").startswith("/v/") and not (r[3] or "").startswith("/v/test-"))
     return out
+
+
+# Dec 23 (upgrade scan round 2 DH-3): one wording for every reader of period() (funnel, lessons, outcomes, this report):
+# a window with no stored day is unavailable, never 0; a window with missing or partial days says which.
+REFRESHED_BY = "refreshed by python -m studio.webstats in the 1:05 PM report"
+COUNTING_STARTED = "2026-11-29"   # feature counts went live Nov 29 ~5:55 PM ET (docs/PRIVACY-FEATURE-COUNTS.md)
+
+
+def no_days_text(window):
+    return f"unavailable (no stored days in {window}; {REFRESHED_BY})"
+
+
+def window_note(p):
+    """'' for a complete window, else '; only N/7 days stored' and/or '; 2026-12-22 still partial (read 1:13 PM ET)'."""
+    parts = [f"only {p['days_stored']}/{p['days']} days stored"] if p.get("days_stored", 0) < p.get("days", 0) else []
+    for day, read in p.get("partial_days") or []:
+        try:
+            when = f"read {dt.datetime.fromisoformat(read).astimezone(ET):%-I:%M %p} ET"
+        except (TypeError, ValueError):
+            when = "read time unknown"
+        parts.append(f"{day} still partial ({when})")
+    return "".join(f"; {x}" for x in parts)
+
+
+def tracker_value(p):
+    """Feature counts for the window, or 'not measured' when the window ends before counting began (never a zero).
+    Dec 23 (DH-3): moved here from studio.outcomes so funnel and lessons use it too (outcomes keeps the name)."""
+    if p.get("last", "") < COUNTING_STARTED or p.get("events") is None:
+        return f"not measured in this window (counting started {COUNTING_STARTED} evening)"
+    ev = p["events"]
+    partial = " (window starts before counting began: partial)" if p.get("first", "") < COUNTING_STARTED else ""
+    return (", ".join(f"{k} {v}" for k, v in sorted(ev.items())) or "0 counted") + partial
 
 
 def window(store, start, end):
@@ -374,8 +410,9 @@ def spike_days(store, first, last, factor=3, min_pv=60, noref_share=0.8):
     return out
 
 
-def spike_lines(store, cur, prev, sweeps=None):
-    """Week-over-week with verified sweeps taken out, and a warning for any spike nobody has explained yet."""
+def spike_lines(store, cur, prev, sweeps=None, comparable=True):
+    """Week-over-week with verified sweeps taken out, and a warning for any spike nobody has explained yet.
+    comparable=False (Dec 23, DH-3: a window with a partial or missing day) keeps the warnings, drops the comparison."""
     sweeps = load_sweeps() if sweeps is None else sweeps
     L, adj = [], {}
     for p in (cur, prev):
@@ -389,7 +426,7 @@ def spike_lines(store, cur, prev, sweeps=None):
                          f"referrer: possibly an automated sweep. Break it down (minute/browser) before calling it a trend; "
                          f"record verified sweeps in content/learn/web-sweeps.json")
     (cpv, cvi, ccut), (ppv, pvi, pcut) = adj[cur["first"]], adj[prev["first"]]
-    if ccut or pcut:
+    if (ccut or pcut) and comparable:
         what = "; ".join(f"{dt.date.fromisoformat(k):%b %-d} {v['page_views']} ({v['what']})" for k, v in sorted({**pcut, **ccut}.items()))
         L.append(f"Without verified automated sweeps ({what}): {cpv:,} vs {ppv:,} page views ({_pct(cpv, ppv)}), "
                  f"{cvi:,} vs {pvi:,} visits ({_pct(cvi, pvi)}); sweep sizes are estimates, small numbers")
@@ -414,15 +451,28 @@ def report_lines(store, now=None):
     today = store["days"].get(now.astimezone(ET).date().isoformat())
     lab = lambda p: f"{dt.date.fromisoformat(p['first']):%b %-d}-{dt.date.fromisoformat(p['last']):%b %-d}"  # noqa: E731
     est = "" if cur["exact"] else " ESTIMATE (Cloudflare sampled)"
-    L = [f"Website, last 7 complete days ET ({lab(cur)}){est}: {cur['page_views']:,} page views, {cur['visits']:,} visits "
-         f"(arrivals from outside, not people)" + ("" if cur["complete"] else f" [only {cur['days_stored']}/7 days stored]")]
-    if prev["days_stored"] == 7:
+    # Dec 23 (upgrade scan round 2 DH-3): no stored day = unavailable (it printed "0 page views, 0 visits"); a window
+    # with a partial day was labelled "complete days" with "[only 7/7 days stored]" and compared week on week
+    if not cur["days_stored"]:
+        L = [f"Website, last 7 days ET ({lab(cur)}): {no_days_text(cur['first'] + '..' + cur['last'] + ' ET')}"]
+    else:
+        L = [f"Website, last 7 {'complete ' if cur['complete'] else ''}days ET ({lab(cur)}){est}: {cur['page_views']:,} page views, "
+             f"{cur['visits']:,} visits (arrivals from outside, not people)"
+             + ("" if cur["complete"] else f" [{window_note(cur)[2:] or 'not complete'}]")]
+    comparable = cur["complete"] and prev["complete"]
+    if prev["days_stored"] == 7 and comparable:
         L.append(f"Previous 7 days ({lab(prev)}): {prev['page_views']:,} page views, {prev['visits']:,} visits; change "
                  f"{_pct(cur['page_views'], prev['page_views'])} page views, {_pct(cur['visits'], prev['visits'])} visits")
-    else:
+    elif prev["days_stored"] == 7:
+        L.append(f"Previous 7 days ({lab(prev)}): {prev['page_views']:,} page views, {prev['visits']:,} visits; change not "
+                 f"computed (a partial or missing day is never compared with complete days: "
+                 f"{(window_note(cur) or window_note(prev))[2:] or 'not complete'})")
+    elif dt.date.fromisoformat(prev["first"]) < FIRST_DAY:
         L.append(f"Previous 7 days ({lab(prev)}): not comparable (data starts {FIRST_DAY:%b %-d}; {prev['days_stored']}/7 days)")
+    else:   # Dec 23 (round 2 review, DH-3-b): "data starts Nov 18" was the wrong reason for a later window with gaps
+        L.append(f"Previous 7 days ({lab(prev)}): not comparable (only {prev['days_stored']}/7 days stored; {REFRESHED_BY})")
     if prev["days_stored"] == 7:
-        L += spike_lines(store, cur, prev)
+        L += spike_lines(store, cur, prev, comparable=comparable)
     # counter health (Nov 29: every page now loads the counter through the "don't count me" loader; this container
     # can't reach Cloudflare's hosts to watch it fire, so the data itself is the check)
     loader_live = dt.datetime(2026, 11, 29, 22, 55, tzinfo=dt.timezone.utc)
@@ -434,15 +484,16 @@ def report_lines(store, now=None):
     if today:
         L.append(f"Today (PARTIAL, through {dt.datetime.fromisoformat(today['window_et'][1]):%-I:%M %p} ET): "
                  f"{today['page_views']:,} page views, {today['visits']:,} visits")
-    groups = sorted(((g, v) for g, (_, v) in cur["ref_groups"].items() if g != "Internal"), key=lambda x: -x[1])
-    L.append("Visits by source: " + ", ".join(f"{g} {v}" for g, v in groups) + f" (sum {sum(v for _, v in groups)})")
-    landing = sorted(((p, v) for p, (_, v) in cur["pages"].items() if v), key=lambda x: -x[1])[:6]
-    L.append("Top landing pages (visits): " + ", ".join(f"{p} {v}" for p, v in landing))
-    L.append(f"Spanish pages: {cur['spanish_page_views']} page views; redirect clicks (/v/ + typed short paths): "
-             f"{cur['redirect_clicks']}")
-    ev = cur.get("events") or {}
-    L.append("Tracker/map feature counts (page views where it was used, not people; live since Nov 29 evening): " +
-             (", ".join(f"{k.strip('/').split('/')[-1]} {v}" for k, v in sorted(ev.items())) if ev else "none in this period"))
+    if cur["days_stored"]:   # Dec 23 (DH-3): with no stored day these sums are not zeros, so they are not printed
+        groups = sorted(((g, v) for g, (_, v) in cur["ref_groups"].items() if g != "Internal"), key=lambda x: -x[1])
+        L.append("Visits by source: " + ", ".join(f"{g} {v}" for g, v in groups) + f" (sum {sum(v for _, v in groups)})")
+        landing = sorted(((p, v) for p, (_, v) in cur["pages"].items() if v), key=lambda x: -x[1])[:6]
+        L.append("Top landing pages (visits): " + ", ".join(f"{p} {v}" for p, v in landing))
+        L.append(f"Spanish pages: {cur['spanish_page_views']} page views; redirect clicks (/v/ + typed short paths): "
+                 f"{cur['redirect_clicks']}")
+        ev = cur.get("events") or {}
+        L.append("Tracker/map feature counts (page views where it was used, not people; live since Nov 29 evening): " +
+                 (", ".join(f"{k.strip('/').split('/')[-1]} {v}" for k, v in sorted(ev.items())) if ev else "none in this period"))
     L.append(f"Not measurable: unique visitors {UNIQUE.split(' (')[0]}; returning visitors {RETURNING.split(' (')[0]}; "
              f"affiliate clicks {AFFILIATE.split(' (')[0]} (Associates report only)")
     from . import webquality

@@ -36,7 +36,9 @@ def load_placements():
 
 
 def covered_until(store):
-    """The latest moment the stored data covers continuously (end of the last complete day or a partial day's read)."""
+    """The latest moment the stored data covers continuously (end of the last complete day or a partial day's read).
+    None for an empty store (never "now"). A missing day between stored days is caught per checkpoint (missing_days),
+    not here: webstats refills only the last 14 days, so an old gap must not freeze every later placement."""
     last = None
     for day, d in sorted(store["days"].items()):
         end = _t(d["window_et"][1])
@@ -60,11 +62,26 @@ def clicks(store, paths, start, end):
     return total, by
 
 
+def missing_days(store, start, stop):
+    """ET days from start's day to the day of the last moment before stop that the store doesn't hold."""
+    day, last = start.astimezone(webstats.ET).date(), (stop - dt.timedelta(microseconds=1)).astimezone(webstats.ET).date()
+    out = []
+    while day <= last:
+        if day.isoformat() not in store["days"]:
+            out.append(day.isoformat())
+        day += dt.timedelta(days=1)
+    return out
+
+
 def evaluate(store=None, placements=None, now=None):
     store = store if store is not None else webstats.load()
     placements = placements if placements is not None else load_placements()
     now = now or dt.datetime.now(dt.timezone.utc)
-    upto = covered_until(store) or now
+    # Dec 23 (upgrade scan round 2 DH-6): an empty store made data_through = now, so every past checkpoint was FINAL
+    # with 0 clicks, and a placement after the stored data ended showed "0 so far". Now a window with no stored data
+    # (nothing stored, placed after the data ends, or a day missing inside it) says so, with clicks None, never 0.
+    upto = covered_until(store)
+    ends = upto.astimezone(webstats.ET).isoformat(timespec="minutes") if upto else "nowhere"
     out = []
     for p in placements:
         start = _t(p["placed_utc"])
@@ -72,7 +89,15 @@ def evaluate(store=None, placements=None, now=None):
         rec["checkpoints"] = {}
         for name, hours in CHECKS:
             end = start + dt.timedelta(hours=hours)
+            if upto is None or start >= upto:
+                rec["checkpoints"][name] = {"clicks": None, "status": f"no data yet (stored data ends {ends})", "final": False}
+                continue
             stop = min(end, upto)
+            gap = missing_days(store, start, stop)
+            if gap:
+                rec["checkpoints"][name] = {"clicks": None, "final": False, "status": f"unavailable: day {gap[0]} not stored"
+                                            + (f" (+{len(gap) - 1} more)" if len(gap) > 1 else "")}
+                continue
             n, by = clicks(store, p["paths"], start, stop)
             # minute data: the redirect often leaves before the counter loads, and platforms open new links
             # automatically; count clicks as max(redirect views, arrivals it sent) per minute, machines apart
@@ -92,7 +117,8 @@ def evaluate(store=None, placements=None, now=None):
         for _hour, path, _ref, n in d.get("clicks", []):
             if path.startswith("/v/test-"):
                 tests[path] = tests.get(path, 0) + n
-    return {"evaluated_at": now.isoformat(timespec="minutes"), "data_through": upto.isoformat(timespec="minutes"),
+    return {"evaluated_at": now.isoformat(timespec="minutes"),
+            "data_through": upto.isoformat(timespec="minutes") if upto else "nothing stored",
             "placements": out, "owner_test_clicks": tests}
 
 
@@ -102,6 +128,9 @@ def lines(res):
         cps = []
         for name, _h in CHECKS:
             c = p["checkpoints"][name]
+            if c.get("clicks") is None:   # Dec 23 (upgrade scan round 2 DH-6): no stored data is not 0 clicks
+                cps.append(f"{name} {c.get('status', 'unavailable')}")
+                continue
             src = ", ".join(f"{g} {n}" for g, n in sorted(c["by_source"].items(), key=lambda x: -x[1]))
             cps.append(f"{name} {c.get('likely_human', c['clicks'])} likely human / {c['clicks']} raw{'' if c['final'] else ' so far'}")
         placed = _t(p["placed_utc"]).astimezone(webstats.ET)

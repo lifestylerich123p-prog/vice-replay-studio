@@ -5,7 +5,7 @@ whole site look abandoned. `scan(site_dir)` lists built pages that still use pre
 dated update note (class "note update", added by tools/site_guides.py NOTICES) are skipped: their old text is kept on
 purpose as a record and the note on top says what changed.
 
-    python -m studio.site_stale            # scan ../vicereplay-site
+    python -m studio.site_stale            # scan ../vicereplay-site (exit 1 if that checkout is missing)
 """
 import datetime as dt
 import html
@@ -27,9 +27,18 @@ def _text(path):
     return t, re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", t)))
 
 
+def _site_dir(site_dir):
+    """Dec 23 (round 2 review): a missing site checkout read as "0 stale / 0 dated" (rglob of a missing folder finds
+    nothing). Raise instead: the site build, studio.doctor and the CLI below report it as not checked."""
+    site = Path(site_dir)
+    if not site.is_dir():
+        raise FileNotFoundError(f"site checkout not found: {site}")
+    return site
+
+
 def scan(site_dir):
     """[(page, phrase in context), ...] for pages with pre-launch wording and no dated update note."""
-    site = Path(site_dir)
+    site = _site_dir(site_dir)  # Dec 23 (round 2 review): FileNotFoundError, never [], for a missing checkout
     out = []
     for f in sorted(site.rglob("index.html")):
         raw, txt = _text(f)
@@ -95,6 +104,10 @@ def patch_version_warnings(root):
 
 
 LIVE_REVIEW_DAYS = 14  # Dec 23 (WEB-LIVE-5): the live hubs' "Last reviewed" date may be at most this old
+# Dec 23 (upgrade scan round 2 DH-7): CLAUDE.md wants "a line in site/live.json every day"; the 3-day deal threshold
+# kept a 3-day-old newest line silent. Older than yesterday (ET) = a warning.
+LIVE_MAX_DAYS = 1
+EXPIRY_SOON_DAYS = 7  # DH-7: a deal guide's `expires` this close gets a SOON line (re-check its deals before then)
 ENDED = re.compile(r"\b(?:offers?|deals?|sales?|ofertas?|descuentos?)\b[^.<]{0,100}?\b(?:ended on|ended nov|have all ended|are over|terminaron|se acabaron)", re.I)
 # Dec 22 (audit WEB-1): the Black Friday guide kept "reported on sale" lines and a removed Amazon link for a month
 # because it had no 'expires', and only guides with one were ever looked at. Sale wording now needs a re-check date.
@@ -107,8 +120,9 @@ def freshness(studio_root, today=None, max_days=3):
     """Warnings for time-sensitive site content (Nov 24 owner: "monitor so this doesn't happen"):
     expired guides (`expires` in site/guides/*.json), guides with sale wording and no `expires`, deal prices checked
     more than `max_days` ago (DEALS_CHECKED in tools/site_guides.py), live hubs whose "Last reviewed" date
-    (LIVE_REVIEWED) is more than LIVE_REVIEW_DAYS old, a live-updates page with no new line for more than `max_days`,
-    and a Spanish live hub older than the English one."""
+    (LIVE_REVIEWED) is more than LIVE_REVIEW_DAYS old, a live-updates page with no new line for more than
+    LIVE_MAX_DAYS (a line every day), and a Spanish live hub older than the English one. Guides about to expire are
+    listed by expiring_soon(), dated window claims by dated_claims()."""
     root = Path(studio_root)
     from zoneinfo import ZoneInfo
     today = today or dt.datetime.now(ZoneInfo("America/New_York")).date()  # Dec 23 (review): ET days, not UTC
@@ -118,7 +132,12 @@ def freshness(studio_root, today=None, max_days=3):
             g = json.loads(f.read_text())
         except ValueError:
             continue
-        if g.get("expires") and dt.date.fromisoformat(g["expires"]) < today:
+        try:
+            exp = dt.date.fromisoformat(g["expires"]) if g.get("expires") else None
+        except (TypeError, ValueError):  # Dec 23 (upgrade scan round 2 DH-7): an impossible date raised here and dropped
+            exp = None                   # every other freshness warning (studio.doctor catches the error): say so instead
+            out.append(f"guide {g.get('slug', f.stem)} has an invalid 'expires' date {g['expires']!r}: use YYYY-MM-DD")
+        if exp and exp < today:
             out.append(f"guide {g.get('slug', f.stem)} expired on {g['expires']}: update its deals or retire it")
         # Nov 30 (owner: "Do not state that all Cyber Monday offers have ended without verifying their individual
         # expiration dates"): a deal page may only say offers ended when it lists where each end date was checked.
@@ -153,7 +172,7 @@ def freshness(studio_root, today=None, max_days=3):
         items = json.loads(live.read_text())
         en = [i for i in items if i.get("html")]  # Dec 22: a Spanish-only line ("html_es") isn't English news
         newest = _month_day(en[0]["time"], today) if en else None
-        if newest and (today - newest).days > max_days:
+        if newest and (today - newest).days > LIVE_MAX_DAYS:  # Dec 23 (upgrade scan round 2 DH-7): daily, not 3 days
             out.append(f"live updates page: newest line is from {en[0]['time']} ({(today - newest).days} days ago): add today's news to site/live.json")
         # Dec 22 (audit WEB-3): the Spanish hub (html_es lines) stopped at Dec 8 while the English one went on, unseen
         es = [i for i in items if i.get("html_es")]
@@ -165,13 +184,100 @@ def freshness(studio_root, today=None, max_days=3):
     return out
 
 
-if __name__ == "__main__":
-    root = Path(__file__).resolve().parent.parent
-    site = sys.argv[1] if len(sys.argv) > 1 else os.environ.get("VICEREPLAY_SITE") or root.parent / "vicereplay-site"
-    hits = scan(site)
+def _today_et(today=None):
+    from zoneinfo import ZoneInfo
+    return today or dt.datetime.now(ZoneInfo("America/New_York")).date()
+
+
+def expiring_soon(studio_root, today=None, days=EXPIRY_SOON_DAYS):
+    """Dec 23 (upgrade scan round 2 DH-7): guides whose `expires` date is today or within `days` days (the deal pages
+    expired Dec 27 / Dec 29, over Christmas, and the first word came only once they were stale). Report-only: kept
+    out of freshness() so it never counts as an OLD line; an expired guide stays freshness()'s warning."""
+    today = _today_et(today)
+    out = []
+    for f in sorted((Path(studio_root) / "site" / "guides").glob("*.json")):
+        try:
+            g = json.loads(f.read_text())
+            left = (dt.date.fromisoformat(g["expires"]) - today).days if g.get("expires") else None
+        except (TypeError, ValueError):  # an invalid date is freshness()'s warning
+            continue
+        if left is not None and 0 <= left <= days:
+            when = "today" if left == 0 else f"in {left} day{'s' if left != 1 else ''}"
+            out.append(f"guide {g.get('slug', f.stem)} expires {g['expires']} ({when}): re-check its deals before then, "
+                       "then move 'expires' (or retire the page)")
+    return out
+
+
+# Dec 23 (upgrade scan round 2 TB-2): reported release windows ("early 2027" for PC, "sometime in 2027" for GTA Online)
+# go stale on a date nobody watched. (phrase, last day of the window); a page is flagged DATED_SOON_DAYS before that
+# day (SOON) and after it (OLD). Add a rule when the site quotes another dated window.
+DATED = [
+    (re.compile(r"\bearly 2027\b|principios de 2027|\bQ1 2027\b|"
+                r"(?:January|enero)\W{0,3}(?:to|and|through|a|y|-)?\W{0,3}(?:March|marzo)(?: de)? 2027", re.I), "2027-03-31"),
+    (re.compile(r"(?:November|noviembre)(?: de)? 2027", re.I), "2027-11-30"),
+    (re.compile(r"sometime in 2027|expected (?:sometime )?(?:in|until) 2027|\blate 2027\b|finales de 2027|"
+                r"se espera[^.]{0,20}2027|en alg[uú]n momento de 2027", re.I), "2027-12-31"),
+]
+DATED_SOON_DAYS = 30
+
+
+def dated_claims(site_dir, today=None, soon_days=DATED_SOON_DAYS):
+    """[(level, warning)] for built pages that still state a dated window: level "OLD" once the window's last day has
+    passed, "SOON" within `soon_days` of it. Each phrase once per page. The cited articles' titles (the sources box)
+    don't count: they name what was reported, they don't claim it. Pages with an update note are NOT skipped."""
+    today = _today_et(today)
+    site = _site_dir(site_dir)  # Dec 23 (round 2 review): FileNotFoundError, never [], for a missing checkout
+    out = []
+    for f in sorted(site.rglob("index.html")):
+        raw = re.sub(r'(?s)<div class="sources">.*?</ul></div>', " ", f.read_text(errors="ignore"))
+        raw = re.sub(r"<script.*?</script>|<style.*?</style>", "", raw, flags=re.S)
+        txt = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw)))
+        rel = f.relative_to(site).parent.as_posix()
+        page = "/" if rel == "." else rel + "/"
+        seen = set()
+        for rx, end in DATED:
+            left = (dt.date.fromisoformat(end) - today).days
+            if left > soon_days:
+                continue
+            for m in rx.finditer(txt):
+                if m.group(0).lower() in seen:
+                    continue
+                seen.add(m.group(0).lower())
+                if left < 0:
+                    out.append(("OLD", f"dated claim past its window on {page}: {m.group(0)!r} (the window ended {end}): "
+                                       "say what is known now (2+ sources) or date the claim"))
+                else:
+                    out.append(("SOON", f"dated claim near its window's end on {page}: {m.group(0)!r} (ends {end}, in "
+                                        f"{left} days): re-check it before then"))
+    return out
+
+
+def main(argv=None, root=None, today=None):
+    """python -m studio.site_stale [site dir]. Dec 23 (round 2 review): a missing site checkout printed
+    "0 stale phrase(s)" and exited 0; now it says the checks did NOT run and exits 1 (the studio-side freshness and
+    expiring-guide lines still print: they don't need the checkout)."""
+    root = Path(root) if root else Path(__file__).resolve().parent.parent
+    argv = sys.argv[1:] if argv is None else argv
+    site = Path(argv[0] if argv else os.environ.get("VICEREPLAY_SITE") or root.parent / "vicereplay-site")
+    found = site.is_dir()
+    if not found:
+        print(f"site checkout not found: {site}: stale/dated checks NOT run")
+    hits = scan(site) if found else []
     for page, ctx in hits:
         print(f"STALE {page}: ...{ctx}...")
-    old = freshness(root)
+    old = freshness(root, today)
+    dated = dated_claims(site, today) if found else []  # Dec 23 (upgrade scan round 2 TB-2 + DH-7): dated windows
+    old += [w for lvl, w in dated if lvl == "OLD"]
     for w in old:
         print("OLD", w)
-    print(f"{len(hits)} stale phrase(s), {len(old)} freshness warning(s)")
+    soon = expiring_soon(root, today) + [w for lvl, w in dated if lvl == "SOON"]  # + deal guides due soon
+    for w in soon:
+        print("SOON", w)
+    stale = (f"{len(hits)} stale phrase(s)" if found
+             else "stale phrases + dated claims: unavailable (site checkout not found)")
+    print(f"{stale}, {len(old)} freshness warning(s), {len(soon)} due soon")
+    return 0 if found else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

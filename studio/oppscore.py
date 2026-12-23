@@ -289,12 +289,25 @@ def newest_search_terms(learn=None):
                 found[lang].append((str(d.get("to") or "")[:10], terms, f"{f} (to {d.get('to') or '?'})"))
         g = ga.get(lang) if isinstance(ga.get(lang), dict) else {}
         if isinstance(g.get("search_terms"), list) and g["search_terms"]:  # the fallback: listed last, loses ties
-            found[lang].append((str(g.get("at") or "")[:10], g["search_terms"], f"growth-audit.json ({str(g.get('at') or '?')[:10]})"))
+            from .outcomes import growth_age   # Dec 23 (upgrade scan round 2 DH-4): its age, STALE past 48 h
+            found[lang].append((str(g.get("at") or "")[:10], g["search_terms"],
+                                f"growth-audit.json ({str(g.get('at') or '?')[:10]}; {growth_age(g)['label']})"))
     yt, src = {}, {}
     for lang, opts in found.items():
         best = max(opts, key=lambda o: o[0], default=None)  # newest window end; ties keep the first listed
         yt[lang], src[lang] = (best[1], best[2]) if best else ([], "none")
     return yt, src
+
+
+def history_source(learn=None, now=None):
+    """Dec 23 (upgrade scan round 2 DH-4): the history factor's category patterns come from growth-audit.json; say
+    which audit, how old, and STALE past outcomes.GROWTH_MAX_AGE_H, per language."""
+    from .outcomes import growth_age
+    try:
+        ga = json.loads((Path(learn or LEARN) / "growth-audit.json").read_text())
+    except (OSError, ValueError) as e:
+        return {lang: f"unavailable (growth-audit.json unreadable: {type(e).__name__})" for lang in ("en", "es")}
+    return {lang: f"growth-audit.json ({growth_age(ga.get(lang), now)['label']})" for lang in ("en", "es")}
 
 
 def load_inputs():
@@ -408,8 +421,13 @@ def spearman(xs, ys):
     return round(cov / (sx * sy), 2) if sx and sy else None
 
 
-def evaluate(preds=None, audit=None, registries=None):
-    """Predicted score vs actual results at matched ages, per language. Below MIN_N: 'insufficient', never a verdict."""
+def evaluate(preds=None, audit=None, registries=None, now=None):
+    """Predicted score vs actual results at matched ages, per language. Below MIN_N: 'insufficient', never a verdict.
+    Dec 23 (upgrade scan round 2 DH-4): one prediction per (slug, lang) (the latest); a missing score is left out, not
+    0; each factor is correlated only over the pairs that have it (n per factor, "n<8" below MIN_N); every language
+    names the growth audit's date and age (STALE past outcomes.GROWTH_MAX_AGE_H) and how many uploaded predictions it
+    doesn't hold yet, so a frozen audit can't pass for "too few predictions"."""
+    from .outcomes import growth_age
     preds = preds if preds is not None else [json.loads(l) for l in PRED.read_text().splitlines() if l.strip()] \
         if PRED.exists() else []
     audit = audit if audit is not None else json.loads((LEARN / "growth-audit.json").read_text())
@@ -420,28 +438,61 @@ def evaluate(preds=None, audit=None, registries=None):
                 registries[lang] = json.loads((LEARN / f).read_text())
             except (OSError, ValueError):
                 registries[lang] = {}
+    latest = {}
+    for p in preds:   # the latest prediction per (slug, lang) wins: a re-recorded topic is one video, not two pairs
+        k = (p.get("slug"), p.get("lang"))
+        if k not in latest or str(p.get("at") or "") >= str(latest[k].get("at") or ""):
+            latest[k] = p
+    preds = list(latest.values())
     out = {}
     for lang in ("en", "es"):
         by_slug = {r.get("slug"): vid for vid, r in registries.get(lang, {}).items()}
-        shorts = {v["id"]: v for v in (audit.get(lang) or {}).get("shorts", [])}
-        pairs = []
+        ga = audit.get(lang) or {}
+        age = growth_age(ga, now)
+        shorts = {v["id"]: v for v in ga.get("shorts", [])}
+        pairs, missing, young, no_score = [], [], [], []
         for p in preds:
             if p["lang"] != lang or p["slug"] not in by_slug:
                 continue
             v = shorts.get(by_slug[p["slug"]])
-            if v and v.get("at_72h") is not None:
+            if not v:
+                missing.append(p["slug"])          # uploaded, but the audit predates it (or doesn't list it)
+            elif v.get("at_72h") is None:
+                young.append(p["slug"])            # in the audit, not 72 h old at the audit
+            elif p.get("score") is None:
+                no_score.append(p["slug"])         # no score was recorded: left out, never counted as 0
+            else:
                 pairs.append((p, v))
-        res = {"n": len(pairs), "min_n": MIN_N}
+        res = {"n": len(pairs), "min_n": MIN_N, "audit_at": ga.get("at") or "unknown", "audit_age": age["label"],
+               "audit_stale": age["stale"], "uploaded_not_in_audit": len(missing), "in_audit_under_72h": len(young),
+               "score_missing": len(no_score)}
+        if missing:
+            res["uploaded_not_in_audit_slugs"] = sorted(missing)
         if len(pairs) < MIN_N:
             res["verdict"] = f"insufficient (n={len(pairs)} < {MIN_N}): keep the starting weights"
+            # Dec 23 (round 2 review, DH-4-a): a stale audit is named whatever the cause of the small n (it was named
+            # only when uploads were missing from it), and missing uploads are named even when the audit is fresh
+            if missing:
+                res["verdict"] += f"; {len(missing)} uploaded prediction(s) aren't in the growth audit" + (
+                    "" if age["stale"] else " yet")
+            if age["stale"]:   # the label carries the date, the age, STALE and the refresh command
+                res["verdict"] += f"; {age['label']}"
         else:
             ys = [v["at_72h"] for _, v in pairs]
-            res["score_vs_views_72h"] = spearman([p["score"] or 0 for p, _ in pairs], ys)
-            res["factors_vs_views_72h"] = {k: spearman([p["factors"].get(k) or 0 for p, _ in pairs], ys)
-                                           for k in DEFAULT_W if any(p["factors"].get(k) is not None for p, _ in pairs)}
+            res["score_vs_views_72h"] = spearman([p["score"] for p, _ in pairs], ys)
+            fac, fac_n = {}, {}
+            for k in DEFAULT_W:
+                have = [(p["factors"][k], v["at_72h"]) for p, v in pairs if (p.get("factors") or {}).get(k) is not None]
+                if not have:
+                    continue
+                fac_n[k] = len(have)
+                fac[k] = spearman([x for x, _ in have], [y for _, y in have]) if len(have) >= MIN_N else f"n<{MIN_N}"
+            res["factors_vs_views_72h"], res["factors_n"] = fac, fac_n
             res["verdict"] = (f"initial evaluation sample (n={len(pairs)}): not proof; confirm across categories and "
                               "a larger sample before any weight change" if len(pairs) >= RELIABLE_N else
                               f"exploratory only (n={len(pairs)} < {RELIABLE_N}): no weight changes yet")
+            if age["stale"]:
+                res["verdict"] += f"; {age['label']}"
             from . import mix
             by_cat = {}
             for p_, v in pairs:
@@ -449,7 +500,7 @@ def evaluate(preds=None, audit=None, registries=None):
                     cat = mix.category(json.loads((ROOT / "episodes" / f"{p_['slug']}.json").read_text()))
                 except (OSError, ValueError):
                     cat = "unknown"
-                by_cat.setdefault(cat, []).append((p_["score"] or 0, v["at_72h"]))
+                by_cat.setdefault(cat, []).append((p_["score"], v["at_72h"]))
             res["by_category"] = {k: {"n": len(xs), "score_vs_views_72h": spearman([a for a, _ in xs], [b for _, b in xs])
                                       if len(xs) >= 5 else "n<5"} for k, xs in by_cat.items()}
         out[lang] = res
@@ -472,9 +523,12 @@ def main(argv=None):
                                               for x in m.get("es_backlog", []) if isinstance(x, dict) and x.get("key")]
     rows = rank(cands, load_inputs(), fetch=None if "--no-news" in argv else news_count)
     search_src = newest_search_terms()[1]
+    history_src = history_source()
     OUT.write_text(json.dumps({"at": dt.datetime.now().isoformat(timespec="minutes"), "weights": weights(),
-                               "search_terms_from": search_src, "rows": rows}, indent=1, ensure_ascii=False))
+                               "search_terms_from": search_src, "history_from": history_src, "rows": rows},
+                              indent=1, ensure_ascii=False))
     print(f"YouTube search terms: EN {search_src['en']}; ES {search_src['es']}")
+    print(f"History factor (category patterns): EN {history_src['en']}; ES {history_src['es']}")
     print("| topic | lang | rank (score x coverage) | score | data coverage | gate | search | fresh | history | useful | web | money |")
     print("|---|---|---|---|---|---|---|---|---|---|---|---|")
     for r in rows:

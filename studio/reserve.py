@@ -20,6 +20,7 @@ problem) counts as eligible exactly like a missing one; an inconsistent record d
     python -m studio.reserve parking <slug> [--lang es] # the evaluate command for an UNBOOKED reserve (far parking slot)
     python -m studio.reserve restore <slug> [--lang es] # re-render from the record, compare the hash
     python -m studio.reserve place <slug> --lang es [--replace <held-slug>] [--slot "YYYY-MM-DD H:MM AM"]
+    python -m studio.reserve backfill-sha [--apply]    # Dec 23: proven gate-file hashes for pre-Dec 22 records (dry run)
 
 Evaluate an unbooked reserve only at its parking slot (a gate slot 45+ days ahead, `parking`), never at a real near
 slot: Dec 21, an unbooked reserve evaluated AUTO_APPROVED on a booked day counted toward the 2-a-day cap and held the two
@@ -236,9 +237,10 @@ def verify(slug, lang="es", store=None):
     probs += [f"claims: {b[:120]}" for b in sources.evaluate(ep)["blockers"]]
     blocked = unreadable_quotes(ep)
     if blocked:
-        probs.append(f"{UNREADABLE}: {len(blocked)} quote(s) on a page that refused the last automated read "
-                     f"({blocked[0]}); place() re-finds every quote, so move them to that claim's limitations when "
-                     "2 readable sources remain")
+        # Dec 23 (upgrade scan round 2 F1-xbox-dead-source): refused OR gone (404, a redirect, an empty page)
+        probs.append(f"{UNREADABLE}: {len(blocked)} quote(s) on a page that refused or is gone (404/redirect/empty) at "
+                     f"the last automated read ({blocked[0]}); place() re-finds every quote, so move them to that "
+                     "claim's limitations when 2 readable sources remain, or find a readable page that states it")
     art = artifact_path(slug, lang)
     if not art.exists():
         probs.append(RESTORABLE)
@@ -261,11 +263,23 @@ def verify(slug, lang="es", store=None):
 UNREADABLE = "not placeable as it stands"
 
 
+def refused_status(st):
+    """Dec 23 (upgrade scan round 2 F1-xbox-dead-source): a cached read status (studio.sourcecheck.classify) that no
+    machine read will get past: the site's bot check or a login, a page that is gone (404) or redirects (3xx: the
+    retired xbox.com Seagate page answered 301 with no Location), a 2xx without a page (202 queued, 200/204 empty) or
+    another client error (4xx). Not refused: readable, never fetched (None), proxy-refused (our network) and the
+    transient ones (curl errors such as error-28 timeouts, error-0, 5xx), which place()'s live re-read decides."""
+    if st in ("bot-protected", "login-required", "not-found", "empty-page"):
+        return True
+    return bool(re.fullmatch(r"error-[234]\d\d", str(st or "")))
+
+
 def unreadable_quotes(ep, cache_status=None):
     """Dec 22 (lesson L-reserve-unreadable-quote-dec22): quotes whose page refused the last automated read (the site's own
     bot check, or a login). place() re-finds EVERY quote, so a reserve quoting one counted as eligible and was then
-    refused at booking (gta6-scuba-gear-where:es, two VGC quotes). Reads only the local copy's status (no network); a
-    page never fetched here is left to place()'s live re-read. ["claim N: host (status)", ...]."""
+    refused at booking (gta6-scuba-gear-where:es, two VGC quotes). Dec 23 (round 2 F1): a page that is gone counts the
+    same (refused_status). Reads only the local copy's status (no network); a page never fetched here is left to
+    place()'s live re-read. ["claim N: host (status)", ...]."""
     if cache_status is None:
         def cache_status(url):
             try:
@@ -275,7 +289,7 @@ def unreadable_quotes(ep, cache_status=None):
     out = []
     for ci, c in enumerate(ep.get("claims") or []):
         for e in c.get("evidence") or []:
-            if e.get("quote") and e.get("url") and cache_status(e["url"]) in ("bot-protected", "login-required"):
+            if e.get("quote") and e.get("url") and refused_status(cache_status(e["url"])):
                 out.append(f"claim {ci + 1}: {sourcecheck.host(e['url'])} ({cache_status(e['url'])})")
     return out
 
@@ -429,16 +443,39 @@ def place(slug, lang="es", replace=None, slot=None):
     waiting = (res["state"] == "NEEDS_REVIEW" and not res.get("blockers") and res.get("reviews")
                and all("within 2 days of the slot" in r for r in res["reviews"]))
     if res["state"] != "AUTO_APPROVED" and not waiting:
-        raise SystemExit(f"{op}: gate says {res['state']} for {list(slot)} (nothing changed): "
-                         f"{res.get('blockers') or res.get('reviews')}")
+        # Dec 23 (upgrade scan round 2 GH-2): the gate record now sits on that real slot (never AUTO_APPROVED here, so
+        # it can't count toward the day's cap); say so and journal the abort (it said "nothing changed" with no line)
+        why = res.get("blockers") or res.get("reviews")
+        _journal(op, "abort", state=res["state"], why=why)
+        raise SystemExit(f"{op}: gate says {res['state']} for {list(slot)} (queue unchanged; gate record left "
+                         f"{res['state']} at that slot, park it: python -m studio.reserve parking {slug} --lang {lang}): "
+                         f"{why}")
     # Dec 22 (audit Q7): restore/requote/evaluate take minutes; plan again on the queue as it is NOW (pure, raises if
     # the slot was taken meanwhile), so a booking another tool wrote in between is never overwritten by the old copy
     fresh = json.loads(QUEUE.read_text())
     try:
         new_q, _ = plan_queue(fresh, slug, lang, slot, replace)
     except ValueError as e:
-        _journal(op, "abort", why=f"queue changed during placement: {e}")
-        raise SystemExit(f"{op}: the queue changed during placement (nothing changed): {e}")
+        # Dec 23 (upgrade scan round 2 GH-2): the evaluation above may have left an AUTO_APPROVED record on a slot this
+        # Short doesn't hold: it would count toward that day's 2-a-day cap and the manual uploaders could send it.
+        # AUTO_APPROVED -> NEEDS_REVIEW (allowed, stricter); any other state stays as the gate wrote it
+        key = approvals.key_of(slug, "short", PLATFORM[lang])
+        state = (approvals._load().get(key) or {}).get("state")
+        if state == "AUTO_APPROVED":
+            try:
+                approvals.set_state(slug, "short", PLATFORM[lang], "NEEDS_REVIEW",
+                                    f"reserve place aborted: slot {' '.join(slot)} not booked (queue changed)")
+                state = "NEEDS_REVIEW"
+            except approvals.Blocked:
+                # Dec 23 (round 2 review): another run moved the record in between (e.g. -> UPLOADING); journal and
+                # word the abort with the state as it is now instead of dying with a traceback
+                state = (approvals._load().get(key) or {}).get("state")
+        _journal(op, "abort", state=state, why=f"queue changed during placement: {e}")
+        if state in approvals.DONE:  # Dec 23 (round 2 review): an upload took the record; parking can't apply
+            raise SystemExit(f"{op}: the queue changed during placement (queue unchanged; gate record is {state}: an "
+                             "upload took it: check python -m studio.approvals status / verify): " + str(e))
+        raise SystemExit(f"{op}: the queue changed during placement (queue unchanged; gate record left {state} at that "
+                         f"slot, park it: python -m studio.reserve parking {slug} --lang {lang}): {e}")
     if fresh != queue:
         _journal(op, "re-planned", why="queue changed during placement")
     _atomic_write(QUEUE, new_q)
@@ -475,6 +512,133 @@ def listing(queue=None):
             continue
         out.append((k, verify(slug, lang, store)))
     return out
+
+
+STRAY_DAYS = 14  # Dec 23 (upgrade scan round 2 GH-1): how far ahead strays() looks
+
+
+def strays(appr, queue, today, days=STRAY_DAYS):
+    """Dec 23 (upgrade scan round 2 GH-1), report only: gate records (approvals.json) of a YouTube Short on a slot
+    within `days` days that their item does not hold in the queue (16 unbooked reserve evaluations sat on Dec 28-Jan 1
+    slots). Approved, one counts toward that day's 2-a-day cap and the manual uploaders can send it. Uploaded records
+    (UPLOADING/SCHEDULED/PUBLISHED), long videos and "now" approvals are left out. [{key, slug, lang, state, slot}]."""
+    holds = {}
+    for i in queue.get("items") or []:
+        for lang, plat in PLATFORM.items():
+            if isinstance(i.get(lang), (list, tuple)) and i[lang]:
+                try:
+                    holds[(i.get("slug"), i.get("item", "short"), plat)] = norm_slot(i[lang])
+                except (TypeError, ValueError):
+                    pass
+    langs = {v: k for k, v in PLATFORM.items()}
+    out = []
+    for k, r in appr.items():
+        p = r.get("publish") if isinstance(r, dict) else None
+        if p is None or r.get("platform") not in langs or r.get("item") == "main" or r.get("state") in approvals.DONE \
+                or not isinstance(p, (list, tuple)) or len(p) != 2:
+            continue
+        try:
+            slot = norm_slot(p)
+        except (TypeError, ValueError):
+            continue
+        if not 0 <= (dt.date.fromisoformat(slot[0]) - today).days <= days:
+            continue
+        if holds.get((r.get("slug"), r.get("item", "short"), r.get("platform"))) == slot:
+            continue
+        out.append({"key": k, "slug": r.get("slug"), "lang": langs[r["platform"]], "state": r.get("state"),
+                    "slot": list(slot)})
+    return sorted(out, key=lambda s: (s["slot"][0], dt.datetime.strptime(s["slot"][1], "%I:%M %p"), s["key"]))
+
+
+def strays_line(rows, days=STRAY_DAYS):
+    """(level, one line) for `reserve list` and studio.doctor: ok, warn (held records only: inert, but park them) or
+    bad (an AUTO_APPROVED stray: it holds booked Shorts through the cap and can be uploaded)."""
+    if not rows:
+        return "ok", f"No gate record sits on a slot within {days} days that its Short doesn't hold"
+    approved = [s for s in rows if s["state"] == "AUTO_APPROVED"]
+    shown = ", ".join(f"{s['slug']}:{s['lang']} {s['state']} {s['slot'][0][5:]} {s['slot'][1]}"
+                      for s in (approved or rows)[:4])
+    more = f" (+{len(rows) - 4} more: python -m studio.approvals status)" if len(rows) > 4 and not approved else ""
+    line = (f"{len(rows)} gate record(s) on a slot within {days} days that the Short doesn't hold in approved_queue.json "
+            f"({len(approved)} AUTO_APPROVED): {shown}{more}; park each: python -m studio.reserve parking <slug> "
+            f"--lang en|es (prints the evaluate command), or book it")
+    return ("bad" if approved else "warn"), line
+
+
+def strays_now(today=None):
+    """strays_line() from the files on disk (never raises: the reserve check and the health check go on)."""
+    # Dec 23 (round 2 review): approvals._load() turns an unreadable approvals.json into {}, which printed the green
+    # "No gate record sits on a slot..." line; read it here so unreadable says unavailable (missing = no records)
+    try:
+        appr = json.loads(approvals.STORE.read_text())
+    except FileNotFoundError:
+        appr = {}
+    except (OSError, ValueError):
+        return "warn", "Unbooked gate-record check: unavailable (approvals.json unreadable)"
+    if not isinstance(appr, dict):
+        return "warn", "Unbooked gate-record check: unavailable (approvals.json is not a record map)"
+    try:
+        rows = strays(appr, _load(QUEUE, {"items": []}), today or dt.datetime.now(approvals.ET).date())
+        return strays_line(rows)
+    except Exception as e:  # noqa: BLE001
+        return "warn", f"Unbooked gate-record check: unavailable ({type(e).__name__})"
+
+
+BACKFILL_BEFORE, BACKFILL_AFTER = dt.timedelta(minutes=2), dt.timedelta(minutes=1)
+
+
+def backfill_candidates(store, appr, queue=None):
+    """Dec 23 (upgrade scan round 2 GH-3), pure: free reserve records without review.last_evaluate.video_sha256
+    (register() records it only since Dec 22) whose registration provably saw the gate's evaluation of that file.
+    Every condition must hold (consistent() itself is NOT relaxed): not placed and not booked; the record has an
+    artifact hash; approvals.json's video_sha256 equals it; approvals has no blockers; the record's state, blockers and
+    reviews equal approvals.json's; and approvals evaluated_at (minute precision) lies within 2 minutes before to
+    1 minute after registration, i.e. no evaluation since. [(key, sha256, proof)]."""
+    taken = {lang: booked(lang, queue) for lang in PLATFORM}
+    out = []
+    for k, rec in (store.get("reserves") or {}).items():
+        slug, lang = k.rsplit(":", 1)
+        last = (rec.get("review") or {}).get("last_evaluate") or {}
+        art = (rec.get("artifact") or {}).get("sha256")
+        if lang not in PLATFORM or rec.get("placed") or slug in taken[lang] or last.get("video_sha256") or not art:
+            continue
+        a = appr.get(f"{slug}:short:{PLATFORM[lang]}") or {}
+        if a.get("video_sha256") != art or a.get("blockers"):
+            continue
+        if (last.get("state"), last.get("blockers") or [], last.get("reviews") or []) != \
+                (a.get("state"), a.get("blockers") or [], a.get("reviews") or []):
+            continue
+        try:
+            reg = dt.datetime.fromisoformat(rec["registered"])
+            ev = dt.datetime.strptime(str(a.get("evaluated_at")), "%Y-%m-%d %H:%M ET").replace(tzinfo=approvals.ET)
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not reg - BACKFILL_BEFORE <= ev <= reg + BACKFILL_AFTER:
+            continue
+        out.append((k, art, f"approvals.json evaluated_at {a['evaluated_at']}, registered {rec['registered']}"))
+    return out
+
+
+def backfill_sha(apply=False, today=None):
+    """`backfill-sha`: lists the candidates; with apply=True writes each sha with its provenance
+    (review.last_evaluate.video_sha256_backfilled = {at, from}). Returns the candidates."""
+    # Dec 23 (round 2 review): an unreadable file printed "0 record(s)", a 0 for unavailable data; now it stops. The
+    # gate store is read through approvals.STORE (it read ROOT/content/learn/approvals.json, which can differ)
+    def strict(path):
+        try:
+            return json.loads(Path(path).read_text())
+        except (OSError, ValueError):
+            raise SystemExit(f"backfill-sha: {Path(path).name} unreadable: nothing listed or written") from None
+    store, appr, queue = strict(STORE), strict(approvals.STORE), strict(QUEUE)
+    rows = backfill_candidates(store, appr, queue)
+    if apply and rows:
+        at = str(today or dt.datetime.now(approvals.ET).date())
+        for k, sha, proof in rows:
+            last = store["reserves"][k].setdefault("review", {}).setdefault("last_evaluate", {})
+            last["video_sha256"] = sha
+            last["video_sha256_backfilled"] = {"at": at, "from": proof}
+        _atomic_write(STORE, store)
+    return rows
 
 
 def minimum(root=ROOT):
@@ -602,10 +766,131 @@ def runway_line(root=ROOT, now=None, check=None, max_age_h=12):
         return f"reserve runway: unavailable ({type(e).__name__})"
 
 
+def backup_tag(ep, acc):
+    """Dec 23 (round 2 review, F5-production-backup-signal), INFORMATIONAL only (never a problem, never changes
+    eligibility, no instruction to change a source): could the GitHub backup re-check this Short's facts itself on an
+    outage day? Its rule (fallback.machine_recheck): every claim quoted, every quote found on the live page, else HELD.
+    acc = sourcecheck.backup_access() (read-only; None = no rehearsal data). Host classes as sourcecheck.backup_line:
+    only a host the rehearsals recorded "readable" counts; "blocked" = HOLD; "unreadable" (an older failures-only line:
+    other pages unknown), partial, dead pages only (not-found/3xx: a page fact, not host access) or never tested =
+    unknown, never OK. (kind, text), kind "ok" | "hold" | "unknown"."""
+    if acc is None:
+        return "unknown", "backup: unknown (no rehearsal readability data)"
+    claims = ep.get("claims") or []
+    if not claims:
+        return "hold", "backup: HOLD (no claims ledger)"
+    bare = [i for i, c in enumerate(claims) if not any(e.get("quote") for e in c.get("evidence") or [])]
+    if bare:
+        return "hold", f"backup: HOLD ({len(bare)} claim(s) without a quoted source)"
+    hosts, bad, other = acc.get("hosts") or {}, {}, {}
+    quoted = [sourcecheck.host(e["url"]) for c in claims for e in c.get("evidence") or []
+              if e.get("quote") and e.get("url")]
+    if not quoted:
+        return "hold", "backup: HOLD (no quoted page to re-read)"
+    for h in quoted:
+        x = hosts.get(h) or {}
+        st = x.get("status")
+        if st == "readable":
+            continue
+        # Dec 23 (round 2 review): same classes as sourcecheck.backup_line: only "blocked" is a certain HOLD; an
+        # older failures-only "unreadable" line may HOLD; a host with dead pages only is untested, not a block
+        if sourcecheck.dead_page(x.get("statuses")):
+            st = None
+        box = bad if st == "blocked" else other
+        box[h] = box.get(h, 0) + 1
+
+    def few(box, why):
+        top = sorted(box.items(), key=lambda kv: (-kv[1], kv[0]))
+        return ", ".join(f"{h} x{n}{why(hosts.get(h) or {})}" for h, n in top[:3]) + (" ..." if len(top) > 3 else "")
+    if bad:
+        why = few(bad, lambda x: " " + ("/".join(sorted(x.get("statuses") or {})) or str(x.get("status"))))
+        return "hold", (f"backup: HOLD ({why}; {sum(bad.values())} of {len(quoted)} quotes unreadable from its runner "
+                        "in the rehearsals)")
+    if other:
+        why = few(other, lambda x: (" partly read" if x.get("status") == "partial" else
+                                    " older failures-only line: may HOLD" if x.get("status") == "unreadable"
+                                    and not sourcecheck.dead_page(x.get("statuses")) else " untested"))
+        return "unknown", f"backup: unknown ({why})"
+    return "ok", f"backup: OK (all {len(quoted)} quotes on hosts its runner read in the rehearsals)"
+
+
+def backup_tags(keys, acc, root=ROOT):
+    """{key: (kind, text)} for "<slug>:<lang>" keys (an unreadable episode file reads unknown, never OK)."""
+    out = {}
+    for k in keys:
+        try:
+            ep = json.loads((Path(root) / "episodes" / f"{k.rsplit(':', 1)[0]}.json").read_text())
+            out[k] = backup_tag(ep, acc)
+        except (OSError, ValueError) as e:
+            out[k] = ("unknown", f"backup: unknown (episode unreadable: {type(e).__name__})")
+    return out
+
+
+def backup_listing(rows, access=None, root=ROOT):
+    """`reserve list`'s backup column (F5, informational): ({key: tag text}, footer line) for listing() rows. The footer
+    counts the eligible reserves the backup could re-check itself. Never raises."""
+    try:
+        acc = sourcecheck.backup_access(access)
+        tags = backup_tags([k for k, _ in rows], acc, root)
+        if acc is None:
+            foot = ("backup-checkable reserves: unavailable (content/learn/backup-access.json missing or unreadable: "
+                    "python -m studio.rehearsal import-access)")
+        else:
+            el = {lang: [k for k, p in rows if k.rsplit(":", 1)[1] == lang and eligible(p)] for lang in PLATFORM}
+            foot = "backup-checkable reserves (eligible ones the GitHub backup could re-check itself): " + ", ".join(
+                f"{lang.upper()} {sum(tags[k][0] == 'ok' for k in ks)}/{len(ks)}" for lang, ks in el.items())
+        return {k: t for k, (_, t) in tags.items()}, foot
+    except Exception as e:  # noqa: BLE001 - the reserve check itself goes on
+        return {}, f"backup-checkable reserves: unavailable ({type(e).__name__})"
+
+
+BACKUP_DAYS = 7  # the session brief's backup-checkable window
+
+
+def backup_checkable_line(root=ROOT, now=None, check=None, access=None, days=BACKUP_DAYS, max_age_h=12):
+    """Dec 23 (round 2 review, F5): one short session-brief line: of the booked + reserve slots the next `days` days
+    would use (the runway's timeline), how many Shorts the GitHub backup could re-check itself (backup_tag). Says
+    'unavailable' when backup-access.json is missing or unreadable. Never raises."""
+    try:
+        learn = Path(root) / "content" / "learn"
+        acc = sourcecheck.backup_access(access or learn / "backup-access.json")
+        if acc is None:
+            return ("backup-checkable: unavailable (content/learn/backup-access.json missing or unreadable: "
+                    "python -m studio.rehearsal import-access)")
+        from . import fallback
+        now = now or dt.datetime.now(approvals.ET)
+        rec, tag = _load(check or learn / "reserve-check.json", {}), ""
+        try:
+            elig = rec["eligible"] if (now - dt.datetime.fromisoformat(rec["at"])).total_seconds() <= max_age_h * 3600 \
+                else None
+        except (KeyError, ValueError, TypeError):
+            elig = None
+        if not isinstance(elig, dict):
+            # the quick count reads the live reserve records, so only for this checkout
+            elig, tag = (eligible_slugs(fast=True), " [quick count]") if Path(root) == ROOT else (None, " [reserves unchecked]")
+        tl = fallback.timeline(_load(learn / "approved_queue.json", {"items": []}),
+                               {"en": _load(learn / "uploads.json", {}), "es": _load(learn / "uploads-es.json", {})},
+                               _load(learn / "reserves.json", {"reserves": {}}), now.astimezone(approvals.ET).date(),
+                               days, now, fallback.slot_times(_load(Path(root) / "config" / "channel.json", {})),
+                               {lang: set(elig.get(lang) or ()) for lang in ("en", "es")} if elig is not None else None)
+        parts = []
+        for lang in ("en", "es"):
+            keys = [f"{r['slug']}:{lang}" for r in tl[lang] if r["kind"] in ("booked", "reserve")]
+            tags = backup_tags(set(keys), acc, root)
+            kinds = [tags[k][0] for k in keys]  # per slot
+            n = {x: kinds.count(x) for x in ("ok", "hold", "unknown")}
+            extra = ", ".join(f"{n[x]} {x}" for x in ("hold", "unknown") if n[x])
+            parts.append(f"{lang.upper()} {n['ok']}/{len(keys)}" + (f" ({extra})" if extra else ""))
+        return f"backup-checkable (booked + reserves, next {days} days): " + ", ".join(parts) + tag
+    except Exception as e:  # the brief never fails
+        return f"backup-checkable: unavailable ({type(e).__name__})"
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["register", "list", "verify", "parking", "restore", "place"])
+    ap.add_argument("cmd", choices=["register", "list", "verify", "parking", "restore", "place", "backfill-sha"])
     ap.add_argument("--check", action="store_true", help="with list: exit 1 when a language is below the minimum")
+    ap.add_argument("--apply", action="store_true", help="with backfill-sha: write (default: list only)")
     ap.add_argument("slug", nargs="?")
     ap.add_argument("--lang", default="es")
     ap.add_argument("--replace")
@@ -614,9 +899,12 @@ def main():
     a = ap.parse_args()
     if a.cmd == "list":
         rows = listing()
+        btag, bfoot = backup_listing(rows)  # Dec 23 (round 2 review, F5): informational, never changes OK/FIX
         for k, probs in rows:  # Dec 23 (upgrade scan RESERVE-1): FIX only for real problems, not ones place() restores
             print(f"{'OK ' if eligible(probs) else 'FIX'} {k}" + ("" if not probs else
-                  ("  (counts; place() restores it: " + "; ".join(probs) + ")") if eligible(probs) else "  " + "; ".join(probs)))
+                  ("  (counts; place() restores it: " + "; ".join(probs) + ")") if eligible(probs) else "  " + "; ".join(probs))
+                  + (f"  [{btag[k]}]" if k in btag else ""))
+        print(bfoot)
         elig = eligible_slugs(rows)
         have, need = {lang: len(s) for lang, s in elig.items()}, minimum()
         print(summary_line(have, need))
@@ -624,6 +912,9 @@ def main():
             print(runway_text(runway_now(elig)))
         except Exception as e:
             print(f"reserve runway: unavailable ({type(e).__name__})")
+        level, line = strays_now()  # Dec 23 (upgrade scan round 2 GH-1): report only
+        # Dec 23 (round 2 review): BAD (an AUTO_APPROVED stray, red in studio.doctor) was printed as WARN too
+        print({"bad": "BAD ", "warn": "WARN "}.get(level, "") + line)
         _atomic_write(CHECK, {"at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"), "have": have,
                               "fix": [k for k, p in rows if not eligible(p)],
                               "eligible": {lang: sorted(s) for lang, s in elig.items()}})
@@ -633,6 +924,11 @@ def main():
         if "--lang" not in sys.argv:  # the shared default (es) would print a Spanish command for an English reserve
             sys.exit("give --lang en|es")
         print(_evaluate_cmd(a.slug, a.lang) if a.slug else " ".join(parking_slot(a.lang)))
+    elif a.cmd == "backfill-sha":  # Dec 23 (upgrade scan round 2 GH-3): dry run unless --apply
+        rows = backfill_sha(apply=a.apply)
+        for k, sha, proof in rows:
+            print(f"{'backfilled' if a.apply else 'would backfill'} {k} video_sha256 {sha[:12]} ({proof})")
+        print(f"{len(rows)} record(s)" + ("" if a.apply else " (dry run: nothing written; --apply writes)"))
     elif a.cmd == "register":
         r = register(a.slug, a.lang, a.frames_checked)
         print(f"registered {a.slug}:{a.lang} artifact {r['artifact']['sha256'][:12]} episode {r['episode_sha256'][:12]}")

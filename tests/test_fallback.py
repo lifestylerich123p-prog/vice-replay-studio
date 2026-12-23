@@ -58,6 +58,20 @@ class TimelineTest(unittest.TestCase):
 
 
 class RecheckReportTest(unittest.TestCase):
+    def setUp(self):
+        """Dec 23 (round 2 review, tests-depend-on-real-episode): live_checks needs ROOT/episodes/<slug>.json; a stub in
+        a temp ROOT, so an archived real episode never turns these into 'episode file missing' failures."""
+        import json
+        import tempfile
+        from unittest import mock
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        (Path(tmp.name) / "episodes").mkdir()
+        (Path(tmp.name) / "episodes" / "gta6-ocelot-jugular-where.json").write_text(json.dumps({"slug": "stub"}))
+        patcher = mock.patch.object(F, "ROOT", Path(tmp.name))
+        patcher.start()
+        self.addCleanup(patcher.stop)
+
     def test_blocked_pages_are_told_apart_from_changed_pages(self):
         """Dec 23 first GitHub rehearsal: 95 of 120 quotes found from GitHub's runner (109 here). The dry-run now says
         which pages could not be read there, so a blocked site isn't mistaken for a page that changed."""
@@ -67,13 +81,85 @@ class RecheckReportTest(unittest.TestCase):
                 {"url": "https://vgc.example/b", "status": "readable", "found": False},
                 {"url": "https://ok.example/c", "status": "readable", "found": True}]
         tl = {"en": [{"kind": "booked", "slug": "gta6-ocelot-jugular-where", "slot": ["2026-12-24", "8:00 AM"]}]}
-        with mock.patch.object(approvals, "checks", return_value=([], [], {})), \
+        due = ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]  # Dec 23 (round 2 F2): due
+        with mock.patch.object(approvals, "checks", return_value=([], due, {})), \
              mock.patch.object(sourcecheck, "verify_episode", return_value=rows):
             out = F.live_checks(tl, NOW, recheck=True)
         rc = out["en"][0]["recheck"]
         self.assertEqual(rc["not_found"], ["https://game8.co/a", "https://vgc.example/b"])
         self.assertEqual(rc["unreadable"], {"https://game8.co/a": "blocked"})
         self.assertTrue(out["en"][0]["holds"][-1].startswith("machine re-check would fail today: 2 of 3"))
+
+    ROWS = [{"url": "https://game8.co/a", "status": "error-202", "found": False},
+            {"url": "https://game8.co/a", "status": "error-202", "found": False},
+            {"url": "https://ok.example/c", "status": "readable", "found": True}]
+
+    def _live(self, kind, review):
+        from unittest import mock
+        from studio import approvals, sourcecheck
+        tl = {"es": [{"kind": kind, "slug": "gta6-ocelot-jugular-where", "slot": ["2026-12-24", "7:00 PM"]}]}
+        with mock.patch.object(approvals, "checks", return_value=([], review, {})), \
+             mock.patch.object(sourcecheck, "verify_episode", return_value=self.ROWS):
+            return F.live_checks(tl, NOW, recheck=True)["es"][0]
+
+    def test_the_recheck_hold_only_where_the_run_does_the_recheck(self):
+        """Dec 23 (upgrade scan round 2 F2): run() machine re-checks a booked Short only when its 2-day fact re-check is
+        due (else the gate decides), and always before placing a reserve. The dry-run says the same: a miss on a booked
+        Short with fresh facts is information, not a HOLD."""
+        r = self._live("booked", [])
+        self.assertEqual(r["holds"], [])
+        self.assertFalse(r["recheck"]["due"])
+        self.assertEqual(r["recheck"]["not_found"], ["https://game8.co/a", "https://game8.co/a"])
+        self.assertEqual(F.cover([r]), (1, 0.5))
+        rep = F.report({"start": "2026-12-24", "days": 1, "rev": None,
+                        "langs": {"es": {"rows": [r], "covered_slots": 1, "days_of_cover": 0.5}}})
+        self.assertIn("info: 2 of 3 quotes not found today; no machine re-check is due for it, so the gate decides", rep)
+        r = self._live("booked", ["facts last re-checked 2026-12-29 without reading the pages again: 1 claim(s) (x)"])
+        self.assertTrue(r["recheck"]["due"])
+        self.assertTrue(r["holds"][-1].startswith("machine re-check would fail today: 2 of 3"))
+        r = self._live("reserve", [])  # a reserve is always re-checked before studio.reserve place
+        self.assertTrue(r["holds"][-1].startswith("machine re-check would fail today: 2 of 3"))
+
+    def test_a_failed_recheck_holds_the_other_channels_booked_twin_too(self):
+        """Dec 23 (round 2 review, F2-dryrun-twin-mismatch): run() holds BOTH channels of an episode when one channel's
+        machine re-check fails (shared evidence). The dry-run holds the twin's booked row too, within the upload horizon
+        of each other, instead of counting it as covered."""
+        from unittest import mock
+        from studio import approvals, sourcecheck
+        slug = "gta6-ocelot-jugular-where"
+        due = ["facts last re-checked 2026-12-21: re-check within 2 days of the slot"]
+
+        def checks(ep, item, platform, slot, now, run_gate=False):
+            return [], (due if platform == "youtube-es" else []), {}   # only the ES row's re-check is due
+        tl = {"en": [{"kind": "booked", "slug": slug, "slot": ["2026-12-24", "8:00 AM"]},
+                     {"kind": "booked", "slug": slug, "slot": ["2026-12-27", "8:00 AM"]}],   # 3 days apart: not held
+              "es": [{"kind": "booked", "slug": slug, "slot": ["2026-12-24", "7:00 PM"]}]}
+        with mock.patch.object(approvals, "checks", side_effect=checks), \
+             mock.patch.object(sourcecheck, "verify_episode", return_value=self.ROWS):
+            out = F.live_checks(tl, NOW, recheck=True)
+        es, en, far = out["es"][0], out["en"][0], out["en"][1]
+        self.assertTrue(es["holds"][-1].startswith("machine re-check would fail today: 2 of 3"))
+        self.assertFalse(en["recheck"]["due"])
+        self.assertEqual(en["holds"], ["held with its twin: machine re-check would fail today on its ES booked row "
+                                       "2026-12-24 7:00 PM (2 of 3 quotes not found)"])
+        self.assertEqual(far["holds"], [])
+        self.assertEqual(F.cover(out["en"]), (0, 0))
+        rep = F.report({"start": "2026-12-24", "days": 1, "rev": None,
+                        "langs": {"en": {"rows": [en], "covered_slots": 0, "days_of_cover": 0}}})
+        self.assertIn("HOLD: held with its twin", rep)
+        self.assertNotIn("so the gate decides", rep)  # never "the gate decides" for a row the run holds
+        # without --recheck nothing is known about the pages: no twin hold is invented
+        tl2 = {"en": [{"kind": "booked", "slug": slug, "slot": ["2026-12-24", "8:00 AM"]}],
+               "es": [{"kind": "booked", "slug": slug, "slot": ["2026-12-24", "7:00 PM"]}]}
+        with mock.patch.object(approvals, "checks", side_effect=checks):
+            out2 = F.live_checks(tl2, NOW, recheck=False)
+        self.assertEqual(out2["en"][0]["holds"], [])
+
+    def test_the_recheck_records_every_pages_status_and_quotes(self):
+        """Dec 23 (upgrade scan round 2 F4): successes too, per page, for the rehearsal's per-host readability line."""
+        r = self._live("booked", [])
+        self.assertEqual(r["recheck"]["read"], {"https://game8.co/a": {"status": "error-202", "quotes": 2, "found": 0},
+                                                "https://ok.example/c": {"status": "readable", "quotes": 1, "found": 1}})
 
 
 class ClassifyTest(unittest.TestCase):
@@ -299,18 +385,18 @@ class FallbackRunTest(unittest.TestCase):
     def _run(self, data, recheck, spend_runs, checks, **kw):
         import json
         from unittest import mock
-        now = dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET)
+        now = kw.get("now", dt.datetime(2026, 12, 22, 5, 50, tzinfo=F.ET))  # Dec 23 (round 2 review): settable
         cmds, stamped = [], []
         prog = Path(self.tmp.name) / "spend-run.json"
         res = Path(self.tmp.name) / "reserves.json"  # never the real file
         res.write_text(json.dumps({"reserves": {"res:es": {"registered": "2026-12-01", "artifact": {"sha": "runner"}}}}))
         self.res = res
-        runs = iter(spend_runs)
+        runs = None if callable(spend_runs) else iter(spend_runs)  # a callable gets the spend command (Dec 23, F2)
 
         def runner(cmd, **k):
             cmds.append(" ".join(cmd[2:]))
             if cmd[2] == "studio.spend":
-                rec, out = next(runs)
+                rec, out = spend_runs(cmd) if runs is None else next(runs)
                 d = json.loads(prog.read_text()) if prog.exists() else {"day": "2026-12-22", "runs": []}
                 d["runs"].append(rec)
                 prog.write_text(json.dumps(d))
@@ -346,7 +432,14 @@ class FallbackRunTest(unittest.TestCase):
         self.assertEqual(code, 0)
         self.assertEqual(cmds[0], "studio.approvals verify --fix")
         self.assertTrue(cmds[1].startswith("studio.reserve place res --lang es --slot 2026-12-22 7:00 PM"))
-        self.assertEqual([c for c in cmds if c.startswith("studio.spend upload")], ["studio.spend upload --budget-min 20"] * 2)
+        # Dec 23 (upgrade scan round 2 F2): what the machine re-check held goes to spend as --skip, on both attempts,
+        # and on both channels (the episode's evidence is shared)
+        # Dec 23 (round 2 review, F2-horizon-edge-window): --until = run start (5:50 AM) + 48 h, on both attempts
+        self.assertEqual([c for c in cmds if c.startswith("studio.spend upload")],
+                         ["studio.spend upload --budget-min 20 --until 2026-12-24T05:50:00-05:00 --skip bad:youtube-en "
+                          "--skip bad:youtube-es"] * 2)
+        self.assertEqual(s["skip"], ["bad:youtube-en", "bad:youtube-es"])
+        self.assertEqual(s["until"], "2026-12-24T05:50:00-05:00")
         self.assertEqual(cmds[-1], "studio.mapseries sync")
         self.assertEqual(stamped, ["due"])
         self.assertEqual([h["slug"] for h in s["held"]], ["bad"])
@@ -356,6 +449,183 @@ class FallbackRunTest(unittest.TestCase):
         self.assertIn("HELD: bad", line["what"])
         self.assertIn("due:youtube-en", line["what"])
         self.assertIsNone(F.claude_ran(dt.date(2026, 12, 22), self.alerts))  # its own line never stops tomorrow's run
+
+    def test_spend_never_uploads_what_the_machine_recheck_held(self):
+        """Dec 23 (upgrade scan round 2 F2-rule-not-binding-from-dec29): from Dec 29 the gate's message for a fresh
+        typed stamp ('... without reading the pages again') sends a booked Short to the machine re-check; when that
+        re-check holds it, spend must not upload it under the gate's per-claim rule. Both channels of the episode are
+        skipped (shared evidence), its twin is never read again, and a crashed check skips its own channel."""
+        import json
+        from studio import spend
+        data = {"queue": {"items": [
+            {"slug": "late", "item": "short", "en": ["2026-12-22", "8:00 AM"], "es": ["2026-12-22", "12:30 PM"]},
+            {"slug": "ok", "item": "short", "en": ["2026-12-22", "6:00 PM"]},
+            {"slug": "boom", "item": "short", "es": ["2026-12-22", "7:00 PM"]}]},
+            "reserves": {"reserves": {}}, "en": {}, "es": {}, "channel": {}}
+
+        def checks(ep, lang, slot):
+            if ep.stem == "boom":
+                raise OSError("render status unreadable")
+            if ep.stem == "late":
+                return [], ["facts last re-checked 2026-12-29 without reading the pages again: 1 claim(s) (claim 1: 2 "
+                            "of 3 quoted pages read again within 2 days of the slot)"], {}
+            return [], [], {}
+        rechecked = []
+
+        def recheck(slug, apply=True):
+            rechecked.append(slug)
+            return (False, "1 of 3 quotes not found on the live page (https://game8.co/x): held for Claude's next run")
+
+        def fake_spend(cmd):  # what studio.spend upload does with the flags it is given (spend's own test checks it)
+            skips = spend._skips(cmd)
+            due = ["late:youtube-en", "late:youtube-es", "ok:youtube-en", "boom:youtube-es"]
+            return ({"uploaded": [k for k in due if k not in skips], "held": sorted(skips), "stopped_before": None},
+                    "done")
+        code, s, cmds, stamped = self._run(data, recheck, fake_spend, checks)
+        self.assertEqual(code, 0)
+        self.assertEqual(rechecked, ["late"])  # the Spanish twin reuses the English row's result
+        self.assertEqual(s["skip"], ["boom:youtube-es", "late:youtube-en", "late:youtube-es"])
+        self.assertEqual(s["uploaded"], ["ok:youtube-en"])
+        held_slugs = {h["slug"] for h in s["held"]}
+        self.assertEqual(held_slugs, {"late", "boom"})
+        self.assertFalse(held_slugs & {u.split(":")[0] for u in s["uploaded"]})
+        self.assertEqual(stamped, [])
+        sp = [c for c in cmds if c.startswith("studio.spend upload")]
+        self.assertEqual(sp, ["studio.spend upload --budget-min 20 --until 2026-12-24T05:50:00-05:00 --skip "
+                              "boom:youtube-es --skip late:youtube-en --skip late:youtube-es"])
+        # Dec 23 (round 2 review, F2-twin-hold-reason-missing-in-alert): the Spanish twin is HELD with the reason, once,
+        # and the alert never lists a --skip channel under the gate's label
+        late = [(h["lang"], h["why"]) for h in s["held"] if h["slug"] == "late"]
+        self.assertEqual(late, [("en", "1 of 3 quotes not found on the live page (https://game8.co/x): held for "
+                                       "Claude's next run"),
+                                ("es", "held with its twin: 1 of 3 quotes not found on the live page "
+                                       "(https://game8.co/x): held for Claude's next run")])
+        what = json.loads(self.alerts.read_text().splitlines()[-1])["what"]
+        self.assertIn("late 2026-12-22 12:30 PM: held with its twin: ", what)
+        self.assertNotIn("gate held at upload", what)  # spend held only the --skip channels
+
+    def test_spend_is_bounded_by_the_window_the_recheck_covered(self):
+        """Dec 23 (round 2 review, F2-horizon-edge-window): step 2 re-checks booked slots up to run start + 48 h, but
+        spend starts later (verify, tests, placements, a first attempt) and counted its own 48 h from then. Run at
+        12:00 PM, spend at 12:35 PM: the 12:30 PM slot two days later was inside spend's horizon but never re-checked.
+        --until (the end of step 2's window, on both attempts) makes it `later` in spend."""
+        from studio import spend
+        run_at = dt.datetime(2026, 12, 22, 12, 0, tzinfo=F.ET)
+        spend_at = dt.datetime(2026, 12, 22, 12, 35, tzinfo=F.ET)
+        data = {"queue": {"items": [{"slug": "inside", "item": "short", "en": ["2026-12-24", "8:00 AM"]},
+                                    {"slug": "edge", "item": "short", "es": ["2026-12-24", "12:30 PM"]}]},
+                "reserves": {"reserves": {}}, "en": {}, "es": {}, "channel": {}}
+        checked, seen = [], []
+
+        def checks(ep, lang, slot):
+            checked.append(ep.stem)
+            return [], [], {}
+
+        def fake_spend(cmd):  # spend's own clock is 35 min later; its horizon is what due() says with --until
+            until = spend._until(cmd)
+            seen.append(until)
+            up = []
+            for it in data["queue"]["items"]:
+                ne, ns = spend.due(it, bool(it.get("en")), bool(it.get("es")), spend_at, 48, until)
+                up += [f"{it['slug']}:youtube-en"] * ne + [f"{it['slug']}:youtube-es"] * ns
+            return {"uploaded": up, "held": [], "stopped_before": "edge" if len(seen) == 1 else None}, "done"
+        code, s, cmds, _ = self._run(data, lambda slug, apply=True: (True, "ok"), fake_spend, checks, now=run_at)
+        self.assertEqual(code, 0)
+        self.assertEqual(checked, ["inside"])  # step 2 never looked at the 12:30 PM slot two days later
+        self.assertEqual(s["uploaded"], ["inside:youtube-en"])
+        edge = data["queue"]["items"][1]
+        self.assertEqual(spend.due(edge, False, True, spend_at, 48), (False, True))  # without --until spend took it
+        sp = [c for c in cmds if c.startswith("studio.spend upload")]
+        self.assertEqual(len(sp), 2)
+        self.assertTrue(all(" --until 2026-12-24T12:00:00-05:00" in c for c in sp), sp)
+        self.assertEqual(seen, [run_at + dt.timedelta(hours=48)] * 2)
+
+    def test_a_reserve_that_fails_its_recheck_holds_its_booked_twin(self):
+        """Dec 23 (round 2 review, F2-twin-hold-reason-missing-in-alert): a failed machine re-check holds the episode's
+        other channel too (shared evidence), from step 1 (a reserve) as from step 2: the booked twin is skipped in
+        spend, never checked or read again, listed under HELD with the reason; "gate held at upload" names only what
+        the gate itself held."""
+        import json
+        from studio import spend
+        data = {"queue": {"items": [{"slug": "res", "item": "short", "en": ["2026-12-22", "6:00 PM"]},
+                                    {"slug": "other", "item": "short", "es": ["2026-12-22", "7:00 PM"]}]},
+                "reserves": {"reserves": {"res:es": {"registered": "2026-12-01"}}}, "en": {}, "es": {}, "channel": {}}
+        checked, rechecked = [], []
+
+        def checks(ep, lang, slot):
+            checked.append((ep.stem, lang))
+            return [], [], {}  # facts fresh: without the twin rule the gate alone would decide the English Short
+
+        def recheck(slug, apply=True):
+            rechecked.append((slug, apply))
+            return False, "2 of 4 quotes not found on the live page (https://game8.co/x): held for Claude's next run"
+
+        def fake_spend(cmd):
+            skips = spend._skips(cmd)
+            return {"uploaded": [], "held": sorted(skips) + ["other:youtube-es"], "stopped_before": None}, "done"
+        code, s, cmds, _ = self._run(data, recheck, fake_spend, checks)
+        self.assertEqual(code, 0)
+        self.assertEqual(rechecked, [("res", False)])
+        self.assertEqual(checked, [("other", "es")])  # the held English twin is never checked
+        self.assertFalse([c for c in cmds if c.startswith("studio.reserve")])
+        why = "2 of 4 quotes not found on the live page (https://game8.co/x): held for Claude's next run"
+        self.assertEqual([(h["lang"], h["slot"], h["why"]) for h in s["held"]],
+                         [("es", ["2026-12-22", "12:30 PM"], "reserve not placed: " + why),
+                          ("en", ["2026-12-22", "6:00 PM"], "held with its twin: " + why)])
+        self.assertEqual(s["skip"], ["res:youtube-en"])
+        self.assertIn("--skip res:youtube-en", [c for c in cmds if c.startswith("studio.spend upload")][0])
+        what = json.loads(self.alerts.read_text().splitlines()[-1])["what"]
+        self.assertIn("res 2026-12-22 6:00 PM: held with its twin: 2 of 4", what)
+        self.assertIn("; gate held at upload: other:youtube-es.", what)
+        self.assertNotIn("gate held at upload: res", what)
+
+    def test_machine_recheck_retries_once_only_for_transient_read_errors(self):
+        """Dec 23 (upgrade scan round 2 F7-transient-retry): a timeout / no answer / 5xx gets one more full pass after
+        30 s (as studio.reserve place recovers once); a block, a 202, a redirect, an empty page or a page read without
+        the quote never does, and the second pass must find every quote."""
+        root = self._episode([{"claim": "a", "evidence": [{"url": "u1", "quote": "q"}, {"url": "u2", "quote": "r"}]}])
+
+        def verify_seq(*passes):
+            calls, it = [], iter(passes)
+
+            def f(slug, apply=False, refresh=False):
+                calls.append((apply, refresh))
+                if apply:
+                    return []
+                st2 = next(it)  # "readable-no-quote": the page was read, the quote isn't on it
+                return [{"url": "u1", "status": "readable", "found": True},
+                        {"url": "u2", "status": st2.replace("-no-quote", ""), "found": st2 == "readable"}]
+            return f, calls
+        for first in ("error-28", "error-0", "error-503", "error-6", "error-52"):
+            v, calls = verify_seq(first, "readable")
+            sleeps = []
+            ok, note = F.machine_recheck("x", v, root, sleep=sleeps.append)
+            self.assertTrue(ok, first)
+            self.assertEqual(sleeps, [F.RETRY_S], first)
+            self.assertEqual(calls, [(False, True), (False, True), (True, False)], first)  # records the second read
+        v, calls = verify_seq("error-28", "error-28")
+        sleeps = []
+        ok, why = F.machine_recheck("x", v, root, sleep=sleeps.append)
+        self.assertFalse(ok)
+        self.assertIn("1 of 2 quotes not found on the live page (u2, 30 s retry included)", why)
+        self.assertEqual((sleeps, calls), ([30], [(False, True), (False, True)]))  # nothing recorded
+        for first in ("bot-protected", "error-202", "error-301", "empty-page", "proxy-refused", "login-required",
+                      "not-found", "readable-no-quote"):
+            v, calls = verify_seq(first)
+            sleeps = []
+            ok, why = F.machine_recheck("x", v, root, sleep=sleeps.append)
+            self.assertFalse(ok, first)
+            self.assertEqual((sleeps, calls), ([], [(False, True)]), first)
+            self.assertNotIn("retry", why)
+        # one transient miss next to a block: the block holds it anyway, so no retry
+        calls, sleeps = [], []
+
+        def mixed(slug, apply=False, refresh=False):
+            calls.append(1)
+            return [{"url": "u1", "status": "error-28", "found": False}, {"url": "u2", "status": "bot-protected",
+                                                                         "found": False}]
+        self.assertFalse(F.machine_recheck("x", mixed, root, sleep=sleeps.append)[0])
+        self.assertEqual((calls, sleeps), ([1], []))
 
     def test_an_upload_failure_inside_spend_is_a_failure_even_with_exit_0(self):
         code, s, cmds, _ = self._run(self.DATA, lambda slug, apply=True: (True, "ok"),

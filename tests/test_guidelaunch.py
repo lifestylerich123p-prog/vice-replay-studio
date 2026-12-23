@@ -4,7 +4,10 @@ import unittest
 from studio import guidelaunch as gl
 
 WEB = {
+    # Dec 23 (upgrade scan round 2 DH-2): the day lists the pages its referring-page rows were collected for; without
+    # it, internal and video-link arrivals are "unavailable", never 0
     "2026-12-01": {"complete": True, "pages": {"/guides/x/": [5, 3]},
+                   "funnel_paths": ["/guides/x/", "/guides/gta-6-map-leonida-places/"],
                    "funnel": [["h", "/guides/x/", "vicereplay.com", "/", 2, 0], ["h", "/guides/x/", "vicereplay.com", "/v/x-short/", 4, 0],
                               ["h", "/guides/gta-6-map-leonida-places/", "vicereplay.com", "/guides/x/", 1, 0]]},
     "2026-12-02": {"complete": False, "pages": {"/guides/x/": [9, 9]}},
@@ -242,3 +245,78 @@ class SnapshotSelection(unittest.TestCase):
         for mod in ("guidelaunch", "oppscore", "outcomes", "xplat"):
             src = (Path(gl.__file__).parent / f"{mod}.py").read_text()
             self.assertNotIn('glob("searchconsole-*.json")', src, mod)
+
+
+class ReferringRowsNotCollected(unittest.TestCase):
+    """Dec 23 (upgrade scan round 2 DH-2): a page outside webstats FUNNEL_PATHS has no referring-page rows, so its
+    internal and video-link arrivals are unknown; they were printed (and stored in baselines) as 0."""
+    WEB = {"2026-12-15": {"complete": True, "funnel_paths": ["/guides/other/"], "pages": {"/guides/x/": [5, 2]},
+                          "funnel": [["h", "/guides/other/", "vicereplay.com", "/v/other-short/", 3, 0],
+                                     ["h", "/map/", "vicereplay.com", "/guides/x/", 1, 0]]},
+           "2026-12-16": {"complete": True, "funnel_paths": ["/guides/other/"], "pages": {"/guides/x/": [4, 1]},
+                          "funnel": []}}
+
+    def test_page_outside_funnel_paths_is_unavailable_not_zero(self):
+        w = gl.page_window(self.WEB, "/guides/x/", "2026-12-15", "2026-12-16")
+        for k in ("internal_arrivals", "from_video_links", "from_home", "from_links"):
+            self.assertIsInstance(w[k], str, k)
+            self.assertTrue(w[k].startswith("unavailable"), w[k])
+            self.assertIn("2 of 2 days", w[k])
+        self.assertEqual((w["page_views"], w["arrivals"]), (9, 3))   # page rows are collected: still numbers
+        self.assertEqual(w["to_map_or_tracker"], 1)                   # keyed on the map rows, which are collected
+
+    def test_page_inside_funnel_paths_keeps_numbers(self):
+        web = {k: dict(v, funnel_paths=["/guides/x/"]) for k, v in self.WEB.items()}
+        web["2026-12-15"]["funnel"] = [["h", "/guides/x/", "vicereplay.com", "/v/x-short/", 3, 0],
+                                       ["h", "/guides/x/", "vicereplay.com", "/", 2, 0]]
+        w = gl.page_window(web, "/guides/x/", "2026-12-15", "2026-12-16")
+        self.assertEqual((w["internal_arrivals"], w["from_video_links"], w["from_home"]), (2, 3, 2))
+
+    def test_one_day_without_rows_makes_the_window_unavailable(self):
+        web = {k: dict(v, funnel_paths=["/guides/x/"]) for k, v in self.WEB.items()}
+        web["2026-12-16"] = dict(web["2026-12-16"], funnel_paths=[])
+        w = gl.page_window(web, "/guides/x/", "2026-12-15", "2026-12-16")
+        self.assertIn("1 of 2 days", w["internal_arrivals"])
+        self.assertIn("1 of 2 days", w["from_video_links"])
+
+    def test_stored_zero_baseline_is_shown_unavailable_but_never_rewritten(self):
+        import contextlib, io, json, tempfile
+        from pathlib import Path
+        why = "unavailable (referring-page rows not collected on 7 of 7 days)"
+        stored = {"end": "2026-12-06", "pages": {"/guides/x/": {"7 d": {
+            "page_views": 5, "arrivals": 0, "internal_arrivals": 0, "from_video_links": 0, "to_map_or_tracker": 0,
+            "from_home": why, "from_links": why}}}}
+        b = dict(B2, published_at="2026-12-07T09:00:00-05:00", checkpoints=[["7 d", 7]], baseline_windows=stored)
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "l.json"
+            f.write_text(json.dumps({"batches": [b]}))
+            old = gl.LAUNCHES, gl.load, gl.load_search, gl.dt.date
+            try:
+                gl.LAUNCHES = f
+                gl.load = lambda: (json.loads(f.read_text()), WEB2, None)
+                gl.load_search = lambda: None
+
+                class D(dt.date):
+                    @classmethod
+                    def today(cls):
+                        return dt.date(2026, 12, 15)
+                gl.dt.date = D
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    gl.main(["--due", "--save"])
+            finally:
+                gl.LAUNCHES, gl.load, gl.load_search, gl.dt.date = old
+            before = buf.getvalue().split("| before: ", 1)[1]
+            self.assertIn(f'"internal_arrivals": "{why}"', before)
+            self.assertIn(f'"from_video_links": "{why}"', before)
+            self.assertNotIn('"internal_arrivals": 0', before)
+            kept = json.loads(f.read_text())["batches"][0]
+            self.assertEqual(kept["read_out"], ["7 d"])   # --save wrote the file ...
+            w = kept["baseline_windows"]["pages"]["/guides/x/"]["7 d"]
+            self.assertEqual((w["internal_arrivals"], w["from_video_links"]), (0, 0))   # ... and kept the stored numbers
+
+    def test_shown_baseline_leaves_measured_windows_alone(self):
+        base = {"internal_arrivals": 0, "from_video_links": 2, "from_home": 0}
+        self.assertIs(gl.shown_baseline(base), base)
+        self.assertIsNone(gl.shown_baseline(None))
+        self.assertEqual(gl.shown_baseline("unavailable (no complete day stored)"), "unavailable (no complete day stored)")

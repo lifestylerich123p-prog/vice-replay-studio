@@ -40,6 +40,20 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 # Evidence recorded as "direct" from this date on must carry a machine-checked quote (studio.sources enforces it)
 PROOF_SINCE = "2026-12-01"
 ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): EST and EDT, not a fixed UTC-5 (wrong from Mar 8, 2027)
+EMPTY_PAGE_CHARS = 200  # Dec 23 (upgrade scan round 2 F3): less extracted text than this = "empty-page", never readable
+# Dec 23 (upgrade scan round 2 F4/F5): which hosts the GitHub backup's runner could read in the rehearsals, imported
+# from a rehearsal's job log (python -m studio.rehearsal import-access). A host no rehearsal tested is "untested",
+# never assumed readable; a missing file means "unknown", never "0 unreadable".
+BACKUP_ACCESS = ROOT / "content" / "learn" / "backup-access.json"
+# Dec 23 (round 2 review, F4F5-dead-pages-count-as-host-block): a page answering 404 or a redirect curl didn't follow is
+# dead the same way from any network: a fact about that PAGE, never evidence that the backup can't read its host
+DEAD_PAGE = re.compile(r"not-found|error-3\d\d")
+
+
+def dead_page(statuses):
+    """True when every status recorded for a page (or a host's only pages) is a dead-page status (DEAD_PAGE)."""
+    sts = [str(s) for s in (statuses or ())]
+    return bool(sts) and all(DEAD_PAGE.fullmatch(s) for s in sts)
 
 
 def today(now=None):
@@ -94,7 +108,11 @@ def classify(code, body, curl_rc=0):
         return "bot-protected" if code != 401 else "login-required"
     if code == 404:
         return "not-found"
-    if 200 <= code < 300 and len(body or "") > 500:
+    # Dec 23 (upgrade scan round 2 F3-classify-202): 202 Accepted is a challenge or queue page (Game8 answered GitHub's
+    # runner with one), never the article; and only 200/203 carry a page (204 has no body to quote)
+    if code == 202:
+        return "bot-protected"
+    if code in (200, 203) and len(body or "") > 500:
         return "readable"
     return f"error-{code or curl_rc}"
 
@@ -153,8 +171,14 @@ def fetch(url, refresh=False, log=True):
     status = classify(code, body, rc)
     rec = {"url": url, "host": host(url), "http": code, "status": status,
            "at": dt.datetime.now(dt.timezone.utc).isoformat()[:19] + "Z"}
+    txt = text_of(body) if status == "readable" else ""
+    if status == "readable" and len(txt.strip()) < EMPTY_PAGE_CHARS:
+        # Dec 23 (upgrade scan round 2 F3-classify-202): a page whose text is empty or tiny (a JS shell or challenge
+        # page) was read, but holds nothing to quote: not "readable", and it never replaces a good cached copy (no
+        # chars/sha/path, no .txt written; page_text serves no text for it)
+        rec["status"] = status = "empty-page"
+        rec["title"] = meta(body).get("title")
     if status == "readable":
-        txt = text_of(body)
         rec.update(meta(body))
         rec.update(chars=len(txt), sha=hashlib.sha256(txt.encode()).hexdigest()[:16])
         CACHE.mkdir(parents=True, exist_ok=True)
@@ -214,12 +238,15 @@ def verify_episode(slug, apply=False, root=ROOT, refresh=False, keep_missing=Fal
     path = root / "episodes" / f"{slug}.json"
     ep = json.loads(path.read_text())
     rows = []
-    for ci, c in enumerate(ep.get("claims") or []):
+    seen = {}  # Dec 23 (upgrade scan round 2 F6-one-read-per-url): each page is read once per call, however many quotes
+    for ci, c in enumerate(ep.get("claims") or []):  # it carries (the same exact check on text read in this call)
         for e in c.get("evidence") or []:
             q = e.get("quote")
             if not q:
                 continue
-            rec, txt = page_text(e["url"], refresh=refresh)
+            if e["url"] not in seen:
+                seen[e["url"]] = page_text(e["url"], refresh=refresh)
+            rec, txt = seen[e["url"]]
             ok = bool(txt) and has_quote(txt, q)
             day = read_day(rec) if txt else None
             rows.append({"claim": ci, "url": e["url"], "status": rec.get("status"), "found": ok, "quote": q[:90],
@@ -306,6 +333,72 @@ def stale_reads(ep, target, days=2, local_copy=True):
             f"{ep.get('slug', '<slug>')} --refresh --apply)" for p in out]
 
 
+def backup_access(path=None):
+    """Dec 23 (upgrade scan round 2 F5): the rehearsals' per-host readability from GitHub's runner ({"hosts": {host:
+    {status, pages, statuses, quotes, found, tested, run}}}), or None when the file is missing or unreadable."""
+    try:
+        d = json.loads(Path(path or BACKUP_ACCESS).read_text())
+    except (OSError, ValueError):
+        return None
+    return d if isinstance(d, dict) and isinstance(d.get("hosts"), dict) else None
+
+
+def backup_line(ep, path=None):
+    """Dec 23 (upgrade scan round 2 F5-production-backup-signal): one INFORMATIONAL line for studio.preflight (never a
+    blocker, no instruction to change a source): which of the episode's quotes sit on hosts the GitHub backup's runner
+    could not read in the rehearsals. Under the backup's rule (every quote found on the live page, else HELD) such a
+    Short is held whenever the backup has to re-check its facts itself. None when the episode quotes nothing."""
+    quoted = [host(e["url"]) for c in ep.get("claims") or [] for e in c.get("evidence") or []
+              if e.get("quote") and e.get("url")]
+    if not quoted:
+        return None
+    acc = backup_access(path)
+    if acc is None:
+        rel = Path(path or BACKUP_ACCESS)
+        rel = rel.relative_to(ROOT) if rel.is_relative_to(ROOT) else rel
+        return (f"backup: unknown whether the GitHub backup could re-read this Short's {len(quoted)} quote(s) (no "
+                f"rehearsal readability data: {rel} missing or unreadable; python -m studio.rehearsal import-access)")
+    hosts, bad, part, legacy, untested = acc["hosts"], {}, {}, {}, {}
+    for h in quoted:
+        x = hosts.get(h) or {}
+        st = x.get("status")
+        if st == "readable":
+            continue
+        if dead_page(x.get("statuses")):  # Dec 23 (round 2 review): only dead pages recorded = the host is untested
+            st = None
+        # a host no rehearsal recorded as readable is unknown (untested), never assumed OK. Dec 23 (round 2 review,
+        # F5-legacy-unreadable-overclaims): an older failures-only line ("unreadable") shows one failed page, the rest
+        # unknown: "may HOLD it", never the certain "HOLDS it" of a host whose every tested page failed ("blocked")
+        box = bad if st == "blocked" else part if st == "partial" else legacy if st == "unreadable" else untested
+        box[h] = box.get(h, 0) + 1
+
+    def listing(box, why):
+        return ", ".join(f"{h} x{n} ({why(hosts.get(h) or {})}, tested {(hosts.get(h) or {}).get('tested') or '?'})"
+                         for h, n in sorted(box.items(), key=lambda kv: (-kv[1], kv[0])))
+    statuses = lambda x: "/".join(sorted(x.get("statuses") or {})) or "?"  # noqa: E731
+    parts = []
+    if bad:
+        parts.append(f"if the GitHub backup has to re-check this Short's facts on an outage day, it HOLDS it: "
+                     f"{sum(bad.values())} of {len(quoted)} quotes are on hosts its runner could not read in the "
+                     "rehearsals: " + listing(bad, statuses))
+    if part:
+        parts.append(f"{sum(part.values())} of {len(quoted)} quotes are on hosts its runner read only partly (it may "
+                     "HOLD it): " + listing(part, lambda x: f"{x.get('pages') or '?'} pages read"))
+    if legacy:
+        parts.append(f"{sum(legacy.values())} of {len(quoted)} quotes are on hosts where an older failures-only "
+                     "rehearsal line shows a page its runner could not read (unknown for other pages: it may HOLD "
+                     "it): " + listing(legacy, statuses))
+    if untested:
+        parts.append(f"{sum(untested.values())} of {len(quoted)} quotes are on hosts no rehearsal recorded as readable "
+                     "(untested, or an older failures-only import: unknown whether the backup can read them): "
+                     + ", ".join(
+                         f"{h} x{n}" for h, n in sorted(untested.items(), key=lambda kv: (-kv[1], kv[0]))))
+    if not parts:
+        return (f"backup: all {len(quoted)} quotes are on hosts the GitHub backup's runner read in the rehearsals "
+                "(each quote must still be found on its page)")
+    return "backup: " + "; ".join(parts)
+
+
 def _ckey(t):
     return re.sub(r"[^a-z0-9 ]", "", normalize(t))[:60]
 
@@ -361,9 +454,12 @@ def access(hosts, fetch=None):
         cur = json.loads(ACCESS.read_text())
     except (OSError, ValueError):
         cur = {"_note": "", "hosts": {}}
+    # Dec 23 (upgrade scan round 2 F3): 202 challenge pages and empty pages named
     cur["_note"] = ("One test per host (python -m studio.sourcecheck access). readable = pages load as text; "
-                    "bot-protected = the SITE's own bot check (e.g. Cloudflare 403), not our network policy: never "
-                    "worked around, use another source; proxy-refused = this environment's network policy.")
+                    "bot-protected = the SITE's own bot check (e.g. Cloudflare 403, or a 202 challenge/queue page), not "
+                    "our network policy: never worked around, use another source; empty-page (page reads only) = a 2xx "
+                    "page with almost no text (JS shell or challenge), nothing to quote; proxy-refused = this "
+                    "environment's network policy.")
     for h in hosts:
         code, body, rc = fetch(f"https://{h}/", timeout=25)
         status, via = classify(code, body, rc), None
