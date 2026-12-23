@@ -15296,7 +15296,7 @@
   "slug": "gta6-ps5-screenshot",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 22:38 ET",
@@ -15363,6 +15363,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-23 6:00 PM ET"
+   ],
+   [
+    "2026-12-23 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -15382,7 +15388,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "27cf09da2b0c376e08a46e5d19b2796398a8611a76190e54ad0e6f1d60c7a639",
-  "video_id": "8S8uTKjHBv8"
+  "video_id": "8S8uTKjHBv8",
+  "published_verified": "2026-12-23 18:10 ET"
  },
  "gta6-ps5-clips-to-phone:short:youtube-es": {
   "slug": "gta6-ps5-clips-to-phone",
