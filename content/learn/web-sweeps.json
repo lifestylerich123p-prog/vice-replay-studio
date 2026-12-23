@@ -24,21 +24,24 @@
       "estimate": true,
       "lower_bound": true,
       "what": "unidentified automated loader",
-      "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown."
+      "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown. Visits = page views: every sweep load had no referrer, so each one counts as an arrival (Cloudflare's visit).",
+      "visits": 21
     },
     "2026-12-20": {
       "page_views": 95,
       "estimate": true,
       "lower_bound": true,
       "what": "unidentified automated loader",
-      "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown."
+      "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown. Visits = page views: every sweep load had no referrer, so each one counts as an arrival (Cloudflare's visit).",
+      "visits": 95
     },
     "2026-12-21": {
       "page_views": 73,
       "estimate": true,
       "lower_bound": true,
       "what": "unidentified automated loader",
-      "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown."
+      "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown. Visits = page views: every sweep load had no referrer, so each one counts as an arrival (Cloudflare's visit).",
+      "visits": 73
     }
   }
 }

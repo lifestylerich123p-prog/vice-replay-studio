@@ -10625,27 +10625,31 @@
   "2026-12-23": {
    "window_et": [
     "2026-12-23T00:00-05:00",
-    "2026-12-23T13:45-05:00"
+    "2026-12-23T14:05-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-23T13:45-05:00",
+   "read_at_et": "2026-12-23T14:05-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 7,
-   "visits": 4,
+   "page_views": 0,
+   "visits": 0,
    "bot_page_views": 3,
    "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     3,
+     2
+    ],
     "/guides/gta-6-jewelry/": [
      2,
      2
     ],
-    "/guides/gta-6-map-leonida-places/": [
-     2,
-     1
-    ],
     "/es/guias/mapa-gta-6/": [
      1,
      0
+    ],
+    "/guides/gta-6-character-customization/": [
+     1,
+     1
     ],
     "/v/tracker-yt-en/": [
      1,
@@ -10678,6 +10682,10 @@
     "/es/guias/regalos-gta-6/"
    ],
    "refs": {
+    "": [
+     3,
+     3
+    ],
     "vicereplay.com": [
      3,
      0
@@ -10689,15 +10697,11 @@
     "www.youtube.com": [
      1,
      1
-    ],
-    "": [
-     1,
-     1
     ]
    },
    "devices": {
-    "desktop": 5,
-    "mobile": 2
+    "desktop": 6,
+    "mobile": 3
    },
    "countries": {
     "US": [
@@ -10706,6 +10710,14 @@
     ],
     "FR": [
      3,
+     1
+    ],
+    "AE": [
+     1,
+     1
+    ],
+    "SG": [
+     1,
      1
     ]
    },
@@ -10744,6 +10756,14 @@
     ],
     [
      "2026-12-23T16:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-23T18:00:00Z",
      "/guides/gta-6-map-leonida-places/",
      "",
      "",

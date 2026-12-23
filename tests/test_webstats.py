@@ -150,6 +150,8 @@ class Store(unittest.TestCase):
         self.assertEqual(cur["page_views"], 6 * 25 + 134)                       # raw totals are never changed
         stored = webstats.load_sweeps()                                         # the real file parses and has evidence
         self.assertTrue(stored and all(v.get("evidence") and v["page_views"] > 0 for v in stored.values()))
+        # Dec 23: a sweep day recorded without "visits" crashed the report (spike_lines subtracts both numbers)
+        self.assertTrue(all(isinstance(v.get("visits"), int) and v["visits"] >= 0 for v in stored.values()), stored)
 
     def test_errors_are_unavailable_not_zero(self):
         call, _ = fake_call({"errors": [{"message": "not authorized for that account"}], "data": None})
