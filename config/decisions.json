@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 62,
- "updated": "2026-12-22",
- "sha": "54836f315d45",
+ "version": 63,
+ "updated": "2026-12-23",
+ "sha": "1cccb2aaca17",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1088,6 +1088,19 @@
     "tests/test_fallback.py",
     "docs/OUTAGE-RESILIENCE-2026-12-20.md"
    ]
+  },
+  {
+   "id": "pc-coverage-dec23",
+   "project": "vice-replay",
+   "since": "2026-12-23",
+   "source": "owner Dec 23 (main chat): 'Let's start checking computer gt6 and star basing our self on that as well'",
+   "scope": "Permanent until the owner changes it; EN + ES; keeps every gate, source, licensing, spending and publishing rule",
+   "rule": "Track the GTA 6 PC version every day and make PC-relevant content as well as console content: the PC status (official vs reported, never a reported date as fact, no leaks) is re-checked in the daily runs, the PC guides (EN /guides/gta-6-pc-release-date/, ES /es/guias/gta-6-pc/) stay current, and PC topics enter research/scoring like any other topic. PC Shorts use the allowed formats (how-to / where-to / explainer that answers a search question), never generic news Shorts, never 'free download' or crack intent, no affiliate links while the licensing hold stands.",
+   "enforced_by": [
+    "CLAUDE.md",
+    "studio/sources.py",
+    "content/learn/source-policy.json"
+   ]
   }
  ],
  "changelog": [
@@ -1400,6 +1413,11 @@
    "version": 62,
    "date": "2026-12-22",
    "why": "backup-publisher-dec22: lock-history check, PUBLISH_FALLBACK switch, strict reserve re-check (independent review)"
+  },
+  {
+   "version": 63,
+   "date": "2026-12-23",
+   "why": "pc-coverage-dec23: owner Dec 23 asked to start tracking GTA 6 PC and make PC content too"
   }
  ],
  "events": []
