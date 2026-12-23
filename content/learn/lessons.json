@@ -1856,13 +1856,18 @@
     "status": "confirmed",
     "text": "studio/topicscan.py main(argv) never parsed argv"
    },
-   "correction": "main() parses its arguments with argparse before scanning; --help and unknown options exit without a scan",
+   "correction": "main() parses its arguments with argparse before scanning; --help and unknown options exit without a scan Repeat #1 (studio.oppscore --help rewrote opportunity-scores.json): oppscore.main now prints usage on --help / unknown options; both guarded by tests in tests/test_topicscan_help.py.",
    "prevention": {
     "kind": "test",
     "ref": "tests/test_topicscan_help.py::test_help_and_unknown_arguments_never_scan"
    },
    "measurement": "the test passes; no unintended backlog rewrites reported by agents",
-   "repeats": [],
+   "repeats": [
+    {
+     "date": "2026-12-23",
+     "evidence": "Dec 23 evening: a production agent ran 'python -m studio.oppscore --help'; oppscore.main ignored it, ran the full ranking and rewrote content/learn/opportunity-scores.json. Fixed: oppscore.main prints usage on --help / unknown options (tests/test_topicscan_help.py::test_oppscore_help_never_ranks). Prevention strengthened: both known commands guarded."
+    }
+   ],
    "status": "fixed"
   }
  ]

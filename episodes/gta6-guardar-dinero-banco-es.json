@@ -1,0 +1,1140 @@
+{
+ "series": "How To",
+ "format": "tutorial",
+ "category": "how-to",
+ "mood": "bright",
+ "music": "none",
+ "sfx": false,
+ "use_gameplay": false,
+ "es_only": true,
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "claim_status": "community-found",
+ "claim_note": "BuckMe bank mechanics from post-launch written guides (VICE, GTA Base, Game8, GamesRadar+, xboxplay), every quote machine-checked with studio.sourcecheck on Dec 23; not tested by us.",
+ "title": "Cómo guardar dinero en el banco en GTA 6",
+ "slug": "gta6-guardar-dinero-banco-es",
+ "style": "vice (lettering cards on vetted official Vice City photos from cardphotos.SAFE, explicit per card: vice-city-10, -22, -27, -11, -01; no BuckMe screenshot exists, no cash-pile images, no character close-ups)",
+ "proposal_id": "howto:es-bank-limit-deposit",
+ "family": "money",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "payoff frame: 'TU BANCO TIENE / TOPE: 15 MIL' lettering over the finished GUARDAR DINERO list (Cajero: Triángulo o Y -> DEPOSITAR · Tope Capítulo 1 -> 15 MIL · ¿Cuenta llena? -> GASTA O AHORRA) on the official Vice City towers photo (vice-city-10)",
+ "first_frame_es": "payoff frame: 'TU BANCO TIENE / TOPE: 15 MIL' over the finished GUARDAR DINERO list on vice-city-10",
+ "title_style_es": "natural (search phrase first: 'gta 6 como guardar dinero en el banco')",
+ "title_rule": "Dec 23: starts with the recurring Spanish search phrase 'gta 6 como guardar dinero en el banco' (topic-backlog d8 h10), mentions GTA 6, one hashtag, 40 characters before it. '(Guía No. n)' is added by the Spanish director only when it books the Short (content/learn/guias-es.json, experiment es-guia-numerada-2026-12).",
+ "short_title": "How to save money in the bank in GTA 6 #GTA6",
+ "short_description": "Spanish-channel-only How-To Short (dossier es-bank-limit-deposit, content/learn/howto-topics.json).",
+ "pinned_comment": "Hit the bank cap yet? Reply ✅ — or 😭",
+ "short_pinned_comment_es": "¿Ya llegaste al tope del banco? Responde ✅ — o 😭",
+ "comment_rule": "Nov 26 owner \"DO IT\": one-tap comment prompts",
+ "tags": [
+  "como guardar dinero GTA 6",
+  "GTA 6 guardar dinero en el banco",
+  "GTA 6 como subir la cuenta de banco",
+  "GTA 6 cajero",
+  "GTA 6 depositar dinero",
+  "GTA 6 límite del banco",
+  "GTA 6 BuckMe",
+  "GTA 6 Family Savings",
+  "GTA 6 dinero",
+  "GTA 6 en español"
+ ],
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-find-use-and-rob-atms-locations-guide-77471",
+  "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+  "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+  "https://game8.co/games/GTA-6/archives/640504",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+  "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6"
+ ],
+ "facts_note": "Dec 23 (workflow howto-prod, label prod-es-bank-limit-deposit): built from the verified dossier es-bank-limit-deposit (verdict FIX) with every correction applied: step 1 'cajero + Triángulo/Y + depositar' added (GamesRadar+ ATM + xboxplay ATM state the button; GTA Base ATM states the Deposit option but only says 'interact', so it is not counted for the button); ledger claims added for $500K/$2M, pending payments and spending at stores; statement hook (no question opener); backgrounds vice-city-10/-22/-27/-11/-01 (SAFE; -12 and -21 dropped); chapter numbers only, no mission names, no endings, no Family Savings milestones, the $5,000 Family Savings figure left out; 'sube al avanzar en la historia' only (GTA Base's ATM page ties rises to savings goals, the others to the story). English names BuckMe / Family Savings / Buck Yourself kept (Spanish in-game names unverified) with a Spanish gloss in the description. Duplicates: the English twin gta6-cant-deposit-money has no Spanish version and no ES upload; oppscore's POSSIBLE DUPLICATE vs gta6-bank-vault-how is a word match (vault robbery, a different topic: record distinct_from in map-candidates.json, main chat). Spare: not booked, not registered.",
+ "spare_note": "SPARE (Dec 23): not booked; the main chat registers it (studio.reserve register --lang es), runs the parking-slot evaluation and oppscore record (key es-bank-limit-deposit; the key 'bank-limit-deposit' was refused).",
+ "short": [
+  {
+   "headline": "BANK CAP: $15K",
+   "headline_es": "TOPE: 15 MIL",
+   "text": "Your GTA 6 bank has a cap: fifteen thousand in Chapter 1.",
+   "text_es": "En GTA seis tu banco tiene tope: quince mil dólares en el Capítulo uno.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BANK CAP",
+     "$15K"
+    ],
+    "pink": [
+     "$15K"
+    ],
+    "seed": 1223,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU BANCO TIENE",
+     "TOPE: 15 MIL"
+    ],
+    "pink": [
+     "TOPE: 15 MIL"
+    ],
+    "seed": 1223,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SAVE MONEY",
+   "headline_es": "GUARDAR DINERO",
+   "text": "Go to an ATM, press Triangle or Y and pick deposit.",
+   "text_es": "Ve a un cajero, pulsa Triángulo o Y, luego elige depositar.",
+   "keep_media": true,
+   "answer": true,
+   "chart": {
+    "type": "list",
+    "title": "SAVE YOUR CASH",
+    "items": [
+     [
+      "ATM: Triangle or Y",
+      "DEPOSIT"
+     ],
+     [
+      "Chapter 1 cap",
+      "$15K"
+     ],
+     [
+      "Account full?",
+      "SPEND OR SAVE"
+     ]
+    ],
+    "good": [
+     "DEPOSIT"
+    ],
+    "src": "GamesRadar+ · xboxplay · VICE · GTA Base",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "GUARDAR DINERO",
+    "items": [
+     [
+      "Cajero: Triángulo o Y",
+      "DEPOSITAR"
+     ],
+     [
+      "Tope Capítulo 1",
+      "15 MIL"
+     ],
+     [
+      "¿Cuenta llena?",
+      "GASTA O AHORRA"
+     ]
+    ],
+    "good": [
+     "DEPOSITAR"
+    ],
+    "src": "GamesRadar+ · xboxplay · VICE · GTA Base",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ACCOUNT FULL",
+   "headline_es": "CUENTA LLENA",
+   "text": "If your account is full, you can't deposit.",
+   "text_es": "Si tu cuenta está llena, ya no puedes depositar.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ACCOUNT FULL?",
+     "NO DEPOSIT"
+    ],
+    "pink": [
+     "NO DEPOSIT"
+    ],
+    "seed": 1223,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUENTA LLENA?",
+     "NO ENTRA MÁS"
+    ],
+    "pink": [
+     "NO ENTRA MÁS"
+    ],
+    "seed": 1223,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MAKE ROOM 1",
+   "headline_es": "HAZ ESPACIO 1",
+   "text": "To make room, spend from checking at stores.",
+   "text_es": "Para hacer espacio, gasta desde tu cuenta en tiendas.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Spend at stores",
+    "sub": "from your checking",
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Gasta en tiendas",
+    "sub": "Con dinero de tu cuenta",
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MAKE ROOM 2",
+   "headline_es": "HAZ ESPACIO 2",
+   "text": "Or move it to Family Savings: it never comes back out.",
+   "text_es": "O pásalo a Family Savings: de ahí no sale nunca.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Family Savings",
+    "sub": "BuckMe app · never comes back out",
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Pásalo a Family Savings",
+    "sub": "App BuckMe · no sale nunca",
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CAP BY CHAPTER",
+   "headline_es": "TOPE POR CAPÍTULO",
+   "text": "It rises with the story: a hundred thousand, five hundred thousand, two million.",
+   "text_es": "El tope sube al avanzar en la historia: cien mil, quinientos mil y dos millones.",
+   "keep_media": true,
+   "result": true,
+   "chart": {
+    "type": "list",
+    "title": "BANK CAP BY CHAPTER",
+    "items": [
+     [
+      "Chapter 1",
+      "$15K"
+     ],
+     [
+      "Chapter 2",
+      "$100K"
+     ],
+     [
+      "Chapter 3",
+      "$500K"
+     ],
+     [
+      "Chapter 4",
+      "$2M"
+     ]
+    ],
+    "good": [
+     "$2M"
+    ],
+    "src": "VICE · GTA Base · Game8",
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "TOPE POR CAPÍTULO",
+    "items": [
+     [
+      "Capítulo 1",
+      "15 MIL"
+     ],
+     [
+      "Capítulo 2",
+      "100 MIL"
+     ],
+     [
+      "Capítulo 3",
+      "500 MIL"
+     ],
+     [
+      "Capítulo 4",
+      "2 MILLONES"
+     ]
+    ],
+    "good": [
+     "2 MILLONES"
+    ],
+    "src": "VICE · GTA Base · Game8",
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HIT THE CAP?",
+   "headline_es": "¿LLEGASTE AL TOPE?",
+   "text": "Hit the cap? Tell me, because",
+   "text_es": "¿Llegaste al tope? Dímelo, porque",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIT THE CAP?",
+     "TELL ME"
+    ],
+    "pink": [
+     "TELL ME"
+    ],
+    "seed": 1223,
+    "bg": "vice"
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LLEGASTE",
+     "AL TOPE?"
+    ],
+    "pink": [
+     "AL TOPE?"
+    ],
+    "seed": 1223,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "To deposit, go to an ATM, interact with it (Triangle / Y) and choose Deposit: your pocket cash goes into your BuckMe checking account",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ATM",
+    "Triangle",
+    "deposit"
+   ],
+   "keywords_es": [
+    "cajero",
+    "Triángulo",
+    "elige depositar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Walk up to the ATM and press Triangle / Y, and you'll then be given the option to deposit and withdraw money",
+     "quote": "Walk up to the ATM and press Triangle / Y, and you'll then be given the option to deposit and withdraw money",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the ATM button (Triangle / Y) and the deposit option.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "724c2c24807bcede",
+      "fetched": "2026-12-23T23:06:51Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-use-and-rob-atms-locations-guide-77471",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Interact with the ATM by pressing Triangle / Y . You can either deposit",
+     "quote": "Interact with the ATM by pressing Triangle / Y . You can either deposit",
+     "publisher": "xboxplay (author Ambar Jimenez)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the ATM button (Triangle / Y) and the deposit option (independent publisher).",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "36a87fbce0144e4a",
+      "fetched": "2026-12-23T23:06:51Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Deposit Cash: Transfer the pocket cash you are carrying into your BuckMe checking account",
+     "quote": "Deposit Cash: Transfer the pocket cash you are carrying into your BuckMe checking account",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States what Deposit does at the ATM (pocket cash into BuckMe checking); its page says only 'interact', no button.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a304d4482ad036c0",
+      "fetched": "2026-12-23T23:06:54Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). Dossier correction (step 1 added). GTA Base's ATM page says 'interact' without naming the button, so the button rests on GamesRadar+ and xboxplay (both explicit)."
+  },
+  {
+   "claim": "The BuckMe checking account's cap is $15,000 in Chapter 1",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fifteen thousand",
+    "$15K"
+   ],
+   "keywords_es": [
+    "quince mil",
+    "15 MIL",
+    "Capítulo uno"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "You start with a $15,000 Checking limit after the “Buck Me” mission in Chapter 1.",
+     "quote": "You start with a $15,000 Checking limit after the “Buck Me” mission in Chapter 1.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the $15,000 Chapter 1 cap.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $15K: Automatically available after completing Chapter 1's Buck Me mission",
+     "quote": "Checking Limit $15K: Automatically available after completing Chapter 1's Buck Me mission",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the $15K Chapter 1 cap.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "checking account limit starts at $15,000 and increases as you progress through the story",
+     "quote": "checking account limit starts at $15,000 and increases as you progress through the story",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the $15,000 starting cap.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). Mission names are left out of the Short (chapter numbers only, dossier correction)."
+  },
+  {
+   "claim": "When the checking account is at its cap, an ATM deposit doesn't go through: it only works while the account has room",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "account is full",
+    "can't deposit"
+   ],
+   "keywords_es": [
+    "cuenta está llena",
+    "CUENTA LLENA",
+    "no puedes depositar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can deposit up to $20,000 into your personal BuckMe Checking Account at a time, so long as you aren't up against your account balance.",
+     "quote": "You can deposit up to $20,000 into your personal BuckMe Checking Account at a time, so long as you aren't up against your account balance.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "A deposit only goes through while the account isn't at its limit.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "724c2c24807bcede",
+      "fetched": "2026-12-23T23:06:51Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "You can deposit up to $20,000 per transaction, provided your account has enough available space.",
+     "quote": "You can deposit up to $20,000 per transaction, provided your account has enough available space.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "A deposit only goes through while the account has room.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a304d4482ad036c0",
+      "fetched": "2026-12-23T23:06:54Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Jason and Lucia can only keep so much money in their BuckMe Checking accounts.",
+     "quote": "Jason and Lucia can only keep so much money in their BuckMe Checking accounts.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "The checking account holds a limited amount.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). No source quotes the exact on-screen ATM message when the account is full; the Short doesn't quote one."
+  },
+  {
+   "claim": "Spending money from checking at stores makes room under the cap",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "spend from checking",
+    "stores"
+   ],
+   "keywords_es": [
+    "gasta desde tu cuenta",
+    "tiendas",
+    "GASTA EN TIENDAS"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "To get the payment through, spend money from your Checking at stores until there's enough room for the full payout.",
+     "quote": "To get the payment through, spend money from your Checking at stores until there's enough room for the full payout.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Spending from checking at stores frees room.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "you'll need to spend $20,000 or put it into your Family Savings to free up space before you can receive the pending payment.",
+     "quote": "you'll need to spend $20,000 or put it into your Family Savings to free up space before you can receive the pending payment.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Spending frees space.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Similarly, you can buy cosmetics and other items at various stores so any pending payment can go through.",
+     "quote": "Similarly, you can buy cosmetics and other items at various stores so any pending payment can go through.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Buying at stores frees room.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). Only purchases over about $1,000 come out of BuckMe (GamesRadar+ / GTA Base money guides): the line says 'gasta desde tu cuenta'."
+  },
+  {
+   "claim": "You can move money from checking into Family Savings in the BuckMe app (Buck Yourself), which frees space in checking",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Family Savings"
+   ],
+   "keywords_es": [
+    "Family Savings"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Open BuckMe on your in-game phone, select Family Savings, and use Buck Yourself to move money from Checking toward your current goal",
+     "quote": "Open BuckMe on your in-game phone, select Family Savings, and use Buck Yourself to move money from Checking toward your current goal",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States the app path (BuckMe > Family Savings > Buck Yourself).",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "you'll need to spend $20,000 or put it into your Family Savings to free up space before you can receive the pending payment.",
+     "quote": "you'll need to spend $20,000 or put it into your Family Savings to free up space before you can receive the pending payment.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Moving money to Family Savings frees space.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "you can transfer cash from your Checking Account at any time from the BuckMe app on your phone",
+     "quote": "you can transfer cash from your Checking Account at any time from the BuckMe app on your phone",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Transfers from checking are made in the BuckMe app.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eca1a6cef161ce66",
+      "fetched": "2026-12-23T23:06:56Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "use Buck Yourself to move that $100 into Family Savings",
+     "quote": "use Buck Yourself to move that $100 into Family Savings",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Names Buck Yourself as the transfer into Family Savings.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "63dbcd6300be1a8a",
+      "fetched": "2026-12-23T23:06:56Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). The Spanish in-game names of Family Savings / Buck Yourself are not verified: the English names stay, with a Spanish gloss in the description. Family Savings has its own cap; the $5,000 figure is left out (dossier correction)."
+  },
+  {
+   "claim": "Money moved into Family Savings can never be taken back out",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "never comes back out"
+   ],
+   "keywords_es": [
+    "no sale nunca",
+    "NO SALE NUNCA"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The thing with Family Savings is that once money has been transferred in, it can never be transferred out.",
+     "quote": "The thing with Family Savings is that once money has been transferred in, it can never be transferred out.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States it explicitly.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eca1a6cef161ce66",
+      "fetched": "2026-12-23T23:06:56Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Any money you move into Family Savings stays there permanently.",
+     "quote": "Any money you move into Family Savings stays there permanently.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States it explicitly.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Money you put in can never be withdrawn",
+     "quote": "Money you put in can never be withdrawn",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States it explicitly.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "63dbcd6300be1a8a",
+      "fetched": "2026-12-23T23:06:56Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json)."
+  },
+  {
+   "claim": "The checking cap rises as you progress through the story: $100,000 in Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "rises with the story",
+    "hundred thousand",
+    "$100K"
+   ],
+   "keywords_es": [
+    "al avanzar en la historia",
+    "cien mil",
+    "100 MIL"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "To increase your bank limit in GTA 6 , progress through the main story to unlock BuckMe upgrades.",
+     "quote": "To increase your bank limit in GTA 6 , progress through the main story to unlock BuckMe upgrades.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "The cap rises with story progress.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "It rises to $100,000 after “Coffee Break” in Chapter 2",
+     "quote": "It rises to $100,000 after “Coffee Break” in Chapter 2",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$100,000 in Chapter 2.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $100K: Becomes available after completing Chapter 2's Coffee Break",
+     "quote": "Checking Limit $100K: Becomes available after completing Chapter 2's Coffee Break",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$100K in Chapter 2.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Silver $100,000 After Coffee Break ( Chapter 2 )",
+     "quote": "Silver $100,000 After Coffee Break ( Chapter 2 )",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$100,000 in Chapter 2.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "both characters' balance limits will increase over time as you progress through the story",
+     "quote": "both characters' balance limits will increase over time as you progress through the story",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "The cap rises with story progress.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eca1a6cef161ce66",
+      "fetched": "2026-12-23T23:06:56Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). GTA Base's ATM page ties the rises to Family Savings goals; VICE, GTA Base's limit guide, Game8 and GamesRadar+ tie them to the story: the line says only 'sube al avanzar en la historia' (dossier correction). Mission names left out."
+  },
+  {
+   "claim": "Later caps: $500,000 in Chapter 3 and $2 million from Chapter 4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "five hundred thousand",
+    "two million",
+    "$500K",
+    "$2M"
+   ],
+   "keywords_es": [
+    "quinientos mil",
+    "dos millones",
+    "500 MIL",
+    "2 MILLONES"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "then to $500,000 after “Credit Check” in GTA 6 Chapter 3",
+     "quote": "then to $500,000 after “Credit Check” in GTA 6 Chapter 3",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$500,000 in Chapter 3.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "You get the final upgrade, BuckMe Premium, automatically at the start of GTA 6 Chapter 4",
+     "quote": "You get the final upgrade, BuckMe Premium, automatically at the start of GTA 6 Chapter 4",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "Final upgrade at Chapter 4.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $500K: Becomes available after completing Chapter 3's Credit Check",
+     "quote": "Checking Limit $500K: Becomes available after completing Chapter 3's Credit Check",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$500K in Chapter 3.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $2M: Becomes available after beginning Chapter 4.",
+     "quote": "Checking Limit $2M: Becomes available after beginning Chapter 4.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$2M from Chapter 4.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Gold $500,000 After Credit Check ( Chapter 3 )",
+     "quote": "Gold $500,000 After Credit Check ( Chapter 3 )",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$500,000 in Chapter 3.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Premium $2,000,000 During Ocean Beach ( Chapter 4 )",
+     "quote": "Premium $2,000,000 During Ocean Beach ( Chapter 4 )",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "$2,000,000 in Chapter 4.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). Game8 places the $2M upgrade during a Chapter 4 mission, VICE and GTA Base at its start: the card says only 'Capítulo 4'. Mission names left out."
+  },
+  {
+   "claim": "Payments that arrive while the account is at its cap stay pending until there's room for the full amount (description only)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pending"
+   ],
+   "keywords_es": [
+    "pendientes"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "all incoming transactions will be pending until there's space for a full deposit.",
+     "quote": "all incoming transactions will be pending until there's space for a full deposit.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States it explicitly.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eca1a6cef161ce66",
+      "fetched": "2026-12-23T23:06:56Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Instead, the payments become pending until you have room in your account for them.",
+     "quote": "Instead, the payments become pending until you have room in your account for them.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States it explicitly.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "If you max out your checking account limit, any new transfers you receive will be put on hold until there's enough space for the deposit to go through.",
+     "quote": "If you max out your checking account limit, any new transfers you receive will be put on hold until there's enough space for the deposit to go through.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "States it explicitly.",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ],
+   "limitations": "Written guides only (Nov 19-29 pages, re-read Dec 23 with studio.sourcecheck); not tested by us; no patch note mentions BuckMe limits (content/learn/patches.json). In the description only (dossier answer step 5)."
+  }
+ ],
+ "claims_removed": [
+  {
+   "claim": "Family Savings has a $5,000 cap in Chapter 1",
+   "why": "dossier correction: the figure is explicit only at GTA Base and xboxplay (GamesRadar+ gives no number); left out",
+   "keywords": [
+    "$5,000",
+    "cinco mil dólares",
+    "5 mil dólares de ahorro"
+   ]
+  },
+  {
+   "claim": "Family Savings milestones / the story endings",
+   "why": "dossier correction: GTA Base ties Family Savings to the endings (spoiler); never mentioned",
+   "keywords": [
+    "ending",
+    "endings",
+    "final del juego",
+    "finales"
+   ]
+  }
+ ],
+ "short_es": {
+  "title": "Cómo guardar dinero en el banco en GTA 6 #GTA6",
+  "title_options": [
+   "Cómo guardar dinero en el banco en GTA 6 #GTA6",
+   "Cómo subir la cuenta de banco en GTA 6 #GTA6",
+   "Por qué no puedo depositar dinero en GTA 6 #GTA6"
+  ],
+  "description": "Cómo guardar dinero en el banco en GTA 6: ve a un cajero, pulsa Triángulo (Y en Xbox) y elige depositar; el efectivo que llevas pasa a tu cuenta BuckMe. Según las fuentes, la cuenta tiene tope: 15 mil dólares en el Capítulo 1. Si está llena, ya no puedes depositar más. Para hacer espacio, gasta desde tu cuenta en tiendas o mueve dinero a Family Savings (el ahorro familiar) en la app BuckMe, con Buck Yourself. Ojo: lo que pasas a Family Savings ya no sale nunca. El tope sube al avanzar en la historia: 100 mil en el Capítulo 2, 500 mil en el Capítulo 3 y 2 millones en el Capítulo 4. Los pagos que no caben quedan pendientes hasta que haya espacio para el monto completo. Sin spoilers.\n\nFuentes: GamesRadar+, xboxplay, GTA Base, VICE, Game8 (leídas el 23 de diciembre de 2026). Vice Replay es un canal de fans, sin relación con Rockstar Games ni Take-Two.",
+  "tags": [
+   "como guardar dinero GTA 6",
+   "GTA 6 guardar dinero en el banco",
+   "GTA 6 como subir la cuenta de banco",
+   "GTA 6 cajero",
+   "GTA 6 depositar dinero",
+   "GTA 6 límite del banco",
+   "GTA 6 BuckMe",
+   "GTA 6 Family Savings",
+   "GTA 6 dinero",
+   "GTA 6 en español"
+  ]
+ },
+ "history": [
+  {
+   "at": "2026-12-23",
+   "what": "new Spanish-only How-To from dossier es-bank-limit-deposit (corrections applied); spare, not booked"
+  },
+  {
+   "at": "2026-12-23",
+   "what": "Whisper check: 'Triángulo o Y y elige' lost the 'o Y' (match 0.8); bounded test, 4 variants x 2 takes (Piper es_MX, Whisper small): 'o Y, luego elige' 0.86/0.86 (best, kept), 'o Y, y elige' 0.7/0.7, 'o Y para depositar' 0.82/0.82, 'Triángulo y elige' (no Y) 0.78/0.78. Whisper writes 'Triángulo' as 'tridángulo' in all 8 takes and merges 'Triángulo o' (synalepha); the card and captions show 'Triángulo o Y'. 'Family Savings' heard 'family Sabins' (0.9), kept."
+  }
+ ]
+}

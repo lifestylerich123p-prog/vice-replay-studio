@@ -25,6 +25,9 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-huracanes-desbloquear-es | Short | GTA 6 how to unlock hurricanes (Spanish) | - |
+| ? | gta6-guardar-dinero-banco-es | Short | Cómo guardar dinero en el banco en GTA 6 | - |
+| ? | gta6-correr-controles-es | Short | GTA 6: how to run and switch to classic controls (Spanish) | - |
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | - |
 | 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | - |
 | 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |

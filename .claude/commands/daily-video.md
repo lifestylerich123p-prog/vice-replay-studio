@@ -113,6 +113,11 @@ over the Nov 23 rules below where they differ):**
    how-to, a versus or a ranking instead. Topic source, in order: `content/learn/search-terms.json` (YouTube searches
    that found us), `python -m studio.search_demand` GAPs, then the map pins in site/map-pins.json without a Short.
    Check `content/learn/uploads.json` titles + episodes/ first: never redo a posted topic.
+   **How-To first (owner Dec 23, decision howto-daily-dec23)**: run `python -m studio.howto status`; when a language's
+   How-To reserves are below the minimum, one of today's 2 Shorts is a How-To for that language (`"category":
+   "how-to"`, `"format": "tutorial"`): take the next topic in `content/learn/howto-topics.json` `order` that no episode
+   covers yet and apply its `corrections` (verified Dec 23), else the top of `python -m studio.howto plan`. Never book it:
+   the main chat registers it and `studio.howto fill` books it through the gate.
 
 00. **Health first (free)**: `python -m studio.doctor --fix`. If it reports 🔴 (YouTube connection failing or about to
    expire, website down), put that in bold at the very top of the final message with the fix.

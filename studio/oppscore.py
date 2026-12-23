@@ -513,8 +513,19 @@ def evaluate(preds=None, audit=None, registries=None, now=None):
     return out
 
 
+USAGE = """usage: python -m studio.oppscore [--no-news]            rank every candidate, rewrite content/learn/opportunity-scores.json
+       python -m studio.oppscore record <key> <slug> [--lang en|es]   prediction before producing a scored topic
+       python -m studio.oppscore evaluate                      prediction accuracy (n >= 8 per language)"""
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    # Dec 23 (lesson L-topicscan-help-scans, repeat): `--help` ran the full ranking and rewrote opportunity-scores.json;
+    # help or an unknown option now prints the usage and changes nothing
+    if any(a in ("-h", "--help") for a in argv) or (argv[:1] not in (["record"], ["evaluate"])
+                                                   and any(a.startswith("-") and a != "--no-news" for a in argv)):
+        print(USAGE)
+        return 0 if any(a in ("-h", "--help") for a in argv) else 2
     if argv[:1] == ["record"]:
         lang = argv[argv.index("--lang") + 1] if "--lang" in argv else "en"
         print(json.dumps(record(argv[1], argv[2], lang), ensure_ascii=False))

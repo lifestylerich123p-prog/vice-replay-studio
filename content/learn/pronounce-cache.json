@@ -4065,5 +4065,215 @@
   "heard": "ves un candado, el dueño debe activarlo.",
   "match": 1.0,
   "terms": {}
+ },
+ "1cf028a5aff973a4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis corres con L3, no con la equis.",
+  "heard": "en GTA 6 cores con L3, no con la X.",
+  "match": 0.7,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "8700c25a6edab0f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La equis ahora es para saltar.",
+  "heard": "La X ahora es para saltar.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "3ed5ae114a59d95e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para correr como en GTA cinco: pausa, Configuración y esquema de control.",
+  "heard": "para correr como en GTA 5, pausa, configuración y esquema de control.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "4ec9f3edb7dc6a52": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, hay tres esquemas: por defecto, clásico y zurdo. Elige el clásico.",
+  "heard": "Según las fuentes, hay tres esquemas, por defecto, clásico y surdo. Elige el clásico.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "fe0bc8d35a5f027b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con el clásico corres con la equis, saltas con cuadrado y golpeas con círculo.",
+  "heard": "con el clásico cores con la X saltas con cuadrado y golpeas con círculo.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "ee030e7811b7176a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿L3 o equis? Comenta cuál usas.",
+  "heard": "L3OX, comenta cuál usas.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "763c9e703268c6ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis se corre con L3, no con la equis.",
+  "heard": "En GTA 6 se corre con L3, no con la X.",
+  "match": 0.82,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "7f14fc9ff40cfbee": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis, para correr usas L3, no la equis.",
+  "heard": "en GTA 6 para correr usas L3, no la X.",
+  "match": 0.8,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "6a1750811a200364": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con el clásico: correr con la equis, saltar con cuadrado y golpear con círculo.",
+  "heard": "con el clásico correr con la X, saltar con cuadrado y golpear con círculo.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "925f299ecac82cb6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Corres con L3 o con la equis? Comenta cuál.",
+  "heard": "Corres con L3 o con la X, comenta cuál.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "6739662f525a3bb7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Comenta cuál usas: L3 o la equis.",
+  "heard": "Comenta cuál usas el E3 o la X.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "0b15ac98b379515e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis tu banco tiene tope: quince mil dólares en el Capítulo uno.",
+  "heard": "En GTA VI tu banco tiene tope, 15 .000 dólares en el capítulo 1.",
+  "match": 0.71,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ac31a2494dd74c4f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve a un cajero, pulsa Triángulo o Y y elige depositar.",
+  "heard": "Ve a un cajero pulsa tridángulo y elige depositar.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "bad63029c6b05d1f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si tu cuenta está llena, ya no puedes depositar.",
+  "heard": "Si tu cuenta está llena, ya no puedes depositar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8732047c4887a76c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para hacer espacio, gasta desde tu cuenta en tiendas.",
+  "heard": "Para hacer espacio, gasta desde tu cuenta en tiendas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "160b488b476a1797": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "O pásalo a Family Savings: de ahí no sale nunca.",
+  "heard": "o pásalo a family Sabins, de ahí no sale nunca.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "b244760b869939c0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El tope sube al avanzar en la historia: cien mil, quinientos mil y dos millones.",
+  "heard": "El tope sube al avanzar en la historia. 100 mil, 500 mil y 2 millones.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "beb9573ec3dfc90b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Llegaste al tope? Dímelo, porque",
+  "heard": "Llegaste al tope, dímelo, ¿por qué?",
+  "match": 0.73,
+  "terms": {}
+ },
+ "16236b90ad557cfd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve a un cajero, pulsa Triángulo o Y, luego elige depositar.",
+  "heard": "Ve a un cajero, pulsa tridángulo y luego elige depositar.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "cf982fad9f737991": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los huracanes de GTA seis se desbloquean aquí. Al norte del lago Leonida.",
+  "heard": "Los huracanes de GTA 6 se desbloquean aquí, al norte del lago Leónida.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "5b76ff4873af5a78": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, con esta misión de Freddie.",
+  "heard": "Según las fuentes, con esta misión de Fredie.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "1426685ae503df35": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: entra una vez. Mueve el contenedor con la cargadora.",
+  "heard": "Paso 1. Entra una vez, mueve el contenedor con la cargadora.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "9e495dc1ef9ee0ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: espera unos días del juego a que te escriba.",
+  "heard": "Paso 2. Espera unos días del juego a que te escriba.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "2df564fc08dde22b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: vuelve al búnker.",
+  "heard": "Paso 3. Vuelve al Bunker.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "8b6a3cab849f2ffc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Al final sale la alerta de huracán: sal y verás el primero.",
+  "heard": "Al final sale la alerta de Huracán, sal y verás el primero.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d4d63a84b331d1e0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después son raros: revisa la app del Clima.",
+  "heard": "Después son raros, revisa la app del clima.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "facc2a90670b3f18": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya viste uno? Comenta que sí.",
+  "heard": "Ya viste uno, comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "55b8b7f70d5e5e0f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis se corre con L3, no con equis.",
+  "heard": "En GTA 6 se corre con L3, no con X.",
+  "match": 0.8,
+  "terms": {
+   "GTA": true
+  }
  }
 }

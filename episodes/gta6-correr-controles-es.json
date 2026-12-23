@@ -1,0 +1,651 @@
+{
+ "title": "GTA 6: how to run and switch to classic controls (Spanish)",
+ "slug": "gta6-correr-controles-es",
+ "series": "How To",
+ "format": "tutorial",
+ "category": "how-to",
+ "mood": "bright",
+ "use_gameplay": false,
+ "music": "none",
+ "sfx": false,
+ "es_only": true,
+ "style": "vice (lettering cards on official place photos; Spanish-first How-To from dossier es-classic-controls-sprint)",
+ "short_title": "GTA 6: how to run and get classic controls #GTA6 #Shorts",
+ "short_description": "Spanish-channel-only How-To Short (dossier es-classic-controls-sprint, Dec 23).",
+ "short_es": {
+  "title": "Cómo correr en GTA 6 y poner los controles clásicos #GTA6",
+  "title_options": [
+   "Cómo correr en GTA 6 y poner los controles clásicos #GTA6",
+   "Controles de GTA 6: cómo correr como en GTA 5 #GTA6",
+   "Cómo se juega GTA 6: correr y controles clásicos #GTA6"
+  ],
+  "title_rule": "Owner Nov 28 Spanish title rule: natural Latin American search phrase that mentions GTA 6, no CAPS word, one hashtag. Leads with 'Cómo correr en GTA 6' (the How-To phrase); options carry 'controles GTA 6' (autocomplete 'gta 6 controles', 'controles gta 6 ps5', es_backlog Nov 29) and 'cómo se juega GTA 6' (topic-backlog 'juega', the longest-running Spanish recurring question: 16 days, 28 hits). Experiment es-guia-numerada-2026-12: the '(Guía No. n)' suffix is NOT set here: guias-es.json numbers guides in publication order when the Short is booked (main chat), and the suffix replaces the hashtag to stay near 60 characters, as Guía No. 1 and No. 2 did.",
+  "description": "Cómo correr en GTA 6 y cómo poner los controles clásicos. Con el esquema por defecto se corre con L3 (clic al stick izquierdo; LS en Xbox), no tocando X / A: ahora X / A es para saltar.\n\nPara tenerlo más parecido a GTA 5: pausa > Configuración (Settings) > Control Scheme (esquema de control) y cambia Default por Classic (clásico). Con el clásico: correr = X / A, saltar = Cuadrado / X, golpe = Círculo / B y agacharse = L3. Hay tres esquemas: Default, Classic y Left-Handed (zurdo).\n\nPonemos los nombres del menú en inglés, como los citan las fuentes; con el juego en español pueden aparecer traducidos. Según GamesRadar+, GTA Base y eGamers. Sin spoilers.\n\nFuentes: GamesRadar+, GTA Base, eGamers.io (leídas el 23 de diciembre de 2026).\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni a Take-Two.",
+  "tags": [
+   "cómo correr en GTA 6",
+   "GTA 6 controles",
+   "controles GTA 6 PS5",
+   "GTA 6 controles clásicos",
+   "GTA 6 cómo se juega",
+   "GTA 6 correr L3",
+   "GTA 6 esquema de control",
+   "controles GTA 6 Xbox",
+   "GTA 6 controles como GTA 5",
+   "GTA 6 español",
+   "GTA VI"
+  ]
+ },
+ "short_playlist": "GTA 6 Shorts",
+ "short_pinned_comment_es": "¿Con qué corres: L3 o X? Responde 👇",
+ "pinned_comment": "What do you run with: L3 or X? Reply 👇",
+ "tags": [
+  "GTA 6 controls",
+  "GTA 6 classic controls",
+  "GTA 6 how to run",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gta6español",
+  "#gtavi"
+ ],
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "payoff-first: the finished list card 'POR DEFECTO (DEFAULT)' (Correr = L3 / LS in cyan, Saltar = X / A) on the official vice-city-08 night-skyline photo, with the hook lettering 'CORRER / CON L3' slammed on top",
+ "title_style_es": "natural (owner Nov 28 experiment variant)",
+ "claim_status": "community-found",
+ "proposal_id": "howto:es-classic-controls-sprint",
+ "facts_note": "Dec 23: Spanish-only How-To from content/learn/howto-topics.json 'es-classic-controls-sprint' (verifier verdict FIX; every correction applied: backgrounds only vice-city-08 / vice-city-22 / leonida-keys-02 / vice-city-10, all cardphotos.SAFE, viewed; no vice-city-12; three-schemes claim rests on eGamers + the GTA Base 'three control schemes ... Settings > Control Scheme' quote; path is 'Pausa > Configuración > Control Scheme (esquema de control)' without 'primera pestaña'; new claim 'default X/A = saltar' with GamesRadar+ + GTA Base; category how-to; English menu labels with a Spanish gloss; no run/sprint double-click line). Every quote machine-checked FOUND with studio.sourcecheck quote on Dec 23 (GamesRadar+ last updated Nov 19, GTA Base updated Dec 10, eGamers Nov 27: three independent hosts). Added after a direct read: 'como en GTA cinco' = GamesRadar+ ('close to that of GTA 5') + eGamers ('the same as GTA V') + GTA Base ('closer to older GTA games'). The in-game Spanish menu labels are NOT verified: cards show the English labels (Settings, Control Scheme, Default, Classic, Left-Handed) with our Spanish gloss, and the narration describes ('el esquema de control', 'por defecto', 'el clásico') instead of quoting a Spanish label. Crouch on Classic is shown as L3 only (the sources name L3, no Xbox equivalent). oppscore record refused (key classic-controls-sprint not in opportunity-scores.json). Not booked, not registered as a reserve (main chat).",
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+  "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+  "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/"
+ ],
+ "short": [
+  {
+   "headline": "RUN WITH L3",
+   "headline_es": "CORRER CON L3",
+   "text": "In GTA 6 you run with L3, not X.",
+   "text_es": "En GTA seis se corre con L3, no con equis.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RUN",
+     "WITH L3"
+    ],
+    "pink": [
+     "L3"
+    ],
+    "sub": "LS on Xbox",
+    "seed": 623
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CORRER",
+     "CON L3"
+    ],
+    "pink": [
+     "L3"
+    ],
+    "sub": "LS en Xbox",
+    "seed": 623,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NEW DEFAULTS",
+   "headline_es": "CONTROLES NUEVOS",
+   "text": "X now jumps.",
+   "text_es": "La equis ahora es para saltar.",
+   "keep_media": true,
+   "answer": true,
+   "chart": {
+    "type": "list",
+    "title": "DEFAULT",
+    "items": [
+     [
+      "Run",
+      "L3 / LS"
+     ],
+     [
+      "Jump",
+      "X / A"
+     ]
+    ],
+    "good": [
+     "L3 / LS"
+    ],
+    "note": "PS5 / Xbox",
+    "src": "GamesRadar+ · GTA Base",
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "POR DEFECTO (DEFAULT)",
+    "items": [
+     [
+      "Correr",
+      "L3 / LS"
+     ],
+     [
+      "Saltar",
+      "X / A"
+     ]
+    ],
+    "good": [
+     "L3 / LS"
+    ],
+    "note": "PS5 / Xbox",
+    "src": "GamesRadar+ · GTA Base",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "headline_es": "PASO 1",
+   "text": "To run like GTA 5: pause, Settings, Control Scheme.",
+   "text_es": "Para correr como en GTA cinco: pausa, Configuración y esquema de control.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Pause > Settings",
+    "sub": "Settings > Control Scheme",
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Pausa > Configuración",
+    "sub": "Settings > Control Scheme",
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "headline_es": "PASO 2",
+   "text": "There are three schemes: Default, Classic and Left-Handed. Pick Classic.",
+   "text_es": "Según las fuentes, hay tres esquemas: por defecto, clásico y zurdo. Elige el clásico.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "title": "CONTROL SCHEME",
+    "items": [
+     [
+      "Default",
+      "DEFAULT"
+     ],
+     [
+      "Classic",
+      "CLASSIC"
+     ],
+     [
+      "Left-handed",
+      "LEFT-HANDED"
+     ]
+    ],
+    "good": [
+     "CLASSIC"
+    ],
+    "src": "eGamers · GTA Base",
+    "bg": "photo:media/official/leonida-keys-02.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "CONTROL SCHEME",
+    "items": [
+     [
+      "Por defecto",
+      "DEFAULT"
+     ],
+     [
+      "Clásico",
+      "CLASSIC"
+     ],
+     [
+      "Zurdo",
+      "LEFT-HANDED"
+     ]
+    ],
+    "good": [
+     "CLASSIC"
+    ],
+    "src": "eGamers · GTA Base",
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CLASSIC",
+   "headline_es": "LISTO",
+   "text": "On Classic you run with X, jump with Square and punch with Circle.",
+   "text_es": "Con el clásico: correr con la equis, saltar con cuadrado y golpear con círculo.",
+   "keep_media": true,
+   "result": true,
+   "chart": {
+    "type": "list",
+    "title": "CLASSIC",
+    "items": [
+     [
+      "Run",
+      "X / A"
+     ],
+     [
+      "Jump",
+      "SQUARE / X"
+     ],
+     [
+      "Melee",
+      "CIRCLE / B"
+     ],
+     [
+      "Crouch",
+      "L3"
+     ]
+    ],
+    "good": [
+     "X / A"
+    ],
+    "note": "PS5 / Xbox",
+    "src": "GTA Base · GamesRadar+",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "chart_es": {
+    "type": "list",
+    "title": "CLÁSICO (CLASSIC)",
+    "items": [
+     [
+      "Correr",
+      "X / A"
+     ],
+     [
+      "Saltar",
+      "CUADRADO / X"
+     ],
+     [
+      "Golpe",
+      "CÍRCULO / B"
+     ],
+     [
+      "Agacharse",
+      "L3"
+     ]
+    ],
+    "good": [
+     "X / A"
+    ],
+    "note": "PS5 / Xbox",
+    "src": "GTA Base · GamesRadar+",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR TURN",
+   "headline_es": "TU TURNO",
+   "text": "L3 or X? Comment which.",
+   "text_es": "¿Corres con L3 o con la equis? Comenta cuál.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "L3 OR X?",
+     "COMMENT"
+    ],
+    "pink": [
+     "COMMENT"
+    ],
+    "bg": "vice",
+    "seed": 623
+   },
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿L3 O X?",
+     "COMENTA"
+    ],
+    "pink": [
+     "COMENTA"
+    ],
+    "bg": "vice",
+    "seed": 623,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "In the default control scheme you run by clicking L3 (the left stick; LS on Xbox), not by tapping X/A",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "L3",
+    "no con equis"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "type": "guide",
+     "published": "2026-11-19 (last updated)",
+     "checked": "direct",
+     "supports": "Default scheme: running on L3/LS instead of tapping X/A",
+     "quote": "the GTA 6 default control scheme has running set to L3/LS (rather than tapping X/A, which is now assigned to jumping)",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3719691cb15fb206",
+      "fetched": "2026-12-23T23:00:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "type": "guide",
+     "published": "2026-12-10 (updated)",
+     "checked": "direct",
+     "supports": "Click L3 (the left stick) to run instead of tapping X / A",
+     "quote": "Instead of repeatedly tapping X on PS5 or A on Xbox, you click L3 (the left stick) to run.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a6332c90cf20f3d8",
+      "fetched": "2026-12-23T22:00:58Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Sprint is L3 on PS5 and the left stick click on Xbox",
+     "quote": "Quick answer: sprint is L3 on PS5 and Left Stick click on Xbox.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "0fdfd363824e8aa3",
+      "fetched": "2026-12-23T23:00:56Z"
+     }
+    }
+   ],
+   "limitations": "Guides' readings of the launch build (sources dated Nov 19 - Dec 10); not tested by us; a patch could change the default layout. Xbox 'LS' = left stick click per the same sources."
+  },
+  {
+   "claim": "In the default control scheme X/A is jump",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "para saltar",
+    "Saltar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "type": "guide",
+     "published": "2026-11-19 (last updated)",
+     "checked": "direct",
+     "supports": "X/A is now assigned to jumping in the default scheme",
+     "quote": "(rather than tapping X/A, which is now assigned to jumping)",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3719691cb15fb206",
+      "fetched": "2026-12-23T23:00:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "type": "guide",
+     "published": "2026-12-10 (updated)",
+     "checked": "direct",
+     "supports": "Default controls table: X / A jumps (again, after climbing)",
+     "quote": "Chain Jumps: Press X / A right after climbing an obstacle to jump again",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a6332c90cf20f3d8",
+      "fetched": "2026-12-23T22:00:58Z"
+     }
+    }
+   ],
+   "note": "Verifier correction (Dec 23): new ledger claim for the default 'X/A = saltar' line.",
+   "limitations": "Guides' readings of the launch build; GTA Base states it in its default controls table (chain jumps), not as a separate sentence; not tested by us."
+  },
+  {
+   "claim": "The Classic scheme is close to GTA 5 (run back on X/A, as in GTA 5)",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "como en GTA cinco"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "type": "guide",
+     "published": "2026-11-19 (last updated)",
+     "checked": "direct",
+     "supports": "For an experience close to GTA 5, switch from the default scheme to Classic in Settings",
+     "quote": "If you'd like to have an experience that's close to that of GTA 5, you should activate the Options/Menu button on your controller and navigate to Settings",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3719691cb15fb206",
+      "fetched": "2026-12-23T23:00:55Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Classic puts sprint on X / A, the same as GTA V",
+     "quote": "Classic puts sprint on X (PS5) or A (Xbox), the same as GTA V.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "0fdfd363824e8aa3",
+      "fetched": "2026-12-23T23:00:56Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "type": "guide",
+     "published": "2026-12-10 (updated)",
+     "checked": "direct",
+     "supports": "Classic is a layout closer to older GTA games",
+     "quote": "You can pick the Classic control scheme for a layout closer to older GTA games",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a6332c90cf20f3d8",
+      "fetched": "2026-12-23T22:00:58Z"
+     }
+    }
+   ],
+   "limitations": "'Close to GTA 5' is the sources' comparison of the run button (X/A); we don't claim every GTA 5 control matches."
+  },
+  {
+   "claim": "Switch Default to Classic under Pause > Settings > Control Scheme",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Configuración",
+    "esquema de control"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Pause > Settings > Control Scheme; Default becomes Classic",
+     "quote": "Pause. Settings. First tab, Control Scheme. Default becomes Classic.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "0fdfd363824e8aa3",
+      "fetched": "2026-12-23T23:00:56Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "type": "guide",
+     "published": "2026-11-19 (last updated)",
+     "checked": "direct",
+     "supports": "Options/Menu button (pause), then Settings, switch default to Classic",
+     "quote": "you should activate the Options/Menu button on your controller and navigate to Settings to find the option to switch from the default scheme to the Classic control scheme in GTA 6",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3719691cb15fb206",
+      "fetched": "2026-12-23T23:00:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "type": "guide",
+     "published": "2026-12-10 (updated)",
+     "checked": "direct",
+     "supports": "The schemes are switched in Settings > Control Scheme",
+     "quote": "GTA 6 has three control schemes, which you can switch and preview in Settings > Control Scheme",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a6332c90cf20f3d8",
+      "fetched": "2026-12-23T22:00:58Z"
+     }
+    }
+   ],
+   "note": "Verifier correction (Dec 23): 'primera pestaña' (first tab) rests on eGamers alone and is not said or shown. Menu labels shown in English (Settings, Control Scheme) with our Spanish gloss; the Spanish in-game labels are not verified.",
+   "limitations": "English menu labels as the sources quote them; the Spanish in-game labels are not verified (shown with our Spanish gloss); 'first tab' rests on eGamers alone and is left out."
+  },
+  {
+   "claim": "Classic puts Run on X/A, Jump on Square/X, Melee on Circle/B and Crouch on L3",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "cuadrado",
+    "círculo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "type": "guide",
+     "published": "2026-12-10 (updated)",
+     "checked": "direct",
+     "supports": "Classic: Run X / A, Crouch L3, Jump Square / X, Melee Circle / B",
+     "quote": "the Classic control scheme in Settings moves Run back to X / A and Crouch to L3 , while Jump moves to Square / X and Melee to Circle / B",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a6332c90cf20f3d8",
+      "fetched": "2026-12-23T22:00:58Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "type": "guide",
+     "published": "2026-11-19 (last updated)",
+     "checked": "direct",
+     "supports": "Classic table: X/A Run/Sprint, Circle/B Melee, Square/X Climb/Jump, L3 Crouch",
+     "quote": "GTA 6 Classic Control changes Button Action X/A Run/Sprint Circle/B Melee Square/X Climb/Jump L3 Crouch",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3719691cb15fb206",
+      "fetched": "2026-12-23T23:00:55Z"
+     }
+    }
+   ],
+   "limitations": "Crouch is given as L3 only (no Xbox name in the sources); guides' readings of the launch build, not tested by us."
+  },
+  {
+   "claim": "There are three control schemes: Default, Classic and Left-Handed",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "tres esquemas",
+    "zurdo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Three schemes in total: Default, Classic and Left-Handed",
+     "quote": "The game offers three schemes in total: Default, Classic and Left-Handed.",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "0fdfd363824e8aa3",
+      "fetched": "2026-12-23T23:00:56Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout",
+     "type": "guide",
+     "published": "2026-12-10 (updated)",
+     "checked": "direct",
+     "supports": "GTA 6 has three control schemes (switched in Settings > Control Scheme)",
+     "quote": "GTA 6 has three control schemes, which you can switch and preview in Settings > Control Scheme",
+     "publisher": "GTA Base",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "a6332c90cf20f3d8",
+      "fetched": "2026-12-23T22:00:58Z"
+     }
+    }
+   ],
+   "note": "Verifier correction (Dec 23): the GTA Base 'or you can enable a Left-Handed control scheme' quote (which doesn't state three) was replaced by its 'three control schemes' sentence.",
+   "limitations": "Scheme names as the sources quote them in English ('Zurdo' is our Spanish gloss for Left-Handed); not tested by us."
+  }
+ ]
+}

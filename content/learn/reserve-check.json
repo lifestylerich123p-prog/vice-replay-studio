@@ -1,7 +1,7 @@
 {
- "at": "2026-12-23T21:54:08+00:00",
+ "at": "2026-12-23T23:46:06+00:00",
  "have": {
-  "en": 13,
+  "en": 10,
   "es": 12
  },
  "fix": [
@@ -14,12 +14,9 @@
    "gta6-cant-deposit-money",
    "gta6-criminal-profile-lower",
    "gta6-hurricane-unlock",
-   "gta6-jewelry-store-rob-how",
-   "gta6-pc-remote-play",
    "gta6-ps5-console-sharing",
    "gta6-ps5-download-rest-mode",
    "gta6-scoop-containers",
-   "gta6-style-magazines-how",
    "gta6-swap-plates-how",
    "gta6-whistle-how"
   ],
@@ -27,15 +24,19 @@
    "gta6-3-lugares-secretos-es",
    "gta6-comprar-casas-es",
    "gta6-contenedores-scoop-es",
-   "gta6-jewelry-store-rob-how",
+   "gta6-correr-controles-es",
+   "gta6-guardar-dinero-banco-es",
+   "gta6-huracanes-desbloquear-es",
    "gta6-primera-persona-es",
-   "gta6-ps5-clips-to-phone",
    "gta6-ps5-console-sharing",
    "gta6-ps5-download-rest-mode",
    "gta6-ps5-redeem-code",
-   "gta6-style-magazines-how",
    "gta6-thrax-location",
    "gta6-whistle-how"
   ]
+ },
+ "howto": {
+  "en": 10,
+  "es": 8
  }
 }

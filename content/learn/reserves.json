@@ -4523,6 +4523,190 @@
     "python -m studio.make_video episodes/gta6-ps5-console-sharing.json --short --es",
     "python -m studio.reserve verify gta6-ps5-console-sharing --lang es"
    ]
+  },
+  "gta6-correr-controles-es:es": {
+   "slug": "gta6-correr-controles-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "howto:es-classic-controls-sprint",
+   "registered": "2026-12-23T18:45:15-05:00",
+   "episode_sha256": "559eb37472e6d1bc5e66096c59a5e48dc908173d576ebda962ba2e3ed8acd7a9",
+   "episode_content_sha256": "f0a029f0111dec25b805d935ddbfee304d75dac2afd1509443c89e11f8b9e83d",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://egamers.io/gta-6-controls-sprint-l3-classic-layout/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-classic-controls/",
+     "https://www.gtabase.com/articles/gta-6/gta-6-controls-guide-ps5-xbox-button-layout"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ],
+     "video_sha256": "db84f3a7ad161fc608ba7167cce058cb460a378632394ce98c821c23910c4eef"
+    },
+    "frames_checked": "Dec 23: Spanish render frames read by the producer and by an independent reviewer (captions, headlines, pictures, first-frame payoff); QC PASSED"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-02.jpg",
+     "media/official/vice-city-08.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-22.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "951937001a8664d6369b01a998f8c1bbce8cda2a308630506845e850e3d20821"
+   },
+   "artifact": {
+    "path": "output/gta6-correr-controles-es/gta6-correr-controles-es-short-es.mp4",
+    "bytes": 8083566,
+    "sha256": "db84f3a7ad161fc608ba7167cce058cb460a378632394ce98c821c23910c4eef",
+    "duration_s": 25.86,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-correr-controles-es.json",
+    "python -m studio.make_video episodes/gta6-correr-controles-es.json --short --es",
+    "python -m studio.reserve verify gta6-correr-controles-es --lang es"
+   ]
+  },
+  "gta6-guardar-dinero-banco-es:es": {
+   "slug": "gta6-guardar-dinero-banco-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "howto:es-bank-limit-deposit",
+   "registered": "2026-12-23T18:45:40-05:00",
+   "episode_sha256": "04cd58e6280cd1aa38145568d0caf253729647d4d66843520380dc761175104a",
+   "episode_content_sha256": "c74133ba4136e1a28f559bd363d79c5666fe834880c63b8a1348374600c20fd4",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/640504",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-buckme-bank-account-manage/",
+     "https://www.gtabase.com/gta-6/articles/how-to-find-and-use-atms-in-gta-6",
+     "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "https://xboxplay.games/gta-6/gta-6-how-to-find-use-and-rob-atms-locations-guide-77471"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ],
+     "video_sha256": "78d9447bb215b5941a93e037585e3da64a4d19fde056a6f959d1b54e557109e7"
+    },
+    "frames_checked": "Dec 23: Spanish render frames read by the producer and by an independent reviewer (captions, headlines, pictures, first-frame payoff); QC PASSED"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "951937001a8664d6369b01a998f8c1bbce8cda2a308630506845e850e3d20821"
+   },
+   "artifact": {
+    "path": "output/gta6-guardar-dinero-banco-es/gta6-guardar-dinero-banco-es-short-es.mp4",
+    "bytes": 8569970,
+    "sha256": "78d9447bb215b5941a93e037585e3da64a4d19fde056a6f959d1b54e557109e7",
+    "duration_s": 27.69,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-guardar-dinero-banco-es.json",
+    "python -m studio.make_video episodes/gta6-guardar-dinero-banco-es.json --short --es",
+    "python -m studio.reserve verify gta6-guardar-dinero-banco-es --lang es"
+   ]
+  },
+  "gta6-huracanes-desbloquear-es:es": {
+   "slug": "gta6-huracanes-desbloquear-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "howto-topics:es-hurricane-unlock",
+   "registered": "2026-12-23T18:46:00-05:00",
+   "episode_sha256": "631768c30fd3ad4170d00cbfaff88642f7113ce640f4165b5561ff94b90d46f2",
+   "episode_content_sha256": "7adafcc63e74bc10e0cb5931d4d8692cfb22e25919dbd403e9ecfbf44ea7686b",
+   "claims": {
+    "n": 9,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/640341",
+     "https://www.dexerto.com/wikis/gta-6/how-to-unlock-hurricanes/",
+     "https://www.gtabase.com/gta-6/articles/how-to-unlock-hurricanes-in-gta-6",
+     "https://www.gtabase.com/gta-6/strangers/retest-freddies-defenses",
+     "https://www.vice.com/en/article/gta-6-update-weather-glitch-rain-hurricanes/"
+    ]
+   },
+   "review": {
+    "factcheck_date": null,
+    "factcheck_note": null,
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+     ],
+     "video_sha256": "bf24f1fdfa3753824a28c3f88dc06f33d2684671c2ec22104a08189cc1d20a6c"
+    },
+    "frames_checked": "Dec 23: Spanish render frames read by the producer and by an independent reviewer (captions, headlines, pictures, first-frame payoff); QC PASSED"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/grassrivers-05.jpg",
+     "media/official/mount-kalaga-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/mount-kalaga-05.jpg",
+     "media/official/mount-kalaga-06.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "951937001a8664d6369b01a998f8c1bbce8cda2a308630506845e850e3d20821"
+   },
+   "artifact": {
+    "path": "output/gta6-huracanes-desbloquear-es/gta6-huracanes-desbloquear-es-short-es.mp4",
+    "bytes": 10503894,
+    "sha256": "bf24f1fdfa3753824a28c3f88dc06f33d2684671c2ec22104a08189cc1d20a6c",
+    "duration_s": 27.92,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-huracanes-desbloquear-es.json",
+    "python -m studio.make_video episodes/gta6-huracanes-desbloquear-es.json --short --es",
+    "python -m studio.reserve verify gta6-huracanes-desbloquear-es --lang es"
+   ]
   }
  }
 }

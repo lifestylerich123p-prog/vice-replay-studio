@@ -20917,5 +20917,142 @@
   "advice": [],
   "video_sha256": "a15260b3d82d4248e3acaf92ccd4fbdec42fddf62e171da59bb6100df564c34c",
   "sent_description_sha256": "4cc93d1609b57b57dcde9d5747e06b0de27ef263c69f0984942794cb645d158a"
+ },
+ "gta6-correr-controles-es:short:youtube-es": {
+  "slug": "gta6-correr-controles-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 18:45 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 18:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 18:45 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo correr en GTA 6 y poner los controles clásicos #GTA6",
+  "video": "output/gta6-correr-controles-es/gta6-correr-controles-es-short-es.mp4",
+  "duration": 25.9,
+  "spec_hash": "97f1646eb776f84bfa3b62f777299735866c42cfae3699ffa2f50d077a56e781",
+  "evaluated_at": "2026-12-23 18:45 ET",
+  "evaluated_iso": "2026-12-23T18:45:00-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "slot_kind": "routine",
+  "video_sha256": "db84f3a7ad161fc608ba7167cce058cb460a378632394ce98c821c23910c4eef",
+  "sent_description_sha256": "61067dd3826e538fa9e5a9ad0752f1100e321919fe95d115ea1043ef41b090ff"
+ },
+ "gta6-guardar-dinero-banco-es:short:youtube-es": {
+  "slug": "gta6-guardar-dinero-banco-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 18:45 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 18:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 18:45 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo guardar dinero en el banco en GTA 6 #GTA6",
+  "video": "output/gta6-guardar-dinero-banco-es/gta6-guardar-dinero-banco-es-short-es.mp4",
+  "duration": 27.7,
+  "spec_hash": "98ad86e9d7c85bc918d14410bb95e58ab5dee23301c6eec2422f7833704862f1",
+  "evaluated_at": "2026-12-23 18:45 ET",
+  "evaluated_iso": "2026-12-23T18:45:16-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "78d9447bb215b5941a93e037585e3da64a4d19fde056a6f959d1b54e557109e7",
+  "sent_description_sha256": "2d4983388dced3e2e82f3e596832c24ad6f7f57a3257afa8449096d0d10cab2f"
+ },
+ "gta6-huracanes-desbloquear-es:short:youtube-es": {
+  "slug": "gta6-huracanes-desbloquear-es",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-23 18:46 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-23 18:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-23 18:46 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "12:30 PM"
+  ],
+  "title": "Cómo desbloquear los huracanes en GTA 6 #GTA6",
+  "video": "output/gta6-huracanes-desbloquear-es/gta6-huracanes-desbloquear-es-short-es.mp4",
+  "duration": 27.9,
+  "spec_hash": "65a2cf7e272f2a00724496aa754242649ac0e49d79a28ce7ec5f9bbcf69ba243",
+  "evaluated_at": "2026-12-23 18:46 ET",
+  "evaluated_iso": "2026-12-23T18:45:40-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 71 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "bf24f1fdfa3753824a28c3f88dc06f33d2684671c2ec22104a08189cc1d20a6c",
+  "sent_description_sha256": "a4d3c1d8abbe99ee309fd867202e3a04c7f74d8a11954adc0713a5a9b18fb3e4"
  }
 }

@@ -1633,6 +1633,7 @@
    "exists": true,
    "episodes": [
     "gta6-fast-travel-skip",
+    "gta6-huracanes-desbloquear-es",
     "gta6-tree-effigies-where",
     "gta6-white-fox-where"
    ],
@@ -1682,6 +1683,7 @@
    "exists": true,
    "episodes": [
     "gta6-black-bear-where",
+    "gta6-huracanes-desbloquear-es",
     "gta6-ps5-download-rest-mode",
     "gta6-tree-effigies-where"
    ],
@@ -2297,6 +2299,7 @@
     "gta6-buy-houses",
     "gta6-cheat-codes-that-work",
     "gta6-comprar-casas-es",
+    "gta6-correr-controles-es",
     "gta6-how-long-to-beat",
     "gta6-launch-day-survival-guide",
     "gta6-mask-where",
@@ -2642,6 +2645,7 @@
    "episodes": [
     "gta6-backrooms-where",
     "gta6-criminal-profile-lower",
+    "gta6-huracanes-desbloquear-es",
     "gta6-ps4-xbox-one-es",
     "gta6-white-fox-where"
    ],
@@ -2673,6 +2677,7 @@
    "episodes": [
     "gta6-black-bear-where",
     "gta6-hunting-where",
+    "gta6-huracanes-desbloquear-es",
     "gta6-map-quiz-places",
     "gta6-ninja-turtles-where",
     "gta6-pc-remote-play",
@@ -2693,7 +2698,8 @@
    "exists": true,
    "episodes": [
     "gta6-backrooms-where",
-    "gta6-hunting-where"
+    "gta6-hunting-where",
+    "gta6-huracanes-desbloquear-es"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -2707,7 +2713,9 @@
   {
    "file": "media/official/mount-kalaga-06.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-huracanes-desbloquear-es"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -3181,6 +3189,7 @@
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
     "gta6-comprar-casas-es",
+    "gta6-guardar-dinero-banco-es",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-launch-day-survival-guide",
@@ -3265,6 +3274,7 @@
     "gta6-advanced-tracker-guide",
     "gta6-bad-bunny-radio-es",
     "gta6-cant-deposit-money",
+    "gta6-correr-controles-es",
     "gta6-criminal-profile-lower",
     "gta6-fast-travel-skip",
     "gta6-ghost-ship-where",
@@ -3313,7 +3323,9 @@
     "gta6-cant-deposit-money",
     "gta6-con-amigos-es",
     "gta6-contenedores-scoop-es",
+    "gta6-correr-controles-es",
     "gta6-fast-travel-skip",
+    "gta6-guardar-dinero-banco-es",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-no-mission-replay",
@@ -3343,6 +3355,7 @@
     "gta6-advanced-tracker-guide",
     "gta6-cant-deposit-money",
     "gta6-criminal-profile-lower",
+    "gta6-guardar-dinero-banco-es",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-map-size-scale",
@@ -3522,7 +3535,9 @@
     "gta6-bad-bunny-radio-es",
     "gta6-buy-houses",
     "gta6-comprar-casas-es",
+    "gta6-correr-controles-es",
     "gta6-criminal-profile-lower",
+    "gta6-guardar-dinero-banco-es",
     "gta6-gyms-free-cheapest",
     "gta6-jewelry-store-rob-how",
     "gta6-pc-remote-play",
@@ -3577,6 +3592,7 @@
    "episodes": [
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
+    "gta6-guardar-dinero-banco-es",
     "gta6-gyms-free-cheapest",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
