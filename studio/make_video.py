@@ -73,18 +73,73 @@ PIPER_URL = "https://huggingface.co/rhasspy/piper-voices/resolve/main/{lang}/{re
 # (5/5 Spanish reserve restores differed from the registered take). Seeding onnxruntime before the voice loads keeps
 # the voice's own noise settings (same delivery) and makes a line reproducible: same text, voice, speed, take -> same
 # wav. `take` picks another reading of the same line (promo best-of-N).
-_PIPER_SEEDED = ("import importlib.util, runpy, sys\n"
-                 "import onnxruntime\n"
-                 "getattr(onnxruntime, 'set_seed', lambda s: None)(int(sys.argv.pop(1)))\n"
-                 "sys.argv[0] = 'piper'\n"
-                 "runpy.run_module('piper_tts' if importlib.util.find_spec('piper_tts') else 'piper', "
-                 "run_name='__main__', alter_sys=True)\n")
+# Dec 23: the same seeded run goes through Piper's Python API, so the voice also reports how many audio samples each
+# phoneme got (its own alignments, written to <wav>.align.json: exact caption timing instead of a Whisper guess). The
+# wav is the CLI's, byte for byte (8/8 Spanish lines at the same seed + length, Dec 23): one chunk per sentence, no
+# added silence. Without onnx (requirements: piper-tts[alignment]), with an older Piper or with an empty sidecar path
+# it runs Piper's command line exactly as before and writes no alignments.
+# argv: <seed> <sidecar path or ""> -m <model> -f <wav> --length_scale <x>
+_PIPER_SEEDED = r'''
+import importlib.util, runpy, sys
+import onnxruntime
+getattr(onnxruntime, 'set_seed', lambda s: None)(int(sys.argv.pop(1)))
+side = sys.argv.pop(1)
+try:
+    import inspect, json, wave
+    from piper_tts import PiperVoice, SynthesisConfig
+    aligned = (bool(side) and importlib.util.find_spec('onnx') is not None
+               and 'include_alignments' in inspect.signature(PiperVoice.load).parameters)
+except Exception:
+    aligned = False
+if not aligned:  # Piper's command line, as before Dec 23
+    sys.argv[0] = 'piper'
+    runpy.run_module('piper_tts' if importlib.util.find_spec('piper_tts') else 'piper', run_name='__main__',
+                     alter_sys=True)
+    sys.exit(0)
+arg = dict(zip(sys.argv[1::2], sys.argv[2::2]))
+voice = PiperVoice.load(arg['-m'], include_alignments=True)
+cfg = SynthesisConfig(length_scale=float(arg['--length_scale']))
+lines, sentences = [], []
+with wave.open(arg['-f'], 'wb') as wav:
+    wav.setframerate(voice.config.sample_rate)
+    wav.setsampwidth(2)
+    wav.setnchannels(1)
+    for line in sys.stdin:
+        line = line.strip()
+        if not line:
+            continue
+        for chunk in voice.synthesize(line, cfg, include_alignments=True):
+            wav.writeframes(chunk.audio_int16_bytes)
+            al = chunk.phoneme_alignments
+            sentences.append({'samples': int(len(chunk.audio_int16_array)),
+                              'phonemes': None if al is None else [[a.phoneme, int(a.num_samples)] for a in al]})
+        # each word on its own: how many phoneme words it makes (a number or an acronym can make several)
+        lines.append({'text': line, 'words': [' '.join(''.join(s) for s in voice.phonemize(w)) for w in line.split()]})
+with open(side, 'w', encoding='utf-8') as f:
+    json.dump({'sample_rate': voice.config.sample_rate, 'lines': lines, 'sentences': sentences}, f, ensure_ascii=False)
+'''
 
 
-def piper_tts(text, voice, speed, wav, take=0):
+def _piper_run(text, seed, side, model, wav, length):
+    return subprocess.run([sys.executable, "-c", _PIPER_SEEDED, str(seed), str(side), "-m", str(model), "-f", str(wav),
+                           "--length_scale", f"{length:.3f}"], input=text, text=True, capture_output=True)
+
+
+def _piper_ok(r, wav):
+    return not r.returncode and Path(wav).exists() and Path(wav).stat().st_size >= 1000
+
+
+def alignment_path(wav):
+    """Piper's phoneme alignments for this voice file (written by piper_tts)."""
+    return Path(wav).with_suffix(".align.json")
+
+
+def piper_tts(text, voice, speed, wav, take=0, source=None):
     """Piper: free open-source neural voice that runs locally (owner Nov 26: natural Spanish narration without paid
     credits). voice = "piper:es_MX-claude-high" (Apache-2.0; Nov 26 test: Whisper heard "GTA 6" correctly, 0.71 word
-    match vs 0.65 for Kokoro em_alex). The model (~63 MB) downloads once into assets/voice/ (not committed)."""
+    match vs 0.65 for Kokoro em_alex). The model (~63 MB) downloads once into assets/voice/ (not committed).
+    Dec 23: also writes alignment_path(wav) (Piper's own phoneme timing; `source` = the line before the pronunciation
+    respellings, so captions can map spoken words back to the displayed ones). No alignments = no file, same wav."""
     name = voice.split(":", 1)[1]
     locale, speaker, quality = name.rsplit("-", 2)[0], name.rsplit("-", 2)[1], name.rsplit("-", 2)[2]
     model = VOICE_DIR / f"{name}.onnx"
@@ -97,12 +152,39 @@ def piper_tts(text, voice, speed, wav, take=0):
             urllib.request.urlretrieve(base + f, VOICE_DIR / (f + ".part"))
             (VOICE_DIR / (f + ".part")).rename(VOICE_DIR / f)
     length = 1 / max(0.5, speed)  # piper's --length_scale: below 1 = faster
-    r = subprocess.run([sys.executable, "-c", _PIPER_SEEDED, str(1 + int(take)), "-m", str(model), "-f", str(wav),
-                        "--length_scale", f"{length:.3f}"], input=text, text=True, capture_output=True)
-    if r.returncode or not Path(wav).exists() or Path(wav).stat().st_size < 1000:
-        raise RuntimeError(f"piper failed: {r.stderr[-200:]}")
-    peak_limit(wav)
+    side = alignment_path(wav)
+    part = side.with_name(side.name + ".part")
+    for p in (side, part):  # never a stale timing file next to a new voice line
+        p.unlink(missing_ok=True)
+    try:
+        r = _piper_run(text, 1 + int(take), part, model, wav, length)
+        if not _piper_ok(r, wav):  # the aligned run failed: Piper's command line as before (fresh process, same seed)
+            part.unlink(missing_ok=True)
+            r = _piper_run(text, 1 + int(take), "", model, wav, length)
+        if not _piper_ok(r, wav):
+            raise RuntimeError(f"piper failed: {r.stderr[-200:]}")
+        peak_limit(wav)
+        _save_alignment(part, side, wav, text, source, voice)
+    finally:
+        part.unlink(missing_ok=True)
     return wav
+
+
+def _save_alignment(part, side, wav, spoken, source, voice):
+    """Finish Piper's alignment file: bound to the final wav (after peak_limit) by its hash, with the spoken line and
+    the line before respellings. Any problem = no file (captions then use Whisper, as before)."""
+    try:
+        if not part.exists():
+            return
+        meta = json.loads(part.read_text(encoding="utf-8"))
+        from . import pronounce
+        meta.update(v=1, wav_sha256=hashlib.sha256(Path(wav).read_bytes()).hexdigest(), spoken=spoken,
+                    source=spoken if source is None else source, lang=pronounce.lang_of_voice(voice))
+        side.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
+    except Exception:  # noqa: BLE001
+        side.unlink(missing_ok=True)
+    finally:
+        part.unlink(missing_ok=True)
 
 
 def peak_limit(wav, ceiling_db=-1.5):
@@ -161,11 +243,11 @@ def tts(text, voice, rate, out_base, take=0):
     edge-tts (needs a normal internet connection). Falls back to robotic espeak-ng. `take`: another Piper reading of
     the same line (Piper is reproducible per take since Dec 22)."""
     from . import pronounce  # Phase 3: GTA names said right (config/pronounce-<lang>.json); captions keep the spelling
-    text = pronounce.apply(text, pronounce.lang_of_voice(voice))
+    source, text = text, pronounce.apply(text, pronounce.lang_of_voice(voice))
     if voice.startswith("piper:"):  # free local voice (Spanish default since Nov 26)
         try:
             speed = 1 + int(rate.strip("%+")) / 100 if rate.strip("%+-").isdigit() else 1.08
-            return piper_tts(text, voice, speed, out_base.with_suffix(".wav"), take)
+            return piper_tts(text, voice, speed, out_base.with_suffix(".wav"), take, source=source)
         except Exception as e:
             print(f"  ! Piper voice failed ({type(e).__name__}: {e}); using Kokoro em_alex")
             voice = "em_alex"
@@ -261,6 +343,155 @@ def align_words(text, audio, lang="en"):
         else:
             i += 1
     return times
+
+
+# ---- Dec 23: exact caption timing from Piper's own phoneme alignments (no Whisper guess for Piper lines) ----
+_PIPER_MARKS = {"^", "$", "_"}  # Piper's sentence start / end / silence: never part of a word
+_PIPER_PUNCT = set("!'\"(),-.:;?¡¿«»…—–")  # espeak-ng's clause punctuation: a pause, not speech
+
+
+def _phoneme_words(phonemes):
+    """espeak-ng phoneme text -> its words (split on spaces, punctuation stripped, empty dropped)."""
+    out = []
+    for w in phonemes.split(" "):
+        w = "".join(c for c in w if c not in _PIPER_PUNCT)
+        if w:
+            out.append(w)
+    return out
+
+
+def _piper_spoken_times(meta):
+    """One (start, end) in seconds per spoken word (the respelled line Piper read, split on spaces), from Piper's
+    per-phoneme sample counts; None when the alignments are missing or don't add up. A word's span runs from its
+    first to its last phoneme (pauses for punctuation and sentence ends left out). Each word was also phonemized on its
+    own: "2021" or "IShowSpeed" make several phoneme words, and those counts must add up to the sentence's words."""
+    sr = float(meta["sample_rate"])
+    spans, off = [], 0
+    for s in meta["sentences"]:
+        if s.get("phonemes") is None or sum(int(n) for _, n in s["phonemes"]) != int(s["samples"]):
+            return None
+        cur, pos = None, off
+        for ph, n in s["phonemes"]:
+            n = int(n)
+            if ph == " " or ph in _PIPER_MARKS:
+                if cur:
+                    spans.append(cur)
+                cur = None
+            elif not all(c in _PIPER_PUNCT for c in ph):
+                cur = [pos, pos + n] if cur is None else [cur[0], pos + n]
+            pos += n
+        if cur:
+            spans.append(cur)
+        off += int(s["samples"])
+    words = [w for ln in meta["lines"] for w in ln["words"]]
+    if len(words) != len(str(meta.get("spoken", "")).split()):
+        return None
+    counts = [len(_phoneme_words(w)) for w in words]
+    if sum(counts) != len(spans):
+        return None
+    out, k, last = [], 0, 0.0
+    for c in counts:
+        if c:
+            a, b = spans[k][0] / sr, spans[k + c - 1][1] / sr
+            out.append((a, b))
+            last = b
+            k += c
+        else:  # punctuation-only word ("—"): no sound of its own
+            out.append((last, last))
+    return out
+
+
+def _respell_groups(text, lang, spoken=None):
+    """Which spoken words each displayed word became, through the pronunciation respellings (config/pronounce-
+    <lang>.json, applied exactly like studio.pronounce.apply): [(display indexes, spoken indexes)] in order, e.g.
+    "PS5," -> "pe ese cinco," = ([3], [3, 4, 5]). None when the result isn't what was spoken or a group is ambiguous
+    (several displayed words became a different number of spoken words)."""
+    from . import pronounce
+    terms = pronounce.terms(lang)
+    org, wi, gap = [], -1, True  # per character: the displayed word(s) it comes from
+    for c in text:
+        if c.isspace():
+            org.append(frozenset())
+            gap = True
+        else:
+            if gap:
+                wi, gap = wi + 1, False
+            org.append(frozenset((wi,)))
+    s = text
+    for k in sorted(terms, key=len, reverse=True):
+        pat = re.compile(r"(?<![\w'])" + re.escape(k) + r"(?![\w'])", flags=re.I)
+        parts, org2, pos = [], [], 0
+        for m in pat.finditer(s):
+            src = frozenset().union(*org[m.start():m.end()])
+            rep = m.expand(terms[k])
+            parts += [s[pos:m.start()], rep]
+            org2 += org[pos:m.start()] + [frozenset() if c.isspace() else src for c in rep]
+            pos = m.end()
+        parts.append(s[pos:])
+        s, org = "".join(parts), org2 + org[pos:]
+    if s != pronounce.apply(text, lang) or (spoken is not None and s != spoken):
+        return None
+    sw, cur = [], None  # per spoken word: the displayed words it comes from
+    for c, o in zip(s, org):
+        if c.isspace():
+            cur = None
+            continue
+        if cur is None:
+            cur = set()
+            sw.append(cur)
+        cur |= o
+    groups = []
+    for j, ds in enumerate(sw):
+        if not ds:
+            return None
+        if groups and ds & groups[-1][0]:
+            groups[-1][0] |= ds
+            groups[-1][1].append(j)
+        else:
+            groups.append([set(ds), [j]])
+    groups = [(sorted(d), sp) for d, sp in groups]
+    if [x for d, _ in groups for x in d] != list(range(wi + 1)):
+        return None  # a displayed word said nowhere, twice or out of order
+    if any(len(d) > 1 and len(d) != len(sp) for d, sp in groups):
+        return None
+    return groups
+
+
+def piper_word_times(text, audio):
+    """One (start, end) per displayed word of `text` from Piper's own alignments (alignment_path(audio)), or None:
+    no alignment file (Kokoro, a ready-made voice file, Piper without onnx), a file for another wav or another line
+    (a "say" line differs from the caption), counts that don't add up, an ambiguous respelling. A displayed word
+    respelled into several spoken words ("PS5" -> "pe ese cinco") gets the span of all of them."""
+    try:
+        side = alignment_path(audio)
+        if not side.exists():
+            return None
+        meta = json.loads(side.read_text(encoding="utf-8"))
+        if meta.get("v") != 1 or meta.get("source") != text or \
+                meta.get("wav_sha256") != hashlib.sha256(Path(audio).read_bytes()).hexdigest():
+            return None
+        spoken = _piper_spoken_times(meta)
+        groups = spoken and _respell_groups(text, meta.get("lang", "es"), meta.get("spoken"))
+        if not groups:
+            return None
+        out = [None] * len(text.split())
+        for d, sp in groups:
+            if len(d) == 1:
+                out[d[0]] = (spoken[sp[0]][0], spoken[sp[-1]][1])
+            else:
+                for x, j in zip(d, sp):
+                    out[x] = spoken[j]
+        if not out or any(t is None for t in out) or any(b[0] < a[0] for a, b in zip(out, out[1:])):
+            return None
+        return out
+    except Exception:  # noqa: BLE001  (a caption must never fail a render)
+        return None
+
+
+def word_times(text, audio, lang="en"):
+    """Caption timing for a narration line: Piper's own alignments when they map cleanly onto the displayed words,
+    else Whisper (align_words), else None (character-count estimates)."""
+    return piper_word_times(text, audio) or align_words(text, audio, lang)
 
 
 _ONES = {w: i for i, w in enumerate("zero one two three four five six seven eight nine ten eleven twelve thirteen "
@@ -417,8 +648,8 @@ def split_wide_groups(groups, size, avail, fits=None):
 def caption_file(text, start, total, out, w, h, vertical, times=None, lang="en"):
     """Burned-in animated captions, 3 (Shorts) or 5 tokens at a time. Each group pops in (85% -> 100%), the token
     being spoken bounces (124% -> 112%) in cyan, and numbers show as digits in hot pink ("52 HOURS", "98%").
-    Timed to the real speech when `times` (one (start, end) per script word, from align_words) is given;
-    otherwise estimated from character counts."""
+    Timed to the real speech when `times` (one (start, end) per script word, from word_times: Piper's own alignments
+    or Whisper's align_words) is given; otherwise estimated from character counts."""
     words = text.split()
     animated = caption_style() == "animated"
     toks = display_tokens(words, lang) if animated else [(wd, k, k, False) for k, wd in enumerate(words)]
@@ -809,7 +1040,7 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     ov = work / f"ov_{i}.png"
     brand.headline_card(slab, w, h, vertical, seg.get("cta"), seg.get("_series"), lang_).save(ov)
     lang = seg.get("_lang", "en")
-    times = align_words(seg["text"], audio, lang) if seg.get("_align", True) else None
+    times = word_times(seg["text"], audio, lang) if seg.get("_align", True) else None  # Dec 23: Piper's own first
     seg["_aligned"] = bool(times)
     subs = caption_file(seg["text"], 0.2, dur, work / f"cap_{i}.ass", w, h, vertical, times=times, lang=lang)
     caps = f"subtitles='{subs}':fontsdir='{brand.FONTS}',"

@@ -1,0 +1,33 @@
+{
+ "_note": "Accepted dependency advisories for python -m studio.audiosec audit-lock (requirements-lock.txt = the set publish-fallback, the rehearsal and CI install; config/audio-venv.lock = the local audio-review venv). Key: \"<package>==<exact version>:<advisory id or alias>\" (package name case/_/- insensitive). Each entry needs a non-empty reason (why this advisory cannot reach us here) and recheck_by (YYYY-MM-DD): from the day after recheck_by it counts as unaccepted again (audit-lock exits 1, studio.doctor warns). An upgrade to a new version is never covered by an old key. Never add an entry just to make a run pass; the fix is an upgrade in requirements.txt + a regenerated lock (main chat).",
+ "accepted": {
+  "setuptools==80.10.2:PYSEC-2026-3447": {
+   "reason": "Audio-review venv only (config/audio-venv.lock), carried over from config/audio-director.json security.accepted_risks (Dec 7 handoff review): setuptools <83 (CVE-2026-59890): MANIFEST.in exclude patterns when BUILDING an sdist. The audio venv never builds sdists; it only runs installed wheels. setuptools stays <81 because webrtcvad (Resemblyzer's voice-activity dependency) imports pkg_resources, which setuptools 81 removed.",
+   "recheck_by": "2027-03-23"
+  },
+  "setuptools==80.10.2:GHSA-xmj3-9gf7-h52w": {
+   "reason": "Audio-review venv only (config/audio-venv.lock), carried over from config/audio-director.json security.accepted_risks (Dec 7 handoff review): setuptools legacy wheel install path on WINDOWS writing outside the egg dir. This venv is Linux-only and installs with pip, not setuptools' legacy path.",
+   "recheck_by": "2027-03-23"
+  },
+  "pillow==13.0.0:GHSA-rr9w-vmjp-9cg9": {
+   "reason": "Not reachable here (checked Dec 23, 2026): the crash needs Pillow's ImageMath on a crafted mode-I image; no file in studio/ or tools/ calls ImageMath (grep: 0 uses outside test fixtures) and we only open our own renders and Rockstar's official images. No fixed Pillow release exists yet: upgrade when one ships.",
+   "recheck_by": "2027-01-23"
+  },
+  "soupsieve==2.9.2:GHSA-4j63-6c4x-wfg4": {
+   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "recheck_by": "2027-01-23"
+  },
+  "soupsieve==2.9.2:GHSA-mmhr-3c5m-f64f": {
+   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "recheck_by": "2027-01-23"
+  },
+  "soupsieve==2.9.2:GHSA-7g44-g9rc-x53w": {
+   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "recheck_by": "2027-01-23"
+  },
+  "soupsieve==2.9.2:GHSA-6655-6qjp-jx7x": {
+   "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+   "recheck_by": "2027-01-23"
+  }
+ }
+}

@@ -1,0 +1,105 @@
+# vicereplay.com EXTERNAL source links, weekly and report-only (Dec 23, GitHub scan: lychee, MIT/Apache-2.0). lychee
+# fetches every external http(s) link on the built pages of the public website repo (checked out read-only, no
+# credentials kept); internal links stay with site-daily (studio.monitor). Never fetched (tools/site_sources_issue.py
+# config): our own site, every affiliate/tracking host incl. those in site/affiliates.json (a robot's visit would count
+# as a click), YouTube (200 even for a removed video) and login-walled social sites; mailto: is off.
+# Broken links NEVER fail this workflow (fail: false): job `report` keeps ONE issue labelled site-sources open that lists
+# them per page (studio.monitor.sync_issue: one comment when the list changes) and closes it on a clean run. 401/403/429
+# and timeouts are "unverified" (run summary only, never the issue). Only a broken CHECK turns the run red (no lychee
+# output, 0 links checked, most links without any HTTP answer = the runner's network), and then the issue is left alone.
+# Two jobs, so the lychee binary the action downloads never runs next to a token that can write issues.
+# The cache keeps successes for 3 days (a re-run the same week skips them); GitHub drops caches unused for 7 days, so
+# a weekly run normally starts fresh. By hand: the repository owner only (anyone else's dispatch does nothing).
+name: site-sources
+on:
+  schedule:
+    - cron: "17 9 * * 1"  # Mondays 09:17 UTC (4:17 AM EST), a time no other workflow uses
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: site-sources
+  cancel-in-progress: false
+jobs:
+  check:
+    if: github.event_name != 'workflow_dispatch' || github.triggering_actor == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: vice-replay-studio
+          persist-credentials: false
+          sparse-checkout: |
+            tools/site_sources_issue.py
+            site/affiliates.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v5
+        with:
+          repository: lifestylerich123p-prog/vicereplay-site
+          path: vicereplay-site
+          persist-credentials: false
+      - name: Write lychee's settings (excluded hosts incl. every affiliate host in site/affiliates.json)
+        run: >-
+          python3 vice-replay-studio/tools/site_sources_issue.py config --out "$RUNNER_TEMP/lychee.toml"
+          --affiliates vice-replay-studio/site/affiliates.json
+      - name: Restore the link cache (successes only, 3 days)
+        uses: actions/cache@v5
+        with:
+          path: .lycheecache
+          key: lychee-${{ github.run_id }}
+          restore-keys: lychee-
+      - name: Check the external links (lychee v0.24.2, report-only)
+        id: lychee
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8  # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          args: --config ${{ runner.temp }}/lychee.toml 'vicereplay-site/**/*.html'
+          format: json
+          output: lychee/out.json
+          fail: false
+          failIfEmpty: false  # the report step checks this itself (0 links checked = a broken check, not a clean site)
+          jobSummary: false  # the report step writes a per-page summary instead of raw JSON
+          checkbox: false
+          token: ""  # no GitHub links to check; this job's token can only read code anyway
+      - name: Sort the results per page (red only when the check itself did not work)
+        if: ${{ !cancelled() }}
+        env:
+          EXIT_CODE: ${{ steps.lychee.outputs.exit_code }}
+        run: >-
+          python3 vice-replay-studio/tools/site_sources_issue.py report --lychee lychee/out.json
+          --site-dir vicereplay-site --exit-code "$EXIT_CODE" --result lychee/site-sources.json
+          --summary "$GITHUB_STEP_SUMMARY"
+      - name: Keep the results (14 days)
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@v6
+        with:
+          name: site-sources
+          path: lychee/
+          if-no-files-found: warn
+          retention-days: 14
+  report:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            studio
+            tools/site_sources_issue.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v7
+        with:
+          name: site-sources
+          path: ${{ runner.temp }}/site-sources
+      - name: Open, update or close the site-sources issue
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/site_sources_issue.py issue --result "$RUNNER_TEMP/site-sources/site-sources.json"

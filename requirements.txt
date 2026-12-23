@@ -8,4 +8,4 @@ pytest>=8
 opencv-python-headless>=4.9  # webcam detection (YuNet model in assets/models)
 numpy>=1.26
 rapidocr>=3  # quiz give-away check (OCR, CPU, Apache-2.0)
-piper-tts
+piper-tts[alignment]  # [alignment] = onnx: exact Spanish caption timing from Piper's own phoneme alignments (Apache-2.0)

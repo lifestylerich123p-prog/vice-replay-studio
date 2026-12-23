@@ -1,0 +1,1157 @@
+{
+ "_note": "Advisory check of the hash-locked dependency sets (python -m studio.audiosec audit-lock): every name==version pin looked up at pypi.org/pypi/<name>/<version>/json 'vulnerabilities' (the OSV/PyPA advisory data pip-audit also uses). Withdrawn advisories are ignored; accepted risks come from config/dependency-risks.json (past recheck_by = unaccepted); a package PyPI did not answer for is 'unavailable', never clean. Report-only: nothing is upgraded or edited.",
+ "checked_at": "2026-12-23T15:22:06-05:00",
+ "source": "PyPI JSON API (pypi.org/pypi/<name>/<version>/json)",
+ "ok": true,
+ "summary": {
+  "packages": 136,
+  "checked": 136,
+  "unavailable": 0,
+  "advisories": 8,
+  "withdrawn_ignored": 0,
+  "accepted": 8,
+  "expired_acceptances": 0,
+  "unaccepted": 0,
+  "severity": "not provided by the PyPI JSON API (see each advisory's link)"
+ },
+ "locks": {
+  "requirements-lock.txt": {
+   "packages": 66,
+   "unpinned": [],
+   "checked": 66,
+   "unavailable": 0,
+   "advisories": 5
+  },
+  "config/audio-venv.lock": {
+   "packages": 84,
+   "unpinned": [],
+   "checked": 84,
+   "unavailable": 0,
+   "advisories": 4
+  }
+ },
+ "unaccepted": [],
+ "unavailable": [],
+ "packages": {
+  "aiohappyeyeballs==2.7.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "aiohttp==3.14.5": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "aiosignal==1.4.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "anyio==4.15.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "anyio==4.16.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "attrs==26.1.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "audiobox_aesthetics==0.0.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "av==19.0.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "av==19.1.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "beautifulsoup4==4.15.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "certifi==2026.10.18": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "certifi==2026.11.20": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "cffi==2.1.1": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "charset-normalizer==3.5.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "charset-normalizer==3.5.3": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "click==8.5.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "click==8.5.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "cloudpickle==3.1.3": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "colorlog==6.12.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "ctranslate2==4.9.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "ctranslate2==4.9.3": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "cuda-bindings==13.5.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "cuda-pathfinder==1.9.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "cuda-toolkit==13.2.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "decorator==5.3.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "dlinfo==2.0.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "edge-tts==7.4.2": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "espeakng-loader==0.2.4": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "faster-whisper==1.2.1": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "filelock==4.3.3": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "filelock==4.6.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "flatbuffers==25.12.19": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "frozenlist==1.8.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "fsspec==2026.9.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "gdown==7.0.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "h11==0.16.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "hf-xet==1.8.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "hf-xet==1.8.2": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "httpcore2==2.13.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "httpcore2==2.18.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "httpx2==2.13.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "httpx2==2.18.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "huggingface_hub==2.6.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "huggingface-hub==2.8.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "idna==3.20": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "idna==3.21": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "iniconfig==2.3.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "Jinja2==3.1.6": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "joblib==1.6.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "kokoro-onnx==0.6.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "lazy-loader==0.6": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "librosa==1.0.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "llvmlite==0.50.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "markdown-it-py==4.3.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "MarkupSafe==3.0.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "mdurl==0.1.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "ml-dtypes==0.7.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "mpmath==1.3.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "msgpack==1.2.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "multidict==7.3.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "narwhals==2.30.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "networkx==3.7": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "numba==0.68.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "numpy==2.5.3": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "numpy==2.5.5": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cublas==13.4.1.3": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cuda-cccl==13.3.5.0.6": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cuda-cupti==13.2.86": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cuda-nvrtc==13.2.86": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cuda-runtime==13.2.86": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cudnn-cu13==9.26.0.51": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cufft==12.2.0.57": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cufile==1.17.1.22": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cusolver==12.2.0.11": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cusparse==12.7.10.12": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-cusparselt-cu13==0.8.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-nccl-cu13==2.30.7": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-nvjitlink==13.5.79": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-nvshmem-cu13==3.7.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "nvidia-nvtx==13.2.86": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "omegaconf==2.4.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "onnx==1.24.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "onnxruntime==1.29.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "onnxruntime==1.32.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "opencv-python-headless==5.1.0.95": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "packaging==26.3": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "packaging==26.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pathvalidate==3.3.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "phonemizer==3.6.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pillow==13.0.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "accepted-risk",
+   "advisories": [
+    {
+     "id": "GHSA-rr9w-vmjp-9cg9",
+     "aliases": [
+      "CVE-2026-137940"
+     ],
+     "fixed_in": [],
+     "withdrawn": null,
+     "summary": "ImageMath's integer divide and modulo operators guard against a zero divisor but not against `INT32_MIN` divided by `-1`, which overflows and raises a hardware divide exception. A mode-`I` image carry",
+     "link": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "pillow==13.0.0:GHSA-rr9w-vmjp-9cg9",
+      "reason": "Not reachable here (checked Dec 23, 2026): the crash needs Pillow's ImageMath on a crafted mode-I image; no file in studio/ or tools/ calls ImageMath (grep: 0 uses outside test fixtures) and we only open our own renders and Rockstar's official images. No fixed Pillow release exists yet: upgrade when one ships.",
+      "recheck_by": "2027-01-23"
+     }
+    }
+   ]
+  },
+  "pip==26.2.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "piper-tts==1.9.2": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "platformdirs==4.14.9": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pluggy==1.6.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pooch==1.9.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "propcache==0.5.4": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "protobuf==7.36.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "protobuf==7.36.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pyclipper==1.4.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pycparser==3.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pycparser==3.12": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pygments==2.21.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pysocks==1.7.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pytest==9.1.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "pyyaml==6.0.3": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "PyYAML==6.0.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "rapidocr==3.10.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "requests==2.34.2": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "Resemblyzer==0.1.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "rich==15.0.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "safetensors==0.8.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "scikit-learn==1.9.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "scipy==1.18.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "setuptools==80.10.2": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "accepted-risk",
+   "advisories": [
+    {
+     "id": "PYSEC-2026-3447",
+     "aliases": [
+      "CVE-2026-59890",
+      "GHSA-h35f-9h28-mq5c"
+     ],
+     "fixed_in": [
+      "83.0.0"
+     ],
+     "withdrawn": null,
+     "summary": "setuptools is a package that allows users to download, build, install, upgrade, and uninstall Python packages. Prior to 83.0.0, FileList applied MANIFEST.in exclude, global-exclude, recursive-exclude,",
+     "link": "https://osv.dev/vulnerability/PYSEC-2026-3447",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "setuptools==80.10.2:PYSEC-2026-3447",
+      "reason": "Audio-review venv only (config/audio-venv.lock), carried over from config/audio-director.json security.accepted_risks (Dec 7 handoff review): setuptools <83 (CVE-2026-59890): MANIFEST.in exclude patterns when BUILDING an sdist. The audio venv never builds sdists; it only runs installed wheels. setuptools stays <81 because webrtcvad (Resemblyzer's voice-activity dependency) imports pkg_resources, which setuptools 81 removed.",
+      "recheck_by": "2027-03-23"
+     }
+    },
+    {
+     "id": "GHSA-h35f-9h28-mq5c",
+     "aliases": [
+      "BIT-setuptools-2026-59890",
+      "CVE-2026-59890",
+      "PYSEC-2026-3447"
+     ],
+     "fixed_in": [
+      "83.0.0"
+     ],
+     "withdrawn": null,
+     "summary": "When building a source distribution (`python -m build --sdist` / `setup.py sdist`), setuptools' `FileList` applies `MANIFEST.in` directives (`exclude`, `global-exclude`, `recursive-exclude`, `prune`) ",
+     "link": "https://osv.dev/vulnerability/GHSA-h35f-9h28-mq5c",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "setuptools==80.10.2:PYSEC-2026-3447",
+      "reason": "Audio-review venv only (config/audio-venv.lock), carried over from config/audio-director.json security.accepted_risks (Dec 7 handoff review): setuptools <83 (CVE-2026-59890): MANIFEST.in exclude patterns when BUILDING an sdist. The audio venv never builds sdists; it only runs installed wheels. setuptools stays <81 because webrtcvad (Resemblyzer's voice-activity dependency) imports pkg_resources, which setuptools 81 removed.",
+      "recheck_by": "2027-03-23"
+     }
+    },
+    {
+     "id": "GHSA-xmj3-9gf7-h52w",
+     "aliases": [],
+     "fixed_in": [
+      "84.1.0"
+     ],
+     "withdrawn": null,
+     "summary": "On Windows, attacker-controlled content in a wheel's",
+     "link": "https://osv.dev/vulnerability/GHSA-xmj3-9gf7-h52w",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "setuptools==80.10.2:GHSA-xmj3-9gf7-h52w",
+      "reason": "Audio-review venv only (config/audio-venv.lock), carried over from config/audio-director.json security.accepted_risks (Dec 7 handoff review): setuptools legacy wheel install path on WINDOWS writing outside the egg dir. This venv is Linux-only and installs with pip, not setuptools' legacy path.",
+      "recheck_by": "2027-03-23"
+     }
+    }
+   ]
+  },
+  "shapely==2.2.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "six==1.17.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "soundfile==0.14.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "soupsieve==2.9.2": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "accepted-risk",
+   "advisories": [
+    {
+     "id": "GHSA-4j63-6c4x-wfg4",
+     "aliases": [
+      "CVE-2026-126192"
+     ],
+     "fixed_in": [
+      "2.10.0"
+     ],
+     "withdrawn": null,
+     "summary": "Matching a selector that puts a general-sibling combinator inside `:has()`, such as `div:has(a ~ b)`, against untrusted HTML runs in O(n²) time in the number of sibling elements. A single small docume",
+     "link": "https://osv.dev/vulnerability/GHSA-4j63-6c4x-wfg4",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "soupsieve==2.9.2:GHSA-4j63-6c4x-wfg4",
+      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+      "recheck_by": "2027-01-23"
+     }
+    },
+    {
+     "id": "GHSA-mmhr-3c5m-f64f",
+     "aliases": [
+      "CVE-2026-126190"
+     ],
+     "fixed_in": [
+      "4.0.0"
+     ],
+     "withdrawn": null,
+     "summary": "Matching a selector that uses the descendant combinator (`a b`) takes time that grows polynomially with how deeply the document is nested, and each extra descendant combinator in the selector raises t",
+     "link": "https://osv.dev/vulnerability/GHSA-mmhr-3c5m-f64f",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "soupsieve==2.9.2:GHSA-mmhr-3c5m-f64f",
+      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+      "recheck_by": "2027-01-23"
+     }
+    },
+    {
+     "id": "GHSA-7g44-g9rc-x53w",
+     "aliases": [
+      "CVE-2026-126193"
+     ],
+     "fixed_in": [
+      "3.0.2"
+     ],
+     "withdrawn": null,
+     "summary": "The Soup Sieve CSS selector parser recurses once per level of nested pseudo-class selector (`:is()`, `:not()`, `:where()`, `:has()`) without any limit on nesting depth. An unauthenticated attacker who",
+     "link": "https://osv.dev/vulnerability/GHSA-7g44-g9rc-x53w",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "soupsieve==2.9.2:GHSA-7g44-g9rc-x53w",
+      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+      "recheck_by": "2027-01-23"
+     }
+    },
+    {
+     "id": "GHSA-6655-6qjp-jx7x",
+     "aliases": [
+      "CVE-2026-126191"
+     ],
+     "fixed_in": [
+      "3.0.2"
+     ],
+     "withdrawn": null,
+     "summary": "The IDENTIFIER/CSS_ESCAPES regex (css_parser.py:119-124) exhibits exponential backtracking on a run of ambiguous digit-escapes (`\\9`) in an attribute-name or tag position of an otherwise well-formed s",
+     "link": "https://osv.dev/vulnerability/GHSA-6655-6qjp-jx7x",
+     "source": "osv",
+     "status": "accepted",
+     "acceptance": {
+      "key": "soupsieve==2.9.2:GHSA-6655-6qjp-jx7x",
+      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
+      "recheck_by": "2027-01-23"
+     }
+    }
+   ]
+  },
+  "soxr==1.2.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "submitit==1.5.4": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "sympy==1.14.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "tabulate==0.10.0": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "threadpoolctl==3.8.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "tokenizers==0.23.3": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "torch==2.15.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "torchaudio==2.11.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "tqdm==4.70.1": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "tqdm==4.70.2": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "triton==3.9.0": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "truststore==0.10.4": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "truststore==0.10.5": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "typing==3.7.4.3": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "typing-extensions==4.16.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "urllib3==2.8.0": {
+   "locks": [
+    "requirements-lock.txt",
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "webrtcvad==2.0.10": {
+   "locks": [
+    "config/audio-venv.lock"
+   ],
+   "status": "clean",
+   "advisories": []
+  },
+  "yarl==1.25.1": {
+   "locks": [
+    "requirements-lock.txt"
+   ],
+   "status": "clean",
+   "advisories": []
+  }
+ }
+}

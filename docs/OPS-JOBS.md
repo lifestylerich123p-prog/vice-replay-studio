@@ -146,7 +146,7 @@ Read-only, Gmail connector: search `(from:impact.com OR razer OR from:amazon.com
    repos. Razer contract/terms notice -> append {date, what, resolved:false} to merchants.razer.contract.notices,
    rebuild (python tools/site_guides.py) and publish (python -m studio.release site); the activation gate turns links off;
    log needs_owner true. Rakuten/GameStop: discontinued permanently (owner Dec 1), ignore their mail. Also `python -m studio.affiliate
-   status` (Razer contract re-check reminder at 28+ days -> log needs_owner true). Mondays also `python -m studio.linkhealth`.
+   status` (Razer contract re-check reminder at 28+ days -> log needs_owner true). Mondays also `python -m studio.linkhealth` and `python -m studio.audiosec audit-lock` (dependency advisories, report-only).
    In the main chat, owner-facing results go straight into the 1:05 PM report (no separate message unless urgent).
 
 ## nightly-prep (daily 2:04 AM ET, from Dec 3)

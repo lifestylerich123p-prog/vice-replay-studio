@@ -422,6 +422,14 @@ def main():
     # pages on the published site (four Spanish /v/<slug>-es/ links were 404s for days); a warning, never a block
     level, msg = desc_links()
     (ok if level == "ok" else warn).append(msg)
+    # 3a4. Dec 23: advisories for the hash-locked sets (requirements-lock.txt next to the backup publisher's keys,
+    # config/audio-venv.lock); reads content/learn/dependency-advisories.json only, no network (studio.audiosec)
+    try:
+        from .audiosec import advisory_line
+        level, msg = advisory_line()
+    except Exception as e:  # noqa: BLE001 - the health check must not crash
+        level, msg = "warn", f"Dependency advisories: check unavailable ({type(e).__name__})"
+    (ok if level == "ok" else warn).append(msg)
 
     # 3b. Did today's 5 AM daily run save its work? (Nov 21: its push got a 403 and nobody noticed for hours)
     try:
