@@ -2117,6 +2117,135 @@
      }
     }
    }
+  },
+  {
+   "id": "rare-cars-2026-12",
+   "published_at": "2026-12-23T15:52:00-05:00",
+   "why": "Dec 23 search gaps (search-demand-2026-12-20: toros / thrax / jugular): new EN/ES rare-car locations guide pair; Thrax map pins corrected; long video gta6-rare-car-locations-guide links here. Search demand ranks only (autocomplete), no volumes.",
+   "release": {
+    "what": "studio.release site 5c8f02a8 (Dec 23 rare-car guide pair), live-checked 200",
+    "on_done": "published_at = the site release time (ET); baseline stored (--baseline rare-cars-2026-12 --end 2026-12-22); 24 h / 72 h / 7 d / 28 d read out by the 1:05 PM report (--due --save); new pages are never judged before 28 d; nothing unavailable shown as 0; no affiliate links on these pages"
+   },
+   "pages": [
+    {
+     "path": "/guides/gta-6-rare-car-locations/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/carros-raros-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    }
+   ],
+   "baseline_windows": {
+    "end": "2026-12-22",
+    "computed": "2026-12-23",
+    "pages": {
+     "/guides/gta-6-rare-car-locations/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-22..2026-12-22",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-22",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-16..2026-12-22",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-25..2026-12-22",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 14 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/carros-raros-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-22..2026-12-22",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-22",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-16..2026-12-22",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-25..2026-12-22",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 14 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     }
+    }
+   }
   }
  ]
 }

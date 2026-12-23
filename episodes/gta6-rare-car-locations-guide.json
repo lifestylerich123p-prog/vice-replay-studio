@@ -12,7 +12,7 @@
   "GTA 6 Rare Cars: Where to Find the Thrax, Toros and Jugular",
   "Where to Find Rare Cars in GTA 6 (Gold Toros + Thrax)"
  ],
- "description": "Where to find three rare cars in GTA 6: the Ocelot Jugular, the Pegassi Toros (including the gold Lustrous Toros) and the Truffade Thrax, with both ways to get it. Every spot here comes from at least two guides we read directly; where guides disagree, we say so. No story spoilers.\n\nBefore you go: the Jugular and the Toros need the Key Cloner (guides say you unlock it in Chapter 3). The Jugular has only a standard tracker; the Toros has an Advanced Tracker.\nOcelot Jugular: a garage beside a house in Belville, Leonard County (guides differ on the exact block). Break into the garage; empty? save and reload. It counts for Randy's Wish List.\nGold Lustrous Toros: a mansion garage on the south side of Casanova Island.\nRegular Toros: the high-end homes on Starfish Island and the showrooms in Southside; not there? save and reload. Keep your speed up (Advanced Tracker). Registering a Toros costs about $29,900, and guides say cars with an Advanced Tracker can only be registered after you deliver a Mamba GT for Randy.\nThrax, way 1: once you've delivered every car on Randy's Wish List and done his Mamba GT job, Randy sends you to steal a Thrax at the Dalton Island Club. Dalton Island has no road: ferry, boat or helicopter. Guides disagree on the chapter (GTABase: 3, PowerPyx: 4).\nThrax, way 2: Andrew Node's faster Thrax. Scan all 10 No Flusher tags around Vice Beach with WAiNK; keypad code 8554013; the car is at Node's mansion on Starfish Island; keeping it costs $70,000.\n\nFree rare-car guide (every spot on the map, every source): https://vicereplay.com/v/gta6-rare-car-locations-guide/\n\nSources: VICE, PowerPyx, GTABase, Game8, PC Gamer, GamesRadar+.",
+ "description": "Where to find three rare cars in GTA 6: the Ocelot Jugular, the Pegassi Toros (including the gold Lustrous Toros) and the Truffade Thrax, with both ways to get it. Every spot here comes from at least two guides we read directly; where guides disagree, we say so. No story spoilers.\n\nBefore you go: the Jugular and the Toros need the Key Cloner (guides say you unlock it in Chapter 3). The Jugular has only a standard tracker; the Toros has an Advanced Tracker.\nOcelot Jugular: a garage beside a house in Belville, Leonard County (guides differ on the exact block). Break into the garage; empty? save and reload. It counts for Randy's Wish List.\nGold Lustrous Toros: a mansion garage on the south side of Casanova Island.\nRegular Toros: the high-end homes on Starfish Island and the showrooms in Southside; not there? save and reload. Keep your speed up (Advanced Tracker). Registering a Toros costs about $29,900, and guides say cars with an Advanced Tracker can only be registered after you deliver a Mamba GT for Randy.\nThrax, way 1: once you've delivered every car on Randy's Wish List and done his Mamba GT job, Randy sends you to steal a Thrax at the Dalton Island Club. Dalton Island has no road: ferry, boat or helicopter. Guides disagree on the chapter (GTABase: 3, PowerPyx: 4).\nThrax, way 2: Andrew Node's faster Thrax. Scan all 10 No Flusher tags around Vice Beach with WAiNK; a message sends you to a locked garage (keypad code 8554013) whose clues show where the car is: Node's mansion on Starfish Island. Keeping it costs $70,000.\n\nFree rare-car guide (every spot on the map, every source): https://vicereplay.com/v/gta6-rare-car-locations-guide/\n\nSources: VICE, PowerPyx, GTABase, Game8, PC Gamer, GamesRadar+, Shacknews.",
  "thumbnail": {
   "line1": "RARE CARS",
   "line2": "5 spots on the map",
@@ -970,6 +970,40 @@
       "sha": "7b32a1b84d78ab3c",
       "fetched": "2026-12-23T17:15:17Z"
      }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "The mission is unlocked by delivering every car on Randy's Wish List and completing Dale Mamba, then waiting about a day for Randy's call.",
+     "quote": "The mission is unlocked by delivering every car on Randy's Wish List and completing Dale Mamba, then waiting about a day for Randy's call.",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "c469a402aa1d4026",
+      "fetched": "2026-12-23T17:15:17Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Questline order: Randy's Wish List > Steal the Coquette D10 > Dale Mamba > Mansion Thrax",
+     "quote": "Randy’s Wish List > Steal the Coquette D10 > Dale Mamba > Mansion Thrax",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b32a1b84d78ab3c",
+      "fetched": "2026-12-23T17:15:17Z"
+     }
     }
    ],
    "reused_from": "gta6-thrax-location",
@@ -1421,6 +1455,53 @@
      }
     }
    ]
+  },
+  {
+   "claim": "After all 10 No Flusher tags, a message sends you to a locked garage; its keypad code is 8554013 and the clues inside show where Node's Thrax is",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "8554013",
+    "garage"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641949",
+     "type": "guide",
+     "published": "accessed 2026-12-23",
+     "checked": "direct",
+     "supports": "You can enter the code 8554013 on the keypad to enter the garage and learn the Thrax's location.",
+     "quote": "You can enter the code 8554013 on the keypad to enter the garage and learn the Thrax's location.",
+     "publisher": "Game8 (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "8ec8013a81e070fc",
+      "fetched": "2026-12-23T17:15:20Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
+     "type": "guide",
+     "published": "accessed 2026-12-23",
+     "checked": "direct",
+     "supports": "look on the back of it to get the code for the lock: 8554013 Inside you'll have a bunch of evidence pointing to Andrew Node's house on Starfish island",
+     "quote": "look on the back of it to get the code for the lock: 8554013 Inside you'll have a bunch of evidence pointing to Andrew Node's house on Starfish island",
+     "publisher": "PC Gamer (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "c9f9569f047527fe",
+      "fetched": "2026-12-23T17:15:18Z"
+     }
+    }
+   ]
   }
  ],
  "segments": [
@@ -1591,8 +1672,8 @@
   {
    "headline": "THRAX · WAY 2",
    "chapter": "Way 2: Andrew Node's faster Thrax",
-   "text": "Way two gets you a faster car: Andrew Node's custom Thrax. Scan all ten No Flusher tags around Vice Beach with the WAiNK app to unlock where it is. The keypad code you'll need is 8554013.",
-   "say": "Way two gets you a faster car: Andrew Node's custom Thrax. Scan all ten No Flusher tags around Vice Beach with the Wink app to unlock where it is. The keypad code you'll need is eight, five, five, four, zero, one, three.",
+   "text": "Way two gets you a faster car: Andrew Node's custom Thrax. Scan all ten No Flusher tags around Vice Beach with the WAiNK app, and a message sends you to a locked garage. Its keypad code is 8554013, and the clues inside tell you where the car is.",
+   "say": "Way two gets you a faster car: Andrew Node's custom Thrax. Scan all ten No Flusher tags around Vice Beach with the Wink app, and a message sends you to a locked garage. Its keypad code is eight, five, five, four, zero, one, three, and the clues inside tell you where the car is.",
    "chart": {
     "type": "list",
     "items": [
@@ -1605,7 +1686,7 @@
       "WAiNK"
      ],
      [
-      "Keypad code",
+      "Garage keypad",
       "8554013"
      ]
     ],
@@ -1666,7 +1747,7 @@
   {
    "headline": "FREE GUIDE + SOURCES",
    "chapter": "Full guide",
-   "text": "Want to keep them? Our free stolen-car guide explains registering and trackers, with every source. The link is in the description. Which one are you grabbing first? Tell me in the comments, and subscribe for the next guide.",
+   "text": "Want to keep them? Our free rare-car guide has every spot on the map, plus registering and trackers, with every source. The link is in the description. Which one are you grabbing first? Tell me in the comments, and subscribe for the next guide.",
    "chart": {
     "type": "kinetic",
     "lines": [
