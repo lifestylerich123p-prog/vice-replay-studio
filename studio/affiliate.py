@@ -224,7 +224,15 @@ def razer_recheck_reminder(info=None, today=None):
     if not CONTRACT_MAX_AGE_DAYS - CONTRACT_REMIND_DAYS <= age <= CONTRACT_MAX_AGE_DAYS:
         return ""
     closes = chk + _dt.timedelta(days=CONTRACT_MAX_AGE_DAYS + 1)  # open while the check is at most 35 days old
-    return (f"Razer contract re-check due: last checked {chk} ({age} days ago); the activation gate closes on {closes} "
+    # Dec 23 (upgrade scan round 2 TB-6, reminder only, gate unchanged): the gate uses this machine's own date, so
+    # on a UTC cloud machine it closes at 7 PM ET the day before; say the instant this machine will close it.
+    try:
+        from zoneinfo import ZoneInfo
+        when = _dt.datetime.combine(closes, _dt.time()).astimezone().astimezone(ZoneInfo("America/New_York"))
+        closes_txt = f"{closes} ({when:%b %-d, %-I:%M %p} ET on this machine's clock)"
+    except Exception:
+        closes_txt = str(closes)
+    return (f"Razer contract re-check due: last checked {chk} ({age} days ago); the activation gate closes on {closes_txt} "
             "unless the owner re-checks the contract in Impact and the date is updated in site/affiliates.json "
             "(merchants.razer.contract.last_checked)")
 
