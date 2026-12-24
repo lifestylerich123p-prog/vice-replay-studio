@@ -1,12 +1,12 @@
 {
- "at": "2026-12-24T05:14:29.471061+00:00",
+ "at": "2026-12-24T19:37:47.019183+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
    "id": "Vdiky02PsqY",
    "title": "How to install an SSD in PS5 for GTA 6 🔧",
-   "age_h": 78.2,
+   "age_h": 92.6,
    "views": 794,
    "format": "other",
    "slug": "gta6-ps5-ssd-install",
@@ -18,8 +18,14 @@
    "baseline_group": "same format",
    "ratio": 5.0,
    "family": "hardware",
-   "ready": [],
-   "scores": {},
+   "ready": [
+    "ps5-transfer-gta6-new-ps5",
+    "ps5-gta6-crash-first-steps"
+   ],
+   "scores": {
+    "ps5-transfer-gta6-new-ps5": 0.59,
+    "ps5-gta6-crash-first-steps": 0.59
+   },
    "research_next": [],
    "research_required": [],
    "related_existing": [
@@ -32,25 +38,25 @@
     "gta6-ps5-backup-usb",
     "gta6-ps5-clips-to-phone",
     "gta6-ps5-console-sharing",
+    "gta6-ps5-crash-first-steps",
     "gta6-ps5-download-rest-mode",
     "gta6-ps5-pro-worth-it-buy",
     "gta6-ps5-redeem-code",
     "gta6-ps5-save-clip",
     "gta6-ps5-screenshot",
     "gta6-ps5-ssd-equivocado-es",
+    "gta6-ps5-ssd-to-new-ps5",
     "gta6-ps5-ssd-wrong-buy",
-    "gta6-ps5-usb-make-room",
-    "gta6-remote-play-phone",
-    "gta6-storage-full",
-    "gta6-vs-gta5-fps"
+    "gta6-ps5-transfer-new-ps5",
+    "gta6-ps5-usb-make-room"
    ],
-   "note": "no open candidate in family 'hardware': research new topics for it (map intelligence agent, content/learn/map-candidates.json); the existing episodes listed are not follow-ups"
+   "note": ""
   },
   {
    "platform": "youtube-en",
    "id": "jFMmXKz9piE",
    "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
-   "age_h": 40.2,
+   "age_h": 54.6,
    "views": 389,
    "format": "other",
    "slug": "gta6-scuba-gear-where",
@@ -72,7 +78,7 @@
      "key": "miami-la-perle",
      "eligibility": "RESEARCH_REQUIRED",
      "why": "status research",
-     "potential_score": 0.691
+     "potential_score": 0.659
     }
    ],
    "related_existing": [
@@ -86,6 +92,7 @@
     "gta6-black-panther-where",
     "gta6-bravado-banshee-where",
     "gta6-carro-paul-walker-es",
+    "gta6-christmas-house-where",
     "gta6-clothing-stores-where",
     "gta6-contenedores-scoop-es",
     "gta6-dexter-apartment-map",
@@ -94,8 +101,7 @@
     "gta6-garage-locations",
     "gta6-ghost-ship-where",
     "gta6-giant-crab",
-    "gta6-golf-where",
-    "gta6-hialeah-balsero-es"
+    "gta6-golf-where"
    ],
    "note": ""
   }
