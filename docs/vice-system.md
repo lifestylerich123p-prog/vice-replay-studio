@@ -15,7 +15,7 @@ map onto the repo like this:
 | `src/rights-checker` | `studio/vice/rights.py` |
 | `src/clip-ranking` | `studio/vice/scoring.py` |
 | `src/story-editor`, `caption-engine`, `renderer` | `studio/vice/editor.py` (clips), `studio/make_video.py` (narrated) |
-| `src/quality-inspector` | `studio/vice/qc.py`, `factcheck.py` |
+| `src/quality-inspector` | `studio/vice/qc.py`, `factcheck.py` (flash limit: `qc.flashes`, 3 a second) |
 | `src/metadata`, `publisher` | `studio/vice/__main__.py publish`, `channels.py`, existing `studio/ship.py` + `youtube_upload.py` |
 | `src/analytics` | `studio/vice/analytics.py`, `report.py`, existing `scorecard.py`, `retention.py` |
 | `projects/`, `database/`, `reports/`, `tests/`, `docs/` | same names |

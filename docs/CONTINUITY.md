@@ -763,3 +763,9 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   (our own drawings, free voice, $0; make_video refuses these episodes), each only through the long-form gate and the 2-a-week cap. New guide pair
   `/guides/gta-6-ghost-ship/` + `/es/guias/barco-fantasma-gta-6/`. Instagram: one failed YouTube read had ended the afternoon's drain although both waiting videos were
   public; `youtube_public` now asks a second time after 20 s and keeps the error text (still never posts without "public").
+  04:10 PM ET: website guide fixes the owner approved in their main chat are live (customization answers, best clothing stores by style EN + ES, Sara's
+  salon in Hamlet, Black Friday date, map names we had wrongly called "not on the map"). Left out: PS5 Pro links from the storage, SSD and gear guides until
+  the site-ps5pro-title readout (Dec 30, note in experiments.json); skin and eye color answers say we can't confirm them. Night pages live too.
+  Nights: the review of night 2 found flashing above the safety limit, so `studio/vice/qc.py` now counts flashes on every video and blocks above 3 a
+  second (lesson L-flash-rate-unchecked); voice lines are leveled (`nightwalk.level`); names and hour ranges stay on one caption. Every night is rendered,
+  checked and reviewed again after these changes; the older passing night 1 file is only a fallback while its episode file is unchanged.
