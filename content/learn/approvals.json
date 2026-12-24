@@ -17317,7 +17317,7 @@
   "slug": "gta6-pegassi-toros-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-20 08:16 ET",
@@ -17420,6 +17420,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-24 8:00 AM ET"
+   ],
+   [
+    "2026-12-24 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -17440,7 +17446,8 @@
   ],
   "video_sha256": "3699470bf6735e908b30757153f0ca734bf4060b6300cc43cc1d197f4adf895a",
   "evaluated_iso": "2026-12-23T03:55:00-05:00",
-  "video_id": "awOx3dEkSpQ"
+  "video_id": "awOx3dEkSpQ",
+  "published_verified": "2026-12-24 08:10 ET"
  },
  "gta6-secret-radio-posters:short:youtube-en": {
   "slug": "gta6-secret-radio-posters",
