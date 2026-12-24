@@ -36,13 +36,23 @@ class SearchIndex(unittest.TestCase):
 
     def test_small_enough_to_load_on_demand(self):
         """Loaded only when the search box is used. Dec 6: quick answers made the file bigger; the Nov 30 bound still
-        holds for everything else, and the whole file must stay small as sent (GitHub Pages sends it gzipped)."""
+        holds for everything else, and the whole file must stay small as sent (GitHub Pages sends it gzipped).
+        Dec 24: 30 KB -> 40 KB as sent once repeated questions were removed (66 guides now): still less than one guide
+        picture, and only fetched when someone uses the search box."""
         import gzip
         for lang in ("en", "es"):
             raw = (SITE / f"js/search-{lang}.json").read_bytes()
             rest = [i for i in json.loads(raw)["items"] if i[0] != "answer"]
             self.assertLess(len(json.dumps(rest, ensure_ascii=False, separators=(",", ":")).encode()), 60 * 1024)
-            self.assertLess(len(gzip.compress(raw)), 30 * 1024)
+            self.assertLess(len(gzip.compress(raw)), 40 * 1024)
+
+    def test_a_question_is_answered_once_by_the_page_about_it(self):
+        for lang in ("en", "es"):
+            answers = [i for i in self.load(lang)["items"] if i[0] == "answer"]
+            qs = [re.sub(r"\W+", " ", i[2].lower()).strip() for i in answers]
+            self.assertEqual(sorted(q for q in set(qs) if qs.count(q) > 1), [], lang)
+        where = next(i for i in self.load("en")["items"] if i[0] == "answer" and i[2].lower() == "where is the ghost ship in gta 6?")
+        self.assertEqual(where[3], "/guides/gta-6-ghost-ship/#faq")
 
     def test_answers_are_our_published_quick_answers(self):
         """Dec 6 (owner, companion #6: answers grounded only in verified Vice Replay content): every answer is a

@@ -7,15 +7,16 @@
  "mood": "night",
  "use_gameplay": false,
  "intro": false,
+ "claim_status": "community-found",
  "title_options": [
   "GTA 6 Ghost Ship: Where to Be at 1:30 AM",
   "GTA 6 Ghost Ship and Cursed Knife: The Whole Night, Step by Step",
   "How to See the Ghost Ship in GTA 6 (Lighthouse Secret)"
  ],
- "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. Press play when your in-game phone says 12:30 AM and every time in the video is your time too (one game minute is about six real seconds). Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
+ "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM. After that, every time in the video is your time too (one game minute is about six real seconds). Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
  "thumbnail": {
-  "line1": "1:30 AM",
-  "line2": "BE READY",
+  "line1": "DON'T",
+  "line2": "LOOK AWAY",
   "tag": "GTA 6 GHOST SHIP",
   "scene": "balcony",
   "opts": {
@@ -84,7 +85,7 @@
     "time": "1:30",
     "at": "1:30 AM",
     "name": "The fog",
-    "do": "boat, east of the lighthouse"
+    "do": "boat, east of the tower"
    },
    {
     "time": "2:07",
@@ -121,9 +122,9 @@
    "chapter": "The ghost ship"
   },
   {
-   "text": "To find it, you'll be in a boat off this island at 1:30 in the morning, game time. The fog comes in, and your engine dies.",
+   "text": "To see it, you first have to be in a boat off this island at 1:30 in the morning, game time. The fog comes in, and your engine cuts out.",
    "scene": "boat",
-   "say": "To find it, you'll be in a boat off this island at one thirty in the morning, game time. The fog comes in, and your engine dies.",
+   "say": "To see it, you first have to be in a boat off this island at one thirty in the morning, game time. The fog comes in, and your engine cuts out.",
    "opts": {
     "fogAt": 3.6
    },
@@ -183,7 +184,7 @@
    "band": "PAUSE THE GAME, PAUSE ME"
   },
   {
-   "text": "Not playing right now? Stay anyway. It's a good ghost story.",
+   "text": "Not playing right now? Stay anyway. It's a good ghost story, and it starts in about a minute.",
    "scene": "title",
    "opts": {
     "line": "A GHOST STORY"
@@ -228,9 +229,7 @@
    "text": "You also want binoculars and a flashlight. And make a save before you start. You'll see why at the end.",
    "scene": "lighthouse",
    "noclock": true,
-   "opts": {
-    "house": 1
-   },
+   "opts": {},
    "band": "BINOCULARS, FLASHLIGHT, SAVE",
    "amb": "wind"
   },
@@ -245,19 +244,26 @@
    "band": "FOUR STOPS TONIGHT"
   },
   {
+   "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until 4.",
+   "scene": "lighthouse",
+   "say": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until four.",
+   "noclock": true,
+   "band": "TOO EARLY? SLEEP UNTIL NIGHT",
+   "sub": "late? start here anyway"
+  },
+  {
    "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, press play.",
    "scene": "lighthouse",
    "say": "Now stand at the foot of the tower, and pause this video. When your phone says twelve thirty, press play.",
    "noclock": true,
+   "band": "WAIT AT THE FOOT OF THE TOWER",
    "big": {
     "text": "PAUSE HERE",
     "sub": "press play at 12:30 AM",
     "at": 2.4,
     "y": 560
    },
-   "opts": {
-    "house": 1
-   },
+   "opts": {},
    "hold": 1.2,
    "fx": [
     [
@@ -265,17 +271,6 @@
      2.4
     ]
    ]
-  },
-  {
-   "text": "Already later than that? No problem. Use the chapters to jump to your time. Two guides say the night runs until 4.",
-   "scene": "lighthouse",
-   "say": "Already later than that? No problem. Use the chapters to jump to your time. Two guides say the night runs until four.",
-   "noclock": true,
-   "opts": {
-    "house": 1
-   },
-   "hold": 0.6,
-   "band": "THE NIGHT RUNS UNTIL 4 AM"
   },
   {
    "text": "It's 12:30. Go up. Don't wait for anything. Just climb.",
@@ -363,6 +358,9 @@
     560,
     1.2
    ],
+   "opts": {
+    "fallAt": 6.4
+   },
    "band": "LET IT PLAY OUT",
    "fx": [
     [
@@ -373,7 +371,7 @@
    "hold": 0.8
   },
   {
-   "text": "How it ends depends on who you ask. One guide saw one man pushed. Another saw both of them fall.",
+   "text": "How it ends depends on who you ask. Three guides saw one man go over. A fourth saw both of them fall.",
    "scene": "gallery",
    "cam": [
     960,
@@ -383,23 +381,19 @@
    "band": "ONE FELL, OR BOTH?"
   },
   {
-   "text": "So watch closely, and tell us in the comments what you saw.",
-   "scene": "gallery",
-   "sub": "tell us in the comments",
-   "band": "ONE FELL, OR BOTH?"
-  },
-  {
    "text": "GTA has done this before. GTA 5 had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
    "scene": "gallery",
    "say": "G T A has done this before. G T A five had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
-   "band": "GTA 5 HAD ONE GHOST",
+   "band": "GTA 5 HAD A GHOST TOO",
    "sub": "11 PM to midnight"
   },
   {
-   "text": "Still watching them? Stay as long as you need. Then meet me at the bottom.",
+   "text": "No ghosts up here? Check your phone. Two guides say the night starts at 10 PM. Then give them a little longer, because the next steps may depend on them.",
    "scene": "gallery",
-   "band": "TAKE YOUR TIME",
-   "gap": 2.4
+   "say": "No ghosts up here? Check your phone. Two guides say the night starts at ten P M. Then give them a little longer, because the next steps may depend on them.",
+   "band": "NO GHOSTS?",
+   "sub": "check your phone, stay a little longer",
+   "gap": 1.2
   },
   {
    "text": "Go back down. Look at the ground, right at the bottom of the stairs.",
@@ -432,9 +426,7 @@
    "opts": {
     "back": 1,
     "flipAt": 0.3,
-    "lines": [
-     "1909"
-    ]
+    "scribble": 1
    },
    "band": "1909",
    "fx": [
@@ -451,7 +443,7 @@
    "band": "TWO YEARS LATER, NO KEEPERS"
   },
   {
-   "text": "One guide calls these men the lighthouse keepers. Another calls them sailors. Even now, nobody quite agrees who they were.",
+   "text": "One guide calls these men the lighthouse keepers. Another calls them sailors. So read the back again, and decide for yourself.",
    "scene": "oldphoto",
    "opts": {},
    "cut": true,
@@ -492,14 +484,14 @@
    "chapter": "12:54 AM The old house"
   },
   {
-   "text": "This is our own sketch, not the real map. Lighthouse here. House over there.",
+   "text": "This is our own sketch, not the real map.",
    "scene": "chart",
    "opts": {
     "show": 2
    }
   },
   {
-   "text": "Go up the steps, and break the door down.",
+   "text": "When you land, go up the steps, and break the door down.",
    "scene": "houseout",
    "opts": {
     "door": 1,
@@ -518,6 +510,9 @@
   {
    "text": "Flashlight on. Now find the fireplace.",
    "scene": "house",
+   "opts": {
+    "book": 0
+   },
    "band": "FIND THE FIREPLACE",
    "amb": "room",
    "music": "tension",
@@ -540,6 +535,9 @@
   {
    "text": "What you want is a blue book. It might be on the floor already, or it might drop out of the chimney when you walk in.",
    "scene": "house",
+   "opts": {
+    "bookAt": 6.0
+   },
    "cam": [
     1100,
     600,
@@ -554,7 +552,7 @@
    ]
   },
   {
-   "text": "Open it, and read it. Don't skip this.",
+   "text": "Open it, and read it.",
    "scene": "book",
    "opts": {
     "write": 9
@@ -573,23 +571,39 @@
    "say": "One guide says it's about nineteen oh nine. And about how scared the two men were of a ship they saw in the distance."
   },
   {
-   "text": "We won't spoil the words. They're better in the dark, in your own game.",
+   "text": "None of our guides print the words. They're better in the dark anyway.",
    "scene": "book"
   },
   {
-   "text": "Then close it, and remember this moment. If anything goes wrong later, the book is the first thing to check.",
+   "text": "If anything goes wrong later, the book is the first thing to check.",
    "scene": "book",
    "band": "CLOSE THE BOOK"
   },
   {
    "text": "According to one database, the book only unlocks after you've seen the ghosts. So if it isn't here, go back up the tower.",
    "scene": "house",
+   "cut": true,
+   "opts": {
+    "book": 0
+   },
    "cam": [
     1100,
     520,
     1.15
    ],
    "band": "NO BOOK? SEE THE GHOSTS FIRST"
+  },
+  {
+   "text": "Still crossing the water? Remember this. The steps, the door, the fireplace.",
+   "scene": "houseout",
+   "cut": true,
+   "opts": {
+    "light": 1
+   },
+   "band": "STILL CROSSING?",
+   "sub": "steps, door, fireplace",
+   "amb": "wind",
+   "gap": 1.0
   },
   {
    "text": "It's 1:06. Check your phone. If we don't match, pause me, or skip ahead, until we do.",
@@ -639,7 +653,7 @@
    "band": "TRIANGLE / Y AT THE TANKS"
   },
   {
-   "text": "Put it on before you leave. One guide warns that loose gear can get washed off the deck.",
+   "text": "Put it on before you leave. One guide warns it can get washed off the deck.",
    "scene": "dock",
    "cam": [
     960,
@@ -650,27 +664,39 @@
   },
   {
    "text": "With the gear on, you can use a metal detector underwater. You'll want that later.",
-   "scene": "dock",
-   "cam": [
-    960,
-    640,
-    1.35
-   ],
-   "band": "METAL DETECTOR: FOR LATER"
-  },
-  {
-   "text": "Can't find that boat, or can't start it? Take the one you came in. One guide got the knife without any gear at all.",
-   "scene": "dock",
+   "scene": "under",
+   "cut": true,
    "cam": [
     960,
     540,
     1.0
    ],
-   "band": "BOAT LOCKED? USE YOUR OWN"
+   "opts": {
+    "detector": 1,
+    "detectorAt": 0,
+    "detectorDur": 99
+   },
+   "band": "METAL DETECTOR: FOR LATER",
+   "amb": "under"
+  },
+  {
+   "text": "Can't find that boat? One guide found the gear at the west dock, in an orange box. Or just take your own boat. One guide got the knife without any gear at all.",
+   "scene": "dock",
+   "cut": true,
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "band": "NO GEAR? TAKE YOUR OWN BOAT",
+   "sub": "or try the west dock",
+   "amb": "sea"
   },
   {
    "text": "Wait. The knife?",
-   "scene": "dock",
+   "scene": "knife",
+   "cut": true,
+   "amb": "room",
    "band": "THE KNIFE?",
    "hold": 0.5,
    "fx": [
@@ -682,12 +708,14 @@
   },
   {
    "text": "Yes. There's a knife. We'll get to it.",
-   "scene": "dock",
+   "scene": "knife",
    "band": "THE KNIFE?"
   },
   {
-   "text": "Everybody on board? Then take one last look at that house, and start the engine.",
+   "text": "Everybody on board? Then start the engine.",
    "scene": "dock",
+   "cut": true,
+   "amb": "sea",
    "band": "START THE ENGINE",
    "gap": 2.2
   },
@@ -736,28 +764,30 @@
    "scene": "boat"
   },
   {
-   "text": "While you ride out, look back at the tower. The same wiki thinks it might be based on a real one. The St. Augustine Light, in Florida, which is also famous for being haunted.",
+   "text": "While you ride out, look back at the tower. The same wiki says its ghosts may be inspired by a real lighthouse. The St. Augustine Light, in Florida, which is famous for being haunted.",
    "scene": "lighthouse",
-   "say": "While you ride out, look back at the tower. The same wiki thinks it might be based on a real one. The Saint Augustine Light, in Florida, which is also famous for being haunted.",
-   "opts": {
-    "house": 1
-   },
-   "band": "BASED ON A REAL ONE?",
+   "say": "While you ride out, look back at the tower. The same wiki says its ghosts may be inspired by a real lighthouse. The Saint Augustine Light, in Florida, which is famous for being haunted.",
+   "band": "A REAL HAUNTED LIGHTHOUSE?",
    "sub": "St. Augustine Light, Florida",
-   "amb": "engine"
+   "amb": "sea"
   },
   {
-   "text": "Lost your bearings? Find the light. You want it behind you, to the west.",
-   "scene": "boat",
-   "opts": {},
+   "text": "Lost your bearings? Find the tower. You want it behind you, to the west.",
+   "scene": "chart",
    "cut": true,
-   "band": "KEEP THE LIGHT BEHIND YOU"
+   "opts": {
+    "show": 4,
+    "route": 1,
+    "routeAt": -9,
+    "stop": "ABOUT 120 METERS OUT",
+    "stopAt": -3
+   },
+   "band": "KEEP THE TOWER BEHIND YOU"
   },
   {
    "text": "If you just joined, here's the night so far. Two ghosts fought at the top of that tower. There was a photo on the ground. And a blue book, in an empty house, about a ship.",
    "scene": "lighthouse",
    "opts": {
-    "house": 1,
     "ghosts": 0.8
    },
    "cut": true,
@@ -825,9 +855,9 @@
    "hold": 1.4
   },
   {
-   "text": "Don't fight it. The engine won't start again. That's how you know you're in the right place.",
+   "text": "Don't fight it. The engine won't start. That's how you know you're in the right place.",
    "scene": "boat",
-   "band": "THE ENGINE DIES",
+   "band": "THE ENGINE CUTS OUT",
    "sub": "this is the right place",
    "music": "tension"
   },
@@ -901,7 +931,7 @@
    "band": "A SMALL SUNKEN BOAT"
   },
   {
-   "text": "Take out the metal detector. It's on your weapon wheel. Aim it, and turn slowly.",
+   "text": "If you have the gear on, take out the metal detector. It's on your weapon wheel. Aim it, and turn slowly.",
    "scene": "under",
    "opts": {
     "detector": 1,
@@ -916,7 +946,7 @@
    "opts": {
     "detector": 1,
     "detectorAt": 0,
-    "detectorDur": 3.4
+    "detectorDur": 2.4
    },
    "band": "RED: NO. GREEN: SWIM."
   },
@@ -928,7 +958,7 @@
    "text": "There it is. One guide saw it glowing down here.",
    "scene": "under",
    "cam": [
-    1200,
+    1290,
     760,
     1.42
    ],
@@ -952,7 +982,7 @@
    "text": "Pick it up.",
    "scene": "under",
    "cam": [
-    1200,
+    1290,
     760,
     1.42
    ],
@@ -979,7 +1009,7 @@
    "opts": {
     "detector": 1,
     "detectorAt": 0,
-    "detectorDur": 2.6
+    "detectorDur": 1.8
    },
    "band": "WAIT FOR GREEN",
    "gap": 2.2
@@ -1025,9 +1055,7 @@
    "scene": "lighthouse",
    "say": "It's one fifty four. Back to the surface, back to the island, and back to the tower.",
    "at": "1:54 AM",
-   "opts": {
-    "house": 1
-   },
+   "opts": {},
    "band": "BACK TO THE LIGHTHOUSE",
    "step": 3,
    "list": true,
@@ -1047,6 +1075,11 @@
    "band": "BOAT WORKS AGAIN?"
   },
   {
+   "text": "And before you climb, make a second save. You'll be glad you did.",
+   "scene": "lighthouse",
+   "band": "MAKE A SECOND SAVE"
+  },
+  {
    "text": "And you do want the knife first. The ship might not show up without it, according to one database.",
    "scene": "lighthouse",
    "band": "KNIFE FIRST, THEN THE SHIP"
@@ -1059,32 +1092,44 @@
    "music": "tension"
   },
   {
-   "text": "So let's put it together. 1909. Two men at this light. A book, about a ship that scared them. And a fight, at the top of these stairs.",
-   "scene": "climb",
-   "say": "So let's put it together. Nineteen oh nine. Two men at this light. A book, about a ship that scared them. And a fight, at the top of these stairs.",
+   "text": "So let's put it together. 1909. Two men at this light.",
+   "scene": "oldphoto",
+   "say": "So let's put it together. Nineteen oh nine. Two men at this light.",
+   "cut": true,
+   "opts": {},
    "band": "1909",
-   "note": {
-    "lines": [
-     "Two men",
-     "A book about a ship",
-     "A fight at the top"
-    ],
-    "at": 3.0,
-    "gap": 2.3,
-    "x": 1300,
-    "y": 380,
-    "w": 560
-   }
+   "amb": "wind"
+  },
+  {
+   "text": "A book, about a ship that scared them.",
+   "scene": "book",
+   "cut": true,
+   "opts": {},
+   "band": "A SHIP THAT SCARED THEM",
+   "gap": 0.4
+  },
+  {
+   "text": "And a fight, at the top of these stairs.",
+   "scene": "gallery",
+   "cut": true,
+   "opts": {
+    "fallAt": 2.2
+   },
+   "band": "A FIGHT AT THE TOP",
+   "gap": 0.4
   },
   {
    "text": "Two years later, the light is empty. And there's a knife at the bottom of the sea, covered in symbols.",
-   "scene": "climb",
+   "scene": "knife",
+   "cut": true,
    "band": "1911: UNMANNED"
   },
   {
    "text": "Why? The guides we read don't explain it. If you've worked it out, we want to hear it.",
    "scene": "climb",
-   "cut": true,
+   "opts": {
+    "from": 420
+   },
    "band": "WHY?",
    "sub": "tell us your theory"
   },
@@ -1094,7 +1139,7 @@
    "band": "BINOCULARS OUT FIRST"
   },
   {
-   "text": "That's why you made a save.",
+   "text": "That's why you just made a save.",
    "scene": "climb",
    "hold": 0.5
   },
@@ -1105,16 +1150,10 @@
    "gap": 2.2
   },
   {
-   "text": "Are you at the top? Good. Take a breath.",
+   "text": "Not at the top yet? Keep climbing. You still have time.",
    "scene": "climb",
-   "band": "ALMOST 2:07",
-   "gap": 3.0
-  },
-  {
-   "text": "Binoculars in hand? Then keep your eyes on the water.",
-   "scene": "climb",
-   "band": "ALMOST 2:07",
-   "gap": 2.4
+   "band": "STILL CLIMBING? KEEP GOING",
+   "gap": 2.2
   },
   {
    "text": "It's 2:07. You're at the top. Look out to sea. One guide says to face northeast.",
@@ -1171,7 +1210,7 @@
    "hold": 3.0
   },
   {
-   "text": "That's the ghost ship. It only stays for a few seconds, so don't look away.",
+   "text": "That's the ghost ship. One guide says it only stays for a few seconds, so don't look away.",
    "scene": "balcony",
    "cam": [
     1010,
@@ -1191,8 +1230,9 @@
    ]
   },
   {
-   "text": "Don't see it yet? Stay up there, and keep looking. You have until morning.",
+   "text": "Don't see it yet? Stay up there, and keep looking. Two guides say you have until 4.",
    "scene": "balcony",
+   "say": "Don't see it yet? Stay up there, and keep looking. Two guides say you have until four.",
    "cam": [
     960,
     540,
@@ -1204,17 +1244,13 @@
     "fog": 0.22
    },
    "band": "NOT YET? KEEP LOOKING",
-   "sub": "you have until morning",
+   "sub": "two guides: until 4 AM",
    "music": "night"
   },
   {
-   "text": "And if the sun beats you, load your save, and try again.",
+   "text": "And if you miss it, load your last save, and climb again.",
    "scene": "lighthouse",
-   "opts": {
-    "dawn": 0.75,
-    "house": 1
-   },
-   "band": "MISSED IT? LOAD YOUR SAVE"
+   "band": "MISSED IT? LOAD YOUR LAST SAVE"
   },
   {
    "text": "So that was the night. The ghosts. The photo. The book. The fog. The knife. And the ship.",
@@ -1235,10 +1271,7 @@
   {
    "text": "Now tell us. What did the voice say? And did one of them fall, or both?",
    "scene": "lighthouse",
-   "opts": {
-    "dawn": 0.9,
-    "house": 1
-   },
+   "opts": {},
    "cut": true,
    "band": "ONE FELL, OR BOTH?",
    "sub": "tell us in the comments"
@@ -1246,10 +1279,7 @@
   {
    "text": "This was One Night in Leonida. Sleep well.",
    "scene": "lighthouse",
-   "opts": {
-    "dawn": 1,
-    "house": 1
-   },
+   "opts": {},
    "band": "",
    "music": "night"
   }
@@ -1266,6 +1296,7 @@
   "Xbox & Play - Lighthouse mystery: https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
   "Xbox & Play - Scuba gear: https://xboxplay.games/gta-6/gta-6-where-to-find-scuba-gear-locations-amp-how-to-equip-77541",
   "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+  "PowerPyx - Skipping time by sleeping: https://www.powerpyx.com/gta-6-how-to-skip-time/",
   "PowerPyx - Island Dreams walkthrough: https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
   "GamesRadar - Checking the time: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
   "GTA Wiki - St. Lucia Lighthouse: https://gta.wiki/w/St._Lucia_Lighthouse",
@@ -1389,7 +1420,8 @@
    "keywords": [
     "until 4",
     "only shows up at night",
-    "10 PM and 4 AM"
+    "10 PM and 4 AM",
+    "starts at 10 PM"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -1621,11 +1653,11 @@
    "limitations": "The guides differ on whether one or both fall; the video says so."
   },
   {
-   "claim": "How the ghost scene ends differs between guides: one pushed, or both fall",
+   "claim": "How the ghost scene ends differs between guides: three describe one man going over, VICE both",
    "material": false,
    "kind": "reporting",
    "keywords": [
-    "One guide saw one man pushed",
+    "Three guides saw one man go over",
     "ONE FELL, OR BOTH"
    ],
    "wording": "hedged",
@@ -1650,6 +1682,42 @@
      }
     },
     {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "one pushed off",
+     "quote": "After the guy accidentally pushes off the other down the lighthouse, make your way down.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "one flung over",
+     "quote": "before one keeper is flung over the lighthouse balcony",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    },
+    {
      "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
      "type": "guide",
      "published": "2026-11-24",
@@ -1668,7 +1736,7 @@
      }
     }
    ],
-   "limitations": "A statement about what the two guides say, not about which is right."
+   "limitations": "A statement about what the four guides say, not about which is right; the drawing does not show who falls."
   },
   {
    "claim": "You climb the outside of the tower: stairs, then a ladder",
@@ -1873,7 +1941,7 @@
    "limitations": "One fan wiki (named in the line before); story colour, no instruction depends on it."
   },
   {
-   "claim": "GTA Wiki thinks the tower draws on the St. Augustine Light in Florida, famous for being haunted",
+   "claim": "GTA Wiki: the ghosts of the lighthouse likely draw on the St. Augustine Light in Florida, famous for being haunted (the tower itself it models on Cape Canaveral Light)",
    "material": false,
    "kind": "reporting",
    "keywords": [
@@ -1887,8 +1955,8 @@
      "type": "wiki",
      "published": null,
      "checked": "direct",
-     "supports": "likely inspiration",
-     "quote": "this likely draws inspiration from the St. Augustine Light",
+     "supports": "the ghosts: likely inspiration",
+     "quote": "the player can encounter ghosts on top of the lighthouse at night ; this likely draws inspiration from the St. Augustine Light",
      "publisher": "GTA Wiki",
      "copies": null,
      "accessed": "2026-12-24",
@@ -1927,7 +1995,7 @@
    "kind": "game",
    "keywords": [
     "Mount Gordo",
-    "GTA 5 HAD ONE GHOST"
+    "GTA 5 HAD A GHOST TOO"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -2445,6 +2513,88 @@
    "limitations": "VICE gives a 10 PM to 4 AM window instead of 1:30; the video says both."
   },
   {
+   "claim": "Sleeping in a safehouse bed until night wakes you around midnight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pick night",
+    "SLEEP UNTIL NIGHT"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "night = 0:01 AM",
+     "quote": "This lets you skip time until Morning (7AM) / Noon (12:30PM) / Evening (6PM) / Night (0:01AM).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5c84e71a91207d43",
+      "fetched": "2026-12-24T18:46:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "night = 12 AM",
+     "quote": "Sleep Until Night: 12 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1caf741b9991fed6",
+      "fetched": "2026-12-24T18:46:30Z"
+     }
+    }
+   ],
+   "limitations": "PowerPyx says 0:01 AM, GTABase 12 AM; the video says around midnight."
+  },
+  {
+   "claim": "Xbox & Play: scuba gear in an orange box at the west dock",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "west dock",
+    "WEST DOCK"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "orange box, west dock",
+     "quote": "scuba-diving equipment can be obtained from an orange box at the island’s west dock",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
    "claim": "Game8 measured about 122 metres from the nearest land",
    "material": false,
    "kind": "reporting",
@@ -2477,12 +2627,12 @@
    "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
   },
   {
-   "claim": "Fog rises, the engine dies and a ghostly voice is heard: the sign you are in the right place",
+   "claim": "Fog rises, the engine cuts out and a ghostly voice is heard: the sign you are in the right place",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "engine dies",
-    "ENGINE DIES",
+    "engine cuts out",
+    "ENGINE CUTS OUT",
     "There's a voice"
    ],
    "wording": "fact",

@@ -1,0 +1,3416 @@
+{
+ "title": "GTA 6 UFO: Be on This Garage Roof at Midnight",
+ "slug": "gta6-ufo-elevator-night",
+ "series": "One Night in Leonida",
+ "format": "guide",
+ "renderer": "nightwalk",
+ "mood": "night",
+ "use_gameplay": false,
+ "intro": false,
+ "claim_status": "community-found",
+ "title_options": [
+  "GTA 6 UFO: Be on This Garage Roof at Midnight",
+  "GTA 6 UFO Snipers and the Clown Elevator: One Night in Vice Beach",
+  "GTA 6 Vice Beach After Midnight: UFO, Three Roofs, One Elevator"
+ ],
+ "description": "How to see the UFO over Vice Beach in GTA 6, step by step, on your game's own clock: the parking garage at midnight, the three rooftops, the phone on the last roof, and then the elevator with the red balloon in the Haymarket building. The game clock in the video starts at {start}: stand on the garage's top floor, pause there, and press play when your in-game phone says 11:55 PM. After that, every time in the video is your time too (one game minute is about six real seconds). Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ufo-elevator-night/",
+ "thumbnail": {
+  "line1": "MIDNIGHT",
+  "line2": "LOOK UP",
+  "tag": "GTA 6 UFO",
+  "scene": "towers",
+  "opts": {
+   "ufo": 1,
+   "ray": 1,
+   "on": 2
+  },
+  "cam": [
+   800,
+   420,
+   1.5
+  ],
+  "t": 7.5
+ },
+ "pinned_comment": "Where did your UFO come from: over your head, or off the tower? 🛸 (free checklist: vicereplay.com/v/gta6-ufo-elevator-night/)",
+ "playlist": "GTA 6 Map: Where to Find It",
+ "tags": [
+  "GTA 6 UFO",
+  "GTA 6 UFO location",
+  "GTA 6 clown elevator",
+  "GTA 6 Haymarket building",
+  "GTA 6 Vice Beach",
+  "GTA 6 Washington Beach",
+  "GTA 6 easter eggs",
+  "GTA 6 secrets",
+  "GTA 6 aliens",
+  "GTA 6 guide",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6",
+  "GTAVI"
+ ],
+ "affiliate": [],
+ "hook_type": "payoff",
+ "first_frame": "A UFO over the Vice Beach towers at night (our own drawing) under 'A UFO OVER VICE BEACH'",
+ "site_target": "/guides/gta-6-ufo-vice-beach/",
+ "title_rule": "Dec 24: starts with the search phrase 'GTA 6 UFO' and names the one place and time that matter.",
+ "night": {
+  "n": 2,
+  "start": "11:55 PM",
+  "speed": 0.97,
+  "lead": 0.35,
+  "outro": 3.2,
+  "music_level": 0.6,
+  "map": {
+   "at": "Vice Beach",
+   "dx": -0.05,
+   "dy": -0.005,
+   "w": 0.42
+  },
+  "steps": [
+   {
+    "time": "11:55",
+    "at": "11:55 PM",
+    "name": "The garage roof",
+    "do": "watch the tallest tower"
+   },
+   {
+    "time": "12:09",
+    "at": "12:09 AM",
+    "name": "Aichi",
+    "do": "stairwell, Roof Access, ladder"
+   },
+   {
+    "time": "12:18",
+    "at": "12:18 AM",
+    "name": "The Wash Haus",
+    "do": "outside the railing"
+   },
+   {
+    "time": "12:27",
+    "at": "12:27 AM",
+    "name": "Crimson Palms",
+    "do": "helipad, find the phone"
+   },
+   {
+    "time": "12:36",
+    "at": "12:36 AM",
+    "name": "Drive south",
+    "do": "to Ocean Beach"
+   },
+   {
+    "time": "12:45",
+    "at": "12:45 AM",
+    "name": "The Haymarket",
+    "do": "sign on the left elevator"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "Look up. That's a UFO, over Vice Beach, in GTA 6.",
+   "scene": "towers",
+   "opts": {
+    "ufo": 1,
+    "ray": 0
+   },
+   "cam": [
+    960,
+    360,
+    1.35
+   ],
+   "band": "A UFO OVER VICE BEACH",
+   "noclock": true,
+   "music": "tension",
+   "amb": "city",
+   "fx": [
+    [
+     "hum",
+     0
+    ]
+   ],
+   "chapter": "The UFO and the elevator"
+  },
+  {
+   "text": "It's only there for a moment. And to see it, you need to be on one parking garage, around midnight, game time.",
+   "scene": "garage",
+   "opts": {
+    "ufoAt": 1.2,
+    "car": 1
+   },
+   "band": "AROUND MIDNIGHT, GAME TIME",
+   "noclock": true
+  },
+  {
+   "text": "Later tonight, there's an elevator that says it's out of order. Take the other one. If you dare.",
+   "scene": "lobby",
+   "band": "SORRY, OUT OF ORDER",
+   "noclock": true,
+   "amb": "room",
+   "fx": [
+    [
+     "ding",
+     0.2
+    ]
+   ]
+  },
+  {
+   "text": "This is One Night in Leonida, night two. Two secrets, one neighborhood, on your game's own clock.",
+   "scene": "title",
+   "opts": {
+    "bg": "street",
+    "line": "NIGHT TWO",
+    "small": "Vice Beach, after midnight"
+   },
+   "noclock": true,
+   "amb": "city",
+   "fx": [
+    [
+     "chime",
+     0
+    ]
+   ],
+   "hold": 0.3
+  },
+  {
+   "text": "Here's how it works. One minute in the game is about six real seconds. So once we're in sync, my midnight is your midnight.",
+   "scene": "phone",
+   "opts": {
+    "time": "11:55 PM"
+   },
+   "band": "1 GAME MINUTE = 6 REAL SECONDS",
+   "noclock": true,
+   "amb": "room",
+   "music": "night",
+   "chapter": "How to follow along"
+  },
+  {
+   "text": "Up on the D-pad opens your phone, and the time is at the top left. Pause the game? Pause me too.",
+   "scene": "phone",
+   "opts": {
+    "time": "11:55 PM"
+   },
+   "noclock": true,
+   "band": "UP ON THE D-PAD",
+   "sub": "time: top left"
+  },
+  {
+   "text": "Not playing? Even better. You get the scares without the driving.",
+   "scene": "title",
+   "opts": {
+    "bg": "street",
+    "line": "NIGHT TWO",
+    "small": "Vice Beach, after midnight"
+   },
+   "cut": true,
+   "noclock": true
+  },
+  {
+   "text": "Tonight comes from eight sources. When they disagree, you'll hear it.",
+   "scene": "night",
+   "opts": {
+    "to": 1,
+    "dur": 4
+   },
+   "noclock": true,
+   "band": "BUILT FROM EIGHT SOURCES"
+  },
+  {
+   "text": "We start in Washington Beach. That's the north end of Vice Beach, right on the ocean.",
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
+   "opts": {
+    "z0": 1,
+    "z1": 1.5,
+    "fly": 5,
+    "pins": [
+     {
+      "at": [
+       0.855,
+       0.436
+      ],
+      "label": "WASHINGTON BEACH"
+     }
+    ]
+   },
+   "noclock": true,
+   "band": "WASHINGTON BEACH",
+   "sub": "north end of Vice Beach",
+   "amb": "city",
+   "chapter": "Where the garage is"
+  },
+  {
+   "text": "Find a condo tower called Aichi. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
+   "opts": {
+    "z0": 1.5,
+    "z1": 1.5,
+    "fly": 0.1,
+    "pins": [
+     {
+      "at": [
+       0.855,
+       0.436
+      ],
+      "label": "WASHINGTON BEACH"
+     }
+    ]
+   },
+   "noclock": true,
+   "band": "FIND THE AICHI TOWER",
+   "sub": "outdoor gym on the map"
+  },
+  {
+   "text": "The parking garage is right by it. Drive all the way up, to the open top floor.",
+   "scene": "garage",
+   "cut": true,
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "noclock": true,
+   "band": "GARAGE BY THE AICHI TOWER",
+   "sub": "top floor"
+  },
+  {
+   "text": "What chapter? Two guides say you can do this from the first one. Another says a mission comes first, but doesn't name it.",
+   "scene": "garage",
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "noclock": true,
+   "band": "WHICH CHAPTER?"
+  },
+  {
+   "text": "So make a save, park facing the exit, and try it. You'll want to leave quickly.",
+   "scene": "garage",
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "noclock": true,
+   "band": "MAKE A SAVE, FACE THE EXIT"
+  },
+  {
+   "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight, and that's fine. One guide says this can happen until about five. So even if you're late, start here, and do the steps in order.",
+   "scene": "garage",
+   "noclock": true,
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "band": "TOO EARLY? SLEEP UNTIL NIGHT",
+   "sub": "late? start here anyway"
+  },
+  {
+   "text": "Now stand on that top floor, and pause this video. When your phone says 11:55, press play.",
+   "scene": "garage",
+   "say": "Now stand on that top floor, and pause this video. When your phone says eleven fifty five, press play.",
+   "noclock": true,
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "cut": true,
+   "big": {
+    "text": "PAUSE HERE",
+    "sub": "press play at 11:55 PM",
+    "at": 2.2,
+    "y": 560
+   },
+   "hold": 1.6,
+   "fx": [
+    [
+     "tick",
+     2.2
+    ]
+   ]
+  },
+  {
+   "text": "11:55. You should see a blue convertible up here, and a man on the phone. He's nervous.",
+   "scene": "garage",
+   "cut": true,
+   "say": "Eleven fifty five. You should see a blue convertible up here, and a man on the phone. He's nervous.",
+   "at": "11:55 PM",
+   "opts": {},
+   "band": "THE BLUE CONVERTIBLE",
+   "step": 0,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "city",
+   "music": "tension",
+   "chapter": "11:55 PM The garage roof"
+  },
+  {
+   "text": "You don't have to do anything. Just stay close, and let it play out.",
+   "scene": "garage",
+   "band": "LET IT PLAY OUT",
+   "sub": "stay close, and wait"
+  },
+  {
+   "text": "But don't watch him. Find the tallest tower around you. That's where you want to be looking.",
+   "scene": "garage",
+   "opts": {
+    "on": 2
+   },
+   "cam": [
+    960,
+    360,
+    1.25
+   ],
+   "band": "WATCH THE TALLEST TOWER"
+  },
+  {
+   "text": "One guide says it's the big red one, on your left. Eyes up there. Any second now.",
+   "scene": "garage",
+   "opts": {
+    "on": 2
+   },
+   "cam": [
+    960,
+    330,
+    1.4
+   ],
+   "band": "EYES ON THE TOWER"
+  },
+  {
+   "text": "Midnight.",
+   "scene": "garage",
+   "at": "12:00 AM",
+   "opts": {
+    "on": 2,
+    "ufoAt": 2.6
+   },
+   "cam": [
+    960,
+    360,
+    1.2
+   ],
+   "band": "MIDNIGHT",
+   "fx": [
+    [
+     "crack",
+     2.3
+    ],
+    [
+     "hum",
+     2.7
+    ],
+    [
+     "crack",
+     3.3
+    ],
+    [
+     "crack",
+     4.1
+    ]
+   ],
+   "hold": 4.6,
+   "chapter": "12:00 AM Midnight"
+  },
+  {
+   "text": "Did you see it? Somebody just shot that man. And right at that moment, a UFO flew away from that tower.",
+   "scene": "garage",
+   "opts": {
+    "on": 2,
+    "goneAt": -1
+   },
+   "cam": [
+    960,
+    420,
+    1.05
+   ],
+   "band": "DID YOU SEE IT?"
+  },
+  {
+   "text": "Well, two guides say the tower. A third one has it passing right over your head. Tell us what you saw.",
+   "scene": "garage",
+   "opts": {
+    "on": 2,
+    "goneAt": -1
+   },
+   "band": "OVERHEAD, OR FROM THE TOWER?",
+   "sub": "tell us in the comments"
+  },
+  {
+   "text": "Check the trunk of the blue car. Two guides say there's cash in it. Then go. Fast.",
+   "scene": "garage",
+   "opts": {
+    "goneAt": -1
+   },
+   "cam": [
+    1130,
+    800,
+    1.35
+   ],
+   "band": "CHECK THE TRUNK, THEN GO",
+   "fx": [
+    [
+     "thud",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "The police are coming, and one guide says they might think it was you.",
+   "scene": "street",
+   "opts": {
+    "police": 1,
+    "speed": 260
+   },
+   "band": "LEAVE BEFORE THE POLICE COME",
+   "amb": "engine"
+  },
+  {
+   "text": "Nobody up there at all? It only happens at night. One guide says to rest until evening, and come back later.",
+   "scene": "street",
+   "opts": {
+    "police": 1,
+    "speed": 260
+   },
+   "band": "NOBODY THERE?",
+   "sub": "rest, try another night"
+  },
+  {
+   "text": "From here, you don't have to keep up with my clock. One guide says the rooftops wait for you, as long as you saw that shot. So pause me whenever you need to.",
+   "scene": "street",
+   "opts": {
+    "speed": 130
+   },
+   "cut": true,
+   "band": "THE ROOFS WAIT",
+   "sub": "pause me whenever you need"
+  },
+  {
+   "text": "12:09. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
+   "scene": "towers",
+   "say": "Twelve oh nine. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
+   "at": "12:09 AM",
+   "opts": {
+    "on": 9,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ]
+   },
+   "band": "THREE TOWERS, THREE ROOFS",
+   "step": 1,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "city",
+   "music": "night",
+   "chapter": "12:09 AM The first roof"
+  },
+  {
+   "text": "Start with Aichi. It's right by the garage. Main entrance, elevator, roof.",
+   "scene": "towers",
+   "opts": {
+    "on": 1,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ]
+   },
+   "band": "FIRST: AICHI",
+   "sub": "elevator to the roof"
+  },
+  {
+   "text": "But that's not the top yet. Take the stairs. One guide says to look for a door marked Roof Access.",
+   "scene": "door",
+   "band": "DOOR: ROOF ACCESS",
+   "amb": "room"
+  },
+  {
+   "text": "Then there's one more ladder. Climb it.",
+   "scene": "door",
+   "cut": true,
+   "opts": {
+    "openAt": 0.4
+   },
+   "band": "UP THE LADDER",
+   "fx": [
+    [
+     "creak",
+     0.3
+    ]
+   ]
+  },
+  {
+   "text": "And there he is. A sniper. But he's already dead. So who got to him?",
+   "scene": "roof",
+   "opts": {
+    "pool": 1,
+    "glow": 1,
+    "n": 1
+   },
+   "band": "WHO GOT TO HIM?",
+   "amb": "wind",
+   "music": "tension",
+   "fx": [
+    [
+     "reveal",
+     0.2
+    ]
+   ]
+  },
+  {
+   "text": "Next to him is the first of three unique rifles. And that's why most people come up here.",
+   "scene": "roof",
+   "opts": {
+    "pool": 1,
+    "glow": 1,
+    "n": 1
+   },
+   "band": "1 OF 3: IAA SMS-01",
+   "sub": "unique rifle"
+  },
+  {
+   "text": "But look out over the city for a second. He picked a good spot. And it didn't help him.",
+   "scene": "roof",
+   "opts": {
+    "pool": 1,
+    "n": 1
+   },
+   "cam": [
+    960,
+    520,
+    1.12
+   ],
+   "band": "A GOOD SPOT"
+  },
+  {
+   "text": "One man on a phone. Three snipers. Why? Let's go and meet the second one.",
+   "scene": "roof",
+   "opts": {
+    "pool": 1,
+    "n": 1
+   },
+   "band": "ONE MAN, THREE SNIPERS?"
+  },
+  {
+   "text": "12:18. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "scene": "towers",
+   "say": "Twelve eighteen. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "at": "12:18 AM",
+   "opts": {
+    "on": 2,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ]
+   },
+   "band": "SAVE THE TALLEST FOR LAST",
+   "step": 2,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "city",
+   "music": "night",
+   "chapter": "12:18 AM The second roof"
+  },
+  {
+   "text": "The one you want now is the Wash Haus. It's between two hospitals.",
+   "scene": "towers",
+   "opts": {
+    "on": 3,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ]
+   },
+   "band": "SECOND: THE WASH HAUS",
+   "sub": "between the two hospitals"
+  },
+  {
+   "text": "Elevator up again. One guide says go out the door, left, and left again. Then follow the railing.",
+   "scene": "roof",
+   "opts": {
+    "rail": 1,
+    "glow": 1,
+    "n": 2,
+    "man": 1
+   },
+   "band": "OUTSIDE THE RAILING",
+   "amb": "wind"
+  },
+  {
+   "text": "Look on the other side of it. Another sniper. Dead, with a rifle next to him. One guide says he's the one who took that shot.",
+   "scene": "roof",
+   "opts": {
+    "rail": 1,
+    "glow": 1,
+    "n": 2
+   },
+   "band": "2 OF 3: FIB SM-69",
+   "sub": "outside the railing",
+   "fx": [
+    [
+     "reveal",
+     0.2
+    ]
+   ],
+   "music": "tension"
+  },
+  {
+   "text": "Quick tip. You can only carry two long guns. But don't worry. Once you've picked up a unique one, it stays unlocked. Get it back at a weapon locker.",
+   "scene": "roof",
+   "opts": {
+    "rail": 1,
+    "n": 2
+   },
+   "band": "ONLY TWO LONG GUNS",
+   "sub": "the rest wait in your weapon locker"
+  },
+  {
+   "text": "So that's two snipers, on two rooftops. And both of them were dead before you got there.",
+   "scene": "towers",
+   "cut": true,
+   "opts": {
+    "on": 2,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ],
+    "ufo": 1
+   },
+   "band": "TWO DOWN, ONE TO GO",
+   "amb": "city"
+  },
+  {
+   "text": "Which leaves the tallest tower. The one with the UFO.",
+   "scene": "towers",
+   "opts": {
+    "on": 2,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ],
+    "ufo": 1,
+    "ray": 1
+   },
+   "cam": [
+    960,
+    330,
+    1.4
+   ],
+   "band": "THE ONE THE UFO LEFT",
+   "fx": [
+    [
+     "hum",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "12:27. This one is called Crimson Palms. According to one wiki, it's the tallest building in Vice Beach.",
+   "scene": "towers",
+   "say": "Twelve twenty seven. This one is called Crimson Palms. According to one wiki, it's the tallest building in Vice Beach.",
+   "at": "12:27 AM",
+   "opts": {
+    "on": 2,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ]
+   },
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "cut": true,
+   "band": "LAST: CRIMSON PALMS",
+   "step": 3,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "chapter": "12:27 AM The last roof"
+  },
+  {
+   "text": "Take the elevator from the lobby to the roof. There's a helipad up here.",
+   "scene": "roof",
+   "opts": {
+    "heli": 1,
+    "slats": 1,
+    "man": 1,
+    "n": 3
+   },
+   "band": "UP TO THE HELIPAD",
+   "amb": "wind"
+  },
+  {
+   "text": "Go to the northwest side, to a wall made of slats. The third rifle is right there.",
+   "scene": "roof",
+   "opts": {
+    "heli": 1,
+    "slats": 1,
+    "n": 3
+   },
+   "band": "3 OF 3: INTERNAL AFFAIRS FF-SR",
+   "sub": "northwest side, by the slats",
+   "fx": [
+    [
+     "reveal",
+     0.4
+    ]
+   ]
+  },
+  {
+   "text": "But look around. Somebody left something else on this roof. A phone.",
+   "scene": "roof",
+   "opts": {
+    "heli": 1,
+    "slats": 1,
+    "phone": 1
+   },
+   "cam": [
+    1060,
+    760,
+    1.5
+   ],
+   "band": "LOOK AT THE PHONE",
+   "music": "tension",
+   "fx": [
+    [
+     "ding",
+     2.6
+    ]
+   ]
+  },
+  {
+   "text": "There's a video on it. Watch it.",
+   "scene": "roof",
+   "opts": {
+    "heli": 1,
+    "slats": 1,
+    "phone": 1
+   },
+   "cam": [
+    1060,
+    790,
+    2.1
+   ],
+   "band": "WATCH THE VIDEO",
+   "hold": 1.4
+  },
+  {
+   "text": "It shows a sniper, vanishing. One guide says, in white light. Another isn't sure if he falls apart, or if the UFO takes him.",
+   "scene": "towers",
+   "cut": true,
+   "opts": {
+    "on": 2,
+    "ufo": 1,
+    "ray": 1
+   },
+   "cam": [
+    960,
+    360,
+    1.3
+   ],
+   "band": "WHITE LIGHT",
+   "fx": [
+    [
+     "hum",
+     0.2
+    ],
+    [
+     "whoosh",
+     2.2
+    ]
+   ]
+  },
+  {
+   "text": "So maybe nobody came up those stairs tonight. Maybe they came from above.",
+   "scene": "towers",
+   "opts": {
+    "on": 2,
+    "ufo": 1,
+    "ray": 1
+   },
+   "cam": [
+    960,
+    300,
+    1.55
+   ],
+   "band": "FROM ABOVE?"
+  },
+  {
+   "text": "Why these three men? Why tonight? The guides we read don't say. If you have a theory, we want it.",
+   "scene": "towers",
+   "opts": {
+    "on": 9,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ],
+    "ufo": 1
+   },
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "band": "WHY THEM?",
+   "sub": "tell us your theory"
+  },
+  {
+   "text": "12:36. Back to your car. The second secret is on the other end of this beach, and it only runs at night.",
+   "scene": "street",
+   "say": "Twelve thirty six. Back to your car. The second secret is on the other end of this beach, and it only runs at night.",
+   "at": "12:36 AM",
+   "opts": {
+    "speed": 150
+   },
+   "band": "DRIVE SOUTH",
+   "step": 4,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "engine",
+   "music": "night",
+   "chapter": "12:36 AM The drive south"
+  },
+  {
+   "text": "Atlantic Avenue runs all the way down to Ocean Beach. One guide gives you until two in the morning. So there's time for the pretty road.",
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
+   "opts": {
+    "z0": 1.1,
+    "z1": 1.35,
+    "fly": 5,
+    "pins": [
+     {
+      "at": [
+       0.855,
+       0.436
+      ],
+      "label": "WASHINGTON BEACH"
+     },
+     {
+      "at": [
+       0.858,
+       0.527
+      ],
+      "label": "OCEAN BEACH",
+      "gap": 1.4
+     }
+    ]
+   },
+   "band": "SOUTH TO OCEAN BEACH",
+   "sub": "be there before 2 AM"
+  },
+  {
+   "text": "That's Shore Drive, along the beach. Old art deco hotels, one after another.",
+   "scene": "street",
+   "opts": {
+    "speed": 150
+   },
+   "cut": true,
+   "band": "SHORE DRIVE"
+  },
+  {
+   "text": "And the one glowing pink is the Ocean View. If you played Vice City, you know that name.",
+   "scene": "street",
+   "cut": true,
+   "opts": {
+    "speed": 120,
+    "hotel": 1,
+    "hotelAt": 700
+   },
+   "band": "THE OCEAN VIEW HOTEL",
+   "sub": "back from GTA Vice City"
+  },
+  {
+   "text": "Now cut across to the west side of Ocean Beach, facing Starfish Island. You want a building called the Haymarket.",
+   "scene": "street",
+   "opts": {
+    "speed": 150
+   },
+   "cut": true,
+   "band": "WEST SIDE: THE HAYMARKET"
+  },
+  {
+   "text": "The street is Portside Lane, according to one wiki. And that wiki describes two joined towers, in yellow and blue.",
+   "scene": "haymarket",
+   "opts": {
+    "man": 0
+   },
+   "band": "PORTSIDE LANE",
+   "sub": "two towers, yellow and blue",
+   "amb": "city"
+  },
+  {
+   "text": "12:45. This is it. Go in through the front door.",
+   "scene": "haymarket",
+   "say": "Twelve forty five. This is it. Go in through the front door.",
+   "at": "12:45 AM",
+   "cut": true,
+   "opts": {},
+   "band": "THE HAYMARKET",
+   "step": 5,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "city",
+   "music": "tension",
+   "chapter": "12:45 AM The Haymarket"
+  },
+  {
+   "text": "From the front desk, one guide says to go left. Two elevators. Now look at the one on the left.",
+   "scene": "lobby",
+   "band": "TURN LEFT: TWO ELEVATORS",
+   "amb": "room",
+   "music": "none",
+   "fx": [
+    [
+     "carousel",
+     2.6
+    ]
+   ]
+  },
+  {
+   "text": "Sorry, out of order. And a red balloon. That means it's on tonight.",
+   "scene": "lobby",
+   "cam": [
+    640,
+    540,
+    1.45
+   ],
+   "band": "SIGN + RED BALLOON = IT'S ON"
+  },
+  {
+   "text": "No sign, no balloon? Then it's not on. One guide says to come between 10 and 2. Trust the sign more than the clock.",
+   "scene": "lobby",
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "say": "No sign, no balloon? Then it's not on. One guide says to come between ten and two. Trust the sign more than the clock.",
+   "band": "NO SIGN? COME BACK LATER",
+   "sub": "one guide: 10 PM to 2 AM"
+  },
+  {
+   "text": "Hear that? One guide calls it his music. Whose? Call the elevator on the right, and find out.",
+   "scene": "lobby",
+   "opts": {
+    "openAt": 3.4
+   },
+   "cut": true,
+   "band": "CALL THE ONE ON THE RIGHT",
+   "fx": [
+    [
+     "ding",
+     3.2
+    ]
+   ]
+  },
+  {
+   "text": "It's full of balloons. Sure. Totally normal. Get in, and take it to the roof.",
+   "scene": "lobby",
+   "cam": [
+    1240,
+    540,
+    1.5
+   ],
+   "band": "GET IN, PICK THE ROOF",
+   "hold": 0.4
+  },
+  {
+   "text": "12:52. Doors closed. Going up.",
+   "scene": "lift",
+   "say": "Twelve fifty two. Doors closed. Going up.",
+   "at": "12:52 AM",
+   "opts": {
+    "popAt": 6.2,
+    "darkAt": 15.0,
+    "scareAt": 17.4
+   },
+   "band": "GOING UP",
+   "amb": "room",
+   "fx": [
+    [
+     "thud",
+     0.2
+    ],
+    [
+     "carousel",
+     1.6
+    ]
+   ],
+   "chapter": "12:52 AM The elevator"
+  },
+  {
+   "text": "One guide says, watch the balloons.",
+   "scene": "lift",
+   "gap": 1.6,
+   "band": "WATCH THE BALLOONS",
+   "fx": [
+    [
+     "pop",
+     1.0
+    ],
+    [
+     "pop",
+     1.35
+    ],
+    [
+     "pop",
+     1.7
+    ],
+    [
+     "pop",
+     2.0
+    ],
+    [
+     "pop",
+     2.35
+    ],
+    [
+     "pop",
+     2.7
+    ],
+    [
+     "pop",
+     3.0
+    ],
+    [
+     "pop",
+     3.35
+    ]
+   ]
+  },
+  {
+   "text": "They're popping. One by one. And now the lights.",
+   "scene": "lift",
+   "gap": 1.0,
+   "band": "AND NOW THE LIGHTS",
+   "fx": [
+    [
+     "pop",
+     0.3
+    ],
+    [
+     "pop",
+     0.7
+    ],
+    [
+     "pop",
+     1.1
+    ],
+    [
+     "pop",
+     1.5
+    ],
+    [
+     "error",
+     3.0
+    ]
+   ],
+   "hold": 6.4
+  },
+  {
+   "text": "Hello.",
+   "scene": "lift",
+   "gap": 0.1,
+   "band": "",
+   "hold": 2.2
+  },
+  {
+   "text": "Okay. Breathe. That was a clown, and he's already gone. Three guides say he's a nod to Stephen King's It. One of them calls him the Florida Man version.",
+   "scene": "lobby",
+   "cut": true,
+   "opts": {
+    "on": 1
+   },
+   "band": "A NOD TO STEPHEN KING'S IT",
+   "amb": "room",
+   "music": "night",
+   "chapter": "12:55 AM What he left behind"
+  },
+  {
+   "text": "Now step out, and check the floor. Two guides found a ticket there. A coupon, for one free pair of underpants.",
+   "scene": "ticket",
+   "band": "ONE FREE PAIR OF UNDERPANTS",
+   "fx": [
+    [
+     "ding",
+     2.4
+    ]
+   ],
+   "hold": 0.6
+  },
+  {
+   "text": "That's the prize. Another guide says there's no reward at all. Honestly? We can see why.",
+   "scene": "ticket",
+   "band": "THAT'S THE PRIZE"
+  },
+  {
+   "text": "So that was the night. A phone call on a roof. Three towers. A light in the sky. And a man in an elevator, with a coupon.",
+   "scene": "night",
+   "opts": {
+    "to": 1,
+    "dur": 7
+   },
+   "band": "ONE NIGHT IN LEONIDA",
+   "chapter": "The whole night, in one list"
+  },
+  {
+   "text": "The full checklist is free on our website. The link is in the description.",
+   "scene": "night",
+   "opts": {
+    "to": 1,
+    "dur": 0.1
+   },
+   "band": "FREE CHECKLIST",
+   "sub": "link in the description"
+  },
+  {
+   "text": "Now tell us. Where did your UFO come from, over your head, or off the tower?",
+   "scene": "towers",
+   "cut": true,
+   "opts": {
+    "ufo": 1,
+    "names": [
+     "Aichi",
+     "Crimson Palms",
+     "The Wash Haus"
+    ]
+   },
+   "band": "OVERHEAD, OR FROM THE TOWER?",
+   "sub": "tell us in the comments",
+   "amb": "city"
+  },
+  {
+   "text": "This was One Night in Leonida. Take the stairs.",
+   "scene": "haymarket",
+   "opts": {
+    "man": 0
+   },
+   "band": "",
+   "music": "night"
+  }
+ ],
+ "sources": [
+  "PowerPyx - Drug Deal Sniper encounter: https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+  "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+  "PowerPyx - Skipping time by sleeping: https://www.powerpyx.com/gta-6-how-to-skip-time/",
+  "Dexerto - UFO Snipers: https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+  "Dexerto - Killer clown elevator: https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+  "Xbox & Play - Vice Beach snipers: https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+  "Game8 - IAA SMS-01: https://game8.co/games/GTA-6/archives/641824",
+  "Game8 - FIB SM-69: https://game8.co/games/GTA-6/archives/641832",
+  "Game8 - Internal Affairs FF-SR: https://game8.co/games/GTA-6/archives/641833",
+  "Game8 - Unique weapons: https://game8.co/games/GTA-6/archives/638610",
+  "GTABase - Random events map: https://www.gtabase.com/gta-6/map/?feature=random-event",
+  "GTABase - Internal Affairs FF-SR: https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr",
+  "GTABase - Time guide: https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+  "VICE - The elevator clown: https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+  "VICE - Helicopter locations (Crimson Palms roof): https://www.vice.com/en/article/gta-6-helicopter-locations/",
+  "GamesRadar - Checking the time: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
+  "GamesRadar - Weapon ownership: https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+  "GTA Wiki - Haymarket at Ocean Beach: https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+  "GTA Wiki - Crimson Palms: https://gta.wiki/w/Crimson_Palms_Condominiums",
+  "GTA Wiki - Shore Drive: https://gta.wiki/w/Shore_Drive"
+ ],
+ "research_note": "Dec 24: every page read directly today by research agents, then re-read by independent checkers who refuted or softened lines (cut: the talking drain, \"do not touch anything\", the ramps, the exact number of buildings; added: guns stay unlocked). No guide names the garage or gives an exact dot, and the video says neither. The tower order is ours and is announced as ours.",
+ "claims": [
+  {
+   "claim": "One game minute is about six real seconds",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "six real seconds",
+    "6 REAL SECONDS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "6 seconds per game minute",
+     "quote": "1 minute in-game = 6 seconds real time",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cc8477de8f7a0452",
+      "fetched": "2026-12-24T18:46:29Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "about 6 seconds per game minute",
+     "quote": "GTA 6 takes about 6 real-life seconds to pass 1 in-game minute.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1caf741b9991fed6",
+      "fetched": "2026-12-24T18:46:30Z"
+     }
+    }
+   ],
+   "limitations": "Not measured by us; the video tells viewers to re-sync with their phone."
+  },
+  {
+   "claim": "Up on the D-pad opens the phone; the time is in its top left corner",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Up on the D-pad",
+    "UP ON THE D-PAD",
+    "top left"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "phone, time top left",
+     "quote": "You can check it pulling up your in-game phone and you’ll see the time in the top left corner.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cc8477de8f7a0452",
+      "fetched": "2026-12-24T18:46:29Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Up on the D-pad",
+     "quote": "You can check the time in the game world by pressing Up on the D-pad to pull out your phone.",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0ae6ad6551fb4aa6",
+      "fetched": "2026-12-24T18:46:30Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "The event starts around midnight on the top floor of a parking garage in Washington Beach, by the Aichi tower",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "parking garage",
+    "around midnight",
+    "AROUND MIDNIGHT",
+    "Washington Beach",
+    "WASHINGTON BEACH",
+    "top floor",
+    "right by the garage"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "midnight, top floor, north end of Washington Beach",
+     "quote": "This occurs right around midnight in-game on the top floor of a parking garage on the north end of Washington Beach.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "top deck, by Aichi, Washington Beach",
+     "quote": "Top deck of the car park by the Aichi condominiums, Washington Beach, Vice-Dale County.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "garage across from Aichi",
+     "quote": "Proceed to the AICHI building which is across from the initial parking garage.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "upper level at midnight",
+     "quote": "go to the upper level of the parking garage on Washington Island at midnight",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "top deck, Washington Beach",
+     "quote": "Head to the top deck of a parking garage in Washington Beach at night .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": "Xbox & Play writes Washington Island for the area; the others and the map say Washington Beach. No guide names the garage or its street, and the video gives no exact dot."
+  },
+  {
+   "claim": "Washington Beach is the north part of Vice Beach, Ocean Beach the south end",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "north end of Vice Beach",
+    "Ocean Beach",
+    "OCEAN BEACH"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": null,
+     "checked": "visual",
+     "supports": "WASHINGTON BEACH, VICE BEACH and OCEAN BEACH printed from north to south on Rockstar's official map (media/official/leonida-map-poster.jpg); viewed Dec 24",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "accessed": "2026-12-24"
+    },
+    {
+     "url": "https://gta.wiki/w/Washington_Beach",
+     "type": "wiki",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "northern section",
+     "quote": "The district encompasess the northern section of Vice Beach, north of Ocean Beach.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "77168b6cd37f749b",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "southern end",
+     "quote": "The neighborhood covers the southern end of the city of Vice Beach",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e57cb02d1f783887",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "Aichi is the condo tower with the outdoor gym",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "outdoor gym"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641824",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "own outdoor gym, marked on the map",
+     "quote": "It's the condominium that has its own Outdoor Gym marked on the map.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d09b9ce0a678ee41",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "the building with the outdoor gym",
+     "quote": "Aichi Condominiums Outdoor Gym is located",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": "\"Marked on your map\" is Game8 only; the line says one guide."
+  },
+  {
+   "claim": "Two guides put it in reach from Chapter 1; GTABase says a related mission comes first without naming it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "first one",
+    "mission comes first"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "any chapter",
+     "quote": "Chapter: Any Requirement: Random event encounter",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Chapter 1",
+     "quote": "Obtainable in Chapter Chapter 1",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr",
+     "type": "guide",
+     "published": "2026-12-05",
+     "checked": "direct",
+     "supports": "related mission, unnamed",
+     "quote": "You must complete a related mission in order for this Unique Weapon Variant to appear at this location.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "532ea8d70de7d2c5",
+      "fetched": "2026-12-24T19:22:34Z"
+     }
+    }
+   ],
+   "limitations": "The video says both sides."
+  },
+  {
+   "claim": "It only happens at night",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "at night"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "night only; rest and come back",
+     "quote": "This encounter will only trigger at night , so rest until evening and come back at a later time if the man isn't there and the encounter doesn't start.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "at night",
+     "quote": "At night, on the top deck of a car park, a man standing next to a blue convertible is cut down by an unseen sniper as a UFO passes overhead.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "Sleeping in a safehouse bed until night wakes you around midnight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pick night",
+    "SLEEP UNTIL NIGHT"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "night = 0:01 AM",
+     "quote": "This lets you skip time until Morning (7AM) / Noon (12:30PM) / Evening (6PM) / Night (0:01AM).",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5c84e71a91207d43",
+      "fetched": "2026-12-24T18:46:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "night = 12 AM",
+     "quote": "Sleep Until Night: 12 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1caf741b9991fed6",
+      "fetched": "2026-12-24T18:46:30Z"
+     }
+    }
+   ],
+   "limitations": "PowerPyx says 0:01 AM, GTABase 12 AM; the video says around midnight."
+  },
+  {
+   "claim": "GTABase: it can happen between about 9 PM and 5 AM",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "until about five"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=random-event",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "9 PM to 5 AM",
+     "quote": "At night, between about 9 PM and 5 AM, from the top of the parking garage, watch a man panicking by a blue convertible until a sniper shoots him.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6eb81d36cbcdec9d",
+      "fetched": "2026-12-24T18:34:46Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "A nervous man on the phone, with a blue convertible, is on the top deck; wait and he is shot by a hidden sniper",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "blue convertible",
+    "BLUE CONVERTIBLE",
+    "man on the phone",
+    "shot that man",
+    "nervous",
+    "play out"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "drive up; man, blue convertible, phone",
+     "quote": "Drive up to the top floor and you can find a man in a blue convertible talking on the phone.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "wait nearby; shot from a nearby building; several shots",
+     "quote": "Wait nearby until he is shot by a sniper from a nearby building, and you can hear multiple shots go off in a row.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "paranoid man, phone, let it unfold",
+     "quote": "Look for a paranoid man talking on his phone inside his car and let the encounter unfold.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "blue convertible, unseen sniper",
+     "quote": "At night, on the top deck of a car park, a man standing next to a blue convertible is cut down by an unseen sniper as a UFO passes overhead.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "Right when the shot goes off, a UFO flies away from the tallest tower nearby (Dexerto: it passes overhead)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "UFO",
+    "tallest tower",
+    "TALLEST TOWER",
+    "over your head"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "tallest building, when the shot goes off",
+     "quote": "If you look up to the tallest building nearby right when the shot goes off, you can also spot a UFO flying away.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "flying away from the large red building on your left",
+     "quote": "glance up to see the UFO flying away from the large red building on your left",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "passes overhead",
+     "quote": "cut down by an unseen sniper as a UFO passes overhead.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": "The guides differ on where it is seen; the video says so and asks viewers. \"Big red one, on your left\" is Xbox & Play only (one guide)."
+  },
+  {
+   "claim": "The blue car's trunk holds cash (two guides); leave before the police arrive",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "trunk of the blue car",
+    "cash in it",
+    "police",
+    "POLICE"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "money in the boot; police may think it was you",
+     "quote": "Search the boot of the car for narcotics and money. Then, exit the scene in a hurry as police may think that you were the sniper.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=random-event",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "cash in the trunk",
+     "quote": "His trunk has drugs and cash.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6eb81d36cbcdec9d",
+      "fetched": "2026-12-24T18:34:46Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "police arrive, leave",
+     "quote": "then quickly leave the area to avoid the police that will start arriving.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": "PowerPyx lists only narcotics in the trunk. No guide gives an amount or a wanted level."
+  },
+  {
+   "claim": "You have to see the event first; then the rifles are on three nearby rooftops",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Three towers",
+    "three unique rifles",
+    "saw that shot",
+    "Three snipers"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "see the event first",
+     "quote": "To cause the weapons to appear, you first need to see a random encounter in Vice Beach",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "three rooftops",
+     "quote": "Three nearby rooftops each hold a dead sniper beside a unique rifle",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=random-event",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "three towers by name, three rifles",
+     "quote": "Then go up the three skyscrapers (Aichi, Crimson Palms and The Wash Haus) for the IAA SMS-01, Internal Affairs FF-SR and FIB SM-69.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6eb81d36cbcdec9d",
+      "fetched": "2026-12-24T18:34:46Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "PowerPyx: the roofs can be visited any time after the event",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "rooftops wait for you",
+    "THE ROOFS WAIT"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "any time after",
+     "quote": "Now any time after encountering the random event, you can go to three nearby buildings to find the snipers",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "Aichi: main entrance, elevator to the roof, stairs, then a ladder; a dead sniper and the IAA SMS-01 are up there",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Main entrance, elevator, roof",
+    "one more ladder",
+    "LADDER",
+    "IAA SMS-01",
+    "already dead"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "main entrance, elevator, stairs, ladder",
+     "quote": "You can go in the main entrance of the building and take the elevator to the roof, then climb the ladder on the roof at the top of the stairs",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641824",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "ladder, rifle, body, overlooks the city",
+     "quote": "Climb the ladder inside, and you'll find the IAA SMS-01 next to a dead body in an area overlooking the city.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d09b9ce0a678ee41",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "ladder, dead sniper",
+     "quote": "Then, climb the ladder to where the last deceased sniper is",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": "\"Roof Access\" on the door is Game8 only (one guide)."
+  },
+  {
+   "claim": "Game8: a door marked Roof Access",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "Roof Access",
+    "ROOF ACCESS"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641824",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "the door sign",
+     "quote": "Head to the uppermost floor, then go through the door that says \"Roof Access\".",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d09b9ce0a678ee41",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "The guides take the towers in different orders",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "different order"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "Aichi, helipad tower, pill-shaped tower",
+     "quote": "two buildings south of the previous one",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "partial",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "support_why": "the page lists Aichi first and this tower last",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Aichi last",
+     "quote": "Finally, head to the AICHI building which is across from the initial parking garage.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": "The order in the video (Aichi, the Wash Haus, Crimson Palms) is our own, so the phone comes last; the line says the guides use a different one."
+  },
+  {
+   "claim": "The Wash Haus stands between two hospitals, south of the tallest tower; the FIB SM-69 lies by a dead sniper outside the roof railing",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Wash Haus",
+    "WASH HAUS",
+    "two hospitals",
+    "railing",
+    "RAILING",
+    "FIB SM-69"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641832",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "between the two hospitals, elevator to the roof",
+     "quote": "Next, go to Wash Haus , a skyscraper condominium located between the two hospitals in Vice Beach. Enter the condo and take the elevator to the roof.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a9c73f3f174b8246",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641832",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "other side of the railing",
+     "quote": "Head straight until you reach the rooftop's railings, then follow the path until you see a dead body on the other side of the railing.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a9c73f3f174b8246",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "outside the railing; the one who shot",
+     "quote": "on the outside of the railing near the body of the sniper you can see shot the person in the car",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "between two hospitals",
+     "quote": "Unique sniper rifle, at the top of a skyscraper in Washington Beach, Vice Beach, between two hospitals.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "377608c863d06e43",
+      "fetched": "2026-12-24T18:34:46Z"
+     }
+    }
+   ],
+   "limitations": "\"He's the one who took that shot\" is PowerPyx only (one guide)."
+  },
+  {
+   "claim": "Game8: out of the door, left, and left again",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "left, and left again"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641832",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "left, then left",
+     "quote": "Once you're on the rooftop, head left out the door, then another left into the open area.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a9c73f3f174b8246",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "You can carry two long guns; unique guns stay unlocked and wait in the weapon locker",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two long guns",
+    "TWO LONG GUNS",
+    "stays unlocked",
+    "weapon locker"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638530",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "two longarms",
+     "quote": "You can also equip up to two sidearms and two longarms in your loadout.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "21898f9ed9f88672",
+      "fetched": "2026-12-24T08:29:23Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-chapter-1-walkthrough/3/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "two long guns",
+     "quote": "you can equip a maximum of two pistols and two long guns at any one time",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "c166223919e8cf09",
+      "fetched": "2026-12-24T19:31:29Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638610",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "unlocked, weapon lockers",
+     "quote": "they are permanently unlocked once acquired , and both Jason and Lucia can access them through their weapon lockers",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8fb28439d4dfd0f0",
+      "fetched": "2026-12-24T19:20:34Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "permanently unlocked",
+     "quote": "once they have been acquired they are permanently unlocked for both Jason and Lucia",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fc0ca94c59d688a6",
+      "fetched": "2026-12-24T19:31:29Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "Crimson Palms: the tall tower with the helipad; elevator from the lobby to the roof; the Internal Affairs FF-SR is on the northwest side by a slatted wall",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Crimson Palms",
+    "CRIMSON PALMS",
+    "helipad",
+    "HELIPAD",
+    "northwest side",
+    "slats",
+    "INTERNAL AFFAIRS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "lobby elevator, northwest side, slat wall",
+     "quote": "You can take the elevator from the lobby to the rooftop, then the sniper is on the northwest side of the building slightly poking through the slat wall.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "northwest side, slats",
+     "quote": "The gun will be on the northwest side of the roof deck, right where the slats are.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "helipad",
+     "quote": "Look for the building with a rooftop helipad .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-helicopter-locations/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "lobby elevator to the helipad",
+     "quote": "Take the lobby elevator to the helipad on top of the waterfront tower.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2bd3e0786c7b4f14",
+      "fetched": "2026-12-24T19:29:09Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Crimson Palms = the UFO tower",
+     "quote": "towards the large red building ( Crimson Palms Condominiums ) where you observed the UFO flying away.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "GTA Wiki: the tallest building in Vice Beach",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "tallest building in Vice Beach"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/Crimson_Palms_Condominiums",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "tallest building",
+     "quote": "It is the tallest building in Vice Beach.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6a5a21bef497b598",
+      "fetched": "2026-12-24T19:22:56Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "A phone by the rifle on that roof shows a sniper vanishing",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "A phone",
+    "PHONE",
+    "vanishing",
+    "VIDEO"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "phone on this rooftop",
+     "quote": "You can also look at the phone sitting nearby for confirmation this was the rooftop where the UFO was.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eedca43f3d652113",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-vice-beach-snipers-locations-77896",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "video: de-materialised or taken",
+     "quote": "a phone displaying video of the sniper either being de-materialised or taken away in the UFO",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4ac8163a022bfe78",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "vanishing in white light",
+     "quote": "and a phone shows the last of them vanishing in white light.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": "\"White light\" is Dexerto only and the two explanations are attributed one by one."
+  },
+  {
+   "claim": "Atlantic Avenue runs from Washington Beach down to Ocean Beach",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Atlantic Avenue"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/Atlantic_Avenue",
+     "type": "wiki",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "runs south to Ocean Beach",
+     "quote": "the road heads south through the neigborhood, before ending at the south end of Ocean Beach .",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "46b76969ee31ff1d",
+      "fetched": "2026-12-24T19:20:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=bus-stop",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "bus stop in Washington Beach",
+     "quote": "Atlantic Ave - L Washington Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1b1bf28d873282dc",
+      "fetched": "2026-12-24T18:44:14Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=bus-stop",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "bus stop in Ocean Beach",
+     "quote": "Atlantic Ave - B Ocean Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1b1bf28d873282dc",
+      "fetched": "2026-12-24T18:44:14Z"
+     }
+    }
+   ],
+   "limitations": "A wiki and two bus stop names; the exact turns are not given."
+  },
+  {
+   "claim": "Shore Drive is the beachfront road with art deco hotels; the Ocean View Hotel is on it and comes from GTA Vice City",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Shore Drive",
+    "SHORE DRIVE",
+    "art deco",
+    "Ocean View",
+    "OCEAN VIEW",
+    "Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/Shore_Drive",
+     "type": "wiki",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "art deco hotels, Ocean View",
+     "quote": "The road is lined with numerous iconic Art Deco hotels, the most notable being the Ocean View Hotel",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2c39948ec8a59625",
+      "fetched": "2026-12-24T19:20:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=landmark",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "from Vice City, on Shore Drive",
+     "quote": "The iconic hotel from GTA Vice City returns, on Shore Drive, Ocean Beach.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1d2d36dd11d898cb",
+      "fetched": "2026-12-24T19:22:33Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/locations/vice-city/",
+     "type": "guide",
+     "published": "2026-05-13",
+     "checked": "direct",
+     "supports": "art deco hotels, Ocean Beach",
+     "quote": "from the pastel art deco hotels and bright white sands of Ocean Beach",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0c3df4be687a8376",
+      "fetched": "2026-12-24T19:26:29Z"
+     }
+    }
+   ],
+   "limitations": "The pink glow is GTA Wiki only."
+  },
+  {
+   "claim": "GTA Wiki: the Ocean View glows bright pink at night",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "glowing pink"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/Ocean_View_Hotel_(HD_Universe)",
+     "type": "wiki",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "bright pink at night",
+     "quote": "known for its bright pink exterior lighting, particularly at night",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "062a08d3a395c864",
+      "fetched": "2026-12-24T19:26:29Z"
+     }
+    }
+   ],
+   "limitations": "One wiki; it only helps to spot the hotel, nothing depends on it."
+  },
+  {
+   "claim": "The clown elevator is in the Haymarket building, west side of Ocean Beach",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Haymarket",
+    "HAYMARKET",
+    "west side of Ocean Beach"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Haymarket, West Ocean Beach, 10 PM to 2 AM",
+     "quote": "The Pennywise Easter egg in GTA 6 is inside the Haymarket Building in West Ocean Beach between 10 PM and 2 AM in-game.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Haymarket, Ocean Beach",
+     "quote": "The IT Easter egg can be found in the Haymarket building in Ocean Beach.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": null,
+     "checked": "visual",
+     "supports": "STARFISH ISLAND printed just west of OCEAN BEACH across the water on the official map; viewed Dec 24",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "accessed": "2026-12-24"
+    }
+   ],
+   "limitations": "No exact dot; the wiki's street is attributed."
+  },
+  {
+   "claim": "GTA Wiki: Portside Lane; two joined yellow and blue towers",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "Portside Lane",
+    "PORTSIDE LANE",
+    "yellow and blue"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "Portside Lane",
+     "quote": "The complex is located on Portside Lane in west Ocean Beach",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "84975853ae371c09",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "two joined towers",
+     "quote": "It features two interconnected yellow and blue towers.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "84975853ae371c09",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "VICE: between 10 PM and 2 AM",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "between 10 and 2",
+    "two in the morning",
+    "before 2 AM",
+    "10 PM to 2 AM"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "10 PM to 2 AM, front entrance",
+     "quote": "Arrive at the Haymarket Building between 10 PM and 2 AM and walk into the lobby through the front entrance .",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "VICE alone gives hours; GTA Wiki says only nighttime. The video says to trust the sign more than the clock."
+  },
+  {
+   "claim": "Dexerto: left from the main reception to the elevators",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "says to go left"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "left from reception",
+     "quote": "From the main reception, go left towards the elevators.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "The left elevator is out of order with a sign and a red balloon: the scare is on. The right one arrives full of balloons; ride it up",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "out of order",
+    "OUT OF ORDER",
+    "red balloon",
+    "RED BALLOON",
+    "elevator on the right",
+    "ONE ON THE RIGHT",
+    "full of balloons",
+    "take it to the roof",
+    "TAKE IT TO THE ROOF",
+    "PICK THE ROOF"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "left elevator, sign",
+     "quote": "if the elevator on the left has a “Sorry Out of Order” sign on it.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "red balloon, left elevator",
+     "quote": "You'll see a red balloon on the left elevator; this is how you know you're in the right place.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "right elevator full of balloons",
+     "quote": "Call the right elevator, which will arrive full of balloons.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "up to the roof",
+     "quote": "Step in and take the elevator up to the roof.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "one closed, one full of balloons",
+     "quote": "one of the elevators will be closed and the other one will be filled with balloons.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "84975853ae371c09",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "VICE: his music plays; the balloons pop slowly on the way up",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "his music",
+    "watch the balloons",
+    "WATCH THE BALLOONS"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "music",
+     "quote": "You’ll also spot Pennywise’s iconic red balloon and hear his music playing.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "balloons pop, lights out",
+     "quote": "As the elevator goes up, the balloons will slowly start to pop and the lights will flicker out.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "The lights go out, a clown appears in front of you and then he is gone",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "now the lights",
+    "NOW THE LIGHTS",
+    "a clown"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "light out, clown, vanishes",
+     "quote": "Soon, the light will go out, and the clown will appear briefly before vanishing",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "attacks, then disappears",
+     "quote": "a man in a clown mask will attack the player before disappearing as the lights flicker.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "84975853ae371c09",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "right in front of you",
+     "quote": "Pennywise will then appear right in front of you",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "No page says how much he can hurt you; the video does not call it harmless."
+  },
+  {
+   "claim": "Guides call it a nod to Stephen King's It",
+   "material": true,
+   "kind": "reporting",
+   "keywords": [
+    "Stephen King's It",
+    "STEPHEN KING'S IT",
+    "Florida Man"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "nod to IT",
+     "quote": "this is clearly a nod to Stephen King's IT and Pennywise the clown.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "reference",
+     "quote": "This easter egg is a reference to the Pennywise character from the horror novel It and its adaptations.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "84975853ae371c09",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Florida Man version",
+     "quote": "it’s more like a Florida Man version of the cosmic entity.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "What the guides say; no official word."
+  },
+  {
+   "claim": "Two guides report a ticket for a free pair of underpants; Dexerto says there is no reward",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ticket",
+    "underpants",
+    "UNDERPANTS",
+    "no reward"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "ticket on the floor",
+     "quote": "After the jumpscare, step out of the elevator and pick up the Carnival Ticket on the floor .",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "coupon",
+     "quote": "The reward is a coupon for a free pair of underpants",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=random-event",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "coupon",
+     "quote": "leaving a coupon for a free pair of underpants.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6eb81d36cbcdec9d",
+      "fetched": "2026-12-24T18:34:46Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "no rewards",
+     "quote": "No, there are no rewards for finding this Easter egg.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "be76a706594c4e1a",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "Both sides are in the video. The printed show title on the ticket is not read or drawn."
+  }
+ ],
+ "claims_removed": []
+}

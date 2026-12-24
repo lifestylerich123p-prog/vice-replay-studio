@@ -33,6 +33,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 TOOLS = ROOT / "tools" / "night"
+SCENES = ("scenes.js", "beach.js", "road.js")                         # the drawings; tools/night/scene.html loads the same files
 FPS, SEC, SR, PARTS = 30, 6.0, 48000, 4          # SEC: real seconds per game minute
 MAP_FILE = "media/official/leonida-map-poster.jpg"
 AMBS = ("sea", "wind", "city", "room", "under", "fog", "engine", "none")
@@ -61,7 +62,7 @@ def clock_text(m):
 def problems(ep):
     """What would make the episode unusable, before any voice or frame is made."""
     out, n = [], ep.get("night") or {}
-    scenes = set(re.findall(r"^S\.(\w+) =", (TOOLS / "scenes.js").read_text(), re.M))
+    scenes = set(re.findall(r"^S\.(\w+) =", "".join((TOOLS / f).read_text() for f in SCENES), re.M))
     if ep.get("renderer") != "nightwalk":
         out.append('"renderer" is not "nightwalk"')
     if not n.get("steps") or not n.get("start"):
@@ -97,12 +98,15 @@ def script_check(ep):
     """(blockers, advice) before any frame is drawn: the claims ledger and the script checks the long-form gate will
     run later (studio.preflight only looks at Shorts)."""
     from . import sources
-    from .vice import viewcheck
+    from .vice import factcheck, viewcheck
     if len(ep.get("sources") or []) < 2 or not ep.get("claims"):
         return ["needs 2+ sources and a claims ledger"], []
     sv = sources.evaluate(ep)
     vb, vw = viewcheck.check(ep)
-    return ["claims: " + b for b in sv["blockers"]] + ["QA: " + b for b in vb], ["claims: " + a for a in sv["advice"][:8]] + vw
+    # Dec 24: "your engine dies" + a missing claim_status only stopped at studio.vice publish, after the whole render
+    fb = [f"{x['where']}: {x['text'][:90]} ({x['fix'][:90]})" for x in factcheck.check_episode(ep) if x["level"] == "fail"]
+    return (["claims: " + b for b in sv["blockers"]] + ["QA: " + b for b in vb] + ["facts: " + b for b in fb],
+            ["claims: " + a for a in sv["advice"][:8]] + vw)
 
 
 # ---------- voice + timeline ----------
@@ -169,6 +173,9 @@ def game_time(tl, t):
     return clock_text(c["m0"] + (t - c["t0"]) / c["sec"]) if t >= c["t0"] - 1e-6 else "before the clock"
 
 
+ABBR = ("St.", "Mt.", "Dr.", "Mr.", "Mrs.", "Ms.", "vs.")
+
+
 def groups(text, times, start, end, most=7):
     """Caption groups [{a, b, w: [[word, time], ...]}]: up to `most` words, split at punctuation."""
     words = text.split()
@@ -181,11 +188,14 @@ def groups(text, times, start, end, most=7):
     out, cur = [], []
     for w, (a, b) in zip(words, times):
         cur.append((w, start + a, start + b))
-        if len(cur) >= most or re.search(r"[.!?;:]$", w) or (re.search(r",$", w) and len(cur) >= 4):
+        if len(cur) >= most or (re.search(r"[.!?;:]$", w) and w not in ABBR) or (re.search(r",$", w) and len(cur) >= 4):
             out.append(cur)
             cur = []
     if cur:
         out.append(cur)
+    for i in range(len(out) - 1, 0, -1):                     # no lone last word ("until | 4."): it joins the group before it
+        if len(out[i]) == 1 and not re.search(r"[.!?;:]$", out[i - 1][-1][0]):
+            out[i - 1] += out.pop(i)
     res = [{"a": round(g[0][1] - .05, 3), "b": round(g[-1][2] + .35, 3), "w": [[w, round(a, 3)] for w, a, _ in g]} for g in out]
     for x, y in zip(res, res[1:]):
         x["b"] = min(x["b"], y["a"])
@@ -209,16 +219,23 @@ def map_crop(n, work):
     if not (out.exists() and key.exists() and key.read_text() == sig):
         im.crop((round(left), round(top), round(left + w), round(top + h))).resize((3200, 1800)).save(out, quality=92)
         key.write_text(sig)
-    return out, [round((x * im.width - left) / w, 4), round((y * im.height - top) / h, 4)]
+
+    def spot(px, py):
+        """A point of the poster (0-1 of its width and height, as studio.mappins counts) -> 0-1 of this crop."""
+        at = [round((px * im.width - left) / w, 4), round((py * im.height - top) / h, 4)]
+        if not all(.02 <= v <= .98 for v in at):
+            raise ValueError(f"map pin {px},{py} lies outside this night's map crop")
+        return at
+    return out, spot(x, y), spot
 
 
 def build_plan(ep, base, vo, work):
     """Everything the page needs to draw any frame."""
     n, segs = ep["night"], ep["segments"]
     tl = timeline(ep, [d for _w, d, _t in vo])
-    images, pin = {}, None
+    images, pin, spot = {}, None, None
     if n.get("map"):
-        f, pin = map_crop(n, work)
+        f, pin, spot = map_crop(n, work)
         images["map"] = f.resolve().as_uri()
     rows, caps, run = [], [], 0
     for i, (s, r, (_wav, _d, times)) in enumerate(zip(segs, tl["segs"], vo)):
@@ -231,7 +248,8 @@ def build_plan(ep, base, vo, work):
             images[s["media"]] = (base / s["media"]).resolve().as_uri()
             opts["img"] = s["media"]
         if s["scene"] == "map":
-            opts.setdefault("pin", pin)
+            opts.setdefault("pin", spot(*opts["pinPoster"]) if opts.get("pinPoster") else pin)
+            opts["pins"] = [dict(q, at=spot(*q["poster"])) if q.get("poster") else q for q in opts["pins"]] if opts.get("pins") else None
         x = dict(r, scene=s["scene"], opts=opts, o0=o0, run0=tl["segs"][run]["t0"], cam=s.get("cam"),
                  camFrom=(rows[-1]["cam"] or [960, 540, 1]) if same and s.get("move", True) and s.get("cam") else None,
                  band=s.get("band") if "band" in s else (rows[-1]["band"] if same else None), sub=s.get("sub"),
@@ -327,6 +345,46 @@ def _noise(dur, lo, hi, env, amp):
     return x / np.max(np.abs(x)) * amp * env(np, q)
 
 
+def _carousel():
+    """A few bars of our own slow fairground waltz on a music-box tone (written here, nobody else's tune)."""
+    np = _np()
+    beat, tune = .42, (0, 7, 7, 4, 9, 9, 5, 9, 9, 4, 7, 7, 2, 7, 7, 5, 8, 8, 4, 7, 7, 0, 7, 12)
+    out = np.zeros(int(SR * (beat * len(tune) + 1.6)))
+    for i, st in enumerate(tune):
+        q = np.arange(int(SR * 1.5)) / SR
+        f = 523.25 * 2 ** ((st - .18 * (i % 5 == 4)) / 12)
+        v = sum(a * np.sin(2 * np.pi * f * h * q) * np.exp(-q * d) for h, a, d in ((1, 1, 3.2), (2, .35, 5), (4.02, .18, 9)))
+        j = int(SR * beat * i)
+        out[j:j + len(v)] += v * (.085 if i % 3 == 0 else .05)
+    return out
+
+
+def _wail():
+    """A far-off crying voice through a car radio (generated): a falling, shaking tone in a narrow band, with hiss."""
+    np = _np()
+    n = int(3.4 * SR)
+    q = np.arange(n) / SR
+    y = np.zeros(n)
+    for a, b, f0, f1 in ((0, 1.5, 560, 470), (1.6, 3.3, 620, 390)):
+        m = (q >= a) & (q < b)
+        u = (q[m] - a) / (b - a)
+        f = f0 + (f1 - f0) * u ** 1.6 + 14 * np.sin(2 * np.pi * 5.6 * q[m]) * u
+        ph = 2 * np.pi * np.cumsum(f) / SR
+        y[m] += sum(k * np.sin(h * ph) for h, k in ((1, 1), (2, .5), (3, .28), (4, .12))) * np.sin(np.pi * u) ** .7
+    hiss = _band(np.random.default_rng(7).standard_normal(n), 900, 3600)
+    y = _band(y + .22 * hiss / np.max(np.abs(hiss)) * np.sin(np.pi * q / 3.4), 380, 3000)
+    return y / np.max(np.abs(y)) * .16
+
+
+def _jolt():
+    """The scare: a low hit with a short bright scrape on top (generated; kept well under the voice's peak level)."""
+    np = _np()
+    a = _tone((55, 58.3, 82.4), 2.4, 2.2, .20)
+    b = _noise(.9, 700, 4200, lambda np, q: np.exp(-q * 5) * np.clip(q / .01, 0, 1) * (.6 + .4 * np.sin(2 * np.pi * 31 * q)), .20)
+    a[:len(b)] += b
+    return a
+
+
 FX = {
     "chime": lambda: _tone((440, 659.3, 880), 2.2, 3.2, .12, .12),
     "bell": lambda: _tone((196, 293.7), 1.1, 4.0, .16),
@@ -342,6 +400,13 @@ FX = {
     "stall": lambda: _noise(1.6, 40, 240, lambda np, q: (np.sin(2 * np.pi * (9 - 4 * q) * q) > 0) * (1 - q / 1.6), .32),
     "horn": lambda: _tone((87.3, 130.8, 174.6), .7, 4.5, .12),
     "static": lambda: _noise(.35, 900, 3500, lambda np, q: np.exp(-q * 9), .06),
+    "crack": lambda: _noise(1.5, 90, 1500, lambda np, q: np.exp(-q * 16) + .22 * np.exp(-q * 3.2), .26),   # one far-off crack with an echo
+    "pop": lambda: _noise(.16, 500, 5200, lambda np, q: np.exp(-q * 55), .34),
+    "hum": lambda: _noise(3.2, 90, 240, lambda np, q: np.sin(np.pi * q / 3.2) ** 2 * (.6 + .4 * np.sin(2 * np.pi * 7 * q)), .34),
+    "carousel": lambda: _carousel(),
+    "radio": lambda: _noise(2.2, 700, 4200, lambda np, q: np.sin(np.pi * q / 2.2) ** .5 * (.45 + .55 * (np.sin(2 * np.pi * 3.1 * q) * np.sin(2 * np.pi * 7.3 * q) > -.2)), .10),
+    "wail": lambda: _wail(),
+    "jolt": lambda: _jolt(),
 }
 
 
@@ -440,7 +505,7 @@ def node(*args):
 def picture(plan, work, parts=PARTS):
     """The silent video, drawn in parallel parts. A part is reused only when its inputs and the drawing code are the same."""
     total = int(round(plan["total"] * FPS))
-    code = "".join((TOOLS / f).read_text() for f in ("scenes.js", "hud.js", "scene.html", "render.js"))
+    code = "".join((TOOLS / f).read_text() for f in (*SCENES, "hud.js", "scene.html", "render.js"))
     sig = hashlib.sha256((json.dumps(plan, sort_keys=True) + code).encode()).hexdigest()
     pf = work / "plan.json"
     cut = [round(total * i / parts) for i in range(parts + 1)]
@@ -473,7 +538,9 @@ def chapters(ep, plan):
 
 
 def description(ep, plan):
-    desc = [ep.get("description", ep["title"]), ""]
+    from . import make_video as mv
+    begin = next((r["t0"] for s, r in zip(ep["segments"], plan["segs"]) if s.get("at")), 0)      # when the game clock starts
+    desc = [ep.get("description", ep["title"]).replace("{start}", mv.chapter_ts(begin, 0.3)), ""]
     ch = chapters(ep, plan)
     if len(ch) >= 3:
         desc += ["CHAPTERS"] + ch + [""]

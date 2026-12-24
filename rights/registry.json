@@ -559,7 +559,7 @@
  },
  {
   "id": "vice-replay-night-scenes",
-  "asset_class": "original animated scenes drawn by our own code (tools/night/scenes.js, studio/nightwalk.py)",
+  "asset_class": "original animated scenes drawn by our own code (tools/night/scenes.js, tools/night/beach.js, tools/night/road.js, studio/nightwalk.py)",
   "match": [
    "media/night/*"
   ],

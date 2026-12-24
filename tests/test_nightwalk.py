@@ -54,6 +54,11 @@ class Clock(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "start time"):
             N.timeline(e, [2, 2, 2, 2])
 
+    def test_the_page_loads_every_scene_file(self):
+        page = (ROOT / "tools" / "night" / "scene.html").read_text()
+        for f in N.SCENES:
+            self.assertIn(f'<script src="{f}">', page)
+
     def test_a_shot_that_goes_on_keeps_its_cues_running(self):
         """Dec 24: every new line restarted the fog, the detector and the ship; a cue counts from the line that set it."""
         e = ep()
@@ -105,6 +110,24 @@ class Script(unittest.TestCase):
         block, _ = N.script_check(e)
         self.assertTrue(any(b.startswith("claims:") for b in block), block)
 
+    def test_spoiler_words_and_a_missing_claim_status_stop_before_the_render(self):
+        """Dec 24: 'your engine dies' and a ghost story without claim_status were only caught after a 12-minute render."""
+        ev = [{"url": f"https://{h}.example/x", "type": "guide", "publisher": h, "checked": "direct", "supports": "s", "quote": "q", "support": "explicit"} for h in "ab"]
+        e = ep(sources=["A: https://a.example/x", "B: https://b.example/x"],
+               claims=[{"claim": "c", "kind": "instruction", "keywords": ["ghost"], "wording": "fact", "evidence": ev}])
+        e["segments"][2]["text"] = "Two ghosts, and then your engine dies."
+        self.assertTrue(any(b.startswith("facts:") for b in N.script_check(e)[0]))
+
+    def test_map_pins_are_placed_from_the_poster_and_never_outside_the_crop(self):
+        import tempfile
+        n = {"map": {"at": "Grayson", "dx": .12, "dy": .072, "w": .75}}
+        with tempfile.TemporaryDirectory() as d:
+            _, pin, spot = N.map_crop(n, Path(d))
+            self.assertTrue(all(0 < v < 1 for v in pin))
+            self.assertLess(spot(.3805, .218)[0], pin[0])        # Grayson lies left of the crop's middle
+            with self.assertRaisesRegex(ValueError, "outside"):
+                spot(.99, .99)
+
     def test_render_stops_before_drawing_when_the_script_check_blocks(self):
         with mock.patch.object(N, "script_check", return_value=(["claims: bad"], [])), \
                 mock.patch.object(N, "prepare") as prep, mock.patch.object(Path, "read_text", return_value=json.dumps(EP)):
@@ -118,9 +141,18 @@ class Captions(unittest.TestCase):
         text = "Climb to the top, and wait. Two ghosts are arguing about something nobody wrote down, not even once."
         g = N.groups(text, None, 10.0, 16.0)
         self.assertEqual(" ".join(w for x in g for w, _ in x["w"]), text)
-        self.assertTrue(all(len(x["w"]) <= 7 for x in g))
+        self.assertTrue(all(len(x["w"]) <= 8 for x in g))        # 7, or 8 when a lone last word joins its line
         self.assertTrue(all(a["b"] <= b["a"] for a, b in zip(g, g[1:])))
         self.assertAlmostEqual(g[0]["w"][0][1], 10.0)
+
+    def test_no_lone_last_word_and_no_break_inside_a_saint(self):
+        """Dec 24 (independent review): "Two guides say you have until | 4." and "The St. | Augustine Light"."""
+        g = [[w for w, _ in x["w"]] for x in N.groups("Two guides say the night runs until 4.", None, 0, 4)]
+        self.assertEqual(g, [["Two", "guides", "say", "the", "night", "runs", "until", "4."]])
+        g = [" ".join(w for w, _ in x["w"]) for x in N.groups("The St. Augustine Light, in Florida.", None, 0, 4)]
+        self.assertFalse(any(x.endswith("St.") for x in g), g)
+        g = [[w for w, _ in x["w"]] for x in N.groups("Look out to sea. There.", None, 0, 3)]
+        self.assertEqual(g[-1], ["There."])                      # a one-word sentence keeps its own caption
 
     def test_spoken_times_are_used_when_they_match_the_words(self):
         g = N.groups("One two.", [(0.1, 0.3), (0.5, 0.9)], 5.0, 6.0)
@@ -137,6 +169,27 @@ class Package(unittest.TestCase):
         self.assertIn("our own drawings, not game footage", d)
         self.assertIn("https://a.example/x", d)
         self.assertNotIn("screenshots", d)
+
+    def test_the_description_says_where_the_game_clock_starts(self):
+        e = ep(description="The game clock in the video starts at {start}.")
+        with mock.patch.object(N, "chapters", return_value=[]):
+            d = N.description(e, N.timeline(e, [70, 2, 2, 2]))
+        self.assertRegex(d, r"starts at 1:1\d\.")
+        self.assertNotIn("{start}", d)
+
+    def test_our_drawings_all_have_their_rights_entry(self):
+        reg = json.loads((ROOT / "rights" / "registry.json").read_text())
+        x = next(e for e in (reg if isinstance(reg, list) else reg["entries"]) if e["id"] == "vice-replay-night-scenes")
+        for f in N.SCENES:
+            self.assertIn(f"tools/night/{f}", x["asset_class"])
+
+    def test_every_sound_is_generated_and_stays_below_clipping(self):
+        import numpy as np
+        for name, make in N.FX.items():
+            y = make()
+            self.assertGreater(len(y), 1000, name)
+            self.assertTrue(np.all(np.isfinite(y)), name)
+            self.assertLess(float(np.max(np.abs(y))), 1.0, name)
 
     def test_every_scene_name_used_by_an_episode_exists_in_the_drawings(self):
         for f in (ROOT / "episodes").glob("*.json"):

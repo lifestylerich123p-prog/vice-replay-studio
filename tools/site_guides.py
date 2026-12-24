@@ -621,7 +621,7 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     ("tech", ("where-can-you-play", "donde-se-puede-jugar")),
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
     ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
-             "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma")),  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
+             "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma", "ufo", "ovni", "ghost-lady", "mujer-fantasma")),  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
     ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "price", "precio", "physical", "ultimate-edition")),
     ("tips", ("tips", "consejos", "beginner", "principiantes", "criminal", "perfil", "cheats", "trucos", "how-to", "trophies",
               "darts", "dardos", "online",
@@ -2602,6 +2602,22 @@ def write_feeds_404_manifest():
     # the web app manifests (EN + ES) are written by studio/siteapp.py at the end of the build (Dec 6 companion app)
 
 
+def one_answer_per_question(items):
+    """Dec 24: the same question answered on several pages filled the results with near-copies ("Where is the UFO?" three
+    times) and pushed the index past its size budget. The page whose address names the question's topic best answers."""
+    import unicodedata
+    fold = lambda s: _re.findall(r"[a-z0-9]+", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
+    best = {}
+    for i, it in enumerate(items):
+        if it[0] == "answer":
+            q = fold(it[2])
+            fit = len(set(q) & set(fold(it[3].split("#")[0])))
+            if fit > best.get(tuple(q), (-1, 0))[0]:
+                best[tuple(q)] = (fit, i)
+    keep = {i for _, i in best.values()}
+    return [it for i, it in enumerate(items) if it[0] != "answer" or i in keep]
+
+
 def write_search_index():
     """Nov 30 (owner: universal search over existing structured data, language-specific, spoiler-safe, free, client-side):
     /js/search-<lang>.json = every indexable guide + map pin + vehicle IN THAT LANGUAGE, as [kind, category, title, url,
@@ -2650,7 +2666,7 @@ def write_search_index():
                                                 "place": ("Map places" if lang == "en" else "Zonas del mapa"),
                                                 "vehicle": ("Vehicles" if lang == "en" else "Vehículos"),
                                                 "answer": ("Answers" if lang == "en" else "Respuestas")},
-               "items": items}
+               "items": one_answer_per_question(items)}
         os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
         with open(os.path.join(SITE, "js", f"search-{lang}.json"), "w") as f:
             json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
