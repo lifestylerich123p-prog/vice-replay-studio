@@ -115,7 +115,11 @@ def ops_lines(now, hours=26):
     return out + [""]
 
 
-def main():
+def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     now = dt.datetime.now(ET)
     L = [f"# Vice Replay status ({now:%a %b %-d, %-I:%M %p} ET, `python -m studio.status`)", ""]
 
@@ -256,4 +260,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1:])

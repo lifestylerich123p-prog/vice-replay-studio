@@ -649,3 +649,28 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   skips -es renders; the QC rights row labels the Piper voice 'kokoro'; the ES numbered-guide suffix '(Guía No. n)' is
   added by the ES director at booking (fill doesn't add it). Do NOT re-ask the owner about the How-To slot, its times
   or the reserve minimum: they are decided (change numbers only in config/channel.json).
+- **Dec 23 night: fun-to-watch upgrade (owner: "find way to make videos more fun to watch")**. Research (7 agents, our
+  own retention curves: 114 English Shorts, 98 with per-second data) + two adversarial verifiers, then build + review.
+  Findings kept: the biggest audience drop is at seconds 4-7; recipe How-To scaffolds were writing `"music": "none"`
+  (silent beds, ~15% digital-silent frames); the Spanish bed sat ~6-9 dB lower under the louder Piper voice; reveals
+  had no sound; countdown cards repeated "STEP n" twice; scaffold closer carried emoji the gate rejects. Built:
+  (1) engine behind new episode keys `"sound": 2` (voice normalised to -22.7 LUFS before the bed, tonal pin-ping /
+  reveal-sting on reveal moments, none before 7 s and >= 6 dB under the voice, bar-aligned bed start) and `"look": 2`
+  (countdown slab de-dup, neutral scenery rotation on fallback photos, brightness-keeping pink/cyan tint); both keys in
+  renderdeps.SHARED_KEYS; episodes WITHOUT the keys render byte-identical (old-vs-new render proof: 3 renders, same
+  mp4 sha256; 428 stubbed runs identical) so booked/reserve videos are untouched; (2) report-only
+  `python -m studio.rendercheck` (silent frames, dead air, bed audibility, visible cuts, still opening, motion,
+  renderer code hash -> <mp4>.watch.json; studio.ship runs it for EN + ES, never blocks); (3) formats: new scaffolds
+  write the mood bed + SFX + the keys + `recipe_version: 2` (old episodes keep their old targets), English
+  step-tutorial 15-20 s / <= 50 words / <= 3 steps, opt-in `multi-reveal` recipe (hypothesis, pre-registered in
+  docs/EXPERIMENT-BACKLOG.md), text closers "WORKED? / YES OR NO" + "¿TE SALIÓ? / ¿SÍ O NO?", closer-repeat counting
+  in `formats variety`; (4) map callouts `{"pin": true|k}` placed from the renderer's own pin maths; (5) `--help`
+  guards in growth + 18 other tools (lesson L-topicscan-help-scans repeat #2). English map/location Shorts get NO keys
+  while en-route-card-2026-12 / en-named-next run; Spanish experiments carry a dated straddle note (code hash).
+  Pilot (scratch, before/after EN gta6-ps5-download-rest-mode + ES gta6-correr-controles-es): silent frames
+  14.9% -> 0% EN / 17.0% -> 0.2% ES, bed audibility EN 15.9 dB vs ES 17.1 dB (was 15.3 vs 21.7 on a music-on pair),
+  QC pass (WER 6%, -14.3 LUFS), audio director clear (partial: speaker/aesthetics models not installed). NOT claimed:
+  any retention gain (readout tools B3/B4 in the backlog come first). Owed on the first real sound-2 renders per
+  language: audio director + pronounce_check. Not built: vehicle-photo check in rendercheck (needs picked-photo
+  record), bed-offset spread check. Reserve gta6-ps5-download-rest-mode has car-squalo-01 behind STEP 1 (pre-existing;
+  swap next time it is touched).

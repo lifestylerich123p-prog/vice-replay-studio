@@ -9,7 +9,11 @@ What it does, skipping anything already up to date:
 1. `python -m studio.gameplay` (owner's newest gameplay = Short backgrounds; failures are ignored).
 2. Renders the main video (if the episode has segments), every Short, and the Spanish-voice Shorts.
 3. Writes output/<slug>/check.jpg: 4 frames from each video on one sheet, so ONE image read checks everything
-   (captions readable, headlines not clipped, no black bars or black frames).
+   (captions readable, headlines not clipped, no black bars or black frames); the Spanish renders get their own
+   output/<slug>/check-es.jpg (Dec 23).
+3b. Dec 23 (fun-to-watch P7): `python -m studio.rendercheck` on every render this run made (English and Spanish) and on
+   any render without a current <video>.watch.json: motion per card, still opening, visible cuts, dead air, bed level,
+   renderer code hash. REPORT-ONLY: it prints warnings to read and never stops ship, QC or the gate.
 4. Prints a short summary: files, durations, titles, and the TikTok captions.
 5. With --upload: runs studio.youtube_upload with the same flags and prints the "COMMENTS TO POST" command.
 6. Runs studio.tidy.
@@ -71,6 +75,32 @@ def check_sheet(videos, dest):
         for k, r in enumerate(rows):
             sheet.paste(r, (0, 290 * k))
         sheet.save(dest, quality=80)
+
+
+def watch(videos, ep_path=None, check=None):
+    """studio.rendercheck on each video, report-only: prints its warnings; any failure is printed, never raised."""
+    done = []
+    for v in videos:
+        try:
+            if check is None:
+                from .rendercheck import check
+            rep = check(v, ep_path)
+            note = "; ".join(rep.get("warnings") or []) or "no warnings"
+            print(f"WATCH {v.name}: {note}  ({v.with_suffix('.watch.json').name}; report-only)")
+            done.append(v)
+        except Exception as e:  # noqa: BLE001 - report-only: a measuring problem never stops a render run
+            print(f"WATCH {v.name}: rendercheck failed ({type(e).__name__}: {str(e)[:160]}); report-only, ship goes on")
+    return done
+
+
+def needs_watch(v, before):
+    """Rendered in this run (new or changed file) or without a .watch.json newer than the video."""
+    w = v.with_suffix(".watch.json")
+    try:
+        mtime = v.stat().st_mtime
+        return before.get(v) != mtime or not w.exists() or w.stat().st_mtime < mtime
+    except OSError:
+        return False
 
 
 def free_reel_time(q, at, step_min=15):
@@ -178,6 +208,7 @@ def main():
     if block:
         print(f"PREFLIGHT: {len(block)} problem(s) skipped ({a.skip_preflight}); the gate will still hold them")
 
+    before = {p: p.stat().st_mtime for p in out.glob("*.mp4")} if out.exists() else {}
     r = run([PY, "-m", "studio.gameplay"])
     print("gameplay:", (r.stdout.strip().splitlines() or ["(nothing new)"])[-1][:120])
     if ep.get("segments") and stale(out / f"{slug}.mp4", ep_path):
@@ -200,10 +231,16 @@ def main():
 
     videos = sorted(p for p in out.glob("*.mp4") if "preview" not in p.name)
     check_sheet([v for v in videos if not v.name.endswith("-es.mp4")], out / "check.jpg")
+    spanish = [v for v in videos if v.name.endswith("-es.mp4")]
+    if spanish:
+        check_sheet(spanish, out / "check-es.jpg")
     print(f"\nFILES ({out.relative_to(ROOT)}):")
     for v in videos:
         print(f"- {v.name}  {duration(v):.0f}s")
     print(f"CHECK SHEET: {out / 'check.jpg'}  (read it once: captions, headlines, black bars)")
+    if spanish:
+        print(f"CHECK SHEET (Spanish): {out / 'check-es.jpg'}  (same read for the Spanish renders)")
+    watch([v for v in videos if needs_watch(v, before)], ep_path)
     for t in sorted(out.glob("*.txt")):
         if t.name in ("tags.txt",):
             continue

@@ -1,24 +1,24 @@
 # Growth audit (studio.growth; heuristic problem codes, the channel's own medians)
 
-## English channel (2026-12-23T18:09+00:00)
-- Subscribers 21, total views 68887, videos 151 (public 124, scheduled 3, private 24, unlisted 0)
-- Views last 24 h / 48 h / 7 d (our snapshots): 1556 / 2270 / 7111
-- Public Shorts 48 h+: 106. Medians: views 351.0, at 24 h 235, 72 h 277.0, 7 d 360.0; engagement ratio (engaged/views) 37.0%; % viewed 71.3; subs per 1,000 engaged views 0.0
-- Shorts feed share of views (28 d): 70%
-- Likely problem per Short: A 13, B 11, C 5, OK 77
-- Traffic sources (28 d): SHORTS 20260, YT_SEARCH 7902, YT_OTHER_PAGE 371, EXT_URL 198, YT_CHANNEL 32, NO_LINK_OTHER 29
-- Search terms (28 d): gta 6 shoe store private room no blur 79, black bear gta 6 49, sahara arena gta 6 41, gta 6 backrooms 40, gta 6 shoe store girl 40, gta 6 giant crab location 39, gta 6 black bear 33, shoe store gta 6 location 29, where is the shoe store in gta 6 28, gta 6 55 vapid stanier 27
+## English channel (2026-12-24T00:28+00:00)
+- Subscribers 21, total views 68887, videos 151 (public 125, scheduled 2, private 24, unlisted 0)
+- Views last 24 h / 48 h / 7 d (our snapshots): 1438 / 2383 / 6502
+- Public Shorts 48 h+: 107. Medians: views 347, at 24 h 220.0, 72 h 277, 7 d 353; engagement ratio (engaged/views) 37.0%; % viewed 71.3; subs per 1,000 engaged views 0.0
+- Shorts feed share of views (28 d): 71%
+- Likely problem per Short: A 13, B 12, C 5, OK 77
+- Traffic sources (28 d): SHORTS 19988, YT_SEARCH 7690, YT_OTHER_PAGE 357, EXT_URL 209, YT_CHANNEL 31, NO_LINK_OTHER 30
+- Search terms (28 d): gta 6 shoe store private room no blur 84, black bear gta 6 50, sahara arena gta 6 41, gta 6 backrooms 40, gta 6 giant crab location 39, gta 6 black bear 33, gta 6 shoe store girl 32, gta 6 55 vapid stanier 27, snapmatic black bear gta 6 27, legendary bear gta 6 26
 - Restrictions: none found
 
 | Strongest (72 h views or rate) | views | 72 h | eng. ratio | % viewed | hook kept | subs |
 |---|---|---|---|---|---|---|
-| LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 10146 | 9438 | 42 | 85.4 | 129 | 2 |
+| LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 10150 | 9438 | 42 | 85.4 | 129 | 2 |
 | Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy | 5333 | 5107 | 50 | 91.4 | 135 | 1 |
 | LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Sho | 1865 | 1865 | 49 | 88.3 | 121 | 0 |
 | GTA 6 Ultimate Edition cars: where to get them 🚗 #GTA6  | 1365 | 1361 | 32 | 193.2 | 245 | 0 |
 | GTA 6 NZ trick: 18 hours early? #GTA6 #Shorts | 1345 | 1346 | 46 | 81.5 | 130 | 0 |
-| GTA 6 legendary animals: black bear location 🐻 #GTA6 #S | 1866 | 1338 | 44 | 90.6 | 133 | 0 |
-| GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1493 | 1229 | 45 | 103.4 | 153 | 0 |
+| GTA 6 legendary animals: black bear location 🐻 #GTA6 #S | 1878 | 1338 | 44 | 90.5 | 134 | 0 |
+| GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1509 | 1229 | 45 | 103.0 | 153 | 0 |
 | Lucia's actress is CONFIRMED before launch #GTA6 #Short | 1223 | 1216 | 44 | 57.2 | 107 | 0 |
 | GTA 6 Vice City portal: where to find it 🌀 #GTA6 #Short | 1213 | 1198 | 37 | 77.3 | 123 | 1 |
 | IShowSpeed teared up over his family's name in GTA 6 #G | 1192 | 1192 | 45 | 133.8 | 177 | 0 |
@@ -39,50 +39,50 @@
 | By category | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
 | map_scale (prelim.) | 1 | 1127 | None | 48 | 81.2 | 0.0 | 7.1 |
-| secrets | 11 | 487 | 333 | 37.0 | 81.1 | 0.0 | 18.7 |
-| map_tutorial (prelim.) | 3 | 479 | 343.5 | 33 | 79.7 | 0.0 | 6.7 |
+| secrets | 11 | 487 | 333 | 37 | 77.3 | 0.0 | 14.8 |
+| map_tutorial (prelim.) | 3 | 479 | 343.5 | 33 | 79.6 | 0.0 | 6.7 |
 | location | 23 | 404 | 401 | 35 | 78.5 | 0.0 | 8.5 |
 | unknown | 13 | 355 | 315.0 | 41.0 | 66.0 | 0.2 | 19.7 |
-| tutorial | 6 | 339.0 | 164.5 | 43.5 | 62.2 | 0.0 | 12.2 |
-| experimental | 40 | 266.5 | 172 | 37.0 | 64.5 | 0.0 | 20.1 |
+| tutorial | 6 | 339.0 | 193 | 43.5 | 62.1 | 0.0 | 12.2 |
+| experimental | 41 | 265 | 172 | 37 | 64.0 | 0.0 | 19.8 |
 | ranking | 9 | 233 | 233 | 23 | 81.9 | 0.0 | 21.2 |
 
 | By length | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
 | 31 s+ | 10 | 576.5 | 353 | 43.0 | 58.4 | 0.0 | 20.2 |
-| <=18 s | 46 | 373.5 | 339.0 | 35.0 | 77.2 | 0.0 | 9.8 |
-| 19-30 s | 46 | 321.5 | 184.5 | 39.0 | 67.5 | 0.0 | 18.7 |
-| unknown (prelim.) | 4 | 7.5 | 7 | None | None | None | 142.9 |
+| <=18 s | 47 | 356 | 339.0 | 35 | 77.0 | 0.0 | 9.6 |
+| 19-30 s | 47 | 340 | 189 | 39 | 68.0 | 0.0 | 18.6 |
+| unknown (prelim.) | 3 | 7 | 7 | None | None | None | 142.9 |
 
 | By cluster | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| standalone | 65 | 355 | 238 | 37.0 | 65.8 | 0.0 | 19.6 |
-| clustered | 41 | 340 | 325 | 36.0 | 79.0 | 0.0 | 11.2 |
+| standalone | 66 | 351.0 | 251.0 | 37 | 65.6 | 0.0 | 19.5 |
+| clustered | 41 | 340 | 325 | 36 | 78.5 | 0.0 | 10.9 |
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-12-23T18:09+00:00)
-- Subscribers 3, total views 2588, videos 75 (public 64, scheduled 3, private 8, unlisted 0)
-- Views last 24 h / 48 h / 7 d (our snapshots): 147 / None / 824
-- Public Shorts 48 h+: 59. Medians: views 17, at 24 h 16.5, 72 h 15, 7 d 18.0; engagement ratio (engaged/views) 35%; % viewed 58.7; subs per 1,000 engaged views 0.0
-- Shorts feed share of views (28 d): 10%
-- Likely problem per Short: A 44, B 1, C 3, OK 11
-- Traffic sources (28 d): YT_SEARCH 1840, SHORTS 233, EXT_URL 125, SUBSCRIBER 7, YT_OTHER_PAGE 7, YT_CHANNEL 4
-- Search terms (28 d): gta 6 backrooms 18, lugares para meditar gta 6 18, como conseguir la camisa de tommy vercetti en gta 6 13, backrooms gta 6 9, tiendas de ropa gta 6 8, gta 6 lugares para meditar 7, zorro blanco gta 6 7, donde meditar gta 6 6, zorro blanco snapmatic 6, como meditar gta 6 5
+## Spanish channel (2026-12-24T00:28+00:00)
+- Subscribers 3, total views 2588, videos 75 (public 65, scheduled 2, private 8, unlisted 0)
+- Views last 24 h / 48 h / 7 d (our snapshots): 114 / 294 / None
+- Public Shorts 48 h+: 60. Medians: views 17.0, at 24 h 16, 72 h 16.0, 7 d 19; engagement ratio (engaged/views) 35.5%; % viewed 57.0; subs per 1,000 engaged views 0.0
+- Shorts feed share of views (28 d): 11%
+- Likely problem per Short: A 45, B 2, C 2, OK 11
+- Traffic sources (28 d): YT_SEARCH 1982, SHORTS 252, EXT_URL 135, SUBSCRIBER 7, YT_OTHER_PAGE 7, YT_CHANNEL 4
+- Search terms (28 d): lugares para meditar gta 6 20, gta 6 backrooms 18, como conseguir la camisa de tommy vercetti en gta 6 13, backrooms gta 6 9, gta 6 lugares para meditar 8, tiendas de ropa gta 6 8, zorro blanco gta 6 7, donde meditar gta 6 6, zorro blanco snapmatic 6, como meditar gta 6 5
 - Restrictions: none found
 
 | Strongest (72 h views or rate) | views | 72 h | eng. ratio | % viewed | hook kept | subs |
 |---|---|---|---|---|---|---|
-| ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? C | 148 | 104 | 24 | 66.9 | 106 | 1 |
-| ¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Eme | 205 | 98 | 60 | 97.1 | 133 | 0 |
-| Lugares para meditar en GTA 6 (y para qué sirve) #GTA6 | 281 | 77 | 43 | 70.0 | 107 | 0 |
-| GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts | 515 | None | 34 | 55.3 | 101 | 0 |
-| GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts | 112 | 58 | 40 | 133.5 | 176 | 0 |
-| Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6 | 86 | 56 | 35 | 58.7 | 108 | 0 |
+| Cómo mover juegos de PS5 a un USB para GTA 6 💾 | 141 | None | 24 | 45.0 | 110 | 0 |
+| ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? C | 148 | 104 | 24 | 67.4 | 106 | 1 |
+| ¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Eme | 206 | 98 | 60 | 96.3 | 132 | 0 |
+| Lugares para meditar en GTA 6 (y para qué sirve) #GTA6 | 284 | 77 | 44 | 70.2 | 107 | 0 |
+| GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts | 515 | None | 35 | 55.0 | 101 | 0 |
+| GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts | 112 | 58 | 39 | 134.3 | 176 | 0 |
+| Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6 | 86 | 56 | 35 | 66.7 | 117 | 0 |
 | Dónde encontrar el ovni en GTA 6 #GTA6 | 53 | 53 | 32 | 36.5 | 100 | 0 |
-| Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA | 41 | 39 | 36 | 110.2 | 164 | 0 |
-| Cómo instalar un SSD en PS5 para GTA 6 🔧 | 35 | None | 24 | 61.0 | None | 0 |
-| ¿Vale la pena la PS5 Pro para GTA 6? #GTA6 | 30 | 29 | 23 | 69.1 | None | 0 |
+| Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA | 41 | 39 | 37 | 104.3 | 160 | 0 |
+| Cómo instalar un SSD en PS5 para GTA 6 🔧 | 35 | 35 | 32 | 37.6 | 110 | 0 |
 
 | Weakest | views | 72 h | eng. ratio | % viewed | hook kept | problem |
 |---|---|---|---|---|---|---|
@@ -99,25 +99,25 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 
 | By category | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| secrets | 8 | 69.5 | 56 | 32 | 58.7 | 0.0 | 31.6 |
-| tutorial | 5 | 35 | 0.0 | 27 | 53.4 | 0.0 | 11.5 |
-| location | 15 | 27 | 21.5 | 43 | 69.2 | 0.0 | 37.4 |
+| secrets | 8 | 69.5 | 56 | 32 | 59.9 | 0.0 | 31.6 |
+| tutorial | 5 | 35 | 0 | 31 | 45.0 | 0.0 | 11.5 |
+| location | 15 | 27 | 21.5 | 44 | 69.2 | 0.0 | 37.4 |
 | ranking (prelim.) | 4 | 16.0 | 29 | 36.0 | 80.0 | 0.0 | 33.3 |
-| experimental | 22 | 11.0 | 8.5 | 35 | 52.1 | 0.0 | 87.1 |
+| experimental | 23 | 11 | 8.5 | 35.5 | 51.7 | 0.0 | 75.0 |
 | map_tutorial (prelim.) | 3 | 4 | 7.5 | 27 | 48.0 | 0.0 | 250.0 |
 | unknown (prelim.) | 1 | 2 | None | None | None | None | 0.0 |
 | map_scale (prelim.) | 1 | 2 | 2 | None | None | None | 1000.0 |
 
 | By length | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| 31 s+ (prelim.) | 3 | 63 | None | 27 | 53.4 | 0.0 | 7.1 |
-| <=18 s | 10 | 43.0 | 25.0 | 39.0 | 59.3 | 0.0 | 34.4 |
-| 19-30 s | 24 | 28.5 | 34.0 | 35.5 | 61.1 | 0.0 | 37.4 |
+| 31 s+ (prelim.) | 3 | 63 | 35 | 31 | 45.0 | 0.0 | 7.1 |
+| <=18 s | 11 | 53 | 25.0 | 38 | 59.9 | 0.0 | 29.4 |
+| 19-30 s | 24 | 28.5 | 34.0 | 36.0 | 63.2 | 0.0 | 37.4 |
 | unknown | 22 | 1.5 | 2 | None | None | None | 500.0 |
 
 | By cluster | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| standalone | 32 | 18.5 | 15 | 35.5 | 64.0 | 0.0 | 50.0 |
-| clustered | 27 | 15 | 18.5 | 35 | 55.3 | 0.0 | 58.8 |
+| standalone | 33 | 20 | 16.0 | 36 | 58.9 | 0.0 | 50.0 |
+| clustered | 27 | 15 | 18.5 | 35 | 55.0 | 0.0 | 58.8 |
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).

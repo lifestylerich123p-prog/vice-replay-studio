@@ -98,7 +98,11 @@ def drop_summary(secs):
     return s, loss
 
 
-def main():
+def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     tok = token()
     try:
         rows = report(tok, metrics="views,engagedViews,averageViewDuration,averageViewPercentage,subscribersGained,likes,shares",
@@ -187,4 +191,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1:])

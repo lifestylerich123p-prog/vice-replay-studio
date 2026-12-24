@@ -283,6 +283,10 @@ def opportunities(rows, call=None, cache=None):
 
 def main():
     import sys
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") and a not in ("--demand",) for a in sys.argv[1:]):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in sys.argv[1:]) else 2)
     if sys.argv[1:2] == ["proposals"]:
         data = _load(LEARN / "proposals.json", {"proposals": []})
         probs, counts, share = check_proposals(data.get("proposals", []))

@@ -19,7 +19,11 @@ YT = "https://youtube.googleapis.com/youtube/v3/"
 ET = ZoneInfo("America/New_York")
 
 
-def main():
+def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     tok = token()
     ch, _ = req("GET", YT + "channels?part=contentDetails,statistics&mine=true", tok)
     c = ch["items"][0]
@@ -85,4 +89,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1:])

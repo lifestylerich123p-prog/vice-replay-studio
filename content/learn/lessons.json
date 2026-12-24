@@ -1856,16 +1856,20 @@
     "status": "confirmed",
     "text": "studio/topicscan.py main(argv) never parsed argv"
    },
-   "correction": "main() parses its arguments with argparse before scanning; --help and unknown options exit without a scan Repeat #1 (studio.oppscore --help rewrote opportunity-scores.json): oppscore.main now prints usage on --help / unknown options; both guarded by tests in tests/test_topicscan_help.py.",
+   "correction": "main() parses its arguments with argparse before scanning; --help and unknown options exit without a scan Repeat #1 (studio.oppscore --help rewrote opportunity-scores.json): oppscore.main now prints usage on --help / unknown options; both guarded by tests in tests/test_topicscan_help.py. Repeat #2 (studio.growth --help ran the audit and spent API units): growth.main parses --lang en|es and prints usage on --help / unknown options; 18 more tools that would call the network or write on --help got the same guard (list in the repeat evidence).",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_topicscan_help.py::test_help_and_unknown_arguments_never_scan"
+    "ref": "tests/test_growth_help.py::test_growth_help_never_audits::test_help_never_runs_a_tool::test_help_in_main_blocks_never_runs"
    },
-   "measurement": "the test passes; no unintended backlog rewrites reported by agents",
+   "measurement": "tests/test_growth_help.py passes (every listed tool's --help runs with network, subprocesses and file writes sealed; topicscan + oppscore included); no unintended rewrites reported by agents",
    "repeats": [
     {
      "date": "2026-12-23",
      "evidence": "Dec 23 evening: a production agent ran 'python -m studio.oppscore --help'; oppscore.main ignored it, ran the full ranking and rewrote content/learn/opportunity-scores.json. Fixed: oppscore.main prints usage on --help / unknown options (tests/test_topicscan_help.py::test_oppscore_help_never_ranks). Prevention strengthened: both known commands guarded."
+    },
+    {
+     "date": "2026-12-24",
+     "evidence": "Dec 23 night: a verifier agent ran 'python -m studio.growth --help'; growth.main ignored it, ran the full audit (about 18 YouTube Data API units: channels/videos/playlistItems +6 each) and rewrote content/learn/growth-audit.json, growth-audit.md and quota.json. A scan of studio/*.py found 18 more command-line tools whose main() would call the network or write files on --help (status, quota, radar, retention, dashboard, patchwatch, sitecheck, related, knowledge, backlog, publock, campaign_sources, channel_en, channel_layout, ig_stats, voice_eval, scorecard, xplat). Fixed: growth parses its options (--lang en|es) and the others print their usage on --help / unknown options; all guarded by tests/test_growth_help.py with the network, subprocesses and file writes sealed."
     }
    ],
    "status": "fixed"

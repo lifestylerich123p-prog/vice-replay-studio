@@ -50,6 +50,10 @@ def set_description(tok):
 
 
 if __name__ == "__main__":
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in sys.argv[1:]):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in sys.argv[1:]) else 2)
     tok = token()
     if sys.argv[1:2] == ["set"]:
         raise SystemExit(0 if set_description(tok) else 1)

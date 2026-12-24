@@ -735,6 +735,10 @@ def live(n=5, today=None):
 def main(argv=None):
     import datetime as dt
     argv = sys.argv[1:] if argv is None else argv
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") and a not in ("--live",) for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     r = check_site()
     r["warnings"] += check_pins()
     head, dirty = checkout_state()

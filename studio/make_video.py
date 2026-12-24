@@ -892,8 +892,19 @@ def chart_words(chart):
 
 
 
-def _said_by_card(headline, chart):
-    """True when every word of the pink headline slab is already in the card's own lettering (kinetic / text cards)."""
+_STEP_SLAB = re.compile(r"^\s*(?:STEP|PASO)\s*#?\s*(\d+)\s*[:.!]?\s*$", re.IGNORECASE)
+
+
+def _said_by_card(headline, chart, look=None):
+    """True when every word of the pink headline slab is already in the card's own lettering (kinetic / text cards).
+    Dec 23 (fun-to-watch P3, `look` 2 only): a countdown card whose slab only repeats "STEP n" / "PASO n" while the
+    card already shows that n big (one statement instead of two). Without look 2 this is exactly the old rule."""
+    if look == 2 and (chart or {}).get("type") == "countdown":
+        m = _STEP_SLAB.match(headline or "")
+        try:
+            return bool(m) and int(m.group(1)) == int(chart.get("n", 1))
+        except (TypeError, ValueError):
+            return False
     if (chart or {}).get("type") not in ("kinetic", "text", "headline", "quote"):
         return False
     import re as _re
@@ -982,6 +993,152 @@ def payoff_chart(seg):
     return pc
 
 
+# ---------- Dec 23 fun-to-watch upgrade: opt-in episode keys (an episode without them renders exactly as before) ----------
+# Booked Shorts are re-rendered on fresh containers (studio/spend.py), reserves are restored by re-rendering
+# (studio/reserve.py) and the backup publisher renders on an empty runner (studio/fallback.py), so every engine change
+# below runs ONLY when the episode carries the key (both are in renderdeps.SHARED_KEYS: the approval fingerprint sees
+# them). "sound": 2 = voice brought to VOICE_REF_LUFS before the bed + sidechain (P2), tonal hits on reveal moments
+# (P8), the bed starting on a slug-derived bar line (P11). "look": 2 = a countdown slab that only repeats "STEP n" is
+# dropped (P3), back-to-back fallback photos rotate through neutral scenery and photo cards alternate a pink / cyan
+# tint (P9). content/episode-format.md "Fun to watch" says which Shorts may carry them while experiments run.
+SOUND_PLAN, LOOK_PLAN = 2, 2
+# Kokoro af_heart (the English voice the current mix was tuned on), segments joined exactly as build() joins them and
+# AAC-encoded: 4 English Shorts measured -22.6 / -22.7 / -22.8 / -22.8 LUFS integrated (Dec 23). Piper es_MX measured
+# -16.4 to -16.8 on 3 Spanish Shorts, so its bed sat ~6 dB further under the voice than the English bed.
+VOICE_REF_LUFS = -22.7
+VOICE_GAIN_LIMIT_DB = 18.0  # never move a voice track more than this (a near-silent or clipped track is left as it is)
+BED_OFFSET_BARS = 8  # the bed starts on one of the first 8 bar lines (one 4-chord pass of every generated mood)
+MOOD_BPM = {"night": 100, "latino": 96}  # the other moods: studio/sound.MOODS
+LAST_RENDER = {}  # what the last build() did beyond the episode's own keys (sound 2: measured voice, gain, bed start)
+
+
+def sound_plan(ep):
+    return (ep or {}).get("sound") == SOUND_PLAN
+
+
+def look_plan(ep):
+    return (ep or {}).get("look") == LOOK_PLAN
+
+
+def tinted(chart, i):
+    """look 2 (P9): a photo card gets a warm pink (even cards) or cool cyan (odd cards) tint over the same darkening, so a
+    cut between two night skylines reads as a cut. Cards without a photo are returned unchanged."""
+    if not str((chart or {}).get("bg", "")).startswith("photo:"):
+        return chart
+    return dict(chart, _tint="pink" if i % 2 == 0 else "cyan")
+
+
+def voice_lufs(video):
+    """Integrated loudness (LUFS) of a file's audio, or None when ffmpeg can't measure it (no audio, all silence)."""
+    r = subprocess.run(["ffmpeg", "-nostdin", "-v", "info", "-i", str(video), "-vn", "-af", "ebur128", "-f", "null",
+                        "-"], capture_output=True, text=True)
+    found = re.findall(r"I:\s+(-?[\d.]+) LUFS", r.stderr)
+    try:
+        v = float(found[-1])
+    except (IndexError, ValueError):
+        return None
+    return v if v > -70 else None
+
+
+def voice_gain(measured):
+    """dB that bring a voice measured at `measured` LUFS to VOICE_REF_LUFS (0 when unmeasured; capped)."""
+    if measured is None:
+        return 0.0
+    return round(max(-VOICE_GAIN_LIMIT_DB, min(VOICE_GAIN_LIMIT_DB, VOICE_REF_LUFS - measured)), 2)
+
+
+def bed_offset(slug, bpm, bars=BED_OFFSET_BARS):
+    """sound 2 (P11): where the bed starts, in seconds: a whole number of bars (0 .. bars-1) from the slug's SHA-256, so
+    the same Short always gets the same start and different Shorts don't all open on bar 1. No new music."""
+    if not bpm or not slug:
+        return 0.0
+    k = int(hashlib.sha256(str(slug).encode()).hexdigest(), 16) % bars
+    return round(k * 4 * 60.0 / float(bpm), 4)
+
+
+def mood_bpm(mood):
+    if mood in MOOD_BPM:
+        return MOOD_BPM[mood]
+    from . import sound
+    return sound.MOODS[mood][0] if mood in sound.MOODS else MOOD_BPM["night"]
+
+
+def photo_runs(segments, vertical, payoff):
+    """look 2 (P9): {segment index: position in a run of back-to-back FALLBACK photo cards} (cards whose words name no
+    exact picture and match no topic, which all used to land in the same 'city' pool). Computed from the episode alone,
+    so a resumed render gets the same pictures. A card without a picked photo (a map, an explicit "bg", footage, the
+    payoff hook's still) ends a run."""
+    from . import cardphotos
+    if not cardphotos.enabled():
+        return {}
+    out, run_ = {}, -1
+    for i, s in enumerate(segments):
+        es = s.get("_lang") == "es"
+        chart = (s.get("chart_es") if es and s.get("chart_es") else s.get("chart")) or {}
+        picks = bool(s.get("chart")) and chart.get("type") != "map" and "bg" not in chart and \
+            s.get("_card_photos", True) and not (vertical and i == 0 and payoff)
+        if not picks:
+            run_ = -1
+            continue
+        if vertical and i == 1 and payoff:  # build() picks card 1's photo early, from the English chart's words
+            words = " ".join(str(s.get(k, "")) for k in ("headline", "text")) + " " + " ".join(chart_words(s["chart"]))
+        else:
+            words = " ".join(str(s.get(k, "")) for k in ("headline", "text")) + " " + " ".join(chart_words(chart))
+        if cardphotos.falls_back(words):
+            run_ += 1
+            out[i] = run_
+        else:
+            run_ = -1
+    return out
+
+
+def reveal_landing(spec, dur):
+    """When a map card's camera has stopped on its final pin (seconds into the card, `dur` = the card's length)."""
+    style = spec.get("style", "zoom")
+    if style == "route":
+        return dur * 0.9
+    if style == "steps":
+        stops = spec.get("steps") or [{}]
+        return (len(stops) - 1) * dur * 0.8 / len(stops) + 0.25
+    return dur * 0.55
+
+
+def pin_callout(c, card, w, h, dur, cover=False):
+    """P10: a {"pin": true | k, "at": s, "label"?, "r"?} callout placed on the map card's own pin k (1-based; true = the
+    last / only pin), from charts.final_pins (the renderer's view maths), shown no earlier than the camera has stopped.
+    Not a map card or an unknown place: None (no ring) rather than a guessed spot."""
+    from . import charts
+    out = {k: v for k, v in c.items() if k != "pin"}
+    try:
+        pins = charts.final_pins(card, w, h) if (card or {}).get("type") == "map" else []
+    except (KeyError, ValueError, TypeError):
+        pins = []
+    k = c["pin"]
+    try:  # a typo ("two", null, a list) skips the ring with the warning below instead of stopping the render
+        idx = (len(pins) - 1) if k is True else int(k) - 1
+    except (TypeError, ValueError):
+        idx = -1
+    if not pins or not 0 <= idx < len(pins):
+        print(f"  ! callout on pin {k}: no such pin on this card; callout skipped")
+        return None
+    px, py = pins[idx]
+    land = 0.0 if cover else reveal_landing(card, dur)
+    if (card or {}).get("style") == "steps" and k is not True:
+        n = len(card.get("steps") or [{}])
+        land = 0.0 if cover else idx * dur * 0.8 / n + 0.25
+    return dict(out, x=round(px / w, 4), y=round(py / h, 4), at=round(max(float(c.get("at", 0)), land), 3))
+
+
+def segment_callout(seg, card, w, h, dur, cover=False):
+    """The ring a segment draws: its own hand-placed callout exactly as before, or, when the callout carries a "pin"
+    key (Dec 23, P10), the map card's own pin via pin_callout. A "pin" typo (0, false, null, "two") skips the ring with a
+    warning instead of failing on the missing x/y (Dec 24 review). None = no ring."""
+    c = seg.get("callout")
+    if isinstance(c, dict) and "pin" in c:
+        return pin_callout(c, card, w, h, dur, cover)
+    return c
+
+
 def render_segment(i, seg, audio, w, h, vertical, work, enc):
     voice_dur = duration(audio)
     # "pad": seconds held after the line (default 0.45); "hard_cut": no dip to black between segments. Montage Shorts
@@ -993,7 +1150,8 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     lang_ = seg.get("_lang", "en")
     slab = seg.get("headline", "")
     if vertical and seg.get("chart") and slab and (_said_by_card(slab, seg.get("chart_es") if lang_ == "es" and
-                                                    seg.get("chart_es") else seg["chart"]) or (i == 0 and seg.get("_payoff"))):
+                                                    seg.get("chart_es") else seg["chart"], seg.get("_look")) or
+                                                   (i == 0 and seg.get("_payoff"))):
         slab = ""  # Nov 24 hook v2 + review: the card already shouts it; one statement instead of three (any segment)
     if seg.get("chart"):  # our own animated graphic (studio/charts.py): original visuals, not reused footage
         from . import charts
@@ -1017,15 +1175,24 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
             band_y1 = 0.285
             if pc.get("type") == "tier":  # the taller Shorts board starts at 26.5%: lettering above it, no board title
                 pc, band_y1 = dict(pc, title=None), 0.25
+            if seg.get("_look") == 2:  # the hook shows card 1's picture with card 1's tint
+                pc = tinted(pc, 1)
             st = charts.still(pc, w, h, work / f"payoff_{i}.png", seed=i + 1)
             chart = dict(chart, bg=f"still:{st}", band="top", band_y1=band_y1)
         if "bg" not in chart and chart.get("type") != "map" and seg.get("_card_photos", True):  # photo cards (owner approved Nov 24)
             from . import cardphotos
             if cardphotos.enabled():
                 words = " ".join(str(seg.get(k, "")) for k in ("headline", "text")) + " " + " ".join(chart_words(chart))
-                ph = cardphotos.pick(words, i, used=seg.get("_photos_used", ()))
+                if seg.get("_look") == 2:  # Dec 23 (P9): neutral-scenery rotation for back-to-back fallback cards
+                    ph = cardphotos.pick(words, i, used=seg.get("_photos_used", ()), rotate=seg.get("_photo_rot"))
+                else:
+                    ph = cardphotos.pick(words, i, used=seg.get("_photos_used", ()))
                 if ph:
                     chart = dict(chart, bg=f"photo:{ph}")
+        if seg.get("_look") == 2:
+            chart = tinted(chart, i)
+        if seg.get("_sound") == 2:  # Dec 23 (P8): the card reports its reveal moments as typed hits
+            chart = dict(chart, _sound=2)
         seg = dict(seg, media=str(charts.render(chart, dur + 0.5, w, h, work / f"chart_{i}.mp4", seed=i)),
                    media_start=0, focus=None)
     if seg.get("shots"):
@@ -1059,8 +1226,8 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     fade_in = "" if (vertical and i == 0) or hard else "fade=t=in:st=0:d=0.25,"  # a Short's first frame is its cover
     fade_out = "null" if hard else f"fade=t=out:st={dur - 0.25}:d=0.25"
     extra, co = [], ""
-    if seg.get("callout"):
-        c = seg["callout"]
+    c = segment_callout(seg, card, w, h, dur + 0.5, cover=vertical and i == 0)
+    if c:
         extra = ["-loop", "1", "-i", str(callout_png(c, w, h, work / f"callout_{i}.png"))]
         co = f"[c0];[c0][3:v]overlay=0:0:enable='gte(t,{c.get('at', 0)})'"
     fc = (f"[0:v]{vf},setsar=1,fps={FPS}[bg];[bg][1:v]overlay=0:0{co},"
@@ -1154,18 +1321,23 @@ def outro_image(text, w, h, path):
     return path
 
 
-def mix_audio(video, music, sfx, out, enc_audio, music_level=0.16, duck_ratio=6):
+def mix_audio(video, music, sfx, out, enc_audio, music_level=0.16, duck_ratio=6, voice_gain_db=None, music_offset=0.0):
     """Voice + music bed that ducks under the voice (sidechain) + sound effects.
     Nov 24 (owner: "I don't hear any music"): the default bed sits ~18 dB under the voice, inaudible on a phone; an
-    episode can set "music_level" (e.g. 0.45) and "music_duck" (sidechain ratio, e.g. 2.5) to make the music heard."""
+    episode can set "music_level" (e.g. 0.45) and "music_duck" (sidechain ratio, e.g. 2.5) to make the music heard.
+    Dec 23 ("sound": 2 only): `voice_gain_db` brings the narration to VOICE_REF_LUFS before the bed and the sidechain
+    key, so English and Spanish get the same bed-to-voice ratio (music_level / music_duck then act on the normalised
+    voice); `music_offset` starts the looped bed that many seconds in (atrim on the looped stream: ffmpeg's input -ss
+    with -stream_loop restarted the first loop at the wrong place in a Dec 23 test). Both None/0 = today's exact graph."""
     total = duration(video)
     ins = ["-i", str(video)]
-    fc = "[0:a]asplit=2[v][key];"
+    fc = "[0:a]asplit=2[v][key];" if voice_gain_db is None else f"[0:a]volume={voice_gain_db:.2f}dB,asplit=2[v][key];"
     mixin = "[v]"
     n = 1
     if music:
         ins += ["-stream_loop", "-1", "-i", str(music)]
-        fc += (f"[{n}:a]volume={music_level},afade=t=in:d=0.8,afade=t=out:st={max(0, total - 2.5)}:d=2.5,"
+        start = f"atrim=start={music_offset:.4f},asetpts=PTS-STARTPTS," if music_offset else ""
+        fc += (f"[{n}:a]{start}volume={music_level},afade=t=in:d=0.8,afade=t=out:st={max(0, total - 2.5)}:d=2.5,"
                f"atrim=0:{total},aformat=sample_rates=48000:channel_layouts=stereo[mraw];"
                f"[mraw][key]sidechaincompress=threshold=0.03:ratio={duck_ratio}:attack=15:release=350[m];")
         mixin += "[m]"
@@ -1279,14 +1451,29 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
     from . import cardphotos
     cardphotos.reset()  # photo cards: no picture twice in one video
     from . import charts as _charts
-    if vertical and len(segments) > 1 and ep.get("payoff_hook", True) and segments[0].get("payoff", True) and \
-            (segments[0].get("chart") or {}).get("type") == "kinetic" and \
-            (segments[1].get("chart") or {}).get("type") in _charts.PAYOFF_TYPES:
+    sound2, look2 = sound_plan(ep), look_plan(ep)
+    typed = []  # sound 2: [time, kind] reveal hits (studio/sound.py TYPED)
+    payoff = bool(vertical and len(segments) > 1 and ep.get("payoff_hook", True) and segments[0].get("payoff", True) and
+                  (segments[0].get("chart") or {}).get("type") == "kinetic" and
+                  (segments[1].get("chart") or {}).get("type") in _charts.PAYOFF_TYPES)
+    if look2:  # Dec 23: only episodes with the key carry these markers, so other segments' cache keys are unchanged
+        runs = photo_runs(segments, vertical, payoff)
+        for idx, s in enumerate(segments):
+            s["_look"] = LOOK_PLAN
+            if idx in runs:
+                s["_photo_rot"] = runs[idx]
+    if sound2:
+        for s in segments:
+            s["_sound"] = SOUND_PLAN
+    if payoff:
         nxt = segments[1]
         if "bg" not in nxt["chart"] and nxt["chart"]["type"] != "map" and nxt.get("_card_photos", True) \
                 and cardphotos.enabled():  # pick the next card's photo now, so the hook shows the same picture
             words = " ".join(str(nxt.get(k, "")) for k in ("headline", "text")) + " " + " ".join(chart_words(nxt["chart"]))
-            ph = cardphotos.pick(words, 1, used=nxt.get("_photos_used", ()))
+            if look2:
+                ph = cardphotos.pick(words, 1, used=nxt.get("_photos_used", ()), rotate=nxt.get("_photo_rot"))
+            else:
+                ph = cardphotos.pick(words, 1, used=nxt.get("_photos_used", ()))
             if ph:
                 for key in ("chart", "chart_es"):
                     if nxt.get(key):
@@ -1323,7 +1510,10 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
                 hits = json.loads(hits_file.read_text())
                 hits_file.unlink()
             resume_save(work, i, key, clip, d, hits, sorted(cardphotos.used() - photos_before))
-        if hits:
+        if hits and sound2:  # Dec 23 (P8): typed reveal hits ([time, kind]) next to the pops (plain times)
+            pops += [t + x for x in hits if not isinstance(x, list) and x < d - 0.1]
+            typed += [[round(t + x[0], 3), x[1]] for x in hits if isinstance(x, list) and x[0] < d - 0.1]
+        elif hits:
             pops += [t + x for x in hits if x < d - 0.1]
         # long card videos (Nov 23) mark only section starts with "chapter"; then headlines don't make chapters
         only_marked = any(x.get("chapter") for x in segments) and len(segments) > 12
@@ -1382,12 +1572,30 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
             music = next((p for p in (lib_dir / f"vr-{mood}.m4a", lib_dir / f"vr-{mood}.wav") if p.exists()), None) \
                 or sound.theme(lib_dir / f"vr-{mood}.wav", loops=3, seed=11, mood=mood)
         print(f"music: {Path(music).name} (mood {mood})")
+    plan = {}
+    if sound2:  # Dec 23 (P2 + P11): what this render's sound plan did, also saved in the render manifest
+        bpm = mood_bpm(mood) if not ep.get("music") else None  # an episode's own music file: tempo unknown, bar 1
+        plan = {"voice_lufs": voice_lufs(raw), "bed_offset_s": bed_offset(slug, bpm) if music else 0.0,
+                "reveal_hits": [x for x in typed if x[0] >= sound.REVEAL_MIN_T] if ep.get("sfx", True) else []}
+        plan["voice_gain_db"] = voice_gain(plan["voice_lufs"])
+        print(f"sound plan 2: voice {plan['voice_lufs']} LUFS -> {VOICE_REF_LUFS} ({plan['voice_gain_db']:+.2f} dB), "
+              f"bed from {plan['bed_offset_s']} s, {len(plan['reveal_hits'])} reveal hits")
+    LAST_RENDER.clear()
+    LAST_RENDER.update({"sound_plan": plan} if plan else {})
     sfx = None
     if ep.get("sfx", True):
-        sfx = sound.sfx_track(work / "sfx.wav", duration(raw), cuts, impacts, pops)
+        if sound2:
+            sfx = sound.sfx_track(work / "sfx.wav", duration(raw), cuts, impacts, pops, typed=plan["reveal_hits"])
+        else:
+            sfx = sound.sfx_track(work / "sfx.wav", duration(raw), cuts, impacts, pops)
     mixed = work / "mixed.mp4"
-    mix_audio(raw, music if music and Path(music).exists() else None, sfx, mixed, ["-c:a", "aac", "-b:a", "192k"],
-              music_level=float(ep.get("music_level", 0.16)), duck_ratio=float(ep.get("music_duck", 6)))
+    if sound2:
+        mix_audio(raw, music if music and Path(music).exists() else None, sfx, mixed, ["-c:a", "aac", "-b:a", "192k"],
+                  music_level=float(ep.get("music_level", 0.16)), duck_ratio=float(ep.get("music_duck", 6)),
+                  voice_gain_db=plan["voice_gain_db"], music_offset=plan["bed_offset_s"])
+    else:
+        mix_audio(raw, music if music and Path(music).exists() else None, sfx, mixed, ["-c:a", "aac", "-b:a", "192k"],
+                  music_level=float(ep.get("music_level", 0.16)), duck_ratio=float(ep.get("music_duck", 6)))
     # YouTube plays back at about -14 LUFS; normalize so the voice isn't quiet next to other videos
     run(["ffmpeg", "-y", "-v", "error", "-i", str(mixed), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
@@ -1519,8 +1727,10 @@ def main():
                 print(f"Done (title/description only): {out_dir / (name + '.txt')}")
                 continue
             fix_timestamps(final)
-            if not a.preview:
-                renderdeps.write(final, ep_disk, item_key, lang, used_footage=used)
+            if not a.preview:  # Dec 23: + the renderer's code hash and the sound/look keys it rendered with
+                renderdeps.write(final, ep_disk, item_key, lang, used_footage=used,
+                                 engine={"code": code_hash(), "sound": ep_disk.get("sound"),
+                                         "look": ep_disk.get("look"), **LAST_RENDER})
             print(f"Done: {final}  ({fmt_ts(duration(final))})")
         return
     final, chapters, used_footage = build(ep, base, slug, ep["segments"], False, a.preview, enc, w, h, voice,

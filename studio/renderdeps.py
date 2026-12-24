@@ -20,7 +20,8 @@ ROOT = Path(__file__).resolve().parent.parent
 # top-level episode keys the renderer reads (studio/make_video.py, cardphotos.py); the rest is package/metadata
 SHARED_KEYS = ("use_gameplay", "sfx", "rate", "payoff_hook", "outro_card", "music_level", "music_duck", "music",
                "mood", "format", "follow_cta", "card_photos", "sources", "map_style", "series_id",
-               "promo")  # Nov 29: website promos (studio/promo.py); only episodes that have the key change fingerprint
+               "promo",  # Nov 29: website promos (studio/promo.py); only episodes that have the key change fingerprint
+               "sound", "look")  # Dec 23 fun-to-watch: opt-in engine plans (make_video SOUND_PLAN / LOOK_PLAN); same rule
 # Phase 10 #4: the series number is per language (English `spot`, Spanish `spot_es`)
 LANG_KEYS = {"en": ("cta", "voice", "voice_override", "spot"), "es": ("cta_es", "voice_es", "rate_es", "spot_es")}
 
@@ -110,12 +111,17 @@ def shown_text(ep, item="short", lang="en"):
     return out
 
 
-def write(video, ep, item="short", lang="en", used_footage=None):
+def write(video, ep, item="short", lang="en", used_footage=None, engine=None):
+    """`engine` (Dec 23, studio/make_video.py renders): the renderer's code hash and the "sound"/"look" values it rendered
+    with (+ sound 2's measured voice level, gain and bed start), so a readout can drop pairs rendered on different engine
+    versions. Informational: status() never compares it."""
     m = {"video": h(video_inputs(ep, item, lang)), "package": h(package(ep, item, lang)), "lang": lang,
          "item": item, "video_sha256": _sha(video),
          "voice": spoken_by(ep, item, lang), "shown": shown_text(ep, item, lang)}
     if used_footage is not None:
         m["used_footage"] = bool(used_footage)
+    if engine is not None:
+        m["engine"] = engine
     manifest_path(video).write_text(json.dumps(m, indent=1) + "\n")
     return m
 

@@ -109,7 +109,10 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
   true` keeps a segment's own picture; `"use_gameplay": false` turns it off); at 30+ highlights `studio.tidy`
   retires most stock footage (keeps a core for site cards, thumbnails, character news).
 - **No official GTA 6 music** (radio, trailer songs, score): Content ID. Game sound only from the owner's gameplay
-  recorded with radio/music off. Audio is our generated synthwave theme + SFX (`"music": "none"`, `"sfx": false`).
+  recorded with radio/music off. Audio is our generated synthwave theme + SFX (content/learn/audio-requirements.json);
+  `"music": "none"` / `"sfx": false` only with a `music_reason` (e.g. owner gameplay carrying its own game sound). New
+  Shorts carry `"sound": 2` + `"look": 2` (Dec 23 fun-to-watch upgrade, content/episode-format.md "Fun to watch"; not
+  English map/location Shorts while en-route-card-2026-12 / en-named-next run).
 - **Cheap**: free Kokoro voice (English `af_heart`, grade A, owner Nov 22; set in config/channel.json `voice`); no paid
   APIs unless the owner says so. **Spanish narration: the free local Piper voice** (since Nov 26; owner Nov 30:
   improve it, don't replace it). Existing Viral Adam lines (`audio_es`) may be reused; a NEW paid line needs the

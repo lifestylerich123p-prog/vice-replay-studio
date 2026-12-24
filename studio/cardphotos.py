@@ -150,9 +150,28 @@ def mark_used(paths):
     _USED.update(paths)
 
 
-def pick(text, index, used=()):
+# Dec 23 (fun-to-watch P9, episodes with "look": 2 only): back-to-back cards that name nothing and match no topic all
+# fell back to the same 10-picture 'city' pool, so a cut between two night skylines barely read. Such a run now takes
+# turns through NEUTRAL scenery only: city -> world -> water without any vehicle picture. Never 'cars' (a specific car
+# behind a line that didn't name it implies it is that car: lesson L-named-vehicle-wrong-photo), never a person.
+# Exact-name and topic matches are untouched; NOT_IN_VIDEO is still skipped and EXPLICIT_ONLY is never in a pool.
+SCENERY = {"city": POOL["city"], "world": POOL["world"],
+           "water": [n for n in POOL["water"] if not n.startswith("car-")]}
+ROTATION = ("city", "world", "water")
+
+
+def falls_back(text):
+    """True when pick() would land in the generic fallback: no exact official picture for a name in the text and no
+    topic match (text only, so a render and its resume agree)."""
+    t = (text or "").lower()
+    return not exact(t, video=True, rotation=True) and not any(re.search(rx, t) for _, rx in TOPICS)
+
+
+def pick(text, index, used=(), rotate=None):
     """A safe official screenshot for one card: topic-matched (cars / water / world / city), varied by the card's
-    text and position, never repeating one already used in the same video when another is free."""
+    text and position, never repeating one already used in the same video when another is free.
+    `rotate` (look 2 only): this card's position in a run of back-to-back fallback cards (make_video.photo_runs); a
+    fallback card then uses SCENERY[ROTATION[rotate % 3]] instead of 'city'. None = exactly the old choice."""
     t = (text or "").lower()
     used = set(used) | _USED
     hits = [n for n in exact(t, video=True, rotation=True) if f"media/official/{n}.jpg" not in used]
@@ -164,6 +183,11 @@ def pick(text, index, used=()):
             _USED.add(choice)
             return choice
     group = next((g for g, rx in TOPICS if re.search(rx, t)), "city")
+    turn = ROTATION[int(rotate) % len(ROTATION)] if rotate is not None else "city"
+    if turn != "city" and group == "city" and index > 0 and not any(re.search(rx, t) for _, rx in TOPICS):
+        scenery = [n for n in SCENERY[turn] if _exists(n) and n not in NOT_IN_VIDEO]
+        if scenery:  # the run's 'city' turns keep the old choice below, exactly
+            return _take(scenery, t, index, used)
     names = [n for n in (HOOK if index == 0 and group == "city" else POOL[group]) if _exists(n)] or \
             [n for g in POOL.values() for n in g if _exists(n)]
     if index == 0:  # Nov 24 hook v2: the opening frame needs a bright, readable picture (night shots read as black)
@@ -173,6 +197,15 @@ def pick(text, index, used=()):
     h = int(hashlib.md5(f"{t}|{index}".encode()).hexdigest(), 16)
     order = names[h % len(names):] + names[:h % len(names)]
     order = [n for n in order if n not in NOT_IN_VIDEO] or [n for n in HOOK if _exists(n)]
+    choice = next((n for n in order if f"media/official/{n}.jpg" not in used), order[0])
+    _USED.add(f"media/official/{choice}.jpg")
+    return f"media/official/{choice}.jpg"
+
+
+def _take(names, t, index, used):
+    """The rotated choice (look 2): the same text/position hash as pick(), first picture not used yet in this video."""
+    h = int(hashlib.md5(f"{t}|{index}".encode()).hexdigest(), 16)
+    order = names[h % len(names):] + names[:h % len(names)]
     choice = next((n for n in order if f"media/official/{n}.jpg" not in used), order[0])
     _USED.add(f"media/official/{choice}.jpg")
     return f"media/official/{choice}.jpg"

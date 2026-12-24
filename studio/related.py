@@ -271,6 +271,13 @@ def mark_done(ids):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing. After
+    # `done` every word is a video ID, and YouTube IDs can start with '-' (ours include one), so only -h/--help count
+    # there (an 11-character ID is never either of them).
+    helps = any(a in ("-h", "--help") for a in argv or ())
+    if helps or any(a.startswith("-") for a in ([] if argv[:1] == ["done"] else argv or ())):
+        print(__doc__)
+        raise SystemExit(0 if helps else 2)
     todo = mark_done(argv[1:]) if argv[:1] == ["done"] else build()
     print(f"related-video checklist: {len(todo)} to set (NEW/CHANGED) -> {OUT.relative_to(ROOT)}")
     for lang, vid, fid in todo:

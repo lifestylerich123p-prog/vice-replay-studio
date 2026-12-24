@@ -8,11 +8,14 @@ import numpy as np
 SR = 48000
 
 
-def _write(path, x):
+def _write(path, x, peak=None):
+    """`peak` (Dec 23, "sound": 2 only): normalise against this level instead of the signal's own peak, so the effects
+    an older track already had keep their exact level when quieter typed hits are added."""
     x = np.asarray(x, dtype=np.float32)
     if x.ndim == 1:
         x = np.stack([x, x], axis=1)
-    peak = np.max(np.abs(x)) or 1.0
+    if peak is None:
+        peak = np.max(np.abs(x)) or 1.0
     x = (x / peak * 0.89 * 32767).astype(np.int16)
     with wave.open(str(path), "wb") as w:
         w.setnchannels(2)
@@ -184,6 +187,42 @@ def tick(dur=0.09, seed=5):
 TRANSITIONS = {"swell": (swell, 0.30), "tick": (tick, 0.22), "whoosh": (whoosh, 0.45), "none": (None, 0.0)}
 
 
+# ---------- reveal hits (Dec 23, fun-to-watch P8; only episodes with "sound": 2) ----------
+# The answer moments that had no sound (a map pin landing, the quiz answer, each map "steps" stop, a route's arrival,
+# the first and last list row) get a short TONAL hit: pure sines with an envelope, no noise component (the owner
+# rejected the noise whoosh, Nov 24). Levels are set so each hit's loudest 50 ms sits >= 6 dB under the median 50 ms
+# level of the voiced narration once make_video has brought the voice to VOICE_REF_LUFS. Measured Dec 23 through
+# make_video.mix_audio on 3 English (Kokoro) + 2 Spanish (Piper) voice tracks: voiced median -25.6..-27.3 dBFS, each
+# hit's loudest 50 ms -35.3..-35.8 dBFS = 8.1-10.1 dB under; tests/test_fun_engine.py re-measures it on a synthetic mix.
+
+def pin_ping(dur=0.38):
+    """A short bell-like ping for a pin landing: a fifth (E6 + B6) with a 3 ms attack and a quick decay."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    y = (np.sin(2 * np.pi * 1318.5 * t) + 0.55 * np.sin(2 * np.pi * 1975.5 * t) +
+         0.18 * np.sin(2 * np.pi * 2637.0 * t) * np.exp(-t * 30)) * np.exp(-t * 11)
+    return y * _env(n, 0.003, 0.05)
+
+
+def reveal_sting(dur=0.62):
+    """A rising arpeggio for an answer reveal: C5 - E5 - G5 - C6, 70 ms apart, soft sine + octave partial, each note
+    decaying (C major fits the night/bright beds and sits inside the hype/tension keys)."""
+    n = int(dur * SR)
+    y = np.zeros(n)
+    for k, f in enumerate((523.25, 659.25, 783.99, 1046.5)):
+        s = int(k * 0.07 * SR)
+        m = n - s
+        t = np.arange(m) / SR
+        tone = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 18)) * np.exp(-t * 7)
+        y[s:] += (0.75 + 0.1 * k) * tone * _env(m, 0.004, 0.0)
+    return y * _env(n, 0.0, 0.08)
+
+
+# kind -> (generator, level in the effects track before its normalisation; the existing pop is 0.32, the impact 0.8)
+TYPED = {"ping": (pin_ping, 0.07), "sting": (reveal_sting, 0.075)}
+REVEAL_MIN_T = 7.0  # no new hit in a video's first 7 s: the opening keeps only its existing impact
+
+
 def transition_choice():
     """config/channel.json "transition_sound": swell (default since Nov 24) | tick | whoosh (the old one) | none."""
     import json
@@ -195,9 +234,12 @@ def transition_choice():
     return name if name in TRANSITIONS else "swell"
 
 
-def sfx_track(path, total, whooshes, impacts, pops=()):
+def sfx_track(path, total, whooshes, impacts, pops=(), typed=()):
     """One stereo track with a transition sound on segment cuts (config "transition_sound"), impacts on the hook and
-    soft pops where the lettering cards land a word or number (studio/vicecards.py `hits`)."""
+    soft pops where the lettering cards land a word or number (studio/vicecards.py `hits`).
+    `typed` (Dec 23, "sound": 2 only): [(time, kind)] reveal hits from TYPED. Without it the track is exactly as before;
+    with it the older effects keep their level (normalised against their own peak, never quieter than the hook impact)
+    and no typed hit lands before REVEAL_MIN_T."""
     out = np.zeros(int(total * SR) + SR)
     make, level = TRANSITIONS[transition_choice()]
     w = make() if make else np.zeros(1)
@@ -214,7 +256,23 @@ def sfx_track(path, total, whooshes, impacts, pops=()):
         s = max(0, int(tm * SR))
         seg = im[: len(out) - s]
         out[s:s + len(seg)] += 0.8 * seg / (np.max(np.abs(im)) or 1)
-    return _write(path, out[: int(total * SR)])
+    if not typed:
+        return _write(path, out[: int(total * SR)])
+    old_peak = float(np.max(np.abs(out[: int(total * SR)]))) if int(total * SR) else 0.0
+    sounds = {}
+    for tm, kind in typed:
+        if kind not in TYPED or tm < REVEAL_MIN_T:
+            continue
+        if kind not in sounds:
+            make_t, lvl = TYPED[kind]
+            snd = make_t()
+            sounds[kind] = lvl * snd / (np.max(np.abs(snd)) or 1)
+        s = max(0, int(tm * SR))
+        seg = sounds[kind][: len(out) - s]
+        out[s:s + len(seg)] += seg
+    x = out[: int(total * SR)]
+    new_peak = float(np.max(np.abs(x))) if len(x) else 0.0
+    return _write(path, x, peak=max(old_peak, new_peak, 0.8) or 1.0)
 
 
 if __name__ == "__main__":

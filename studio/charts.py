@@ -847,9 +847,46 @@ def _plated_text(img, xy, text, fn, fill):
 ZOOM = 1.12  # photo cards: the picture starts at 112% of the frame and slowly zooms in to 102%
 
 
-def _photo_base(path, w, h):
+# Dec 23 (fun-to-watch P9, "look": 2 only): neighbouring photo cards alternate a warm pink / cool cyan cast (a multiply
+# over the picture, before the same darkening), so a cut between two similar night shots reads as a cut. Dec 24
+# (review of the pilot): the plain multiply darkened every card by 4-20% and LOWERED the scene change at 12 of 12 cuts,
+# so the tinted picture is brought back to the untinted picture's mean luma (_keep_luma): the cast changes the colour,
+# not the brightness (offline on the pilot photos: +6% to +15% cut difference at 9 of 9 cuts).
+TINTS = {"pink": (255, 196, 228), "cyan": (188, 244, 255)}
+TINT_GAIN_MAX = 1.6  # never brighten a tinted picture more than this to win back its luma
+
+
+def _luma(a):
+    """Mean luma of an RGB array, with PIL's 'L' weights (ITU-R 601: 299/587/114)."""
+    return float((a[..., 0] * 0.299 + a[..., 1] * 0.587 + a[..., 2] * 0.114).mean())
+
+
+def _keep_luma(tinted, plain):
+    """The tinted picture scaled so its mean luma equals the untinted picture's. A plain scale-and-clip loses the
+    highlights that clip, so the scale is found by bisection on the clipped result (capped at TINT_GAIN_MAX)."""
+    import numpy as np
+    a = np.asarray(tinted, dtype=np.float32)
+    s = a[::3, ::3]  # every 3rd pixel each way: the same mean to well under 1%, ~9x less work per bisection step
+    target = _luma(np.asarray(plain, dtype=np.float32)[::3, ::3])
+    if target <= 0 or _luma(s) <= 0:
+        return tinted
+    lo, hi = 1.0, TINT_GAIN_MAX
+    if _luma(np.clip(s * hi, 0, 255)) <= target:
+        lo = hi
+    else:
+        for _ in range(20):
+            mid = (lo + hi) / 2
+            if _luma(np.clip(s * mid, 0, 255)) < target:
+                lo = mid
+            else:
+                hi = mid
+    return Image.fromarray(np.clip(np.rint(a * lo), 0, 255).astype(np.uint8), "RGB")
+
+
+def _photo_base(path, w, h, tint=None):
     """Photo cards (owner approved Nov 24): the screenshot cover-cropped to ZOOM x the frame, darkened with a top/bottom
-    gradient and a purple shade so neon lettering reads on any picture. None if the file is missing."""
+    gradient and a purple shade so neon lettering reads on any picture. None if the file is missing. `tint` (look 2):
+    a TINTS name; None = exactly the old picture."""
     from PIL import ImageEnhance
     root = Path(__file__).resolve().parent.parent
     f = Path(path) if Path(path).is_absolute() else root / path
@@ -868,6 +905,9 @@ def _photo_base(path, w, h):
     im = ImageEnhance.Brightness(im).enhance(0.72)
     im = ImageEnhance.Contrast(im).enhance(1.08)
     im = ImageEnhance.Color(im).enhance(1.25)
+    if tint in TINTS:
+        from PIL import ImageChops
+        im = _keep_luma(ImageChops.multiply(im, Image.new("RGB", im.size, TINTS[tint])), im)
     grad = Image.new("L", (1, H))
     for y in range(H):  # 0 = full picture, 255 = night purple
         v = y / H
@@ -904,7 +944,7 @@ def still(spec, w, h, out, seed=0):
     kind = spec.get("type")
     draw = vicecards.DRAW.get(kind) or DRAW.get(kind, bars_frame)
     bgname = str(spec.get("bg", "vice" if kind in vicecards.DRAW else "gradient"))
-    photo = _photo_base(bgname[6:], w, h) if bgname.startswith("photo:") else None
+    photo = _photo_base(bgname[6:], w, h, spec.get("_tint")) if bgname.startswith("photo:") else None
     sd = spec.get("seed", seed)
     if photo is not None:
         bg = _photo_frame(photo, 1.0, w, h)
@@ -938,7 +978,7 @@ def render(spec, dur, w, h, out, seed=0):
     kind = spec.get("type")
     draw = vicecards.DRAW.get(kind) or DRAW.get(kind, bars_frame)
     bgname = str(spec.get("bg", "vice" if kind in vicecards.DRAW else "gradient"))
-    photo = _photo_base(bgname[6:], w, h) if bgname.startswith("photo:") else None
+    photo = _photo_base(bgname[6:], w, h, spec.get("_tint")) if bgname.startswith("photo:") else None
     shade = None
     still_img = None
     if bgname.startswith("still:") and Path(bgname[6:]).exists():  # payoff hook: the next card's finished picture
@@ -976,7 +1016,49 @@ def render(spec, dur, w, h, out, seed=0):
         proc.stdin.write(frame.tobytes())
     proc.stdin.close()
     proc.wait()
-    if kind in vicecards.DRAW and not shift:  # where the lettering lands, for the renderer's sound effects
+    if spec.get("_sound") == 2:  # Dec 23 (P8): the pops as before + [time, kind] reveal hits (studio/sound.py TYPED)
+        import json
+        pops = [round(x, 3) for x in vicecards.hits(spec, dur)] if kind in vicecards.DRAW and not shift else []
+        marks = pops + [[round(x, 3), k] for x, k in reveal_hits(spec, dur)]
+        if marks:
+            out.with_suffix(".hits.json").write_text(json.dumps(marks))
+    elif kind in vicecards.DRAW and not shift:  # where the lettering lands, for the renderer's sound effects
         import json
         out.with_suffix(".hits.json").write_text(json.dumps([round(x, 3) for x in vicecards.hits(spec, dur)]))
     return out
+
+
+AREA_SHOWN = 1 - 0.01 ** (1 / 3)  # map_area draws its circle once the eased zoom passes 0.99: at this share of 0.55 x dur
+
+
+def reveal_hits(spec, dur):
+    """Dec 23 (fun-to-watch P8): the answer moments of cards that had no sound, as (seconds into the card, kind):
+    the map pin landing ("ping"; route arrival, each steps stop, the area circle), the quiz answer reveal ("sting") and
+    a list's first ("ping") and last ("sting") row; only those two rows, so a long list doesn't become a drum roll.
+    A cover (a Short's first frame shows the finished card) has none: the hook impact covers it. Times follow the
+    drawing code above (map_frame / map_route / map_steps / map_area / list_frame / quiz_frame)."""
+    kind = (spec or {}).get("type")
+    if spec.get("cover"):
+        return []
+    if kind == "map":
+        style = spec.get("style", "zoom")
+        if style == "route":
+            return [(dur * 0.5, "ping")]
+        if style == "steps":
+            stops = spec.get("steps") or [{}]
+            each = dur * 0.8 / len(stops)
+            return [(k * each, "ping") for k in range(len(stops))]
+        if style == "area":
+            return [(AREA_SHOWN * dur * 0.55, "ping")]
+        return [(dur * 0.55, "ping")]
+    if kind == "list":
+        n = len((spec.get("items") or [])[:6])
+        if not n:
+            return []
+        rows = [(0.15 + 0.2, "ping")]
+        if n > 1:
+            rows.append((0.15 + 0.4 * (n - 1) + 0.2, "sting"))
+        return rows
+    if kind == "quiz" and spec.get("reveal"):
+        return [(0.1, "sting")]
+    return []

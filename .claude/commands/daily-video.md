@@ -4,6 +4,22 @@ description: The automated daily run - pick today's topic, make the video + Shor
 You are running the daily Vice Replay automation. Nobody is watching live, so don't ask questions:
 make sensible choices, finish the whole run, and explain your choices in the final report.
 
+**FUN TO WATCH (Dec 23; content/episode-format.md "Fun to watch"; writing + report-only tools, the gate is unchanged):**
+- New Shorts carry `"sound": 2` + `"look": 2` + a mood bed + SFX (`python -m studio.formats new <recipe>` writes them;
+  `"music": "none"` only with a `music_reason`). Never add the keys to booked or reserve episodes (their re-renders
+  must match). English map/location Shorts: no sound/look keys, devices or new structures while
+  `en-route-card-2026-12` and `en-named-next` run. Spanish: allowed, recorded as a straddle on es-native-hook /
+  es-guia-numerada-2026-12.
+- No still opening (no near-still 1.5 s+ in the first ~4 s; map openers move). At most ONE opt-in 'show it' device,
+  tagged `"device"`; a callout goes on a map card's pin with `"callout": {"pin": true|k, "at": s}` (true = last or only
+  pin, k = 1-based; map cards only, an unknown pin draws no ring; never hand-typed x/y on a map); never zoom a map card.
+- Close on the final reveal + a one-tap prompt written from THIS Short's hook, rotating the construction; no open
+  opinion question or site plug last (`python -m studio.formats variety` lists repeats). English step-tutorials 15-20 s,
+  at most 50 words, at most 3 steps; the multi-reveal recipe is an opt-in hypothesis (docs/EXPERIMENT-BACKLOG.md).
+- `studio.ship` runs `python -m studio.rendercheck` on every render (EN + ES): read its warnings with check.jpg /
+  check-es.jpg and `python -m studio.formats review <ep>` notes. The 75-word cap, claims ledger, payoff first frame and
+  2.5 s pin lines are unchanged.
+
 **PHASE 6 (owner Nov 26, "Operational validation, growth and revenue"; wins over everything below, Phase 3 included):**
 - Every new episode carries a `claims` ledger (studio/sources.py: per material claim the source URL, type, date, `checked` direct/visual/search-summary, what it supports, copies, confidence, `wording` fact|hedged, `kind` game|real-world). `python -m studio.sources episodes/<slug>.json` must say no blockers: community readings and search-summary-only game claims are worded "fans say" / "según" / "Rockstar hasn't confirmed" on screen AND in narration; unsupported material claims are cut. Two sites repeating one rumor, or two wikis, count once.
 - Record `hook_type` (`hook_type_es` for Spanish) = immediate-answer | visual-reveal | question | comparison | myth-reality | location-info | before-you-buy, and `first_frame` (what the first frame shows). Rotate structures across days; a question opener is allowed only as a tagged test with the answer visible in the first frame.

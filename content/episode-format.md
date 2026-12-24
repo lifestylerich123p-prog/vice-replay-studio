@@ -78,6 +78,61 @@ Moved out of CLAUDE.md so runs that don't write episodes don't load it. Every ru
    - Write narration for the ear: short sentences, spell numbers the way they should be spoken
      when it matters ("212 gigabytes"), no emoji, no markdown.
 
+## Fun to watch (Dec 23)
+
+What the Dec 23 review of our renders found (proxies, not proof of cause): openers that sit still for seconds, card
+cuts that don't read as a change, and dead air in music-off Shorts (~15-16% of 50 ms frames digitally silent vs
+0.3-1.1% with the bed). The QC rules, `studio.vice publish` and the gate are unchanged; everything below is writing
+guidance plus report-only tools.
+
+- **Sound + look keys.** A NEW Short carries `"sound": 2` (voice levelled before the bed, tonal hits on reveals, bed
+  starting on a bar line) and `"look": 2` (no countdown slab that only repeats "STEP n"; neutral photo rotation and
+  pink/cyan tint alternation that changes the colour, not the brightness, so cuts read), plus the mood bed + SFX (`python -m studio.formats new` writes them:
+  `bright` for tutorials, `night` for locations). `"music": "none"` / `"sfx": false` only with a `music_reason`.
+  Without the keys an episode renders exactly as before, so never add them to a booked or reserve file.
+  - **English map/location Shorts** (location-intro, map-challenge, multi-reveal, category location): no
+    sound/look keys, no 'show it' devices and no new structures while `en-route-card-2026-12` and `en-named-next`
+    run (the scaffold keeps `"music": "none"` with a `music_reason`).
+  - **Spanish**: allowed. The change date and renderer code hash are recorded as a straddle note on `es-native-hook`
+    and `es-guia-numerada-2026-12`; readouts drop or flag pairs rendered on both sides (the code hash is in
+    `<video>.watch.json` and the render's `.inputs.json` "engine"; a render without that record reads "engine unknown":
+    made before Dec 23, never count it as a new-engine render). Spanish location openers stay as they are until
+    es-native-hook is read.
+- **No still opening.** Target: no near-still stretch of 1.5 s or more (freezedetect -40 dB) starting in the first
+  ~4 s. A map-first opener must move (pin, route, steps); location-intro's full-bleed photo opener is exempt.
+- **Show it, once (opt-in).** At most ONE device per Short, tagged `"device": "<name>"`: a `callout` ring on a map
+  card's own pin (`"callout": {"pin": true, "at": 0.5, "label": "THE SHOP"}`: `true` = the last or only pin, a number
+  = that pin, 1-based; the renderer places the ring on the pin and shows it no earlier than the camera stops; map cards
+  only, an unknown pin draws no ring; never hand-typed x/y on a map card, they miss the pin), a WRONG/RIGHT `versus`
+  step in a how-to, or a `meter`. Never `zoom` a map card: it crops the official-map credit and source line.
+- **Closers.** Close on the final reveal, then a one-tap prompt that hands back into line 1, written from THAT Short's
+  hook. Rotate the construction (yes/no, a number, a ✅/😭 reply, "which one first", a line that ends on the reason
+  the hook starts with); no open opinion question and no site plug as the last line. Scaffold closers are text-only
+  ("WORKED?" / "YES OR NO", "¿TE SALIÓ?" / "¿SÍ O NO?"). `python -m studio.formats variety --lang en|es` lists closers
+  and first cards used 3+ times in the newest 12 booked Shorts. This restores the loop rule above; no retention
+  effect is claimed (matched-length data shows no difference).
+- **Step tutorial (English).** 15-20 s, at most 50 words, at most 3 countdown steps (a longer task becomes a connected
+  set). These targets apply to episodes scaffolded since Dec 23 (`"recipe_version": 2`, which `studio.formats new`
+  writes; not a render key) or carrying `"look": 2`; older files keep 22-29 s / 55-75 words in `formats check` and are
+  never re-cut. Card 1 = kinetic hook stating the RESULT on card 2's finished picture; card 2 = the map steps only when every
+  stop is a printed map label, otherwise ONE finished-result picture (a single-row result card) rather than a
+  multi-row list (a soft preference, `review` notes it); an optional catch card after ~5 s (`--catch`, from the
+  claims ledger); the closer. Spanish keeps 22-29 s / 55-75 words until `es-guia-numerada-2026-12` is read. Evidence,
+  honestly: the length argument holds (our English how-tos at 20+ s kept ~56% vs ~69% for all Shorts at that
+  length); "how-tos are our worst type" did not survive re-classification.
+- **Multi-reveal (opt-in hypothesis).** `python -m studio.formats new multi-reveal <slug> --title "..." --finds
+  "Place|label;Place|label" --payoff "..." [--es-only]`: 15-19 s, at most 50 words, 4-6 cards (hook promising the
+  set on find #1's map, find #1 pinned by ~3.5 s, find #2 revealed at ~6-10 s, last payoff ~11-13 s, closer),
+  pin lines of 2.5 s or more, tagged `"structure": "multi-reveal"`. Every find comes from the claims ledger with 2+
+  sources (`python -m studio.sources lookup` first) and the grouping passes the duplicate check. Pre-registration,
+  cap and fair-pair plan: docs/EXPERIMENT-BACKLOG.md; English waits for the route-card / named-next readouts.
+- **Check the render.** `studio.ship` runs `python -m studio.rendercheck` on every render (English and Spanish) and
+  writes `<video>.watch.json` (motion per card, still opening, visible cuts, dead air, bed level, code hash); read
+  its WARNINGS next to check.jpg / check-es.jpg. `python -m studio.formats review <ep>` prints the same advice as
+  notes. All report-only.
+- Unchanged: the 75-word cap, the claims ledger, payoff in the first frame, pin lines of 2.5 s or more, one-tap
+  prompts, natural Spanish lines.
+
 ## Formats and editing tools (added Nov 20)
 
 Formats that work (scorecard + competitor research): `"format"` = `news`, `tips/discovery`, `comparison` (GTA 5 vs 6),
@@ -96,7 +151,13 @@ Per-segment keys (all optional) in `short` / `segments`:
 - `freeze`: {"at": s} plays to that point (seconds after media_start, before speed) and holds the frame.
 - `magnify`: {"box": [x0, y0, x1, y1], "width": 0.6-0.86, "y": 0.30-0.34} shows that box of the full-resolution frame
   large over the blurred shot (HUD, signs, small details). Keep it between the headline (top 30%) and captions (62%+).
-- `callout`: {"x", "y", "r", "at", "label"?} a pink/cyan ring on screen (output coordinates 0-1).
+- `callout`: {"x", "y", "r", "at", "label"?} a pink/cyan ring on screen (output coordinates 0-1: for a spot on a
+  photo or list card; check it in a frame grab). On a `map` card use `{"pin": true | k, "at": s, "label"?, "r"?}`
+  instead (Dec 23): the renderer puts the ring on the card's own pin with the same view maths that draws the pin
+  (`true` = the last or only pin, `k` = pin k, 1-based, e.g. a stop of a `steps` card) and shows it at `at` or when the
+  camera stops on the pin, whichever is later. Map cards only: an unknown pin, a pin number the card doesn't have or a
+  non-map card draws no ring (the render prints a warning). Never type x/y for a map pin: the camera crops and zooms
+  the map, so a typed position misses it.
 - `zoom`: {"x", "y", "to": 1.3-1.6, "at", "dur"} smooth punch-in toward a point.
 - `shots`: [{"media", "start", "speed"?, "focus"?, "dur"?}, ...] cuts between several clips inside one segment (pacing).
 - `map` chart (Nov 24, owner approved the official map in videos): `{"type": "map", "at": "Cottonmouth Lake", "label":
@@ -116,8 +177,9 @@ Per-segment keys (all optional) in `short` / `segments`:
   short (the place on screen in the first 2 s, 25-45 words).
 - **Recipes (Dec 7, owner "move beyond repetitive map animations")**: `python -m studio.formats new <recipe> <slug>
   --title ...` scaffolds the card order, `python -m studio.formats check episodes/<slug>.json` checks it (the gate
-  stays the only blocker). `step-tutorial` (22-29 s, at most 75 words like every Short: kinetic answer on card 2's finished picture, a `countdown` card
-  per step, one-tap close; pilot episodes/gta6-bank-vault-how.json), `location-intro` (17-29 s: the place's own
+  stays the only blocker). `step-tutorial` (English 15-20 s / at most 50 words / at most 3 steps since Dec 23, Spanish
+  22-29 s; at most 75 words like every Short: kinetic answer on card 2's finished picture, a `countdown` card
+  per step, one-tap close; pilot episodes/gta6-bank-vault-how.json; see "Fun to watch" below), `location-intro` (17-29 s: the place's own
   official screenshot full-bleed under one line of lettering, `"payoff": false` on card 1, then a `route` map and one
   detail card), `map-challenge` (15-25 s: a 3-option `quiz` "Where is X?", then the `area` reveal, then the prompt).
   `proof-demo` (20-29 s, owner Dec 7 'Post-deployment growth priorities'): a real demonstration on OUR OWN pictures

@@ -118,6 +118,10 @@ def build(root=ROOT, out=OUT):
 
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     if argv and argv[0] in TOPICS:
         for r in rows():
             if r["topic"] == argv[0]:

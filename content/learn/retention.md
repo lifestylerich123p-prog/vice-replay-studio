@@ -3,56 +3,56 @@
 Use these when writing hooks and choosing length. Only trust a comparison with 3+ videos on each side.
 
 ## What keeps viewers (Shorts)
-- Hook with a number: number 67.3% viewed (24 Shorts) vs no number 69.3% (14)
-- Topic: news/breaking 59.8% viewed (11 Shorts) vs other 71.4% (27)
-- Average Short: 68.0% viewed, 122.6% still watching at the hook (~10% in; over 100 = people rewatch).
+- Hook with a number: number 72.8% viewed (47 Shorts) vs no number 75.0% (67)
+- Topic: news/breaking 61.8% viewed (15 Shorts) vs other 76.0% (99)
+- Average Short: 74.1% viewed, 123.0% still watching at the hook (~10% in; over 100 = people rewatch).
 
 ## Best and worst Shorts by % viewed
 | % viewed | at hook (100 = all) | views | subs | hook |
 |---|---|---|---|---|
-| 194% | 238% | 1006 | 1 | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 # |
-| 161% | 228% | 72 | 0 | LOOK AT THIS STORE |
-| 134% | 177% | 1192 | 0 | SPEED TEARED UP |
-| 89% | 122% | 1855 | 0 | LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Shorts |
-| 86% | 128% | 82 | 0 | NO REPLAY |
+| 193% | 245% | 1362 | 0 | YOU PAID $100 |
+| 193% | 237% | 1009 | 1 | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 # |
+| 171% | 224% | 106 | 0 | 11 TATTOO SHOPS |
+| 166% | 221% | 472 | 0 | STEAL THE ATM |
+| 156% | 221% | 76 | 0 | LOOK AT THIS STORE |
 | 30% | -% | 28 | 0 | CAN'T GET IN? |
 | 28% | -% | 2 | 0 | LACY got tackled mid-robbery in GTA 6 😳😭 #LACY #GTA6 #Shorts |
 | 26% | -% | 5 | 0 | 3 SETTINGS |
 
 ## Where Shorts lose viewers (per second; the biggest drop is where to fix the hook or cut)
-Median still watching: 112% at 3 s, 104% at 5 s (31 Shorts with curves).
+Median still watching: 112% at 3 s, 100% at 5 s (98 Shorts with curves).
 
 | % viewed | at 3 s | at 5 s | biggest drop | hook |
 |---|---|---|---|---|
-| 194% | 230% | 222% | 0:19 (-146 pts) | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 # |
-| 161% | 228% | 222% | 0:07 (-17 pts) | LOOK AT THIS STORE |
+| 193% | 242% | 219% | 0:05 (-20 pts) | YOU PAID $100 |
+| 193% | 229% | 221% | 0:19 (-145 pts) | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 # |
+| 171% | 214% | 205% | 0:07 (-19 pts) | 11 TATTOO SHOPS |
+| 166% | 216% | 193% | 0:05 (-22 pts) | STEAL THE ATM |
+| 156% | 221% | 216% | 0:07 (-16 pts) | LOOK AT THIS STORE |
 | 134% | 176% | 168% | 0:24 (-11 pts) | SPEED TEARED UP |
-| 89% | 117% | 110% | 0:22 (-29 pts) | LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Shorts |
-| 86% | 119% | 109% | 0:01 (-15 pts) | NO REPLAY |
-| 86% | 112% | 102% | 0:02 (-21 pts) | LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts |
-| 86% | 121% | 114% | 0:29 (-11 pts) | DON'T GRIND CHAPTER 1 |
-| 82% | 130% | 120% | 0:06 (-14 pts) | 18 HOURS EARLY? |
+| 124% | 201% | 191% | 0:16 (-15 pts) | SILENT HILL |
+| 103% | 133% | 122% | 0:19 (-22 pts) | GTA 5 IS ALONE |
 
-## Stayed to watch (engaged views / views; beat our own median, not a magic number)
-Median 40% over 32 Shorts with 30+ views; 1.5 likes per 100 views.
+## Engagement ratio (engaged views / views; not Studio's stayed-to-watch; beat our own median, not a magic number)
+Median 36% over 104 Shorts with 30+ views; 1.2 likes per 100 views.
 
-| stayed | vs median | % viewed | views | hook |
+| eng. ratio | vs median | % viewed | views | hook |
 |---|---|---|---|---|
-| 54% | +14 | 59% | 1186 | 30 FPS EVERYWHERE |
-| 50% | +10 | 62% | 1378 | $1.65 BILLION |
-| 50% | +10 | 66% | 1303 | Already out in NZ |
-| 49% | +10 | 89% | 1855 | LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Shorts |
-| 48% | +8 | 52% | 971 | NOT ENOUGH SPACE? |
-| 46% | +6 | 82% | 1344 | 18 HOURS EARLY? |
-| 19% | -20 | 67% | 81 | GTA 6 TOOK THESE AWAY |
-| 26% | -14 | 161% | 72 | LOOK AT THIS STORE |
-| 28% | -12 | 50% | 199 | GTA 6 made $3.79 BILLION in ONE day (official) #GTA6 #Shorts |
+| 76% | +40 | 32% | 66 | How to Track Your GTA 6 Progress — Free Interactive Map |
+| 55% | +18 | 89% | 1064 | KEY LENTO SALON |
+| 55% | +18 | 76% | 663 | IT WASN'T SPEED |
+| 54% | +18 | 59% | 1190 | 30 FPS EVERYWHERE |
+| 50% | +14 | 62% | 1380 | $1.65 BILLION |
+| 50% | +14 | 66% | 1307 | Already out in NZ |
+| 17% | -20 | 64% | 391 | ONLY B TIER |
+| 18% | -18 | 70% | 404 | TREASURE |
+| 19% | -18 | 103% | 189 | GTA 5 IS ALONE |
 
 ## Long videos
 | % viewed | avg seconds | views | title |
 |---|---|---|---|
-| 92% | 17 | 5320 | Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy |
+| 91% | 17 | 5333 | Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy |
+| 66% | 12 | 355 | GTA 6 Wins Game of the Year, Then Justice Drops the Score |
 | 66% | 19 | 175 | GTA 6 Is More Than Vice City! 🌴 6 Locations to Explore |
+| 65% | 11 | 28 |  |
 | 47% | 55 | 2 |  |
-| 47% | 5 | 43 |  |
-| 45% | 45 | 106 | GTA 6 New Zealand Trick: Play Early or Risk Your Account? |

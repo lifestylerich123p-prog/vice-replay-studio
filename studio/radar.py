@@ -52,7 +52,11 @@ def words(t):
     return {w for w in re.findall(r"[a-z0-9']+", t.lower()) if w not in STOP and len(w) > 2}
 
 
-def main():
+def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     now = dt.datetime.now(dt.timezone.utc)
     items, seen, failed = [], set(), 0
     for q in FEEDS:
@@ -115,4 +119,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

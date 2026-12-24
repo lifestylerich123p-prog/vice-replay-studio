@@ -387,6 +387,8 @@ def write_index():
              "- How a Short is built (Nov 22): own `chart` graphics (`studio/charts.py`: bars, counter, line, quote) or owner gameplay, "
              "statement hook, 35-55 words: `content/episode-format.md` · hook data `content/learn/hooks-2026-11-22.md` · "
              "pre-upload check `python -m studio.vice publish` · 48 h flop review `python -m studio.flops`",
+             "- Fun to watch (Dec 23): new Shorts carry `\"sound\": 2` + `\"look\": 2` (not English map/location Shorts while en-route-card / en-named-next run; content/episode-format.md 'Fun to watch') · "
+             "report-only render check `python -m studio.rendercheck <mp4>` (studio.ship runs it) · planned tests `docs/EXPERIMENT-BACKLOG.md`",
              "- Spanish channel (Vice Replay en Español): `content/spanish-channel.md`, registry `content/learn/uploads-es.json`, "
              "`studio/youtube_es.py` · both home pages: `python -m studio.channel_layout` · tags on old videos: `python -m studio.retag`",
              "- Reference pack (playbooks, hooks, topic bank): `resources/README.md` (channel rules win over it)",

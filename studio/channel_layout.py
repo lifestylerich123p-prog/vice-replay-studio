@@ -51,7 +51,11 @@ def set_trailer(tok, video_id):
     print(f"trailer: set to {video_id}")
 
 
-def main():
+def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     cfg = config()
     en_id, es_id = cfg["vice-replay"]["channel_id"], cfg["vice-replay-es"]["channel_id"]
     en, es = token(), token_for(es_id, "YT_SPANISH_REFRESH_TOKEN")
@@ -75,4 +79,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    main(sys.argv[1:])

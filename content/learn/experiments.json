@@ -1197,7 +1197,14 @@
      "control": "gta6-xbox-almacenamiento-es",
      "slot": "12:30 PM"
     }
-   }
+   },
+   "straddle_notes": [
+    {
+     "date": "2026-12-23",
+     "change": "fun-to-watch sound/look keys",
+     "note": "Dec 23 (fun-to-watch upgrade): the renderer gained two opt-in plans, \"sound\": 2 (voice levelled before the bed, tonal hits on reveals, bed starting on a bar line) and \"look\": 2 (no countdown slab that only repeats STEP n, neutral photo rotation + pink/cyan tint alternation). They change a render ONLY when the episode carries the key; an episode without them renders exactly as before (booked and reserve files untouched). Pre-change renderer code hash (git HEAD before the change): bb68a7269dbc; every render made since writes its own hash and keys to <video>.inputs.json \"engine\" and <video>.watch.json (python -m studio.rendercheck). Spanish scaffolds (python -m studio.formats new ... --es-only) now write sound 2 + look 2 + a mood bed + SFX, so new Spanish Shorts from Dec 23 straddle the change: readouts drop or flag a pair whose two renders differ in engine code hash or sound/look keys. The first-line rule of each arm is unchanged."
+    }
+   ]
   },
   {
    "id": "en-cta-map-value",
@@ -1357,7 +1364,14 @@
     "2026-12-11": "8:00 AM",
     "2026-12-12": "6:00 PM",
     "2026-12-13": "8:00 AM"
-   }
+   },
+   "straddle_notes": [
+    {
+     "date": "2026-12-23",
+     "change": "fun-to-watch sound/look keys",
+     "note": "Dec 23 (fun-to-watch upgrade): the renderer gained two opt-in plans, \"sound\": 2 (voice levelled before the bed, tonal hits on reveals, bed starting on a bar line) and \"look\": 2 (no countdown slab that only repeats STEP n, neutral photo rotation + pink/cyan tint alternation). They change a render ONLY when the episode carries the key; an episode without them renders exactly as before (booked and reserve files untouched). Pre-change renderer code hash (git HEAD before the change): bb68a7269dbc; every render made since writes its own hash and keys to <video>.inputs.json \"engine\" and <video>.watch.json (python -m studio.rendercheck). Held for English map/location Shorts (same rule as en-route-card-2026-12): no sound/look keys and no new structures on them while this test runs; English how-to/tutorial Shorts may carry the keys, so pairs must be like with like (drop or flag a pair whose renders differ in engine code hash or sound/look keys); multi-reveal Shorts are excluded from its fair pairs."
+    }
+   ]
   },
   {
    "id": "en-route-card-2026-12",
@@ -1389,7 +1403,14 @@
      "lang": "en"
     }
    ],
-   "note": "Dec 20: the planned 35-50 s length was replaced by the gate's 75-word cap, so the test isolates STRUCTURE (pinned map as the first frame + numbered route steps + value-first title), not length."
+   "note": "Dec 20: the planned 35-50 s length was replaced by the gate's 75-word cap, so the test isolates STRUCTURE (pinned map as the first frame + numbered route steps + value-first title), not length.",
+   "straddle_notes": [
+    {
+     "date": "2026-12-23",
+     "change": "fun-to-watch sound/look keys",
+     "note": "Dec 23 (fun-to-watch upgrade): the renderer gained two opt-in plans, \"sound\": 2 (voice levelled before the bed, tonal hits on reveals, bed starting on a bar line) and \"look\": 2 (no countdown slab that only repeats STEP n, neutral photo rotation + pink/cyan tint alternation). They change a render ONLY when the episode carries the key; an episode without them renders exactly as before (booked and reserve files untouched). Pre-change renderer code hash (git HEAD before the change): bb68a7269dbc; every render made since writes its own hash and keys to <video>.inputs.json \"engine\" and <video>.watch.json (python -m studio.rendercheck). Held for English map/location Shorts: the scaffolds for location-intro, map-challenge and multi-reveal keep music none (with a music_reason) and write no sound/look keys while this test runs; no 'show it' devices or multi-reveal on English vehicle-location Shorts. studio.formats review notes any English map/location Short carrying the keys. A readout still drops or flags any pair whose renders differ in engine code hash."
+    }
+   ]
   },
   {
    "id": "es-guia-numerada-2026-12",
@@ -1401,7 +1422,14 @@
    "measure": "fair pairs at matched slot and age (24 h / 72 h / 7 d): feed exposure, retention (% viewed, stayed proxy), YouTube-search views, subs per 1,000 views, and second-video signals where available (end-screen/related clicks); Spanish analysed on its own; preliminary until n >= 5 per arm",
    "interaction": "es-native-hook and es-term-localizador keep running; a numbered guide uses the same hook rules so only the number/series continuity differs",
    "guardrails": "never number a weak Short to fill the series; no re-upload or retitle of published Shorts for this test; titles stay natural Latin American Spanish",
-   "applied": []
+   "applied": [],
+   "straddle_notes": [
+    {
+     "date": "2026-12-23",
+     "change": "fun-to-watch sound/look keys",
+     "note": "Dec 23 (fun-to-watch upgrade): the renderer gained two opt-in plans, \"sound\": 2 (voice levelled before the bed, tonal hits on reveals, bed starting on a bar line) and \"look\": 2 (no countdown slab that only repeats STEP n, neutral photo rotation + pink/cyan tint alternation). They change a render ONLY when the episode carries the key; an episode without them renders exactly as before (booked and reserve files untouched). Pre-change renderer code hash (git HEAD before the change): bb68a7269dbc; every render made since writes its own hash and keys to <video>.inputs.json \"engine\" and <video>.watch.json (python -m studio.rendercheck). New Spanish tutorial/how-to Shorts from Dec 23 carry the new audio + look (the variant arm), while the control is the unnumbered tutorials from before Dec 21 (silent scaffolds): readouts drop or flag pairs that straddle the change (engine code hash / sound+look keys), or compare only renders on the same side. Spanish step-tutorial targets stay 22-29 s / 55-75 words until this experiment is read."
+    }
+   ]
   }
  ],
  "results": [

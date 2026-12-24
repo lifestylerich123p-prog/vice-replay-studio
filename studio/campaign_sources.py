@@ -23,7 +23,11 @@ def iso_minutes(d):
     return (int(m.group(1) or 0) * 60 + int(m.group(2) or 0)) if m else 0
 
 
-def main():
+def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     tok = token()
     report = {}
     for f in sorted((ROOT / "content" / "campaigns").glob("*.json")):
@@ -61,4 +65,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    main(sys.argv[1:])

@@ -18,6 +18,23 @@ No gate is weakened for it.
   American search phrase, "(Guía #n)" at the end per experiment es-guia-numerada-2026-12), not a re-voiced English one.
 - Not a How-To: map/location Shorts (their own numbered series), news, rankings, quizzes.
 
+## Fun to watch (Dec 23; content/episode-format.md "Fun to watch")
+- New How-Tos start from `python -m studio.formats new step-tutorial ...`: `"sound": 2` + `"look": 2` + the `bright`
+  bed + SFX (no `"music": "none"` without a `music_reason`). Never add the keys to a booked or reserve How-To.
+- English: 15-20 s, at most 50 words, at most 3 countdown steps (longer tasks = a connected set); card 1 states the
+  RESULT on card 2's finished picture (the map steps only for printed map labels, otherwise ONE result picture);
+  optional catch card after ~5 s (`--catch`); a text-only one-tap closer written from this Short's hook. Spanish keeps
+  22-29 s / 55-75 words until `es-guia-numerada-2026-12` is read (the Spanish render change is recorded there as a
+  straddle note).
+- Optional ONE 'show it' device (a WRONG/RIGHT `versus` step, a `callout` ring on a map card's pin with
+  `"callout": {"pin": true, "at": s, "label": "..."}` (`true` = the last or only pin, a number = that pin, 1-based; map
+  cards only, an unknown pin draws no ring, never hand-typed x/y on a map), a `meter`), tagged `"device": "<name>"`.
+- The English targets apply to How-Tos scaffolded since Dec 23 (`"recipe_version": 2`) or carrying `"look": 2`; a
+  booked or reserve How-To keeps the targets it was approved against (`formats check` doesn't ask to cut it).
+- `studio.ship` runs `python -m studio.rendercheck` on every render (EN + ES): read its warnings (still opening, weak
+  cuts, dead air, quiet bed) with check.jpg / check-es.jpg. `python -m studio.formats review <ep>` prints the notes.
+  Report-only: the gate rule below is unchanged.
+
 ## Slots
 - The times live ONLY in config/channel.json: `auto_publish.howto_slots` (English) and `auto_publish_es.howto_slots`
   (Spanish); the `howto` block holds `on`, `category`, `per_day` (1) and `reserve_minimum` ({en: 7, es: 7}). Code reads

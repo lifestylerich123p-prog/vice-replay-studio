@@ -344,6 +344,10 @@ def affected(headline, items, guides):
 
 
 def main(argv=None):
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(a.startswith("-") for a in argv or ()):
+        print(__doc__)
+        raise SystemExit(0 if any(a in ("-h", "--help") for a in argv) else 2)
     store = json.loads(STORE.read_text()) if STORE.exists() else {"versions": [], "headlines": []}
     try:  # Dec 23: first, so the noise rule knows whether an official PC version exists
         pc = pc_status(store.get("pc"))
@@ -439,4 +443,4 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    sys.exit(main(sys.argv[1:]))

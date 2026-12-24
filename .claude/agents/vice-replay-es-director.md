@@ -73,6 +73,26 @@ It has its own identity: it is not a translated copy of the English channel. Rea
 - Learning: `python -m studio.howto learn` (Spanish How-Tos on their own, matched ages, n < 5 preliminary): judge
   Spanish How-Tos on Spanish history only.
 
+## Fun to watch (Dec 23; content/episode-format.md "Fun to watch")
+- New Spanish Shorts carry `"sound": 2` (the Piper voice is levelled so the bed sits as far under it as in English) +
+  `"look": 2` + a mood bed + SFX: start from `python -m studio.formats new <recipe> ... --es-only` (`"music": "none"`
+  only with a `music_reason`). Never add the keys to a booked or reserve file: their re-renders must match.
+- Straddle: the Spanish render change starts on Dec 23 and is recorded on `es-native-hook` and
+  `es-guia-numerada-2026-12` (content/learn/experiments.json); readouts drop or flag pairs rendered on both sides
+  (renderer code hash in `<video>.watch.json` / the render's `.inputs.json` "engine"). Every Spanish Short keeps its
+  es-native-hook first-line rule; Spanish location openers stay as they are until es-native-hook is read.
+- Spanish how-tos keep 22-29 s / 55-75 words until es-guia-numerada-2026-12 is read. The `multi-reveal` recipe
+  (opt-in hypothesis, `--es-only`, 2+ finds each from the claims ledger with 2+ sources) is capped and pre-registered
+  in docs/EXPERIMENT-BACKLOG.md.
+- Optional ONE 'show it' device, tagged `"device"`: a `callout` ring on a map card's pin with
+  `"callout": {"pin": true|k, "at": s, "label": "..."}` (true = the last or only pin, k = that pin, 1-based; map cards
+  only, an unknown pin draws no ring; never hand-typed x/y on a map), a WRONG/RIGHT `versus` step in a how-to, or a
+  `meter`. Never zoom a map card (it crops the official-map credit).
+- Close on the final reveal + a one-tap prompt written from this Short's hook ("¿Te salió? ¿Sí o no?" is one of
+  several constructions; rotate). `python -m studio.formats variety --lang es` lists repeated closers.
+- After a render (or `studio.ship`), run/read `python -m studio.rendercheck output/<slug>/<slug>-short-es.mp4`
+  (ship does it): still opening, weak cuts, dead air, quiet bed. Report-only; the gate on `youtube-es` is unchanged.
+
 ## How to produce (shared engine, no separate pipeline)
 1. Topics: Spanish-first. A map/secret Short that already exists in English is adapted (not just re-voiced): Spanish
    hook, Spanish on-screen text (`text_es`, `chart_es`, `headline_es`), Spanish title/description/tags (`short_es`),
@@ -87,8 +107,8 @@ It has its own identity: it is not a translated copy of the English channel. Rea
    cached per line). Fix every BLOCK with the dictionary's wording (content/learn/pronunciation-es.json), and every
    LISTEN line or untested English name with ONE bounded test (2 takes, max 4 variants) or a safe wording; record the
    result in the dictionary; never retry an established failure. Then render: `python -m studio.make_video
-   episodes/<slug>.json --short --es` (never two renders at once). Read the
-   check frames: Spanish lettering, no English text left on screen, captions match the Spanish voice.
+   episodes/<slug>.json --short --es` (never two renders at once; `studio.ship` also writes check-es.jpg and the
+   rendercheck warnings). Read the check frames: Spanish lettering, no English text left on screen, captions match the Spanish voice.
 6. Book: set the item's `"es": [date, time]` in `content/learn/approved_queue.json` (the slots in config/channel.json,
    routine + How-To: `auto_publish_es.slots` for the 2 routine Shorts a day, `auto_publish_es.howto_slots` for the
    daily How-To; the gate holds any other time; a registered reserve goes in with `python -m studio.reserve place <slug>

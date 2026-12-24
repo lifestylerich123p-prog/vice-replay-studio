@@ -311,9 +311,32 @@ def md(r):
     return "\n".join(lines) + "\n"
 
 
+USAGE = """usage: python -m studio.growth [--lang en|es]
+  audits both channels (or one) through the YouTube Data + Analytics APIs and rewrites
+  content/learn/growth-audit.json + growth-audit.md; -h/--help prints this and changes nothing"""
+
+
+def parse(argv):
+    """(langs, None) or (None, exit code). Dec 23 (lesson L-topicscan-help-scans, repeat): `--help` ran the full audit
+    (about 18 YouTube Data API units) and rewrote growth-audit.*; help or an unknown option now only prints the usage."""
+    if any(a in ("-h", "--help") for a in argv):
+        return None, 0
+    langs, rest = ["en", "es"], list(argv)
+    if "--lang" in rest:
+        i = rest.index("--lang")
+        if i + 1 >= len(rest) or rest[i + 1] not in ("en", "es"):
+            return None, 2
+        langs = [rest[i + 1]]
+        del rest[i:i + 2]
+    return (langs, None) if not rest else (None, 2)
+
+
 def main(argv=None):
     argv = sys.argv[1:] if argv is None else argv
-    langs = [argv[argv.index("--lang") + 1]] if "--lang" in argv else ["en", "es"]
+    langs, code = parse(argv)
+    if langs is None:
+        print(USAGE)
+        return code
     out = {lang: audit(lang) for lang in langs}
     for r in out.values():
         if not r.get("error"):
@@ -328,4 +351,4 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

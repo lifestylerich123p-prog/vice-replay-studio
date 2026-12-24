@@ -312,6 +312,10 @@ def release(root=ROOT):
 
 def main(argv=None):
     a = (argv if argv is not None else sys.argv[1:]) or ["status"]
+    # Dec 23 (lesson L-topicscan-help-scans): --help or an unknown option prints the usage and changes nothing
+    if any(x.startswith("-") for x in a):
+        print(__doc__)
+        raise SystemExit(0 if any(x in ("-h", "--help") for x in a) else 2)
     ok, why = fresh()
     if a[0] == "check":
         print("checkout current with GitHub main" if ok else f"STALE: {why}")
