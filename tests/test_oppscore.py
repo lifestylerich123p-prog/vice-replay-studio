@@ -60,6 +60,14 @@ class CoveredByDec8(unittest.TestCase):
     def test_plural_key_matches_singular_slug(self):
         self.assertEqual(o.covered_by({"key": "garages"}, ["gta6-garage-locations"]), "gta6-garage-locations")
 
+    def test_spanish_titles_find_spanish_episodes_behind_an_english_key(self):
+        # Dec 24: es-hurricane-unlock and es-bank-limit-deposit stayed READY although both Shorts were finished
+        slugs = {"gta6-huracanes-desbloquear-es": {"es"}, "gta6-guardar-dinero-banco-es": {"es"}, "gta6-whistle-how": {"en"}}
+        c = {"key": "es-hurricane-unlock", "topic": "Cómo desbloquear los huracanes en GTA 6 #GTA6"}
+        self.assertEqual(o.duplicate(c, slugs, "es"), ("POSSIBLE", "gta6-huracanes-desbloquear-es"))
+        c = {"key": "es-map-fog-reveal", "topic": "Cómo desbloquear el mapa de GTA 6 rápido #GTA6"}
+        self.assertEqual(o.duplicate(c, slugs, "es"), (None, None))  # one shared word is not a duplicate
+
     def test_explicit_covered_by_is_per_language(self):
         c = {"key": "safehouses", "covered_by": {"es": "gta6-comprar-casas-es"}}
         slugs = ["gta6-comprar-casas-es"]

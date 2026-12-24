@@ -2146,6 +2146,30 @@
    "measurement": "waiting notes with 'unknown' for videos that were public: 0 per week",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-long-job-expired-signin",
+   "date": "2026-12-24",
+   "areas": [
+    "publishing",
+    "promotion"
+   ],
+   "title": "A job that waits for hours kept its first YouTube sign-in and stopped",
+   "what_happened": "On Dec 24 the Instagram queue job waited between posts for the hourly gap, reused the YouTube access token it fetched at the start, got a 401 on the public check and stopped before the jewelry store Reel.",
+   "expected": "A waiting job renews its sign-in before the hour is over and posts the next Reel.",
+   "evidence": "Instagram drain log Dec 24: Pegassi Toros posted, then 401 from the YouTube Data API; the rerun posted the jewelry store Reel at about 3:18 PM ET.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "youtube_upload.token_for kept each access token for the whole process, while YouTube tokens last about an hour."
+   },
+   "correction": "token_for now fetches a new access token after 50 minutes (TOKEN_KEEP_S).",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_token_pick.py::test_a_waiting_job_gets_a_new_token_before_the_old_one_expires"
+   },
+   "measurement": "No 401 stop in a queue or upload job that runs longer than an hour",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

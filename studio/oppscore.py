@@ -234,6 +234,15 @@ def duplicate(c, slugs, lang=None):
         n = sum(len(w) for w in words if _hit(w, s, from_key))
         if n > hits:
             best, hits = s, n
+    if not best and from_key and lang == "es":
+        # Dec 24: Spanish topics have English keys (es-hurricane-unlock), their episodes Spanish slugs
+        # (gta6-huracanes-desbloquear-es): two finished Shorts stayed READY. Two shared title words = check it.
+        own = {w for k in ("topic", "title_es") for w in re.findall(r"[a-záéíóúñü]{4,}", str(c.get(k) or "").lower())
+               if w not in VAGUE | TEXT_STOP}
+        for s in pool:
+            n = sum(_hit(w, s, False) for w in own)
+            if n >= 2 and n > hits:
+                best, hits = s, n
     return ("POSSIBLE", best) if best else (None, None)
 
 

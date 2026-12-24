@@ -2620,7 +2620,10 @@
    "distinct_from": [
     "gta6-bank-vault-how"
    ],
-   "distinct_note": "checked Dec 23: gta6-bank-vault-how is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)"
+   "distinct_note": "checked Dec 23: gta6-bank-vault-how is a different topic (word overlap only; its episode text was searched for this topic's answer and has none)",
+   "covered_by": {
+    "es": "gta6-guardar-dinero-banco-es"
+   }
   },
   {
    "key": "es-hurricane-unlock",
@@ -2642,7 +2645,10 @@
    "why": "How-To slot topic (owner Dec 23, decision howto-daily-dec23): researched + adversarially re-verified Dec 23; produce ONLY with the dossier's `corrections` applied (content/learn/howto-topics.json); facts re-checked within 2 days of the slot by the gate.",
    "rank_langs": [
     "es"
-   ]
+   ],
+   "covered_by": {
+    "es": "gta6-huracanes-desbloquear-es"
+   }
   },
   {
    "key": "es-map-fog-reveal",
@@ -3542,7 +3548,10 @@
    "added": "2026-12-07",
    "topic": "Cómo robar una joyería en GTA 6",
    "status": "RESEARCH_REQUIRED",
-   "why": "Shares research with jewelry-store-rob-how (candidates). ES angle: links the ES jewelry-selling Short (vender joyas a Yasmani). Spanish suggestion data: none yet for 'joyeria' (topic-backlog) = demand unverified in Spanish; produce after the EN ledger exists and a Spanish suggestion confirms demand."
+   "why": "Shares research with jewelry-store-rob-how (candidates). ES angle: links the ES jewelry-selling Short (vender joyas a Yasmani). Spanish suggestion data: none yet for 'joyeria' (topic-backlog) = demand unverified in Spanish; produce after the EN ledger exists and a Spanish suggestion confirms demand.",
+   "covered_by": {
+    "es": "gta6-jewelry-store-rob-how"
+   }
   }
  ]
 }

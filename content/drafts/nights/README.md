@@ -1,0 +1,18 @@
+# After each "One Night in Leonida" goes public (7:00 AM ET)
+
+Decision: night-pilots-dec24 (three test videos, each only through the long-form gate).
+
+| Night | Slot | Episode | Page | Short that leads to it (English) |
+|---|---|---|---|---|
+| 1 | Sun Dec 27 | gta6-ghost-ship-night | /guides/gta-6-ghost-ship/ | AkMYmj5c4oo (ghost ship location) |
+| 2 | Tue Dec 29 | gta6-ufo-elevator-night | /guides/gta-6-ufo-vice-beach/ | 0Dh7v9U0heo (the other UFO, in Kelly County) |
+| 3 | Thu Dec 31 | gta6-ghost-lady-night | /guides/gta-6-ghost-lady/ | none public yet |
+
+Steps, same morning, only after YouTube reports the video public:
+
+1. `python -m studio.approvals verify`, then our first comment on the long video (`studio.comments post`).
+2. One comment on the Short that leads to it, through `studio.comments post` (it checks public state and duplicates):
+   - Night 1, on AkMYmj5c4oo: "We made the whole night into one video that runs on your game's clock: the two ghosts, the book, the fog, the knife, then the ship. Press play at 12:30 AM in the game: <link>"
+   - Night 2, on 0Dh7v9U0heo: "This one is out in Kelly County. Guides describe a second UFO over Vice Beach, around midnight. The whole night, on your game's clock: <link>"
+3. Put the video on its page (`video` in site/guides/<page>.json, English page only), rebuild, `studio.release site`.
+4. Readouts at 24 h, 72 h and 7 days: views, average watch time, where people leave (matched ages only).
