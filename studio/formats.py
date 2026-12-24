@@ -129,8 +129,8 @@ RECIPES = {
 # (countdown slab de-duplication, neutral photo rotation + tint alternation) apply only to episodes with these keys, so
 # booked and reserve Shorts re-render exactly as before
 ENGINE = {"sound": 2, "look": 2}
-# Dec 24 (review): every scaffold since Dec 23 writes "recipe_version": 2 (NOT a render key: it is not in
-# renderdeps.SHARED_KEYS and the renderer never reads it). check() and the how-to notes use the Dec 23 targets only for
+# Dec 24 (review): every scaffold since Dec 23 writes "recipe_version": 2. Since Dec 24 it is a render key
+# too (renderdeps.SHARED_KEYS: scenery rotation, narration pinned to the picture's timeline). check() and the how-to notes use the Dec 23 targets only for
 # these (or for episodes carrying the new "look": 2); every episode written before keeps the targets it was written and
 # gate-approved against, so a booked or reserve How-To never gets a "cut words" warning (cutting = a re-render + a new
 # gate evaluation).

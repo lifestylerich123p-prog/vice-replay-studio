@@ -91,7 +91,8 @@ guidance plus report-only tools.
   `bright` for tutorials, `night` for locations). `"music": "none"` / `"sfx": false` only with a `music_reason`.
   A new Short also carries `"recipe_version": 2` (written by `studio.formats new`; set it by hand in a hand-written
   episode): the Dec 23 targets below, and the look-2 scenery rotation skips the people/vehicle shots
-  (cardphotos.SCENERY_SKIP). Without the keys an episode renders exactly as before; adding them to a booked or reserve
+  (cardphotos.SCENERY_SKIP), and (Dec 24) the narration is pinned to the picture's timeline, so it stays within 0.03 s
+  of its captions (`python -m studio.stemcheck <mp4>` measures it). Without the keys an episode renders exactly as before; adding them to a booked or reserve
   file means a re-render, every check again and a new gate evaluation of the exact file (the Dec 23 upgrade, decision
   approve-helpful-changes-dec23), never a quiet edit.
   - **English map/location Shorts** (location-intro, map-challenge, multi-reveal, category location): no

@@ -20,6 +20,24 @@ class SiteLinksTest(unittest.TestCase):
         self.assertEqual(sitelinks.short_path("x-where", "es"), "/v/x-where-es/")
         self.assertIn("/v/x-where-es/", sitelinks.line(ep, "es"))
 
+    def test_the_line_promises_only_what_the_link_opens(self):
+        """Dec 24: six booked Shorts said "Full guide + interactive map" but opened the general map page, which had no
+        guide on their topic. Each promise now follows the target: a guide, the Short's own pin, or just the map."""
+        pins = [{"id": "giant-crab", "en": {"t": "Crab"}, "es": {"t": "Cangrejo"}, "videos": ["crab-where"]}]
+        cases = [({"slug": "x-where", "site_target": "/guides/x/", "site_target_es": "/es/guias/x/"},
+                  "Full guide: ", "Guía completa: "),
+                 ({"slug": "crab-where", "category": "location"}, "This spot on our interactive map: ",
+                  "Este lugar en nuestro mapa interactivo: "),
+                 ({"slug": "y-where", "category": "location"}, "Interactive GTA 6 map: ", "Mapa interactivo de GTA 6: "),
+                 ({"slug": "z-where", "site_target": sitelinks.DEFAULT["en"], "site_target_es": sitelinks.DEFAULT["es"]},
+                  "Interactive GTA 6 map: ", "Mapa interactivo de GTA 6: ")]
+        for ep, en, es in cases:
+            for lang, words in (("en", en), ("es", es)):
+                url = sitelinks.link(ep, lang)
+                self.assertEqual(sitelinks.line(ep, lang, pins), f"📍 {words}{url}", ep["slug"])
+                # make_video and promo find the link as everything after the first ": "
+                self.assertEqual(sitelinks.line(ep, lang, pins).split(": ", 1)[-1], url)
+
     def test_spanish_only_episode_gets_no_english_page(self):
         es_only = [p for p in (sitelinks.ROOT / "episodes").glob("*.json")
                    if '"es_only": true' in p.read_text() and '"site_target' in p.read_text()]

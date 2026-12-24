@@ -119,6 +119,31 @@ class SwapTests(unittest.TestCase):
                       store={}, write=False, now=now, log=old)
 
 
+    def test_log_entries_with_a_time_zone_and_missed_slot_moves(self):
+        """Dec 24: the Dec 20 missed-slot moves were logged with a time zone and without "swap", and the next swap
+        crashed on them. The weekly cap counts swaps (the owner's rule: max 2 SWAPS per language per 7 days), a
+        recovery into an empty slot is not one; but one move per item per week counts every kind of move."""
+        from studio import schedule
+        utc = dt.timezone.utc
+        now = dt.datetime(2026, 11, 28, 20, 0, tzinfo=utc)
+        def go(log, now=now):
+            return schedule.swap("aa-guide", "bb-quiz", "en", "holiday buying window", queue=self.q(), uploaded=set(),
+                                 store={}, write=False, now=now, log=log)
+        def missed(slug):
+            return {"at": "2026-11-27T11:22:49+00:00", "lang": "en", "slug": slug, "from": ["2026-11-26", "8:00 AM"],
+                    "to": ["2026-11-29", "8:00 AM"], "kind": "missed-slot"}
+        go([missed("p"), missed("q")])                             # two recoveries: not swaps, the cap is untouched
+        go([missed("p"), missed("q")], now.replace(tzinfo=None))   # a clock without a time zone reads the same log
+        with self.assertRaisesRegex(ValueError, "one move per item"):
+            go([missed("aa-guide")])                               # already moved this week, whatever the kind
+        swaps = [{"at": a, "lang": "en", "swap": [{"slug": "x" + a}, {"slug": "y" + a}]}
+                 for a in ("2026-11-27T10:00:00+00:00", "2026-11-26T10:00")]
+        with self.assertRaisesRegex(ValueError, "already 2 en swaps"):
+            go(swaps + [missed("p")])                              # real swaps still count, in either date format
+        with self.assertRaisesRegex(ValueError, "already 2 en swaps"):
+            go(swaps, now.replace(tzinfo=None))
+
+
 def test_free_only_never_moves_a_booking():
     """Dec 20 (owner: "protect all existing bookings"): --free-only takes the first EMPTY slot even when an earlier
     booked item would normally make way (here the over-target, unproduced secret-x on day 3)."""

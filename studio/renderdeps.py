@@ -21,7 +21,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SHARED_KEYS = ("use_gameplay", "sfx", "rate", "payoff_hook", "outro_card", "music_level", "music_duck", "music",
                "mood", "format", "follow_cta", "card_photos", "sources", "map_style", "series_id",
                "promo",  # Nov 29: website promos (studio/promo.py); only episodes that have the key change fingerprint
-               "sound", "look")  # Dec 23 fun-to-watch: opt-in engine plans (make_video SOUND_PLAN / LOOK_PLAN); same rule
+               "sound", "look",  # Dec 23 fun-to-watch: opt-in engine plans (make_video SOUND_PLAN / LOOK_PLAN); same rule
+               "recipe_version")  # Dec 24: 2 changes the scenery rotation (cardphotos) and pins the voice (make_video)
 # Phase 10 #4: the series number is per language (English `spot`, Spanish `spot_es`)
 LANG_KEYS = {"en": ("cta", "voice", "voice_override", "spot"), "es": ("cta_es", "voice_es", "rate_es", "spot_es")}
 

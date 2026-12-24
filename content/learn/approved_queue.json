@@ -1129,10 +1129,17 @@
     "6:00 PM"
    ],
    "es": [
-    "2026-12-25",
+    "2027-01-01",
     "12:30 PM"
    ],
-   "moved_by": "2026-12-11: studio.schedule gave 2026-12-14 7:00 PM to gta6-game-awards-goty-win (timely, experimental); this one is experimental (over target) and wasn't uploaded yet"
+   "moved_by": "2026-12-11: studio.schedule gave 2026-12-14 7:00 PM to gta6-game-awards-goty-win (timely, experimental); this one is experimental (over target) and wasn't uploaded yet",
+   "moves": [
+    {
+     "at": "2026-12-24T07:36",
+     "lang": "es",
+     "why": "Christmas search demand peaks Dec 24-26; the skip-time Short is evergreen"
+    }
+   ]
   },
   {
    "slug": "gta6-ps5-pro-worth-it-buy",
@@ -1628,10 +1635,17 @@
    "slug": "gta6-golf-where",
    "item": "short",
    "en": [
-    "2026-12-27",
+    "2027-01-01",
     "8:00 AM"
    ],
-   "from_reserve": "2026-12-21"
+   "from_reserve": "2026-12-21",
+   "moves": [
+    {
+     "at": "2026-12-24T07:37",
+     "lang": "en",
+     "why": "Christmas search demand fades after the holidays; the golf Short is evergreen and also a map topic (Dec 26 slots hold numbered map Shorts, which never move)"
+    }
+   ]
   },
   {
    "slug": "gta6-sell-watches",
@@ -1768,6 +1782,30 @@
    "es": [
     "2026-12-25",
     "4:00 PM"
+   ]
+  },
+  {
+   "slug": "gta6-christmas-house-where",
+   "item": "short",
+   "es": [
+    "2026-12-25",
+    "12:30 PM"
+   ],
+   "en": [
+    "2026-12-27",
+    "8:00 AM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-24T07:36",
+     "lang": "es",
+     "why": "Christmas search demand peaks Dec 24-26; the skip-time Short is evergreen"
+    },
+    {
+     "at": "2026-12-24T07:37",
+     "lang": "en",
+     "why": "Christmas search demand fades after the holidays; the golf Short is evergreen and also a map topic (Dec 26 slots hold numbered map Shorts, which never move)"
+    }
    ]
   }
  ],

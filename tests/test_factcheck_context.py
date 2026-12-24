@@ -106,3 +106,29 @@ def test_caption_check_tolerates_whisper_spelling_but_not_garbles():
     assert qc.wer(script, near) <= 0.12
     assert qc.wer(script, garbled) > 0.25
     assert not qc.same_word("mask", "mass") and qc.same_word("tallaloko", "tallaloco")
+
+
+def test_caption_check_ignores_where_whisper_puts_spaces_but_not_what_was_said():
+    """Dec 24: the style-magazines narration read 5.6% or 15.5% depending only on spaces (real transcripts below)."""
+    from studio.vice import qc
+    w = str.split
+    for a, b in (("hairstyles makeup and tattoos", "hairstyles make up and tattoos"), ("to open waink then", "to open w a i n k then"),
+                 ("ábrela en caja y listo", "ábrela encaja y listo"), ("dímelo abajo porque", "dímelo abajo por qué"),
+                 ("a make up magazine", "a makeup magazine")):
+        assert qc.wer(w(a), w(b)) == 0 == qc.wer(w(b), w(a)), (a, b)
+    # one letter off, a word missing, a word added or another word: still an error, spaces or not
+    assert qc.wer(w("to open waink then"), w("to open w a i n then")) > 0.25
+    assert qc.wer(w("the makeup magazine"), w("the make magazine")) == qc.wer(w("the makeup magazine"), w("the up magazine")) > 0.3
+    assert qc.wer(w("steal the car now"), w("steal the now")) == 0.25 == qc.wer(w("steal the car now"), w("steal the red car now"))
+    assert qc.wer(w("rideout customs"), w("rodeo ad customs")) >= 0.5
+    script = w("hold up on the d pad to open waink then scan the makeup magazine at the salon")
+    for k in range(len(script)):  # any single word cut from the narration is still counted
+        assert qc.wer(script, script[:k] + script[k + 1:]) == 1 / len(script)
+
+
+def test_gta_vi_is_gta_six_and_nothing_else():
+    from studio.vice import qc
+    assert qc.gta_six("en GTA VI viene; gta vi, sin disco") == "en GTA 6 viene; GTA 6, sin disco"
+    assert qc.gta_six("GTA V, GTA VIP and yo vi un GTA") == "GTA V, GTA VIP and yo vi un GTA"
+    assert qc.spoken_es(qc.norm_words(qc.gta_six("GTA VI"))) == ["gta", "seis"]
+    assert qc.spoken(qc.norm_words(qc.gta_six("GTA VI"))) == qc.spoken(qc.norm_words("GTA 6")) == ["gta", "six"]

@@ -190,6 +190,12 @@ KINDS = ("patch", "trending-question", "new-location", "hardware-promotion", "li
 MAX_SWAPS_PER_WEEK = 2  # per language: prevents excessive rearrangement (owner Nov 28)
 
 
+def _utc(t):
+    """Dec 24: the log holds dates with and without a time zone (the Dec 20 missed-slot moves have one) and swap crashed
+    comparing them. A date without one was written by a cloud container, whose clock is UTC."""
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
 def _recent(log, lang, now, days=7):
     out = []
     for e in log:
@@ -197,7 +203,7 @@ def _recent(log, lang, now, days=7):
             when = dt.datetime.fromisoformat(e["at"])
         except (KeyError, ValueError):
             continue
-        if e.get("lang") == lang and now - when < dt.timedelta(days=days):
+        if e.get("lang") == lang and _utc(now) - _utc(when) < dt.timedelta(days=days):
             out.append(e)
     return out
 
@@ -221,10 +227,13 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
         raise ValueError(f"--kind must be one of {', '.join(KINDS)}")
     now_ = now or dt.datetime.now()
     recent = _recent(log if log is not None else _log_entries(), lang, now_)
-    if len(recent) >= MAX_SWAPS_PER_WEEK:
-        raise ValueError(f"already {len(recent)} {lang} swaps in the last 7 days (max {MAX_SWAPS_PER_WEEK}): "
+    # the cap counts exchanges only: a missed Short put into an empty slot (kind "missed-slot") displaced nothing
+    swaps = [e for e in recent if e.get("swap")]
+    if len(swaps) >= MAX_SWAPS_PER_WEEK:
+        raise ValueError(f"already {len(swaps)} {lang} swaps in the last 7 days (max {MAX_SWAPS_PER_WEEK}): "
                          "the plan stays stable; wait or make the case in the daily report")
-    moved = {m["slug"] for e in recent for m in e.get("swap", [])}
+    # one move per item per week counts every kind of move (Dec 24: missed-slot moves were not counted)
+    moved = {m["slug"] for e in swaps for m in e["swap"]} | {e["slug"] for e in recent if e.get("slug")}
     for sl in (slug_a, slug_b):
         if sl in moved:
             raise ValueError(f"{sl} already moved in the last 7 days: one move per item per week")
@@ -245,7 +254,7 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
             raise ValueError(f"{slug} already passed the gate ({rec['state']}): its approval is bound to its slot")
         if _series_member(it):
             raise ValueError(f"{slug} is a numbered map Short: moving it would renumber every later spot")
-        if dt.datetime.strptime(it[lang][0] + " " + it[lang][1], "%Y-%m-%d %I:%M %p") <= now:
+        if dt.datetime.strptime(it[lang][0] + " " + it[lang][1], "%Y-%m-%d %I:%M %p") <= now.replace(tzinfo=None):
             raise ValueError(f"{slug}'s slot is already in the past")
     a, b = items[slug_a], items[slug_b]
     cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")

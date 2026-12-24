@@ -2803,6 +2803,58 @@
    "rank_langs": [
     "es"
    ]
+  },
+  {
+   "key": "christmas-house",
+   "added": "2026-12-24",
+   "family": "map",
+   "lang": "en+es",
+   "category": "location",
+   "title_en": "GTA 6 Christmas house location (3 finds)",
+   "title_es": "Dónde está la casa navideña en GTA 6",
+   "search": [
+    "gta 6 christmas house location",
+    "gta 6 christmas house",
+    "gta 6 christmas lights",
+    "casa navidena gta 6",
+    "gta 6 casa de navidad"
+   ],
+   "keywords": [
+    "christmas house",
+    "rudolph tao",
+    "festive poodle",
+    "casa navideña"
+   ],
+   "place": "Key Lento",
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    {
+     "url": "https://www.theclick.gg/gta-6-christmas-house-location/",
+     "publisher": "The Click",
+     "quote": "The GTA 6 Christmas House Location is on the northern coast of Key Lento",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-christmas-house-location-key-lento-poodle-guide-77761",
+     "publisher": "XboxPlay.games",
+     "quote": "Along Key Lento’s northern coastline, the Christmas House is a brightly decorated house on the western (waterfront) side of Sunset Drive",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/rudolph-tao",
+     "publisher": "GTABase",
+     "quote": "about half a mile from Jason's first safehouse",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    }
+   ],
+   "status": "verified",
+   "covered_by": "gta6-christmas-house-where",
+   "why": "Night build lane Dec 24: produced (EN + short_es), not booked by the lane. Search demand from YouTube autocomplete (Dec 24). NOT a numbered map spot (no series / spot / spot_es, so no booked Short is renumbered); the episode expires January 6, 2027. No page gives a map coordinate: any pin on Rockstar's map is approximate (northwest shore of Key Lento). Night lights and 'found outside December' come from The Click only. No map pin on the site yet; a site guide draft (site/guides/gta-6-christmas-house.json) is separate work tonight.",
+   "updated": "2026-12-24"
   }
  ],
  "spanish_seeds_2026_11_26": [

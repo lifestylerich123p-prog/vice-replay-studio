@@ -1321,14 +1321,33 @@ def outro_image(text, w, h, path):
     return path
 
 
-def mix_audio(video, music, sfx, out, enc_audio, music_level=0.16, duck_ratio=6, voice_gain_db=None, music_offset=0.0):
+# Dec 24 (es-sound review): each card's audio is encoded in whole AAC frames, so the joined file's sound is 5-30 ms
+# longer per card than its picture, and every mix so far passed those overlaps on: read back to back, the voice of a
+# 9-card Short ended 0.26 s behind its captions; read by its timestamps, loudnorm left a hole of up to 0.1 s about 3 s
+# before the end (38 of 85 local renders: 60 ms or more, 31 of them inside a narration line); and the mix with music
+# could stop up to 0.1 s early, on the last word (gta6-black-bear-where es: 0.03 s). PIN_VOICE puts the narration on its
+# own timestamps (only the silence each card starts with is trimmed), the mix runs to the end of the picture, and
+# PIN_OUT numbers the final samples without a jump. Only for "recipe_version" >= 2, so every render approved before
+# comes out byte for byte the same.
+PIN_VOICE = "aresample=async=1:min_hard_comp=0.001:first_pts=0,apad=pad_dur=0.5,"
+PIN_OUT = ",asetpts=N/SR/TB"
+
+
+def loudness_filter(pin=False):
+    """The final loudness pass; `pin` (recipe_version >= 2) numbers its samples without a jump, see PIN_OUT."""
+    return "loudnorm=I=-14:TP=-1.5:LRA=11" + (PIN_OUT if pin else "")
+
+
+def mix_audio(video, music, sfx, out, enc_audio, music_level=0.16, duck_ratio=6, voice_gain_db=None, music_offset=0.0,
+              pin=False):
     """Voice + music bed that ducks under the voice (sidechain) + sound effects.
     Nov 24 (owner: "I don't hear any music"): the default bed sits ~18 dB under the voice, inaudible on a phone; an
     episode can set "music_level" (e.g. 0.45) and "music_duck" (sidechain ratio, e.g. 2.5) to make the music heard.
     Dec 23 ("sound": 2 only): `voice_gain_db` brings the narration to VOICE_REF_LUFS before the bed and the sidechain
     key, so English and Spanish get the same bed-to-voice ratio (music_level / music_duck then act on the normalised
     voice); `music_offset` starts the looped bed that many seconds in (atrim on the looped stream: ffmpeg's input -ss
-    with -stream_loop restarted the first loop at the wrong place in a Dec 23 test). Both None/0 = today's exact graph."""
+    with -stream_loop restarted the first loop at the wrong place in a Dec 23 test). Both None/0 = today's exact graph.
+    `pin` (Dec 24, "recipe_version" >= 2 only): the narration stays on the picture's timeline, see PIN_VOICE."""
     total = duration(video)
     ins = ["-i", str(video)]
     fc = "[0:a]asplit=2[v][key];" if voice_gain_db is None else f"[0:a]volume={voice_gain_db:.2f}dB,asplit=2[v][key];"
@@ -1349,7 +1368,9 @@ def mix_audio(video, music, sfx, out, enc_audio, music_level=0.16, duck_ratio=6,
         fc += f"[{n}:a]volume=0.55,aformat=sample_rates=48000:channel_layouts=stereo[s];"
         mixin += "[s]"
         n += 1
-    fc += f"{mixin}amix=inputs={n}:duration=first:normalize=0[a]"
+    fc += f"{mixin}amix=inputs={n}:duration=first:normalize=0" + (f",atrim=0:{total}[a]" if pin else "[a]")
+    if pin:
+        fc = fc.replace("[0:a]", f"[0:a]{PIN_VOICE}", 1)
     run(["ffmpeg", "-y", "-v", "error", *ins, "-filter_complex", fc, "-map", "0:v", "-map", "[a]",
          "-c:v", "copy", *enc_audio, str(out)])
 
@@ -1596,12 +1617,12 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
     if sound2:
         mix_audio(raw, music if music and Path(music).exists() else None, sfx, mixed, ["-c:a", "aac", "-b:a", "192k"],
                   music_level=float(ep.get("music_level", 0.16)), duck_ratio=float(ep.get("music_duck", 6)),
-                  voice_gain_db=plan["voice_gain_db"], music_offset=plan["bed_offset_s"])
+                  voice_gain_db=plan["voice_gain_db"], music_offset=plan["bed_offset_s"], pin=_recipe2)
     else:
         mix_audio(raw, music if music and Path(music).exists() else None, sfx, mixed, ["-c:a", "aac", "-b:a", "192k"],
-                  music_level=float(ep.get("music_level", 0.16)), duck_ratio=float(ep.get("music_duck", 6)))
+                  music_level=float(ep.get("music_level", 0.16)), duck_ratio=float(ep.get("music_duck", 6)), pin=_recipe2)
     # YouTube plays back at about -14 LUFS; normalize so the voice isn't quiet next to other videos
-    run(["ffmpeg", "-y", "-v", "error", "-i", str(mixed), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+    run(["ffmpeg", "-y", "-v", "error", "-i", str(mixed), "-af", loudness_filter(_recipe2),
          "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
          "-movflags", "+faststart", str(final)])  # index at the front: phones and in-app previews open it at once
     # segment timings, so subtitles in other languages can be lined up with the narration

@@ -119,17 +119,35 @@ def same_word(a, b, fuzzy=0.75):
     return False
 
 
+JOIN = 5  # one word written as up to this many pieces (WAiNK -> w a i n k)
+
+
 def wer(ref, hyp, fuzzy=0.75):
-    """Word error rate (edit distance / reference length); near-identical long words count as the same word."""
+    """Word error rate (edit distance / reference length); near-identical long words count as the same word.
+    Dec 24 (es-sound review): one word that Whisper wrote in pieces, or pieces it wrote as one word, is no error when
+    the letters are exactly the same ("makeup" / "make up", "WAiNK" / "w a i n k", "en caja" / "encaja", "porque" /
+    "por qué"): the same narration read 5.6% or 15.5% depending only on where Whisper put its spaces. A missing, extra
+    or different letter still counts in full."""
     r, h = ref, hyp
-    d = list(range(len(h) + 1))
+    fr, fh = [_fold(w) for w in r], [_fold(w) for w in h]
+    d = [list(range(len(h) + 1))]
     for i in range(1, len(r) + 1):
-        prev, d[0] = d[0], i
+        row = [i]
         for j in range(1, len(h) + 1):
-            cur = d[j]
-            d[j] = min(d[j] + 1, d[j - 1] + 1, prev + (not same_word(r[i - 1], h[j - 1], fuzzy)))
-            prev = cur
-    return d[len(h)] / max(1, len(r))
+            best = min(d[i - 1][j] + 1, row[j - 1] + 1, d[i - 1][j - 1] + (not same_word(r[i - 1], h[j - 1], fuzzy)))
+            for k in range(2, JOIN + 1):
+                if k <= j and fr[i - 1] == "".join(fh[j - k:j]):
+                    best = min(best, d[i - 1][j - k])
+                if k <= i and fh[j - 1] == "".join(fr[i - k:i]):
+                    best = min(best, d[i - k][j - 1])
+            row.append(best)
+        d.append(row)
+    return d[len(r)][len(h)] / max(1, len(r))
+
+
+def gta_six(text):
+    """"GTA VI" (how Whisper often writes the spoken "GTA six" / "GTA seis") as "GTA 6", before the words are compared."""
+    return re.sub(r"\bGTA\s+VI\b", "GTA 6", text, flags=re.I)
 
 
 NUM = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": "five", "6": "six", "7": "seven",
@@ -278,12 +296,12 @@ def check(path, episode=None, dest="vice-replay", script_key="short", project=No
     if use_whisper and ep and (ep.get(script_key) or ep.get("segments")):
         segs = ep.get(script_key) or ep.get("segments")
         es = Path(str(path)).stem.endswith("-es")  # Spanish-voice render: Spanish speech vs text_es
-        script = norm_words(" ".join((s.get("text_es") if es else None) or s.get("text", "") for s in segs))
+        script = norm_words(gta_six(" ".join((s.get("text_es") if es else None) or s.get("text", "") for s in segs)))
         words = transcribe(path, lang="es" if es else "en")
         if words is None:
             add("captions", "warn", "faster-whisper not installed: caption accuracy not measured", "pip install faster-whisper")
         else:
-            heard = whisper_letters(" ".join(w["w"] for w in words))
+            heard = gta_six(whisper_letters(" ".join(w["w"] for w in words)))
             if es:  # Spanish writes 3.243 for 3,243: drop the thousands dot before splitting into words
                 heard = re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", heard)
                 # how Whisper writes "GTA seis" in Spanish audio: Getat6, Geteasis, ge te a seis, jeta 6

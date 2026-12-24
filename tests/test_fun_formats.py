@@ -230,13 +230,18 @@ class TestStepTutorial:
         ep["es_only"] = True
         assert [i for i in formats.check(ep) if "words" in i] == ["2 words: step-tutorial wants 55-75 (~22-29 s)"]
 
-    def test_scaffolds_carry_the_recipe_version_which_is_not_a_render_key(self):
+    def test_scaffolds_carry_the_recipe_version_which_is_a_render_key(self):
         from studio import renderdeps
         for recipe in formats.RECIPES:
             ep = formats.new(recipe, "gta6-t", "GTA 6 t", steps="Vice City|A", place="Key Lento",
                              finds="Vice City|A;Key Lento|B", options="Key Lento;Port Gellhorn;Ambrosia", hold=HOLD)
             assert ep["recipe_version"] == formats.RECIPE_VERSION == 2 and formats.new_style(ep), recipe
-        assert "recipe_version" not in renderdeps.SHARED_KEYS  # never changes a render or its fingerprint
+        # Dec 24: it changes the picture rotation and the audio mix, so it must change the fingerprint an approval is
+        # bound to; an episode without the key keeps the fingerprint it was approved with
+        old = {"short": [{"text": "x"}], "sound": 2, "look": 2}
+        assert "recipe_version" in renderdeps.SHARED_KEYS
+        assert renderdeps.video_inputs(old)["episode"] == {"sound": 2, "look": 2}
+        assert renderdeps.h(renderdeps.video_inputs(dict(old, recipe_version=2))) != renderdeps.h(renderdeps.video_inputs(old))
         assert not formats.new_style({"look": 2}) and not formats.new_style({})  # an upgraded older Short keeps its targets
         assert not formats.new_style({"recipe_version": "two"}) and not formats.new_style({"look": "2"})
 

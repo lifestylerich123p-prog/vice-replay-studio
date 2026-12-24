@@ -130,6 +130,63 @@ def test_mix_with_sound_plan_normalises_voice_before_bed_and_key(monkeypatch):
     assert "atrim=start" not in fc
 
 
+def test_pinned_mix_is_only_for_the_new_recipe(monkeypatch):
+    """Dec 24 (es-sound review): the narration stays on the picture's timeline for "recipe_version" >= 2 only. Without
+    it every graph is the frozen one above, so approved renders stay byte for byte the same."""
+    calls = _capture(monkeypatch)
+    for (music, sfx, lvl, duck), cmd in BEFORE_MIX.items():
+        calls.clear()
+        mv.mix_audio("v.mp4", music, sfx, "o.mp4", AAC, music_level=lvl, duck_ratio=duck, pin=False)
+        mv.mix_audio("v.mp4", music, sfx, "o.mp4", AAC, music_level=lvl, duck_ratio=duck, pin=True)
+        k = cmd.index("-filter_complex") + 1
+        assert calls[0] == cmd and calls[1][:k] + calls[1][k + 1:] == cmd[:k] + cmd[k + 1:]
+        assert calls[1][k] == (cmd[k].replace("[0:a]", "[0:a]" + mv.PIN_VOICE, 1)[:-3] + ",atrim=0:12.345[a]")
+    assert mv.loudness_filter() == mv.loudness_filter(False) == "loudnorm=I=-14:TP=-1.5:LRA=11"
+    src = Path(mv.__file__).read_text()
+    assert src.count("pin=_recipe2)") == 2 and "loudness_filter(_recipe2)" in src
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg"), reason="needs ffmpeg")
+def test_pinned_mix_keeps_the_voice_on_its_captions_without_a_hole(tmp_path):
+    """Six cards joined the way the renderer joins them (AAC per card, stream copy). The old mix lets the voice slip
+    later with every card; the pinned one keeps it, loses none of it, and its packets have no timestamp jump."""
+    from studio import stemcheck as sc
+    sr, rng, voices, parts, starts, t = sc.SR, np.random.default_rng(3), [], [], [], 0.0
+    for i in range(6):
+        secs = [2.31, 1.97, 2.13, 2.44, 2.05, 2.27][i]
+        n = int(secs * sr)
+        x = sc.band(rng.standard_normal(n)) * np.abs(np.sin(np.arange(n) / sr * np.pi * 4)) ** 0.5
+        voices.append((0.4 * x / np.abs(x).max()).astype(np.float32))
+        wav = tmp_path / f"v{i}.wav"
+        with wave.open(str(wav), "wb") as w:
+            w.setnchannels(1), w.setsampwidth(2), w.setframerate(sr)
+            w.writeframes((voices[-1] * 32767).astype("<i2").tobytes())
+        part, dur = tmp_path / f"p{i}.mp4", secs + 0.45
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i", f"color=black:s=64x64:r=30:d={dur}", "-i",
+                        str(wav), "-af", "adelay=200:all=1,apad", "-t", str(dur), "-c:v", "libx264", "-c:a", "aac", "-ar",
+                        "48000", "-ac", "2", str(part)], check=True)
+        parts.append(part)
+        starts.append(t + 0.2)
+        t += mv.duration(part)
+    (tmp_path / "l.txt").write_text("".join(f"file '{p}'\n" for p in parts))
+    joined = tmp_path / "joined.mp4"
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(tmp_path / "l.txt"), "-c", "copy",
+                    str(joined)], check=True)
+    got = {}
+    for pin in (False, True):
+        mixed, final = tmp_path / f"m{pin}.mp4", tmp_path / f"f{pin}.mp4"
+        mv.mix_audio(joined, None, None, mixed, AAC, pin=pin)
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(mixed), "-af", mv.loudness_filter(pin), "-c:v", "copy",
+                        *AAC, "-ar", "48000", str(final)], check=True)
+        rep = sc.measure(sc._audio(final), voices, starts)
+        assert rep["in_place"] == rep["windows"] > 200
+        got[pin] = (rep, sc.timestamp_holes(final), mv.duration(final))
+    drift = {p: got[p][0]["lines"][-1]["lag_last"] - got[p][0]["lines"][0]["lag_first"] for p in got}
+    assert drift[False] > 0.03 and abs(drift[True]) <= 0.01  # 0.01: the cards' own frame rounding
+    assert got[True][1] == [] and got[True][0]["intact"] and got[True][0]["end_margin"] > 0
+    assert abs(got[True][2] - mv.duration(joined)) < 0.05
+
+
 def test_voice_gain_and_reference():
     assert -23.0 <= mv.VOICE_REF_LUFS <= -22.4  # Kokoro af_heart as joined by the renderer (measured Dec 23)
     assert mv.voice_gain(-16.6) == pytest.approx(-6.1)

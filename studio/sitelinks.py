@@ -200,12 +200,22 @@ def link(ep, lang):
     return DOMAIN + short_path(ep["slug"], lang) if wants_link(ep) else None
 
 
-def line(ep, lang):
+LINE_WORDS = {   # what the link really opens -> (English, Spanish)
+    "guide": ("Full guide", "Guía completa"),
+    "pin": ("This spot on our interactive map", "Este lugar en nuestro mapa interactivo"),
+    "map": ("Interactive GTA 6 map", "Mapa interactivo de GTA 6"),
+}
+
+
+def line(ep, lang, pins=None):
+    """The description line with the Short's counted link, or None. Dec 24: it promises only what the link opens. It
+    always said "Full guide + interactive map", also for Shorts whose link is the general map with nothing on them."""
     url = link(ep, lang)
     if not url:
         return None
-    return (f"📍 Guía completa y mapa interactivo: {url}" if lang == "es" else
-            f"📍 Full guide + interactive map: {url}")
+    base, _, pin = target(ep, lang, pins).partition("#")
+    kind = "guide" if base != DEFAULT[lang] else "pin" if pin else "map"
+    return f"📍 {LINE_WORDS[kind][1 if lang == 'es' else 0]}: {url}"
 
 
 def _redirect(lang, tgt, campaign, source, medium, title):
