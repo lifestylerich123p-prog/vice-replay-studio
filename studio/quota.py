@@ -10,13 +10,19 @@ Every call the uploader makes is logged here (content/learn/quota.json, by Pacif
 breaking news) spend from the same pool in their own containers, so the numbers are a floor: keep a margin.
 Priority when units are short: new uploads in free slots > pinned comments > subtitle backfill > anything else.
 """
+import contextlib
 import datetime as dt
+import fcntl
+import hashlib
 import json
 import os
 import re
 import sys
+import tempfile
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+from . import safety
 
 ROOT = Path(__file__).resolve().parent.parent
 LEDGER = ROOT / "content" / "learn" / "quota.json"
@@ -61,33 +67,48 @@ def _load():
         return {}
 
 
+@contextlib.contextmanager
+def _one_writer():
+    """One read-add-write of the log at a time on this machine. Dec 24: four report tools ran side by side, one read
+    the file while another was halfway through writing it, took it for empty and saved two weeks of history away (a day
+    with ~6,900 units read as 8). The lock file lives in the temp folder, never in the repo."""
+    name = hashlib.sha256(str(LEDGER.resolve()).encode()).hexdigest()[:12]
+    with open(Path(tempfile.gettempdir()) / f"vice-replay-quota-{name}.lock", "a") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
+
+
 def _save(d):
     keep = sorted(d)[-14:]  # two weeks is plenty
-    LEDGER.parent.mkdir(parents=True, exist_ok=True)
-    LEDGER.write_text(json.dumps({k: d[k] for k in keep}, indent=1))
+    safety.write_json(LEDGER, {k: d[k] for k in keep}, trailing_newline=False)  # atomic: a reader never sees half a file
 
 
 def spend(method, url):
     units = cost(method, url)
     if not units:
         return
-    d = _load()
-    t = d.setdefault(day(), {"used": 0, "calls": {}})
-    t["used"] += units
     m = re.search(r"/youtube/v3/([a-zA-Z/]+)", url.split("?")[0])
     key = f"{method} {m.group(1) if m else '?'}"
-    t["calls"][key] = t["calls"].get(key, 0) + 1
-    _save(d)
+    with _one_writer():
+        d = _load()
+        t = d.setdefault(day(), {"used": 0, "calls": {}})
+        t["used"] += units
+        t["calls"][key] = t["calls"].get(key, 0) + 1
+        _save(d)
 
 
 def mark_exhausted():
     """A real "quota used up" answer: remember how much we had spent, which is the project's actual daily limit."""
     spent = used_today()
-    d = _load()
-    t = d.setdefault(day(), {"used": 0, "calls": {}})
-    t["exhausted_at_et"] = dt.datetime.now(ET).strftime("%H:%M")
-    t["limit_seen"] = spent
-    _save(d)
+    with _one_writer():
+        d = _load()
+        t = d.setdefault(day(), {"used": 0, "calls": {}})
+        t["exhausted_at_et"] = dt.datetime.now(ET).strftime("%H:%M")
+        t["limit_seen"] = spent
+        _save(d)
 
 
 def limit():
@@ -133,8 +154,11 @@ def used_today():
         return t.get("limit_seen") or DAILY
     est = uploads_today() * UPLOAD
     if est and est != t.get("registry_est"):  # remembered, so a day that ends without an error teaches limit()
-        d.setdefault(day(), {"used": 0, "calls": {}})["registry_est"] = est
-        _save(d)
+        with _one_writer():
+            d = _load()  # again: another tool may have logged calls since the read above
+            t = d.setdefault(day(), {"used": 0, "calls": {}})
+            t["registry_est"] = est
+            _save(d)
     return max(t.get("used", 0), est)
 
 

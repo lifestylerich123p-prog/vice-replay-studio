@@ -1,6 +1,8 @@
 """YouTube quota planner (studio/quota.py): costs, the learned daily limit, free posting slots."""
 import datetime as dt
 import json
+import subprocess
+import sys
 
 from studio import quota
 
@@ -60,3 +62,20 @@ def test_a_low_used_up_reading_closes_its_own_day_only(tmp_path, monkeypatch):
     assert quota.left_today() == 0
     (tmp_path / "quota.json").write_text(json.dumps({past: {"used": 8000, "exhausted_at_et": "22:00", "limit_seen": 8000}}))
     assert quota.limit() == 8000                              # a plausible ceiling is still learned
+
+
+def test_tools_running_side_by_side_lose_no_calls_and_no_history(tmp_path):
+    """Dec 24: four report tools ran at once and the log's two weeks of history were saved away as 8 units. Real
+    processes, because the lock is per process."""
+    ledger = tmp_path / "quota.json"
+    old = {f"2026-12-{d:02d}": {"used": 100 + d, "calls": {}} for d in range(1, 11)}
+    ledger.write_text(json.dumps(old))
+    code = ("import sys; from pathlib import Path; from studio import quota; quota.LEDGER = Path(sys.argv[1]); "
+            "[quota.spend('GET', 'https://youtube.googleapis.com/youtube/v3/videos?id=x') for _ in range(25)]")
+    procs = [subprocess.Popen([sys.executable, "-c", code, str(ledger)], cwd=quota.ROOT) for _ in range(4)]
+    assert [p.wait(timeout=60) for p in procs] == [0, 0, 0, 0]
+    d = json.loads(ledger.read_text())
+    assert {k: d[k] for k in old} == old
+    today = [v for k, v in d.items() if k not in old]
+    assert sum(v["used"] for v in today) == 100 and sum(v["calls"]["GET videos"] for v in today) == 100
+    assert [p.name for p in tmp_path.iterdir()] == ["quota.json"]  # no temp or lock file left next to it

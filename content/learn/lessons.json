@@ -1811,16 +1811,17 @@
    "correction": "outcomes.visits_and_referrals() reports 'unavailable (no stored days in <window>)' for visits, referrals, Spanish page views and tracker interactions when the window has no stored day, notes 'only N/7 days stored' for a partial window, and the Spanish row names its window; guide_engagement() is unavailable with no complete day. Both tests now run on a fixture store (webstats.load + funnel patched), with Jan 4 / Dec 31 cases faked through funnel's now. Rule for new tests: never assert on live repo data read through a window relative to now; build a fixture or pass now.",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_outcomes.py::Outcomes::test_no_stored_days_in_the_window_is_unavailable_not_zero"
+    "ref": "tests/test_outcomes.py::Outcomes::test_no_stored_days_in_the_window_is_unavailable_not_zero",
+    "also": "tests/test_doctor_round2.py::test_a_failed_newest_github_test_run_is_a_warning"
    },
    "measurement": "tests/test_outcomes.py + tests/test_outcomes_baselines.py pass at real time and with the clock faked to 2027-01-04 09:00 ET; scorecard never shows 0 visits for a window with no stored day.",
    "repeats": [
     {
      "date": "2026-12-24",
-     "evidence": "Dec 24: tests/test_howto_slot.py::test_mix_shares_count_routine_slots_and_howto_bookings_apart called mix.main() without a fixed date, so it would have failed from Dec 25 and blocked our releases. GitHub's clock-shift jobs caught it on Dec 23 3:31 PM ET, but 11 hours of red runs went unread. Fixed; full suite passed as Dec 25 and as Jan 3. Still missing: doctor should warn when the newest GitHub test run failed"
+     "evidence": "Dec 24: tests/test_howto_slot.py::test_mix_shares_count_routine_slots_and_howto_bookings_apart called mix.main() without a fixed date, so it would have failed from Dec 25 and blocked our releases. GitHub's clock-shift jobs caught it on Dec 23 3:31 PM ET, but 11 hours of red runs went unread. Fixed; full suite passed as Dec 25 and as Jan 3. Prevention strengthened the same day: studio.doctor (ci_line) warns when the newest finished GitHub test run on main failed"
     }
    ],
-   "status": "open"
+   "status": "monitoring"
   },
   {
    "id": "L-gmail-connector-link-rewrite",
@@ -2090,6 +2091,30 @@
     "ref": "tests/test_answers.py::test_no_live_answer_comes_from_a_corrected_short"
    },
    "measurement": "0 answers from corrected Shorts in every site build",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-shared-log-concurrent-write",
+   "date": "2026-12-24",
+   "areas": [
+    "operations",
+    "publishing"
+   ],
+   "title": "Tools running side by side wiped the YouTube quota log",
+   "what_happened": "1:05 PM report, Dec 24: status, howto learn, watchreadout and targets ran at the same time. Each logs its YouTube calls by reading content/learn/quota.json, adding one and writing it back in place; one read the file while another was halfway through writing, took it for empty and saved it. 14 days of history and the day's ~6,900 units became 8 units.",
+   "expected": "Every tool that logs calls keeps the others' entries, whatever runs at the same time; the units left today are never overstated.",
+   "evidence": "Working copy held one day with 8 units while the committed copy held 14 days with 6,937 for Dec 24; studio.quota then reported ~750 of ~10,000 used. Nothing was published or skipped on that number; the history was restored from git the same hour.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "quota._save() wrote the file in place and spend() did read-add-write without a lock; _load() treats an unreadable file as empty."
+   },
+   "correction": "quota.py writes through safety.write_json (atomic) and holds a machine-wide lock for each read-add-write. Containers still each keep their own copy: the log stays a floor between containers.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_quota.py::test_tools_running_side_by_side_lose_no_calls_and_no_history"
+   },
+   "measurement": "No committed quota.json with fewer than 14 days once 14 exist; the four-process test passes.",
    "repeats": [],
    "status": "fixed"
   }

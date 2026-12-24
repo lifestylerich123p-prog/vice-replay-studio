@@ -97,3 +97,32 @@ def test_growth_audit_line(tmp_path):
     level, line = doctor.growth_audit_line(now, tmp_path / "missing.json")
     assert level == "warn" and "unavailable" in line
     assert "growth_audit_line()" in inspect.getsource(doctor.main)
+
+
+# ---------- Dec 24: red GitHub test runs are reported ----------
+
+def _run(conclusion, sha="abcdef1234", status="completed", at="2026-12-23T20:31:00Z"):
+    return {"conclusion": conclusion, "status": status, "headSha": sha, "createdAt": at}
+
+
+def test_a_failed_newest_github_test_run_is_a_warning():
+    level, msg = doctor.ci_line([_run("", status="in_progress"), _run("cancelled"), _run("failure"),
+                                 _run("failure", "1111111111", at="2026-12-23T10:00:00Z"), _run("success")])
+    assert level == "warn" and "newest 2 finished runs" in msg
+    assert "2026-12-23 10:00 UTC" in msg and "11111111" in msg
+    assert doctor.ci_line([_run("timed_out")])[0] == "warn"
+
+
+def test_green_or_unreadable_github_runs_never_warn(monkeypatch):
+    assert doctor.ci_line([_run("cancelled"), _run("success"), _run("failure")])[0] == "ok"
+    for unreadable in ([], [_run("cancelled")], {"message": "Not Found"}, [{}], ["x"]):
+        assert doctor.ci_line(unreadable)[0] == "n/a"
+
+    def no_gh(*a, **k):
+        raise FileNotFoundError("gh")
+    monkeypatch.setattr(doctor.subprocess, "run", no_gh)
+    assert doctor.ci_line()[0] == "n/a"
+
+
+def test_the_health_check_reads_the_github_runs():
+    assert "ci_line()" in inspect.getsource(doctor.main)

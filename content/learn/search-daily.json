@@ -24,12 +24,7 @@
    "~ps5-pro",
    "~vale-la-pena"
   ],
-  "2026-11-24": [
-   "=/",
-   "~/links/",
-   "~ps5-pro",
-   "~vale-la-pena"
-  ],
+  "2026-11-24": "all",
   "2026-11-25": "all",
   "2026-11-26": "all",
   "2026-11-27": "all",
@@ -56,9 +51,10 @@
   "2026-12-18": "all",
   "2026-12-19": "all",
   "2026-12-20": "all",
-  "2026-12-21": "all"
+  "2026-12-21": "all",
+  "2026-12-22": "all"
  },
- "covered_to": "2026-12-21",
+ "covered_to": "2026-12-22",
  "note": "page-level Search Console rows per day (studio.guidelaunch --search-rows). coverage = which pages each day's pull covered ('all' or the page filter); Nov 20-24 come from the 6b pull filtered to the buying pages, so other pages are unavailable on those days (Windsor keeps 30 days, Dec 23 refill covered Nov 25-Dec 21)",
  "pages": {
   "/": {
@@ -226,6 +222,11 @@
    }
   },
   "/contact/": {
+   "2026-11-24": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 7.0
+   },
    "2026-11-25": {
     "clicks": 0,
     "impressions": 2,
@@ -349,6 +350,11 @@
     "position": 1.0
    },
    "2026-12-20": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 6.0
+   },
+   "2026-12-22": {
     "clicks": 0,
     "impressions": 1,
     "position": 6.0
@@ -543,9 +549,19 @@
     "clicks": 0,
     "impressions": 6,
     "position": 6.6667
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 5,
+    "position": 7.2
    }
   },
   "/guides/gta-6-characters/": {
+   "2026-11-24": {
+    "clicks": 0,
+    "impressions": 17,
+    "position": 8.3529
+   },
    "2026-11-25": {
     "clicks": 0,
     "impressions": 4,
@@ -773,6 +789,11 @@
    }
   },
   "/guides/gta-6-gift-guide/": {
+   "2026-11-24": {
+    "clicks": 0,
+    "impressions": 27,
+    "position": 14.037
+   },
    "2026-11-25": {
     "clicks": 1,
     "impressions": 19,
@@ -939,6 +960,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 10.0
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 3,
+    "position": 8.0
    }
   },
   "/guides/gta-6-launch-checklist/": {
@@ -1001,6 +1027,11 @@
    }
   },
   "/guides/gta-6-launch-streams/": {
+   "2026-11-24": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9.0
+   },
    "2026-11-25": {
     "clicks": 0,
     "impressions": 2,
@@ -1030,6 +1061,11 @@
    }
   },
   "/guides/gta-6-pc-release-date/": {
+   "2026-11-24": {
+    "clicks": 0,
+    "impressions": 3,
+    "position": 73.0
+   },
    "2026-11-25": {
     "clicks": 0,
     "impressions": 1,
@@ -1081,6 +1117,11 @@
     "clicks": 0,
     "impressions": 2,
     "position": 9.0
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 11.0
    }
   },
   "/guides/gta-6-ps5-pro-worth-it/": {
@@ -1213,6 +1254,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 10.0
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 10.0
    }
   },
   "/guides/gta-6-radio-stations/": {
@@ -1282,6 +1328,11 @@
     "clicks": 0,
     "impressions": 9,
     "position": 9.5556
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 10.0
    }
   },
   "/guides/gta-6-storage/": {
@@ -1364,9 +1415,19 @@
     "clicks": 0,
     "impressions": 1,
     "position": 11.0
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 2,
+    "position": 9.5
    }
   },
   "/guides/gta-6-unlock-time/": {
+   "2026-11-24": {
+    "clicks": 0,
+    "impressions": 21,
+    "position": 8.2381
+   },
    "2026-11-25": {
     "clicks": 0,
     "impressions": 30,
@@ -1421,6 +1482,11 @@
     "clicks": 0,
     "impressions": 2,
     "position": 74.0
+   },
+   "2026-12-22": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 8.0
    }
   },
   "/links/": {

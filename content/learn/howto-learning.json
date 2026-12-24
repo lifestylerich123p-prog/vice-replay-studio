@@ -1,0 +1,2970 @@
+{
+ "at": "2026-12-24T13:07-05:00",
+ "rule": "matched ages 24 h / 72 h / 7 d; each language alone; n < 5 preliminary; studio.howto plan moves a family only from n >= 8 matched How-Tos with 72 h and 7 d agreeing; a comparison is a reading, never a cause (topic, slot, length and publish date all differ); missing data is null (n/a), never 0",
+ "metrics": {
+  "views": "views at that age (our snapshots, else YouTube Analytics daily totals; expreadout)",
+  "pct_viewed": "YouTube Analytics average % viewed over the age's day window (10+ views)",
+  "search_pct": "share of views from YouTube search (YT_SEARCH), same window",
+  "engagement_per_1k": "(likes + comments) per 1,000 views, same Analytics row"
+ },
+ "langs": {
+  "en": {
+   "analytics": "read",
+   "analytics_read": true,
+   "howto_published": 6,
+   "skipped": [
+    {
+     "video": "RAs1Sx_7Zh8",
+     "slug": "gta6-launch-day-survival-guide",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "acNIOalmWzM",
+     "slug": "gta6-cheat-codes-that-work",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "UbRSdarrTQ4",
+     "slug": "gta6-chapter-1-money-catch",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "oNwtReI03YU",
+     "slug": "gta6-black-friday-catch",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "0Eme-O7jAj0",
+     "slug": "gta6-beginner-tips-nobody-tells-you",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "WsJ96ZkU2do",
+     "slug": "gta6-has-anyone-finished",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "sP1fq11WMmw",
+     "slug": "gta6-race-hud-details",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "QzFhpT4dNVQ",
+     "slug": "gta6-ranking-rides",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "Rt18FhG-DYk",
+     "slug": "gta6-video-store-closing",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "KlelqBLnEUI",
+     "slug": "gta6-3-79-billion-day-one",
+     "why": "episode file missing"
+    },
+    {
+     "video": "bVoHzywwvgc",
+     "slug": "gta6-how-long-to-beat",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "I2VEKQUia8w",
+     "slug": "gta6-guess-the-ride",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "9ZmygQdJRBA",
+     "slug": "gta6-map-is-florida",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "dOv6212lgj4",
+     "slug": "gta6-dexter-apartment",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "6p9VtX-UaVU",
+     "slug": "gta6-no-60fps-ps5-pro",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "y4jQTwLJwP4",
+     "slug": "gta6-lucia-outfits",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "KI-6wP_Jhik",
+     "slug": "gta6-update-no-patch-notes",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "kQ_OUxG_GYk",
+     "slug": "breaking-39m-ps5-players",
+     "why": "episode file missing"
+    },
+    {
+     "video": "h9gMGI8gUiU",
+     "slug": "gta6-cops-remember",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "5FjdsEt3kjg",
+     "slug": "gta6-remote-play-phone",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "9TN_YeuP1Xk",
+     "slug": "gta6-interactive-map-howto",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "LO_CoEgjwQU",
+     "slug": "gta6-focus-how-to-raise",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "SvfJV_165WU",
+     "slug": "gta6-fast-travel-skip",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "Z3274fnz-6Y",
+     "slug": "gta6-skip-time-sleep",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "Yw-XG2uAp6I",
+     "slug": "gta6-switch-characters-how",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "ujCG1HU2UN0",
+     "slug": "gta6-snap-gun-how-to",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "XSN-LAzeXkQ",
+     "slug": "external-game-awards-goty-justice",
+     "why": "episode file missing"
+    },
+    {
+     "video": "OUEzOTD0zSI",
+     "slug": "gta6-gift-digital-playstation",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "yIIm8_Cu-Uw",
+     "slug": "gta6-secret-radio-posters",
+     "why": "scheduled for 2026-12-24 06:00 PM ET"
+    },
+    {
+     "video": "Qciehvj31BE",
+     "slug": "gta6-xbox-storage-know-first",
+     "why": "scheduled for 2026-12-25 08:00 AM ET"
+    },
+    {
+     "video": "HWi6oB8luSw",
+     "slug": "gta6-style-magazines-how",
+     "why": "scheduled for 2026-12-25 12:00 PM ET"
+    },
+    {
+     "video": "UeajED2G6kU",
+     "slug": "gta6-moses-sultan-free",
+     "why": "scheduled for 2026-12-25 06:00 PM ET"
+    }
+   ],
+   "routine_since_howto_slot": {
+    "since": "2026-12-24",
+    "before": {
+     "n": 18,
+     "n_matched": 12,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 446.0,
+        "n": 18
+       },
+       "pct_viewed": {
+        "median": 80.8,
+        "n": 16
+       },
+       "search_pct": {
+        "median": 7.1,
+        "n": 16
+       },
+       "engagement_per_1k": {
+        "median": 14.0,
+        "n": 16
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 517.0,
+        "n": 16
+       },
+       "pct_viewed": {
+        "median": 79.4,
+        "n": 15
+       },
+       "search_pct": {
+        "median": 9.3,
+        "n": 15
+       },
+       "engagement_per_1k": {
+        "median": 12.2,
+        "n": 15
+       }
+      },
+      "7d": {
+       "views": {
+        "median": 379.5,
+        "n": 12
+       },
+       "pct_viewed": {
+        "median": 79.8,
+        "n": 12
+       },
+       "search_pct": {
+        "median": 9.9,
+        "n": 12
+       },
+       "engagement_per_1k": {
+        "median": 15.2,
+        "n": 12
+       }
+      }
+     }
+    },
+    "after": {
+     "n": 0,
+     "n_matched": 0,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "72h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "7d": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      }
+     }
+    },
+    "after_vs_before": {
+     "24h": {
+      "views_ratio": null,
+      "engagement_per_1k_ratio": null,
+      "pct_viewed_diff_pts": null,
+      "search_pct_diff_pts": null
+     },
+     "72h": {
+      "views_ratio": null,
+      "engagement_per_1k_ratio": null,
+      "pct_viewed_diff_pts": null,
+      "search_pct_diff_pts": null
+     },
+     "7d": {
+      "views_ratio": null,
+      "engagement_per_1k_ratio": null,
+      "pct_viewed_diff_pts": null,
+      "search_pct_diff_pts": null
+     }
+    },
+    "reading": "preliminary (n=0 < 5)",
+    "note": "different weeks: season, topics and launch age differ; a drop is a signal to review, not proof"
+   },
+   "non_howto": {
+    "n": 20,
+    "summary": {
+     "24h": {
+      "views": {
+       "median": 470.5,
+       "n": 20
+      },
+      "pct_viewed": {
+       "median": 81.5,
+       "n": 18
+      },
+      "search_pct": {
+       "median": 7.1,
+       "n": 18
+      },
+      "engagement_per_1k": {
+       "median": 12.9,
+       "n": 18
+      }
+     },
+     "72h": {
+      "views": {
+       "median": 517.0,
+       "n": 18
+      },
+      "pct_viewed": {
+       "median": 80.7,
+       "n": 17
+      },
+      "search_pct": {
+       "median": 9.3,
+       "n": 17
+      },
+      "engagement_per_1k": {
+       "median": 10.9,
+       "n": 17
+      }
+     },
+     "7d": {
+      "views": {
+       "median": 478.5,
+       "n": 14
+      },
+      "pct_viewed": {
+       "median": 82.2,
+       "n": 14
+      },
+      "search_pct": {
+       "median": 9.9,
+       "n": 14
+      },
+      "engagement_per_1k": {
+       "median": 13.4,
+       "n": 14
+      }
+     }
+    },
+    "chosen": "up to 20 newest non-How-To Shorts 24 h+ old, published from 14 days before the first How-To (same weeks; compared age by age)"
+   },
+   "all_howto": {
+    "n": 6,
+    "n_matched": 2,
+    "summary": {
+     "24h": {
+      "views": {
+       "median": 151.0,
+       "n": 4
+      },
+      "pct_viewed": {
+       "median": 50.5,
+       "n": 3
+      },
+      "search_pct": {
+       "median": 3.7,
+       "n": 3
+      },
+      "engagement_per_1k": {
+       "median": 12.2,
+       "n": 3
+      }
+     },
+     "72h": {
+      "views": {
+       "median": 193,
+       "n": 3
+      },
+      "pct_viewed": {
+       "median": 53.4,
+       "n": 3
+      },
+      "search_pct": {
+       "median": 7.2,
+       "n": 3
+      },
+      "engagement_per_1k": {
+       "median": 7.6,
+       "n": 3
+      }
+     },
+     "7d": {
+      "views": {
+       "median": 169.5,
+       "n": 2
+      },
+      "pct_viewed": {
+       "median": 64.8,
+       "n": 2
+      },
+      "search_pct": {
+       "median": 22.8,
+       "n": 2
+      },
+      "engagement_per_1k": {
+       "median": 16.0,
+       "n": 2
+      }
+     }
+    },
+    "vs_non_howto": {
+     "24h": {
+      "views_ratio": 0.32,
+      "engagement_per_1k_ratio": 0.95,
+      "pct_viewed_diff_pts": -31.0,
+      "search_pct_diff_pts": -3.4
+     },
+     "72h": {
+      "views_ratio": 0.37,
+      "engagement_per_1k_ratio": 0.7,
+      "pct_viewed_diff_pts": -27.3,
+      "search_pct_diff_pts": -2.1
+     },
+     "7d": {
+      "views_ratio": 0.35,
+      "engagement_per_1k_ratio": 1.19,
+      "pct_viewed_diff_pts": -17.4,
+      "search_pct_diff_pts": 12.9
+     }
+    },
+    "reading": "preliminary (n=2 < 5)"
+   },
+   "families": {
+    "hardware": {
+     "n": 3,
+     "n_matched": 0,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 376.5,
+        "n": 2
+       },
+       "pct_viewed": {
+        "median": 41.4,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 3.7,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 4.0,
+        "n": 1
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 793,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 43.9,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 7.2,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 7.6,
+        "n": 1
+       }
+      },
+      "7d": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": 0.8,
+       "engagement_per_1k_ratio": 0.31,
+       "pct_viewed_diff_pts": -40.1,
+       "search_pct_diff_pts": -3.4
+      },
+      "72h": {
+       "views_ratio": 1.53,
+       "engagement_per_1k_ratio": 0.7,
+       "pct_viewed_diff_pts": -36.8,
+       "search_pct_diff_pts": -2.1
+      },
+      "7d": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      }
+     },
+     "views_ratio": {
+      "24h": 0.8,
+      "72h": 1.53,
+      "7d": null
+     },
+     "reading": "preliminary (n=0 < 5)",
+     "slugs": [
+      "gta6-ps5-ssd-install",
+      "gta6-ps5-save-clip",
+      "gta6-ps5-screenshot"
+     ]
+    },
+    "howto": {
+     "n": 2,
+     "n_matched": 1,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 140,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 50.5,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 33.6,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 29.9,
+        "n": 1
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 193,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 53.4,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 36.3,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 25.9,
+        "n": 1
+       }
+      },
+      "7d": {
+       "views": {
+        "median": 203,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 57.6,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 38.9,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 24.6,
+        "n": 1
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": 0.3,
+       "engagement_per_1k_ratio": 2.32,
+       "pct_viewed_diff_pts": -31.0,
+       "search_pct_diff_pts": 26.5
+      },
+      "72h": {
+       "views_ratio": 0.37,
+       "engagement_per_1k_ratio": 2.38,
+       "pct_viewed_diff_pts": -27.3,
+       "search_pct_diff_pts": 27.0
+      },
+      "7d": {
+       "views_ratio": 0.42,
+       "engagement_per_1k_ratio": 1.84,
+       "pct_viewed_diff_pts": -24.6,
+       "search_pct_diff_pts": 29.0
+      }
+     },
+     "views_ratio": {
+      "24h": 0.3,
+      "72h": 0.37,
+      "7d": 0.42
+     },
+     "reading": "preliminary (n=1 < 5)",
+     "slugs": [
+      "gta6-bank-vault-how",
+      "gta6-jewelry-store-rob-how"
+     ]
+    },
+    "vehicles": {
+     "n": 1,
+     "n_matched": 1,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 88,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 57.3,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 2.4,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 12.2,
+        "n": 1
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 136,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 72,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 6.6,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 7.4,
+        "n": 1
+       }
+      },
+      "7d": {
+       "views": {
+        "median": 136,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 72,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 6.6,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 7.4,
+        "n": 1
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": 0.19,
+       "engagement_per_1k_ratio": 0.95,
+       "pct_viewed_diff_pts": -24.2,
+       "search_pct_diff_pts": -4.7
+      },
+      "72h": {
+       "views_ratio": 0.26,
+       "engagement_per_1k_ratio": 0.68,
+       "pct_viewed_diff_pts": -8.7,
+       "search_pct_diff_pts": -2.7
+      },
+      "7d": {
+       "views_ratio": 0.28,
+       "engagement_per_1k_ratio": 0.55,
+       "pct_viewed_diff_pts": -10.2,
+       "search_pct_diff_pts": -3.3
+      }
+     },
+     "views_ratio": {
+      "24h": 0.19,
+      "72h": 0.26,
+      "7d": 0.28
+     },
+     "reading": "preliminary (n=1 < 5)",
+     "slugs": [
+      "gta6-keep-stolen-car"
+     ]
+    }
+   },
+   "howtos": [
+    {
+     "video": "ICl4UfUd3eg",
+     "slug": "gta6-keep-stolen-car",
+     "title": "How to keep a stolen car in GTA 6 #GTA6",
+     "published": "2026-12-04T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "vehicles",
+     "ages": {
+      "24h": {
+       "views": 88,
+       "pct_viewed": 57.29,
+       "search_pct": 2.4,
+       "engagement_per_1k": 12.2,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "72h": {
+       "views": 136,
+       "pct_viewed": 72,
+       "search_pct": 6.6,
+       "engagement_per_1k": 7.4,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 136,
+       "pct_viewed": 72,
+       "search_pct": 6.6,
+       "engagement_per_1k": 7.4,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "EvXCsH-n8vc",
+     "slug": "gta6-bank-vault-how",
+     "title": "GTA 6 how to open a bank vault 🏦 #GTA6",
+     "published": "2026-12-09T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "howto",
+     "ages": {
+      "24h": {
+       "views": 140,
+       "pct_viewed": 50.519999999999996,
+       "search_pct": 33.6,
+       "engagement_per_1k": 29.9,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 193,
+       "pct_viewed": 53.37,
+       "search_pct": 36.3,
+       "engagement_per_1k": 25.9,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 203,
+       "pct_viewed": 57.63,
+       "search_pct": 38.9,
+       "engagement_per_1k": 24.6,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "Vdiky02PsqY",
+     "slug": "gta6-ps5-ssd-install",
+     "title": "How to install an SSD in PS5 for GTA 6 🔧",
+     "published": "2026-12-20T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "views": 591,
+       "pct_viewed": 41.41,
+       "search_pct": 3.7,
+       "engagement_per_1k": 4.0,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 793,
+       "pct_viewed": 43.89,
+       "search_pct": 7.2,
+       "engagement_per_1k": 7.6,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "S_R8CQMxDLw",
+     "slug": "gta6-ps5-save-clip",
+     "title": "How to save a GTA 6 clip on PS5 after it happened 🎬",
+     "published": "2026-12-22T18:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "views": 162,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "8S8uTKjHBv8",
+     "slug": "gta6-ps5-screenshot",
+     "title": "How to take GTA 6 screenshots on PS5 📸",
+     "published": "2026-12-23T18:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "status": "not reached"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "vDO2HxGrJeQ",
+     "slug": "gta6-jewelry-store-rob-how",
+     "title": "GTA 6 how to rob a jewelry store 💎 #GTA6",
+     "published": "2026-12-24T12:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "howto",
+     "ages": {
+      "24h": {
+       "status": "not reached"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    }
+   ],
+   "non_howto_rows": [
+    {
+     "video": "Av7I7s4uOlk",
+     "slug": "gta6-ocelot-jugular-where",
+     "title": "GTA 6 Ocelot Jugular location: the Belville garage #GTA6 #Shorts",
+     "published": "2026-12-23T08:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "ages": {
+      "24h": {
+       "views": 1003,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "jFMmXKz9piE",
+     "slug": "gta6-scuba-gear-where",
+     "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
+     "published": "2026-12-22T08:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "ages": {
+      "24h": {
+       "views": 360,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "ntwA5pjSZwg",
+     "slug": "gta6-4-secrets",
+     "title": "GTA 6 secrets: Paul Walker's car + 3 more 🚗 #GTA6 #Shorts",
+     "published": "2026-12-21T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 491,
+       "pct_viewed": 75.89,
+       "search_pct": 0.8,
+       "engagement_per_1k": 10.4,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 554,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "zSjPq5V0zuA",
+     "slug": "gta6-early-helicopter",
+     "title": "Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts",
+     "published": "2026-12-20T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 870,
+       "pct_viewed": 70.13,
+       "search_pct": 6.6,
+       "engagement_per_1k": 6.9,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 936,
+       "pct_viewed": 69.25,
+       "search_pct": 6.6,
+       "engagement_per_1k": 7.5,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "OSUwFGRDp-U",
+     "slug": "gta6-portal-needs-ps5",
+     "title": "Gifting a PlayStation Portal? It needs a PS5 #GTA6 #Shorts",
+     "published": "2026-12-17T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 134,
+       "pct_viewed": 104.83,
+       "search_pct": 18.4,
+       "engagement_per_1k": 0.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "72h": {
+       "views": 172,
+       "pct_viewed": 79.4,
+       "search_pct": 14.5,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "NtvmrXs00o8",
+     "slug": "gta6-map-quiz-places",
+     "title": "GTA 6 map quiz: name these 3 places 🗺️ #GTA6 #Shorts",
+     "published": "2026-12-17T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 640,
+       "pct_viewed": 75.7,
+       "search_pct": 1.9,
+       "engagement_per_1k": 4.8,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "72h": {
+       "views": 705,
+       "pct_viewed": 80.67,
+       "search_pct": 1.7,
+       "engagement_per_1k": 4.2,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 708,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      }
+     }
+    },
+    {
+     "video": "fvh7YL7d4mg",
+     "slug": "gta6-sell-cars-where",
+     "title": "GTA 6 where to sell cars (Chapter 2) 🚗 #GTA6 #Shorts",
+     "published": "2026-12-16T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 180,
+       "pct_viewed": 84.9,
+       "search_pct": 25.6,
+       "engagement_per_1k": 12.5,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "72h": {
+       "views": 274,
+       "pct_viewed": 78.49,
+       "search_pct": 37.2,
+       "engagement_per_1k": 10.9,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 274,
+       "pct_viewed": 78.49,
+       "search_pct": 37.2,
+       "engagement_per_1k": 10.9,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "VNb02-qFeWU",
+     "slug": "gta6-hunting-where",
+     "title": "GTA 6 hunting: where to start 🦌 #GTA6 #Shorts",
+     "published": "2026-12-15T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 144,
+       "pct_viewed": 74.82,
+       "search_pct": 3.7,
+       "engagement_per_1k": 14.7,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 188,
+       "pct_viewed": 72.25,
+       "search_pct": 3.7,
+       "engagement_per_1k": 10.6,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 189,
+       "pct_viewed": 72.22,
+       "search_pct": 4.2,
+       "engagement_per_1k": 10.6,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "AkMYmj5c4oo",
+     "slug": "gta6-ghost-ship-where",
+     "title": "GTA 6 ghost ship easter egg location 👻 #GTA6 #Shorts",
+     "published": "2026-12-14T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 401,
+       "pct_viewed": 62.67,
+       "search_pct": 3.6,
+       "engagement_per_1k": 23.7,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 480,
+       "pct_viewed": 65.2,
+       "search_pct": 8.0,
+       "engagement_per_1k": 21.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 485,
+       "pct_viewed": 65.22,
+       "search_pct": 8.9,
+       "engagement_per_1k": 22.7,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "8oPQBaq1BQQ",
+     "slug": "gta6-buy-houses",
+     "title": "GTA 6: can you buy houses? Here's what you can own 🏠 #GTA6 #Shorts",
+     "published": "2026-12-14T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 569,
+       "pct_viewed": 80.97,
+       "search_pct": 7.6,
+       "engagement_per_1k": 16.2,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 648,
+       "pct_viewed": 83.34,
+       "search_pct": 9.3,
+       "engagement_per_1k": 15.4,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 651,
+       "pct_viewed": 83.34,
+       "search_pct": 9.5,
+       "engagement_per_1k": 15.4,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "AraCKANiXk0",
+     "slug": "gta6-map-size-scale",
+     "title": "GTA 6 map size: how big Leonida really is 🗺️ #GTA6 #Shorts",
+     "published": "2026-12-13T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 1076,
+       "pct_viewed": 80.56,
+       "search_pct": 4.0,
+       "engagement_per_1k": 6.6,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 1122,
+       "pct_viewed": 81.25,
+       "search_pct": 5.5,
+       "engagement_per_1k": 6.2,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 1126,
+       "pct_viewed": 81.15,
+       "search_pct": 5.8,
+       "engagement_per_1k": 7.1,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "txzA3kZageg",
+     "slug": "gta6-vercetti-portal",
+     "title": "GTA 6 Vice City portal: where to find it 🌀 #GTA6 #Shorts",
+     "published": "2026-12-13T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 1170,
+       "pct_viewed": 76.62,
+       "search_pct": 8.4,
+       "engagement_per_1k": 15.5,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 1198,
+       "pct_viewed": 76.45,
+       "search_pct": 10.0,
+       "engagement_per_1k": 15.0,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 1206,
+       "pct_viewed": 76.6,
+       "search_pct": 10.4,
+       "engagement_per_1k": 14.9,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "nNZJRpb-oes",
+     "slug": "gta6-silent-hill-hotel",
+     "title": "GTA 6 Silent Hill easter egg + safe code 🌫️ #GTA6 #Shorts",
+     "published": "2026-12-12T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 1108,
+       "pct_viewed": 125.57000000000001,
+       "search_pct": 3.0,
+       "engagement_per_1k": 24.8,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 1128,
+       "pct_viewed": 124.48000000000002,
+       "search_pct": 3.6,
+       "engagement_per_1k": 26.6,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": null,
+       "pct_viewed": 124.48000000000002,
+       "search_pct": 3.8,
+       "engagement_per_1k": 26.3,
+       "views_status": "unavailable: Analytics daily total 1141 contradicts our snapshots (snapshots bound it to 1134-1140)"
+      }
+     }
+    },
+    {
+     "video": "Gz3qqmgAV9I",
+     "slug": "gta6-game-awards-goty-win",
+     "title": "GTA 6 wins Game of the Year at The Game Awards 2026 #GTA6 #Shorts",
+     "published": "2026-12-12T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 77,
+       "pct_viewed": 82.94,
+       "search_pct": 0.0,
+       "engagement_per_1k": 26.7,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 100,
+       "pct_viewed": 72.2,
+       "search_pct": 1.0,
+       "engagement_per_1k": 20.0,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 100,
+       "pct_viewed": 72.2,
+       "search_pct": 1.0,
+       "engagement_per_1k": 20.0,
+       "views_src": "our snapshots, same count on both sides of a gap (exact)"
+      }
+     }
+    },
+    {
+     "video": "nklvEI0B65E",
+     "slug": "gta6-skunk-ape-where",
+     "title": "GTA 6 Bigfoot location (Skunk Ape) 👣 #GTA6 #Shorts",
+     "published": "2026-12-11T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 235,
+       "pct_viewed": 85.61,
+       "search_pct": 12.4,
+       "engagement_per_1k": 13.3,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 246,
+       "pct_viewed": 82.9,
+       "search_pct": 14.6,
+       "engagement_per_1k": 12.2,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 252,
+       "pct_viewed": 94.6,
+       "search_pct": 16.7,
+       "engagement_per_1k": 11.9,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "JnPmmVmyqgo",
+     "slug": "gta6-dexter-apartment-map",
+     "title": "GTA 6 Dexter easter egg: his apartment is here 👀 #GTA6 #Shorts",
+     "published": "2026-12-11T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 64,
+       "pct_viewed": 82.06,
+       "search_pct": 36.7,
+       "engagement_per_1k": 33.3,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 130,
+       "pct_viewed": 84.87,
+       "search_pct": 21.5,
+       "engagement_per_1k": 23.1,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 131,
+       "pct_viewed": 84.87,
+       "search_pct": 21.4,
+       "engagement_per_1k": 22.9,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "6j7fonCRcvc",
+     "slug": "gta6-car-dealership",
+     "title": "GTA 6 car dealership: you can't buy cars there 🚗 #GTA6 #Shorts",
+     "published": "2026-12-10T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 142,
+       "pct_viewed": 68.45,
+       "search_pct": 26.9,
+       "engagement_per_1k": 16.8,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 158,
+       "pct_viewed": 73.12,
+       "search_pct": 29.7,
+       "engagement_per_1k": 19.0,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 158,
+       "pct_viewed": 73.12,
+       "search_pct": 29.7,
+       "engagement_per_1k": 19.0,
+       "views_src": "our snapshots, same count on both sides of a gap (exact)"
+      }
+     }
+    },
+    {
+     "video": "VFz0YZBT7gg",
+     "slug": "gta6-black-bear-where",
+     "title": "GTA 6 legendary animals: black bear location 🐻 #GTA6 #Shorts",
+     "published": "2026-12-10T08:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 1183,
+       "pct_viewed": 90.76,
+       "search_pct": 18.6,
+       "engagement_per_1k": 5.1,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 1338,
+       "pct_viewed": 90.19,
+       "search_pct": 27.5,
+       "engagement_per_1k": 5.2,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 1587,
+       "pct_viewed": 91.2,
+       "search_pct": 37.6,
+       "engagement_per_1k": 4.4,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "KMB747OGgkQ",
+     "slug": "gta6-vintage-stanier",
+     "title": "GTA 6 Vapid Stanier location: the Vintage Pack '55 🚗 #GTA6 #Shorts",
+     "published": "2026-12-09T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 590,
+       "pct_viewed": 85.03,
+       "search_pct": 9.1,
+       "engagement_per_1k": 8.1,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 723,
+       "pct_viewed": 84.41,
+       "search_pct": 26.7,
+       "engagement_per_1k": 8.5,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 809,
+       "pct_viewed": 86.66,
+       "search_pct": 34.8,
+       "engagement_per_1k": 9.9,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "WIjcIcp3jn4",
+     "slug": "gta6-atm-robbery-guide",
+     "title": "GTA 6 ATM robbery: steal the whole ATM 🏧 #GTA6 #Shorts",
+     "published": "2026-12-08T18:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 450,
+       "pct_viewed": 175.09,
+       "search_pct": 0.9,
+       "engagement_per_1k": 4.6,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 472,
+       "pct_viewed": 166.97,
+       "search_pct": 2.3,
+       "engagement_per_1k": 6.4,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 472,
+       "pct_viewed": 166.14,
+       "search_pct": 2.3,
+       "engagement_per_1k": 6.4,
+       "views_src": "our snapshots"
+      }
+     }
+    }
+   ]
+  },
+  "es": {
+   "analytics": "read",
+   "analytics_read": true,
+   "howto_published": 6,
+   "skipped": [
+    {
+     "video": "ORvxjqV1PdQ",
+     "slug": "gta6-how-long-to-beat",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "tAFvDxAzXIo",
+     "slug": "gta6-guess-the-ride",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "WKYAhjMTLAs",
+     "slug": "gta6-map-is-florida",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "vuOrdppswjY",
+     "slug": "gta6-dexter-apartment",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "n2kWpaarjxo",
+     "slug": "gta6-no-60fps-ps5-pro",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "Q5mOKpMIgVY",
+     "slug": "gta6-lucia-outfits",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "hW1sv8E97RU",
+     "slug": "gta6-tracker-promo",
+     "why": "publish time unknown"
+    },
+    {
+     "video": "rzqQdm2WVxE",
+     "slug": "gta6-remote-play-phone",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "KYdaOJ_yEQA",
+     "slug": "gta6-interactive-map-howto",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "1vq86-l_KY0",
+     "slug": "gta6-fuerza-gimnasios-es",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "zapDsfFlt4s",
+     "slug": "gta6-relacion-jason-lucia-es",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "GU6f87EndxE",
+     "slug": "gta6-switch-characters-how",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "EAfZC3IUkDY",
+     "slug": "gta6-regalar-digital-playstation-es",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "L8ifiNZt5Jc",
+     "slug": "gta6-fast-travel-skip",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "Bg5xj3Lcfj0",
+     "slug": "gta6-snap-gun-how-to",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "i901utRriAk",
+     "slug": "gta6-focus-how-to-raise",
+     "why": "How-To by its name but no How-To category: not compared (add \"category\": \"how-to\" to the episode to count it)"
+    },
+    {
+     "video": "0xRtGN_YZik",
+     "slug": "gta6-ocelot-jugular-es",
+     "why": "scheduled for 2026-12-24 07:00 PM ET"
+    },
+    {
+     "video": "TRVtuQwV4nw",
+     "slug": "gta6-jewelry-store-rob-how",
+     "why": "scheduled for 2026-12-24 04:00 PM ET"
+    },
+    {
+     "video": "eX17Isbu4jg",
+     "slug": "gta6-style-magazines-how",
+     "why": "scheduled for 2026-12-25 04:00 PM ET"
+    },
+    {
+     "video": "vVk0KNayao8",
+     "slug": "gta6-christmas-house-where",
+     "why": "scheduled for 2026-12-25 12:30 PM ET"
+    },
+    {
+     "video": "SVPp8FmF0Bg",
+     "slug": "gta6-pegassi-toros-es",
+     "why": "scheduled for 2026-12-25 07:00 PM ET"
+    }
+   ],
+   "routine_since_howto_slot": {
+    "since": "2026-12-24",
+    "before": {
+     "n": 16,
+     "n_matched": 13,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 13.0,
+        "n": 16
+       },
+       "pct_viewed": {
+        "median": 58.9,
+        "n": 7
+       },
+       "search_pct": {
+        "median": 94.1,
+        "n": 13
+       },
+       "engagement_per_1k": {
+        "median": 50.0,
+        "n": 13
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 16.5,
+        "n": 16
+       },
+       "pct_viewed": {
+        "median": 52.4,
+        "n": 9
+       },
+       "search_pct": {
+        "median": 93.8,
+        "n": 15
+       },
+       "engagement_per_1k": {
+        "median": 45.5,
+        "n": 15
+       }
+      },
+      "7d": {
+       "views": {
+        "median": 26,
+        "n": 13
+       },
+       "pct_viewed": {
+        "median": 54.7,
+        "n": 9
+       },
+       "search_pct": {
+        "median": 91.6,
+        "n": 12
+       },
+       "engagement_per_1k": {
+        "median": 38.9,
+        "n": 12
+       }
+      }
+     }
+    },
+    "after": {
+     "n": 0,
+     "n_matched": 0,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "72h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "7d": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      }
+     }
+    },
+    "after_vs_before": {
+     "24h": {
+      "views_ratio": null,
+      "engagement_per_1k_ratio": null,
+      "pct_viewed_diff_pts": null,
+      "search_pct_diff_pts": null
+     },
+     "72h": {
+      "views_ratio": null,
+      "engagement_per_1k_ratio": null,
+      "pct_viewed_diff_pts": null,
+      "search_pct_diff_pts": null
+     },
+     "7d": {
+      "views_ratio": null,
+      "engagement_per_1k_ratio": null,
+      "pct_viewed_diff_pts": null,
+      "search_pct_diff_pts": null
+     }
+    },
+    "reading": "preliminary (n=0 < 5)",
+    "note": "different weeks: season, topics and launch age differ; a drop is a signal to review, not proof"
+   },
+   "non_howto": {
+    "n": 20,
+    "summary": {
+     "24h": {
+      "views": {
+       "median": 11.0,
+       "n": 20
+      },
+      "pct_viewed": {
+       "median": 63.5,
+       "n": 8
+      },
+      "search_pct": {
+       "median": 94.1,
+       "n": 17
+      },
+      "engagement_per_1k": {
+       "median": 83.3,
+       "n": 17
+      }
+     },
+     "72h": {
+      "views": {
+       "median": 13.0,
+       "n": 20
+      },
+      "pct_viewed": {
+       "median": 59.3,
+       "n": 11
+      },
+      "search_pct": {
+       "median": 93.8,
+       "n": 19
+      },
+      "engagement_per_1k": {
+       "median": 71.4,
+       "n": 19
+      }
+     },
+     "7d": {
+      "views": {
+       "median": 19,
+       "n": 17
+      },
+      "pct_viewed": {
+       "median": 65.2,
+       "n": 12
+      },
+      "search_pct": {
+       "median": 92.4,
+       "n": 16
+      },
+      "engagement_per_1k": {
+       "median": 47.4,
+       "n": 16
+      }
+     }
+    },
+    "chosen": "up to 20 newest non-How-To Shorts 24 h+ old, published from 14 days before the first How-To (same weeks; compared age by age)"
+   },
+   "all_howto": {
+    "n": 6,
+    "n_matched": 2,
+    "summary": {
+     "24h": {
+      "views": {
+       "median": 17,
+       "n": 5
+      },
+      "pct_viewed": {
+       "median": 58.2,
+       "n": 3
+      },
+      "search_pct": {
+       "median": 82.4,
+       "n": 3
+      },
+      "engagement_per_1k": {
+       "median": 25.6,
+       "n": 3
+      }
+     },
+     "72h": {
+      "views": {
+       "median": 45.5,
+       "n": 4
+      },
+      "pct_viewed": {
+       "median": 45.0,
+       "n": 3
+      },
+      "search_pct": {
+       "median": 80.6,
+       "n": 3
+      },
+      "engagement_per_1k": {
+       "median": 11.8,
+       "n": 3
+      }
+     },
+     "7d": {
+      "views": {
+       "median": 31.5,
+       "n": 2
+      },
+      "pct_viewed": {
+       "median": 53.4,
+       "n": 1
+      },
+      "search_pct": {
+       "median": 86.0,
+       "n": 2
+      },
+      "engagement_per_1k": {
+       "median": 258.2,
+       "n": 2
+      }
+     }
+    },
+    "vs_non_howto": {
+     "24h": {
+      "views_ratio": 1.55,
+      "engagement_per_1k_ratio": 0.31,
+      "pct_viewed_diff_pts": -5.3,
+      "search_pct_diff_pts": -11.7
+     },
+     "72h": {
+      "views_ratio": 3.5,
+      "engagement_per_1k_ratio": 0.17,
+      "pct_viewed_diff_pts": -14.3,
+      "search_pct_diff_pts": -13.2
+     },
+     "7d": {
+      "views_ratio": 1.66,
+      "engagement_per_1k_ratio": 5.45,
+      "pct_viewed_diff_pts": -11.8,
+      "search_pct_diff_pts": -6.4
+     }
+    },
+    "reading": "preliminary (n=2 < 5)"
+   },
+   "families": {
+    "hardware": {
+     "n": 4,
+     "n_matched": 0,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 17,
+        "n": 3
+       },
+       "pct_viewed": {
+        "median": 44.5,
+        "n": 2
+       },
+       "search_pct": {
+        "median": 91.2,
+        "n": 2
+       },
+       "engagement_per_1k": {
+        "median": 16.6,
+        "n": 2
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 88.0,
+        "n": 2
+       },
+       "pct_viewed": {
+        "median": 41.3,
+        "n": 2
+       },
+       "search_pct": {
+        "median": 84.4,
+        "n": 2
+       },
+       "engagement_per_1k": {
+        "median": 5.9,
+        "n": 2
+       }
+      },
+      "7d": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": 1.55,
+       "engagement_per_1k_ratio": 0.2,
+       "pct_viewed_diff_pts": -19.0,
+       "search_pct_diff_pts": -2.9
+      },
+      "72h": {
+       "views_ratio": 6.77,
+       "engagement_per_1k_ratio": 0.08,
+       "pct_viewed_diff_pts": -18.0,
+       "search_pct_diff_pts": -9.4
+      },
+      "7d": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      }
+     },
+     "views_ratio": {
+      "24h": 1.55,
+      "72h": 6.77,
+      "7d": null
+     },
+     "reading": "preliminary (n=0 < 5)",
+     "slugs": [
+      "gta6-ps5-ssd-install",
+      "gta6-ps5-usb-make-room",
+      "gta6-ps5-save-clip",
+      "gta6-ps5-screenshot"
+     ]
+    },
+    "howto": {
+     "n": 1,
+     "n_matched": 1,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 40,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 58.2,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 66.7,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 25.6,
+        "n": 1
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 56,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 51.4,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 71.4,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 17.9,
+        "n": 1
+       }
+      },
+      "7d": {
+       "views": {
+        "median": 61,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": 53.4,
+        "n": 1
+       },
+       "search_pct": {
+        "median": 72.1,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 16.4,
+        "n": 1
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": 3.64,
+       "engagement_per_1k_ratio": 0.31,
+       "pct_viewed_diff_pts": -5.3,
+       "search_pct_diff_pts": -27.4
+      },
+      "72h": {
+       "views_ratio": 4.31,
+       "engagement_per_1k_ratio": 0.25,
+       "pct_viewed_diff_pts": -7.9,
+       "search_pct_diff_pts": -22.4
+      },
+      "7d": {
+       "views_ratio": 3.21,
+       "engagement_per_1k_ratio": 0.35,
+       "pct_viewed_diff_pts": -11.8,
+       "search_pct_diff_pts": -20.3
+      }
+     },
+     "views_ratio": {
+      "24h": 3.64,
+      "72h": 4.31,
+      "7d": 3.21
+     },
+     "reading": "preliminary (n=1 < 5)",
+     "slugs": [
+      "gta6-bank-vault-how"
+     ]
+    },
+    "vehicles": {
+     "n": 1,
+     "n_matched": 1,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": 0,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "72h": {
+       "views": {
+        "median": 0,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "7d": {
+       "views": {
+        "median": 2,
+        "n": 1
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": 100.0,
+        "n": 1
+       },
+       "engagement_per_1k": {
+        "median": 500.0,
+        "n": 1
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": 0.0,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      },
+      "72h": {
+       "views_ratio": 0.0,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      },
+      "7d": {
+       "views_ratio": 0.11,
+       "engagement_per_1k_ratio": 10.55,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": 7.6
+      }
+     },
+     "views_ratio": {
+      "24h": 0.0,
+      "72h": 0.0,
+      "7d": 0.11
+     },
+     "reading": "preliminary (n=1 < 5)",
+     "slugs": [
+      "gta6-keep-stolen-car"
+     ]
+    }
+   },
+   "howtos": [
+    {
+     "video": "ebh3EME5HAo",
+     "slug": "gta6-keep-stolen-car",
+     "title": "Cómo quedarte un carro robado en GTA 6 #GTA6",
+     "published": "2026-12-04T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "vehicles",
+     "ages": {
+      "24h": {
+       "views": 0,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots, same count on both sides of a gap (exact)",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 0,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 2,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 500.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      }
+     }
+    },
+    {
+     "video": "RkxLHrUxR5U",
+     "slug": "gta6-bank-vault-how",
+     "title": "Cómo robar bancos en GTA 6: así se abre la bóveda #GTA6",
+     "published": "2026-12-14T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "howto",
+     "ages": {
+      "24h": {
+       "views": 40,
+       "pct_viewed": 58.20000000000001,
+       "search_pct": 66.7,
+       "engagement_per_1k": 25.6,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 56,
+       "pct_viewed": 51.44,
+       "search_pct": 71.4,
+       "engagement_per_1k": 17.9,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 61,
+       "pct_viewed": 53.37,
+       "search_pct": 72.1,
+       "engagement_per_1k": 16.4,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "xI_hc5yorkc",
+     "slug": "gta6-ps5-ssd-install",
+     "title": "Cómo instalar un SSD en PS5 para GTA 6 🔧",
+     "published": "2026-12-20T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "views": 17,
+       "pct_viewed": 60.99,
+       "search_pct": 82.4,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 35,
+       "pct_viewed": 37.64,
+       "search_pct": 80.6,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "W-UrZVaDJeg",
+     "slug": "gta6-ps5-usb-make-room",
+     "title": "Cómo mover juegos de PS5 a un USB para GTA 6 💾",
+     "published": "2026-12-20T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "views": 53,
+       "pct_viewed": 28.1,
+       "search_pct": 100.0,
+       "engagement_per_1k": 33.3,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 141,
+       "pct_viewed": 44.95,
+       "search_pct": 88.2,
+       "engagement_per_1k": 11.8,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "VxL5gzzwovA",
+     "slug": "gta6-ps5-save-clip",
+     "title": "Cómo guardar un clip de GTA 6 en PS5 (Guía No. 1)",
+     "published": "2026-12-23T12:30-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "views": 4,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "47b24g2QMa0",
+     "slug": "gta6-ps5-screenshot",
+     "title": "Cómo tomar capturas de pantalla de GTA 6 en PS5 📸",
+     "published": "2026-12-24T12:30-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "status": "not reached"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    }
+   ],
+   "non_howto_rows": [
+    {
+     "video": "XUMQmczQixE",
+     "slug": "gta6-portal-necesita-ps5-es",
+     "title": "Antes de regalar un PlayStation Portal: necesita una PS5 #GTA6",
+     "published": "2026-12-21T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 23,
+       "pct_viewed": 58.879999999999995,
+       "search_pct": 84.2,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 41,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "WlCkBs74y9g",
+     "slug": "gta6-xbox-almacenamiento-es",
+     "title": "¿Vas a regalar almacenamiento para Xbox? #GTA6",
+     "published": "2026-12-18T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 0,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots, same count on both sides of a gap (exact)",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 2,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "IWq29g9GNak",
+     "slug": "gta6-carro-paul-walker-es",
+     "title": "¿Dónde está el carro de Paul Walker en GTA 6? En una isla #GTA6",
+     "published": "2026-12-18T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 1,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 2,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 500.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "P05NaTeDwiA",
+     "slug": "gta6-map-easter-eggs-filter",
+     "title": "Mapa de easter eggs de GTA 6: 11 secretos, gratis #GTA6",
+     "published": "2026-12-17T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 3,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 0.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 4,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 5,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      }
+     }
+    },
+    {
+     "video": "8m3So4BjX5o",
+     "slug": "gta6-con-amigos-es",
+     "title": "¿Se puede jugar GTA 6 con amigos? #GTA6",
+     "published": "2026-12-16T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 34,
+       "pct_viewed": 47.94,
+       "search_pct": 100.0,
+       "engagement_per_1k": 0.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "72h": {
+       "views": 48,
+       "pct_viewed": 52.07000000000001,
+       "search_pct": 91.7,
+       "engagement_per_1k": 0.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 52,
+       "pct_viewed": 50.85000000000001,
+       "search_pct": 92.2,
+       "engagement_per_1k": 19.6,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "x8xg-VsTFzY",
+     "slug": "gta6-sell-jewelry-where",
+     "title": "Dónde vender joyas en GTA 6 #GTA6",
+     "published": "2026-12-16T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 29,
+       "pct_viewed": 50.17,
+       "search_pct": 70.0,
+       "engagement_per_1k": 50.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "72h": {
+       "views": 45,
+       "pct_viewed": 52.39,
+       "search_pct": 75.6,
+       "engagement_per_1k": 44.4,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 53,
+       "pct_viewed": 50.19,
+       "search_pct": 72.5,
+       "engagement_per_1k": 39.2,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "50RIu7Upgvk",
+     "slug": "gta6-sin-doblaje-es",
+     "title": "¿GTA 6 tiene doblaje al español? Voces en inglés #GTA6",
+     "published": "2026-12-15T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 7,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 11,
+       "pct_viewed": 44.73,
+       "search_pct": 80.0,
+       "engagement_per_1k": 100.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 19,
+       "pct_viewed": 37.73,
+       "search_pct": 88.9,
+       "engagement_per_1k": 55.6,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "IK-laHLQJ_I",
+     "slug": "gta6-sell-cars-where",
+     "title": "Dónde vender carros robados en GTA 6 🚗 #GTA6",
+     "published": "2026-12-15T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 5,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 200.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 6,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 166.7,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 6,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 166.7,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      }
+     }
+    },
+    {
+     "video": "Y_xunC3RaAc",
+     "slug": "gta6-game-awards-goty-win",
+     "title": "GTA 6 GANA el Juego del Año en The Game Awards 2026 🏆 #GTA6",
+     "published": "2026-12-14T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 9,
+       "pct_viewed": null,
+       "search_pct": 88.9,
+       "engagement_per_1k": 111.1,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 11,
+       "pct_viewed": 39.25,
+       "search_pct": 90.0,
+       "engagement_per_1k": 100.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 11,
+       "pct_viewed": 39.25,
+       "search_pct": 90.9,
+       "engagement_per_1k": 90.9,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "WbnvYPEgOyM",
+     "slug": "gta6-hunting-where",
+     "title": "Dónde empezar a cazar en GTA 6 🦌 #GTA6",
+     "published": "2026-12-13T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 17,
+       "pct_viewed": null,
+       "search_pct": 77.8,
+       "engagement_per_1k": 111.1,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 23,
+       "pct_viewed": 46.16,
+       "search_pct": 87.0,
+       "engagement_per_1k": 43.5,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      },
+      "7d": {
+       "views": 26,
+       "pct_viewed": 54.74,
+       "search_pct": 88.5,
+       "engagement_per_1k": 38.5,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "PqW97ApTpx0",
+     "slug": "gta6-vercetti-portal",
+     "title": "¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un portal #GTA6",
+     "published": "2026-12-12T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 55,
+       "pct_viewed": 48.85,
+       "search_pct": 78.9,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 104,
+       "pct_viewed": 59.28,
+       "search_pct": 93.8,
+       "engagement_per_1k": 10.3,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 140,
+       "pct_viewed": 66.61,
+       "search_pct": 95.7,
+       "engagement_per_1k": 29.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "IPPeEUzHTDk",
+     "slug": "gta6-skunk-ape-where",
+     "title": "Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6",
+     "published": "2026-12-12T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 39,
+       "pct_viewed": 69.29,
+       "search_pct": 97.0,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 56,
+       "pct_viewed": 61.51,
+       "search_pct": 94.6,
+       "engagement_per_1k": 17.9,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 68,
+       "pct_viewed": 64.77,
+       "search_pct": 95.4,
+       "engagement_per_1k": 15.4,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "tPMFnWPspqQ",
+     "slug": "gta6-giant-crab",
+     "title": "Cangrejo gigante en GTA 6: dónde está y contraseña 🦀 #GTA6",
+     "published": "2026-12-11T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 19,
+       "pct_viewed": 68.17,
+       "search_pct": 94.1,
+       "engagement_per_1k": 58.8,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 22,
+       "pct_viewed": 74.95,
+       "search_pct": 95.5,
+       "engagement_per_1k": 45.5,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 30,
+       "pct_viewed": 65.58,
+       "search_pct": 92.6,
+       "engagement_per_1k": 37.0,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "OGRl6McD_WY",
+     "slug": "gta6-white-fox-where",
+     "title": "¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Emerald Springs #GTA6",
+     "published": "2026-12-11T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 36,
+       "pct_viewed": 89.42,
+       "search_pct": 45.8,
+       "engagement_per_1k": 41.7,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 98,
+       "pct_viewed": 105.88,
+       "search_pct": 47.4,
+       "engagement_per_1k": 10.5,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 151,
+       "pct_viewed": 96.21,
+       "search_pct": 45.6,
+       "engagement_per_1k": 6.7,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
+      }
+     }
+    },
+    {
+     "video": "K_CNBPZKlsI",
+     "slug": "gta6-mercado-pulgas-es",
+     "title": "¿Dónde está el mercado de pulgas en GTA 6? Junto a Balsero #GTA6",
+     "published": "2026-12-10T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 4,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 333.3,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 7,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 142.9,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 8,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 142.9,
+       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day",
+       "pct_viewed_status": "unavailable (<10 views)"
+      }
+     }
+    },
+    {
+     "video": "_4eMhXE17qU",
+     "slug": "gta6-map-size-scale",
+     "title": "Qué tan grande es el mapa de GTA 6 🗺️ #GTA6",
+     "published": "2026-12-10T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 2,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 2,
+       "pct_viewed": null,
+       "search_pct": 0.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 2,
+       "pct_viewed": null,
+       "search_pct": 0.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "our snapshots, same count on both sides of a gap (exact)",
+       "pct_viewed_status": "unavailable (<10 views)"
+      }
+     }
+    },
+    {
+     "video": "lXLnT5SN06Q",
+     "slug": "gta6-nombres-espanol-mapa-es",
+     "title": "Lugares con nombre en español en el mapa de GTA 6 #GTA6",
+     "published": "2026-12-09T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 5,
+       "pct_viewed": null,
+       "search_pct": 80.0,
+       "engagement_per_1k": 400.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 6,
+       "pct_viewed": null,
+       "search_pct": 83.3,
+       "engagement_per_1k": 333.3,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 16,
+       "pct_viewed": 122.78999999999999,
+       "search_pct": 93.8,
+       "engagement_per_1k": 125.0,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "CIfW98SSsJI",
+     "slug": "gta6-dinero-del-loro-es",
+     "title": "Dónde está el dinero del loro en GTA 6 #GTA6",
+     "published": "2026-12-08T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 1,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 1,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "7d": {
+       "views": 1,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 1000.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      }
+     }
+    },
+    {
+     "video": "b-qtu45Pnf0",
+     "slug": "gta6-car-dealership",
+     "title": "GTA 6: no puedes comprar carros, haz esto 🚗 #GTA6",
+     "published": "2026-12-07T19:00-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 14,
+       "pct_viewed": 69.22,
+       "search_pct": 25.0,
+       "engagement_per_1k": 83.3,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 15,
+       "pct_viewed": 69.22,
+       "search_pct": 28.6,
+       "engagement_per_1k": 71.4,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 15,
+       "pct_viewed": 69.22,
+       "search_pct": 26.7,
+       "engagement_per_1k": 66.7,
+       "views_src": "our snapshots"
+      }
+     }
+    },
+    {
+     "video": "AIm2QYbVff8",
+     "slug": "gta6-barber-shop-where",
+     "title": "Dónde cortarte el pelo en GTA 6 💈 #GTA6",
+     "published": "2026-12-07T12:30-05:00",
+     "published_from": "growth-audit.json (YouTube publish time)",
+     "visibility": "public",
+     "ages": {
+      "24h": {
+       "views": 13,
+       "pct_viewed": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 142.9,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "views": 28,
+       "pct_viewed": 157.14,
+       "search_pct": 100.0,
+       "engagement_per_1k": 35.7,
+       "views_src": "our snapshots"
+      },
+      "7d": {
+       "views": 35,
+       "pct_viewed": 143.14,
+       "search_pct": 97.1,
+       "engagement_per_1k": 29.4,
+       "views_src": "our snapshots"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

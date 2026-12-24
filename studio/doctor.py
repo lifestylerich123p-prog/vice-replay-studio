@@ -19,6 +19,7 @@ import datetime as dt
 import json
 import os
 import shutil
+import subprocess
 import urllib.request
 from pathlib import Path
 
@@ -206,6 +207,41 @@ def growth_audit_line(now=None, path=None):
         return "warn", (f"Growth audit STALE: {ev}: python -m studio.growth (1:05 PM report) refreshes "
                         "content/learn/growth-audit.json; until then outcomes/targets/oppscore read it as stale")
     return "warn", f"Growth audit age: {ev}"
+
+
+def ci_line(runs=None):
+    """(level, line) for the newest finished GitHub run of the `tests` workflow on main. Dec 24: the date-shift jobs
+    caught a test that would have stopped every release from Dec 25, and 11 hours of red runs went unread. Report only:
+    no gh here, no answer or an unknown shape is n/a (a warning is only a real failed run); never raises, and nothing is
+    ever started or re-run on GitHub. `runs`: gh's list, newest first (tests)."""
+    if runs is None:
+        try:
+            r = subprocess.run(["gh", "run", "list", "--workflow", "tests", "--branch", "main", "--limit", "10",
+                                "--json", "conclusion,status,headSha,createdAt"], cwd=ROOT, capture_output=True,
+                               text=True, timeout=30)
+            runs = json.loads(r.stdout) if r.returncode == 0 else None
+        except (OSError, ValueError, subprocess.SubprocessError):
+            runs = None
+    if not isinstance(runs, list):
+        return "n/a", "GitHub tests: not readable from here"
+    try:
+        # a run replaced by a newer push is "cancelled": it says nothing about the code
+        done = [x for x in runs if x["status"] == "completed" and x["conclusion"] not in ("cancelled", "skipped")]
+        if not done:
+            return "n/a", "GitHub tests: no finished run in the last 10"
+        red = 0
+        for x in done:
+            if x["conclusion"] == "success":
+                break
+            red += 1
+        if not red:
+            return "ok", f"GitHub tests green on {done[0]['headSha'][:8]}"
+        first = done[red - 1]
+        return "warn", (f"GitHub tests FAILED on the newest {red} finished run{'s' if red > 1 else ''} (since "
+                        f"{first['createdAt'][:16].replace('T', ' ')} UTC, {first['headSha'][:8]}): read it with "
+                        f"`gh run list --workflow tests`; a date-shift failure stops our releases on that date")
+    except (KeyError, TypeError, AttributeError):
+        return "n/a", "GitHub tests: answer not understood"
 
 
 def desc_links(check=None):
@@ -476,6 +512,9 @@ def main():
         pass
     # 3a3. Dec 23 (upgrade scan WEB-VLINK-2): the vicereplay.com links in descriptions booked in the next 72 h are
     # pages on the published site (four Spanish /v/<slug>-es/ links were 404s for days); a warning, never a block
+    level, msg = ci_line()
+    if level != "n/a":
+        {"ok": ok, "warn": warn}[level].append(msg)
     level, msg = desc_links()
     (ok if level == "ok" else warn).append(msg)
     # 3a4. Dec 23: advisories for the hash-locked sets (requirements-lock.txt next to the backup publisher's keys,
