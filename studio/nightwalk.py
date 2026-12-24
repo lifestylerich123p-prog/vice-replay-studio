@@ -248,15 +248,19 @@ def spoken_at(text, times, words, length):
     return out
 
 
-def anchors(s, r, times, o0):
-    """A cue can name the word it belongs to instead of a number: "@engine" (or "@engine+0.3") = when the line says it.
+def anchors(segs, rows, vo, i, o0):
+    """A cue can name the word it belongs to instead of a number: "@engine" (or "@engine+0.3") = when the line says it,
+    "@+2:lights" = when the line two further on says it (one shot running over several lines).
     Dec 24: cues set by hand from an estimated voice put the boat's lights, hum and sputter 1-3 s apart. Returns
     (opts, fx, when the ambience changes, note) with every such cue in seconds."""
+    s, r, times = segs[i], rows[i], vo[i][2]
+
     def when(v, base):
-        m = re.fullmatch(r"@([^+-]+)([+-][\d.]+)?", v) if isinstance(v, str) else None
+        m = re.fullmatch(r"@(?:\+(\d+):)?([^+-]+)([+-][\d.]+)?", v) if isinstance(v, str) else None
         if not m:
             return v
-        return round(r["v0"] - base + spoken_at(s["text"], times, [m[1]], r["v1"] - r["v0"])[0] + float(m[2] or 0), 2)
+        j = i + int(m[1] or 0)
+        return round(rows[j]["v0"] - base + spoken_at(segs[j]["text"], vo[j][2], [m[2]], rows[j]["v1"] - rows[j]["v0"])[0] + float(m[3] or 0), 2)
     opts = {k: when(v, o0) for k, v in (s.get("opts") or {}).items()}
     if opts.get("itemsAt") and isinstance(opts["itemsAt"][0], str):
         opts["itemsAt"] = [round(r["v0"] - o0 + x, 2) for x in spoken_at(s["text"], times, opts["itemsAt"], r["v1"] - r["v0"])]
@@ -280,7 +284,7 @@ def build_plan(ep, base, vo, work):
         same = i and s["scene"] == segs[i - 1]["scene"] and not s.get("cut") and s.get("media") == segs[i - 1].get("media")
         run = run if same else i
         o0 = r["t0"]
-        opts, fx, amb_t, note = anchors(s, r, times, o0)
+        opts, fx, amb_t, note = anchors(segs, tl["segs"], vo, i, o0)
         if same and "opts" not in s:                      # the same shot goes on: its cues keep counting from where they began
             opts, o0 = rows[-1]["opts"], rows[-1]["o0"]
         if s["scene"] == "photo":

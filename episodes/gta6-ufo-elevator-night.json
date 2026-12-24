@@ -449,7 +449,7 @@
    "fx": [
     [
      "thud",
-     0.3
+     "@trunk"
     ]
    ]
   },
@@ -814,7 +814,7 @@
    "fx": [
     [
      "ding",
-     2.6
+     "@phone."
     ]
    ]
   },
@@ -855,7 +855,7 @@
     ],
     [
      "whoosh",
-     2.2
+     "@vanishing"
     ]
    ]
   },
@@ -1053,20 +1053,26 @@
    ],
    "say": "No sign, no balloon? Then it's not on. One guide says to come between ten and two. Trust the sign more than the clock.",
    "band": "NO SIGN? COME BACK LATER",
-   "sub": "one guide: 10 PM to 2 AM"
+   "sub": "one guide: 10 PM to 2 AM",
+   "fx": [
+    [
+     "carousel",
+     "@clock-0.2"
+    ]
+   ]
   },
   {
    "text": "Hear that? One guide calls it his music. Whose? Call the elevator on the right, and find out.",
    "scene": "lobby",
    "opts": {
-    "openAt": 3.4
+    "openAt": "@find"
    },
    "cut": true,
    "band": "CALL THE ONE ON THE RIGHT",
    "fx": [
     [
      "ding",
-     3.2
+     "@find-0.2"
     ]
    ]
   },
@@ -1087,9 +1093,9 @@
    "say": "Twelve fifty four. Now pick the roof. Going up.",
    "at": "12:54 AM",
    "opts": {
-    "popAt": 5.2,
-    "darkAt": 12.2,
-    "scareAt": 15.95
+    "popAt": "@+1:balloons+0.3",
+    "darkAt": "@+2:lights+1.8",
+    "scareAt": "@+3:hello+0.78"
    },
    "band": "PICK THE ROOF",
    "amb": "room",
@@ -1113,35 +1119,67 @@
    "fx": [
     [
      "pop",
-     1.0
+     "@balloons+0.30"
     ],
     [
      "pop",
-     1.35
+     "@balloons+0.63"
     ],
     [
      "pop",
-     1.7
+     "@balloons+0.96"
     ],
     [
      "pop",
-     2.0
+     "@balloons+1.29"
     ],
     [
      "pop",
-     2.35
+     "@balloons+1.62"
     ],
     [
      "pop",
-     2.7
+     "@balloons+1.95"
     ],
     [
      "pop",
-     3.0
+     "@balloons+2.28"
     ],
     [
      "pop",
-     3.35
+     "@balloons+2.61"
+    ],
+    [
+     "pop",
+     "@balloons+2.94"
+    ],
+    [
+     "pop",
+     "@balloons+3.27"
+    ],
+    [
+     "pop",
+     "@balloons+3.60"
+    ],
+    [
+     "pop",
+     "@balloons+3.93"
+    ],
+    [
+     "pop",
+     "@balloons+4.26"
+    ],
+    [
+     "pop",
+     "@balloons+4.59"
+    ],
+    [
+     "pop",
+     "@balloons+4.92"
+    ],
+    [
+     "pop",
+     "@balloons+5.25"
     ]
    ]
   },
@@ -1152,28 +1190,12 @@
    "band": "AND NOW THE LIGHTS",
    "fx": [
     [
-     "pop",
-     0.3
-    ],
-    [
-     "pop",
-     0.7
-    ],
-    [
-     "pop",
-     1.1
-    ],
-    [
-     "pop",
-     1.5
+     "error",
+     "@lights+0.1"
     ],
     [
      "error",
-     3.0
-    ],
-    [
-     "error",
-     3.9
+     "@lights+1.0"
     ]
    ],
    "hold": 5.0
@@ -1211,7 +1233,7 @@
    "fx": [
     [
      "ding",
-     2.4
+     "@coupon"
     ]
    ],
    "hold": 0.6

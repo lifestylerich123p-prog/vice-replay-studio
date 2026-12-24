@@ -238,6 +238,12 @@ class Labels(unittest.TestCase):
         self.assertEqual((x["fx"], x["note"]["ats"]), ([["stall", 1.5], ["bell", 0]], [round(lead, 2), round(lead + 1.5, 2)]))
         self.assertAlmostEqual(x["ambT"], x["v0"] + 1.5, 2)
 
+    def test_a_cue_can_wait_for_a_later_line(self):
+        e = ep()
+        e["segments"][1]["opts"] = {"darkAt": "@+1:going+0.5"}
+        rows = N.build_plan(e, ROOT, [(None, 2, None)] * 2 + [(None, 2, [(0, .5), (.8, 1.4)])] + [(None, 2, None)], ROOT)["segs"]
+        self.assertAlmostEqual(rows[1]["t0"] + rows[1]["opts"]["darkAt"], rows[2]["v0"] + 1.3, 2)
+
     def test_names_and_clock_times_stay_on_one_caption(self):
         g = [" ".join(w for w, _ in c["w"]) for c in N.groups("GTA five had a ghost on Mount Gordo and any time between ten or 10 PM works well.", None, 0, 6)]
         self.assertTrue(any("Mount Gordo" in x for x in g) and any("10 PM" in x for x in g), g)

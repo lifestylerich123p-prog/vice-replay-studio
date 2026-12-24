@@ -160,7 +160,7 @@
    "fx": [
     [
      "stall",
-     0.1
+     "@dead-0.2"
     ]
    ]
   },
@@ -484,9 +484,9 @@
    "opts": {
     "speed": 0.45,
     "green": 0.6,
-    "greenAt": 2.6,
+    "greenAt": "@green",
     "fog": 0.25,
-    "fogAt": 2.6
+    "fogAt": "@fog"
    },
    "band": "WATCH FOR: GREEN LIGHTS, GREEN FOG"
   },
@@ -511,7 +511,7 @@
    "fx": [
     [
      "radio",
-     1.6
+     "@static"
     ]
    ]
   },
@@ -605,7 +605,8 @@
    "scene": "road",
    "cut": true,
    "opts": {
-    "dead": 1,
+    "quitAt": "@quits",
+    "speed": 0.4,
     "dist0": 3,
     "green": 1,
     "greenAt": -9,
@@ -621,10 +622,11 @@
     ],
     [
      "stall",
-     3.4
+     "@quits"
     ]
    ],
    "amb": "fog",
+   "ambAt": "@quits",
    "music": "none",
    "hold": 1.6
   },
@@ -786,7 +788,7 @@
    "fx": [
     [
      "radio",
-     2.8
+     "@radio"
     ]
    ]
   },
@@ -885,7 +887,7 @@
    "opts": {
     "speed": 0.8,
     "mirror": 1,
-    "mirrorAt": 4.4
+    "mirrorAt": "@really"
    },
    "band": "IT'S HER CAR NOW",
    "step": 3,
@@ -1004,7 +1006,7 @@
     "fly": 0.1,
     "pinPoster": [
      0.5,
-     0.27
+     0.36
     ],
     "pins": [
      {
@@ -1021,7 +1023,8 @@
        0.166
       ],
       "label": "MOREAU",
-      "gap": 1.5
+      "gap": 1.5,
+      "left": 1
      },
      {
       "poster": [
@@ -1030,7 +1033,7 @@
       ],
       "label": "EAST LUMMOX",
       "gap": 1.5,
-      "left": 1
+      "left": 0
      },
      {
       "poster": [
@@ -1043,7 +1046,7 @@
     ]
    },
    "cut": true,
-   "band": "FOUR MORE PLACES TO TRY",
+   "band": "TRY HERE TOO",
    "sub": "according to one wiki"
   },
   {
@@ -1117,7 +1120,7 @@
    "scene": "stall",
    "opts": {
     "no": 1,
-    "noAt": 1.0
+    "noAt": "@not"
    },
    "band": "KEEP GOING"
   },
@@ -1350,7 +1353,7 @@
     "dist0": 3,
     "lamps": 0,
     "mirror": 1,
-    "mirrorAt": 3.4
+    "mirrorAt": "@behind+0.7"
    },
    "band": "LOOK BEHIND YOU",
    "amb": "room",
@@ -1358,17 +1361,18 @@
    "cam": [
     960,
     90,
-    2.6
+    3.3
    ],
+   "noclock": true,
    "hold": 2.6,
    "fx": [
     [
      "stall",
-     0.9
+     "@start"
     ],
     [
      "jolt",
-     3.4
+     "@behind+0.7"
     ]
    ]
   },
@@ -1454,7 +1458,7 @@
    "opts": {
     "speed": 0.6,
     "mirror": 1,
-    "mirrorAt": 1.8
+    "mirrorAt": "@sell"
    },
    "band": "",
    "music": "night"
