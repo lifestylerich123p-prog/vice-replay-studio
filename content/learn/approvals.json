@@ -16781,7 +16781,7 @@
   "slug": "gta6-focus-how-to-raise",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-16 10:27 ET",
@@ -16866,6 +16866,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-23 7:00 PM ET"
+   ],
+   [
+    "2026-12-23 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -16885,7 +16891,8 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "90728c04113c6bc5b5daaaa8824f2a9fb0a68c486653c7e9ed5633ef53f0e57d",
-  "video_id": "i901utRriAk"
+  "video_id": "i901utRriAk",
+  "published_verified": "2026-12-23 19:10 ET"
  },
  "gta6-ocelot-jugular-where:short:youtube-en": {
   "slug": "gta6-ocelot-jugular-where",

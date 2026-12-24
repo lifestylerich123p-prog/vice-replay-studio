@@ -1126,6 +1126,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-23"
+  },
+  "pin:i901utRriAk": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on i901utRriAk",
+   "link": "https://studio.youtube.com/video/i901utRriAk/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Cuánto Focus tienes? Responde ✅ o ❌ 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-24"
   }
  }
 }
