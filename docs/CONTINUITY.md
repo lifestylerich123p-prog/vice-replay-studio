@@ -742,3 +742,10 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   spot). Schedule: the weekly swap cap counts swaps only (a failed swap's log line had been counted); limits unchanged.
   Preflight now asks for a listed search behind "only / both / all the ways" claims (lesson L-absence-claims).
   Prepared, not live: content/drafts/dec25-26/ (Christmas Day + after-Christmas website switch, ordered steps in its README).
+  Morning (05:45 AM ET): new guide pair `/guides/gta-6-code-not-working/` + `/es/guias/codigo-gta-6-no-funciona/` (redeem on PS5/Xbox, each
+  PlayStation error message, which countries a boxed code works in; official pages only; Xbox country rules not readable, the page
+  says so). Map pin `pegassi-toros-southside`. The Answers page now leaves out Shorts named in corrections-log.jsonl (lesson
+  L-answers-ignore-corrections; `answer_ok` keeps one whose narration was fine). The English search index sits about 370 bytes under its
+  30 KB limit: keep quick answers under ~300 characters. Rare-car long guide: final file sha256 01f59c0f..., independent review PASS; Dec 26
+  7 AM only waits for the fact re-check (inside 48 h) by the 7:20 AM job. All six Dec 26 Shorts AUTO_APPROVED. New bookings: PS5 transfer Dec 27
+  (EN 12 PM, ES 4 PM), redeem code Dec 27 6 PM EN (swapped with sell-watches, now Dec 31) and Dec 28 4 PM ES.
