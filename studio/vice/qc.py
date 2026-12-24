@@ -64,6 +64,41 @@ def scan_filters(path):
             "lufs": float(i_lufs.group(1)) if i_lufs else None, "true_peak": float(tp.group(1)) if tp else None}
 
 
+def flashes(path, fps=30):
+    """(worst number of flashes inside any one second, when it starts). A flash = a quarter of the screen or more getting
+    clearly brighter and darker again (relative luminance +-0.10), the way broadcast rules count them: more than 3 a
+    second can trigger seizures in people with photosensitive epilepsy (Dec 24: our elevator lights had 4.5)."""
+    import numpy as np
+    w, h = 48, 48
+    p = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-i", str(path), "-vf", f"fps={fps},scale={w}:{h}:flags=area,format=gray",
+                          "-f", "rawvideo", "-"], stdout=subprocess.PIPE)
+    lut = (np.arange(256) / 255.0) ** 2.2
+    lo = hi = way = None
+    recent, events, i = [], [], 0
+    while True:
+        buf = p.stdout.read(w * h)
+        if len(buf) < w * h:
+            break
+        x = lut[np.frombuffer(buf, np.uint8)]
+        if lo is None:
+            lo, hi, way = x.copy(), x.copy(), np.zeros(len(x), int)
+        up, down = (x - lo >= .1) & (way != 1), (hi - x >= .1) & (way != -1)
+        way = np.where(up, 1, np.where(down, -1, way))
+        lo = np.where(up | down, x, np.minimum(lo, x))
+        hi = np.where(up | down, x, np.maximum(hi, x))
+        recent = (recent + [(up.mean(), down.mean())])[-3:]                    # a switch may spread over a few frames
+        for k, d in enumerate((1, -1)):
+            if sum(r[k] for r in recent) >= .25 and (not events or events[-1][1] != d):
+                events.append((i / fps, d))
+        i += 1
+    p.wait()
+    best = (0, 0.0)
+    for j, (t, _) in enumerate(events):
+        n = sum(1 for e in events[j:] if e[0] < t + 1)
+        best = max(best, (n / 2, t), key=lambda b: b[0])
+    return best
+
+
 def decode_errors(path):
     _, err = ff(["-v", "error", "-i", str(path), "-f", "null", "-"])
     return [l for l in err.splitlines() if l.strip()][:5]
@@ -264,6 +299,9 @@ def check(path, episode=None, dest="vice-replay", script_key="short", project=No
             "use a moving clip or add motion (punch-in/pan) here", at=s)
     if not f["freezes"]:
         add("frozen picture", "pass", "picture keeps moving")
+    n, at = flashes(path) if v else (0, 0.0)
+    add("flashing", "fail" if n > 3 else "pass", f"{n:g} flashes in the fastest second (limit 3)",
+        "slow the flicker down: people with photosensitive epilepsy can be harmed" if n > 3 else None, at=at if n > 3 else None)
     card_segs = (ep.get(script_key) or ep.get("short") or []) if ep else []
     all_cards = bool(card_segs) and all(isinstance(x, dict) and x.get("chart") for x in card_segs)
     if v and f["crop"] and all_cards and ((v["width"] - f["crop"][0] > 16) or (v["height"] - f["crop"][1] > 16)):

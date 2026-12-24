@@ -277,6 +277,7 @@
   {
    "text": "Go to the north end of it, and find a condo tower called Aichi. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
    "scene": "towers",
+   "say": "Go to the north end of it, and find a condo tower called Eye-chee. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
    "opts": {
     "names": [
      "Aichi",
@@ -495,7 +496,7 @@
   {
    "text": "Nobody up there at all? Check that you're on the garage by Aichi. If you are, try again another night. The elevator is its own secret, so you can skip ahead to 12:38.",
    "scene": "garage",
-   "say": "Nobody up there at all? Check that you're on the garage by Aichi. If you are, try again another night. The elevator is its own secret, so you can skip ahead to twelve thirty eight.",
+   "say": "Nobody up there at all? Check that you're on the garage by Eye-chee. If you are, try again another night. The elevator is its own secret, so you can skip ahead to twelve thirty eight.",
    "cut": true,
    "opts": {
     "man": 0,
@@ -535,7 +536,7 @@
    },
    "band": "THREE TOWERS, THREE ROOFS",
    "step": 1,
-   "list": true,
+   "list": 3.4,
    "fx": [
     [
      "bell",
@@ -549,6 +550,7 @@
   {
    "text": "Start with Aichi. It's right by the garage. Main entrance, elevator, roof.",
    "scene": "towers",
+   "say": "Start with Eye-chee. It's right by the garage. Main entrance, elevator, roof.",
    "opts": {
     "on": 1,
     "names": [
@@ -651,7 +653,7 @@
    },
    "band": "SAVE THE TALLEST FOR LAST",
    "step": 2,
-   "list": true,
+   "list": 3.4,
    "fx": [
     [
      "bell",
@@ -772,7 +774,7 @@
    "cut": true,
    "band": "LAST: CRIMSON PALMS",
    "step": 3,
-   "list": true,
+   "list": 3.4,
    "fx": [
     [
      "bell",
@@ -816,15 +818,15 @@
    "scene": "roof",
    "opts": {
     "slats": 1,
-    "phone": 1
+    "phone": "@phone."
    },
    "cam": [
     1060,
     760,
     1.5
    ],
-   "band": "LOOK AT THE PHONE",
-   "sub": "by the rifle",
+   "band": "BY THE RIFLE",
+   "sub": "look closely",
    "music": "tension",
    "fx": [
     [
@@ -934,11 +936,11 @@
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
     "z0": 1,
-    "z1": 1.12,
+    "z1": 1.02,
     "fly": 5,
     "pinPoster": [
      0.853,
-     0.515
+     0.5
     ],
     "pins": [
      {
@@ -1126,6 +1128,10 @@
     [
      "carousel",
      1.6
+    ],
+    [
+     "carousel",
+     11.68
     ]
    ],
    "chapter": "12:54 AM The elevator"
@@ -1206,7 +1212,7 @@
    "text": "They're popping. One by one. And now the lights.",
    "scene": "lift",
    "gap": 1.0,
-   "band": "AND NOW THE LIGHTS",
+   "band": "ONE BY ONE",
    "fx": [
     [
      "error",
@@ -1248,7 +1254,10 @@
   {
    "text": "Now step out, and check the floor. Two guides say he leaves a coupon, for one free pair of underpants.",
    "scene": "ticket",
-   "band": "ONE FREE PAIR OF UNDERPANTS",
+   "opts": {
+    "showAt": "@coupon"
+   },
+   "band": "CHECK THE FLOOR",
    "fx": [
     [
      "ding",

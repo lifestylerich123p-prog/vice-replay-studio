@@ -191,6 +191,12 @@ class Package(unittest.TestCase):
             self.assertTrue(np.all(np.isfinite(y)), name)
             self.assertLess(float(np.max(np.abs(y))), 1.0, name)
 
+    def test_captions_keep_names_and_hour_ranges_together(self):
+        for text, keep in (("One says he comes at you with a machete. It calls him the Florida Man version.", "Florida Man"),
+                           ("You really have to come here at night between 10 and 2. Trust the sign.", "10 and 2.")):
+            shown = [" ".join(w for w, _ in g["w"]) for g in N.groups(text, None, 0, 6)]
+            self.assertTrue(any(keep in g for g in shown), shown)
+
     def test_every_spoken_line_ends_at_the_same_loudness(self):
         np = N._np()
         t = np.arange(N.SR) / N.SR

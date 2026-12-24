@@ -2170,6 +2170,30 @@
    "measurement": "No 401 stop in a queue or upload job that runs longer than an hour",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-flash-rate-unchecked",
+   "date": "2026-12-24",
+   "areas": [
+    "editing",
+    "publishing"
+   ],
+   "title": "A flickering-lights effect flashed faster than the safety limit",
+   "what_happened": "The elevator scene of the second night video switched between dark and bright at random 14 times a second. The review of the exact file counted 4.5 full flashes in one second over about 42% of the screen. Nothing in our checks measured flashing, and the file had passed the full quality check.",
+   "expected": "No video flashes more than 3 times in any second over a quarter of the screen (the usual limit for photosensitive epilepsy).",
+   "evidence": "Independent picture review of output/gta6-ufo-elevator-night (sha 954c3364), Dec 24; our own new measurement gives 6 in the fastest second. The file was never published. The scan of the other finished videos found 2.5 at most.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The effect was drawn for mood with a random switch per frame group, and the quality check had no flash test."
+   },
+   "correction": "The lights now switch at most 1.5 times a second, the other fast flickers in the drawings were slowed as well, and studio/vice/qc.py measures flashes on every video and blocks above 3 a second.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_flashes.py::test_a_fast_strobe_is_caught_and_slow_or_small_ones_are_not"
+   },
+   "measurement": "Every quality report shows the flash count; none above 3 is published",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

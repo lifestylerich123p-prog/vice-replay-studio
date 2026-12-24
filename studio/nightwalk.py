@@ -191,8 +191,13 @@ def groups(text, times, start, end, most=7):
     out, cur = [], []
     for i, (w, (a, b)) in enumerate(zip(words, times)):
         cur.append((w, start + a, start + b))
-        if w == "Mount" or re.match(r"(AM|PM)\b", (words[i + 1:] or [""])[0]):    # "Mount Gordo" and "10 PM" stay on one caption
+        nxt = (words[i + 1:] or [""])[0]
+        if w == "Mount" or re.match(r"(AM|PM)\b", nxt):      # "Mount Gordo" and "10 PM" stay on one caption
             continue
+        if len(cur) < most + 2 and (re.match(r"[A-Z][a-z]+$", w) and re.match(r"[A-Z][a-z]", nxt)
+                                    or w == "and" and re.match(r"\d", nxt) and re.search(r"\d$", cur[-2][0] if len(cur) > 1 else "")
+                                    or re.search(r"\d$", w) and nxt == "and" and re.match(r"\d", (words[i + 2:] or [""])[0])):
+            continue                                        # so do a two-word name ("Florida Man") and "between 10 and 2"
         if len(cur) >= most or (re.search(r"[.!?;:]$", w) and w not in ABBR) or (re.search(r",$", w) and len(cur) >= 4):
             out.append(cur)
             cur = []
@@ -296,7 +301,7 @@ def build_plan(ep, base, vo, work):
         x = dict(r, scene=s["scene"], opts=opts, o0=o0, run0=tl["segs"][run]["t0"], cam=s.get("cam"),
                  camFrom=(rows[-1]["cam"] or [960, 540, 1]) if same and s.get("move", True) and s.get("cam") else None,
                  band=s.get("band") if "band" in s else (rows[-1]["band"] if same else None), sub=s.get("sub"),
-                 step=s.get("step", rows[-1]["step"] if i else 0), list=bool(s.get("list")), note=note, fx=fx, ambT=amb_t,
+                 step=s.get("step", rows[-1]["step"] if i else 0), list=s.get("list") or False, note=note, fx=fx, ambT=amb_t,
                  big=s.get("big"), cut=bool(s.get("cut")), noclock=bool(s.get("noclock")),
                  credit=s.get("credit") or CREDIT.get(s["scene"]),
                  clock=s.get("clock") or (rows[-1]["clock"] if i else None))     # the clock box's label, kept until a line changes it
