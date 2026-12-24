@@ -1181,6 +1181,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-24"
+  },
+  "pin:yIIm8_Cu-Uw": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on yIIm8_Cu-Uw",
+   "link": "https://studio.youtube.com/video/yIIm8_Cu-Uw/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got both stations? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-24"
   }
  }
 }

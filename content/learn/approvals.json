@@ -17460,7 +17460,7 @@
   "slug": "gta6-secret-radio-posters",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-20 09:54 ET",
@@ -17563,6 +17563,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-24 6:00 PM ET"
+   ],
+   [
+    "2026-12-24 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -17583,7 +17589,8 @@
   ],
   "video_sha256": "a12a0331906124b621915ae9c48b672fc359485c9c54f36446637206af59620b",
   "evaluated_iso": "2026-12-23T03:58:06-05:00",
-  "video_id": "yIIm8_Cu-Uw"
+  "video_id": "yIIm8_Cu-Uw",
+  "published_verified": "2026-12-24 18:10 ET"
  },
  "gta6-moses-sultan-free:short:youtube-en": {
   "slug": "gta6-moses-sultan-free",
