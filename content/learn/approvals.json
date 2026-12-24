@@ -15915,7 +15915,7 @@
   "slug": "gta6-ps5-screenshot",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-07 22:39 ET",
@@ -16036,6 +16036,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-24 12:30 PM ET"
+   ],
+   [
+    "2026-12-24 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -16056,7 +16062,8 @@
   ],
   "video_sha256": "6d624fbf07bcfaf61e7adf6d16c61841c677943df4ddbe16ed17153abadf9b8a",
   "evaluated_iso": "2026-12-23T03:55:31-05:00",
-  "video_id": "47b24g2QMa0"
+  "video_id": "47b24g2QMa0",
+  "published_verified": "2026-12-24 12:40 ET"
  },
  "gta6-buy-houses:short:youtube-en": {
   "slug": "gta6-buy-houses",
