@@ -7,7 +7,9 @@
 
 What it does, skipping anything already up to date:
 1. `python -m studio.gameplay` (owner's newest gameplay = Short backgrounds; failures are ignored).
-2. Renders the main video (if the episode has segments), every Short, and the Spanish-voice Shorts.
+2. Renders the main video (if the episode has segments), every Short, and the Spanish-voice Shorts. Dec 24: a
+   Spanish-only episode ("es_only": true) renders only its Spanish Short (the English one is never used), the Spanish
+   render is the one that must succeed, and no check sheet, rendercheck or TikTok push looks for an English Short.
 3. Writes output/<slug>/check.jpg: 4 frames from each video on one sheet, so ONE image read checks everything
    (captions readable, headlines not clipped, no black bars or black frames); the Spanish renders get their own
    output/<slug>/check-es.jpg (Dec 23).
@@ -101,6 +103,12 @@ def needs_watch(v, before):
         return before.get(v) != mtime or not w.exists() or w.stat().st_mtime < mtime
     except OSError:
         return False
+
+
+def unneeded_english(v, ep):
+    """True for an English Short render of a Spanish-only episode (Dec 24): never rendered, checked or pushed by ship
+    (a leftover from an earlier run may still sit in the folder; it is listed, nothing else)."""
+    return bool(ep.get("es_only")) and v.name.startswith(f"{ep['slug']}-short") and not v.name.endswith("-es.mp4")
 
 
 def free_reel_time(q, at, step_min=15):
@@ -214,33 +222,42 @@ def main():
     if ep.get("segments") and stale(out / f"{slug}.mp4", ep_path):
         run([PY, "-m", "studio.make_video", str(ep_path)], check=True)
     from . import renderdeps
+    es_only = bool(ep.get("es_only"))  # Dec 24: a Spanish-channel-only episode needs no English Short at all
+    if es_only and a.no_es:
+        print("es_only episode: --no-es leaves no Short to render")
     for lang in ("en", "es"):  # Phase 3 #10: each language against its own inputs (studio/renderdeps.py)
-        if not (ep.get("short") or ep.get("shorts")) or (lang == "es" and a.no_es):
+        if not (ep.get("short") or ep.get("shorts")) or (lang == "es" and a.no_es) or (lang == "en" and es_only):
             continue
         sfx = "-es" if lang == "es" else ""
         first, key = ((out / f"{slug}-short{sfx}.mp4", "short") if ep.get("short") else
                       (out / f"{slug}-short-{ep['shorts'][0]['id']}{sfx}.mp4", ep["shorts"][0]["id"]))
         st = renderdeps.status(first, ep, key, lang, ep_path)
         cmd = [PY, "-m", "studio.make_video", str(ep_path), "--short"] + (["--es"] if lang == "es" else [])
-        if renderdeps.needs_render(st):
-            run(cmd, check=(lang == "en"))
+        if renderdeps.needs_render(st):  # the episode's own language must render (English; Spanish for es_only)
+            run(cmd, check=(lang == ("es" if es_only else "en")))
         elif st == "stale-package":
             run(cmd + ["--meta-only"])
     for w in out.glob("work*"):
         run(["rm", "-rf", str(w)])
 
     videos = sorted(p for p in out.glob("*.mp4") if "preview" not in p.name)
-    check_sheet([v for v in videos if not v.name.endswith("-es.mp4")], out / "check.jpg")
+    english = [v for v in videos if not v.name.endswith("-es.mp4") and not unneeded_english(v, ep)]
+    if english or not es_only:
+        check_sheet(english, out / "check.jpg")
     spanish = [v for v in videos if v.name.endswith("-es.mp4")]
     if spanish:
         check_sheet(spanish, out / "check-es.jpg")
     print(f"\nFILES ({out.relative_to(ROOT)}):")
     for v in videos:
-        print(f"- {v.name}  {duration(v):.0f}s")
-    print(f"CHECK SHEET: {out / 'check.jpg'}  (read it once: captions, headlines, black bars)")
+        note = "  (not needed: Spanish-only episode; not checked)" if unneeded_english(v, ep) else ""
+        print(f"- {v.name}  {duration(v):.0f}s{note}")
+    if english or not es_only:
+        print(f"CHECK SHEET: {out / 'check.jpg'}  (read it once: captions, headlines, black bars)")
+    else:
+        print("CHECK SHEET: no English render (Spanish-only episode); read the Spanish sheet")
     if spanish:
         print(f"CHECK SHEET (Spanish): {out / 'check-es.jpg'}  (same read for the Spanish renders)")
-    watch([v for v in videos if needs_watch(v, before)], ep_path)
+    watch([v for v in videos if needs_watch(v, before) and not unneeded_english(v, ep)], ep_path)
     for t in sorted(out.glob("*.txt")):
         if t.name in ("tags.txt",):
             continue
@@ -273,7 +290,7 @@ def main():
         rc = upload_spanish(ep_path, a) or rc
 
     if a.tiktok:
-        shorts = [v for v in videos if "-short" in v.name]
+        shorts = [v for v in videos if "-short" in v.name and not unneeded_english(v, ep)]
         tmp = ROOT.parent / "_tt"
         run(["rm", "-rf", str(tmp)])
         remote = run(["git", "remote", "get-url", "origin"]).stdout.strip()

@@ -226,7 +226,7 @@ SPEC_RULES = [
                        r"|\bdescarga\s+de\s+212|\b212\s*gb\s+(?:on|en)\s+(?:all|every|todas|cualquier)", re.I),
      "rule": "212 GB is PlayStation's 'clear at least' figure for PS5 (Xbox Store data: about 210 GB)"},
 ]
-EN_CHROME = {"Work with us", "Terms", "Privacy", "News", "Guides", "GTA 6 map", "Gear", "🎁 Gifts", "All our links",
+EN_CHROME = {"Work with us", "Contact", "Terms", "Privacy", "News", "Guides", "GTA 6 map", "Gear", "🎁 Gifts", "All our links",
              "Tracker", "About us", "Related guides", "By the Vice Replay team", "Sources", "Quick answers",
              "On this page", "GTA 6 every day, in under a minute", "All gear picks", "Gear for GTA 6 (affiliate links)",
              "Related", "Watch more", "Watch this on YouTube →"}

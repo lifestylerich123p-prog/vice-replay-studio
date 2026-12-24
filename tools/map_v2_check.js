@@ -1,6 +1,8 @@
 // Browser checks of the Dec 7 map release (VR_MAP_V2=1 staging build; docs/DEC7-RELEASE.md), phone-sized.
 //
-//   node tools/map_v2_check.js --base http://127.0.0.1:8801 [--old http://127.0.0.1:8802] --out DIR [--shots DIR]
+//   node tools/map_v2_check.js --base http://127.0.0.1:8801 [--old http://127.0.0.1:8802] --out DIR [--shots DIR] [--all-pins]
+//
+// --all-pins (Dec 23) adds the slow check that every pin opens by tapping where it is drawn (EN + ES, ~1 min each).
 //
 // --base serves a VR_MAP_V2=1 build, --old (optional) a build of today's site: a backup exported there must import into
 // the v2 site. Every check runs in a fresh context (empty storage; synthetic progress only) with the "don't count me"
@@ -213,7 +215,8 @@ async function boxes(page, sel) {
   });
 
   // zoomed out on a phone many pins overlap: a tap there must zoom in (no popup for whichever pin is on top), and
-  // after at most a few taps the covered pin itself is what a finger hits, and its popup opens
+  // after at most a few taps the covered pin itself is what a finger hits, and its popup opens. Dec 23: pins that never
+  // separate (same spot) open the "pins here" chooser from zoom 4 instead; its row for the covered pin opens its popup.
   await run('crowded-pin-tap', browser, {}, async page => {
     await page.goto(BASE + MAP.en, { waitUntil: 'load' });
     await page.waitForSelector('#vrmap .leaflet-marker-icon');
@@ -225,7 +228,7 @@ async function boxes(page, sel) {
       const r = e.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2, h = document.elementFromPoint(x, y);
       return { x, y, hit: !!h && (h === e || e.contains(h)) };
     }, title);
-    const covered = await page.evaluate(() => {
+    const cov = await page.evaluate(() => {
       const m = document.getElementById('vrmap').getBoundingClientRect();
       const e = [].slice.call(document.querySelectorAll('#vrmap .leaflet-marker-icon')).filter(x => {
         const r = x.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
@@ -233,17 +236,24 @@ async function boxes(page, sel) {
         const h = document.elementFromPoint(cx, cy);
         return h && !(h === x || x.contains(h)) && h.closest('.leaflet-marker-icon');
       })[0];
-      return e ? e.getAttribute('title') : null;
+      return e ? { title: e.getAttribute('title'), n: e.querySelector('b').textContent } : null;
     });
-    if (!covered) return { note: 'no overlapping pins in the zoomed-out view' };
+    if (!cov) return { note: 'no overlapping pins in the zoomed-out view' };
+    const covered = cov.title;
     const taps = [];
     for (let i = 0; i < 4; i++) {
       const w = await where(covered);
       if (!w) throw new Error('pin vanished: ' + covered);
       await page.mouse.click(w.x, w.y);
       await page.waitForTimeout(700);
+      const rows = await page.$$eval('.leaflet-popup [data-pick]', els => els.map(e => e.getAttribute('data-pick')));
+      if (rows.length) {   // the "pins here" chooser: its row for the covered pin must open that pin's popup
+        if (rows.indexOf(cov.n) < 0) throw new Error(`the chooser does not list #${cov.n} (${covered}): ${rows.join(', ')}`);
+        await page.click(`.leaflet-popup [data-pick="${cov.n}"]`);
+        await page.waitForTimeout(400);
+      }
       const popup = await page.evaluate(() => { const b = document.querySelector('.leaflet-popup-content b'); return b ? b.textContent : null; });
-      taps.push({ hitTarget: w.hit, popup });
+      taps.push({ hitTarget: w.hit, popup, chooser: rows.length ? rows : null });
       if (popup) break;
       await page.locator('#vrmap').scrollIntoViewIfNeeded();
     }
@@ -252,6 +262,178 @@ async function boxes(page, sel) {
     if (!last.popup || last.popup.indexOf(covered.replace(/ \(approximate area\)$/, '')) < 0) throw new Error(`covered pin "${covered}" never opened: ` + JSON.stringify(taps));
     return { covered, taps };
   });
+
+  // Dec 23 (docs/proposals/map-overlap-INVESTIGATION.md option C): pins on the very same spot (studio/mapoverlap.py
+  // KNOWN) never separate. From zoom 4 a tap there opens the "pins here" chooser: 44 px rows, found state shown, each
+  // row opens that pin's normal popup; #anchor links, found state and the counter are unchanged.
+  await run('pins-here-chooser', browser, {}, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    const pair = await page.evaluate(() => {
+      const ps = JSON.parse(document.getElementById('vrpins').textContent).pins;
+      for (const a of ps) for (const b of ps) if (a.n < b.n && a.x === b.x && a.y === b.y && a.cat !== 'places' && b.cat !== 'places') return [a, b];
+      return null;
+    });
+    if (!pair) return { note: 'no two pins share a spot' };
+    const [A, B] = pair;
+    const anchor = await openPin(page, BASE + MAP.en, A.id);          // the #anchor of a stacked pin opens that pin
+    if (anchor.title.indexOf(A.n + '. ') !== 0) throw new Error(`#${A.id} opened "${anchor.title}"`);
+    await page.click('.leaflet-popup-content [data-found]');            // mark A found (the popup closes)
+    await page.waitForTimeout(400);
+    const counter = () => page.evaluate(() => document.querySelector('.vrlegend .vrcount').textContent);
+    const before = { counter: await counter(), found: await page.evaluate(() => localStorage.getItem('vr-map-found')) };
+    const at = await page.evaluate(n => {
+      const e = [...document.querySelectorAll('#vrmap .leaflet-marker-icon')].filter(x => x.querySelector('b').textContent === String(n))[0];
+      const r = e.getBoundingClientRect();
+      return { x: r.left + r.width / 2, y: r.top + r.height / 2 };
+    }, A.n);
+    await page.touchscreen.tap(at.x, at.y);
+    await page.waitForSelector('.leaflet-popup [data-pick]', { timeout: 5000 });
+    await page.waitForTimeout(300);
+    const ch = await page.evaluate(() => [...document.querySelectorAll('.leaflet-popup [data-pick]')].map(b => {
+      const r = b.getBoundingClientRect();
+      return { n: b.getAttribute('data-pick'), h: r.height, w: r.width, found: !!b.querySelector('.vrok'), text: b.textContent };
+    }));
+    await page.screenshot({ path: path.join(SHOTS, 'map-chooser-iphone.png') });
+    const rowA = ch.filter(r => r.n === String(A.n))[0], rowB = ch.filter(r => r.n === String(B.n))[0];
+    if (!rowA || !rowB) throw new Error(`chooser rows ${ch.map(r => r.n).join(', ')} miss #${A.n} or #${B.n}`);
+    if (ch.some(r => r.h < 44)) throw new Error('chooser rows under 44 px: ' + JSON.stringify(ch));
+    if (!rowA.found || rowB.found) throw new Error('found state wrong in the chooser: ' + JSON.stringify(ch));
+    await page.click(`.leaflet-popup [data-pick="${B.n}"]`);
+    await page.waitForTimeout(400);
+    const pop = await page.evaluate(() => { const c = document.querySelector('.leaflet-popup-content');
+      return { title: c.querySelector('b').textContent, rows: c.querySelectorAll('[data-pick]').length, mark: !!c.querySelector('[data-found]') }; });
+    if (pop.title.indexOf(B.n + '. ') !== 0 || pop.rows || !pop.mark) throw new Error('the row did not open the normal popup: ' + JSON.stringify(pop));
+    const after = { counter: await counter(), found: await page.evaluate(() => localStorage.getItem('vr-map-found')) };
+    if (after.counter !== before.counter || after.found !== before.found) throw new Error('the chooser changed progress: ' + JSON.stringify({ before, after }));
+    return { pair: [A.id, B.id], a: String(A.n), b: String(B.n), anchor: anchor.title, rows: ch, popup: pop.title, counter: after.counter };
+  });
+
+  // Dec 23 (option B): zoomed out, one tap on two pins that only separate past zoom 4 now zooms in far enough to give
+  // them room (the tap-to-zoom used to stop at 4, leaving them stacked); then each opens its own popup
+  await run('tap-zoom-past-4', browser, {}, async page => {
+    await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+    await page.waitForSelector('#vrmap .leaflet-marker-icon');
+    await page.locator('#vrmap').scrollIntoViewIfNeeded();
+    await page.waitForTimeout(300);
+    const pair = await page.evaluate(() => {   // closer than 24 px at zoom 4, apart at 6, no third pin that close
+      const D = JSON.parse(document.getElementById('vrpins').textContent), ps = D.pins;
+      const d4 = (a, b) => Math.hypot((a.x - b.x) * D.w, (a.y - b.y) * D.h) / 2;
+      const best = [];
+      for (const a of ps) for (const b of ps) {
+        if (a.n >= b.n) continue;
+        const d = d4(a, b);
+        if (d > 6 && d < 24 && ps.every(c => c === a || c === b || (d4(a, c) >= 24 && d4(b, c) >= 24))) best.push([a, b, d]);
+      }
+      best.sort((x, y) => x[2] - y[2]);
+      return best.length ? { a: best[0][0], b: best[0][1], d4: best[0][2] } : null;
+    });
+    if (!pair) return { note: 'no pin pair that separates only past zoom 4' };
+    const pos = n => page.evaluate(num => {
+      const e = [...document.querySelectorAll('#vrmap .leaflet-marker-icon')].filter(x => x.querySelector('b').textContent === String(num))[0];
+      const m = document.getElementById('vrmap').getBoundingClientRect(), r = e.getBoundingClientRect();
+      const x = r.left + r.width / 2, y = r.top + r.height / 2, h = document.elementFromPoint(x, y);
+      return { x, y, inMap: x > m.left && x < m.right && y > m.top && y < m.bottom, hit: !!h && (h === e || e.contains(h)) };
+    }, n);
+    const taps = [];
+    let apart = 0;
+    for (let i = 0; i < 4; i++) {
+      const pa = await pos(pair.a.n);
+      if (!pa.inMap) throw new Error(`#${pair.a.n} left the map view after a tap`);
+      await page.touchscreen.tap(pa.x, pa.y);
+      await page.waitForTimeout(800);
+      const st = await page.evaluate(() => ({ popup: !!document.querySelector('.leaflet-popup'), chooser: !!document.querySelector('.leaflet-popup [data-pick]') }));
+      const [p1, p2] = [await pos(pair.a.n), await pos(pair.b.n)];
+      apart = Math.hypot(p1.x - p2.x, p1.y - p2.y);
+      taps.push(Object.assign({ apart: Math.round(apart * 10) / 10 }, st));
+      if (st.chooser) throw new Error('the chooser opened for pins a zoom can separate: ' + JSON.stringify(taps));
+      if (st.popup) await page.evaluate(() => document.querySelector('#vrmap .leaflet-popup-close-button').click());
+      if (apart >= 24) break;
+    }
+    if (apart < 24) throw new Error(`#${pair.a.n} and #${pair.b.n} still ${apart} px apart after the taps: ` + JSON.stringify(taps));
+    const opened = [];
+    for (const p of [pair.a, pair.b]) {      // now each one is its own target
+      await page.waitForTimeout(300);
+      const q = await pos(p.n);
+      if (!q.hit) throw new Error(`#${p.n} is still covered`);
+      await page.touchscreen.tap(q.x, q.y);
+      await page.waitForTimeout(600);
+      const t = await page.evaluate(() => { const b = document.querySelector('.leaflet-popup-content b'); return b ? b.textContent : ''; });
+      if (t.indexOf(p.n + '. ') !== 0) throw new Error(`a tap on #${p.n} opened "${t}"`);
+      opened.push(t);
+      await page.evaluate(() => document.querySelector('#vrmap .leaflet-popup-close-button').click());
+    }
+    return { pair: [pair.a.id, pair.b.id], apartAtZoom4: Math.round(pair.d4 * 10) / 10, taps, opened };
+  });
+
+  // Dec 23 (map-overlap-INVESTIGATION.md "tests before release"): EVERY pin opens by tapping where it is drawn, from
+  // the opening view; a chooser row counts as one more tap; a pin under a map button or off-screen is panned to (as a
+  // person would) and counted. ~1 min per language, so only with --all-pins (run it before a map release).
+  if (args.indexOf('--all-pins') >= 0) {
+    for (const lang of ['en', 'es']) {
+      await run(`every-pin-by-tap-${lang}`, browser, {}, async (page, ctx) => {
+        await ctx.addInitScript(() => {   // keep a handle on the Leaflet map to reset the view between pins
+          let real;
+          Object.defineProperty(window, 'L', { configurable: true, get() { return real; }, set(v) {
+            real = v; const f = v.map; v.map = function () { const m = f.apply(this, arguments); window.__vrmap = m; return m; }; } });
+        });
+        await page.goto(BASE + MAP[lang], { waitUntil: 'load' });
+        await page.waitForSelector('#vrmap .leaflet-marker-icon');
+        await page.locator('#vrmap').scrollIntoViewIfNeeded();
+        await page.waitForTimeout(400);
+        await page.evaluate(() => { const m = window.__vrmap; window.__init = { c: m.getCenter(), z: m.getZoom() }; });
+        const pins = await page.evaluate(() => JSON.parse(document.getElementById('vrpins').textContent).pins.map(p => p.n));
+        const res = [];
+        for (const n of pins) {
+          await page.evaluate(() => { const m = window.__vrmap; m.closePopup(); m.setView(window.__init.c, window.__init.z, { animate: false }); });
+          await page.waitForTimeout(120);
+          let taps = 0, pans = 0, ok = false, why = '', chooser = false;
+          for (let i = 0; i < 7 && !ok && !why; i++) {
+            const at = await page.evaluate(num => {
+              const e = [...document.querySelectorAll('#vrmap .leaflet-marker-icon')].filter(x => x.querySelector('b').textContent === String(num))[0];
+              if (!e) return null;
+              const m = document.getElementById('vrmap').getBoundingClientRect(), r = e.getBoundingClientRect();
+              const x = r.left + r.width / 2, y = r.top + r.height / 2, inMap = x > m.left + 2 && x < m.right - 2 && y > m.top + 2 && y < m.bottom - 2;
+              const h = inMap ? document.elementFromPoint(x, y) : null;
+              return { x, y, ok: inMap && !!(h && h.closest('.leaflet-marker-icon')) };
+            }, n);
+            if (!at) { why = 'marker missing'; break; }
+            if (!at.ok) {
+              if (++pans > 2) { why = 'off-screen or under a map button'; break; }
+              await page.evaluate(num => { const m = window.__vrmap, p = JSON.parse(document.getElementById('vrpins').textContent).pins[num - 1];
+                m.panTo(m.unproject([p.x * 5775, p.y * 7900], 5), { animate: false }); }, n);
+              await page.waitForTimeout(120);
+              continue;
+            }
+            await page.touchscreen.tap(at.x, at.y);
+            taps++;
+            await page.waitForTimeout(450);
+            const st = await page.evaluate(() => {
+              const pop = document.querySelector('.leaflet-popup');
+              if (!pop) return null;
+              const rows = [...pop.querySelectorAll('[data-pick]')].map(b => b.getAttribute('data-pick'));
+              const b = pop.querySelector('.leaflet-popup-content b');
+              return { rows, title: rows.length ? '' : (b ? b.textContent : '') };
+            });
+            if (!st) continue;
+            if (st.rows.length) {
+              if (st.rows.indexOf(String(n)) < 0) { why = 'not in the chooser: ' + st.rows.join(','); break; }
+              await page.click(`.leaflet-popup [data-pick="${n}"]`);
+              taps++; chooser = true;
+              await page.waitForTimeout(250);
+              st.title = await page.evaluate(() => { const b = document.querySelector('.leaflet-popup-content b'); return b ? b.textContent : ''; });
+            }
+            if (st.title.indexOf(n + '. ') === 0) ok = true; else why = 'opened ' + st.title;
+          }
+          res.push({ n, ok, taps, pans, chooser, why: ok ? '' : (why || 'no popup') });
+        }
+        const failed = res.filter(r => !r.ok), dist = {};
+        res.filter(r => r.ok).forEach(r => { dist[r.taps] = (dist[r.taps] || 0) + 1; });
+        if (failed.length) throw new Error('pins that a tap cannot open: ' + JSON.stringify(failed));
+        return { pins: res.length, taps: dist, viaChooser: res.filter(r => r.chooser).map(r => r.n), panned: res.filter(r => r.pans).map(r => r.n) };
+      });
+    }
+  }
 
   await run('copy-link', browser, { ctx: { permissions: ['clipboard-read', 'clipboard-write'] } }, async page => {
     await openPin(page, BASE + MAP.en, 'ufo-abduction');

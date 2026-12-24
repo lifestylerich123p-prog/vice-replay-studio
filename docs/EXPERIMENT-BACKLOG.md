@@ -53,6 +53,11 @@ en-route-card-2026-12 and en-named-next (`straddle_notes` in experiments.json).
   audience at 7 s), matched on topic and length.
 - Confound: the silent How-Tos booked Dec 23-31 (Christmas week) against the later How-Tos with the bed. Date and
   topic move together, so there is no claim without matched pairs.
+- **Tool (Dec 24)**: `python -m studio.watchreadout [--lang en|es] [--save]` (offline, report-only): published Shorts
+  by the sound plan of the published render (silent / bed-on / sound-2; keys from the episode as committed before
+  publishing), views at 24 h / 72 h / 7 d, % viewed residual against each language's length fit, audience at 7 s,
+  the 4-7 s drop and end kept (English; Spanish has averages only), and fair pairs (same category + length band,
+  <= 14 days apart) with STRADDLE flags. Daily in the 1:05 PM report (content/learn/watch-readout.json + .md).
 
 ## B4. English how-to structure (P3)
 - Compare English how-tos with the new structure (15-20 s, result first, at most 3 steps) against pre-change how-tos
@@ -60,6 +65,9 @@ en-route-card-2026-12 and en-named-next (`straddle_notes` in experiments.json).
 - Metrics: residual against the length fit, the 4-7 s drop, audience at 7 s and end_kept, from retention.json
   (`studio.howto learn` doesn't produce these yet). The en-howto-connected-set readout (due Dec 25) comes first.
 - The multi-row-list-as-card-2 preference is soft: confounded, n=7, 6 of them how-tos.
+- **Tool (Dec 24)**: the same `python -m studio.watchreadout` groups How-Tos by length band (<15 / 15-20 / 21-29 /
+  30 s+) and by sound plan, with look-1 vs look-2, same metrics and rules. It doesn't tag "new structure" yet: read the
+  15-20 s band with `"recipe_version": 2` / `"look": 2` episodes, and wait for n >= 5 per side.
 
 ## B5. Closer constructions (P5)
 - An open vs closed closer split, from an ad hoc grouping over retention.json. No retention claim before it:

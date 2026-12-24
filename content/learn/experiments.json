@@ -847,7 +847,7 @@
    "id": "en-channel-page",
    "lang": "en",
    "variable": "channel page identity (trailer + description)",
-   "status": "applied 2026-11-29 13:54 UTC (owner approved)",
+   "status": "closed 2026-12-23: inconclusive (0.56 vs 0.44 subscribers per 1,000 views, 24 vs 7 subscribers, views -63% as launch traffic ended; the page change can't be separated)",
    "variant": "trailer = map secrets long guide (nbxIU7S67c4); description = map + how-to promise, 52-spot map, car guide link",
    "control": "the 14 days before (tier-list trailer jQbv5GPR3dk, older description)",
    "why": "subscriber-conversion.md: channel page promised tier lists/streamer stories; 0.0 subs per 1,000 engaged views on location Shorts",
@@ -1472,6 +1472,16 @@
    "numbers": "EN /v/channel-map/ 3 raw, /v/channel-progress/ 2, /v/channel-cars/ 3, /v/channel-guides/ 2; ES /v/canal-es-mapa/ 3, /v/canal-es-progreso/ 3, /v/canal-es-guias/ 2 - every raw click classified as an automated link check (studio.webquality); channel-page views per link n/a (Studio only)",
    "why": "period Nov 29 - Dec 6 ended",
    "next": "The links stay (clickable, counted). They are the language-matched channel route for the conversion pilot; read them per channel at the pilot's ages instead of as a separate experiment."
+  },
+  {
+   "id": "en-channel-page",
+   "closed": "2026-12-23",
+   "basis": "channel-pages run Dec 23 night (decision approve-helpful-changes-dec23): the Nov 29 - Dec 13 period ended; read before the next English channel-page change, as the experiment asked",
+   "verdict": "inconclusive (no detectable effect): subs per 1,000 views 0.56 before vs 0.44 after; n = 24 vs 7 subscribers, far too few, and views fell 63% at the same time (launch-week traffic ended), so the page change can't be separated from everything else",
+   "fair_pairs": null,
+   "numbers": "English channel, YouTube Analytics, channel level. Before Nov 15-28 PT: 42,931 views, 18,022 engaged, +24/-10 subs (0.56 gained per 1,000 views; 1.33 per 1,000 engaged), 41 YT_CHANNEL views. After Nov 30 - Dec 13 PT: 15,735 views, 5,982 engaged, +7/-4 (0.44; 1.17 per 1,000 engaged), 27 YT_CHANNEL views. Nov 30 - Dec 21 PT: 22,868 views, +10/-5 (0.44), 31 YT_CHANNEL views",
+   "why": "before/after on one channel with a launch-week traffic drop in between; confounded by format mix, slot changes and the end of the Nov 19 release surge",
+   "next": "Page stays as is (map + how-to promise). Dec 23: only the stale map count changed (52 -> the site's current count, decision counts-from-data), a factual fix, not a new arm. No new channel-page experiment registered (owner Dec 7: close experiments before registering more)."
   }
  ]
 }

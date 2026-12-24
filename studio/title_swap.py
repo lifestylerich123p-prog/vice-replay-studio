@@ -2,6 +2,9 @@
 
     python -m studio.title_swap            # swap where it makes sense
     python -m studio.title_swap --dry-run  # only show what it would do
+    python -m studio.title_swap --video ID --expect "live title" --to "new title" --why "reason" [--dry-run]
+        # one approved title change on an English upload (Dec 23: OWNER-TODO #16); stops if the live title isn't
+        # --expect; only the title changes; read back and logged like the automatic swaps
 
 Rules (stateless, so it's safe to run from any session):
 - Only our uploads with an episode file and output/<slug>/uploaded.json, public, 24-96 hours old.
@@ -44,6 +47,63 @@ def should_swap(views, hours, vph, med, n):
 YT = "https://youtube.googleapis.com/youtube/v3/"
 
 
+def snippet_body(sn, new_title):
+    """videos.update snippet that changes ONLY the title: description, tags, category and languages are sent back
+    exactly as they are (fields left out of a snippet update are cleared)."""
+    body = {"title": new_title[:100], "description": sn.get("description", ""), "categoryId": sn["categoryId"],
+            "tags": sn.get("tags", []), "defaultLanguage": sn.get("defaultLanguage", "en")}
+    if sn.get("defaultAudioLanguage"):
+        body["defaultAudioLanguage"] = sn["defaultAudioLanguage"]
+    return body
+
+
+def retitle(tok, vid, new, expect, why, channel_id, lang="en", dry_run=False, history=None):
+    """One approved title change on one of our public uploads (Dec 23, OWNER-TODO #16). Stops, changing nothing, when
+    the video isn't on `channel_id` or its live title isn't `expect`. Only the title changes; when the video's
+    default-language localization carries the same old title, that copy of the title follows (its description stays).
+    Reads it back and appends to title-changes.jsonl. Returns (ok, message)."""
+    new = new.strip()
+    if not new or len(new) > 100:
+        return False, f"refusing: the new title must be 1-100 characters (got {len(new)})"
+    v, _ = req("GET", YT + f"videos?part=snippet,status,localizations&id={vid}", tok)
+    items = v.get("items") or []
+    if not items:
+        return False, f"{vid}: not found"
+    it = items[0]
+    sn = it["snippet"]
+    if sn.get("channelId") != channel_id:
+        return False, f"{vid} is not a video of this channel: nothing changed"
+    old = sn["title"]
+    if old.strip() == new:
+        return True, f"{vid} already titled '{new}': nothing sent"
+    if old.strip() != expect.strip():
+        return False, f"STOP: {vid}'s live title is '{old}', not the expected '{expect}': nothing changed"
+    body = {"id": vid, "snippet": snippet_body(sn, new)}
+    parts = "snippet"
+    loc = it.get("localizations") or {}
+    dl = sn.get("defaultLanguage")
+    synced = dl in loc and (loc[dl].get("title") or "").strip() == old.strip()
+    if synced:
+        body["localizations"] = dict(loc, **{dl: dict(loc[dl], title=new)})
+        parts += ",localizations"
+    if dry_run:
+        return True, f"WOULD RETITLE {vid}: '{old}' -> '{new}'" + (f" (+ its '{dl}' localization title)" if synced else "")
+    req("PUT", YT + f"videos?part={parts}", tok, body)
+    back, _ = req("GET", YT + f"videos?part=snippet,localizations&id={vid}", tok)
+    b = (back.get("items") or [{}])[0]
+    bsn = b.get("snippet", {})
+    kept = all(bsn.get(k) == body["snippet"].get(k) for k in ("description", "categoryId", "defaultLanguage"))
+    kept = kept and list(bsn.get("tags", [])) == list(body["snippet"]["tags"])
+    loc_ok = not synced or (b.get("localizations") or {}).get(dl, {}).get("title") == new
+    ok = bsn.get("title") == new and kept and loc_ok
+    with Path(history or HISTORY).open("a") as f:
+        f.write(json.dumps({"date": dt.datetime.now(dt.timezone.utc).date().isoformat(), "video": vid, "lang": lang,
+                            "kind": "manual", "from": old, "to": new, "why": why,
+                            "read_back": "title, description, tags, category, language match" if ok else "DIFFERS"},
+                           ensure_ascii=False) + "\n")
+    return ok, (f"RETITLED {vid}: '{old}' -> '{new}' (read back: " + ("matches)" if ok else "DIFFERS)"))
+
+
 def candidates():
     out = {}
     for f in sorted((ROOT / "episodes").glob("*.json")):
@@ -70,8 +130,19 @@ def candidates():
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--video", help="one approved title change: the video id (English channel)")
+    ap.add_argument("--expect", help="with --video: the live title it must have now, or nothing changes")
+    ap.add_argument("--to", help="with --video: the new title (only the title changes)")
+    ap.add_argument("--why", help="with --video: the reason, logged in content/learn/title-changes.jsonl")
     a = ap.parse_args()
+    if a.video and not (a.expect and a.to and a.why):
+        ap.error("--video needs --expect, --to and --why")
     tok = token()
+    if a.video:
+        from .youtube_upload import channel_ids
+        ok, msg = retitle(tok, a.video, a.to, a.expect, a.why, channel_ids()["en"], dry_run=a.dry_run)
+        print(msg)
+        raise SystemExit(0 if ok else 1)
     ch, _ = req("GET", YT + "channels?part=contentDetails&mine=true", tok)
     up = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
     r, _ = req("GET", YT + f"playlistItems?part=contentDetails&maxResults=50&playlistId={up}", tok)
@@ -109,12 +180,7 @@ def main():
             print(f"{'WOULD SWAP' if a.dry_run else 'SWAP'} {x['id']} ({r['views']} views, {r['vph']:.1f}/h vs median "
                   f"{med:.1f}/h): '{sn['title']}' -> '{new}'")
             if not a.dry_run:
-                body = {"id": x["id"], "snippet": {"title": new, "description": sn.get("description", ""),
-                                                   "categoryId": sn["categoryId"], "tags": sn.get("tags", []),
-                                                   "defaultLanguage": sn.get("defaultLanguage", "en")}}
-                if sn.get("defaultAudioLanguage"):
-                    body["snippet"]["defaultAudioLanguage"] = sn["defaultAudioLanguage"]
-                req("PUT", YT + "videos?part=snippet", tok, body)
+                req("PUT", YT + "videos?part=snippet", tok, {"id": x["id"], "snippet": snippet_body(sn, new)})
                 changed += 1
                 with HISTORY.open("a") as f:
                     f.write(json.dumps({"date": now.date().isoformat(), "video": x["id"], "lang": "en", "kind": kind,

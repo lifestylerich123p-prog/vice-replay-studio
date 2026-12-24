@@ -9,25 +9,18 @@ works, but the description led with streamer news and the channel trailer was a 
     python tools/channel_branding.py --apply    # update it (~50 units)
 """
 import argparse
-import json
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from studio import channel_en  # noqa: E402
 from studio.flops import API, get, token  # noqa: E402
 from studio.youtube_upload import channel_ids, req  # noqa: E402
 
-DESCRIPTION = """GTA 6 answers, pinned on Rockstar's official map: where to find shops, secrets, cars and animals, and how things work (cars, money, controls). Every fact checked in 2+ sources; no story spoilers. 🗺️🌴
-
-🗺️ Free interactive GTA 6 map (52 spots, tracks what you've found): https://vicereplay.com/guides/gta-6-map-leonida-places/
-🚗 Keep, register and sell cars: https://vicereplay.com/guides/gta-6-stolen-cars-guide/
-🔥 All guides: https://vicereplay.com/links
-
-A new GTA 6 Map Spot every morning, how-to tutorials every week.
-
-Español: @vicereplayes
-
-Independent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' official Leonida map."""
+# Dec 23: one description for the English channel page, from studio/channel_en.py (counted /v/ links + the map's spot
+# count computed from site/map-pins.json, decision counts-from-data). The old copy here still said "52 spots" with
+# uncounted links, so an --apply would have reverted both.
+DESCRIPTION = channel_en.description()
 
 KEYWORDS = ('"GTA 6" "GTA VI" "GTA 6 map" "GTA 6 easter eggs" "GTA 6 secrets" "GTA 6 locations" "where to find GTA 6" '
             '"GTA 6 interactive map" "GTA 6 tips" "GTA 6 news" "Vice City" Leonida "Grand Theft Auto VI" "GTA 6 Shorts" '
@@ -53,9 +46,10 @@ def main():
     req("PUT", API + "channels?part=brandingSettings", tok, {"id": cid, "brandingSettings": b})
     after = get(tok, "channels", part="brandingSettings", id=cid)["items"][0]["brandingSettings"]["channel"]
     print("applied:", after.get("unsubscribedTrailer") == TRAILER, after.get("keywords") == KEYWORDS)
-    log = Path(__file__).resolve().parent.parent / "content" / "learn" / "channel-branding.json"
-    log.write_text(json.dumps({"applied": True, "trailer": TRAILER, "previous": {k: cur.get(k) for k in
-                                ("description", "keywords", "unsubscribedTrailer")}}, indent=1, ensure_ascii=False))
+    for field, key, new in (("description", "description", DESCRIPTION), ("keywords", "keywords", KEYWORDS),
+                            ("trailer", "unsubscribedTrailer", TRAILER)):
+        if cur.get(key) != new:  # Dec 23: appended to channel-branding.json "history" (the Nov 29 record stays)
+            channel_en.log_branding("en", field, cur.get(key), after.get(key), "tools/channel_branding.py --apply")
 
 
 if __name__ == "__main__":

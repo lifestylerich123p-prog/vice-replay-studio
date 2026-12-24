@@ -165,14 +165,15 @@ def _steps(spec):
 
 
 def new_style(ep):
-    """True for an episode written for the Dec 23 rules: scaffolded since then ("recipe_version": 2) or carrying the new
-    card look ("look": 2). Booked and reserve files written before have neither, so their check() result and notes stay
-    exactly as they were."""
+    """True for an episode written for the Dec 23 rules: scaffolded since then ("recipe_version": 2). The sound/look keys
+    alone don't count: an older Short upgraded to the new sound and look (owner Dec 23 'approve any change that will
+    help', decision approve-helpful-changes-dec23) keeps the targets it was written against, so its check() result
+    and notes stay exactly as they were."""
     try:
         version = int((ep or {}).get("recipe_version") or 0)
     except (TypeError, ValueError):
         version = 0
-    return version >= RECIPE_VERSION or (ep or {}).get("look") == ENGINE["look"]
+    return version >= RECIPE_VERSION
 
 
 def targets(recipe, ep):

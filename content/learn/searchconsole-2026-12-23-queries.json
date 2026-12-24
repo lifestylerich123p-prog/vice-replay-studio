@@ -1,0 +1,1618 @@
+{
+ "source": "Windsor searchconsole (read-only, main connector), pulled 2026-12-23 ~9:40 PM ET, last_28d (2026-11-26..12-23, rows through 12-22), query x page rows (Search Console lags ~2 days; query rows omit anonymized queries, so totals are below the page-level totals)",
+ "last_28d": {
+  "clicks": 6,
+  "impressions": 256,
+  "queries": 154,
+  "rows": 156
+ },
+ "pages_by_query_rows_28d": {
+  "/guides/gta-6-launch-live/": {
+   "queries": 13,
+   "clicks": 0,
+   "impressions": 36
+  },
+  "/guides/gta-6-gift-guide/": {
+   "queries": 16,
+   "clicks": 1,
+   "impressions": 33
+  },
+  "/guides/gta-6-ps5-pro-worth-it/": {
+   "queries": 20,
+   "clicks": 0,
+   "impressions": 32
+  },
+  "/guides/gta-6-character-customization/": {
+   "queries": 19,
+   "clicks": 1,
+   "impressions": 25
+  },
+  "/": {
+   "queries": 15,
+   "clicks": 2,
+   "impressions": 24
+  },
+  "/guides/gta-6-cheats/": {
+   "queries": 9,
+   "clicks": 0,
+   "impressions": 24
+  },
+  "/guides/gta-6-shopping-guide/": {
+   "queries": 13,
+   "clicks": 0,
+   "impressions": 19
+  },
+  "/guides/gta-6-pc-release-date/": {
+   "queries": 10,
+   "clicks": 1,
+   "impressions": 11
+  },
+  "/es/": {
+   "queries": 8,
+   "clicks": 1,
+   "impressions": 9
+  },
+  "/guides/gta-6-criminal-profile/": {
+   "queries": 9,
+   "clicks": 0,
+   "impressions": 9
+  },
+  "/guides/gta-6-storage/": {
+   "queries": 5,
+   "clicks": 0,
+   "impressions": 9
+  },
+  "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+   "queries": 4,
+   "clicks": 0,
+   "impressions": 8
+  },
+  "/guides/gta-6-how-long-to-beat/": {
+   "queries": 7,
+   "clicks": 0,
+   "impressions": 7
+  },
+  "/guides/gta-6-clothing-stores/": {
+   "queries": 5,
+   "clicks": 0,
+   "impressions": 6
+  },
+  "/guides/gta-6-game-awards/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 2
+  },
+  "/contact/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 1
+  },
+  "/guides/gta-6-unlock-time/": {
+   "queries": 1,
+   "clicks": 0,
+   "impressions": 1
+  }
+ },
+ "purchase_intent_28d": {
+  "impressions": 82,
+  "clicks": 1,
+  "share_of_query_impressions": 0.32,
+  "rows": [
+   [
+    "gta6 gifts",
+    "gift-guide",
+    0,
+    9,
+    10.8
+   ],
+   [
+    "gta 6 gifts",
+    "gift-guide",
+    0,
+    5,
+    35.6
+   ],
+   [
+    "is ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    5,
+    10.8
+   ],
+   [
+    "ps5 pro gta 6",
+    "ps5-pro-gta-6-vale-la-pena",
+    0,
+    5,
+    58.8
+   ],
+   [
+    "ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    5,
+    11.2
+   ],
+   [
+    "gta 6storage",
+    "storage",
+    0,
+    4,
+    47.2
+   ],
+   [
+    "gta 6 fps on ps5 pro",
+    "ps5-pro-worth-it",
+    0,
+    3,
+    18
+   ],
+   [
+    "gta 6 ps5 pro",
+    "ps5-pro-worth-it",
+    0,
+    3,
+    31
+   ],
+   [
+    "gta vi gifts",
+    "gift-guide",
+    1,
+    3,
+    22.3
+   ],
+   [
+    "gt6 gifts",
+    "gift-guide",
+    0,
+    2,
+    11
+   ],
+   [
+    "gta 6 gift package",
+    "gift-guide",
+    0,
+    2,
+    51.5
+   ],
+   [
+    "gta vi gift",
+    "gift-guide",
+    0,
+    2,
+    5.5
+   ],
+   [
+    "gta vi storage",
+    "storage",
+    0,
+    2,
+    61
+   ],
+   [
+    "grand theft auto vi storage",
+    "storage",
+    0,
+    1,
+    60
+   ],
+   [
+    "gt6 gift",
+    "gift-guide",
+    0,
+    1,
+    8
+   ],
+   [
+    "gta 6 cloud drive expansion",
+    "storage",
+    0,
+    1,
+    63
+   ],
+   [
+    "gta 6 game gift",
+    "gift-guide",
+    0,
+    1,
+    8
+   ],
+   [
+    "gta 6 gift ideas",
+    "gift-guide",
+    0,
+    1,
+    63
+   ],
+   [
+    "gta 6 ps5 pro",
+    "ps5-pro-gta-6-vale-la-pena",
+    0,
+    1,
+    56
+   ],
+   [
+    "gta 6 ps5pro",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    66
+   ],
+   [
+    "gta 6 related gifts",
+    "gift-guide",
+    0,
+    1,
+    12
+   ],
+   [
+    "gta 6 ultimate edition gift trend",
+    "gift-guide",
+    0,
+    1,
+    9
+   ],
+   [
+    "gta 6 δωρα",
+    "gift-guide",
+    0,
+    1,
+    18
+   ],
+   [
+    "gta vi ps5 pro",
+    "ps5-pro-gta-6-vale-la-pena",
+    0,
+    1,
+    55
+   ],
+   [
+    "gta6 gift",
+    "gift-guide",
+    0,
+    1,
+    9
+   ],
+   [
+    "gta6 presents",
+    "gift-guide",
+    0,
+    1,
+    18
+   ],
+   [
+    "gta6 storage",
+    "storage",
+    0,
+    1,
+    54
+   ],
+   [
+    "how much better will gta 6 be on ps5 pro",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    22
+   ],
+   [
+    "how to buy gta 6 for someone else",
+    "gift-guide",
+    0,
+    1,
+    48
+   ],
+   [
+    "how to gift gta 6 to someone",
+    "gift-guide",
+    0,
+    1,
+    83
+   ],
+   [
+    "is a ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    7
+   ],
+   [
+    "is it worth buying ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    11
+   ],
+   [
+    "is it worth getting a ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    32
+   ],
+   [
+    "is it worth getting ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    11
+   ],
+   [
+    "is ps5 good for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    11
+   ],
+   [
+    "is the ps5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    30
+   ],
+   [
+    "playstation 5 pro worth it for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    11
+   ],
+   [
+    "ps5 pro for gta",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    11
+   ],
+   [
+    "ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    49
+   ],
+   [
+    "ps5 pro gta 6 performance",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    55
+   ],
+   [
+    "ps5 pro with gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    69
+   ],
+   [
+    "ps5 pro worth for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    10
+   ],
+   [
+    "should i get ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    83
+   ],
+   [
+    "should you buy a ps5 pro for gta 6",
+    "ps5-pro-worth-it",
+    0,
+    1,
+    27
+   ],
+   [
+    "vale la pena la ps5 pro para gta 6",
+    "ps5-pro-gta-6-vale-la-pena",
+    0,
+    1,
+    9
+   ]
+  ],
+  "note": "PS5 Pro (EN + ES), gift and storage queries. Small sample: 28 days, one site, n<300 query impressions."
+ },
+ "spanish_pages_with_query_rows_28d": 2,
+ "spanish_query_rows_28d": [
+  [
+   "viceride play",
+   "/es/",
+   1,
+   1,
+   2
+  ],
+  [
+   "gta 6 ps5 pro",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   1,
+   56
+  ],
+  [
+   "gta vi ps5 pro",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   1,
+   55
+  ],
+  [
+   "https viceride com play",
+   "/es/",
+   0,
+   1,
+   9
+  ],
+  [
+   "ps5 pro gta 6",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   5,
+   58.8
+  ],
+  [
+   "punto de no retorno",
+   "/es/",
+   0,
+   1,
+   60
+  ],
+  [
+   "vale la pena la ps5 pro para gta 6",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   1,
+   9
+  ],
+  [
+   "vice hub",
+   "/es/",
+   0,
+   1,
+   43
+  ],
+  [
+   "vice repere",
+   "/es/",
+   0,
+   2,
+   5
+  ],
+  [
+   "vicerde gta6",
+   "/es/",
+   0,
+   1,
+   7
+  ],
+  [
+   "vise gta 6",
+   "/es/",
+   0,
+   1,
+   3
+  ],
+  [
+   "vise gta6",
+   "/es/",
+   0,
+   1,
+   7
+  ]
+ ],
+ "gta_online_queries_28d": [
+  [
+   "when is gta 6 online coming out for pc",
+   "pc-release-date",
+   0,
+   1,
+   30
+  ]
+ ],
+ "brand_confusion": "20 rows on / and /es/ are 'viceride'/'viceroute'/'vice play' look-alikes (30 impressions, 3 clicks): not our brand demand",
+ "rows_columns": [
+  "query",
+  "page",
+  "clicks",
+  "impressions",
+  "position"
+ ],
+ "rows": [
+  [
+   "gta 6 release",
+   "/guides/gta-6-launch-live/",
+   0,
+   11,
+   9.18
+  ],
+  [
+   "gta6 gifts",
+   "/guides/gta-6-gift-guide/",
+   0,
+   9,
+   10.78
+  ],
+  [
+   "gta 6 cheats",
+   "/guides/gta-6-cheats/",
+   0,
+   7,
+   71.14
+  ],
+  [
+   "gta 6 lounch",
+   "/guides/gta-6-launch-live/",
+   0,
+   6,
+   62.67
+  ],
+  [
+   "gta 6 gifts",
+   "/guides/gta-6-gift-guide/",
+   0,
+   5,
+   35.6
+  ],
+  [
+   "is ps5 pro worth it for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   5,
+   10.8
+  ],
+  [
+   "ps5 pro gta 6",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   5,
+   58.8
+  ],
+  [
+   "ps5 pro worth it for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   5,
+   11.2
+  ],
+  [
+   "cheat gta 6",
+   "/guides/gta-6-cheats/",
+   0,
+   4,
+   68.75
+  ],
+  [
+   "gta 6storage",
+   "/guides/gta-6-storage/",
+   0,
+   4,
+   47.25
+  ],
+  [
+   "vice play",
+   "/",
+   1,
+   4,
+   6.75
+  ],
+  [
+   "viceride play",
+   "/",
+   1,
+   4,
+   6.75
+  ],
+  [
+   "6 cheats",
+   "/guides/gta-6-cheats/",
+   0,
+   3,
+   72.67
+  ],
+  [
+   "can you change jason and lucia skin color",
+   "/guides/gta-6-character-customization/",
+   0,
+   3,
+   4.33
+  ],
+  [
+   "cheat codes gta 6",
+   "/guides/gta-6-cheats/",
+   0,
+   3,
+   68.67
+  ],
+  [
+   "gta 6 cheat codes",
+   "/guides/gta-6-cheats/",
+   0,
+   3,
+   73
+  ],
+  [
+   "gta 6 fps on ps5 pro",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   3,
+   18
+  ],
+  [
+   "gta 6 launching",
+   "/guides/gta-6-launch-live/",
+   0,
+   3,
+   59.33
+  ],
+  [
+   "gta 6 ps5 pro",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   3,
+   31
+  ],
+  [
+   "gta vi gifts",
+   "/guides/gta-6-gift-guide/",
+   1,
+   3,
+   22.33
+  ],
+  [
+   "gta vi launch date",
+   "/guides/gta-6-launch-live/",
+   0,
+   3,
+   4.67
+  ],
+  [
+   "gta6 launch",
+   "/guides/gta-6-launch-live/",
+   0,
+   3,
+   56.33
+  ],
+  [
+   "how to shop in gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   3,
+   5.67
+  ],
+  [
+   "viceride gta 6",
+   "/",
+   0,
+   3,
+   73.67
+  ],
+  [
+   "best clothing stores in gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   2,
+   8.5
+  ],
+  [
+   "can jason get his nails done in gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   2,
+   10
+  ],
+  [
+   "can jason paint his nails gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   2,
+   10.5
+  ],
+  [
+   "can you paint jasons nails in gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   2,
+   6
+  ],
+  [
+   "gt6 gifts",
+   "/guides/gta-6-gift-guide/",
+   0,
+   2,
+   11
+  ],
+  [
+   "gta 6 character customization",
+   "/guides/gta-6-character-customization/",
+   0,
+   2,
+   62
+  ],
+  [
+   "gta 6 gift package",
+   "/guides/gta-6-gift-guide/",
+   0,
+   2,
+   51.5
+  ],
+  [
+   "gta 6 launch",
+   "/guides/gta-6-launch-live/",
+   0,
+   2,
+   49
+  ],
+  [
+   "gta 6 launched",
+   "/guides/gta-6-launch-live/",
+   0,
+   2,
+   8
+  ],
+  [
+   "gta 6 shop",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   2,
+   79
+  ],
+  [
+   "gta 6 shopping",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   2,
+   32.5
+  ],
+  [
+   "gta 6 viceride",
+   "/",
+   0,
+   2,
+   89.5
+  ],
+  [
+   "gta clothing stores",
+   "/guides/gta-6-clothing-stores/",
+   0,
+   2,
+   68.5
+  ],
+  [
+   "gta vi gift",
+   "/guides/gta-6-gift-guide/",
+   0,
+   2,
+   5.5
+  ],
+  [
+   "gta vi storage",
+   "/guides/gta-6-storage/",
+   0,
+   2,
+   61
+  ],
+  [
+   "how to go shopping gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   2,
+   5
+  ],
+  [
+   "the game awards 2026 gta 6",
+   "/guides/gta-6-game-awards/",
+   0,
+   2,
+   8.5
+  ],
+  [
+   "vice repere",
+   "/es/",
+   0,
+   2,
+   5
+  ],
+  [
+   "when is gta 6 coming to pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   2,
+   25
+  ],
+  [
+   "6 shops",
+   "/guides/gta-6-clothing-stores/",
+   0,
+   1,
+   84
+  ],
+  [
+   "best clothes shop gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   9
+  ],
+  [
+   "best clothes shops gta6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   8
+  ],
+  [
+   "best clothing store in gta 6 vice city",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   11
+  ],
+  [
+   "best clothing stores gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   6
+  ],
+  [
+   "can jason get a clean shave",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   26
+  ],
+  [
+   "can jason wear makeup in gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   10
+  ],
+  [
+   "can you change jason and lucias gym clothes",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   11
+  ],
+  [
+   "can you change jason eye color gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   11
+  ],
+  [
+   "can you customize pubes in gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   42
+  ],
+  [
+   "can you remove jason's tattoos in gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   7
+  ],
+  [
+   "clothing store gta v",
+   "/guides/gta-6-clothing-stores/",
+   0,
+   1,
+   75
+  ],
+  [
+   "criminal levels",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   76
+  ],
+  [
+   "criminal profile ratings gta 6",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   29
+  ],
+  [
+   "criminal profile system gta 6",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   109
+  ],
+  [
+   "grand theft auto vi storage",
+   "/guides/gta-6-storage/",
+   0,
+   1,
+   60
+  ],
+  [
+   "gt6 gift",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   8
+  ],
+  [
+   "gt6 pc release date",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   24
+  ],
+  [
+   "gta 6 best clothing store",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   10
+  ],
+  [
+   "gta 6 can you change lucia body",
+   "/guides/gta-6-character-customization/",
+   1,
+   1,
+   10
+  ],
+  [
+   "gta 6 character creation",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   64
+  ],
+  [
+   "gta 6 cheat code",
+   "/guides/gta-6-cheats/",
+   0,
+   1,
+   87
+  ],
+  [
+   "gta 6 clothes locations",
+   "/guides/gta-6-clothing-stores/",
+   0,
+   1,
+   70
+  ],
+  [
+   "gta 6 cloud drive expansion",
+   "/guides/gta-6-storage/",
+   0,
+   1,
+   63
+  ],
+  [
+   "gta 6 code generator",
+   "/guides/gta-6-cheats/",
+   0,
+   1,
+   177
+  ],
+  [
+   "gta 6 code triche argent",
+   "/guides/gta-6-cheats/",
+   0,
+   1,
+   41
+  ],
+  [
+   "gta 6 combien d'heures de jeu",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   10
+  ],
+  [
+   "gta 6 criminal profile icons",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   5
+  ],
+  [
+   "gta 6 game gift",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   8
+  ],
+  [
+   "gta 6 gift ideas",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   63
+  ],
+  [
+   "gta 6 hltb",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   26
+  ],
+  [
+   "gta 6 how to check criminal profile",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   28
+  ],
+  [
+   "gta 6 how to shop",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   7
+  ],
+  [
+   "gta 6 howlongtobeat",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   24
+  ],
+  [
+   "gta 6 jason and lucia outfit guide",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   9
+  ],
+  [
+   "gta 6 jason customization",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   54
+  ],
+  [
+   "gta 6 launch date",
+   "/guides/gta-6-launch-live/",
+   0,
+   1,
+   87
+  ],
+  [
+   "gta 6 launch date news",
+   "/guides/gta-6-launch-live/",
+   0,
+   1,
+   10
+  ],
+  [
+   "gta 6 launch time",
+   "/guides/gta-6-launch-live/",
+   0,
+   1,
+   11
+  ],
+  [
+   "gta 6 pc release date",
+   "/guides/gta-6-pc-release-date/",
+   1,
+   1,
+   14
+  ],
+  [
+   "gta 6 ps5 pro",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   1,
+   56
+  ],
+  [
+   "gta 6 ps5pro",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   66
+  ],
+  [
+   "gta 6 related gifts",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   12
+  ],
+  [
+   "gta 6 release date on pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   93
+  ],
+  [
+   "gta 6 release date pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   19
+  ],
+  [
+   "gta 6 release date vice city",
+   "/guides/gta-6-launch-live/",
+   0,
+   1,
+   7
+  ],
+  [
+   "gta 6 store",
+   "/guides/gta-6-clothing-stores/",
+   0,
+   1,
+   59
+  ],
+  [
+   "gta 6 story length",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   47
+  ],
+  [
+   "gta 6 ultimate edition gift trend",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   9
+  ],
+  [
+   "gta 6 δωρα",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   18
+  ],
+  [
+   "gta vi criminal profile levels",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   27
+  ],
+  [
+   "gta vi criminal profiles",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   30
+  ],
+  [
+   "gta vi ps5 pro",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   1,
+   55
+  ],
+  [
+   "gta6 gift",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   9
+  ],
+  [
+   "gta6 pc release date",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   24
+  ],
+  [
+   "gta6 presents",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   18
+  ],
+  [
+   "gta6 storage",
+   "/guides/gta-6-storage/",
+   0,
+   1,
+   54
+  ],
+  [
+   "high criminal",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   66
+  ],
+  [
+   "how long does it take to complete gta 6 story mode",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   100
+  ],
+  [
+   "how long is gta 6 gameplay",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   86
+  ],
+  [
+   "how long is gta 6 story mode",
+   "/guides/gta-6-how-long-to-beat/",
+   0,
+   1,
+   85
+  ],
+  [
+   "how much better will gta 6 be on ps5 pro",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   22
+  ],
+  [
+   "how to buy gta 6 for someone else",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   48
+  ],
+  [
+   "how to change your character in gta 6",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   83
+  ],
+  [
+   "how to gift gta 6 to someone",
+   "/guides/gta-6-gift-guide/",
+   0,
+   1,
+   83
+  ],
+  [
+   "how to make jason and lucia goth",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   6
+  ],
+  [
+   "how to make jason darker",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   8
+  ],
+  [
+   "https viceride com play",
+   "/es/",
+   0,
+   1,
+   9
+  ],
+  [
+   "is a ps5 pro worth it for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   7
+  ],
+  [
+   "is it worth buying ps5 pro for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   11
+  ],
+  [
+   "is it worth getting a ps5 pro for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   32
+  ],
+  [
+   "is it worth getting ps5 pro for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   11
+  ],
+  [
+   "is ps5 good for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   11
+  ],
+  [
+   "is the ps5 pro worth it for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   30
+  ],
+  [
+   "jason and lucia style",
+   "/guides/gta-6-character-customization/",
+   0,
+   1,
+   6
+  ],
+  [
+   "play vice.com",
+   "/",
+   0,
+   1,
+   49
+  ],
+  [
+   "playstation 5 pro worth it for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   11
+  ],
+  [
+   "profil przestępczy gta 6",
+   "/guides/gta-6-criminal-profile/",
+   0,
+   1,
+   53
+  ],
+  [
+   "ps5 pro for gta",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   11
+  ],
+  [
+   "ps5 pro for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   49
+  ],
+  [
+   "ps5 pro gta 6 performance",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   55
+  ],
+  [
+   "ps5 pro with gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   69
+  ],
+  [
+   "ps5 pro worth for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   10
+  ],
+  [
+   "punto de no retorno",
+   "/es/",
+   0,
+   1,
+   60
+  ],
+  [
+   "release gta 6",
+   "/guides/gta-6-launch-live/",
+   0,
+   1,
+   6
+  ],
+  [
+   "series 6 cheat sheet",
+   "/guides/gta-6-cheats/",
+   0,
+   1,
+   89
+  ],
+  [
+   "should i get ps5 pro for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   83
+  ],
+  [
+   "should you buy a ps5 pro for gta 6",
+   "/guides/gta-6-ps5-pro-worth-it/",
+   0,
+   1,
+   27
+  ],
+  [
+   "vale la pena la ps5 pro para gta 6",
+   "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   0,
+   1,
+   9
+  ],
+  [
+   "vice hub",
+   "/es/",
+   0,
+   1,
+   43
+  ],
+  [
+   "vice launch",
+   "/guides/gta-6-launch-live/",
+   0,
+   1,
+   17
+  ],
+  [
+   "vice reality",
+   "/",
+   0,
+   1,
+   54
+  ],
+  [
+   "vice replay",
+   "/contact/",
+   0,
+   1,
+   1
+  ],
+  [
+   "vice tray gta 6",
+   "/",
+   0,
+   1,
+   6
+  ],
+  [
+   "vicerde gta 6",
+   "/",
+   0,
+   1,
+   10
+  ],
+  [
+   "vicerde gta6",
+   "/es/",
+   0,
+   1,
+   7
+  ],
+  [
+   "viceride com 6",
+   "/",
+   0,
+   1,
+   42
+  ],
+  [
+   "viceride gta 5",
+   "/",
+   0,
+   1,
+   8
+  ],
+  [
+   "viceride play",
+   "/es/",
+   1,
+   1,
+   2
+  ],
+  [
+   "viceroute for gta 6",
+   "/",
+   0,
+   1,
+   14
+  ],
+  [
+   "viceroute for gta vi",
+   "/",
+   0,
+   1,
+   9
+  ],
+  [
+   "viceroy gta 6",
+   "/",
+   0,
+   1,
+   6
+  ],
+  [
+   "vise gta 6",
+   "/es/",
+   0,
+   1,
+   3
+  ],
+  [
+   "vise gta6",
+   "/es/",
+   0,
+   1,
+   7
+  ],
+  [
+   "what are the best clothing stores in gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   7
+  ],
+  [
+   "what can you buy in gta 6",
+   "/guides/gta-6-shopping-guide/",
+   0,
+   1,
+   5
+  ],
+  [
+   "when does gta 6 become playable est",
+   "/guides/gta-6-unlock-time/",
+   0,
+   1,
+   96
+  ],
+  [
+   "when gta6 come pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   30
+  ],
+  [
+   "when is gta 6 online coming out for pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   30
+  ],
+  [
+   "when is gta6 release for pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   11
+  ],
+  [
+   "when will gta 6 release for pc",
+   "/guides/gta-6-pc-release-date/",
+   0,
+   1,
+   28
+  ],
+  [
+   "where on map",
+   "/",
+   0,
+   1,
+   3
+  ],
+  [
+   "which one is the best",
+   "/",
+   0,
+   1,
+   4
+  ]
+ ],
+ "note": "Spanish /es/ rows are mostly English queries ('ps5 pro gta 6') or brand look-alikes at low positions; only one Spanish-language product query appears ('vale la pena la ps5 pro para gta 6', position 9): 'none yet', not proof of non-indexing."
+}

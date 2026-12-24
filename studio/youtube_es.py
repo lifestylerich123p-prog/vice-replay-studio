@@ -2,7 +2,8 @@
 
     python -m studio.youtube_es whoami                                   # which channel YT_ES_REFRESH_TOKEN belongs to
     python -m studio.youtube_es brand                                    # Spanish description, keywords, banner
-    python -m studio.youtube_es description                              # only the description (site links), read back
+    python -m studio.youtube_es description ["why"]                      # only the description (site links), read back
+    python -m studio.youtube_es trailer [VIDEO_ID ["why"]]               # trailer for non-subscribers (ours, public), read back
     python -m studio.youtube_es comment VIDEO_ID "texto"                 # pinned question, once the Short is public
     python -m studio.youtube_es recent [N]                               # newest N uploads (spot a by-hand post)
     python -m studio.youtube_es episodes/<slug>.json --approve short,news [--date YYYY-MM-DD] [--at "9:30 AM"]
@@ -48,16 +49,25 @@ SITE_ES = "🌴 Guías de GTA 6 en español: https://vicereplay.com/es/"
 # authorized): leads with what the channel is now (map spots, secrets, guides; docs/ES-RECOVERY.md) and the free tools.
 # Full https links (bare domains aren't reliably clickable) through counted /v/ paths (studio/sitelinks.CHANNEL_LINKS).
 # No affiliate link here: YouTube isn't a listed Associates property (studio/affiliate.py).
+# Dec 23 (OWNER-TODO #17 "actualiza el canal", decision approve-helpful-changes-dec23): says what the channel answers
+# (dónde está / cómo se hace / secretos) and the real rhythm (2 Shorts a day on most days since Dec 9, not "cada
+# semana"); the same 3 counted links (the conversion pilot's channel route), the English channel, the fan-channel line.
 DESCRIPTION = (
-    "Vice Replay en Español: GTA 6 en español. Dónde está cada cosa en el mapa de Leonida, secretos, easter eggs y guías "
-    "cortas para avanzar sin perder tiempo. Sin spoilers de la historia.\n\n"
+    "GTA 6 en español, en respuestas cortas: dónde está cada cosa en el mapa de Leonida, cómo se hace (dinero, carros, "
+    "ajustes de tu consola), secretos y easter eggs, y el Miami real detrás de Vice City. Cada dato se revisa en dos "
+    "o más fuentes antes de publicar. Sin spoilers de la historia. 🌴\n\n"
     "🗺️ Mapa interactivo gratis de GTA 6: https://vicereplay.com/v/canal-es-mapa/\n"
     "✅ Lleva tu progreso (gratis, sin registrarte): https://vicereplay.com/v/canal-es-progreso/\n"
     "🌴 Todas las guías en español: https://vicereplay.com/v/canal-es-guias/\n\n"
-    "Shorts nuevos cada semana. Suscríbete para no perderte ningún secreto de Vice City.\n\n"
+    "Shorts nuevos casi todos los días: dónde está, cómo se hace y secretos de GTA 6. Suscríbete para no perderte el "
+    "siguiente.\n\n"
+    "🇺🇸 Vice Replay en inglés: @ViceReplayTV-q8s\n"
     "📩 Contacto: https://vicereplay.com/contact/\n\n"
     "Canal de fans: no afiliado a Rockstar Games ni a Take-Two Interactive. Las imágenes oficiales pertenecen a sus "
     "dueños y las usamos con comentario propio.")
+DESCRIPTION_MAX = 1000   # YouTube's limit for a channel description
+# Never the channel trailer: held/private uploads (Dec 1: the tattoo Short y5GdfhrwDvM stays private, claims unsourced)
+NOT_TRAILER = {"y5GdfhrwDvM"}
 KEYWORDS = ['GTA 6', 'GTA VI', 'GTA 6 español', 'noticias GTA 6', 'GTA 6 en español', 'Grand Theft Auto VI', 'Vice City',
             'Leonida', 'Lucia', 'Jason', 'Rockstar Games', 'GTA 6 Shorts',
             # Nov 24 (owner: "target Miami's Latino community"): Vice City is Miami
@@ -82,45 +92,83 @@ def brand(tok, cid):
     print(f"Spanish channel branded: description {len(c.get('description', ''))} chars, keywords set, banner set.")
 
 
-def set_description(tok, cid):
+def set_description(tok, cid, why="youtube_es description"):
     """Only the channel description (keywords, banner and trailer untouched); reads it back. ~51 quota units."""
+    if len(DESCRIPTION) > DESCRIPTION_MAX:
+        sys.exit(f"refusing: the Spanish description is {len(DESCRIPTION)} characters (YouTube allows {DESCRIPTION_MAX})")
     ch, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
     bs = ch["items"][0]["brandingSettings"].setdefault("channel", {})
-    if bs.get("description") == DESCRIPTION:
+    before = bs.get("description")
+    if before == DESCRIPTION:
         print("Spanish channel description already up to date: nothing sent.")
         return True
     bs["description"] = DESCRIPTION
     req("PUT", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings", tok,
         {"id": cid, "brandingSettings": {"channel": bs}})
-    import time
-    ok = False
-    for wait in (0, 30, 60, 90):  # Nov 29: the first read right after the update still showed the old text (lag)
-        time.sleep(wait)
-        back, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
-        ok = back["items"][0]["brandingSettings"]["channel"].get("description") == DESCRIPTION
-        if ok:
-            break
+    ok = _read_back(tok, "description", DESCRIPTION)
     print("Spanish channel description " + ("updated and read back: matches." if ok else "sent, but the read-back DIFFERS."))
+    from .channel_en import log_branding
+    log_branding("es", "description", before, DESCRIPTION, why + ("" if ok else " (sent; read-back DIFFERED)"))
     return ok
 
 
-def set_trailer(tok, cid, vid=None):
+def _read_back(tok, key, want, waits=(0, 30, 60, 90)):
+    """True once the channel's brandingSettings.channel[key] reads back as `want` (Nov 29: the first read right after an
+    update can still show the old value)."""
+    import time
+    for wait in waits:
+        time.sleep(wait)
+        back, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
+        if back["items"][0]["brandingSettings"].get("channel", {}).get(key) == want:
+            return True
+    return False
+
+
+def trailer_problem(item, cid):
+    """Why a video can't be the Spanish channel trailer (None = it can): it must be ours, public and not held."""
+    if not item:
+        return "not found"
+    if item["id"] in NOT_TRAILER:
+        return "held on purpose (never the trailer)"
+    if item.get("snippet", {}).get("channelId") != cid:
+        return "not a video of the Spanish channel"
+    if item.get("status", {}).get("privacyStatus") != "public":
+        return f"not public ({item.get('status', {}).get('privacyStatus')})"
+    return None
+
+
+def set_trailer(tok, cid, vid=None, why="youtube_es trailer"):
     """Channel trailer (what a visitor who isn't subscribed sees first). Default: the most-viewed public Spanish
-    upload in the registry (~3 quota units to pick + 50 to set). Nov 24: the channel had none."""
+    upload in the registry (~3 quota units to pick + 50 to set). Nov 24: the channel had none. Dec 23: the chosen video
+    must be ours, public and not held; the change is read back and logged (channel-branding.json "history")."""
     if not vid:
         reg = json.loads(REGISTRY.read_text()) if REGISTRY.exists() else {}
-        ids = [k for k, r in reg.items() if not r.get("hidden")][-50:]
-        v, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/videos?part=status,statistics&id=" + ",".join(ids), tok)
-        live = [it for it in v.get("items", []) if it["status"].get("privacyStatus") == "public"]
+        ids = [k for k, r in reg.items() if not r.get("hidden") and k not in NOT_TRAILER][-50:]
+        v, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/videos?part=snippet,status,statistics&id=" + ",".join(ids), tok)
+        live = [it for it in v.get("items", []) if not trailer_problem(it, cid)]
         if not live:
             sys.exit("no public Spanish video yet: nothing to use as the trailer")
         vid = max(live, key=lambda it: int(it["statistics"].get("viewCount", 0)))["id"]
+    v, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=snippet,status&id={vid}", tok)
+    problem = trailer_problem((v.get("items") or [None])[0], cid)
+    if problem:
+        print(f"Spanish channel trailer NOT changed: {vid} is {problem}.")
+        return False
     ch, _ = req("GET", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings&mine=true", tok)
     bs = ch["items"][0]["brandingSettings"].setdefault("channel", {})
+    before = bs.get("unsubscribedTrailer")
+    if before == vid:
+        print(f"Spanish channel trailer already {vid}: nothing sent.")
+        return True
     bs["unsubscribedTrailer"] = vid
     req("PUT", "https://youtube.googleapis.com/youtube/v3/channels?part=brandingSettings", tok,
         {"id": cid, "brandingSettings": {"channel": bs}})
-    print(f"Spanish channel trailer set: https://www.youtube.com/watch?v={vid}")
+    ok = _read_back(tok, "unsubscribedTrailer", vid)
+    print(f"Spanish channel trailer {'set and read back' if ok else 'sent, but the read-back DIFFERS'}: "
+          f"https://www.youtube.com/watch?v={vid} (was {before})")
+    from .channel_en import log_branding
+    log_branding("es", "trailer", before, vid, why + ("" if ok else " (sent; read-back DIFFERED)"))
+    return ok
 
 
 def config():
@@ -281,10 +329,10 @@ def main():
         brand(tok, cid)
         return
     if a.episode == "description":  # Nov 29: only the description (site links), nothing else on the channel page
-        sys.exit(0 if set_description(tok, cid) else 1)
-    if a.episode == "trailer":  # python -m studio.youtube_es trailer [VIDEO_ID]: the channel trailer for new visitors
-        set_trailer(tok, cid, a.rest[0] if a.rest else None)
-        return
+        sys.exit(0 if set_description(tok, cid, *(["youtube_es description: " + a.rest[0]] if a.rest else [])) else 1)
+    if a.episode == "trailer":  # python -m studio.youtube_es trailer [VIDEO_ID ["why"]]: the trailer for new visitors
+        sys.exit(0 if set_trailer(tok, cid, a.rest[0] if a.rest else None,
+                                  *(["youtube_es trailer: " + a.rest[1]] if len(a.rest) > 1 else [])) else 1)
     if a.episode == "comment":  # python -m studio.youtube_es comment VIDEO_ID "texto" (as the Spanish channel)
         vid, text = a.rest[0], a.rest[1]
         v, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet&id={vid}", tok)

@@ -31,7 +31,8 @@
                 routeNote: "Orden en línea recta entre pines, no por carreteras del juego.",
                 fullExit: "Salir de pantalla completa", copyManual: "Copia este enlace:", approx: "zona aproximada",
                 noSave: "Este navegador no está guardando tu progreso (ventana privada o almacenamiento lleno). Guarda una copia en",
-                progress: "Progreso", progressUrl: "/es/progreso/"}
+                progress: "Progreso", progressUrl: "/es/progreso/",
+                here: "pines aquí: elige uno", pickAll: "pines en este lugar"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
                 next: "Next unfound →", none: "All found!", layers: "Layers & search", copy: "Copy link",
@@ -43,7 +44,8 @@
                 routeNote: "Straight-line order between pins, not in-game roads.",
                 fullExit: "Exit full screen", copyManual: "Copy this link:", approx: "approximate area",
                 noSave: "This browser isn't saving your progress (private window or full storage). Back it up on",
-                progress: "Progress", progressUrl: "/progress/"};
+                progress: "Progress", progressUrl: "/progress/",
+                here: "pins here: choose one", pickAll: "pins at this spot"};
   var ST = D.st || {}, PR = D.pr || {};  // status label HTML + precision notes, built from the location registry
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
   // Dec 7 live audit: a saved value of the wrong shape ("null", broken text) stopped the whole map (no pins). The
@@ -213,26 +215,69 @@
     m._vr = p;
     markers[p.n] = m;
     // v2: zoomed out, a tap on pins that sit on top of each other zooms in on them first, so each becomes its own
-    // 24 px+ target; a pin on its own (or from zoom 4) opens its popup as before. Leaflet 1.9.4 is self-hosted (pinned).
+    // 24 px+ target; a pin on its own opens its popup as before (crowdTap below). Leaflet 1.9.4 is self-hosted (pinned).
     if (m._openPopup) {
       m.off("click", m._openPopup, m);
-      m.on("click", function (e) { if (!crowdZoom(m)) m._openPopup(e); });
+      m.on("click", function (e) { if (!crowdTap(m, e)) m._openPopup(e); });
     }
   });
-  function crowdZoom(m) {
-    if (map.getZoom() >= 4) return false;
-    var at = map.latLngToContainerPoint(m.getLatLng()), near = false;
-    D.pins.forEach(function (q) {
-      var o = markers[q.n];
-      if (near || o === m || !map.hasLayer(o)) return;
-      if (map.latLngToContainerPoint(o.getLatLng()).distanceTo(at) < 24) near = true;
-    });
-    if (!near) return false;
-    map.setView(m.getLatLng(), Math.min(map.getZoom() + 2, 4));
+  // Dec 23 (owner approval; docs/proposals/map-overlap-INVESTIGATION.md options B + C). No pin ever moves.
+  // B: zoomed out, the tap zooms in as far as it takes to give the tapped pin room (up to zoom 6; it stopped at 4, so
+  //    the Belville pins stayed stacked), never less than before (+2, up to 4).
+  // C: from zoom 4, a pin still closer than CROWD px to others (or on the very same spot: no zoom separates those,
+  //    studio/mapoverlap.py KNOWN) opens a small "pins here" chooser; its 44 px rows open the chosen pin's normal popup,
+  //    so #anchor links, found / saved state and progress work exactly as before.
+  var CROWD = 24, CHOOSE_FROM = 4;
+  function wake() {   // the first tap on a phone map also lets it be dragged (the "Tap the map to move it" hint goes)
     if (!map.dragging.enabled()) map.dragging.enable();
     var hn = el.querySelector(".vrhint");
     if (hn) hn.parentNode.removeChild(hn);
+  }
+  function crowd(m) {   // visible pins closer than CROWD px to m (m first) + the distance to m's nearest visible pin
+    var z = map.getZoom(), at = map.project(m.getLatLng(), z), near = [m], nearest = Infinity;
+    D.pins.forEach(function (q) {
+      var o = markers[q.n];
+      if (o === m || !map.hasLayer(o)) return;
+      var d = map.project(o.getLatLng(), z).distanceTo(at);
+      if (d < CROWD) near.push(o);
+      if (d < nearest) nearest = d;
+    });
+    return {near: near, nearest: nearest};
+  }
+  function crowdTap(m, e) {
+    var c = crowd(m), z = map.getZoom(), top = map.getMaxZoom();
+    if (c.near.length < 2) return false;
+    wake();
+    if (z >= CHOOSE_FROM) { chooser(m, c.near, e); return true; }
+    // distances grow 2x per zoom level: the zoom where the nearest pin is CROWD px away, in whole zoomSnap (0.25) steps
+    var room = c.nearest > 0 ? z + Math.log(CROWD / c.nearest) / Math.LN2 : Infinity;
+    var to = room <= top ? Math.ceil(room * 4 + 0.01) / 4 : CHOOSE_FROM;  // never separate: stop where the chooser opens
+    map.setView(m.getLatLng(), Math.min(top, Math.max(Math.min(z + 2, CHOOSE_FROM), to)));
     return true;
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (ch) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[ch]; });
+  }
+  function chooser(m, near, e) {
+    var cat = {};
+    D.cats.forEach(function (c) { cat[c.id] = c; });
+    var rows = near.map(function (o) { return o._vr; }).sort(function (a, b) { return a.n - b.n; }).map(function (p) {
+      var f = !NOTRACK[p.cat] && !!found[p.id];
+      return '<button type="button" class="vrpickrow" data-pick="' + p.n + '"><span class="vrpickn" style="background:' +
+        cat[p.cat].color + '">' + p.n + "</span><span>" + esc(p.t) + "<small>" + esc(cat[p.cat].name) +
+        (p.ap ? " · " + T.approx : "") + (f ? ' · <span class="vrok">✓ ' + T.found + "</span>" : "") +
+        (fav[p.id] ? " · ★" : "") + "</small></span></button>";
+    });
+    var pop = L.popup({maxWidth: 260, className: "vrpickpop", autoPanPaddingTopLeft: L.point(10, compact ? 60 : 20)})
+      .setLatLng(m.getLatLng())
+      .setContent('<div class="vrpick" role="group" aria-label="' + near.length + " " + T.pickAll + '"><p class="vrpickh">' +
+                  near.length + " " + T.here + "</p>" + rows.join("") + "</div>")
+      .openOn(map);
+    // opened from the keyboard (Enter on a pin): focus the first row so the list can be used without a pointer
+    if (e && e.originalEvent && /^key/.test(e.originalEvent.type || "")) {
+      var first = pop.getElement() && pop.getElement().querySelector("[data-pick]");
+      if (first) first.focus();
+    }
   }
 
   var counter, toggle;
@@ -307,6 +352,13 @@
   el.addEventListener("click", function (ev) {
     var gl = ev.target && ev.target.closest ? ev.target.closest("[data-guide]") : null;
     if (gl) { vrEvent("guide"); return; }
+    // Dec 23: a "pins here" row opens that pin's own popup (the chooser closes; nothing else changes)
+    var pick = ev.target && ev.target.closest ? ev.target.closest("[data-pick]") : null;
+    if (pick && pick.closest(".leaflet-popup")) {
+      var pm = markers[pick.getAttribute("data-pick")];
+      if (pm) pm.openPopup();
+      return;
+    }
     var t = ev.target && ev.target.closest ? ev.target.closest("[data-copy],[data-fav],[data-found]") : null;
     if (!t || !t.closest(".leaflet-popup")) return;
     if (t.hasAttribute("data-copy")) {

@@ -412,10 +412,10 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     if lang == "es":
         menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/guias/">Guías</a>{SEASON_NAV["es"]}<a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}" hreflang="en">EN</a>'
-        foot = 'Negocios y patrocinios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
+        foot = 'Prensa, correcciones y negocios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/contacto/">Contacto</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
     else:
         menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/progress/">Tracker</a><a href="/guides/">Guides</a>{SEASON_NAV["en"]}<a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
-        foot = 'Business &amp; sponsors: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/contact/">Work with us</a> · <a href="/about/">About us</a> · <a href="/guides/gta-6-map-leonida-places/">GTA 6 map</a> · <a href="/links/">All our links</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a><br>Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive. As an Amazon Associate I earn from qualifying purchases: some links on this site are affiliate links, at no extra cost to you.'
+        foot = 'Press, corrections &amp; business: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/contact/">Contact</a> · <a href="/about/">About us</a> · <a href="/guides/gta-6-map-leonida-places/">GTA 6 map</a> · <a href="/links/">All our links</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a><br>Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive. As an Amazon Associate I earn from qualifying purchases: some links on this site are affiliate links, at no extra cost to you.'
     doc = f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -1388,7 +1388,16 @@ MAP_V2_CSS = (  # Dec 7 (VR_MAP_V2 only): status labels, dashed ring for approxi
     '#vrmap .vrbody>label{display:inline-flex;width:50%;box-sizing:border-box;vertical-align:top;padding-right:4px;line-height:1.25}}'
     # the popup's action row stays in view at the bottom of a popup that scrolls (before: 28 of 52 popups on an iPhone 13
     # hid Mark as found / Copy link / Save below the fold); a soft edge shows there is more text above it
-    '.leaflet-popup-scrolled .vract{position:sticky;bottom:0;background:#fff;box-shadow:0 -10px 8px -8px rgba(13,7,23,.28)}')
+    '.leaflet-popup-scrolled .vract{position:sticky;bottom:0;background:#fff;box-shadow:0 -10px 8px -8px rgba(13,7,23,.28)}'
+    # Dec 23 (docs/proposals/map-overlap-INVESTIGATION.md option C): the "pins here" chooser for pins that still touch
+    # from zoom 4. Every row is a whole 44 px button on every device; the number badge matches the pin's colour
+    '.vrpickh{margin:0 0 4px;font-weight:700;color:#5b4b70}.vrpickrow{display:flex;align-items:center;gap:8px;width:100%;'
+    'min-height:44px;margin:0;padding:4px 6px;border:0;border-top:1px solid #e6def2;border-radius:0;background:none;'
+    'color:#0d0717;font:600 14px/1.25 var(--body);text-align:left;cursor:pointer}.vrpickh+.vrpickrow{border-top:0}'
+    '.vrpickrow:hover{background:#f3edfb}.vrpickrow:focus-visible{outline:3px solid #d6006f;outline-offset:-3px}'
+    '.vrpickn{flex:none;display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;'
+    'border:2px solid #fff;box-shadow:0 0 0 2px rgba(13,7,23,.45);color:#0d0717;font:700 12px/1 var(--body)}'
+    '.vrpickrow small{display:block;margin-top:2px;color:#5b4b70;font-weight:500;font-size:12px}')
 
 
 _MAP_V2_QUAL = None
@@ -1430,7 +1439,7 @@ def interactive_map(lang="en", only=None):
     import shutil
     import sys
     sys.path.insert(0, STUDIO)
-    from studio import mappins
+    from studio import mapoverlap
     src = json.load(open(os.path.join(STUDIO, "site", "map-pins.json")))
     os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
     shutil.copy(os.path.join(STUDIO, "site", "assets", "vr-map.js"), os.path.join(SITE, "js", "vr-map.js"))
@@ -1441,13 +1450,12 @@ def interactive_map(lang="en", only=None):
         vids = {}
     pins = []
     for n, p in enumerate(src["pins"], 1):
-        x, y = mappins.where(p["at"])
-        if "dx" not in p and "dy" not in p and str(p["at"]).lower() in {k.lower() for k in mappins.PLACES}:
-            y -= 0.009  # just above the printed place name, so the pin doesn't cover it
+        # Dec 23: one shared position rule (studio/mapoverlap.py), so the overlap test checks exactly what the map shows
+        x, y = mapoverlap.display_xy(p)  # just above a printed place name unless the pin has its own dx/dy
         t = p[lang]
         meta = pin_meta(p)
         slug = meta["id"]
-        pins.append({"n": n, "id": slug, "cat": p["cat"], "x": round(x + p.get("dx", 0), 4), "y": round(y + p.get("dy", 0), 4),
+        pins.append({"n": n, "id": slug, "cat": p["cat"], "x": x, "y": y,
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
                      "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
         if p.get("src"):  # Nov 29: the evidence behind each spot, in the popup ("Sources: Game8, PC Gamer")
@@ -1819,17 +1827,38 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>$250K money, armor, ammo: the cross-checked list</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/">GTA 6 guides<small>Unlock times, storage, the map</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/contact/">Work with us<small>contact@vicereplay.com</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/contact/">Contact us<small>contact@vicereplay.com</small><span aria-hidden="true">→</span></a>
 </div>""")
 
-page("contact/", "Work With Vice Replay", "Sponsorships, clipping campaigns and business enquiries for Vice Replay, a GTA 6 news and Shorts channel.", f"""<h1>Work with <span>Vice Replay</span></h1>
-<p class="lede">Vice Replay is a GTA 6 channel: daily news, streamer news, guides and Shorts in English, with Spanish subtitles. We post on YouTube and TikTok.</p>
-<div class="box"><h3>Get in touch</h3><div class="btns"><a class="item" href="mailto:contact@vicereplay.com?subject=Vice%20Replay%20enquiry">contact@vicereplay.com<small>Sponsorships, campaigns, press</small><span aria-hidden="true">→</span></a></div></div>
-<h2>What we can do</h2>
-<ul class="list"><li><b>Sponsored segments</b> in a GTA 6 video or Short, clearly labeled as sponsored.</li><li><b>Clipping campaigns</b> for GTA 6 streamers and creators.</li><li><b>Gear and game features</b> on this site and in our videos.</li></ul>
+# Dec 23 (owner: "APPROVE ANY CHANGE THAT WILL HELP THE CHANNEL"; licensing-hold in config/decisions.json): no sponsored
+# placements are offered while the Take-Two licensing request is unanswered, and campaign clips are no longer posted on
+# Vice Replay (they go to another channel). The page describes what the channel is now: map spots and how-to answers on
+# the English and Spanish channels, Instagram and TikTok. Spanish pair /es/contacto/.
+ALT["contact/"] = "es/contacto/"; ALT["es/contacto/"] = "contact/"
+page("contact/", "Contact Vice Replay", "Press, corrections, map tips and business questions for Vice Replay: GTA 6 map spots and how-to answers on YouTube (English and Spanish), Instagram and TikTok.", f"""<h1>Contact <span>Vice Replay</span></h1>
+<p class="lede">Vice Replay answers GTA 6 questions: where things are on the map and how to do things in the game, in short videos on our English and Spanish YouTube channels, on Instagram and on TikTok, plus a free map, progress tracker and guides on this site. <a href="/es/contacto/" hreflang="es" lang="es">En español</a></p>
+<div class="box"><h3>Get in touch</h3><div class="btns"><a class="item" href="mailto:contact@vicereplay.com?subject=Vice%20Replay%20enquiry">contact@vicereplay.com<small>Press, corrections, map tips, business</small><span aria-hidden="true">→</span></a></div></div>
+<h2>Write to us about</h2>
+<ul class="list"><li><b>Corrections and map tips:</b> a wrong spot, a missing place or an out-of-date fact. We check every report in 2+ sources before we change a page.</li><li><b>Press</b> questions about the channel or this site.</li><li><b>Business</b> questions: please read the note below first.</li></ul>
+<h2>Paused for now</h2>
+<ul class="list"><li><b>Sponsored placements are paused</b> until our licensing request is answered: no paid or sponsored segments in our videos, Shorts or on this site for now.</li><li><b>We no longer post campaign clips on Vice Replay.</b> We don't take new clipping campaigns on this channel.</li></ul>
 <h2>What we don't do</h2>
-<ul class="list"><li>Fake reviews or claims that we used a product we haven't.</li><li>Gambling, account selling, "money generators" or anything that breaks Rockstar's or YouTube's rules.</li><li>Hidden ads: every paid placement is disclosed.</li></ul>
-<p>Include your brand or channel, what you have in mind, and your timing. We usually reply within 2 days.</p>""")
+<ul class="list"><li>Fake reviews or claims that we used a product we haven't.</li><li>Gambling, account selling, "money generators" or anything that breaks Rockstar's or YouTube's rules.</li><li>Hidden ads: affiliate links are labeled on every page that has them.</li></ul>
+<p>Tell us who you are, what you have in mind and your timing. We usually reply within 2 days.</p>
+<h2>Find us</h2>
+<div class="btns"><a class="item" href="{YT}" target="_blank" rel="noopener">YouTube<small>English</small><span aria-hidden="true">→</span></a><a class="item" href="{YT_ES}" target="_blank" rel="noopener">YouTube en español<span aria-hidden="true">→</span></a><a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a><a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a></div>""")
+page("es/contacto/", "Contacto: Vice Replay", "Prensa, correcciones, datos del mapa y consultas de negocios para Vice Replay: lugares del mapa de GTA 6 y respuestas de cómo hacer cosas, en YouTube (español e inglés), Instagram y TikTok.", f"""<h1>Contacto <span>Vice Replay</span></h1>
+<p class="lede">Vice Replay responde preguntas de GTA 6: dónde está cada cosa en el mapa y cómo hacer cosas en el juego, en videos cortos en nuestros canales de YouTube en español y en inglés, en Instagram y en TikTok, además del mapa, tu progreso y guías gratis en este sitio. <a href="/contact/" hreflang="en" lang="en">In English</a></p>
+<div class="box"><h3>Escríbenos</h3><div class="btns"><a class="item" href="mailto:contact@vicereplay.com?subject=Consulta%20Vice%20Replay">contact@vicereplay.com<small>Prensa, correcciones, datos del mapa, negocios</small><span aria-hidden="true">→</span></a></div></div>
+<h2>Escríbenos sobre</h2>
+<ul class="list"><li><b>Correcciones y datos del mapa:</b> un lugar equivocado, uno que falta o un dato desactualizado. Revisamos cada aviso en 2+ fuentes antes de cambiar una página.</li><li><b>Prensa:</b> preguntas sobre el canal o este sitio.</li><li><b>Negocios:</b> lee primero la nota de abajo.</li></ul>
+<h2>En pausa por ahora</h2>
+<ul class="list"><li><b>Los espacios patrocinados están en pausa</b> hasta que respondan nuestra solicitud de licencia: por ahora no hay segmentos pagados ni patrocinados en nuestros videos, Shorts ni en este sitio.</li><li><b>Ya no publicamos clips de campañas en Vice Replay.</b> Este canal no acepta campañas de clips nuevas.</li></ul>
+<h2>Lo que no hacemos</h2>
+<ul class="list"><li>Reseñas falsas o decir que usamos un producto que no usamos.</li><li>Apuestas, venta de cuentas, "generadores de dinero" o cualquier cosa que rompa las reglas de Rockstar o de YouTube.</li><li>Publicidad oculta: los enlaces de afiliado se indican en cada página que los tiene.</li></ul>
+<p>Cuéntanos quién eres, qué tienes en mente y para cuándo. Solemos responder en 2 días.</p>
+<h2>Encuéntranos</h2>
+<div class="btns"><a class="item" href="{YT_ES}" target="_blank" rel="noopener">YouTube en español<span aria-hidden="true">→</span></a><a class="item" href="{YT}" target="_blank" rel="noopener">YouTube<small>en inglés</small><span aria-hidden="true">→</span></a><a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a><a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a></div>""", lang="es")
 
 # Privacy policy + terms (Nov 22, 2026): Google needs both links on its Branding page before the YouTube upload app
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
@@ -1923,7 +1952,7 @@ page("about/", "About Vice Replay: How We Check GTA 6 News", "Who makes Vice Rep
 <h2>When something changes</h2>
 <p>GTA 6 news moves fast. When a fact changes we update the page and its date; when an older page is out of date we add a dated note at the top instead of quietly rewriting history. Spotted a mistake? <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>
 <h2>How the site makes money</h2>
-<p>Some links are Amazon affiliate links: as an Amazon Associate we earn from qualifying purchases, at no extra cost to you. Sponsored segments are always labeled. We never sell codes, accounts or "money generators".</p>
+<p>Some links are Amazon affiliate links: as an Amazon Associate we earn from qualifying purchases, at no extra cost to you. Sponsored placements are paused until our licensing request is answered. We never sell codes, accounts or "money generators".</p>
 <h2>Not official</h2>
 <p>Vice Replay is a fan project, not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive.</p>
 <h2>Find us</h2>
@@ -1937,7 +1966,7 @@ page("es/acerca/", "Quiénes somos: así revisa Vice Replay las noticias de GTA 
 <h2>Cuando algo cambia</h2>
 <p>Actualizamos la página y su fecha; si una página vieja quedó desactualizada, ponemos una nota fechada arriba. ¿Viste un error? <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>
 <h2>Cómo se financia</h2>
-<p>Algunos enlaces son de afiliado de Amazon: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. Los patrocinios siempre se indican.</p>
+<p>Algunos enlaces son de afiliado de Amazon: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. Los espacios patrocinados están en pausa hasta que respondan nuestra solicitud de licencia.</p>
 <h2>No oficial</h2>
 <p>Vice Replay es un proyecto de fans, no afiliado con Rockstar Games ni con Take-Two Interactive.</p>""",
      jsonld=[_ORG, {"@context": "https://schema.org", "@type": "AboutPage", "name": "Quiénes somos", "url": DOMAIN + "/es/acerca/"}], lang="es")
@@ -2221,7 +2250,7 @@ MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR
 
 # Dec 6 audit #6: fallback dates = each page's last real content change in the site history (git log of its text); a
 # build in the site checkout replaces them with the date its words change again (fix_lastmod at the end of the build)
-urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-12-02"), ("links/", "2026-12-02"), ("contact/", "2026-11-18"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-12-02"), ("about/", "2026-11-30"), ("es/acerca/", "2026-11-30"), ("progress/", "2026-11-30"), ("es/progreso/", "2026-11-30")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
+urls = [("", _newest), ("guides/", _newest), ("es/guias/", _newest), ("gear/", "2026-12-02"), ("links/", "2026-12-02"), ("contact/", "2026-11-18"), ("es/contacto/", "2026-12-23"), ("privacy/", "2026-11-30"), ("es/privacidad/", "2026-11-30"), ("terms/", "2026-11-22"), ("es/equipo/", "2026-12-02"), ("about/", "2026-11-30"), ("es/acerca/", "2026-11-30"), ("progress/", "2026-11-30"), ("es/progreso/", "2026-11-30")] + [(f"guides/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES if s not in CANONICAL] + [("es/", _newest_es)] + [(f"es/guias/{s}/", MODIFIED.get(s, d)) for s, _, _, d in GUIDES_ES if s not in CANONICAL]
 if MAP_V2:  # Dec 7: the category pages are in the sitemaps only in a VR_MAP_V2=1 build
     urls += [(p, _REG.get("built") or _newest) for p in MAP_CAT_PAGES]
 if ANSWERS_LASTMOD:  # Dec 21: the answer pages, dated by their newest source check
@@ -2372,7 +2401,7 @@ def refresh_home():
                        '<link rel="alternate" type="application/rss+xml" title="Vice Replay: GTA 6 news and guides" href="/feed.xml">')
     doc2 = doc2.replace("</head>", head_extra + "\n</head>", 1)
     if 'href="/about/"' not in doc2:
-        doc2 = doc2.replace('>Work with us</a></p>', '>Work with us</a> · <a href="/about/" style="color:#00e5d2">About us</a></p>', 1)
+        doc2 = doc2.replace('>Contact</a></p>', '>Contact</a> · <a href="/about/" style="color:#00e5d2">About us</a></p>', 1)  # Dec 23: the link reads "Contact" (was "Work with us")
     if 'href="/privacy/"' not in doc2:  # Nov 24 audit: the hand-written homepage footer had no Privacy/Terms links
         doc2 = doc2.replace('>About us</a></p>', '>About us</a> · <a href="/guides/gta-6-map-leonida-places/" style="color:#00e5d2">'
                             'GTA 6 map</a> · <a href="/privacy/" style="color:#00e5d2">Privacy</a> · <a href="/terms/" '
@@ -3206,6 +3235,8 @@ import sys as _sys  # Dec 6 (owner: "COMPANION APP EXPANSION" #1): installable a
 _sys.path.insert(0, STUDIO)
 from studio import siteapp as _siteapp
 print("app layer added to", _siteapp.apply(SITE, STUDIO), "pages")
+from studio import mapoverlap as _mapoverlap  # Dec 23 (map-overlap-INVESTIGATION.md): pins no zoom separates, every build
+print(_mapoverlap.summary())
 print("sitemap lastmod from page revisions:", fix_lastmod(), "updated")
 print("ok", len(GUIDES))
 

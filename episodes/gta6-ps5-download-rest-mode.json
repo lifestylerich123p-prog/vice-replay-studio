@@ -5,8 +5,8 @@
  "category": "tutorial",
  "cluster": "hardware",
  "mood": "bright",
- "music": "none",
- "sfx": false,
+ "sound": 2,
+ "look": 2,
  "use_gameplay": false,
  "es_only": false,
  "style": "vice (lettering cards on vetted official photos, explicit per card; no PlayStation UI, logos or console photos)",
@@ -747,7 +747,7 @@
     "of": 3,
     "label": "Auto-Install in Rest Mode",
     "sub": "Settings > Saved Data and Game/App Settings > Automatic Updates",
-    "bg": "photo:media/official/car-squalo-01.jpg"
+    "bg": "photo:media/official/mount-kalaga-05.jpg"
    },
    "chart_es": {
     "type": "countdown",
@@ -755,7 +755,7 @@
     "of": 3,
     "label": "Instalación automática",
     "sub": "Configuración > Datos guardados... > Actualizaciones automáticas",
-    "bg": "photo:media/official/car-squalo-01.jpg",
+    "bg": "photo:media/official/mount-kalaga-05.jpg",
     "locale": "es"
    }
   },

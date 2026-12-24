@@ -136,7 +136,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-barber-shop-where | Short | Where to Get a Haircut in GTA 6 | short: WvHbn0jE1Ms, es short: AIm2QYbVff8 |
 | 2026-11-26 | gta6-backrooms-where | Short | Where to Find the Backrooms in GTA 6 | short: yBc7KGUJWsc, es short: 3N6MvIZAN1Q |
 | 2026-11-26 | gta6-alligators-where | Short | Where to Find Alligators in GTA 6 | - |
-| 2026-11-25 | gta6-trivia-night | video | GTA 6 Trivia: 50 Facts, Leaks & Spoilers (Quiz) | main: kSufP4pt08I |
+| 2026-11-25 | gta6-trivia-night | video | GTA 6 Trivia: 50 Facts (Quiz) | main: kSufP4pt08I |
 | 2026-11-25 | gta6-trivia-3-questions | Short | GTA 6 trivia only real fans get right | - |
 | 2026-11-25 | gta6-hacker-hotel-tv | Short | The GTA 6 leak came from a hotel TV | - |
 | 2026-11-25 | gta6-atm-robbery-guide | video | GTA 6 ATM Robbery Guide: Winch, Tow Truck and the Dye Pack Catch | tips: ChmiOLulOvo, main: n78uk6y2gKE, news: Isga_2KMNTc, short: WIjcIcp3jn4 |

@@ -333,6 +333,32 @@ def test_rotation_only_moves_fallback_cards_into_neutral_scenery():
     assert set(cardphotos.ROTATION) == set(cardphotos.SCENERY) and "cars" not in cardphotos.SCENERY
 
 
+def test_new_recipe_rotation_skips_people_and_vehicle_scenery_and_old_episodes_are_unchanged():
+    """Dec 23 night (upgrade inspectors, lesson L-look2-people-scenery): a woman on a mobility scooter with her face
+    centred, dirt-bike riders and a news helicopter rotated in behind lines that didn't name them. Episodes written for
+    the Dec 23 rules (recipe_version 2 -> reset(safe_scenery=True)) skip SCENERY_SKIP; every other episode keeps its
+    exact old picks, so no approved render changes."""
+    assert cardphotos.SCENERY_SKIP <= set(cardphotos.SCENERY["world"]) | set(cardphotos.SCENERY["water"])
+    seen_old = set()
+    for text in FALLBACK:
+        for i in range(1, 6):
+            for rot in (1, 2, 4, 5):
+                cardphotos.reset(safe_scenery=True)
+                assert _names([cardphotos.pick(text, i, rotate=rot)])[0] not in cardphotos.SCENERY_SKIP, (text, i, rot)
+                cardphotos.reset()
+                old = _names([cardphotos.pick(text, i, rotate=rot)])[0]
+                cardphotos.reset(safe_scenery=False)
+                assert _names([cardphotos.pick(text, i, rotate=rot)])[0] == old
+                seen_old.add(old)
+    cardphotos.reset()
+    assert not cardphotos._SAFE_SCENERY[0]   # every new video starts with the old behaviour unless asked
+
+
+def test_make_video_turns_safe_scenery_on_only_for_the_new_recipe():
+    src = Path(mv.__file__).read_text()
+    assert 'int(ep.get("recipe_version") or 0) >= 2' in src and "cardphotos.reset(safe_scenery=_recipe2)" in src
+
+
 def test_photo_runs_follow_back_to_back_fallback_cards():
     k = lambda line: {"text": line, "chart": {"type": "kinetic", "lines": ["X"]}}
     segs = [k(FALLBACK[0]), k(FALLBACK[1]), k(FALLBACK[2]), {"text": "Here.", "chart": {"type": "map", "at": "Vice City"}},

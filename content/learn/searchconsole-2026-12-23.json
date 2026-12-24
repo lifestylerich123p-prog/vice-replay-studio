@@ -1,0 +1,741 @@
+{
+ "source": "Windsor searchconsole (read-only, sc-domain property), pulled 2026-12-23 ~9:40 PM ET. Windsor last_7d = 2026-12-17..23 and last_28d = 2026-11-26..12-23; Search Console has rows only through 2026-12-22 (that day likely partial, ~2-day lag), so the 7-day window holds 6 days of data; 23 queries, 13 pages (7 d)",
+ "totals": {
+  "clicks": 3,
+  "impressions": 186,
+  "queries": 23,
+  "pages": 13,
+  "window": "7 d",
+  "days_with_data": "2026-12-17..2026-12-22",
+  "spanish_pages": 4,
+  "note": "page rows; the property total from date rows is the same here: 3 clicks / 186 impressions"
+ },
+ "query_totals": {
+  "clicks": 1,
+  "impressions": 27,
+  "note": "query rows omit anonymized queries, so they sum lower than page rows"
+ },
+ "pages_7d": {
+  "/guides/gta-6-shopping-guide/": {
+   "clicks": 1,
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 6.875
+  },
+  "/": {
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 0.0625,
+   "position": 9.3125
+  },
+  "/es/": {
+   "clicks": 1,
+   "impressions": 9,
+   "ctr": 0.1111,
+   "position": 8.1111
+  },
+  "/guides/gta-6-character-customization/": {
+   "clicks": 0,
+   "impressions": 68,
+   "ctr": 0,
+   "position": 9.1324
+  },
+  "/guides/gta-6-gift-guide/": {
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 18.4615
+  },
+  "/guides/gta-6-storage/": {
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 8.75
+  },
+  "/guides/gta-6-ps5-pro-worth-it/": {
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 11.5714
+  },
+  "/guides/gta-6-how-long-to-beat/": {
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7.6667
+  },
+  "/guides/gta-6-physical-edition/": {
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 9.3333
+  },
+  "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 61
+  },
+  "/es/guias/trucos-gta-6/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  "/es/guias/gta-6-lanzamiento-en-vivo/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  "/guides/gta-6-unlock-time/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  }
+ },
+ "top_rows_columns": [
+  "query",
+  "clicks",
+  "impressions",
+  "ctr",
+  "position"
+ ],
+ "top_rows": [
+  [
+   "viceride play",
+   1,
+   1,
+   1,
+   2
+  ],
+  [
+   "ps5 pro gta 6",
+   0,
+   3,
+   0,
+   64.6667
+  ],
+  [
+   "vice play",
+   0,
+   3,
+   0,
+   7
+  ],
+  [
+   "can jason get a clean shave",
+   0,
+   1,
+   0,
+   26
+  ],
+  [
+   "can jason wear makeup in gta 6",
+   0,
+   1,
+   0,
+   10
+  ],
+  [
+   "can you change jason and lucia skin color",
+   0,
+   1,
+   0,
+   11
+  ],
+  [
+   "can you change jason and lucias gym clothes",
+   0,
+   1,
+   0,
+   11
+  ],
+  [
+   "gta 6 gifts",
+   0,
+   1,
+   0,
+   34
+  ],
+  [
+   "gta 6 jason and lucia outfit guide",
+   0,
+   1,
+   0,
+   9
+  ],
+  [
+   "gta 6 ps5 pro",
+   0,
+   1,
+   0,
+   56
+  ],
+  [
+   "gta 6 δωρα",
+   0,
+   1,
+   0,
+   18
+  ],
+  [
+   "gta vi ps5 pro",
+   0,
+   1,
+   0,
+   55
+  ],
+  [
+   "how to change your character in gta 6",
+   0,
+   1,
+   0,
+   83
+  ],
+  [
+   "how to go shopping gta 6",
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   "how to make jason and lucia goth",
+   0,
+   1,
+   0,
+   6
+  ],
+  [
+   "is ps5 pro worth it for gta 6",
+   0,
+   1,
+   0,
+   9
+  ],
+  [
+   "jason and lucia style",
+   0,
+   1,
+   0,
+   6
+  ],
+  [
+   "ps5 pro worth it for gta 6",
+   0,
+   1,
+   0,
+   21
+  ],
+  [
+   "vice hub",
+   0,
+   1,
+   0,
+   43
+  ],
+  [
+   "vice reality",
+   0,
+   1,
+   0,
+   54
+  ],
+  [
+   "vice repere",
+   0,
+   1,
+   0,
+   5
+  ],
+  [
+   "vise gta6",
+   0,
+   1,
+   0,
+   7
+  ],
+  [
+   "where on map",
+   0,
+   1,
+   0,
+   3
+  ]
+ ],
+ "28d": {
+  "clicks": 43,
+  "impressions": 926,
+  "window": "28 d",
+  "days_with_data": "2026-11-26..2026-12-22",
+  "pages_with_impressions": 33,
+  "spanish_pages": 6,
+  "note": "property totals from date rows; page rows sum higher (44 clicks / 953 impressions) because one search can show several of our pages"
+ },
+ "pages_28d": {
+  "/": {
+   "clicks": 26,
+   "impressions": 154,
+   "ctr": 0.1688,
+   "position": 10.0974
+  },
+  "/contact/": {
+   "clicks": 7,
+   "impressions": 22,
+   "ctr": 0.3182,
+   "position": 3.9545
+  },
+  "/es/": {
+   "clicks": 6,
+   "impressions": 43,
+   "ctr": 0.1395,
+   "position": 11.0465
+  },
+  "/guides/gta-6-shopping-guide/": {
+   "clicks": 2,
+   "impressions": 99,
+   "ctr": 0.0202,
+   "position": 10.3232
+  },
+  "/guides/gta-6-character-customization/": {
+   "clicks": 1,
+   "impressions": 160,
+   "ctr": 0.0063,
+   "position": 9.6062
+  },
+  "/guides/gta-6-gift-guide/": {
+   "clicks": 1,
+   "impressions": 100,
+   "ctr": 0.01,
+   "position": 15.6
+  },
+  "/guides/gta-6-pc-release-date/": {
+   "clicks": 1,
+   "impressions": 14,
+   "ctr": 0.0714,
+   "position": 28.5714
+  },
+  "/guides/gta-6-ps5-pro-worth-it/": {
+   "clicks": 0,
+   "impressions": 68,
+   "ctr": 0,
+   "position": 16.7059
+  },
+  "/guides/gta-6-unlock-time/": {
+   "clicks": 0,
+   "impressions": 55,
+   "ctr": 0,
+   "position": 12.5636
+  },
+  "/guides/gta-6-launch-live/": {
+   "clicks": 0,
+   "impressions": 39,
+   "ctr": 0,
+   "position": 28.4872
+  },
+  "/guides/gta-6-storage/": {
+   "clicks": 0,
+   "impressions": 36,
+   "ctr": 0,
+   "position": 21.3611
+  },
+  "/guides/gta-6-cheats/": {
+   "clicks": 0,
+   "impressions": 26,
+   "ctr": 0,
+   "position": 70.2308
+  },
+  "/guides/gta-6-how-long-to-beat/": {
+   "clicks": 0,
+   "impressions": 23,
+   "ctr": 0,
+   "position": 24.1739
+  },
+  "/guides/gta-6-clothing-stores/": {
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0,
+   "position": 39.5455
+  },
+  "/guides/gta-6-criminal-profile/": {
+   "clicks": 0,
+   "impressions": 19,
+   "ctr": 0,
+   "position": 30.4737
+  },
+  "/es/guias/espacio-gta-6/": {
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 7.6154
+  },
+  "/guides/gta-6-characters/": {
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0,
+   "position": 16.3636
+  },
+  "/guides/gta-6-physical-edition/": {
+   "clicks": 0,
+   "impressions": 9,
+   "ctr": 0,
+   "position": 8.6667
+  },
+  "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
+   "clicks": 0,
+   "impressions": 8,
+   "ctr": 0,
+   "position": 51.75
+  },
+  "/es/guias/trucos-gta-6/": {
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 22
+  },
+  "/guides/gta-6-game-awards/": {
+   "clicks": 0,
+   "impressions": 4,
+   "ctr": 0,
+   "position": 9.5
+  },
+  "/es/guias/consejos-gta-6-principiantes/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 19.3333
+  },
+  "/gear/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.6667
+  },
+  "http://vicereplay.com/": {
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 4.6667
+  },
+  "/es/guias/gta-6-lanzamiento-en-vivo/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  "/guides/gta-6-game-awards-nominations/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 11
+  },
+  "/guides/gta-6-launch-streams/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7.5
+  },
+  "/guides/gta-6-patch-notes/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 21.5
+  },
+  "/guides/gta-6-radio-stations/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 27
+  },
+  "/links/": {
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 6
+  },
+  "/about/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  "/guides/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
+  },
+  "/guides/gta-6-launch-checklist/": {
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
+  }
+ },
+ "daily_columns": [
+  "date",
+  "clicks",
+  "impressions",
+  "position"
+ ],
+ "daily": [
+  [
+   "2026-11-26",
+   9,
+   94,
+   9.68
+  ],
+  [
+   "2026-11-27",
+   4,
+   52,
+   14.54
+  ],
+  [
+   "2026-11-28",
+   0,
+   19,
+   16.16
+  ],
+  [
+   "2026-11-29",
+   0,
+   27,
+   14.26
+  ],
+  [
+   "2026-11-30",
+   3,
+   20,
+   10.1
+  ],
+  [
+   "2026-12-01",
+   2,
+   30,
+   18.27
+  ],
+  [
+   "2026-12-02",
+   3,
+   32,
+   31.56
+  ],
+  [
+   "2026-12-03",
+   0,
+   21,
+   30.05
+  ],
+  [
+   "2026-12-04",
+   0,
+   25,
+   18.96
+  ],
+  [
+   "2026-12-05",
+   0,
+   28,
+   32.29
+  ],
+  [
+   "2026-12-06",
+   2,
+   12,
+   13.25
+  ],
+  [
+   "2026-12-07",
+   1,
+   17,
+   38.24
+  ],
+  [
+   "2026-12-08",
+   1,
+   18,
+   28.56
+  ],
+  [
+   "2026-12-09",
+   1,
+   17,
+   18.94
+  ],
+  [
+   "2026-12-10",
+   5,
+   34,
+   24.06
+  ],
+  [
+   "2026-12-11",
+   1,
+   23,
+   9.87
+  ],
+  [
+   "2026-12-12",
+   2,
+   55,
+   19.44
+  ],
+  [
+   "2026-12-13",
+   1,
+   53,
+   16.94
+  ],
+  [
+   "2026-12-14",
+   2,
+   45,
+   20.73
+  ],
+  [
+   "2026-12-15",
+   2,
+   63,
+   14
+  ],
+  [
+   "2026-12-16",
+   1,
+   55,
+   11
+  ],
+  [
+   "2026-12-17",
+   2,
+   42,
+   7.6
+  ],
+  [
+   "2026-12-18",
+   1,
+   33,
+   9.18
+  ],
+  [
+   "2026-12-19",
+   0,
+   38,
+   19.03
+  ],
+  [
+   "2026-12-20",
+   0,
+   33,
+   7.06
+  ],
+  [
+   "2026-12-21",
+   0,
+   25,
+   11.16
+  ],
+  [
+   "2026-12-22",
+   0,
+   15,
+   8.27
+  ]
+ ],
+ "pages": [
+  {
+   "page": "https://vicereplay.com/guides/gta-6-character-customization/",
+   "clicks": 0,
+   "impressions": 68,
+   "ctr": 0,
+   "position": 9.1324
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-shopping-guide/",
+   "clicks": 1,
+   "impressions": 40,
+   "ctr": 0.025,
+   "position": 6.875
+  },
+  {
+   "page": "https://vicereplay.com/",
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 0.0625,
+   "position": 9.3125
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-gift-guide/",
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0,
+   "position": 18.4615
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-storage/",
+   "clicks": 0,
+   "impressions": 12,
+   "ctr": 0,
+   "position": 8.75
+  },
+  {
+   "page": "https://vicereplay.com/es/",
+   "clicks": 1,
+   "impressions": 9,
+   "ctr": 0.1111,
+   "position": 8.1111
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/",
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0,
+   "position": 11.5714
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-how-long-to-beat/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 7.6667
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-physical-edition/",
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0,
+   "position": 9.3333
+  },
+  {
+   "page": "https://vicereplay.com/es/guias/ps5-pro-gta-6-vale-la-pena/",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 61
+  },
+  {
+   "page": "https://vicereplay.com/es/guias/trucos-gta-6/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 7
+  },
+  {
+   "page": "https://vicereplay.com/es/guias/gta-6-lanzamiento-en-vivo/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://vicereplay.com/guides/gta-6-unlock-time/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  }
+ ],
+ "pages_note": "'pages' = the 7-day page rows as full URLs, kept for studio.oppscore and studio.xplat"
+}

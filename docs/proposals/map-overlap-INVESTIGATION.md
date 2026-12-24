@@ -62,3 +62,28 @@ This is an investigation only. No code changed, and nothing about the map was mo
   - `a11y_check` against `axe-live2` as the baseline.
 - **Not started:** this is waiting for the owner's go-ahead. It would be one more site release under the normal
   authorization.
+
+## Implemented Dec 23, 2026 (B + C; owner: "APPROVE ANY CHANGE THAT WILL HELP THE CHANNEL", decision approve-helpful-changes-dec23)
+- **No pin moved.** `site/map-pins.json` is unchanged; the built pin data is byte-identical (EN + ES).
+- **B** (`site/assets/vr-map-v2.js` `crowdTap`): zoomed out, a tap on a crowded pin zooms to the level where that pin
+  has 24 px of room (up to zoom 6), never less than before (+2, up to 4). Pins that never separate go to zoom 4.
+- **C** (`chooser`): from zoom 4, a pin still closer than 24 px to others opens a "pins here: choose one" /
+  "pines aquí: elige uno" list: number badge in the pin's colour, name, layer, ✓ found, ★ saved. Every row is a 44 px
+  button and opens that pin's normal popup. `#anchor` links, found/saved state and the counter are untouched.
+- **Build test:** `studio/mapoverlap.py` (the site build uses its `display_xy`, so the test checks what the map shows)
+  lists pairs still closer than 24 px at zoom 6; the build prints them; `tests/test_map_overlap.py` fails on a NEW pair
+  or a stale KNOWN one. KNOWN today: #24/#33 (Crosstown) and #10/#53 (Belville; the Ocelot Jugular pin was added after
+  this investigation with the same district position). `python -m studio.mapoverlap` shows the list.
+- **Measured (57 pins, phone 390x844, from the opening view; `tools/map_v2_check.js --all-pins`):**
+
+| | Before | After |
+|---|---|---|
+| Pins a tap can open | 54 / 57 (#10, #24, #40 opened another pin) | **57 / 57** (EN + ES) |
+| Taps to a popup: 1 / 2 / 3 / 4 | 11 / 30 / 13 / 0 | 11 / 35 / 9 / 2 (#24, #33: 3 taps + a chooser row) |
+| Through the chooser | - | #10, #24, #33, #40, #53 |
+| Pins panned to (under a map button or off-screen) | 19 | the same 19: B adds none |
+
+- **Browser checks** (`tools/map_v2_check.js`, run by `tests/test_map_v2_browser.py`): `crowded-pin-tap` (now follows
+  the chooser), new `pins-here-chooser` and `tap-zoom-past-4` (#2/#41: 17.8 px apart at zoom 4, 25.7 px after one
+  more tap, each opens its own popup); `--all-pins` adds the every-pin check above. Not run: `a11y_check` (axe-core is
+  not installed in this environment).

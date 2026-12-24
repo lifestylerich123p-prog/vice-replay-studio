@@ -1449,7 +1449,11 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
         parts.append(intro)
         t += duration(intro)
     from . import cardphotos
-    cardphotos.reset()  # photo cards: no picture twice in one video
+    try:  # Dec 23 night: episodes written for the Dec 23 rules skip the people/vehicle scenery shots (cardphotos)
+        _recipe2 = int(ep.get("recipe_version") or 0) >= 2
+    except (TypeError, ValueError):
+        _recipe2 = False
+    cardphotos.reset(safe_scenery=_recipe2)  # photo cards: no picture twice in one video
     from . import charts as _charts
     sound2, look2 = sound_plan(ep), look_plan(ep)
     typed = []  # sound 2: [time, kind] reveal hits (studio/sound.py TYPED)

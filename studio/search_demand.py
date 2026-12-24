@@ -143,7 +143,7 @@ def _page_text(html_text):
 
 
 # hubs and utility pages list many topics but answer none: they never count as covering a search
-NOT_ANSWERS = {"/", "/es/", "/guides/", "/es/guias/", "/privacy/", "/es/privacidad/", "/terms/", "/contact/", "/links/",
+NOT_ANSWERS = {"/", "/es/", "/guides/", "/es/guias/", "/privacy/", "/es/privacidad/", "/terms/", "/contact/", "/es/contacto/", "/links/",
                "/about/", "/es/acerca/"}
 
 

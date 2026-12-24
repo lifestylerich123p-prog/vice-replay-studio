@@ -135,9 +135,14 @@ def brightness(name):
     return _LUMA[name]
 
 
-def reset():
-    """Start a new video: pictures may repeat across videos, not within one."""
+_SAFE_SCENERY = [False]
+
+
+def reset(safe_scenery=False):
+    """Start a new video: pictures may repeat across videos, not within one. safe_scenery (episodes written for the
+    Dec 23 rules, "recipe_version" 2): the look-2 scenery rotation skips SCENERY_SKIP."""
     _USED.clear()
+    _SAFE_SCENERY[0] = bool(safe_scenery)
 
 
 def used():
@@ -158,6 +163,13 @@ def mark_used(paths):
 SCENERY = {"city": POOL["city"], "world": POOL["world"],
            "water": [n for n in POOL["water"] if not n.startswith("car-")]}
 ROTATION = ("city", "world", "water")
+# Dec 23 night (upgrade inspectors; lesson L-look2-people-scenery): nine 'world'/'water' shots are really people or
+# vehicle pictures (dirt-bike riders, a news helicopter, a kayaker, a biker gang, a seaplane, a woman on a mobility scooter
+# with her face centred, divers, yachts in a marina). Behind a line that doesn't name them they read as "this is the thing", or as a close-up of a
+# person. Skipped only for episodes written for the Dec 23 rules (reset(safe_scenery=True)), so every render already
+# approved stays byte-identical; older episodes upgraded to look 2 were checked frame by frame instead.
+SCENERY_SKIP = {"mount-kalaga-01", "mount-kalaga-02", "mount-kalaga-06", "ambrosia-01", "leonida-keys-01",
+                "leonida-keys-02", "leonida-keys-04", "leonida-keys-07", "vice-city-15"}   # + divers, a yacht marina
 
 
 def falls_back(text):
@@ -186,6 +198,11 @@ def pick(text, index, used=(), rotate=None):
     turn = ROTATION[int(rotate) % len(ROTATION)] if rotate is not None else "city"
     if turn != "city" and group == "city" and index > 0 and not any(re.search(rx, t) for _, rx in TOPICS):
         scenery = [n for n in SCENERY[turn] if _exists(n) and n not in NOT_IN_VIDEO]
+        if _SAFE_SCENERY[0]:   # what's left of 'water' is one picture: lend it the world turn's pictures too
+            scenery = [n for n in scenery if n not in SCENERY_SKIP]
+            if len(scenery) < 3:
+                scenery += [n for n in SCENERY["world"] if _exists(n) and n not in NOT_IN_VIDEO and n not in SCENERY_SKIP
+                            and n not in scenery]
         if scenery:  # the run's 'city' turns keep the old choice below, exactly
             return _take(scenery, t, index, used)
     names = [n for n in (HOOK if index == 0 and group == "city" else POOL[group]) if _exists(n)] or \

@@ -237,7 +237,7 @@ class TestStepTutorial:
                              finds="Vice City|A;Key Lento|B", options="Key Lento;Port Gellhorn;Ambrosia", hold=HOLD)
             assert ep["recipe_version"] == formats.RECIPE_VERSION == 2 and formats.new_style(ep), recipe
         assert "recipe_version" not in renderdeps.SHARED_KEYS  # never changes a render or its fingerprint
-        assert formats.new_style({"look": 2}) and not formats.new_style({})
+        assert not formats.new_style({"look": 2}) and not formats.new_style({})  # an upgraded older Short keeps its targets
         assert not formats.new_style({"recipe_version": "two"}) and not formats.new_style({"look": "2"})
 
     def test_new_targets_only_for_new_style_episodes(self):
@@ -245,9 +245,10 @@ class TestStepTutorial:
         old = {"recipe": "step-tutorial", "claims": [{}], "short": [
             _seg(seventy, {"type": "kinetic"}), _seg("Map.", {"type": "map", "at": "Vice City"})]}
         assert not [i for i in formats.check(old) if "words" in i]  # 71 words: inside the old 55-75
-        for marker in ({"recipe_version": 2}, {"look": 2}):
-            assert [i for i in formats.check(dict(old, **marker)) if "words" in i] == [
-                "71 words: step-tutorial wants 32-50 (~15-20 s)"], marker
+        assert [i for i in formats.check(dict(old, recipe_version=2)) if "words" in i] == [
+            "71 words: step-tutorial wants 32-50 (~15-20 s)"]
+        upgraded = dict(old, sound=2, look=2)  # an older Short given the new sound/look keeps the old 55-75 words
+        assert not [i for i in formats.check(upgraded) if "words" in i]
 
     def test_review_notes_are_for_new_how_tos_only(self):
         ep = json.load(open("episodes/gta6-jewelry-store-rob-how.json"))

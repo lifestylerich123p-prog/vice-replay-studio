@@ -89,7 +89,11 @@ guidance plus report-only tools.
   starting on a bar line) and `"look": 2` (no countdown slab that only repeats "STEP n"; neutral photo rotation and
   pink/cyan tint alternation that changes the colour, not the brightness, so cuts read), plus the mood bed + SFX (`python -m studio.formats new` writes them:
   `bright` for tutorials, `night` for locations). `"music": "none"` / `"sfx": false` only with a `music_reason`.
-  Without the keys an episode renders exactly as before, so never add them to a booked or reserve file.
+  A new Short also carries `"recipe_version": 2` (written by `studio.formats new`; set it by hand in a hand-written
+  episode): the Dec 23 targets below, and the look-2 scenery rotation skips the people/vehicle shots
+  (cardphotos.SCENERY_SKIP). Without the keys an episode renders exactly as before; adding them to a booked or reserve
+  file means a re-render, every check again and a new gate evaluation of the exact file (the Dec 23 upgrade, decision
+  approve-helpful-changes-dec23), never a quiet edit.
   - **English map/location Shorts** (location-intro, map-challenge, multi-reveal, category location): no
     sound/look keys, no 'show it' devices and no new structures while `en-route-card-2026-12` and `en-named-next`
     run (the scaffold keeps `"music": "none"` with a `music_reason`).
@@ -112,8 +116,8 @@ guidance plus report-only tools.
   and first cards used 3+ times in the newest 12 booked Shorts. This restores the loop rule above; no retention
   effect is claimed (matched-length data shows no difference).
 - **Step tutorial (English).** 15-20 s, at most 50 words, at most 3 countdown steps (a longer task becomes a connected
-  set). These targets apply to episodes scaffolded since Dec 23 (`"recipe_version": 2`, which `studio.formats new`
-  writes; not a render key) or carrying `"look": 2`; older files keep 22-29 s / 55-75 words in `formats check` and are
+  set). These targets apply to episodes written since Dec 23 (`"recipe_version": 2`, which `studio.formats new`
+  writes); an older file upgraded to `"look": 2` keeps 22-29 s / 55-75 words in `formats check` and are
   never re-cut. Card 1 = kinetic hook stating the RESULT on card 2's finished picture; card 2 = the map steps only when every
   stop is a printed map label, otherwise ONE finished-result picture (a single-row result card) rather than a
   multi-row list (a soft preference, `review` notes it); an optional catch card after ~5 s (`--catch`, from the

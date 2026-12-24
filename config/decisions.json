@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 66,
- "updated": "2026-12-23",
- "sha": "c4199d84fa9f",
+ "version": 67,
+ "updated": "2026-12-24",
+ "sha": "7bcce98a8168",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1135,6 +1135,21 @@
     "studio/howto.py",
     "studio/approvals.py"
    ]
+  },
+  {
+   "id": "approve-helpful-changes-dec23",
+   "project": "vice-replay",
+   "since": "2026-12-23",
+   "source": "owner Dec 23 night (main chat): 'APPROVE ANY CHANGE THAT WILL HELP THE CHANNEL'",
+   "scope": "Permanent until the owner changes it; EN + ES + website; extends growth-autonomy-dec23. It is NOT an approval to spend, buy, change a plan or billing, accept a contract or new financial commitment, make an exception to the licensing hold, weaken or skip any gate/fact/source/rights/QC/security check, raise posting caps without evidence, delete or re-upload a processed video, force-push, or touch other channels' projects",
+   "rule": "Changes that were waiting only for the owner's approval are approved when evidence or a measured check says they help the channel and every binding rule still holds: the main chat decides and implements them (formats, sound/look upgrades of videos not yet uploaded, tooling, website, reserves), records each in CONTINUITY and the daily report, and keeps running experiments clean (no change inside an experiment's arms until it is read). A changed video is rendered again, checked (QC, render check, audio director, pronunciation for Spanish) and evaluated again by the gate; any failure restores the approved version.",
+   "enforced_by": [
+    "CLAUDE.md",
+    "docs/CONTINUITY.md",
+    "studio/approvals.py",
+    "studio/rendercheck.py",
+    "content/learn/experiments.json"
+   ]
   }
  ],
  "changelog": [
@@ -1467,6 +1482,11 @@
    "version": 66,
    "date": "2026-12-23",
    "why": "howto-daily-dec23: owner Dec 23 daily How-To slot per channel (EN + ES) + 7 How-To reserves per language"
+  },
+  {
+   "version": 67,
+   "date": "2026-12-24",
+   "why": "owner Dec 23 night: approve any change that helps the channel (approve-helpful-changes-dec23)"
   }
  ],
  "events": []

@@ -15,7 +15,8 @@ Impl 002.3 (owner Dec 6, "add search position ... distinguish search demand, ran
 clicks and actual earnings"):
     python -m studio.guidelaunch --search-rows <windsor.json> --covered-to YYYY-MM-DD
 stores page-level Search Console rows (date, page, clicks, impressions, position) per day in
-content/learn/search-daily.json (a day is updated, never deleted). Each checkpoint then reads search per window
+content/learn/search-daily.json (a day is updated, never deleted). Pull EVERY page (no page filter): a page a pull did
+not cover is "unavailable" on that day, never 0 (a filtered pull must say so with --pages-filter '~ps5-pro,=/'). Each checkpoint then reads search per window
 (clicks, impressions, impression-weighted position) and the --due line prints the layers separately: demand/ranking
 (search), arrivals (Cloudflare), affiliate clicks (per page from Dec 9: our on-page count, not Amazon's),
 earnings (imported reports only). A window
@@ -130,9 +131,25 @@ def _path(page):
     return page[len(SITE):] if page.startswith(SITE) else page
 
 
-def merge_search_rows(store, rows, covered_to):
+def _pull_days(rows, first, covered_to):
+    dates = sorted(r["date"] for r in rows if isinstance(r, dict) and r.get("date"))
+    start = first or (dates[0] if dates else None)
+    if not start or not covered_to or start > covered_to:
+        return []
+    d, end, out = dt.date.fromisoformat(start), dt.date.fromisoformat(covered_to), []
+    while d <= end:
+        out.append(d.isoformat())
+        d += dt.timedelta(days=1)
+    return out
+
+
+def merge_search_rows(store, rows, covered_to, pages_filter=None, first=None):
     """Adds Windsor searchconsole rows (date, page, clicks, impressions, position) to the per-day store. A day in the
-    new rows replaces that day (Search Console finalizes recent days); a day missing from them is kept."""
+    new rows replaces that day (Search Console finalizes recent days); a day missing from them is kept.
+
+    Dec 23 (lesson L-search-store-gaps): the store also records, per day, which pages the pull covered
+    ("coverage": day -> "all", or the page filter: "~text" = path contains text, "=path" = exactly that path). A page
+    the pull did not cover on a day is unknown that day, never 0 impressions (search_window)."""
     pages = store.setdefault("pages", {})
     n = 0
     for r in rows:
@@ -141,9 +158,24 @@ def merge_search_rows(store, rows, covered_to):
         pages.setdefault(_path(r["page"]), {})[r["date"]] = {
             "clicks": int(r.get("clicks") or 0), "impressions": int(r["impressions"]), "position": float(r["position"])}
         n += 1
+    cov = store.setdefault("coverage", {})
+    for day in _pull_days(rows, first, covered_to):
+        if pages_filter is None or cov.get(day) == "all":
+            cov[day] = "all"
+        else:
+            cov[day] = sorted(set(cov.get(day) or []) | set(pages_filter))
     if covered_to and covered_to > (store.get("covered_to") or ""):
         store["covered_to"] = covered_to
     return n
+
+
+def _covered(entry, path):
+    if entry == "all":
+        return True
+    for f in entry or []:
+        if (f.startswith("=") and path == f[1:]) or (f.startswith("~") and f[1:] in path):
+            return True
+    return False
 
 
 def search_window(store, path, first, last):
@@ -152,6 +184,12 @@ def search_window(store, path, first, last):
     a window past the stored range is "not yet" (never 0)."""
     if not store or (store.get("covered_to") or "") < last:
         return f"not yet (search rows stored through {(store or {}).get('covered_to') or 'nothing'}; ~2-day lag)"
+    if "coverage" in store:   # Dec 23 (L-search-store-gaps): a day the pull didn't cover for this page is unknown
+        days = _pull_days([{"date": first}], first, last)
+        unknown = [d for d in days if not _covered(store["coverage"].get(d), path)]
+        if unknown:
+            return (f"unavailable (search rows for this page not collected on {len(unknown)} of {len(days)} days, "
+                    f"{unknown[0]}..{unknown[-1]}: those pulls covered other pages only)")
     rows = [v for d, v in ((store.get("pages") or {}).get(path) or {}).items() if first <= d <= last]
     imp = sum(r["impressions"] for r in rows)
     out = {"clicks": sum(r["clicks"] for r in rows), "impressions": imp,
@@ -238,6 +276,10 @@ def main(argv=None):
     ap.add_argument("--end", metavar="YYYY-MM-DD", help="with --baseline: last complete day before the release")
     ap.add_argument("--search-rows", metavar="FILE", help="store Windsor searchconsole rows (list, or {'data': [...]})")
     ap.add_argument("--covered-to", metavar="YYYY-MM-DD", help="with --search-rows: last day the pull covered")
+    ap.add_argument("--from", dest="first", metavar="YYYY-MM-DD", help="with --search-rows: first day the pull covered "
+                    "(default: the earliest row)")
+    ap.add_argument("--pages-filter", metavar="F[,F...]", help="with --search-rows: the pull was filtered by page "
+                    "('~text' = path contains text, '=path' = exact path); without it the pull covered every page")
     a = ap.parse_args(argv)
     if a.search_rows:
         if not a.covered_to:
@@ -245,7 +287,11 @@ def main(argv=None):
             return 2
         raw = json.loads(Path(a.search_rows).read_text())
         store = load_search() or {"note": "page-level Search Console rows per day (studio.guidelaunch --search-rows)"}
-        n = merge_search_rows(store, raw.get("data", raw) if isinstance(raw, dict) else raw, a.covered_to)
+        pf = [f.strip() for f in a.pages_filter.split(",") if f.strip()] if a.pages_filter else None
+        if pf and any(not f.startswith(("~", "=")) for f in pf):
+            print("usage: --pages-filter entries start with ~ (path contains) or = (exact path)")
+            return 2
+        n = merge_search_rows(store, raw.get("data", raw) if isinstance(raw, dict) else raw, a.covered_to, pf, a.first)
         SEARCH_DAILY.write_text(json.dumps(store, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
         print(f"stored {n} search rows; covered through {store['covered_to']}")
         return 0

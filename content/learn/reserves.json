@@ -137,7 +137,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-primera-persona",
-   "registered": "2026-12-22T14:44:21-05:00",
+   "registered": "2026-12-23T23:41:21-05:00",
    "episode_sha256": "f5436eb378fa6240643476b2df66037d227fb991e09f8ea19ea168c2dee07de2",
    "episode_content_sha256": "465ca8fbc3612649410fce4ce3ebf9b62ae1b33dfe6f4720b8990e2f2621137d",
    "claims": {
@@ -167,9 +167,9 @@
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "e8b12a77d43ac472866ea07b7a78626dc4b66fee80eb9d693d4d6cdb74ebc11d"
+     "video_sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a"
     },
-    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
+    "frames_checked": "Dec 23 11:45 PM ET main chat: 8-frame strip of this exact local render viewed (captions readable, headlines whole, no bars, no NOT_IN_VIDEO picture); restored pre-upgrade file, gate re-evaluated at the parking slot"
    },
    "assets": {
     "official_photos_referenced": [
@@ -177,14 +177,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
-    "bytes": 8975563,
-    "sha256": "e8b12a77d43ac472866ea07b7a78626dc4b66fee80eb9d693d4d6cdb74ebc11d",
-    "duration_s": 24.16,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 8815607,
+    "sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a",
+    "duration_s": 24.37,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-primera-persona-es.json",
@@ -2015,9 +2015,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:remove advanced tracker",
-   "registered": "2026-12-23T10:15:13-05:00",
-   "episode_sha256": "c669e964926f8f4b4e216c4726ecd29afb70db1253d25ba4e4e03a74c00fea48",
-   "episode_content_sha256": "5e1947c5948198c41cd12cb26fe95078d39b2b9d77e4df4927fb0082908d9278",
+   "registered": "2026-12-23T23:39:10-05:00",
+   "episode_sha256": "767d95b3341d076f4974290a1c93544d77404c081778b034b5fb01db85d60ae0",
+   "episode_content_sha256": "a93871334eed9eab9c5f9262171b78d74d9d3a767a91312c92a60c18f54c4c83",
    "claims": {
     "n": 5,
     "blockers": [],
@@ -2043,12 +2043,11 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98"
+     "video_sha256": "2347989216793a6346c8cce90a1fe571a2118637dda5f4c1576fac34c8fb3f81"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2056,12 +2055,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-advanced-tracker-remove/gta6-advanced-tracker-remove-short.mp4",
-    "bytes": 8345511,
-    "sha256": "782709c65fbd2adb1282f35388b527a089b90e26317641c9f7ffa00921e6de98",
+    "bytes": 8304792,
+    "sha256": "2347989216793a6346c8cce90a1fe571a2118637dda5f4c1576fac34c8fb3f81",
     "duration_s": 23.07,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -2076,9 +2075,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:swap plates",
-   "registered": "2026-12-23T10:15:23-05:00",
-   "episode_sha256": "4391f64f5e7fe50b7fcb8297f4cd4afa53e8067ac5a688d7074d083804524d47",
-   "episode_content_sha256": "d2c28f37fe6f9f1c28dd975fcbbe7f5ef39eafb759a72ae77331f2ac1a68024d",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "0894eb8d7b7596d6adbf1fbb33f96f6b6aac7666029b96f6d808d5040ce2ee14",
+   "episode_content_sha256": "58ca3fb7db3094bc55000008716f1096b5986985873d4867b221d1509024e4bc",
    "claims": {
     "n": 6,
     "blockers": [],
@@ -2106,12 +2105,11 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770"
+     "video_sha256": "c57c1719f61b6e1f532151f7b4a6b523cbfecd5a356b327aba05b4886ba7fe88"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2121,12 +2119,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-swap-plates-how/gta6-swap-plates-how-short.mp4",
-    "bytes": 6723130,
-    "sha256": "b27cbc51aa127d34fe22259f05c0b599533bb2dad49d2dc8fdaf9e6f1a156770",
+    "bytes": 6754739,
+    "sha256": "c57c1719f61b6e1f532151f7b4a6b523cbfecd5a356b327aba05b4886ba7fe88",
     "duration_s": 24.48,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -2252,9 +2250,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:go jail",
-   "registered": "2026-12-23T10:15:45-05:00",
-   "episode_sha256": "05cced889780450859bcf32b865c0f56420160906270eb0c4f63ab68c507a33a",
-   "episode_content_sha256": "d30d4384ac43f2b8480335a73270287bc59cd18d47421503940f3beeca4b7e48",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "776456544ddad8fb021395f9a71f7140351516aa9c793214b044630a84a6955b",
+   "episode_content_sha256": "d8b16eac1e4801f57b6b0b3dc7453e2914c6ba261149422d6d17c9f19dd4e000",
    "claims": {
     "n": 8,
     "blockers": [],
@@ -2281,12 +2279,11 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926"
+     "video_sha256": "3c39485a9ab4dfdaec8fee7f1e4e5df6b3d0e4c4d4d417986f76256d13e15052"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2295,12 +2292,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-busted-what-you-lose/gta6-busted-what-you-lose-short.mp4",
-    "bytes": 8494280,
-    "sha256": "831d96c98d332cc10a66249dcb1d2f8c6a49eed61b30e8d48db827bb87f6b926",
+    "bytes": 8224193,
+    "sha256": "3c39485a9ab4dfdaec8fee7f1e4e5df6b3d0e4c4d4d417986f76256d13e15052",
     "duration_s": 23.17,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -2812,9 +2809,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-23T10:29:13-05:00",
-   "episode_sha256": "781b3523acbd36867043b285fd28d777db521d4bc48a01f630182c8b2a45f26a",
-   "episode_content_sha256": "a114702104315eb4e554170d6c3afdf7515f080bf8e7e7e048592bd59d03264f",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "8c6e60fe85dcbd2dbfa0552dd6497c5edc4374a0f134ee146768def90fa49161",
+   "episode_content_sha256": "fec23480f160c7dc829df39b6fde6cd5dcecd9500a2ac4cc79e748af3f659e56",
    "claims": {
     "n": 8,
     "blockers": [],
@@ -2852,20 +2849,20 @@
      "reviews": [
       "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
      ],
-     "video_sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372"
+     "video_sha256": "48f757dc16554c6e84a1c63b79b3333a8c6b069bb9435731f2a36dbfbf9dfe00"
     },
-    "frames_checked": "Dec 23 ES director: contact sheet read, Spanish, no clipping"
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "ae8283190ffa19d657fdf948ae8ea83b77235b51161f50d36758938924886a17"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
-    "bytes": 28189022,
-    "sha256": "fe8efddbf0ee19b5de25f1ab2629b25d27fd5a56da8805fc099ba40afd581372",
+    "bytes": 28229988,
+    "sha256": "48f757dc16554c6e84a1c63b79b3333a8c6b069bb9435731f2a36dbfbf9dfe00",
     "duration_s": 26.77,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -2880,7 +2877,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "es-comprar-casas",
-   "registered": "2026-12-22T14:44:53-05:00",
+   "registered": "2026-12-23T23:41:21-05:00",
    "episode_sha256": "5aaa21da5a4a88939d845df31352391e32561023412f151f856d84301fa4dc1e",
    "episode_content_sha256": "289b935a072df2a1a3d84b9ff5e66d7ca6670462d566ed6d43366e4cd78772e1",
    "claims": {
@@ -2911,9 +2908,9 @@
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "5e8630b64723be5362f9e296140eba8623f5f975269a14e898886a283bbfabc7"
+     "video_sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d"
     },
-    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
+    "frames_checked": "Dec 23 11:45 PM ET main chat: 8-frame strip of this exact local render viewed (captions readable, headlines whole, no bars, no NOT_IN_VIDEO picture); restored pre-upgrade file, gate re-evaluated at the parking slot"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2925,14 +2922,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
-    "bytes": 8042270,
-    "sha256": "5e8630b64723be5362f9e296140eba8623f5f975269a14e898886a283bbfabc7",
-    "duration_s": 25.18,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 7957069,
+    "sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d",
+    "duration_s": 25.28,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-comprar-casas-es.json",
@@ -2945,7 +2942,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "backlog:whistle",
-   "registered": "2026-12-22T14:45:14-05:00",
+   "registered": "2026-12-23T23:41:22-05:00",
    "episode_sha256": "4385a2dabc64984789e1e5bca1ea65bcbfe7070d203defcdbdfda1c36798df37",
    "episode_content_sha256": "82fc13a4755a6a2cee62586313d5022b6497db60845c472e486a247d88bf2d58",
    "claims": {
@@ -2971,9 +2968,9 @@
      "reviews": [
       "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
      ],
-     "video_sha256": "d87ad261b99c6b04cf3cf64031676886380abb6133ac36ae6038ad83607a3f25"
+     "video_sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109"
     },
-    "frames_checked": "Dec 22 inventory: new render contact sheet read (one-line captions), all Spanish"
+    "frames_checked": "Dec 23 11:45 PM ET main chat: 8-frame strip of this exact local render viewed (captions readable, headlines whole, no bars, no NOT_IN_VIDEO picture); restored pre-upgrade file, gate re-evaluated at the parking slot"
    },
    "assets": {
     "official_photos_referenced": [
@@ -2982,14 +2979,14 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-whistle-how/gta6-whistle-how-short-es.mp4",
-    "bytes": 10850122,
-    "sha256": "d87ad261b99c6b04cf3cf64031676886380abb6133ac36ae6038ad83607a3f25",
-    "duration_s": 34.89,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 11190168,
+    "sha256": "d86c7ab830b5ca261d9bfc062823214c394705d749f78623e09dd34b14eb7109",
+    "duration_s": 35.0,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
@@ -3140,9 +3137,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:increase bank limit",
-   "registered": "2026-12-23T10:15:54-05:00",
-   "episode_sha256": "4309bcc89abcd71b609604377cb1ab086ca32d7f66ac7c5702c270b0ebf114b3",
-   "episode_content_sha256": "ae4958d0555ede3e9dfb019a0d1dedd6079a010ba77aa002c697d9ec2a681e57",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "ac62bec99dadd212ab9ea2833fbca34461ddcc3a25ea65fa0e7d97e07606959d",
+   "episode_content_sha256": "619553406ea4d9ea49bfd5db4ab12399ae8e19b73e0411e990dad8ccdf36c79f",
    "claims": {
     "n": 12,
     "blockers": [],
@@ -3168,12 +3165,11 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c"
+     "video_sha256": "79abb54ce44503eb922b8770ebae72854ecb5b0df40f2779d5dbb92e008c12bb"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -3185,12 +3181,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-cant-deposit-money/gta6-cant-deposit-money-short.mp4",
-    "bytes": 6696998,
-    "sha256": "b71c04379926cf7a9c160ad0dabea668b09e089c9359ba98626f7988d4d5993c",
+    "bytes": 6880040,
+    "sha256": "79abb54ce44503eb922b8770ebae72854ecb5b0df40f2779d5dbb92e008c12bb",
     "duration_s": 19.27,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -3205,9 +3201,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": "backlog:lower your criminal profile",
-   "registered": "2026-12-23T10:16:04-05:00",
-   "episode_sha256": "0f9319a1cb5f0f56f389893132a0a9cfa4dcc6285123fd4691fc13b920ba907c",
-   "episode_content_sha256": "ca774b75006f62aa824378e1c8ec7314e9542a270142662e56cad29d7aebc567",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "aec7de97e87c910f213d69d6ac3e826daf68048a8d06a5e0aa4c6f0599f05895",
+   "episode_content_sha256": "b1ee86ef2550683e052cef8b325abcb7c1d45ccace200e2ed03f31ef0202fe02",
    "claims": {
     "n": 9,
     "blockers": [],
@@ -3231,12 +3227,11 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-21: re-check within 2 days of the slot",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
      ],
-     "video_sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c"
+     "video_sha256": "3e14775a27a640e2fcc452f2caee60ba8d5a409f186053dfdb321c2e927541b8"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -3249,12 +3244,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-criminal-profile-lower/gta6-criminal-profile-lower-short.mp4",
-    "bytes": 7088520,
-    "sha256": "a1f0d9149f4c6791a350f58a5690e0b40f1517086697d405051f8162a4f1310c",
+    "bytes": 7143509,
+    "sha256": "3e14775a27a640e2fcc452f2caee60ba8d5a409f186053dfdb321c2e927541b8",
     "duration_s": 19.04,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -3398,7 +3393,7 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "backlog:estan contenedores",
-   "registered": "2026-12-23T10:28:55-05:00",
+   "registered": "2026-12-23T23:41:22-05:00",
    "episode_sha256": "f4b99659fd62488adbfc24d213b756871df753b8b92d69915f3a2a935e7ee534",
    "episode_content_sha256": "6b9d56e38a7a2b93fa0e648b1d1ff48121fb24c0bfe59ca7e43c0a37e7851ed8",
    "claims": {
@@ -3425,9 +3420,9 @@
      "reviews": [
       "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
      ],
-     "video_sha256": "fe8392bea113af1af66a46a15e655f15c1b3b8293cdf06b394a5ad1f9766b01d"
+     "video_sha256": "81865047f071ffd724c10874f3af5fce83dd81b73ce9d8d2a26cbb933aee1039"
     },
-    "frames_checked": "Dec 23 ES director: contact sheet read, Spanish, no clipping"
+    "frames_checked": "Dec 23 11:45 PM ET main chat: 8-frame strip of this exact local render viewed (captions readable, headlines whole, no bars, no NOT_IN_VIDEO picture); restored pre-upgrade file, gate re-evaluated at the parking slot"
    },
    "assets": {
     "official_photos_referenced": [
@@ -3437,13 +3432,13 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "ae8283190ffa19d657fdf948ae8ea83b77235b51161f50d36758938924886a17"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-contenedores-scoop-es/gta6-contenedores-scoop-es-short-es.mp4",
-    "bytes": 16079055,
-    "sha256": "fe8392bea113af1af66a46a15e655f15c1b3b8293cdf06b394a5ad1f9766b01d",
-    "duration_s": 26.45,
+    "bytes": 16047372,
+    "sha256": "81865047f071ffd724c10874f3af5fce83dd81b73ce9d8d2a26cbb933aee1039",
+    "duration_s": 26.55,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
@@ -4273,9 +4268,9 @@
    "lang": "en",
    "platform": "youtube-en",
    "proposal_id": null,
-   "registered": "2026-12-23T13:05:00-05:00",
-   "episode_sha256": "c79af029d38d32570a75f563135c586e1fdb219ac7e1d5cff146558e56356275",
-   "episode_content_sha256": "dd2ce5f7864c677644833dba63534543ec5ffa6b33f3902895e488ea293b5861",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "877d9e908b7fe9ba219631e4322d6d7c22bb523ab6c6ce12c33665ea1e6901a6",
+   "episode_content_sha256": "47e6c416675d8d6ac09c47a29e3a697d0aea551ee32f03c63c96697d9d2729cd",
    "claims": {
     "n": 9,
     "blockers": [],
@@ -4301,30 +4296,29 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "21e87d2e0d498078dee621f6d754a574cab28a3f610360d7b109039c3024ca26"
+     "video_sha256": "5439ce9d20a3b5137ac0d0df8b93c0676e672505bb4b6425ba7a6994e08738ba"
     },
-    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), en language, no clipping, no forbidden images; producer agent read 8-16 frames"
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
-     "media/official/car-squalo-01.jpg",
      "media/official/grassrivers-05.jpg",
      "media/official/leonida-keys-01.jpg",
+     "media/official/mount-kalaga-05.jpg",
      "media/official/port-gellhorn-06.jpg",
      "media/official/vice-city-08.jpg",
      "media/official/vice-city-27.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "af_heart",
-    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-ps5-download-rest-mode/gta6-ps5-download-rest-mode-short.mp4",
-    "bytes": 9636976,
-    "sha256": "21e87d2e0d498078dee621f6d754a574cab28a3f610360d7b109039c3024ca26",
+    "bytes": 9910444,
+    "sha256": "5439ce9d20a3b5137ac0d0df8b93c0676e672505bb4b6425ba7a6994e08738ba",
     "duration_s": 27.5,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -4339,9 +4333,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-23T13:05:18-05:00",
-   "episode_sha256": "c79af029d38d32570a75f563135c586e1fdb219ac7e1d5cff146558e56356275",
-   "episode_content_sha256": "dd2ce5f7864c677644833dba63534543ec5ffa6b33f3902895e488ea293b5861",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "877d9e908b7fe9ba219631e4322d6d7c22bb523ab6c6ce12c33665ea1e6901a6",
+   "episode_content_sha256": "47e6c416675d8d6ac09c47a29e3a697d0aea551ee32f03c63c96697d9d2729cd",
    "claims": {
     "n": 9,
     "blockers": [],
@@ -4367,30 +4361,29 @@
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "8abd8780cafe2f4c643c267203ab5e78802572a3709a5f3b25dc2c228ba1bb39"
+     "video_sha256": "3176608d24dfc849bdd987991a9270cbecf7b885b3cae66db6285dfc01cf3e13"
     },
-    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), es language, no clipping, no forbidden images; producer agent read 8-16 frames"
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
-     "media/official/car-squalo-01.jpg",
      "media/official/grassrivers-05.jpg",
      "media/official/leonida-keys-01.jpg",
+     "media/official/mount-kalaga-05.jpg",
      "media/official/port-gellhorn-06.jpg",
      "media/official/vice-city-08.jpg",
      "media/official/vice-city-27.jpg"
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-ps5-download-rest-mode/gta6-ps5-download-rest-mode-short-es.mp4",
-    "bytes": 11948224,
-    "sha256": "8abd8780cafe2f4c643c267203ab5e78802572a3709a5f3b25dc2c228ba1bb39",
+    "bytes": 12431925,
+    "sha256": "3176608d24dfc849bdd987991a9270cbecf7b885b3cae66db6285dfc01cf3e13",
     "duration_s": 34.45,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -4529,9 +4522,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "howto:es-classic-controls-sprint",
-   "registered": "2026-12-23T18:45:15-05:00",
-   "episode_sha256": "559eb37472e6d1bc5e66096c59a5e48dc908173d576ebda962ba2e3ed8acd7a9",
-   "episode_content_sha256": "f0a029f0111dec25b805d935ddbfee304d75dac2afd1509443c89e11f8b9e83d",
+   "registered": "2026-12-23T23:39:11-05:00",
+   "episode_sha256": "ce501361ec5862b2a516670832224881d80b98a4fd786ef6400221ab93419489",
+   "episode_content_sha256": "c24e16875020d49781b432ce918aad665368578b632b32a523698da851c40ef4",
    "claims": {
     "n": 6,
     "blockers": [],
@@ -4554,9 +4547,9 @@
      "reviews": [
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "db84f3a7ad161fc608ba7167cce058cb460a378632394ce98c821c23910c4eef"
+     "video_sha256": "489500c42169ca4631bf77fbddfd06c089cb9dc549f8e4cb2d1839b24426d371"
     },
-    "frames_checked": "Dec 23: Spanish render frames read by the producer and by an independent reviewer (captions, headlines, pictures, first-frame payoff); QC PASSED"
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -4567,12 +4560,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "951937001a8664d6369b01a998f8c1bbce8cda2a308630506845e850e3d20821"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-correr-controles-es/gta6-correr-controles-es-short-es.mp4",
-    "bytes": 8083566,
-    "sha256": "db84f3a7ad161fc608ba7167cce058cb460a378632394ce98c821c23910c4eef",
+    "bytes": 8424314,
+    "sha256": "489500c42169ca4631bf77fbddfd06c089cb9dc549f8e4cb2d1839b24426d371",
     "duration_s": 25.86,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -4587,9 +4580,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "howto:es-bank-limit-deposit",
-   "registered": "2026-12-23T18:45:40-05:00",
-   "episode_sha256": "04cd58e6280cd1aa38145568d0caf253729647d4d66843520380dc761175104a",
-   "episode_content_sha256": "c74133ba4136e1a28f559bd363d79c5666fe834880c63b8a1348374600c20fd4",
+   "registered": "2026-12-23T23:39:12-05:00",
+   "episode_sha256": "e4f83c67a9692adb7def1f46a6e205c4b825ddcbea9a783451276c82739d7669",
+   "episode_content_sha256": "7105d1741c4014958ba19fdadf265db2a5e8ad84caae676b873df0492fe9edfd",
    "claims": {
     "n": 9,
     "blockers": [],
@@ -4617,9 +4610,9 @@
      "reviews": [
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "78d9447bb215b5941a93e037585e3da64a4d19fde056a6f959d1b54e557109e7"
+     "video_sha256": "ae2414fc06c002e3f5fa0cfee0c931f783f46273145565adc13cfa4060f4b062"
     },
-    "frames_checked": "Dec 23: Spanish render frames read by the producer and by an independent reviewer (captions, headlines, pictures, first-frame payoff); QC PASSED"
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -4631,12 +4624,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "951937001a8664d6369b01a998f8c1bbce8cda2a308630506845e850e3d20821"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-guardar-dinero-banco-es/gta6-guardar-dinero-banco-es-short-es.mp4",
-    "bytes": 8569970,
-    "sha256": "78d9447bb215b5941a93e037585e3da64a4d19fde056a6f959d1b54e557109e7",
+    "bytes": 8616686,
+    "sha256": "ae2414fc06c002e3f5fa0cfee0c931f783f46273145565adc13cfa4060f4b062",
     "duration_s": 27.69,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
@@ -4651,9 +4644,9 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "howto-topics:es-hurricane-unlock",
-   "registered": "2026-12-23T18:46:00-05:00",
-   "episode_sha256": "631768c30fd3ad4170d00cbfaff88642f7113ce640f4165b5561ff94b90d46f2",
-   "episode_content_sha256": "7adafcc63e74bc10e0cb5931d4d8692cfb22e25919dbd403e9ecfbf44ea7686b",
+   "registered": "2026-12-23T23:39:12-05:00",
+   "episode_sha256": "59c80c0bb2718bd588c75e6483d7432cae38768414489462d860b26a8e91e959",
+   "episode_content_sha256": "bba30a2712bb2a369ea62506fd52c22c7d6493e4cb37f2c18120a80cc179a49e",
    "claims": {
     "n": 9,
     "blockers": [],
@@ -4678,9 +4671,9 @@
      "reviews": [
       "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
      ],
-     "video_sha256": "bf24f1fdfa3753824a28c3f88dc06f33d2684671c2ec22104a08189cc1d20a6c"
+     "video_sha256": "cd1cce427281a1804b2d4afbf6a1e80c451ff7e4aa800cc22116317dac1272d4"
     },
-    "frames_checked": "Dec 23: Spanish render frames read by the producer and by an independent reviewer (captions, headlines, pictures, first-frame payoff); QC PASSED"
+    "frames_checked": "Dec 23 night sound/look 2 upgrade: independent inspector pulled every card frame + measured audio (wf upgrade lane inspect-reserves): PASS"
    },
    "assets": {
     "official_photos_referenced": [
@@ -4693,12 +4686,12 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "951937001a8664d6369b01a998f8c1bbce8cda2a308630506845e850e3d20821"
+    "code_hash": "824614d6f3cc2e03630b7897e7e3960a0d328865229987215dd75eb6266f279c"
    },
    "artifact": {
     "path": "output/gta6-huracanes-desbloquear-es/gta6-huracanes-desbloquear-es-short-es.mp4",
-    "bytes": 10503894,
-    "sha256": "bf24f1fdfa3753824a28c3f88dc06f33d2684671c2ec22104a08189cc1d20a6c",
+    "bytes": 10524463,
+    "sha256": "cd1cce427281a1804b2d4afbf6a1e80c451ff7e4aa800cc22116317dac1272d4",
     "duration_s": 27.92,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },

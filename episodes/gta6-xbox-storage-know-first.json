@@ -4,6 +4,8 @@
  "series": "Gear",
  "format": "tutorial",
  "mood": "bright",
+ "sound": 2,
+ "look": 2,
  "use_gameplay": false,
  "style": "vice (lettering cards on assets/ai-backgrounds only; holiday buying how-to, proposal en-xbox-storage-know-first; NO Rockstar screenshots/trailer/map/product photos/prices)",
  "short_playlist": "GTA 6 Shorts",
@@ -207,12 +209,24 @@
       "sha": "92adbe5dd02b1b5e",
       "fetched": "2026-12-23T14:06:59Z"
      }
+    },
+    {
+     "url": "https://www.xbox.com/en-US/consoles/xbox-series-x",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the Storage Expansion Card matches the internal SSD's performance; USB 3.1 external HDD support",
+     "quote": "match internal storage performance of the internal SSD with the Storage Expansion Cards",
+     "publisher": "Xbox",
+     "copies": null,
+     "accessed": "2026-12-24"
     }
    ]
   }
  ],
  "sources": [
-  "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"
+  "https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/",
+  "https://www.xbox.com/en-US/consoles/xbox-series-x"
  ],
  "facts_note": "Dec 2 ops worker: official PlayStation support pages + Xbox Wire (2020) read directly, quotes machine-checked; no product names, prices or photos; current products verified separately (holiday-products.json, main chat).",
  "short_title": "Buying Xbox storage? Know this first #GTA6 #Shorts",

@@ -121,8 +121,33 @@ class MapV2InTheBrowser(unittest.TestCase):
         if "note" in d:
             self.skipTest(d["note"])
         self.assertIsNone(d["taps"][0]["popup"])
-        self.assertTrue(d["taps"][-1]["hitTarget"])
+        # the covered pin itself is hit, or (pins on the very same spot, Dec 23) its "pins here" chooser row opened it
+        self.assertTrue(d["taps"][-1]["hitTarget"] or d["taps"][-1].get("chooser"))
         self.assertIn(d["covered"], d["taps"][-1]["popup"])
+
+    def test_pins_on_the_same_spot_open_from_a_pins_here_chooser(self):
+        # Dec 23 (docs/proposals/map-overlap-INVESTIGATION.md option C): nothing moves; 44 px rows; found state shown;
+        # a row opens the normal popup; the #anchor link and progress are unchanged
+        d = self.check("pins-here-chooser")
+        if "note" in d:
+            self.skipTest(d["note"])
+        self.assertGreaterEqual(len(d["rows"]), 2)
+        self.assertTrue(all(r["h"] >= 44 for r in d["rows"]))
+        rows = {r["n"]: r for r in d["rows"]}
+        self.assertTrue(d["anchor"].startswith(d["a"] + ". "))           # #anchor of the stacked pin opens that pin
+        self.assertTrue(rows[d["a"]]["found"])                           # marked found -> ✓ in its row
+        self.assertFalse(rows[d["b"]]["found"])
+        self.assertTrue(d["popup"].startswith(d["b"] + ". "))            # the row opened the other pin's normal popup
+
+    def test_a_tap_zooms_past_4_when_pins_only_separate_there(self):
+        # Dec 23 (option B): the tap-to-zoom no longer stops at zoom 4 while the tapped pins are still closer than 24 px
+        d = self.check("tap-zoom-past-4")
+        if "note" in d:
+            self.skipTest(d["note"])
+        self.assertLess(d["apartAtZoom4"], 24)
+        self.assertGreaterEqual(d["taps"][-1]["apart"], 24)
+        self.assertFalse(any(t["chooser"] for t in d["taps"]))
+        self.assertEqual(len(d["opened"]), 2)
 
     def test_copy_link_and_its_fallback(self):
         self.assertTrue(self.check("copy-link")["clip"].endswith("#ufo-abduction"))

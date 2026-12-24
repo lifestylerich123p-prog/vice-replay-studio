@@ -1,5 +1,10 @@
+import contextlib
 import datetime as dt
+import io
+import json
+import tempfile
 import unittest
+from pathlib import Path
 
 from studio import guidelaunch as gl
 
@@ -122,7 +127,7 @@ class SearchLayers(unittest.TestCase):
     def _store(self):
         sd = {}
         gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-01": (1, 30, 10.0), "2026-12-02": (0, 10, 20.0)}),
-                             "2026-12-03")
+                             "2026-12-03", None, "2026-11-20")   # an unfiltered pull from Nov 20 (Dec 23: --from)
         return sd
 
     def test_position_is_impression_weighted_and_missing_days_inside_the_range_are_zero(self):
@@ -142,6 +147,58 @@ class SearchLayers(unittest.TestCase):
         self.assertEqual(days["2026-12-02"]["impressions"], 12)
         self.assertIn("2026-12-01", days)
         self.assertEqual(sd["covered_to"], "2026-12-03")
+
+    def test_page_outside_a_filtered_pull_is_unavailable_never_zero(self):
+        """Dec 23 (lesson L-search-store-gaps): the 1:05 PM pull was filtered to the buying pages, and the readouts read
+        every other guide's missing days as 0 impressions (shops guide 7 d: 9 reported, 59 real)."""
+        sd = {}
+        gl.merge_search_rows(sd, _rows("/guides/gta-6-ps5-pro-worth-it/", {"2026-11-20": (0, 9, 11.0)}) +
+                             _rows("/", {"2026-11-21": (1, 5, 8.0)}), "2026-11-22", ["~ps5-pro", "=/"])
+        w = gl.search_window(sd, "/guides/gta-6-shopping-guide/", "2026-11-20", "2026-11-22")
+        self.assertIsInstance(w, str)
+        self.assertIn("unavailable", w)
+        self.assertIn("3 of 3 days", w)
+        self.assertEqual(gl.search_window(sd, "/guides/gta-6-ps5-pro-worth-it/", "2026-11-20", "2026-11-22")["impressions"], 9)
+        self.assertEqual(gl.search_window(sd, "/", "2026-11-20", "2026-11-22")["impressions"], 5)
+        self.assertIn("unavailable", gl.search_window(sd, "/links/", "2026-11-20", "2026-11-20"))   # '=/' is exact
+
+    def test_a_later_full_pull_makes_the_days_readable_and_days_before_any_pull_stay_unavailable(self):
+        sd = {}
+        gl.merge_search_rows(sd, _rows("/", {"2026-12-01": (0, 3, 9.0)}), "2026-12-02", ["=/"])
+        gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-02": (0, 4, 15.0)}), "2026-12-03", None, "2026-12-01")
+        self.assertEqual(sd["coverage"]["2026-12-01"], "all")
+        w = gl.search_window(sd, "/guides/x/", "2026-12-01", "2026-12-03")
+        self.assertEqual((w["impressions"], w["days_with_impressions"]), (4, 1))
+        self.assertIn("unavailable", gl.search_window(sd, "/guides/x/", "2026-11-30", "2026-12-03"))
+        gl.merge_search_rows(sd, _rows("/", {"2026-12-01": (0, 3, 9.0)}), "2026-12-01", ["=/"])   # never narrows "all"
+        self.assertEqual(sd["coverage"]["2026-12-01"], "all")
+
+    def test_a_store_without_coverage_keeps_the_old_reading(self):
+        sd = {"covered_to": "2026-12-03", "pages": {"/guides/x/": {"2026-12-01": {"clicks": 0, "impressions": 2, "position": 5.0}}}}
+        self.assertEqual(gl.search_window(sd, "/guides/x/", "2026-12-01", "2026-12-03")["impressions"], 2)
+
+    def test_cli_refuses_a_page_filter_without_a_kind(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            rows = Path(tmp) / "rows.json"
+            rows.write_text(json.dumps(_rows("/", {"2026-12-01": (0, 1, 3.0)})))
+            old = gl.SEARCH_DAILY
+            gl.SEARCH_DAILY = Path(tmp) / "store.json"
+            try:
+                buf = io.StringIO()
+                with contextlib.redirect_stdout(buf):
+                    code = gl.main(["--search-rows", str(rows), "--covered-to", "2026-12-01", "--pages-filter", "ps5-pro"])
+            finally:
+                gl.SEARCH_DAILY = old
+            self.assertEqual(code, 2)
+            self.assertIn("usage", buf.getvalue())
+            self.assertFalse((Path(tmp) / "store.json").exists())
+
+    def test_the_real_store_records_coverage_for_every_stored_day(self):
+        store = gl.load_search()
+        if not store:
+            self.skipTest("no search store")
+        days = {d for p in store["pages"].values() for d in p}
+        self.assertTrue(days <= set(store.get("coverage") or {}), "every stored day needs a coverage entry")
 
     def test_reading_separates_ranking_from_demand(self):
         fell = gl.search_reading({"clicks": 1, "impressions": 184, "position": 11.1},
@@ -190,7 +247,7 @@ class SearchLayers(unittest.TestCase):
         import contextlib, io, json, tempfile
         from pathlib import Path
         sd = {}
-        gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-09": (0, 5, 9.0)}), "2026-12-14")
+        gl.merge_search_rows(sd, _rows("/guides/x/", {"2026-12-09": (0, 5, 9.0)}), "2026-12-14", None, "2026-12-01")
         base = {"end": "2026-12-07", "pages": {"/guides/x/": {"7 d": {"arrivals": 3, "from_home": 0, "search": {
             "clicks": 0, "impressions": 14, "position": 17.9}}}}}
         b = dict(B2, published_at="2026-12-07T09:00:00-05:00", checkpoints=[["7 d", 7]], baseline_windows=base,

@@ -2,12 +2,12 @@
  "format": "tutorial",
  "category": "how-to",
  "use_gameplay": false,
- "music": "none",
- "sfx": false,
  "claim_status": "community-found",
  "hook_type": "immediate-answer",
  "short_playlist": "GTA 6 Shorts",
  "mood": "bright",
+ "sound": 2,
+ "look": 2,
  "hashtags": [
   "GTA6"
  ],

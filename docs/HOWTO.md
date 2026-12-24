@@ -29,8 +29,8 @@ No gate is weakened for it.
 - Optional ONE 'show it' device (a WRONG/RIGHT `versus` step, a `callout` ring on a map card's pin with
   `"callout": {"pin": true, "at": s, "label": "..."}` (`true` = the last or only pin, a number = that pin, 1-based; map
   cards only, an unknown pin draws no ring, never hand-typed x/y on a map), a `meter`), tagged `"device": "<name>"`.
-- The English targets apply to How-Tos scaffolded since Dec 23 (`"recipe_version": 2`) or carrying `"look": 2`; a
-  booked or reserve How-To keeps the targets it was approved against (`formats check` doesn't ask to cut it).
+- The English targets apply to How-Tos written since Dec 23 (`"recipe_version": 2`); a booked or reserve How-To,
+  also one upgraded to `"sound": 2` / `"look": 2` on Dec 23, keeps the targets it was approved against (`formats check` doesn't ask to cut it).
 - `studio.ship` runs `python -m studio.rendercheck` on every render (EN + ES): read its warnings (still opening, weak
   cuts, dead air, quiet bed) with check.jpg / check-es.jpg. `python -m studio.formats review <ep>` prints the notes.
   Report-only: the gate rule below is unchanged.

@@ -1873,6 +1873,53 @@
     }
    ],
    "status": "fixed"
+  },
+  {
+   "id": "L-search-store-gaps",
+   "date": "2026-12-24",
+   "areas": [
+    "website",
+    "analytics"
+   ],
+   "title": "Guide readouts counted uncollected search days as 0 impressions",
+   "what_happened": "The 1:05 PM report's Search Console pull was filtered to the buying pages, so search-daily.json had no rows for other guides on most days, and studio.guidelaunch read every missing day inside the stored range as 0 impressions. Reported readouts undercounted (shops guide 7 d: 9 reported, 59 real; storage guide 7 d: 5 vs 19; clothing stores 7 d: 0 vs 11); the 30 d buying-pages baseline held only 16 of 30 days.",
+   "expected": "A page the pull did not cover on a day is unavailable that day, never 0 (rule: unavailable data is never 0).",
+   "evidence": "Dec 23 Windsor refill: 144 page-days missing; each day's page rows now sum to the property total since Nov 25 (content/learn/searchconsole-summary-2026-12-23.md).",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "search_window assumed every page was pulled every day up to covered_to; the pull's page filter was never recorded."
+   },
+   "correction": "search-daily.json records per-day coverage ('all' or the page filter, --pages-filter / --from); search_window returns 'unavailable (... not collected on N of M days ...)' for uncovered days; the 6b pull now covers every page; corrected values noted on the affected batches (readout_note), nothing deleted.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_guidelaunch.py::SearchLayers::test_page_outside_a_filtered_pull_is_unavailable_never_zero"
+   },
+   "measurement": "test_the_real_store_records_coverage_for_every_stored_day passes; readouts show 'unavailable' instead of 0 for uncovered days",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-look2-people-scenery",
+   "date": "2026-12-24",
+   "areas": [
+    "editing"
+   ],
+   "title": "Look-2 scenery rotation pulled in people and vehicle shots",
+   "what_happened": "Upgrading booked/reserve Shorts to look 2, the neutral 'world'/'water' rotation put a centred woman on a mobility scooter (leonida-keys-02), dirt-bike riders (mount-kalaga-01) and a news helicopter (mount-kalaga-02, in a Short about finding a helicopter) behind lines that didn't name them. Inspectors rolled back primera-persona-es, vintage-stanier (es), whistle-how (es) and early-helicopter (es).",
+   "expected": "Neutral scenery behind an unnamed line: no person in focus, no vehicle that reads as the thing being described.",
+   "evidence": "Dec 23 upgrade workflow inspectors (frames pulled per card); runner early-helicopter es check.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "SCENERY was built from the place pools (world/water minus car-*) without viewing each picture for people or vehicles."
+   },
+   "correction": "cardphotos.SCENERY_SKIP (6 shots, contact sheet viewed) is skipped for episodes written for the Dec 23 rules (recipe_version 2); older episodes keep their exact picks so approved renders stay byte-identical; the 4 flagged episodes were rolled back to their approved versions.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_fun_engine.py::test_new_recipe_rotation_skips_people_and_vehicle_scenery_and_old_episodes_are_unchanged"
+   },
+   "measurement": "No people/vehicle scenery pick in a recipe_version 2 render; frame checks of upgraded renders",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
