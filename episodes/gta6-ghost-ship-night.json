@@ -13,7 +13,7 @@
   "GTA 6 Ghost Ship and Cursed Knife: The Whole Night, Step by Step",
   "How to See the Ghost Ship in GTA 6 (Lighthouse Secret)"
  ],
- "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM. After that, every time in the video is your time too (one game minute is about six real seconds). Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
+ "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM, or later. One game minute is about six real seconds, so the times in the video are your times too. Running late? Do the steps in order, and pause whenever you need to. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
  "thumbnail": {
   "line1": "DON'T",
   "line2": "LOOK AWAY",
@@ -122,19 +122,21 @@
    "chapter": "The ghost ship"
   },
   {
-   "text": "To see it, you first have to be in a boat off this island at 1:30 in the morning, game time. The fog comes in, and your engine cuts out.",
+   "text": "To see it, the plan is to be in a boat off this island at 1:30 in the morning, game time. The fog comes in, and your engine cuts out.",
    "scene": "boat",
-   "say": "To see it, you first have to be in a boat off this island at one thirty in the morning, game time. The fog comes in, and your engine cuts out.",
+   "say": "To see it, the plan is to be in a boat off this island at one thirty in the morning, game time. The fog comes in, and your engine cuts out.",
    "opts": {
-    "fogAt": 3.6
+    "fogAt": "@fog-1",
+    "deadAt": "@engine"
    },
    "band": "1:30 AM, GAME TIME",
    "noclock": true,
    "amb": "fog",
+   "ambAt": "@engine",
    "fx": [
     [
      "stall",
-     6.6
+     "@engine"
     ]
    ]
   },
@@ -194,16 +196,6 @@
    "hold": 0.3
   },
   {
-   "text": "Tonight is built from eight sources. Where they disagree, I'll tell you.",
-   "scene": "night",
-   "opts": {
-    "to": 1,
-    "dur": 5
-   },
-   "noclock": true,
-   "band": "BUILT FROM EIGHT SOURCES"
-  },
-  {
    "text": "First, get to the island. It's called Little Hardin Island, and it's just north of Vinewood Beach.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
@@ -252,14 +244,14 @@
    "sub": "late? start here anyway"
   },
   {
-   "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, press play.",
+   "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, or anything later, press play.",
    "scene": "lighthouse",
-   "say": "Now stand at the foot of the tower, and pause this video. When your phone says twelve thirty, press play.",
+   "say": "Now stand at the foot of the tower, and pause this video. When your phone says twelve thirty, or anything later, press play.",
    "noclock": true,
    "band": "WAIT AT THE FOOT OF THE TOWER",
    "big": {
     "text": "PAUSE HERE",
-    "sub": "press play at 12:30 AM",
+    "sub": "press play at 12:30 AM, or later",
     "at": 2.4,
     "y": 560
    },
@@ -313,7 +305,11 @@
      "Unmanned since 1911"
     ],
     "at": 0.3,
-    "gap": 2.1,
+    "ats": [
+     "1869.",
+     "155",
+     "unmanned"
+    ],
     "x": 1300,
     "y": 380,
     "w": 560
@@ -333,7 +329,7 @@
   {
    "text": "Already at the top? Stay where you are, and look around. With a little luck, you're about to have company.",
    "scene": "climb",
-   "band": "KEEP CLIMBING",
+   "band": "AT THE TOP? STAY THERE",
    "gap": 2.6
   },
   {
@@ -381,29 +377,43 @@
    "band": "ONE FELL, OR BOTH?"
   },
   {
+   "text": "When they're gone, start back down.",
+   "scene": "climb",
+   "cut": true,
+   "opts": {
+    "down": 1
+   },
+   "band": "START BACK DOWN"
+  },
+  {
    "text": "GTA has done this before. GTA 5 had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
-   "scene": "gallery",
+   "scene": "climb",
    "say": "G T A has done this before. G T A five had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
    "band": "GTA 5 HAD A GHOST TOO",
    "sub": "11 PM to midnight"
   },
   {
-   "text": "No ghosts up here? Check your phone. Two guides say the night starts at 10 PM. Then give them a little longer, because the next steps may depend on them.",
+   "text": "No ghosts up here? Check your phone. Two guides say the night starts at 10 PM. Then pause me, and give them a little longer. The next steps may depend on them.",
    "scene": "gallery",
-   "say": "No ghosts up here? Check your phone. Two guides say the night starts at ten P M. Then give them a little longer, because the next steps may depend on them.",
+   "say": "No ghosts up here? Check your phone. Two guides say the night starts at ten P M. Then pause me, and give them a little longer. The next steps may depend on them.",
+   "cut": true,
+   "opts": {
+    "ghosts": 0
+   },
    "band": "NO GHOSTS?",
-   "sub": "check your phone, stay a little longer",
-   "gap": 1.2
+   "sub": "pause me, stay a little longer"
   },
   {
-   "text": "Go back down. Look at the ground, right at the bottom of the stairs.",
+   "text": "At the bottom of the stairs, look at the ground.",
    "scene": "climb",
    "at": "12:46 AM",
    "cut": true,
    "opts": {
-    "down": 1
+    "down": 1,
+    "from": 300
    },
-   "band": "BACK DOWN THE STAIRS"
+   "band": "BOTTOM OF THE STAIRS",
+   "sub": "look at the ground"
   },
   {
    "text": "There's an old photograph. Pick it up. Then turn it over.",
@@ -606,14 +616,15 @@
    "gap": 1.0
   },
   {
-   "text": "It's 1:06. Check your phone. If we don't match, pause me, or skip ahead, until we do.",
+   "text": "It's 1:06. If your phone says something later, that's fine. Do the steps in order, and pause me whenever you need to. Two guides give you until 4.",
    "scene": "phone",
-   "say": "It's one oh six. Check your phone. If we don't match, pause me, or skip ahead, until we do.",
+   "say": "It's one oh six. If your phone says something later, that's fine. Do the steps in order, and pause me whenever you need to. Two guides give you until four.",
    "at": "1:06 AM",
    "opts": {
     "time": "1:06 AM"
    },
-   "band": "CHECK YOUR PHONE: 1:06",
+   "band": "RUNNING LATE? THAT'S FINE",
+   "sub": "do the steps in order, until 4 AM",
    "step": 2,
    "list": true,
    "amb": "sea",
@@ -680,7 +691,7 @@
    "amb": "under"
   },
   {
-   "text": "Can't find that boat? One guide found the gear at the west dock, in an orange box. Or just take your own boat. One guide got the knife without any gear at all.",
+   "text": "Can't find that boat, or it's locked? One guide found the gear at the west dock of the lighthouse island, in an orange box. Or just take your own boat. One guide got the knife without any gear at all.",
    "scene": "dock",
    "cut": true,
    "cam": [
@@ -689,7 +700,7 @@
     1.0
    ],
    "band": "NO GEAR? TAKE YOUR OWN BOAT",
-   "sub": "or try the west dock",
+   "sub": "or try the lighthouse island, west dock",
    "amb": "sea"
   },
   {
@@ -720,10 +731,10 @@
    "gap": 2.2
   },
   {
-   "text": "It's 1:16. Here's where to go. Straight out to the east of the lighthouse, into the open sea.",
+   "text": "It's 1:17. Here's where to go. Straight out to the east of the lighthouse, into the open sea.",
    "scene": "chart",
-   "at": "1:16 AM",
-   "say": "It's one sixteen. Here's where to go. Straight out to the east of the lighthouse, into the open sea.",
+   "at": "1:17 AM",
+   "say": "It's one seventeen. Here's where to go. Straight out to the east of the lighthouse, into the open sea.",
    "opts": {
     "show": 4,
     "route": 1,
@@ -833,7 +844,7 @@
    "fx": [
     [
      "bell",
-     0
+     1.3
     ]
    ],
    "amb": "engine",
@@ -844,14 +855,19 @@
   {
    "text": "Here comes the fog. And then, the engine.",
    "scene": "boat",
+   "opts": {
+    "fogAt": -0.4,
+    "deadAt": "@engine"
+   },
    "band": "THE FOG",
    "fx": [
     [
      "stall",
-     2.6
+     "@engine"
     ]
    ],
    "amb": "fog",
+   "ambAt": "@engine",
    "hold": 1.4
   },
   {
@@ -884,7 +900,17 @@
    "sub": "tell us in the comments"
   },
   {
-   "text": "No fog? Then you're in the wrong patch of water. Line up with the lighthouse, go east, and move out slowly.",
+   "text": "Got the fog? Then you don't have to wait for me. Dive whenever you're ready.",
+   "scene": "boat",
+   "opts": {
+    "dead": 1,
+    "voices": 1
+   },
+   "band": "GOT THE FOG? DIVE",
+   "sub": "you don't have to wait for me"
+  },
+  {
+   "text": "No fog? Then you're probably in the wrong patch of water. Line up with the lighthouse, go east, and move out slowly.",
    "scene": "chart",
    "opts": {
     "show": 4,
@@ -897,7 +923,7 @@
    "amb": "sea"
   },
   {
-   "text": "Still nothing? Check two things. Did you watch the ghosts? And did you read the book?",
+   "text": "Still nothing? Check two things. Did you watch the ghosts? And did you read the book? If not, go back and do that first.",
    "scene": "chart",
    "opts": {
     "show": 4,
@@ -1025,17 +1051,30 @@
    "chapter": "1:47 AM The Cursed Knife"
   },
   {
+   "text": "Got it? Then start swimming up. I'll tell you about it on the way.",
+   "scene": "knife",
+   "band": "GOT IT? SWIM UP"
+  },
+  {
    "text": "One database copied its description. According to that, it's connected to a local tragedy, and covered in strange symbols.",
    "scene": "knife",
    "band": "\"CONNECTED TO A LOCAL TRAGEDY\""
   },
   {
    "text": "After tonight, you can guess which tragedy.",
-   "scene": "knife"
+   "scene": "gallery",
+   "cut": true,
+   "cam": [
+    900,
+    560,
+    1.2
+   ],
+   "band": "WHICH TRAGEDY?"
   },
   {
    "text": "Does it have a power? No guide we read gives it one. So don't believe a video that promises you that, unless it shows you.",
    "scene": "knife",
+   "cut": true,
    "band": "A SECRET POWER?",
    "sub": "not in any guide we read"
   },
@@ -1045,10 +1084,9 @@
    "band": "DON'T STOP HERE"
   },
   {
-   "text": "So come back up, and let's finish this where it started.",
+   "text": "So let's finish this where it started.",
    "scene": "knife",
-   "band": "DON'T STOP HERE",
-   "gap": 1.8
+   "band": "DON'T STOP HERE"
   },
   {
    "text": "It's 1:54. Back to the surface, back to the island, and back to the tower.",
@@ -1085,9 +1123,10 @@
    "band": "KNIFE FIRST, THEN THE SHIP"
   },
   {
-   "text": "Climb again. All the way up, before the sun comes up.",
+   "text": "Climb again. All the way up, before 4.",
    "scene": "climb",
-   "band": "CLIMB BEFORE SUNRISE",
+   "say": "Climb again. All the way up, before four.",
+   "band": "CLIMB BEFORE 4 AM",
    "amb": "wind",
    "music": "tension"
   },
@@ -1256,15 +1295,39 @@
    "text": "So that was the night. The ghosts. The photo. The book. The fog. The knife. And the ship.",
    "scene": "night",
    "opts": {
-    "to": 1,
-    "dur": 7
+    "items": [
+     "Ghosts",
+     "Photo",
+     "Book",
+     "Fog",
+     "Knife",
+     "Ghost ship"
+    ],
+    "itemsAt": [
+     "ghosts",
+     "photo",
+     "book",
+     "fog",
+     "knife",
+     "ship"
+    ]
    },
    "band": "ONE NIGHT IN LEONIDA",
-   "chapter": "The whole night, in one list"
+   "chapter": "The whole night"
   },
   {
    "text": "The full checklist is free on our website. The link is in the description.",
    "scene": "night",
+   "opts": {
+    "items": [
+     "Ghosts",
+     "Photo",
+     "Book",
+     "Fog",
+     "Knife",
+     "Ghost ship"
+    ]
+   },
    "band": "FREE CHECKLIST",
    "sub": "link in the description"
   },

@@ -20,6 +20,7 @@ Episode keys on top of the usual ones (title, sources, claims, segments[].text, 
   segments[]: text (captions + voice), say (voice only), at (game time) or gap (seconds after the last line, 0.7),
           scene, opts, cam [x, y, zoom], move (camera glides from the last shot), band, sub, step, list, inset, note, big,
           chapter, amb (sea|wind|city|room|under|fog|engine|none), music (tension|night|bright|none), fx [[name, offset s]],
+          ambAt (when the ambience changes, if not with the line). A cue in fx, opts or ambAt can be "@word": when it is said,
           media (official picture shown by a "photo" scene), hold (extra seconds after the line), credit
 """
 import argparse
@@ -124,7 +125,9 @@ def voice(ep, work, draft=False):
         key = hashlib.sha256(f"{name}|{speed}|{say}".encode()).hexdigest()[:20]
         wav, side = d / f"{key}.wav", d / f"{key}-{hashlib.sha256(s['text'].encode()).hexdigest()[:8]}.json"
         if draft and not wav.exists():
-            out.append((None, 0.25 + 0.355 * len(say.split()) + 0.12 * len(re.findall(r"[.!?,]", say)), None))
+            # fitted on 208 recorded lines of the first three nights (Dec 24; the first guess ran 30% long, so clock
+            # times set from it left silences of 13-22 s)
+            out.append((None, max(0.4, -0.18 + 0.0563 * len(say) + 0.0924 * len(re.findall(r"[.!?,]", say))), None))
             continue
         if not wav.exists():
             mv.kokoro_tts(say, name, speed, wav)
@@ -186,8 +189,10 @@ def groups(text, times, start, end, most=7):
             times.append((acc, acc + (end - start) * x / sum(w)))
             acc = times[-1][1]
     out, cur = [], []
-    for w, (a, b) in zip(words, times):
+    for i, (w, (a, b)) in enumerate(zip(words, times)):
         cur.append((w, start + a, start + b))
+        if w == "Mount" or re.match(r"(AM|PM)\b", (words[i + 1:] or [""])[0]):    # "Mount Gordo" and "10 PM" stay on one caption
+            continue
         if len(cur) >= most or (re.search(r"[.!?;:]$", w) and w not in ABBR) or (re.search(r",$", w) and len(cur) >= 4):
             out.append(cur)
             cur = []
@@ -229,6 +234,39 @@ def map_crop(n, work):
     return out, spot(x, y), spot
 
 
+def spoken_at(text, times, words, length):
+    """When each of `words` is said, in seconds from the line's start, in the order they come (a summary lights each item
+    as the voice names it). Without word times the place in the text gives the estimate."""
+    said, out, i = [re.sub(r"\W", "", w).lower() for w in text.split()], [], 0
+    for w in words:
+        w = re.sub(r"\W", "", w).lower()
+        if w not in said[i:]:
+            raise ValueError(f"'{w}' isn't said (in that order) in: {text[:60]}")
+        i = said.index(w, i)
+        out.append(round(times[i][0] if times and len(times) == len(said) else length * i / len(said), 2))
+        i += 1
+    return out
+
+
+def anchors(s, r, times, o0):
+    """A cue can name the word it belongs to instead of a number: "@engine" (or "@engine+0.3") = when the line says it.
+    Dec 24: cues set by hand from an estimated voice put the boat's lights, hum and sputter 1-3 s apart. Returns
+    (opts, fx, when the ambience changes, note) with every such cue in seconds."""
+    def when(v, base):
+        m = re.fullmatch(r"@([^+-]+)([+-][\d.]+)?", v) if isinstance(v, str) else None
+        if not m:
+            return v
+        return round(r["v0"] - base + spoken_at(s["text"], times, [m[1]], r["v1"] - r["v0"])[0] + float(m[2] or 0), 2)
+    opts = {k: when(v, o0) for k, v in (s.get("opts") or {}).items()}
+    if opts.get("itemsAt") and isinstance(opts["itemsAt"][0], str):
+        opts["itemsAt"] = [round(r["v0"] - o0 + x, 2) for x in spoken_at(s["text"], times, opts["itemsAt"], r["v1"] - r["v0"])]
+    note = dict(s["note"]) if s.get("note") else None
+    if note and note.get("ats"):
+        note["ats"] = [round(r["v0"] - r["t0"] + x, 2) for x in spoken_at(s["text"], times, note["ats"], r["v1"] - r["v0"])]
+    fx = [[f[0], when(f[1] if len(f) > 1 else 0, r["v0"])] for f in s.get("fx") or []]
+    return opts, fx, round(r["v0"] + when(s["ambAt"], r["v0"]), 3) if s.get("ambAt") else r["t0"], note
+
+
 def build_plan(ep, base, vo, work):
     """Everything the page needs to draw any frame."""
     n, segs = ep["night"], ep["segments"]
@@ -241,7 +279,8 @@ def build_plan(ep, base, vo, work):
     for i, (s, r, (_wav, _d, times)) in enumerate(zip(segs, tl["segs"], vo)):
         same = i and s["scene"] == segs[i - 1]["scene"] and not s.get("cut") and s.get("media") == segs[i - 1].get("media")
         run = run if same else i
-        opts, o0 = dict(s.get("opts") or {}), r["t0"]
+        o0 = r["t0"]
+        opts, fx, amb_t, note = anchors(s, r, times, o0)
         if same and "opts" not in s:                      # the same shot goes on: its cues keep counting from where they began
             opts, o0 = rows[-1]["opts"], rows[-1]["o0"]
         if s["scene"] == "photo":
@@ -249,13 +288,14 @@ def build_plan(ep, base, vo, work):
             opts["img"] = s["media"]
         if s["scene"] == "map":
             opts.setdefault("pin", spot(*opts["pinPoster"]) if opts.get("pinPoster") else pin)
-            opts["pins"] = [dict(q, at=spot(*q["poster"])) if q.get("poster") else q for q in opts["pins"]] if opts.get("pins") else None
+            opts["pins"] = [dict(q, at=spot(*q["poster"])) if q.get("poster") else q for q in opts["pins"]] if opts.get("pins") is not None else None   # [] = no pin at all
         x = dict(r, scene=s["scene"], opts=opts, o0=o0, run0=tl["segs"][run]["t0"], cam=s.get("cam"),
                  camFrom=(rows[-1]["cam"] or [960, 540, 1]) if same and s.get("move", True) and s.get("cam") else None,
                  band=s.get("band") if "band" in s else (rows[-1]["band"] if same else None), sub=s.get("sub"),
-                 step=s.get("step", rows[-1]["step"] if i else 0), list=bool(s.get("list")), note=s.get("note"),
+                 step=s.get("step", rows[-1]["step"] if i else 0), list=bool(s.get("list")), note=note, fx=fx, ambT=amb_t,
                  big=s.get("big"), cut=bool(s.get("cut")), noclock=bool(s.get("noclock")),
-                 credit=s.get("credit") or CREDIT.get(s["scene"]))
+                 credit=s.get("credit") or CREDIT.get(s["scene"]),
+                 clock=s.get("clock") or (rows[-1]["clock"] if i else None))     # the clock box's label, kept until a line changes it
         if "band" not in s and same:
             x["sub"] = rows[-1]["sub"]
         x["bandT0"] = rows[-1]["bandT0"] if i and x["band"] == rows[-1]["band"] else r["t0"]
@@ -433,8 +473,8 @@ def mix(ep, plan, vo, work):
         put(v, .74 * x + .32 * y, r["v0"])
         if plan["segs"][i - 1]["v1"] < r["v0"] - 1.4 or not i:
             put(fx, FX["static"](), r["v0"] - .12)
-        for f in ep["segments"][i].get("fx") or []:
-            put(fx, FX[f[0]](), r["v0"] + float(f[1] if len(f) > 1 else 0))
+        for f in r["fx"]:
+            put(fx, FX[f[0]](), r["v0"] + float(f[1]))
     hop = SR // 100                                         # 10 ms control rate keeps a 15-minute mix light
     k = n // hop + 1
     lev = np.array([np.max(np.abs(v[j * hop:(j + 1) * hop]), initial=0) for j in range(k)])
@@ -464,12 +504,12 @@ def mix(ep, plan, vo, work):
     amb, mus, last = {}, {}, ("none", "none")
     for i, (s, r) in enumerate(zip(ep["segments"], plan["segs"])):
         last = (s.get("amb", last[0]), s.get("music", last[1]))
-        for d, name in ((amb, last[0]), (mus, last[1])):
+        for d, name, when in ((amb, last[0], r["ambT"]), (mus, last[1], r["t0"])):
             for key in set(d) | {name}:
-                d.setdefault(key, [(0.0, 0.0)]).append((r["t0"], 1.0 if key == name else 0.0))
+                d.setdefault(key, [(0.0, 0.0)]).append((when, 1.0 if key == name else 0.0))
     for name, pts in amb.items():
         if name != "none":
-            layer(_loop(name), {"sea": .30, "wind": .32, "city": .34, "room": .30, "under": .55, "fog": .42, "engine": .42}[name], pts)
+            layer(_loop(name), {"sea": .30, "wind": .32, "city": .34, "room": .30, "under": .55, "fog": .42, "engine": .30}[name], pts)
     tail = max(0.0, plan["total"] - 2.5)
     for name, pts in mus.items():
         if name == "none":

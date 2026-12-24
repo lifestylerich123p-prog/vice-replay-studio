@@ -13,7 +13,7 @@
   "GTA 6 Haunted Car: One Night With the Ghost Lady and Rita",
   "GTA 6 Ghost Lady Location, Then Rita the Psychic: The Full Night"
  ],
- "description": "How to meet the ghost lady in GTA 6, step by step, on your game's own clock: which roads to try, how to get the haunted car, and what Rita the psychic in Grayson says about it. The game clock in the video starts at {start}: park on the roads around Grayson, pause there, and press play when your in-game phone says 1:00 AM. After that, every time in the video is your time too (one game minute is about six real seconds). It doesn't always trigger, so there's a plan B. Built from seven sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-lady-night/",
+ "description": "How to meet the ghost lady in GTA 6, step by step, on your game's own clock: which roads to try, how to get the haunted car, and what Rita the psychic in Grayson says about it. The game clock in the video starts at {start}: park on the roads around Grayson, pause there, and press play when your in-game phone says 1:00 AM, or later. One game minute is about six real seconds, so until you reach Rita's house the times in the video are your times too. It doesn't always trigger, so there's a plan B. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-lady-night/",
  "thumbnail": {
   "line1": "1 AM.",
   "line2": "ALONE.",
@@ -30,7 +30,7 @@
    "ladySpeed": 0.7
   },
   "cam": [
-   1060,
+   760,
    560,
    1.35
   ],
@@ -73,7 +73,7 @@
    "at": "Grayson",
    "dx": 0.12,
    "dy": 0.072,
-   "w": 0.75
+   "w": 1.0
   },
   "steps": [
    {
@@ -85,38 +85,38 @@
    {
     "time": "1:12",
     "at": "1:12 AM",
-    "name": "The fog",
-    "do": "stay in the car"
+    "name": "When it works",
+    "do": "stay in until she's gone"
    },
    {
-    "time": "1:22",
-    "at": "1:22 AM",
+    "time": "1:21",
+    "at": "1:21 AM",
     "name": "Call Out",
     "do": "then get back in"
    },
    {
-    "time": "1:32",
-    "at": "1:32 AM",
+    "time": "1:30",
+    "at": "1:30 AM",
     "name": "The haunted car",
     "do": "or try another road"
    },
    {
-    "time": "1:42",
-    "at": "1:42 AM",
+    "time": "1:40",
+    "at": "1:40 AM",
     "name": "Grayson",
     "do": "drive, don't fast travel"
    },
    {
-    "time": "1:53",
-    "at": "1:53 AM",
+    "time": "1:51",
+    "at": "1:51 AM",
     "name": "Rita",
     "do": "wake her up, $50"
    },
    {
-    "time": "2:03",
-    "at": "2:03 AM",
+    "time": "2:01",
+    "at": "2:01 AM",
     "name": "Back to the car",
-    "do": "check your mirror"
+    "do": "look at the back seat"
    }
   ]
  },
@@ -132,7 +132,7 @@
     "greenAt": -9,
     "fog": 0.55,
     "fogAt": -9,
-    "ladyAt": 0.2,
+    "ladyAt": -3.5,
     "ladySpeed": 0.75
    },
    "band": "SHE WANTS YOUR CAR",
@@ -231,14 +231,14 @@
    "amb": "wind"
   },
   {
-   "text": "Tonight comes from seven sources. When they disagree, you'll hear it.",
+   "text": "Tonight comes from eight sources. When they disagree, you'll hear it.",
    "scene": "night",
    "opts": {
     "to": 1,
     "dur": 4
    },
    "noclock": true,
-   "band": "BUILT FROM SEVEN SOURCES"
+   "band": "BUILT FROM EIGHT SOURCES"
   },
   {
    "text": "We're going north, up to Lummox County. Three guides count six spots where she can show up.",
@@ -256,7 +256,7 @@
    },
    "noclock": true,
    "band": "LUMMOX COUNTY",
-   "sub": "six possible spots",
+   "sub": "six possible spots, most of them here",
    "amb": "wind",
    "chapter": "Where she shows up"
   },
@@ -394,7 +394,7 @@
    "sub": "late? start here anyway"
   },
   {
-   "text": "So. Park somewhere on the roads around Grayson, and pause this video. When your phone says one o'clock, press play.",
+   "text": "So. Park somewhere on the roads around Grayson, and pause this video. When your phone says one o'clock, or anything later, press play.",
    "scene": "stopped",
    "opts": {
     "fog": 0.12,
@@ -404,7 +404,7 @@
    "noclock": true,
    "big": {
     "text": "PAUSE HERE",
-    "sub": "press play at 1:00 AM",
+    "sub": "press play at 1:00 AM, or later",
     "at": 3.4,
     "y": 470
    },
@@ -440,38 +440,60 @@
    "chapter": "1:00 AM The road"
   },
   {
-   "text": "I mean it. One guide says that if you speed, she might not show up at all.",
+   "text": "I mean it. Game8 says that if you speed, she might not show up at all.",
    "scene": "road",
+   "say": "I mean it. Game Eight says that if you speed, she might not show up at all.",
    "opts": {
     "speed": 0.45,
     "sign": "GRAYSON"
    },
-   "band": "DON'T SPEED"
+   "band": "DON'T SPEED",
+   "sub": "Game8: it can stop her"
   },
   {
    "text": "So take your time with the roads around town. And while you drive, watch the street lights.",
-   "scene": "road",
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
-    "speed": 0.45
+    "z0": 2.1,
+    "z1": 2.6,
+    "fly": 6,
+    "pinPoster": [
+     0.383,
+     0.226
+    ],
+    "pins": [
+     {
+      "poster": [
+       0.3805,
+       0.218
+      ],
+      "label": "GRAYSON",
+      "gap": 0.5
+     }
+    ]
    },
-   "cut": true,
-   "band": "WATCH THE STREET LIGHTS"
+   "band": "THE ROADS AROUND GRAYSON",
+   "sub": "watch the street lights"
   },
   {
-   "text": "Because that same guide says that's how it starts. The lights turn green. And then the fog does too.",
+   "text": "Because Game8 says that's the sign. The street lights flicker green. And the fog is green too.",
    "scene": "road",
+   "say": "Because Game Eight says that's the sign. The street lights flicker green. And the fog is green too.",
+   "cut": true,
    "opts": {
     "speed": 0.45,
     "green": 0.6,
     "greenAt": 2.6,
     "fog": 0.25,
-    "fogAt": 4
+    "fogAt": 2.6
    },
-   "band": "GREEN LIGHTS, GREEN FOG"
+   "band": "WATCH FOR: GREEN LIGHTS, GREEN FOG"
   },
   {
-   "text": "That guide also says to listen to your radio. When it cuts to static, it's happening.",
+   "text": "And listen to your radio. Game8 says it cuts to static when it's happening.",
    "scene": "road",
+   "say": "And listen to your radio. Game Eight says it cuts to static when it's happening.",
    "opts": {
     "speed": 0.45,
     "green": 0.6,
@@ -485,7 +507,7 @@
     860,
     1.7
    ],
-   "band": "RADIO STATIC",
+   "band": "LISTEN FOR: STATIC",
    "fx": [
     [
      "radio",
@@ -518,9 +540,11 @@
   },
   {
    "text": "And one wiki thinks there was an accident, and that her car caught fire. Remember that part. It matters later.",
-   "scene": "road",
+   "scene": "stopped",
    "opts": {
-    "speed": 0.5
+    "fire": 1,
+    "fog": 0.2,
+    "green": 0
    },
    "band": "AN ACCIDENT, AND A FIRE",
    "sub": "according to one wiki"
@@ -531,8 +555,25 @@
    "opts": {
     "speed": 0.4
    },
-   "cut": true,
    "band": "KEEP IT SLOW"
+  },
+  {
+   "text": "Did it already start? Then don't wait for me. Jump ahead to one twelve.",
+   "scene": "road",
+   "opts": {
+    "speed": 0.4
+   },
+   "band": "ALREADY STARTED?",
+   "sub": "jump ahead to 1:12"
+  },
+  {
+   "text": "If not, that's fine. She can take her time. Some nights, she doesn't come at all. So we have a plan B.",
+   "scene": "road",
+   "opts": {
+    "speed": 0.4
+   },
+   "band": "KEEP DRIVING SLOWLY",
+   "sub": "there is a plan B"
   },
   {
    "text": "1:12. This is what it looks like when it works. If yours hasn't started, keep driving slowly, and keep this video going.",
@@ -557,7 +598,7 @@
     ]
    ],
    "amb": "engine",
-   "chapter": "1:12 AM The fog"
+   "chapter": "1:12 AM When it works"
   },
   {
    "text": "The fog rolls in. And then your engine quits on you.",
@@ -667,10 +708,21 @@
    "band": "STAY INSIDE? NO."
   },
   {
-   "text": "1:22. Get out of the car.",
+   "text": "No ghost yet? Then stay in the car, and keep driving slowly. This next part is for when she does come.",
+   "scene": "road",
+   "cut": true,
+   "opts": {
+    "speed": 0.4
+   },
+   "band": "NO GHOST YET?",
+   "sub": "stay in the car, keep driving slowly",
+   "amb": "engine"
+  },
+  {
+   "text": "1:21. Get out of the car.",
    "scene": "stopped",
-   "say": "One twenty two. Get out of the car.",
-   "at": "1:22 AM",
+   "say": "One twenty one. Get out of the car.",
+   "at": "1:21 AM",
    "opts": {
     "man": 1,
     "fog": 0.6
@@ -686,7 +738,7 @@
    ],
    "amb": "fog",
    "music": "tension",
-   "chapter": "1:22 AM Call out"
+   "chapter": "1:21 AM Call out"
   },
   {
    "text": "There's a prompt now. Call Out. Three guides say to press it. So go on. Ask if somebody's there.",
@@ -712,7 +764,7 @@
    "fx": [
     [
      "wail",
-     0
+     -1.3
     ]
    ]
   },
@@ -793,7 +845,7 @@
     ],
     [
      "jolt",
-     3.0
+     2.65
     ]
    ]
   },
@@ -809,7 +861,7 @@
    "music": "night"
   },
   {
-   "text": "And only now, one guide says, can you drive away.",
+   "text": "And one guide says that's when you can finally drive away. Go on. Drive a little. Shake it off.",
    "scene": "road",
    "opts": {
     "speed": 0.6
@@ -825,15 +877,15 @@
    ]
   },
   {
-   "text": "1:32. So, good news. The car works again. Bad news. It isn't really your car anymore.",
+   "text": "1:30. So, good news. The car works again. Bad news. It isn't really your car anymore.",
    "scene": "road",
-   "say": "One thirty two. So, good news. The car works again. Bad news. It isn't really your car anymore.",
+   "say": "One thirty. So, good news. The car works again. Bad news. It isn't really your car anymore.",
    "cut": true,
-   "at": "1:32 AM",
+   "at": "1:30 AM",
    "opts": {
     "speed": 0.8,
     "mirror": 1,
-    "mirrorAt": 6.6
+    "mirrorAt": 4.4
    },
    "band": "IT'S HER CAR NOW",
    "step": 3,
@@ -846,7 +898,7 @@
    ],
    "amb": "engine",
    "music": "night",
-   "chapter": "1:32 AM The haunted car"
+   "chapter": "1:30 AM The haunted car"
   },
   {
    "text": "Four guides agree on this one. That car stays haunted.",
@@ -907,24 +959,25 @@
    "music": "night"
   },
   {
-   "text": "Sorry to whoever buys it.",
+   "text": "Sorry to whoever buys it. But not yet. We still need it tonight.",
    "scene": "road",
    "opts": {
     "speed": 0.8
    },
-   "band": "SOLD"
+   "band": "NOT YET",
+   "sub": "we still need this car tonight"
   },
   {
-   "text": "Nothing happened on your road? It doesn't always trigger. Reload your save, one guide says, or come back another time.",
+   "text": "Nothing happened on your road? It doesn't always trigger. Reload your save, one guide says, and start me again at one o'clock.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
-    "z0": 1,
-    "z1": 1.12,
+    "z0": 1.35,
+    "z1": 1.5,
     "fly": 7,
     "pinPoster": [
      0.5,
-     0.27
+     0.24
     ],
     "pins": [
      {
@@ -942,12 +995,12 @@
    "sub": "reload, or come back"
   },
   {
-   "text": "Or try another place. The same wiki lists Mount Kalaga National Park, Moreau, East Lummox, and Emerald Springs.",
+   "text": "Or try another place. One guide says the road north of the sign for Bret's Killtelligence Provisions. And one wiki lists Mount Kalaga, Moreau, East Lummox, and Emerald Springs.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
-    "z0": 1.12,
-    "z1": 1.12,
+    "z0": 1.0,
+    "z1": 1.0,
     "fly": 0.1,
     "pinPoster": [
      0.5,
@@ -960,7 +1013,7 @@
        0.2267
       ],
       "label": "MOUNT KALAGA",
-      "gap": 0.7
+      "gap": 1.5
      },
      {
       "poster": [
@@ -968,7 +1021,7 @@
        0.166
       ],
       "label": "MOREAU",
-      "gap": 0.7
+      "gap": 1.5
      },
      {
       "poster": [
@@ -976,7 +1029,7 @@
        0.1776
       ],
       "label": "EAST LUMMOX",
-      "gap": 0.7,
+      "gap": 1.5,
       "left": 1
      },
      {
@@ -985,7 +1038,7 @@
        0.4174
       ],
       "label": "EMERALD SPRINGS",
-      "gap": 0.7
+      "gap": 1.5
      }
     ]
    },
@@ -994,10 +1047,10 @@
    "sub": "according to one wiki"
   },
   {
-   "text": "1:42. With a ghost or without one, we're going into Grayson. There's somebody you need to meet.",
+   "text": "1:40. With a ghost or without one, we're going into Grayson. There's somebody you need to meet.",
    "scene": "road",
-   "say": "One forty two. With a ghost or without one, we're going into Grayson. There's somebody you need to meet.",
-   "at": "1:42 AM",
+   "say": "One forty. With a ghost or without one, we're going into Grayson. There's somebody you need to meet.",
+   "at": "1:40 AM",
    "opts": {
     "speed": 0.8,
     "sign": "GRAYSON"
@@ -1013,7 +1066,7 @@
    ],
    "amb": "engine",
    "music": "night",
-   "chapter": "1:42 AM Grayson"
+   "chapter": "1:40 AM Grayson"
   },
   {
    "text": "Drive there yourself. One guide says that if you fast travel to her house, the door is locked.",
@@ -1053,7 +1106,7 @@
    "sub": "on SR-73, according to one wiki"
   },
   {
-   "text": "One warning. There's another psychic in town, with a stall. Her name is Scarlet Sun. One guide says, look for the rainbow umbrella.",
+   "text": "One warning. There's another psychic in town, with a stall. Her name is Scarlet Sun. One guide says she has a rainbow umbrella.",
    "scene": "stall",
    "band": "SCARLET SUN",
    "sub": "the one with the umbrella",
@@ -1076,7 +1129,7 @@
     "speed": 0.6
    },
    "band": "RIGHT, PAST THE PAY 'N' SPRAY",
-   "sub": "then follow the road",
+   "sub": "one guide's directions",
    "amb": "engine"
   },
   {
@@ -1103,12 +1156,24 @@
    "band": "LEAVE THE CAR OUTSIDE"
   },
   {
-   "text": "1:53. Rita only sees people at night. After nine, one guide says, and we didn't find a closing time.",
+   "text": "Not there yet? Pause me until you're at her door. And be alone. One guide says she won't read you as a couple.",
    "scene": "psychic",
-   "say": "One fifty three. Rita only sees people at night. After nine, one guide says, and we didn't find a closing time.",
-   "at": "1:53 AM",
    "opts": {
+    "car": 1,
     "man": 1
+   },
+   "clock": "THIS VIDEO'S CLOCK",
+   "band": "NOT THERE YET? PAUSE ME",
+   "sub": "and go in alone"
+  },
+  {
+   "text": "1:51. Rita only sees people at night. After nine, one guide says, and we didn't find a closing time.",
+   "scene": "psychic",
+   "say": "One fifty one. Rita only sees people at night. After nine, one guide says, and we didn't find a closing time.",
+   "at": "1:51 AM",
+   "opts": {
+    "man": 1,
+    "car": 1
    },
    "cut": true,
    "band": "RITA, AFTER 9 PM",
@@ -1122,7 +1187,7 @@
    ],
    "amb": "wind",
    "music": "night",
-   "chapter": "1:53 AM Rita the psychic"
+   "chapter": "1:51 AM Rita the psychic"
   },
   {
    "text": "Go in. She's asleep. Of course she is. It's almost two in the morning.",
@@ -1132,14 +1197,14 @@
    "hold": 0.6
   },
   {
-   "text": "Wake her up. A reading is fifty dollars. One guide says you don't have to pay the first time. Another one says you do.",
+   "text": "Wake her up. A reading is fifty dollars. One guide says you don't have to pay the first time. Another one just says pay. So pay her.",
    "scene": "reading",
    "opts": {
     "awake": 1,
     "awakeAt": 0.6
    },
    "band": "WAKE HER UP",
-   "sub": "$50, maybe not the first time"
+   "sub": "$50: pay it tonight"
   },
   {
    "text": "And then she starts talking about you. What you've done. Even, one guide says, where you're living right now.",
@@ -1156,7 +1221,7 @@
    "band": "SHE KNOWS THINGS"
   },
   {
-   "text": "So what she tells you depends on your own game. Yours won't sound like your friend's.",
+   "text": "So what she tells you depends on your own game. Yours might not sound like your friend's.",
    "scene": "reading",
    "opts": {
     "awake": 1,
@@ -1192,8 +1257,26 @@
    ]
   },
   {
-   "text": "And another one says her reading unlocks two more scares.",
+   "text": "But Game8 says your character has to tell your partner about the ghost first. So if Rita says nothing, come back after that.",
    "scene": "reading",
+   "say": "But Game Eight says your character has to tell your partner about the ghost first. So if Rita says nothing, come back after that.",
+   "opts": {
+    "awake": 1,
+    "awakeAt": -9,
+    "ghost": 0.5
+   },
+   "cam": [
+    960,
+    640,
+    1.45
+   ],
+   "band": "SHE SAYS NOTHING?",
+   "sub": "tell your partner first, then come back"
+  },
+  {
+   "text": "Game8 also says her reading unlocks two more scares.",
+   "scene": "reading",
+   "say": "Game Eight also says her reading unlocks two more scares.",
    "opts": {
     "awake": 1,
     "awakeAt": -9,
@@ -1223,11 +1306,11 @@
    "amb": "wind"
   },
   {
-   "text": "2:03. Wait. How long was that car standing out here?",
+   "text": "2:01. Wait. How long was that car standing out here?",
    "scene": "psychic",
-   "say": "Two oh three. Wait. How long was that car standing out here?",
+   "say": "Two oh one. Wait. How long was that car standing out here?",
    "cut": true,
-   "at": "2:03 AM",
+   "at": "2:01 AM",
    "opts": {
     "car": 1
    },
@@ -1247,20 +1330,20 @@
    ],
    "music": "tension",
    "amb": "wind",
-   "chapter": "2:03 AM Back to the car"
+   "chapter": "2:01 AM Back to the car"
   },
   {
-   "text": "Because two guides say this. Leave a haunted car parked at night, for at least fifteen minutes. Then come back to it.",
+   "text": "Because one wiki says this. Leave a haunted car parked at night, for at least fifteen minutes. Another guide counts them from her last scare. So if you just parked, wait a little.",
    "scene": "stopped",
    "opts": {
     "fog": 0.1,
     "green": 0
    },
    "band": "PARKED FOR 15 MINUTES",
-   "sub": "at night"
+   "sub": "at night, according to one wiki"
   },
   {
-   "text": "Get in. Lights on. Check your mirror.",
+   "text": "Get in. Try to start it. And look behind you.",
    "scene": "road",
    "opts": {
     "dead": 1,
@@ -1269,16 +1352,20 @@
     "mirror": 1,
     "mirrorAt": 3.4
    },
-   "band": "CHECK YOUR MIRROR",
+   "band": "LOOK BEHIND YOU",
    "amb": "room",
    "music": "none",
    "cam": [
     960,
-    240,
-    1.5
+    90,
+    2.6
    ],
    "hold": 2.6,
    "fx": [
+    [
+     "stall",
+     0.9
+    ],
     [
      "jolt",
      3.4
@@ -1303,11 +1390,34 @@
    "music": "night"
   },
   {
+   "text": "Nobody there? One guide calls it random. So leave the car longer, or try again another night. The guides we read don't say if they mean game minutes or real ones.",
+   "scene": "stopped",
+   "opts": {
+    "fog": 0.1,
+    "green": 0
+   },
+   "band": "NOBODY THERE?",
+   "sub": "try another night",
+   "amb": "wind"
+  },
+  {
    "text": "So that was the night. Green lights. A dead engine. A woman on the road. A radio that cries. And a psychic who noticed.",
    "scene": "night",
    "opts": {
-    "to": 1,
-    "dur": 8
+    "items": [
+     "Green lights",
+     "Dead engine",
+     "The woman",
+     "The radio",
+     "The psychic"
+    ],
+    "itemsAt": [
+     "green",
+     "dead",
+     "woman",
+     "radio",
+     "psychic"
+    ]
    },
    "band": "ONE NIGHT IN LEONIDA",
    "chapter": "The whole night, in one list"
@@ -1316,8 +1426,13 @@
    "text": "The full checklist is free on our website. The link is in the description.",
    "scene": "night",
    "opts": {
-    "to": 1,
-    "dur": 0.1
+    "items": [
+     "Green lights",
+     "Dead engine",
+     "The woman",
+     "The radio",
+     "The psychic"
+    ]
    },
    "band": "FREE CHECKLIST",
    "sub": "link in the description"
@@ -1355,7 +1470,8 @@
   "GTA Wiki - Grayson: https://gta.wiki/w/Grayson",
   "GTABase - Rita: https://www.gtabase.com/gta-6/characters/rita",
   "VICE - Rita the psychic: https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
-  "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/"
+  "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+  "GamesRadar - Checking the time: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/"
  ],
  "research_note": "Dec 24: every page read directly today by a research agent, then re-read by an independent checker. The stop order (ghost first, then Rita) follows Game8. Cut or never said: how often to visit Rita and where that leads, the exact pins, the shooting option, distances and drive times, the legend behind the name La Llorona, and leaving Grayson on Rockledge Road.",
  "claims": [
@@ -1517,6 +1633,7 @@
    "keywords": [
     "six spots",
     "SIX POSSIBLE",
+    "most of them here",
     "LUMMOX COUNTY",
     "Lummox County"
    ],
@@ -1588,7 +1705,7 @@
      "accessed": "2026-12-24"
     }
    ],
-   "limitations": "No guide gives the six roads in text; the video shows regions, never exact pins."
+   "limitations": "Game8 puts them in Lummox County and Kelly County, GTA Wiki in Lummox County only. No guide gives all six roads in text; the video shows regions, never exact pins."
   },
   {
    "claim": "GTA Wiki lists two of the spots in South West Lummox County, the outskirts of Grayson",
@@ -1646,7 +1763,7 @@
    "material": false,
    "kind": "location",
    "keywords": [
-    "Mount Kalaga National Park",
+    "Mount Kalaga, Moreau",
     "Emerald Springs",
     "FOUR MORE PLACES"
    ],
@@ -1680,6 +1797,37 @@
      "publisher": "Rockstar Games",
      "copies": null,
      "accessed": "2026-12-24"
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "Xbox & Play: the road north of Bret's Killtelligence Provisions sign",
+   "material": false,
+   "kind": "location",
+   "keywords": [
+    "Killtelligence Provisions"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-ghost-lady-location-la-llorona-easter-egg-77572",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "road north of the sign",
+     "quote": "She is encountered on the road that lies to the north of Bret ’s ‘Killtelligence Provisions’ sign.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f82d9a95878d1d63",
+      "fetched": "2026-12-24T19:23:28Z"
+     }
     }
    ],
    "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
@@ -2065,10 +2213,10 @@
    "keywords": [
     "watch the street lights",
     "STREET LIGHTS",
-    "lights turn green",
+    "flicker green",
     "GREEN LIGHTS",
     "cuts to static",
-    "RADIO STATIC",
+    "LISTEN FOR: STATIC",
     "radio's static",
     "Green lights"
    ],
@@ -2112,7 +2260,7 @@
      }
     }
    ],
-   "limitations": "Game8 alone; attributed where it is explained (\"one guide\", \"that guide\")."
+   "limitations": "Game8 alone; attributed by name where it is explained."
   },
   {
    "claim": "Xbox & Play: players often call her La Llorona",
@@ -2505,7 +2653,7 @@
    "material": false,
    "kind": "reporting",
    "keywords": [
-    "can you drive away",
+    "finally drive away",
     "NOW YOU CAN DRIVE"
    ],
    "wording": "hedged",
@@ -2717,6 +2865,7 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
+    "doesn't come at all",
     "doesn't always trigger",
     "DOESN'T ALWAYS WORK"
    ],
@@ -2768,7 +2917,7 @@
    "kind": "reporting",
    "keywords": [
     "Reload your save",
-    "come back another time"
+    "come back"
    ],
    "wording": "hedged",
    "confidence": "medium",
@@ -3181,6 +3330,39 @@
    "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
   },
   {
+   "claim": "VICE: only alone, not as a couple",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "be alone",
+    "as a couple",
+    "go in alone"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "solo, not together",
+     "quote": "players must be solo – either Jason or Lucia can get a reading from Rita, but they can’t go together.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0d976f4911631c81",
+      "fetched": "2026-12-24T19:23:30Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
    "claim": "She is asleep; you wake her, and a reading costs $50",
    "material": true,
    "kind": "instruction",
@@ -3241,7 +3423,8 @@
    "kind": "reporting",
    "keywords": [
     "don't have to pay",
-    "not the first time"
+    "just says pay",
+    "pay it tonight"
    ],
    "wording": "attributed",
    "confidence": "medium",
@@ -3281,6 +3464,24 @@
       "at": "2026-12-24",
       "sha": "378e8f04625b56af",
       "fetched": "2026-12-24T19:23:28Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-psychic-rita-location-all-5-encounters-ending-77967",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "$50 for each reading",
+     "quote": "pay $50 in cash for each of up to five evening readings",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff129b61e147a02b",
+      "fetched": "2026-12-24T19:23:31Z"
      }
     }
    ],
@@ -3422,6 +3623,55 @@
    "limitations": ""
   },
   {
+   "claim": "Game8: the protagonist mentions the car to their partner before the drive to Rita",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "tell your partner"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/642151",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "partner first, then Rita",
+     "quote": "After your protagonist mentions the haunted car to their partner, drive the possessed vehicle to Psychic Rita's house",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "378e8f04625b56af",
+      "fetched": "2026-12-24T19:23:28Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Ghost_Lady_(GTA_VI)",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "they talk about it with their partner",
+     "quote": "Once the first encounter has been completed, either Jason or Lucia will talk about the ghost to their partner.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1f3d4bf6dde61d73",
+      "fetched": "2026-12-24T19:23:29Z"
+     }
+    }
+   ],
+   "limitations": "Game8 gives the order; GTA Wiki only says they talk about it. The video gives it as what Game8 says and offers a way back."
+  },
+  {
    "claim": "Game8: her reading unlocks two more scares",
    "material": false,
    "kind": "reporting",
@@ -3454,26 +3704,25 @@
    "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
   },
   {
-   "claim": "Leave the haunted car parked at least 15 minutes at night and she is in the back seat when you return",
+   "claim": "The parked haunted car: she can be in the back seat when you come back at night",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "fifteen minutes",
-    "15 MINUTES",
-    "PARKED FOR",
-    "Check your mirror",
-    "CHECK YOUR MIRROR"
+    "Get in. Try to start it",
+    "LOOK BEHIND YOU",
+    "look behind you",
+    "haunted car parked"
    ],
    "wording": "fact",
-   "confidence": "medium",
+   "confidence": "high",
    "evidence": [
     {
      "url": "https://game8.co/games/GTA-6/archives/642151",
      "type": "guide",
      "published": "2026-12-03",
      "checked": "direct",
-     "supports": "parked at night, 15 minutes",
-     "quote": "Park your haunted car between 21:00 and 05:00 (at least 15 minutes after your last scare)",
+     "supports": "try to drive off, engine, lights, back seat",
+     "quote": "When you try to drive off, your engine won't start and the lights will flicker, then you'll see the Ghost Lady sitting in the backseat before she vanishes.",
      "publisher": "Game8",
      "copies": null,
      "accessed": "2026-12-24",
@@ -3490,8 +3739,8 @@
      "type": "wiki",
      "published": null,
      "checked": "direct",
-     "supports": "15 minutes, at night",
-     "quote": "The second encounter with the ghost will occur at the night if the player leaves their car for at least 15 minutes between 20:00 to 05:00.",
+     "supports": "back seat when you return",
+     "quote": "When the player returns to their car after all requirements have been met, the ghost will appear in the player's car backseat, spooking them before disappearing.",
      "publisher": "GTA Wiki",
      "copies": null,
      "accessed": "2026-12-24",
@@ -3504,12 +3753,44 @@
      }
     },
     {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/haunted-car/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "back seat, random, at night",
+     "quote": "The ghost lady will randomly appear in the backseat of the car at nighttime.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8c648cc91ab6a738",
+      "fetched": "2026-12-24T19:23:29Z"
+     }
+    }
+   ],
+   "limitations": "Random according to Dexerto; the video says so and gives a fallback."
+  },
+  {
+   "claim": "GTA Wiki: at least 15 minutes parked",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "fifteen minutes",
+    "15 MINUTES"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
      "url": "https://gta.wiki/w/Ghost_Lady_(GTA_VI)",
      "type": "wiki",
      "published": null,
      "checked": "direct",
-     "supports": "back seat",
-     "quote": "the ghost will appear in the player's car backseat, spooking them before disappearing",
+     "supports": "15 minutes parked, at night",
+     "quote": "The second encounter with the ghost will occur at the night if the player leaves their car for at least 15 minutes between 20:00 to 05:00.",
      "publisher": "GTA Wiki",
      "copies": null,
      "accessed": "2026-12-24",
@@ -3522,7 +3803,69 @@
      }
     }
    ],
-   "limitations": "Two sources; no direct test by us."
+   "limitations": "One wiki, attributed. No page says whether these are game minutes or real ones; the video says that too."
+  },
+  {
+   "claim": "Game8: 15 minutes counted from the last scare",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "from her last scare"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/642151",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "15 minutes after the last scare",
+     "quote": "Park your haunted car between 21:00 and 05:00 (at least 15 minutes after your last scare)",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "378e8f04625b56af",
+      "fetched": "2026-12-24T19:23:28Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "Dexerto: the back seat scare is random",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "calls it random"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/haunted-car/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "randomly",
+     "quote": "The ghost lady will randomly appear in the backseat of the car at nighttime.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8c648cc91ab6a738",
+      "fetched": "2026-12-24T19:23:29Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
   }
  ],
  "claims_removed": []

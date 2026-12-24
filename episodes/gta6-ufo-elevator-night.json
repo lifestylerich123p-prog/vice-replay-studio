@@ -13,7 +13,7 @@
   "GTA 6 UFO Snipers and the Clown Elevator: One Night in Vice Beach",
   "GTA 6 Vice Beach After Midnight: UFO, Three Roofs, One Elevator"
  ],
- "description": "How to see the UFO over Vice Beach in GTA 6, step by step, on your game's own clock: the parking garage at midnight, the three rooftops, the phone on the last roof, and then the elevator with the red balloon in the Haymarket building. The game clock in the video starts at {start}: stand on the garage's top floor, pause there, and press play when your in-game phone says 11:55 PM. After that, every time in the video is your time too (one game minute is about six real seconds). Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ufo-elevator-night/",
+ "description": "How to see the UFO over Vice Beach in GTA 6, step by step, on your game's own clock: the parking garage at midnight, the three rooftops, the phone on the last roof, and then the elevator with the red balloon in the Haymarket building. The game clock in the video starts at {start}: stand on the garage's top floor, pause there, and press play when your in-game phone says 11:55 PM, or later. One game minute is about six real seconds. After the garage, pause the video whenever you need to. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ufo-elevator-night/",
  "thumbnail": {
   "line1": "MIDNIGHT",
   "line2": "LOOK UP",
@@ -21,11 +21,11 @@
   "scene": "towers",
   "opts": {
    "ufo": 1,
-   "ray": 1,
+   "ray": 0,
    "on": 2
   },
   "cam": [
-   800,
+   690,
    420,
    1.5
   ],
@@ -65,9 +65,9 @@
   "music_level": 0.6,
   "map": {
    "at": "Vice Beach",
-   "dx": -0.05,
-   "dy": -0.005,
-   "w": 0.42
+   "dx": -0.0673,
+   "dy": 0.0077,
+   "w": 0.36
   },
   "steps": [
    {
@@ -77,32 +77,32 @@
     "do": "watch the tallest tower"
    },
    {
-    "time": "12:09",
-    "at": "12:09 AM",
+    "time": "12:10",
+    "at": "12:10 AM",
     "name": "Aichi",
     "do": "stairwell, Roof Access, ladder"
    },
    {
-    "time": "12:18",
-    "at": "12:18 AM",
+    "time": "12:19",
+    "at": "12:19 AM",
     "name": "The Wash Haus",
     "do": "outside the railing"
    },
    {
-    "time": "12:27",
-    "at": "12:27 AM",
+    "time": "12:28",
+    "at": "12:28 AM",
     "name": "Crimson Palms",
     "do": "helipad, find the phone"
    },
    {
-    "time": "12:36",
-    "at": "12:36 AM",
+    "time": "12:38",
+    "at": "12:38 AM",
     "name": "Drive south",
     "do": "to Ocean Beach"
    },
    {
-    "time": "12:45",
-    "at": "12:45 AM",
+    "time": "12:47",
+    "at": "12:47 AM",
     "name": "The Haymarket",
     "do": "sign on the left elevator"
    }
@@ -197,7 +197,7 @@
    "sub": "time: top left"
   },
   {
-   "text": "Not playing? Even better. You get the scares without the driving.",
+   "text": "Not playing? Even better. You get the scares without the driving. It starts in about a minute.",
    "scene": "title",
    "opts": {
     "bg": "street",
@@ -218,49 +218,57 @@
    "band": "BUILT FROM EIGHT SOURCES"
   },
   {
-   "text": "We start in Washington Beach. That's the north end of Vice Beach, right on the ocean.",
+   "text": "Too early? Sleep in a safehouse first, and pick night. You wake up around midnight, and that's fine. One guide says this can happen from about nine to about five. So even if you're late, start here, and do the steps in order.",
+   "scene": "phone",
+   "noclock": true,
+   "opts": {
+    "time": "12:05 AM"
+   },
+   "band": "TOO EARLY? SLEEP UNTIL NIGHT",
+   "sub": "late? start here anyway"
+  },
+  {
+   "text": "We start in Washington Beach. That's the north part of Vice Beach, right on the ocean.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
     "z0": 1,
     "z1": 1.5,
     "fly": 5,
+    "pinPoster": [
+     0.853,
+     0.462
+    ],
     "pins": [
      {
-      "at": [
-       0.855,
-       0.436
+      "poster": [
+       0.8648,
+       0.4535
       ],
-      "label": "WASHINGTON BEACH"
+      "label": "WASHINGTON BEACH",
+      "left": 1
      }
     ]
    },
    "noclock": true,
    "band": "WASHINGTON BEACH",
-   "sub": "north end of Vice Beach",
+   "sub": "north part of Vice Beach",
    "amb": "city",
    "chapter": "Where the garage is"
   },
   {
-   "text": "Find a condo tower called Aichi. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
-   "scene": "map",
-   "media": "../media/official/leonida-map-poster.jpg",
+   "text": "Go to the north end of it, and find a condo tower called Aichi. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
+   "scene": "towers",
    "opts": {
-    "z0": 1.5,
-    "z1": 1.5,
-    "fly": 0.1,
-    "pins": [
-     {
-      "at": [
-       0.855,
-       0.436
-      ],
-      "label": "WASHINGTON BEACH"
-     }
-    ]
+    "names": [
+     "Aichi",
+     "",
+     ""
+    ],
+    "on": 1
    },
    "noclock": true,
-   "band": "FIND THE AICHI TOWER",
+   "band": "NORTH END: FIND AICHI",
    "sub": "outdoor gym on the map"
   },
   {
@@ -277,39 +285,33 @@
   },
   {
    "text": "What chapter? Two guides say you can do this from the first one. Another says a mission comes first, but doesn't name it.",
-   "scene": "garage",
+   "scene": "street",
+   "cut": true,
    "opts": {
-    "man": 0,
-    "car": 0
+    "speed": 120
    },
    "noclock": true,
-   "band": "WHICH CHAPTER?"
+   "band": "WHICH CHAPTER?",
+   "sub": "the guides disagree"
   },
   {
-   "text": "So make a save, park facing the exit, and try it. You'll want to leave quickly.",
+   "text": "So make a save, and park facing the exit. And if a man by a blue car is already up there, don't wait for me. Watch the tallest tower.",
    "scene": "garage",
-   "opts": {
-    "man": 0,
-    "car": 0
-   },
+   "cut": true,
+   "cam": [
+    960,
+    620,
+    1.25
+   ],
+   "opts": {},
    "noclock": true,
-   "band": "MAKE A SAVE, FACE THE EXIT"
+   "band": "MAKE A SAVE, FACE THE EXIT",
+   "sub": "man already there? watch the tallest tower"
   },
   {
-   "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight, and that's fine. One guide says this can happen until about five. So even if you're late, start here, and do the steps in order.",
+   "text": "Now stand on that top floor, and pause this video. When your phone says 11:55, or anything later, press play.",
    "scene": "garage",
-   "noclock": true,
-   "opts": {
-    "man": 0,
-    "car": 0
-   },
-   "band": "TOO EARLY? SLEEP UNTIL NIGHT",
-   "sub": "late? start here anyway"
-  },
-  {
-   "text": "Now stand on that top floor, and pause this video. When your phone says 11:55, press play.",
-   "scene": "garage",
-   "say": "Now stand on that top floor, and pause this video. When your phone says eleven fifty five, press play.",
+   "say": "Now stand on that top floor, and pause this video. When your phone says eleven fifty five, or anything later, press play.",
    "noclock": true,
    "opts": {
     "man": 0,
@@ -318,7 +320,7 @@
    "cut": true,
    "big": {
     "text": "PAUSE HERE",
-    "sub": "press play at 11:55 PM",
+    "sub": "press play at 11:55 PM, or later",
     "at": 2.2,
     "y": 560
    },
@@ -370,7 +372,7 @@
    "band": "WATCH THE TALLEST TOWER"
   },
   {
-   "text": "One guide says it's the big red one, on your left. Eyes up there. Any second now.",
+   "text": "One guide says it's the big red one. Eyes up there. Any second now.",
    "scene": "garage",
    "opts": {
     "on": 2
@@ -418,7 +420,7 @@
    "chapter": "12:00 AM Midnight"
   },
   {
-   "text": "Did you see it? Somebody just shot that man. And right at that moment, a UFO flew away from that tower.",
+   "text": "Did you see it? If he's still on the phone, pause me, and keep watching that tower. Somebody shoots that man. And right at that moment, a UFO flies away from it.",
    "scene": "garage",
    "opts": {
     "on": 2,
@@ -429,17 +431,8 @@
     420,
     1.05
    ],
-   "band": "DID YOU SEE IT?"
-  },
-  {
-   "text": "Well, two guides say the tower. A third one has it passing right over your head. Tell us what you saw.",
-   "scene": "garage",
-   "opts": {
-    "on": 2,
-    "goneAt": -1
-   },
-   "band": "OVERHEAD, OR FROM THE TOWER?",
-   "sub": "tell us in the comments"
+   "band": "DID YOU SEE IT?",
+   "sub": "not yet? pause me, keep watching"
   },
   {
    "text": "Check the trunk of the blue car. Two guides say there's cash in it. Then go. Fast.",
@@ -471,14 +464,30 @@
    "amb": "engine"
   },
   {
-   "text": "Nobody up there at all? It only happens at night. One guide says to rest until evening, and come back later.",
+   "text": "And that UFO? Two guides say it leaves from the tower. A third one has it passing right over your head.",
    "scene": "street",
    "opts": {
     "police": 1,
     "speed": 260
    },
+   "band": "OVERHEAD, OR FROM THE TOWER?"
+  },
+  {
+   "text": "Nobody up there at all? Check that you're on the garage by Aichi. If you are, try again another night. The elevator is its own secret, so you can skip ahead to 12:38.",
+   "scene": "garage",
+   "say": "Nobody up there at all? Check that you're on the garage by Aichi. If you are, try again another night. The elevator is its own secret, so you can skip ahead to twelve thirty eight.",
+   "cut": true,
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
    "band": "NOBODY THERE?",
-   "sub": "rest, try another night"
+   "sub": "skip ahead to 12:38"
   },
   {
    "text": "From here, you don't have to keep up with my clock. One guide says the rooftops wait for you, as long as you saw that shot. So pause me whenever you need to.",
@@ -487,14 +496,15 @@
     "speed": 130
    },
    "cut": true,
+   "clock": "THIS VIDEO'S CLOCK",
    "band": "THE ROOFS WAIT",
    "sub": "pause me whenever you need"
   },
   {
-   "text": "12:09. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
+   "text": "12:10. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
    "scene": "towers",
-   "say": "Twelve oh nine. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
-   "at": "12:09 AM",
+   "say": "Twelve ten. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
+   "at": "12:10 AM",
    "opts": {
     "on": 9,
     "names": [
@@ -514,7 +524,7 @@
    ],
    "amb": "city",
    "music": "night",
-   "chapter": "12:09 AM The first roof"
+   "chapter": "12:10 AM The first roof"
   },
   {
    "text": "Start with Aichi. It's right by the garage. Main entrance, elevator, roof.",
@@ -570,7 +580,7 @@
    ]
   },
   {
-   "text": "Next to him is the first of three unique rifles. And that's why most people come up here.",
+   "text": "Next to him is the first of three unique rifles. And that's what the guides send you up here for.",
    "scene": "roof",
    "opts": {
     "pool": 1,
@@ -596,18 +606,21 @@
   },
   {
    "text": "One man on a phone. Three snipers. Why? Let's go and meet the second one.",
-   "scene": "roof",
-   "opts": {
-    "pool": 1,
-    "n": 1
-   },
+   "scene": "garage",
+   "cut": true,
+   "opts": {},
+   "cam": [
+    860,
+    860,
+    1.6
+   ],
    "band": "ONE MAN, THREE SNIPERS?"
   },
   {
-   "text": "12:18. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "text": "12:19. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
    "scene": "towers",
-   "say": "Twelve eighteen. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
-   "at": "12:18 AM",
+   "say": "Twelve nineteen. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "at": "12:19 AM",
    "opts": {
     "on": 2,
     "names": [
@@ -627,7 +640,7 @@
    ],
    "amb": "city",
    "music": "night",
-   "chapter": "12:18 AM The second roof"
+   "chapter": "12:19 AM The second roof"
   },
   {
    "text": "The one you want now is the Wash Haus. It's between two hospitals.",
@@ -693,8 +706,7 @@
      "Aichi",
      "Crimson Palms",
      "The Wash Haus"
-    ],
-    "ufo": 1
+    ]
    },
    "band": "TWO DOWN, ONE TO GO",
    "amb": "city"
@@ -709,8 +721,7 @@
      "Crimson Palms",
      "The Wash Haus"
     ],
-    "ufo": 1,
-    "ray": 1
+    "ufo": 0.45
    },
    "cam": [
     960,
@@ -726,10 +737,10 @@
    ]
   },
   {
-   "text": "12:27. This one is called Crimson Palms. According to one wiki, it's the tallest building in Vice Beach.",
+   "text": "12:28. This one is called Crimson Palms. According to one wiki, it's the tallest building in Vice Beach.",
    "scene": "towers",
-   "say": "Twelve twenty seven. This one is called Crimson Palms. According to one wiki, it's the tallest building in Vice Beach.",
-   "at": "12:27 AM",
+   "say": "Twelve twenty eight. This one is called Crimson Palms. According to one wiki, it's the tallest building in Vice Beach.",
+   "at": "12:28 AM",
    "opts": {
     "on": 2,
     "names": [
@@ -753,10 +764,10 @@
      0
     ]
    ],
-   "chapter": "12:27 AM The last roof"
+   "chapter": "12:28 AM The last roof"
   },
   {
-   "text": "Take the elevator from the lobby to the roof. There's a helipad up here.",
+   "text": "Take the elevator from the lobby to the roof. One guide says to climb the stairs up there, and head straight. You'll see a helipad.",
    "scene": "roof",
    "opts": {
     "heli": 1,
@@ -768,12 +779,13 @@
    "amb": "wind"
   },
   {
-   "text": "Go to the northwest side, to a wall made of slats. The third rifle is right there.",
+   "text": "Go to the northwest side, to a wall made of slats. The third rifle is right there. One guide puts a body here too. Another one only mentions the gun.",
    "scene": "roof",
    "opts": {
     "heli": 1,
     "slats": 1,
-    "n": 3
+    "n": 3,
+    "glow": 1
    },
    "band": "3 OF 3: INTERNAL AFFAIRS FF-SR",
    "sub": "northwest side, by the slats",
@@ -785,10 +797,9 @@
    ]
   },
   {
-   "text": "But look around. Somebody left something else on this roof. A phone.",
+   "text": "But look near the rifle. Somebody left something else up here. A phone.",
    "scene": "roof",
    "opts": {
-    "heli": 1,
     "slats": 1,
     "phone": 1
    },
@@ -798,6 +809,7 @@
     1.5
    ],
    "band": "LOOK AT THE PHONE",
+   "sub": "by the rifle",
    "music": "tension",
    "fx": [
     [
@@ -807,10 +819,9 @@
    ]
   },
   {
-   "text": "There's a video on it. Watch it.",
+   "text": "There's a video on it. Pause me, and watch it.",
    "scene": "roof",
    "opts": {
-    "heli": 1,
     "slats": 1,
     "phone": 1
    },
@@ -853,8 +864,7 @@
    "scene": "towers",
    "opts": {
     "on": 2,
-    "ufo": 1,
-    "ray": 1
+    "ufo": 0.45
    },
    "cam": [
     960,
@@ -872,8 +882,7 @@
      "Aichi",
      "Crimson Palms",
      "The Wash Haus"
-    ],
-    "ufo": 1
+    ]
    },
    "cam": [
     960,
@@ -884,10 +893,10 @@
    "sub": "tell us your theory"
   },
   {
-   "text": "12:36. Back to your car. The second secret is on the other end of this beach, and it only runs at night.",
+   "text": "12:38. Back to your car. The second secret is on the other end of this beach, and it only runs at night.",
    "scene": "street",
-   "say": "Twelve thirty six. Back to your car. The second secret is on the other end of this beach, and it only runs at night.",
-   "at": "12:36 AM",
+   "say": "Twelve thirty eight. Back to your car. The second secret is on the other end of this beach, and it only runs at night.",
+   "at": "12:38 AM",
    "opts": {
     "speed": 150
    },
@@ -902,36 +911,42 @@
    ],
    "amb": "engine",
    "music": "night",
-   "chapter": "12:36 AM The drive south"
+   "chapter": "12:38 AM The drive south"
   },
   {
-   "text": "Atlantic Avenue runs all the way down to Ocean Beach. One guide gives you until two in the morning. So there's time for the pretty road.",
+   "text": "Atlantic Avenue runs all the way down to Ocean Beach. One guide gives you until two in the morning. So check your phone. If it's close to two, skip the pretty road.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
-    "z0": 1.1,
-    "z1": 1.35,
+    "z0": 1,
+    "z1": 1.12,
     "fly": 5,
+    "pinPoster": [
+     0.853,
+     0.515
+    ],
     "pins": [
      {
-      "at": [
-       0.855,
-       0.436
+      "poster": [
+       0.8648,
+       0.4535
       ],
-      "label": "WASHINGTON BEACH"
+      "label": "WASHINGTON BEACH",
+      "left": 1
      },
      {
-      "at": [
-       0.858,
-       0.527
+      "poster": [
+       0.8583,
+       0.5303
       ],
       "label": "OCEAN BEACH",
+      "left": 1,
       "gap": 1.4
      }
     ]
    },
    "band": "SOUTH TO OCEAN BEACH",
-   "sub": "be there before 2 AM"
+   "sub": "one guide: before 2 AM"
   },
   {
    "text": "That's Shore Drive, along the beach. Old art deco hotels, one after another.",
@@ -943,7 +958,7 @@
    "band": "SHORE DRIVE"
   },
   {
-   "text": "And the one glowing pink is the Ocean View. If you played Vice City, you know that name.",
+   "text": "One wiki says to look for the pink lights. That's the Ocean View. If you played Vice City, you know that name.",
    "scene": "street",
    "cut": true,
    "opts": {
@@ -956,28 +971,46 @@
   },
   {
    "text": "Now cut across to the west side of Ocean Beach, facing Starfish Island. You want a building called the Haymarket.",
-   "scene": "street",
-   "opts": {
-    "speed": 150
-   },
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
    "cut": true,
-   "band": "WEST SIDE: THE HAYMARKET"
+   "opts": {
+    "z0": 1.12,
+    "z1": 1.7,
+    "fly": 5,
+    "pinPoster": [
+     0.845,
+     0.53
+    ],
+    "pins": [
+     {
+      "poster": [
+       0.8583,
+       0.5303
+      ],
+      "label": "OCEAN BEACH",
+      "left": 1
+     }
+    ]
+   },
+   "band": "WEST SIDE: THE HAYMARKET",
+   "sub": "facing Starfish Island"
   },
   {
-   "text": "The street is Portside Lane, according to one wiki. And that wiki describes two joined towers, in yellow and blue.",
+   "text": "The street is Portside Lane, according to one wiki. And that wiki describes two joined towers, in yellow and blue. Pause me until you're at the front door.",
    "scene": "haymarket",
    "opts": {
     "man": 0
    },
    "band": "PORTSIDE LANE",
-   "sub": "two towers, yellow and blue",
+   "sub": "pause me until you get there",
    "amb": "city"
   },
   {
-   "text": "12:45. This is it. Go in through the front door.",
+   "text": "12:47. This is it. Go in through the front door.",
    "scene": "haymarket",
-   "say": "Twelve forty five. This is it. Go in through the front door.",
-   "at": "12:45 AM",
+   "say": "Twelve forty seven. This is it. Go in through the front door.",
+   "at": "12:47 AM",
    "cut": true,
    "opts": {},
    "band": "THE HAYMARKET",
@@ -991,20 +1024,14 @@
    ],
    "amb": "city",
    "music": "tension",
-   "chapter": "12:45 AM The Haymarket"
+   "chapter": "12:47 AM The Haymarket"
   },
   {
    "text": "From the front desk, one guide says to go left. Two elevators. Now look at the one on the left.",
    "scene": "lobby",
    "band": "TURN LEFT: TWO ELEVATORS",
    "amb": "room",
-   "music": "none",
-   "fx": [
-    [
-     "carousel",
-     2.6
-    ]
-   ]
+   "music": "none"
   },
   {
    "text": "Sorry, out of order. And a red balloon. That means it's on tonight.",
@@ -1044,27 +1071,27 @@
    ]
   },
   {
-   "text": "It's full of balloons. Sure. Totally normal. Get in, and take it to the roof.",
+   "text": "It's full of balloons. Sure. Totally normal. Get in, and wait for me.",
    "scene": "lobby",
    "cam": [
     1240,
     540,
     1.5
    ],
-   "band": "GET IN, PICK THE ROOF",
+   "band": "GET IN, AND WAIT",
    "hold": 0.4
   },
   {
-   "text": "12:52. Doors closed. Going up.",
+   "text": "12:54. Now pick the roof. Going up.",
    "scene": "lift",
-   "say": "Twelve fifty two. Doors closed. Going up.",
-   "at": "12:52 AM",
+   "say": "Twelve fifty four. Now pick the roof. Going up.",
+   "at": "12:54 AM",
    "opts": {
-    "popAt": 6.2,
-    "darkAt": 15.0,
-    "scareAt": 17.4
+    "popAt": 5.2,
+    "darkAt": 12.2,
+    "scareAt": 15.95
    },
-   "band": "GOING UP",
+   "band": "PICK THE ROOF",
    "amb": "room",
    "fx": [
     [
@@ -1076,7 +1103,7 @@
      1.6
     ]
    ],
-   "chapter": "12:52 AM The elevator"
+   "chapter": "12:54 AM The elevator"
   },
   {
    "text": "One guide says, watch the balloons.",
@@ -1143,31 +1170,42 @@
     [
      "error",
      3.0
+    ],
+    [
+     "error",
+     3.9
     ]
    ],
-   "hold": 6.4
+   "hold": 5.0
   },
   {
    "text": "Hello.",
    "scene": "lift",
    "gap": 0.1,
    "band": "",
-   "hold": 2.2
+   "noclock": true,
+   "fx": [
+    [
+     "jolt",
+     0.78
+    ]
+   ],
+   "hold": 2.4
   },
   {
-   "text": "Okay. Breathe. That was a clown, and he's already gone. Three guides say he's a nod to Stephen King's It. One of them calls him the Florida Man version.",
-   "scene": "lobby",
+   "text": "Okay. Breathe. That was a clown, and he's already gone. Three guides say he's a nod to Stephen King's It. One says he comes at you with a machete, and calls him the Florida Man version.",
+   "scene": "lift",
    "cut": true,
    "opts": {
-    "on": 1
+    "popAt": -20
    },
    "band": "A NOD TO STEPHEN KING'S IT",
    "amb": "room",
    "music": "night",
-   "chapter": "12:55 AM What he left behind"
+   "chapter": "12:57 AM What he left behind"
   },
   {
-   "text": "Now step out, and check the floor. Two guides found a ticket there. A coupon, for one free pair of underpants.",
+   "text": "Now step out, and check the floor. Two guides say he leaves a coupon, for one free pair of underpants.",
    "scene": "ticket",
    "band": "ONE FREE PAIR OF UNDERPANTS",
    "fx": [
@@ -1187,8 +1225,18 @@
    "text": "So that was the night. A phone call on a roof. Three towers. A light in the sky. And a man in an elevator, with a coupon.",
    "scene": "night",
    "opts": {
-    "to": 1,
-    "dur": 7
+    "items": [
+     "The phone call",
+     "Three towers",
+     "The light",
+     "The elevator"
+    ],
+    "itemsAt": [
+     "phone",
+     "three",
+     "light",
+     "man"
+    ]
    },
    "band": "ONE NIGHT IN LEONIDA",
    "chapter": "The whole night, in one list"
@@ -1197,8 +1245,12 @@
    "text": "The full checklist is free on our website. The link is in the description.",
    "scene": "night",
    "opts": {
-    "to": 1,
-    "dur": 0.1
+    "items": [
+     "The phone call",
+     "Three towers",
+     "The light",
+     "The elevator"
+    ]
    },
    "band": "FREE CHECKLIST",
    "sub": "link in the description"
@@ -1208,7 +1260,7 @@
    "scene": "towers",
    "cut": true,
    "opts": {
-    "ufo": 1,
+    "ufo": 0.6,
     "names": [
      "Aichi",
      "Crimson Palms",
@@ -1365,7 +1417,9 @@
     "Washington Beach",
     "WASHINGTON BEACH",
     "top floor",
-    "right by the garage"
+    "right by the garage",
+    "north end of it",
+    "NORTH END"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -1468,7 +1522,7 @@
    "material": true,
    "kind": "game",
    "keywords": [
-    "north end of Vice Beach",
+    "north part of Vice Beach",
     "Ocean Beach",
     "OCEAN BEACH"
    ],
@@ -1642,11 +1696,12 @@
    "limitations": "The video says both sides."
   },
   {
-   "claim": "It only happens at night",
+   "claim": "It only happens at night; if he is not there, come back another time",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "at night"
+    "at night",
+    "another night"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -1745,7 +1800,7 @@
    "material": false,
    "kind": "reporting",
    "keywords": [
-    "until about five"
+    "nine to about five"
    ],
    "wording": "hedged",
    "confidence": "medium",
@@ -1779,7 +1834,8 @@
     "blue convertible",
     "BLUE CONVERTIBLE",
     "man on the phone",
-    "shot that man",
+    "still on the phone",
+    "shoots that man",
     "nervous",
     "play out"
    ],
@@ -1929,7 +1985,7 @@
      }
     }
    ],
-   "limitations": "The guides differ on where it is seen; the video says so and asks viewers. \"Big red one, on your left\" is Xbox & Play only (one guide)."
+   "limitations": "The guides differ on where it is seen; the video says so and asks viewers. \"Big red one\" is Xbox & Play only (one guide)."
   },
   {
    "claim": "The blue car's trunk holds cash (two guides); leave before the police arrive",
@@ -2575,6 +2631,120 @@
    "limitations": ""
   },
   {
+   "claim": "Game8: at the roof, climb the stairs and head straight",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "climb the stairs up there",
+    "head straight"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "stairs, then straight",
+     "quote": "Once at the roof, climb up the stairs and head straight.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
+  },
+  {
+   "claim": "On this roof Dexerto also puts a body, Game8 only mentions the gun",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "puts a body here too",
+    "only mentions the gun"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "a dead sniper on each roof",
+     "quote": "Three nearby rooftops each hold a dead sniper beside a unique rifle",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aa2c8f782ff4b2f0",
+      "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641833",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "only the gun",
+     "quote": "The gun will be on the northwest side of the roof deck, right where the slats are.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0bd408597341483f",
+      "fetched": "2026-12-24T19:19:36Z"
+     }
+    }
+   ],
+   "limitations": "The video gives both versions."
+  },
+  {
+   "claim": "The elevator steps in the guides do not start from the garage event",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "its own secret"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "the steps start at the building",
+     "quote": "Arrive at the Haymarket Building between 10 PM and 2 AM and walk into the lobby through the front entrance .",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "partial",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "support_why": "the page lists the steps from the front door on and names no earlier event",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "05d0fe7876c606ef",
+      "fetched": "2026-12-24T19:19:34Z"
+     }
+    }
+   ],
+   "limitations": "What the steps say, not a tested rule; the line only tells viewers they can go on to the second secret."
+  },
+  {
    "claim": "GTA Wiki: the tallest building in Vice Beach",
    "material": false,
    "kind": "game",
@@ -2819,7 +2989,7 @@
    "material": false,
    "kind": "game",
    "keywords": [
-    "glowing pink"
+    "pink lights"
    ],
    "wording": "hedged",
    "confidence": "medium",
@@ -3034,8 +3204,7 @@
     "elevator on the right",
     "ONE ON THE RIGHT",
     "full of balloons",
-    "take it to the roof",
-    "TAKE IT TO THE ROOF",
+    "pick the roof",
     "PICK THE ROOF"
    ],
    "wording": "fact",
@@ -3192,7 +3361,8 @@
    "keywords": [
     "now the lights",
     "NOW THE LIGHTS",
-    "a clown"
+    "a clown",
+    "machete"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -3238,8 +3408,8 @@
      "type": "guide",
      "published": "2026-11-25",
      "checked": "direct",
-     "supports": "right in front of you",
-     "quote": "Pennywise will then appear right in front of you",
+     "supports": "right in front of you, with a machete",
+     "quote": "Pennywise will then appear right in front of you and attack you with a machete.",
      "publisher": "VICE",
      "copies": null,
      "accessed": "2026-12-24",
@@ -3252,7 +3422,7 @@
      }
     }
    ],
-   "limitations": "No page says how much he can hurt you; the video does not call it harmless."
+   "limitations": "The machete is VICE only (one guide); GTA Wiki says he attacks. No page says how much he can hurt you."
   },
   {
    "claim": "Guides call it a nod to Stephen King's It",
@@ -3328,7 +3498,7 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "ticket",
+    "coupon",
     "underpants",
     "UNDERPANTS",
     "no reward"

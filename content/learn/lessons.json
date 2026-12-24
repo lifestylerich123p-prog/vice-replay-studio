@@ -1511,13 +1511,18 @@
     "status": "confirmed",
     "text": "The claim ledger and the gate's text checks ran only at evaluation, after rendering, so each finding meant an edit plus a re-render"
    },
-   "correction": "studio/preflight.py runs the gate's own text checks (claims ledger, sources.evaluate, viewcheck, Spanish screen/title/voice, emoji) before studio.ship renders; ship stops on a blocker (--skip-preflight WHY is logged)",
+   "correction": "studio/preflight.py runs the gate's own text checks (claims ledger, sources.evaluate, viewcheck, Spanish screen/title/voice, emoji) before studio.ship renders; ship stops on a blocker (--skip-preflight WHY is logged). Dec 24, long night videos: studio.nightwalk runs the claims ledger, viewcheck and the factual/spoiler check before it draws a frame, and a fresh-context script review runs before the render (nights 2 and 3)",
    "prevention": {
     "kind": "code",
     "ref": "tests/test_preflight.py::test_claims_are_validated_before_the_render"
    },
    "measurement": "first_pass_publishing_approval >= 80% by Dec 22 (studio.lessons) and the preflight first-try rate (python -m studio.preflight --stats)",
-   "repeats": [],
+   "repeats": [
+    {
+     "date": "2026-12-24",
+     "evidence": "Dec 24: night 1 of One Night in Leonida (long video, studio.nightwalk) was rendered for 12 minutes before studio.vice publish blocked 'your engine dies' and a missing claim_status, and three independent reviews then found script problems (late players, unattributed single-source lines, a missing fallback). preflight only covers Shorts."
+    }
+   ],
    "status": "monitoring"
   },
   {

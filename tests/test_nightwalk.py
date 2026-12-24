@@ -202,6 +202,47 @@ class Package(unittest.TestCase):
             self.assertFalse(re.search(r"https?://(?!www\.w3\.org)", f.read_text()), f.name)
 
 
+class Labels(unittest.TestCase):
+    def plan(self, e):
+        with mock.patch.object(N, "map_crop", return_value=(ROOT / "x.jpg", [.5, .5], lambda x, y: [x, y])):
+            return N.build_plan(e, ROOT, [(None, 2, None)] * 4, ROOT)["segs"]
+
+    def test_the_clock_label_stays_until_a_line_changes_it(self):
+        e = ep()
+        e["segments"][2]["clock"] = "THIS VIDEO'S CLOCK"
+        self.assertEqual([x["clock"] for x in self.plan(e)], [None, None, "THIS VIDEO'S CLOCK", "THIS VIDEO'S CLOCK"])
+
+    def test_an_empty_pin_list_draws_no_pin(self):
+        # Dec 24: [] fell back to the default pin and marked a place no source gives
+        e = ep()
+        e["night"]["map"] = {"at": "Grayson"}
+        for i, pins in ((2, []), (3, None)):
+            e["segments"][i].update(scene="map", cut=True, opts={} if pins is None else {"pins": pins})
+        rows = self.plan(e)
+        self.assertEqual((rows[2]["opts"]["pins"], rows[3]["opts"]["pins"]), ([], None))
+
+    def test_summary_items_light_up_when_they_are_said(self):
+        self.assertEqual(N.spoken_at("The ghosts. The ship.", [(0, .2), (.3, .8), (1.1, 1.2), (1.4, 2)], ["ghosts", "ship"], 2), [.3, 1.4])
+        self.assertEqual(N.spoken_at("The ghosts. The ship.", None, ["ship"], 2), [1.5])
+        with self.assertRaisesRegex(ValueError, "isn't said"):
+            N.spoken_at("The ship. The ghosts.", None, ["ghosts", "ship"], 2)
+
+
+    def test_cues_can_follow_a_spoken_word(self):
+        e, said = ep(), [(0, .2), (.3, .6), (1.0, 1.4), (1.5, 1.9)]
+        e["segments"][2].update(text="Fog. Then, the engine.", scene="boat", opts={"fogAt": "@fog-1", "deadAt": "@engine"}, amb="fog",
+                                ambAt="@engine", fx=[["stall", "@engine"], ["bell"]], note={"lines": ["A", "B"], "ats": ["fog", "engine"]})
+        x = N.build_plan(e, ROOT, [(None, 2, None)] * 2 + [(None, 2, said)] + [(None, 2, None)], ROOT)["segs"][2]
+        lead = x["v0"] - x["t0"]                              # opts and the note count from the picture, sounds from the voice
+        self.assertEqual((x["opts"]["fogAt"], x["opts"]["deadAt"]), (round(lead - 1, 2), round(lead + 1.5, 2)))
+        self.assertEqual((x["fx"], x["note"]["ats"]), ([["stall", 1.5], ["bell", 0]], [round(lead, 2), round(lead + 1.5, 2)]))
+        self.assertAlmostEqual(x["ambT"], x["v0"] + 1.5, 2)
+
+    def test_names_and_clock_times_stay_on_one_caption(self):
+        g = [" ".join(w for w, _ in c["w"]) for c in N.groups("GTA five had a ghost on Mount Gordo and any time between ten or 10 PM works well.", None, 0, 6)]
+        self.assertTrue(any("Mount Gordo" in x for x in g) and any("10 PM" in x for x in g), g)
+
+
 class Gates(unittest.TestCase):
     def test_drawn_scenes_count_as_our_own_material_only_with_their_rights_entry(self):
         self.assertEqual(V.first_party_footage({"renderer": "nightwalk"}), (True, "vice-replay-night-scenes"))

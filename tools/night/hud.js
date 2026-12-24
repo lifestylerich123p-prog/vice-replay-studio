@@ -16,8 +16,8 @@ function scene(i, t) {                          // one shot: its scene plus a ca
   z = Math.max(1, z); cx = cl(cx, 960 / z, 1920 - 960 / z); cy = cl(cy, 540 / z, 1080 - 540 / z);
   g.save(); g.setTransform(z, 0, 0, z, 960 - cx * z, 540 - cy * z); S[s.scene](t, u, s.opts || {}, t - (s.o0 ?? s.t0)); g.restore(); g.globalAlpha = 1; g.shadowBlur = 0;
 }
-function clock(t) {
-  const c = PLAN.clock, el = (t - c.t0) / c.sec, run = el >= 0, m = c.m0 + (run ? Math.floor(el) : 0), frac = run ? el - Math.floor(el) : 0, [h, mm, ap] = fmt12(m); rr(48, 40, 536, 214, 22, 'rgba(8,4,18,.66)'); T("YOUR GAME'S CLOCK", 78, 88, 30, CY);
+function clock(t, s) {                           // s.clock: another label once the night says 'pause me whenever you need'
+  const c = PLAN.clock, el = (t - c.t0) / c.sec, run = el >= 0, m = c.m0 + (run ? Math.floor(el) : 0), frac = run ? el - Math.floor(el) : 0, [h, mm, ap] = fmt12(m); rr(48, 40, 536, 214, 22, 'rgba(8,4,18,.66)'); T(s.clock || "YOUR GAME'S CLOCK", 78, 88, 30, CY);
   let x = 78; g.shadowColor = PINK; g.shadowBlur = 22; const put = (q, w) => { T(q, x + w / 2, 214, 126, '#fff', 'center'); x += w; }; [...h].forEach(q => put(q, 67)); g.globalAlpha = !run || frac < .5 ? 1 : .25; put(':', 35); g.globalAlpha = 1; [...mm].forEach(q => put(q, 67)); g.shadowBlur = 0; T(ap, x + 16, 214, 66, PINK);
   g.fillStyle = 'rgba(255,255,255,.16)'; g.fillRect(78, 234, 476, 6); g.fillStyle = CY; g.fillRect(78, 234, 476 * frac, 6);
 }
@@ -26,7 +26,7 @@ function next(t, i) {                           // what is next and how long unt
   rr(48, 268, 536, 92, 18, hot ? `rgba(255,31,142,${.50 + .22 * Math.sin(t * 6)})` : 'rgba(8,4,18,.66)'); T('NEXT', 78, 304, 24, hot ? '#fff' : CY); const nm = `${st[j].time}  ${st[j].name}`.toUpperCase(); T(nm, 78, 344, fit(nm, 36, 330), '#fff'); T(`${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}`, 556, 340, 58, hot ? '#fff' : PINK, 'right');
 }
 function list(t, s, k) {
-  const a = ease(k / .4) * ease((s.t1 - t) / .3); if (a <= 0) return; const st = PLAN.steps, w = 560, x = 1920 - 48 - w * a - (1 - a) * 20, y = 40, H = 92 + st.length * 82; g.globalAlpha = a; rr(x, y, w, H, 22, 'rgba(8,4,18,.72)'); T('TONIGHT', x + 30, y + 58, 38, PINK); T(`NIGHT ${PLAN.night}`, x + w - 30, y + 58, 38, 'rgba(255,255,255,.55)', 'right');
+  const a = ease(k / .4) * ease((s.t1 - t) / .3); if (a <= 0) return; const st = PLAN.steps, w = 560, x = 1920 - 48 - w * a - (1 - a) * 20, y = 40, H = 92 + st.length * 82; g.globalAlpha = a; rr(x, y, w, H, 22, 'rgba(8,4,18,.90)'); T('TONIGHT', x + 30, y + 58, 38, PINK); T(`NIGHT ${PLAN.night}`, x + w - 30, y + 58, 38, 'rgba(255,255,255,.55)', 'right');
   st.forEach((q, i) => { const yy = y + 82 + i * 82, on = i === s.step, done = i < s.step; if (on) rr(x + 14, yy, w - 28, 74, 14, `rgba(255,31,142,${.26 + .10 * Math.sin(t * 4)})`); g.globalAlpha = a * (done ? .5 : 1); T(q.time, x + 30, yy + 51, fit(q.time, 40, 160), on ? '#fff' : CY); T(q.name, x + 206, yy + 37, fit(q.name, 34, 300), '#fff'); T(q.do, x + 206, yy + 64, fit(q.do, 23, 310, 'Mont', 600), 'rgba(255,255,255,.85)', 'left', 'Mont', 600); if (done) { g.strokeStyle = CY; g.lineWidth = 7; g.lineCap = 'round'; g.beginPath(); g.moveTo(x + w - 62, yy + 38); g.lineTo(x + w - 48, yy + 52); g.lineTo(x + w - 22, yy + 20); g.stroke(); } g.globalAlpha = a; }); g.globalAlpha = 1;
 }
 function inset(t, s, k) {                        // small official map with the pin
@@ -44,13 +44,13 @@ function caps(t) {
 }
 function note(s, t, k) {                        // a short list of facts or a big number card over the scene
   const n = s.note, a = ease((k - (n.at || 0)) / .4) * ease((s.t1 - t) / .25); if (a <= 0) return; const L = n.lines, w = n.w || 760, x = n.x ?? 1920 - 48 - w, y = n.y ?? 420, lh = n.lh || 78, H = (n.title ? 84 : 30) + L.length * lh + 14; g.globalAlpha = a; rr(x, y, w, H, 22, 'rgba(8,4,18,.80)'); if (n.title) T(n.title, x + 32, y + 62, fit(n.title, 42, w - 64), PINK);
-  L.forEach((q, i) => { const b = ease((k - (n.at || 0) - .35 - i * (n.gap ?? .5)) / .35); g.globalAlpha = a * b; T(q, x + 32 + (1 - b) * 20, y + (n.title ? 84 : 30) + i * lh + lh * .68, fit(q, n.size || 44, w - 64, 'Mont', 800), '#fff', 'left', 'Mont', 800); }); g.globalAlpha = 1;
+  L.forEach((q, i) => { const b = ease((k - (n.ats ? n.ats[i] : (n.at || 0) + .35 + i * (n.gap ?? .5))) / .35); g.globalAlpha = a * b; T(q, x + 32 + (1 - b) * 20, y + (n.title ? 84 : 30) + i * lh + lh * .68, fit(q, n.size || 44, w - 64, 'Mont', 800), '#fff', 'left', 'Mont', 800); }); g.globalAlpha = 1;
 }
 function big(s, t, k) { const b = s.big, a = ease((k - (b.at || 0)) / .3) * ease((s.t1 - t) / .25); if (a <= 0) return; const z = fit(b.text, b.size || 230, 1500), y = b.y || 600, p = 1 + .10 * (1 - ease((k - (b.at || 0)) / .35)); g.globalAlpha = a; g.save(); g.translate(960, y); g.scale(p, p); g.shadowColor = PINK; g.shadowBlur = 46; T(b.text, 0, 0, z, '#fff', 'center'); g.shadowBlur = 0; if (b.sub) T(b.sub, 0, 92, fit(b.sub, 56, 1400), CY, 'center'); g.restore(); g.globalAlpha = 1; }
 function draw(t, o = {}) {
   g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0; g.globalCompositeOperation = 'source-over'; const i = segAt(t), s = PLAN.segs[i], k = t - s.t0; scene(i, t);
   if (i && s.run0 === s.t0 && k < .5 && !s.cut) { const main = g, q = _prev.getContext('2d'); g = q; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; scene(i - 1, t); g = main; g.globalAlpha = 1 - ease(k / .5); g.drawImage(_prev, 0, 0); g.globalAlpha = 1; }
-  if (o.hud === false) return; band(t, s, k); if (s.note) note(s, t, k); if (s.big) big(s, t, k); if (!s.noclock) { clock(t); next(t, i); } if (s.list) list(t, s, k); if (s.map) inset(t, s, k); caps(t);
+  if (o.hud === false) return; band(t, s, k); if (s.note) note(s, t, k); if (s.big) big(s, t, k); if (!s.noclock) { clock(t, s); next(t, i); } if (s.list) list(t, s, k); if (s.map) inset(t, s, k); caps(t);
   T(s.credit || 'Our own drawing, not game footage', 1890, 1070, 17, 'rgba(255,255,255,.55)', 'right', 'Mont', 600);
 }
 function thumb(o) {                             // 1280x720 thumbnail drawn from a scene, big lettering

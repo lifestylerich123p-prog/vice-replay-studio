@@ -39,6 +39,8 @@ ET = ZoneInfo("America/New_York")
 
 
 _BY_CHANNEL = {}
+_GOT_AT = {}          # when each of those tokens was fetched
+TOKEN_KEEP_S = 50 * 60  # Google's access tokens last an hour; a job that waits (the Instagram drain) needs a new one
 
 
 def channel_ids():
@@ -73,7 +75,8 @@ def shorts_subtitles():
 def token_for(channel_id, prefer="YT_REFRESH_TOKEN"):
     """Access token for a given channel, whichever YT_*REFRESH_TOKEN setting holds it (Nov 22: the owner's settings
     ended up with the English and Spanish keys swapped; picking by channel, not by name, makes that harmless)."""
-    if channel_id in _BY_CHANNEL:
+    import time
+    if channel_id in _BY_CHANNEL and time.time() - _GOT_AT.get(channel_id, time.time()) < TOKEN_KEEP_S:
         return _BY_CHANNEL[channel_id]
     names = [prefer] + sorted(n for n in os.environ if re.fullmatch(r"YT_\w*REFRESH_TOKEN", n) and n != prefer)
     first_error = None
@@ -107,6 +110,7 @@ def token_for(channel_id, prefer="YT_REFRESH_TOKEN"):
                 why = "holds another channel's key" if os.environ.get(prefer) else "isn't set in this session"
                 print(f"(note: {prefer} {why}; using {n}, which belongs to {channel_id})", file=sys.stderr)
             _BY_CHANNEL[channel_id] = acc
+            _GOT_AT[channel_id] = time.time()
             return acc
     if first_error:
         raise first_error
