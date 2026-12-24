@@ -293,6 +293,27 @@ def test_child_script_uses_the_api_with_onnx_and_the_cli_without(tmp_path, onnx)
         assert frames == 777 and not side.exists()
 
 
+def test_child_script_writes_alignments_when_the_module_is_called_piper(tmp_path):
+    # Dec 24: piper-tts 1.8.0 has the same API but its module is `piper` (1.9 renamed it to `piper_tts`). The ops
+    # worker's container had 1.8.0: no timing file, two failed tests, and a night's uploads nearly held for it.
+    pk = tmp_path / "pk"
+    (pk / "piper").mkdir(parents=True)
+    (pk / "piper" / "__init__.py").write_text(FAKE_PIPER)
+    (pk / "piper" / "__main__.py").write_text(FAKE_CLI)
+    (pk / "onnxruntime.py").write_text("def set_seed(s):\n    pass\n")
+    (pk / "onnx").mkdir()
+    (pk / "onnx" / "__init__.py").write_text("")
+    (pk / "sitecustomize.py").write_text("import sys\nsys.modules['piper_tts'] = None\n")  # hide the installed one
+    side, wav = tmp_path / "vo.align.json.part", tmp_path / "vo.wav"
+    r = subprocess.run([sys.executable, "-c", mv._PIPER_SEEDED, "1", str(side), "-m", "m.onnx", "-f", str(wav),
+                        "--length_scale", "0.926"], input="Hola mundo.", text=True, capture_output=True,
+                       env=dict(os.environ, PYTHONPATH=str(pk)), cwd=tmp_path, timeout=60)
+    assert r.returncode == 0, r.stderr
+    meta = json.loads(side.read_text(encoding="utf-8"))
+    with wave.open(str(wav)) as w:
+        assert w.getnframes() == 926 == meta["sentences"][0]["samples"]
+
+
 # ---- the real voice (skipped unless its model and onnx are already here) -----------------------------------------
 
 @pytest.mark.skipif(not (mv.VOICE_DIR / "es_MX-claude-high.onnx").exists() or importlib.util.find_spec("onnx") is None,

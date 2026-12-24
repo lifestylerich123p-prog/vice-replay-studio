@@ -86,7 +86,10 @@ getattr(onnxruntime, 'set_seed', lambda s: None)(int(sys.argv.pop(1)))
 side = sys.argv.pop(1)
 try:
     import inspect, json, wave
-    from piper_tts import PiperVoice, SynthesisConfig
+    try:
+        from piper_tts import PiperVoice, SynthesisConfig
+    except ImportError:  # piper-tts 1.8 and older: the same API, module name `piper`
+        from piper import PiperVoice, SynthesisConfig
     aligned = (bool(side) and importlib.util.find_spec('onnx') is not None
                and 'include_alignments' in inspect.signature(PiperVoice.load).parameters)
 except Exception:

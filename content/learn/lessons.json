@@ -2194,6 +2194,31 @@
    "measurement": "Every quality report shows the flash count; none above 3 is published",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-voice-module-renamed",
+   "date": "2026-12-24",
+   "areas": [
+    "operations",
+    "publishing",
+    "spanish"
+   ],
+   "title": "A second container with an older voice package could not pass the tests",
+   "what_happened": "The ops worker's container had piper-tts 1.8.0, whose module is called piper; ours has 1.9.2 (piper_tts). The caption-timing code imported only the new name, so no timing file was written there, two tests failed, and nothing could be pushed from that container. The 3:45 AM upload run would have been held.",
+   "expected": "Every container that runs the publishing chain passes the same tests on the same code, whichever of the two package versions it has.",
+   "evidence": "Worker message Dec 24 4:26 PM ET; reproduced here with the real 1.8.0 package (same 2 failures); after the fix 29 of 29 voice tests pass on both versions and three Spanish lines come out byte-identical.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The command-line fallback handled both module names but the new timing import (Dec 23) handled only one. Containers built at different times also hold different package versions than requirements-lock.txt."
+   },
+   "correction": "The import accepts either name. The worker was told to install the locked set (requirements-lock.txt).",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_piper_align.py::test_child_script_writes_alignments_when_the_module_is_called_piper"
+   },
+   "measurement": "No publishing run held for a failed voice test",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
