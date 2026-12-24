@@ -391,7 +391,7 @@
    },
    "noclock": true,
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
-   "sub": "late? start here anyway"
+   "sub": "late? fine until about 3 AM"
   },
   {
    "text": "So. Park somewhere on the roads around Grayson, and pause this video. When your phone says one o'clock, or anything later, press play.",
@@ -574,6 +574,20 @@
    },
    "band": "KEEP DRIVING SLOWLY",
    "sub": "there is a plan B"
+  },
+  {
+   "text": "Windows up. Eyes on the street lights.",
+   "scene": "road",
+   "opts": {
+    "speed": 0.4
+   },
+   "cam": [
+    1100,
+    470,
+    1.3
+   ],
+   "band": "EYES ON THE STREET LIGHTS",
+   "gap": 4.6
   },
   {
    "text": "1:12. This is what it looks like when it works. If yours hasn't started, keep driving slowly, and keep this video going.",

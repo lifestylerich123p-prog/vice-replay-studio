@@ -59,16 +59,17 @@ Open https://search.google.com/search-console and pick vicereplay.com, then:
 4. **URL inspection** (search bar at the top): paste each URL below, click "Test live URL", check that
    "User-declared canonical" equals "Google-selected canonical", then **Request indexing**. Google allows only a
    few a day: if it says the quota is used up, continue tomorrow in this order:
-   1. https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/ (our page with the most impressions, position ~20)
-   2. https://vicereplay.com/guides/gta-6-gift-guide/ (updated Dec 8; Christmas window)
-   3. https://vicereplay.com/guides/gta-6-patch-notes/ (rewritten Dec 8 for 1.003.001)
-   4. https://vicereplay.com/es/guias/gta-6-notas-del-parche/
+   1. https://vicereplay.com/guides/gta-6-map-leonida-places/ (our map: no Google views in 28 days to Dec 22; Dec 24 check: nothing on
+      our side blocks it, 31 of our pages link to it, so the reason Google shows here is what we need)
+   2. https://vicereplay.com/guides/gta-6-character-customization/ (160 views, 1 click; rewritten Dec 24)
+   3. https://vicereplay.com/guides/gta-6-shopping-guide/ (updated Dec 24)
+   4. https://vicereplay.com/es/guias/mapa-gta-6/
    5. https://vicereplay.com/es/
-   6. https://vicereplay.com/es/guias/ps5-pro-gta-6-vale-la-pena/
-   7. https://vicereplay.com/es/guias/regalos-gta-6/
-   8. https://vicereplay.com/es/guias/
-   9. https://vicereplay.com/es/equipo/
-   10. https://vicereplay.com/es/guias/donde-se-puede-jugar-gta-6/
+   6. https://vicereplay.com/guides/gta-6-ghost-ship/
+   7. https://vicereplay.com/guides/gta-6-patch-notes/
+   8. https://vicereplay.com/es/guias/gta-6-notas-del-parche/
+   9. https://vicereplay.com/es/guias/
+   10. https://vicereplay.com/guides/gta-6-ps5-pro-worth-it/
 5. Tell the main chat "done: 5" with the screenshots; we read the reasons and fix what is ours. Background:
    docs/SEARCH-CONSOLE-STEPS.md.
 
