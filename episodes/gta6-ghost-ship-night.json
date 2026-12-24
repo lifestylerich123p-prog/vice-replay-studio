@@ -271,9 +271,9 @@
    "hold": 0.7
   },
   {
-   "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until 4.",
+   "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Three guides say the night runs until 4.",
    "scene": "lighthouse",
-   "say": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until four.",
+   "say": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Three guides say the night runs until four.",
    "noclock": true,
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
    "sub": "latest start: about 2 AM"
@@ -656,9 +656,9 @@
    "gap": 1.0
   },
   {
-   "text": "It's 1:06. If your phone says something later, that's fine. Do the steps in order, and pause me whenever you need to. Two guides give you until 4.",
+   "text": "It's 1:06. If your phone says something later, that's fine. Do the steps in order, and pause me whenever you need to. Three guides give you until 4.",
    "scene": "phone",
-   "say": "It's one oh six. If your phone says something later, that's fine. Do the steps in order, and pause me whenever you need to. Two guides give you until four.",
+   "say": "It's one oh six. If your phone says something later, that's fine. Do the steps in order, and pause me whenever you need to. Three guides give you until four.",
    "at": "1:06 AM",
    "opts": {
     "time": "1:06 AM"
@@ -1349,9 +1349,9 @@
    ]
   },
   {
-   "text": "Don't see it yet? Stay up there, and keep looking. One guide gives you until 4.",
+   "text": "Don't see it yet? Stay up there, and keep looking. You have until about 4.",
    "scene": "balcony",
-   "say": "Don't see it yet? Stay up there, and keep looking. One guide gives you until four.",
+   "say": "Don't see it yet? Stay up there, and keep looking. You have until about four.",
    "cam": [
     960,
     540,
@@ -1363,7 +1363,7 @@
     "fog": 0.22
    },
    "band": "NOT YET? KEEP LOOKING",
-   "sub": "one guide: until 4 AM",
+   "sub": "until about 4 AM",
    "music": "night"
   },
   {
@@ -1622,9 +1622,27 @@
       "sha": "908f1386ccc8a465",
       "fetched": "2026-12-24T18:34:45Z"
      }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "night only, past 10 PM",
+     "quote": "then dive there between 10 PM and 4 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "count audit + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "377608c863d06e43",
+      "fetched": "2026-12-24T18:34:46Z"
+     }
     }
    ],
-   "limitations": "Start of the window differs (10 PM in two guides, midnight in one); the video starts at 12:30 AM, inside all of them."
+   "limitations": "Start of the window differs (10 PM in two guides, around midnight in others); three guides end it at 4 AM (VICE, Game8, GTABase). The video starts at 12:30 AM, inside all of them."
   },
   {
    "claim": "One game minute is about six real seconds",

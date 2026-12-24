@@ -23,6 +23,7 @@ function clock(t, s) {                           // s.clock: another label once 
 }
 function next(t, i) {                           // what is next and how long until then: real minutes and game minutes
   const c = PLAN.clock, now = (t - c.t0) / c.sec + c.m0, st = PLAN.steps, j = st.findIndex(s => s.m != null && s.m > now + .001); if (t < c.t0 || j < 0 || t > PLAN.lastStepT) return; const left = (st[j].m - now) * c.sec, hot = left < 31;
+  if (hot) rr(48, 268, 536, 92, 18, 'rgba(8,4,18,.80)');   // the pink pulse alone let a bright map show through the digits
   rr(48, 268, 536, 92, 18, hot ? `rgba(255,31,142,${.50 + .22 * Math.sin(t * 6)})` : 'rgba(8,4,18,.66)'); T('NEXT', 78, 304, 24, hot ? '#fff' : CY); const nm = `${st[j].time}  ${st[j].name}`.toUpperCase(); T(nm, 78, 344, fit(nm, 36, 330), '#fff'); T(`${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}`, 556, 340, 58, hot ? '#fff' : PINK, 'right');
 }
 function list(t, s, k) {

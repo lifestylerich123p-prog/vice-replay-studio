@@ -80,7 +80,7 @@
     "time": "12:10",
     "at": "12:10 AM",
     "name": "Aichi",
-    "do": "stairwell, Roof Access, ladder"
+    "do": "stairs, then a ladder"
    },
    {
     "time": "12:19",
@@ -229,7 +229,7 @@
    "sub": "midnight is fine too"
   },
   {
-   "text": "One guide says the garage can happen from about nine to about five. So even if you're late, start here. Already past one? Then do the elevator right after the garage. The roofs can wait.",
+   "text": "One guide says the garage can happen from about 9 PM to 5 AM. So even if you're late, start here. Already past one? Then do the elevator right after the garage. The roofs can wait.",
    "scene": "garage",
    "cut": true,
    "noclock": true,
@@ -243,7 +243,8 @@
     1.1
    ],
    "band": "LATE? START AT THE GARAGE",
-   "sub": "past 1 AM? elevator next, roofs last"
+   "sub": "past 1 AM? elevator next, roofs last",
+   "say": "One guide says the garage can happen from about nine PM to five AM. So even if you're late, start here. Already past one? Then do the elevator right after the garage. The roofs can wait."
   },
   {
    "text": "We start in Washington Beach. That's the north part of Vice Beach, right on the ocean.",
@@ -275,9 +276,9 @@
    "chapter": "Where the garage is"
   },
   {
-   "text": "Go to the north end of it, and find a condo tower called Aichi. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
+   "text": "Go to the north end of it, and find a condo tower called Aichi. It's the one with its own outdoor gym. Once you've uncovered that part of the map, a dumbbell marks it.",
    "scene": "towers",
-   "say": "Go to the north end of it, and find a condo tower called Eye-chee. It's the one with its own outdoor gym, and one guide says that gym is marked on your map.",
+   "say": "Go to the north end of it, and find a condo tower called Eye-chee. It's the one with its own outdoor gym. Once you've uncovered that part of the map, a dumbbell marks it.",
    "opts": {
     "names": [
      "Aichi",
@@ -287,8 +288,8 @@
     "on": 1
    },
    "noclock": true,
-   "band": "NORTH END: FIND AICHI",
-   "sub": "outdoor gym on the map"
+   "band": "NORTH END: FIND THE TOWER",
+   "sub": "look for the dumbbell on the map"
   },
   {
    "text": "The parking garage is right by it. Drive all the way up, to the open top floor.",
@@ -303,7 +304,7 @@
    "sub": "top floor"
   },
   {
-   "text": "What chapter? Two guides say you can do this from the first one. A third says one of the rifles needs a mission first, but doesn't name it.",
+   "text": "What chapter? Two guides say you can do this from the first one. Two others say the rifles need a related mission first, but don't name it.",
    "scene": "street",
    "cut": true,
    "opts": {
@@ -455,7 +456,7 @@
    "sub": "not yet? pause me, keep watching"
   },
   {
-   "text": "Check the trunk of the blue car. Two guides say there's cash in it. Then go. Fast.",
+   "text": "Check the trunk of the blue car. Three guides say there's cash in it. Then go. Fast.",
    "scene": "garage",
    "opts": {
     "goneAt": -1
@@ -511,7 +512,7 @@
    "sub": "skip ahead to 12:38"
   },
   {
-   "text": "From here, you don't have to keep up with my clock. One guide says the rooftops wait for you, as long as you saw that shot. So pause me whenever you need to.",
+   "text": "From here, you don't have to keep up with my clock. One guide says the rooftops wait for you, as long as you saw that shot. So pause me whenever you need to. Just be at the elevator before 2 AM.",
    "scene": "street",
    "opts": {
     "speed": 130
@@ -519,7 +520,10 @@
    "cut": true,
    "clock": "THIS VIDEO'S CLOCK",
    "band": "THE ROOFS WAIT",
-   "sub": "pause me whenever you need"
+   "sub": "elevator: before 2 AM, one guide says",
+   "say": "From here, you don't have to keep up with my clock. One guide says the rooftops wait for you, as long as you saw that shot. So pause me whenever you need to. Just be at the elevator before two AM.",
+   "list": true,
+   "step": 1
   },
   {
    "text": "12:10. Now, where did that shot come from? Three towers. Three rooftops. And on the last one, something that shouldn't be there.",
@@ -536,7 +540,6 @@
    },
    "band": "THREE TOWERS, THREE ROOFS",
    "step": 1,
-   "list": 3.4,
    "fx": [
     [
      "bell",
@@ -548,9 +551,9 @@
    "chapter": "12:10 AM The first roof"
   },
   {
-   "text": "Start with Aichi. It's right by the garage. Main entrance, elevator, roof.",
+   "text": "Lost the police? Start with Aichi. It's right by the garage. Main entrance, elevator, roof.",
    "scene": "towers",
-   "say": "Start with Eye-chee. It's right by the garage. Main entrance, elevator, roof.",
+   "say": "Lost the police? Start with Eye-chee. It's right by the garage. Main entrance, elevator, roof.",
    "opts": {
     "on": 1,
     "names": [
@@ -639,9 +642,18 @@
    "band": "ONE MAN, THREE SNIPERS?"
   },
   {
-   "text": "12:19. Go past the tallest tower, and keep heading south. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "text": "Now the ladder, the stairs, and the elevator back down. I'll wait.",
+   "scene": "door",
+   "cut": true,
+   "opts": {},
+   "gap": 1.2,
+   "band": "BACK DOWN TO THE STREET",
+   "sub": "need longer? pause me"
+  },
+  {
+   "text": "12:19. Go past the tallest tower, then head south. Don't go in yet. The guides use a different order, but we're saving that one for last.",
    "scene": "towers",
-   "say": "Twelve nineteen. Go past the tallest tower, and keep heading south. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "say": "Twelve nineteen. Go past the tallest tower, then head south. Don't go in yet. The guides use a different order, but we're saving that one for last.",
    "at": "12:19 AM",
    "opts": {
     "on": 3,
@@ -653,7 +665,6 @@
    },
    "band": "SAVE THE TALLEST FOR LAST",
    "step": 2,
-   "list": 3.4,
    "fx": [
     [
      "bell",
@@ -796,7 +807,7 @@
    "amb": "wind"
   },
   {
-   "text": "Go to the northwest side, to a wall made of slats. The third rifle is right there. One guide puts a body here too. Another one only mentions the gun.",
+   "text": "Go to the northwest side, to a wall made of slats. The third rifle is right there. One guide puts a body here too. The others we read don't mention one.",
    "scene": "roof",
    "opts": {
     "heli": 1,
@@ -840,7 +851,7 @@
    "scene": "roof",
    "opts": {
     "slats": 1,
-    "phone": 1
+    "phone": -5
    },
    "cam": [
     1060,
@@ -894,12 +905,7 @@
    "text": "Why these three men? Why tonight? The guides we read don't say. If you have a theory, we want it.",
    "scene": "towers",
    "opts": {
-    "on": 9,
-    "names": [
-     "Aichi",
-     "Crimson Palms",
-     "The Wash Haus"
-    ]
+    "on": 9
    },
    "cam": [
     960,
@@ -931,7 +937,7 @@
    "chapter": "12:38 AM The drive south"
   },
   {
-   "text": "Atlantic Avenue runs all the way down to Ocean Beach. One guide gives you until two in the morning. So check your phone. If it's close to two, skip the pretty road.",
+   "text": "Atlantic Avenue runs all the way down to Ocean Beach. One guide gives you until two in the morning. So check your phone. If it's close to two, stay on Atlantic.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
@@ -966,7 +972,7 @@
    "sub": "one guide: before 2 AM"
   },
   {
-   "text": "That's Shore Drive, along the beach. Old art deco hotels, one after another.",
+   "text": "If not, take Shore Drive, along the beach. Old art deco hotels, one after another.",
    "scene": "street",
    "opts": {
     "speed": 150
@@ -1014,7 +1020,7 @@
      }
     ]
    },
-   "band": "WEST SIDE: THE HAYMARKET",
+   "band": "WEST SIDE OF OCEAN BEACH",
    "sub": "facing Starfish Island"
   },
   {
@@ -1036,7 +1042,6 @@
    "opts": {},
    "band": "THE HAYMARKET",
    "step": 5,
-   "list": true,
    "fx": [
     [
      "bell",
@@ -1080,7 +1085,11 @@
      "carousel",
      "@clock-0.2"
     ]
-   ]
+   ],
+   "opts": {
+    "on": 0
+   },
+   "cut": true
   },
   {
    "text": "Hear that? One guide calls it his music. Whose? Call the elevator on the right, and find out.",
@@ -1246,10 +1255,11 @@
    "opts": {
     "popAt": -20
    },
-   "band": "A NOD TO STEPHEN KING'S IT",
+   "band": "OKAY. BREATHE.",
    "amb": "room",
    "music": "night",
-   "chapter": "12:57 AM What he left behind"
+   "chapter": "12:57 AM What he left behind",
+   "say": "Okay. Breathe. That was a clown, and he's already gone. Three guides say he's a nod to Stephen King's, It. One says he comes at you with a machete. It calls him the Florida Man version."
   },
   {
    "text": "Now step out, and check the floor. Two guides say he leaves a coupon, for one free pair of underpants.",
@@ -1333,6 +1343,7 @@
  ],
  "sources": [
   "PowerPyx - Drug Deal Sniper encounter: https://www.powerpyx.com/gta-6-drug-deal-sniper-random-encounter-walkthrough/",
+  "PowerPyx - Gym locations: https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
   "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
   "PowerPyx - Skipping time by sleeping: https://www.powerpyx.com/gta-6-how-to-skip-time/",
   "Dexerto - UFO Snipers: https://www.dexerto.com/wikis/gta-6/npc-encounters/supernatural-and-cryptids/ufo-snipers/",
@@ -1344,11 +1355,16 @@
   "Game8 - Unique weapons: https://game8.co/games/GTA-6/archives/638610",
   "GTABase - Random events map: https://www.gtabase.com/gta-6/map/?feature=random-event",
   "GTABase - Internal Affairs FF-SR: https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr",
+  "GTABase - IAA SMS-01: https://www.gtabase.com/gta-6/weapons/iaa-sms-01",
+  "GTABase - FIB SM-69: https://www.gtabase.com/gta-6/weapons/fib-sm-69",
+  "Dexerto - IAA SMS-01: https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/iaa-sms-01/",
+  "Dexerto - FIB SM-69: https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fib-sm-69/",
   "GTABase - Time guide: https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
   "VICE - The elevator clown: https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
   "VICE - Helicopter locations (Crimson Palms roof): https://www.vice.com/en/article/gta-6-helicopter-locations/",
   "GamesRadar - Checking the time: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
   "GamesRadar - Weapon ownership: https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+  "GTA Wiki - Random events: https://gta.wiki/w/Random_Events_in_GTA_VI",
   "GTA Wiki - Haymarket at Ocean Beach: https://gta.wiki/w/Haymarket_at_Ocean_Beach",
   "GTA Wiki - Crimson Palms: https://gta.wiki/w/Crimson_Palms_Condominiums",
   "GTA Wiki - Shore Drive: https://gta.wiki/w/Shore_Drive",
@@ -1636,7 +1652,8 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "outdoor gym"
+    "outdoor gym",
+    "dumbbell marks it"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -1676,17 +1693,35 @@
       "sha": "eedca43f3d652113",
       "fetched": "2026-12-24T19:19:35Z"
      }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-gym-locations-fitness-centers/",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "the building with the outdoor gym",
+     "quote": "they get marked automatically with a blue dumbbell icon",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "count audit + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
+     },
+     "published": "2026-11-20"
     }
    ],
-   "limitations": "\"Marked on your map\" is Game8 only; the line says one guide."
+   "limitations": "PowerPyx: gyms get their dumbbell icon once that part of the map is uncovered; Game8 also has this gym marked on the map."
   },
   {
-   "claim": "Two guides put it in reach from Chapter 1; GTABase says the rifle on Crimson Palms needs a related mission first, without naming it",
+   "claim": "Two guides put it in reach from Chapter 1; GTABase (for all three rifles) and Dexerto (for two of them) say a related mission comes first, without naming it",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "first one",
-    "needs a mission first"
+    "related mission first"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -1743,6 +1778,78 @@
       "at": "2026-12-24",
       "sha": "532ea8d70de7d2c5",
       "fetched": "2026-12-24T19:22:34Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/iaa-sms-01",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "related mission, unnamed",
+     "quote": "You must complete a related mission in order for this Unique Weapon Variant to appear at this location.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "independent reviewer + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2d86aaed49e278b0",
+      "fetched": "2026-12-24T19:22:34Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/fib-sm-69",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "related mission, unnamed",
+     "quote": "You must complete a related mission in order for this Unique Weapon Variant to appear at this location.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "independent reviewer + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a9f86aa574aae639",
+      "fetched": "2026-12-24T19:22:42Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/iaa-sms-01/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "related mission, unnamed",
+     "quote": "Only appears after a related mission is completed.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "independent reviewer + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d53721a46538c5ff",
+      "fetched": "2026-12-24T19:20:31Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/weapons/sniper-rifles/fib-sm-69/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "related mission, unnamed",
+     "quote": "Only appears after a related mission is completed.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "independent reviewer + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "88390036a393d866",
+      "fetched": "2026-12-24T19:20:32Z"
      }
     }
    ],
@@ -2041,7 +2148,7 @@
    "limitations": "The guides differ on where it is seen; the video says so and asks viewers. \"Big red one\" is Xbox & Play only (one guide)."
   },
   {
-   "claim": "The blue car's trunk holds cash (two guides); leave before the police arrive",
+   "claim": "The blue car's trunk holds cash (three guides); leave before the police arrive",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -2105,6 +2212,23 @@
       "at": "2026-12-24",
       "sha": "eedca43f3d652113",
       "fetched": "2026-12-24T19:19:35Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Random_Events_in_GTA_VI",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "cash in the trunk",
+     "quote": "leaving drugs and cash in his trunk",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "count audit + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5d49fb8f6d840d99",
+      "fetched": "2026-12-24T19:29:52Z"
      }
     }
    ],
@@ -2718,12 +2842,12 @@
    "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
   },
   {
-   "claim": "On this roof Dexerto also puts a body, Game8 only mentions the gun",
+   "claim": "On this roof only Dexerto puts a body; Game8, PowerPyx, Xbox & Play, GTABase and GTA Wiki do not mention one",
    "material": false,
    "kind": "reporting",
    "keywords": [
     "puts a body here too",
-    "only mentions the gun"
+    "don't mention one"
    ],
    "wording": "hedged",
    "confidence": "medium",
