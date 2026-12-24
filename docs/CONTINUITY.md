@@ -727,3 +727,18 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   filtered to the buying pages, and guide readouts read every other page's missing day as 0 impressions; search-daily.json
   now records per-day coverage, an uncovered page-day reads "unavailable", the 6b pull covers every page, and the
   undercounted readouts carry a correction note (shops guide 7 d 59 impressions, not 9; storage 19, not 5).
+- **Dec 24 night: owner "APPROVE ANY CHANGE THAT WILL HELP THE CHANNEL / continue to recheck everything thru the night"**.
+  Website: the launch-week guides had never been read again. 31 pages (EN + ES), in four groups, were re-read against current
+  sources by one agent and checked by a second, about 150 lines corrected (new-player pages, how-to, trophies, settings, darts,
+  clothes, masks, tattoos, shops, ATM, money, houses, length, map size, Online, price, editions, characters, Game Awards results).
+  Cheat pages: hold lifted, all 61 codes (`site/cheats.json`, `cheat_table()` in tools/site_guides.py; GamesRadar = Game8 on
+  61/61, PowerPyx 60; Dexerto prints other arrows for six and the page says so). Garage prices explained: the lower list is
+  the 20% BuckMe Gold discount. New guides EN + ES: Christmas house, gyms, safe codes, golf courses. `studio.site_stale` now lists
+  guides not re-read for 21+ days (REREAD; job "guide-reread" in docs/OPS-JOBS.md). Map size: "three times RDR2" is back (two
+  origins: New York Times via GamesRadar, TGG's studio visit via PC Gamer/VICE); "twice Los Santos" stays cut (TGG only).
+  Shorts: 30-100 ms audio jump between segments found and fixed for `recipe_version` 2 (docs/AUDIO-DIRECTOR.md); new Shorts
+  Christmas house (ES Dec 25 12:30 PM, EN Dec 27 8 AM), Thrax at Boone Speedway (reserve EN + ES), PS5 transfer / SSD move / crash
+  first steps (EN + ES, reviewed). The public English Thrax Short got a dated correction (Randy's car is delivered; there is a third
+  spot). Schedule: the weekly swap cap counts swaps only (a failed swap's log line had been counted); limits unchanged.
+  Preflight now asks for a listed search behind "only / both / all the ways" claims (lesson L-absence-claims).
+  Prepared, not live: content/drafts/dec25-26/ (Christmas Day + after-Christmas website switch, ordered steps in its README).

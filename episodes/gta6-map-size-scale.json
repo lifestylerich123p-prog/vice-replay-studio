@@ -551,20 +551,12 @@
    "confidence": "low",
    "evidence": [],
    "removed": "2026-12-06: helper direct read, one origin (TGG's Rockstar North visit relayed by PC Gamer and VGC = same reporting), below the 2-independent standard"
-  },
+  }
+ ],
+ "claims_restored": [
   {
    "claim": "Rockstar says Leonida is three times the size of Red Dead Redemption 2's map",
-   "material": true,
-   "kind": "reporting",
-   "keywords": [
-    "three times",
-    "3x",
-    "tres veces",
-    "red dead"
-   ],
-   "wording": "hedged",
-   "confidence": "low",
-   "evidence": [],
+   "restored": "2026-12-24: two separate origins now: Rockstar to the New York Times (via GamesRadar, Aug 27, read directly) and to YouTuber TGG at Rockstar North (PC Gamer, VICE). The video doesn't say it; the website page does, with both origins named.",
    "removed": "2026-12-06: helper direct read, same single origin as the Vice City line; replaced by Rockstar's 'biggest map it has ever made' (VGC + GTABase)"
   }
  ]

@@ -40,8 +40,8 @@ class FeedPerLanguage(unittest.TestCase):
         src = (ROOT / "tools" / "site_guides.py").read_text()
         tree = ast.parse(src)
         code = [ast.get_source_segment(src, n) for n in tree.body
-                if (isinstance(n, ast.FunctionDef) and n.name == "page")
-                or (isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) == "FEEDS")]
+                if (isinstance(n, ast.FunctionDef) and n.name in ("page", "menu_es"))
+                or (isinstance(n, ast.Assign) and getattr(n.targets[0], "id", None) in ("FEEDS", "FOOT_ES"))]
         site = tempfile.mkdtemp()
         self.addCleanup(shutil.rmtree, site, True)  # Dec 23 (round 2 review): the temp site was left in /tmp on every run
         ns = {"html": html, "json": json, "os": os, "_re": re, "SITE": site, "DOMAIN": "https://vicereplay.com",

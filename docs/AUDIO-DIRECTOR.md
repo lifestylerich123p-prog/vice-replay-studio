@@ -345,3 +345,11 @@ python -m studio.audiodirector plan episodes/gta6-atm-robbery-guide.json --lang 
 ```
 
 Heavy evaluations (new models, bigger sets) go through Maintenance's heavy-run window, not the daily jobs.
+
+## Timing jumps between lines (Dec 24, 2026)
+
+Some renders had a 30-100 ms hole in the audio timestamps where two segments join (a tiny jump; players differ in how they
+hide it). `studio/stemcheck.py` measures it: `stemcheck.timestamp_holes(mp4)` lists the holes and `stemcheck.check(mp4)` proves
+the narration is whole. Fixed for episodes with `"recipe_version": 2` (narration timing and the final audio samples are pinned);
+older approved renders stay byte-identical, and nothing already on YouTube is re-uploaded for it. An "abrupt cut" advice from the
+audio director can be a Whisper timing artefact: check with `stemcheck.check` before re-rendering (lesson L-whisper-timing-false-cut).

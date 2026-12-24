@@ -24,7 +24,7 @@
  "short_description": "Where to find the black bear, one of GTA 6's unique (\"Snapmatic\") animals: just south of Hamlet (PC Gamer, VGC). Bret Vogel texts you about it as part of his hunting questline. No story spoilers.\n\n📍 Map Spot #16 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: PC Gamer, VGC, GTABase.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Dónde está el oso negro en GTA 6 #GTA6",
-  "description": "El oso negro único de GTA 6 vive justo al sur de Hamlet. Bret Vogel te escribe sobre él en su línea de caza. Fuentes: PC Gamer, Game8, GTABase, PowerPyx.\n\n📍 Lugar #52 de nuestra serie del mapa de GTA 6.",
+  "description": "El oso negro único de GTA 6 vive justo al sur de Hamlet. Bret Vogel te escribe sobre él en sus misiones de cacería. Fuentes: PC Gamer, Game8, GTABase, PowerPyx.\n\n📍 Lugar #52 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 oso negro",
    "GTA 6 animales legendarios",
@@ -60,7 +60,7 @@
   "VGC - All unique Snapmatic animal locations for Bret: https://www.videogameschronicle.com/guide/gta-6-all-unique-snapmatic-animal-locations-bret/",
   "GTABase - Unique Black Bear: https://www.gtabase.com/gta-6/animals/unique-black-bear"
  ],
- "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source). | Dec 21 evening ES reserve fix: Spanish card credits + ES description name the counted sources (PC Gamer, Game8, GTABase, PowerPyx; VGC is an uncounted lead); ES short[2] background grassrivers-03 (long gun) -> mount-kalaga-04 (canyon/wildlife, viewed full size); ES line 'cuando cazas para él' (heard as 'casas') -> 'en sus misiones de cacería' (PC Gamer: 'Bret Vogel's hunting missions'). English fields unchanged (public). | Dec 21 night: the English card's picture in this file changed from grassrivers-03 (excluded: long gun) to the Spanish card's mount-kalaga-04 so any future render is clean. The public English Short VFz0YZBT7gg still shows grassrivers-03 on this card; it is not re-uploaded (no-automatic-reupload).",
+ "facts_note": "Nov 26 research: southern edge of Hamlet, payout $6,800-12,000 (Insider Gaming, Mobalytics, Pro-Gamer, Keylento wiki; one guide files it under Grassrivers, same area); needs Bret's clue. Rifles not named (no-guns rule). Read from search summaries: re-check right before upload. | Dec 6 5 AM direct read (PC Gamer, VGC, GTABase): location confirmed; 'only spawns after Bret's clue' -> 'Bret texts you about it' (what the sources say); payout segment CUT (single source). | Dec 21 evening ES reserve fix: Spanish card credits + ES description name the counted sources (PC Gamer, Game8, GTABase, PowerPyx; VGC is an uncounted lead); ES short[2] background grassrivers-03 (long gun) -> mount-kalaga-04 (canyon/wildlife, viewed full size); ES line 'cuando cazas para él' (heard as 'casas') -> 'en sus misiones de cacería' (PC Gamer: 'Bret Vogel's hunting missions'). English fields unchanged (public). | Dec 21 night: the English card's picture in this file changed from grassrivers-03 (excluded: long gun) to the Spanish card's mount-kalaga-04 so any future render is clean. The public English Short VFz0YZBT7gg still shows grassrivers-03 on this card; it is not re-uploaded (no-automatic-reupload). | Dec 24 (text only): ES description matches the voice ('en sus misiones de cacería').",
  "short": [
   {
    "headline": "BLACK BEAR",
@@ -232,11 +232,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "dec0a59e21f5a4e4",
-      "fetched": "2026-12-21T13:56:56Z"
+      "at": "2026-12-24",
+      "sha": "d35550849ae80032",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -265,11 +265,11 @@
      "support": "partial",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "cb84631bbfef981b",
-      "fetched": "2026-12-21T13:56:57Z"
+      "at": "2026-12-24",
+      "sha": "ccc74e8a51dacf59",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -284,11 +284,11 @@
      "support": "explicit",
      "support_why": "States the bear's location: the southern outskirts of Hamlet (= just south of Hamlet).",
      "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "e1a120b379b643f1",
-      "fetched": "2026-12-22T00:10:09Z"
+      "at": "2026-12-24",
+      "sha": "91df555cab83550a",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -303,11 +303,11 @@
      "support": "explicit",
      "support_why": "States the unique black bear roams the southern edge of Hamlet. Same site as the GTABase animal page (counts once).",
      "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
+      "at": "2026-12-24",
       "sha": "ea926747b7361c41",
-      "fetched": "2026-12-22T00:10:10Z"
+      "fetched": "2026-12-24T06:49:23Z"
      }
     }
    ],
@@ -335,11 +335,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "dec0a59e21f5a4e4",
-      "fetched": "2026-12-21T13:56:56Z"
+      "at": "2026-12-24",
+      "sha": "d35550849ae80032",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -368,11 +368,11 @@
      "support": "explicit",
      "support_why": "Bret texts you the clues for the Snapmatic animals, and the black bear's clue is from Bret.",
      "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "d4e63598b86a3183",
-      "fetched": "2026-12-22T00:10:09Z"
+      "at": "2026-12-24",
+      "sha": "23844354ce37924e",
+      "fetched": "2026-12-24T06:49:23Z"
      }
     },
     {
@@ -387,11 +387,11 @@
      "support": "explicit",
      "support_why": "On the black bear's own page: it is one of Bret's Snapmatic requests and Bret texts you about the Snapmatic animals.",
      "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "e1a120b379b643f1",
-      "fetched": "2026-12-22T00:10:09Z"
+      "at": "2026-12-24",
+      "sha": "91df555cab83550a",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     }
    ],
@@ -423,11 +423,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "dec0a59e21f5a4e4",
-      "fetched": "2026-12-21T13:56:56Z"
+      "at": "2026-12-24",
+      "sha": "d35550849ae80032",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -442,11 +442,11 @@
      "support": "explicit",
      "support_why": "PC Gamer's label 'legendary animal' (title, card sub)",
      "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "dec0a59e21f5a4e4",
-      "fetched": "2026-12-21T13:56:56Z"
+      "at": "2026-12-24",
+      "sha": "d35550849ae80032",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -475,11 +475,11 @@
      "support": "explicit",
      "support_why": "States the unique black bear is one of Bret Vogel's Snapmatic hunting requests.",
      "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "e1a120b379b643f1",
-      "fetched": "2026-12-22T00:10:09Z"
+      "at": "2026-12-24",
+      "sha": "91df555cab83550a",
+      "fetched": "2026-12-24T06:49:22Z"
      }
     },
     {
@@ -494,11 +494,11 @@
      "support": "explicit",
      "support_why": "The black bear is one of the 9 Snapmatic animals whose clues Bret texts you (guide title: Legendary Animals).",
      "support_by": "ES reserve re-source 2026-12-21 (workflow subagent; quote machine-checked by studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "d4e63598b86a3183",
-      "fetched": "2026-12-22T00:10:09Z"
+      "at": "2026-12-24",
+      "sha": "23844354ce37924e",
+      "fetched": "2026-12-24T06:49:23Z"
      }
     }
    ],

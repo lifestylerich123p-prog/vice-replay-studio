@@ -284,6 +284,16 @@
   {
    "lang": "en",
    "voice": "af_heart",
+   "name": "Pelican Valley",
+   "spoken": "Next stop: Pelican Valley.",
+   "heard": "Next stop, Pelican Valley.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/1d4331fe3eed4bf2.mp3",
+   "sha256": "3111c3336a1ac9a02192d09df0b962e4c849cd959f72268615fcf3595f202adf"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
    "name": "Port Gellhorn",
    "spoken": "Next stop: Port Gellhorn.",
    "heard": "Next stop, Port Gellhorn.",
@@ -860,6 +870,16 @@
    "status": "ok",
    "sample": "audio-names-samples/es/674e1d32b6274713.mp3",
    "sha256": "53b1294f42cf42b91156c81902b9c7a4cb40c8ba2e754ab54eb172d775b011bf"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Pelican Valley",
+   "spoken": "Próxima parada: Pelican Valley.",
+   "heard": "Próxima parada, Elie Camballé.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/9a056e8a0ed763a6.mp3",
+   "sha256": "dcf520cbdb9599054b40448d6e4fc9248a465cc30a326c0178311a0171bd43b9"
   },
   {
    "lang": "es",

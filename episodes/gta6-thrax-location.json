@@ -17,7 +17,7 @@
   "GTA 6 Thrax: where to find the Bugatti #GTA6 #Shorts",
   "How to get the Thrax in GTA 6 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 Thrax location: Randy's Chapter 3 request sends you to steal one at Dalton Island Club; Andrew Node's faster custom Thrax needs the ten No Flusher tags scanned with WAiNK around Vice Beach, and keeping it costs $70,000, according to guides. No story spoilers.\n\nSources: PowerPyx, Game8, GamesRadar+, VGC, Dexerto.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "GTA 6 Thrax location: Randy's Chapter 3 request sends you to steal one at Dalton Island Club; Andrew Node's faster custom Thrax needs the ten No Flusher tags scanned with WAiNK around Vice Beach, and keeping it costs $70,000, according to guides. No story spoilers.\n\n🔔 Subscribe for daily GTA 6: https://www.youtube.com/@ViceReplayTV-q8s?sub_confirmation=1\n\nUpdate Dec 24, 2026: the Thrax from Randy's job is delivered to Randy for cash; Andrew Node's Thrax is the one you can keep. Guides differ on when Randy's job opens (Chapter 3 or Chapter 4). VICE and GamesRadar+ also report a third spot: a trailer in the parking lot at Boone Speedway in Hamlet, if you keep saving and reloading there. It's down to luck, and that one has an Advanced Tracker. The video itself is unchanged.\n\nSources: PowerPyx, Game8, GamesRadar+, VGC, Dexerto.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Found the Thrax yet? Reply ✅ — or 😭 👇",
  "tags": [
   "GTA 6 Thrax",
@@ -62,15 +62,15 @@
     "seed": 511
    },
    "headline_es": "EL THRAX",
-   "text_es": "Hay dos formas reales de conseguir el Thrax en GTA 6.",
+   "text_es": "Estas son dos formas de conseguir el Thrax en GTA 6.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "EL THRAX",
-     "2 FORMAS REALES"
+     "2 FORMAS"
     ],
     "pink": [
-     "2 FORMAS REALES"
+     "2 FORMAS"
     ],
     "seed": 511,
     "locale": "es",
@@ -94,7 +94,7 @@
     "seed": 512
    },
    "headline_es": "FORMA 1: RANDY",
-   "text_es": "Uno: Randy te pide robar uno en el Dalton Island Club.",
+   "text_es": "La primera: Randy te pide robar uno en el Dalton Island Club, pero ese se lo entregas a él.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -106,7 +106,7 @@
     ],
     "seed": 512,
     "locale": "es",
-    "sub": "róbalo en el Dalton Island Club"
+    "sub": "Dalton Island Club · se lo entregas"
    }
   },
   {
@@ -126,7 +126,7 @@
     "seed": 513
    },
    "headline_es": "FORMA 2: NODE",
-   "text_es": "Dos: el Thrax personalizado de Andrew Node, que es más rápido.",
+   "text_es": "La segunda: el Thrax personalizado de Andrew Node, que es más rápido.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -158,19 +158,19 @@
     "seed": 514
    },
    "headline_es": "10 GRAFITIS",
-   "text_es": "Escanea con WAiNK los diez grafitis de No Flusher en inodoros alrededor de Vice Beach para desbloquear su escondite.",
+   "text_es": "Escanea los diez grafitis No Flusher: son inodoros azules pintados en el suelo, alrededor de Vice Beach.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "ESCANEA 10",
-     "GRAFITIS DE NO FLUSHER"
+     "GRAFITIS NO FLUSHER"
     ],
     "pink": [
      "10"
     ],
     "seed": 514,
     "locale": "es",
-    "sub": "app WAiNK · alrededor de Vice Beach"
+    "sub": "app WAiNK · en el suelo, Vice Beach"
    }
   },
   {
@@ -190,7 +190,7 @@
     "seed": 515
    },
    "headline_es": "LA MANSIÓN",
-   "text_es": "El carro está en su mansión de Starfish Island, y quedártelo cuesta setenta mil dólares.",
+   "text_es": "Así llegas a su mansión en Starfish Island. Quedarte ese carro cuesta setenta mil dólares.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -258,11 +258,12 @@
      "quote": "After returning enough cars to Randy , he will task you to get the Truffade Thrax in Dalton Island",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "e0c233d73f918101"
+      "at": "2026-12-23",
+      "sha": "bc8dcb93d7cd1ee2",
+      "fetched": "2026-12-23T17:15:17Z"
      }
     },
     {
@@ -274,11 +275,12 @@
      "quote": "he will contact you around a day later saying that he has found a Truffade Thrax on Dalton Island",
      "publisher": "PowerPyx (independent)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "a0047c4abdaa8508"
+      "at": "2026-12-23",
+      "sha": "7b32a1b84d78ab3c",
+      "fetched": "2026-12-23T17:15:17Z"
      }
     }
    ],
@@ -287,6 +289,69 @@
     "Dalton"
    ],
    "limitations": "The chapter is disputed and not stated in new assets: GTABase says Chapter 3, PowerPyx's updated guide lists Chapter 4 (corrections-log thrax-chapter, Dec 20; PowerPyx 'Chapter 3' quote no longer on the page Dec 22)."
+  },
+  {
+   "claim": "The Thrax from Randy's job is delivered to Randy's garage for cash; you don't keep that one",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Randy"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Deliver the Thrax to the garage",
+     "quote": "Deliver the Thrax to the garage",
+     "publisher": "PowerPyx (independent)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b32a1b84d78ab3c",
+      "fetched": "2026-12-23T17:15:17Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
+     "type": "guide",
+     "published": "2026-11-18 (updated 2026-11-30)",
+     "checked": "direct",
+     "supports": "Take the Thrax to the garage marked across the city",
+     "quote": "Take the Thrax to the garage marked across the city",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "c469a402aa1d4026",
+      "fetched": "2026-12-23T17:15:17Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "drop off the Thrax. Randy will pay you",
+     "quote": "drop off the Thrax. Randy will pay you",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "c5d7ea2879af5d2a",
+      "fetched": "2026-12-24T07:56:28Z"
+     }
+    }
+   ]
   },
   {
    "claim": "Andrew Node's Thrax is faster than the standard Thrax",
@@ -308,11 +373,12 @@
      "quote": "if you want Andrew Node's supercharged version, the true fastest car around",
      "publisher": "PC Gamer (Future)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "d498f87dead70182"
+      "at": "2026-12-23",
+      "sha": "c9f9569f047527fe",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     },
     {
@@ -324,11 +390,12 @@
      "quote": "Speed 9.2 Acceleration 8.9",
      "publisher": "GTABase (independent) (stat block: Node's)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "5c1f8b8f23cdfcbe"
+      "at": "2026-12-23",
+      "sha": "6ab874e7d1583ff3",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     },
     {
@@ -340,11 +407,12 @@
      "quote": "Speed 8.7 Acceleration 8.6",
      "publisher": "GTABase (independent) (stat block: standard)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "711858cd847e3fac"
+      "at": "2026-12-23",
+      "sha": "b7fcfb5ef822d42f",
+      "fetched": "2026-12-23T17:15:19Z"
      }
     }
    ],
@@ -374,11 +442,12 @@
      "quote": "Andrew Node's Thrax's location only unlocks after scanning all 10 WAiNK No Flusher Tags",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "a8d3e37e9a13d402"
+      "at": "2026-12-23",
+      "sha": "33c6fc8cacaff173",
+      "fetched": "2026-12-23T17:15:19Z"
      }
     },
     {
@@ -390,11 +459,12 @@
      "quote": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register the car.",
      "publisher": "PC Gamer (Future)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "d498f87dead70182"
+      "at": "2026-12-23",
+      "sha": "c9f9569f047527fe",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     },
     {
@@ -406,17 +476,17 @@
      "quote": "find the 10 small blue graffiti tags with a toilet symbol on the pavements and roads around Vice Beach, and scan each one with the WAiNK app",
      "publisher": "GTABase (independent)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "5c1f8b8f23cdfcbe"
+      "at": "2026-12-23",
+      "sha": "6ab874e7d1583ff3",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     }
    ],
    "keywords_es": [
     "No Flusher",
-    "WAiNK",
     "diez"
    ]
   },
@@ -440,11 +510,12 @@
      "quote": "Andrew Node's Thrax is found at Starfish Island",
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "cb36e5a1ef4a309f"
+      "at": "2026-12-23",
+      "sha": "8ec8013a81e070fc",
+      "fetched": "2026-12-23T17:15:20Z"
      }
     },
     {
@@ -456,11 +527,12 @@
      "quote": "A map marks Andrew Node's mansion on Savile Circle, on the south side of Starfish Island",
      "publisher": "GTABase (independent)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "5c1f8b8f23cdfcbe"
+      "at": "2026-12-23",
+      "sha": "6ab874e7d1583ff3",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     },
     {
@@ -472,11 +544,12 @@
      "quote": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register the car.",
      "publisher": "PC Gamer (Future)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "d498f87dead70182"
+      "at": "2026-12-23",
+      "sha": "c9f9569f047527fe",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     }
    ],
@@ -505,11 +578,12 @@
      "quote": "There are 10 No Flusher graffiti tags to scan around Vice Beach. This will let you access Andrew Node's garage on Starfish Island. You'll need 70k to register the car.",
      "publisher": "PC Gamer (Future)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "d498f87dead70182"
+      "at": "2026-12-23",
+      "sha": "c9f9569f047527fe",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     },
     {
@@ -521,11 +595,12 @@
      "quote": "registering it at a Pay 'n' Spray costs $70,000",
      "publisher": "GTABase (independent)",
      "copies": null,
-     "accessed": "2026-12-02",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-02",
-      "sha": "5c1f8b8f23cdfcbe"
+      "at": "2026-12-23",
+      "sha": "6ab874e7d1583ff3",
+      "fetched": "2026-12-23T17:15:18Z"
      }
     }
    ],
@@ -533,6 +608,71 @@
     "setenta mil",
     "70,000"
    ]
+  },
+  {
+   "claim": "A Truffade Thrax can spawn on a trailer in the parking lot at Boone Speedway in Hamlet",
+   "material": true,
+   "kind": "location",
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Launch-month guides; not tested in our own gameplay. Patches can change vehicle spawns.",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-truffade-thrax-location-randys-wishlist/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Names the car, the trailer, the lot and the town",
+     "quote": "the Truffade Thrax can spawn on the back of a trailer in the dirt parking lot outside Boone Speedway in Hamlet",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_why": "Names the car, the trailer, the lot and the town",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "c34e013007e1d5e9",
+      "fetched": "2026-12-24T08:18:12Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Places the lot south of the racetrack",
+     "quote": "Go to Boone Speedway in Hamlet and head to the oval parking lot area south of the racetrack",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_why": "Places the lot south of the racetrack",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "c5d7ea2879af5d2a",
+      "fetched": "2026-12-24T07:56:28Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-get-the-truffade-thrax-spawn-locations-77574",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Same lot, same trailer",
+     "quote": "walk out to the car park adjacent to the race-track and you will see a car on a trailer beside a SCOOP unit",
+     "publisher": "XboxPlay.games",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_why": "Same lot, same trailer",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6c01bf54bef50d2e",
+      "fetched": "2026-12-24T08:18:13Z"
+     }
+    }
+   ],
+   "where": "description (es)"
   }
  ],
  "languages": [
@@ -542,10 +682,10 @@
  "short_es": {
   "title": "Dónde conseguir el Thrax (el Bugatti) en GTA 6 🏎️ #GTA6",
   "title_options": [
-   "Thrax en GTA 6: 2 formas de conseguirlo",
+   "Thrax en GTA 6: dos formas de conseguirlo",
    "Dónde está el Bugatti en GTA 6"
   ],
-  "description": "Dónde conseguir el Truffade Thrax en GTA 6, el superdeportivo que muchos llaman el Bugatti. Según las guías hay dos formas: después de entregarle suficientes carros a Randy, él te pide robar uno en el Dalton Island Club; y el Thrax personalizado de Andrew Node, más rápido que el normal: escanea con la app WAiNK los 10 grafitis No Flusher alrededor de Vice Beach para desbloquear su mansión en Starfish Island. Registrarlo para quedártelo cuesta $70,000. Sin spoilers de la historia.\n\nFuentes: Game8, PowerPyx, PC Gamer, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde conseguir el Truffade Thrax en GTA 6, el superdeportivo que muchos llaman el Bugatti. Dos formas, según las guías: después de entregarle a Randy todos los demás carros de su lista, él te pide robar uno en el Dalton Island Club (ese se lo entregas a él); y el Thrax personalizado de Andrew Node, más rápido que el normal: escanea con la app WAiNK 10 grafitis No Flusher (inodoros azules pintados en el suelo) alrededor de Vice Beach y las pistas te llevan a su mansión en Starfish Island. Registrarlo para quedártelo cuesta $70,000. GamesRadar+, VICE y Xbox & Play Games cuentan otra, por suerte: que aparezca uno en el estacionamiento de Boone Speedway. Sin spoilers de la historia.\n\nFuentes: Game8, PowerPyx, PC Gamer, GTABase, GamesRadar+, VICE, Xbox & Play Games (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Thrax GTA 6",
    "Bugatti GTA 6",
@@ -555,5 +695,8 @@
   ]
  },
  "short_pinned_comment_es": "¿Ya tienes el Thrax? Comenta ✅ — o 😭 👇",
- "hook_type_es": "immediate-answer"
+ "hook_type_es": "immediate-answer",
+ "site_target": "/guides/gta-6-rare-car-locations/#truffade-thrax-two-ways-to-get-one",
+ "site_target_es": "/es/guias/carros-raros-gta-6/#truffade-thrax-dos-formas-de-conseguirlo",
+ "recipe_version": 2
 }

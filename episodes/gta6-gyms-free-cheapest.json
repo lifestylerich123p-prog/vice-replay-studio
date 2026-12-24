@@ -18,7 +18,7 @@
   "GTA 6 gym locations: 9 gyms, 1 free #GTA6 #Shorts",
   "Best gym in GTA 6? One costs nothing #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 gyms: there are nine membership gyms, all in Vice City. Muscle Sands is free; the cheapest paid gym is the Grand Majestic ($250) and the priciest is Ajax Gym ($1,800). You pay once at the front desk. Strength raises max health, cardio raises max stamina; finish the whole workout or you lose the gains. Jason's house in Key Lento has free workout gear from the start. According to guides; no story spoilers.\n\n📍 Map Spot #30 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Game8, GTABase, Shacknews, GamesRadar+.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "GTA 6 has nine gyms, all in Vice City, and one is free: Muscle Sands. The cheapest paid gym is the Grand Majestic ($250) and the priciest is Ajax Gym ($1,800). You pay once, at the front desk. Strength raises max health, cardio raises max stamina; finish the whole workout or you lose the gains. Jason's house in Key Lento has free workout gear from the start. According to guides; no story spoilers.\n\n📍 Map Spot #30 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Game8, GTABase, Shacknews, GamesRadar+.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Free gym or paid? Reply 💪 with yours 👇",
  "tags": [
   "GTA 6 gyms",
@@ -35,7 +35,7 @@
  "proposal_id": "dec1-en-6",
  "hook_type": "immediate-answer",
  "first_frame": "Rockstar's official map zoomed on the Vice City label with a search circle '9 gyms · all in Vice City'",
- "facts_note": "Dec 1 audit opp-en-6 (PowerPyx, Game8, GTABase, Shacknews, GamesRadar+; quotes re-checked Dec 20). Left out: per-gym neighborhoods (Game8 only), the Starlet Motel free pool gym (single-source), shared membership (single-source), cardio gear at Jason's house (conflicting): we say 'workout gear' only.",
+ "facts_note": "Dec 1 audit opp-en-6 (PowerPyx, Game8, GTABase, Shacknews, GamesRadar+; quotes re-checked Dec 20). Left out: per-gym neighborhoods (Game8 only), the Starlet Motel free pool gym (single-source), shared membership (single-source), cardio gear at Jason's house (conflicting): we say 'workout gear' only. | Dec 24: GTABase reworded its gym map page (26 gym + workout spots, still 9 gyms in Vice City): quote replaced; description 'nine gyms, one is free' like the video.",
  "claims": [
   {
    "claim": "There are 9 gyms (fitness centers)",
@@ -58,10 +58,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2b003bee420f253f"
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
      }
     },
     {
@@ -74,23 +75,30 @@
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "26a4703f2344fa54"
+      "at": "2026-12-24",
+      "sha": "e76d57109706079d",
+      "fetched": "2026-12-24T06:48:56Z"
      }
     },
     {
      "url": "https://www.gtabase.com/gta-6/map/?feature=gym",
      "type": "guide",
-     "published": "updated 2026-11-22",
+     "published": "2026-11-22",
      "checked": "direct",
-     "supports": "All GTA 6 Gym Locations (9)",
-     "quote": "All GTA 6 Gym Locations (9)",
+     "supports": "All 9 GTA 6 gym locations on the map: where to train strength and stamina in Vice City",
+     "quote": "All 9 GTA 6 gym locations on the map: where to train strength and stamina in Vice City",
      "publisher": "GTABase (independent)",
      "copies": null,
      "support": "explicit",
-     "quote_verified": false
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "37fd6b10d700d35c",
+      "fetched": "2026-12-24T06:48:56Z"
+     },
+     "support_why": "Dec 24: the page was reworded (now '26 Gym / Workout Locations' counting other workout spots) and still says 9 gyms, in Vice City",
+     "accessed": "2026-12-24"
     }
    ],
    "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: There are 9 gyms (fitness centers)."
@@ -115,10 +123,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2b003bee420f253f"
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
      }
     },
     {
@@ -131,10 +140,11 @@
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "26a4703f2344fa54"
+      "at": "2026-12-24",
+      "sha": "e76d57109706079d",
+      "fetched": "2026-12-24T06:48:56Z"
      }
     }
    ],
@@ -160,10 +170,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2b003bee420f253f"
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
      }
     },
     {
@@ -176,10 +187,11 @@
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "26a4703f2344fa54"
+      "at": "2026-12-24",
+      "sha": "e76d57109706079d",
+      "fetched": "2026-12-24T06:48:56Z"
      }
     }
    ],
@@ -206,10 +218,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2b003bee420f253f"
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
      }
     },
     {
@@ -222,10 +235,11 @@
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "26a4703f2344fa54"
+      "at": "2026-12-24",
+      "sha": "e76d57109706079d",
+      "fetched": "2026-12-24T06:48:56Z"
      }
     },
     {
@@ -238,10 +252,11 @@
      "publisher": "GTABase (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "c2f4d22e42eee530"
+      "at": "2026-12-24",
+      "sha": "c2f4d22e42eee530",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     }
    ],
@@ -268,10 +283,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2b003bee420f253f"
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
      }
     },
     {
@@ -284,10 +300,11 @@
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "26a4703f2344fa54"
+      "at": "2026-12-24",
+      "sha": "e76d57109706079d",
+      "fetched": "2026-12-24T06:48:56Z"
      }
     }
    ],
@@ -314,10 +331,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2b003bee420f253f"
+      "at": "2026-12-24",
+      "sha": "2b003bee420f253f",
+      "fetched": "2026-12-24T06:49:04Z"
      }
     },
     {
@@ -330,10 +348,11 @@
      "publisher": "GTABase (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "fca942e08ac81128"
+      "at": "2026-12-24",
+      "sha": "fca942e08ac81128",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     },
     {
@@ -346,10 +365,11 @@
      "publisher": "Shacknews (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "d8680468359c2dcf"
+      "at": "2026-12-24",
+      "sha": "f9fc2931604bdfcc",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     }
    ],
@@ -376,10 +396,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "964023d1c38b2c20"
+      "at": "2026-12-24",
+      "sha": "964023d1c38b2c20",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     },
     {
@@ -392,10 +413,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "964023d1c38b2c20"
+      "at": "2026-12-24",
+      "sha": "964023d1c38b2c20",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     },
     {
@@ -408,10 +430,11 @@
      "publisher": "GTABase (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "fca942e08ac81128"
+      "at": "2026-12-24",
+      "sha": "fca942e08ac81128",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     },
     {
@@ -424,10 +447,11 @@
      "publisher": "GamesRadar+ (Future)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "89ce3bcb9f4c2e61"
+      "at": "2026-12-24",
+      "sha": "85bfb8a97d3545c2",
+      "fetched": "2026-12-24T06:48:58Z"
      }
     }
    ],
@@ -453,10 +477,11 @@
      "publisher": "PowerPyx (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "964023d1c38b2c20"
+      "at": "2026-12-24",
+      "sha": "964023d1c38b2c20",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     },
     {
@@ -469,10 +494,11 @@
      "publisher": "GTABase (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cd3f583c4422aae1"
+      "at": "2026-12-24",
+      "sha": "cd3f583c4422aae1",
+      "fetched": "2026-12-24T06:48:58Z"
      }
     }
    ],
@@ -499,10 +525,11 @@
      "publisher": "GTABase (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "cd3f583c4422aae1"
+      "at": "2026-12-24",
+      "sha": "cd3f583c4422aae1",
+      "fetched": "2026-12-24T06:48:58Z"
      }
     },
     {
@@ -515,10 +542,11 @@
      "publisher": "Shacknews (independent)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "d8680468359c2dcf"
+      "at": "2026-12-24",
+      "sha": "f9fc2931604bdfcc",
+      "fetched": "2026-12-24T06:48:57Z"
      }
     },
     {
@@ -531,10 +559,11 @@
      "publisher": "GamesRadar+ (Future)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "89ce3bcb9f4c2e61"
+      "at": "2026-12-24",
+      "sha": "85bfb8a97d3545c2",
+      "fetched": "2026-12-24T06:48:58Z"
      }
     },
     {
@@ -547,10 +576,11 @@
      "publisher": "Game8 (Game8 Inc.)",
      "copies": null,
      "support": "explicit",
-     "accessed": "2026-12-20",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "26a4703f2344fa54"
+      "at": "2026-12-24",
+      "sha": "e76d57109706079d",
+      "fetched": "2026-12-24T06:48:56Z"
      }
     }
    ],
@@ -693,5 +723,8 @@
   "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6"
  ],
  "spot": 30,
- "cta": "SPOT #31 NEXT: FOLLOW"
+ "cta": "SPOT #31 NEXT: FOLLOW",
+ "site_target": "/guides/gta-6-gyms/",
+ "guide": "gta-6-gyms",
+ "recipe_version": 2
 }

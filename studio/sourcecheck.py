@@ -26,6 +26,7 @@ import html as htmlmod
 import json
 import re
 import subprocess
+import time
 import sys
 import unicodedata
 from pathlib import Path
@@ -117,10 +118,21 @@ def classify(code, body, curl_rc=0):
     return f"error-{code or curl_rc}"
 
 
-def fetch_raw(url, timeout=30):
-    r = subprocess.run(["curl", "-sL", "--compressed", "--max-time", str(timeout), "-A", UA,
-                        "-H", "Accept-Language: en-US,en;q=0.9,es;q=0.8", "-o", "-", "-w", "\n%{http_code}", url],
-                       capture_output=True, text=True, errors="ignore")
+CERT_TRIES = 4  # Dec 24: attempts when the site's certificate check fails (curl 60)
+
+
+def fetch_raw(url, timeout=30, run=subprocess.run, sleep=time.sleep):
+    """(http code, body, curl exit code). Dec 24: one of PowerPyx's servers sent an expired certificate, so about half
+    the requests failed (curl 60) and two Shorts were held for "timeouts"; the same address answered normally on a
+    healthy server a second later. A failed certificate check is tried again, never accepted: verification stays on, and
+    a site whose every server fails it stays unread."""
+    for n in range(CERT_TRIES):
+        r = run(["curl", "-sL", "--compressed", "--max-time", str(timeout), "-A", UA,
+                 "-H", "Accept-Language: en-US,en;q=0.9,es;q=0.8", "-o", "-", "-w", "\n%{http_code}", url],
+                capture_output=True, text=True, errors="ignore")
+        if r.returncode != 60 or n == CERT_TRIES - 1:
+            break
+        sleep(1 + n)
     body, _, code = r.stdout.rpartition("\n")
     return (int(code) if code.isdigit() else 0), body, r.returncode
 

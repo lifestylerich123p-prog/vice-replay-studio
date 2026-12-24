@@ -1647,6 +1647,77 @@
    "videos": [
     "gta6-laptop-password-garage"
    ]
+  },
+  {
+   "id": "christmas-house",
+   "cat": "eggs",
+   "at": "Key Lento",
+   "dx": -0.012,
+   "dy": -0.007,
+   "src": [
+    "The Click",
+    "Xbox & Play Games",
+    "GTABase",
+    "PowerPyx"
+   ],
+   "en": {
+    "t": "Christmas house",
+    "d": "A red and white stilt house with Santa and reindeer on the roof, on the water side of Sunset Drive, about half a mile from Jason's house. Scan the house and the Rudolph Tao boat with WAiNK, then study the Festive Poodle. The pin marks the area, not the door.",
+    "when": "Any time of year, day or night"
+   },
+   "es": {
+    "t": "Casa de Navidad",
+    "d": "Una casa roja y blanca sobre pilotes con Santa y sus renos en el techo, del lado del agua de Sunset Drive, a unos 800 metros de la casa de Jason. Escanea la casa y la lancha Rudolph Tao con WAiNK y estudia al Festive Poodle. El pin marca la zona, no la puerta.",
+    "when": "Todo el año, de día o de noche"
+   },
+   "aliases": [
+    "christmas",
+    "santa",
+    "sunset drive",
+    "rudolph tao",
+    "festive poodle",
+    "navidad",
+    "navideña",
+    "poodle",
+    "holiday house"
+   ],
+   "videos": [
+    "gta6-christmas-house-where"
+   ]
+  },
+  {
+   "id": "tree-effigies",
+   "cat": "wild",
+   "at": "Pelican Valley",
+   "src": [
+    "GTABase",
+    "PowerPyx",
+    "Game8",
+    "PC Gamer",
+    "Dexerto"
+   ],
+   "en": {
+    "t": "Tree effigies (Kirk's mission)",
+    "d": "Kirk marks a search area in the Pelican Valley swamps. Inspect any three carved effigies; one is just north of Kirk's own marker. Go by boat: there are alligators. Guides disagree on where the others are, so the pin marks the area.",
+    "when": "After Search for the Skunk Ape, once Kirk texts you"
+   },
+   "es": {
+    "t": "Efigies de árbol (misión de Kirk)",
+    "d": "Kirk marca una zona de búsqueda en los pantanos de Pelican Valley. Revisa tres efigies talladas, las que quieras; una está justo al norte del marcador de Kirk. Ve en bote: hay caimanes. Las guías no coinciden en dónde están las demás, así que el pin marca la zona.",
+    "when": "Después de Search for the Skunk Ape, cuando Kirk te escribe"
+   },
+   "aliases": [
+    "effigy",
+    "effigies",
+    "kirk",
+    "efigie",
+    "efigies",
+    "skunk ape",
+    "pelican valley"
+   ],
+   "videos": [
+    "gta6-tree-effigies-where"
+   ]
   }
  ]
 }

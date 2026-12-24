@@ -610,9 +610,9 @@
    ],
    "status": "disputed",
    "claim": "GTA 6 garage prices: the guides agree ($4,000 Mitchell Auto Center ... $40,000 Atlantic Court)",
-   "why": "Dec 8 direct re-read: VGC and Game8 list $4,000-$40,000 (all 8 match), GTABase $5,000-$50,000 (match only on Store 'N' Bolt $16,800); both agree Mitchell Auto Center is cheapest and Atlantic Court most expensive. Site tables now show both columns.",
+   "why": "Dec 24: explained. The normal prices are $5,000-$50,000 and BuckMe Gold takes 20% off ($4,000-$40,000); Store 'N' Bolt is $21,000 normal / $16,800 with Gold. Guides had each printed one column. The site tables show both, labelled.",
    "from": "site/guides/gta-6-stolen-cars-guide.json, carros-robados-gta-6.json, comprar-casas-gta-6.json",
-   "checked": "2026-12-08"
+   "checked": "2026-12-24"
   },
   {
    "phrase": "takes the gear off when you're back on land",
@@ -719,6 +719,78 @@
    "why": "unsourced: no outlet is named and nothing in the page's sources or the Dec 23 research supports it",
    "evidence": "Dec 23 PC coverage research + skeptic: the line names no outlet; the GamesBeat early-2027 report is covered instead by VICE (2026-12-20, read directly), labelled as an anonymous-source report Rockstar never committed to",
    "checked": "2026-12-23"
+  },
+  {
+   "phrase": "not slow motion",
+   "status": "rejected",
+   "from": "gta-6-beginner-tips (website), gta6-beginner-tips-nobody-tells-you (video, private)",
+   "claim": "Focus is an awareness tool, not slow motion",
+   "why": "in combat Focus slows time and uses the purple bar",
+   "evidence": "PowerPyx, GTABase, Game8, GamesRadar+, Dexerto read Dec 24, 2026 (independent review of the beginner pages)",
+   "checked": "2026-12-24"
+  },
+  {
+   "phrase": "two long guns, a pistol and a melee weapon",
+   "status": "rejected",
+   "from": "gta-6-beginner-tips (website)",
+   "claim": "the four-weapon loadout is two long guns, a pistol and a melee weapon",
+   "why": "it is two sidearms plus two long guns; melee and explosives come on top",
+   "evidence": "PowerPyx, GTABase, Game8, GamesRadar+, Dexerto read Dec 24, 2026 (independent review of the beginner pages)",
+   "checked": "2026-12-24"
+  },
+  {
+   "phrase": "dos armas largas, una pistola y un arma cuerpo a cuerpo",
+   "status": "rejected",
+   "from": "consejos-gta-6-principiantes (website)",
+   "claim": "las cuatro armas son dos largas, una pistola y una cuerpo a cuerpo",
+   "why": "son dos cortas y dos largas; cuerpo a cuerpo y explosivos van aparte",
+   "evidence": "PowerPyx, GTABase, Game8, GamesRadar+, Dexerto read Dec 24, 2026 (independent review of the beginner pages)",
+   "checked": "2026-12-24"
+  },
+  {
+   "phrase": "they match only on Store 'N' Bolt",
+   "variants": [
+    "solo coinciden en Store 'N' Bolt"
+   ],
+   "status": "wrong",
+   "from": "gta-6-stolen-cars-guide, carros-robados-gta-6, houses pages (site)",
+   "claim": "garage guides disagree on prices without a reason",
+   "why": "the lower price is the 20% BuckMe Gold discount",
+   "evidence": "The Click, GTABase, XboxPlay; launch-week recheck, Dec 24, 2026 (two independent reads)",
+   "checked": "2026-12-24"
+  },
+  {
+   "phrase": "map shows 77 clothing pins",
+   "variants": [
+    "GTABase muestra 77"
+   ],
+   "status": "wrong",
+   "from": "gta-6-clothing-stores, tiendas-de-ropa-gta-6 (site)",
+   "claim": "GTABase lists 77 clothing stores",
+   "why": "its December map lists 67, the same as PowerPyx",
+   "evidence": "GTABase map (five clothing types: 17+11+10+24+5), PowerPyx; launch-week recheck, Dec 24, 2026 (two independent reads)",
+   "checked": "2026-12-24"
+  },
+  {
+   "phrase": "a list of GTA 6 cheats where 25 lost chases raise the wanted level",
+   "status": "wrong",
+   "from": "tools/site_guides.py CHEATS (never public: on hold)",
+   "claim": "←↓→↓↑↓↑ raises the wanted level",
+   "why": "that code raises the HEAT level (25 lost 3-star chases); the wanted level code is ←↓→↓↑→↑ (50)",
+   "evidence": "GamesRadar, PowerPyx, Game8, GTABase; launch-week recheck, Dec 24, 2026 (two independent reads)",
+   "checked": "2026-12-24"
+  },
+  {
+   "phrase": "no fence takes marked bills",
+   "variants": [
+    "ningún perista acepta billetes marcados"
+   ],
+   "status": "disputed",
+   "from": "episodes/gta6-atm-robbery-guide.json (public video line reused on /answers/)",
+   "claim": "Before the Chapter 3 Dye Pack Jammer no fence takes marked bills",
+   "why": "Guides disagree: GamesRadar's jammer guide says none will; PowerPyx's fence list has Brian, Donnie (Chapter 1) and Dunk (Chapter 2) taking them at a very low price, and GamesRadar's own fence list has Dunk from Chapter 2",
+   "evidence": "PowerPyx + GamesRadar read Dec 24, 2026; the ATM guide states the disagreement",
+   "checked": "2026-12-24"
   }
  ]
 }

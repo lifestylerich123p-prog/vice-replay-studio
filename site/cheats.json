@@ -1,0 +1,621 @@
+{
+ "_note": "GTA 6 cheat codes (EN + ES pages, tools/site_guides.py cheat_table). Each code was compared by script on Dec 24, 2026 in GamesRadar, PowerPyx and Game8, read directly: every one is in at least two of the three, GamesRadar and Game8 match on all 61 and PowerPyx on 60 (it prints the Mallard code for the Rhino Tank and misspells two arrows). Dexerto prints other arrows for six codes: Raise wanted level, Unlimited Focus, Body armor, Exploding bottles, Cycle weather and Dark Mirror (three of them are behind its Load More buttons); GamesRadar, Game8 and PC Gamer match ours on all six. Not official, not tested by us in the game. Differences between guides are stated in the unlock text. Codes are the same on PS5 and Xbox.",
+ "checked": "2026-12-24",
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+  "https://www.powerpyx.com/gta-6-all-cheats/",
+  "https://game8.co/games/GTA-6/archives/638611"
+ ],
+ "cheats": [
+  {
+   "group": "player",
+   "en": "$250,000",
+   "es": "$250,000",
+   "code": "↑→↓←↑←↓→",
+   "what_en": "Adds $250,000 for this session",
+   "what_es": "Te da $250,000 en esa sesión",
+   "unlock_en": "Finish the story",
+   "unlock_es": "Termina la historia"
+  },
+  {
+   "group": "player",
+   "en": "Drunk",
+   "es": "Emborracharse",
+   "code": "↑←→↑↑←→↑←→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Spend $2,500 on alcohol",
+   "unlock_es": "Gasta $2,500 en alcohol"
+  },
+  {
+   "group": "player",
+   "en": "Raise heat level",
+   "es": "Subir el nivel de calor (heat)",
+   "code": "←↓→↓↑↓↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Lose a 3-star wanted level 25 times (Game8: finish the story)",
+   "unlock_es": "Escapa 25 veces con un nivel de búsqueda de 3 estrellas (Game8: termina la historia)"
+  },
+  {
+   "group": "player",
+   "en": "Raise wanted level",
+   "es": "Subir el nivel de búsqueda",
+   "code": "←↓→↓↑→↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Lose a 3-star wanted level 50 times",
+   "unlock_es": "Escapa 50 veces con un nivel de búsqueda de 3 estrellas"
+  },
+  {
+   "group": "player",
+   "en": "Unlimited Focus",
+   "es": "Focus ilimitado",
+   "code": "↓↑↑↓↑↓↑↓↑→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Finish the story",
+   "unlock_es": "Termina la historia"
+  },
+  {
+   "group": "player",
+   "en": "No fall damage",
+   "es": "Sin daño por caídas",
+   "code": "↓↑↑↑↑↑↑↑↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Survive a 40 ft freefall 20 times",
+   "unlock_es": "Sobrevive 20 caídas libres de 12 m (40 pies)"
+  },
+  {
+   "group": "player",
+   "en": "Parachute",
+   "es": "Paracaídas",
+   "code": "→↑←↑→↑←↑→",
+   "what_en": "Adds a parachute",
+   "what_es": "Te da un paracaídas",
+   "unlock_en": "50 skydives or base jumps from 300 ft or higher",
+   "unlock_es": "50 saltos en paracaídas o base desde 90 m (300 pies) o más"
+  },
+  {
+   "group": "player",
+   "en": "Body armor",
+   "es": "Chaleco antibalas",
+   "code": "↓↑←↑↑↑↑↑↓↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Complete 100 workouts",
+   "unlock_es": "Completa 100 entrenamientos"
+  },
+  {
+   "group": "player",
+   "en": "Repair vehicle",
+   "es": "Reparar el vehículo",
+   "code": "→↓↓→↓→→↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Win 10 races at Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway",
+   "unlock_es": "Gana 10 carreras en Gellhorn Raceway, Thrillbilly Mud Club y Boone Speedway"
+  },
+  {
+   "group": "player",
+   "en": "Unlimited nitrous",
+   "es": "Nitro ilimitado",
+   "code": "→↓↓→↓→→←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Complete 50 stunt jumps",
+   "unlock_es": "Completa 50 saltos acrobáticos"
+  },
+  {
+   "group": "combat",
+   "en": "Max ammo",
+   "es": "Munición al máximo",
+   "code": "↓↑→↓←←↑↑↓←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "25 bronze medals or higher at shooting ranges (PC Gamer says 20)",
+   "unlock_es": "25 medallas de bronce o mejores en campos de tiro (PC Gamer dice 20)"
+  },
+  {
+   "group": "combat",
+   "en": "Infinite ammo",
+   "es": "Munición infinita",
+   "code": "↓↑→↓←←↑↓↓↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "25 silver medals or higher at shooting ranges",
+   "unlock_es": "25 medallas de plata o mejores en campos de tiro"
+  },
+  {
+   "group": "combat",
+   "en": "No reload",
+   "es": "Sin recargar",
+   "code": "↓↑→↓←←↑↓↓↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "25 gold medals at shooting ranges",
+   "unlock_es": "25 medallas de oro en campos de tiro"
+  },
+  {
+   "group": "combat",
+   "en": "All explosive weapons",
+   "es": "Todos los explosivos",
+   "code": "→↑←↑→↑←↑←",
+   "what_en": "Adds them all, with full ammo",
+   "what_es": "Te da todos, con la munición llena",
+   "unlock_en": "Throw 100 grenades",
+   "unlock_es": "Lanza 100 granadas"
+  },
+  {
+   "group": "combat",
+   "en": "Incendiary ammo",
+   "es": "Munición incendiaria",
+   "code": "↓↑→↓←↓↑→↓↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Burn 100 enemies",
+   "unlock_es": "Quema a 100 enemigos"
+  },
+  {
+   "group": "combat",
+   "en": "Exploding bottles",
+   "es": "Botellas explosivas",
+   "code": "↓↑←←→↓↓↑←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Throw 100 molotovs",
+   "unlock_es": "Lanza 100 molotovs"
+  },
+  {
+   "group": "combat",
+   "en": "Explosive shotgun",
+   "es": "Escopeta explosiva",
+   "code": "↓↑→↓←↓↑→↓←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Hit 100 enemies with explosives",
+   "unlock_es": "Dale a 100 enemigos con explosivos"
+  },
+  {
+   "group": "combat",
+   "en": "Hauners H-AT",
+   "es": "Hauners H-AT",
+   "code": "→↑←↑→↑←↑↑",
+   "what_en": "Adds this weapon to your loadout",
+   "what_es": "Agrega esta arma a tu equipo",
+   "unlock_en": "Blow up 100 vehicles",
+   "unlock_es": "Explota 100 vehículos"
+  },
+  {
+   "group": "combat",
+   "en": "Attack force",
+   "es": "Ataques que lanzan enemigos",
+   "code": "↓↑←←→↓↓↑↓",
+   "what_en": "Bullets and melee hits launch what they hit",
+   "what_es": "Balas y golpes lanzan lejos lo que tocan",
+   "unlock_en": "Finish the story",
+   "unlock_es": "Termina la historia"
+  },
+  {
+   "group": "combat",
+   "en": "Exploding balls",
+   "es": "Balones explosivos",
+   "code": "↓↑←←→↓↓↑→",
+   "what_en": "Sports balls explode when they hit",
+   "what_es": "Los balones explotan al golpear",
+   "unlock_en": "Hit 20 enemies with explosives (Game8: finish the story)",
+   "unlock_es": "Dale a 20 enemigos con explosivos (Game8: termina la historia)"
+  },
+  {
+   "group": "combat",
+   "en": "Vehicle force",
+   "es": "Choques que lanzan enemigos",
+   "code": "↓↑←←→↓←↑↓",
+   "what_en": "Crashes launch what you hit",
+   "what_es": "Los choques lanzan lejos lo que golpeas",
+   "unlock_en": "Kill 25 enemies with a vehicle (civilians count too)",
+   "unlock_es": "Mata a 25 enemigos con un vehículo (los civiles también cuentan)"
+  },
+  {
+   "group": "world",
+   "en": "Move time forward",
+   "es": "Adelantar la hora",
+   "code": "↓→↑↓→↑↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Find 10 watches",
+   "unlock_es": "Encuentra 10 relojes"
+  },
+  {
+   "group": "world",
+   "en": "Pause time of day",
+   "es": "Pausar la hora",
+   "code": "↓→↑↓→↑←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Find 20 watches",
+   "unlock_es": "Encuentra 20 relojes"
+  },
+  {
+   "group": "world",
+   "en": "Cycle weather",
+   "es": "Cambiar el clima",
+   "code": "↓→↑↓→↑→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Reveal the whole map (GamesRadar, Game8) or finish the story (PowerPyx, GTABase): guides disagree",
+   "unlock_es": "Descubre todo el mapa (GamesRadar, Game8) o termina la historia (PowerPyx, GTABase): las guías no coinciden"
+  },
+  {
+   "group": "vehicles",
+   "en": "Interstate Ambulance",
+   "es": "Interstate Ambulance",
+   "code": "←↑→↓←→→→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Discover one (Progress menu)",
+   "unlock_es": "Descubre uno (menú Progress)"
+  },
+  {
+   "group": "vehicles",
+   "en": "Airboat 09",
+   "es": "Airboat 09",
+   "code": "←↑→↓←↓↑→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 survival challenges",
+   "unlock_es": "5 retos de supervivencia"
+  },
+  {
+   "group": "vehicles",
+   "en": "Bravado Banshee",
+   "es": "Bravado Banshee",
+   "code": "←↑→↓←→↑←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All combat challenges",
+   "unlock_es": "Todos los retos de combate"
+  },
+  {
+   "group": "vehicles",
+   "en": "BMX",
+   "es": "BMX",
+   "code": "←↑→↓←←↑→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 fitness challenges",
+   "unlock_es": "5 retos de ejercicio"
+  },
+  {
+   "group": "vehicles",
+   "en": "Maibatsu Boomazoom",
+   "es": "Maibatsu Boomazoom",
+   "code": "←↑→↓←←↑←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 shopping challenges",
+   "unlock_es": "5 retos de compras"
+  },
+  {
+   "group": "vehicles",
+   "en": "Nagasaki Carbon RS",
+   "es": "Nagasaki Carbon RS",
+   "code": "←↑→↓←←↑↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All exploration challenges",
+   "unlock_es": "Todos los retos de exploración"
+  },
+  {
+   "group": "vehicles",
+   "en": "'65 Vapid Dominator",
+   "es": "'65 Vapid Dominator",
+   "code": "←↑→↓←→←→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All fitness challenges",
+   "unlock_es": "Todos los retos de ejercicio"
+  },
+  {
+   "group": "vehicles",
+   "en": "Progen Emerus",
+   "es": "Progen Emerus",
+   "code": "←↑→↓←→↑→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All vehicle challenges",
+   "unlock_es": "Todos los retos de vehículos"
+  },
+  {
+   "group": "vehicles",
+   "en": "Inflatable Flamingo",
+   "es": "Inflatable Flamingo",
+   "code": "←↑→↓←↓↑↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Destroy 50 cocaine flamingos",
+   "unlock_es": "Destruye 50 flamencos de cocaína"
+  },
+  {
+   "group": "vehicles",
+   "en": "MTL Pumper",
+   "es": "MTL Pumper",
+   "code": "←↑→↓←→→↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Discover one (Progress menu)",
+   "unlock_es": "Descubre uno (menú Progress)"
+  },
+  {
+   "group": "vehicles",
+   "en": "Vapid Stanier G2 Taxi",
+   "es": "Vapid Stanier G2 Taxi",
+   "code": "←↑→↓←→→←",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 sports challenges",
+   "unlock_es": "5 retos de deportes"
+  },
+  {
+   "group": "vehicles",
+   "en": "Hauners P-996 Lazer",
+   "es": "Hauners P-996 Lazer",
+   "code": "←↑→↓←↑↑↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All challenges",
+   "unlock_es": "Todos los retos"
+  },
+  {
+   "group": "vehicles",
+   "en": "HVY Bulldozer",
+   "es": "HVY Bulldozer",
+   "code": "←↑→↓←→→↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "Discover one (Progress menu)",
+   "unlock_es": "Descubre uno (menú Progress)"
+  },
+  {
+   "group": "vehicles",
+   "en": "Lapwing Mallard",
+   "es": "Lapwing Mallard",
+   "code": "←↑→↓←↑↑↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 vehicle challenges",
+   "unlock_es": "5 retos de vehículos"
+  },
+  {
+   "group": "vehicles",
+   "en": "Brimstone Golfer",
+   "es": "Brimstone Golfer",
+   "code": "←↑→↓←→↑↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All sports challenges",
+   "unlock_es": "Todos los retos de deportes"
+  },
+  {
+   "group": "vehicles",
+   "en": "Hauners Rhino Tank",
+   "es": "Hauners Rhino Tank",
+   "code": "←↑→↓←→←↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All survival challenges",
+   "unlock_es": "Todos los retos de supervivencia"
+  },
+  {
+   "group": "vehicles",
+   "en": "Maibatsu Sanchez",
+   "es": "Maibatsu Sanchez",
+   "code": "←↑→↓←←→↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 criminal challenges",
+   "unlock_es": "5 retos criminales"
+  },
+  {
+   "group": "vehicles",
+   "en": "Nagasaki Sea Sparrow",
+   "es": "Nagasaki Sea Sparrow",
+   "code": "←↑→↓←↑↑→",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 exploration challenges",
+   "unlock_es": "5 retos de exploración"
+  },
+  {
+   "group": "vehicles",
+   "en": "Speeder 700 GT",
+   "es": "Speeder 700 GT",
+   "code": "←↑→↓←↓↑↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "5 combat challenges",
+   "unlock_es": "5 retos de combate"
+  },
+  {
+   "group": "vehicles",
+   "en": "Truffade Thrax",
+   "es": "Truffade Thrax",
+   "code": "←↑→↓←→↑↑",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All shopping challenges",
+   "unlock_es": "Todos los retos de compras"
+  },
+  {
+   "group": "vehicles",
+   "en": "Western Zombie Bobber",
+   "es": "Western Zombie Bobber",
+   "code": "←↑→↓←←↑↓",
+   "what_en": "",
+   "what_es": "",
+   "unlock_en": "All criminal challenges",
+   "unlock_es": "Todos los retos criminales"
+  },
+  {
+   "group": "filters",
+   "en": "Golden Hour",
+   "es": "Golden Hour",
+   "code": "↓↓↑→→↑←←↑↑",
+   "what_en": "Golden filter, widescreen",
+   "what_es": "Filtro dorado, pantalla panorámica",
+   "unlock_en": "Spend 4 hours holding hands",
+   "unlock_es": "Pasa 4 horas tomados de la mano"
+  },
+  {
+   "group": "filters",
+   "en": "Powdered Sugar",
+   "es": "Powdered Sugar",
+   "code": "↓↓↑→→↑←←↑→",
+   "what_en": "White world with sparkles",
+   "what_es": "Mundo blanco con destellos",
+   "unlock_en": "Scan all space debris with WAiNK",
+   "unlock_es": "Escanea toda la basura espacial con WAiNK"
+  },
+  {
+   "group": "filters",
+   "en": "Pinhole",
+   "es": "Pinhole",
+   "code": "↓↓↑→→↑←←↑↓",
+   "what_en": "Pinhole camera filter",
+   "what_es": "Filtro de cámara estenopeica",
+   "unlock_en": "Clear 25 gang operations with your partner",
+   "unlock_es": "Limpia 25 operaciones de pandillas con tu pareja"
+  },
+  {
+   "group": "filters",
+   "en": "Neon Jungle",
+   "es": "Neon Jungle",
+   "code": "↓↓↑→→↑←←↑←",
+   "what_en": "Neon highlights",
+   "what_es": "Luces de neón",
+   "unlock_en": "Discover all 16 Girlypop vehicles",
+   "unlock_es": "Descubre los 16 vehículos Girlypop"
+  },
+  {
+   "group": "filters",
+   "en": "Yesteryear",
+   "es": "Yesteryear",
+   "code": "↓↓↑→→↑←←→↑",
+   "what_en": "Black-and-white old TV",
+   "what_es": "Tele antigua en blanco y negro",
+   "unlock_en": "Discover the Ridgway",
+   "unlock_es": "Descubre el Ridgway"
+  },
+  {
+   "group": "filters",
+   "en": "Cataclysm",
+   "es": "Cataclysm",
+   "code": "↓↓↑→→↑←←→→",
+   "what_en": "Murky smoke everywhere",
+   "what_es": "Humo oscuro por todas partes",
+   "unlock_en": "Discover Martha's Vamos",
+   "unlock_es": "Descubre el Vamos de Martha"
+  },
+  {
+   "group": "filters",
+   "en": "Videotape",
+   "es": "Videotape",
+   "code": "↓↓↑→→↑←←→↓",
+   "what_en": "Videotape look",
+   "what_es": "Imagen de videocasete",
+   "unlock_en": "Complete 50 activities with your partner",
+   "unlock_es": "Completa 50 actividades con tu pareja"
+  },
+  {
+   "group": "filters",
+   "en": "Dark Mirror",
+   "es": "Dark Mirror",
+   "code": "↓↓↑→→↑←←→←",
+   "what_en": "Upside-down, dark world",
+   "what_es": "Mundo de cabeza y oscuro",
+   "unlock_en": "Make $500,000 selling vehicles",
+   "unlock_es": "Gana $500,000 vendiendo vehículos"
+  },
+  {
+   "group": "filters",
+   "en": "Migraine",
+   "es": "Migraine",
+   "code": "↓↓↑→→↑←←↓↑",
+   "what_en": "Blurred, distorted picture",
+   "what_es": "Imagen borrosa y distorsionada",
+   "unlock_en": "Survive 6 minutes at six stars",
+   "unlock_es": "Sobrevive 6 minutos con seis estrellas"
+  },
+  {
+   "group": "filters",
+   "en": "Dollhouse",
+   "es": "Dollhouse",
+   "code": "↓↓↑→→↑←←↓→",
+   "what_en": "Vivid colors, narrow picture",
+   "what_es": "Colores vivos, imagen angosta",
+   "unlock_en": "Spend 8 hours with your partner (Game8: complete the game)",
+   "unlock_es": "Pasa 8 horas con tu pareja (Game8: completa el juego)"
+  },
+  {
+   "group": "filters",
+   "en": "Bubblegum",
+   "es": "Bubblegum",
+   "code": "↓↓↑→→↑←←↓↓",
+   "what_en": "Purple and yellow world",
+   "what_es": "Mundo morado y amarillo",
+   "unlock_en": "Find all 24 Vice City Flamingos cards",
+   "unlock_es": "Encuentra las 24 tarjetas de los Vice City Flamingos"
+  },
+  {
+   "group": "filters",
+   "en": "Fast Forward",
+   "es": "Fast Forward",
+   "code": "↓↓↑→→↑←←↓←",
+   "what_en": "Motion blur, fast clouds",
+   "what_es": "Desenfoque y nubes rápidas",
+   "unlock_en": "Complete 50 meditations",
+   "unlock_es": "Completa 50 meditaciones"
+  },
+  {
+   "group": "filters",
+   "en": "Fisheye",
+   "es": "Fisheye",
+   "code": "↓↓↑→→↑←←←↑",
+   "what_en": "Fisheye lens",
+   "what_es": "Lente ojo de pez",
+   "unlock_en": "Catch 100 fish",
+   "unlock_es": "Pesca 100 peces"
+  },
+  {
+   "group": "filters",
+   "en": "Faded Glory",
+   "es": "Faded Glory",
+   "code": "↓↓↑→→↑←←←→",
+   "what_en": "Old color TV",
+   "what_es": "Tele antigua a color",
+   "unlock_en": "Rob 50 stores with your partner",
+   "unlock_es": "Roba 50 tiendas con tu pareja"
+  },
+  {
+   "group": "filters",
+   "en": "Pixel Art",
+   "es": "Pixel Art",
+   "code": "↓↓↑→→↑←←←↓",
+   "what_en": "Pixelated picture",
+   "what_es": "Imagen pixelada",
+   "unlock_en": "Make $250,000 selling collectibles",
+   "unlock_es": "Gana $250,000 vendiendo coleccionables"
+  },
+  {
+   "group": "filters",
+   "en": "Hellscape",
+   "es": "Hellscape",
+   "code": "↓↓↑→→↑←←←←",
+   "what_en": "Red and orange heat haze",
+   "what_es": "Mundo rojo y naranja, con aire caliente",
+   "unlock_en": "Steal 100 cop vehicles",
+   "unlock_es": "Roba 100 vehículos de policía"
+  }
+ ]
+}

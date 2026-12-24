@@ -26,6 +26,10 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
+| 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | - |
+| 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | - |
+| 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | - |
 | 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | es short: vVk0KNayao8 |
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | short: HWi6oB8luSw, es short: eX17Isbu4jg |
 | 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | - |
@@ -48,10 +52,10 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | short: yIIm8_Cu-Uw |
-| 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open any store safe | - |
+| 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open store safes | - |
 | 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | - |
 | 2026-12-20 | gta6-pegassi-toros-where | Short | GTA 6 Pegassi Toros location: 3 spots (one is gold) | short: awOx3dEkSpQ |
-| 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | - |
+| 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | es short: SVPp8FmF0Bg |
 | 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | short: Av7I7s4uOlk |
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | es short: 0xRtGN_YZik |
 | 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | short: UeajED2G6kU |
@@ -382,6 +386,8 @@ Read this first instead of searching the repo.
 |---|---|---|
 | 2026-12-23 | /es/guias/carros-raros-gta-6/ | Carros raros en GTA 6: dónde encontrar el Toros, el Thrax y el Jugular |
 | 2026-11-29 | /es/guias/carros-robados-gta-6/ | Carros robados en GTA 6: cómo registrarlos y venderlos |
+| 2026-12-24 | /es/guias/casa-de-navidad-gta-6/ | Casa de Navidad en GTA 6: dónde está y qué escanear |
+| 2026-12-24 | /es/guias/codigos-cajas-fuertes-gta-6/ | Códigos de cajas fuertes en GTA 6: lista y dónde buscar |
 | 2026-11-24 | /es/guias/como-ganar-dinero-gta-6/ | Cómo ganar dinero rápido en GTA 6: las mejores formas |
 | 2026-11-24 | /es/guias/como-hacer-gta-6/ | GTA 6 cómo hacer: cambiar personaje, llaves, depósito y policía |
 | 2026-11-30 | /es/guias/comprar-casas-gta-6/ | ¿Se pueden comprar casas en GTA 6? Garajes y refugios |
@@ -389,6 +395,8 @@ Read this first instead of searching the repo.
 | 2026-11-21 | /es/guias/cuanto-dura-gta-6/ | ¿Cuánto dura GTA 6? Horas de historia y del 100% (sin spoilers) |
 | 2026-11-22 | /es/guias/dardos-gta-6/ | ¿GTA 6 tiene dardos? No, y Rockstar explica por qué |
 | 2026-11-30 | /es/guias/donde-se-puede-jugar-gta-6/ | ¿Dónde se puede jugar GTA 6? PS4, Xbox One, PC y nube |
+| 2026-12-24 | /es/guias/gimnasios-gta-6/ | Gimnasios en GTA 6: los 9, precios y cuál es gratis |
+| 2026-12-24 | /es/guias/golf-gta-6/ | Dónde jugar golf en GTA 6: los campos y el minigolf |
 | 2026-11-25 | /guides/gta-6-atm-robbery/ | GTA 6 ATM Robbery: How to Steal ATMs With a Winch (and the Catch) |
 | 2026-11-20 | /guides/gta-6-beginner-tips/ | GTA 6 Beginner Tips: 6 Things the Game Doesn't Tell You (No Spoilers) |
 | 2026-11-18 | /guides/gta-6-best-settings/ | Best TV and Console Settings for GTA 6 (PS5 and Xbox) |
@@ -397,6 +405,7 @@ Read this first instead of searching the repo.
 | 2026-12-08 | /guides/gta-6-buy-houses/ | Can You Buy Houses in GTA 6? Garages and Safehouses Explained |
 | 2026-11-30 | /guides/gta-6-character-customization/ | GTA 6 Customization: What You Can Change on Jason & Lucia |
 | 2026-11-18 | /guides/gta-6-characters/ | GTA 6 Characters: The Main Cast Explained (No Spoilers) |
+| 2026-12-24 | /guides/gta-6-christmas-house/ | GTA 6 Christmas House Location: Key Lento + 3 Finds |
 | 2026-11-22 | /es/guias/gta-6-cifras-semana-lanzamiento/ | Ventas y récords de GTA 6: las cifras del lanzamiento |
 | 2026-11-26 | /guides/gta-6-clothing-stores/ | GTA 6 Clothing Stores: Where to Buy Clothes (Map) |
 | 2026-11-24 | /guides/gta-6-criminal-profile/ | GTA 6 Criminal Profile: All Levels and How to Lower It |
@@ -405,6 +414,8 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-easter-eggs/ | GTA 6 Easter Eggs: Every Location So Far (Map) |
 | 2026-11-23 | /guides/gta-6-game-awards/ | GTA 6 Wins Game of the Year at The Game Awards 2026: All Results |
 | 2026-11-18 | /guides/gta-6-gift-guide/ | GTA 6 Gift Guide 2026: Best Gifts for a GTA 6 Fan (PS5 and Xbox) |
+| 2026-12-24 | /guides/gta-6-golf-courses/ | GTA 6 Golf Courses: Where to Play Golf and Mini-Golf |
+| 2026-12-24 | /guides/gta-6-gyms/ | GTA 6 Gym Locations: All 9, Prices and the Free One |
 | 2026-11-24 | /guides/gta-6-hacker-sentence/ | Did They Catch the GTA 6 Hacker? Arion Kurtaj's Sentence Explained (Nov 2026) |
 | 2026-11-21 | /guides/gta-6-how-long-to-beat/ | How Long Is GTA 6? Story Length, Real Finish Times and 100% (No Spoilers) |
 | 2026-11-24 | /guides/gta-6-how-to/ | GTA 6 How To: Switch Characters, Key Cloner, Impound and Losing the Cops |
@@ -426,6 +437,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-radio-stations/ | GTA 6 Radio Stations: Every Station and Its Hosts (V-Rock, Flash FM and More) |
 | 2026-12-23 | /guides/gta-6-rare-car-locations/ | GTA 6 Rare Car Locations: Toros, Thrax, Jugular, Banshee, Stanier |
 | 2026-11-24 | /es/guias/gta-6-records-streaming/ | GTA 6 en directo: los streamers más vistos y todos los récords |
+| 2026-12-24 | /guides/gta-6-safe-codes/ | GTA 6 Safe Codes: The Fixed Ones + How to Find the Rest |
 | 2026-11-24 | /guides/gta-6-shoe-stores/ | GTA 6 Shoe Store: Where to Buy Shoes (Map) |
 | 2026-11-30 | /guides/gta-6-shopping-guide/ | GTA 6 Shopping Guide: Every Store Type and Where to Go |
 | 2026-11-29 | /guides/gta-6-stolen-cars-guide/ | GTA 6 Stolen Cars: How to Keep, Register and Sell (Trackers Explained) |
@@ -447,13 +459,13 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /es/guias/secretos-gta-6/ | Easter eggs de GTA 6: todas las ubicaciones (mapa) |
 | 2026-11-24 | /es/guias/tienda-de-zapatos-gta-6/ | Tienda de zapatos de GTA 6: dónde comprar tenis (mapa) |
 | 2026-11-26 | /es/guias/tiendas-de-ropa-gta-6/ | Dónde comprar ropa en GTA 6: tiendas, máscaras y más |
-| 2026-11-19 | /es/guias/trucos-gta-6/ | Trucos de GTA 6: lo confirmado y lo que revisamos |
+| 2026-11-19 | /es/guias/trucos-gta-6/ | Trucos de GTA 6: los 61 códigos para PS5 y Xbox |
 | 2026-12-23 | /guides/where-can-you-play-gta-6/ | Where Can You Play GTA 6? PS4, Xbox One, PC and Cloud |
 | built-in | /guides/gta-6-unlock-time/ | GTA 6 Unlock Time: When You Can Play in Every Time Zone |
 | built-in | /guides/gta-6-new-zealand-trick/ | GTA 6 New Zealand Trick: Can You Play Early, and Is It Safe? |
 | built-in | /guides/gta-6-launch-checklist/ | GTA 6 Launch Checklist: Download Size, Price and What's Missing on Day One |
 | built-in | /guides/gta-6-storage/ | How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox |
-| built-in | /guides/gta-6-cheats/ | GTA 6 Cheats: What's Confirmed and What We're Re-Checking |
+| built-in | /guides/gta-6-cheats/ | GTA 6 Cheats: All 61 Codes for PS5 and Xbox |
 | built-in | /guides/gta-6-pc-release-date/ | Is GTA 6 on PC? No Date Yet (Early 2027 Only Reported) |
 | built-in | /guides/gta-6-launch-streams/ | GTA 6 Launch Streams: YouTube's 24-Hour Livestream and Kai Cenat's 100% Marathon |
 | built-in | /guides/gta-6-reviews/ | GTA 6 Reviews: 99 on Metacritic, Tied for the Best Score Ever |

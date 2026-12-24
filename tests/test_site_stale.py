@@ -368,3 +368,24 @@ def test_the_real_status_pages_are_found_with_a_date():
         src, day = page_modified(root, slug)
         assert src, slug
         assert dt.date.fromisoformat(day), slug
+
+
+def test_guides_nobody_re_read_are_listed_oldest_first(tmp_path, capsys):
+    """Dec 24: 32 launch-week guides had never been read again and nothing said so. A re-read without a change counts."""
+    import datetime as dt
+    import json
+
+    from studio import site_stale
+    g = tmp_path / "site" / "guides"
+    g.mkdir(parents=True)
+    for slug, d in {"old": {"date": "2026-11-18"}, "older": {"date": "2026-11-10", "modified": "2026-11-12"},
+                    "read": {"date": "2026-11-18", "rechecked": "2026-12-24"}, "new": {"date": "2026-12-20"},
+                    "nodate": {"slug": "nodate"}}.items():
+        (g / f"{slug}.json").write_text(json.dumps(d))
+    day = dt.date(2026, 12, 24)
+    assert [s for _, s in site_stale.reread_queue(tmp_path, day)] == ["nodate", "older", "old"]
+    assert not [w for w in site_stale.freshness(tmp_path, day) if "re-read for" in w]   # never counted as OLD
+    site = tmp_path / "vicereplay-site"
+    site.mkdir()
+    assert site_stale.main([str(site)], root=tmp_path, today=day) == 0
+    assert "REREAD 3 guide(s)" in capsys.readouterr().out

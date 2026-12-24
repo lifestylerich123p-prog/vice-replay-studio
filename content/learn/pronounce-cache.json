@@ -4275,5 +4275,529 @@
   "terms": {
    "GTA": true
   }
+ },
+ "ac88b676e2188a91": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No empieces GTA seis en tu pe ese cinco nueva todavía.",
+  "heard": "No empieces GTA 6 en tu P, S5 nueva toda vida.",
+  "match": 0.6,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "4eadc4f9b68c0e7c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero transfiere los datos y tu partida también pasa.",
+  "heard": "Primero, transfiere los datos y tu partida también pasa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "594e8fa55342a983": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las dos consolas encendidas, misma cuenta y misma red.",
+  "heard": "las dos consolas encendidas, misma cuenta y misma red.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c9eb63e945c18234": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la nueva: Configuración, Sistema, Software del sistema y Transferencia de datos.",
+  "heard": "en la nueva configuración sistema software del sistema y transferencia de datos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "626eea4478a7f74d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No apagues ninguna hasta que termine.",
+  "heard": "No apades ninguna hasta que termine.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "50a1287b2e9fbb63": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y ojo: lo que ya está guardado en la nueva no se transfiere.",
+  "heard": "Y lo ojo, lo que ya está guardado en la nueva no se transfiere.",
+  "match": 0.96,
+  "terms": {}
+ },
+ "90ab810dad5291be": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya empezaste ahí? Escribe sí o no en los comentarios.",
+  "heard": "Ya empezaste ahí, escribe sí o no en los comentarios.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f04c484e604c4d3b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si GTA seis se cierra solo en tu pe ese cinco, primero actualízalo.",
+  "heard": "Si GTA 6 se cierra solo en tu P, S5 primero actualízalo.",
+  "match": 0.78,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "10ff7fd80ed9ec59": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Eso recomienda Pléisteishon para este error.",
+  "heard": "Eso recomienda PlayStation para este error.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "6d90dcbd9dc9017f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Marca el juego, presiona Opciones y elige Buscar actualización.",
+  "heard": "Maca el juego, presiona opciones y elige buscar actualización.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "6a8badd52dc12d82": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se sigue cerrando? Apaga la consola y mantén el botón de encendido hasta el segundo pitido.",
+  "heard": "Se sigue cerrando, apada, la consola y mantén el botón de encendido hasta el segundo pitido.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "3bc6991774b753bb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conecta el control con el cable y elige Reconstruir base de datos.",
+  "heard": "Conecta el control con el cable y elige reconstruir base de datos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "111842e4a019b0ab": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No elijas Restablecer pe ese cinco: eso elimina tus datos.",
+  "heard": "No elijas reestablecer P -S5. Eso, elimina tus datos.",
+  "match": 0.71,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "6ac3f116d79f2397": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Todavía se cierra? Escribe sí o no en los comentarios.",
+  "heard": "Toda vida se cierra, escribe sí o no en los comentarios.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "8541b23b6f03e2dd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No descargues GTA seis otra vez: pasa el SSD que agregaste.",
+  "heard": "No descarres GTA 6 otra vez, pasa el SSD que agregaste.",
+  "match": 0.82,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "0b1f70d0d9baeb58": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entre dos pe ese cinco no hace falta formatearlo.",
+  "heard": "Entre 2p, S5 no la hace falta formatearlo.",
+  "match": 0.67,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "c7ffb8d862cabcd6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Apaga las dos, desconecta los cables y saca el SSD.",
+  "heard": "Apada las dos, desconecta los cables y saca el SSD.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "c63eb02bf7b76734": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ponlo en la nueva, coloca la cubierta y enciéndela.",
+  "heard": "Pono en la nueva, coloca, la cubierta y enciéndela.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "0bde084124d1cfea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Inicia sesión con la misma cuenta en las dos.",
+  "heard": "Inicia excesión con la misma cuenta de las dos.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "770121b55eec5062": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu partida se queda en la consola anterior: pásala con Transferencia de datos.",
+  "heard": "Tu partida se queda en la consola anterior, pasa la con transferencia de datos.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "4baab6a5e190b9aa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Vas a pasar el tuyo? Escribe sí o no en los comentarios.",
+  "heard": "Vas a pasar el tuyo, escribe sí o no en los comentarios.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8c86417cac4d517a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No empieces GTA seis en tu pe ese cinco nueva sin hacer esto.",
+  "heard": "No empieces que te hacéis en tu P, ese 5 nueva, sin hacer esto.",
+  "match": 0.64,
+  "terms": {
+   "PS5": false,
+   "GTA": false
+  }
+ },
+ "0bcbe1b4ee4469df": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la nueva, abre Configuración, luego Sistema, y busca Transferencia de datos.",
+  "heard": "En la nueva, abre configuración, luego sistema y busca transferencia de datos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "391612cac208daf1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Deja las dos encendidas hasta que termine.",
+  "heard": "Deja las dos encendidas hasta que termine.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ffa2f4860704ed9a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Selecciona el juego, presiona Opciones y elige Buscar actualización.",
+  "heard": "Selecciona el juego, presiona opciones y elige buscar actualización.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "dca74dd8121d21ed": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Sigue igual? Apaga la consola y mantén el botón de encendido hasta el segundo pitido.",
+  "heard": "Si de igual apada, la consola y mantén el botón de encendido hasta el segundo pitido.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "2093780f8a81330a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se sigue cerrando? Escribe sí o no en los comentarios.",
+  "heard": "Se sigue cerrando, escribe sí o no en los comentarios.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ac10b0445e571192": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Instálalo en la nueva, pon la cubierta y enciéndela.",
+  "heard": "Instálalo en la nueva, pon la cubierta y enciéndela.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1905261442503871": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra con la misma cuenta en las dos consolas.",
+  "heard": "Entra con la misma cuenta en las dos consolas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6a862c31a9fe9219": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de jugar GTA seis en la pe ese cinco nueva, haz esto.",
+  "heard": "Antes de jugar GTA 6 en la P -S5 nueva, haz esto.",
+  "match": 0.78,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "8e3c86b2115e93f5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entre consolas pe ese cinco no tienes que formatearlo.",
+  "heard": "Entre consolas PLS -5 no tienes que formatearlo.",
+  "match": 0.8,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "cfa2633ec9bcbd56": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Actualizar es lo que recomienda Pléisteishon para este error.",
+  "heard": "actualizar es lo que recomienda PlayStation para este error.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "ad5b459fb52443ca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis hay una casa navideña, con tres hallazgos.",
+  "heard": "En GTA 6 hay una casa navideña con tres hallazgos.",
+  "match": 0.9,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "14bb04a62d14c6f0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en Ki Lento, en la costa norte, sobre la calle Sunset Drive.",
+  "heard": "Está en Quilento, en la costa Norte, sobre la calle Sunset Drive.",
+  "match": 0.88,
+  "terms": {
+   "Key Lento": false
+  }
+ },
+ "6cbcc0af2e7fd3c4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde la primera casa de Yéison, ve al suroeste, hasta pasar la torre Badger.",
+  "heard": "desde la primera casa de Jason de al suroeste hasta pasar la Torre Badger.",
+  "match": 0.93,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "bf50c27ac03318b1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vas a ver a Santa en el techo.",
+  "heard": "Vas a ver a Santa en el techo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "56c00f9afc170be4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, escanea la casa con WAiNK.",
+  "heard": "Primero, escanea la casa con W iNK.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "0147bfb7f72fce70": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego escanea la lancha, la Rudolph Tao.",
+  "heard": "Luego escanea la lancha, la Rudolph Tao.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6115e4ac6786f512": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y estudia al perro navideño, un caniche.",
+  "heard": "y de estudia al perro navideño, un caniche.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "b568a2bef3bac17b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste los tres? Comenta sí, porque",
+  "heard": "En contraste los tres, comenta así por qué.",
+  "match": 0.43,
+  "terms": {}
+ },
+ "68dbd8fbb548485d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en Ki Lento, en la costa norte, sobre Sunset Drive.",
+  "heard": "Está enqui lento en la costa norte sobre su set de rival.",
+  "match": 0.61,
+  "terms": {
+   "Key Lento": false
+  }
+ },
+ "d0cf45c87e0f6af6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde la primera casa de Yéison, sigue la costa al suroeste, hasta pasar la torre Badger.",
+  "heard": "Desde la primera casa de Jason sigue la costa al suroeste, hasta pasar la Torre Badger.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "a68e0550a9f9ed4e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, escanea la casa.",
+  "heard": "Primero, escanea la casa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8af5b03e35696bc2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y no olvides estudiar al perro navideño, un caniche.",
+  "heard": "y no olvides estudiar al perro navideño, un caniche.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "87b0788ce79b16f4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya tienes los tres? Escribe sí o no, porque",
+  "heard": "Ya tienes los tres, escribe sí o no, porque...",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0c54a73f3ff8104b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde la primera casa de Yéison, sigue la costa al suroeste, pasando la torre Badger.",
+  "heard": "Desde la primera casa de Jason, sigue la costa al suroeste, pasando la Torre Badger.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "8d5ff6b7a126a9d2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego escanea la lancha Rudolph Tao.",
+  "heard": "Luego le escanea la lancha Rudolph Tao.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "18ed5fb2ce19f0a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No vuelvas a bajar GTA seis: pasa el SSD que agregaste.",
+  "heard": "No vuelvas a bajar GTA 6, pasa el SSD que agregaste.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "2087dc0a1cd8d12d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si te pide formatearlo, no lo hagas: borra todo.",
+  "heard": "Si te pide formatearlo, no lo hagas, borra todo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e74f168e4859d1c8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con las dos apagadas, sin cables y ya frías, toca algo de metal y sácalo.",
+  "heard": "Con las dos apagadas, sin cables y ya fridas, toca algo de metal y sácalo.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "091b87185dac7db8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra con la misma cuenta en las dos.",
+  "heard": "Entra con la misma cuenta en las dos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2bd073a581fe4648": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de jugar, pasa tu partida con Transferencia de datos.",
+  "heard": "Antes de jugar, pasa tu partida con transferencia de datos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "40fdce90d9be5380": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Vas a pasar el tuyo? Comenta sí o no.",
+  "heard": "Vas a pasar el tuyo. Comenta sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2511ec8ed2910221": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si GTA seis se cierra solo, primero actualízalo.",
+  "heard": "Si GTA 6 se cierra solo primero actualízalo.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "98b0bc1c7eba82cc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así lo recomienda Pléisteishon.",
+  "heard": "Así lo recomienda PlayStation.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "6068e0a8f7edf775": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conecta el control con cable. Otras fuentes sugieren Reconstruir base de datos.",
+  "heard": "Conecta el control con cable, otras fuentes sugieren reconstruir base de datos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "daf9647e217a02b2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se sigue cerrando? Comenta sí o no.",
+  "heard": "Se sigue cerrando, comenta así o no.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "eda2655296228ea0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No vuelvas a bajar GTA seis: pasa tu SSD.",
+  "heard": "No vuelvas a bajar GTA 6, pasa tu SSD.",
+  "match": 0.89,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "984339d0a120c53a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con las dos apagadas y sin cables, deja que se enfríen. Toca metal y sácalo.",
+  "heard": "Con las dos apagadas y sin cables deja que se enfríen, toca metal y sácalo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5d20a7101d700a79": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si sigue igual, con la consola apagada mantén el botón de encendido hasta el segundo pitido.",
+  "heard": "Si sigue igual, con la consola apagada mantén el botón de encendido hasta el segundo pitido.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "00b3b6df39947ebe": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se sigue cerrando? Escribe sí o no.",
+  "heard": "Se sigue cerrando, escribe si o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "631fdc5c24fde576": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En este remolque de GTA seis puede aparecer un Thrax.",
+  "heard": "En este remolque de GTA 6 puede aparecer un tracks",
+  "match": 0.8,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "2b2ed91e9037484e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Boone Speedway, en Jámlet: el estacionamiento al sur de la pista.",
+  "heard": "Bon Espeduay, en Hamlet, el estacionamiento al sur de la pista.",
+  "match": 0.82,
+  "terms": {
+   "Hamlet": true
+  }
+ },
+ "817043687a651d92": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda ahí y revisa el remolque junto al contenedor amarillo de Scoop.",
+  "heard": "cuada ahí y revisa el remolque junto al contenedor amarillo de scope.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "20551a7098b33563": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Salió otro carro? Vuelve a cargar. Es pura suerte.",
+  "heard": "Salió otro carro, vuelve a cargar, es pura suelte.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "a38bc034769cf363": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No bajes la velocidad: tiene rastreador avanzado.",
+  "heard": "No bajes, la velocidad tiene rastrador avanzado.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "1b73d0179ba54bac": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para quedártelo, termina antes el encargo del Mamba GT de Randy.",
+  "heard": "para quedártelo. Termina antes el encargo del mamá GT de Randy.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "b056014dd07afebf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te salió? Escribe sí o no, porque",
+  "heard": "Es salió, escribe sí o no porque.",
+  "match": 0.86,
+  "terms": {}
  }
 }

@@ -296,6 +296,30 @@ def expiring_soon(studio_root, today=None, days=EXPIRY_SOON_DAYS):
     return out
 
 
+# Dec 24: launch-week guides (32 of 77) were never read again; the new-player page still said Focus isn't slow motion and
+# bank money is safe. "rechecked" = the day someone re-read the whole page against its sources, with or without a change.
+REREAD_DAYS = 21
+REREAD_SHOW = 4
+
+
+def reread_queue(studio_root, today=None, days=REREAD_DAYS):
+    """[(age in days, slug)] oldest first: guides whose last whole re-read ("rechecked" in site/guides/<slug>.json, else
+    "modified", else "date") is `days` or more ago. Report-only (never an OLD line): the daily run re-reads the first
+    ones and sets "rechecked" (and "modified" only when the text changed)."""
+    today = _today_et(today)
+    out = []
+    for f in (Path(studio_root) / "site" / "guides").glob("*.json"):
+        try:
+            g = json.loads(f.read_text())
+            day = max(str(g[k]) for k in ("rechecked", "modified", "date") if g.get(k))
+            age = (today - dt.date.fromisoformat(day)).days
+        except (TypeError, ValueError):  # no readable date: the oldest of all
+            age = 9999
+        if age >= days:
+            out.append((age, f.stem))
+    return sorted(out, key=lambda x: (-x[0], x[1]))
+
+
 # Dec 23 (upgrade scan round 2 TB-2): reported release windows ("early 2027" for PC, "sometime in 2027" for GTA Online)
 # go stale on a date nobody watched. (phrase, last day of the window); a page is flagged DATED_SOON_DAYS before that
 # day (SOON) and after it (OLD). Add a rule when the site quotes another dated window.
@@ -364,6 +388,11 @@ def main(argv=None, root=None, today=None):
     soon = expiring_soon(root, today) + [w for lvl, w in dated if lvl == "SOON"]  # + deal guides due soon
     for w in soon:
         print("SOON", w)
+    queue = reread_queue(root, today)
+    if queue:
+        print(f"REREAD {len(queue)} guide(s) not re-read for {REREAD_DAYS}+ days, oldest first: "
+              + ", ".join(f"{s} ({'no date' if a == 9999 else str(a) + ' d'})" for a, s in queue[:REREAD_SHOW])
+              + ' (check every fact against today\'s sources, then set "rechecked")')
     stale = (f"{len(hits)} stale phrase(s)" if found
              else "stale phrases + dated claims: unavailable (site checkout not found)")
     print(f"{stale}, {len(old)} freshness warning(s), {len(soon)} due soon")

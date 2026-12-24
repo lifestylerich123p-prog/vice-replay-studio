@@ -19,25 +19,25 @@
   ],
   [
    "2. Calibrate HDR",
-   "<p><b>PS5:</b> Settings → Screen and Video → Video Output → Adjust HDR. <b>Xbox:</b> run the free Xbox HDR Game Calibration app. Then use GTA 6's own brightness screen.</p>"
+   "<p><b>PS5:</b> Settings → Screen and Video → Video Output → Adjust HDR. <b>Xbox:</b> run the free Xbox HDR Game Calibration app. Then in GTA 6, pause and go to Settings → Display → HDR Calibration (TheClick, Dexerto).</p>"
   ],
   [
    "3. Turn off motion smoothing",
-   "<p>TV features like motion smoothing (TruMotion, MotionFlow, Auto Motion Plus) add lag and look odd in games. Game Mode usually turns them off; check anyway.</p>"
+   "<p>TV features like motion smoothing (TruMotion, MotionFlow, Auto Motion Plus) add lag and look odd in games. Game Mode usually turns them off; check anyway. GTA 6 has its own blur slider too: Settings → Display → Motion Blur Strength. Lower it if the picture smears when you turn the camera (TheClick); Dexerto suggests 0 to 2.</p>"
   ],
   [
    "4. Don't expect 60 fps",
-   "<p>GTA 6 reportedly targets <b>30 fps</b> on every console, including PS5 Pro, according to a Notebookcheck report. Rockstar hasn't published a full graphics-mode list, so check the game's settings menu on launch day.</p>"
+   "<p>GTA 6 targets <b>30 fps</b> on every console, including PS5 Pro, and there's no 60 fps option in the menu (PC Gamer, Dexerto, TheClick). Rockstar's Rob Nelson told IGN that a 60 fps mode would have meant \"too many compromises\" (quoted by PC Gamer).</p>"
   ],
   [
    "5. Sound",
-   "<p>Headphones help in a game this dense. On PS5, try the 3D Audio setting for headphones. And if you record clips to share, turn the in-game radio off to avoid music copyright claims.</p>"
+   "<p>Headphones help in a game this dense. On PS5, try the 3D Audio setting for headphones. And if you stream or record clips to share, turn on Settings → Audio → Mute Licensed Music: it silences the licensed songs, which helps you avoid copyright claims (Shacknews, TheClick).</p>"
   ]
  ],
  "faq": [
   [
    "Does GTA 6 run at 60fps?",
-   "Reportedly not: a Notebookcheck report says Rockstar targets 30 fps on all consoles, including PS5 Pro."
+   "No. It targets 30 fps on every console, including PS5 Pro, and there's no 60 fps option in the settings."
   ]
  ],
  "gear": [
@@ -51,6 +51,36 @@
   [
    "Dexerto: 60fps unlikely",
    "https://www.dexerto.com/gta/gta-6-unlikely-to-be-60fps-even-on-ps5-pro-according-to-experts-3381158/"
+  ],
+  [
+   "PC Gamer: Rockstar says a PS5 Pro is simply 'not powerful enough' for 60 fps GTA 6, as I crack a smile at my 5090",
+   "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/"
+  ],
+  [
+   "Dexerto: GTA 6’s PS5 Pro upgrade is bigger than you might expect",
+   "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
+  ],
+  [
+   "TheClick: GTA 6 Best PS5 Settings: Controls, HDR, Camera and Subtitles",
+   "https://www.theclick.gg/gta-6-best-ps5-settings/"
+  ],
+  [
+   "TheClick: GTA 6 Brightness Settings: How to Fix a Dark or Washed-Out Picture",
+   "https://www.theclick.gg/gta-6-brightness-settings/"
+  ],
+  [
+   "Dexerto: Best GTA 6 console settings for PS5 & Xbox: Graphics, performance & more",
+   "https://www.dexerto.com/wikis/gta-6/best-console-settings/"
+  ],
+  [
+   "eGamers: GTA 6 Best Settings: What To Tweak Before Mission One",
+   "https://egamers.io/gta-6-best-settings-to-change-first/"
+  ],
+  [
+   "Shacknews: How to mute licensed music in GTA 6",
+   "https://www.shacknews.com/article/151392/how-to-mute-licensed-music-gta6"
   ]
- ]
+ ],
+ "modified": "2026-12-24",
+ "rechecked": "2026-12-24"
 }

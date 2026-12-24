@@ -177,31 +177,35 @@
   "registry_est": 300
  },
  "2026-12-23": {
-  "used": 3218,
+  "used": 3400,
   "calls": {
-   "GET channels": 376,
-   "GET videos": 93,
+   "GET channels": 397,
+   "GET videos": 101,
    "GET playlistItems": 90,
    "GET playlists": 5,
    "POST playlistItems": 6,
    "PUT playlistItems": 7,
-   "GET commentThreads": 236,
+   "GET commentThreads": 237,
    "POST commentThreads": 4,
    "research workflow (unlogged search.list + videos.list)": 1318,
    "PUT channels": 4,
-   "PUT videos": 1
+   "PUT videos": 3,
+   "PUT comments": 1,
+   "GET comments": 2
   },
   "registry_est": 300
  },
  "2026-12-24": {
-  "used": 983,
+  "used": 1081,
   "calls": {
-   "GET channels": 41,
-   "GET videos": 4,
+   "GET channels": 80,
+   "GET videos": 12,
    "GET playlistItems": 79,
    "GET playlists": 9,
    "POST playlistItems": 9,
-   "PUT playlistItems": 8
+   "PUT playlistItems": 8,
+   "GET comments": 1,
+   "PUT videos": 1
   },
   "registry_est": 600
  }

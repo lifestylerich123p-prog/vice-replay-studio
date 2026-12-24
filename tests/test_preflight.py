@@ -121,3 +121,20 @@ def test_backup_readability_is_advice_never_a_blocker(monkeypatch, tmp_path):
     block3, advice3 = preflight.check(ep, ("en",), today=NOW)
     assert block3 == block
     assert "backup: unknown (the rehearsal readability check failed: TypeError)" in advice3
+
+
+def test_total_and_absence_claims_ask_for_a_listed_search():
+    """Dec 24: 'one guide only', 'both ways' and 'las fuentes coinciden en dos formas' were wrong three times in one night
+    (three guides reported a third Thrax spot). Advice until the episode says what was searched."""
+    ep = _ep(short_description="The only way to get it, and guides agree.")
+    ep["short_es"] = dict(ep.get("short_es") or {}, description="Las fuentes coinciden en dos formas de conseguirlo.")
+    block, advice = preflight.check(ep, ("en",), today=OLD)
+    hit = [a for a in advice if a.startswith("total:")]
+    assert len(hit) == 1 and "The only way" in hit[0] and "Las fuentes coinciden" in hit[0]
+    assert not [b for b in block if "total" in b]          # never a blocker
+    ep["total_search"] = "Dec 24: site search on 6 guides for other spots, none found"
+    assert not [a for a in preflight.check(ep, ("en",), today=OLD)[1] if a.startswith("total:")]
+    # ordinary sentences stay quiet
+    for text in ("Two ways to get it, according to guides.", "Dos formas de conseguirlo, según las guías.", "Only at night.",
+                 "Push it all the way in.", 'Every spot is in the playlist "GTA 6 Map: Where to Find It"'):
+        assert not preflight.total_claims({"short_description": text})

@@ -24,7 +24,7 @@
  "short_description": "Where to customize cars in GTA 6: 14 mod shops in all. In Vice City, Euroform Automotive is in Little Cuba and Rideout Customs (Ultimate Edition) is in Crosstown. For off-road builds, Port Gellhorn has Dirt Merchants in the south and Wasteland Off-Road in the north. Others include Capri Classic in Capri and Coastal Auto Care in Mariana County. No story spoilers. Every spot is pinned on our interactive map at vicereplay.com (Guides → GTA 6 Map).\n\n📍 Map Spot #11 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Game8.",
  "short_es": {
   "title": "Dónde tunear tu carro en GTA 6 #GTA6",
-  "description": "Dónde tunear coches en GTA 6: 14 talleres. En Vice City, Euroform Automotive en Little Cuba y Rideout Customs (Ultimate Edition) en Crosstown. Para todoterreno, Dirt Merchants y Wasteland Off-Road en Port Gellhorn. Fuentes: PowerPyx, Game8.\n\n📍 Lugar #49 de nuestra serie del mapa de GTA 6.",
+  "description": "Dónde tunear carros en GTA 6: 14 talleres. En Vice City, Euroform Automotive en Little Cuba y Rideout Customs (solo con la Ultimate Edition) en Crosstown. Cerca de Port Gellhorn, según Game8 y GTABase: Wasteland Off-Road para carros todoterreno y Dirt Merchants para motos todoterreno. Fuentes: PowerPyx, Game8, GTABase, GamesRadar.\n\n📍 Lugar #49 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 tunear coches",
    "GTA 6 talleres",
@@ -111,7 +111,7 @@
     "n": 1,
     "dx": 0.004,
     "dy": 0.012,
-    "src": "según PowerPyx · Game8"
+    "src": "Game8 · GTABase"
    }
   },
   {
@@ -134,7 +134,7 @@
     "label": "Rideout Customs",
     "n": 2,
     "dy": -0.009,
-    "src": "según PowerPyx · Game8"
+    "src": "GTABase · GamesRadar"
    }
   },
   {
@@ -167,7 +167,7 @@
    }
   }
  ],
- "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: 14 re-confirmed (PowerPyx, Gamesfuze); shop locations rest on our Nov 24 pins (PowerPyx + Game8); Ultimate lock (Beebom, Dexerto). Claims ledger added, lines attributed, hook card no longer states the number unhedged. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-mod-shops.json; quotes machine-checked by studio.sourcecheck): all four script claims verified directly; description no longer places Ledford/Coastal beyond Game8's wording. Dec 2 es-director/ops worker: Port Gellhorn off-road line cut (only Game8 states both shops there; PowerPyx lists them by county); Rideout split into location (GamesRadar+GTA Base) and Ultimate-only (PowerPyx + Rockstar add-on page).",
+ "facts_note": "Nov 24 map research: every location in 2+ launch-week guides (site/map-pins.json); re-check right before upload. | Nov 30 5 AM backlog pass: 14 re-confirmed (PowerPyx, Gamesfuze); shop locations rest on our Nov 24 pins (PowerPyx + Game8); Ultimate lock (Beebom, Dexerto). Claims ledger added, lines attributed, hook card no longer states the number unhedged. Dec 1 direct-read audit (content/research/2026-12-01/audit/gta6-mod-shops.json; quotes machine-checked by studio.sourcecheck): all four script claims verified directly; description no longer places Ledford/Coastal beyond Game8's wording. Dec 2 es-director/ops worker: Port Gellhorn off-road line cut (only Game8 states both shops there; PowerPyx lists them by county); Rideout split into location (GamesRadar+GTA Base) and Ultimate-only (PowerPyx + Rockstar add-on page). | Dec 24 (text only): ES description says 'cerca de Port Gellhorn, según Game8 y GTABase' (claim added), splits the car shop from the motorcycle shop, 'carros' throughout. Spanish map cards re-rendered: they credited PowerPyx + Game8, but neither puts Rideout Customs in Crosstown (GTA Base and GamesRadar+ do) and PowerPyx doesn't name Little Cuba (Game8 and GTA Base do). English fields unchanged (public).",
  "title_rule": "Nov 26 owner APPROVE: map Shorts lead with the search phrase (YouTube autocomplete)",
  "spot": 11,
  "cta": "SPOT #12 NEXT: FOLLOW",
@@ -193,10 +193,11 @@
      "supports": "14 mod shop locations",
      "copies": null,
      "quote": "There are 14 Mod Shop Locations in GTA 6 (Grand Theft Auto VI).",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "74cd5c46a2fb4a5f"
+      "at": "2026-12-24",
+      "sha": "fd108b545ac4026d",
+      "fetched": "2026-12-24T06:49:19Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -219,10 +220,11 @@
      "quote": "All GTA 6 Mod Shop Locations (14)",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "fd1b4c7c83502a72"
+      "at": "2026-12-24",
+      "sha": "fd1b4c7c83502a72",
+      "fetched": "2026-12-24T06:49:19Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -255,10 +257,11 @@
      "supports": "Euroform Automotive, Little Cuba (Nov 24 map research)",
      "copies": null,
      "quote": "Vice-Dale County #3 – Two Wheel Fury Motorsport (Sports Bikes) Offers a range of custom bike parts and track-racing cosmetics. #4 – Euroform Automotive (Luxury Cars)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "74cd5c46a2fb4a5f"
+      "at": "2026-12-24",
+      "sha": "fd108b545ac4026d",
+      "fetched": "2026-12-24T06:49:19Z"
      },
      "support": "context",
      "support_why": "List heading puts Euroform under Vice-Dale County, no district.",
@@ -272,10 +275,11 @@
      "supports": "Euroform Automotive, Little Cuba (Nov 24 map research)",
      "copies": null,
      "quote": "Euroform Automotive Specialty: Luxury Location Details: Located in Little Cuba in Vice-Dale County.",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "044e73fc6193ee72"
+      "at": "2026-12-24",
+      "sha": "a37e97a337505501",
+      "fetched": "2026-12-24T06:49:19Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
@@ -290,14 +294,32 @@
      "quote": "head to Euroform Automotive, which handles mods for Luxury cars. You’ll find locations in Little Cuba and Vice City.",
      "publisher": "eGamers.io",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "5a28686f756569e4"
+      "at": "2026-12-24",
+      "sha": "5143669ad9a4551c",
+      "fetched": "2026-12-24T06:49:20Z"
      },
      "support": "explicit",
      "support_why": "Quote states the claim directly.",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Euroform Automotive Little Cuba Mod shop offering a range of custom parts",
+     "quote": "Euroform Automotive Little Cuba Mod shop offering a range of custom parts",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fd1b4c7c83502a72",
+      "fetched": "2026-12-24T06:49:19Z"
+     }
     }
    ],
    "audit": {
@@ -327,11 +349,12 @@
      "quote": "take your favorite car over to Rideout Customs, located in the Crosstown district of Vice City.",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "8647fab6d0805583"
+      "at": "2026-12-24",
+      "sha": "5b4aa6595adc187f",
+      "fetched": "2026-12-24T06:49:20Z"
      }
     },
     {
@@ -343,11 +366,12 @@
      "quote": "Rideout Customs is located in Crosstown, Vice City",
      "publisher": "GTA Base",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "dc431dd9b0e7c964"
+      "at": "2026-12-24",
+      "sha": "e10f37e305d3d686",
+      "fetched": "2026-12-24T06:49:21Z"
      }
     }
    ]
@@ -371,11 +395,12 @@
      "quote": "#7 – Rideout Customs (Donks Custom Rims and Interiors) – Ultimate Edition Exclusive",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "74cd5c46a2fb4a5f"
+      "at": "2026-12-24",
+      "sha": "fd108b545ac4026d",
+      "fetched": "2026-12-24T06:49:19Z"
      }
     },
     {
@@ -387,11 +412,12 @@
      "quote": "Ganado Retro Build Rideout Customs Mod Shop",
      "publisher": "Rockstar Games",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "7dda1bac398eabfb"
+      "at": "2026-12-24",
+      "sha": "7dda1bac398eabfb",
+      "fetched": "2026-12-24T06:49:21Z"
      }
     }
    ]
@@ -415,11 +441,12 @@
      "quote": "Capri Classic Specialty: Muscle Location Details: Located in Capri",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "044e73fc6193ee72"
+      "at": "2026-12-24",
+      "sha": "a37e97a337505501",
+      "fetched": "2026-12-24T06:49:19Z"
      }
     },
     {
@@ -431,11 +458,12 @@
      "quote": "Capri Classic Mod shop in Capri.",
      "publisher": "Dexerto",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "11f938fff26d7968"
+      "at": "2026-12-24",
+      "sha": "7b55f261e2946cb4",
+      "fetched": "2026-12-24T06:49:21Z"
      }
     }
    ]
@@ -459,11 +487,12 @@
      "quote": "Coastal Auto Care Specialty: Retro Location Details: Located southwest of Key Lento in Mariana County.",
      "publisher": "Game8",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "044e73fc6193ee72"
+      "at": "2026-12-24",
+      "sha": "a37e97a337505501",
+      "fetched": "2026-12-24T06:49:19Z"
      }
     },
     {
@@ -475,16 +504,85 @@
      "quote": "Mariana County #1 – Coastal Auto Care (Retro)",
      "publisher": "PowerPyx",
      "copies": null,
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "74cd5c46a2fb4a5f"
+      "at": "2026-12-24",
+      "sha": "fd108b545ac4026d",
+      "fetched": "2026-12-24T06:49:19Z"
      }
     }
    ]
+  },
+  {
+   "claim": "Wasteland Off-Road (off-road cars) and Dirt Merchants (dirt bikes) are by Port Gellhorn (descriptions only)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Port Gellhorn",
+    "Wasteland",
+    "Dirt Merchants"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638824",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Dirt Merchants Specialty: Dirt Bikes Location Details: Located south of Port Gellhorn in Kelly County. Wasteland Off-Road Specialty: Off-Road Location Details: Located north of Port Gellhorn at Kelly County.",
+     "quote": "Dirt Merchants Specialty: Dirt Bikes Location Details: Located south of Port Gellhorn in Kelly County. Wasteland Off-Road Specialty: Off-Road Location Details: Located north of Port Gellhorn at Kelly County.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a37e97a337505501",
+      "fetched": "2026-12-24T06:49:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Wasteland Off-Road Port Gellhorn Mod shop offering a range of custom parts and all-terrain cosmetics",
+     "quote": "Wasteland Off-Road Port Gellhorn Mod shop offering a range of custom parts and all-terrain cosmetics",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fd1b4c7c83502a72",
+      "fetched": "2026-12-24T06:49:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-mod-shop",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Dirt Merchants Port Gellhorn Mod shop offering a range of custom bike parts and all-terrain cosmetics",
+     "quote": "Dirt Merchants Port Gellhorn Mod shop offering a range of custom bike parts and all-terrain cosmetics",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fd1b4c7c83502a72",
+      "fetched": "2026-12-24T06:49:19Z"
+     }
+    }
+   ],
+   "limitations": "Game8 puts them just south / north of Port Gellhorn, GTA Base lists both under Port Gellhorn: the Spanish description says 'cerca de'. PowerPyx only gives the county (Kelly). Dirt Merchants works on motorcycles only (GTA Base)."
   }
  ],
  "spot_es": 49,
- "cta_es": "LUGAR #50 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #50 PRONTO: SÍGUENOS",
+ "site_target_es": "/es/mapa/talleres-de-tuneo/",
+ "recipe_version": 2
 }

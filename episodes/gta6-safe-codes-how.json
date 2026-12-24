@@ -9,16 +9,16 @@
   "GTA6"
  ],
  "claim_status": "community-found",
- "title": "GTA 6 safe codes: how to open any store safe",
+ "title": "GTA 6 safe codes: how to open store safes",
  "slug": "gta6-safe-codes-how",
  "style": "vice (lettering cards + Rockstar's official map); calm opening (no weapon imagery)",
- "short_title": "GTA 6 safe codes: how to open any store safe 🔐 #GTA6 #Shorts",
+ "short_title": "GTA 6 safe codes: where to find them 🔐 #GTA6 #Shorts",
  "short_title_options": [
-  "GTA 6 safe codes: how to open any store safe 🔐 #GTA6 #Shorts",
-  "GTA 6 safe code that never changes: 44017 #GTA6 #Shorts",
-  "How to get the safe code in GTA 6 #GTA6 #Shorts"
+  "GTA 6 safe codes: where to find them 🔐 #GTA6 #Shorts",
+  "GTA 6 safe codes: how to open store safes 🔐 #GTA6 #Shorts",
+  "GTA 6 safe code that never changes: 44017 #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 safe codes: at a store safe, threaten the clerk and the prompt turns into Safe Code; if that fails, use Focus to highlight the code on notes or screens nearby. Store codes are random and change every robbery. One code never changes: the trailer south of Grassrivers (44017), according to guides. No story spoilers.\n\n📍 Map Spot #31 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GamesRadar+, Dexerto, eGamers.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "GTA 6 safe codes: a store's code is often on a note in the back office. Check staff rooms and storage rooms too, plus computer screens and noticeboards, and use Focus: it highlights the code if there is one (not every store leaves it written down). Store codes are random and change every robbery. One that never changes: the trailer at Cottonmouth Lake, in Grassrivers (44017), according to guides. No story spoilers.\n\n📍 Map Spot #31 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nMap: Rockstar Games' official Leonida map. Sources: GamesRadar+, Dexerto, Game8, GTABase, eGamers.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Cracked a safe yet? Reply ✅ — or 😭 👇",
  "tags": [
   "GTA 6 safe codes",
@@ -34,16 +34,405 @@
  ],
  "proposal_id": "dec1-lead-2",
  "hook_type": "immediate-answer",
- "first_frame": "list card 'ANY STORE SAFE': threaten the clerk / Focus: find the note / fixed 44017 on an official Vice City photo",
- "facts_note": "Dec 1 lead-2 audit (GamesRadar+, Dexerto, eGamers, VGC; quotes re-checked Dec 20). Left out: fixed codes at gang hideouts / heist locations such as Brooks Boatworks (GamesRadar: 'mostly for illegal operations, including key story missions'), sticky bombs (unlock timing single-source; audit: don't imply early), the drilling minigame (taught in a story heist mission: spoiler), safe count and payouts (conflicting / not found).",
+ "first_frame": "list card 'WHERE TO LOOK': note in the back office / board in the staff room / fixed 44017 on an official Vice City photo",
+ "facts_note": "Dec 1 lead-2 audit (GamesRadar+, Dexerto, eGamers, VGC; quotes re-checked Dec 20). Left out: fixed codes at gang hideouts / heist locations such as Brooks Boatworks (GamesRadar: 'mostly for illegal operations, including key story missions'), sticky bombs (unlock timing single-source; audit: don't imply early), the drilling minigame (taught in a story heist mission: spoiler), safe count and payouts (conflicting / not found). | Dec 24: the first card and the voice opened with the employee-threat route; that route is out completely (no guns or threats on this channel). Now leads with where the code is written (eGamers, Game8, GTABase, Dexerto), Focus third. Title 'any store safe' -> 'store safes': Game8 lists a small store with no written code. Was: GTA 6 safe codes: how to open any store safe 🔐 #GTA6 #Shorts | Dec 24 (review): map circle moved from the Grassrivers label (it covered Paradise RV Park) to the printed Cottonmouth Lake label (Dexerto + Game8 both name it); 'One code never changes' -> 'This code' (guides list more fixed codes).",
  "claims": [
+  {
+   "claim": "A store's safe code is often written on a note or board in the back office, a staff room or a storage room",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "back office",
+    "staff room",
+    "storage rooms",
+    "note"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Codes sit on notes, sticky notes and papers, usually in back offices, storage rooms and staff areas",
+     "quote": "Codes sit on notes, sticky notes and papers, usually in back offices, storage rooms and staff areas",
+     "publisher": "eGamers (relays others; noted)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "673ef5eb45bce49e",
+      "fetched": "2026-12-24T06:49:24Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638784",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Code is written on a green note on the pin board inside the staff room",
+     "quote": "Code is written on a green note on the pin board inside the staff room",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "the Avery Pawn small store: note on a board in the staff room",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9ac565a4d4ae3fd6",
+      "fetched": "2026-12-24T06:51:05Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "look for the safe code, which is usually in an office or on a desk",
+     "quote": "look for the safe code, which is usually in an office or on a desk",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "jewelry stores: usually in an office",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8021d5a52ea814ea",
+      "fetched": "2026-12-24T06:52:55Z"
+     }
+    }
+   ],
+   "limitations": "'Often', not always: Game8 lists one small store (Fast Cash) with no written code. The storage-room detail is eGamers' wording. Written guides only (read Dec 24, 2026); not tested in our own gameplay."
+  },
+  {
+   "claim": "Use Focus to highlight the written code nearby (notes, computer screens, noticeboards)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Focus",
+    "screens",
+    "noticeboards"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "you can highlight the location of the safe code if there is one",
+     "quote": "you can highlight the location of the safe code if there is one",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fccce3ad72ded4a1",
+      "fetched": "2026-12-24T06:49:23Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "look for the code on notes, computer screens, and noticeboards",
+     "quote": "look for the code on notes, computer screens, and noticeboards",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b4571e604b0cd41d",
+      "fetched": "2026-12-24T06:49:24Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Focus Mode lights them up",
+     "quote": "Focus Mode lights them up",
+     "publisher": "eGamers (relays others; noted)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "673ef5eb45bce49e",
+      "fetched": "2026-12-24T06:49:24Z"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: If that fails, use Focus to highlight written codes near the safe (notes, screens)",
+   "limitations": "Not every store leaves a written code (GamesRadar+: 'if there is one'; Game8 lists one small store with no note), so nothing says 'any store safe'."
+  },
+  {
+   "claim": "Store safe codes are random and change every robbery",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "random",
+    "every robbery"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "the combination changes every robbery",
+     "quote": "the combination changes every robbery",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b4571e604b0cd41d",
+      "fetched": "2026-12-24T06:49:24Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Store safe codes are random per robbery",
+     "quote": "Store safe codes are random per robbery",
+     "publisher": "eGamers (relays others; noted)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "673ef5eb45bce49e",
+      "fetched": "2026-12-24T06:49:24Z"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: Shop and bank safe codes are random and change every robbery"
+  },
+  {
+   "claim": "Some safe codes are fixed: the Cottonmouth Lake trailer (Grassrivers) is 44017",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "44017",
+    "four, four, zero",
+    "Cottonmouth Lake"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Cottonmouth Lake trailer safe Grassrivers 44017",
+     "quote": "Cottonmouth Lake trailer safe Grassrivers 44017",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b4571e604b0cd41d",
+      "fetched": "2026-12-24T06:49:24Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638784",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Cottonmouth Lake Trailer 44017",
+     "quote": "Cottonmouth Lake Trailer 44017",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "the Avery Pawn small store: note on a board in the staff room",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9ac565a4d4ae3fd6",
+      "fetched": "2026-12-24T06:51:05Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Grassrivers Trailer 44017",
+     "quote": "Grassrivers Trailer 44017",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fccce3ad72ded4a1",
+      "fetched": "2026-12-24T06:49:23Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "a few, like the trailer found to the south of Grassrivers, are random residences",
+     "quote": "a few, like the trailer found to the south of Grassrivers, are random residences",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fccce3ad72ded4a1",
+      "fetched": "2026-12-24T06:49:23Z"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: Some safe codes are fixed for every player, e.g. the trailer south of Grassrivers = 44017"
+  }
+ ],
+ "short": [
+  {
+   "headline": "WHERE TO LOOK",
+   "text": "GTA 6 store safe codes are often on a note in the back office.",
+   "chart": {
+    "type": "list",
+    "items": [
+     [
+      "Note",
+      "BACK OFFICE"
+     ],
+     [
+      "Board",
+      "STAFF ROOM"
+     ],
+     [
+      "Lake trailer",
+      "44017"
+     ]
+    ],
+    "good": [
+     "44017"
+    ],
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "LOOK HERE TOO",
+   "text": "Check staff rooms and storage rooms too, plus screens and noticeboards.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ALSO CHECK",
+     "STAFF ROOMS"
+    ],
+    "pink": [
+     "STAFF ROOMS"
+    ],
+    "seed": 801,
+    "sub": "storage rooms · screens · noticeboards"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "USE FOCUS",
+   "text": "Can't see it? Use Focus: it highlights the code, if there is one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CAN'T SEE IT?",
+     "USE FOCUS"
+    ],
+    "pink": [
+     "USE FOCUS"
+    ],
+    "seed": 802,
+    "sub": "it highlights the code"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "NEW CODE",
+   "text": "Store codes are random, and change every robbery.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NEW CODE",
+     "EVERY ROBBERY"
+    ],
+    "pink": [
+     "EVERY ROBBERY"
+    ],
+    "seed": 803
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "44017",
+   "text": "This code never changes: the Cottonmouth Lake trailer. It's 44017.",
+   "say": "This code never changes: the Cottonmouth Lake trailer. It's four, four, zero, one, seven.",
+   "chart": {
+    "type": "map",
+    "at": "Cottonmouth Lake",
+    "label": "Trailer safe · 44017",
+    "n": 1,
+    "src": "Dexerto · Game8",
+    "style": "area"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CRACKED ONE?",
+   "text": "Cracked one? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CRACKED ONE?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 805
+   },
+   "keep_media": true
+  }
+ ],
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
+  "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
+  "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+  "https://game8.co/games/GTA-6/archives/638784",
+  "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6"
+ ],
+ "spot": 31,
+ "cta": "SPOT #32 NEXT: FOLLOW",
+ "claims_removed": [
   {
    "claim": "At store safes, threaten the clerk and the prompt turns into a safe code option",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "threaten",
-    "Safe Code"
+    "threat",
+    "clerk",
+    "employee"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -97,277 +486,11 @@
      }
     }
    ],
-   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: At store/shop safes, threaten the clerk and the prompt turns into a safe code option"
-  },
-  {
-   "claim": "If that fails, use Focus to highlight the written code near the safe (notes, screens)",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "Focus",
-    "notes"
-   ],
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
-     "type": "guide",
-     "published": "2026-11-21",
-     "checked": "direct",
-     "supports": "highlight the location of the safe code",
-     "quote": "highlight the location of the safe code",
-     "publisher": "GamesRadar+ (Future)",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2be684758cf8d56e"
-     }
-    },
-    {
-     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
-     "type": "guide",
-     "published": "2026-11-26",
-     "checked": "direct",
-     "supports": "look for the code on notes, computer screens, and noticeboards",
-     "quote": "look for the code on notes, computer screens, and noticeboards",
-     "publisher": "Dexerto",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b4571e604b0cd41d"
-     }
-    }
-   ],
-   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: If that fails, use Focus to highlight written codes near the safe (notes, screens)"
-  },
-  {
-   "claim": "Store safe codes are random and change every robbery",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "random",
-    "every robbery"
-   ],
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
-     "type": "guide",
-     "published": "2026-11-26",
-     "checked": "direct",
-     "supports": "the combination changes every robbery",
-     "quote": "the combination changes every robbery",
-     "publisher": "Dexerto",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b4571e604b0cd41d"
-     }
-    },
-    {
-     "url": "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
-     "type": "guide",
-     "published": "2026-11-29",
-     "checked": "direct",
-     "supports": "Store safe codes are random per robbery",
-     "quote": "Store safe codes are random per robbery",
-     "publisher": "eGamers (relays others; noted)",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2a463c62f79b72a3"
-     }
-    }
-   ],
-   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: Shop and bank safe codes are random and change every robbery"
-  },
-  {
-   "claim": "Some safe codes are fixed: the trailer south of Grassrivers is 44017",
-   "material": true,
-   "kind": "instruction",
-   "keywords": [
-    "44017",
-    "four, four, zero"
-   ],
-   "wording": "fact",
-   "confidence": "medium",
-   "evidence": [
-    {
-     "url": "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
-     "type": "guide",
-     "published": "2026-11-26",
-     "checked": "direct",
-     "supports": "Cottonmouth Lake trailer safe Grassrivers 44017",
-     "quote": "Cottonmouth Lake trailer safe Grassrivers 44017",
-     "publisher": "Dexerto",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "b4571e604b0cd41d"
-     }
-    },
-    {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
-     "type": "guide",
-     "published": "re-read 2026-12-20",
-     "checked": "direct",
-     "supports": "Grassrivers Trailer 44017",
-     "quote": "Grassrivers Trailer 44017",
-     "publisher": "GamesRadar+ (Future plc)",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2be684758cf8d56e"
-     }
-    },
-    {
-     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
-     "type": "guide",
-     "published": "re-read 2026-12-20",
-     "checked": "direct",
-     "supports": "a few, like the trailer found to the south of Grassrivers, are random residences",
-     "quote": "a few, like the trailer found to the south of Grassrivers, are random residences",
-     "publisher": "GamesRadar+ (Future plc)",
-     "copies": null,
-     "support": "explicit",
-     "accessed": "2026-12-20",
-     "quote_verified": {
-      "at": "2026-12-20",
-      "sha": "2be684758cf8d56e"
-     }
-    }
-   ],
-   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: Some safe codes are fixed for every player, e.g. the trailer south of Grassrivers = 44017"
+   "audit_ref": "content/research/2026-12-01/audit/lead-2.json: At store/shop safes, threaten the clerk and the prompt turns into a safe code option",
+   "removed": "2026-12-24: the employee route for the code is left out (no guns or threats on this channel; the jewelry-store Short left the same route out)"
   }
  ],
- "short": [
-  {
-   "headline": "ANY STORE SAFE",
-   "text": "How to open any store safe in GTA 6, plus one code that never changes.",
-   "chart": {
-    "type": "list",
-    "items": [
-     [
-      "1",
-      "THREATEN THE CLERK"
-     ],
-     [
-      "2",
-      "FOCUS: FIND THE NOTE"
-     ],
-     [
-      "Fixed",
-      "44017"
-     ]
-    ],
-    "good": [
-     "44017"
-    ],
-    "bg": "photo:media/official/vice-city-10.jpg"
-   },
-   "keep_media": true
-  },
-  {
-   "headline": "WAY 1",
-   "text": "One: threaten the clerk, and the prompt turns into Safe Code.",
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "WAY 1",
-     "THREATEN THE CLERK"
-    ],
-    "pink": [
-     "THREATEN THE CLERK"
-    ],
-    "seed": 801,
-    "sub": "then pick the Safe Code prompt"
-   },
-   "keep_media": true
-  },
-  {
-   "headline": "WAY 2",
-   "text": "Two: use Focus to highlight the code on notes or screens nearby.",
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "WAY 2",
-     "USE FOCUS"
-    ],
-    "pink": [
-     "USE FOCUS"
-    ],
-    "seed": 802,
-    "sub": "notes · screens · noticeboards"
-   },
-   "keep_media": true
-  },
-  {
-   "headline": "NEW CODE",
-   "text": "Store codes are random, and change every robbery.",
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "NEW CODE",
-     "EVERY ROBBERY"
-    ],
-    "pink": [
-     "EVERY ROBBERY"
-    ],
-    "seed": 803
-   },
-   "keep_media": true
-  },
-  {
-   "headline": "44017",
-   "text": "One code never changes: the trailer south of Grassrivers. It's 44017.",
-   "say": "One code never changes: the trailer south of Grassrivers. It's four, four, zero, one, seven.",
-   "chart": {
-    "type": "map",
-    "at": "Grassrivers",
-    "label": "Trailer safe · south of here · 44017",
-    "n": 1,
-    "src": "GamesRadar+ · Dexerto",
-    "style": "area",
-    "dy": 0.012
-   },
-   "keep_media": true
-  },
-  {
-   "headline": "CRACKED ONE?",
-   "text": "Cracked one? Comment yes.",
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "CRACKED ONE?",
-     "COMMENT YES"
-    ],
-    "pink": [
-     "COMMENT YES"
-    ],
-    "seed": 805
-   },
-   "keep_media": true
-  }
- ],
- "sources": [
-  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-safe-codes/",
-  "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
-  "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/"
- ],
- "spot": 31,
- "cta": "SPOT #32 NEXT: FOLLOW"
+ "site_target": "/guides/gta-6-safe-codes/",
+ "guide": "gta-6-safe-codes",
+ "recipe_version": 2
 }

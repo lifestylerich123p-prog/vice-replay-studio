@@ -24,7 +24,7 @@
  "short_description": "The GTA 6 ghost ship easter egg: start at the St. Lucia Lighthouse on Little Hardin Island (the northeast of the map) at night. Climb the lighthouse, find the journal in the ruined house nearby, then take a boat east of the lighthouse around 1:30 AM in-game. Dive to the wreck for the Cursed Knife. Guides differ on the start time (after 10 PM) and the house's exact position. No story spoilers.\n\n📍 Map Spot #22 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nSources: Dexerto, VICE, TechWiser, TheClick, gta6.house.\n\nEvery spot is pinned on our interactive map at vicereplay.com (Guides).",
  "short_es": {
   "title": "Cómo ver el barco fantasma en GTA 6 #GTA6",
-  "description": "El barco fantasma de GTA 6: empieza de noche en el faro de St. Lucia, en Little Hardin Island (noreste del mapa). Sube al faro, busca el diario y sal en barco al este del faro hacia la 1:30 de la madrugada. Bucea hasta el naufragio por el Cuchillo Maldito. Fuentes: Dexerto, VICE, TechWiser, TheClick.\n\n📍 Lugar #48 de nuestra serie del mapa de GTA 6.",
+  "description": "El barco fantasma de GTA 6: empieza de noche en el faro de St. Lucia, en Little Hardin Island (noreste del mapa). Sube al faro, vuelve a bajar y busca el libro en la casa al noroeste del faro. Alrededor de la 1:30 de la madrugada, lleva el barco del muelle a la punta este de la isla y bucea hasta el barco hundido por el Cuchillo Maldito. Después vuelve a subir al faro antes de que amanezca y mira hacia el mar: ahí se ve el barco fantasma a lo lejos (Dexerto, VICE). Las fuentes no coinciden en todo: VICE pone la casa justo al oeste del faro y dice que el easter egg funciona entre las 10 de la noche y las 4 de la madrugada. Fuentes: GTABase, Dexerto, VICE.\n\n📍 Lugar #48 de nuestra serie del mapa de GTA 6.",
   "tags": [
    "GTA 6 barco fantasma",
    "GTA 6 easter eggs",
@@ -60,11 +60,9 @@
  "sources": [
   "Dexerto - Ghost Ship easter egg: https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
   "VICE - How to get the Cursed Knife in GTA 6: https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
-  "TechWiser - Lighthouse ghost ship easter egg location: https://techwiser.com/lighthouse-ghost-ship-easter-egg-location-in-gta-6/",
-  "TheClick - GTA 6 Cursed Knife location: https://www.theclick.gg/gta-6-cursed-knife-location/",
-  "gta6.house - Little Hardin Island: https://gta6.house/library/locations/little-hardin-island"
+  "GTABase - Cursed Knife: https://www.gtabase.com/gta-6/weapons/cursed-knife"
  ],
- "facts_note": "Nov 26 research: St. Lucia Lighthouse, Little Hardin Island (printed on the map), night, keeper's journal, boat east of the lighthouse ~1:30 AM, Cursed Knife at the wreck: Dexerto, VICE, TechWiser, TheClick, gta6.house, GTA6Zoom agree. Start time (after 10 PM vs 10 PM-4 AM) and the house's position differ: not said on screen. Read from search summaries: re-check right before upload. | Dec 2 5 AM direct read (GTABase cursed-knife page, Dexerto ghost-ship page; studio.sourcecheck): CORRECTED 'climb it and find the keeper's journal' -> the logbook is in the house NW of the lighthouse (both sources); 'boat east of it' -> 'the island's eastern point' at 1:30 AM. VICE/TechWiser/TheClick not reachable (proxy-refused).",
+ "facts_note": "Nov 26 research: St. Lucia Lighthouse, Little Hardin Island (printed on the map), night, keeper's journal, boat east of the lighthouse ~1:30 AM, Cursed Knife at the wreck: Dexerto, VICE, TechWiser, TheClick, gta6.house, GTA6Zoom agree. Start time (after 10 PM vs 10 PM-4 AM) and the house's position differ: not said on screen. Read from search summaries: re-check right before upload. | Dec 2 5 AM direct read (GTABase cursed-knife page, Dexerto ghost-ship page; studio.sourcecheck): CORRECTED 'climb it and find the keeper's journal' -> the logbook is in the house NW of the lighthouse (both sources); 'boat east of it' -> 'the island's eastern point' at 1:30 AM. VICE/TechWiser/TheClick not reachable (proxy-refused). | Dec 24 (text only): the ES description put the diary in the lighthouse and credited TechWiser/TheClick (never readable here); now the book is in the house NW of the lighthouse, boat to the east point around 1:30 (GTABase, Dexerto), VICE's differences stated, sources = the ledger's. Video unchanged.",
  "short": [
   {
    "headline": "GHOST SHIP",
@@ -181,7 +179,7 @@
    "headline": "THE WRECK",
    "headline_es": "EL NAUFRAGIO",
    "text": "Dive to the sunken boat for the Cursed Knife.",
-   "text_es": "Bucea hasta el barco hundido por el Cuchillo Maldito.",
+   "text_es": "Bucea hasta el barco hundido por el Cuchillo Maldito. Luego sube otra vez al faro, antes de que amanezca: desde ahí se ve el barco fantasma.",
    "keep_media": true,
    "chart": {
     "type": "text",
@@ -195,11 +193,11 @@
    },
    "chart_es": {
     "type": "text",
-    "text": "Naufragio → Cuchillo Maldito",
+    "text": "Cuchillo Maldito → vuelve al faro",
     "pink": [
-     "Cuchillo Maldito"
+     "vuelve al faro"
     ],
-    "src": "GTABase · Dexerto",
+    "src": "Dexerto · VICE",
     "seed": 284,
     "bg": "photo:media/official/leonida-keys-07.jpg"
    }
@@ -263,10 +261,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "8ff173a645556678"
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -281,10 +280,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck) (quote widened to include 'At nighttime')",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "18ce669d07d1825f"
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -299,10 +299,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "418562c5d60addfb"
+      "at": "2026-12-24",
+      "sha": "74682ab38d16528b",
+      "fetched": "2026-12-24T06:49:17Z"
      }
     }
    ],
@@ -332,10 +333,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "8ff173a645556678"
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -350,10 +352,11 @@
      "support": "explicit",
      "support_why": "states the house NW of the lighthouse AND the book to read there (Dexerto calls it 'the blue book', GTABase 'the logbook')",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck) (quote widened from the Dec 2 partial quote)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "18ce669d07d1825f"
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -368,10 +371,11 @@
      "support": "partial",
      "support_why": "same book in the fireplace, but VICE puts the house 'just west' of the lighthouse, not northwest",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "418562c5d60addfb"
+      "at": "2026-12-24",
+      "sha": "74682ab38d16528b",
+      "fetched": "2026-12-24T06:49:17Z"
      }
     }
    ],
@@ -401,10 +405,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck) (quote widened to include the dock)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "8ff173a645556678"
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -419,10 +424,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck) (quote widened to include the dock)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "18ce669d07d1825f"
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -437,10 +443,11 @@
      "support": "partial",
      "support_why": "east by boat agrees; VICE gives a 10 PM-4 AM window instead of 1:30 AM (1:30 AM is inside it)",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "418562c5d60addfb"
+      "at": "2026-12-24",
+      "sha": "74682ab38d16528b",
+      "fetched": "2026-12-24T06:49:17Z"
      }
     }
    ],
@@ -471,10 +478,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "8ff173a645556678"
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -489,10 +497,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "18ce669d07d1825f"
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -507,10 +516,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "418562c5d60addfb"
+      "at": "2026-12-24",
+      "sha": "74682ab38d16528b",
+      "fetched": "2026-12-24T06:49:17Z"
      }
     }
    ],
@@ -539,10 +549,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "18ce669d07d1825f"
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -557,10 +568,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "418562c5d60addfb"
+      "at": "2026-12-24",
+      "sha": "74682ab38d16528b",
+      "fetched": "2026-12-24T06:49:17Z"
      }
     },
     {
@@ -575,10 +587,11 @@
      "support": "partial",
      "support_why": "names the easter egg; doesn't describe the ship appearing",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "8ff173a645556678"
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     }
    ],
@@ -607,10 +620,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "18ce669d07d1825f"
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
      }
     },
     {
@@ -625,10 +639,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-21",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-21",
-      "sha": "418562c5d60addfb"
+      "at": "2026-12-24",
+      "sha": "74682ab38d16528b",
+      "fetched": "2026-12-24T06:49:17Z"
      }
     }
    ],
@@ -769,5 +784,6 @@
   }
  ],
  "spot_es": 48,
- "cta_es": "LUGAR #49 PRONTO: SÍGUENOS"
+ "cta_es": "LUGAR #49 PRONTO: SÍGUENOS",
+ "recipe_version": 2
 }

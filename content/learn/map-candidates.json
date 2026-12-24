@@ -1225,7 +1225,7 @@
    "added": "2026-12-01",
    "topic": "Where to find the Truffade Thrax ('the Bugatti') in GTA 6",
    "status": "READY",
-   "why": "Two routes are verified by 2+ independent publishers read directly today: (1) Randy's 'Mansion Thrax' side mission at the Dalton Island Club, Chapter 3, after Randy's Wish List (Game8 + PowerPyx; GTABase agrees but its walkthrough mirrors PowerPyx's wording, so it is treated as supporting only); (2) Andrew Node's faster Thrax on Starfish Island after scanning 10 No Flusher tags with WAiNK, garage code 8554013 (Game8 + PC Gamer; GTABase agrees). The draft states only these. CUT from the earlier plan: the Boone Speedway trailer spawn (GamesRadar only; PC Gamer is the same publisher; the only other mention is a GTABase user comment; GTABase's own heatmap says Gloriana Key then Vice City), the Waxman Island ferry origin (Game8 only), whether Node's Thrax needs the Key Cloner (Dec 23 re-read: only GTABase addresses it, now saying no Key Cloner is needed: single source, still left out), and where you register it (Randy per PC Gamer vs Pay 'n' Spray per GTABase). Map (corrected Dec 20): Dalton Island and Starfish Island ARE printed on Rockstar's map (the Dec 1 note said they were not); see map_anchors.",
+   "why": "Two routes are verified by 2+ independent publishers read directly today: (1) Randy's 'Mansion Thrax' side mission at the Dalton Island Club, Chapter 3, after Randy's Wish List (Game8 + PowerPyx; GTABase agrees but its walkthrough mirrors PowerPyx's wording, so it is treated as supporting only); (2) Andrew Node's faster Thrax on Starfish Island after scanning 10 No Flusher tags with WAiNK, garage code 8554013 (Game8 + PC Gamer; GTABase agrees). The draft states only these. CUT from the earlier plan: the Boone Speedway trailer spawn (GamesRadar only; PC Gamer is the same publisher; the only other mention is a GTABase user comment; GTABase's own heatmap says Gloriana Key then Vice City), the Waxman Island ferry origin (Game8 only), whether Node's Thrax needs the Key Cloner (Dec 23 re-read: only GTABase addresses it, now saying no Key Cloner is needed: single source, still left out), and where you register it (Randy per PC Gamer vs Pay 'n' Spray per GTABase). Map (corrected Dec 20): Dalton Island and Starfish Island ARE printed on Rockstar's map (the Dec 1 note said they were not); see map_anchors. CORRECTION Dec 24: the Boone Speedway trailer spawn is no longer single-source (VICE Dec 2, GamesRadar+ Dec 18, Xbox & Play Games, all read directly); it is its own topic, dec24-thrax-boone.",
    "verified_facts": [
     "Randy's Thrax request ('Mansion Thrax') sends you to steal a Thrax at the Dalton Island Club (parking lot).",
     "You reach Dalton Island by ferry (PowerPyx/GTABase also allow boat or helicopter).",
@@ -2854,6 +2854,181 @@
    "status": "verified",
    "covered_by": "gta6-christmas-house-where",
    "why": "Night build lane Dec 24: produced (EN + short_es), not booked by the lane. Search demand from YouTube autocomplete (Dec 24). NOT a numbered map spot (no series / spot / spot_es, so no booked Short is renumbered); the episode expires January 6, 2027. No page gives a map coordinate: any pin on Rockstar's map is approximate (northwest shore of Key Lento). Night lights and 'found outside December' come from The Click only. No map pin on the site yet; a site guide draft (site/guides/gta-6-christmas-house.json) is separate work tonight.",
+   "updated": "2026-12-24"
+  },
+  {
+   "key": "ps5-transfer-gta6-new-ps5",
+   "added": "2026-12-24",
+   "family": "hardware",
+   "lang": "en+es",
+   "category": "how-to",
+   "title_en": "How to transfer GTA 6 to a new PS5 (save included)",
+   "title_es": "Cómo pasar GTA 6 a otra PS5 con tu partida",
+   "search": [
+    "how to transfer gta 6 to another ps5",
+    "transfer gta 6 save to new ps5",
+    "transferir datos de ps5 a ps5"
+   ],
+   "keywords": [
+    "ps5 data transfer",
+    "transfer ps5 to ps5",
+    "ps5 nueva"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "Any game or saved data that's already saved on your destination console doesn't transfer.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/transfer-games-saved-data-ps4-ps5/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "La consola de destino se reinicia automáticamente durante la transferencia de datos.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    }
+   ],
+   "status": "verified",
+   "covered_by": "gta6-ps5-transfer-new-ps5",
+   "why": "Night build lane Dec 24: produced as a SPARE (EN + short_es), not booked. If the prediction is still wanted, record it before publishing (python -m studio.oppscore, then record ps5-transfer-gta6-new-ps5 gta6-ps5-transfer-new-ps5 --lang en|es). General Sony rules for PS5 games: the page doesn't name GTA 6. Never advise sharing accounts or playing on two consoles.",
+   "updated": "2026-12-24",
+   "distinct_from": [
+    "gta6-ps5-usb-make-room",
+    "gta6-ps5-download-rest-mode"
+   ]
+  },
+  {
+   "key": "ps5-gta6-crash-first-steps",
+   "added": "2026-12-24",
+   "family": "hardware",
+   "lang": "en+es",
+   "category": "how-to",
+   "title_en": "GTA 6 keeps crashing on PS5? Do this first",
+   "title_es": "¿GTA 6 se cierra solo en PS5? Haz esto primero",
+   "search": [
+    "gta 6 keeps crashing on ps5",
+    "gta 6 ce-108255-1",
+    "gta 6 se cierra solo ps5"
+   ],
+   "keywords": [
+    "ce-108255-1",
+    "rebuild database",
+    "gta 6 crashing ps5"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.playstation.com/en-us/support/error-codes/ps5/ce-108255-1/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "An error occurred with the game/application. Try updating your game.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "Select Rebuild Database to scan the drive and create a new database of all content on the system.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-error-codes-ps5-amp-xbox-all-meanings-amp-fixes-77914",
+     "publisher": "XboxPlay.games",
+     "quote": "Then enter Safe Mode and ‘Rebuild Database’",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://egamers.io/gta-6-wont-launch-or-download-on-ps5-or-xbox-steps-to-try-first/",
+     "publisher": "eGamers.io",
+     "quote": "Boot into Safe Mode and pick Clear Cache and Rebuild Database.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    }
+   ],
+   "status": "verified",
+   "covered_by": "gta6-ps5-crash-first-steps",
+   "why": "Night build lane Dec 24: produced as a SPARE (EN + short_es), not booked. If the prediction is still wanted, record it before publishing (python -m studio.oppscore, then record ps5-gta6-crash-first-steps gta6-ps5-crash-first-steps --lang en|es). Never promise a fix: Sony's page for this code only says to update; rebuilding for GTA 6 rests on XboxPlay + eGamers, and some players still had trouble after it.",
+   "updated": "2026-12-24"
+  },
+  {
+   "key": "ps5-ssd-to-new-ps5",
+   "added": "2026-12-24",
+   "family": "hardware",
+   "lang": "en+es",
+   "category": "how-to",
+   "title_en": "How to move your PS5 SSD to a new PS5 (keep GTA 6)",
+   "title_es": "Cómo pasar el SSD a otra PS5 sin borrar GTA 6",
+   "search": [
+    "how to transfer ps5 ssd to new ps5",
+    "move m.2 ssd to another ps5",
+    "pasar ssd de ps5 a otra ps5"
+   ],
+   "keywords": [
+    "move ps5 ssd",
+    "ssd to new ps5",
+    "ssd a otra ps5"
+   ],
+   "place": null,
+   "grid": null,
+   "claim_status": "confirmed",
+   "sources": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "Formatting isn’t required when moving an M.2 SSD between two PS5 consoles.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "publisher": "PlayStation Support (official)",
+     "quote": "No es necesario formatear una unidad cuando estás moviendo una SSD M.2 entre dos consolas PS5.",
+     "checked": "2026-12-24",
+     "read": "direct (studio.sourcecheck quote FOUND, 2026-12-24)"
+    }
+   ],
+   "status": "verified",
+   "covered_by": "gta6-ps5-ssd-to-new-ps5",
+   "why": "Night build lane Dec 24: produced as a SPARE (EN + short_es), not booked. If the prediction is still wanted, record it before publishing (python -m studio.oppscore, then record ps5-ssd-to-new-ps5 gta6-ps5-ssd-to-new-ps5 --lang en|es). The PS5 Pro is left out: no page we read names it for this step. Keep it a few days away from gta6-ps5-transfer-new-ps5 (same new-PS5 theme).",
+   "updated": "2026-12-24",
+   "distinct_from": [
+    "gta6-ps5-ssd-install",
+    "gta6-ps5-usb-make-room"
+   ]
+  },
+  {
+   "key": "dec24-thrax-boone",
+   "added": "2026-12-24",
+   "family": "rare cars",
+   "lang": "en+es",
+   "category": "location",
+   "title_en": "GTA 6 Thrax location: check this trailer",
+   "title_es": "Dónde sale el Thrax en GTA 6: revisa este remolque",
+   "search": "gta 6 thrax location",
+   "keywords": [
+    "Boone Speedway",
+    "Hamlet",
+    "Thrax"
+   ],
+   "place": "Boone Speedway, Hamlet",
+   "grid": null,
+   "claim_status": "community-found",
+   "sources": [
+    "https://www.vice.com (Dec 2)",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/ (Dec 18)",
+    "https://xboxplay.games"
+   ],
+   "status": "PRODUCED",
+   "covered_by": "gta6-thrax-boone-speedway",
+   "why": "Random spawn on the trailer next to the yellow Scoop container, parking lot south of the track; three independent guides. A reserve, not a numbered map spot (the place depends on luck).",
    "updated": "2026-12-24"
   }
  ],

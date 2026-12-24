@@ -19,17 +19,17 @@ import re as _re
 # Deals shown as direct Amazon buttons on the links page (bio link) and the homepage. Update prices here when they
 # change. Nov 26 (Amazon Associates program policy): NO product prices next to Amazon links unless served by Amazon
 # (PA-API, < 24 h); say "on sale" / "see today's price" instead.
-DEALS_CHECKED = "Dec 20"  # Dec 20 review: list re-read, no typed prices or sale claims; all 3 products live + in stock on amazon.com and the free 30-day Prime trial confirmed on Amazon's page (fetched with compression); PS Store + Xbox Store list GTA VI at $79.99 / Ultimate $99.99, not discounted
+DEALS_CHECKED = "Dec 20"  # Dec 20 review: list re-read, no typed prices or sale claims; all 3 products live + in stock on amazon.com and the free 30-day Prime trial confirmed on Amazon's page (fetched with compression); PS Store + Xbox Store list GTA VI at $79.99 / Ultimate $99.99, not discounted. Dec 24: Amazon answered with its bot check (never worked around), so the date did NOT move; the one line that promised an offer (free 30-day Prime trial) is worded without it
 # Dec 6 (owner website audit #2, "verify current offers before recommending purchases"): every DEALS listing re-read on
 # amazon.com: DualSense, PULSE headset and GTA 6 for PS5 sold by Amazon.com and in stock; the Samsung 990 PRO 1 TB
 # listing's buy box moved to a third-party seller at a price far above its Nov 30 level, so it left this list
-LIVE_REVIEWED = "2026-12-23"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day"). Dec 23 re-read: dated lines kept; Nov 17 cheats line updated (guides now report post-story cheats); Nov 30 Vintage Pack line still true (Rockstar page read Dec 23)
+LIVE_REVIEWED = "2026-12-24"  # Dec 6 audit #1: the live hubs show this explicit "Last reviewed" date (never "every day"). Dec 23 re-read: dated lines kept; Nov 17 cheats line updated (guides now report post-story cheats); Nov 30 Vintage Pack line still true (Rockstar page read Dec 23). Dec 24 re-read (EN + ES): Nov 24 Black Friday line said the offers "are over" (end dates never confirmed): reworded; platforms, prices and the Vintage Pack re-read on the official pages
 # Nov 30 (affiliate-link-verification.md, amazon.com read directly): the store-wide "Black Friday sale" link and the Pulse
 # Elite search (only refurbished results) are gone; storage and headset point at listings checked in stock and compatible
 DEALS = [("🎮 PS5 DualSense controller (Midnight Black)", "see today's price on Amazon", "https://www.amazon.com/dp/B0FY6Y9WZT"),
          ("🎧 PlayStation PULSE wireless headset (PS5)", "see today's price on Amazon", "https://www.amazon.com/dp/B0HNMCHPBB"),
          ("🌴 GTA 6 for PS5", "see today's price on Amazon", "https://www.amazon.com/dp/B0H6K928WL"),
-         ("📦 Free 30-day Amazon Prime trial", "fast delivery on eligible items", "https://www.amazon.com/tryprimefree")]
+         ("📦 Amazon Prime trial", "see today's terms on Amazon", "https://www.amazon.com/tryprimefree")]
 
 
 def deals_html(heading="🎮 GTA 6 gear on Amazon"):
@@ -55,6 +55,10 @@ def amz(q):
     from studio import affiliate
     return affiliate.url(q if q.startswith("http") else f"https://www.amazon.com/s?k={q.replace(' ','+')}")
 
+# Dec 24 (visitor check, phone 390 px): a plain background on "h1 span" fills Anton's whole 1.51em font box, so on a
+# two-line headline the pink box covered the bottom of the line above ("GTA 6 rare car locations:" was cut in half). The
+# highlight is now a 1.21em band placed from Anton's own metrics (1.02em above the baseline, 0.19em below), which clears
+# the descenders (0.13em) of the line above at line-height 1.2. The homepage has its own CSS: refresh_home adds the same.
 CSS = """:root{--bg:#0d0717;--panel:#170d26;--panel-2:#21123a;--line:#3a2357;--fg:#f4eefc;--muted:#b7a9cf;--pink:#ff1f8e;--cyan:#00e5d2;
 --display:"Anton","Impact","Arial Narrow",sans-serif;--body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.65}
@@ -62,8 +66,8 @@ CSS = """:root{--bg:#0d0717;--panel:#170d26;--panel-2:#21123a;--line:#3a2357;--f
 nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px;flex-wrap:wrap}
 .brand{font-family:var(--display);font-size:24px;letter-spacing:.02em;color:var(--fg);text-decoration:none}.brand b{color:var(--cyan);font-weight:400}
 main table{table-layout:fixed;max-width:100%}main td,main th{overflow-wrap:anywhere}h2.cat{margin:26px 0 10px}nav .menu{display:flex;flex-wrap:wrap;gap:2px 16px;font-weight:700;font-size:14px}nav .menu a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:32px;min-width:24px}nav .menu a:hover{color:var(--pink)}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,8vw,50px);line-height:1.15;margin:0 0 12px;text-wrap:balance}
-h1 span{background:var(--pink);padding:0 .15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+h1{font-family:var(--display);font-weight:400;font-size:clamp(32px,8vw,50px);line-height:1.2;margin:0 0 12px;text-wrap:balance}
+h1 span{background:linear-gradient(var(--pink),var(--pink)) 0 .155em/100% 1.21em no-repeat;padding:0 .15em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 h2{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.15;margin:36px 0 8px;color:var(--fg)}
 h2::before{content:"";display:inline-block;width:10px;height:22px;background:var(--cyan);margin-right:10px;vertical-align:-2px}
 .meta{color:var(--muted);font-size:14px;margin:0 0 20px}.lede{font-size:19px;color:var(--fg)}
@@ -116,6 +120,8 @@ PIN_GUIDES = {
     "flip-flop-house-shoe-store": {"en": "/guides/gta-6-shoe-stores/", "es": "/es/guias/tienda-de-zapatos-gta-6/"},
     "cat:eggs": {"en": "/guides/gta-6-easter-eggs/", "es": "/es/guias/secretos-gta-6/"},
     "moses-sell-stolen-cars": {"en": "/guides/gta-6-stolen-cars-guide/", "es": "/es/guias/carros-robados-gta-6/"},
+    "christmas-house": {"en": "/guides/gta-6-christmas-house/", "es": "/es/guias/casa-de-navidad-gta-6/"},  # Dec 24
+    "tree-effigies": {"en": "/guides/gta-6-easter-eggs/", "es": "/es/guias/secretos-gta-6/"},
 }
 from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
 # Dec 7 map release (website freeze until then; docs/DEC7-RELEASE.md): registry labels, category pages, better search,
@@ -385,6 +391,14 @@ FEEDS = {"en": ("/feed.xml", "Vice Replay: GTA 6 news and guides"),
          "es": ("/es/feed.xml", "Vice Replay en español: guías de GTA 6")}
 
 
+def menu_es(path):
+    """The Spanish menu links; "EN" goes to the page's English pair (else the English home)."""
+    return f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/guias/">Guías</a>{SEASON_NAV["es"]}<a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}" hreflang="en">EN</a>'
+
+
+FOOT_ES = 'Prensa, correcciones y negocios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/contacto/">Contacto</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
+
+
 def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=None):
     body = disclose_first(light_maps(body), lang)
     if lang == "es":  # Dec 6 audit #5: shared helpers write English labels; Spanish pages get Spanish ones
@@ -411,8 +425,7 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
             {"@type": "ListItem", "position": 3, "name": title, "item": url}]})
     ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
     if lang == "es":
-        menu = f'<a href="/es/guias/gta-6-lanzamiento-en-vivo/">Noticias</a><a href="/es/guias/mapa-gta-6/">Mapa</a><a href="/es/progreso/">Progreso</a><a href="/es/guias/">Guías</a>{SEASON_NAV["es"]}<a href="/es/equipo/">Equipo</a><a href="{YT_ES}" target="_blank" rel="noopener">YouTube</a><a href="/{ALT.get(path, "")}" hreflang="en">EN</a>'
-        foot = 'Prensa, correcciones y negocios: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/es/contacto/">Contacto</a> · <a href="/es/acerca/">Quiénes somos</a> · <a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a> · <a href="/es/privacidad/">Privacidad</a> · <a href="/terms/" hreflang="en">Términos</a><br>Vice Replay es un canal de fans y no está afiliado con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto y GTA son marcas de Take-Two Interactive. Como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases): algunos enlaces de este sitio son de afiliado, sin costo extra para ti.'
+        menu, foot = menu_es(path), FOOT_ES
     else:
         menu = f'<a href="/guides/gta-6-launch-live/">News</a><a href="/guides/gta-6-map-leonida-places/">Map</a><a href="/progress/">Tracker</a><a href="/guides/">Guides</a>{SEASON_NAV["en"]}<a href="/gear/">Gear</a><a href="{YT}" target="_blank" rel="noopener">YouTube</a>' + (f'<a href="/{ALT[path]}" hreflang="es">ES</a>' if path in ALT else "")
         foot = 'Press, corrections &amp; business: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a> · <a href="/contact/">Contact</a> · <a href="/about/">About us</a> · <a href="/guides/gta-6-map-leonida-places/">GTA 6 map</a> · <a href="/links/">All our links</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a><br>Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive. Grand Theft Auto and GTA are trademarks of Take-Two Interactive. As an Amazon Associate I earn from qualifying purchases: some links on this site are affiliate links, at no extra cost to you.'
@@ -479,8 +492,16 @@ def video(vid, title):
         return ""
     return f'<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{vid}" title="{html.escape(title)}" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
 
+# Dec 24: no length, price or delivery promise typed here (Amazon's page can't always be re-read). The guides inside the
+# running hardware-bridge-2026-12 experiment keep the label they started with (content/learn/experiments.json): drop
+# PRIME_LABEL_KEPT once that experiment is closed.
+PRIME_LABEL = "Amazon Prime trial: see today's terms on Amazon"
+PRIME_LABEL_KEPT = "Free 30-day Amazon Prime trial: fast delivery"
+PRIME_KEPT_ON = {"gta-6-ps5-pro-worth-it", "gta-6-storage", "espacio-gta-6"}
+
+
 def gearbox(items, intro="Short on space for GTA 6? PlayStation says to clear at least 212 GB on a PS5; on Xbox, check the size on the game's store page. These links show current options and prices:"):
-    items = list(items) + [("Free 30-day Amazon Prime trial: fast delivery", "https://www.amazon.com/tryprimefree")]
+    items = list(items) + [(PRIME_LABEL, "https://www.amazon.com/tryprimefree")]
     lis = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in items)
     # Nov 29 affiliate audit: the disclosure sits ABOVE the links (it used to follow them)
     return f'<div class="box"><h3>Gear for GTA 6 (affiliate links)</h3><p class="sources" style="margin:0 0 8px">Affiliate links: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven\'t tested these products; check reviews and compatibility before you buy.</p><p>{intro}</p><div class="btns">{lis}</div><p class="sources" style="margin:10px 0 0"><a href="/gear/">All gear picks</a></p></div>'
@@ -515,34 +536,42 @@ def watchmore(vid, lang="en"):
         return f'<div class="box"><h3>Mira más</h3><div class="btns"><a class="item" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">Míralo en YouTube<span aria-hidden="true">→</span></a><a class="item" href="{YT_ES}?sub_confirmation=1" target="_blank" rel="noopener">Suscríbete a Vice Replay en Español<small>Noticias y Shorts de GTA 6 en español</small><span aria-hidden="true">→</span></a></div></div>'
     return f'<div class="box"><h3>Watch more</h3><div class="btns"><a class="item" href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">Watch this on YouTube<span aria-hidden="true">→</span></a><a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">Subscribe to Vice Replay<small>New GTA 6 news and Shorts every day</small><span aria-hidden="true">→</span></a></div></div>'
 
-CHEATS = [  # verified: GameSpot, PC Gamer, GamesRadar, Screen Rant, Vice (Nov 19)
- ("$250,000 cash", "250.000 $ en efectivo", "↑ → ↓ ← ↑ ← ↓ →", "Finish the main story", "Termina la historia principal"),
- ("Body armor", "Chaleco antibalas", "↓ ↑ ← ↑ ↑ ↑ ↑ ↑ ↓ ↓", "Complete 100 workouts", "Completa 100 entrenamientos"),
- ("Max ammo", "Munición al máximo", "↓ ↑ → ↓ ← ← ↑ ↑ ↓ ←", "Bronze medals at the shooting range (25; PC Gamer says 20)", "Medallas de bronce en el campo de tiro (25; PC Gamer dice 20)"),
- ("Infinite ammo", "Munición infinita", "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↓", "25 silver medals at the shooting range", "25 medallas de plata en el campo de tiro"),
- ("No reload", "Sin recargar", "↓ ↑ → ↓ ← ← ↑ ↓ ↓ ↑", "25 gold medals at the shooting range", "25 medallas de oro en el campo de tiro"),
- ("Maibatsu Boomazoom", "Maibatsu Boomazoom", "← ↑ → ↓ ← ← ↑ ←", "Complete 5 shopping challenges", "Completa 5 retos de compras"),
- ("Raise wanted level", "Subir nivel de búsqueda", "← ↓ → ↓ ↑ ↓ ↑", "Lose or escape a 3-star wanted level 25 times", "Pierde o escapa de 3 estrellas 25 veces"),
-]
-# Nov 30 (owner "RESEARCH, CONVERSION AND REVENUE PRIORITIES": actionable gameplay instructions need the original
-# source, not search summaries). The codes and steps were cross-checked on Nov 19 through search results; until the
-# outlets can be opened directly (owner checklist item 5) the codes are withheld, not shown as verified.
-CHEATS_WITHHELD = True
+# Dec 24, 2026: the full list is data (site/cheats.json). It was on hold Nov 30-Dec 24 because the codes had only been
+# cross-checked through search summaries; on Dec 24 every code was compared in GamesRadar, PowerPyx and Game8 read
+# directly (each is in at least two of the three). Guide-reported, not official, not tested by us: the page says so.
+CHEAT_GROUPS = [("player", "Player cheats", "Trucos de jugador"), ("combat", "Weapon and combat cheats", "Trucos de armas y combate"),
+                ("vehicles", "Vehicle cheats", "Trucos de vehículos"), ("world", "Time and weather cheats", "Trucos de hora y clima"),
+                ("filters", "Screen filter cheats", "Trucos de filtros de pantalla")]
+_ARROWS = {"en": {"↑": "Up", "↓": "Down", "←": "Left", "→": "Right"},
+           "es": {"↑": "Arriba", "↓": "Abajo", "←": "Izquierda", "→": "Derecha"}}
+
+
+def cheat_list():
+    return json.load(open(os.path.join(STUDIO, "site", "cheats.json")))["cheats"]
 
 
 def cheat_table(lang="en"):
-    en = lang == "en"
-    if CHEATS_WITHHELD:
-        return ('<div class="box"><h3>' + ("Codes on hold while we re-check them" if en else "Códigos en revisión") + '</h3><p style="margin:0">'
-                + ("We removed the code list and button steps for now: on Nov 30 we could only confirm them through search summaries, "
-                   "and Rockstar hasn't published a cheat list. They come back here once we've read the original sources directly."
-                   if en else "Quitamos la lista de códigos y los pasos por ahora: el 30 de noviembre solo pudimos confirmarlos con resúmenes de búsqueda, "
-                   "y Rockstar no ha publicado una lista. Vuelven aquí cuando leamos las fuentes originales directamente.") + '</p></div>')
-    unlock = "Unlock" if en else "Se desbloquea"
-    code = 'style="font-family:system-ui,-apple-system,\'Segoe UI Symbol\',\'Noto Sans Symbols 2\',sans-serif;color:var(--cyan);font-size:24px;letter-spacing:6px;line-height:1.3;margin:4px 0 6px;word-break:break-word"'
-    return '<div class="cheats">' + "".join(
-        f'<div class="box" style="margin:12px 0"><h3>{html.escape(r[0] if en else r[1])}</h3><p {code}>{r[2].replace(" ", "")}</p>'
-        f'<p style="margin:0;color:var(--muted)"><b>{unlock}:</b> {html.escape(r[3] if en else r[4])}</p></div>' for r in CHEATS) + "</div>"
+    """Every cheat, grouped: name, what it does, the D-pad code (arrows read out as words by screen readers), unlock."""
+    es = lang == "es"
+    L = "es" if es else "en"
+    unlock = "Se desbloquea" if es else "Unlock"
+    code = ("font-family:system-ui,-apple-system,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;color:var(--cyan);"
+            "font-size:22px;letter-spacing:5px;line-height:1.3;margin:3px 0;word-break:break-word")
+    out = []
+    for key, en_h, es_h in CHEAT_GROUPS:
+        rows = [c for c in cheat_list() if c["group"] == key]
+        out.append(f'<h2>{es_h if es else en_h}</h2><div class="box cheats" style="padding:4px 16px">')
+        for i, c in enumerate(rows):
+            say = ", ".join(_ARROWS[L][x] for x in c["code"])
+            what = c[f"what_{L}"]
+            if es and c["es"] != c["en"]:   # the guides (and an English menu) use the English name
+                what = c["en"] + (": " + what if what else "")
+            out.append(f'<div style="padding:12px 0{";border-top:1px solid var(--line)" if i else ""}"><b>{html.escape(c[L])}</b>'
+                       + (f' <span style="color:var(--muted)">· {html.escape(what)}</span>' if what else "")
+                       + f'<div role="img" aria-label="{say}" style="{code}">{c["code"]}</div>'
+                       f'<div style="color:var(--muted);font-size:15px">{unlock}: {html.escape(c[f"unlock_{L}"])}</div></div>')
+        out.append("</div>")
+    return "".join(out)
 
 GUIDES = []
 ANSWERS = {"en": [], "es": []}  # Dec 6 companion #6: (slug, path, title, updated, faq) of every guide with quick answers
@@ -559,14 +588,14 @@ NOTICES = {
  "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest update is 1.003.001 (Dec 8): <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
  "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest update, 1.003.001 (Dec 8), fixed three missions that wouldn\'t progress, autosaves and more: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
  "gta-6-launch-streams": 'Launch night is over. Who won it: <a href="/guides/gta-6-streaming-records/">GTA 6 streaming records</a>.',
- "gta-6-game-awards-nominations": 'The show is Thursday, December 10, at 7:30 PM Eastern. Our full preview: <a href="/guides/gta-6-game-awards/">GTA 6 at The Game Awards 2026</a>.',
+ "gta-6-game-awards-nominations": 'The show was on December 10. Who won: <a href="/guides/gta-6-game-awards/">GTA 6 at The Game Awards 2026, all the results</a>.',
  "gta-6-reviews": 'Metacritic still shows 99 for the PS5 version, now from 158 critic reviews.',
  "hora-de-lanzamiento-gta-6": 'GTA 6 ya salió: se desbloqueó el 19 de noviembre de 2026. Esta página explica cómo funcionó el lanzamiento. Lo nuevo: <a href="/es/guias/gta-6-lanzamiento-en-vivo/">noticias en vivo</a>.',
  "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? La actualización 1.003.001 (8 dic) arregló tres misiones que no avanzaban, el autoguardado y más: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
 }
 NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
 NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
-NOTICE_ON = {"gta-6-launch-checklist": "2026-12-07", "gta-6-launch-day-survival-guide": "2026-12-07",
+NOTICE_ON = {"gta-6-game-awards-nominations": "2026-12-24", "gta-6-launch-checklist": "2026-12-07", "gta-6-launch-day-survival-guide": "2026-12-07",
              "guia-lanzamiento-gta-6": "2026-12-07"}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
 
 
@@ -590,10 +619,12 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     # Dec 23 (PC review): the platform pair is tech, not map ("where" would file the EN half under Map & locations)
     ("tech", ("where-can-you-play", "donde-se-puede-jugar")),
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
-    ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros")),
+    ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
+             "christmas-house", "casa-de-navidad")),  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
     ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "price", "precio", "physical", "ultimate-edition")),
     ("tips", ("tips", "consejos", "beginner", "principiantes", "criminal", "perfil", "cheats", "trucos", "how-to", "trophies",
-              "darts", "dardos", "online")),
+              "darts", "dardos", "online",
+              "gyms", "gimnasios", "golf", "safe-codes", "cajas-fuertes")),  # Dec 24: guides behind the gym, golf and safe Shorts
     ("tech", ("settings", "ssd", "storage", "espacio", "ps5-pro", "pc", "fps")),
     ("story", ("characters", "radio", "how-long", "cuanto-dura", "vs-gta-5", "map-size")),
 ]
@@ -669,6 +700,7 @@ NEWS_SLUGS = {"gta-6-launch-live", "gta-6-hacker-sentence", "gta-6-online", "gta
 ES_GEAR = [  # Nov 24 review: Spanish pages showed the English affiliate box, disclosure included
     ("Gear for GTA 6 (affiliate links)", "Equipo para GTA 6 (enlaces de afiliado)"),
     ("Free 30-day Amazon Prime trial: fast delivery", "Prueba gratis de Amazon Prime (30 días): envío rápido"),
+    ("Amazon Prime trial: see today&#x27;s terms on Amazon", "Prueba de Amazon Prime: mira las condiciones de hoy en Amazon"),
     ("GTA 6 for Xbox Series X|S", "GTA 6 para Xbox Series X|S"), ("GTA 6 for PS5", "GTA 6 para PS5"),
     ("PS5 storage upgrade (2TB NVMe SSD with heatsink)", "Más espacio para PS5 (SSD NVMe de 2 TB con disipador)"),
     ("Xbox Series X|S storage expansion card", "Tarjeta de expansión de almacenamiento para Xbox Series X|S"),
@@ -959,6 +991,8 @@ def guide(slug, title, desc, date, body, faq=None, lang="en", modified=None, lea
     body = with_watch(slug, body, lang)
     body = soften_gear(slug, body, lang)
     body = with_advisor_link(slug, body, lang)
+    if slug in PRIME_KEPT_ON:
+        body = body.replace(html.escape(PRIME_LABEL), PRIME_LABEL_KEPT)
     if lang == "es":
         body = es_gear(body)
     sub = ""
@@ -995,22 +1029,25 @@ CARDS.update({
  "gta-6-launch-checklist": ("GTA 6 LAUNCH", "CHECKLIST", "jason-and-lucia-05.jpg"),
  "gta-6-map-leonida-places": ("BIGGER THAN", "VICE CITY", "leonida-map-poster.jpg"),
  "gta-6-storage": ("GTA 6 STORAGE FULL?", "FREE FIXES FIRST", "car-vapid-stanier-01.jpg"),
- "gta-6-cheats": ("GTA 6 CHEAT CODES", "$250K + 6 MORE", "car-grotti-cheetah-01.jpg"),
+ "gta-6-cheats": ("GTA 6 CHEAT CODES", "ALL 61 FOR PS5 + XBOX", "car-grotti-cheetah-01.jpg"),
  "gta-6-pc-release-date": ("GTA 6 ON PC", "WHEN?", "port-gellhorn-02.jpg"),
  "gta-6-launch-streams": ("LAUNCH NIGHT", "WHERE TO WATCH", "vice-city-13.jpg"),
  "gta-6-reviews": ("GTA 6 REVIEWS", "99 ON METACRITIC", "jason-and-lucia-03.jpg"),
  "gta-6-game-awards-nominations": ("GAME OF THE YEAR", "8 NOMINATIONS", "lucia-caminos-10.jpg"),
  "gta-6-launch-live": ("GTA 6 NEWS", "LIVE UPDATES", "vice-city-21.jpg"),
- "trucos-gta-6": ("TRUCOS DE GTA 6", "250.000 $ + 6 MÁS", "car-grotti-cheetah-01.jpg"),
+ "trucos-gta-6": ("TRUCOS DE GTA 6", "61 CÓDIGOS PS5 Y XBOX", "car-grotti-cheetah-01.jpg"),
  "espacio-gta-6": ("¿SIN ESPACIO?", "PS5: LIBERA 212 GB", "car-vapid-stanier-01.jpg"),
  "hora-de-lanzamiento-gta-6": ("GTA 6: ¿A QUÉ HORA", "SE DESBLOQUEA?", "vice-city-05.jpg"),
  "gta-6-pc": ("GTA 6 EN PC", "¿CUÁNDO?", "port-gellhorn-02.jpg"),
  "gta-6-lanzamiento-en-vivo": ("LANZAMIENTO GTA 6", "EN VIVO", "vice-city-21.jpg"),
 })
 FAQS = {
- "gta-6-cheats": [("Are there GTA 6 cheat codes?", "Yes. Launch guides from GameSpot, GamesRadar and PC Gamer list them, but they only unlock after you finish the main story. We've put the exact codes and button steps on hold until we can check them at the original sources."),
-                  ("Do GTA 6 cheats disable trophies?", "Yes. While a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back."),
-                  ("Is there a GTA 6 money cheat?", "Yes: up, right, down, left, up, left, down, right gives $250,000 once you finish the story, according to GameSpot, PC Gamer and GamesRadar. Cheats block saving, so the cash doesn't stay in your save. 'Money generator' sites are scams.")],
+ "gta-6-cheats": [("Are there GTA 6 cheat codes?", "Yes. Guides list 61 of them for PS5 and Xbox Series X|S. They only work after you finish the main story, and most also need their own challenge first."),
+                  ("How do you enter cheats in GTA 6?", "In free roam, press Up on the D-pad to open your phone. On its home screen, hold L1 and press R1 (LB and RB on Xbox), keep holding, then enter the arrows on the D-pad."),
+                  ("Do GTA 6 cheats disable trophies?", "Yes. Any cheat turns off saving and trophies or achievements until you quit the game, even if you switch the cheat off. Save first, then restart and load that save."),
+                  ("Is there a GTA 6 money cheat?", "Yes: up, right, down, left, up, left, down, right adds $250,000 once you finish the story. You can't save after using it, so the cash doesn't stay in your save. 'Money generator' sites are scams."),
+                  ("Is there a cheat to lower your wanted level?", "No. Of the 61 cheats, only two change your police heat, and both raise it: Raise heat level and Raise wanted level."),
+                  ("Why isn't my GTA 6 cheat working?", "Check Progress > Cheats: the list appears only after the story, and it shows which cheats you've unlocked on that save. Some cheats also can't run together, like Attack force and Unlimited Focus (GTABase).")],
  "gta-6-storage": [("How much space does GTA 6 need?", "PlayStation says to clear at least 212 GB on a PS5; the Xbox Store's listing data puts the Xbox install at about 210 GB. Rockstar hasn't published a size."),
                    ("Can I play GTA 6 from a USB drive?", "No. On PS5 and Xbox Series X|S, current-gen games have to run from internal storage, a PS5 M.2 SSD or an Xbox storage expansion card. USB drives can only store them."),
                    ("Can I play PS4 games from a USB drive on PS5?", "Yes. Sony says PS4 games can be played directly from USB extended storage; PS5 games have to be copied back to the console storage or an M.2 SSD first.")],
@@ -1112,6 +1149,7 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox",
 <h2>Free fix 4: park games on a USB drive</h2>
 <p>Both consoles can store games on an external USB drive. PS5 and Xbox Series games need to be moved back to fast storage to play, but parking them outside is quicker than downloading again. Older games are the exception: <b>PS4 games play straight from USB on a PS5</b> (Sony), and Xbox One games play from USB on Series X|S, so moving them out frees internal space for GTA 6.</p>
 <p>PS5 USB rules (Sony): SuperSpeed USB 5 Gbps or faster, 250 GB to 8 TB, plugged in directly (no hub). Xbox's spec sheet lists support for USB 3.1 external drives.</p>
+<p><b>How to move a PS5 game (Sony):</b> go to Settings &gt; Storage &gt; USB Extended Storage &gt; Format as USB Extended Storage (this erases the drive). Then open your Game Library, highlight the game, press the options button and choose Move Games and Apps. To play it again, highlight it in the Installed tab, press the options button and choose Copy to put it back on the console.</p>
 <h2>If you still need space: the upgrade</h2>
 <p><b>PS5:</b> the console has an expansion slot for an M.2 NVMe SSD (PCIe Gen4, 250 GB to 8 TB), and Sony says it needs a heatsink or heat transfer sheet. Sony's guide covers the original PS5, the PS5 Slim and the PS5 Pro. A 2 TB drive gives you room for GTA 6 and a lot more; <a href="/guides/gta-6-best-ssd/">our PS5 SSD guide</a> has the size limits and 1 TB vs 2 TB picks.</p>
 <p><b>Xbox Series X|S:</b> current-gen games have to run from internal storage or an official storage expansion card, which plugs into the back. A regular USB drive can store them, but can't play them. Look for "officially licensed" or the Designed for Xbox badge; <a href="/guides/gta-6-xbox-storage-size/">GTA 6 on Xbox</a> has the Series S math.</p>
@@ -1120,24 +1158,21 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox",
 {sources([("Forbes: GTA 6 download size","https://www.forbes.com/sites/erikkain/2026/11/16/gta-6-release-date-time-ps5-xbox-series-x-download-size-day-one-update/"),("PlayStation: Grand Theft Auto VI (clear at least 212 GB on PS5) (official, read Nov 30)","https://www.playstation.com/en-us/games/grand-theft-auto-vi/"),("PlayStation: how to add M.2 SSD storage to PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/"),("PlayStation: USB extended storage on PS5 (official, read Nov 30)","https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"),("Xbox: Xbox Series X specs (Storage Expansion Cards, USB 3.1) (official, read Nov 30)","https://www.xbox.com/en-US/consoles/xbox-series-x"),("Xbox Wire: Xbox Series X and Series S storage primer (Xbox One games play from USB)","https://news.xbox.com/en-us/2020/09/24/xbox-series-x-and-xbox-series-s-custom-storage-solution-primer/"),("Xbox: storage options for Xbox Series X|S","https://support.xbox.com/en-US/help/hardware-network/console/xbox-series-x-s-storage-options")])}""", modified="2026-12-23")
 
 # 6. Cheats tracker
-guide("gta-6-cheats", "GTA 6 Cheats: What's Confirmed and What We're Re-Checking",
- "GTA 6 cheats on PS5 and Xbox: what guides report (a $250,000 money cheat after the story, no saves or trophies while one is active), why we've put the code list on hold until we can check the original sources, and the scams to avoid.",
- "2026-11-19", f"""<h1>GTA 6 cheats: <span>what we can confirm</span></h1>
-<p class="meta">Updated December 23, 2026 · Vice Replay · Codes on hold until we read the original sources directly</p>
-<p class="lede">Short answer: guides report that <b>GTA 6 has cheats</b>, including a <b>$250,000 money cheat</b>, that they <b>only unlock after the main story</b> and that using one turns off saving and trophies for that session. Rockstar hasn't published a cheat list, so treat all of this as reported, not confirmed. <b>Save in a separate slot before you try anything.</b></p>
-<div class="box"><h3>How GTA 6 cheats work</h3><ul class="list" style="margin:0"><li><b>Finish the story first:</b> cheats unlock after the main story is done (Eurogamer found the cheat menu appears after the credits). PC Gamer says the unlock only counts for that save file.</li><li><b>Earn each one:</b> many cheats also have their own unlock challenge, so knowing a code isn't enough.</li><li><b>No saves, no trophies:</b> while a cheat is on, saving is blocked and Trophies/Achievements are off for the rest of that session. Load a clean save to get them back.</li><li><b>Entering a code:</b> guides describe using the in-game phone; we've put the exact button steps on hold until we can check them at the original sources.</li></ul></div>
-<h2>GTA 6 cheat codes (on hold)</h2>
+guide("gta-6-cheats", "GTA 6 Cheats: All 61 Codes for PS5 and Xbox",
+ "All 61 GTA 6 cheat codes for PS5 and Xbox Series X|S: money, armor, ammo, cars, weather and filters, how to enter them, what unlocks each one, and what they turn off.",
+ "2026-11-19", f"""<h1>GTA 6 cheats: <span>all 61 codes</span></h1>
+<p class="meta">Updated December 24, 2026 · Vice Replay · Every code compared in at least two guides</p>
+<p class="lede">GTA 6 has <b>61 cheats</b>, and the codes are the same on <b>PS5</b> and <b>Xbox Series X|S</b>. Three things to know first: they work <b>only after you finish the story</b>, most also need <b>their own challenge</b>, and using any of them <b>turns off saving and trophies</b> until you quit. Make a manual save before you try one.</p>
+<div class="box"><h3>How to enter a cheat</h3><ol class="list" style="margin:0"><li>Finish the story, then open <b>Progress &gt; Cheats</b> in the menu to see which cheats you've unlocked.</li><li>In free roam, press <b>Up</b> on the D-pad to take out your phone and stay on its home screen.</li><li>Hold <b>L1</b> and press <b>R1</b> (on Xbox, hold <b>LB</b> and press <b>RB</b>). Keep holding both.</li><li>Enter the arrows on the <b>D-pad</b>.</li></ol></div>
+<h2>What cheats turn off</h2>
+<ul class="list"><li><b>No saving and no trophies or achievements</b> until you quit the game, even if you switch the cheat off (xboxplay, GTABase).</li><li><b>To go back to normal:</b> close the game, start it again and load a save from before the cheat. Anything you did after the cheat is lost (VICE, GTABase).</li><li>Some cheats can't run together, like Attack force and Unlimited Focus (GTABase).</li></ul>
 {cheat_table("en")}
-<h2>Which cheat lists to trust</h2>
-<p>Launch-day guides list around 60 cheats, but they don't all agree on every code or unlock. We left out codes where guides disagree (like the weather cheat's unlock) or that only one guide lists. Before launch, most "GTA 6 cheat" lists were GTA 5 codes with a new name, so check the date on any list you use.</p>
 <h2>Is there a money cheat?</h2>
-<p>Guides report a cheat worth <b>$250,000</b> once you finish the story (code on hold, see above). They also report that you can't save while a cheat is active, so don't count on keeping that cash. GTA 5 never had a money cheat. Any site offering a GTA 6 "money generator" is a scam.</p>
-<h2>Trophy hunting? Do this</h2>
-<ul class="list"><li>Make a manual save before trying cheats.</li><li>Play with cheats, then quit and reload your clean save to keep earning trophies.</li><li>Cheats are a story-mode feature: GTA 5's never worked online, and Rockstar hasn't announced an online mode for GTA 6.</li></ul>
-<h2>Scam alert</h2>
-<p>Any site or video asking for your PlayStation or Xbox login, or offering a "money generator" download, is a scam. Never type your password anywhere except the official store or console.</p>
+<p>Yes, one: <b>$250,000</b>, once the story is done. You can't save after using it, so the cash doesn't stay in your save (VICE). Want money that stays? See <a href="/guides/gta-6-make-money/">how to make money in GTA 6</a>. Any site offering a "money generator", or asking for your PlayStation or Xbox login, is a scam.</p>
+<h2>How we checked this list</h2>
+<p>On December 24 we compared all 61 codes in the full lists at GamesRadar, PowerPyx and Game8. Each code is the same in at least two of the three. Dexerto prints different arrows for six of them (Raise wanted level, Unlimited Focus, Body armor, Exploding bottles, Cycle weather and Dark Mirror); ours match GamesRadar, Game8 and PC Gamer. Where guides disagree on how to unlock a cheat, the list says so. Rockstar hasn't published its own list, and we haven't tested the codes ourselves, so <b>Progress &gt; Cheats</b> in your game has the last word. Tell us if one doesn't match.</p>
 {gearbox(GAME + STORAGE, "Getting GTA 6 or making room for it? PlayStation says to clear at least 212 GB on a PS5. These links show current options and prices:")}
-{sources([("GameSpot: all GTA 6 cheats and how to unlock them","https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/"),("Vice: all GTA 6 cheat codes","https://www.vice.com/en/article/gta-6-cheat-codes-list/"),("GamesRadar: all GTA 6 cheats and how to unlock them","https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"),("PC Gamer: all GTA 6 cheats and how to unlock them","https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"),("Insider Gaming: all GTA 6 cheats","https://insider-gaming.com/all-gta-6-cheats-best-grand-theft-auto-6-cheat-codes/"),("VGTimes on Eurogamer's testing: cheats locked behind the story","https://vgtimes.com/gaming-news/175043-gta-6-locks-cheats-behind-the-main-story-and-disables-saving.html"),("Screen Rant: GTA 6 cheats for PS5 and Xbox","https://screenrant.com/gta-6-cheats-ps5-xbox/")])}""")
+{sources([("GamesRadar: GTA 6 cheats and how to unlock them","https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"),("PowerPyx: GTA 6 all cheats","https://www.powerpyx.com/gta-6-all-cheats/"),("Game8: list of all cheats","https://game8.co/games/GTA-6/archives/638611"),("VICE: all GTA 6 cheat codes","https://www.vice.com/en/article/gta-6-cheat-codes-list/"),("PC Gamer: all GTA 6 cheats and how to unlock them","https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"),("GTABase: GTA 6 cheats for PS5","https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"),("xboxplay: do cheats block achievements?","https://xboxplay.games/gta-6/gta-6-cheats-do-they-disable-trophies-amp-achievements-77431"),("Dexerto: GTA 6 cheat codes (six codes differ)","https://www.dexerto.com/wikis/gta-6/cheat-codes/")])}""")
 
 # 7-10. News articles (Nov 17)
 guide("gta-6-pc-release-date", "Is GTA 6 on PC? No Date Yet (Early 2027 Only Reported)",
@@ -1199,6 +1234,7 @@ guide("gta-6-game-awards-nominations", "GTA 6 at The Game Awards 2026: 8 Nominat
 <p class="lede">The Game Awards 2026 nominations came out on November 17, two days before GTA 6 even launched, and GTA 6 got <b>8 nominations</b>, including <b>Game of the Year</b>.</p>
 <h2>Lucia's actress, confirmed</h2>
 <p>One nomination finally confirmed something fans had guessed since the first trailer: <b>Manni L. Perez</b> plays Lucia. She's nominated for Best Performance. Jason's actor still hasn't been officially revealed.</p>
+<div class="note"><b>Update, December 24:</b> she won on December 10, and Rockstar's credits now name Dylan Rourke as Jason. <a href="/guides/gta-6-game-awards/">All the results</a>.</div>
 <h2>Why this is unusual</h2>
 <p>Games have to be out by the eligibility cutoff, and GTA 6 launches November 19, just inside it. Jurors got very little time with the game before voting on nominations.</p>
 <h2>When are the winners revealed?</h2>
@@ -1244,7 +1280,7 @@ guide("gta-6-launch-live", "GTA 6 Live Updates: Patches, Records and News After 
 <ul class="list"><li><a href="/guides/gta-6-storage/">Storage full? Free fixes first</a></li>
 <li><a href="/guides/gta-6-patch-notes/">Patch notes: every fix so far</a></li>
 <li><a href="/guides/gta-6-how-long-to-beat/">How long to beat GTA 6</a></li>
-<li><a href="/guides/gta-6-cheats/">Cheat codes: what's real</a></li>
+<li><a href="/guides/gta-6-cheats/">All 61 cheat codes</a></li>
 <li><a href="/guides/gta-6-streaming-records/">Streaming records: who won launch week</a></li>
 <li><a href="/guides/gta-6-launch-week-numbers/">Launch week in numbers</a></li></ul>
 {gearbox(GAME + STORAGE, "Getting the game or making room for it? Links go to the exact listings (PlayStation says to clear at least 212 GB on a PS5):")}
@@ -1270,6 +1306,7 @@ guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
 <h2>4. Guarda juegos en un disco USB</h2>
 <p>Ambas consolas pueden guardar juegos en un disco USB externo. Los juegos de PS5 y Xbox Series hay que pasarlos de vuelta para jugarlos, pero es más rápido que descargarlos otra vez. Los juegos anteriores son la excepción: <b>los de PS4 se juegan directo desde el USB en una PS5</b> (Sony) y los de Xbox One se juegan desde el USB en Series X|S, así que sacarlos libera espacio interno para GTA 6.</p>
 <p>Reglas de Sony para el USB en PS5: SuperSpeed USB de 5 Gbps o más, de 250 GB a 8 TB, conectado directo (sin hub). Las especificaciones de Xbox indican compatibilidad con discos externos USB 3.1.</p>
+<p><b>Cómo mover un juego de PS5 (Sony):</b> ve a Configuración &gt; Almacenamiento &gt; Almacenamiento ampliado USB &gt; Formatear como almacenamiento ampliado USB (esto borra la unidad). Después, en tu Biblioteca de juegos, selecciona el juego, presiona el botón de opciones y elige Mover juegos y aplicaciones. Para volver a jugarlo, cópialo de vuelta a la consola.</p>
 <h2>Si aún necesitas espacio</h2>
 <p><b>PS5:</b> tiene una ranura para un SSD M.2 NVMe (PCIe Gen4, de 250 GB a 8 TB) y Sony pide que tenga disipador o lámina térmica. La guía de Sony incluye la PS5 original, la Slim y la PS5 Pro. <a href="/es/guias/mejor-ssd-gta-6/">Nuestra guía de SSD para PS5</a> tiene las medidas máximas y opciones de 1 TB y 2 TB. <b>Xbox Series X|S:</b> los juegos actuales solo funcionan desde el almacenamiento interno o una tarjeta de expansión oficial; busca "licencia oficial" o el sello Designed for Xbox (<a href="/es/guias/gta-6-xbox-almacenamiento/">GTA 6 en Xbox: cuánto espacio ocupa</a>).</p>
 {gearbox(STORAGE, "Enlaces a los productos exactos que revisamos el 30 de noviembre (Amazon EE. UU.). Revisa la compatibilidad con tu consola antes de comprar:")}
@@ -1612,6 +1649,7 @@ for g in _JSON:
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
+                    .replace("<!--CHEATS-->", cheat_table(g.get("lang", "en")) if "<!--CHEATS-->" in b else "")
                      for h, b in g.get("sections", []))
     body += f'<div class="note">{g["note"]}</div>' if g.get("note") else ""
     body += gearbox(items, "Enlaces (Amazon EE. UU.):" if es else "Getting GTA 6 or making room for it? Links go to current listings:") if items else ""
@@ -1752,7 +1790,7 @@ ES_GEAR_ITEMS = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (c
            ("Audífonos para Xbox: Xbox Wireless Headset", "https://www.amazon.com/dp/B0DH689JGY"),
            ("GTA 6 para PS5", GAME[0][1]), ("GTA 6 para Xbox Series X|S", GAME[1][1]),
            # Dec 1: capture-card search removed (no model verified on a maker page; mostly unbranded results)
-           ("Prueba gratis de Amazon Prime (30 días)", "https://www.amazon.com/tryprimefree")]
+           ("Prueba de Amazon Prime: mira las condiciones de hoy en Amazon", "https://www.amazon.com/tryprimefree")]
 _es_items = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in ES_GEAR_ITEMS)
 page("es/equipo/", "Equipo para GTA 6 (Amazon) · Vice Replay", "Equipo para GTA 6: espacio para PS5 y Xbox, control, audífonos y el juego. Enlaces de Amazon.",
      banner('Equipo para <span>GTA&nbsp;6</span>', 'deals-gear')
@@ -1825,7 +1863,7 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>$250K money, armor, ammo: the cross-checked list</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>All 61 codes: money, armor, ammo, cars and filters</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/">GTA 6 guides<small>Unlock times, storage, the map</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/contact/">Contact us<small>contact@vicereplay.com</small><span aria-hidden="true">→</span></a>
 </div>""")
@@ -2190,6 +2228,19 @@ def _answer_date(d, lang):
     return f"{day} {_MES[m - 1]} {y}" if lang == "es" else f"{['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][m - 1]} {day}, {y}"
 
 
+# Dec 24 (visitor check): Shorts end on a half sentence so they loop ("Then run, because"); written out on the answers
+# pages it read as cut-off text (16 of 70 answers). The dangling connector goes; a line that only asks for a comment or
+# points to this website / our profile goes with it. The facts are untouched, and an answer never drops below 2 lines.
+_LOOP_END = _re.compile(r"\s*[,;:]?\s+(?:because|porque)[.…\s]*$", _re.I)
+_ASK_SKIP = _re.compile(r"\bd[ií]melo\b|\bvicereplay (?:punto com|dot com)\b|\b(?:our|nuestro) (?:profile|perfil|bio)\b", _re.I)
+
+
+def written_answer(lines):
+    kept = [x for x in lines if not _ASK_SKIP.search(x)]
+    kept = [_LOOP_END.sub(".", x) for x in (kept if len(kept) >= 2 else lines)]
+    return kept
+
+
 def answers_html(entries, lang):
     from studio import answers as A
     T, es = ANSWERS_T[lang], lang == "es"
@@ -2227,6 +2278,7 @@ def answers_pages():
     from studio import answers as A
     global ASK_ENTRIES
     entries, _ = A.build()
+    entries = [{**e, "lines": written_answer(e["lines"])} for e in entries]
     ASK_ENTRIES = entries
     probs = A.problems(entries)
     if probs:
@@ -2380,7 +2432,7 @@ def refresh_home():
         gm = _re.search(r'<section class="group"><h2>GTA 6 guides</h2>.*?</section>', doc2, flags=_re.S)
         doc2 = doc2[:gm.end()] + sec + doc2[gm.end():]
     doc2 = home_guide_links(doc2)
-    style = ('<style id="vr-cards">.cards{display:grid;gap:10px}.card{display:block;background:var(--panel-2);border:1px solid var(--line);'
+    style = ('<style id="vr-cards">h1 span{background:linear-gradient(var(--pink),var(--pink)) 0 .155em/100% 1.21em no-repeat}.cards{display:grid;gap:10px}.card{display:block;background:var(--panel-2);border:1px solid var(--line);'
              'border-radius:14px;color:var(--fg);text-decoration:none}.card:hover{border-color:#ff1f8e}.card.pic{display:grid;'
              'grid-template-columns:120px 1fr;gap:12px;align-items:center;padding:10px}.card.pic img{display:block;width:100%;height:auto;'
              'aspect-ratio:40/21;border-radius:8px}.card.pic b{font-size:16px;line-height:1.3;display:block}.card.pic small{color:var(--muted);'
@@ -2498,17 +2550,23 @@ NOTFOUND_JS = ('<script>(function(){var d=document,p=location.pathname;if(!/^\\/
                'var b=d.querySelector("nav .brand");if(b)b.href="/es/"})()</script>')
 
 
-def notfound_body(latest):
-    """The 404 page body: English (default) + Spanish (shown by NOTFOUND_JS on Spanish paths). `latest` = GUIDES rows."""
+def notfound_body(latest, menu="", foot=""):
+    """The 404 page body: English (default) + Spanish (shown by NOTFOUND_JS on Spanish paths). `latest` = GUIDES rows.
+    Dec 24 (visitor check): the Spanish copy sat under the English menu and above the English footer. `menu` + `foot` =
+    the Spanish ones, inside the Spanish block; once the script sets lang="es", CSS alone hides the English pair."""
     item = lambda href, text: f'<a class="item" href="{href}">{html.escape(text)}<span aria-hidden="true">→</span></a>'
     en = "".join(item(f"/guides/{s}/", t) for s, t, _, _ in latest)
     es = "".join(item(h, t) for h, t in NOTFOUND_ES)
-    return (f"""<div id="nf-en"><h1>This page went <span>off the map</span></h1>
+    es_nav = f'<nav class="nf-nav" aria-label="Menú"><div class="menu">{menu}</div></nav>' if menu else ""
+    es_foot = f'<footer class="nf-foot">{foot}</footer>' if foot else ""
+    css = ('<style>html[lang=es] .wrap>nav .menu,html[lang=es] .wrap>footer{display:none}html[lang=es] .wrap>nav{margin-bottom:6px}'
+           '</style>' if menu and foot else "")
+    return (f"""{css}<div id="nf-en"><h1>This page went <span>off the map</span></h1>
 <p class="lede">The link is old or mistyped. Here's what's new on Vice Replay instead.</p>
 <div class="btns">{item("/guides/gta-6-launch-live/", "🔴 GTA 6 news: live updates")}{en}{item("/guides/", "All guides")}</div></div>
-<div id="nf-es" lang="es" hidden><h1>Esta página se salió <span>del mapa</span></h1>
+<div id="nf-es" lang="es" hidden>{es_nav}<h1>Esta página se salió <span>del mapa</span></h1>
 <p class="lede">El enlace es viejo o tiene un error. Esto es lo que hay en Vice Replay en español.</p>
-<div class="btns">{es}</div></div>
+<div class="btns">{es}</div>{es_foot}</div>
 """ + NOTFOUND_JS)
 
 
@@ -2532,7 +2590,7 @@ def write_feeds_404_manifest():
     feed(sorted(GUIDES, key=lambda g: g[3], reverse=True), "feed.xml", FEEDS["en"][1], DOMAIN + "/", "en")  # Dec 23 (upgrade scan round 2 SEO-2): same titles as the <link>
     feed(sorted(GUIDES_ES, key=lambda g: g[3], reverse=True), "es/feed.xml", FEEDS["es"][1], DOMAIN + "/es/", "es")
     page("404/", "Page not found · Vice Replay", "This page went off the map.",
-         notfound_body(sorted(GUIDES, key=lambda g: g[3], reverse=True)[:6]))
+         notfound_body(sorted(GUIDES, key=lambda g: g[3], reverse=True)[:6], menu_es("404/"), FOOT_ES))
     d404 = os.path.join(SITE, "404")
     doc = open(os.path.join(d404, "index.html")).read()
     doc = doc.replace('content="index,follow,max-image-preview:large"', 'content="noindex"')

@@ -1,0 +1,32 @@
+{
+ "live_json": "Only the FIRST entry of live.json in this folder is new (Dec 25). Insert that entry at the top of the current site/live.json; don't copy the whole file over, the main chat may have changed the rest since 3:14 AM ET Dec 24.",
+ "reread_on_dec_25_before_publishing": [
+  {
+   "fact": "PlayStation: clear at least 212 GB on a PS5",
+   "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+   "read": "2026-12-24",
+   "quote": "Get ready by clearing a minimum of 212GB of storage space on your PlayStation 5."
+  },
+  {
+   "fact": "The PS5 box has a code, not a disc",
+   "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+   "read": "2026-12-24",
+   "quote": "Physical (Code-In-Box) versions will only contain a game download code inside the box to support pre-load. A disc will not be included in the box."
+  },
+  {
+   "fact": "Newest update is still 1.003.001 (Dec 8)",
+   "how": "python -m studio.patchwatch plus the Rockstar patch-notes source on /guides/gta-6-patch-notes/. If there is a newer one, change the number and date in: the live entry EN + ES, and 'Update first' / 'Actualiza primero' in both beginner pages.",
+   "url": "https://www.vice.com/en/article/gta-6-update-1-003-001-patch-notes/",
+   "read": "2026-12-24"
+  },
+  {
+   "fact": "The beginner pages with the first-hour list are live before this entry goes up (it promises 'seven early tips' / 'siete consejos')",
+   "url": "https://vicereplay.com/guides/gta-6-beginner-tips/"
+  }
+ ],
+ "not_in_the_entry_on_purpose": "No price, no Christmas event claim, no Xbox size and no Xbox offline rule, so none of those need a check.",
+ "comment_answer_en": "Congrats! Let it download and update first. Then just follow the story: that's how you unlock your tools and phone apps. Save by hand from the pause menu, because you can't replay missions, and stash your cash under the loose floorboards in Jason's bedroom until you get the bank app. Are you on PS5 or Xbox?",
+ "comment_answer_es": "¡Felicidades! Primero deja que se descargue y se actualice. Después sigue la historia: así desbloqueas las herramientas y las apps del teléfono. Guarda a mano desde el menú de pausa, porque no puedes repetir misiones, y esconde tu efectivo bajo las tablas sueltas del piso, en el cuarto de Jason hasta que tengas la app del banco. ¿Juegas en PS5 o en Xbox?",
+ "comment_rules": "No links. Post only through python -m studio.comments / studio.replies as usual; vary the wording between answers so the same text isn't pasted many times.",
+ "read_fresh": "Read each page fresh on Dec 25 with sourcecheck.fetch(url, refresh=True); a plain fetch returns the cached Dec 24 copy."
+}

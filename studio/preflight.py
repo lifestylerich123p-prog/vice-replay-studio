@@ -26,6 +26,7 @@ never used for a scheduled Short: the gate's own checks still apply in full).
 import argparse
 import datetime as dt
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -39,6 +40,24 @@ def _shorts(ep):
         yield "short", ep["short"], ep.get("short_title") or ep.get("title") or "", (ep.get("short_es") or {}).get("title")
     for s in ep.get("shorts") or []:
         yield s.get("id"), s.get("segments") or [], s.get("title") or "", (s.get("es") or {}).get("title")
+
+
+# Dec 24: "one guide only", "both ways", "las fuentes coinciden en dos formas" were wrong three times in one night.
+# A sentence that says nothing else exists (or that every guide agrees) needs a search for the others, not one source.
+TOTAL = re.compile(
+    r"\b(?:one (?:guide|source|site) only|only one (?:guide|source|site)|no (?:other|second) (?:guide|source|way|spot|place)"
+    r"|the only (?:way|spot|place)\b|(?:all(?: the)?|both|two real) ways\b|every way\b|(?:guides|sources) (?:all )?agree\b"
+    r"|una sola guía|solo una guía|la única (?:forma|manera)|todas las (?:formas|maneras)|las (?:dos|únicas) (?:formas|maneras)"
+    r"|ninguna otra (?:guía|forma)|las (?:guías|fuentes) coinciden)[^.!?\n]{0,50}", re.I)
+
+
+def total_claims(ep):
+    """Sentences in the narration, titles or descriptions that claim a total or an absence."""
+    texts = [ep.get("short_title"), ep.get("short_description"), ep.get("description")]
+    texts += [(ep.get("short_es") or {}).get(k) for k in ("title", "description")]
+    for _, segs, _, _ in _shorts(ep):
+        texts += [x.get(k) for x in segs for k in ("text", "text_es")]
+    return list(dict.fromkeys(m.group(0).strip() for t in texts if t for m in TOTAL.finditer(t)))
 
 
 def wants_spanish(ep):
@@ -56,6 +75,10 @@ def check(ep, langs=("en", "es"), today=None):
     shorts = list(_shorts(ep))
     if not shorts:
         return block, advice
+    found = [] if ep.get("total_search") else total_claims(ep)
+    if found:  # advice only: say it less broadly, or record the search ("total_search": "Dec 24: looked for ... in ...")
+        advice.append("total: " + " | ".join(found[:4]) + ": true only if you searched for the others. Reword (\"two ways, "
+                      "according to guides\") or record the search in \"total_search\"")
     # 1: facts (gate condition 1): 2+ sources, and the claim ledger BEFORE the render (owner Dec 8)
     if len(ep.get("sources") or []) < 2:
         block.append("fewer than 2 sources in the episode")

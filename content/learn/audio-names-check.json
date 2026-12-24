@@ -1160,12 +1160,32 @@
    "status": "ok",
    "sample": "audio-names-samples/es/52652354ffcd5e8c.mp3",
    "sha256": "432c7e394935c56368b8e37f615ebb2c15f60affdf7babf801e70dc338968422"
+  },
+  "1d4331fe3eed4bf2": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Pelican Valley",
+   "spoken": "Next stop: Pelican Valley.",
+   "heard": "Next stop, Pelican Valley.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/1d4331fe3eed4bf2.mp3",
+   "sha256": "3111c3336a1ac9a02192d09df0b962e4c849cd959f72268615fcf3595f202adf"
+  },
+  "9a056e8a0ed763a6": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Pelican Valley",
+   "spoken": "Próxima parada: Pelican Valley.",
+   "heard": "Próxima parada, Elie Camballé.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/9a056e8a0ed763a6.mp3",
+   "sha256": "dcf520cbdb9599054b40448d6e4fc9248a465cc30a326c0178311a0171bd43b9"
   }
  },
  "summary": {
   "en": {
    "voice": "af_heart",
-   "tested": 58,
+   "tested": 59,
    "listen": [
     "Abismo Key",
     "Belpoint",
@@ -1183,7 +1203,7 @@
   },
   "es": {
    "voice": "piper:es_MX-claude-high",
-   "tested": 58,
+   "tested": 59,
    "listen": [
     "Balsero",
     "Belpoint",
@@ -1199,6 +1219,7 @@
     "Lake Tallaloko",
     "Little Hardin Island",
     "Mile Zero Air Station",
+    "Pelican Valley",
     "Riquezas Keys",
     "Southwind",
     "Vespucci Island",

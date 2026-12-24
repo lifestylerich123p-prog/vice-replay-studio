@@ -1920,6 +1920,149 @@
    "measurement": "No people/vehicle scenery pick in a recipe_version 2 render; frame checks of upgraded renders",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-absence-claims",
+   "date": "2026-12-24",
+   "areas": [
+    "research",
+    "scripting",
+    "website"
+   ],
+   "title": "Claims that nothing else exists, written without searching for it",
+   "what_happened": "Within one night: 'one guide only' about the Boone Speedway Thrax (three guides report it), 'las fuentes coinciden en dos formas' and 'two real ways' in the Thrax Short, and a crash Short that credited a guide for an error code it never names. The first one reached a public Short's description and the website.",
+   "expected": "A total or an absence is stated only after a listed search for the others; otherwise 'two ways, according to guides'.",
+   "evidence": "Independent reviewers, Dec 24 (Thrax rare-car guide review and six-Shorts review); VICE Dec 2, GamesRadar+ Dec 18 and Xbox & Play Games read directly.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The claim ledger proves what a source says, never that no other source says something else; nothing asked for a search."
+   },
+   "correction": "Public description corrected and read back, website EN+ES corrected, Spanish Thrax Short re-voiced before publishing. studio.preflight now flags total/absence phrases until the episode records total_search.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_preflight.py::test_total_and_absence_claims_ask_for_a_listed_search"
+   },
+   "measurement": "Reviewer findings of the type 'more exist than stated' per week; target 0",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-expired-certificate-read-as-timeout",
+   "date": "2026-12-24",
+   "areas": [
+    "research",
+    "operations"
+   ],
+   "title": "One expired certificate made a readable site look down",
+   "what_happened": "PowerPyx pages failed at random and were logged as timeouts; one of its servers serves an expired certificate, the others are fine.",
+   "expected": "A certificate error on one server is told apart from a dead site and tried again, with verification always on.",
+   "evidence": "curl error 60 on some connections, clean reads on others, Dec 24.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Load-balanced hosts with one stale server; the reader stopped at the first failure."
+   },
+   "correction": "sourcecheck retries only certificate errors up to 4 times; verification is never disabled.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_sourcecheck_cert.py::test_an_expired_certificate_is_tried_again_and_a_healthy_server_is_read"
+   },
+   "measurement": "PowerPyx reads marked failed per nightly re-check",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-swap-timezone-crash",
+   "date": "2026-12-24",
+   "areas": [
+    "scheduling"
+   ],
+   "title": "A schedule swap crashed on dates with a time zone",
+   "what_happened": "studio.schedule swap stopped with an error when the log held entries with a time zone, and missed-slot moves counted against the weekly swap limit.",
+   "expected": "Every log entry is readable; only swaps count toward the 2-a-week cap, while one move per item per week counts every move.",
+   "evidence": "Traceback Dec 24; schedule-log.jsonl entries.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Mixed date formats in the log compared without normalising."
+   },
+   "correction": "Dates are normalised; cap counts swaps only.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_schedule.py::test_log_entries_with_a_time_zone_and_missed_slot_moves"
+   },
+   "measurement": "Failed swap commands",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-whisper-timing-false-cut",
+   "date": "2026-12-24",
+   "areas": [
+    "editing"
+   ],
+   "title": "Speech-to-text timing slips read as cut audio",
+   "what_happened": "The audio check reported a cut voice line in finished Shorts whose audio was whole; the slip was in Whisper's timestamps.",
+   "expected": "A cut is confirmed against the original voice line before a render is rejected.",
+   "evidence": "stemcheck comparison on the flagged files, Dec 23-24.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Captions were compared with recognised word times only."
+   },
+   "correction": "studio.stemcheck finds each voice line in the final mix and clears a false cut; it also measures the 30-100 ms timestamp jump that recipe_version 2 removes.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_stemcheck.py::test_whole_mix_is_in_place_and_clears_the_false_cut"
+   },
+   "measurement": "Renders rejected for a cut that stemcheck clears",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-link-line-promises",
+   "date": "2026-12-24",
+   "areas": [
+    "promotion",
+    "website"
+   ],
+   "title": "A video's link line promised a guide that didn't exist",
+   "what_happened": "Descriptions said 'Full guide' while the link opened a general page.",
+   "expected": "The line names what the link really opens.",
+   "evidence": "Description audit Dec 23-24.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "One fixed wording for every target."
+   },
+   "correction": "studio.sitelinks picks the wording from the target page.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_sitelinks.py::test_the_line_promises_only_what_the_link_opens"
+   },
+   "measurement": "Link lines whose target doesn't match, in studio.sitecheck",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-launch-week-pages-not-reread",
+   "date": "2026-12-24",
+   "areas": [
+    "website",
+    "research"
+   ],
+   "title": "Launch-week guides were never read again and kept early mistakes",
+   "what_happened": "The new-player pages (EN + ES) still said Focus isn't slow motion, counted the four weapons wrong and called bank money safe; the Spanish gift page said GTA 6 doesn't work on Xbox One. 38 of 77 guides had no re-read for 21+ days.",
+   "expected": "Every guide is re-read against current sources at least about once a month, oldest first.",
+   "evidence": "Dec 24 new-player page review (PowerPyx, GTABase, Game8, GamesRadar+, Dexerto, The Click); Xbox Store page.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Freshness checks watched prices, dated windows, the live page and platform pages, never the age of ordinary guides."
+   },
+   "correction": "Pages corrected with a dated note; studio.site_stale lists guides oldest first (REREAD) and a 'rechecked' date records a re-read without changes.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_site_stale.py::test_guides_nobody_re_read_are_listed_oldest_first"
+   },
+   "measurement": "Number after REREAD in python -m studio.site_stale: 38 on Dec 24; target under 10 by Jan 10",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

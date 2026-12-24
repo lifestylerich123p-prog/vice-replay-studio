@@ -43,6 +43,12 @@ Dec 5-7 backlog happened: conservation mode (Dec 2) left the 1:05 PM report as t
 item a day while about 3 arrive (2 EN Shorts + ~1 carousel); worker wake-ups can't post Instagram (media hosting needs a
 site-repo push). Duplicate guard unchanged: `postguard.instagram_duplicate` checks the caption key against the account.
 
+## guide-reread (main chat, with the 1:05 PM report; since Dec 24)
+`python -m studio.site_stale` ends with a REREAD line: the guides nobody has re-read for 21+ days, oldest first (4 shown).
+Re-read the oldest one or two a day against current sources (EN + its Spanish pair together), fix what changed (`modified`),
+set `"rechecked": "YYYY-MM-DD"` even when nothing changed, log corrections in content/learn/corrections-log.jsonl. Why: on
+Dec 24 a first re-read of the launch-week guides found about 150 lines to correct (lesson L-launch-week-pages-not-reread).
+
 ## footage-mail (daily 12:41 PM ET; the worker does part 1, the main chat's 1:05 PM report does the mail)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":
    stop this part silently. New recordings: follow rights/gameplay-test-session.md "Sending the recordings" (draft test
