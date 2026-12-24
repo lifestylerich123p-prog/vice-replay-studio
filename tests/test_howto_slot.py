@@ -563,6 +563,8 @@ def test_mix_shares_count_routine_slots_and_howto_bookings_apart(tmp_path, monke
     assert dict(mix.booked(14, now, slots="howto")["en"]) == {"how-to": 1}
     assert dict(mix.booked(14, now, slots="howto")["es"]) == {"how-to": 1}
     assert sum(mix.booked(14, now, slots="all")["en"].values()) == 2
+    real = mix.booked  # Dec 24: main() reads today's date; without this the test failed from Dec 25 on (clock-shift CI job)
+    monkeypatch.setattr(mix, "booked", lambda **kw: real(now=now, **kw))
     with mock.patch.object(mix, "targets", lambda: {"map": 100}), mock.patch("sys.stdout", new_callable=io.StringIO) as out:
         mix.main()
     assert "How-To slot bookings (not in the mix shares): 1" in out.getvalue()

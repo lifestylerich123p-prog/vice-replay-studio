@@ -7,9 +7,9 @@
    "OFFICIAL_CONFIRMED": 14,
    "GAMEPLAY_CONFIRMED": 0,
    "INDEPENDENTLY_CORROBORATED": 33,
-   "APPROXIMATE": 17,
+   "APPROXIMATE": 16,
    "CONFLICTING": 4,
-   "COMMUNITY_REPORTED": 55,
+   "COMMUNITY_REPORTED": 56,
    "OUTDATED": 0,
    "UNVERIFIED": 2
   },
@@ -18,13 +18,13 @@
    "candidate": 65
   },
   "reliable": 47,
-  "approximate": 17,
+  "approximate": 16,
   "next_target": 100,
   "by_priority": {
    "A": {
     "INDEPENDENTLY_CORROBORATED": 16,
-    "APPROXIMATE": 15,
-    "COMMUNITY_REPORTED": 38,
+    "APPROXIMATE": 14,
+    "COMMUNITY_REPORTED": 39,
     "CONFLICTING": 3
    },
    "B": {
@@ -12080,10 +12080,10 @@
    "region": "Vice City / Vice-Dale County",
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "precision": "region",
+    "precision": "unknown",
     "detail": null
    },
-   "status": "APPROXIMATE",
+   "status": "COMMUNITY_REPORTED",
    "claimed_status": "APPROXIMATE",
    "mechanic": {
     "status": "UNVERIFIED",
@@ -12097,17 +12097,14 @@
     {
      "fact": "A tattoo studio named 'Twa Ponya Tattoo' exists in GTA 6, style Neo-Traditional.",
      "axis": "exists",
-     "verdict": "partial",
+     "verdict": "single-source",
      "claimed": "verified",
      "official": false,
-     "independent": [
-      "gtabase.com"
-     ],
-     "quotes_found": 2,
+     "independent": [],
+     "quotes_found": 1,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 0,
      "support": [
-      "explicit",
       "partial"
      ],
      "urls": [
@@ -12118,16 +12115,15 @@
     {
      "fact": "Area: Vice City (city-level label from GTABase), Vice-Dale County (PowerPyx). No district is named by 2+ explicit independent sources.",
      "axis": "location",
-     "verdict": "verified",
+     "verdict": "partial",
      "claimed": "single-source",
      "official": false,
      "independent": [
-      "gtabase.com",
       "powerpyx.com"
      ],
-     "quotes_found": 3,
+     "quotes_found": 2,
      "quotes_recorded": 3,
-     "explicit": 2,
+     "explicit": 1,
      "support": [
       "explicit",
       "partial"
@@ -12154,17 +12150,14 @@
     {
      "fact": "What it offers: tattoos in the Neo-Traditional style (PowerPyx + GTABase); GTABase adds that it also offers facial jewelry.",
      "axis": "mechanic",
-     "verdict": "partial",
+     "verdict": "single-source",
      "claimed": "single-source",
      "official": false,
-     "independent": [
-      "gtabase.com"
-     ],
-     "quotes_found": 2,
+     "independent": [],
+     "quotes_found": 1,
      "quotes_recorded": 2,
-     "explicit": 1,
+     "explicit": 0,
      "support": [
-      "explicit",
       "partial"
      ],
      "urls": [
@@ -12174,7 +12167,6 @@
     }
    ],
    "independent": [
-    "gtabase.com",
     "powerpyx.com"
    ],
    "conflicts": [

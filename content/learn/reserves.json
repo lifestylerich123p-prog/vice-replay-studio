@@ -3708,15 +3708,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "map-candidates:dec6-en-1",
-   "registered": "2026-12-22T14:22:01-05:00",
-   "episode_sha256": "eb8b70ea79d79f4524c594ed98dbcef9c7a1fdbc8ab4e113fdee4350d2e42c7d",
-   "episode_content_sha256": "4a080eade2d1887b9e14e724cd7181cd2fcdec3b09e99f84403fffb228dd1ed5",
+   "registered": "2026-12-24T06:31:33-05:00",
+   "episode_sha256": "f8f15c0bb8148d7fd557404ec5b2d5e357ed4755f1fba71e0fa0020b8b8e36c4",
+   "episode_content_sha256": "78af98ef45d9f2d76196414fffd6445ae96cd41898cace624b8bd10ff212cb74",
    "claims": {
     "n": 12,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-21"
+     "2026-12-24"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/637143",
@@ -3728,17 +3728,17 @@
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-21",
-    "factcheck_note": "reserve placement 2026-12-22: source quotes re-found, source policy passes",
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: 34/34 quotes found on a fresh read; claims unchanged (closing question reworded only)",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
      ],
-     "video_sha256": "b89d5c2e2267f13941bfed0f986b389879b2741caac4f0e8dcce05f9dc623a11"
+     "video_sha256": "5a0c11a17b13a67bbc579f8813fa968449ac8c6e34a01d12c75ec44574490c1f"
     },
-    "frames_checked": "8 frames 1.5-22.3 s: map payoff still with search circle, Pelican Valley, desbloquéala, al norte de Kirk, toma un bote list, end card"
+    "frames_checked": "Dec 24: all 24 one-second frames viewed; closing card and voice reworded (old line was heard as 'En contraste las tres'); no gaps in the sound; last line heard correctly"
    },
    "assets": {
     "official_photos_referenced": [
@@ -3748,28 +3748,20 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "baa1852517849f3341026b938cc79999ea6c7b9aa39d7f9392ff4471e54c63ab"
+    "code_hash": "a9f8ec1cbdd1db23eddca27f0fd5997963ffa8a0ece888c39e3b3890eae2bd97"
    },
    "artifact": {
     "path": "output/gta6-tree-effigies-where/gta6-tree-effigies-where-short-es.mp4",
-    "bytes": 13225553,
-    "sha256": "b89d5c2e2267f13941bfed0f986b389879b2741caac4f0e8dcce05f9dc623a11",
-    "duration_s": 23.77,
-    "stored": "not stored (deterministic render; hash proves it)"
+    "bytes": 13689274,
+    "sha256": "5a0c11a17b13a67bbc579f8813fa968449ac8c6e34a01d12c75ec44574490c1f",
+    "duration_s": 24.02,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-tree-effigies-where.json",
     "python -m studio.make_video episodes/gta6-tree-effigies-where.json --short --es",
     "python -m studio.reserve verify gta6-tree-effigies-where --lang es"
-   ],
-   "placed": {
-    "slot": [
-     "2026-12-30",
-     "7:00 PM"
-    ],
-    "replaced": null,
-    "at": "2026-12-22T14:22:53-05:00"
-   }
+   ]
   },
   "gta6-pc-remote-play:en": {
    "slug": "gta6-pc-remote-play",

@@ -4799,5 +4799,19 @@
   "heard": "Es salió, escribe sí o no porque.",
   "match": 0.86,
   "terms": {}
+ },
+ "2e1a7f88dcd6bc13": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste las tres? Dímelo abajo, porque",
+  "heard": "En contraste las tres, dímelo abajo, ¿por qué?",
+  "match": 0.57,
+  "terms": {}
+ },
+ "99487bc74024318f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya tienes las tres? Dímelo abajo, porque",
+  "heard": "Ya tienes las tres. Dímelo abajo, ¿por qué?",
+  "match": 0.8,
+  "terms": {}
  }
 }
