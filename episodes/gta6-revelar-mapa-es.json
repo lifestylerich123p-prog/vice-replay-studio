@@ -55,7 +55,7 @@
  ],
  "hook_type": "immediate-answer",
  "hook_type_es": "immediate-answer",
- "first_frame": "the answer in the lettering ('EMPIEZA TAPADO / VUELA Y SE DESTAPA') full-screen on Rockstar's official picture of a seaplane over the Keys (leonida-keys-01); the list card follows on its own picture at about 4 s (Dec 24: the first version kept one picture for 8.3 s)",
+ "first_frame": "the answer in the lettering ('EMPIEZA TAPADO / VUELA Y SE DESTAPA') full-screen on Rockstar's official picture of a seaplane at sunset (site-seaplane-swamp-01); the list card follows on its own picture at about 4 s (Dec 24: the first version kept one picture for 8.3 s)",
  "title_style_es": "natural (owner Nov 28 experiment variant)",
  "claim_status": "community-found",
  "proposal_id": "howto:es-map-fog-reveal",
@@ -92,7 +92,7 @@
      "FLY TO CLEAR IT"
     ],
     "seed": 1224,
-    "bg": "photo:media/official/leonida-keys-01.jpg"
+    "bg": "photo:media/official/site-seaplane-swamp-01.jpg"
    },
    "chart_es": {
     "type": "kinetic",
@@ -105,7 +105,7 @@
     ],
     "seed": 1224,
     "locale": "es",
-    "bg": "photo:media/official/leonida-keys-01.jpg"
+    "bg": "photo:media/official/site-seaplane-swamp-01.jpg"
    },
    "payoff": false
   },
@@ -202,7 +202,7 @@
     "of": 3,
     "label": "Fly over the covered areas",
     "sub": "low on fuel: take another plane",
-    "bg": "photo:media/official/site-seaplane-swamp-01.jpg"
+    "bg": "photo:media/official/leonida-keys-01.jpg"
    },
    "chart_es": {
     "type": "countdown",
@@ -210,7 +210,7 @@
     "of": 3,
     "label": "Vuela sobre lo tapado",
     "sub": "poco combustible: otro avión",
-    "bg": "photo:media/official/site-seaplane-swamp-01.jpg",
+    "bg": "photo:media/official/leonida-keys-01.jpg",
     "locale": "es"
    }
   },
