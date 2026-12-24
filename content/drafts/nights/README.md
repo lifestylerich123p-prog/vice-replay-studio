@@ -16,3 +16,16 @@ Steps, same morning, only after YouTube reports the video public:
    - Night 2, on 0Dh7v9U0heo: "This one is out in Kelly County. Guides describe a second UFO over Vice Beach, around midnight. The whole night, on your game's clock: <link>"
 3. Put the video on its page (`video` in site/guides/<page>.json, English page only), rebuild, `studio.release site`.
 4. Readouts at 24 h, 72 h and 7 days: views, average watch time, where people leave (matched ages only).
+
+## Before a night is rendered: the count audit (since Dec 24)
+
+Three nights had 11 wrong counts of guides before this check existed (lesson L-absence-claims). For every line, small
+on-screen text and page sentence that counts or attributes ("one guide", "two guides", "another says", "the guides
+disagree", "none of the guides we read"):
+
+1. Search all saved pages of all the video's source sites (`output/source-cache/*.txt`, the address is in the `.json`
+   beside it), not only the page the ledger cites: each item's own page, the map pages, the list pages.
+2. Count sites, not pages. "One guide says" is wrong when a second source site says it too.
+3. For a disagreement, count both sides ("two guides call it optional, two others just say pay").
+4. When two or more sites agree and nobody disagrees, drop the attribution.
+5. Fix the English and Spanish page with the same count, and add the extra pages to the ledger and the sources.

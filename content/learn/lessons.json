@@ -1954,8 +1954,13 @@
     "ref": "tests/test_preflight.py::test_total_and_absence_claims_ask_for_a_listed_search"
    },
    "measurement": "Reviewer findings of the type 'more exist than stated' per week; target 0",
-   "repeats": [],
-   "status": "fixed"
+   "repeats": [
+    {
+     "date": "2026-12-24",
+     "evidence": "Dec 24, 5:45 PM ET, before anything was published: an audit of every counted line in the three night videos found 11 wrong counts of guides (for example 'two guides say the night runs until 4': three do; 'one guide says after nine': two do; a fee described as one guide against one: two against two). Same cause: the ledger cites one page per site, but the same sites had other pages (an item's own page, a map page, a list page) saying more. The existing check asks for a listed search only for words like 'only' and 'none', not for 'one guide / two guides'. Videos re-voiced and re-rendered, six guide pages corrected. Next: extend the pre-render check to counted lines (code change after the Dec 25 3:45 AM run), and use the count audit in content/drafts/nights/README.md until then."
+    }
+   ],
+   "status": "open"
   },
   {
    "id": "L-expired-certificate-read-as-timeout",
