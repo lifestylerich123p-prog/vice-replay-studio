@@ -53,7 +53,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | short: yIIm8_Cu-Uw |
 | 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open store safes | - |
-| 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | - |
+| 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | main: xHZ5LRaZkkw |
 | 2026-12-20 | gta6-pegassi-toros-where | Short | GTA 6 Pegassi Toros location: 3 spots (one is gold) | short: awOx3dEkSpQ |
 | 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | es short: SVPp8FmF0Bg |
 | 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | short: Av7I7s4uOlk |
@@ -387,6 +387,7 @@ Read this first instead of searching the repo.
 | 2026-12-23 | /es/guias/carros-raros-gta-6/ | Carros raros en GTA 6: dónde encontrar el Toros, el Thrax y el Jugular |
 | 2026-11-29 | /es/guias/carros-robados-gta-6/ | Carros robados en GTA 6: cómo registrarlos y venderlos |
 | 2026-12-24 | /es/guias/casa-de-navidad-gta-6/ | Casa de Navidad en GTA 6: dónde está y qué escanear |
+| 2026-12-24 | /es/guias/codigo-gta-6-no-funciona/ | ¿Tu código de GTA 6 no funciona? Canjéalo en PS5 y Xbox |
 | 2026-12-24 | /es/guias/codigos-cajas-fuertes-gta-6/ | Códigos de cajas fuertes en GTA 6: lista y dónde buscar |
 | 2026-11-24 | /es/guias/como-ganar-dinero-gta-6/ | Cómo ganar dinero rápido en GTA 6: las mejores formas |
 | 2026-11-24 | /es/guias/como-hacer-gta-6/ | GTA 6 cómo hacer: cambiar personaje, llaves, depósito y policía |
@@ -408,6 +409,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | /guides/gta-6-christmas-house/ | GTA 6 Christmas House Location: Key Lento + 3 Finds |
 | 2026-11-22 | /es/guias/gta-6-cifras-semana-lanzamiento/ | Ventas y récords de GTA 6: las cifras del lanzamiento |
 | 2026-11-26 | /guides/gta-6-clothing-stores/ | GTA 6 Clothing Stores: Where to Buy Clothes (Map) |
+| 2026-12-24 | /guides/gta-6-code-not-working/ | GTA 6 Code Not Working? Redeem It on PS5 and Xbox |
 | 2026-11-24 | /guides/gta-6-criminal-profile/ | GTA 6 Criminal Profile: All Levels and How to Lower It |
 | 2026-11-22 | /guides/gta-6-darts/ | Does GTA 6 Have Darts? No, and Rockstar Explains Why (Pool Is In) |
 | 2026-11-24 | /guides/gta-6-deals/ | GTA 6 Deals and Discount Codes: What's Real (Checked) |

@@ -23261,5 +23261,88 @@
   "advice": [],
   "slot_kind": "routine",
   "video_sha256": "ee559132b2e6b951b8a9c546a349e338fe27766aa41426abeb5bf40d440de25c"
+ },
+ "gta6-rare-car-locations-guide:main:youtube-en": {
+  "slug": "gta6-rare-car-locations-guide",
+  "item": "main",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-24 07:21 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 07:21 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-rare-car-locations-guide.mp4 is older than the episode: re-render (python -m studio.make_video episodes/gta6-rare-car-locations-guide.json)"
+   ],
+   [
+    "2026-12-24 07:23 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 07:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 07:23 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-24 07:25 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 07:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 07:25 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-24 07:25 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 07:25 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 7:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-26",
+   "7:00 AM"
+  ],
+  "title": "GTA 6 Rare Car Locations: Thrax, Toros and Jugular",
+  "video": "output/gta6-rare-car-locations-guide/gta6-rare-car-locations-guide.mp4",
+  "duration": 163.0,
+  "spec_hash": "7f171d84b299c9dadadf417be708908ce2e86d09359133e9e214c74a796d2ea0",
+  "evaluated_at": "2026-12-24 07:25 ET",
+  "evaluated_iso": "2026-12-24T07:24:11-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "01f59c0f817ff5ae707a6fa19ffcd70b6d6cc446aebd2a84bd785cc888bf5fee",
+  "video_id": "xHZ5LRaZkkw"
  }
 }

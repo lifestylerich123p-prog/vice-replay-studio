@@ -754,3 +754,5 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   run failed; until then look at `gh run list --workflow tests --limit 3` after each release. Helper branch claude/daily-2026-12-24: research files
   merged; tree-effigies ES ending reworded and re-rendered (5a0c11a1...); its christmas-house EN edit NOT taken (the line fits in our reviewed file ee559132...).
   Gift-code Shorts now link to the code guide. MASTER-TASKS doc: the Dec 24 entry still has to be added (the write waited for an approval in the app).
+  07:30 AM ET: rare-car long guide uploaded (xHZ5LRaZkkw, private, Dec 26 7:00 AM ET). `sourcecheck --apply` rewrites the episode dates, so the gate then asks
+  for a re-render: make_video without --short gives the same bytes (compare the SHA-256 with the reviewed file before evaluating).

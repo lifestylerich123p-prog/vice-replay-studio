@@ -45,7 +45,7 @@ longform-autonomy-dec8. Episode: `episodes/gta6-rare-car-locations-guide.json`. 
   `studio.longform review`. `studio.longform check --at "2026-12-26 7:00 AM"` now shows only "facts not re-checked
   before posting", which clears at the 2:04 AM fact re-check inside 2 days of the slot.
 
-## Still to do before Dec 26
-1. The fact re-check inside 2 days of the slot (2:04 AM run Dec 24/25), then `studio.approvals evaluate
-   episodes/gta6-rare-car-locations-guide.json --item main --at "2026-12-26 7:00 AM"` and the normal 3:45 AM upload
-   run (queued in approved_queue.json as item "main"). Any re-render changes the SHA and needs a new review.
+## Uploaded Dec 24, 7:25 AM ET
+- 72/72 quotes found on a fresh read, final file 01f59c0f... (independent review PASS), gate AUTO_APPROVED, YouTube xHZ5LRaZkkw, private until
+  Dec 26 7:00 AM ET, read back OK. The earlier files named above are older versions and were never uploaded.
+- Left: Dec 26 7:12 AM ET check in the main chat (public?, our comment, launch record), then the 24 h / 72 h / 7 d readouts.
