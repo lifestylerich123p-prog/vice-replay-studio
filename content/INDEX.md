@@ -26,10 +26,14 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | - |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
+| 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
 | 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | - |
 | 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | - |
 | 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | - |
+| 2026-12-24 | gta6-ghost-ship-night | video | GTA 6 Ghost Ship: Where to Be at 1:30 AM | - |
+| 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | - |
 | 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | es short: vVk0KNayao8 |
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | short: HWi6oB8luSw, es short: eX17Isbu4jg |
 | 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | - |
@@ -384,6 +388,7 @@ Read this first instead of searching the repo.
 ## Website guides
 | Date | Page | Title |
 |---|---|---|
+| 2026-12-24 | /es/guias/barco-fantasma-gta-6/ | Barco fantasma en GTA 6: lista paso a paso y horas |
 | 2026-12-23 | /es/guias/carros-raros-gta-6/ | Carros raros en GTA 6: dónde encontrar el Toros, el Thrax y el Jugular |
 | 2026-11-29 | /es/guias/carros-robados-gta-6/ | Carros robados en GTA 6: cómo registrarlos y venderlos |
 | 2026-12-24 | /es/guias/casa-de-navidad-gta-6/ | Casa de Navidad en GTA 6: dónde está y qué escanear |
@@ -415,6 +420,8 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-deals/ | GTA 6 Deals and Discount Codes: What's Real (Checked) |
 | 2026-11-24 | /guides/gta-6-easter-eggs/ | GTA 6 Easter Eggs: Every Location So Far (Map) |
 | 2026-11-23 | /guides/gta-6-game-awards/ | GTA 6 Wins Game of the Year at The Game Awards 2026: All Results |
+| 2026-12-24 | /guides/gta-6-ghost-lady/ | GTA 6 Ghost Lady: Location, Time and the Haunted Car |
+| 2026-12-24 | /guides/gta-6-ghost-ship/ | GTA 6 Ghost Ship: Step-by-Step Checklist and Times |
 | 2026-11-18 | /guides/gta-6-gift-guide/ | GTA 6 Gift Guide 2026: Best Gifts for a GTA 6 Fan (PS5 and Xbox) |
 | 2026-12-24 | /guides/gta-6-golf-courses/ | GTA 6 Golf Courses: Where to Play Golf and Mini-Golf |
 | 2026-12-24 | /guides/gta-6-gyms/ | GTA 6 Gym Locations: All 9, Prices and the Free One |
@@ -446,13 +453,16 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-streaming-records/ | GTA 6 Streaming Records: Most-Watched Streamers and Every Number |
 | 2026-11-30 | /guides/gta-6-tattoo-shops/ | GTA 6 Tattoo Shops: Locations, Prices and Secret Tattoos |
 | 2026-11-24 | /guides/gta-6-trophies/ | GTA 6 Trophies: How Hard Is the Platinum? (55 Trophies, 100%) |
+| 2026-12-24 | /guides/gta-6-ufo-vice-beach/ | GTA 6 UFO in Vice Beach: Garage, 3 Rooftops, Clown Elevator |
 | 2026-11-21 | /guides/gta-6-ultimate-edition/ | Is GTA 6 Ultimate Edition Worth It? The 5 Shops Only It Unlocks (No Spoilers) |
 | 2026-11-18 | /guides/gta-6-vs-gta-5/ | GTA 6 vs GTA 5: The Biggest Differences Explained |
 | 2026-11-26 | /es/guias/gta-6-xbox-almacenamiento/ | GTA 6 en Xbox: cuánto espacio ocupa y si cabe en la Series S |
 | 2026-11-26 | /guides/gta-6-xbox-storage-size/ | GTA 6 Xbox Storage Size: Will It Fit on Series S? (Series S vs X) |
 | 2026-11-24 | /es/guias/mapa-gta-6/ | Mapa de GTA 6: mapa oficial en HD e interactivo, con secretos |
 | 2026-11-19 | /es/guias/mejor-ssd-gta-6/ | Mejor SSD para GTA 6 en PS5 (212 GB): qué comprar y qué evitar |
+| 2026-12-24 | /es/guias/mujer-fantasma-gta-6/ | Mujer fantasma en GTA 6: dónde, a qué hora y el carro embrujado |
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | Ofertas y códigos de GTA 6: lo que es real (revisado) |
+| 2026-12-24 | /es/guias/ovni-gta-6-vice-beach/ | OVNI en GTA 6: el garaje, 3 azoteas y el elevador del payaso |
 | 2026-11-24 | /es/guias/perfil-criminal-gta-6/ | Perfil criminal de GTA 6: todos los niveles y cómo bajarlo |
 | 2026-11-24 | /es/guias/precio-gta-6/ | Precio de GTA 6 en cada país: México, España, Colombia y más |
 | 2026-11-19 | /es/guias/ps5-pro-gta-6-vale-la-pena/ | ¿Vale la pena la PS5 Pro para GTA 6? 30 FPS y lo que cambia |

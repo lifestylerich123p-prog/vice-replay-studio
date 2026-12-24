@@ -55,7 +55,7 @@
  ],
  "hook_type": "immediate-answer",
  "hook_type_es": "immediate-answer",
- "first_frame": "payoff-first: the finished list card 'MAPA DE GTA 6' (Al empezar = TAPADO, Al visitar = SE DESTAPA, Lo más rápido = VOLAR) on Rockstar's official seaplane-at-sunset picture (site-seaplane-swamp-01), with the hook lettering 'EMPIEZA TAPADO / VUELA Y SE DESTAPA' slammed on top",
+ "first_frame": "the answer in the lettering ('EMPIEZA TAPADO / VUELA Y SE DESTAPA') full-screen on Rockstar's official picture of a seaplane over the Keys (leonida-keys-01); the list card follows on its own picture at about 4 s (Dec 24: the first version kept one picture for 8.3 s)",
  "title_style_es": "natural (owner Nov 28 experiment variant)",
  "claim_status": "community-found",
  "proposal_id": "howto:es-map-fog-reveal",
@@ -91,7 +91,8 @@
     "pink": [
      "FLY TO CLEAR IT"
     ],
-    "seed": 1224
+    "seed": 1224,
+    "bg": "photo:media/official/leonida-keys-01.jpg"
    },
    "chart_es": {
     "type": "kinetic",
@@ -103,8 +104,10 @@
      "VUELA Y SE DESTAPA"
     ],
     "seed": 1224,
-    "locale": "es"
-   }
+    "locale": "es",
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "payoff": false
   },
   {
    "headline": "THE MAP",
@@ -135,7 +138,7 @@
      "FLYING"
     ],
     "src": "GTA Base · PowerPyx · Game8",
-    "bg": "photo:media/official/site-seaplane-swamp-01.jpg"
+    "bg": "photo:media/official/mount-kalaga-02.jpg"
    },
    "chart_es": {
     "type": "list",
@@ -159,7 +162,7 @@
      "VOLAR"
     ],
     "src": "GTA Base · PowerPyx · Game8",
-    "bg": "photo:media/official/site-seaplane-swamp-01.jpg",
+    "bg": "photo:media/official/mount-kalaga-02.jpg",
     "locale": "es"
    }
   },
@@ -199,7 +202,7 @@
     "of": 3,
     "label": "Fly over the covered areas",
     "sub": "low on fuel: take another plane",
-    "bg": "photo:media/official/leonida-keys-01.jpg"
+    "bg": "photo:media/official/site-seaplane-swamp-01.jpg"
    },
    "chart_es": {
     "type": "countdown",
@@ -207,7 +210,7 @@
     "of": 3,
     "label": "Vuela sobre lo tapado",
     "sub": "poco combustible: otro avión",
-    "bg": "photo:media/official/leonida-keys-01.jpg",
+    "bg": "photo:media/official/site-seaplane-swamp-01.jpg",
     "locale": "es"
    }
   },
