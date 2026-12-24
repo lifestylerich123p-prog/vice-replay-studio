@@ -280,6 +280,9 @@ def episode_reel(path, item="short"):
 QUEUE = ROOT / "content" / "learn" / "reels_queue.json"
 
 
+ASK_AGAIN_S = 20  # youtube_public: pause before asking YouTube a second time after a failed read
+
+
 def _yt_privacy(video_id):
     """privacyStatus YouTube reports for one of our English videos (1 quota unit), or None if it isn't found."""
     from .youtube_upload import req, token
@@ -288,11 +291,12 @@ def _yt_privacy(video_id):
     return items[0]["status"].get("privacyStatus") if items else None
 
 
-def youtube_public(episode, item=None, uploads=None, privacy=None):
+def youtube_public(episode, item=None, uploads=None, privacy=None, sleep=time.sleep):
     """(ok, why). Owner Dec 20: "Never cross-post a video that was held, replaced or has not been confirmed public on
     YouTube." A Reel is queued when its Short is UPLOADED (5 min after the scheduled slot), so a Short that was held or
     set private afterwards would still go out: right before posting, YouTube itself must report the English Short of
-    this episode public. Not uploaded, private, unlisted, deleted or an API error = wait (never posted)."""
+    this episode public. Not uploaded, private, unlisted, deleted or an API error = wait (never posted). Dec 24: one failed read ended an afternoon's drain
+    while both videos were public, so a read that fails is asked once more after ASK_AGAIN_S; the error text is kept."""
     slug = json.loads((ROOT / episode).read_text() if not Path(episode).is_absolute() else Path(episode).read_text())["slug"]
     item = item or "short"
     reg = uploads if uploads is not None else (json.loads((ROOT / "content" / "learn" / "uploads.json").read_text())
@@ -303,10 +307,14 @@ def youtube_public(episode, item=None, uploads=None, privacy=None):
     look = privacy or _yt_privacy
     seen = []
     for vid in reversed(ids):
-        try:
-            st = look(vid)
-        except (Exception, SystemExit) as e:  # noqa: BLE001 - any failure means "not confirmed"
-            st = f"unknown ({type(e).__name__})"
+        for again in (False, True):
+            try:
+                st = look(vid)
+                break
+            except (Exception, SystemExit) as e:  # noqa: BLE001 - any failure means "not confirmed"
+                st = f"unknown ({type(e).__name__}: {' '.join(str(e).split())[:160]})"
+                if not again:
+                    sleep(ASK_AGAIN_S)
         if st == "public":
             return True, f"YouTube reports {vid} public"
         seen.append(f"{vid} {st or 'not found'}")

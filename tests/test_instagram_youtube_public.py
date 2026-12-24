@@ -28,11 +28,33 @@ class YouTubePublicBeforeCrossPost(unittest.TestCase):
             self.assertFalse(ok, st)
 
     def test_api_failure_waits(self):
+        asked, slept = [], []
+
         def boom(v):
+            asked.append(v)
             raise SystemExit("quota")
-        ok, why = ig.youtube_public(str(self.ep), uploads={"vid1": {"slug": "gta6-x"}}, privacy=boom)
+        ok, why = ig.youtube_public(str(self.ep), uploads={"vid1": {"slug": "gta6-x"}}, privacy=boom, sleep=slept.append)
         self.assertFalse(ok)
-        self.assertIn("unknown", why)
+        self.assertIn("unknown (SystemExit: quota)", why)
+        self.assertEqual((len(asked), slept), (2, [ig.ASK_AGAIN_S]))  # twice, never a loop
+
+    def test_one_failed_read_is_asked_again(self):
+        """Dec 24: a single YouTube error stopped a drain although both waiting videos were public."""
+        answers = iter([SystemExit("YouTube error 503"), "public"])
+
+        def look(v):
+            a = next(answers)
+            if isinstance(a, BaseException):
+                raise a
+            return a
+        ok, why = ig.youtube_public(str(self.ep), uploads={"vid1": {"slug": "gta6-x"}}, privacy=look, sleep=lambda s: None)
+        self.assertTrue(ok, why)
+
+    def test_a_private_answer_is_final(self):
+        slept = []
+        ok, _ = ig.youtube_public(str(self.ep), uploads={"vid1": {"slug": "gta6-x"}}, privacy=lambda v: "private", sleep=slept.append)
+        self.assertFalse(ok)
+        self.assertEqual(slept, [])
 
     def test_public_short_of_this_episode_goes(self):
         reg = {"other": {"slug": "gta6-y", "item": "short"}, "vid1": {"slug": "gta6-x", "item": "short"}}

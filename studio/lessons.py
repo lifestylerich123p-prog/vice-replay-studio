@@ -23,6 +23,8 @@ ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
 REG = LEARN / "lessons.json"
 NA = "unavailable"
+AREAS = {"research", "scripting", "editing", "scheduling", "publishing", "website", "promotion", "analytics", "spanish",
+         "spending", "operations"}
 
 
 def load():
@@ -239,6 +241,10 @@ def main(argv=None):
     if a.cmd == "add":
         if any(x["id"] == a.id for x in d["lessons"]):
             print(f"{a.id} exists: record a repeat instead")
+            return 1
+        unknown = sorted(set(a.areas.split(",")) - AREAS)
+        if unknown:
+            print(f"unknown area(s) {', '.join(unknown)}: use {', '.join(sorted(AREAS))}")
             return 1
         d["lessons"].append({"id": a.id, "date": dt.date.today().isoformat(), "areas": a.areas.split(","), "title": a.title,
                              "what_happened": a.what, "expected": a.expected, "evidence": a.evidence,

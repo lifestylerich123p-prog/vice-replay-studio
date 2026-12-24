@@ -5,8 +5,7 @@ from pathlib import Path
 
 from studio import lessons
 
-AREAS = {"research", "scripting", "editing", "scheduling", "publishing", "website", "promotion", "analytics", "spanish",
-         "spending", "operations"}
+AREAS = lessons.AREAS
 
 
 class Registry(unittest.TestCase):
@@ -23,6 +22,14 @@ class Registry(unittest.TestCase):
             self.assertIn(x["prevention"]["kind"], ("test", "code", "gate", "process"))
         missing = [(i, why) for i, ok, why in lessons.check(d) if ok is False]
         self.assertEqual(missing, [], "a lesson's prevention check disappeared")
+
+    def test_add_refuses_an_unknown_area(self):
+        before = lessons.REG.read_text()
+        args = ["add", "--id", "L-test-area", "--areas", "publishing,instagram"]
+        for f in ("title", "what", "expected", "evidence", "cause", "correction", "prevention-ref", "measure"):
+            args += ["--" + f, "x"]
+        self.assertEqual(lessons.main(args + ["--prevention-kind", "test"]), 1)
+        self.assertEqual(lessons.REG.read_text(), before)
 
     def test_a_repeat_reopens_the_lesson(self):
         import tempfile

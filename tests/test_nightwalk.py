@@ -1,0 +1,170 @@
+"""Dec 24: the long videos that run on the game's own clock (studio/nightwalk.py). The promise to viewers is the clock, so
+these tests hold it: a line with a game time is spoken exactly then, or the plan stops with an error."""
+import copy
+import json
+import re
+import unittest
+from pathlib import Path
+from unittest import mock
+
+from studio import make_video, nightwalk as N
+from studio.vice import viewcheck as V
+
+ROOT = Path(__file__).resolve().parent.parent
+EP = {"slug": "x", "title": "GTA 6 test", "renderer": "nightwalk", "format": "guide", "sources": ["A: https://a.example/x"],
+      "night": {"n": 1, "start": "12:30 AM", "lead": 0.5, "outro": 3,
+                "steps": [{"time": "12:30", "at": "12:30 AM", "name": "One", "do": "go"}, {"time": "12:32", "at": "12:32 AM", "name": "Two", "do": "look"}]},
+      "segments": [{"text": "Get ready.", "scene": "title", "chapter": "Start"},
+                   {"text": "It's 12:30.", "scene": "lighthouse", "at": "12:30 AM", "chapter": "12:30 AM One"},
+                   {"text": "Keep going.", "scene": "lighthouse"},
+                   {"text": "It's 12:32.", "scene": "boat", "at": "12:32 AM", "chapter": "12:32 AM Two"}]}
+
+
+def ep(**kw):
+    return dict(copy.deepcopy(EP), **kw)
+
+
+class Clock(unittest.TestCase):
+    def test_reads_and_writes_clock_times(self):
+        self.assertEqual([N.minutes(x) for x in ("12:00 AM", "1:30 am", "12:30 PM", "11:59 PM")], [0, 90, 750, 1439])
+        self.assertEqual([N.clock_text(m) for m in (0, 90, 750, 1439, 1450)], ["12:00 AM", "1:30 AM", "12:30 PM", "11:59 PM", "12:10 AM"])
+        for bad in ("25:00", "1:30", "13:00 PM", "0:10 AM", "1:75 AM"):
+            with self.assertRaises(ValueError):
+                N.minutes(bad)
+
+    def test_a_night_can_cross_midnight(self):
+        self.assertEqual(N.after("12:10 AM", N.minutes("10:00 PM")), 1450)
+        self.assertEqual(N.after("11:00 PM", N.minutes("10:00 PM")), 1380)
+
+    def test_clock_lines_start_exactly_on_time(self):
+        tl = N.timeline(EP, [2, 2, 2, 2])
+        t0 = tl["clock"]["t0"]
+        self.assertAlmostEqual(tl["segs"][1]["v0"], t0)
+        self.assertAlmostEqual(tl["segs"][3]["v0"], t0 + 12)      # two game minutes = 12 real seconds
+        self.assertEqual(N.game_time(tl, tl["segs"][3]["v0"]), "12:32 AM")
+        self.assertEqual(N.game_time(tl, 0), "before the clock")
+
+    def test_a_late_script_stops_instead_of_bending_the_clock(self):
+        with self.assertRaisesRegex(ValueError, r"line 4 is due at 12:32 AM .* too late"):
+            N.timeline(EP, [2, 2, 14, 2])
+
+    def test_the_first_clock_line_is_the_start_time(self):
+        e = ep()
+        e["segments"][1]["at"] = "12:31 AM"
+        with self.assertRaisesRegex(ValueError, "start time"):
+            N.timeline(e, [2, 2, 2, 2])
+
+    def test_a_shot_that_goes_on_keeps_its_cues_running(self):
+        """Dec 24: every new line restarted the fog, the detector and the ship; a cue counts from the line that set it."""
+        e = ep()
+        e["segments"][1]["opts"] = {"fogAt": 3}                 # lines 2 and 3 are one shot, line 4 is another
+        with mock.patch.object(N, "groups", return_value=[]):
+            rows = N.build_plan(e, ROOT, [(None, 2, None)] * 4, ROOT)["segs"]
+        self.assertEqual(rows[2]["opts"], {"fogAt": 3})
+        self.assertEqual(rows[2]["o0"], rows[1]["t0"])
+        self.assertEqual(rows[3]["o0"], rows[3]["t0"])
+        self.assertIn("s.o0", (ROOT / "tools" / "night" / "hud.js").read_text())
+
+    def test_shots_cover_the_whole_video_without_holes(self):
+        tl = N.timeline(EP, [2, 2, 2, 2])
+        rows = tl["segs"]
+        self.assertEqual(rows[0]["t0"], 0)
+        for a, b in zip(rows, rows[1:]):
+            self.assertEqual(a["t1"], b["t0"])
+        self.assertAlmostEqual(rows[-1]["t1"], tl["total"], places=2)
+
+
+class Script(unittest.TestCase):
+    def test_a_good_episode_has_no_problems(self):
+        self.assertEqual(N.problems(EP), [])
+
+    def test_problems_are_named(self):
+        e = ep(renderer="other", night={})
+        e["segments"][0].update(text="", scene="casino", amb="rain", fx=[["boom", 0]], at="25:00")
+        text = "\n".join(N.problems(e))
+        for part in ("renderer", '"start"', "no text", "unknown scene 'casino'", "unknown amb 'rain'", "unknown fx 'boom'", "not a clock time"):
+            self.assertIn(part, text)
+
+    def test_official_pictures_must_go_through_the_rights_gate(self):
+        e = ep()
+        e["segments"][0]["scene"] = "map"
+        e["segments"][2]["scene"] = "photo"
+        text = "\n".join(N.problems(e))
+        self.assertIn("official map", text)
+        self.assertIn("official picture", text)
+        e["segments"][0]["media"] = f"../{N.MAP_FILE}"
+        e["segments"][2]["media"] = "../media/official/x.jpg"
+        self.assertEqual(N.problems(e), [])
+
+    def test_no_render_without_sources_and_claims(self):
+        block, _ = N.script_check(ep())
+        self.assertTrue(block)
+        e = ep(sources=["A: https://a.example/x", "B: https://b.example/x"], claims=[
+            {"claim": "The door opens at night", "kind": "instruction", "keywords": ["door"], "wording": "fact",
+             "evidence": [{"url": "https://a.example/x", "type": "guide", "checked": "search-summary", "supports": "s"}]}])
+        block, _ = N.script_check(e)
+        self.assertTrue(any(b.startswith("claims:") for b in block), block)
+
+    def test_render_stops_before_drawing_when_the_script_check_blocks(self):
+        with mock.patch.object(N, "script_check", return_value=(["claims: bad"], [])), \
+                mock.patch.object(N, "prepare") as prep, mock.patch.object(Path, "read_text", return_value=json.dumps(EP)):
+            with self.assertRaises(SystemExit):
+                N.render("episodes/x.json")
+            prep.assert_not_called()
+
+
+class Captions(unittest.TestCase):
+    def test_every_word_is_kept_in_order(self):
+        text = "Climb to the top, and wait. Two ghosts are arguing about something nobody wrote down, not even once."
+        g = N.groups(text, None, 10.0, 16.0)
+        self.assertEqual(" ".join(w for x in g for w, _ in x["w"]), text)
+        self.assertTrue(all(len(x["w"]) <= 7 for x in g))
+        self.assertTrue(all(a["b"] <= b["a"] for a, b in zip(g, g[1:])))
+        self.assertAlmostEqual(g[0]["w"][0][1], 10.0)
+
+    def test_spoken_times_are_used_when_they_match_the_words(self):
+        g = N.groups("One two.", [(0.1, 0.3), (0.5, 0.9)], 5.0, 6.0)
+        self.assertEqual([t for _, t in g[0]["w"]], [5.1, 5.5])
+
+
+class Package(unittest.TestCase):
+    def test_description_says_what_is_drawn_and_who_owns_the_map(self):
+        e = ep()
+        plan = N.timeline(e, [12, 2, 2, 12])
+        with mock.patch.object(N, "chapters", return_value=[]):
+            d = N.description(e, plan)
+        self.assertIn("not affiliated with Rockstar Games", d)
+        self.assertIn("our own drawings, not game footage", d)
+        self.assertIn("https://a.example/x", d)
+        self.assertNotIn("screenshots", d)
+
+    def test_every_scene_name_used_by_an_episode_exists_in_the_drawings(self):
+        for f in (ROOT / "episodes").glob("*.json"):
+            e = json.loads(f.read_text())
+            if e.get("renderer") == "nightwalk":
+                self.assertEqual(N.problems(e), [], f.name)
+
+    def test_drawings_never_load_anything_from_the_internet(self):
+        for f in (ROOT / "tools" / "night").iterdir():
+            self.assertFalse(re.search(r"https?://(?!www\.w3\.org)", f.read_text()), f.name)
+
+
+class Gates(unittest.TestCase):
+    def test_drawn_scenes_count_as_our_own_material_only_with_their_rights_entry(self):
+        self.assertEqual(V.first_party_footage({"renderer": "nightwalk"}), (True, "vice-replay-night-scenes"))
+        with mock.patch.object(V.Path, "read_text", return_value=json.dumps({"entries": []})):
+            self.assertFalse(V.first_party_footage({"renderer": "nightwalk"})[0])
+
+    def test_make_video_refuses_a_night_episode(self):
+        f = ROOT / "output" / "test-nightwalk.json"
+        f.parent.mkdir(exist_ok=True)
+        f.write_text(json.dumps(EP))
+        try:
+            with mock.patch("sys.argv", ["make_video", str(f)]), self.assertRaisesRegex(SystemExit, "studio.nightwalk render"):
+                make_video.main()
+        finally:
+            f.unlink()
+
+
+if __name__ == "__main__":
+    unittest.main()

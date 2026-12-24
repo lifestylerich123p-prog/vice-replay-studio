@@ -2117,6 +2117,30 @@
    "measurement": "No committed quota.json with fewer than 14 days once 14 exist; the four-process test passes.",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-ig-drain-one-failed-read",
+   "date": "2026-12-24",
+   "areas": [
+    "publishing",
+    "operations"
+   ],
+   "title": "One failed YouTube read ended a whole Instagram run",
+   "what_happened": "Dec 24 2:10 PM ET: the Instagram run held two Reels as 'not confirmed public' and stopped, although both videos were public",
+   "expected": "A short network or API error is asked again; only a real 'private / unlisted / missing' answer holds a Reel",
+   "evidence": "reels_queue.json waiting notes for awOx3dEkSpQ and vDO2HxGrJeQ; a direct read minutes later returned public for both",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "youtube_public treated an unreadable answer like a final one and made a single attempt"
+   },
+   "correction": "youtube_public asks once more after 20 seconds and keeps the error text; the must-be-public rule is unchanged",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_instagram_youtube_public.py"
+   },
+   "measurement": "waiting notes with 'unknown' for videos that were public: 0 per week",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

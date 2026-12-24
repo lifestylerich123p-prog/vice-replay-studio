@@ -121,6 +121,7 @@ PIN_GUIDES = {
     "cat:eggs": {"en": "/guides/gta-6-easter-eggs/", "es": "/es/guias/secretos-gta-6/"},
     "moses-sell-stolen-cars": {"en": "/guides/gta-6-stolen-cars-guide/", "es": "/es/guias/carros-robados-gta-6/"},
     "christmas-house": {"en": "/guides/gta-6-christmas-house/", "es": "/es/guias/casa-de-navidad-gta-6/"},  # Dec 24
+    "ghost-ship-st-lucia-lighthouse": {"en": "/guides/gta-6-ghost-ship/", "es": "/es/guias/barco-fantasma-gta-6/"},  # Dec 24
     "tree-effigies": {"en": "/guides/gta-6-easter-eggs/", "es": "/es/guias/secretos-gta-6/"},
 }
 from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
@@ -620,7 +621,7 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     ("tech", ("where-can-you-play", "donde-se-puede-jugar")),
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
     ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
-             "christmas-house", "casa-de-navidad")),  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
+             "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma")),  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
     ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "price", "precio", "physical", "ultimate-edition")),
     ("tips", ("tips", "consejos", "beginner", "principiantes", "criminal", "perfil", "cheats", "trucos", "how-to", "trophies",
               "darts", "dardos", "online",

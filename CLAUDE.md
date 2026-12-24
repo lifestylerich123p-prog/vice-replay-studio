@@ -44,7 +44,7 @@ home); one-tap comment prompts ("Found it? Reply ✅ — or 😭"); follow-ups t
 the TikTok files. **Long videos** (owner Dec 8, decision longform-autonomy-dec8): produced autonomously as useful searchable
 guides/tutorials (never compilations of Shorts); they publish automatically only through the long-form gate
 (`python -m studio.longform check|review|status`, then `studio.approvals evaluate <ep> --item main --at "<date> 7:00 AM"`:
-facts, licensing, QA, independent quality check on the exact file), 7:00 AM ET, never in a Shorts slot. Instagram: owner cap 4 posts/day. Reviews (all
+facts, licensing, QA, independent quality check on the exact file), 7:00 AM ET, never in a Shorts slot. Long videos on the game's own clock (`"renderer": "nightwalk"`, our own drawings, owner Dec 24 decision night-pilots-dec24, three tests): `python -m studio.nightwalk plan|shots|render episodes/<slug>.json`. Instagram: owner cap 4 posts/day. Reviews (all
 report-only): Dec 3 Spanish week, Dec 5 slot test, Dec 8 frequency.
 
 **Phase 3 (owner Nov 26, "Data-driven growth and autonomous optimization")**: both channels stay autonomous through

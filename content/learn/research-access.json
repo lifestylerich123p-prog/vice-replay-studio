@@ -8,8 +8,8 @@
    "server": null
   },
   "www.powerpyx.com": {
-   "status": "error-60",
-   "http": 0,
+   "status": "readable",
+   "http": 200,
    "tested": "2026-12-24",
    "server": null
   },
@@ -669,7 +669,7 @@
   "xboxplay.games": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-21",
+   "tested": "2026-12-24",
    "server": null
   },
   "www.xboxplay.games": {
@@ -985,7 +985,7 @@
   "thegameswiki.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-24",
    "server": null
   },
   "www.gamerant.com": {
@@ -1407,6 +1407,72 @@
    "server": null
   },
   "meowdb.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "gta.wiki": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "comicbook.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "www.actugaming.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "gameranx.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "www.dexerto.fr": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "www.gamingdeputy.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "mapmaster.io": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "strongmocha.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "beatcopgame.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "raiderking.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "www.fifplay.com": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-24",

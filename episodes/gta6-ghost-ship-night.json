@@ -1,0 +1,2916 @@
+{
+ "title": "GTA 6 Ghost Ship: Where to Be at 1:30 AM",
+ "slug": "gta6-ghost-ship-night",
+ "series": "One Night in Leonida",
+ "format": "guide",
+ "renderer": "nightwalk",
+ "mood": "night",
+ "use_gameplay": false,
+ "intro": false,
+ "title_options": [
+  "GTA 6 Ghost Ship: Where to Be at 1:30 AM",
+  "GTA 6 Ghost Ship and Cursed Knife: The Whole Night, Step by Step",
+  "How to See the Ghost Ship in GTA 6 (Lighthouse Secret)"
+ ],
+ "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. Press play when your in-game phone says 12:30 AM and every time in the video is your time too (one game minute is about six real seconds). Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
+ "thumbnail": {
+  "line1": "1:30 AM",
+  "line2": "BE READY",
+  "tag": "GTA 6 GHOST SHIP",
+  "scene": "balcony",
+  "opts": {
+   "ship": "on",
+   "fog": 0.1
+  },
+  "cam": [
+   800,
+   500,
+   1.75
+  ],
+  "t": 7.5
+ },
+ "pinned_comment": "What does the voice in the fog say? And did one of them fall, or both? 👻 (free checklist: vicereplay.com/v/gta6-ghost-ship-night/)",
+ "playlist": "GTA 6 Map: Where to Find It",
+ "tags": [
+  "GTA 6 ghost ship",
+  "GTA 6 cursed knife",
+  "GTA 6 lighthouse",
+  "GTA 6 ghost ship location",
+  "GTA 6 St. Lucia Lighthouse",
+  "GTA 6 Little Hardin Island",
+  "GTA 6 easter eggs",
+  "GTA 6 secrets",
+  "GTA 6 ghosts",
+  "GTA 6 guide",
+  "GTA 6",
+  "GTA VI"
+ ],
+ "hashtags": [
+  "GTA6",
+  "GTAVI"
+ ],
+ "affiliate": [],
+ "hook_type": "payoff",
+ "first_frame": "The ghost ship on the night sea from the top of the lighthouse (our own drawing) under 'THE GHOST SHIP'",
+ "site_target": "/guides/gta-6-ghost-ship/",
+ "title_rule": "Dec 24: starts with the search phrase 'GTA 6 Ghost Ship' and names the one time that matters.",
+ "night": {
+  "n": 1,
+  "start": "12:30 AM",
+  "speed": 0.97,
+  "lead": 0.35,
+  "outro": 3.2,
+  "music_level": 0.6,
+  "map": {
+   "at": "Little Hardin Island",
+   "dx": 0.008,
+   "dy": -0.009,
+   "w": 0.5
+  },
+  "steps": [
+   {
+    "time": "12:30",
+    "at": "12:30 AM",
+    "name": "The lighthouse",
+    "do": "watch the two ghosts"
+   },
+   {
+    "time": "12:54",
+    "at": "12:54 AM",
+    "name": "The old house",
+    "do": "read the blue book"
+   },
+   {
+    "time": "1:30",
+    "at": "1:30 AM",
+    "name": "The fog",
+    "do": "boat, east of the lighthouse"
+   },
+   {
+    "time": "2:07",
+    "at": "2:07 AM",
+    "name": "The ghost ship",
+    "do": "top of the tower, look northeast"
+   }
+  ]
+ },
+ "segments": [
+  {
+   "text": "There's a ghost ship in GTA 6, and it only shows up at night.",
+   "scene": "balcony",
+   "opts": {
+    "ship": "on",
+    "fog": 0.2
+   },
+   "cam": [
+    1010,
+    470,
+    1.25
+   ],
+   "band": "THE GHOST SHIP",
+   "sub": "Little Hardin Island",
+   "noclock": true,
+   "music": "tension",
+   "amb": "sea",
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "chapter": "The ghost ship"
+  },
+  {
+   "text": "To find it, you'll be in a boat off this island at 1:30 in the morning, game time. The fog comes in, and your engine dies.",
+   "scene": "boat",
+   "say": "To find it, you'll be in a boat off this island at one thirty in the morning, game time. The fog comes in, and your engine dies.",
+   "opts": {
+    "fogAt": 3.6
+   },
+   "band": "1:30 AM, GAME TIME",
+   "noclock": true,
+   "amb": "fog",
+   "fx": [
+    [
+     "stall",
+     6.6
+    ]
+   ]
+  },
+  {
+   "text": "But first, two ghosts have an argument, and they leave something behind.",
+   "scene": "gallery",
+   "band": "TWO GHOSTS, ONE FIGHT",
+   "noclock": true,
+   "amb": "wind"
+  },
+  {
+   "text": "This is One Night in Leonida. One secret, one night, on your game's own clock.",
+   "scene": "title",
+   "noclock": true,
+   "amb": "sea",
+   "fx": [
+    [
+     "chime",
+     0
+    ]
+   ],
+   "hold": 0.4
+  },
+  {
+   "text": "One minute in the game is about six real seconds. So once we're in sync, every time I say tonight is your time too.",
+   "scene": "phone",
+   "opts": {
+    "time": "12:30 AM"
+   },
+   "band": "1 GAME MINUTE = 6 REAL SECONDS",
+   "noclock": true,
+   "amb": "room",
+   "music": "night",
+   "chapter": "How to follow along"
+  },
+  {
+   "text": "To check, press Up on the D-pad. The time is in the top left corner of your phone.",
+   "scene": "phone",
+   "noclock": true,
+   "band": "UP ON THE D-PAD",
+   "sub": "time: top left"
+  },
+  {
+   "text": "If you pause the game, pause me too. And after an ad, check your phone, and skip ahead until we match.",
+   "scene": "phone",
+   "noclock": true,
+   "band": "PAUSE THE GAME, PAUSE ME"
+  },
+  {
+   "text": "Not playing right now? Stay anyway. It's a good ghost story.",
+   "scene": "title",
+   "opts": {
+    "line": "A GHOST STORY"
+   },
+   "cut": true,
+   "noclock": true,
+   "hold": 0.3
+  },
+  {
+   "text": "Tonight is built from eight sources. Where they disagree, I'll tell you.",
+   "scene": "night",
+   "opts": {
+    "to": 1,
+    "dur": 5
+   },
+   "noclock": true,
+   "band": "BUILT FROM EIGHT SOURCES"
+  },
+  {
+   "text": "First, get to the island. It's called Little Hardin Island, and it's just north of Vinewood Beach.",
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
+   "opts": {
+    "z0": 1,
+    "z1": 2.0,
+    "fly": 6,
+    "label": "LITTLE HARDIN ISLAND"
+   },
+   "noclock": true,
+   "band": "LITTLE HARDIN ISLAND",
+   "sub": "north of Vinewood Beach",
+   "amb": "sea",
+   "chapter": "Where the island is"
+  },
+  {
+   "text": "Bring a boat, because you'll need one later tonight. The lighthouse is in the northern part of the island.",
+   "scene": "map",
+   "media": "../media/official/leonida-map-poster.jpg",
+   "noclock": true
+  },
+  {
+   "text": "You also want binoculars and a flashlight. And make a save before you start. You'll see why at the end.",
+   "scene": "lighthouse",
+   "noclock": true,
+   "opts": {
+    "house": 1
+   },
+   "band": "BINOCULARS, FLASHLIGHT, SAVE",
+   "amb": "wind"
+  },
+  {
+   "text": "Four stops tonight. The lighthouse. The old house. The fog. And then, the ship.",
+   "scene": "night",
+   "opts": {
+    "to": 1,
+    "dur": 6
+   },
+   "noclock": true,
+   "band": "FOUR STOPS TONIGHT"
+  },
+  {
+   "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, press play.",
+   "scene": "lighthouse",
+   "say": "Now stand at the foot of the tower, and pause this video. When your phone says twelve thirty, press play.",
+   "noclock": true,
+   "big": {
+    "text": "PAUSE HERE",
+    "sub": "press play at 12:30 AM",
+    "at": 2.4,
+    "y": 560
+   },
+   "opts": {
+    "house": 1
+   },
+   "hold": 1.2,
+   "fx": [
+    [
+     "tick",
+     2.4
+    ]
+   ]
+  },
+  {
+   "text": "Already later than that? No problem. Use the chapters to jump to your time. Two guides say the night runs until 4.",
+   "scene": "lighthouse",
+   "say": "Already later than that? No problem. Use the chapters to jump to your time. Two guides say the night runs until four.",
+   "noclock": true,
+   "opts": {
+    "house": 1
+   },
+   "hold": 0.6,
+   "band": "THE NIGHT RUNS UNTIL 4 AM"
+  },
+  {
+   "text": "It's 12:30. Go up. Don't wait for anything. Just climb.",
+   "scene": "climb",
+   "say": "It's twelve thirty. Go up. Don't wait for anything. Just climb.",
+   "at": "12:30 AM",
+   "band": "CLIMB THE LIGHTHOUSE",
+   "step": 0,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "wind",
+   "music": "tension",
+   "chapter": "12:30 AM The lighthouse"
+  },
+  {
+   "text": "The way up is on the outside. Stairs first, and then a ladder.",
+   "scene": "climb",
+   "band": "STAIRS, THEN A LADDER"
+  },
+  {
+   "text": "While you climb, a little history. One fan wiki copied down the plaque that stands near this tower.",
+   "scene": "climb",
+   "band": "THE PLAQUE",
+   "sub": "as copied by GTA Wiki"
+  },
+  {
+   "text": "According to that plaque, it opened in 1869. It's 155 feet tall. And it's been unmanned since 1911.",
+   "scene": "climb",
+   "say": "According to that plaque, it opened in eighteen sixty nine. It's a hundred and fifty five feet tall. And it's been unmanned since nineteen eleven.",
+   "note": {
+    "title": "THE PLAQUE",
+    "lines": [
+     "Opened 1869",
+     "155 feet tall",
+     "Unmanned since 1911"
+    ],
+    "at": 0.3,
+    "gap": 2.1,
+    "x": 1300,
+    "y": 380,
+    "w": 560
+   }
+  },
+  {
+   "text": "Nobody has worked up here for more than a hundred years. So those two men at the top shouldn't be there.",
+   "scene": "climb",
+   "band": "UNMANNED SINCE 1911"
+  },
+  {
+   "text": "Keep your flashlight on, and keep climbing.",
+   "scene": "climb",
+   "band": "KEEP CLIMBING",
+   "gap": 0.8
+  },
+  {
+   "text": "Already at the top? Stay where you are, and look around. With a little luck, you're about to have company.",
+   "scene": "climb",
+   "band": "KEEP CLIMBING",
+   "gap": 2.6
+  },
+  {
+   "text": "It's 12:38. Two ghosts, right at the light. And they're arguing.",
+   "scene": "gallery",
+   "at": "12:38 AM",
+   "say": "It's twelve thirty eight. Two ghosts, right at the light. And they're arguing.",
+   "band": "TWO GHOSTS",
+   "amb": "wind",
+   "fx": [
+    [
+     "reveal",
+     1.2
+    ]
+   ]
+  },
+  {
+   "text": "Don't rush this. Let the whole scene play. The argument turns into a fight. And the fight goes over the railing.",
+   "scene": "gallery",
+   "cam": [
+    900,
+    560,
+    1.2
+   ],
+   "band": "LET IT PLAY OUT",
+   "fx": [
+    [
+     "whoosh",
+     6.4
+    ]
+   ],
+   "hold": 0.8
+  },
+  {
+   "text": "How it ends depends on who you ask. One guide saw one man pushed. Another saw both of them fall.",
+   "scene": "gallery",
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "band": "ONE FELL, OR BOTH?"
+  },
+  {
+   "text": "So watch closely, and tell us in the comments what you saw.",
+   "scene": "gallery",
+   "sub": "tell us in the comments",
+   "band": "ONE FELL, OR BOTH?"
+  },
+  {
+   "text": "GTA has done this before. GTA 5 had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
+   "scene": "gallery",
+   "say": "G T A has done this before. G T A five had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
+   "band": "GTA 5 HAD ONE GHOST",
+   "sub": "11 PM to midnight"
+  },
+  {
+   "text": "Still watching them? Stay as long as you need. Then meet me at the bottom.",
+   "scene": "gallery",
+   "band": "TAKE YOUR TIME",
+   "gap": 2.4
+  },
+  {
+   "text": "Go back down. Look at the ground, right at the bottom of the stairs.",
+   "scene": "climb",
+   "at": "12:46 AM",
+   "cut": true,
+   "opts": {
+    "down": 1
+   },
+   "band": "BACK DOWN THE STAIRS"
+  },
+  {
+   "text": "There's an old photograph. Pick it up. Then turn it over.",
+   "scene": "oldphoto",
+   "band": "PICK UP THE PHOTO",
+   "sub": "then turn it over",
+   "fx": [
+    [
+     "ding",
+     0
+    ]
+   ],
+   "amb": "room"
+  },
+  {
+   "text": "Read the back for yourself. One guide ties this whole mystery to a single year. 1909.",
+   "scene": "oldphoto",
+   "say": "Read the back for yourself. One guide ties this whole mystery to a single year. Nineteen oh nine.",
+   "cut": true,
+   "opts": {
+    "back": 1,
+    "flipAt": 0.3,
+    "lines": [
+     "1909"
+    ]
+   },
+   "band": "1909",
+   "fx": [
+    [
+     "tick",
+     5.4
+    ]
+   ]
+  },
+  {
+   "text": "Now remember the plaque. Unmanned since 1911. Something happened here, and two years later, this light had no keepers at all.",
+   "scene": "oldphoto",
+   "say": "Now remember the plaque. Unmanned since nineteen eleven. Something happened here, and two years later, this light had no keepers at all.",
+   "band": "TWO YEARS LATER, NO KEEPERS"
+  },
+  {
+   "text": "One guide calls these men the lighthouse keepers. Another calls them sailors. Even now, nobody quite agrees who they were.",
+   "scene": "oldphoto",
+   "opts": {},
+   "cut": true,
+   "band": "KEEPERS, OR SAILORS?"
+  },
+  {
+   "text": "And if you can't find a photo, keep going. Some of our sources never mention it.",
+   "scene": "oldphoto",
+   "band": "NO PHOTO? KEEP GOING"
+  },
+  {
+   "text": "Then get back to your boat. We're leaving this island.",
+   "scene": "oldphoto",
+   "band": "BACK TO YOUR BOAT",
+   "gap": 1.8
+  },
+  {
+   "text": "It's 12:54. Next stop, the old house. It's west of the lighthouse, maybe a little north, on its own small island. So you'll cross some water.",
+   "scene": "chart",
+   "say": "It's twelve fifty four. Next stop, the old house. It's west of the lighthouse, maybe a little north, on its own small island. So you'll cross some water.",
+   "at": "12:54 AM",
+   "opts": {
+    "show": 2,
+    "north": 0
+   },
+   "band": "GO TO THE OLD HOUSE",
+   "sub": "west, across the water",
+   "step": 1,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "sea",
+   "music": "night",
+   "chapter": "12:54 AM The old house"
+  },
+  {
+   "text": "This is our own sketch, not the real map. Lighthouse here. House over there.",
+   "scene": "chart",
+   "opts": {
+    "show": 2
+   }
+  },
+  {
+   "text": "Go up the steps, and break the door down.",
+   "scene": "houseout",
+   "opts": {
+    "door": 1,
+    "doorAt": 1.6,
+    "light": 1
+   },
+   "band": "BREAK THE DOOR DOWN",
+   "amb": "wind",
+   "fx": [
+    [
+     "thud",
+     1.6
+    ]
+   ]
+  },
+  {
+   "text": "Flashlight on. Now find the fireplace.",
+   "scene": "house",
+   "band": "FIND THE FIREPLACE",
+   "amb": "room",
+   "music": "tension",
+   "fx": [
+    [
+     "creak",
+     0
+    ]
+   ]
+  },
+  {
+   "text": "One guide says turn left. Two say turn right. So forget that, and look for the chimney.",
+   "scene": "house",
+   "cam": [
+    1100,
+    520,
+    1.15
+   ]
+  },
+  {
+   "text": "What you want is a blue book. It might be on the floor already, or it might drop out of the chimney when you walk in.",
+   "scene": "house",
+   "cam": [
+    1100,
+    600,
+    1.6
+   ],
+   "band": "THE BLUE BOOK",
+   "fx": [
+    [
+     "thud",
+     6.0
+    ]
+   ]
+  },
+  {
+   "text": "Open it, and read it. Don't skip this.",
+   "scene": "book",
+   "opts": {
+    "write": 9
+   },
+   "band": "READ THE BOOK",
+   "fx": [
+    [
+     "ding",
+     0
+    ]
+   ]
+  },
+  {
+   "text": "One guide says it's about 1909. And about how scared the two men were of a ship they saw in the distance.",
+   "scene": "book",
+   "say": "One guide says it's about nineteen oh nine. And about how scared the two men were of a ship they saw in the distance."
+  },
+  {
+   "text": "We won't spoil the words. They're better in the dark, in your own game.",
+   "scene": "book"
+  },
+  {
+   "text": "Then close it, and remember this moment. If anything goes wrong later, the book is the first thing to check.",
+   "scene": "book",
+   "band": "CLOSE THE BOOK"
+  },
+  {
+   "text": "According to one database, the book only unlocks after you've seen the ghosts. So if it isn't here, go back up the tower.",
+   "scene": "house",
+   "cam": [
+    1100,
+    520,
+    1.15
+   ],
+   "band": "NO BOOK? SEE THE GHOSTS FIRST"
+  },
+  {
+   "text": "It's 1:06. Check your phone. If we don't match, pause me, or skip ahead, until we do.",
+   "scene": "phone",
+   "say": "It's one oh six. Check your phone. If we don't match, pause me, or skip ahead, until we do.",
+   "at": "1:06 AM",
+   "opts": {
+    "time": "1:06 AM"
+   },
+   "band": "CHECK YOUR PHONE: 1:06",
+   "step": 2,
+   "list": true,
+   "amb": "sea",
+   "music": "night",
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "chapter": "1:06 AM The boat"
+  },
+  {
+   "text": "Now you have until 1:30 to be out on the water. That's a little over two real minutes.",
+   "scene": "dock",
+   "say": "Now you have until one thirty to be out on the water. That's a little over two real minutes.",
+   "band": "BE ON THE WATER BY 1:30"
+  },
+  {
+   "text": "There's a dock near the house, and a boat with yellow tanks on it. That's scuba gear.",
+   "scene": "dock",
+   "cam": [
+    960,
+    640,
+    1.35
+   ],
+   "band": "THE BOAT WITH YELLOW TANKS"
+  },
+  {
+   "text": "Walk up to the tanks. According to one guide, it's Triangle on PlayStation, or Y on Xbox.",
+   "scene": "dock",
+   "cam": [
+    960,
+    640,
+    1.35
+   ],
+   "band": "TRIANGLE / Y AT THE TANKS"
+  },
+  {
+   "text": "Put it on before you leave. One guide warns that loose gear can get washed off the deck.",
+   "scene": "dock",
+   "cam": [
+    960,
+    640,
+    1.35
+   ],
+   "band": "PUT IT ON BEFORE YOU LEAVE"
+  },
+  {
+   "text": "With the gear on, you can use a metal detector underwater. You'll want that later.",
+   "scene": "dock",
+   "cam": [
+    960,
+    640,
+    1.35
+   ],
+   "band": "METAL DETECTOR: FOR LATER"
+  },
+  {
+   "text": "Can't find that boat, or can't start it? Take the one you came in. One guide got the knife without any gear at all.",
+   "scene": "dock",
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "band": "BOAT LOCKED? USE YOUR OWN"
+  },
+  {
+   "text": "Wait. The knife?",
+   "scene": "dock",
+   "band": "THE KNIFE?",
+   "hold": 0.5,
+   "fx": [
+    [
+     "tick",
+     0.8
+    ]
+   ]
+  },
+  {
+   "text": "Yes. There's a knife. We'll get to it.",
+   "scene": "dock",
+   "band": "THE KNIFE?"
+  },
+  {
+   "text": "Everybody on board? Then take one last look at that house, and start the engine.",
+   "scene": "dock",
+   "band": "START THE ENGINE",
+   "gap": 2.2
+  },
+  {
+   "text": "It's 1:16. Here's where to go. Straight out to the east of the lighthouse, into the open sea.",
+   "scene": "chart",
+   "at": "1:16 AM",
+   "say": "It's one sixteen. Here's where to go. Straight out to the east of the lighthouse, into the open sea.",
+   "opts": {
+    "show": 4,
+    "route": 1,
+    "routeAt": 1,
+    "routeDur": 8,
+    "stop": "ABOUT 120 METERS OUT",
+    "stopAt": 9
+   },
+   "band": "EAST OF THE LIGHTHOUSE",
+   "fx": [
+    [
+     "whoosh",
+     0.6
+    ]
+   ]
+  },
+  {
+   "text": "It isn't far. According to one guide, about 120 meters from the nearest land.",
+   "scene": "chart",
+   "say": "It isn't far. According to one guide, about a hundred and twenty meters from the nearest land.",
+   "band": "EAST OF THE LIGHTHOUSE"
+  },
+  {
+   "text": "So go slowly. And the second you see fog, stop.",
+   "scene": "chart",
+   "band": "SEE FOG? STOP"
+  },
+  {
+   "text": "Why 1:30? Two guides give that time. A third says any time between 10 PM and 4 AM works.",
+   "scene": "boat",
+   "say": "Why one thirty? Two guides give that time. A third says any time between ten P M and four A M works.",
+   "band": "WHY 1:30?",
+   "sub": "late is fine",
+   "amb": "engine"
+  },
+  {
+   "text": "So if you're late, keep going. You haven't lost it.",
+   "scene": "boat"
+  },
+  {
+   "text": "While you ride out, look back at the tower. The same wiki thinks it might be based on a real one. The St. Augustine Light, in Florida, which is also famous for being haunted.",
+   "scene": "lighthouse",
+   "say": "While you ride out, look back at the tower. The same wiki thinks it might be based on a real one. The Saint Augustine Light, in Florida, which is also famous for being haunted.",
+   "opts": {
+    "house": 1
+   },
+   "band": "BASED ON A REAL ONE?",
+   "sub": "St. Augustine Light, Florida",
+   "amb": "engine"
+  },
+  {
+   "text": "Lost your bearings? Find the light. You want it behind you, to the west.",
+   "scene": "boat",
+   "opts": {},
+   "cut": true,
+   "band": "KEEP THE LIGHT BEHIND YOU"
+  },
+  {
+   "text": "If you just joined, here's the night so far. Two ghosts fought at the top of that tower. There was a photo on the ground. And a blue book, in an empty house, about a ship.",
+   "scene": "lighthouse",
+   "opts": {
+    "house": 1,
+    "ghosts": 0.8
+   },
+   "cut": true,
+   "band": "THE NIGHT SO FAR"
+  },
+  {
+   "text": "The two men in that story were looking out at the same water you're on right now.",
+   "scene": "lighthouse",
+   "band": "SAME WATER"
+  },
+  {
+   "text": "Almost time. Slow down.",
+   "scene": "boat",
+   "opts": {},
+   "cut": true,
+   "band": "ALMOST 1:30",
+   "gap": 1.0,
+   "hold": 0.8
+  },
+  {
+   "text": "If the fog is already here, don't move. You just found it early.",
+   "scene": "boat",
+   "band": "FOG ALREADY? STAY THERE",
+   "gap": 1.6
+  },
+  {
+   "text": "And if you're only here for the story, turn the lights off now, and turn the sound up.",
+   "scene": "boat",
+   "band": "LIGHTS OFF, SOUND UP",
+   "gap": 2.4
+  },
+  {
+   "text": "It's 1:30.",
+   "scene": "boat",
+   "say": "It's one thirty.",
+   "at": "1:30 AM",
+   "cut": true,
+   "opts": {
+    "fogAt": 2.6
+   },
+   "band": "1:30 AM",
+   "step": 2,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "engine",
+   "music": "none",
+   "hold": 1.2,
+   "chapter": "1:30 AM The fog"
+  },
+  {
+   "text": "Here comes the fog. And then, the engine.",
+   "scene": "boat",
+   "band": "THE FOG",
+   "fx": [
+    [
+     "stall",
+     2.6
+    ]
+   ],
+   "amb": "fog",
+   "hold": 1.4
+  },
+  {
+   "text": "Don't fight it. The engine won't start again. That's how you know you're in the right place.",
+   "scene": "boat",
+   "band": "THE ENGINE DIES",
+   "sub": "this is the right place",
+   "music": "tension"
+  },
+  {
+   "text": "Now, listen. There's a voice out here.",
+   "scene": "boat",
+   "opts": {
+    "dead": 1,
+    "voices": 1
+   },
+   "band": "LISTEN",
+   "hold": 3.0,
+   "fx": [
+    [
+     "horn",
+     2.4
+    ]
+   ]
+  },
+  {
+   "text": "None of the guides we read write down what it says. If you can make it out, put it in the comments. We'd really like to know.",
+   "scene": "boat",
+   "band": "WHAT DOES IT SAY?",
+   "sub": "tell us in the comments"
+  },
+  {
+   "text": "No fog? Then you're in the wrong patch of water. Line up with the lighthouse, go east, and move out slowly.",
+   "scene": "chart",
+   "opts": {
+    "show": 4,
+    "route": 1,
+    "routeAt": -9,
+    "stop": "ABOUT 120 METERS OUT",
+    "stopAt": -3
+   },
+   "band": "NO FOG? LINE UP AGAIN",
+   "amb": "sea"
+  },
+  {
+   "text": "Still nothing? Check two things. Did you watch the ghosts? And did you read the book?",
+   "scene": "chart",
+   "opts": {
+    "show": 4,
+    "route": 1,
+    "routeAt": -9,
+    "stop": "ABOUT 120 METERS OUT",
+    "stopAt": -3
+   },
+   "band": "GHOSTS + BOOK FIRST"
+  },
+  {
+   "text": "It's 1:38. Into the water. Dive straight down, right under your boat.",
+   "scene": "under",
+   "say": "It's one thirty eight. Into the water. Dive straight down, right under your boat.",
+   "at": "1:38 AM",
+   "opts": {},
+   "band": "DIVE STRAIGHT DOWN",
+   "fx": [
+    [
+     "splash",
+     2.0
+    ]
+   ],
+   "amb": "under",
+   "music": "tension",
+   "chapter": "1:38 AM The dive"
+  },
+  {
+   "text": "You're not looking for a giant wreck. It's a small boat, lying on the sea floor.",
+   "scene": "under",
+   "band": "A SMALL SUNKEN BOAT"
+  },
+  {
+   "text": "Take out the metal detector. It's on your weapon wheel. Aim it, and turn slowly.",
+   "scene": "under",
+   "opts": {
+    "detector": 1,
+    "detectorAt": 0,
+    "detectorDur": 99
+   },
+   "band": "METAL DETECTOR: WEAPON WHEEL"
+  },
+  {
+   "text": "Red means wrong way. When the light turns green, swim that way.",
+   "scene": "under",
+   "opts": {
+    "detector": 1,
+    "detectorAt": 0,
+    "detectorDur": 3.4
+   },
+   "band": "RED: NO. GREEN: SWIM."
+  },
+  {
+   "text": "If you stopped as soon as you saw the fog, it should be right below you.",
+   "scene": "under"
+  },
+  {
+   "text": "There it is. One guide saw it glowing down here.",
+   "scene": "under",
+   "cam": [
+    1200,
+    760,
+    1.42
+   ],
+   "opts": {
+    "detector": 1,
+    "detectorAt": -9,
+    "detectorDur": 1,
+    "knife": 1,
+    "knifeAt": 0.3
+   },
+   "fx": [
+    [
+     "reveal",
+     0
+    ]
+   ],
+   "band": "THERE",
+   "gap": 1.2
+  },
+  {
+   "text": "Pick it up.",
+   "scene": "under",
+   "cam": [
+    1200,
+    760,
+    1.42
+   ],
+   "hold": 0.6
+  },
+  {
+   "text": "Still searching? Take your time. The next stop can wait. You just want to be back on that tower before the night ends.",
+   "scene": "under",
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "opts": {
+    "detector": 1,
+    "detectorAt": 0,
+    "detectorDur": 99
+   },
+   "band": "STILL SEARCHING? TAKE YOUR TIME"
+  },
+  {
+   "text": "Turn in a slow circle, wait for green, and go.",
+   "scene": "under",
+   "opts": {
+    "detector": 1,
+    "detectorAt": 0,
+    "detectorDur": 2.6
+   },
+   "band": "WAIT FOR GREEN",
+   "gap": 2.2
+  },
+  {
+   "text": "It's 1:47. And this is the Cursed Knife. The guides list it as a unique weapon.",
+   "scene": "knife",
+   "at": "1:47 AM",
+   "say": "It's one forty seven. And this is the Cursed Knife. The guides list it as a unique weapon.",
+   "band": "THE CURSED KNIFE",
+   "sub": "unique weapon",
+   "music": "night",
+   "chapter": "1:47 AM The Cursed Knife"
+  },
+  {
+   "text": "One database copied its description. According to that, it's connected to a local tragedy, and covered in strange symbols.",
+   "scene": "knife",
+   "band": "\"CONNECTED TO A LOCAL TRAGEDY\""
+  },
+  {
+   "text": "After tonight, you can guess which tragedy.",
+   "scene": "knife"
+  },
+  {
+   "text": "Does it have a power? No guide we read gives it one. So don't believe a video that promises you that, unless it shows you.",
+   "scene": "knife",
+   "band": "A SECRET POWER?",
+   "sub": "not in any guide we read"
+  },
+  {
+   "text": "You could stop here. You have the knife. But don't. The best part is still out there.",
+   "scene": "knife",
+   "band": "DON'T STOP HERE"
+  },
+  {
+   "text": "So come back up, and let's finish this where it started.",
+   "scene": "knife",
+   "band": "DON'T STOP HERE",
+   "gap": 1.8
+  },
+  {
+   "text": "It's 1:54. Back to the surface, back to the island, and back to the tower.",
+   "scene": "lighthouse",
+   "say": "It's one fifty four. Back to the surface, back to the island, and back to the tower.",
+   "at": "1:54 AM",
+   "opts": {
+    "house": 1
+   },
+   "band": "BACK TO THE LIGHTHOUSE",
+   "step": 3,
+   "list": true,
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "sea",
+   "music": "night",
+   "chapter": "1:54 AM Back to the tower"
+  },
+  {
+   "text": "According to one guide, your boat works again once you have the knife. If it doesn't, swim for the beach.",
+   "scene": "lighthouse",
+   "band": "BOAT WORKS AGAIN?"
+  },
+  {
+   "text": "And you do want the knife first. The ship might not show up without it, according to one database.",
+   "scene": "lighthouse",
+   "band": "KNIFE FIRST, THEN THE SHIP"
+  },
+  {
+   "text": "Climb again. All the way up, before the sun comes up.",
+   "scene": "climb",
+   "band": "CLIMB BEFORE SUNRISE",
+   "amb": "wind",
+   "music": "tension"
+  },
+  {
+   "text": "So let's put it together. 1909. Two men at this light. A book, about a ship that scared them. And a fight, at the top of these stairs.",
+   "scene": "climb",
+   "say": "So let's put it together. Nineteen oh nine. Two men at this light. A book, about a ship that scared them. And a fight, at the top of these stairs.",
+   "band": "1909",
+   "note": {
+    "lines": [
+     "Two men",
+     "A book about a ship",
+     "A fight at the top"
+    ],
+    "at": 3.0,
+    "gap": 2.3,
+    "x": 1300,
+    "y": 380,
+    "w": 560
+   }
+  },
+  {
+   "text": "Two years later, the light is empty. And there's a knife at the bottom of the sea, covered in symbols.",
+   "scene": "climb",
+   "band": "1911: UNMANNED"
+  },
+  {
+   "text": "Why? The guides we read don't explain it. If you've worked it out, we want to hear it.",
+   "scene": "climb",
+   "cut": true,
+   "band": "WHY?",
+   "sub": "tell us your theory"
+  },
+  {
+   "text": "One more thing before you look. Get your binoculars out now. According to one guide, once you've seen the ship, it's gone for good.",
+   "scene": "climb",
+   "band": "BINOCULARS OUT FIRST"
+  },
+  {
+   "text": "That's why you made a save.",
+   "scene": "climb",
+   "hold": 0.5
+  },
+  {
+   "text": "Nearly there. One more ladder, and the whole sea is in front of you.",
+   "scene": "climb",
+   "band": "ONE MORE LADDER",
+   "gap": 2.2
+  },
+  {
+   "text": "Are you at the top? Good. Take a breath.",
+   "scene": "climb",
+   "band": "ALMOST 2:07",
+   "gap": 3.0
+  },
+  {
+   "text": "Binoculars in hand? Then keep your eyes on the water.",
+   "scene": "climb",
+   "band": "ALMOST 2:07",
+   "gap": 2.4
+  },
+  {
+   "text": "It's 2:07. You're at the top. Look out to sea. One guide says to face northeast.",
+   "scene": "balcony",
+   "say": "It's two oh seven. You're at the top. Look out to sea. One guide says to face northeast.",
+   "at": "2:07 AM",
+   "opts": {
+    "fog": 0.22
+   },
+   "band": "LOOK OUT TO SEA",
+   "sub": "start northeast",
+   "fx": [
+    [
+     "bell",
+     0
+    ]
+   ],
+   "amb": "wind",
+   "music": "none",
+   "chapter": "2:07 AM The ghost ship"
+  },
+  {
+   "text": "Binoculars up. Move slowly, along the horizon.",
+   "scene": "balcony",
+   "band": "BINOCULARS UP",
+   "hold": 2.2
+  },
+  {
+   "text": "There.",
+   "scene": "balcony",
+   "opts": {
+    "ship": 1,
+    "shipAt": -0.4,
+    "shipDrift": 1,
+    "fog": 0.22
+   },
+   "cam": [
+    1010,
+    470,
+    1.5
+   ],
+   "band": "THERE",
+   "fx": [
+    [
+     "reveal",
+     0
+    ],
+    [
+     "horn",
+     1.4
+    ]
+   ],
+   "music": "tension",
+   "hold": 3.0
+  },
+  {
+   "text": "That's the ghost ship. It only stays for a few seconds, so don't look away.",
+   "scene": "balcony",
+   "cam": [
+    1010,
+    470,
+    1.7
+   ],
+   "band": "THE GHOST SHIP",
+   "sub": "only a few seconds"
+  },
+  {
+   "text": "If that old book is right, this is what they were so afraid of.",
+   "scene": "balcony",
+   "cam": [
+    1010,
+    470,
+    1.7
+   ]
+  },
+  {
+   "text": "Don't see it yet? Stay up there, and keep looking. You have until morning.",
+   "scene": "balcony",
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "opts": {
+    "ship": "gone",
+    "shipDrift": 1,
+    "fog": 0.22
+   },
+   "band": "NOT YET? KEEP LOOKING",
+   "sub": "you have until morning",
+   "music": "night"
+  },
+  {
+   "text": "And if the sun beats you, load your save, and try again.",
+   "scene": "lighthouse",
+   "opts": {
+    "dawn": 0.75,
+    "house": 1
+   },
+   "band": "MISSED IT? LOAD YOUR SAVE"
+  },
+  {
+   "text": "So that was the night. The ghosts. The photo. The book. The fog. The knife. And the ship.",
+   "scene": "night",
+   "opts": {
+    "to": 1,
+    "dur": 7
+   },
+   "band": "ONE NIGHT IN LEONIDA",
+   "chapter": "The whole night, in one list"
+  },
+  {
+   "text": "The full checklist is free on our website. The link is in the description.",
+   "scene": "night",
+   "band": "FREE CHECKLIST",
+   "sub": "link in the description"
+  },
+  {
+   "text": "Now tell us. What did the voice say? And did one of them fall, or both?",
+   "scene": "lighthouse",
+   "opts": {
+    "dawn": 0.9,
+    "house": 1
+   },
+   "cut": true,
+   "band": "ONE FELL, OR BOTH?",
+   "sub": "tell us in the comments"
+  },
+  {
+   "text": "This was One Night in Leonida. Sleep well.",
+   "scene": "lighthouse",
+   "opts": {
+    "dawn": 1,
+    "house": 1
+   },
+   "band": "",
+   "music": "night"
+  }
+ ],
+ "sources": [
+  "Dexerto - Ghost Ship easter egg: https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+  "VICE - How to get the Cursed Knife: https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+  "VICE - Scuba gear locations: https://www.vice.com/en/article/where-to-get-scuba-gear-gta-6-locations/",
+  "Game8 - Cursed Knife: https://game8.co/games/GTA-6/archives/639930",
+  "GTABase - Cursed Knife: https://www.gtabase.com/gta-6/weapons/cursed-knife",
+  "GTABase - Easter eggs map: https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+  "GTABase - Time guide: https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+  "GTABase - Finding treasure underwater: https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+  "Xbox & Play - Lighthouse mystery: https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+  "Xbox & Play - Scuba gear: https://xboxplay.games/gta-6/gta-6-where-to-find-scuba-gear-locations-amp-how-to-equip-77541",
+  "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+  "PowerPyx - Island Dreams walkthrough: https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+  "GamesRadar - Checking the time: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
+  "GTA Wiki - St. Lucia Lighthouse: https://gta.wiki/w/St._Lucia_Lighthouse",
+  "GTABase - GTA 5's Mount Gordo ghost: https://www.gtabase.com/grand-theft-auto-v/characters/jolene-cranley-evans"
+ ],
+ "research_note": "Dec 24: every page read directly today by research agents and re-read by the main chat; an adversarial check removed or softened what the pages do not say (no exact map dot, no words of the voice, no power of the knife, no promise that the scene plays every night). The Click no longer opens here, so nothing rests on it.",
+ "claims": [
+  {
+   "claim": "The secret starts at the St. Lucia Lighthouse on Little Hardin Island, in the northern part of the island",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Little Hardin Island",
+    "northern part of the island"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "lighthouse on Little Hardin Island",
+     "quote": "The Ghost Ship Easter egg begins at the St. Lucia lighthouse on Little Hardin Island.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "northern part of the island",
+     "quote": "Go to the lighthouse in the northern part of Little Hardin Island",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-landmark-scan-locations/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "same place in the landmark list",
+     "quote": "St. Lucia Lighthouse – Leonard County > Little Hardin Island",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "875a8b56b2202944",
+      "fetched": "2026-12-22T00:46:28Z"
+     }
+    }
+   ],
+   "limitations": "Exact spot: not in any guide as coordinates; the video names no exact dot."
+  },
+  {
+   "claim": "Little Hardin Island is just north of Vinewood Beach",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "north of Vinewood Beach"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "island just north of Vinewood Beach",
+     "quote": "To get there, travel to Vinewood Beach and then swim across to the island just north of it.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": null,
+     "checked": "visual",
+     "supports": "Labels LITTLE HARDIN ISLAND and VINEWOOD BEACH printed on Rockstar's official map (media/official/leonida-map-poster.jpg), the island above (north of) the beach; viewed Dec 24",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "accessed": "2026-12-24"
+    }
+   ],
+   "limitations": "The island's name and place are on Rockstar's official map; 'just north of Vinewood Beach' is VICE's wording."
+  },
+  {
+   "claim": "It works at night only, until 4 AM",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "until 4",
+    "only shows up at night",
+    "10 PM and 4 AM"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "10 PM to 4 AM window",
+     "quote": "It also needs to be between 10 PM and 4 AM in-game for this part of the quest to work.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "night cutoff at 4 AM",
+     "quote": "Try to get there around midnight as there is a time limit until 4am",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "night only, past 10 PM",
+     "quote": "Climb the Lighthouse in the Middle of the Night (Past 10:00 PM) to witness a Ghost Fight",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "908f1386ccc8a465",
+      "fetched": "2026-12-24T18:34:45Z"
+     }
+    }
+   ],
+   "limitations": "Start of the window differs (10 PM in two guides, midnight in one); the video starts at 12:30 AM, inside all of them."
+  },
+  {
+   "claim": "One game minute is about six real seconds",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "six real seconds",
+    "6 REAL SECONDS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "6 seconds per game minute",
+     "quote": "1 minute in-game = 6 seconds real time",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cc8477de8f7a0452",
+      "fetched": "2026-12-24T18:46:29Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "about 6 seconds per game minute",
+     "quote": "GTA 6 takes about 6 real-life seconds to pass 1 in-game minute.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1caf741b9991fed6",
+      "fetched": "2026-12-24T18:46:30Z"
+     }
+    }
+   ],
+   "limitations": "Not measured by us; the video tells viewers to check their phone and re-sync."
+  },
+  {
+   "claim": "Up on the D-pad opens the phone; the time is in its top left corner",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Up on the D-pad",
+    "top left corner"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "phone, time top left",
+     "quote": "You can check it pulling up your in-game phone and you’ll see the time in the top left corner.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cc8477de8f7a0452",
+      "fetched": "2026-12-24T18:46:29Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Up on the D-pad opens the phone, which shows the time",
+     "quote": "You can check the time in the game world by pressing Up on the D-pad to pull out your phone.",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0ae6ad6551fb4aa6",
+      "fetched": "2026-12-24T18:46:30Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "At the top of the lighthouse two ghosts argue and fight, and at least one goes over the edge",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two ghosts",
+    "Two ghosts",
+    "over the railing"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "argument, one pushed off",
+     "quote": "you'll see two ghosts have an argument before one pushes the other off",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "two ghosts fight, both fall",
+     "quote": "Once you reach the light, you will see two ghosts fighting each other. Let the sequence play out until both spirits fall off the edge of the lighthouse.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "two men arguing at the top",
+     "quote": "witness the flashback of two men arguing",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    }
+   ],
+   "limitations": "The guides differ on whether one or both fall; the video says so."
+  },
+  {
+   "claim": "How the ghost scene ends differs between guides: one pushed, or both fall",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "One guide saw one man pushed",
+    "ONE FELL, OR BOTH"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "one pushed",
+     "quote": "you'll see two ghosts have an argument before one pushes the other off",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "both fall",
+     "quote": "Let the sequence play out until both spirits fall off the edge of the lighthouse.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    }
+   ],
+   "limitations": "A statement about what the two guides say, not about which is right."
+  },
+  {
+   "claim": "You climb the outside of the tower: stairs, then a ladder",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Stairs first",
+    "THEN A LADDER"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/St._Lucia_Lighthouse",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "staircase and ladder on the side",
+     "quote": "the top of the lighthouse can be climbed via a staircase and ladder on the side",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95cd4938e4cc3ca8",
+      "fetched": "2026-12-24T18:56:46Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "ladder to the top",
+     "quote": "use the ladder to climb to the top of it",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    }
+   ],
+   "limitations": "The stairs are named by the wiki and implied by the guides that put the photo at the bottom of the stairs."
+  },
+  {
+   "claim": "Afterwards an old photo is at the bottom of the lighthouse stairs; pick it up and turn it over",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "old photograph",
+    "bottom of the stairs"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "photo on the ground, flip it",
+     "quote": "climb back down the lighthouse, where you will now find a photo of the two deceased sailors on the ground. Pick it up and make sure to flip it over.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "photo at the bottom of the stairs",
+     "quote": "There will now be a photo at the bottom of the stairs",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "photo at the foot of the stairs",
+     "quote": "photograph which is sat at the foot of the stairs",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "Some guides never mention the photo; the video says to carry on without it."
+  },
+  {
+   "claim": "Xbox & Play ties the mystery to 1909 and to two lighthouse keepers afraid of a ship seen in the distance",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "1909",
+    "scared the two men"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "1909, two lighthouse keepers",
+     "quote": "It centres around a 1909 event and involves two ghostly lighthouse keepers.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "the book: scared of the ship in the distance",
+     "quote": "how much the lighthouse keepers were scared of the Ghost Ship which was seen in the distance",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "The plaque near the lighthouse, as copied by GTA Wiki: opened 1869, 155 feet tall, unmanned since 1911",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "1869",
+    "155 feet",
+    "unmanned since 1911",
+    "Unmanned since 1911"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/St._Lucia_Lighthouse",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "plaque text",
+     "quote": "According to a nearby plaque, the St. Lucia Lighthouse stands at 155 feet (47 meters) tall; it was opened in 1869 and has been unmanned since 1911",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95cd4938e4cc3ca8",
+      "fetched": "2026-12-24T18:56:46Z"
+     }
+    }
+   ],
+   "limitations": "One fan wiki (named in the line before); story colour, no instruction depends on it."
+  },
+  {
+   "claim": "GTA Wiki thinks the tower draws on the St. Augustine Light in Florida, famous for being haunted",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "St. Augustine"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://gta.wiki/w/St._Lucia_Lighthouse",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "likely inspiration",
+     "quote": "this likely draws inspiration from the St. Augustine Light",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95cd4938e4cc3ca8",
+      "fetched": "2026-12-24T18:56:46Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/St._Lucia_Lighthouse",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "Florida, famous for being haunted",
+     "quote": "a similarly-shaped lighthouse also standing on the northeast coast of Florida which is famous for being haunted",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95cd4938e4cc3ca8",
+      "fetched": "2026-12-24T18:56:46Z"
+     }
+    }
+   ],
+   "limitations": "One fan wiki, attributed in the line."
+  },
+  {
+   "claim": "GTA 5's ghost on Mount Gordo appears for one hour a night, 11 PM to midnight",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Mount Gordo",
+    "GTA 5 HAD ONE GHOST"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/grand-theft-auto-v/characters/jolene-cranley-evans",
+     "type": "guide",
+     "published": "2020-01-26",
+     "checked": "direct",
+     "supports": "one hour a night at Mount Gordo",
+     "quote": "Her ghost appears for an in-game hour, between 23:00 and 00:00 every night on a cliff at Mount Gordo",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f0c31db14af9e146",
+      "fetched": "2026-12-24T18:57:11Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Jolene_Cranley-Evans",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "same hour and place",
+     "quote": "Jolene's ghost appears floating on the cliffs of Mount Gordo at night, between 23:00 and 00:00",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8a4e7198ea13513d",
+      "fetched": "2026-12-24T18:57:51Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "Next: the abandoned house west (or northwest) of the lighthouse, on its own small island; break the door down",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "old house",
+    "break the door down"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "house on an island just west",
+     "quote": "head to an abandoned house that is located on an island just west of the St. Lucia Lighthouse",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "northwest of the lighthouse",
+     "quote": "Start making your way to the abandoned building northwest of the lighthouse",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "break the door",
+     "quote": "break down the door to the building",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    }
+   ],
+   "limitations": "West (VICE) or northwest (Game8, Dexerto); the video says \"west, maybe a little north\"."
+  },
+  {
+   "claim": "Inside, a blue book at the fireplace: on the floor or dropping from the chimney; read it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "blue book",
+    "fireplace"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "blue book on the fireplace floor",
+     "quote": "then inspect the blue book on the floor of the fireplace",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "book falls from the chimney; read it",
+     "quote": "Immediately turn left and a book will fall down from the chimney that you will need to read",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "blue book drops from the chimney",
+     "quote": "a blue book will drop from the chimney close to the house’s fireplace",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "Left or right on entering differs between guides; the video says to look for the chimney."
+  },
+  {
+   "claim": "GTABase: the journal unlocks after the lighthouse ghost event",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "only unlocks after"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "journal in the house",
+     "quote": "Look for the Journal in the house (Ghost Ship trigger), between 10 PM and 4 AM.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "908f1386ccc8a465",
+      "fetched": "2026-12-24T18:34:45Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "A boat with scuba gear waits at the dock near the house",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "a boat with yellow tanks"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "boat with scuba gear at the dock beside the house",
+     "quote": "There's a boat with scuba gear on the dock just beside the house",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/where-to-get-scuba-gear-gta-6-locations/",
+     "type": "guide",
+     "published": "2026-12-13",
+     "checked": "direct",
+     "supports": "scuba gear on a boat at the northern dock",
+     "quote": "Little Hardin Island On a boat parked at the northern dock.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff5469d74dcc9e48",
+      "fetched": "2026-12-24T18:36:20Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "boat with scuba gear at the nearby dock",
+     "quote": "Take the boat with scuba gear from the nearby dock",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    }
+   ],
+   "limitations": "Xbox & Play has the gear in an orange box at the west dock; the video offers your own boat as the fallback."
+  },
+  {
+   "claim": "VICE: Triangle on PS5 or Y on Xbox at the yellow tanks puts the scuba gear on",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "Triangle on PlayStation",
+    "TRIANGLE / Y"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/where-to-get-scuba-gear-gta-6-locations/",
+     "type": "guide",
+     "published": "2026-12-13",
+     "checked": "direct",
+     "supports": "button prompt",
+     "quote": "walk up to the yellow oxygen tanks and press Triangle on PS5 or Y on Xbox Series X|S when the Scuba Gear prompt appears",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff5469d74dcc9e48",
+      "fetched": "2026-12-24T18:36:20Z"
+     }
+    }
+   ],
+   "limitations": "One guide, attributed; the game shows its own prompt."
+  },
+  {
+   "claim": "Put the gear on before leaving: loose gear can be swept overboard",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "washed off the deck",
+    "PUT IT ON BEFORE YOU LEAVE"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-scuba-gear-locations-amp-how-to-equip-77541",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "loose gear may be swept overboard",
+     "quote": "this loose equipment may be swept overboard and so should always be fitted before commencing boat travel",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5183f926d5feb28f",
+      "fetched": "2026-12-24T18:36:20Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "With scuba gear on you can use a metal detector underwater; pick it from the weapon wheel; red means wrong way, green means that way",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "metal detector",
+    "Metal detector",
+    "METAL DETECTOR",
+    "turns green"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "weapon wheel, red or green light",
+     "quote": "Second, equip your Metal Detector from the weapon wheel and aim it around to see if you get a red or green light.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "da1ee4d0c4f64313",
+      "fetched": "2026-12-24T18:35:45Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-treasures-underwater-for-kenton-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "green = right way",
+     "quote": "Green Light on Metal Detector: This means that you will find treasure in the direction you're going",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "da1ee4d0c4f64313",
+      "fetched": "2026-12-24T18:35:45Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "weapon wheel",
+     "quote": "From the weapon wheel select the Metal Detector in the bottom right slot",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-22",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-22",
+      "sha": "a0e8c1a04e7ba884",
+      "fetched": "2026-12-22T19:02:01Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-island-dreams-work-for-kenton-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "red to green",
+     "quote": "until the light on the detector changes from red to green",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-22",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-22",
+      "sha": "a0e8c1a04e7ba884",
+      "fetched": "2026-12-22T19:02:01Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/where-to-get-scuba-gear-gta-6-locations/",
+     "type": "guide",
+     "published": "2026-12-13",
+     "checked": "direct",
+     "supports": "scuba gear gives access to it",
+     "quote": "Equipping the scuba gear will also give you access to a Metal Detector",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff5469d74dcc9e48",
+      "fetched": "2026-12-24T18:36:20Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "Be on the water off the eastern point of the island, east of the lighthouse, at 1:30 AM",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "1:30",
+    "east of the lighthouse",
+    "EAST OF THE LIGHTHOUSE"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "1:30 AM, eastern point",
+     "quote": "At 1.30am, take a boat with scuba gear to the eastern point of the island",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "eastern point at 1:30 AM",
+     "quote": "sail to the eastern point of Little Hardin Island, so that you get there at 1:30 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "directly east of the lighthouse",
+     "quote": "head directly east of the St. Lucia Lighthouse to trigger the Ghost Ship sequence",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    }
+   ],
+   "limitations": "VICE gives a 10 PM to 4 AM window instead of 1:30; the video says both."
+  },
+  {
+   "claim": "Game8 measured about 122 metres from the nearest land",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "120 meters",
+    "120 METERS"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "about 122 m",
+     "quote": "A heavy fog will rise instantly after traveling for around 122 meters or 0.08 miles from the nearest land.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "Fog rises, the engine dies and a ghostly voice is heard: the sign you are in the right place",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "engine dies",
+    "ENGINE DIES",
+    "There's a voice"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "stall, fog, voice",
+     "quote": "Your boat will stall, a mysterious fog will roll in, and you'll hear a ghostly voice",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "fog + engine = right spot",
+     "quote": "You will know you are in the right spot when fog starts to roll in around you and your boat’s engine suddenly cuts out.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "engine off, will not restart",
+     "quote": "your watercraft will abruptly switch off and will no longer be able to be started",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "What the voice says is in none of the guides we read; the video says so."
+  },
+  {
+   "claim": "Dive straight down under the boat: the knife is in a small sunken boat on the sea floor",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Dive straight down",
+    "sunken boat",
+    "lying on the sea floor"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "directly below, knife glows",
+     "quote": "dive directly below it. Once you reach the sunken shipwreck, you will see the knife glowing underwater",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "directly under the boat",
+     "quote": "It should be directly under the boat if you stop as soon as you see the fog",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "small sunken boat on the seabed",
+     "quote": "it's hidden in a small sunken boat on the seabed off the eastern point of Little Hardin Island",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "The knife can be reached without scuba gear (Game8)",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "without any gear"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "possible without diving gear",
+     "quote": "it is possible to get the knife without it",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "The Cursed Knife is a unique weapon",
+   "material": false,
+   "kind": "game",
+   "keywords": [
+    "Cursed Knife",
+    "unique weapon"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639930",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "listed as unique",
+     "quote": "Cursed Knife (Unique)",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6d521b7150d0a970",
+      "fetched": "2026-12-24T18:34:44Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "listed among the weapon variants with one location",
+     "quote": "Cursed Knife",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "partial",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "support_why": "lists it as its own variant with a single location",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "8feaf1dd517ef3b7",
+      "fetched": "2026-12-23T17:10:45Z"
+     }
+    }
+   ],
+   "limitations": "List entries; the video says \"the guides list it\"."
+  },
+  {
+   "claim": "GTABase copies the knife description: connected to a local tragedy, covered in strange symbols",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "local tragedy",
+    "strange symbols"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/weapons/cursed-knife",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "item description",
+     "quote": "Connected to a local tragedy, and covered in strange symbols.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cda97a138429051b",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "Xbox & Play: the boat is usable again once you have the knife",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "your boat works again"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "boat ready again",
+     "quote": "swim back to your watercraft which is now prepared for the return journey",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "With the knife, climb the lighthouse again before morning and look out to sea with binoculars: the ghost ship is in the distance",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Climb again",
+    "ghost ship",
+    "GHOST SHIP",
+    "Binoculars"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ghost-ship/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "top of the lighthouse before daytime",
+     "quote": "Go back to the top of the lighthouse before daytime. Look out to see and you'll see the ghost ship in the distance.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18ce669d07d1825f",
+      "fetched": "2026-12-24T06:49:16Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-cursed-knife-ghost-ship-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "binoculars, ship on the ocean",
+     "quote": "you can head back to the St. Lucia Lighthouse and use your binoculars to see the actual Ghost Ship out on the ocean",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9fdada2711c82844",
+      "fetched": "2026-12-24T18:46:37Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "binoculars, ghost ship",
+     "quote": "Using your binoculars, magnify your view so that you can identify the spectre of the Ghost Ship",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": ""
+  },
+  {
+   "claim": "GTABase: the ship needs the Cursed Knife first, shows for a few seconds, look northeast",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "show up without it",
+    "few seconds",
+    "northeast"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "a few seconds",
+     "quote": "A ghost ship that appears out at sea at night, for a few seconds.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "908f1386ccc8a465",
+      "fetched": "2026-12-24T18:34:45Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "look northeast",
+     "quote": "Lucia Lighthouse and look northeast.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "908f1386ccc8a465",
+      "fetched": "2026-12-24T18:34:45Z"
+     }
+    }
+   ],
+   "limitations": "One source; the video attributes it in the line (\"one guide\", \"one database\") and works without it."
+  },
+  {
+   "claim": "Xbox & Play: shortly after you see it, the ship disappears forever",
+   "material": false,
+   "kind": "reporting",
+   "keywords": [
+    "gone for good"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-solve-lighthouse-ghost-ship-mystery-guide-77613",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "disappears forever",
+     "quote": "Shortly afterwards, the watercraft will disappear forever.",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "670c48d4a4f42460",
+      "fetched": "2026-12-24T18:33:51Z"
+     }
+    }
+   ],
+   "limitations": "One guide; it is why the video advises a save first (our advice)."
+  }
+ ],
+ "claims_removed": []
+}

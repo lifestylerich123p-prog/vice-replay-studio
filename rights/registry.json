@@ -556,5 +556,34 @@
   ],
   "status": "cleared",
   "notes": "Added Dec 8 (owner Dec 7 handoff review #6: an original diagram-based SSD install Short instead of waiting for the owner's photos)."
+ },
+ {
+  "id": "vice-replay-night-scenes",
+  "asset_class": "original animated scenes drawn by our own code (tools/night/scenes.js, studio/nightwalk.py)",
+  "match": [
+   "media/night/*"
+  ],
+  "owner": "Vice Replay (drawn from plain shapes in code)",
+  "permission": "our own work",
+  "license_url": null,
+  "commercial_use": "yes (our own work)",
+  "creator_restrictions": "no game footage, no traced screenshots, no real or game character likeness, no blood, no invented text on in-game items; every picture is labelled 'Our own drawing, not game footage'; the official map or a screenshot shown next to a scene goes through its own rights entry",
+  "music_rights": "n/a (stills)",
+  "campaign": null,
+  "attribution": "on-screen label on every drawn scene; the description says the scenes are our drawings, not game footage",
+  "expires": null,
+  "content_id_risk": "none",
+  "platforms_allowed": [
+   "YouTube",
+   "Instagram",
+   "TikTok",
+   "vicereplay.com"
+  ],
+  "destinations_allowed": [
+   "vice-replay",
+   "vice-replay-es"
+  ],
+  "status": "cleared",
+  "notes": "Added Dec 24, 2026 (main chat): the renderer \"nightwalk\" counts as original footage only while this entry exists and is not blocked (studio/vice/viewcheck.py FIRST_PARTY_RENDERERS)."
  }
 ]

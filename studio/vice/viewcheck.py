@@ -180,15 +180,18 @@ def check(ep, gameplay_available=False, recent=None):
 # Nov 30 (owner: "Resolve this using accurate asset provenance ... Do not bypass licensing checks"): renderers that
 # film OUR OWN website (tools/promo_render.js, tools/walk_render.js) produce first-party screen recordings, not stock
 # or trailer footage. They count as original footage only while their rights entry exists and isn't blocked.
-FIRST_PARTY_RENDERERS = {"promo": "vicereplay-site-recordings", "walkthrough": "vicereplay-site-recordings"}
+# Dec 24: studio/nightwalk.py draws every frame itself (tools/night/*.js), so it is original material on the same terms;
+# the official map or screenshot a line shows is still named in its "media" and checked by the rights gate.
+FIRST_PARTY_RENDERERS = {"promo": "vicereplay-site-recordings", "walkthrough": "vicereplay-site-recordings",
+                         "nightwalk": "vice-replay-night-scenes"}
 
 
 def first_party_footage(ep):
-    """(True, rights id) when the episode is rendered by one of our website recorders AND rights/registry.json allows
+    """(True, rights id) when the episode is rendered by one of our own recorders or drawing engines AND rights/registry.json allows
     that material; (False, reason) otherwise. Licensed stock, official assets and third-party gameplay never pass."""
     rid = FIRST_PARTY_RENDERERS.get(ep.get("renderer") or "")
     if not rid:
-        return False, "not a first-party screen-recording renderer"
+        return False, "not a first-party renderer"
     try:
         reg = json.loads((ROOT / "rights" / "registry.json").read_text())
     except (OSError, ValueError):

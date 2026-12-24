@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 67,
+ "version": 68,
  "updated": "2026-12-24",
- "sha": "7bcce98a8168",
+ "sha": "a9db7d1e253b",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1150,6 +1150,20 @@
     "studio/rendercheck.py",
     "content/learn/experiments.json"
    ]
+  },
+  {
+   "id": "night-pilots-dec24",
+   "project": "vice-replay",
+   "since": "2026-12-24",
+   "source": "owner Dec 24 (main chat): 'Do what you best think for the channel automatically', answering whether to make three full test nights and publish each one if it passes our checks",
+   "scope": "Vice Replay English channel: three test long videos rendered by studio.nightwalk; no spending, no higher posting cap, no licensing exception, no weaker check",
+   "rule": "Make up to three test videos that run on the game's own clock. Each is published only through the long-form gate (studio.longform + studio.approvals: facts, rights, QA, independent review of the exact file), at 7:00 AM ET, inside the existing cap of 2 long videos per Monday-Sunday week. After the readouts the main chat reports the result; making this a daily or more frequent format, or raising the cap, needs the owner.",
+   "enforced_by": [
+    "studio/longform.py",
+    "studio/approvals.py",
+    "studio/nightwalk.py",
+    "tests/test_nightwalk.py"
+   ]
   }
  ],
  "changelog": [
@@ -1487,6 +1501,11 @@
    "version": 67,
    "date": "2026-12-24",
    "why": "owner Dec 23 night: approve any change that helps the channel (approve-helpful-changes-dec23)"
+  },
+  {
+   "version": 68,
+   "date": "2026-12-24",
+   "why": "night-pilots-dec24: three test long videos on the game's clock, long-form gate only, cap unchanged"
   }
  ],
  "events": []
