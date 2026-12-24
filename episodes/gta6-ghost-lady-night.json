@@ -13,7 +13,7 @@
   "GTA 6 Haunted Car: One Night With the Ghost Lady and Rita",
   "GTA 6 Ghost Lady Location, Then Rita the Psychic: The Full Night"
  ],
- "description": "How to meet the ghost lady in GTA 6, step by step, on your game's own clock: which roads to try, how to get the haunted car, and what Rita the psychic in Grayson says about it. The game clock in the video starts at {start}: park on the roads around Grayson, pause there, and press play when your in-game phone says 1:00 AM, or later. One game minute is about six real seconds, so until you reach Rita's house the times in the video are your times too. It doesn't always trigger, so there's a plan B. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-lady-night/",
+ "description": "How to meet the ghost lady in GTA 6, step by step, on your game's own clock: which roads to try, how to get the haunted car, and what Rita the psychic in Grayson says about it. The game clock in the video starts at {start}: park on the roads around Grayson, pause there, and press play when your in-game phone says 1:00 AM, or anything up to about 3 AM. One game minute is about six real seconds, so if you start at 1:00 AM, the times in the video are your times too, until you reach Rita's house. It doesn't always trigger, so there's a plan B. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-lady-night/",
  "thumbnail": {
   "line1": "1 AM.",
   "line2": "ALONE.",
@@ -229,7 +229,7 @@
    "noclock": true,
    "band": "",
    "amb": "wind",
-   "sub": "the night starts at 1:57"
+   "sub": "the night starts at 1:58"
   },
   {
    "text": "Tonight comes from eight sources. When they disagree, you'll hear it.",
@@ -448,15 +448,15 @@
    "clock": "THIS VIDEO'S CLOCK"
   },
   {
-   "text": "I mean it. Game8 says that if you speed, she might not show up at all.",
+   "text": "I mean it. According to Game8, if you speed, she might not show up at all.",
    "scene": "road",
-   "say": "I mean it. Game Eight says that if you speed, she might not show up at all.",
    "opts": {
     "speed": 0.45,
     "sign": "GRAYSON"
    },
    "band": "DON'T SPEED",
-   "sub": "Game8: it can stop her"
+   "sub": "Game8: it can stop her",
+   "say": "I mean it. According to Game Eight, if you speed, she might not show up at all."
   },
   {
    "text": "So take your time with the roads around town. And while you drive, watch the street lights.",
@@ -575,7 +575,7 @@
     "speed": 0.4
    },
    "band": "ALREADY STARTED?",
-   "sub": "jump to 3:09 in this video",
+   "sub": "jump to 3:10 in this video",
    "say": "Did it already start? Then don't wait for me. Jump ahead to one twelve AM."
   },
   {
@@ -753,7 +753,7 @@
     "speed": 0.4
    },
    "band": "NO GHOST YET?",
-   "sub": "1:12 AM is at 3:09 in this video",
+   "sub": "1:12 AM is at 3:10 in this video",
    "amb": "engine",
    "say": "No ghost yet? Then stay in the car, and keep driving slowly. And when she does come, go back to one twelve AM."
   },
@@ -795,8 +795,7 @@
    "scene": "stopped",
    "opts": {
     "man": 1,
-    "fog": 0.6,
-    "radio": 1
+    "fog": 0.6
    },
    "band": "WEEPING? A WAIL?",
    "gap": 0.2,
@@ -808,25 +807,39 @@
    ]
   },
   {
-   "text": "And it isn't coming from the woods. It's coming from your radio.",
+   "text": "And it isn't coming from the woods.",
    "scene": "stopped",
    "opts": {
     "man": 1,
-    "fog": 0.6,
-    "radio": 1
+    "fog": 0.6
    },
    "cam": [
     900,
     830,
     1.45
    ],
+   "gap": 0.3
+  },
+  {
+   "text": "It's coming from your radio.",
+   "scene": "stopped",
+   "opts": {
+    "man": 1,
+    "fog": 0.6,
+    "radio": 1
+   },
    "band": "IT'S YOUR RADIO",
    "hold": 0.8,
    "fx": [
     [
      "radio",
-     "@radio"
+     0.1
     ]
+   ],
+   "cam": [
+    900,
+    830,
+    1.45
    ]
   },
   {
@@ -872,7 +885,7 @@
     "fog": 0.5,
     "fogAt": -9,
     "seatAt": 3.0,
-    "seatDur": 1.5
+    "seatDur": 2.6
    },
    "band": "",
    "music": "none",
@@ -894,7 +907,9 @@
    "cut": true,
    "opts": {
     "dead": 1,
-    "dist0": 3
+    "dist0": 3,
+    "seatAt": -2.4,
+    "seatDur": "@then+2.4"
    },
    "band": "RIGHT NEXT TO YOU",
    "music": "night"
@@ -956,15 +971,22 @@
   },
   {
    "text": "One night, she's in the trunk.",
-   "scene": "road",
+   "scene": "stopped",
    "opts": {
-    "speed": 0.8,
-    "mirror": 1,
-    "mirrorAt": -9
+    "fog": 0.35,
+    "green": 0,
+    "man": 1,
+    "manX": 452
    },
    "band": "IN THE TRUNK",
    "amb": "wind",
-   "music": "tension"
+   "music": "tension",
+   "cut": true,
+   "cam": [
+    760,
+    800,
+    1.3
+   ]
   },
   {
    "text": "Another night, the whole car is on fire, and you can hear her inside. Then it explodes, so step back.",
@@ -983,7 +1005,7 @@
    "sub": "it explodes: keep your distance"
   },
   {
-   "text": "Maybe she's stuck in that same night. Over and over.",
+   "text": "Maybe she's stuck in that same night.",
    "scene": "stopped",
    "opts": {
     "fire": 1,
@@ -1055,12 +1077,11 @@
     ]
    },
    "band": "IT DOESN'T ALWAYS WORK",
-   "sub": "reload, or come back"
+   "sub": "1:00 AM is at 1:58 in this video"
   },
   {
-   "text": "Or try another place. One guide says the road north of the sign for Bret's Killtelligence Provisions.",
+   "text": "Or pause me, and try another place. One guide says the road north of the sign for Bret's Killtelligence Provisions.",
    "scene": "map",
-   "say": "Or try another place. One guide says the road north of the sign for Bret's Killtelligence Provisions.",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
     "z0": 1.0,
@@ -1074,7 +1095,7 @@
    },
    "cut": true,
    "band": "NORTH OF BRET'S SIGN",
-   "sub": "according to one guide"
+   "sub": "in Lummox County, according to one guide"
   },
   {
    "text": "And one wiki lists Mount Kalaga, Moreau, East Lummox, and Emerald Springs.",
@@ -1198,11 +1219,24 @@
    "sub": "on SR-73, according to one wiki"
   },
   {
-   "text": "One warning. There's another psychic in town, Scarlet Sun, with a stall and a rainbow umbrella.",
+   "text": "One warning. There can be another psychic in town.",
+   "scene": "stall",
+   "band": "ANOTHER PSYCHIC",
+   "amb": "wind",
+   "opts": {
+    "hide": 1
+   },
+   "gap": 0.3
+  },
+  {
+   "text": "Scarlet Sun, with a stall and a rainbow umbrella.",
    "scene": "stall",
    "band": "SCARLET SUN",
    "sub": "the one with the umbrella",
-   "amb": "wind"
+   "amb": "wind",
+   "opts": {
+    "hide": 0
+   }
   },
   {
    "text": "See that umbrella? Keep going. That's not Rita.",
@@ -1258,15 +1292,15 @@
    "sub": "and go in alone"
   },
   {
-   "text": "And Game8 says your character has to tell your partner about the ghost first. If not, Rita may not mention her. We're going in anyway.",
+   "text": "Game8 has your character tell your partner about the ghost first. If you skip that, maybe Rita won't mention her. We're going in anyway.",
    "scene": "psychic",
    "opts": {
     "car": 1,
     "man": 1
    },
-   "band": "RITA MAY STAY QUIET",
+   "band": "TELL YOUR PARTNER FIRST",
    "sub": "according to Game8",
-   "say": "And Game Eight says your character has to tell your partner about the ghost first. If not, Rita may not mention her. We're going in anyway."
+   "say": "Game Eight has your character tell your partner about the ghost first. If you skip that, maybe Rita won't mention her. We're going in anyway."
   },
   {
    "text": "1:51. Rita only sees people at night. After nine, two guides say, and we didn't find a closing time.",
@@ -1299,7 +1333,7 @@
    "hold": 0.6
   },
   {
-   "text": "Wake her up. A reading is fifty dollars. Two guides call it optional, one only for the first time. Two others just say pay. So pay her.",
+   "text": "Wake her up. A reading is fifty dollars. Two guides call it optional, one of them for the first time. Two others just say pay. So pay her.",
    "scene": "reading",
    "opts": {
     "awake": 1,
@@ -1359,7 +1393,7 @@
    ]
   },
   {
-   "text": "Rita says nothing about her? Let your character tell your partner first, then come back.",
+   "text": "Rita says nothing about her? Go tell your partner first. Then come back alone.",
    "scene": "reading",
    "opts": {
     "awake": 1,
@@ -1372,7 +1406,7 @@
     1.45
    ],
    "band": "SHE SAYS NOTHING?",
-   "sub": "tell your partner first, then come back"
+   "sub": "tell your partner first, then come back alone"
   },
   {
    "text": "Game8 also says her reading unlocks two more scares. Two others list those scares without her.",
@@ -1389,7 +1423,8 @@
     2.1
    ],
    "band": "TWO MORE SCARES",
-   "hold": 0.4
+   "hold": 0.4,
+   "sub": "the back seat and the trunk"
   },
   {
    "text": "So, thank you, Rita. Good night, Rita. And back to the car.",
@@ -1522,7 +1557,7 @@
     ]
    },
    "band": "ONE NIGHT IN LEONIDA",
-   "chapter": "The whole night, in one list"
+   "chapter": "Recap and free checklist"
   },
   {
    "text": "The full checklist is free on our website. The link is in the description.",
@@ -1571,14 +1606,16 @@
   "GTA Wiki - Ghost Lady: https://gta.wiki/w/Ghost_Lady_(GTA_VI)",
   "GTA Wiki - Random events: https://gta.wiki/w/Random_Events_in_GTA_VI",
   "GTA Wiki - Grayson: https://gta.wiki/w/Grayson",
+  "GTA Wiki - Southwest Lummox County: https://gta.wiki/w/Southwest_Lummox_County",
   "GTABase - Rita: https://www.gtabase.com/gta-6/characters/rita",
   "GTABase - Scarlet Sun: https://www.gtabase.com/gta-6/strangers/scarlet-sun",
   "VICE - Rita the psychic: https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
-  "Xbox & Play - Rita (spoils how her story goes): https://xboxplay.games/gta-6/gta-6-psychic-rita-location-all-5-encounters-ending-77967",
+  "Xbox & Play - Rita (spoils how her story goes, so no link here; it's on the checklist page)",
   "PowerPyx - How long is a day in game: https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
   "PowerPyx - How to skip time: https://www.powerpyx.com/gta-6-how-to-skip-time/",
   "GamesRadar - Checking the time: https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
-  "GamesRadar - Split Up: https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/"
+  "GamesRadar - Split Up: https://www.gamesradar.com/games/grand-theft-auto/gta-6-switch-characters-command/",
+  "GTABase - Time guide: https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game"
  ],
  "research_note": "Dec 24: every page read directly today by a research agent, then re-read by an independent checker. The stop order (ghost first, then Rita) follows Game8. Cut or never said: how often to visit Rita and where that leads, the exact pins, the shooting option, distances and drive times, the legend behind the name La Llorona, and leaving Grayson on Rockledge Road.",
  "claims": [
@@ -3296,7 +3333,7 @@
    "limitations": "One source; the video attributes it in the line (\"one guide\", \"one wiki\") and works without it."
   },
   {
-   "claim": "Scarlet Sun is another psychic in Grayson",
+   "claim": "Scarlet Sun is another psychic who can be in Grayson",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -3342,9 +3379,27 @@
       "sha": "5d49fb8f6d840d99",
       "fetched": "2026-12-24T19:29:52Z"
      }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/scarlet-sun",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "umbrella",
+     "quote": "Look for her purple sign and rainbow umbrella in the parking lot",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "support_by": "count audit + main chat Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5cbe49f502003e57",
+      "fetched": "2026-12-24T22:41:20Z"
+     },
+     "published": "2026-11-26"
     }
    ],
-   "limitations": "The umbrella is Dexerto only and attributed in the line."
+   "limitations": "GTA Wiki's own page puts Scarlet Sun usually at the old Tallalo Gas Station and sometimes in Grayson or Millport; GTABase says usually Grayson. The video says there can be another psychic in town."
   },
   {
    "claim": "Scarlet Sun: a rainbow umbrella (Dexerto, GTABase)",
@@ -3753,7 +3808,7 @@
      }
     }
    ],
-   "limitations": "Two sources; no direct test by us."
+   "limitations": "VICE's full wording: optional the first time around, and the very last. The video says 'for the first time' and leaves the rest out (it would tell where the visits lead). No direct test by us."
   },
   {
    "claim": "She comments on your own progress",
@@ -3895,9 +3950,10 @@
    "material": false,
    "kind": "reporting",
    "keywords": [
-    "tell your partner",
     "tell your partner about the ghost first",
-    "RITA MAY STAY QUIET"
+    "Go tell your partner first",
+    "TELL YOUR PARTNER FIRST",
+    "maybe Rita won't mention her"
    ],
    "wording": "hedged",
    "confidence": "medium",
@@ -3939,7 +3995,7 @@
      }
     }
    ],
-   "limitations": "Game8 gives the order; GTA Wiki only says they talk about it. The video gives it as what Game8 says and offers a way back."
+   "limitations": "Game8 only gives the order; that Rita may not mention the ghost without it is our own careful guess, worded as maybe. Dexerto and Xbox & Play name no condition. The video offers a way back."
   },
   {
    "claim": "Game8: her reading unlocks two more scares",
