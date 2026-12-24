@@ -29,3 +29,5 @@ disagree", "none of the guides we read"):
 3. For a disagreement, count both sides ("two guides call it optional, two others just say pay").
 4. When two or more sites agree and nobody disagrees, drop the attribution.
 5. Fix the English and Spanish page with the same count, and add the extra pages to the ledger and the sources.
+6. Read the words right after every saved quote on its page (lesson L-quote-cut-before-limit): "optional the first time
+   around" went on with "And the very last." Never add "only", "always" or "never" that the page doesn't say.

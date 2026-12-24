@@ -2248,6 +2248,29 @@
    "measurement": "No night video is drawn with such a line",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-quote-cut-before-limit",
+   "date": "2026-12-24",
+   "areas": [
+    "scripting"
+   ],
+   "title": "A saved quote stopped right before the words that contradicted our line",
+   "what_happened": "Night 3 said a guide calls Rita's fee optional 'only for the first time'. The page says optional the first time around, 'And the very last.' The ledger's quote ended just before those words, so the quote check passed.",
+   "expected": "The line says no more than the page, including the sentence after the quote.",
+   "evidence": "Independent facts review of the night 3 render 9d7880c2 (Dec 24); fixed in the script, re-rendered before publishing; nothing was public.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The quote check proves the words exist, not that the next words agree. 'Only' was added while shortening the line."
+   },
+   "correction": "Line changed to 'one of them for the first time'; the full wording saved in the claim. The words after all 272 quotes of the three nights were read: no other case.",
+   "prevention": {
+    "kind": "process",
+    "ref": "content/drafts/nights/README.md"
+   },
+   "measurement": "Reviews that find a claim limited by the words after its quote: 0",
+   "repeats": [],
+   "status": "open"
   }
  ]
 }
