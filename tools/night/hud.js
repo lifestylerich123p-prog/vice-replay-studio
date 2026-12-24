@@ -17,14 +17,14 @@ function scene(i, t) {                          // one shot: its scene plus a ca
   g.save(); g.setTransform(z, 0, 0, z, 960 - cx * z, 540 - cy * z); S[s.scene](t, u, s.opts || {}, t - (s.o0 ?? s.t0)); g.restore(); g.globalAlpha = 1; g.shadowBlur = 0;
 }
 function clock(t, s) {                           // s.clock: another label once the night says 'pause me whenever you need'
-  const c = PLAN.clock, el = (t - c.t0) / c.sec, run = el >= 0, m = c.m0 + (run ? Math.floor(el) : 0), frac = run ? el - Math.floor(el) : 0, [h, mm, ap] = fmt12(m); rr(48, 40, 536, 214, 22, 'rgba(8,4,18,.66)'); T(s.clock || "YOUR GAME'S CLOCK", 78, 88, 30, CY);
+  const c = PLAN.clock, el = (t - c.t0) / c.sec, run = el >= 0, m = c.m0 + (run ? Math.floor(el) : 0), frac = run ? el - Math.floor(el) : 0, [h, mm, ap] = fmt12(m); rr(48, 40, 536, 214, 22, 'rgba(8,4,18,.80)'); T(s.clock || "YOUR GAME'S CLOCK", 78, 88, 30, CY);
   let x = 78; g.shadowColor = PINK; g.shadowBlur = 22; const put = (q, w) => { T(q, x + w / 2, 214, 126, '#fff', 'center'); x += w; }; [...h].forEach(q => put(q, 67)); g.globalAlpha = !run || frac < .5 ? 1 : .25; put(':', 35); g.globalAlpha = 1; [...mm].forEach(q => put(q, 67)); g.shadowBlur = 0; T(ap, x + 16, 214, 66, PINK);
   g.fillStyle = 'rgba(255,255,255,.16)'; g.fillRect(78, 234, 476, 6); g.fillStyle = CY; g.fillRect(78, 234, 476 * frac, 6);
 }
 function next(t, i) {                           // what is next and how long until then: real minutes and game minutes
   const c = PLAN.clock, now = (t - c.t0) / c.sec + c.m0, st = PLAN.steps, j = st.findIndex(s => s.m != null && s.m > now + .001); if (t < c.t0 || j < 0 || t > PLAN.lastStepT) return; const left = (st[j].m - now) * c.sec, hot = left < 31;
   if (hot) rr(48, 268, 536, 92, 18, 'rgba(8,4,18,.80)');   // the pink pulse alone let a bright map show through the digits
-  rr(48, 268, 536, 92, 18, hot ? `rgba(255,31,142,${.50 + .22 * Math.sin(t * 6)})` : 'rgba(8,4,18,.66)'); T('NEXT', 78, 304, 24, hot ? '#fff' : CY); const nm = `${st[j].time}  ${st[j].name}`.toUpperCase(); T(nm, 78, 344, fit(nm, 36, 330), '#fff'); T(`${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}`, 556, 340, 58, hot ? '#fff' : PINK, 'right');
+  rr(48, 268, 536, 92, 18, hot ? `rgba(255,31,142,${.50 + .22 * Math.sin(t * 6)})` : 'rgba(8,4,18,.80)'); T('NEXT', 78, 304, 24, hot ? '#fff' : CY); const nm = `${st[j].time}  ${st[j].name}`.toUpperCase(); T(nm, 78, 344, fit(nm, 36, 330), '#fff'); T(`${Math.floor(left / 60)}:${String(Math.floor(left % 60)).padStart(2, '0')}`, 556, 340, 58, hot ? '#fff' : PINK, 'right');
 }
 function list(t, s, k) {
   const a = ease(k / .4) * ease(((s.list === true ? s.t1 : Math.min(s.t1, s.t0 + s.list)) - t) / .3); if (a <= 0) return; const st = PLAN.steps, w = 560, x = 1920 - 48 - w * a - (1 - a) * 20, y = 40, H = 92 + st.length * 82; g.globalAlpha = a; rr(x, y, w, H, 22, 'rgba(8,4,18,.90)'); T('TONIGHT', x + 30, y + 58, 38, PINK); T(`NIGHT ${PLAN.night}`, x + w - 30, y + 58, 38, 'rgba(255,255,255,.55)', 'right');

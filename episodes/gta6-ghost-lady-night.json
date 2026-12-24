@@ -229,7 +229,7 @@
    "noclock": true,
    "band": "",
    "amb": "wind",
-   "sub": "the night starts at 1:59"
+   "sub": "the night starts at 1:57"
   },
   {
    "text": "Tonight comes from eight sources. When they disagree, you'll hear it.",
@@ -575,7 +575,7 @@
     "speed": 0.4
    },
    "band": "ALREADY STARTED?",
-   "sub": "jump to 3:11 in this video",
+   "sub": "jump to 3:09 in this video",
    "say": "Did it already start? Then don't wait for me. Jump ahead to one twelve AM."
   },
   {
@@ -753,7 +753,7 @@
     "speed": 0.4
    },
    "band": "NO GHOST YET?",
-   "sub": "1:12 AM is at 3:11 in this video",
+   "sub": "1:12 AM is at 3:09 in this video",
    "amb": "engine",
    "say": "No ghost yet? Then stay in the car, and keep driving slowly. And when she does come, go back to one twelve AM."
   },
@@ -967,7 +967,7 @@
    "music": "tension"
   },
   {
-   "text": "Another night, the whole car is on fire, and you can hear her inside. Then it explodes. So step back.",
+   "text": "Another night, the whole car is on fire, and you can hear her inside. Then it explodes, so step back.",
    "scene": "stopped",
    "opts": {
     "fire": 1,
@@ -983,7 +983,7 @@
    "sub": "it explodes: keep your distance"
   },
   {
-   "text": "The accident. The fire. Maybe she's stuck in that same night. Over and over.",
+   "text": "Maybe she's stuck in that same night. Over and over.",
    "scene": "stopped",
    "opts": {
     "fire": 1,
@@ -1000,7 +1000,7 @@
    "band": "THE SAME NIGHT, AGAIN"
   },
   {
-   "text": "So that's why you didn't bring your favorite. Want to get rid of it? Two guides say selling the car ends it. One of them says she goes with it.",
+   "text": "That's why you didn't bring your favorite. Want to get rid of it? Two guides say selling it ends it. One of them says she goes with it.",
    "scene": "road",
    "cut": true,
    "opts": {
@@ -1012,16 +1012,17 @@
    "music": "night"
   },
   {
-   "text": "But Game8 says you can still meet her again, in another car of yours.",
+   "text": "But Game8 says you can meet her again, in another car.",
    "scene": "road",
    "opts": {
     "speed": 0.8
    },
    "band": "IN YOUR NEXT CAR?",
-   "sub": "according to Game8"
+   "sub": "according to Game8",
+   "say": "But Game Eight says you can meet her again, in another car."
   },
   {
-   "text": "Sorry to whoever buys it. But not yet. We still need it tonight.",
+   "text": "Sorry to whoever buys it. But not yet. We need it tonight.",
    "scene": "road",
    "opts": {
     "speed": 0.8
@@ -1190,30 +1191,30 @@
      }
     ],
     "itemsAt": [
-     "Lennie"
+     "Lennie's"
     ]
    },
    "band": "LENNIE'S DINER, THEN GRAYSON",
    "sub": "on SR-73, according to one wiki"
   },
   {
-   "text": "One warning. There's another psychic in town, with a stall. Her name is Scarlet Sun. You'll know her by the rainbow umbrella.",
+   "text": "One warning. There's another psychic in town, Scarlet Sun, with a stall and a rainbow umbrella.",
    "scene": "stall",
    "band": "SCARLET SUN",
    "sub": "the one with the umbrella",
    "amb": "wind"
   },
   {
-   "text": "So if you see that umbrella, keep going. That's not who we want.",
+   "text": "See that umbrella? Keep going. That's not Rita.",
    "scene": "stall",
    "opts": {
     "no": 1,
-    "noAt": "@not"
+    "noAt": "@Keep"
    },
    "band": "KEEP GOING"
   },
   {
-   "text": "We want Rita. And one guide has directions. Turn right past the Pay 'n' Spray and the gas station, then follow the road.",
+   "text": "One guide has directions. Turn right past the Pay 'n' Spray and the gas station, then follow the road.",
    "scene": "road",
    "cut": true,
    "opts": {
@@ -1257,14 +1258,15 @@
    "sub": "and go in alone"
   },
   {
-   "text": "One more thing. Game8 says your character has to tell your partner about the ghost first. If that hasn't happened, Rita may not mention her. We're going in anyway.",
+   "text": "And Game8 says your character has to tell your partner about the ghost first. If not, Rita may not mention her. We're going in anyway.",
    "scene": "psychic",
    "opts": {
     "car": 1,
     "man": 1
    },
    "band": "RITA MAY STAY QUIET",
-   "sub": "according to Game8"
+   "sub": "according to Game8",
+   "say": "And Game Eight says your character has to tell your partner about the ghost first. If not, Rita may not mention her. We're going in anyway."
   },
   {
    "text": "1:51. Rita only sees people at night. After nine, two guides say, and we didn't find a closing time.",
@@ -1297,7 +1299,7 @@
    "hold": 0.6
   },
   {
-   "text": "Wake her up. A reading is fifty dollars. Two guides call it optional, one of them only for the first time. Two others just say pay. So pay her.",
+   "text": "Wake her up. A reading is fifty dollars. Two guides call it optional, one only for the first time. Two others just say pay. So pay her.",
    "scene": "reading",
    "opts": {
     "awake": 1,
@@ -1357,7 +1359,7 @@
    ]
   },
   {
-   "text": "Rita says nothing about her? Then let your character tell your partner first, and come back after that.",
+   "text": "Rita says nothing about her? Let your character tell your partner first, then come back.",
    "scene": "reading",
    "opts": {
     "awake": 1,
