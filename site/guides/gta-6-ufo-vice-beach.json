@@ -16,7 +16,7 @@
  "sections": [
   [
    "Before you go",
-   "<ul class=\"list\" style=\"list-style:none;padding-left:0\"><li><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer\"><input type=\"checkbox\" style=\"width:22px;height:22px;flex:none;margin-top:2px;accent-color:#FF1F8E\"><span>Find the <b>Aichi</b> condo tower at the north end of Washington Beach, the north part of Vice Beach. It's the one with its own outdoor gym</span></label></li><li><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer\"><input type=\"checkbox\" style=\"width:22px;height:22px;flex:none;margin-top:2px;accent-color:#FF1F8E\"><span>The <b>parking garage</b> is right by it. Park on the open top floor, facing the exit</span></label></li><li><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer\"><input type=\"checkbox\" style=\"width:22px;height:22px;flex:none;margin-top:2px;accent-color:#FF1F8E\"><span>Make a <b>save</b>. PowerPyx and Game8 put this in reach from Chapter 1; GTABase says a related mission comes first, without naming it</span></label></li></ul>"
+   "<ul class=\"list\" style=\"list-style:none;padding-left:0\"><li><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer\"><input type=\"checkbox\" style=\"width:22px;height:22px;flex:none;margin-top:2px;accent-color:#FF1F8E\"><span>Find the <b>Aichi</b> condo tower at the north end of Washington Beach, the north part of Vice Beach. It's the one with its own outdoor gym</span></label></li><li><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer\"><input type=\"checkbox\" style=\"width:22px;height:22px;flex:none;margin-top:2px;accent-color:#FF1F8E\"><span>The <b>parking garage</b> is right by it. Park on the open top floor, facing the exit</span></label></li><li><label style=\"display:flex;gap:10px;align-items:flex-start;cursor:pointer\"><input type=\"checkbox\" style=\"width:22px;height:22px;flex:none;margin-top:2px;accent-color:#FF1F8E\"><span>Make a <b>save</b>. PowerPyx and Game8 put this in reach from Chapter 1; GTABase says the rifle on Crimson Palms needs a related mission first, without naming it</span></label></li></ul>"
   ],
   [
    "The checklist, with game times",
@@ -24,7 +24,7 @@
   ],
   [
    "Nothing is happening?",
-   "<ul class=\"list\"><li><b>No man on the garage:</b> check that it's the garage by Aichi. It only happens at night. Game8 says to rest until evening and come back later. GTABase gives about 9 PM to 5 AM.</li><li><b>No rifles on the roofs:</b> PowerPyx says you have to see the garage event first. After that, the roofs can wait.</li><li><b>No sign, no balloon:</b> the elevator isn't on tonight. VICE says to come between 10 PM and 2 AM.</li></ul>"
+   "<ul class=\"list\"><li><b>No man on the garage:</b> check that it's the garage by Aichi. It only happens at night. Game8 says to rest until evening and come back later. GTABase gives about 9 PM to 5 AM.</li><li><b>No rifles on the roofs:</b> PowerPyx says you have to see the garage event first. After that, the roofs can wait.</li><li><b>Starting after 1 AM?</b> Do the garage first, then the elevator, because VICE gives 2 AM as its limit. Leave the roofs for last.</li><li><b>No sign, no balloon:</b> the elevator isn't on right now. VICE says to come between 10 PM and 2 AM.</li></ul>"
   ],
   [
    "Where the guides disagree",
@@ -106,6 +106,10 @@
   [
    "GamesRadar: checking the time",
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/"
+  ],
+  [
+   "GTABase: Internal Affairs FF-SR",
+   "https://www.gtabase.com/gta-6/weapons/internal-affairs-ff-sr"
   ]
  ],
  "modified": "2026-12-24"

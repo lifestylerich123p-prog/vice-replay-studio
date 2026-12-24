@@ -4813,5 +4813,58 @@
   "heard": "Ya tienes las tres. Dímelo abajo, ¿por qué?",
   "match": 0.8,
   "terms": {}
+ },
+ "61454feea5d2d919": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El mapa de GTA seis empieza tapado. Vuela y se destapa.",
+  "heard": "El mapa de GTA 6 empieza tapado, vuela y se destapa.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "eca3c4f10dff63c1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cada zona se descubre al visitarla. Lo más rápido: volar.",
+  "heard": "Cada zona se descubre al visitarla. Lo más rápido, volar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0b909625d3b3c3a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: toma un hidroavión en Southwind, al oeste de Ki Lento.",
+  "heard": "Paso 1. Toma un hidrabión en South Wind, al oeste de Quilento.",
+  "match": 0.58,
+  "terms": {
+   "Key Lento": false
+  }
+ },
+ "7a31d45340027708": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: vuela sobre lo tapado. ¿Poco combustible? Aterriza y toma otro avión.",
+  "heard": "Paso 2. Vuela sobre lo tapado. Poco, combustible. Aterriza y toma otro avión.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "35bdd2db2e2a6cda": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: revisa el mapa y vuelve a las zonas que falten.",
+  "heard": "Paso 3. ¡Revisa el mapa y vuelve a las zonas que falten!",
+  "match": 0.92,
+  "terms": {}
+ },
+ "196dbd81356fc1b1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toma unas horas, pero destaparlo todo da un trofeo.",
+  "heard": "Toma unas horas, pero destaparlo todo da un trofeo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6f8fb276363c5cfa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya destapaste todo? Comenta sí o no.",
+  "heard": "Ya destapaste todo. Comenta sí o no.",
+  "match": 1.0,
+  "terms": {}
  }
 }
