@@ -58,7 +58,7 @@
   "www.pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-23",
+   "tested": "2026-12-24",
    "server": null
   },
   "www.tweaktown.com": {
@@ -82,7 +82,7 @@
   "www.shacknews.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-23",
+   "tested": "2026-12-24",
    "server": null
   },
   "www.destructoid.com": {
@@ -484,7 +484,7 @@
   "fandomwire.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-05",
+   "tested": "2026-12-24",
    "server": null
   },
   "gtaboom.com": {
@@ -1371,6 +1371,42 @@
    "server": null
   },
   "www.gamewatcher.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "egw.news": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "www.dreadcentral.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "theloadout.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "gaming.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "conquestcapped.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-24",
+   "server": null
+  },
+  "meowdb.com": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-24",

@@ -2008,7 +2008,15 @@
     "python -m studio.pronounce_check episodes/gta6-whistle-how.json",
     "python -m studio.make_video episodes/gta6-whistle-how.json --short",
     "python -m studio.reserve verify gta6-whistle-how --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-28",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T13:33:36-05:00"
+   }
   },
   "gta6-advanced-tracker-remove:en": {
    "slug": "gta6-advanced-tracker-remove",
@@ -2191,7 +2199,15 @@
     "python -m studio.pronounce_check episodes/gta6-hurricane-unlock.json",
     "python -m studio.make_video episodes/gta6-hurricane-unlock.json --short",
     "python -m studio.reserve verify gta6-hurricane-unlock --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-30",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T13:34:00-05:00"
+   }
   },
   "gta6-golf-where:en": {
    "slug": "gta6-golf-where",
@@ -4576,7 +4592,15 @@
     "python -m studio.pronounce_check episodes/gta6-correr-controles-es.json",
     "python -m studio.make_video episodes/gta6-correr-controles-es.json --short --es",
     "python -m studio.reserve verify gta6-correr-controles-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-29",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T13:34:18-05:00"
+   }
   },
   "gta6-guardar-dinero-banco-es:es": {
    "slug": "gta6-guardar-dinero-banco-es",
@@ -4902,7 +4926,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-ssd-to-new-ps5.json",
     "python -m studio.make_video episodes/gta6-ps5-ssd-to-new-ps5.json --short",
     "python -m studio.reserve verify gta6-ps5-ssd-to-new-ps5 --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-29",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T13:33:47-05:00"
+   }
   },
   "gta6-ps5-ssd-to-new-ps5:es": {
    "slug": "gta6-ps5-ssd-to-new-ps5",
@@ -4966,7 +4998,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-ssd-to-new-ps5.json",
     "python -m studio.make_video episodes/gta6-ps5-ssd-to-new-ps5.json --short --es",
     "python -m studio.reserve verify gta6-ps5-ssd-to-new-ps5 --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-30",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T13:34:35-05:00"
+   }
   },
   "gta6-ps5-crash-first-steps:en": {
    "slug": "gta6-ps5-crash-first-steps",
