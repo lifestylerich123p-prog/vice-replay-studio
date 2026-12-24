@@ -1,0 +1,25 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-24",
+ "checkpoints": [
+  {
+   "at": "2026-12-24T10:15:41.092162+00:00",
+   "step": "topic",
+   "message": "Dec 24: tree-effigies ES closing line fixed; topicscan + locintel daily + re-verify (renders in progress)",
+   "files": 11
+  }
+ ],
+ "files": {
+  "content/learn/locintel-changes.jsonl": "3f5498fdbbf9f33afbfaf355ee87b41e05ab0f35152458f9cd52e2656c8eb603",
+  "content/learn/locintel-state.json": "12048f82b68c18b22dad6289176dd5d9397f8ed11b8b8815ed7e24dc7ec5b412",
+  "content/learn/preflight-log.jsonl": "0d573c3411497bd8e3dbfaac9ec00d2918675731705b0a723ef78ac212b24e74",
+  "content/learn/pronounce-cache.json": "017c617eb1df8701049da10af5b81f702763fa87942fbb7c79b58145d022e90b",
+  "content/learn/source-reads.jsonl": "2e50ff71e3d35c007e1f525229832ca427b6ab9b00649e350470f53588e4c49a",
+  "content/learn/topic-backlog.json": "3b4ab380bfef4b5acc9cc46963a492367e98fd0c2c02e20a958c5ac7d0a3805d",
+  "content/research/2026-12-01/locations/loc-c04.json": "c305eb09d656eaf087538f4fd571d0ae3c5d59e94e6968d63eae094b3b6bc89a",
+  "content/research/2026-12-01/locations/loc-c07.json": "ca826e1e940e8e9d501219af8f866c95d2a79f72ca37e64223a3e34d008ab97f",
+  "content/research/2026-12-01/locations/loc-d05.json": "1e6615080f41bf815916ac5ed0726a0c7f8266dc0f4b190c9327f10d0c494d8a",
+  "content/research/videos-registry.json": "25c38a8bc2c9f1332ed182eaf3d8afddf7226217c80a882cf29926732ae94e7e",
+  "episodes/gta6-tree-effigies-where.json": "a0f2c87f536bc21375a7e7d7d94981ddf01d2a26057f4e3a96a850fdf7c3f25b"
+ }
+}
