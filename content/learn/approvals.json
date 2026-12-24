@@ -21647,5 +21647,47 @@
   "slot_kind": "routine",
   "video_sha256": "cd1cce427281a1804b2d4afbf6a1e80c451ff7e4aa800cc22116317dac1272d4",
   "sent_description_sha256": "a4d3c1d8abbe99ee309fd867202e3a04c7f74d8a11954adc0713a5a9b18fb3e4"
+ },
+ "gta6-christmas-house-where:short:youtube-es": {
+  "slug": "gta6-christmas-house-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-24 02:52 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 02:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 02:52 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2026-12-25",
+   "12:30 PM"
+  ],
+  "title": "Dónde está la casa navideña en GTA 6 🎄",
+  "video": "output/gta6-christmas-house-where/gta6-christmas-house-where-short-es.mp4",
+  "duration": 28.7,
+  "spec_hash": "9cd1d9f4c930972cbf1869eb69f66a237f8acab331e70cd577418f9fb9c8098a",
+  "evaluated_at": "2026-12-24 02:52 ET",
+  "evaluated_iso": "2026-12-24T02:51:46-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "routine",
+  "video_sha256": "5565bb8b05080d880244c4fad43ba92b55329ad122b657706ae66ab40e2d5d99",
+  "sent_description_sha256": "948c3f697b32e9dc31c8da18689b8bcbbb091638f38741f9a2763369ab650900"
  }
 }
