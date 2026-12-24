@@ -271,7 +271,7 @@
      "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "sleep at any safehouse, then choose the time of day to skip to",
      "quote": "To change the time of day in GTA 6, sleep at any safehouse. From here, you'll be able to choose what time of day you want to skip to",
      "publisher": "Video Games Chronicle",
@@ -280,10 +280,7 @@
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-15",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "1611e38013039b06"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638659",
@@ -297,10 +294,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "1f0468195531f9e5"
+      "at": "2026-12-24",
+      "sha": "9abcafb941fba3db",
+      "fetched": "2026-12-24T07:04:43Z"
      }
     },
     {
@@ -315,10 +313,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "7aa3101a08be0d56"
+      "at": "2026-12-24",
+      "sha": "1caf741b9991fed6",
+      "fetched": "2026-12-24T07:04:44Z"
      }
     },
     {
@@ -333,10 +332,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "bfc2cf4241f95108"
+      "at": "2026-12-24",
+      "sha": "56fceb5e85b19b4d",
+      "fetched": "2026-12-24T07:04:44Z"
      }
     }
    ],
@@ -357,7 +357,7 @@
      "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "sleeping skips time until the chosen slot: Morning 7AM / Noon 12:30PM / Evening 6PM / Night 0:01AM",
      "quote": "You can skip time in GTA 6 (Grand Theft Auto VI) by sleeping in your bed. This lets you skip time until Morning (7AM) / Noon (12:30PM) / Evening (6PM) / Night (0:01AM).",
      "publisher": "PowerPyx",
@@ -366,10 +366,7 @@
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-15",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "5c84e71a91207d43"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://game8.co/games/GTA-6/archives/638600",
@@ -383,17 +380,18 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "5450655df94d38f7"
+      "at": "2026-12-24",
+      "sha": "0dc0537fb5c20baa",
+      "fetched": "2026-12-24T07:04:44Z"
      }
     },
     {
      "url": "https://www.videogameschronicle.com/guide/how-to-change-the-time-of-day-in-gta-6/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "choose the time of day you skip to",
      "quote": "you'll be able to choose what time of day you want to skip to",
      "publisher": "Video Games Chronicle",
@@ -402,10 +400,7 @@
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-15",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "1611e38013039b06"
-     }
+     "quote_verified": false
     }
    ],
    "limitations": "Exact slot times differ slightly (PowerPyx/Game8: night 12:01 AM; GTABase: 12 AM); the Short gives no exact times."
@@ -427,7 +422,7 @@
      "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "Night (0:01AM) is one of the four sleep slots",
      "quote": "This lets you skip time until Morning (7AM) / Noon (12:30PM) / Evening (6PM) / Night (0:01AM).",
      "publisher": "PowerPyx",
@@ -436,10 +431,7 @@
      "support_why": "quote states the claim (night is one of the four sleep slots)",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-15",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "5c84e71a91207d43"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
@@ -453,10 +445,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "7aa3101a08be0d56"
+      "at": "2026-12-24",
+      "sha": "1caf741b9991fed6",
+      "fetched": "2026-12-24T07:04:44Z"
      }
     },
     {
@@ -471,10 +464,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "bfc2cf4241f95108"
+      "at": "2026-12-24",
+      "sha": "56fceb5e85b19b4d",
+      "fetched": "2026-12-24T07:04:44Z"
      }
     }
    ],
@@ -503,10 +497,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "2edcbc3b1a5b2a0b"
+      "at": "2026-12-24",
+      "sha": "2edcbc3b1a5b2a0b",
+      "fetched": "2026-12-24T07:04:45Z"
      }
     },
     {
@@ -521,10 +516,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "5e23325c97d324e6"
+      "at": "2026-12-24",
+      "sha": "8d16fc7bcda4a793",
+      "fetched": "2026-12-24T07:04:45Z"
      }
     },
     {
@@ -539,10 +535,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "3443461cd8bfe5a7"
+      "at": "2026-12-24",
+      "sha": "ffdac23a77d809c8",
+      "fetched": "2026-12-24T07:04:46Z"
      }
     },
     {
@@ -557,10 +554,11 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "2e84c9ccc422ca87"
+      "at": "2026-12-24",
+      "sha": "2e84c9ccc422ca87",
+      "fetched": "2026-12-24T07:04:46Z"
      }
     }
    ],
@@ -580,7 +578,7 @@
      "url": "https://www.videogameschronicle.com/guide/gta-6-fast-travel-explained-how-to-fast-travel-in-gta-6/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "RydeMe destinations include your current safehouse",
      "quote": "you can select from the following destinations: Your current safehouse",
      "publisher": "Video Games Chronicle",
@@ -589,10 +587,7 @@
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-15",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "18cb9bf0f3079e5f"
-     }
+     "quote_verified": false
     },
     {
      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-fast-travel/",
@@ -606,17 +601,18 @@
      "support": "explicit",
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
-     "accessed": "2026-12-15",
+     "accessed": "2026-12-24",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "a0c4816e2f9b2b3d"
+      "at": "2026-12-24",
+      "sha": "0ae6ad6551fb4aa6",
+      "fetched": "2026-12-24T07:04:46Z"
      }
     },
     {
      "url": "https://www.powerpyx.com/gta-6-how-to-skip-time/",
      "type": "guide",
      "published": "2026-11-18",
-     "checked": "direct",
+     "checked": "search-summary",
      "supports": "fast travel home, then sleep",
      "quote": "you might as well fast travel home instead and sleep",
      "publisher": "PowerPyx",
@@ -625,10 +621,7 @@
      "support_why": "quote states the claim",
      "support_by": "claims agent Dec 8 (direct read, studio.sourcecheck)",
      "accessed": "2026-12-15",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "5c84e71a91207d43"
-     }
+     "quote_verified": false
     }
    ],
    "limitations": "Only in the EN description. RydeMe unlocks later in the story (guides differ on chapter); Paradise Taxi covers the time before (see gta6-fast-travel-skip ledger)."

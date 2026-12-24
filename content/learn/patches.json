@@ -341,12 +341,15 @@
   "GTA 6 PC Release Date May Be Sooner Than Any Of Us Expected",
   "How to fix GTA 6’s annoying input delay on Xbox and PlayStation",
   "An insider has revealed Rockstar Games' new plans for GTA VI support and the release of a PC version in 2027.",
-  "When Will GTA 6 Online Come Out? GTA 6 Online Release Date (Polymarket Odds)"
+  "When Will GTA 6 Online Come Out? GTA 6 Online Release Date (Polymarket Odds)",
+  "GTA 6 Title Update 930.087.001: Every Fix in Patch Notes",
+  "GTA 6 Launched at $79.99 on PS5 and Xbox, PC Undated",
+  "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen"
  ],
- "checked": "2026-12-23T17:22",
+ "checked": "2026-12-24T07:04",
  "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
  "pc": {
-  "checked": "2026-12-23T12:22-05:00",
+  "checked": "2026-12-24T02:04-05:00",
   "rockstar_platforms": [
    "PlayStation 5",
    "Xbox Series X|S"
@@ -361,10 +364,10 @@
   "changes": [],
   "leads": [],
   "problems": [],
-  "rockstar_read": "2026-12-23",
-  "xbox_read": "2026-12-23",
+  "rockstar_read": "2026-12-24",
+  "xbox_read": "2026-12-24",
   "last_ok": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "status": "no change",
    "rockstar_platforms": [
     "PlayStation 5",
@@ -376,6 +379,17 @@
     "XboxSeriesX"
    ]
   },
-  "headline_leads": []
+  "headline_leads": [
+   {
+    "title": "GTA 6 Launched at $79.99 on PS5 and Xbox, PC Undated",
+    "source": "shattered.io",
+    "date": "2026-12-20"
+   },
+   {
+    "title": "YouTuber plays GTA 6 on a pregnancy test before Rockstar announces the PC version — custom software sends Xbox gameplay to a 160 x 80 screen",
+    "source": "Tom's Hardware",
+    "date": "2026-12-23"
+   }
+  ]
  }
 }

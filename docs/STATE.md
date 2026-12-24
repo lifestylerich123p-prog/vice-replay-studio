@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-23 02:09 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-24 02:07 AM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -17,14 +17,15 @@ and quality gates live only in these files and code gates, never in conversation
 ## Now
 
 - emergency stop: off
-- EN auto-publish: on, max 2/day
-- ES auto-publish: on, max 2/day
-- next slots: 12-23 18:00 EN gta6-ps5-screenshot [SCHEDULED]; 12-23 19:00 ES gta6-focus-how-to-raise [SCHEDULED]; 12-24 08:00 EN gta6-pegassi-toros-where [SCHEDULED]; 12-24 12:30 ES gta6-ps5-screenshot [SCHEDULED]; 12-24 18:00 EN gta6-secret-radio-posters [SCHEDULED]; 12-24 19:00 ES gta6-ocelot-jugular-es [SCHEDULED]
-- reserves: EN 13 / ES 12 eligible (rolling minimum EN 7 / ES 7) [full check Dec 23 13:54 ET]
-- reserve runway (booked + eligible reserves, 2 a day): EN 15 days of cover (first gap Jan 07 6:00 PM) / ES 14.5 days of cover (first gap Jan 07 12:30 PM)
-- backup-checkable (booked + reserves, next 7 days): EN 0/10 (10 unknown), ES 0/10 (1 hold, 9 unknown)
+- EN auto-publish: on, max 2/day + 1 How-To at 12:00 PM
+- ES auto-publish: on, max 2/day + 1 How-To at 4:00 PM
+- next slots: 12-24 08:00 EN gta6-pegassi-toros-where [SCHEDULED]; 12-24 12:00 EN How-To gta6-jewelry-store-rob-how [AUTO_APPROVED]; 12-24 12:30 ES gta6-ps5-screenshot [SCHEDULED]; 12-24 16:00 ES How-To gta6-jewelry-store-rob-how [AUTO_APPROVED]; 12-24 18:00 EN gta6-secret-radio-posters [SCHEDULED]; 12-24 19:00 ES gta6-ocelot-jugular-es [SCHEDULED]
+- reserves: EN 10 / ES 12 eligible (rolling minimum EN 7 / ES 7) [full check Dec 23 23:41 ET]
+- how-to reserves: EN 10 / ES 8 (minimum 7) [full check Dec 23 23:41 ET]
+- reserve runway (booked + eligible reserves, 3 a day): EN 9.7 days of cover (first gap Jan 02 6:00 PM) / ES 10.3 days of cover (first gap Jan 03 4:00 PM)
+- backup-checkable (booked + reserves, next 7 days): EN 0/19 (19 unknown), ES 0/19 (1 hold, 18 unknown)
 - weekly targets: week of Dec 21 17 set; last week 5 HIT, 10 MISS, 2 NO BASELINE, 2 PENDING
-- PC status: no change (read 2026-12-23)
+- PC status: no change (read 2026-12-24); leads to verify: 2 headline (not facts)
 - unfinished tasks: 0
 - recent corrections: site:black-friday-wording -> Black Friday guide in the past tense ('When was...; title:gta6-interactive-map-howto-es -> Mapa interactivo de GTA 6: más de 50 lugares 🗺️ #G; thrax-chapter -> Guides disagree: Chapter 3 (GTABase) or Chapter 4 
 - Everygen: UNVERIFIED (last provider reading 56 on 2026-12-08T20:17Z, 15 d old; plan credits reset on 2026-12-12 since the last reading; python -m studio.credits show); additional spending $0
@@ -35,6 +36,9 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-23T19:11 worker · wakeup i901utRriAk gta6-focus-how-to-raise es: verified public; first comment posted
+- 2026-12-23T18:11 worker · wakeup 8S8uTKjHBv8 gta6-ps5-screenshot: verified public; first comment posted
+- 2026-12-23T14:40 worker · inventory: momentum: none (ssd-install EN 7.7x baseline at 24h, but no READY follow-up in the hardware family: needs new research by the map intelligence agent). Held: none. Reserves EN 13 / ES 12 eligible, cover to Jan 7: nothing 
 - 2026-12-23T12:41 worker · wakeup VxL5gzzwovA gta6-ps5-save-clip es: verified public; first comment posted
 - 2026-12-23T11:45 worker · es-director: ES reserves 7/7, covered through Jan 3. Re-checked, re-rendered, frames read and re-registered contenedores-scoop-es (GTA Base renumbered the Millport entry #368 to #366; quote updated, claim corroborated, no cut) and 3-
 - 2026-12-23T08:11 worker · wakeup Av7I7s4uOlk gta6-ocelot-jugular-where: verified public; first comment posted
@@ -42,9 +46,6 @@ and quality gates live only in these files and code gates, never in conversation
 - 2026-12-23T02:15 worker · nightly-prep: patchwatch QUIET (1.003.001 covered; Gizmo Times fixes are not new Rockstar patches). Re-checked Dec 24 directly and stamped: pegassi-toros-where 15/15, ps5-screenshot 12/12, ocelot-jugular-es 18/18; secret-radio-posters
 - 2026-12-22T19:11 worker · wakeup Bg5xj3Lcfj0 gta6-snap-gun-how-to es: verified public; first comment posted
 - 2026-12-22T18:11 worker · wakeup S_R8CQMxDLw gta6-ps5-save-clip: verified public; first comment posted
-- 2026-12-22T14:50 worker · inventory: momentum: none built (winner: ps5-ssd-install EN 10.1x baseline at 24h, no READY verified follow-up). ES reserves had dropped to 2-3 after the Dec 22 render change (one-line captions) changed file hashes: re-rendered, fr
-- 2026-12-22T13:16 main · tiktok-files: 
-- 2026-12-22T13:24 main · instagram-queue: 
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
@@ -52,7 +53,7 @@ and quality gates live only in these files and code gates, never in conversation
 ## Pending
 
 - unfinished tasks: 0
-- owner decisions waiting (docs/OWNER-TODO.md): #16 "retitle trivia"; #17 "actualiza el canal"; #18 Repository history cleanup; #19 Where the two tracker demo videos go + the map-directory sub; #20 Impact login alert (security); #22 ~~"storage video public"~~ **DONE Dec 7 ~4:05 PM ET (owner),
+- owner decisions waiting (docs/OWNER-TODO.md): #16 ~~"retitle trivia"~~ **DONE Dec 23 ~9:42 PM ET (owner "APPRO; #17 ~~"actualiza el canal"~~ **DONE Dec 23 9:39-9:41 PM ET (same; #18 Repository history cleanup; #19 Where the two tracker demo videos go + the map-directory sub; #20 Impact login alert (security); #22 ~~"storage video public"~~ **DONE Dec 7 ~4:05 PM ET (owner),; #28 TikTok file storage (Dec 23 GitHub scan)
 
 ## Next actions
 
