@@ -691,7 +691,7 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   its 'en' localization title followed; new `python -m studio.title_swap --video ID --expect ... --to ... --why ...`,
   logged in content/learn/title-changes.jsonl. Channel-page changes: content/learn/channel-branding.json "history".
   Left for the main chat: episodes/gta6-trivia-night.json still carries the old title (episodes/ was off limits during
-  the re-render); the video itself keeps its labeled leaks round and story-SPOILER round (chapters); thumbnail not checked (OWNER-TODO #16 asks the owner to look). Episode title updated Dec 23 night.
+  the re-render); the video itself keeps its labeled leaks round and story-SPOILER round (chapters); thumbnail replaced Dec 24 12:15 AM ET (no SPOILERS / LEAKS wording, OWNER-TODO #16 closed). Episode title updated Dec 23 night.
 - **Dec 23 night: sound 2 / look 2 upgrade of not-yet-uploaded Shorts (decision approve-helpful-changes-dec23)**. 36
   episodes / 44 renders tried (booked from Dec 24 12 PM + reserves; never anything on YouTube, never English map/location
   Shorts while en-route-card / en-named-next run), each with a verified backup, every check before/after and an
@@ -713,8 +713,9 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   Mon + Thu when 3,000+ units are left). No retention claim yet: the readout measures it. Reserves: the 11 kept
   reserve renders were gate-evaluated at a parking slot and re-registered; comprar-casas-es, primera-persona-es,
   whistle-how (es) and contenedores-scoop-es were re-registered to the restored local files (their records pointed at
-  another container's render); EN 10 / ES 12 eligible, How-To EN 10 / ES 8. OPEN: vintage-stanier (es) stays out until the
-  Ocean View Hotel line is hedged; the approved ps5-usb-make-room (en, Dec 28 6 PM) and jewelry-store-rob-how (en, Dec 24
+  another container's render); EN 10 / ES 12 eligible, How-To EN 10 / ES 8. OPEN: vintage-stanier (es) stays out: its
+  Spanish line was already reworded Dec 21, but the shared ledger still holds the English-only "returning from Vice City"
+  claim (one readable source; EN public since Dec 8), so the gate holds both languages; the approved ps5-usb-make-room (en, Dec 28 6 PM) and jewelry-store-rob-how (en, Dec 24
   12 PM) files carry an advisory audio-director abrupt_cut (~23.9 s / 18.3 s; may be a Whisper timing artefact, 0 words
   lost on the Spanish case checked).
 - **Dec 23 night: website + search (same decision)**. /contact/ rewritten and new /es/contacto/ pair (live Dec 23 11:50 PM ET; the Spanish channel's Contacto link points to it) (sponsored placements

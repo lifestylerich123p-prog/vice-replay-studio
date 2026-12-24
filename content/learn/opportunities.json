@@ -1,22 +1,22 @@
 {
- "at": "2026-12-23T19:37:41.574504+00:00",
+ "at": "2026-12-24T05:14:29.471061+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
    "id": "Vdiky02PsqY",
    "title": "How to install an SSD in PS5 for GTA 6 🔧",
-   "age_h": 68.6,
-   "views": 594,
+   "age_h": 78.2,
+   "views": 794,
    "format": "other",
    "slug": "gta6-ps5-ssd-install",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 591,
-   "baseline": 77,
-   "baseline_n": 5,
+   "baseline": 118,
+   "baseline_n": 7,
    "baseline_group": "same format",
-   "ratio": 7.7,
+   "ratio": 5.0,
    "family": "hardware",
    "ready": [],
    "scores": {},
@@ -45,6 +45,59 @@
     "gta6-vs-gta5-fps"
    ],
    "note": "no open candidate in family 'hardware': research new topics for it (map intelligence agent, content/learn/map-candidates.json); the existing episodes listed are not follow-ups"
+  },
+  {
+   "platform": "youtube-en",
+   "id": "jFMmXKz9piE",
+   "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
+   "age_h": 40.2,
+   "views": 389,
+   "format": "other",
+   "slug": "gta6-scuba-gear-where",
+   "sufficient": true,
+   "at_h": 24.0,
+   "views_at": 360,
+   "baseline": 118,
+   "baseline_n": 7,
+   "baseline_group": "same format",
+   "ratio": 3.1,
+   "family": "map",
+   "ready": [],
+   "scores": {},
+   "research_next": [
+    "miami-la-perle"
+   ],
+   "research_required": [
+    {
+     "key": "miami-la-perle",
+     "eligibility": "RESEARCH_REQUIRED",
+     "why": "status research",
+     "potential_score": 0.691
+    }
+   ],
+   "related_existing": [
+    "gta6-laptop-password-garage",
+    "gta6-secret-radio-posters",
+    "gta-tier-list-maps",
+    "gta6-alligators-where",
+    "gta6-backrooms-where",
+    "gta6-barber-shop-where",
+    "gta6-black-bear-where",
+    "gta6-black-panther-where",
+    "gta6-bravado-banshee-where",
+    "gta6-carro-paul-walker-es",
+    "gta6-clothing-stores-where",
+    "gta6-contenedores-scoop-es",
+    "gta6-dexter-apartment-map",
+    "gta6-dinero-del-loro-es",
+    "gta6-early-helicopter",
+    "gta6-garage-locations",
+    "gta6-ghost-ship-where",
+    "gta6-giant-crab",
+    "gta6-golf-where",
+    "gta6-hialeah-balsero-es"
+   ],
+   "note": ""
   }
  ]
 }

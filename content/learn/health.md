@@ -1,22 +1,24 @@
-# System health (2026-12-23 20:30 UTC, `python -m studio.doctor`)
+# System health (2026-12-24 05:12 UTC, `python -m studio.doctor`)
 
-- 🟡 6 gate record(s) on a slot within 14 days that the Short doesn't hold in approved_queue.json (0 AUTO_APPROVED): gta6-vintage-stanier:es NEEDS_REVIEW 12-28 12:30 PM, gta6-comprar-casas-es:es NEEDS_REVIEW 12-31 12:30 PM, gta6-primera-persona-es:es NEEDS_REVIEW 12-31 12:30 PM, gta6-ps5-clips-to-phone:es NEEDS_REVIEW 12-31 12:30 PM (+2 more: python -m studio.approvals status); park each: python -m studio.reserve parking <slug> --lang en|es (prints the evaluate command), or book it
-- 🟡 Learner is 1.8 days old (last refresh Dec 22): run python -m studio.learn --mine so the scorecard sees the new Shorts
-- 🟡 Website (soon): guide gta-6-black-friday expires 2026-12-29 (in 6 days): re-check its deals before then, then move 'expires' (or retire the page)
-- 🟡 Website (soon): guide gta-6-deals expires 2026-12-30 (in 7 days): re-check its deals before then, then move 'expires' (or retire the page)
-- 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-30 (in 7 days): re-check its deals before then, then move 'expires' (or retire the page)
-- 🟡 Today's daily run is on GitHub (claude/daily-2026-12-23) but not merged yet: python -m studio.runsafe inbox, then python -m studio.runsafe merge claude/daily-2026-12-23
+- 🟡 Learner is 2.2 days old (last refresh Dec 22): run python -m studio.learn --mine so the scorecard sees the new Shorts
+- 🟡 Website (soon): guide gta-6-black-friday expires 2026-12-29 (in 5 days): re-check its deals before then, then move 'expires' (or retire the page)
+- 🟡 Website (soon): guide gta-6-deals expires 2026-12-30 (in 6 days): re-check its deals before then, then move 'expires' (or retire the page)
+- 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-30 (in 6 days): re-check its deals before then, then move 'expires' (or retire the page)
+- 🟡 Website: deal prices last checked Dec 20 (4 days ago): re-check DEALS in tools/site_guides.py
 - 🟢 YouTube connection works
 - 🟢 A map Short is booked every day for the next 7 days
 - 🟢 Map series numbers match the schedule
 - 🟢 Every video booked in the next 48 h is rendered and passed its checks
-- 🟢 Growth audit fresh: EN growth audit 2026-12-23 18:09 UTC, 2 h old; ES growth audit 2026-12-23 18:09 UTC, 2 h old
+- 🟢 No gate record sits on a slot within 14 days that its Short doesn't hold
+- 🟢 Tomorrow's How-To slots hold a How-To (2026-12-25)
+- 🟢 How-to reserves: EN 10 / ES 8 (minimum 7) [full check Dec 23 23:41 ET]
+- 🟢 Growth audit fresh: EN growth audit 2026-12-24 00:28 UTC, 5 h old; ES growth audit 2026-12-24 00:28 UTC, 5 h old
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
 - 🟢 Instagram @vice.replaytv works (109 posts, 41 followers; 2/100 posts used today)
 - 🟢 Website is up
-- 🟢 Website check: 351 pages, links/canonical/hreflang/sitemap/affiliate OK
-- 🟢 Description links: all 14 vicereplay.com link(s) in the 13 description(s) booked in the next 72 h are pages on the site
+- 🟢 Website check: 352 pages, links/canonical/hreflang/sitemap/affiliate OK
+- 🟢 Description links: all 21 vicereplay.com link(s) in the 19 description(s) booked in the next 72 h are pages on the site
 - 🟢 Dependency advisories (2026-12-23): 136 pinned packages checked, 0 unaccepted (8 accepted risk(s))
-- 🟢 Disk: 31.7 GB free
+- 🟢 Disk: 29.9 GB free

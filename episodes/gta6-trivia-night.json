@@ -15,25 +15,25 @@
  ],
  "description": "Fifty GTA 6 facts, twenty quiz questions and four bonus ones, in six rounds: the numbers, where things are in Leonida (on Rockstar's official map), the funny stuff, easter eggs + GTA history, the leaks, and a story SPOILER round at the end (clearly marked: skip to \"Final score\" if you haven't finished the game). Keep score and tell us your number in the comments.\n\nEvery fact is from at least two reliable sources. Leaks are covered as reported news and labeled; nothing in this video comes from leaked builds.",
  "thumbnail": {
-  "line1": "20/20?",
-  "line2": "SPOILERS",
-  "tag": "+ LEAKS · GTA 6 QUIZ",
+  "line1": "GTA 6 QUIZ",
+  "line2": "20 QUESTIONS",
+  "tag": "HOW MANY DO YOU GET?",
   "image": "vice:2",
   "variants": [
    {
     "line1": "50 FACTS",
     "line2": "YOU MISSED",
-    "tag": "+ leaks + spoilers",
-    "image": "../media/official/vice-city-22.jpg"
+    "tag": "GTA 6 QUIZ",
+    "image": "vice:0"
    },
    {
-    "line1": "TRIVIA NIGHT",
-    "line2": "20 QUESTIONS",
-    "tag": "how many do you get?",
-    "image": "../media/official/leonida-map-poster.jpg"
+    "line1": "20/20?",
+    "line2": "PROVE IT",
+    "tag": "GTA 6 QUIZ",
+    "image": "vice:1"
    }
   ],
-  "note": "No spoiler is ever shown on a thumbnail (A = score challenge, B = facts, C = quiz)."
+  "note": "Dec 24: no SPOILERS / LEAKS wording and no official picture (own Vice set); matches the Dec 23 title. A = quiz, B = facts, C = score challenge."
  },
  "pinned_comment": "What did you score out of 20? Drop the number 👇 (No spoilers in the replies, people are still playing!)",
  "tags": [
