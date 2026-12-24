@@ -1814,8 +1814,13 @@
     "ref": "tests/test_outcomes.py::Outcomes::test_no_stored_days_in_the_window_is_unavailable_not_zero"
    },
    "measurement": "tests/test_outcomes.py + tests/test_outcomes_baselines.py pass at real time and with the clock faked to 2027-01-04 09:00 ET; scorecard never shows 0 visits for a window with no stored day.",
-   "repeats": [],
-   "status": "fixed"
+   "repeats": [
+    {
+     "date": "2026-12-24",
+     "evidence": "Dec 24: tests/test_howto_slot.py::test_mix_shares_count_routine_slots_and_howto_bookings_apart called mix.main() without a fixed date, so it would have failed from Dec 25 and blocked our releases. GitHub's clock-shift jobs caught it on Dec 23 3:31 PM ET, but 11 hours of red runs went unread. Fixed; full suite passed as Dec 25 and as Jan 3. Still missing: doctor should warn when the newest GitHub test run failed"
+    }
+   ],
+   "status": "open"
   },
   {
    "id": "L-gmail-connector-link-rewrite",

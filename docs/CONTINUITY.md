@@ -749,3 +749,8 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   30 KB limit: keep quick answers under ~300 characters. Rare-car long guide: final file sha256 01f59c0f..., independent review PASS; Dec 26
   7 AM only waits for the fact re-check (inside 48 h) by the 7:20 AM job. All six Dec 26 Shorts AUTO_APPROVED. New bookings: PS5 transfer Dec 27
   (EN 12 PM, ES 4 PM), redeem code Dec 27 6 PM EN (swapped with sell-watches, now Dec 31) and Dec 28 4 PM ES.
+  06:50 AM ET: GitHub's `tests` workflow had been red since Dec 23 3:31 PM ET (clock-shift jobs only; a How-To test read today's date and would
+  have failed here from Dec 25): fixed, full suite passes as Dec 25 and Jan 3. Next code release: add a doctor warning when the newest GitHub test
+  run failed; until then look at `gh run list --workflow tests --limit 3` after each release. Helper branch claude/daily-2026-12-24: research files
+  merged; tree-effigies ES ending reworded and re-rendered (5a0c11a1...); its christmas-house EN edit NOT taken (the line fits in our reviewed file ee559132...).
+  Gift-code Shorts now link to the code guide. MASTER-TASKS doc: the Dec 24 entry still has to be added (the write waited for an approval in the app).
