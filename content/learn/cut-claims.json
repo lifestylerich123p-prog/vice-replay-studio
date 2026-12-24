@@ -785,10 +785,10 @@
    "variants": [
     "ningún perista acepta billetes marcados"
    ],
-   "status": "disputed",
+   "status": "rejected",
    "from": "episodes/gta6-atm-robbery-guide.json (public video line reused on /answers/)",
    "claim": "Before the Chapter 3 Dye Pack Jammer no fence takes marked bills",
-   "why": "Guides disagree: GamesRadar's jammer guide says none will; PowerPyx's fence list has Brian, Donnie (Chapter 1) and Dunk (Chapter 2) taking them at a very low price, and GamesRadar's own fence list has Dunk from Chapter 2",
+   "why": "PowerPyx, GTABase and GamesRadar's fence lists have Brian and Donnie (Chapter 1) and Dunk (Chapter 2) buying them at very low prices; only GamesRadar's jammer guide says none will",
    "evidence": "PowerPyx + GamesRadar read Dec 24, 2026; the ATM guide states the disagreement",
    "checked": "2026-12-24"
   }
