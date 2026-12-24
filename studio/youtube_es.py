@@ -62,7 +62,7 @@ DESCRIPTION = (
     "Shorts nuevos casi todos los días: dónde está, cómo se hace y secretos de GTA 6. Suscríbete para no perderte el "
     "siguiente.\n\n"
     "🇺🇸 Vice Replay en inglés: @ViceReplayTV-q8s\n"
-    "📩 Contacto: https://vicereplay.com/contact/\n\n"
+    "📩 Contacto: https://vicereplay.com/es/contacto/\n\n"
     "Canal de fans: no afiliado a Rockstar Games ni a Take-Two Interactive. Las imágenes oficiales pertenecen a sus "
     "dueños y las usamos con comentario propio.")
 DESCRIPTION_MAX = 1000   # YouTube's limit for a channel description

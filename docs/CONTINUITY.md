@@ -699,8 +699,8 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   (en + es), ghost-ship-where (es), black-bear-where (es), ultimate-cars-where (es), ps5-backup-usb (en), scuba-gear-where
   (es); reserves advanced-tracker-remove, busted-what-you-lose, cant-deposit-money, criminal-profile-lower, swap-plates-how,
   ps5-download-rest-mode (en + es; STEP 1 picture car-squalo-01 -> mount-kalaga-05), 3-lugares-secretos-es,
-  correr-controles-es, guardar-dinero-banco-es, huracanes-desbloquear-es. RESTORED to the approved files (sha256 = backup
-  manifest = approvals.json) 18: caption WER over 12% (style-magazines, mod-shops, military-base-jets, thrax-location,
+  correr-controles-es, guardar-dinero-banco-es, huracanes-desbloquear-es. RESTORED 18 to their
+  pre-upgrade files (sha256 = backup manifest; for the booked ones also = approvals.json): caption WER over 12% (style-magazines, mod-shops, military-base-jets, thrax-location,
   ps5-console-sharing; most already over before), audio-director abrupt_cut (jewelry-store, ps5-clips-to-phone,
   ps5-redeem-code; ps5-usb-make-room already had it), narration length (contenedores-scoop-es), look-2 rotation put people
   or vehicles behind unrelated cards (early-helicopter, sell-watches, primera-persona-es, vintage-stanier, whistle-how,
@@ -710,8 +710,14 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   had left gta6-xbox-storage-know-first (Dec 25 8 AM) with one source (gate BLOCKED); the official Xbox Series X page now
   backs claim 3 (2 sources, studio.sources no blockers). New readout `python -m studio.watchreadout` (sound/look groups at
   matched ages; offline) runs in the 1:05 PM report (step 6h with `studio.howto status/learn`, and `studio.comment_insights`
-  Mon + Thu when 3,000+ units are left). No retention claim yet: the readout measures it.
-- **Dec 23 night: website + search (same decision)**. /contact/ rewritten and new /es/contacto/ pair (sponsored placements
+  Mon + Thu when 3,000+ units are left). No retention claim yet: the readout measures it. Reserves: the 11 kept
+  reserve renders were gate-evaluated at a parking slot and re-registered; comprar-casas-es, primera-persona-es,
+  whistle-how (es) and contenedores-scoop-es were re-registered to the restored local files (their records pointed at
+  another container's render); EN 10 / ES 12 eligible, How-To EN 10 / ES 8. OPEN: vintage-stanier (es) stays out until the
+  Ocean View Hotel line is hedged; the approved ps5-usb-make-room (en, Dec 28 6 PM) and jewelry-store-rob-how (en, Dec 24
+  12 PM) files carry an advisory audio-director abrupt_cut (~23.9 s / 18.3 s; may be a Whisper timing artefact, 0 words
+  lost on the Spanish case checked).
+- **Dec 23 night: website + search (same decision)**. /contact/ rewritten and new /es/contacto/ pair (live Dec 23 11:50 PM ET; the Spanish channel's Contacto link points to it) (sponsored placements
   paused while the licensing request is unanswered; "we no longer post campaign clips on Vice Replay": six old Lacy clips
   stay public until that pool pays out); footers EN + ES ("Press, corrections & business"). Map pins: tap-zoom up to 6 on
   crowded pins and a "pins here" chooser from zoom 4 (57/57 pins openable by tap, was 54/57; no stored pin moved;
