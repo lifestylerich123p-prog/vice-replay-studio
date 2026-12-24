@@ -1,11 +1,12 @@
 {
- "at": "2026-12-24T08:46:26+00:00",
+ "at": "2026-12-24T09:47:06+00:00",
  "have": {
-  "en": 10,
-  "es": 12
+  "en": 13,
+  "es": 14
  },
  "fix": [
-  "gta6-vintage-stanier:es"
+  "gta6-vintage-stanier:es",
+  "gta6-ps5-redeem-code:es"
  ],
  "eligible": {
   "en": [
@@ -15,9 +16,12 @@
    "gta6-criminal-profile-lower",
    "gta6-hurricane-unlock",
    "gta6-ps5-console-sharing",
+   "gta6-ps5-crash-first-steps",
    "gta6-ps5-download-rest-mode",
+   "gta6-ps5-ssd-to-new-ps5",
    "gta6-scoop-containers",
    "gta6-swap-plates-how",
+   "gta6-thrax-boone-speedway",
    "gta6-whistle-how"
   ],
   "es": [
@@ -29,14 +33,16 @@
    "gta6-huracanes-desbloquear-es",
    "gta6-primera-persona-es",
    "gta6-ps5-console-sharing",
+   "gta6-ps5-crash-first-steps",
    "gta6-ps5-download-rest-mode",
-   "gta6-ps5-redeem-code",
+   "gta6-ps5-ssd-to-new-ps5",
+   "gta6-thrax-boone-speedway",
    "gta6-thrax-location",
    "gta6-whistle-how"
   ]
  },
  "howto": {
-  "en": 10,
-  "es": 8
+  "en": 12,
+  "es": 9
  }
 }

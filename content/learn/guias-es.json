@@ -1,5 +1,5 @@
 {
- "_note": "Numbered Spanish guides (owner Dec 20, experiment es-guia-numerada-2026-12): one row per Spanish tutorial/how-to Short that carries '(Guía #n)' at the end of its title, numbered in publication order. The Spanish director adds the row when it books the Short; n never reused.",
+ "_note": "Numbered Spanish guides (owner Dec 20, experiment es-guia-numerada-2026-12): one row per Spanish tutorial/how-to Short that carries '(Guía #n)' at the end of its title, numbered in publication order. The Spanish director adds the row when it books the Short; n never reused. A number is final only once its Short is AUTO_APPROVED (within 2 days of its slot); until then it follows the publication order and can move when an earlier guide is booked.",
  "guias": [
   {
    "n": 1,
@@ -11,10 +11,25 @@
   },
   {
    "n": 2,
+   "slug": "gta6-ps5-transfer-new-ps5",
+   "title": "Cómo pasar GTA 6 a otra PS5 con tu partida (Guía No. 2)",
+   "slot": "2026-12-27 4:00 PM",
+   "booked": "2026-12-24"
+  },
+  {
+   "n": 3,
+   "slug": "gta6-ps5-redeem-code",
+   "title": "Cómo canjear el código de GTA 6 en PS5 (Guía No. 3)",
+   "slot": "2026-12-28 4:00 PM",
+   "booked": "2026-12-24"
+  },
+  {
+   "n": 4,
    "slug": "gta6-pc-remote-play",
-   "title": "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 2)",
+   "title": "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 4)",
    "slot": "2026-12-31 12:30 PM",
-   "booked": "2026-12-23"
+   "booked": "2026-12-23",
+   "note": "Dec 24: was No. 2, renumbered before upload because two gift-season guides publish first (Dec 27 and 28)"
   }
  ]
 }

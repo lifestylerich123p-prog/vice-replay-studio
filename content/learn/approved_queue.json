@@ -1651,10 +1651,17 @@
    "slug": "gta6-sell-watches",
    "item": "short",
    "en": [
-    "2026-12-27",
+    "2026-12-31",
     "6:00 PM"
    ],
-   "from_reserve": "2026-12-21"
+   "from_reserve": "2026-12-21",
+   "moves": [
+    {
+     "at": "2026-12-24T09:54",
+     "lang": "en",
+     "why": "Gift codes are opened on Dec 25-27; the redeem Short reaches people the same weekend. The watches Short is evergreen."
+    }
+   ]
   },
   {
    "slug": "gta6-tree-effigies-where",
@@ -1752,11 +1759,23 @@
    "slug": "gta6-ps5-redeem-code",
    "item": "short",
    "en": [
-    "2026-12-31",
+    "2026-12-27",
     "6:00 PM"
    ],
    "booked": "2026-12-23",
-   "note": "Dec 23 main chat (growth-autonomy-dec23): fills the open EN Dec 31 6 PM slot from reserves; gift-season how-to (physical copies hold a download code; PlayStation Support only, official single source). No swap: redeem-code search evidence is one day, not recurring."
+   "note": "Dec 23 main chat (growth-autonomy-dec23): fills the open EN Dec 31 6 PM slot from reserves; gift-season how-to (physical copies hold a download code; PlayStation Support only, official single source). No swap: redeem-code search evidence is one day, not recurring.",
+   "es": [
+    "2026-12-28",
+    "4:00 PM"
+   ],
+   "from_reserve": "2026-12-24",
+   "moves": [
+    {
+     "at": "2026-12-24T09:54",
+     "lang": "en",
+     "why": "Gift codes are opened on Dec 25-27; the redeem Short reaches people the same weekend. The watches Short is evergreen."
+    }
+   ]
   },
   {
    "slug": "gta6-jewelry-store-rob-how",
@@ -1806,6 +1825,19 @@
      "lang": "en",
      "why": "Christmas search demand fades after the holidays; the golf Short is evergreen and also a map topic (Dec 26 slots hold numbered map Shorts, which never move)"
     }
+   ]
+  },
+  {
+   "slug": "gta6-ps5-transfer-new-ps5",
+   "item": "short",
+   "en": [
+    "2026-12-27",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-24",
+   "es": [
+    "2026-12-27",
+    "4:00 PM"
    ]
   }
  ],

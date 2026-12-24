@@ -58,6 +58,29 @@ class AnswersTest(unittest.TestCase):
         self.assertEqual(e["checked"], "2026-12-20T10:00:00Z")
         self.assertEqual(answers.problems(entries), [])
 
+    def log(self, *rows):
+        (self.root / "content" / "learn").mkdir(parents=True, exist_ok=True)
+        (self.root / "content" / "learn" / "corrections-log.jsonl").write_text(
+            "".join(json.dumps(r) + "\n" for r in rows))
+
+    def test_a_corrected_short_is_left_out(self):
+        """Dec 24: the answers page still said Randy's Thrax is 'in Chapter 3' after the public Short got its correction."""
+        self.log({"fact": "crab-hour", "assets": [f"{VID} (our comment corrected)", "/guides/crab/"]})
+        entries, skipped = self.run_build(episode())
+        self.assertEqual(entries, [])
+        self.assertIn("corrected after publishing: crab-hour", skipped[0][3])
+
+    def test_a_correction_elsewhere_or_marked_fine_keeps_the_answer(self):
+        self.log({"fact": "other-video", "assets": ["ZZZZZZZZZZZ", "episodes/crab-where.json", "x" + VID]},
+                 {"fact": "title-only", "assets": [VID], "answer_ok": "only the title was wrong"})
+        entries, _ = self.run_build(episode())
+        self.assertEqual(len(entries), 1)
+
+    def test_no_live_answer_comes_from_a_corrected_short(self):
+        fixed = answers.corrected(ROOT)
+        self.assertIn("7XLSoKyp8vE", fixed)  # the Thrax Short of Dec 24: proves the real log is read
+        self.assertEqual([e["slug"] for e in answers.build()[0] if e["video"] in fixed], [])
+
     def test_exclusions_are_reported_never_guessed(self):
         cases = [({"hidden": True}, episode(), True, (), "hidden"),
                  ({"retired": True}, episode(), True, (), "retired"),

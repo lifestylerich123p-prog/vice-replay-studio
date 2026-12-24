@@ -3576,51 +3576,55 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": "en-thrax-location",
-   "registered": "2026-12-23T10:16:51-05:00",
-   "episode_sha256": "19ccd7158d11dd40035d6f3d6f5a85d3b07eb1b85579ec0df7c54e2df420b753",
-   "episode_content_sha256": "834ef04e67c31b4c3110662c8b003a96611f315c6591af28b1c2103b92318720",
+   "registered": "2026-12-24T04:46:34-05:00",
+   "episode_sha256": "38b744c9bdbeef104577a8c5d520adeea9f239cfb93bd89d9ea4f712ad82e5f1",
+   "episode_content_sha256": "33162b80a79dc1018c5b960398cf5c58be849da7eb573e5ff0848d09290c1a40",
    "claims": {
-    "n": 5,
+    "n": 7,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-02"
+     "2026-12-23",
+     "2026-12-24"
     ],
     "evidence_urls": [
      "https://game8.co/games/GTA-6/archives/639481",
      "https://game8.co/games/GTA-6/archives/641949",
      "https://game8.co/games/GTA-6/archives/641955",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+     "https://www.gtabase.com/gta-6/strangers/mansion-thrax",
      "https://www.gtabase.com/gta-6/vehicles/andrew-nodes-thrax",
      "https://www.gtabase.com/vehicles/gta-6/thrax",
      "https://www.pcgamer.com/games/grand-theft-auto/gta-6-truffade-thrax-andrew-node-no-flusher/",
-     "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/"
+     "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+     "https://www.vice.com/en/article/gta-6-truffade-thrax-location-randys-wishlist/",
+     "https://xboxplay.games/gta-6/gta-6-where-to-get-the-truffade-thrax-spawn-locations-77574"
     ]
    },
    "review": {
-    "factcheck_date": "2026-12-05",
-    "factcheck_note": "Dec 5 2:04 AM: sourcecheck all quotes re-read directly (readable hosts), studio.sources no blockers, patchwatch Nov 30 patch reviewed: not relevant to this claim set; re-rendered, vice publish no blockers",
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: 19/19 ledger quotes found on the source pages",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts last re-checked 2026-12-05: re-check within 2 days of the slot",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
      ],
-     "video_sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b"
+     "video_sha256": "e870a4e13485e6a7b7623fb86a9b3ac9716530aa6fbd8de3e92e8be43fc07f7c"
     },
-    "frames_checked": null
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
    },
    "assets": {
     "official_photos_referenced": [],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "d4296f30951231f49ddc371e4281e46fec89b173620f45e0561e807ce3d3a4b7"
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
    },
    "artifact": {
     "path": "output/gta6-thrax-location/gta6-thrax-location-short-es.mp4",
-    "bytes": 9699893,
-    "sha256": "4982d5a5a4a681982ccd9ef226628cffcfb2c34fcb2dd0b6c70ba39bebbebc4b",
-    "duration_s": 27.91,
+    "bytes": 10825454,
+    "sha256": "e870a4e13485e6a7b7623fb86a9b3ac9716530aa6fbd8de3e92e8be43fc07f7c",
+    "duration_s": 29.29,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
@@ -4203,15 +4207,15 @@
    "lang": "es",
    "platform": "youtube-es",
    "proposal_id": null,
-   "registered": "2026-12-23T13:04:50-05:00",
-   "episode_sha256": "acab6ccbbc6926985a062f0815dd62131b77c0d2ae1c07d72a20e6875b6e21d5",
-   "episode_content_sha256": "596916e3f6e435b7286f3778eabbd78af6d3f3200d6e49cbc12f2e9ddc5b2405",
+   "registered": "2026-12-24T04:53:45-05:00",
+   "episode_sha256": "f8642220fc001992241a8f8143312a9f781f6660d72b792a8f628a09a00fc060",
+   "episode_content_sha256": "f5a857d14545d3e7c870b4a7732f968544fb668dd84bb041b05735fb893b6e67",
    "claims": {
     "n": 10,
     "blockers": [],
     "source_policy": "content/learn/source-policy.json",
     "quotes_verified_on": [
-     "2026-12-23"
+     "2026-12-24"
     ],
     "evidence_urls": [
      "https://www.playstation.com/en-us/support/games/gta-vi-code/",
@@ -4223,18 +4227,17 @@
     ]
    },
    "review": {
-    "factcheck_date": null,
-    "factcheck_note": null,
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote read again on PlayStation Support",
     "last_evaluate": {
      "state": "NEEDS_REVIEW",
      "blockers": [],
      "reviews": [
-      "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-      "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
      ],
-     "video_sha256": "7b58e205c4b9abdbbf0c855a951e7f7f795be93472a4e54a975c244341338a05"
+     "video_sha256": "cdeb466801465841b19b30463539b7a4e5de520fc6952b1741817dc8c62852bf"
     },
-    "frames_checked": "Dec 23 main chat: 8-frame contact sheet read (payoff first frame, steps, follow card), es language, no clipping, no forbidden images; producer agent read 8-16 frames"
+    "frames_checked": "Dec 24: 16 frames + closing card at full size, sound check intact, 9/9 lines heard correctly"
    },
    "assets": {
     "official_photos_referenced": [
@@ -4248,20 +4251,28 @@
     ],
     "media_official": "git-tracked (media/official)",
     "voice": "piper:es_MX-claude-high",
-    "code_hash": "d7af77d983f5952a7a2e517d20819823e7d21c8f2c8aeb6e424d2d40faaed178"
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
    },
    "artifact": {
     "path": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short-es.mp4",
-    "bytes": 11973530,
-    "sha256": "7b58e205c4b9abdbbf0c855a951e7f7f795be93472a4e54a975c244341338a05",
-    "duration_s": 34.57,
+    "bytes": 11835541,
+    "sha256": "cdeb466801465841b19b30463539b7a4e5de520fc6952b1741817dc8c62852bf",
+    "duration_s": 34.45,
     "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
    },
    "repro": [
     "python -m studio.pronounce_check episodes/gta6-ps5-redeem-code.json",
     "python -m studio.make_video episodes/gta6-ps5-redeem-code.json --short --es",
     "python -m studio.reserve verify gta6-ps5-redeem-code --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-28",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T04:54:03-05:00"
+   }
   },
   "gta6-ps5-download-rest-mode:en": {
    "slug": "gta6-ps5-download-rest-mode",
@@ -4699,6 +4710,520 @@
     "python -m studio.pronounce_check episodes/gta6-huracanes-desbloquear-es.json",
     "python -m studio.make_video episodes/gta6-huracanes-desbloquear-es.json --short --es",
     "python -m studio.reserve verify gta6-huracanes-desbloquear-es --lang es"
+   ]
+  },
+  "gta6-ps5-transfer-new-ps5:en": {
+   "slug": "gta6-ps5-transfer-new-ps5",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:44:46-05:00",
+   "episode_sha256": "f50a94b5943aebb57d22fb8245576cf86f8f282dd7824ddcca28fce609ef5d98",
+   "episode_content_sha256": "8d129a012d5f27b1a7e44840624951849f6f334c467a6a27e4be2480ca0e1843",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/",
+     "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/es-mx/support/hardware/transfer-games-saved-data-ps4-ps5/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "3e022e2424dedc54ba20787ba13098532302042a89ab02053c9e46a6de7b84ee"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-transfer-new-ps5/gta6-ps5-transfer-new-ps5-short.mp4",
+    "bytes": 6854274,
+    "sha256": "3e022e2424dedc54ba20787ba13098532302042a89ab02053c9e46a6de7b84ee",
+    "duration_s": 17.15,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-transfer-new-ps5.json",
+    "python -m studio.make_video episodes/gta6-ps5-transfer-new-ps5.json --short",
+    "python -m studio.reserve verify gta6-ps5-transfer-new-ps5 --lang en"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-27",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T04:46:48-05:00"
+   }
+  },
+  "gta6-ps5-transfer-new-ps5:es": {
+   "slug": "gta6-ps5-transfer-new-ps5",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:45:03-05:00",
+   "episode_sha256": "f50a94b5943aebb57d22fb8245576cf86f8f282dd7824ddcca28fce609ef5d98",
+   "episode_content_sha256": "8d129a012d5f27b1a7e44840624951849f6f334c467a6a27e4be2480ca0e1843",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/",
+     "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "https://www.playstation.com/es-mx/support/hardware/transfer-games-saved-data-ps4-ps5/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "6bbc73c5f18f36f1f777cdbf045d05274bf958fc2fcf17d1ad9f83a7b931a1b5"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-11.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-transfer-new-ps5/gta6-ps5-transfer-new-ps5-short-es.mp4",
+    "bytes": 10007723,
+    "sha256": "6bbc73c5f18f36f1f777cdbf045d05274bf958fc2fcf17d1ad9f83a7b931a1b5",
+    "duration_s": 27.61,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-transfer-new-ps5.json",
+    "python -m studio.make_video episodes/gta6-ps5-transfer-new-ps5.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-transfer-new-ps5 --lang es"
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-27",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T04:47:05-05:00"
+   }
+  },
+  "gta6-ps5-ssd-to-new-ps5:en": {
+   "slug": "gta6-ps5-ssd-to-new-ps5",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:45:12-05:00",
+   "episode_sha256": "6cbb766546f233b7003c1faa77eeb073dbc48690f48afc940d03d41946eff9ef",
+   "episode_content_sha256": "2198e45169253fe44117378c8771b5849a94c9544cc3eb562318a0f8c2072b1a",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+     "https://www.playstation.com/en-us/support/hardware/replace-ps5-console-cover/",
+     "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/",
+     "https://www.playstation.com/es-mx/support/hardware/replace-ps5-console-cover/",
+     "https://www.playstation.com/es-mx/support/hardware/transfer-games-saved-data-ps4-ps5/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "bec31abadeed170890c5f66f94a0449f3a7d42c0af1152cf90d67ad2082c0a83"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/mount-kalaga-05.jpg",
+     "media/official/postcard-leonida-keys-01.jpg",
+     "media/official/site-vice-city-highway-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-ssd-to-new-ps5/gta6-ps5-ssd-to-new-ps5-short.mp4",
+    "bytes": 7397057,
+    "sha256": "bec31abadeed170890c5f66f94a0449f3a7d42c0af1152cf90d67ad2082c0a83",
+    "duration_s": 19.61,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-ssd-to-new-ps5.json",
+    "python -m studio.make_video episodes/gta6-ps5-ssd-to-new-ps5.json --short",
+    "python -m studio.reserve verify gta6-ps5-ssd-to-new-ps5 --lang en"
+   ]
+  },
+  "gta6-ps5-ssd-to-new-ps5:es": {
+   "slug": "gta6-ps5-ssd-to-new-ps5",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:45:28-05:00",
+   "episode_sha256": "6cbb766546f233b7003c1faa77eeb073dbc48690f48afc940d03d41946eff9ef",
+   "episode_content_sha256": "2198e45169253fe44117378c8771b5849a94c9544cc3eb562318a0f8c2072b1a",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/hardware/ps5-install-m2-ssd/",
+     "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+     "https://www.playstation.com/en-us/support/hardware/replace-ps5-console-cover/",
+     "https://www.playstation.com/en-us/support/hardware/transfer-games-saved-data-ps4-ps5/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-install-m2-ssd/",
+     "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/",
+     "https://www.playstation.com/es-mx/support/hardware/replace-ps5-console-cover/",
+     "https://www.playstation.com/es-mx/support/hardware/transfer-games-saved-data-ps4-ps5/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "c6dee614fa0ef5a26d0fa75db8c54579dcc70c8db5a94ea36b9f1bd2f3a2fc89"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/mount-kalaga-05.jpg",
+     "media/official/postcard-leonida-keys-01.jpg",
+     "media/official/site-vice-city-highway-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-ssd-to-new-ps5/gta6-ps5-ssd-to-new-ps5-short-es.mp4",
+    "bytes": 9358725,
+    "sha256": "c6dee614fa0ef5a26d0fa75db8c54579dcc70c8db5a94ea36b9f1bd2f3a2fc89",
+    "duration_s": 25.68,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-ssd-to-new-ps5.json",
+    "python -m studio.make_video episodes/gta6-ps5-ssd-to-new-ps5.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-ssd-to-new-ps5 --lang es"
+   ]
+  },
+  "gta6-ps5-crash-first-steps:en": {
+   "slug": "gta6-ps5-crash-first-steps",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:45:37-05:00",
+   "episode_sha256": "3a558c22e19b4a80ecb68f2fd5a6135bc3c9479d24418d2a4e1d92331e381466",
+   "episode_content_sha256": "ecff111a0c6fa38054c5b2126faac9093937d5dfdd4d6a2c12b2d2aea25a1067",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/error-codes/ps5/ce-107750-0/",
+     "https://www.playstation.com/en-us/support/error-codes/ps5/ce-108255-1/",
+     "https://www.playstation.com/en-us/support/hardware/playstation-system-software-application-version/",
+     "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "https://www.playstation.com/es-mx/support/error-codes/ps5/ce-107750-0/",
+     "https://www.playstation.com/es-mx/support/error-codes/ps5/ce-108255-1/",
+     "https://www.playstation.com/es-mx/support/hardware/playstation-system-software-application-version/",
+     "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "https://xboxplay.games/gta-6/gta-6-error-codes-ps5-amp-xbox-all-meanings-amp-fixes-77914"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "2af253d9701eff01d49ea828f997ed975be647f9f90f9949d6935464b7f6ec2b"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/mount-kalaga-05.jpg",
+     "media/official/postcard-vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-crash-first-steps/gta6-ps5-crash-first-steps-short.mp4",
+    "bytes": 7583102,
+    "sha256": "2af253d9701eff01d49ea828f997ed975be647f9f90f9949d6935464b7f6ec2b",
+    "duration_s": 19.48,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-crash-first-steps.json",
+    "python -m studio.make_video episodes/gta6-ps5-crash-first-steps.json --short",
+    "python -m studio.reserve verify gta6-ps5-crash-first-steps --lang en"
+   ]
+  },
+  "gta6-ps5-crash-first-steps:es": {
+   "slug": "gta6-ps5-crash-first-steps",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:45:50-05:00",
+   "episode_sha256": "3a558c22e19b4a80ecb68f2fd5a6135bc3c9479d24418d2a4e1d92331e381466",
+   "episode_content_sha256": "ecff111a0c6fa38054c5b2126faac9093937d5dfdd4d6a2c12b2d2aea25a1067",
+   "claims": {
+    "n": 5,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.playstation.com/en-us/support/error-codes/ps5/ce-107750-0/",
+     "https://www.playstation.com/en-us/support/error-codes/ps5/ce-108255-1/",
+     "https://www.playstation.com/en-us/support/hardware/playstation-system-software-application-version/",
+     "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "https://www.playstation.com/es-mx/support/error-codes/ps5/ce-107750-0/",
+     "https://www.playstation.com/es-mx/support/error-codes/ps5/ce-108255-1/",
+     "https://www.playstation.com/es-mx/support/hardware/playstation-system-software-application-version/",
+     "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "https://xboxplay.games/gta-6/gta-6-error-codes-ps5-amp-xbox-all-meanings-amp-fixes-77914"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "de0171d50dfceac5c749cf296c895e59077074271979c2e27978cbca79ca0fe9"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/mount-kalaga-05.jpg",
+     "media/official/postcard-vice-city-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-ps5-crash-first-steps/gta6-ps5-crash-first-steps-short-es.mp4",
+    "bytes": 8739267,
+    "sha256": "de0171d50dfceac5c749cf296c895e59077074271979c2e27978cbca79ca0fe9",
+    "duration_s": 23.32,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-ps5-crash-first-steps.json",
+    "python -m studio.make_video episodes/gta6-ps5-crash-first-steps.json --short --es",
+    "python -m studio.reserve verify gta6-ps5-crash-first-steps --lang es"
+   ]
+  },
+  "gta6-thrax-boone-speedway:en": {
+   "slug": "gta6-thrax-boone-speedway",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:45:59-05:00",
+   "episode_sha256": "6aecd6274d132b3369755717665493eddf9f606581c110863a85f2368f3ed2c9",
+   "episode_content_sha256": "ec35e15bc5ccc0b9a30b2b38edb59899dd1c6d20e52b4ddd531b3bccaa8e8760",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+     "https://www.gtabase.com/vehicles/gta-6/thrax",
+     "https://www.vice.com/en/article/gta-6-truffade-thrax-location-randys-wishlist/",
+     "https://xboxplay.games/gta-6/gta-6-where-to-get-the-truffade-thrax-spawn-locations-77574"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "1df758319a85870621340e585e5af1d97ac36b536f9c1d3a70fd6b52eb028f04"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg",
+     "media/official/wyman-car-collection-02.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-thrax-boone-speedway/gta6-thrax-boone-speedway-short.mp4",
+    "bytes": 9461092,
+    "sha256": "1df758319a85870621340e585e5af1d97ac36b536f9c1d3a70fd6b52eb028f04",
+    "duration_s": 19.56,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-thrax-boone-speedway.json",
+    "python -m studio.make_video episodes/gta6-thrax-boone-speedway.json --short",
+    "python -m studio.reserve verify gta6-thrax-boone-speedway --lang en"
+   ]
+  },
+  "gta6-thrax-boone-speedway:es": {
+   "slug": "gta6-thrax-boone-speedway",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-24T04:46:15-05:00",
+   "episode_sha256": "6aecd6274d132b3369755717665493eddf9f606581c110863a85f2368f3ed2c9",
+   "episode_content_sha256": "ec35e15bc5ccc0b9a30b2b38edb59899dd1c6d20e52b4ddd531b3bccaa8e8760",
+   "claims": {
+    "n": 6,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-23",
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+     "https://www.gtabase.com/vehicles/gta-6/thrax",
+     "https://www.vice.com/en/article/gta-6-truffade-thrax-location-randys-wishlist/",
+     "https://xboxplay.games/gta-6/gta-6-where-to-get-the-truffade-thrax-spawn-locations-77574"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: every ledger quote found on the source pages; independent review passed",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "0aa952c2de1a72d0758858c45550ffb7d2e5fe7ab23060239bc088aaf3a31b7e"
+    },
+    "frames_checked": "Dec 24: frames, sound and text read in full; independent review passed; file unchanged since"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg",
+     "media/official/wyman-car-collection-02.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "cf4f4e7dc9f9faf7d1c0b8aa44d3ba1c18ddcf68ff1c3e838d690443110b15cb"
+   },
+   "artifact": {
+    "path": "output/gta6-thrax-boone-speedway/gta6-thrax-boone-speedway-short-es.mp4",
+    "bytes": 11979402,
+    "sha256": "0aa952c2de1a72d0758858c45550ffb7d2e5fe7ab23060239bc088aaf3a31b7e",
+    "duration_s": 27.18,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-thrax-boone-speedway.json",
+    "python -m studio.make_video episodes/gta6-thrax-boone-speedway.json --short --es",
+    "python -m studio.reserve verify gta6-thrax-boone-speedway --lang es"
    ]
   }
  }

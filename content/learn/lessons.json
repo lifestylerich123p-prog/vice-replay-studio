@@ -2063,6 +2063,30 @@
    "measurement": "Number after REREAD in python -m studio.site_stale: 38 on Dec 24; target under 10 by Jan 10",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-answers-ignore-corrections",
+   "date": "2026-12-24",
+   "areas": [
+    "website",
+    "research"
+   ],
+   "title": "The Answers page kept a claim we had corrected on the video",
+   "what_happened": "/answers/ still said Randy's Thrax is 'in Chapter 3' and 'two real ways' hours after the public Short got its correction comment",
+   "expected": "a correction reaches every page that repeats the claim",
+   "evidence": "content/learn/corrections-log.jsonl thrax-chapter + thrax-delivered-to-randy; the page text read Dec 24",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio/answers.py writes answers from the Short's narration and checked cut-claims, not the corrections log"
+   },
+   "correction": "Shorts named in the corrections log are left out unless the entry carries answer_ok; the current guide answers the question",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_answers.py::test_no_live_answer_comes_from_a_corrected_short"
+   },
+   "measurement": "0 answers from corrected Shorts in every site build",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

@@ -324,6 +324,16 @@
   {
    "lang": "en",
    "voice": "af_heart",
+   "name": "Southside",
+   "spoken": "Next stop: Southside.",
+   "heard": "Next stop, south side.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/b288245b521517de.mp3",
+   "sha256": "e5e2dd2afe2614000f8927923b50dde22b029762176a4f6ddff6721862eabcbf"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
    "name": "Southwind",
    "spoken": "Next stop: Southwind.",
    "heard": "Next stop, Southwind.",
@@ -910,6 +920,16 @@
    "status": "ok",
    "sample": "audio-names-samples/es/f9656f74acc6f405.mp3",
    "sha256": "54f35a9d85fed14bcfef910ef97c881fca1c3ddefe9b3659c66870c3bb4d9399"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Southside",
+   "spoken": "Próxima parada: Southside.",
+   "heard": "Próxima parada, subside.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/1fc2007e74c1e672.mp3",
+   "sha256": "036c0fc129b4428f63599a15abc5a7233bc19f0d9bff3dc90f30fa1449eb0b27"
   },
   {
    "lang": "es",

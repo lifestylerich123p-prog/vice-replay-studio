@@ -1718,6 +1718,32 @@
    "videos": [
     "gta6-tree-effigies-where"
    ]
+  },
+  {
+   "id": "pegassi-toros-southside",
+   "cat": "cars",
+   "at": "Southside",
+   "src": [
+    "PowerPyx",
+    "GTABase",
+    "GamesRadar"
+   ],
+   "en": {
+    "t": "Pegassi Toros (car showrooms)",
+    "d": "Regular Toros in the car showrooms. PowerPyx points to the middle one of the three hexagonal buildings in the northeast corner of Southside. Not there? Save and reload. You need the Key Cloner, and it has an Advanced Tracker: keep your speed up."
+   },
+   "es": {
+    "t": "Pegassi Toros (salas de exhibición)",
+    "d": "Toros normal en las salas de exhibición de carros. PowerPyx dice que está en el edificio de en medio de los tres hexagonales, en la esquina noreste de Southside. ¿No está? Guarda y vuelve a cargar. Necesitas el clonador de llaves, y tiene rastreador avanzado: no bajes la velocidad."
+   },
+   "aliases": [
+    "toros",
+    "pegassi",
+    "showroom"
+   ],
+   "videos": [
+    "gta6-rare-car-locations-guide"
+   ]
   }
  ]
 }

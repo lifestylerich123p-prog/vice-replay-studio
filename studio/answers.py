@@ -17,7 +17,9 @@ site/answer-videos.json is written by `python -m studio.answers refresh`, a live
 not public), hidden or retired in the upload registry, any line that contains a phrase or one of its variants from
 content/learn/cut-claims.json (accents, quotes and tags ignored: studio.sources.cut_hits), any Short with a material
 claim that is no longer confirmed, any Short the gate's claim check (studio.sources.evaluate) would block today (it
-reads every claim, including ones marked superseded_by).
+reads every claim, including ones marked superseded_by), any Short that got a public correction
+(content/learn/corrections-log.jsonl names its video id in "assets"; a correction that doesn't touch the narration carries
+"answer_ok": "why").
 
     python -m studio.answers            # counts per language and what was left out, and why
     python -m studio.answers refresh    # live YouTube read of which registered Shorts are public (~1 unit / 50 videos)
@@ -141,6 +143,21 @@ def _pin_by_video():
     return out
 
 
+def corrected(root=None):
+    """{video id: fact} for Shorts whose narration was corrected after publishing (Dec 24: the Thrax answer kept saying
+    'in Chapter 3' after the video's own correction). The video can't change, so its words are no longer an answer."""
+    p = Path(root or ROOT) / "content" / "learn" / "corrections-log.jsonl"
+    out = {}
+    for line in p.read_text().splitlines() if p.exists() else []:
+        c = json.loads(line) if line.strip() else {}
+        if c.get("answer_ok"):
+            continue
+        for asset in c.get("assets") or []:
+            for vid in re.findall(r"(?<![\w-])[\w-]{11}(?![\w-])", str(asset), re.A):
+                out.setdefault(vid, c.get("fact", ""))
+    return out
+
+
 def build(root=None, public=None, registry=None, cut=None):
     """(entries, skipped). entries: newest first per language. public: {lang: set(video ids)}; default the cache."""
     from . import sources as S
@@ -153,7 +170,7 @@ def build(root=None, public=None, registry=None, cut=None):
     # normalized, so 'Benny Moré' is found in accent-stripped text); an explicit `cut` list replaces the registry
     entries_cut = [] if cut is not None else S.cut_entries()
     cut = list(cut) if cut is not None else S.cut_phrases()
-    pins = _pin_by_video()
+    pins, fixed = _pin_by_video(), corrected(root)
     entries, skipped, taken = [], [], set()
     for lang in ("en", "es"):
         rows = sorted(registry.get(lang, {}).items(), key=lambda kv: kv[1].get("uploaded") or "", reverse=True)
@@ -163,6 +180,7 @@ def build(root=None, public=None, registry=None, cut=None):
             slug = rec.get("slug")
             why = ("hidden" if rec.get("hidden") else "retired" if rec.get("retired") else
                    "not public on YouTube" if vid not in public.get(lang, set()) else
+                   f"corrected after publishing: {fixed[vid]}" if vid in fixed else
                    "already answered by a newer upload" if (lang, slug) in taken else "")
             if why:
                 skipped.append((lang, slug, vid, why))
