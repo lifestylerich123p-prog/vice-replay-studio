@@ -114,7 +114,8 @@
    "scene": "towers",
    "opts": {
     "ufo": 1,
-    "ray": 0
+    "ray": 0,
+    "now": 1
    },
    "cam": [
     960,
@@ -157,7 +158,7 @@
    ]
   },
   {
-   "text": "This is One Night in Leonida, night two. Two secrets, one neighborhood, on your game's own clock.",
+   "text": "This is One Night in Leonida, night two. Two secrets, one beach, on your game's own clock.",
    "scene": "title",
    "opts": {
     "bg": "street",
@@ -218,14 +219,31 @@
    "band": "BUILT FROM EIGHT SOURCES"
   },
   {
-   "text": "Too early? Sleep in a safehouse first, and pick night. You wake up around midnight, and that's fine. One guide says this can happen from about nine to about five. So even if you're late, start here, and do the steps in order.",
+   "text": "Too early? Sleep in a safehouse first, and pick night. You wake up around midnight, and that's fine.",
    "scene": "phone",
    "noclock": true,
    "opts": {
     "time": "12:05 AM"
    },
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
-   "sub": "late? start here anyway"
+   "sub": "midnight is fine too"
+  },
+  {
+   "text": "One guide says the garage can happen from about nine to about five. So even if you're late, start here. Already past one? Then do the elevator right after the garage. The roofs can wait.",
+   "scene": "garage",
+   "cut": true,
+   "noclock": true,
+   "opts": {
+    "man": 0,
+    "car": 0
+   },
+   "cam": [
+    960,
+    470,
+    1.1
+   ],
+   "band": "LATE? START AT THE GARAGE",
+   "sub": "past 1 AM? elevator next, roofs last"
   },
   {
    "text": "We start in Washington Beach. That's the north part of Vice Beach, right on the ocean.",
@@ -284,7 +302,7 @@
    "sub": "top floor"
   },
   {
-   "text": "What chapter? Two guides say you can do this from the first one. Another says a mission comes first, but doesn't name it.",
+   "text": "What chapter? Two guides say you can do this from the first one. A third says one of the rifles needs a mission first, but doesn't name it.",
    "scene": "street",
    "cut": true,
    "opts": {
@@ -340,6 +358,7 @@
    "at": "11:55 PM",
    "opts": {},
    "band": "THE BLUE CONVERTIBLE",
+   "sub": "yours is later? fine, same steps",
    "step": 0,
    "list": true,
    "fx": [
@@ -420,7 +439,7 @@
    "chapter": "12:00 AM Midnight"
   },
   {
-   "text": "Did you see it? If he's still on the phone, pause me, and keep watching that tower. Somebody shoots that man. And right at that moment, a UFO flies away from it.",
+   "text": "Did you see it? If he's still on the phone, pause me, and keep watching that tower. Somebody shoots that man. And right at that moment, a UFO flies away from that tower.",
    "scene": "garage",
    "opts": {
     "on": 2,
@@ -461,6 +480,7 @@
     "speed": 260
    },
    "band": "LEAVE BEFORE THE POLICE COME",
+   "sub": "lose them, then come back to Aichi",
    "amb": "engine"
   },
   {
@@ -617,12 +637,12 @@
    "band": "ONE MAN, THREE SNIPERS?"
   },
   {
-   "text": "12:19. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "text": "12:19. Go past the tallest tower, and keep heading south. Don't go in yet. The guides use a different order, but we're saving that one for last.",
    "scene": "towers",
-   "say": "Twelve nineteen. Head south, past the tallest tower. Don't go in yet. The guides use a different order, but we're saving that one for last.",
+   "say": "Twelve nineteen. Go past the tallest tower, and keep heading south. Don't go in yet. The guides use a different order, but we're saving that one for last.",
    "at": "12:19 AM",
    "opts": {
-    "on": 2,
+    "on": 3,
     "names": [
      "Aichi",
      "Crimson Palms",
@@ -953,7 +973,7 @@
    "band": "SHORE DRIVE"
   },
   {
-   "text": "One wiki says to look for the pink lights. That's the Ocean View. If you played Vice City, you know that name.",
+   "text": "Look for the pink lights. One wiki says that's what the Ocean View is known for. If you played Vice City, you know that name.",
    "scene": "street",
    "cut": true,
    "opts": {
@@ -970,21 +990,25 @@
    "media": "../media/official/leonida-map-poster.jpg",
    "cut": true,
    "opts": {
-    "z0": 1.12,
-    "z1": 1.7,
+    "z0": 1.15,
+    "z1": 1.5,
     "fly": 5,
     "pinPoster": [
-     0.845,
-     0.53
+     0.806,
+     0.507
     ],
     "pins": [
      {
       "poster": [
-       0.8583,
-       0.5303
+       0.8213,
+       0.5175
       ],
-      "label": "OCEAN BEACH",
-      "left": 1
+      "label": "WEST SIDE",
+      "area": [
+       0.03,
+       0.062
+      ],
+      "dy": -80
      }
     ]
    },
@@ -1039,14 +1063,14 @@
    "band": "SIGN + RED BALLOON = IT'S ON"
   },
   {
-   "text": "No sign, no balloon? Then it's not on. One guide says to come between 10 and 2. Trust the sign more than the clock.",
+   "text": "No sign, no balloon? Then it's not on. One guide says 10 PM to 2 AM. Trust the sign more than the clock.",
    "scene": "lobby",
    "cam": [
     960,
     540,
     1.0
    ],
-   "say": "No sign, no balloon? Then it's not on. One guide says to come between ten and two. Trust the sign more than the clock.",
+   "say": "No sign, no balloon? Then it's not on. One guide says ten P M to two A M. Trust the sign more than the clock.",
    "band": "NO SIGN? COME BACK LATER",
    "sub": "one guide: 10 PM to 2 AM",
    "fx": [
@@ -1107,7 +1131,7 @@
    "chapter": "12:54 AM The elevator"
   },
   {
-   "text": "One guide says, watch the balloons.",
+   "text": "Watch the balloons.",
    "scene": "lift",
    "gap": 1.6,
    "band": "WATCH THE BALLOONS",
@@ -1210,7 +1234,7 @@
    "hold": 2.4
   },
   {
-   "text": "Okay. Breathe. That was a clown, and he's already gone. Three guides say he's a nod to Stephen King's It. One says he comes at you with a machete, and calls him the Florida Man version.",
+   "text": "Okay. Breathe. That was a clown, and he's already gone. Three guides say he's a nod to Stephen King's It. One says he comes at you with a machete. It calls him the Florida Man version.",
    "scene": "lift",
    "cut": true,
    "opts": {
@@ -1318,7 +1342,10 @@
   "GamesRadar - Weapon ownership: https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
   "GTA Wiki - Haymarket at Ocean Beach: https://gta.wiki/w/Haymarket_at_Ocean_Beach",
   "GTA Wiki - Crimson Palms: https://gta.wiki/w/Crimson_Palms_Condominiums",
-  "GTA Wiki - Shore Drive: https://gta.wiki/w/Shore_Drive"
+  "GTA Wiki - Shore Drive: https://gta.wiki/w/Shore_Drive",
+  "GTA Wiki - Ocean View Hotel: https://gta.wiki/w/Ocean_View_Hotel_(HD_Universe)",
+  "GTA Wiki - Atlantic Avenue: https://gta.wiki/w/Atlantic_Avenue",
+  "Game8 - Two long guns: https://game8.co/games/GTA-6/archives/638530"
  ],
  "research_note": "Dec 24: every page read directly today by research agents, then re-read by independent checkers who refuted or softened lines (cut: the talking drain, \"do not touch anything\", the ramps, the exact number of buildings; added: guns stay unlocked). No guide names the garage or gives an exact dot, and the video says neither. The tower order is ours and is announced as ours.",
  "claims": [
@@ -1645,12 +1672,12 @@
    "limitations": "\"Marked on your map\" is Game8 only; the line says one guide."
   },
   {
-   "claim": "Two guides put it in reach from Chapter 1; GTABase says a related mission comes first without naming it",
+   "claim": "Two guides put it in reach from Chapter 1; GTABase says the rifle on Crimson Palms needs a related mission first, without naming it",
    "material": true,
    "kind": "instruction",
    "keywords": [
     "first one",
-    "mission comes first"
+    "needs a mission first"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -2150,7 +2177,9 @@
    "kind": "reporting",
    "keywords": [
     "rooftops wait for you",
-    "THE ROOFS WAIT"
+    "THE ROOFS WAIT",
+    "The roofs can wait",
+    "roofs last"
    ],
    "wording": "hedged",
    "confidence": "medium",
@@ -3149,10 +3178,10 @@
    "material": false,
    "kind": "reporting",
    "keywords": [
-    "between 10 and 2",
+    "10 PM to 2 AM",
+    "elevator right after the garage",
     "two in the morning",
-    "before 2 AM",
-    "10 PM to 2 AM"
+    "before 2 AM"
    ],
    "wording": "hedged",
    "confidence": "medium",
@@ -3326,7 +3355,7 @@
    "kind": "reporting",
    "keywords": [
     "his music",
-    "watch the balloons",
+    "Watch the balloons",
     "WATCH THE BALLOONS"
    ],
    "wording": "hedged",

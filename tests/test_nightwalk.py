@@ -191,6 +191,20 @@ class Package(unittest.TestCase):
             self.assertTrue(np.all(np.isfinite(y)), name)
             self.assertLess(float(np.max(np.abs(y))), 1.0, name)
 
+    def test_every_spoken_line_ends_at_the_same_loudness(self):
+        np = N._np()
+        t = np.arange(N.SR) / N.SR
+        even = np.sin(2 * np.pi * 220 * t)                                       # a steady line
+        spiky = even * .3
+        spiky[N.SR // 2:N.SR // 2 + 200] = 1.0                                   # one hard consonant above a soft line
+        def db(x):
+            return 20 * np.log10(np.sqrt(np.mean(x[:N.SR // 4] ** 2)))
+        a, b = N.level(even, N.SR), N.level(spiky, N.SR)
+        self.assertLess(abs(db(a) - db(b)), 1.5)                                 # by peak alone they'd be 10 dB apart
+        for x in (a, b, N.level(np.zeros(N.SR), N.SR), N.level(even[:100], N.SR)):
+            self.assertTrue(np.isfinite(x).all())
+            self.assertLessEqual(float(np.max(np.abs(x))), .95)
+
     def test_every_scene_name_used_by_an_episode_exists_in_the_drawings(self):
         for f in (ROOT / "episodes").glob("*.json"):
             e = json.loads(f.read_text())

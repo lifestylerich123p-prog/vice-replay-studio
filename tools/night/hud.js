@@ -36,7 +36,7 @@ function inset(t, s, k) {                        // small official map with the 
 }
 function band(t, s, k) {
   g.fillStyle = lin(0, 800, 0, 1080, [[0, 'rgba(4,2,12,0)'], [.42, 'rgba(4,2,12,.74)'], [1, 'rgba(4,2,12,.94)']]); g.fillRect(0, 800, 1920, 280); if (!s.band) return;
-  const a = ease((t - s.bandT0) / .35), max = s.sub ? 1240 : 1730, z = fit(s.band, 84, max); g.globalAlpha = a; T(s.band, 78, 968 + (1 - a) * 16, z, '#fff'); if (s.sub) T(s.sub, 1842, 962, fit(s.sub, 34, 520, 'Mont', 700), CY, 'right', 'Mont', 700); g.globalAlpha = 1;
+  const a = s.bandT0 < .05 ? 1 : ease((t - s.bandT0) / .35), max = s.sub ? 1240 : 1730, z = fit(s.band, 84, max); g.globalAlpha = a; T(s.band, 78, 968 + (1 - a) * 16, z, '#fff'); if (s.sub) T(s.sub, 1842, 962, fit(s.sub, 34, 520, 'Mont', 700), CY, 'right', 'Mont', 700); g.globalAlpha = 1;
 }
 function caps(t) {
   const c = PLAN.caps; let lo = 0, hi = c.length - 1, q = -1; while (lo <= hi) { const m = (lo + hi) >> 1; if (c[m].a <= t) { q = m; lo = m + 1; } else hi = m - 1; } if (q < 0 || t > c[q].b) return; const G0 = c[q], size = 42; g.font = `800 ${size}px Mont`; const sp = g.measureText(' ').width, ws = G0.w.map(w => g.measureText(w[0]).width); let x = 960 - (ws.reduce((p, v) => p + v, 0) + sp * (ws.length - 1)) / 2; g.textAlign = 'left'; g.lineJoin = 'round';

@@ -13,7 +13,7 @@
   "GTA 6 Ghost Ship and Cursed Knife: The Whole Night, Step by Step",
   "How to See the Ghost Ship in GTA 6 (Lighthouse Secret)"
  ],
- "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM, or later. One game minute is about six real seconds, so the times in the video are your times too. Running late? Do the steps in order, and pause whenever you need to. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
+ "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM, or later. One game minute is about six real seconds, so the times in the video are your times too. Running late? Do the steps in order, and pause whenever you need to; if it's already past about 2 AM, start the next night instead. Scuba gear unlocks with the Chapter 1 mission Island Dreams, and one guide got the knife without it. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
  "thumbnail": {
   "line1": "DON'T",
   "line2": "LOOK AWAY",
@@ -65,8 +65,8 @@
   "map": {
    "at": "Little Hardin Island",
    "dx": 0.008,
-   "dy": -0.009,
-   "w": 0.5
+   "dy": 0.052,
+   "w": 0.55
   },
   "steps": [
    {
@@ -189,7 +189,8 @@
    "text": "Not playing right now? Stay anyway. It's a good ghost story, and it starts in about a minute.",
    "scene": "title",
    "opts": {
-    "line": "A GHOST STORY"
+    "line": "A GHOST STORY",
+    "small": "the night starts in about a minute"
    },
    "cut": true,
    "noclock": true,
@@ -201,9 +202,21 @@
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
     "z0": 1,
-    "z1": 2.0,
-    "fly": 6,
-    "label": "LITTLE HARDIN ISLAND"
+    "z1": 1.12,
+    "fly": 7,
+    "pinPoster": [
+     0.785,
+     0.293
+    ],
+    "pins": [
+     {
+      "poster": [
+       0.7793,
+       0.237
+      ],
+      "label": "LITTLE HARDIN ISLAND"
+     }
+    ]
    },
    "noclock": true,
    "band": "LITTLE HARDIN ISLAND",
@@ -215,7 +228,28 @@
    "text": "Bring a boat, because you'll need one later tonight. The lighthouse is in the northern part of the island.",
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
-   "noclock": true
+   "cut": true,
+   "opts": {
+    "z0": 1.5,
+    "z1": 2.6,
+    "fly": 6,
+    "pinPoster": [
+     0.7793,
+     0.237
+    ],
+    "pins": [
+     {
+      "poster": [
+       0.7793,
+       0.237
+      ],
+      "label": "THE LIGHTHOUSE"
+     }
+    ]
+   },
+   "noclock": true,
+   "band": "BRING A BOAT",
+   "sub": "lighthouse: north end of the island"
   },
   {
    "text": "You also want binoculars and a flashlight. And make a save before you start. You'll see why at the end.",
@@ -230,10 +264,11 @@
    "scene": "night",
    "opts": {
     "to": 1,
-    "dur": 6
+    "dur": 3.6
    },
    "noclock": true,
-   "band": "FOUR STOPS TONIGHT"
+   "band": "FOUR STOPS TONIGHT",
+   "hold": 0.7
   },
   {
    "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until 4.",
@@ -241,7 +276,7 @@
    "say": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until four.",
    "noclock": true,
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
-   "sub": "late? start here anyway"
+   "sub": "late? fine until about 2 AM"
   },
   {
    "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, or anything later, press play.",
@@ -466,8 +501,11 @@
   },
   {
    "text": "Then get back to your boat. We're leaving this island.",
-   "scene": "oldphoto",
+   "scene": "boat",
+   "cut": true,
+   "opts": {},
    "band": "BACK TO YOUR BOAT",
+   "amb": "sea",
    "gap": 1.8
   },
   {
@@ -480,7 +518,7 @@
     "north": 0
    },
    "band": "GO TO THE OLD HOUSE",
-   "sub": "west, across the water",
+   "sub": "west to northwest, across the water",
    "step": 1,
    "list": true,
    "fx": [
@@ -497,7 +535,7 @@
    "text": "This is our own sketch, not the real map.",
    "scene": "chart",
    "opts": {
-    "show": 2
+    "show": 3
    }
   },
   {
@@ -592,6 +630,7 @@
   {
    "text": "According to one database, the book only unlocks after you've seen the ghosts. So if it isn't here, go back up the tower.",
    "scene": "house",
+   "say": "According to one data base, the book only unlocks after you've seen the ghosts. So if it isn't here, go back up the tower.",
    "cut": true,
    "opts": {
     "book": 0
@@ -726,7 +765,8 @@
    "text": "Everybody on board? Then start the engine.",
    "scene": "dock",
    "cut": true,
-   "amb": "sea",
+   "amb": "engine",
+   "ambAt": "@engine",
    "band": "START THE ENGINE",
    "gap": 2.2
   },
@@ -814,6 +854,7 @@
    "scene": "boat",
    "opts": {},
    "cut": true,
+   "amb": "engine",
    "band": "ALMOST 1:30",
    "gap": 1.0,
    "hold": 0.8
@@ -1052,12 +1093,23 @@
   },
   {
    "text": "Got it? Then start swimming up. I'll tell you about it on the way.",
-   "scene": "knife",
+   "scene": "under",
+   "cut": true,
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "opts": {
+    "up": 1
+   },
    "band": "GOT IT? SWIM UP"
   },
   {
    "text": "One database copied its description. According to that, it's connected to a local tragedy, and covered in strange symbols.",
    "scene": "knife",
+   "say": "One data base copied its description. According to that, it's connected to a local tragedy, and covered in strange symbols.",
+   "cut": true,
    "band": "\"CONNECTED TO A LOCAL TRAGEDY\""
   },
   {
@@ -1109,23 +1161,31 @@
   },
   {
    "text": "According to one guide, your boat works again once you have the knife. If it doesn't, swim for the beach.",
-   "scene": "lighthouse",
-   "band": "BOAT WORKS AGAIN?"
+   "scene": "boat",
+   "cut": true,
+   "opts": {},
+   "band": "BOAT WORKS AGAIN?",
+   "sub": "if not, swim for the beach"
   },
   {
    "text": "And before you climb, make a second save. You'll be glad you did.",
    "scene": "lighthouse",
+   "cut": true,
+   "opts": {
+    "ghosts": 0
+   },
    "band": "MAKE A SECOND SAVE"
   },
   {
    "text": "And you do want the knife first. The ship might not show up without it, according to one database.",
    "scene": "lighthouse",
+   "say": "And you do want the knife first. The ship might not show up without it, according to one data base.",
    "band": "KNIFE FIRST, THEN THE SHIP"
   },
   {
    "text": "Climb again. All the way up, before 4.",
    "scene": "climb",
-   "say": "Climb again. All the way up, before four.",
+   "say": "Climb again. All the way up, before four A M.",
    "band": "CLIMB BEFORE 4 AM",
    "amb": "wind",
    "music": "tension"
@@ -1174,18 +1234,36 @@
   },
   {
    "text": "One more thing before you look. Get your binoculars out now. According to one guide, once you've seen the ship, it's gone for good.",
-   "scene": "climb",
+   "scene": "lighthouse",
+   "cut": true,
+   "opts": {
+    "ghosts": 0
+   },
+   "cam": [
+    1300,
+    420,
+    1.35
+   ],
    "band": "BINOCULARS OUT FIRST"
   },
   {
    "text": "That's why you just made a save.",
-   "scene": "climb",
+   "scene": "lighthouse",
    "hold": 0.5
   },
   {
    "text": "Nearly there. One more ladder, and the whole sea is in front of you.",
    "scene": "climb",
-   "band": "ONE MORE LADDER",
+   "cut": true,
+   "cam": [
+    960,
+    540,
+    1.0
+   ],
+   "opts": {
+    "from": 700
+   },
+   "band": "NEARLY THERE",
    "gap": 2.2
   },
   {
@@ -1195,9 +1273,9 @@
    "gap": 2.2
   },
   {
-   "text": "It's 2:07. You're at the top. Look out to sea. One guide says to face northeast.",
+   "text": "It's 2:07. You're at the top. Look out to sea. One database says to face northeast.",
    "scene": "balcony",
-   "say": "It's two oh seven. You're at the top. Look out to sea. One guide says to face northeast.",
+   "say": "It's two oh seven. You're at the top. Look out to sea. One database says to face northeast.",
    "at": "2:07 AM",
    "opts": {
     "fog": 0.22
@@ -1249,7 +1327,7 @@
    "hold": 3.0
   },
   {
-   "text": "That's the ghost ship. One guide says it only stays for a few seconds, so don't look away.",
+   "text": "That's the ghost ship. One database says it only stays for a few seconds, so don't look away.",
    "scene": "balcony",
    "cam": [
     1010,
@@ -1269,9 +1347,9 @@
    ]
   },
   {
-   "text": "Don't see it yet? Stay up there, and keep looking. Two guides say you have until 4.",
+   "text": "Don't see it yet? Stay up there, and keep looking. One guide gives you until 4.",
    "scene": "balcony",
-   "say": "Don't see it yet? Stay up there, and keep looking. Two guides say you have until four.",
+   "say": "Don't see it yet? Stay up there, and keep looking. One guide gives you until four.",
    "cam": [
     960,
     540,
@@ -1283,13 +1361,14 @@
     "fog": 0.22
    },
    "band": "NOT YET? KEEP LOOKING",
-   "sub": "two guides: until 4 AM",
+   "sub": "one guide: until 4 AM",
    "music": "night"
   },
   {
    "text": "And if you miss it, load your last save, and climb again.",
    "scene": "lighthouse",
-   "band": "MISSED IT? LOAD YOUR LAST SAVE"
+   "band": "MISSED IT? LOAD YOUR LAST SAVE",
+   "sub": "or come back the next night"
   },
   {
    "text": "So that was the night. The ghosts. The photo. The book. The fog. The knife. And the ship.",

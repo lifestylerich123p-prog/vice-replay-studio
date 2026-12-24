@@ -454,6 +454,24 @@ FX = {
 }
 
 
+def level(x, sr, target=-17.5, most=6.0):
+    """One spoken line at the same loudness as the others (its loud 50 ms windows at `target` dB). Dec 24 review: lines set
+    by their peak alone differed by up to 8 dB, so some were hard to hear. Peaks above .7 are rounded, never clipped."""
+    np = _np()
+    x = x / max(1e-6, np.max(np.abs(x))) * .8
+    f = int(sr * .05)
+    k = len(x) // f
+    if k < 2:
+        return x
+    r = np.sqrt(np.mean(x[:k * f].reshape(k, f) ** 2, axis=1))
+    loud = r[r > r.max() * 10 ** (-22 / 20)]
+    if not len(loud):
+        return x
+    x = x * 10 ** (float(min(most, target - 20 * np.log10(np.sqrt(np.mean(loud ** 2))))) / 20)
+    m = np.abs(x)
+    return np.where(m > .7, np.sign(x) * (.7 + .25 * np.tanh((m - .7) / .25)), x)
+
+
 def mix(ep, plan, vo, work):
     """One stereo wav: voice (light radio colour), our music and ambience pulled down under it, effects on their marks."""
     import soundfile as sf
@@ -471,7 +489,7 @@ def mix(ep, plan, vo, work):
         x = x.mean(1) if x.ndim > 1 else x
         m = int(len(x) * SR / sr)
         x = np.interp(np.arange(m) * sr / SR, np.arange(len(x)), x)
-        x = x / max(1e-6, np.max(np.abs(x))) * .8
+        x = level(x, SR)
         y = _band(x, 260, 4200)
         y = np.tanh(2.0 * y / max(1e-6, np.max(np.abs(y)))) * .55
         put(v, .74 * x + .32 * y, r["v0"])
