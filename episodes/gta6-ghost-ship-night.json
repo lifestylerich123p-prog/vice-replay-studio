@@ -13,7 +13,7 @@
   "GTA 6 Ghost Ship and Cursed Knife: The Whole Night, Step by Step",
   "How to See the Ghost Ship in GTA 6 (Lighthouse Secret)"
  ],
- "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM, or later. One game minute is about six real seconds, so the times in the video are your times too. Running late? Do the steps in order, and pause whenever you need to; if it's already past about 2 AM, start the next night instead. Scuba gear unlocks with the Chapter 1 mission Island Dreams, and one guide got the knife without it. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
+ "description": "How to see the ghost ship in GTA 6, step by step, on your game's own clock: the two ghosts at the St. Lucia Lighthouse, the photo, the blue book in the old house, the fog at 1:30 AM, the Cursed Knife, and the ship itself. The game clock in the video starts at {start}: stand at the foot of the tower, pause there, and press play when your in-game phone says 12:30 AM, or later. One game minute is about six real seconds, so the times in the video are your times too. Running late? Do the steps in order, and pause whenever you need to; if it's already past about 2 AM, start the next night instead. Scuba gear unlocks with the Chapter 1 mission Island Dreams, and one guide says you can get the knife without it. Built from eight sources; where they disagree, we say so.\n\nFree checklist: https://vicereplay.com/v/gta6-ghost-ship-night/",
  "thumbnail": {
   "line1": "DON'T",
   "line2": "LOOK AWAY",
@@ -91,7 +91,7 @@
     "time": "2:07",
     "at": "2:07 AM",
     "name": "The ghost ship",
-    "do": "top of the tower, look northeast"
+    "do": "tower top, face northeast"
    }
   ]
  },
@@ -276,17 +276,17 @@
    "say": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight. Already late? Start here anyway, and do the steps in order. Two guides say the night runs until four.",
    "noclock": true,
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
-   "sub": "late? fine until about 2 AM"
+   "sub": "latest start: about 2 AM"
   },
   {
-   "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, or anything later, press play.",
+   "text": "Now stand at the foot of the tower, and pause this video. When your phone says 12:30, or anything up to about 2, press play.",
    "scene": "lighthouse",
-   "say": "Now stand at the foot of the tower, and pause this video. When your phone says twelve thirty, or anything later, press play.",
+   "say": "Now stand at the foot of the tower, and pause this video. When your phone says twelve thirty, or anything up to about two, press play.",
    "noclock": true,
    "band": "WAIT AT THE FOOT OF THE TOWER",
    "big": {
     "text": "PAUSE HERE",
-    "sub": "press play at 12:30 AM, or later",
+    "sub": "press play from 12:30 to about 2 AM",
     "at": 2.4,
     "y": 560
    },
@@ -412,6 +412,17 @@
    "band": "ONE FELL, OR BOTH?"
   },
   {
+   "text": "No ghosts up here? Check your phone. Two guides say the night starts at 10 PM. Then pause me, and give them a little longer. The next steps may depend on them.",
+   "scene": "gallery",
+   "say": "No ghosts up here? Check your phone. Two guides say the night starts at ten PM. Then pause me, and give them a little longer. The next steps may depend on them.",
+   "cut": true,
+   "opts": {
+    "ghosts": 0
+   },
+   "band": "NO GHOSTS?",
+   "sub": "none at all? try another night"
+  },
+  {
    "text": "When they're gone, start back down.",
    "scene": "climb",
    "cut": true,
@@ -423,20 +434,9 @@
   {
    "text": "GTA has done this before. GTA 5 had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
    "scene": "climb",
-   "say": "G T A has done this before. G T A five had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
+   "say": "GTA has done this before. GTA five had a ghost on Mount Gordo, and she only appeared for one hour a night. But these two leave something behind.",
    "band": "GTA 5 HAD A GHOST TOO",
    "sub": "11 PM to midnight"
-  },
-  {
-   "text": "No ghosts up here? Check your phone. Two guides say the night starts at 10 PM. Then pause me, and give them a little longer. The next steps may depend on them.",
-   "scene": "gallery",
-   "say": "No ghosts up here? Check your phone. Two guides say the night starts at ten P M. Then pause me, and give them a little longer. The next steps may depend on them.",
-   "cut": true,
-   "opts": {
-    "ghosts": 0
-   },
-   "band": "NO GHOSTS?",
-   "sub": "pause me, stay a little longer"
   },
   {
    "text": "At the bottom of the stairs, look at the ground.",
@@ -464,16 +464,16 @@
    "amb": "room"
   },
   {
-   "text": "Read the back for yourself. One guide ties this whole mystery to a single year. 1909.",
+   "text": "Look at the back for yourself. One guide ties this whole mystery to a single year. 1909.",
    "scene": "oldphoto",
-   "say": "Read the back for yourself. One guide ties this whole mystery to a single year. Nineteen oh nine.",
+   "say": "Look at the back for yourself. One guide ties this whole mystery to a single year. Nineteen oh nine.",
    "cut": true,
    "opts": {
     "back": 1,
     "flipAt": 0.3,
     "scribble": 1
    },
-   "band": "1909",
+   "band": "LOOK AT THE BACK",
    "fx": [
     [
      "tick",
@@ -488,7 +488,7 @@
    "band": "TWO YEARS LATER, NO KEEPERS"
   },
   {
-   "text": "One guide calls these men the lighthouse keepers. Another calls them sailors. So read the back again, and decide for yourself.",
+   "text": "One guide calls these men the lighthouse keepers. Another calls them sailors. So look at the back again, and decide for yourself.",
    "scene": "oldphoto",
    "opts": {},
    "cut": true,
@@ -553,7 +553,8 @@
      "thud",
      1.6
     ]
-   ]
+   ],
+   "sub": "still on the water? pause me"
   },
   {
    "text": "Flashlight on. Now find the fireplace.",
@@ -730,7 +731,7 @@
    "amb": "under"
   },
   {
-   "text": "Can't find that boat, or it's locked? One guide found the gear at the west dock of the lighthouse island, in an orange box. Or just take your own boat. One guide got the knife without any gear at all.",
+   "text": "Can't find that boat, or it's locked? One guide found the gear at the west dock of the lighthouse island, in an orange box. Or just take your own boat. One guide says you can get the knife without any gear.",
    "scene": "dock",
    "cut": true,
    "cam": [
@@ -805,7 +806,7 @@
   {
    "text": "Why 1:30? Two guides give that time. A third says any time between 10 PM and 4 AM works.",
    "scene": "boat",
-   "say": "Why one thirty? Two guides give that time. A third says any time between ten P M and four A M works.",
+   "say": "Why one thirty? Two guides give that time. A third says any time between ten PM and four AM works.",
    "band": "WHY 1:30?",
    "sub": "late is fine",
    "amb": "engine"
@@ -815,9 +816,9 @@
    "scene": "boat"
   },
   {
-   "text": "While you ride out, look back at the tower. The same wiki says its ghosts may be inspired by a real lighthouse. The St. Augustine Light, in Florida, which is famous for being haunted.",
+   "text": "While you ride out, look back at the tower. The wiki that copied the plaque says its ghosts may be inspired by a real lighthouse. The St. Augustine Light, in Florida, which is famous for being haunted.",
    "scene": "lighthouse",
-   "say": "While you ride out, look back at the tower. The same wiki says its ghosts may be inspired by a real lighthouse. The Saint Augustine Light, in Florida, which is famous for being haunted.",
+   "say": "While you ride out, look back at the tower. The wiki that copied the plaque says its ghosts may be inspired by a real lighthouse. The Saint Augustine Light, in Florida, which is famous for being haunted.",
    "band": "A REAL HAUNTED LIGHTHOUSE?",
    "sub": "St. Augustine Light, Florida",
    "amb": "sea"
@@ -964,7 +965,7 @@
    "amb": "sea"
   },
   {
-   "text": "Still nothing? Check two things. Did you watch the ghosts? And did you read the book? If not, go back and do that first.",
+   "text": "Still nothing? Check three things. Is it still before 4? Did you watch the ghosts? And did you read the book? If not, go back and do that first.",
    "scene": "chart",
    "opts": {
     "show": 4,
@@ -973,7 +974,8 @@
     "stop": "ABOUT 120 METERS OUT",
     "stopAt": -3
    },
-   "band": "GHOSTS + BOOK FIRST"
+   "band": "BEFORE 4 AM? GHOSTS? BOOK?",
+   "say": "Still nothing? Check three things. Is it still before four? Did you watch the ghosts? And did you read the book? If not, go back and do that first."
   },
   {
    "text": "It's 1:38. Into the water. Dive straight down, right under your boat.",
@@ -1185,15 +1187,15 @@
   {
    "text": "Climb again. All the way up, before 4.",
    "scene": "climb",
-   "say": "Climb again. All the way up, before four A M.",
+   "say": "Climb again. All the way up, before four AM.",
    "band": "CLIMB BEFORE 4 AM",
    "amb": "wind",
    "music": "tension"
   },
   {
-   "text": "So let's put it together. 1909. Two men at this light.",
+   "text": "So let's put it together. 1909, if that guide is right. Two men at this light.",
    "scene": "oldphoto",
-   "say": "So let's put it together. Nineteen oh nine. Two men at this light.",
+   "say": "So let's put it together. Nineteen oh nine, if that guide is right. Two men at this light.",
    "cut": true,
    "opts": {},
    "band": "1909",
@@ -1233,7 +1235,7 @@
    "sub": "tell us your theory"
   },
   {
-   "text": "One more thing before you look. Get your binoculars out now. According to one guide, once you've seen the ship, it's gone for good.",
+   "text": "One more thing before you look. Have your binoculars ready. According to one guide, once you've seen the ship, it's gone for good.",
    "scene": "lighthouse",
    "cut": true,
    "opts": {
@@ -1244,7 +1246,7 @@
     420,
     1.35
    ],
-   "band": "BINOCULARS OUT FIRST"
+   "band": "BINOCULARS READY"
   },
   {
    "text": "That's why you just made a save.",
@@ -1367,8 +1369,7 @@
   {
    "text": "And if you miss it, load your last save, and climb again.",
    "scene": "lighthouse",
-   "band": "MISSED IT? LOAD YOUR LAST SAVE",
-   "sub": "or come back the next night"
+   "band": "MISSED IT? LOAD YOUR LAST SAVE"
   },
   {
    "text": "So that was the night. The ghosts. The photo. The book. The fog. The knife. And the ship.",

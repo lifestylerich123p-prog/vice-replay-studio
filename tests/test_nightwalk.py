@@ -286,5 +286,28 @@ class Gates(unittest.TestCase):
             f.unlink()
 
 
+class SpokenLetters(unittest.TestCase):
+    """Dec 24: "G T A has done this before" was spoken "gee tee uh": the voice reads a lone capital A as the article.
+    Joined ("GTA", "4 AM") it is spelled out correctly, so a spaced spelling stops the plan before anything is drawn."""
+    def test_spaced_letters_with_an_a_are_found(self):
+        for bad in ("G T A has done this before.", "before four A M.", "ten P M to two A M", "the A I did it"):
+            self.assertTrue(N.misread(bad), bad)
+        for good in ("GTA has done this before.", "before four AM.", "A boat is there.", "Stay up. A ghost. A knife.",
+                     "on S R seventy three", "ten PM", "Is that A? No. I am here."):
+            self.assertEqual(N.misread(good), [], good)
+
+    def test_the_voice_step_refuses_such_a_line(self):
+        e = ep()
+        e["segments"][2]["say"] = "Keep going until four A M."
+        with self.assertRaisesRegex(ValueError, "line 3.*A M"):
+            N.voice(e, Path("/nonexistent"))
+
+    def test_no_night_has_one(self):
+        for f in sorted((ROOT / "episodes").glob("*-night.json")):
+            e = json.loads(f.read_text())
+            if e.get("renderer") == "nightwalk":
+                self.assertEqual([x for s in e["segments"] for x in N.misread(s.get("say") or s["text"])], [], f.name)
+
+
 if __name__ == "__main__":
     unittest.main()

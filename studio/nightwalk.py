@@ -112,9 +112,19 @@ def script_check(ep):
 
 # ---------- voice + timeline ----------
 
+def misread(say):
+    """Letters spelled with spaces around an A ("G T A", "four A M"): the voice reads that lone A as the article "uh"
+    (Dec 24, night 1). Joined ("GTA", "4 AM") it is spelled out correctly."""
+    return re.findall(r"\b(?:[A-Z] )+A\b|\bA(?: [A-Z]\b)+", say)
+
+
 def voice(ep, work, draft=False):
     """[(wav, seconds, word times)] per segment: the channel's narrator, cached by its exact words. `draft`: a line that
     was never spoken gets an estimated length instead (about 7 s of computing per new line), to time a script quickly."""
+    bad = [f"line {i + 1} says '{m}': write it without spaces, the voice reads the lone A as 'uh'"
+           for i, s in enumerate(ep["segments"]) for m in misread(s.get("say") or s["text"])]
+    if bad:
+        raise ValueError("; ".join(bad))
     import soundfile as sf
     from . import make_video as mv
     d = work / "voice"

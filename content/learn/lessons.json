@@ -2219,6 +2219,30 @@
    "measurement": "No publishing run held for a failed voice test",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-lone-a-misread",
+   "date": "2026-12-24",
+   "areas": [
+    "scripting",
+    "editing"
+   ],
+   "title": "The voice said the game's name wrong",
+   "what_happened": "Night 1's script spelled the game as 'G T A' for the voice. The voice reads a lone capital A as the article, so it said 'gee tee uh' twice, and 'four uh em' for 4 AM. An earlier version with the same line had passed three reviews.",
+   "expected": "Names and times are spoken correctly in every video.",
+   "evidence": "Picture and sound review of the exact file (sha c8012a8d), Dec 24: speech recognition heard 'GT has done this' and the phonemizer gives the article sound; the same tool gives the right sound for 'GTA' and 'four AM'. The file was never published.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Letters were spaced out to help the voice, which is only right for letters other than A."
+   },
+   "correction": "The spellings are joined in nights 1 and 2, and the voice step refuses any line with a spaced spelling that contains an A.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_nightwalk.py::SpokenLetters::test_no_night_has_one"
+   },
+   "measurement": "No night video is drawn with such a line",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

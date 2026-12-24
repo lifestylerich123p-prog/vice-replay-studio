@@ -391,10 +391,10 @@
    },
    "noclock": true,
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
-   "sub": "late? fine until about 3 AM"
+   "sub": "latest start: about 3 AM"
   },
   {
-   "text": "So. Park somewhere on the roads around Grayson, and pause this video. When your phone says one o'clock, or anything later, press play.",
+   "text": "So. Park somewhere on the roads around Grayson, and pause this video. When your phone says one o'clock, or anything up to about three, press play.",
    "scene": "stopped",
    "opts": {
     "fog": 0.12,
@@ -404,7 +404,7 @@
    "noclock": true,
    "big": {
     "text": "PAUSE HERE",
-    "sub": "press play at 1:00 AM, or later",
+    "sub": "press play from 1:00 to about 3 AM",
     "at": 3.4,
     "y": 470
    },
