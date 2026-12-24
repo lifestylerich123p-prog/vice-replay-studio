@@ -4866,5 +4866,14 @@
   "heard": "Ya destapaste todo. Comenta sí o no.",
   "match": 1.0,
   "terms": {}
+ },
+ "2664054f314ed09f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: toma un hidroavión aquí, al oeste de Ki Lento.",
+  "heard": "Paso 1. Toma un hidroavión aquí, al oeste de Quilento.",
+  "match": 0.76,
+  "terms": {
+   "Key Lento": false
+  }
  }
 }

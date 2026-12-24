@@ -3402,7 +3402,15 @@
     "python -m studio.pronounce_check episodes/gta6-scoop-containers.json",
     "python -m studio.make_video episodes/gta6-scoop-containers.json --short",
     "python -m studio.reserve verify gta6-scoop-containers --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-01",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T17:13:05-05:00"
+   }
   },
   "gta6-contenedores-scoop-es:es": {
    "slug": "gta6-contenedores-scoop-es",
@@ -4664,7 +4672,15 @@
     "python -m studio.pronounce_check episodes/gta6-guardar-dinero-banco-es.json",
     "python -m studio.make_video episodes/gta6-guardar-dinero-banco-es.json --short --es",
     "python -m studio.reserve verify gta6-guardar-dinero-banco-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-31",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T17:14:11-05:00"
+   }
   },
   "gta6-huracanes-desbloquear-es:es": {
    "slug": "gta6-huracanes-desbloquear-es",
@@ -5071,7 +5087,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-crash-first-steps.json",
     "python -m studio.make_video episodes/gta6-ps5-crash-first-steps.json --short",
     "python -m studio.reserve verify gta6-ps5-crash-first-steps --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2026-12-31",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-24T17:12:21-05:00"
+   }
   },
   "gta6-ps5-crash-first-steps:es": {
    "slug": "gta6-ps5-crash-first-steps",
@@ -5256,6 +5280,71 @@
     "python -m studio.pronounce_check episodes/gta6-thrax-boone-speedway.json",
     "python -m studio.make_video episodes/gta6-thrax-boone-speedway.json --short --es",
     "python -m studio.reserve verify gta6-thrax-boone-speedway --lang es"
+   ]
+  },
+  "gta6-revelar-mapa-es:es": {
+   "slug": "gta6-revelar-mapa-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "howto:es-map-fog-reveal",
+   "registered": "2026-12-24T17:11:13-05:00",
+   "episode_sha256": "eed2640b8a59b3f3f2a7a965cc8597afb40c3f26098d9bd7ece2fea28571aeb6",
+   "episode_content_sha256": "804ddcb8e1f09da97400c6ccd7e7cb42b256af21740449e01517ef5c54ba9936",
+   "claims": {
+    "n": 13,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-24"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638536",
+     "https://www.gamesradar.com/gta-6-map/",
+     "https://www.gtabase.com/gta-6/articles/can-you-refuel-boats-planes-and-helicopters-in-gta-6",
+     "https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-first-plane-and-helicopter/",
+     "https://www.powerpyx.com/gta-6-game-length-how-long-is-the-story/",
+     "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "https://www.powerpyx.com/gta-6-helicopter-plane-locations/",
+     "https://www.powerpyx.com/gta-6-how-to-unfog-the-map-fast-best-plane/",
+     "https://www.rockstargames.com/VI/downloads"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-24",
+    "factcheck_note": "Dec 24: 25 of 25 quotes found on the pages read today (GTABase, PowerPyx, GamesRadar, PC Gamer, Game8); independent fresh-context review of the exact file 73844309 passed (facts, language, picture, transcript)",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "73844309f6a5f5499930f8b8091fb8f2a4088017122bceadb7ee066d4db91577"
+    },
+    "frames_checked": "independent AI reviewer, fresh context, 22 frames + transcript of the exact file 73844309 (pass, Dec 24); main chat viewed the sheet"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/leonida-keys-01.jpg",
+     "media/official/leonida-keys-06.jpg",
+     "media/official/mount-kalaga-02.jpg",
+     "media/official/site-seaplane-swamp-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "573d52ef5ce70ee72da0f489adf934111cd2328a55e912e6dd024e6a4e34c563"
+   },
+   "artifact": {
+    "path": "output/gta6-revelar-mapa-es/gta6-revelar-mapa-es-short-es.mp4",
+    "bytes": 12109647,
+    "sha256": "73844309f6a5f5499930f8b8091fb8f2a4088017122bceadb7ee066d4db91577",
+    "duration_s": 29.38,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-revelar-mapa-es.json",
+    "python -m studio.make_video episodes/gta6-revelar-mapa-es.json --short --es",
+    "python -m studio.reserve verify gta6-revelar-mapa-es --lang es"
    ]
   }
  }
