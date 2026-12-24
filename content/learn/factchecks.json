@@ -333,7 +333,7 @@
  },
  "gta6-skip-time-sleep": {
   "date": "2026-12-24",
-  "note": "Dec 24 main chat: PowerPyx re-read directly on a valid-certificate server (one of its servers sends an expired certificate, so about half the requests fail); source policy passes"
+  "note": "Dec 24 ops worker: PowerPyx reachable again, claims corroborated with direct reads (VGC bot-protected), no blockers"
  },
  "gta6-map-quiz-places": {
   "date": "2026-12-16",
@@ -389,7 +389,7 @@
  },
  "gta6-moses-sultan-free": {
   "date": "2026-12-24",
-  "note": "Dec 24 main chat: PowerPyx re-read directly on a valid-certificate server (one of its servers sends an expired certificate, so about half the requests fail); source policy passes"
+  "note": "Dec 24 ops worker: PowerPyx reachable again, 14/14 quotes re-found directly, no blockers"
  },
  "gta6-pegassi-toros-where": {
   "date": "2026-12-23",

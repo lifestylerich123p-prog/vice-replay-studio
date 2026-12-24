@@ -13191,38 +13191,8 @@
   "slug": "gta6-xbox-storage-know-first",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-02 14:26 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-02 14:26 ET",
-    "RENDERED",
-    "BLOCKED",
-    "fewer than 2 sources in the episode"
-   ],
-   [
-    "2026-12-02 14:33 ET",
-    "BLOCKED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-02 14:33 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-02 14:33 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-02: re-check within 2 days of the slot"
-   ],
    [
     "2026-12-02 14:36 ET",
     "NEEDS_REVIEW",
@@ -13372,6 +13342,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:53 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 03:53 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:53 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 03:53 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-25 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -13381,8 +13381,8 @@
   "title": "Buying Xbox storage? Know this first #GTA6 #Shorts",
   "video": "output/gta6-xbox-storage-know-first/gta6-xbox-storage-know-first-short.mp4",
   "duration": 23.8,
-  "spec_hash": "afb25ef67adde34fca394155cc1b8bda6d69ded538a696b1f61c16469f0556e2",
-  "evaluated_at": "2026-12-23 23:36 ET",
+  "spec_hash": "24fcf69525ede4adadbd34b5c7b91eaf98c24baac54639bcf5767c2df3dffc50",
+  "evaluated_at": "2026-12-24 03:53 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -13390,8 +13390,9 @@
    "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "81d4d2ff65132eea2df1e04eeb37f67be453819b5b2297b1a93ec5128e7b94bc",
-  "evaluated_iso": "2026-12-23T23:36:35-05:00",
-  "slot_kind": "routine"
+  "evaluated_iso": "2026-12-24T03:53:28-05:00",
+  "slot_kind": "routine",
+  "video_id": "Qciehvj31BE"
  },
  "gta6-ps5-ssd-equivocado-es:short:youtube-es": {
   "slug": "gta6-ps5-ssd-equivocado-es",
@@ -17486,7 +17487,7 @@
   "slug": "gta6-moses-sultan-free",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-20 09:54 ET",
@@ -17559,6 +17560,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-24 04:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 04:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 04:03 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 04:03 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-25 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -17568,18 +17599,18 @@
   "title": "GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts",
   "video": "output/gta6-moses-sultan-free/gta6-moses-sultan-free-short.mp4",
   "duration": 24.3,
-  "spec_hash": "bfcff7894ff3115cb88d27630be9b50cdf10807e227a6831238f41239c38cd65",
-  "evaluated_at": "2026-12-22 12:57 ET",
+  "spec_hash": "c86048304a50eb925a595960ded4d008a2fc15162905dcd2a754f28c41227866",
+  "evaluated_at": "2026-12-24 04:02 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "6e373195230a469aae589369c1a0759ae47697c6d9d32ccd6aaebda879dc51de",
-  "evaluated_iso": "2026-12-22T12:57:07-05:00"
+  "evaluated_iso": "2026-12-24T04:02:41-05:00",
+  "slot_kind": "routine",
+  "video_id": "UeajED2G6kU"
  },
  "gta6-whistle-how:short:youtube-en": {
   "slug": "gta6-whistle-how",
@@ -20024,7 +20055,7 @@
   "slug": "gta6-pegassi-toros-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-21 21:44 ET",
@@ -20079,6 +20110,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-24 04:05 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 04:05 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 04:05 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 04:05 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 04:05 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-25 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -20088,19 +20149,20 @@
   "title": "Dónde encontrar el Pegassi Toros en GTA 6 (hay uno dorado) #GTA6",
   "video": "output/gta6-pegassi-toros-es/gta6-pegassi-toros-es-short-es.mp4",
   "duration": 26.6,
-  "spec_hash": "0a754b0a977b6a73af110aeb785bc5296b597c1d746b4c95e20ba6bf9e999b40",
-  "evaluated_at": "2026-12-22 12:57 ET",
+  "spec_hash": "0433d8c8f926194f64e64d8dd8ec570631fc44d54988f318fda6f4276eef0f8e",
+  "evaluated_at": "2026-12-24 04:05 ET",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "hook: Short 'short' first sentence is 16 words; the best openers say the result in 3-10 words",
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "64fa62d598f5f367bbc9eea11adc748ba537030a1eba9d4395901d3ffd2b4b0f",
-  "evaluated_iso": "2026-12-22T12:57:35-05:00"
+  "evaluated_iso": "2026-12-24T04:04:49-05:00",
+  "slot_kind": "routine",
+  "sent_description_sha256": "131349e6bb1d1a28100bb3376d92fb9b454289a7894fbe0c444b84fcfc80c797",
+  "video_id": "SVPp8FmF0Bg"
  },
  "gta6-gyms-free-cheapest:short:youtube-en": {
   "slug": "gta6-gyms-free-cheapest",
@@ -20874,7 +20936,7 @@
   "slug": "gta6-jewelry-store-rob-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -20911,6 +20973,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:50 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 03:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 03:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 03:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-24 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -20921,21 +21013,22 @@
   "video": "output/gta6-jewelry-store-rob-how/gta6-jewelry-store-rob-how-short.mp4",
   "duration": 25.7,
   "spec_hash": "3ce4f1740e4caa524fc27e2e4502372fe0a44b8a6b31cd79ab66999fd104f755",
-  "evaluated_at": "2026-12-23 17:48 ET",
-  "evaluated_iso": "2026-12-23T17:48:25-05:00",
+  "evaluated_at": "2026-12-24 03:50 ET",
+  "evaluated_iso": "2026-12-24T03:50:39-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "e2ca18ed565f50770e33435a215c206b7edaa30969491d5a3981042c1e2e1d79",
-  "slot_kind": "howto"
+  "slot_kind": "howto",
+  "video_id": "vDO2HxGrJeQ"
  },
  "gta6-jewelry-store-rob-how:short:youtube-es": {
   "slug": "gta6-jewelry-store-rob-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -20972,6 +21065,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:51 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 03:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:52 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 03:52 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-24 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -20981,23 +21104,24 @@
   "title": "Cómo robar una joyería en GTA 6 #GTA6",
   "video": "output/gta6-jewelry-store-rob-how/gta6-jewelry-store-rob-how-short-es.mp4",
   "duration": 30.5,
-  "spec_hash": "741382a505d4f13bd58011a7ae2e395f65d84db2a95fbaa9d4f14bf487446e31",
-  "evaluated_at": "2026-12-23 17:49 ET",
-  "evaluated_iso": "2026-12-23T17:49:01-05:00",
+  "spec_hash": "97b7455b20811d6bbb160557ca8d122bce34dfecc9ea3e352633b2647cbbc790",
+  "evaluated_at": "2026-12-24 03:51 ET",
+  "evaluated_iso": "2026-12-24T03:50:51-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "9bbd95cdb876f86784f6d56ca25518f1442d9c6e403c3a0d84bf2d4862587c26",
-  "sent_description_sha256": "a5c6c01e98d61c90e535e8ac3e9f0a71e77b6878908504bd9b75c90113dc282e",
-  "slot_kind": "howto"
+  "sent_description_sha256": "fb8d4809b6e2da36103b645ee98099137b98a8d8fa9023e59079134b4c19e2a3",
+  "slot_kind": "howto",
+  "video_id": "TRVtuQwV4nw"
  },
  "gta6-style-magazines-how:short:youtube-en": {
   "slug": "gta6-style-magazines-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -21034,6 +21158,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:57 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 03:57 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-25 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -21044,21 +21198,22 @@
   "video": "output/gta6-style-magazines-how/gta6-style-magazines-how-short.mp4",
   "duration": 26.9,
   "spec_hash": "8a0f2b5a51f126f54d81c14f1e10251c1a39b5c2de11c1dc322a04ecb70252b0",
-  "evaluated_at": "2026-12-23 17:48 ET",
-  "evaluated_iso": "2026-12-23T17:48:36-05:00",
+  "evaluated_at": "2026-12-24 03:57 ET",
+  "evaluated_iso": "2026-12-24T03:57:45-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "ed7809a0de416c3f009d88cb95800e76f948f9d16cfde2c16d9e50bf3e878b68",
-  "slot_kind": "howto"
+  "slot_kind": "howto",
+  "video_id": "HWi6oB8luSw"
  },
  "gta6-style-magazines-how:short:youtube-es": {
   "slug": "gta6-style-magazines-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -21095,6 +21250,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 03:58 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-25 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -21104,17 +21289,18 @@
   "title": "Cómo desbloquear peinados en GTA 6 #GTA6",
   "video": "output/gta6-style-magazines-how/gta6-style-magazines-how-short-es.mp4",
   "duration": 29.8,
-  "spec_hash": "13b2ea0a10160a0d8d7300815c03a334fbd3904085db72e84853be5409769a42",
-  "evaluated_at": "2026-12-23 17:49 ET",
-  "evaluated_iso": "2026-12-23T17:49:29-05:00",
+  "spec_hash": "15c1be2586bedf2a79070334589ebc24f64cff54cebec50505a569e14797eb59",
+  "evaluated_at": "2026-12-24 03:58 ET",
+  "evaluated_iso": "2026-12-24T03:57:58-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "bf6a44c61580de0f4e07837c1565b946fd31cd8fd384672a7910a38e3c27e228",
-  "sent_description_sha256": "0cd1b1e34546ac1ebaa3d1d6071fa069aa51bdc9ab89588a3cd571eddcb9fd3c",
-  "slot_kind": "howto"
+  "sent_description_sha256": "8e77c25e266798083ccdd9f4e9500e3ddcde6bbfc54cd4c0052529b5b58c441a",
+  "slot_kind": "howto",
+  "video_id": "eX17Isbu4jg"
  },
  "gta6-ps5-redeem-code:short:youtube-en": {
   "slug": "gta6-ps5-redeem-code",
@@ -21652,7 +21838,7 @@
   "slug": "gta6-christmas-house-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-24 02:52 ET",
@@ -21671,6 +21857,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 04:00 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-24 04:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-24 04:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-24 04:00 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-24 04:00 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-25 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -21681,13 +21897,14 @@
   "video": "output/gta6-christmas-house-where/gta6-christmas-house-where-short-es.mp4",
   "duration": 28.7,
   "spec_hash": "9cd1d9f4c930972cbf1869eb69f66a237f8acab331e70cd577418f9fb9c8098a",
-  "evaluated_at": "2026-12-24 02:52 ET",
-  "evaluated_iso": "2026-12-24T02:51:46-05:00",
+  "evaluated_at": "2026-12-24 04:00 ET",
+  "evaluated_iso": "2026-12-24T04:00:35-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "routine",
-  "video_sha256": "5565bb8b05080d880244c4fad43ba92b55329ad122b657706ae66ab40e2d5d99",
-  "sent_description_sha256": "948c3f697b32e9dc31c8da18689b8bcbbb091638f38741f9a2763369ab650900"
+  "video_sha256": "fd7a9662794aad82a9273bcfe03013e9509898e448e0ae01c3f779cb981581ab",
+  "sent_description_sha256": "948c3f697b32e9dc31c8da18689b8bcbbb091638f38741f9a2763369ab650900",
+  "video_id": "vVk0KNayao8"
  }
 }
