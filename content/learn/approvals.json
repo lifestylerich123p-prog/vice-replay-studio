@@ -21813,7 +21813,7 @@
   "slug": "gta6-jewelry-store-rob-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -21880,6 +21880,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-24 4:00 PM ET"
+   ],
+   [
+    "2026-12-24 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -21900,7 +21906,8 @@
   "video_sha256": "9bbd95cdb876f86784f6d56ca25518f1442d9c6e403c3a0d84bf2d4862587c26",
   "sent_description_sha256": "fb8d4809b6e2da36103b645ee98099137b98a8d8fa9023e59079134b4c19e2a3",
   "slot_kind": "howto",
-  "video_id": "TRVtuQwV4nw"
+  "video_id": "TRVtuQwV4nw",
+  "published_verified": "2026-12-24 16:10 ET"
  },
  "gta6-style-magazines-how:short:youtube-en": {
   "slug": "gta6-style-magazines-how",
