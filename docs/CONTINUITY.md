@@ -727,6 +727,7 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   filtered to the buying pages, and guide readouts read every other page's missing day as 0 impressions; search-daily.json
   now records per-day coverage, an uncovered page-day reads "unavailable", the 6b pull covers every page, and the
   undercounted readouts carry a correction note (shops guide 7 d 59 impressions, not 9; storage 19, not 5).
+- **Dec 24, 11:55 AM (owner: "Think of something we can do daily a long video of something not one is doing"; then "Use all api we have if needed including the ones in the other channels")**: research finished (4 scans, 3 judges, 1 skeptic; 44 YouTube searches), one format recommended, a 94 s sample made at $0 and sent to the owner; nothing posted, nothing booked. Details stay private (not in this public repo). Waits for the owner's yes: 3 test episodes inside the current limit of 2 long videos a week, each through the long-form gate; no daily promise before the test is read. API note: this workspace holds YouTube EN + ES, Instagram and website statistics; What If Arena's keys are not here, and any paid use (OpenAI) needs a cost shown and a yes first.
 - **Dec 24 night: owner "APPROVE ANY CHANGE THAT WILL HELP THE CHANNEL / continue to recheck everything thru the night"**.
   Website: the launch-week guides had never been read again. 31 pages (EN + ES), in four groups, were re-read against current
   sources by one agent and checked by a second, about 150 lines corrected (new-player pages, how-to, trophies, settings, darts,
