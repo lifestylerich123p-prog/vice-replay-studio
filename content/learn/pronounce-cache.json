@@ -6467,5 +6467,56 @@
   "heard": "¿Qué crees que pasó aquí?",
   "match": 1.0,
   "terms": {}
+ },
+ "5d172b9b2061326d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una bebida en GTA 6 te da un trofeo oculto.",
+  "heard": "Una bebida en GTA 6 te da un trofeo ocultor.",
+  "match": 0.9,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "5e00d558d9b22360": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve al hotel Oushan Viú, en Oushan Bich.",
+  "heard": "Ve al hotel Osam Viewer en Osam Beach.",
+  "match": 0.62,
+  "terms": {}
+ },
+ "6cca647260e6690f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo encuentras en Shore Drive.",
+  "heard": "lo encuentras en Shoredrive.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "5fa73ce51249de39": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el bar de la azotea, pide un Apple Martini.",
+  "heard": "En el bar de la azotea pide un Apol Martini.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "8b9901aa88672019": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tómatelo ahí mismo, junto a la barra.",
+  "heard": "Tómatelo ahí mismo, junto a la vara.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "8fe611b9a8b10655": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y listo, ganas el trofeo oculto.",
+  "heard": "y listo ganas el trofeo oculto.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "efebcb7772795095": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve al hotel Ocean Viú, en Ocean Beach.",
+  "heard": "Ve al hotel Ocean View en Ocean Beach.",
+  "match": 1.0,
+  "terms": {}
  }
 }

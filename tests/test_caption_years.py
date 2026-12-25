@@ -19,3 +19,12 @@ def test_ordinary_numbers_unchanged():
     assert shown("ninety eight percent") == ["98%"]
     assert shown("three hundred nine million") == ["309 million"]
     assert shown("number one") == []
+
+
+def test_a_code_read_digit_by_digit_is_shown_as_the_code():
+    """Dec 25: a garage door code read as "five two seven zero" was added up and captioned "CODE 14"."""
+    assert shown("Step two: south side door, code five two seven zero.") == ["5270."]
+    assert shown("Read the message from Unknown: code nine two six six five.") == ["92665."]
+    assert shown("The code is one zero one zero, then go in.") == ["1010,"]
+    assert shown("Twenty five cars in fifty two spots") == ["25", "52"]  # real numbers still add up
+    assert shown("One point eight four billion") == ["1.84 billion"]

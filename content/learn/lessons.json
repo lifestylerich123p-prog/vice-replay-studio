@@ -2272,6 +2272,76 @@
    "measurement": "Reviews that find a claim limited by the words after its quote: 0",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-code-digits-added-up",
+   "date": "2026-12-25",
+   "areas": [
+    "editing",
+    "publishing"
+   ],
+   "title": "Captions added up the digits of a door code",
+   "what_happened": "The English caption for 'code five two seven zero' showed CODE 14 and 'code nine two six six five' showed CODE 28, next to a card with the right code",
+   "expected": "The caption shows the code as the viewer types it (5270, 92665)",
+   "evidence": "output/gta6-pegassi-infernus-where check sheet Dec 25; frame of the finished gta6-laptop-password-garage render (booked Dec 31, not uploaded)",
+   "root_cause": {
+    "status": "suspected",
+    "text": "make_video._num_value added every number word in a run, so single digits read one by one were summed like 'fifty two'"
+   },
+   "correction": "_digit_code joins a run of single digits into the code; both Shorts rendered again before upload; every episode searched for the same case",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_caption_years.py"
+   },
+   "measurement": "No caption with a wrong code in the check sheets; the test covers 5270, 92665 and 1010",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-parallel-render-cleanup",
+   "date": "2026-12-25",
+   "areas": [
+    "editing"
+   ],
+   "title": "One render's cleanup removed another render's empty work folder",
+   "what_happened": "With two studio.ship runs side by side, the tidy at the end of one removed the other's new, still empty work folder and that render failed",
+   "expected": "Cleanup never touches a folder another render is about to use",
+   "evidence": "pc-windows-active-hours render failure, Dec 25 morning",
+   "root_cause": {
+    "status": "suspected",
+    "text": "studio.tidy deleted every empty output folder, whatever its age"
+   },
+   "correction": "tidy leaves fresh folders alone; the failed render was run again",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_index_receipts.py"
+   },
+   "measurement": "No render fails for a missing work folder when two run together",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-new-pin-place-samples",
+   "date": "2026-12-25",
+   "areas": [
+    "website"
+   ],
+   "title": "A map pin in a new place stopped the release until its voice sample existed",
+   "what_happened": "Three pins in places the map had not used before (Bayside, Draper Island, Salton) failed tests/test_audio_names.py at release time, after the website was committed",
+   "expected": "New place names get their saved voice samples together with the pin",
+   "evidence": "studio.release site stopped at tests Dec 25; 120 samples against 126 expected",
+   "root_cause": {
+    "status": "suspected",
+    "text": "The hand-picked test list run before the release left out the voice sample test"
+   },
+   "correction": "python -m studio.audio_names run after new pins; release repeated",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_audio_names.py"
+   },
+   "measurement": "No release stopped by missing name samples",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

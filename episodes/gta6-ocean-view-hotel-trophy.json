@@ -268,7 +268,7 @@
     "src": "GTABase · Game8 · PowerPyx"
    },
    "headline_es": "OCEAN BEACH",
-   "text_es": "Ve al Ocean View Hotel, en Ocean Beach.",
+   "text_es": "Ve al hotel Ocean View, en Ocean Beach.",
    "chart_es": {
     "type": "map",
     "at": "Ocean Beach",
@@ -277,7 +277,8 @@
     "src": "GTABase · Game8 · PowerPyx",
     "locale": "es"
    },
-   "answer": true
+   "answer": true,
+   "say_es": "Ve al hotel Ocean Viú, en Ocean Beach."
   },
   {
    "headline": "ON SHORE DRIVE",

@@ -507,6 +507,8 @@ _UNITS = {"hours", "hour", "minutes", "minute", "seconds", "percent", "feet", "d
 
 def _num_value(run):
     """Value of a run of English number words ("fifty two", "two hundred fifty thousand"), or None."""
+    if len(run) >= 2 and all(w in _ONES and _ONES[w] <= 9 for w in run):
+        return None  # a code read digit by digit is not a number to add up (see _digit_code)
     total, cur = 0, 0
     for w in run:
         # spoken years: "nineteen ninety eight" = 19|98, "twenty thirteen" = 20|13 (a tens word or a teen after a
@@ -524,6 +526,14 @@ def _num_value(run):
         else:
             return None
     return total + cur
+
+
+def _digit_code(run):
+    """A code read digit by digit ("five two seven zero") as the viewer types it: "5270", or None. Dec 25: the four
+    digits were added up and the caption of a door code said "CODE 14"."""
+    if len(run) >= 2 and all(w in _ONES and _ONES[w] <= 9 for w in run):
+        return "".join(str(_ONES[w]) for w in run)
+    return None
 
 
 def _decimal_at(words, low, i):
@@ -572,6 +582,12 @@ def display_tokens(words, lang="en"):
             if re.search(r"[.,!?;:]$", words[j - 1]):
                 break
         run = low[i:j]
+        code = _digit_code(run)
+        if code:
+            tail = re.search(r"[.,!?;:]+$", words[j - 1])
+            out.append((code + (tail.group(0) if tail else ""), i, j - 1, True))
+            i = j
+            continue
         val = _num_value(run) if run else None
         nxt = low[j] if j < len(words) else ""
         if val is not None and (len(run) >= 2 or val >= 10 or nxt in _UNITS) and not (len(run) == 1 and run[0] in _SCALES):
