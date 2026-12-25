@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-25 03:20 PM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-25 03:29 PM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
