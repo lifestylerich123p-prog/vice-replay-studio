@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T14:25",
+ "at": "2026-12-25T17:06",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -10,12 +10,12 @@
   "monetization": 5
  },
  "search_terms_from": {
-  "en": "growth-audit.json (2026-12-25; growth audit 2026-12-25 01:11 UTC, 13 h old)",
-  "es": "growth-audit.json (2026-12-25; growth audit 2026-12-25 01:11 UTC, 13 h old)"
+  "en": "growth-audit.json (2026-12-25; growth audit 2026-12-25 01:11 UTC, 16 h old)",
+  "es": "growth-audit.json (2026-12-25; growth audit 2026-12-25 01:11 UTC, 16 h old)"
  },
  "history_from": {
-  "en": "growth-audit.json (growth audit 2026-12-25 01:11 UTC, 13 h old)",
-  "es": "growth-audit.json (growth audit 2026-12-25 01:11 UTC, 13 h old)"
+  "en": "growth-audit.json (growth audit 2026-12-25 01:11 UTC, 16 h old)",
+  "es": "growth-audit.json (growth audit 2026-12-25 01:11 UTC, 16 h old)"
  },
  "rows": [
   {
@@ -273,36 +273,18 @@
   {
    "key": "map-scale",
    "lang": "en",
-   "score": 70,
+   "score": 72,
    "coverage_pct": 85,
-   "rank_value": 60,
+   "rank_value": 61,
    "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
    "factors": {
     "search": 0.47,
-    "freshness": 0.9,
-    "history": 0.73,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "mask-shops",
-   "lang": "en",
-   "score": 71,
-   "coverage_pct": 85,
-   "rank_value": 60,
-   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
-   "factors": {
-    "search": 0.38,
     "freshness": 1.0,
     "history": 0.73,
     "usefulness": 1.0,
     "competition": null,
     "website": null,
-    "monetization": 0.3
+    "monetization": 0.0
    },
    "explore": false
   },
@@ -343,15 +325,33 @@
    "explore": false
   },
   {
-   "key": "safehouses",
+   "key": "mask-shops",
    "lang": "en",
    "score": 69,
    "coverage_pct": 85,
    "rank_value": 59,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
+   "factors": {
+    "search": 0.38,
+    "freshness": 0.9,
+    "history": 0.73,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "safehouses",
+   "lang": "en",
+   "score": 67,
+   "coverage_pct": 85,
+   "rank_value": 57,
    "gate": "COVERED by gta6-buy-houses (only a genuinely new angle)",
    "factors": {
     "search": 0.45,
-    "freshness": 0.9,
+    "freshness": 0.8,
     "history": 0.73,
     "usefulness": 1.0,
     "competition": null,
@@ -469,24 +469,6 @@
    "explore": false
   },
   {
-   "key": "mask-shops",
-   "lang": "es",
-   "score": 84,
-   "coverage_pct": 60,
-   "rank_value": 50,
-   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 1.0,
-    "history": 0.71,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
    "key": "map-legend-howto",
    "lang": "es",
    "score": 58,
@@ -577,6 +559,24 @@
    "explore": false
   },
   {
+   "key": "map-scale",
+   "lang": "es",
+   "score": 82,
+   "coverage_pct": 60,
+   "rank_value": 49,
+   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.71,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "vehicle-ownership",
    "lang": "es",
    "score": 81,
@@ -613,12 +613,12 @@
    "explore": false
   },
   {
-   "key": "safehouses",
+   "key": "mask-shops",
    "lang": "es",
-   "score": 79,
+   "score": 81,
    "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
+   "rank_value": 49,
+   "gate": "COVERED by gta6-mask-where (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.9,
@@ -626,7 +626,7 @@
     "usefulness": 1.0,
     "competition": null,
     "website": null,
-    "monetization": 0.0
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -649,15 +649,15 @@
    "explore": false
   },
   {
-   "key": "map-scale",
+   "key": "safehouses",
    "lang": "es",
-   "score": 79,
+   "score": 75,
    "coverage_pct": 60,
-   "rank_value": 47,
-   "gate": "COVERED by gta6-map-size-scale (only a genuinely new angle)",
+   "rank_value": 45,
+   "gate": "COVERED by gta6-comprar-casas-es (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.9,
+    "freshness": 0.8,
     "history": 0.71,
     "usefulness": 1.0,
     "competition": null,
@@ -867,13 +867,13 @@
   {
    "key": "clothing-stores",
    "lang": "en",
-   "score": 58,
+   "score": 55,
    "coverage_pct": 60,
-   "rank_value": 35,
+   "rank_value": 33,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.2,
+    "freshness": 0.1,
     "history": 0.73,
     "usefulness": 1.0,
     "competition": null,
@@ -885,13 +885,13 @@
   {
    "key": "clothing-stores",
    "lang": "es",
-   "score": 58,
+   "score": 55,
    "coverage_pct": 60,
-   "rank_value": 35,
+   "rank_value": 33,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.2,
+    "freshness": 0.1,
     "history": 0.71,
     "usefulness": 1.0,
     "competition": null,
@@ -925,42 +925,6 @@
    "coverage_pct": 60,
    "rank_value": 33,
    "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.71,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "magazine-styles",
-   "lang": "en",
-   "score": 55,
-   "coverage_pct": 60,
-   "rank_value": 33,
-   "gate": "COVERED by gta6-style-magazines-how (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.73,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "magazine-styles",
-   "lang": "es",
-   "score": 55,
-   "coverage_pct": 60,
-   "rank_value": 33,
-   "gate": "COVERED by gta6-style-magazines-how (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.1,
@@ -1005,6 +969,42 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "magazine-styles",
+   "lang": "en",
+   "score": 52,
+   "coverage_pct": 60,
+   "rank_value": 31,
+   "gate": "COVERED by gta6-style-magazines-how (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.73,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
+   "key": "magazine-styles",
+   "lang": "es",
+   "score": 51,
+   "coverage_pct": 60,
+   "rank_value": 31,
+   "gate": "COVERED by gta6-style-magazines-how (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.0,
+    "history": 0.71,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -1191,13 +1191,13 @@
   {
    "key": "ps5-ssd-to-new-ps5",
    "lang": "en",
-   "score": 71,
-   "coverage_pct": 40,
+   "score": 47,
+   "coverage_pct": 60,
    "rank_value": 28,
    "gate": "COVERED by gta6-ps5-ssd-to-new-ps5 (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.42,
     "usefulness": 1.0,
     "competition": null,
@@ -1209,13 +1209,13 @@
   {
    "key": "ps5-ssd-to-new-ps5",
    "lang": "es",
-   "score": 71,
-   "coverage_pct": 40,
+   "score": 47,
+   "coverage_pct": 60,
    "rank_value": 28,
    "gate": "COVERED by gta6-ps5-ssd-to-new-ps5 (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": null,
+    "freshness": 0.0,
     "history": 0.42,
     "usefulness": 1.0,
     "competition": null,
@@ -1554,7 +1554,7 @@
    "score": 55,
    "coverage_pct": 40,
    "rank_value": 22,
-   "gate": "POSSIBLE DUPLICATE: check gta6-safe-codes-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "gate": "POSSIBLE DUPLICATE: check gta6-pawn-shop-safe-code-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
@@ -1572,7 +1572,7 @@
    "score": 54,
    "coverage_pct": 40,
    "rank_value": 22,
-   "gate": "POSSIBLE DUPLICATE: check ps5-safe-mode-second-beep (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "gate": "POSSIBLE DUPLICATE: check gta6-pawn-shop-safe-code-how (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
    "factors": {
     "search": null,
     "freshness": null,
@@ -2107,42 +2107,6 @@
    "explore": false
   },
   {
-   "key": "dec23-1010-murals",
-   "lang": "en",
-   "score": 55,
-   "coverage_pct": 40,
-   "rank_value": 22,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.73,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
-   "key": "dec23-1010-murals",
-   "lang": "es",
-   "score": 54,
-   "coverage_pct": 40,
-   "rank_value": 22,
-   "gate": "RESEARCH_REQUIRED (status RESEARCH_REQUIRED)",
-   "factors": {
-    "search": null,
-    "freshness": null,
-    "history": 0.71,
-    "usefulness": 0.5,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
-   },
-   "explore": false
-  },
-  {
    "key": "auto-drive-how",
    "lang": "en",
    "score": 55,
@@ -2166,7 +2130,7 @@
    "score": 55,
    "coverage_pct": 40,
    "rank_value": 22,
-   "gate": "POSSIBLE DUPLICATE: check gta6-keep-stolen-car (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "gate": "COVERED by gta6-flip-car-how (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": null,
@@ -2274,7 +2238,7 @@
    "score": 54,
    "coverage_pct": 40,
    "rank_value": 22,
-   "gate": "POSSIBLE DUPLICATE: check gta6-ps5-redeem-code (shares the topic's words; record covered_by, or distinct_from if it is a different topic, in map-candidates.json)",
+   "gate": "COVERED by gta6-pawn-shop-safe-code-how (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": null,
