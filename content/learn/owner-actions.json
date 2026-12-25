@@ -1203,6 +1203,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-25"
+  },
+  "pin:Qciehvj31BE": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on Qciehvj31BE",
+   "link": "https://studio.youtube.com/video/Qciehvj31BE/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('USB drive or expansion card: which one a'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-25"
   }
  }
 }
