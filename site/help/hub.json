@@ -1,0 +1,54 @@
+{
+ "key": "hub",
+ "order": 0,
+ "lane": "console",
+ "updated": "2026-12-24",
+ "not_affiliated": {
+  "en": "Sony Interactive Entertainment, Microsoft, Samsung or any brand mentioned",
+  "es": "Sony Interactive Entertainment, Microsoft, Samsung ni ninguna otra marca mencionada"
+ },
+ "en": {
+  "path": "help/",
+  "title": "Console and PC Help: PS5 Fixes, Controllers, Monitors",
+  "h1": "Console and PC help <span>Find your problem</span>",
+  "desc": "Quick fixes for a PS5, a controller or a gaming PC: no sound, Safe Mode, cleaning, USB storage, Bluetooth, refresh rate and mods. Official steps, with sources.",
+  "from": "from official support pages, not tested by us",
+  "card": [
+   "CONSOLE + PC HELP",
+   "FIND YOUR PROBLEM"
+  ],
+  "card_pic": "pad-four",
+  "card_alt": "Our drawing: a controller linked to a TV, a computer, a laptop and a phone",
+  "lede": "Something on your PS5, controller or PC isn't working? Pick the problem below. <b>The short answer is on each line</b>; tap it for the full steps.",
+  "groups": {
+   "ps5-fixes": "PS5 fixes",
+   "ps5-controller": "PS5 and PS4 controllers",
+   "pc-gaming": "PC and monitor",
+   "mods-safety": "Mods"
+  },
+  "note": "<b>Two rules before anything else:</b> don't unplug a PS5 while its light is on, and back up your saves before any option called Reset.",
+  "how": "The steps come from the companies' own support pages in English and Spanish, read on {date}. The mods page also uses news articles, named there. We haven't tested the steps ourselves, so if a menu looks different on yours, trust your screen."
+ },
+ "es": {
+  "path": "es/ayuda/",
+  "title": "Ayuda de consola y PC: PS5, controles y monitores",
+  "h1": "Ayuda de consola y PC <span>Busca tu problema</span>",
+  "desc": "Arreglos rápidos para PS5, controles y PC: sin sonido, modo seguro, limpieza, memoria USB, Bluetooth, Hz del monitor y mods. Pasos oficiales y con fuentes.",
+  "from": "con pasos de las páginas oficiales de soporte, no los hemos probado nosotros",
+  "card": [
+   "AYUDA: CONSOLA Y PC",
+   "BUSCA TU PROBLEMA"
+  ],
+  "card_pic": "pad-four",
+  "card_alt": "Dibujo propio: un control conectado a una tele, una computadora, una laptop y un celular",
+  "lede": "¿Algo de tu PS5, tu control o tu PC no funciona? Busca tu problema aquí abajo. <b>La respuesta corta está en cada renglón</b>; tócalo para ver todos los pasos.",
+  "groups": {
+   "ps5-fixes": "Arreglos de PS5",
+   "ps5-controller": "Controles de PS5 y PS4",
+   "pc-gaming": "PC y monitor",
+   "mods-safety": "Mods"
+  },
+  "note": "<b>Dos reglas antes de tocar nada:</b> no desconectes la PS5 con la luz encendida, y guarda una copia de tus partidas antes de usar cualquier opción que diga Restablecer.",
+  "how": "Los pasos salen de las páginas de soporte de cada empresa, en español y en inglés, leídas el {date}. La página de mods también usa artículos de prensa, que ahí se nombran. No los hemos probado nosotros: si un menú se ve distinto en tu equipo, guíate por tu pantalla."
+ }
+}

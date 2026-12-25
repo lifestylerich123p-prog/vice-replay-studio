@@ -1,0 +1,616 @@
+{
+ "key": "ps5-fixes",
+ "order": 1,
+ "lane": "console",
+ "updated": "2026-12-24",
+ "en": {
+  "path": "help/ps5-fixes/",
+  "title": "PS5 Has No Sound or Won't Start? Check This First",
+  "short": "PS5 fixes",
+  "h1": "PS5 has no sound or won't start? <span>Check this first</span>",
+  "desc": "PS5 suddenly silent, stuck or loud? The mute button, Safe Mode step by step, which options erase your data, cleaning, USB storage and performance mode.",
+  "from": "from PlayStation's support pages, not tested by us",
+  "card": [
+   "PS5 HAS NO SOUND?",
+   "CHECK THIS FIRST"
+  ],
+  "card_pic": "mute-tv",
+  "card_alt": "Our drawing: a TV with the sound off and a controller with its mute button lit",
+  "lede": "<b>Sound suddenly gone?</b> If the mute button on your controller is lit, press it once. <b>Console won't start properly?</b> Safe Mode has eight options, and <b>two of them erase your data</b>: the table below shows which ones.",
+  "sections": [
+   {
+    "id": "no-sound",
+    "h2": "PS5 suddenly has no sound",
+    "q": "PS5 suddenly has no sound",
+    "a": "If the mute button on your controller is lit, press it once. A long press silences the TV too.",
+    "pic": [
+     "mute-tv",
+     "Our drawing: a TV with the sound off and a controller with its mute button lit orange",
+     "Holding the mute button silences the controller and the TV."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Look at the mute button on your controller, the small one in our drawing. If it is lit orange, press it once: the mic and the sound go back to how they were.",
+       "Still quiet? Press the <b>PS button</b> to open the control center and select <b>Sound</b>.",
+       "Check the <b>output device</b> and the <b>volume</b>."
+      ]
+     },
+     {
+      "p": "Why it happens: a short press only mutes your mic. A long press also turns off the speaker in the controller and the sound of the TV, and that is easy to do without noticing."
+     }
+    ],
+    "src": [
+     "ps5-guide",
+     "dualsense"
+    ]
+   },
+   {
+    "id": "safe-mode",
+    "h2": "How to start Safe Mode on PS5",
+    "q": "The PS5 won't start properly",
+    "a": "Start Safe Mode: with the console off, hold the power button until the second beep.",
+    "pic": [
+     "beep",
+     "Our drawing: a console with its power button lit and two numbered beeps above it",
+     "Let go after the second beep, about 7 seconds after the first."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Turn the console off: hold the power button for <b>3 seconds</b>. The light blinks, then goes off.",
+       "Hold the power button again. You hear one beep right away and another about <b>7 seconds</b> later.",
+       "Let go after the <b>second beep</b>.",
+       "Connect the controller with its USB cable and press the <b>PS button</b>."
+      ]
+     },
+     {
+      "p": "<b>Safe Mode doesn't open?</b> PlayStation says to try a different USB, HDMI or power cable, one at a time. Then hold the power button until the console beeps and the light goes off, unplug the power cable, wait <b>20 minutes</b> and try again."
+     },
+     {
+      "p": "<b>It opens in Safe Mode every time?</b> Do the same 20-minute step first. If it still happens, choose <b>Clear Cache and Rebuild Database &gt; Clear System Software Cache</b> and select <b>OK</b>."
+     }
+    ],
+    "src": [
+     "safe-mode",
+     "safe-mode-trouble"
+    ]
+   },
+   {
+    "id": "safe-mode-options",
+    "h2": "Which Safe Mode options erase your data",
+    "q": "Which Safe Mode options erase data?",
+    "a": "Two: Reset PS5 and Reset PS5 (Reinstall System Software). Back up before you touch them.",
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Option",
+        "What it does",
+        "Erases your data?"
+       ],
+       "widths": [
+        31,
+        43,
+        26
+       ],
+       "rows": [
+        [
+         "Restart PS5",
+         "Leaves Safe Mode and starts the console normally.",
+         "Not stated"
+        ],
+        [
+         "Change Video Output",
+         "Changes the resolution or the HDCP mode. For a blank screen.",
+         "Not stated"
+        ],
+        [
+         "Repair Console Storage",
+         "For a console that doesn't start properly or has storage problems.",
+         "<b>No</b>"
+        ],
+        [
+         "Update System Software",
+         "Updates by direct download or from a USB drive.",
+         "Not stated"
+        ],
+        [
+         "Restore Default Settings",
+         "Puts the settings back to how they left the factory. Games, screenshots, clips and saves stay.",
+         "<b>No</b>"
+        ],
+        [
+         "Clear Cache and Rebuild Database",
+         "Clear the cache if menus fail or run slowly. Rebuild the database if a deleted game's icon won't leave the home screen.",
+         "Not stated"
+        ],
+        [
+         "Reset PS5",
+         "Puts the console back to its original state.",
+         "<b class=\"yes\">YES, all user data</b>"
+        ],
+        [
+         "Reset PS5 (Reinstall System Software)",
+         "Also removes the system software.",
+         "<b class=\"yes\">YES, all user data</b>"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "“No” is what PlayStation's page says. “Not stated” means the page gives no data warning for that option, which isn't a promise."
+     },
+     {
+      "note": "<b>Back up first if the console still starts.</b> Connect a USB drive (FAT32 or exFAT) and go to <b>Settings &gt; System &gt; System Software &gt; Back Up and Restore &gt; Back Up Your PS5</b>. Don't turn the console off while it copies (it restarts by itself): PlayStation warns that data can be lost and the console or the drive damaged. Trophies aren't included, so sync them first. The drive you use as USB extended storage doesn't work for this. Restoring that backup later erases what is on the console at that moment."
+     }
+    ],
+    "src": [
+     "safe-mode",
+     "backup"
+    ]
+   },
+   {
+    "id": "unplug",
+    "h2": "Never unplug a PS5 while its light is on",
+    "q": "When is it safe to unplug the PS5?",
+    "a": "Unplug it only when the light is completely off. Orange means rest mode, not off.",
+    "pic": [
+     "power-stop",
+     "Our drawing: a console with an orange light and a no sign over its plug",
+     "Orange light: the console is in rest mode. Don't pull the plug."
+    ],
+    "blocks": [
+     {
+      "ul": [
+       "<b>White:</b> the console is on.",
+       "<b>Orange:</b> it is in rest mode.",
+       "<b>No light:</b> it is off. Now you can unplug it."
+      ]
+     },
+     {
+      "ol": [
+       "Press the <b>PS button</b> to open the control center and select <b>Power</b>.",
+       "Select <b>Turn Off PS5</b>.",
+       "The light blinks white. Wait until it goes off, then unplug."
+      ]
+     },
+     {
+      "p": "PlayStation's warning: if you pull the cord while the light is on or blinking, data can be lost or corrupted and the console can be damaged."
+     }
+    ],
+    "src": [
+     "ps5-guide"
+    ]
+   },
+   {
+    "id": "clean",
+    "h2": "Loud fan: how to clean a PS5",
+    "q": "The PS5 is loud or dusty",
+    "a": "Turn it off, unplug it from the back and use a low-powered vacuum cleaner on the vents.",
+    "pic": [
+     "vents-vacuum",
+     "Our drawing: a vacuum cleaner nozzle on a dusty air vent",
+     "The vents are on the sides and the back."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Turn the console off completely and wait until its light is off.",
+       "Disconnect the power cable from the <b>back of the console</b>.",
+       "Use a <b>low-powered vacuum cleaner</b> to remove the dust in and around the air vents, on the sides and the back."
+      ]
+     },
+     {
+      "p": "Then check where it stands:"
+     },
+     {
+      "ul": [
+       "At least <b>10 cm</b> (4 inches) of free space on each side.",
+       "Not on a carpet or rug with long fibers.",
+       "Not in a narrow or cramped space."
+      ]
+     },
+     {
+      "p": "A louder fan during some games is normal, says PlayStation: it is cooling the console. That page talks about a vacuum cleaner. It says nothing about compressed air or opening the console, so don't take those as official steps."
+     }
+    ],
+    "src": [
+     "noise"
+    ]
+   },
+   {
+    "id": "usb-storage",
+    "h2": "PS5 storage full? Move your PS4 games to USB",
+    "q": "The PS5 storage is full",
+    "a": "PS4 games run straight from a USB drive. PS5 games can only be stored there.",
+    "pic": [
+     "usb-run",
+     "Our drawing: a console with a PS5 game inside and two PS4 games playing from a USB drive",
+     "PS4 games play from the USB drive. PS5 games stay on the console."
+    ],
+    "blocks": [
+     {
+      "p": "The drive has to be <b>250 GB to 8 TB</b> and <b>SuperSpeed USB 5 Gbps</b> (USB 3.0) or faster. Plug it straight into the console, not through a hub, and use a <b>SuperSpeed</b> port: the USB ports on the back are, one of the two on the front isn't. Only one works at a time, and PlayStation doesn't guarantee every model."
+     },
+     {
+      "ol": [
+       "Connect the drive and go to <b>Settings &gt; Storage &gt; USB Extended Storage</b>.",
+       "Select <b>Format as USB Extended Storage</b>. <b>This erases everything on the drive for good.</b> Don't turn the console off or unplug the drive until it finishes. Skip this step if you already used the drive this way on a PS4 or another PS5.",
+       "In your <b>Game Library</b>, highlight a game, press the <b>options</b> button and select <b>Move Games and Apps &gt; Move</b>.",
+       "To send new PS4 games there automatically, go to <b>Settings</b> and select <b>Installation Location</b>."
+      ]
+     },
+     {
+      "p": "To play a stored PS5 game again, copy it back: <b>Game Library &gt; Installed</b>, highlight it, press <b>options</b> and select <b>Copy</b>."
+     },
+     {
+      "p": "To take the drive out with the console on: <b>Settings &gt; Storage &gt; USB Extended Storage &gt; Safely Remove from PS5</b>."
+     }
+    ],
+    "src": [
+     "usb-storage",
+     "ps5-guide"
+    ]
+   },
+   {
+    "id": "performance-mode",
+    "h2": "Set performance mode once for all your games",
+    "q": "Performance mode for every game",
+    "a": "Settings, Saved Data and Game/App Settings, Game Presets: choose it there once.",
+    "pic": [
+     "preset",
+     "Our drawing: a menu with two choices and the smooth one selected",
+     "One choice, for the games that offer both modes."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "On the home screen go to <b>Settings &gt; Saved Data and Game/App Settings</b>.",
+       "Select <b>Game Presets</b>.",
+       "Open <b>Performance Mode or Resolution Mode</b> and choose one."
+      ]
+     },
+     {
+      "ul": [
+       "<b>Performance mode:</b> smoother motion.",
+       "<b>Resolution mode:</b> higher graphic quality."
+      ]
+     },
+     {
+      "p": "It only works in PS5 games that offer these modes, and some games may not follow every preset."
+     }
+    ],
+    "src": [
+     "presets"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Why did my PS5 suddenly go silent?",
+    "The mute button on the controller may have been held down. That turns off the mic, the controller speaker and the TV sound. PlayStation says to press the button again to go back to normal."
+   ],
+   [
+    "Does Safe Mode delete my PS5 games?",
+    "Two of its options do: Reset PS5 and Reset PS5 (Reinstall System Software) delete all user data. PlayStation says Repair Console Storage and Restore Default Settings don't erase your games or saves."
+   ],
+   [
+    "Can I unplug a PS5 in rest mode?",
+    "No. The orange light means rest mode, and PlayStation says to disconnect the power cord only when the light is off. Otherwise you can lose data or damage the console."
+   ],
+   [
+    "Which games run from a USB drive on a PS5?",
+    "PS4 games, on a compatible drive formatted as USB extended storage. PS5 games can be stored there, but you have to copy them back to the console to play."
+   ]
+  ]
+ },
+ "es": {
+  "path": "es/ayuda/arreglos-ps5/",
+  "title": "¿Tu PS5 no tiene sonido o no arranca bien? Revisa esto",
+  "short": "Arreglos de PS5",
+  "h1": "¿Tu PS5 no tiene sonido o no arranca bien? <span>Revisa esto primero</span>",
+  "desc": "¿Tu PS5 se quedó muda, se traba o hace ruido? El botón de silenciado, el modo seguro paso a paso, qué opciones borran tus datos, limpieza y memoria USB.",
+  "from": "con pasos del soporte de PlayStation, no los hemos probado nosotros",
+  "card": [
+   "¿PS5 SIN SONIDO?",
+   "REVISA ESTO PRIMERO"
+  ],
+  "card_pic": "mute-tv",
+  "card_alt": "Dibujo propio: una tele sin sonido y un control con el botón de silenciado encendido",
+  "lede": "<b>¿Se quedó sin sonido de repente?</b> Si el botón de silenciado del control está encendido, presiónalo una vez. <b>¿No arranca bien?</b> El modo seguro tiene ocho opciones y <b>dos borran tus datos</b>: la tabla de abajo te dice cuáles.",
+  "sections": [
+   {
+    "id": "sin-sonido",
+    "h2": "La PS5 se quedó sin sonido de repente",
+    "q": "La PS5 se quedó sin sonido",
+    "a": "Si el botón de silenciado del control está encendido, presiónalo una vez. Dejarlo presionado también calla la tele.",
+    "pic": [
+     "mute-tv",
+     "Dibujo propio: una tele sin sonido y un control con el botón de silenciado en naranja",
+     "Mantener presionado ese botón calla el control y también la tele."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Mira el botón de silenciado del control, el pequeño de nuestro dibujo. Si está encendido en naranja, presiónalo una vez: el micrófono y el sonido vuelven a como estaban.",
+       "¿Sigue igual? Presiona el <b>botón PS</b> para abrir el centro de control y elige <b>Sonido</b>.",
+       "Revisa el <b>dispositivo de salida</b> y el <b>volumen</b>."
+      ]
+     },
+     {
+      "p": "Por qué pasa: un toque corto solo silencia tu micrófono. Si lo mantienes presionado, también se apagan el altavoz del control y el sonido de la tele, y es fácil hacerlo sin darse cuenta."
+     }
+    ],
+    "src": [
+     "ps5-guide",
+     "dualsense"
+    ]
+   },
+   {
+    "id": "modo-seguro",
+    "h2": "Cómo entrar al modo seguro de la PS5",
+    "q": "La PS5 no arranca bien",
+    "a": "Entra al modo seguro: con la consola apagada, mantén presionado el botón de encendido hasta el segundo pitido.",
+    "pic": [
+     "beep",
+     "Dibujo propio: una consola con el botón de encendido iluminado y dos pitidos numerados",
+     "Suelta el botón después del segundo pitido, unos 7 segundos después del primero."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Apaga la consola: mantén presionado el botón de encendido <b>3 segundos</b>. La luz parpadea y luego se apaga.",
+       "Vuelve a mantenerlo presionado. Suena un pitido al instante y otro unos <b>7 segundos</b> después.",
+       "Suéltalo después del <b>segundo pitido</b>.",
+       "Conecta el control con su cable USB y presiona el <b>botón PS</b>."
+      ]
+     },
+     {
+      "p": "<b>¿No entra al modo seguro?</b> PlayStation dice que pruebes otro cable USB, HDMI o de corriente, uno por uno. Después mantén presionado el botón de encendido hasta que la consola pite y se apague la luz, desconecta el cable de corriente, espera <b>20 minutos</b> e inténtalo otra vez."
+     },
+     {
+      "p": "<b>¿Siempre arranca en modo seguro?</b> Haz primero lo de los 20 minutos. Si sigue igual, entra en <b>Borrar caché y reconstruir base de datos &gt; Borrar caché del software del sistema</b> y elige <b>Aceptar</b>."
+     }
+    ],
+    "src": [
+     "safe-mode",
+     "safe-mode-trouble"
+    ]
+   },
+   {
+    "id": "opciones-que-borran",
+    "h2": "Qué opciones del modo seguro borran tus datos",
+    "q": "¿Qué opciones del modo seguro borran datos?",
+    "a": "Dos: Restablecer PS5 y Restablecer PS5 (reinstalar el software del sistema). Haz una copia antes.",
+    "blocks": [
+     {
+      "note": "<b>Ojo con dos nombres casi iguales:</b> <b>Reiniciar PS5</b> solo sale del modo seguro. <b>Restablecer PS5</b> borra todo."
+     },
+     {
+      "table": {
+       "head": [
+        "Opción",
+        "Qué hace",
+        "¿Borra tus datos?"
+       ],
+       "widths": [
+        33,
+        41,
+        26
+       ],
+       "rows": [
+        [
+         "Reiniciar PS5",
+         "Sale del modo seguro y enciende la consola normalmente.",
+         "No lo dice"
+        ],
+        [
+         "Cambiar salida de video",
+         "Cambia la resolución o el modo HDCP. Sirve si la pantalla sale en blanco.",
+         "No lo dice"
+        ],
+        [
+         "Reparar almacena&shy;miento de la consola",
+         "Para una consola que no inicia bien o tiene problemas de almacena&shy;miento.",
+         "<b>No</b>"
+        ],
+        [
+         "Actualizar software del sistema",
+         "Actualiza por descarga directa o con una memoria USB.",
+         "No lo dice"
+        ],
+        [
+         "Restaurar configu&shy;ración predeter&shy;minada",
+         "Deja los ajustes como salieron de fábrica. Se quedan juegos, capturas, videos y partidas.",
+         "<b>No</b>"
+        ],
+        [
+         "Borrar caché y reconstruir base de datos",
+         "Borra la caché si los menús fallan o van lentos. Reconstruye la base de datos si el ícono de un juego borrado sigue en Inicio.",
+         "No lo dice"
+        ],
+        [
+         "Restablecer PS5",
+         "Deja la consola en su estado original.",
+         "<b class=\"yes\">SÍ, todos los datos de usuario</b>"
+        ],
+        [
+         "Restablecer PS5 (reinstalar el software del sistema)",
+         "Además quita el software del sistema.",
+         "<b class=\"yes\">SÍ, todos los datos de usuario</b>"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "“No” es lo que dice la página de PlayStation. “No lo dice” significa que esa página no avisa nada sobre tus datos en esa opción, y eso no es una garantía."
+     },
+     {
+      "note": "<b>Haz una copia si la consola todavía enciende.</b> Conecta una memoria USB (FAT32 o exFAT) y ve a <b>Configuración &gt; Sistema &gt; Software del sistema &gt; Copia de seguridad y restauración &gt; Realizar copia de seguridad de tu PS5</b>. No apagues la consola mientras copia (se reinicia sola): PlayStation advierte que se pueden perder datos y dañar la consola o la unidad. Los trofeos no se incluyen, así que sincronízalos antes. La unidad que usas como almacenamiento ampliado USB no sirve para esto."
+     },
+     {
+      "p": "La página de PlayStation en español dice que la consola borra sus datos “al realizar copias de seguridad”. La versión en inglés dice que eso pasa al <b>restaurar</b> la copia. Si tienes partidas que no puedes perder, guárdalas también en la nube de PS Plus antes de empezar."
+     }
+    ],
+    "src": [
+     "safe-mode",
+     "backup"
+    ]
+   },
+   {
+    "id": "desconectar",
+    "h2": "Nunca desconectes la PS5 con la luz encendida",
+    "q": "¿Cuándo puedo desconectar la PS5?",
+    "a": "Desconéctala solo cuando la luz esté apagada del todo. Naranja es modo de reposo.",
+    "pic": [
+     "power-stop",
+     "Dibujo propio: una consola con la luz naranja y un signo de prohibido sobre el enchufe",
+     "Luz naranja: la consola está en modo de reposo. No la desconectes."
+    ],
+    "blocks": [
+     {
+      "ul": [
+       "<b>Blanca:</b> la consola está encendida.",
+       "<b>Naranja:</b> está en modo de reposo.",
+       "<b>Sin luz:</b> está apagada. Ahora sí la puedes desconectar."
+      ]
+     },
+     {
+      "ol": [
+       "Presiona el <b>botón PS</b> para abrir el centro de control y elige <b>Encendido</b>.",
+       "Elige <b>Apagar PS5</b>.",
+       "La luz parpadea en blanco. Espera a que se apague y desconecta."
+      ]
+     },
+     {
+      "p": "PlayStation lo advierte: si jalas el cable con la luz encendida o parpadeando, puedes perder o dañar datos, y hasta dañar la consola."
+     }
+    ],
+    "src": [
+     "ps5-guide"
+    ]
+   },
+   {
+    "id": "limpiar",
+    "h2": "¿Hace mucho ruido? Cómo limpiar la PS5",
+    "q": "La PS5 hace ruido o tiene polvo",
+    "a": "Apágala, quítale el cable de atrás y pasa una aspiradora de baja potencia por las rejillas.",
+    "pic": [
+     "vents-vacuum",
+     "Dibujo propio: la boquilla de una aspiradora sobre una rejilla con polvo",
+     "Las rejillas están a los costados y en la parte de atrás."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Apaga la consola por completo y espera a que se apague la luz.",
+       "Desconecta el cable de corriente de la <b>parte de atrás de la consola</b>.",
+       "Usa una <b>aspiradora de baja potencia</b> para quitar el polvo de las rejillas de ventilación y de alrededor."
+      ]
+     },
+     {
+      "p": "Después revisa dónde la tienes:"
+     },
+     {
+      "ul": [
+       "Al menos <b>10 cm</b> libres de cada lado.",
+       "Nunca sobre una alfombra o un tapete de fibras largas.",
+       "Nunca en un espacio estrecho."
+      ]
+     },
+     {
+      "p": "Que el ventilador suene más fuerte en algunos juegos es normal, dice PlayStation: está enfriando la consola. Esa página habla de una aspiradora. No menciona el aire comprimido ni abrir la consola, así que no los tomes como pasos oficiales."
+     }
+    ],
+    "src": [
+     "noise"
+    ]
+   },
+   {
+    "id": "memoria-usb",
+    "h2": "¿PS5 sin espacio? Pasa tus juegos de PS4 a USB",
+    "q": "La PS5 no tiene espacio",
+    "a": "Los juegos de PS4 se juegan directo desde el USB. Los de PS5 ahí solo se guardan.",
+    "pic": [
+     "usb-run",
+     "Dibujo propio: una consola con un juego de PS5 adentro y dos juegos de PS4 corriendo desde una unidad USB",
+     "Los juegos de PS4 corren desde el USB. Los de PS5 se quedan en la consola."
+    ],
+    "blocks": [
+     {
+      "p": "La unidad debe tener de <b>250 GB a 8 TB</b> y ser <b>SuperSpeed USB de 5 Gbps</b> (USB 3.0) o más rápida. Conéctala directo a la consola, sin concentrador (hub), y en un puerto <b>SuperSpeed</b>: los USB de atrás lo son, uno de los dos de adelante no. Solo funciona una a la vez, y PlayStation no garantiza todos los modelos."
+     },
+     {
+      "ol": [
+       "Conecta la unidad y ve a <b>Configuración &gt; Almacenamiento &gt; Almacenamiento ampliado USB</b>.",
+       "Elige <b>Formatear como almacenamiento ampliado USB</b>. <b>Eso borra para siempre todo lo que tenga la unidad.</b> No apagues la consola ni desconectes la unidad hasta que termine. Sáltate este paso si ya la usabas así en una PS4 o en otra PS5.",
+       "En tu <b>Biblioteca de juegos</b>, elige un juego, presiona el botón de <b>opciones</b> y selecciona <b>Mover juegos y aplicaciones &gt; Mover</b>.",
+       "Para que los juegos nuevos de PS4 se instalen ahí solos, ve a <b>Configuración</b> y elige <b>Ubicación de instalación</b>."
+      ]
+     },
+     {
+      "p": "Para volver a jugar uno de PS5 que guardaste ahí, cópialo de regreso: <b>Biblioteca de juegos &gt; Instalado</b>, elígelo, presiona <b>opciones</b> y selecciona <b>Copiar</b>."
+     },
+     {
+      "p": "Para sacar la unidad con la consola encendida: <b>Configuración &gt; Almacenamiento &gt; Almacenamiento ampliado USB &gt; Quitar de forma segura de la PS5</b>."
+     }
+    ],
+    "src": [
+     "usb-storage",
+     "ps5-guide"
+    ]
+   },
+   {
+    "id": "modo-rendimiento",
+    "h2": "Pon el modo de rendimiento una sola vez",
+    "q": "Modo de rendimiento para todos los juegos",
+    "a": "Configuración, Datos guardados y configuración de juegos/aplicaciones, Configuración predeterminada del juego.",
+    "pic": [
+     "preset",
+     "Dibujo propio: un menú con dos opciones y la más fluida seleccionada",
+     "Lo eliges una vez, para los juegos que ofrecen los dos modos."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "En la pantalla de inicio ve a <b>Configuración &gt; Datos guardados y configuración de juegos/aplicaciones</b>.",
+       "Elige <b>Configuración predeterminada del juego</b>.",
+       "Abre <b>Modo de rendimiento o modo de resolución</b> y elige uno."
+      ]
+     },
+     {
+      "ul": [
+       "<b>Rendimiento:</b> el movimiento es más fluido.",
+       "<b>Resolución:</b> mejor calidad gráfica."
+      ]
+     },
+     {
+      "p": "Solo sirve en los juegos de PS5 que ofrecen esos modos, y puede que algunos juegos no sigan todos los ajustes."
+     }
+    ],
+    "src": [
+     "presets"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "¿Por qué mi PS5 se quedó sin sonido de repente?",
+    "Puede que hayas mantenido presionado el botón de silenciado del control. Eso apaga el micrófono, el altavoz del control y el sonido de la tele. PlayStation dice que lo presiones otra vez para volver a la normalidad."
+   ],
+   [
+    "¿El modo seguro borra mis juegos de PS5?",
+    "Dos de sus opciones sí: Restablecer PS5 y Restablecer PS5 (reinstalar el software del sistema) eliminan todos los datos de usuario. PlayStation dice que Reparar almacenamiento de la consola y Restaurar configuración predeterminada no borran tus juegos ni tus partidas."
+   ],
+   [
+    "¿Puedo desconectar la PS5 en modo de reposo?",
+    "No. La luz naranja es el modo de reposo, y PlayStation dice que desconectes el cable solo cuando la luz está apagada. Si no, puedes perder datos o dañar la consola."
+   ],
+   [
+    "¿Qué juegos corren desde una memoria USB en la PS5?",
+    "Los de PS4, en una unidad compatible formateada como almacenamiento ampliado USB. Los de PS5 se pueden guardar ahí, pero hay que copiarlos de vuelta a la consola para jugar."
+   ]
+  ]
+ }
+}
