@@ -1,0 +1,259 @@
+{
+ "key": "pc-gaming",
+ "order": 3,
+ "lane": "computer",
+ "updated": "2026-12-24",
+ "en": {
+  "path": "help/pc-gaming/",
+  "title": "How to Set a 144 Hz Monitor to 144 Hz in Windows",
+  "short": "PC and monitor",
+  "h1": "144 Hz monitor? <span>Check that Windows uses it</span>",
+  "desc": "Where Windows hides the refresh rate setting, what to do if 144 Hz isn't in the list, what a higher rate changes, and how to use a PS5 controller on a PC.",
+  "from": "from Samsung's and PlayStation's support pages, not tested by us",
+  "card": [
+   "144 HZ MONITOR?",
+   "CHECK THIS SETTING"
+  ],
+  "card_pic": "hz-list",
+  "card_alt": "Our drawing: a monitor with a list of refresh rates and 144 Hz selected",
+  "lede": "Bought a fast monitor? <b>Windows has its own setting for the refresh rate</b>, and the monitor only runs as fast as that setting says. Checking it is free and takes a few clicks.",
+  "sections": [
+   {
+    "id": "refresh-rate",
+    "h2": "Set your monitor to its full refresh rate",
+    "q": "Is my monitor running at full speed?",
+    "a": "Right-click the desktop: Display settings, Advanced display, and choose the highest rate.",
+    "pic": [
+     "hz-list",
+     "Our drawing: a monitor with a list of refresh rates and 144 Hz selected",
+     "Choose the highest number your monitor offers."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Right-click on the desktop and select <b>Display settings</b>.",
+       "Scroll down and select <b>Advanced display</b>.",
+       "If you have more than one monitor, choose the right one.",
+       "Choose the <b>highest refresh rate</b> in the list."
+      ]
+     },
+     {
+      "p": "<b>No list there?</b> Select <b>Display adapter properties</b>, open the <b>Monitor</b> tab, choose the <b>Screen refresh rate</b> and select <b>OK</b>. Menu names change a little between Windows versions."
+     },
+     {
+      "p": "Picture flickers or something acts strangely? Samsung says that in rare cases you may want to set it lower."
+     }
+    ],
+    "src": [
+     "samsung",
+     "samsung-co"
+    ]
+   },
+   {
+    "id": "missing-rate",
+    "h2": "144 Hz isn't in the list?",
+    "q": "144 Hz isn't in the list",
+    "a": "Three things set the limit: the monitor, the graphics card and the resolution you chose.",
+    "pic": [
+     "hz-limit",
+     "Our drawing: three cards with a monitor, a graphics card and a checkered screen",
+     "Monitor, graphics card and resolution set the limit."
+    ],
+    "blocks": [
+     {
+      "ul": [
+       "<b>Monitor:</b> look up its maximum rate on the maker's page. The rates in the list depend on what the screen supports.",
+       "<b>Graphics card:</b> it has to be up to date and support the resolution you want.",
+       "<b>Resolution:</b> look at the list again after you change it. The top rate can be different.",
+       "<b>Cable:</b> for the best picture, Samsung recommends a certified compatible DisplayPort cable."
+      ]
+     }
+    ],
+    "src": [
+     "samsung",
+     "samsung-co"
+    ]
+   },
+   {
+    "id": "what-changes",
+    "h2": "What a higher refresh rate changes",
+    "q": "What do more Hz change?",
+    "a": "Movement looks smoother, as long as your PC also makes enough frames per second.",
+    "blocks": [
+     {
+      "p": "The refresh rate is the most images per second your monitor can show: 60 Hz is up to 60, 144 Hz is up to 144. Samsung says you get smoother movement when <b>both</b> numbers are high: the refresh rate and the frames per second (FPS) of the game."
+     },
+     {
+      "p": "So the setting is free, but it doesn't make a slow PC faster."
+     }
+    ],
+    "src": [
+     "samsung"
+    ]
+   },
+   {
+    "id": "controller",
+    "h2": "Use a PS5 controller on your PC",
+    "q": "Use a PS5 controller on a PC",
+    "a": "It works on Windows 10 and 11, by Bluetooth or with a USB cable.",
+    "pic": [
+     "pad-pc",
+     "Our drawing: a controller connected without a cable to a computer",
+     "By Bluetooth or with a cable."
+    ],
+    "blocks": [
+     {
+      "p": "Hold the <b>create</b> button and then the <b>PS button</b> until the light bar blinks, and choose the controller in the PC's Bluetooth list. The full steps, and what only works with a cable: <a href=\"/help/ps5-controller/#bluetooth-pc\">connect a PS5 controller to a PC</a>."
+     }
+    ],
+    "src": [
+     "pair"
+    ]
+   }
+  ],
+  "end": [
+   {
+    "note": "<b>Waiting for GTA 6 on PC?</b> There is no PC version today, and Rockstar hasn't announced one. <a href=\"/guides/gta-6-pc-release-date/\">What is known, and what is only a report</a>."
+   }
+  ],
+  "faq": [
+   [
+    "Where do I change the refresh rate in Windows?",
+    "Right-click the desktop, select Display settings and then Advanced display. Choose the highest refresh rate in the list. In some versions it is under Display adapter properties, in the Monitor tab."
+   ],
+   [
+    "Why can't I choose 144 Hz?",
+    "The monitor, the graphics card and the selected resolution set the highest rate, says Samsung. The rates in the list also depend on what your screen supports."
+   ],
+   [
+    "Should I always use the highest refresh rate?",
+    "Almost always, according to Samsung. Go lower only if the screen flickers or a connected device acts strangely at that setting."
+   ]
+  ]
+ },
+ "es": {
+  "path": "es/ayuda/pc-gaming/",
+  "title": "Cómo poner tu monitor a 144 Hz en Windows",
+  "short": "PC y monitor",
+  "h1": "¿Monitor de 144 Hz? <span>Revisa que Windows los use</span>",
+  "desc": "Dónde está la frecuencia de actualización en Windows, qué hacer si no aparecen los 144 Hz, qué cambia con más Hz y cómo usar un control de PS5 en la PC.",
+  "from": "con pasos del soporte de Samsung y PlayStation, no los hemos probado nosotros",
+  "card": [
+   "¿MONITOR DE 144 HZ?",
+   "REVISA ESTE AJUSTE"
+  ],
+  "card_pic": "hz-list",
+  "card_alt": "Dibujo propio: un monitor con una lista de frecuencias y los 144 Hz elegidos",
+  "lede": "¿Compraste un monitor rápido? <b>Windows tiene su propio ajuste de frecuencia de actualización</b>, y el monitor va tan rápido como diga ese ajuste. Revisarlo es gratis y son pocos clics.",
+  "sections": [
+   {
+    "id": "frecuencia",
+    "h2": "Pon tu monitor a su frecuencia máxima",
+    "q": "¿Mi monitor va a toda su velocidad?",
+    "a": "Configuración, Sistema, Pantalla, Pantalla avanzada: elige la frecuencia más alta.",
+    "pic": [
+     "hz-list",
+     "Dibujo propio: un monitor con una lista de frecuencias y los 144 Hz elegidos",
+     "Elige el número más alto que ofrezca tu monitor."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Presiona el botón <b>Inicio</b> y entra en <b>Configuración &gt; Sistema &gt; Pantalla &gt; Pantalla avanzada</b>.",
+       "Si usas varios monitores, elige el correcto en <b>Elegir pantalla</b>.",
+       "En <b>Elegir una frecuencia de actualización</b>, elige la más alta."
+      ]
+     },
+     {
+      "p": "Los nombres de los menús cambian un poco según la versión de Windows."
+     },
+     {
+      "p": "¿La imagen parpadea o algo se comporta raro? Samsung dice que, en casos excepcionales, quizá quieras una frecuencia más baja."
+     }
+    ],
+    "src": [
+     "samsung"
+    ]
+   },
+   {
+    "id": "no-aparece",
+    "h2": "¿No aparecen los 144 Hz?",
+    "q": "No aparecen los 144 Hz",
+    "a": "El límite lo ponen tres cosas: el monitor, la tarjeta gráfica y la resolución que elegiste.",
+    "pic": [
+     "hz-limit",
+     "Dibujo propio: tres tarjetas con un monitor, una tarjeta gráfica y una pantalla a cuadros",
+     "El monitor, la tarjeta gráfica y la resolución ponen el límite."
+    ],
+    "blocks": [
+     {
+      "ul": [
+       "<b>Monitor:</b> busca su frecuencia máxima en la página del fabricante. Las frecuencias de la lista dependen de lo que la pantalla admite.",
+       "<b>Tarjeta gráfica:</b> tiene que estar actualizada y ser compatible con la resolución que quieres.",
+       "<b>Resolución:</b> vuelve a mirar la lista después de cambiarla. La frecuencia máxima puede ser otra.",
+       "<b>Cable:</b> para la mejor imagen, Samsung recomienda un cable DisplayPort compatible certificado."
+      ]
+     }
+    ],
+    "src": [
+     "samsung"
+    ]
+   },
+   {
+    "id": "que-cambia",
+    "h2": "Qué cambia con más Hz",
+    "q": "¿Qué cambia con más Hz?",
+    "a": "El movimiento se ve más fluido, siempre que tu PC también genere suficientes cuadros por segundo.",
+    "blocks": [
+     {
+      "p": "La frecuencia de actualización es la cantidad máxima de imágenes por segundo que muestra tu monitor: 60 Hz son hasta 60 y 144 Hz, hasta 144. Samsung dice que el movimiento se ve más fluido cuando <b>los dos</b> números son altos: la frecuencia del monitor y los cuadros por segundo (FPS) del juego."
+     },
+     {
+      "p": "O sea: el ajuste es gratis, pero no hace más rápida a una PC lenta."
+     }
+    ],
+    "src": [
+     "samsung"
+    ]
+   },
+   {
+    "id": "control",
+    "h2": "Usa tu control de PS5 en la PC",
+    "q": "Usar un control de PS5 en la PC",
+    "a": "Funciona en Windows 10 y 11, por Bluetooth o con cable USB.",
+    "pic": [
+     "pad-pc",
+     "Dibujo propio: un control conectado sin cable a una computadora",
+     "Por Bluetooth o con cable."
+    ],
+    "blocks": [
+     {
+      "p": "Mantén presionado el <b>botón crear</b> y luego también el <b>botón PS</b> hasta que parpadee la barra luminosa, y elige el control en el Bluetooth de la PC. Todos los pasos, y qué solo funciona con cable: <a href=\"/es/ayuda/control-ps5/#bluetooth-pc\">conectar el control de PS5 a la PC</a>."
+     }
+    ],
+    "src": [
+     "pair"
+    ]
+   }
+  ],
+  "end": [
+   {
+    "note": "<b>¿Esperas GTA 6 en PC?</b> Hoy no hay versión de PC y Rockstar no ha anunciado ninguna. <a href=\"/es/guias/gta-6-pc/\">Qué se sabe y qué es solo un reporte</a>."
+   }
+  ],
+  "faq": [
+   [
+    "¿Dónde cambio los Hz del monitor en Windows?",
+    "En Configuración, Sistema, Pantalla, Pantalla avanzada. Ahí, en Elegir una frecuencia de actualización, elige la más alta de la lista."
+   ],
+   [
+    "¿Por qué no puedo elegir 144 Hz?",
+    "La frecuencia máxima depende del monitor, la tarjeta gráfica y la resolución que elegiste, dice Samsung. Las de la lista también dependen de lo que tu pantalla admite."
+   ],
+   [
+    "¿Conviene usar siempre la frecuencia más alta?",
+    "Casi siempre, según Samsung. Bájala solo si la pantalla parpadea o si el equipo conectado se comporta de forma extraña."
+   ]
+  ]
+ }
+}

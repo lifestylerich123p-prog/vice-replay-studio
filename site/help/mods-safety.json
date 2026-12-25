@@ -1,0 +1,359 @@
+{
+ "key": "mods-safety",
+ "order": 4,
+ "lane": "computer",
+ "updated": "2026-12-24",
+ "mods": true,
+ "en": {
+  "path": "help/mods-safety/",
+  "title": "Are Game Mods Safe? What Is Allowed and What It Can Cost",
+  "short": "Mods: rules and safety",
+  "h1": "Are game mods safe? <span>What is allowed and what it can cost</span>",
+  "desc": "Which mods a game allows, why they don't mix with online play, how they can switch off trophies, and the safe steps before you add one. No downloads here.",
+  "from": "rules and safety only, not tested by us",
+  "card": [
+   "ARE GAME MODS SAFE?",
+   "RULES + SAFE STEPS"
+  ],
+  "card_pic": "parts",
+  "card_alt": "Our drawing: three loose puzzle pieces, meaning parts added to a game",
+  "lede": "A mod changes a game or adds something to it. <b>Nobody can promise that a mod is safe</b>, not even the ones in an official store. Here are the rules, the costs and the safe steps. We don't name, link or recommend any mod.",
+  "sections": [
+   {
+    "id": "allowed",
+    "h2": "Which mods are allowed?",
+    "q": "Which mods are allowed?",
+    "a": "The ones a game offers in its own menu, or that its maker officially supports.",
+    "blocks": [
+     {
+      "p": "Every company sets its own rules, so a mod that is fine in one game can break the rules of the next one. Check these two places first:"
+     },
+     {
+      "ul": [
+       "<b>The game's own menu:</b> does it have a mods section, and who runs it?",
+       "<b>The maker's official site:</b> does it have a page with its rules for mods?"
+      ]
+     },
+     {
+      "p": "If you find nothing in either place, treat it as not allowed. That is our advice, not a law."
+     }
+    ],
+    "src": [
+     "our-rules",
+     "rockstar-mods"
+    ]
+   },
+   {
+    "id": "online",
+    "h2": "Mods and online play don't mix",
+    "q": "Can I use mods online?",
+    "a": "Use them only in story mode or single player, unless the game's own maker runs the online mods.",
+    "blocks": [
+     {
+      "p": "Online, a mod can affect other people's game, so the rules are stricter. Rockstar's are a clear example:"
+     },
+     {
+      "ul": [
+       "“Multiplayer modding is limited to Rockstar Games' official licensed Creator Platform or else as otherwise licensed directly by Rockstar Games.”",
+       "“Do not create, share, or use cheat menus or other software that interferes with Rockstar Games' official multiplayer, online services, or licensed Creator Platform.”"
+      ]
+     },
+     {
+      "p": "Breaking its terms can mean losing game progress, a suspended account or losing access to it, according to its Terms of Service."
+     }
+    ],
+    "src": [
+     "rockstar-mods",
+     "rockstar-terms"
+    ]
+   },
+   {
+    "id": "cost",
+    "h2": "Do mods turn off trophies?",
+    "q": "Do mods turn off trophies?",
+    "a": "In some games, yes, and the save can stay marked. Check your game before you add anything.",
+    "pic": [
+     "trophy-saves",
+     "Our drawing: a clean save with a trophy and a save with mods with a broken one",
+     "Keep two saves: one clean, one for mods."
+    ],
+    "blocks": [
+     {
+      "p": "A real example, <b>Cyberpunk 2077 on console</b>. Its patch notes, as published by Shacknews on October 21, 2026, say: “achievements and trophies cannot be earned while playing on console from a modded save file.” Those saves also carry an icon."
+     },
+     {
+      "p": "GamesRadar adds that switching the mods off afterwards doesn't bring the trophies back in that playthrough."
+     },
+     {
+      "p": "Every game has its own rule. Look for it in the game's menu or its patch notes before you start."
+     }
+    ],
+    "src": [
+     "shacknews",
+     "gamesradar"
+    ]
+   },
+   {
+    "id": "official-store",
+    "h2": "Is a mod from an official store safe?",
+    "q": "Is a mod from an official store safe?",
+    "a": "Don't take it for granted. In September 2026, a malicious mod got into one.",
+    "blocks": [
+     {
+      "p": "PC Gamer reported on September 23, 2026 that a Steam game switched off its mods because of “yet another malicious mod” in its official Workshop. Its developer told players to change “the passwords of all your important accounts”."
+     },
+     {
+      "p": "An official store at least has a known owner and rules. That is not a guarantee."
+     }
+    ],
+    "src": [
+     "pcgamer"
+    ]
+   },
+   {
+    "id": "safe-steps",
+    "h2": "Safe steps before you add a mod",
+    "q": "Safe steps before you add a mod",
+    "a": "Separate save, a backup, one mod at a time, and the antivirus stays on.",
+    "blocks": [
+     {
+      "ol": [
+       "Read what it costs: trophies, saves and online play.",
+       "Make a <b>separate save</b> only for mods. Leave your main one alone.",
+       "<b>Back up</b> your saves somewhere else.",
+       "Add <b>one mod at a time</b> and start the game after each one. If something breaks, you know which one it was.",
+       "Keep the <b>antivirus on</b>. If the instructions ask you to turn it off, stop there.",
+       "Sign in <b>only inside the game's own menu or on its maker's official site</b>. Never type your password anywhere else."
+      ]
+     },
+     {
+      "p": "GamesRadar gives the same warning about adding many at once: mods that work alone can still clash with each other."
+     }
+    ],
+    "src": [
+     "our-rules",
+     "gamesradar"
+    ]
+   },
+   {
+    "id": "rockstar-rules",
+    "h2": "Rockstar's rules for mods",
+    "q": "Rockstar's rules for mods",
+    "a": "Its Mod Guidelines set limits on platforms, online play and money.",
+    "blocks": [
+     {
+      "p": "The page is dated September 10, 2026. In its own words:"
+     },
+     {
+      "ul": [
+       "<b>Platforms:</b> “Do not modify our games to operate on consoles, hardware devices, or other platforms where they have not been officially released by Rockstar Games.”",
+       "<b>Money:</b> outside its official Creator Platform, “all modding must be strictly non-commercial.”",
+       "<b>No permission by default:</b> “These Mod Guidelines Are Not a License.” It can take down any mod at any time and for any reason."
+      ]
+     },
+     {
+      "note": "<b>GTA 6 today:</b> We found no official GTA 6 mods. What is going around is unofficial and can cost you your account."
+     }
+    ],
+    "src": [
+     "rockstar-mods",
+     "rockstar-terms"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Are game mods safe?",
+    "Nobody can promise it. Stay with mods that the game offers in its own menu or that its maker supports, back up your saves and keep your antivirus on."
+   ],
+   [
+    "Can I use mods in online games?",
+    "Only if the game's own maker runs them. Otherwise keep them to story mode or single player: you can lose your account."
+   ],
+   [
+    "Can you still earn trophies with mods?",
+    "It depends on the game. In Cyberpunk 2077 on console, a save with mods can't earn trophies or achievements, according to its patch notes."
+   ],
+   [
+    "Are there official mods for GTA 6?",
+    "We found no official GTA 6 mods. What is going around is unofficial and can cost you your account."
+   ]
+  ]
+ },
+ "es": {
+  "path": "es/ayuda/mods-seguros/",
+  "title": "¿Son seguros los mods? Qué se permite y qué puedes perder",
+  "short": "Mods: reglas y seguridad",
+  "h1": "¿Son seguros los mods? <span>Qué se permite y qué puedes perder</span>",
+  "desc": "Qué mods permite un juego, por qué no van con el modo online, cómo pueden quitarte los trofeos y los pasos seguros antes de poner uno. Aquí no hay descargas.",
+  "from": "solo reglas y seguridad, sin pruebas nuestras",
+  "card": [
+   "¿SON SEGUROS LOS MODS?",
+   "REGLAS Y PASOS SEGUROS"
+  ],
+  "card_pic": "parts",
+  "card_alt": "Dibujo propio: tres piezas de rompecabezas sueltas, como partes que se agregan a un juego",
+  "lede": "Un mod cambia un juego o le agrega algo. <b>Nadie puede prometerte que un mod es seguro</b>, ni siquiera los de una tienda oficial. Aquí están las reglas, lo que puedes perder y los pasos seguros. No nombramos, enlazamos ni recomendamos ninguno.",
+  "sections": [
+   {
+    "id": "permitidos",
+    "h2": "¿Qué mods están permitidos?",
+    "q": "¿Qué mods están permitidos?",
+    "a": "Los que el juego ofrece en su propio menú o los que su creador apoya oficialmente.",
+    "blocks": [
+     {
+      "p": "Cada empresa pone sus reglas: lo que en un juego está bien, en otro puede estar prohibido. Revisa primero estos dos lugares:"
+     },
+     {
+      "ul": [
+       "<b>El menú del juego:</b> ¿tiene una sección de mods? ¿Quién la maneja?",
+       "<b>El sitio oficial del creador:</b> ¿tiene una página con sus reglas para mods?"
+      ]
+     },
+     {
+      "p": "Si no encuentras nada en ninguno, tómalo como no permitido. Es nuestro consejo, no una ley."
+     }
+    ],
+    "src": [
+     "our-rules",
+     "rockstar-mods"
+    ]
+   },
+   {
+    "id": "online",
+    "h2": "Los mods y el modo online no se llevan",
+    "q": "¿Puedo usar mods online?",
+    "a": "Úsalos solo en el modo historia o de un jugador, a menos que el creador del juego maneje los mods online.",
+    "blocks": [
+     {
+      "p": "En línea, un mod puede afectar la partida de otras personas, y por eso las reglas son más estrictas. Las de Rockstar son un ejemplo claro:"
+     },
+     {
+      "ul": [
+       "“Las modificaciones para el modo multijugador se limitan a la plataforma de creadores con licencia oficial de Rockstar Games o a aquellas autorizadas directamente por Rockstar Games.”",
+       "“No crees, compartas ni uses menús de trampas u otro software que interfiera con el multijugador oficial, los servicios en línea o la plataforma de creadores con licencia de Rockstar Games.”"
+      ]
+     },
+     {
+      "p": "Si rompes sus términos, puedes perder tu progreso, quedar con la cuenta suspendida o perder el acceso, según sus Términos del servicio."
+     }
+    ],
+    "src": [
+     "rockstar-mods",
+     "rockstar-terms"
+    ]
+   },
+   {
+    "id": "trofeos",
+    "h2": "¿Los mods quitan los trofeos?",
+    "q": "¿Los mods quitan los trofeos?",
+    "a": "En algunos juegos sí, y la partida puede quedar marcada. Revisa el tuyo antes de poner uno.",
+    "pic": [
+     "trophy-saves-es",
+     "Dibujo propio: una partida sin mods con su trofeo y una partida con mods con el trofeo roto",
+     "Ten dos partidas: una limpia y otra para los mods."
+    ],
+    "blocks": [
+     {
+      "p": "Un ejemplo real, <b>Cyberpunk 2077 en consola</b>. Las notas de su parche, que publicó Shacknews el 21 de octubre de 2026, dicen que en consola no se pueden ganar logros ni trofeos con una partida que tenga mods. Esas partidas además llevan un ícono."
+     },
+     {
+      "p": "GamesRadar agrega que, si luego quitas los mods, los trofeos no regresan en esa partida."
+     },
+     {
+      "p": "Cada juego tiene su regla. Búscala en el menú del juego o en las notas de sus parches antes de empezar."
+     }
+    ],
+    "src": [
+     "shacknews",
+     "gamesradar"
+    ]
+   },
+   {
+    "id": "tienda-oficial",
+    "h2": "¿Es seguro un mod de una tienda oficial?",
+    "q": "¿Es seguro un mod de una tienda oficial?",
+    "a": "No lo des por hecho. En septiembre de 2026 se coló un mod malicioso en una.",
+    "blocks": [
+     {
+      "p": "PC Gamer informó el 23 de septiembre de 2026 que un juego de Steam desactivó sus mods por otro mod malicioso en su Workshop oficial. Su desarrollador pidió a los jugadores cambiar las contraseñas de todas sus cuentas importantes."
+     },
+     {
+      "p": "Una tienda oficial al menos tiene un dueño conocido y reglas. Eso no es una garantía."
+     }
+    ],
+    "src": [
+     "pcgamer"
+    ]
+   },
+   {
+    "id": "pasos-seguros",
+    "h2": "Pasos seguros antes de poner un mod",
+    "q": "Pasos seguros antes de poner un mod",
+    "a": "Partida aparte, copia de seguridad, un mod a la vez y el antivirus siempre encendido.",
+    "blocks": [
+     {
+      "ol": [
+       "Lee qué puedes perder: trofeos, partidas y juego online.",
+       "Crea una <b>partida aparte</b> solo para mods. La principal no la toques.",
+       "Haz una <b>copia</b> de tus partidas en otro lugar.",
+       "Pon <b>un mod a la vez</b> y abre el juego después de cada uno. Si algo falla, sabrás cuál fue.",
+       "Deja el <b>antivirus encendido</b>. Si las instrucciones te piden apagarlo, no sigas.",
+       "Inicia sesión <b>solo en el menú del propio juego o en el sitio oficial de su creador</b>. No escribas tu contraseña en ningún otro lado."
+      ]
+     },
+     {
+      "p": "GamesRadar avisa lo mismo sobre poner muchos de golpe: dos mods que funcionan bien solos pueden fallar juntos."
+     }
+    ],
+    "src": [
+     "our-rules",
+     "gamesradar"
+    ]
+   },
+   {
+    "id": "reglas-rockstar",
+    "h2": "Las reglas de Rockstar para los mods",
+    "q": "Las reglas de Rockstar para los mods",
+    "a": "Sus directrices ponen límites a las plataformas, al modo online y al dinero.",
+    "blocks": [
+     {
+      "p": "La página tiene fecha del 10 de septiembre de 2026. Con sus propias palabras:"
+     },
+     {
+      "ul": [
+       "<b>Plataformas:</b> “No modifiques nuestros juegos para que funcionen en consolas, dispositivos de hardware u otras plataformas en las que Rockstar Games no los haya publicado oficialmente.”",
+       "<b>Dinero:</b> fuera de su plataforma oficial, “la creación de modificaciones debe ser estrictamente no comercial.”",
+       "<b>No es un permiso:</b> “Estas directrices sobre modificaciones no son una licencia.” Puede retirar cualquier mod en cualquier momento y por cualquier motivo."
+      ]
+     },
+     {
+      "note": "<b>GTA 6 hoy:</b> No encontramos mods oficiales de GTA 6. Lo que circula no es oficial y puede costarte la cuenta."
+     }
+    ],
+    "src": [
+     "rockstar-mods",
+     "rockstar-terms"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "¿Los mods son seguros?",
+    "Nadie puede prometerlo. Quédate con los que el juego ofrece en su propio menú o los que su creador apoya, haz una copia de tus partidas y deja el antivirus encendido."
+   ],
+   [
+    "¿Puedo usar mods en juegos online?",
+    "Solo si los maneja el propio creador del juego. Si no, úsalos en el modo historia o de un jugador: puedes perder la cuenta."
+   ],
+   [
+    "¿Se pueden ganar trofeos con mods?",
+    "Depende del juego. En Cyberpunk 2077 en consola, una partida con mods no puede ganar trofeos ni logros, según las notas de su parche."
+   ],
+   [
+    "¿Hay mods oficiales para GTA 6?",
+    "No encontramos mods oficiales de GTA 6. Lo que circula no es oficial y puede costarte la cuenta."
+   ]
+  ]
+ }
+}

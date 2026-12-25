@@ -148,6 +148,8 @@ ALT = {"guides/gta-6-cheats/": "es/guias/trucos-gta-6/", "guides/gta-6-storage/"
        "guides/gta-6-unlock-time/": "es/guias/hora-de-lanzamiento-gta-6/", "guides/gta-6-pc-release-date/": "es/guias/gta-6-pc/",
        "guides/gta-6-launch-live/": "es/guias/gta-6-lanzamiento-en-vivo/", "guides/": "es/guias/"}  # Nov 30: Spanish hub = /es/guias/
 ALT.update({v: k for k, v in list(ALT.items())})
+from studio import sitehelp as _help  # Dec 24 (owner, brand-lanes-dec24): /help/ + /es/ayuda/, words in site/help/*.json
+ALT.update(_help.alt_pairs())
 
 def _shop_pages():
     try:
@@ -1737,7 +1739,7 @@ GUIDES_ES.sort(key=lambda g: g[3], reverse=True)
 # Spanish hub (all guides by topic, pairs with /guides/); /es/ is the Spanish home: search, map, tracker and the guides
 # Spanish searchers ask for most (es-demand-and-guides.md), linking to the hub. No duplicate full listing on both.
 page("es/guias/", "Todas las guías de GTA 6 en español · Vice Replay", "Todas las guías de GTA 6 en español por tema: mapa y lugares, consejos, trucos, dinero, carros, ropa, consolas y noticias. Con fuentes y sin spoilers.",
-     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad. <a href="/es/respuestas/">Respuestas rápidas</a>: lo que mostraron nuestros Shorts, por escrito y con fuentes.</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle,answer" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
+     art_banner('Todas las guías de GTA&nbsp;6 <span>en español</span>', 'skyline-tools', 'Ilustración: avenida costera de neón al atardecer con rascacielos, palmeras y un auto deportivo', 'es') + '<p class="lede">Guías rápidas y con fuentes. Sin spoilers. <a href="' + YT_ES + '?sub_confirmation=1">Suscríbete a Vice Replay en Español</a>: Shorts de GTA 6 en español cada día. <a href="/es/progreso/">✅ Tu progreso del mapa</a>: encontrados, guardados y copia de seguridad. <a href="/es/respuestas/">Respuestas rápidas</a>: lo que mostraron nuestros Shorts, por escrito y con fuentes. ' + _help.hub_line("es") + '</p><div class="search"><input type="search" id="q" data-vs="es" data-kinds="spot,place,vehicle,answer" data-t="' + vs_t("es") + '" placeholder="Busca guías, lugares del mapa y vehículos: cangrejo, cochera, trucos..." aria-label="Buscar guías, lugares del mapa y vehículos" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul>'
      + '<p id="qe" class="meta" hidden>No hay resultados. ¿Buscas un lugar? <a href="/es/guias/mapa-gta-6/">Busca en el mapa de GTA 6</a>.</p>' + (_mapv2.category_links(_map_v2_categories(), "es") if MAP_V2 else "") + grouped_cards(GUIDES_ES, "es/guias", "es") + SEARCH_JS + VS_CSS + VS_JS, lang="es")
 ES_POPULAR = ["donde-se-puede-jugar-gta-6", "trucos-gta-6", "tiendas-de-ropa-gta-6", "como-ganar-dinero-gta-6", "carros-robados-gta-6",
               "comprar-casas-gta-6", "mapa-gta-6", "tienda-de-zapatos-gta-6",   # order = Spanish demand ranking, Nov 30
@@ -1812,7 +1814,7 @@ card("default-es", "GTA 6 EN ESPAÑOL.", "MAPA Y GUÍAS.", None, bg="coastal-map
 
 cards = "".join(f'<a class="card pic" href="/guides/{s}/"><img src="/og/t/{s}.webp" width="480" height="252" alt="{html.escape(t)}" loading="lazy"><span><b>{html.escape(t)}</b><small>{html.escape(d)}</small></span></a>' for s, t, d, _ in GUIDES)
 page("guides/", "GTA 6 Guides · Vice Replay", "GTA 6 guides from Vice Replay: the interactive Leonida map, tips and systems, money, settings and storage, and the latest news. No spoilers.",
-     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/answers/">Quick answers</a>: what our Shorts showed, written out with sources. <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{_mapv2.category_links(_map_v2_categories(), "en") if MAP_V2 else ""}{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
+     art_banner('GTA&nbsp;6 <span>guides</span>', 'boulevard-panorama', 'Illustration: a rain-soaked neon boulevard at sunset with palm trees, a skyline and a sports car', 'en') + f'<p class="lede">Quick, sourced GTA 6 guides that go with our videos. No story spoilers. <a href="/answers/">Quick answers</a>: what our Shorts showed, written out with sources. {_help.hub_line("en")} <a href="/es/">En español</a></p><div class="search"><input type="search" id="q" data-vs="en" data-kinds="spot,place,vehicle,answer" data-t="{vs_t('en')}" placeholder="Search guides, map spots and vehicles: crab, garage, cheats..." aria-label="Search guides, map spots and vehicles" autocomplete="off"><span id="qn"></span></div><ul id="vs-out" class="vs-out" aria-live="polite" hidden></ul><p id="qe" class="meta" hidden>Nothing here. Looking for a place? <a href="/guides/gta-6-map-leonida-places/">Search the GTA 6 map</a>.</p>{_mapv2.category_links(_map_v2_categories(), "en") if MAP_V2 else ""}{grouped_cards(GUIDES, "guides", "en")}' + SEARCH_JS + VS_CSS + VS_JS)
 
 # links page
 latest = GUIDES[0]
@@ -1866,6 +1868,8 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>All 61 codes: money, armor, ammo, cars and filters</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/">GTA 6 guides<small>Unlock times, storage, the map</small><span aria-hidden="true">→</span></a>
+{_help.link_item("en")}
+{_help.link_item("es")}
 <a class="item" href="/contact/">Contact us<small>contact@vicereplay.com</small><span aria-hidden="true">→</span></a>
 </div>""")
 
@@ -2300,6 +2304,7 @@ def answers_pages():
 ASK_ENTRIES = []
 ANSWERS_LASTMOD = answers_pages()
 MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR_MAP_V2=1)
+HELP_PAGES = _help.build(SITE, page, STUDIO)  # Dec 24: console and PC help (studio/sitehelp.py), [(path, updated)]
 
 # Dec 6 audit #6: fallback dates = each page's last real content change in the site history (git log of its text); a
 # build in the site checkout replaces them with the date its words change again (fix_lastmod at the end of the build)
@@ -2308,6 +2313,7 @@ if MAP_V2:  # Dec 7: the category pages are in the sitemaps only in a VR_MAP_V2=
     urls += [(p, _REG.get("built") or _newest) for p in MAP_CAT_PAGES]
 if ANSWERS_LASTMOD:  # Dec 21: the answer pages, dated by their newest source check
     urls += [("answers/", ANSWERS_LASTMOD), ("es/respuestas/", ANSWERS_LASTMOD)]
+urls += HELP_PAGES
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;
@@ -2658,6 +2664,7 @@ def write_search_index():
             if path.startswith("es/") == (lang == "es"):
                 c = _mapv2.CATEGORY_TEXT[next(k for k in _mapv2.CATEGORY_SLUGS if _mapv2.category_path(k, lang) == path)][lang]
                 items.append(["guide", strip(TOPIC_NAMES[lang]["map"]), c["title"], "/" + path, c["desc"]])
+        items += _help.search_items(lang)  # Dec 24: console and PC help, each page + its quick answers
         prog = "/progress/" if lang == "en" else "/es/progreso/"
         for v in vdata.get("vehicles", []):
             items.append(["vehicle", (v.get("category") or {}).get(lang, ""), v["name"], prog + "#vrme-veh", ""])

@@ -1,0 +1,466 @@
+{
+ "key": "ps5-controller",
+ "order": 2,
+ "lane": "console",
+ "updated": "2026-12-24",
+ "en": {
+  "path": "help/ps5-controller/",
+  "title": "PS5 Controller Not Working? Reset It, Connect It to PC",
+  "short": "PS5 and PS4 controllers",
+  "h1": "PS5 controller not working? <span>Reset it, then connect it again</span>",
+  "desc": "The tiny reset hole on a PS5 controller, how to connect it to a PC by Bluetooth or cable, how to switch between four devices, and PS4 controllers on PS5.",
+  "from": "from PlayStation's support pages, not tested by us",
+  "card": [
+   "PS5 CONTROLLER",
+   "RESET + CONNECT TO PC"
+  ],
+  "card_pic": "reset-near",
+  "card_alt": "Our drawing: a magnifying glass over the tiny reset hole on the back of a controller",
+  "lede": "Buttons, sticks or connection acting up? <b>Reset the controller first</b>: there's a tiny hole on the back, next to the Sony logo. Below that: how to use it on a PC, and how to switch it between four devices.",
+  "sections": [
+   {
+    "id": "reset",
+    "h2": "The tiny hole that resets a PS5 controller",
+    "q": "The PS5 controller isn't working right",
+    "a": "Turn the console off and press the button inside the tiny hole on the back for 5 seconds.",
+    "pic": [
+     "reset-pin",
+     "Our drawing: a pin going into the tiny hole next to the logo on the back of a controller",
+     "The hole is next to the Sony logo, on the back."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Turn off the PS5 and unplug the controller's USB cable.",
+       "Find the small hole next to the <b>Sony logo</b> on the back of the controller.",
+       "Push a pin or something similar into it and hold the button for at least <b>5 seconds</b>.",
+       "Connect the controller to the PS5 with the USB cable that came with it and press the <b>PS button</b>."
+      ]
+     },
+     {
+      "p": "PlayStation says this doesn't reconfigure the controller or affect your pairing settings."
+     },
+     {
+      "p": "<b>Still failing?</b> Update the PS5's system software. After that, PlayStation sends you to its repairs page."
+     }
+    ],
+    "src": [
+     "reset-controller",
+     "accessories"
+    ]
+   },
+   {
+    "id": "bluetooth-pc",
+    "h2": "Connect a PS5 controller to a PC by Bluetooth",
+    "q": "Connect a PS5 controller to a PC",
+    "a": "Hold Create and the PS button until the light bar blinks, then choose it in the PC's Bluetooth list.",
+    "pic": [
+     "pair-buttons",
+     "Our drawing: a controller with the create button and the PS button lit",
+     "Hold these two: Create first, then the PS button."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "If a USB cable is connected, unplug it. If the small player light is on, hold the <b>PS button</b> until it goes off.",
+       "Hold the <b>create button</b>. Without letting go, hold the <b>PS button</b> too, until the light bar blinks.",
+       "On the PC, turn on Bluetooth and choose the controller from the list of devices.",
+       "The light bar blinks and the player light comes on: it's connected."
+      ]
+     },
+     {
+      "p": "Works with <b>Windows 10 (64-bit) and Windows 11</b>. Also with macOS Big Sur 11.3, Android 12 and iOS, iPadOS and tvOS 14.5, or later versions."
+     },
+     {
+      "p": "<b>Back to the PS5:</b> connect the controller to the console with a USB cable and press the PS button. Then you can unplug it."
+     }
+    ],
+    "src": [
+     "pair"
+    ]
+   },
+   {
+    "id": "usb-pc",
+    "h2": "USB cable or Bluetooth on PC?",
+    "q": "USB cable or Bluetooth on PC?",
+    "a": "Use the cable if you want haptic vibration or the headset jack. Bluetooth doesn't give you those on a PC.",
+    "pic": [
+     "pad-cable",
+     "Our drawing: a controller with a USB cable plugged in",
+     "The controller takes a USB cable with a Type-C plug."
+    ],
+    "blocks": [
+     {
+      "ul": [
+       "<b>Haptic feedback</b> (the detailed vibration): on a PC it needs the USB cable and a game that supports it.",
+       "<b>Headset jack:</b> on a PC it needs the cable.",
+       "<b>Adaptive triggers:</b> only in games that support them.",
+       "<b>Built-in mic and speaker:</b> on a Windows PC, when the game supports them."
+      ]
+     },
+     {
+      "p": "Support changes from game to game. On Steam, open the game's store page and look for <b>Controller Support</b> on the right side before you buy."
+     }
+    ],
+    "src": [
+     "pair"
+    ]
+   },
+   {
+    "id": "four-devices",
+    "h2": "Use one PS5 controller on four devices",
+    "q": "One controller for the PS5, PC and phone",
+    "a": "Give each device a button. To switch, hold that button and the PS button for about 3 seconds.",
+    "pic": [
+     "pad-four",
+     "Our drawing: a controller linked to a TV, a computer, a laptop and a phone",
+     "One controller remembers up to four devices."
+    ],
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Slot",
+        "Hold PS and",
+        "Lights you see"
+       ],
+       "widths": [
+        24,
+        42,
+        34
+       ],
+       "rows": [
+        [
+         "1",
+         "Triangle",
+         "One"
+        ],
+        [
+         "2",
+         "Circle",
+         "Two"
+        ],
+        [
+         "3",
+         "Cross",
+         "Three"
+        ],
+        [
+         "4",
+         "Square",
+         "Four"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "<b>Save a device in a slot</b> (once per device):"
+     },
+     {
+      "ol": [
+       "Unplug the USB cable. The controller's lights must be off.",
+       "Hold the button for that slot and the <b>PS button</b> for more than <b>5 seconds</b>. The lights flash twice.",
+       "Turn on Bluetooth on the device and choose the controller from the list."
+      ]
+     },
+     {
+      "p": "<b>Switch devices:</b>"
+     },
+     {
+      "ol": [
+       "Turn on the device you want.",
+       "Hold its button and the <b>PS button</b> for about <b>3 seconds</b>. Let go when the lights blink."
+      ]
+     },
+     {
+      "p": "To save another PS5, use a controller that already works on it: <b>Settings &gt; Accessories &gt; General &gt; Bluetooth Accessories</b>. If all four slots are taken, the one you haven't used for the longest time is replaced. Pressing only the PS button on a controller that is off connects it to the last device."
+     }
+    ],
+    "src": [
+     "pair",
+     "dualsense"
+    ]
+   },
+   {
+    "id": "ps4-controller",
+    "h2": "Does a PS4 controller work on a PS5?",
+    "q": "Use a PS4 controller on a PS5",
+    "a": "Yes, but only for PS4 games. PS5 games need a DualSense controller.",
+    "pic": [
+     "old-pad",
+     "Our drawing: an older controller under one window with a check and one with a cross",
+     "PS4 games: yes. PS5 games: no."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Turn on the PS5 and connect the PS4 controller with its USB cable.",
+       "Press the <b>PS button</b>. The light bar blinks while it connects.",
+       "If it has enough battery, unplug the cable and play."
+      ]
+     },
+     {
+      "ul": [
+       "It works in supported PS4 games on the PS5.",
+       "It pairs with one console at a time. To use it on your PS4 again, connect it there with the cable.",
+       "Officially licensed racing wheels, arcade sticks and flight sticks also work in PS5 games.",
+       "Not every controller from other brands works: ask its maker first."
+      ]
+     }
+    ],
+    "src": [
+     "ps4-games",
+     "accessories"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Does resetting a PS5 controller delete anything?",
+    "PlayStation says the reset button doesn't reconfigure the controller or affect its pairing settings. You connect it by USB cable and press the PS button to use it again."
+   ],
+   [
+    "Does a PS5 controller work on Windows 11?",
+    "Yes. PlayStation lists Windows 10 (64-bit) and Windows 11, by Bluetooth or USB cable. How well it works still depends on each game."
+   ],
+   [
+    "Can I play PS5 games with a PS4 controller?",
+    "No. PlayStation says PS5 games can only be played with DualSense controllers, apart from special gear such as licensed racing wheels, arcade sticks and flight sticks. A PS4 controller works with supported PS4 games."
+   ],
+   [
+    "How do I get my controller back on the PS5 after using it on a PC?",
+    "Connect it to the console with a USB cable and press the PS button. After that you can remove the cable. If you saved the PS5 in a slot, hold that slot's button and the PS button for about 3 seconds."
+   ]
+  ]
+ },
+ "es": {
+  "path": "es/ayuda/control-ps5/",
+  "title": "¿No funciona tu control de PS5? Reinícialo y conéctalo",
+  "short": "Controles de PS5 y PS4",
+  "h1": "¿No funciona tu control de PS5? <span>Reinícialo y vuelve a conectarlo</span>",
+  "desc": "El agujerito que reinicia el control de PS5, cómo conectarlo a la PC por Bluetooth o con cable, cómo usarlo en cuatro equipos y si sirve el control de PS4.",
+  "from": "con pasos del soporte de PlayStation, no los hemos probado nosotros",
+  "card": [
+   "CONTROL DE PS5",
+   "REINICIAR Y CONECTAR"
+  ],
+  "card_pic": "reset-near",
+  "card_alt": "Dibujo propio: una lupa sobre el agujerito de reinicio en la parte de atrás de un control",
+  "lede": "¿Fallan los botones, las palancas o la conexión? <b>Primero reinicia el control</b>: atrás, junto al logotipo de Sony, hay un agujerito con un botón. Más abajo: cómo usarlo en la PC y cómo pasarlo entre cuatro equipos.",
+  "sections": [
+   {
+    "id": "reiniciar",
+    "h2": "El agujerito que reinicia el control de PS5",
+    "q": "El control de PS5 falla",
+    "a": "Apaga la consola y presiona 5 segundos el botón que está dentro del agujerito de atrás.",
+    "pic": [
+     "reset-pin",
+     "Dibujo propio: un alfiler entrando en el agujerito junto al logotipo, en la parte de atrás del control",
+     "Está atrás, junto al logotipo de Sony."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Apaga la PS5 y desconecta el cable USB del control.",
+       "Busca el agujerito junto al <b>logotipo de Sony</b>, en la parte de atrás del control.",
+       "Mete un alfiler o algo parecido y mantén presionado el botón al menos <b>5 segundos</b>.",
+       "Conecta el control a la PS5 con el cable USB que venía con él y presiona el <b>botón PS</b>."
+      ]
+     },
+     {
+      "p": "PlayStation dice que esto no cambia la configuración del control ni sus emparejamientos."
+     },
+     {
+      "p": "<b>¿Sigue fallando?</b> Actualiza el software del sistema de la PS5. Si tampoco así, PlayStation te manda a su página de reparaciones."
+     }
+    ],
+    "src": [
+     "reset-controller",
+     "accessories"
+    ]
+   },
+   {
+    "id": "bluetooth-pc",
+    "h2": "Conectar el control de PS5 a la PC por Bluetooth",
+    "q": "Conectar el control de PS5 a la PC",
+    "a": "Mantén presionados Crear y el botón PS hasta que parpadee la barra luminosa, y elígelo en el Bluetooth de la PC.",
+    "pic": [
+     "pair-buttons",
+     "Dibujo propio: un control con el botón crear y el botón PS iluminados",
+     "Son estos dos: primero Crear y luego el botón PS."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Si tiene un cable USB, desconéctalo. Si la lucecita de jugador está encendida, mantén presionado el <b>botón PS</b> hasta que se apague.",
+       "Mantén presionado el <b>botón crear</b>. Sin soltarlo, mantén también el <b>botón PS</b> hasta que la barra luminosa parpadee.",
+       "En la PC, activa el Bluetooth y elige el control en la lista de dispositivos.",
+       "La barra parpadea y se enciende la luz de jugador: ya está conectado."
+      ]
+     },
+     {
+      "p": "Funciona con <b>Windows 10 (64 bits) y Windows 11</b>. También con macOS Big Sur 11.3, Android 12 y iOS, iPadOS y tvOS 14.5, o versiones posteriores."
+     },
+     {
+      "p": "<b>Para volver a la PS5:</b> conecta el control a la consola con un cable USB y presiona el botón PS. Luego ya puedes quitar el cable."
+     }
+    ],
+    "src": [
+     "pair"
+    ]
+   },
+   {
+    "id": "cable-pc",
+    "h2": "¿Cable USB o Bluetooth en la PC?",
+    "q": "¿Cable USB o Bluetooth en la PC?",
+    "a": "Usa el cable si quieres la vibración háptica o conectar audífonos al control. Por Bluetooth no los tienes en la PC.",
+    "pic": [
+     "pad-cable",
+     "Dibujo propio: un control con un cable USB conectado",
+     "El control usa un cable USB con conector tipo C."
+    ],
+    "blocks": [
+     {
+      "ul": [
+       "<b>Respuesta háptica</b> (la vibración detallada): en la PC necesita el cable USB y un juego compatible.",
+       "<b>Entrada de audífonos:</b> en la PC necesita el cable.",
+       "<b>Gatillos adaptativos:</b> solo en juegos compatibles.",
+       "<b>Micrófono y altavoz del control:</b> en una PC con Windows, si el juego los admite."
+      ]
+     },
+     {
+      "p": "Cambia de un juego a otro. En Steam, abre la página del juego y busca <b>Compatibilidad con controles</b> del lado derecho antes de comprar."
+     }
+    ],
+    "src": [
+     "pair"
+    ]
+   },
+   {
+    "id": "cuatro-equipos",
+    "h2": "Un solo control de PS5 para cuatro equipos",
+    "q": "Un control para la PS5, la PC y el celular",
+    "a": "Dale un botón a cada equipo. Para cambiar, mantén ese botón y el botón PS unos 3 segundos.",
+    "pic": [
+     "pad-four",
+     "Dibujo propio: un control conectado a una tele, una computadora, una laptop y un celular",
+     "El control recuerda hasta cuatro equipos."
+    ],
+    "blocks": [
+     {
+      "table": {
+       "head": [
+        "Ranura",
+        "Mantén PS y",
+        "Luces que ves"
+       ],
+       "widths": [
+        26,
+        40,
+        34
+       ],
+       "rows": [
+        [
+         "1",
+         "Triángulo",
+         "Una"
+        ],
+        [
+         "2",
+         "Círculo",
+         "Dos"
+        ],
+        [
+         "3",
+         "Equis",
+         "Tres"
+        ],
+        [
+         "4",
+         "Cuadrado",
+         "Cuatro"
+        ]
+       ]
+      }
+     },
+     {
+      "p": "<b>Guardar un equipo en una ranura</b> (una vez por equipo):"
+     },
+     {
+      "ol": [
+       "Desconecta el cable USB. Las luces del control deben estar apagadas.",
+       "Mantén presionados el botón de esa ranura y el <b>botón PS</b> más de <b>5 segundos</b>. Las luces parpadean dos veces.",
+       "Activa el Bluetooth en ese equipo y elige el control en la lista."
+      ]
+     },
+     {
+      "p": "<b>Cambiar de equipo:</b>"
+     },
+     {
+      "ol": [
+       "Enciende el equipo que quieres usar.",
+       "Mantén presionados su botón y el <b>botón PS</b> unos <b>3 segundos</b>. Suéltalos cuando las luces parpadeen."
+      ]
+     },
+     {
+      "p": "Para guardar otra PS5, usa un control que ya funcione en ella: <b>Configuración &gt; Accesorios &gt; General &gt; Accesorios Bluetooth</b>. Si las cuatro ranuras están ocupadas, se reemplaza la que llevas más tiempo sin usar. Si presionas solo el botón PS con el control apagado, se conecta al último equipo."
+     }
+    ],
+    "src": [
+     "pair",
+     "dualsense"
+    ]
+   },
+   {
+    "id": "control-ps4",
+    "h2": "¿Sirve un control de PS4 en la PS5?",
+    "q": "Usar un control de PS4 en la PS5",
+    "a": "Sí, pero solo para juegos de PS4. Los de PS5 piden un control DualSense.",
+    "pic": [
+     "old-pad",
+     "Dibujo propio: un control anterior debajo de una ventana con una palomita y otra con una equis",
+     "Juegos de PS4: sí. Juegos de PS5: no."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Enciende la PS5 y conecta el control de PS4 con su cable USB.",
+       "Presiona el <b>botón PS</b>. La barra luminosa parpadea mientras se conecta.",
+       "Si tiene batería suficiente, quita el cable y juega."
+      ]
+     },
+     {
+      "ul": [
+       "Sirve en los juegos de PS4 compatibles con la PS5.",
+       "Solo se empareja con una consola a la vez. Para volver a usarlo en tu PS4, conéctalo ahí con el cable.",
+       "Los volantes, controles de arcade y controles de vuelo con licencia oficial también sirven en juegos de PS5.",
+       "No todos los controles de otras marcas funcionan: pregunta antes al fabricante."
+      ]
+     }
+    ],
+    "src": [
+     "ps4-games",
+     "accessories"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "¿Reiniciar el control de PS5 borra algo?",
+    "PlayStation dice que el botón de reinicio no cambia la configuración del control ni sus emparejamientos. Para volver a usarlo, conéctalo con el cable USB y presiona el botón PS."
+   ],
+   [
+    "¿El control de PS5 funciona en Windows 11?",
+    "Sí. PlayStation incluye Windows 10 (64 bits) y Windows 11, por Bluetooth o con cable USB. Qué tan bien funciona depende de cada juego."
+   ],
+   [
+    "¿Puedo jugar juegos de PS5 con un control de PS4?",
+    "No. PlayStation dice que los juegos de PS5 solo se juegan con controles DualSense, salvo accesorios especiales con licencia, como volantes, controles de arcade y controles de vuelo. El control de PS4 sirve para juegos de PS4 compatibles."
+   ],
+   [
+    "¿Cómo regreso el control a la PS5 después de usarlo en la PC?",
+    "Conéctalo a la consola con un cable USB y presiona el botón PS. Después puedes quitar el cable. Si guardaste la PS5 en una ranura, mantén el botón de esa ranura y el botón PS unos 3 segundos."
+   ]
+  ]
+ }
+}

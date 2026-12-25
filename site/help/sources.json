@@ -1,0 +1,206 @@
+{
+ "_comment": "Sources of the Console and PC help section (site/help/). Every page was opened and read on 'checked'. link:false = named on the page but not linked (news articles that point to mods: content/mods-rules.md rule 3); ref = where we read it.",
+ "checked": "2026-12-24",
+ "sources": {
+  "ps5-guide": {
+   "en": {
+    "name": "PlayStation Support: PS5 console guide",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: guía de la consola PS5",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5/"
+   }
+  },
+  "dualsense": {
+   "en": {
+    "name": "PlayStation Support: how to connect a DualSense controller",
+    "url": "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: cómo conectar un control DualSense",
+    "url": "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/"
+   }
+  },
+  "safe-mode": {
+   "en": {
+    "name": "PlayStation Support: how to use Safe Mode",
+    "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: cómo utilizar el modo seguro",
+    "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/"
+   }
+  },
+  "safe-mode-trouble": {
+   "en": {
+    "name": "PlayStation Support: Safe Mode troubleshooting",
+    "url": "https://www.playstation.com/en-us/support/hardware/cannot-start-playstation-safe-mode/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: problemas del modo seguro",
+    "url": "https://www.playstation.com/es-mx/support/hardware/cannot-start-playstation-safe-mode/"
+   }
+  },
+  "backup": {
+   "en": {
+    "name": "PlayStation Support: back up and restore PS5 data",
+    "url": "https://www.playstation.com/en-us/support/hardware/back-up-ps5-data-USB/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: copias de seguridad de la PS5",
+    "url": "https://www.playstation.com/es-mx/support/hardware/back-up-ps5-data-USB/"
+   }
+  },
+  "noise": {
+   "en": {
+    "name": "PlayStation Support: PS5 console is making noise",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-noise/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: la consola PS5 hace ruido",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-noise/"
+   }
+  },
+  "usb-storage": {
+   "en": {
+    "name": "PlayStation Support: USB extended storage on PS5",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: almacenamiento ampliado USB en PS5",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/"
+   }
+  },
+  "presets": {
+   "en": {
+    "name": "PlayStation Support: game presets on PS5",
+    "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: configuración predeterminada del juego en PS5",
+    "url": "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/"
+   }
+  },
+  "reset-controller": {
+   "en": {
+    "name": "PlayStation Support: DualSense controller troubleshooting",
+    "url": "https://www.playstation.com/en-us/support/hardware/troubleshoot-dualsense/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: problemas del control DualSense",
+    "url": "https://www.playstation.com/es-mx/support/hardware/troubleshoot-dualsense/"
+   }
+  },
+  "accessories": {
+   "en": {
+    "name": "PlayStation Support: controllers",
+    "url": "https://www.playstation.com/en-us/support/hardware/accessories/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: controles",
+    "url": "https://www.playstation.com/es-mx/support/hardware/accessories/"
+   }
+  },
+  "pair": {
+   "en": {
+    "name": "PlayStation Support: DualSense with PC, Mac and mobile devices",
+    "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: DualSense con PC, Mac y dispositivos móviles",
+    "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/"
+   }
+  },
+  "ps4-games": {
+   "en": {
+    "name": "PlayStation Support: PS4 games and controllers on PS5",
+    "url": "https://www.playstation.com/en-us/support/games/ps5-backward-compatibility-games/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: juegos y controles de PS4 en PS5",
+    "url": "https://www.playstation.com/es-mx/support/games/ps5-backward-compatibility-games/"
+   }
+  },
+  "samsung": {
+   "en": {
+    "name": "Samsung Support: your monitor's refresh rate",
+    "url": "https://www.samsung.com/us/support/answer/ANS10005246/"
+   },
+   "es": {
+    "name": "Soporte de Samsung: frecuencia de actualización del monitor",
+    "url": "https://www.samsung.com/co/support/displays/all-about-your-samsung-monitors-refresh-rate/"
+   }
+  },
+  "samsung-co": {
+   "en": {
+    "name": "Samsung Support Colombia (in Spanish): refresh rate",
+    "url": "https://www.samsung.com/co/support/displays/all-about-your-samsung-monitors-refresh-rate/"
+   },
+   "es": {
+    "name": "Soporte de Samsung Colombia: frecuencia de actualización",
+    "url": "https://www.samsung.com/co/support/displays/all-about-your-samsung-monitors-refresh-rate/"
+   }
+  },
+  "rockstar-mods": {
+   "en": {
+    "name": "Rockstar Games: Mod Guidelines (September 10, 2026)",
+    "url": "https://www.rockstargames.com/community-resources/mod-guidelines"
+   },
+   "es": {
+    "name": "Rockstar Games: Directrices de las modificaciones (10 de septiembre de 2026)",
+    "url": "https://www.rockstargames.com/mx/community-resources/mod-guidelines"
+   }
+  },
+  "rockstar-terms": {
+   "en": {
+    "name": "Rockstar Games: Terms of Service (February 28, 2025)",
+    "url": "https://www.rockstargames.com/legal"
+   },
+   "es": {
+    "name": "Rockstar Games: Términos del servicio (28 de febrero de 2025)",
+    "url": "https://www.rockstargames.com/mx/legal"
+   }
+  },
+  "shacknews": {
+   "link": false,
+   "ref": "https://www.shacknews.com/article/151090/cyberpunk-2077-edgerunners-2-patch-notes",
+   "en": {
+    "name": "Shacknews, October 21, 2026: Cyberpunk 2077 patch notes"
+   },
+   "es": {
+    "name": "Shacknews, 21 de octubre de 2026: notas del parche de Cyberpunk 2077 (en inglés)"
+   }
+  },
+  "gamesradar": {
+   "link": false,
+   "ref": "https://www.gamesradar.com/best-cyberpunk-2077-mods/",
+   "en": {
+    "name": "GamesRadar, last updated October 26, 2026: article about mods in Cyberpunk 2077"
+   },
+   "es": {
+    "name": "GamesRadar, actualizado el 26 de octubre de 2026: artículo sobre mods en Cyberpunk 2077 (en inglés)"
+   }
+  },
+  "pcgamer": {
+   "link": false,
+   "ref": "https://www.pcgamer.com/games/sim/steam-game-disables-mods-after-facing-its-second-workshop-malware-outbreak-this-year/",
+   "en": {
+    "name": "PC Gamer, September 23, 2026: a Steam game disables mods after a malware outbreak"
+   },
+   "es": {
+    "name": "PC Gamer, 23 de septiembre de 2026: un juego de Steam desactiva los mods tras un brote de malware (en inglés)"
+   }
+  },
+  "our-rules": {
+   "link": false,
+   "own": true,
+   "en": {
+    "name": "Vice Replay's own advice"
+   },
+   "es": {
+    "name": "Consejo de Vice Replay"
+   }
+  }
+ }
+}
