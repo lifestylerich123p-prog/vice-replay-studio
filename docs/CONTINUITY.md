@@ -770,3 +770,13 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   Nights: the review of night 2 found flashing above the safety limit, so `studio/vice/qc.py` now counts flashes on every video and blocks above 3 a
   second (lesson L-flash-rate-unchecked); voice lines are leveled (`nightwalk.level`); names and hour ranges stay on one caption. Every night is rendered,
   checked and reviewed again after these changes; the older passing night 1 file is only a fallback while its episode file is unchanged.
+
+- **Dec 25, early morning (main chat):** the daily Short without GTA 6 is live in the system (decision brand-lanes-dec24, `lane_slots`): 9:00 PM ET on both
+  channels, 22 booked per language Dec 26 - Jan 16, the first two dates AUTO_APPROVED, the rest wait for the normal 2-day fact re-check. GTA 6 and How-To
+  slots unchanged. Help pages (/help/, /es/ayuda/ + 5 each) are public. Five new GTA 6 How-Tos (trunk outfits, heal, drift, auto drive EN + ES; cajero ES);
+  How-To slots booked to Jan 5, 7 spares per language. Night 1 is uploaded and processed (public Dec 27, 7:00 AM ET). Night 2 was rendered again after small
+  drawing changes and reviewed again on the exact file; night 3 came out byte-identical to its reviewed file. Uploads: night 2 on Dec 27, night 3 on Dec 29,
+  each after its fact check. Don't touch their episode files (a newer JSON makes the render stale).
+  Christmas website step done (`content/drafts/dec25-26/README.md` 1-4); steps 5-6 are for Dec 26 morning.
+  Next code batch: `studio.sourcecheck ... --apply` (also run by `studio.howto fill`) stamps the date of the local page copy even when the ledger already
+  has a NEWER read date (seen Dec 25: Dec 25 -> Dec 23); it should never move a date back.

@@ -25247,5 +25247,52 @@
   "slot_kind": "routine",
   "video_sha256": "0b4bc630fb9fe3ffdc692ecfaa0a8d6c9fa715e06039ea0974f0d0ced484ebfc",
   "sent_description_sha256": "e8547ba3f0eabb74daa40d88f26d26aa371879d4b28d2346ecb2991929a09500"
+ },
+ "ps4-controller-on-ps5:short:youtube-es": {
+  "slug": "ps4-controller-on-ps5",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-25 05:53 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 05:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 05:53 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "9:00 PM"
+  ],
+  "title": "¿Sirve el control de PS4 en la PS5? 🎮",
+  "video": "output/ps4-controller-on-ps5/ps4-controller-on-ps5-short-es.mp4",
+  "duration": 22.8,
+  "spec_hash": "d58e87b9e60f11b1988509c813079193e17c6af6def05ff8c626ff0b41a16d9a",
+  "evaluated_at": "2026-12-25 05:53 ET",
+  "evaluated_iso": "2026-12-25T05:53:44-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "headline: Short 'short' segment 1 (Spanish) headline 'CONTROL DE PS4 ¿EN LA PS5?' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 4 (Spanish) headline 'PARA CONECTARLO USB + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "db805d0a4e6451f9c847d94fae48e5c546569aa5aaa9fad62616038294ca3ac2",
+  "sent_description_sha256": "799ffc8a14ee2dcd98c5d84a83e2068ab6d0b1b29b1e9cd9360aa3cf78778bb5"
  }
 }
