@@ -66,7 +66,7 @@ Read this first instead of searching the repo.
 | 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | - |
 | 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |
 | 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | - |
-| 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | - |
+| 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | short: Eb1Lf1h6ml8 |
 | 2026-12-23 | gta6-laptop-password-garage | Short | GTA 6 laptop password: free pink car and garage | - |
 | 2026-12-23 | gta6-jewelry-store-rob-how | Short | GTA 6 how to rob a jewelry store | short: vDO2HxGrJeQ, es short: TRVtuQwV4nw |
 | 2026-12-23 | gta6-huracanes-desbloquear-es | Short | GTA 6 how to unlock hurricanes (Spanish) | - |
@@ -83,7 +83,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | short: yIIm8_Cu-Uw |
-| 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open store safes | - |
+| 2026-12-20 | gta6-safe-codes-how | Short | GTA 6 safe codes: how to open store safes | short: VIto2W-Xepc |
 | 2026-12-20 | gta6-rare-car-locations-guide | video | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | main: xHZ5LRaZkkw |
 | 2026-12-20 | gta6-pegassi-toros-where | Short | GTA 6 Pegassi Toros location: 3 spots (one is gold) | short: awOx3dEkSpQ |
 | 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | es short: SVPp8FmF0Bg |
@@ -91,7 +91,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | es short: 0xRtGN_YZik |
 | 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | short: UeajED2G6kU |
 | 2026-12-20 | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
-| 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | - |
+| 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | short: JLoGycc8gUY |
 | 2026-12-20 | gta6-golf-where | Short | GTA 6 golf courses: where to play | - |
 | 2026-12-20 | gta6-busted-what-you-lose | Short | GTA 6 busted: what you lose | - |
 | 2026-12-20 | gta6-advanced-tracker-remove | Short | GTA 6 how to remove the Advanced Tracker | - |
@@ -102,7 +102,7 @@ Read this first instead of searching the repo.
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | es short: W-UrZVaDJeg |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | short: 8S8uTKjHBv8, es short: 47b24g2QMa0 |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | short: S_R8CQMxDLw, es short: VxL5gzzwovA |
-| 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | - |
+| 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | es short: sxAWT2qs2CU |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
 | 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | main: 8r0zwaZrGd4 |
@@ -163,7 +163,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-map-checklist | Short | GTA 6 Map Checklist: Track Every Spot You Find | short: cz0qm5w73AE, es short: 3cEEhbofoUs |
 | 2026-11-26 | gta6-interactive-map-howto | Short | GTA 6 Interactive Map: Find Any Spot in Seconds | short: 9TN_YeuP1Xk, es short: KYdaOJ_yEQA |
 | 2026-11-26 | gta6-hialeah-balsero-es | Short | GTA 6: ¿está Hialeah en el mapa? Esto es lo que hay | es short: 9vkJW_iUlxc |
-| 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | short: AkMYmj5c4oo |
+| 2026-11-26 | gta6-ghost-ship-where | Short | GTA 6 Ghost Ship Easter Egg: Lighthouse Location and Cursed Knife | short: AkMYmj5c4oo, es short: zW8XMSvxGk4 |
 | 2026-11-26 | gta6-fishing-pays | Short | Does Fishing Pay in GTA 6? | short: L40wbOLcOYU |
 | 2026-11-26 | gta6-clothing-stores-where | Short | Where to Buy Clothes in GTA 6 | short: kKtexV69F-Q, es short: _JbXp_B8p1g |
 | 2026-11-26 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | short: 6j7fonCRcvc, es short: b-qtu45Pnf0 |

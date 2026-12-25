@@ -7642,38 +7642,8 @@
   "slug": "gta6-ghost-ship-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-21 08:59 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 08:59 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-21 08:59 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
-   ],
-   [
-    "2026-12-21 19:13 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 19:13 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-21 19:13 ET",
     "QA_PASSED",
@@ -7823,6 +7793,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -7833,16 +7833,17 @@
   "video": "output/gta6-ghost-ship-where/gta6-ghost-ship-where-short-es.mp4",
   "duration": 30.3,
   "spec_hash": "89c6b1076259293d84006f772211078885610c035391e976b5ba047b34278f9f",
-  "evaluated_at": "2026-12-24 17:06 ET",
+  "evaluated_at": "2026-12-25 03:54 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "aec397921f64083218638afe98d105fb3351ac11b80d5a7614e609502cb78325",
-  "evaluated_iso": "2026-12-24T17:04:27-05:00",
+  "evaluated_iso": "2026-12-25T03:53:52-05:00",
   "slot_kind": "routine",
-  "sent_description_sha256": "5e933103a828391b1592ca25278cc16b1f9f00b910b30488d3fbdd74b632d12b"
+  "sent_description_sha256": "5e933103a828391b1592ca25278cc16b1f9f00b910b30488d3fbdd74b632d12b",
+  "video_id": "zW8XMSvxGk4"
  },
  "gta6-nombres-espanol-mapa-es:short:youtube-es": {
   "slug": "gta6-nombres-espanol-mapa-es",
@@ -15705,38 +15706,8 @@
   "slug": "gta6-ps5-clips-to-phone",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-21 02:08 ET",
-    "AUTO_APPROVED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 02:08 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-21 02:08 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
-   ],
-   [
-    "2026-12-21 20:41 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 20:41 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-21 20:41 ET",
     "QA_PASSED",
@@ -15886,6 +15857,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 03:54 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -15896,7 +15897,7 @@
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short-es.mp4",
   "duration": 31.6,
   "spec_hash": "cbdd616901782673258d3acc18a03c49e4d499155ed11e500ca4be722f7c84f4",
-  "evaluated_at": "2026-12-24 17:08 ET",
+  "evaluated_at": "2026-12-25 03:54 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -15906,10 +15907,11 @@
    "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "1b5167d9be45a953e03571e2740a36f48baba5ba859f04d9b7d70c6bd549da3c",
-  "evaluated_iso": "2026-12-24T17:06:27-05:00",
+  "video_sha256": "2e3ae72954ba2effc57315a8bd45db6fb4ce960c0892f5dc6813f4c3352a2554",
+  "evaluated_iso": "2026-12-25T03:54:25-05:00",
   "slot_kind": "howto",
-  "sent_description_sha256": "472eb69a6bbd12f62fb26d2eaf69d2c71e14c6f555950cf88834d55dae9f81cc"
+  "sent_description_sha256": "472eb69a6bbd12f62fb26d2eaf69d2c71e14c6f555950cf88834d55dae9f81cc",
+  "video_id": "sxAWT2qs2CU"
  },
  "gta6-ps5-screenshot:short:youtube-es": {
   "slug": "gta6-ps5-screenshot",
@@ -19082,39 +19084,9 @@
   "slug": "gta6-mod-shops",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
-    "2026-12-21 09:00 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 09:00 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-21 09:00 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
-   ],
-   [
-    "2026-12-21 19:13 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 19:13 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
     "2026-12-21 19:13 ET",
     "QA_PASSED",
     "NEEDS_REVIEW",
@@ -19263,6 +19235,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:58 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 03:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 03:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:58 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 03:58 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -19273,16 +19275,17 @@
   "video": "output/gta6-mod-shops/gta6-mod-shops-short-es.mp4",
   "duration": 17.4,
   "spec_hash": "d6d273627d2fa8b29b46badbbaf12a317c373703b567a93ba6114cb84241df94",
-  "evaluated_at": "2026-12-24 17:09 ET",
+  "evaluated_at": "2026-12-25 03:58 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 mod shop locations: start with these 2 🔧' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "00b2f88367126d8bc70cd831d316760af048624f20374d510d2c2b063ab4f071",
-  "evaluated_iso": "2026-12-24T17:08:08-05:00",
+  "evaluated_iso": "2026-12-25T03:58:10-05:00",
   "slot_kind": "routine",
-  "sent_description_sha256": "7f4f4086f8cd933522be54f65b724434d982ecc039003ac7ca884309cb29f8e8"
+  "sent_description_sha256": "7f4f4086f8cd933522be54f65b724434d982ecc039003ac7ca884309cb29f8e8",
+  "video_id": "r2kjlcKyFmU"
  },
  "gta6-ultimate-cars-where:short:youtube-es": {
   "slug": "gta6-ultimate-cars-where",
@@ -19714,7 +19717,7 @@
   "slug": "gta6-safe-codes-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-21 20:02 ET",
@@ -19823,6 +19826,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:56 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 03:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 03:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:56 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 03:57 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -19833,7 +19866,7 @@
   "video": "output/gta6-safe-codes-how/gta6-safe-codes-how-short.mp4",
   "duration": 22.4,
   "spec_hash": "1ee1dabc98203f071edb3a6567b003852ae5e26985c845a78ff5a66823716acd",
-  "evaluated_at": "2026-12-24 17:04 ET",
+  "evaluated_at": "2026-12-25 03:56 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -19841,8 +19874,9 @@
    "views: Short 'short' reads like a plain tip ('codes'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "3a211391c55a6d70394a3cca13adadab8155518a09c54b6186abedef0adbf13c",
-  "evaluated_iso": "2026-12-24T17:03:16-05:00",
-  "slot_kind": "routine"
+  "evaluated_iso": "2026-12-25T03:56:34-05:00",
+  "slot_kind": "routine",
+  "video_id": "VIto2W-Xepc"
  },
  "gta6-bravado-banshee-where:short:youtube-en": {
   "slug": "gta6-bravado-banshee-where",
@@ -20652,7 +20686,7 @@
   "slug": "gta6-gyms-free-cheapest",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-22 06:07 ET",
@@ -20761,6 +20795,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -20771,7 +20835,7 @@
   "video": "output/gta6-gyms-free-cheapest/gta6-gyms-free-cheapest-short.mp4",
   "duration": 26.6,
   "spec_hash": "17e376583ecce472ee762c63b0c2bcc518ecb89b4330d462650757476bcb6d9a",
-  "evaluated_at": "2026-12-24 17:02 ET",
+  "evaluated_at": "2026-12-25 03:49 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -20780,8 +20844,9 @@
    "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "2ff57424edcfdffba404babc683888a7f6653cc57370585de883e08118968aa4",
-  "evaluated_iso": "2026-12-24T17:01:04-05:00",
-  "slot_kind": "routine"
+  "evaluated_iso": "2026-12-25T03:48:50-05:00",
+  "slot_kind": "routine",
+  "video_id": "JLoGycc8gUY"
  },
  "gta6-scuba-gear-where:short:youtube-es": {
   "slug": "gta6-scuba-gear-where",
@@ -21464,38 +21529,8 @@
   "slug": "gta6-pc-remote-play",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-23 11:39 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-23 11:39 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-23 11:39 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-   ],
-   [
-    "2026-12-23 17:49 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-23 17:49 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-23 17:49 ET",
     "QA_PASSED",
@@ -21645,6 +21680,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:51 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 03:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 03:52 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 03:52 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-26 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -21655,8 +21720,8 @@
   "video": "output/gta6-pc-remote-play/gta6-pc-remote-play-short.mp4",
   "duration": 26.2,
   "spec_hash": "bd8f0e1c666e9e8b2b5c8a2bedef6c1966dfaf7bbea7d2c23c97cbeaedbc8f84",
-  "evaluated_at": "2026-12-24 17:03 ET",
-  "evaluated_iso": "2026-12-24T17:02:12-05:00",
+  "evaluated_at": "2026-12-25 03:51 ET",
+  "evaluated_iso": "2026-12-25T03:51:43-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -21665,7 +21730,8 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "0f59af76cc3b6c6bfba35aca2fa0916879387cb6016bc5debee0d594f5b636b2",
-  "slot_kind": "howto"
+  "slot_kind": "howto",
+  "video_id": "Eb1Lf1h6ml8"
  },
  "gta6-laptop-password-garage:short:youtube-en": {
   "slug": "gta6-laptop-password-garage",

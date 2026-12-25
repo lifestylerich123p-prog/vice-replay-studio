@@ -1,20 +1,4 @@
 {
- "2026-12-08": {
-  "used": 1436,
-  "calls": {
-   "GET channels": 138,
-   "GET videos": 72,
-   "GET playlistItems": 60,
-   "GET playlists": 7,
-   "POST playlistItems": 5,
-   "PUT playlistItems": 3,
-   "POST thumbnails/set": 1,
-   "POST captions": 1,
-   "GET commentThreads": 159,
-   "POST commentThreads": 3
-  },
-  "registry_est": 450
- },
  "2026-12-09": {
   "used": 1057,
   "calls": {
@@ -196,9 +180,9 @@
   "registry_est": 300
  },
  "2026-12-24": {
-  "used": 7706,
+  "used": 7712,
   "calls": {
-   "GET channels": 510,
+   "GET channels": 514,
    "GET videos": 321,
    "GET playlistItems": 263,
    "GET playlists": 11,
@@ -206,7 +190,7 @@
    "PUT playlistItems": 8,
    "GET comments": 3,
    "PUT videos": 1,
-   "GET commentThreads": 98,
+   "GET commentThreads": 100,
    "PUT comments": 1,
    "POST thumbnails/set": 2,
    "POST captions": 2,
@@ -214,5 +198,34 @@
    "GET search": 43
   },
   "registry_est": 750
+ },
+ "2026-12-25": {
+  "used": 913,
+  "calls": {
+   "GET channels": 32,
+   "GET videos": 4,
+   "GET playlistItems": 70,
+   "GET playlists": 7,
+   "POST playlistItems": 8,
+   "PUT videos": 1,
+   "PUT playlistItems": 7
+  },
+  "registry_est": 450
+ },
+ "2026-12-08": {
+  "used": null,
+  "calls": {
+   "GET channels": null,
+   "GET videos": null,
+   "GET playlistItems": null,
+   "GET playlists": null,
+   "POST playlistItems": null,
+   "PUT playlistItems": null,
+   "POST thumbnails/set": null,
+   "POST captions": null,
+   "GET commentThreads": null,
+   "POST commentThreads": null
+  },
+  "registry_est": null
  }
 }
