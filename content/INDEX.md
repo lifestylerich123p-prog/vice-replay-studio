@@ -8,7 +8,6 @@ Read this first instead of searching the repo.
 - Latest market report: `content/learn/market-es-2026-12-01.md`
 - Routines: `.claude/commands/` · code: `studio/` · website: `site/` + `tools/site_guides.py` (repo vicereplay-site)
 - Screenshots: `media/official/` (names = place/character/car; 4K copies in `media/official-hd/`, fetched by `studio/officialhd.py`) · gameplay: `media/gameplay/` (+ processed.json)
-- Videos without GTA 6 (Dec 24, decision brand-lanes-dec24; one a day at its own time): rules `studio/lanes.py`, drawings `media/art/` from `tools/art/`, kits for the PC and online announcements `studio/kits.py`, mods rules `content/mods-rules.md` · website help section (EN + ES): text `site/help/*.json`, builder `studio/sitehelp.py`
 - Map (Nov 24): spots `site/map-pins.json` (2+ guides each) · map labels + pictures `studio/mappins.py`, `tools/map_pictures.py` · website tiles `tools/map_tiles.py` · Short card `chart` type `map` · photo picks `studio/cardphotos.py`
 - Ready to upload? `python -m studio.readiness` (every booked video: rendered, 30 fps, checks passed) · search: `content/learn/search-terms.json` (YouTube searches that find us), `content/learn/search-demand-*.md` (Google/Bing) · channel page `tools/channel_branding.py`
 - Owner-only tasks: `docs/OWNER-TODO.md` · gameplay capture plan: `rights/gameplay-capture-plan.md` · competitor audit, formats, 30-day plan: `docs/COMPETITOR-AUDIT.md` · long-form pilot draft: `docs/LONGFORM-PILOT-VEHICLES.md` · map pin -> our video: `site/pin-videos.json` (`studio.related`)
@@ -27,6 +26,33 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
+| ? | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
+| ? | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
+| ? | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |
+| ? | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
+| 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
+| 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
+| 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
+| 2026-12-25 | ps5-stop-reading-aloud | Short | How to turn off the PS5 voice | - |
+| 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | - |
+| 2026-12-25 | ps5-ps4-games-usb | Short | Move these games off your PS5 first | - |
+| 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | - |
+| 2026-12-25 | ps5-on-no-picture | Short | PS5 on but no picture? Try this first | - |
+| 2026-12-25 | ps5-no-sound-button | Short | PS5 suddenly silent? Check this button | - |
+| 2026-12-25 | ps5-never-unplug-light | Short | Never unplug your PS5 when this light is on | - |
+| 2026-12-25 | ps5-mute-beep | Short | How to turn off the PS5 beep | - |
+| 2026-12-25 | ps5-mods-trophies | Short | Mods on PS5 can switch off your trophies | - |
+| 2026-12-25 | ps5-discord-voice-chat | Short | Discord on PS5: how to join, and the catch | - |
+| 2026-12-25 | ps5-controller-to-pc | Short | How to connect a PS5 controller to your PC | - |
+| 2026-12-25 | ps5-controller-tiny-hole | Short | What is the tiny hole on your PS5 controller? | - |
+| 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | - |
+| 2026-12-25 | ps5-clean-sony-way | Short | How to clean your PS5 the way Sony says | - |
+| 2026-12-25 | ps4-controller-on-ps5 | Short | Can you use a PS4 controller on a PS5? | - |
+| 2026-12-25 | pc-screen-four-keys | Short | PC black screen? Try these 4 keys first | - |
+| 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
+| 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | - |
+| 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | - |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |

@@ -5637,5 +5637,316 @@
   "heard": "Te funcionó el atajo.",
   "match": 1.0,
   "terms": {}
+ },
+ "66b8f1a5f86db884": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis, si solo esperas, la vida se recupera a medias.",
+  "heard": "En GTA VI, si solo esperas, la vida se recupera a medias.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "1221e132f1802abd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para recuperar más, usa Zombix o come algo.",
+  "heard": "Para recuperar más, usa Sombix o come de algo.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "b564e62d5cb731dc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, cómprale Zombix al empleado de una tienda de conveniencia.",
+  "heard": "Primero, compra el zumbix al empleado de una tienda de conveniencia.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "9b1e9ba013d30df0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego mantén presionado L1 y, según una fuente, presiona cuadrado. En Équisbox, LB y X.",
+  "heard": "Luego mantén presionado DL1 y, según una fuente, presiona cuadrado en Xbox, LB y LX.",
+  "match": 0.87,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "0aada98cd7bd86d0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Algunas comidas y bebidas también te curan, y algunas te dan vida extra, que pierdes si mueres.",
+  "heard": "Algunas comidas y bebidas también te curan y algunas te dan vida extra que pierdes y mueres.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "327899d7aa8137a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tú con qué te curas, Zombix o comida? Comenta.",
+  "heard": "¿Tú con qué te curas? Sombix o comida. Comenta.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "93cb259f95df102d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis, tu carro puede manejarse solo.",
+  "heard": "En GTA 6, tu carro puede manejarse solo.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "29b05a456af7c683": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es como un piloto automático.",
+  "heard": "es como un piloto automático.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "4bcf5252faa29733": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, marca un destino en el mapa.",
+  "heard": "Primero, Maca, un destino en el mapa.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "6ecd03fdb20a6d97": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Manejando en una calle, mantén abajo en la cruceta y presiona Opciones, o Menú en Équisbox.",
+  "heard": "manejando en una calle, mantén abajo en la cruzeta y presiona opciones o menú en Xbox.",
+  "match": 0.94,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "ad238e849ac3ebd2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahora mantén presionado el botón que sale abajo a la derecha.",
+  "heard": "Ahora mantén presionado el botón que sale abajo a la derecha.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d98683667246af25": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Eso sí, no es viaje rápido: respeta las reglas de tránsito.",
+  "heard": "Eso sí, no es viaje rápido, respeta las reglas de tránsito.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "76d328b087001162": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Dejarías que maneje solo? Escribe sí o no.",
+  "heard": "De Jarilas que maneje solo, escribe sí o no.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "5563cf89e08038bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tú lo dejarías manejar solo? Escribe sí o no.",
+  "heard": "Tú lo dejarías manejar solo. Escribe sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d64dc780ab9fb054": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis puedes robarte el cajero completo.",
+  "heard": "En GTA 6 puedes probarte el cajero completo.",
+  "match": 0.75,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a4e3e3ee2f177e47": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Necesitas una camioneta con cabrestante.",
+  "heard": "Necesitas una camioneta con cabrestante.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "01c8b39ac67d0412": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, lleva la camioneta a un taller.",
+  "heard": "Primero, lleva la camioneta a un taller.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7ebca7e04e51491c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra a Carrocería, luego a Remolque, y compra el cabrestante.",
+  "heard": "Entra a carro cerida, luego a remolque y compra el cabrestante.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "0eb7d6e6a8d3a35c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Acércate en reversa a un cajero de la calle hasta que se enganche, y acelera.",
+  "heard": "Acércate en reversa a un cajero de la calle hasta que se enganche y decelera.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "8f768a5b7aa32875": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pero antes consigue el bloqueador de tinte del capítulo tres, o el tinte puede arruinar el dinero.",
+  "heard": "Pero antes consigue el bloqueador de tinte del capítulo 3, o el tinte puede arruinar el dinero.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "c1e117b5805072b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya te robaste uno? Escribe sí o no.",
+  "heard": "Ya te robaste uno, escribe sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b731ead8a2e0897d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis te puedes robar el cajero completo.",
+  "heard": "En GTA 6 te puedes probar el cajero completo.",
+  "match": 0.78,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "b01f9f639abb2bdc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Acércate en reversa a un cajero de la calle hasta que se enganche. Luego, pisa el acelerador.",
+  "heard": "Acércate en reversa a un cajero de la calle hasta que se enganche, luego pisa el acelerador.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3467ef3e438d4e71": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis puedes llevarte el cajero completo.",
+  "heard": "En GTA 6 puedes llevarte el cajero completo.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ce7c2a8aa526df97": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, llévala a un taller.",
+  "heard": "Primero, llévala a un taller.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e8be054f3f5b9ec4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el mapa, busca un cajero verde. Acércate en reversa hasta que se enganche. Acelera y arrástralo hasta que suelte el dinero.",
+  "heard": "En el mapa, busca un cajero verde, acércate en revés hasta que se enganche, acelera y arrastralo hasta que suelte del dinero.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "3a988de8561f0420": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis tu carro puede llevar cinco cambios de ropa.",
+  "heard": "En GTA 6 tu carro puede llevar 5 cambios de ropa.",
+  "match": 0.82,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "f4b2fc6303cd0cab": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Son hasta cinco por personaje, y van en tu vehículo personal.",
+  "heard": "Son hasta 5 por personaje y van en tu vehículo personal.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "da8fcd1fe422f1a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve al guardarropa de tu refugio y elige uno de tus conjuntos guardados.",
+  "heard": "Ve al guardarropa de tu befugio y elige uno de tus conjuntos guardados.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "19b0eac595d9a330": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego presiona cuadrado, o X en Équisbox, para mandarlo a la cajuela.",
+  "heard": "Luego presiona cuadrado, o X en Xbox, para mandarlo a la cajuela.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "d14ffc18a02caf88": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para cambiarte, abre la cajuela, mantén presionado L1, presiona R1 y elígelo. En Équisbox, LB y RB.",
+  "heard": "Para cambiarte, abre la cajuela, mantén presionado, L1 presiona R1 y elígelo en Xbox LB y DRB.",
+  "match": 0.94,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "cf79408fb7140f93": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuántos llevas tú? Escribe un número del cero al cinco.",
+  "heard": "¿Cuántos llevas tú? Escribe un número del cero al cinco.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "180c14ef432d51a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para curarte en GTA seis, usa Zombix o come algo.",
+  "heard": "Para curarte en GTA 6, usa zombix .com algo.",
+  "match": 0.74,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "0950d85bbd3c24c0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si solo esperas, la vida se recupera a medias.",
+  "heard": "Si solo esperas, la vida se recupera a medias.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d03036ba4849fb6b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el mapa, busca un cajero verde. Acércate a él en reversa, hasta que se enganche. Acelera y arrástralo hasta que suelte el dinero.",
+  "heard": "En el mapa busca un cajero verde, acercate a él en reversa, hasta que se enganche, acelera y arrastralo hasta que suelte el dinero.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a82509987825e9c5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para curarte en GTA seis, come algo o usa Zombix.",
+  "heard": "Para curarte en GTA 6, come algo o usa zombics.",
+  "match": 0.8,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "aa3f4dfd7a0a4b8e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra a Carrocería, a Remolque, y compra el cabrestante.",
+  "heard": "Entra a carro cerida, arremolque y compra el cabrestante.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "115bfb13a60c4206": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya robaste uno? Escribe sí o no.",
+  "heard": "Ya robaste uno, escribe sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "85ad0974a2a1fd42": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el mapa, busca un cajero verde.",
+  "heard": "En el mapa busca un cajero verde.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ffdc37eba8ed41ae": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Acércate a él en reversa, hasta que se enganche. Acelera y arrástralo hasta que suelte el dinero.",
+  "heard": "Acércate a él en reversa, hasta que se enganche, acelera y dar rastralo hasta que suelte del dinero.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "08495a179adb2139": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Acércate a él en reversa, hasta que se enganche. Acelera, y arrástralo hasta que suelte el dinero.",
+  "heard": "acércate a él en reversa, hasta que se enganche, acelera, y la rástralo hasta que suelte el dinero.",
+  "match": 0.91,
+  "terms": {}
  }
 }
