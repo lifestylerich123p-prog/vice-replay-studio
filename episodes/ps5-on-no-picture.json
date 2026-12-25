@@ -1,0 +1,416 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-on-no-picture",
+ "title": "PS5 on but no picture? Try this first",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a console with its light on and a dark TV with a question mark, lettering PS5 IS ON / NO PICTURE?",
+ "short_title": "PS5 on but no picture? Try this first 📺",
+ "short_title_options": [
+  "PS5 on but no picture? Try this first 📺",
+  "PS5 black screen: the 20-minute fix",
+  "PS5 has no signal on TV? Do this"
+ ],
+ "short_description": "Console on, TV on, no picture? PlayStation's own checklist: 1) check that the HDMI cable is firmly in at both ends, try another cable or another HDMI port on the TV, and make sure the TV is on the right input. 2) Connect the PS5 straight to the TV: disconnect sound bars, home theaters and capture devices to see if that fixes it. 3) Turn the screen and the console off completely, disconnect both power cables, wait 20 minutes, reconnect and turn everything on. 4) Check that the TV has its latest firmware. Still nothing? PlayStation sends you to PlayStation Repairs.\n\nDrawings: our own illustrations. Source: PlayStation Support (picture and sound issues with your PS5 console).",
+ "pinned_comment": "Did the picture come back? YES or NO 👇",
+ "short_pinned_comment_es": "¿Volvió la imagen? SÍ o NO 👇",
+ "tags": [
+  "ps5 no picture",
+  "ps5 black screen",
+  "ps5 no signal",
+  "ps5 hdmi not working",
+  "ps5 on but no picture on tv"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿PS5 encendida y sin imagen? Haz esto 📺",
+  "title_options": [
+   "¿PS5 encendida y sin imagen? Haz esto 📺",
+   "PS5 no da imagen: prueba esto primero"
+  ],
+  "description": "¿La consola y la tele están encendidas y no hay imagen? La lista de PlayStation: 1) revisa que el cable HDMI esté bien conectado en los dos extremos, prueba otro cable u otro puerto HDMI de la tele y elige la entrada correcta. 2) Conecta la PS5 directo a la tele: desconecta barras de sonido, equipos de cine en casa y capturadoras para ver si se arregla. 3) Apaga la pantalla y la consola por completo, desconecta los dos cables de alimentación, espera 20 minutos, vuelve a conectarlos y enciende todo. 4) Revisa que la tele tenga su firmware más reciente. ¿Sigue igual? PlayStation te manda a PlayStation Repairs.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (problemas de imagen y sonido con la consola PS5).",
+  "tags": [
+   "ps5 no da imagen",
+   "ps5 pantalla negra",
+   "ps5 sin señal",
+   "ps5 no da imagen hdmi",
+   "ps5 enciende pero no da imagen"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Check both ends of the HDMI cable and the TV's input",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "HDMI"
+   ],
+   "keywords_es": [
+    "HDMI"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Make sure to also have the correct channel selected for HDMI.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8aa82a2b99de7b6c",
+      "fetched": "2026-12-25T03:24:36Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Además, asegúrate de tener seleccionado el canal correcto para HDMI.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "704f347c456b51d4",
+      "fetched": "2026-12-25T03:24:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Connect the console straight to the TV without sound bars or capture devices",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "straight to the TV"
+   ],
+   "keywords_es": [
+    "directo a la tele"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Connect the PS5 console directly to the HDMI port on the screen. If you have other devices connected to your screen (sound bar, home theater, game capture devices, etc.), disconnect them to see if this fixes the issue.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8aa82a2b99de7b6c",
+      "fetched": "2026-12-25T03:24:36Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Conecta la consola PS5 al puerto HDMI en la pantalla de forma directa.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "704f347c456b51d4",
+      "fetched": "2026-12-25T03:24:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn both off completely, unplug, wait 20 minutes, reconnect",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "20 minutes"
+   ],
+   "keywords_es": [
+    "20 minutos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Turn off your screen and PS5 console completely. Disconnect their power cables, wait 20 minutes, and then reconnect the power cables again.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8aa82a2b99de7b6c",
+      "fetched": "2026-12-25T03:24:36Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Apaga la pantalla y la consola PS5 por completo. Desconecta los cables de alimentación, espera 20 minutos y vuelve a conectarlos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "704f347c456b51d4",
+      "fetched": "2026-12-25T03:24:36Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PS5 IS ON NO PICTURE?",
+   "text": "Your PS5 is on, but the TV stays black. Try this.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 IS ON",
+     "NO PICTURE?"
+    ],
+    "pink": [
+     "NO PICTURE?"
+    ],
+    "bg": "photo:media/art/nopic-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PS5 ENCENDIDA ¿SIN IMAGEN?",
+   "text_es": "Tu PS5 está encendida, pero la tele sigue en negro. Prueba esto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 ENCENDIDA",
+     "¿SIN IMAGEN?"
+    ],
+    "pink": [
+     "¿SIN IMAGEN?"
+    ],
+    "bg": "photo:media/art/nopic-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "1. HDMI CABLE BOTH ENDS",
+   "text": "Check both ends of the HDMI cable, and the input on your TV.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. HDMI CABLE",
+     "BOTH ENDS"
+    ],
+    "pink": [
+     "BOTH ENDS"
+    ],
+    "bg": "photo:media/art/nopic-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "1. CABLE HDMI LOS DOS EXTREMOS",
+   "text_es": "Revisa los dos extremos del cable HDMI y la entrada de la tele.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. CABLE HDMI",
+     "LOS DOS EXTREMOS"
+    ],
+    "pink": [
+     "LOS DOS EXTREMOS"
+    ],
+    "bg": "photo:media/art/nopic-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2. STRAIGHT TO THE TV",
+   "text": "Connect it straight to the TV. No sound bar in between.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. STRAIGHT",
+     "TO THE TV"
+    ],
+    "pink": [
+     "TO THE TV"
+    ],
+    "bg": "photo:media/art/nopic-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "2. DIRECTO A LA TELE",
+   "text_es": "Conéctala directo a la tele, sin barra de sonido en medio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. DIRECTO",
+     "A LA TELE"
+    ],
+    "pink": [
+     "A LA TELE"
+    ],
+    "bg": "photo:media/art/nopic-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "3. OFF, UNPLUG WAIT 20 MINUTES",
+   "text": "Still black? Turn both off all the way, unplug them, and wait 20 minutes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. OFF, UNPLUG",
+     "WAIT 20 MINUTES"
+    ],
+    "pink": [
+     "WAIT 20 MINUTES"
+    ],
+    "bg": "photo:media/art/nopic-wait.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3. DESCONECTA ESPERA 20 MINUTOS",
+   "text_es": "¿Sigue en negro? Apaga las dos por completo, desconéctalas y espera 20 minutos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. DESCONECTA",
+     "ESPERA 20 MINUTOS"
+    ],
+    "pink": [
+     "ESPERA 20 MINUTOS"
+    ],
+    "bg": "photo:media/art/nopic-wait.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "PLUG IN TURN ON",
+   "text": "Then plug both in and turn them on.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLUG IN",
+     "TURN ON"
+    ],
+    "pink": [
+     "TURN ON"
+    ],
+    "bg": "photo:media/art/nopic-ok.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONECTA Y ENCIENDE",
+   "text_es": "Luego conecta las dos y enciéndelas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONECTA",
+     "Y ENCIENDE"
+    ],
+    "pink": [
+     "Y ENCIENDE"
+    ],
+    "bg": "photo:media/art/nopic-ok.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID IT COME BACK?",
+   "text": "Did the picture come back?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT",
+     "COME BACK?"
+    ],
+    "pink": [
+     "COME BACK?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿VOLVIÓ LA IMAGEN?",
+   "text_es": "¿Volvió la imagen?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VOLVIÓ",
+     "LA IMAGEN?"
+    ],
+    "pink": [
+     "LA IMAGEN?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}
