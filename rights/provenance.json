@@ -340,7 +340,8 @@
    "file": "media/art/back-usb.jpg",
    "exists": true,
    "episodes": [
-    "pc-on-no-picture"
+    "pc-on-no-picture",
+    "pc-screen-four-keys"
    ],
    "rights_id": "vice-replay-art",
    "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
@@ -740,6 +741,141 @@
    "exists": true,
    "episodes": [
     "pc-monitor-144hz"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/keys-ask.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-screen-four-keys"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/keys-four.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-screen-four-keys"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/keys-ok.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-screen-four-keys"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/keys-two.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-screen-four-keys"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/lap-fast.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-charger-games"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/lap-mode.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-charger-games"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/lap-plug.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-charger-games"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/lap-search.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-charger-games"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/lap-slow.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-charger-games"
    ],
    "rights_id": "vice-replay-art",
    "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
@@ -9412,7 +9548,7 @@
   "piper-voice": 44,
   "rockstar-official-gameplay": 32,
   "rockstar-official-screens": 184,
-  "vice-replay-art": 105,
+  "vice-replay-art": 114,
   "vice-replay-diagrams": 52,
   "vice-replay-theme": 1,
   "vicereplay-site-recordings": 6

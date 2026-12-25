@@ -5595,5 +5595,47 @@
   "heard": "La tuya te habló de repente.",
   "match": 1.0,
   "terms": {}
+ },
+ "d9ac118af36877f4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si la pantalla de tu PC se pone negra o falla, prueba primero estas cuatro teclas.",
+  "heard": "Si la pantalla de tu PC se pone negra o falla, prueba primero estas cuatro teclas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "4958ecfb173480ce": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén presionadas Windows, Control y Shift, y toca la B.",
+  "heard": "mantén presionadas Windows, Control y Shift y toca la B.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a8d58edc260fa6b3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así se restablece la configuración de pantalla, y a veces con eso basta.",
+  "heard": "Así se restablece la configuración de pantalla y a veces con eso basta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "4ecaf014da6d619f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Dos pantallas y una negra? Presiona Windows y P, y elige dónde quieres la imagen.",
+  "heard": "Dos pantallas y una negra, presiona Windows IP y elige donde quieres la imagen.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "9a2e412e6eda32dd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Sigue igual? Si no se está actualizando, apaga la PC, desconecta lo extra y enciéndela otra vez.",
+  "heard": "Si de igual, si no se está actualizando, apaga la PC, desconecta lo extra y enciende la otra vez.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "250cec6eaf8f684c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te funcionó el atajo?",
+  "heard": "Te funcionó el atajo.",
+  "match": 1.0,
+  "terms": {}
  }
 }

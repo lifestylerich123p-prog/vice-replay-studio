@@ -21,7 +21,7 @@
  ],
  "short_description": "PC screen black or glitching while the PC is on? On Windows 11 or 10, hold Windows + Ctrl + Shift and press B. It resets the display settings, and ASUS says that sometimes resolves display problems. Two screens and only one shows a picture? Press Windows + P and pick which one to use. Still black? First check the monitor's cable, power and input. Then turn the PC off (you'll lose unsaved work), unplug the extra devices (USB drives, printers, extra monitors) and start it again. Still nothing? Go to your PC maker's support page.\n\nDon't force the PC off while it's updating. ASUS also says to wait about 5 to 10 minutes, with the PC plugged in, if you just updated the BIOS or changed the memory, or if the power light is blinking (on a laptop, the battery light): the screen can stay black while the PC works.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (black screen and external display troubleshooting).",
  "pinned_comment": "Did you know this shortcut? Yes or no 👇",
- "short_pinned_comment_es": "¿Conocías este atajo? Sí o no 👇",
+ "short_pinned_comment_es": "¿Te funcionó el atajo? Sí o no 👇",
  "tags": [
   "pc black screen",
   "windows ctrl shift b",
@@ -255,7 +255,7 @@
     "updating"
    ],
    "keywords_es": [
-    "actualizándose"
+    "actualizando"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -434,7 +434,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿SIGUE IGUAL? DESCONECTA LO EXTRA",
-   "text_es": "¿Sigue igual? Si la PC no está actualizándose, apágala, desconecta los dispositivos extra y enciéndela otra vez.",
+   "text_es": "¿Sigue igual? Si no se está actualizando, apaga la PC, desconecta lo extra y enciéndela otra vez.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -466,16 +466,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿CONOCÍAS ESTE ATAJO?",
-   "text_es": "¿Conocías este atajo?",
+   "headline_es": "¿TE FUNCIONÓ EL ATAJO?",
+   "text_es": "¿Te funcionó el atajo?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿CONOCÍAS",
-     "ESTE ATAJO?"
+     "¿TE FUNCIONÓ",
+     "EL ATAJO?"
     ],
     "pink": [
-     "ESTE ATAJO?"
+     "EL ATAJO?"
     ],
     "bg": "photo:media/art/keys-ask.jpg",
     "band": "top",
