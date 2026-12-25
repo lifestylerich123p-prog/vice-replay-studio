@@ -1,72 +1,22 @@
 {
- "at": "2026-12-24T19:37:47.019183+00:00",
+ "at": "2026-12-25T19:37:53.539325+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
-   "id": "Vdiky02PsqY",
-   "title": "How to install an SSD in PS5 for GTA 6 🔧",
-   "age_h": 92.6,
-   "views": 794,
-   "format": "other",
-   "slug": "gta6-ps5-ssd-install",
-   "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 591,
-   "baseline": 118,
-   "baseline_n": 7,
-   "baseline_group": "same format",
-   "ratio": 5.0,
-   "family": "hardware",
-   "ready": [
-    "ps5-transfer-gta6-new-ps5",
-    "ps5-gta6-crash-first-steps"
-   ],
-   "scores": {
-    "ps5-transfer-gta6-new-ps5": 0.59,
-    "ps5-gta6-crash-first-steps": 0.59
-   },
-   "research_next": [],
-   "research_required": [],
-   "related_existing": [
-    "gta6-cheat-codes-that-work",
-    "gta6-no-60fps-ps5-pro",
-    "gta6-pc-remote-play",
-    "gta6-portal-necesita-ps5-es",
-    "gta6-portal-needs-ps5",
-    "gta6-ps4-xbox-one-es",
-    "gta6-ps5-backup-usb",
-    "gta6-ps5-clips-to-phone",
-    "gta6-ps5-console-sharing",
-    "gta6-ps5-crash-first-steps",
-    "gta6-ps5-download-rest-mode",
-    "gta6-ps5-pro-worth-it-buy",
-    "gta6-ps5-redeem-code",
-    "gta6-ps5-save-clip",
-    "gta6-ps5-screenshot",
-    "gta6-ps5-ssd-equivocado-es",
-    "gta6-ps5-ssd-to-new-ps5",
-    "gta6-ps5-ssd-wrong-buy",
-    "gta6-ps5-transfer-new-ps5",
-    "gta6-ps5-usb-make-room"
-   ],
-   "note": ""
-  },
-  {
-   "platform": "youtube-en",
    "id": "jFMmXKz9piE",
    "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
-   "age_h": 54.6,
+   "age_h": 78.6,
    "views": 389,
    "format": "other",
    "slug": "gta6-scuba-gear-where",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 360,
-   "baseline": 118,
-   "baseline_n": 7,
+   "baseline": 114.0,
+   "baseline_n": 8,
    "baseline_group": "same format",
-   "ratio": 3.1,
+   "ratio": 3.2,
    "family": "map",
    "ready": [],
    "scores": {},
@@ -78,13 +28,14 @@
      "key": "miami-la-perle",
      "eligibility": "RESEARCH_REQUIRED",
      "why": "status research",
-     "potential_score": 0.659
+     "potential_score": 0.66
     }
    ],
    "related_existing": [
     "gta6-laptop-password-garage",
     "gta6-secret-radio-posters",
     "gta-tier-list-maps",
+    "gta6-alien-base-where",
     "gta6-alligators-where",
     "gta6-backrooms-where",
     "gta6-barber-shop-where",
@@ -95,13 +46,12 @@
     "gta6-christmas-house-where",
     "gta6-clothing-stores-where",
     "gta6-contenedores-scoop-es",
+    "gta6-demolition-derby-where",
     "gta6-dexter-apartment-map",
     "gta6-dinero-del-loro-es",
     "gta6-early-helicopter",
     "gta6-garage-locations",
-    "gta6-ghost-ship-where",
-    "gta6-giant-crab",
-    "gta6-golf-where"
+    "gta6-ghost-ship-night"
    ],
    "note": ""
   }
