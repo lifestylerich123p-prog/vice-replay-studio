@@ -17737,7 +17737,7 @@
   "slug": "gta6-moses-sultan-free",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-20 09:54 ET",
@@ -17840,6 +17840,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-25 6:00 PM ET"
+   ],
+   [
+    "2026-12-25 18:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -17860,7 +17866,8 @@
   "video_sha256": "6e373195230a469aae589369c1a0759ae47697c6d9d32ccd6aaebda879dc51de",
   "evaluated_iso": "2026-12-24T04:02:41-05:00",
   "slot_kind": "routine",
-  "video_id": "UeajED2G6kU"
+  "video_id": "UeajED2G6kU",
+  "published_verified": "2026-12-25 18:11 ET"
  },
  "gta6-whistle-how:short:youtube-en": {
   "slug": "gta6-whistle-how",

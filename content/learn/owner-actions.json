@@ -1247,6 +1247,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-25"
+  },
+  "pin:UeajED2G6kU": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on UeajED2G6kU",
+   "link": "https://studio.youtube.com/video/UeajED2G6kU/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got the Sultan yet? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-25"
   }
  }
 }
