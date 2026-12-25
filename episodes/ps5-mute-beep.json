@@ -1,0 +1,501 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-mute-beep",
+ "title": "How to turn off the PS5 beep",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a console with a small speaker sign above it, lettering YOUR PS5'S BEEP / CAN GO QUIET",
+ "short_title": "How to turn off the PS5 beep 🔕",
+ "short_title_options": [
+  "How to turn off the PS5 beep 🔕",
+  "Your PS5 beep has an off switch",
+  "PS5 beep too loud at night? Do this"
+ ],
+ "short_description": "PlayStation lets you quiet the beep your PS5 makes when you turn it on or off. Go to Settings > System > Beep and Light. Mute Beep Sound covers the beep when you turn the console on or off or put it in rest mode; other beeps aren't affected. If you only want it quieter, go to Volume and choose High (Standard), Medium or Low. In the same menu, Brightness changes the power light: Dim, Medium or Bright.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (how to adjust the PS5 console beep sound and light).",
+ "pinned_comment": "Beep on or beep off? Pick one 👇",
+ "short_pinned_comment_es": "¿Con pitido o sin pitido? Elige uno 👇",
+ "tags": [
+  "ps5 turn off beep",
+  "ps5 mute beep sound",
+  "ps5 beep sound",
+  "how to turn off ps5 beep",
+  "ps5 beep and light"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Cómo quitar el pitido de la PS5 🔕",
+  "title_options": [
+   "Cómo quitar el pitido de la PS5 🔕",
+   "El pitido de tu PS5 se puede apagar"
+  ],
+  "description": "PlayStation permite silenciar el pitido que hace la PS5 cuando la enciendes o la apagas. Ve a Configuración > Sistema > Luz y sonido. La opción Silenciar pitido se aplica al encender o apagar la consola, o cuando entra en modo de reposo; los demás pitidos siguen igual. Si solo lo quieres más bajo, entra en Volumen y elige Alto (estándar), Medio o Bajo. En el mismo menú, Brillo cambia la luz de encendido: Tenue, Medio o Brillante.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (cómo ajustar el sonido del pitido y las luces de la consola PS5).",
+  "tags": [
+   "quitar pitido ps5",
+   "silenciar pitido ps5",
+   "ps5 pitido al encender",
+   "apagar sonido ps5 al encender",
+   "ps5 luz y sonido"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-console-beep-sound/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-console-beep-sound/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's page read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Mute Beep Sound covers the beep when the console turns on or off or enters rest mode; other beeps stay",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Mute Beep Sound",
+    "Other beeps"
+   ],
+   "keywords_es": [
+    "Silenciar pitido",
+    "demás pitidos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + limit",
+     "quote": "Mute Beep Sound applies to the beep sound made when you turn your console on or off, or enter rest mode. Other beep sounds are not affected by this setting.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4dec5410e4d55af5",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + limit (es)",
+     "quote": "La opción Silenciar pitido se aplica al pitido que se oye cuando enciendes o apagas la consola, o cuando esta entra en modo de reposo. Los demás pitidos no se ven afectados por esta configuración.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0546c43d7126b458",
+      "fetched": "2026-12-25T03:24:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The setting is in Settings, System, Beep and Light",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Beep and Light"
+   ],
+   "keywords_es": [
+    "Luz y sonido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "where",
+     "quote": "Go to the home screen, and select Settings > System . Select Beep and Light .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4dec5410e4d55af5",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "where (es)",
+     "quote": "Ve a la pantalla de inicio y selecciona Configuración > Sistema . Selecciona Luz y sonido .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0546c43d7126b458",
+      "fetched": "2026-12-25T03:24:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The beep's volume can be set to Low",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Volume"
+   ],
+   "keywords_es": [
+    "Volumen"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "quieter",
+     "quote": "Select Volume and then select High (Standard) , Medium , or Low .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4dec5410e4d55af5",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "quieter (es)",
+     "quote": "Selecciona Volumen y, luego, selecciona Alto (estándar) , Medio o Bajo .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0546c43d7126b458",
+      "fetched": "2026-12-25T03:24:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The power light can be dimmed in the same menu",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Brightness"
+   ],
+   "keywords_es": [
+    "Brillo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "light",
+     "quote": "Select Beep and Light > Brightness . Select Dim, Medium or Bright .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "4dec5410e4d55af5",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-beep-sound/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "light (es)",
+     "quote": "Selecciona Luz y sonido > Brillo . Selecciona Tenue, Medio o Brillante .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0546c43d7126b458",
+      "fetched": "2026-12-25T03:24:34Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "YOUR PS5'S BEEP CAN GO QUIET",
+   "text": "The beep your PS5 makes when you turn it on can be switched off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR PS5'S BEEP",
+     "CAN GO QUIET"
+    ],
+    "pink": [
+     "CAN GO QUIET"
+    ],
+    "bg": "photo:media/art/beep-on.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "EL PITIDO DE PS5 SE PUEDE QUITAR",
+   "text_es": "El pitido que hace tu PS5 al encenderla se puede quitar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL PITIDO DE PS5",
+     "SE PUEDE QUITAR"
+    ],
+    "pink": [
+     "SE PUEDE QUITAR"
+    ],
+    "bg": "photo:media/art/beep-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS > SYSTEM BEEP AND LIGHT",
+   "text": "Open Settings, System, then Beep and Light.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS > SYSTEM",
+     "BEEP AND LIGHT"
+    ],
+    "pink": [
+     "BEEP AND LIGHT"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONFIGURACIÓN LUZ Y SONIDO",
+   "text_es": "Abre Configuración, Sistema, y luego Luz y sonido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONFIGURACIÓN",
+     "LUZ Y SONIDO"
+    ],
+    "pink": [
+     "LUZ Y SONIDO"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHOOSE MUTE BEEP SOUND",
+   "text": "There, choose Mute Beep Sound.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHOOSE",
+     "MUTE BEEP SOUND"
+    ],
+    "pink": [
+     "MUTE BEEP SOUND"
+    ],
+    "bg": "photo:media/art/beep-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "ELIGE SILENCIAR PITIDO",
+   "text_es": "Ahí, elige Silenciar pitido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ELIGE",
+     "SILENCIAR PITIDO"
+    ],
+    "pink": [
+     "SILENCIAR PITIDO"
+    ],
+    "bg": "photo:media/art/beep-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "JUST QUIETER? VOLUME: LOW",
+   "text": "Just want it quieter? Set Volume to Low.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JUST QUIETER?",
+     "VOLUME: LOW"
+    ],
+    "pink": [
+     "VOLUME: LOW"
+    ],
+    "bg": "photo:media/art/beep-low.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿MÁS BAJITO? VOLUMEN: BAJO",
+   "text_es": "¿Solo lo quieres más bajito? Pon Volumen en Bajo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿MÁS BAJITO?",
+     "VOLUMEN: BAJO"
+    ],
+    "pink": [
+     "VOLUMEN: BAJO"
+    ],
+    "bg": "photo:media/art/beep-low.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LIGHT TOO BRIGHT? BRIGHTNESS: DIM",
+   "text": "Light too bright? Set Brightness to Dim.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LIGHT TOO BRIGHT?",
+     "BRIGHTNESS: DIM"
+    ],
+    "pink": [
+     "BRIGHTNESS: DIM"
+    ],
+    "bg": "photo:media/art/power-white.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿MOLESTA LA LUZ? BRILLO: TENUE",
+   "text_es": "¿Te molesta la luz? Pon Brillo en Tenue.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿MOLESTA LA LUZ?",
+     "BRILLO: TENUE"
+    ],
+    "pink": [
+     "BRILLO: TENUE"
+    ],
+    "bg": "photo:media/art/power-white.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OTHER BEEPS STAY",
+   "text": "Other beeps stay the same.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OTHER BEEPS",
+     "STAY"
+    ],
+    "pink": [
+     "STAY"
+    ],
+    "bg": "photo:media/art/beep-on.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LOS DEMÁS SIGUEN IGUAL",
+   "text_es": "Los demás pitidos siguen igual.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LOS DEMÁS",
+     "SIGUEN IGUAL"
+    ],
+    "pink": [
+     "SIGUEN IGUAL"
+    ],
+    "bg": "photo:media/art/beep-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BEEP ON OR BEEP OFF?",
+   "text": "Beep on, or beep off?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BEEP ON",
+     "OR BEEP OFF?"
+    ],
+    "pink": [
+     "OR BEEP OFF?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CON PITIDO O SIN PITIDO?",
+   "text_es": "¿Con pitido o sin pitido?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON PITIDO",
+     "O SIN PITIDO?"
+    ],
+    "pink": [
+     "O SIN PITIDO?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

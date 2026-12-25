@@ -19,7 +19,7 @@
   "Your PS4 games don't need PS5 space",
   "Play PS4 games from USB on your PS5"
  ],
- "short_description": "PlayStation says you can play PS4 games directly from USB extended storage on a PS5, so they don't have to fill the console. PS5 games are different: you can keep them on the USB drive, but you have to copy them back to play. The drive must be SuperSpeed USB 5 Gbps or later, 250 GB to 8 TB, and plugged straight into the console, not through a hub. Settings > Storage > USB Extended Storage > Format as USB Extended Storage (formatting erases the drive). To move a game: Game Library, highlight it, options button, Move Games and Apps. To send new PS4 downloads there automatically: Settings > Installation Location. Before you unplug the drive: Settings > Storage > USB Extended Storage > Safely Remove from PS5, or turn the console off completely (power light off).\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (USB extended storage on PS5 consoles).",
+ "short_description": "PlayStation says you can play PS4 games directly from USB extended storage on a PS5, so they don't have to fill the console. PS5 games are different: you can keep them on the USB drive, but you have to copy them back to play. The drive must be SuperSpeed USB 5 Gbps or later, 250 GB to 8 TB, and plugged straight into a SuperSpeed USB port on the console (not the Hi-Speed one on the front), not through a hub. Settings > Storage > USB Extended Storage > Format as USB Extended Storage (formatting erases the drive for good). Already used the drive for games on a PS4 or another PS5? Just connect it, don't format it again. To move a game: Game Library, highlight it, options button, Move Games and Apps. To send new PS4 downloads there automatically: Settings > Installation Location. Before you unplug the drive: Settings > Storage > USB Extended Storage > Safely Remove from PS5, or turn the console off completely (power light off).\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (USB extended storage on PS5 consoles).",
  "pinned_comment": "How many PS4 games are still on your PS5? 👇",
  "short_pinned_comment_es": "¿Cuántos juegos de PS4 tienes en tu PS5? 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "¿PS5 llena? Mueve estos juegos primero 💾",
    "Tus juegos de PS4 no tienen que ocupar tu PS5"
   ],
-  "description": "PlayStation dice que en la PS5 puedes jugar títulos de PS4 directamente desde una unidad USB, así que no tienen que llenar la consola. Los juegos de PS5 son otro caso: puedes guardarlos en la unidad, pero hay que copiarlos de vuelta para jugar. La unidad debe ser SuperSpeed USB de 5 Gbps o posterior, de 250 GB a 8 TB, y conectada directo a la consola, sin concentrador. Configuración > Almacenamiento > Almacenamiento ampliado USB > Formatear como almacenamiento ampliado USB (formatear borra la unidad). Para mover un juego: Biblioteca de juegos, selecciónalo, botón de opciones, Mover juegos y aplicaciones. Para que los juegos de PS4 nuevos se instalen ahí: Configuración > Ubicación de instalación. Antes de desconectar la unidad: Configuración > Almacenamiento > Almacenamiento ampliado USB > Quitar de forma segura de la PS5, o apaga la consola por completo (luz apagada).\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (Almacenamiento ampliado USB en consolas PS5).",
+  "description": "PlayStation dice que en la PS5 puedes jugar títulos de PS4 directamente desde una unidad USB, así que no tienen que llenar la consola. Los juegos de PS5 son otro caso: puedes guardarlos en la unidad, pero hay que copiarlos de vuelta para jugar. La unidad debe ser SuperSpeed USB de 5 Gbps o posterior, de 250 GB a 8 TB, y conectada directo a un puerto USB SuperSpeed de la consola (no el Hi-Speed de adelante), sin concentrador. Configuración > Almacenamiento > Almacenamiento ampliado USB > Formatear como almacenamiento ampliado USB (formatear borra la unidad para siempre). ¿Ya usabas la unidad para juegos en una PS4 o en otra PS5? Solo conéctala, no la formatees otra vez. Para mover un juego: Biblioteca de juegos, selecciónalo, botón de opciones, Mover juegos y aplicaciones. Para que los juegos de PS4 nuevos se instalen ahí: Configuración > Ubicación de instalación. Antes de desconectar la unidad: Configuración > Almacenamiento > Almacenamiento ampliado USB > Quitar de forma segura de la PS5, o apaga la consola por completo (luz apagada).\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (Almacenamiento ampliado USB en consolas PS5).",
   "tags": [
    "ps5 llena",
    "liberar espacio ps5",
@@ -434,28 +434,28 @@
    "payoff": false
   },
   {
-   "headline": "FORMAT IT ERASES THE DRIVE",
-   "text": "Format it in Settings, Storage. That erases the drive.",
+   "headline": "NEW DRIVE? FORMAT IT ERASES THE DRIVE",
+   "text": "New drive? Format it in Settings, Storage. That erases the drive.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "FORMAT IT",
-     "ERASES THE DRIVE"
+     "NEW DRIVE? FORMAT",
+     "IT ERASES THE DRIVE"
     ],
     "pink": [
-     "ERASES THE DRIVE"
+     "IT ERASES THE DRIVE"
     ],
     "bg": "photo:media/art/menu-row.jpg",
     "band": "top",
     "band_y1": 0.3,
     "src": "PlayStation Support"
    },
-   "headline_es": "FORMATEAR BORRA LA UNIDAD",
-   "text_es": "Dale formato en Configuración, Almacenamiento. Eso borra la unidad.",
+   "headline_es": "¿NUEVA? FORMATEAR BORRA LA UNIDAD",
+   "text_es": "¿Unidad nueva? Dale formato en Configuración, Almacenamiento. Eso borra la unidad.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "FORMATEAR",
+     "¿NUEVA? FORMATEAR",
      "BORRA LA UNIDAD"
     ],
     "pink": [
@@ -487,7 +487,7 @@
     "band_y1": 0.3
    },
    "headline_es": "BIBLIOTECA MOVER JUEGOS",
-   "text_es": "En Biblioteca de juegos, elige un juego, presiona opciones y luego Mover juegos y aplicaciones.",
+   "text_es": "En Biblioteca de juegos, resalta un juego, presiona opciones y luego Mover juegos y aplicaciones.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -506,7 +506,7 @@
   },
   {
    "headline": "PS5 GAMES STORE, NOT PLAY",
-   "text": "PS5 games can sit there too, but you can't play them there.",
+   "text": "That drive can hold PS5 games too, but you can't play them from it.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -521,7 +521,7 @@
     "band_y1": 0.3
    },
    "headline_es": "JUEGOS DE PS5 SOLO GUARDAR",
-   "text_es": "Los juegos de PS5 también caben, pero ahí no se pueden jugar.",
+   "text_es": "En la unidad también caben juegos de PS5, pero no se pueden jugar desde ahí.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -539,12 +539,12 @@
    "payoff": false
   },
   {
-   "headline": "HOW MANY DO YOU HAVE?",
-   "text": "How many do you still have?",
+   "headline": "HOW MANY PS4 GAMES DO YOU HAVE?",
+   "text": "How many PS4 games do you still have?",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "HOW MANY",
+     "HOW MANY PS4 GAMES",
      "DO YOU HAVE?"
     ],
     "pink": [
@@ -554,16 +554,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿CUÁNTOS TIENES TÚ?",
-   "text_es": "¿Cuántos tienes tú?",
+   "headline_es": "¿CUÁNTOS JUEGOS DE PS4 TIENES?",
+   "text_es": "¿Cuántos juegos de PS4 tienes tú?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿CUÁNTOS",
-     "TIENES TÚ?"
+     "¿CUÁNTOS JUEGOS",
+     "DE PS4 TIENES?"
     ],
     "pink": [
-     "TIENES TÚ?"
+     "DE PS4 TIENES?"
     ],
     "bg": "photo:media/art/tv-game.jpg",
     "band": "top",

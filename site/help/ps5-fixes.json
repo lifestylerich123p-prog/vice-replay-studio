@@ -181,11 +181,15 @@
      },
      {
       "p": "PlayStation's warning: if you pull the cord while the light is on or blinking, data can be lost or corrupted and the console can be damaged."
+     },
+     {
+      "p": "<b>One exception: a frozen console.</b> If the light only blinks white, or stays blue, PlayStation says to unplug the console, wait <b>3 minutes</b>, plug it back in and turn it on."
      }
     ],
     "src": [
      "ps5-guide",
-     "power-saving"
+     "power-saving",
+     "lights"
     ]
    },
    {
@@ -222,6 +226,58 @@
     ],
     "src": [
      "noise"
+    ]
+   },
+   {
+    "id": "beep",
+    "h2": "How to turn off the PS5 beep",
+    "q": "The beep is too loud",
+    "a": "Settings, System, Beep and Light: choose Mute Beep Sound, or set the volume to Low.",
+    "pic": [
+     "beep-off",
+     "Our drawing: a console with a crossed-out speaker sign above it",
+     "Mute Beep Sound covers turning on, turning off and rest mode."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "On the home screen go to <b>Settings &gt; System &gt; Beep and Light</b>.",
+       "To silence it, choose <b>Mute Beep Sound</b>.",
+       "To make it quieter instead, open <b>Volume</b> and choose High (Standard), Medium or <b>Low</b>.",
+       "Power light too bright? Open <b>Brightness</b> and choose <b>Dim</b>, Medium or Bright."
+      ]
+     },
+     {
+      "p": "Mute Beep Sound covers the beep when the console turns on or off or enters rest mode. PlayStation says other beeps aren't affected."
+     }
+    ],
+    "src": [
+     "beep"
+    ]
+   },
+   {
+    "id": "voice",
+    "h2": "PS5 reads everything out loud? How to stop the voice",
+    "q": "The PS5 started talking",
+    "a": "That's the screen reader. Press the PS button and triangle together to pause it.",
+    "pic": [
+     "tv-talk",
+     "Our drawing: a TV with a settings list and a speech bubble with sound bars",
+     "The screen reader reads the text on the screen."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Press the <b>PS button and the triangle button at the same time</b>. The voice pauses; do it again and it goes on.",
+       "To switch it off, go to <b>Settings &gt; Accessibility &gt; Screen Reader</b> and turn off <b>Enable Screen Reader</b>."
+      ]
+     },
+     {
+      "p": "The screen reader is an accessibility feature many players need, so check with the other people who use the console first. You can also change its speed, voice and volume in the same place."
+     }
+    ],
+    "src": [
+     "accessibility"
     ]
    },
    {
@@ -491,11 +547,15 @@
      },
      {
       "p": "PlayStation lo advierte: si jalas el cable con la luz encendida o parpadeando, puedes perder o dañar datos, y hasta dañar la consola."
+     },
+     {
+      "p": "<b>Una excepción: la consola bloqueada.</b> Si la luz solo parpadea en blanco o se queda azul, PlayStation dice que desconectes la consola, esperes <b>3 minutos</b>, la vuelvas a enchufar y la enciendas."
      }
     ],
     "src": [
      "ps5-guide",
-     "power-saving"
+     "power-saving",
+     "lights"
     ]
    },
    {
@@ -532,6 +592,58 @@
     ],
     "src": [
      "noise"
+    ]
+   },
+   {
+    "id": "pitido",
+    "h2": "Cómo quitar el pitido de la PS5",
+    "q": "El pitido suena muy fuerte",
+    "a": "Configuración, Sistema, Luz y sonido: elige Silenciar pitido o pon el volumen en Bajo.",
+    "pic": [
+     "beep-off",
+     "Dibujo propio: una consola con el signo de un altavoz tachado encima",
+     "Silenciar pitido vale al encender, al apagar y en modo de reposo."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "En la pantalla de inicio ve a <b>Configuración &gt; Sistema &gt; Luz y sonido</b>.",
+       "Para quitarlo, elige <b>Silenciar pitido</b>.",
+       "Si solo lo quieres más bajo, abre <b>Volumen</b> y elige Alto (estándar), Medio o <b>Bajo</b>.",
+       "¿Te molesta la luz? Abre <b>Brillo</b> y elige <b>Tenue</b>, Medio o Brillante."
+      ]
+     },
+     {
+      "p": "Silenciar pitido se aplica al encender o apagar la consola y cuando entra en modo de reposo. PlayStation dice que los demás pitidos no cambian."
+     }
+    ],
+    "src": [
+     "beep"
+    ]
+   },
+   {
+    "id": "voz",
+    "h2": "¿La PS5 lee todo en voz alta? Cómo quitar la voz",
+    "q": "La PS5 empezó a hablar",
+    "a": "Es el lector de pantalla. Presiona el botón PS y triángulo a la vez para pausarlo.",
+    "pic": [
+     "tv-talk",
+     "Dibujo propio: una tele con una lista de ajustes y un globo de voz con barras de sonido",
+     "El lector de pantalla lee el texto que hay en la pantalla."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Presiona el <b>botón PS y el botón triángulo al mismo tiempo</b>. La voz se pausa; hazlo otra vez y sigue.",
+       "Para quitarla, ve a <b>Configuración &gt; Accesibilidad &gt; Lector de pantalla</b> y desactívalo ahí."
+      ]
+     },
+     {
+      "p": "El lector de pantalla es una función de accesibilidad que muchos jugadores necesitan: pregunta antes a quienes usan la consola contigo. Ahí mismo puedes cambiar la velocidad, la voz y el volumen."
+     }
+    ],
+    "src": [
+     "accessibility"
     ]
    },
    {

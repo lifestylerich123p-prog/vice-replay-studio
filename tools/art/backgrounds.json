@@ -72,4 +72,9 @@
 {"name": "hz-limit", "scene": "hz", "opts": {"k": "limit"}},
 {"name": "menu-warn", "scene": "menu", "opts": {"row": 2, "warn": 1}},
 {"name": "pad-slots-ps5", "scene": "four", "opts": {"lit": 3, "dots": 1, "hot": ["home", "up"]}},
-{"name": "menu-first", "scene": "menu", "opts": {"row": 0}}]
+{"name": "menu-first", "scene": "menu", "opts": {"row": 0}},
+{"name": "beep-on", "scene": "beep", "opts": {"mark": "on"}},
+{"name": "beep-low", "scene": "beep", "opts": {"mark": "low"}},
+{"name": "beep-off", "scene": "beep", "opts": {"mark": "off"}},
+{"name": "tv-talk", "scene": "talk", "opts": {}},
+{"name": "tv-talk-off", "scene": "talk", "opts": {"off": 1}}]

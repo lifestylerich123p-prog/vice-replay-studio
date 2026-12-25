@@ -211,6 +211,36 @@
     "name": "Soporte de PlayStation: encender, apagar y modo de reposo",
     "url": "https://www.playstation.com/es-mx/support/hardware/power-saving/"
    }
+  },
+  "lights": {
+   "en": {
+    "name": "PlayStation Support: what the power light means",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: qué significa la luz de encendido",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/"
+   }
+  },
+  "beep": {
+   "en": {
+    "name": "PlayStation Support: beep sound and light",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-beep-sound/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: sonido del pitido y luces",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-beep-sound/"
+   }
+  },
+  "accessibility": {
+   "en": {
+    "name": "PlayStation Support: accessibility settings",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5-accessibility-settings/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: configuración de accesibilidad",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5-accessibility-settings/"
+   }
   }
  }
 }

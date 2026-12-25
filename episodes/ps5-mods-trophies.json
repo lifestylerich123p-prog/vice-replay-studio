@@ -273,7 +273,7 @@
     "band_y1": 0.3
    },
    "headline_es": "HAZ ESTO ANTES PARTIDA APARTE",
-   "text_es": "Así que antes del primer mod, crea una partida aparte y cárgala solo con los mods desactivados.",
+   "text_es": "Así que antes del primer mod, guarda una partida aparte y cárgala solo con los mods desactivados.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -292,31 +292,31 @@
    "result": true
   },
   {
-   "headline": "EVERY GAME CHECK ITS RULE",
+   "headline": "EVERY GAME HAS ITS OWN RULE",
    "text": "Every game has its own rule, so check before you install.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "EVERY GAME",
-     "CHECK ITS RULE"
+     "HAS ITS OWN RULE"
     ],
     "pink": [
-     "CHECK ITS RULE"
+     "HAS ITS OWN RULE"
     ],
     "bg": "photo:media/art/menu-row.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "CADA JUEGO REVISA SU REGLA",
+   "headline_es": "CADA JUEGO TIENE SU REGLA",
    "text_es": "Cada juego tiene su regla. Revísala antes de instalar.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "CADA JUEGO",
-     "REVISA SU REGLA"
+     "TIENE SU REGLA"
     ],
     "pink": [
-     "REVISA SU REGLA"
+     "TIENE SU REGLA"
     ],
     "bg": "photo:media/art/menu-row.jpg",
     "band": "top",

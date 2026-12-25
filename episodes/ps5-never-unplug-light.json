@@ -19,7 +19,7 @@
   "PS5 light orange? Don't pull the plug",
   "What the PS5 light colors mean"
  ],
- "short_description": "PlayStation's own warning: disconnect the PS5's power cord only when the power indicator is off. If you do it while the light is on or blinking, data might be lost or corrupted and you might damage the console. White light = the console is on. Orange = rest mode. No light = off. To turn it off completely: if it's in rest mode, press the PS button to wake it first; then control center (PS button), Power, Turn Off PS5.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (PS5 console guide; PS5 button functions).",
+ "short_description": "PlayStation's own warning: disconnect the PS5's power cord only when the power indicator is off. If you do it while the light is on or blinking, data might be lost or corrupted and you might damage the console. White light = the console is on. Orange = rest mode. No light = off. To turn it off completely: if it's in rest mode, press the PS button to wake it first; then control center (PS button), Power, Turn Off PS5. One exception: if the console is frozen (the light only blinks white, or stays blue), PlayStation says to unplug it, wait 3 minutes, plug it back in and turn it on.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (PS5 console guide; PS5 button functions).",
  "pinned_comment": "Do you use rest mode or turn it off all the way? 👇",
  "short_pinned_comment_es": "¿Usas el modo de reposo o la apagas completa? 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "No desconectes tu PS5 si ves esta luz ⚠️",
    "¿Luz naranja en tu PS5? No la desconectes"
   ],
-  "description": "La advertencia de PlayStation: desconecta el cable de alimentación de la PS5 solo cuando el indicador de encendido esté apagado. Si lo haces con la luz encendida o parpadeando, es posible que los datos se pierdan o se corrompan, y podrías dañar la consola. Luz blanca = la consola está encendida. Naranja = modo de reposo. Sin luz = apagada. Para apagarla por completo: si está en modo de reposo, presiona el botón PS para encenderla; luego centro de control (botón PS), Encendido, Apagar PS5.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (guía de la consola PS5; funciones de los botones de la PS5).",
+  "description": "La advertencia de PlayStation: desconecta el cable de alimentación de la PS5 solo cuando el indicador de encendido esté apagado. Si lo haces con la luz encendida o parpadeando, es posible que los datos se pierdan o se corrompan, y podrías dañar la consola. Luz blanca = la consola está encendida. Naranja = modo de reposo. Sin luz = apagada. Para apagarla por completo: si está en modo de reposo, presiona el botón PS para encenderla; luego centro de control (botón PS), Encendido, Apagar PS5. Una excepción: si la consola está bloqueada (la luz solo parpadea en blanco o se queda azul), PlayStation dice que la desconectes, esperes 3 minutos, la vuelvas a enchufar y la enciendas.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (guía de la consola PS5; funciones de los botones de la PS5).",
   "tags": [
    "luz naranja ps5",
    "ps5 modo reposo",
@@ -55,7 +55,9 @@
   "https://www.playstation.com/en-us/support/hardware/ps5-button-functions/",
   "https://www.playstation.com/es-mx/support/hardware/ps5-button-functions/",
   "https://www.playstation.com/en-us/support/hardware/power-saving/",
-  "https://www.playstation.com/es-mx/support/hardware/power-saving/"
+  "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+  "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/"
  ],
  "experiment": {
   "name": "beyond-gta6-2026-12",
@@ -271,6 +273,56 @@
      }
     }
    ]
+  },
+  {
+   "claim": "Exception: a frozen console (light only blinks white, or stays blue) is unplugged for 3 minutes",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "frozen"
+   ],
+   "keywords_es": [
+    "bloqueada"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "In the description only; PlayStation's page, not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "exception",
+     "quote": "Unplug the console. Wait 3 minutes, plug the console back in, and turn it back on.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "7f1aaff87474691b",
+      "fetched": "2026-12-25T03:24:32Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "exception (es)",
+     "quote": "Espera 3 minutos, vuelve a enchufar la consola y enciéndela de nuevo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "976d11ac8ead70e7",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    }
+   ]
   }
  ],
  "short": [
@@ -310,31 +362,31 @@
    "answer": true
   },
   {
-   "headline": "WHITE = IT'S ON",
-   "text": "White means it's on.",
+   "headline": "WHITE = PS5 IS ON",
+   "text": "White means the console is on.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "WHITE",
-     "= IT'S ON"
+     "= PS5 IS ON"
     ],
     "pink": [
-     "= IT'S ON"
+     "= PS5 IS ON"
     ],
     "bg": "photo:media/art/power-white.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "BLANCA = ENCENDIDA",
-   "text_es": "Blanca: está encendida.",
+   "headline_es": "BLANCA = PS5 ENCENDIDA",
+   "text_es": "Blanca: la consola está encendida.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "BLANCA",
-     "= ENCENDIDA"
+     "= PS5 ENCENDIDA"
     ],
     "pink": [
-     "= ENCENDIDA"
+     "= PS5 ENCENDIDA"
     ],
     "bg": "photo:media/art/power-white.jpg",
     "band": "top",
@@ -379,7 +431,7 @@
   },
   {
    "headline": "YOU COULD LOSE YOUR DATA",
-   "text": "PlayStation says you could lose data that way, or even damage the console.",
+   "text": "Unplug it like that and PlayStation says you could lose data, or even damage the console.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -394,7 +446,7 @@
     "band_y1": 0.3
    },
    "headline_es": "PODRÍAS PERDER TUS DATOS",
-   "text_es": "PlayStation dice que así puedes perder datos o hasta dañar la consola.",
+   "text_es": "Si la desconectas así, PlayStation dice que puedes perder datos o hasta dañar la consola.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

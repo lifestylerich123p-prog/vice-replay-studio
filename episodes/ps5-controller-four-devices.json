@@ -19,7 +19,7 @@
   "Your PS5 controller can remember 4 devices",
   "How to switch your PS5 controller between devices"
  ],
- "short_description": "A PS5 controller can keep up to four different pairings, one per slot. PlayStation's own steps: disconnect the USB cable and make sure the player indicator and light bar are off (if they're on, press and hold the PS button until they turn off). Press and hold the PS button and one action button for over 5 seconds: triangle is slot 1, circle slot 2, cross slot 3, square slot 4. Turn on Bluetooth on the device and select the controller. To switch later, turn on the device and hold the same two buttons for about 3 seconds; when the lights blink, let go. Your PS5 takes one of the four slots, usually slot 1 (triangle). Use another button for a new device, or you may have to connect the controller to the PS5 by cable again. If you let the controller choose the slot, the one you haven't used for the longest time gets replaced.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
+ "short_description": "A PS5 controller can keep up to four different pairings, one per slot. PlayStation's own steps: disconnect the USB cable and make sure the player indicator and light bar are off (if they're on, press and hold the PS button until they turn off). Press and hold the PS button and one action button for over 5 seconds: triangle is slot 1, circle slot 2, cross slot 3, square slot 4. Turn on Bluetooth on the device and select the controller. To switch later, turn on the device and hold the PS button and that device's button for about 3 seconds (for the PS5, usually triangle); when the lights blink, let go. Your PS5 takes one of the four slots, usually slot 1 (triangle). Use another button for a new device, or you may have to connect the controller to the PS5 by cable again. If all four slots are taken and you let the controller choose, the one you haven't used for the longest time gets replaced.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
  "pinned_comment": "Which 4 would you save? PC, phone, tablet... 👇",
  "short_pinned_comment_es": "¿Cuáles 4 guardarías? PC, celular, tableta... 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "Un control de PS5 para 4 dispositivos: cómo cambiar 🎮",
    "Tu control de PS5 recuerda 4 dispositivos"
   ],
-  "description": "Un control de PS5 puede tener hasta cuatro emparejamientos, uno por ranura. Los pasos de PlayStation: desconecta el cable USB y revisa que el indicador de jugador y la barra luminosa estén apagados (si están encendidos, mantén pulsado el botón PS hasta que se apaguen). Mantén presionados el botón PS y un botón de acción durante más de 5 segundos: triángulo es la ranura 1, círculo la 2, equis la 3 y cuadrado la 4. Activa el Bluetooth en el dispositivo y selecciona el control. Para cambiar después, enciende el dispositivo y mantén pulsados los mismos dos botones unos 3 segundos; cuando las luces parpadeen, suéltalos. Tu PS5 ocupa una de las cuatro ranuras, casi siempre la 1 (triángulo). Usa otro botón para el dispositivo nuevo o quizá tengas que volver a conectar el control a la PS5 con el cable. Si dejas que el control elija la ranura, se reemplaza la que llevas más tiempo sin usar.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
+  "description": "Un control de PS5 puede tener hasta cuatro emparejamientos, uno por ranura. Los pasos de PlayStation: desconecta el cable USB y revisa que el indicador de jugador y la barra luminosa estén apagados (si están encendidos, mantén pulsado el botón PS hasta que se apaguen). Mantén presionados el botón PS y un botón de acción durante más de 5 segundos: triángulo es la ranura 1, círculo la 2, equis la 3 y cuadrado la 4. Activa el Bluetooth en el dispositivo y selecciona el control. Para cambiar después, enciende el dispositivo y mantén pulsados el botón PS y el botón de ese dispositivo unos 3 segundos (para la PS5, casi siempre triángulo); cuando las luces parpadeen, suéltalos. Tu PS5 ocupa una de las cuatro ranuras, casi siempre la 1 (triángulo). Usa otro botón para el dispositivo nuevo o quizá tengas que volver a conectar el control a la PS5 con el cable. Si las cuatro ranuras están ocupadas y dejas que el control elija, se reemplaza la que llevas más tiempo sin usar.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
   "tags": [
    "control ps5 varios dispositivos",
    "cambiar control ps5 de dispositivo",
@@ -266,7 +266,7 @@
    ]
   },
   {
-   "claim": "To switch, hold the same two buttons for about three seconds",
+   "claim": "To switch, hold PS and that device's button for about three seconds",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -440,7 +440,7 @@
   },
   {
    "headline": "1. UNPLUG IT TURN IT OFF",
-   "text": "Unplug it and turn it off.",
+   "text": "Unplug it. Lights still on? Hold the PS button until they go off.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -455,7 +455,7 @@
     "band_y1": 0.3
    },
    "headline_es": "1. SIN CABLE Y APAGADO",
-   "text_es": "Desconéctalo y apágalo.",
+   "text_es": "Quita el cable. ¿Luces encendidas? Mantén pulsado PS hasta que se apaguen.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -538,7 +538,8 @@
     "band_y1": 0.3,
     "locale": "es"
    },
-   "payoff": false
+   "payoff": false,
+   "say_es": "Luego elígelo en la lista de Blútuz de ese dispositivo."
   },
   {
    "headline": "TRIANGLE = USUALLY YOUR PS5",
@@ -575,32 +576,32 @@
    "payoff": false
   },
   {
-   "headline": "TO SWITCH HOLD 3 SEC",
-   "text": "To switch, hold the same two for about three seconds, until the lights blink.",
+   "headline": "TO SWITCH: PS + THAT DEVICE'S BUTTON",
+   "text": "To switch, hold PS and that device's button for about three seconds, until the lights blink.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "TO SWITCH",
-     "HOLD 3 SEC"
+     "TO SWITCH: PS +",
+     "THAT DEVICE'S BUTTON"
     ],
     "pink": [
-     "HOLD 3 SEC"
+     "THAT DEVICE'S BUTTON"
     ],
     "bg": "photo:media/art/pad-slots-2.jpg",
     "band": "top",
     "band_y1": 0.3,
     "src": "PlayStation Support"
    },
-   "headline_es": "PARA CAMBIAR 3 SEGUNDOS",
-   "text_es": "Para cambiar, mantén pulsados los mismos dos unos tres segundos, hasta que parpadeen las luces.",
+   "headline_es": "PARA CAMBIAR: PS + BOTÓN DEL EQUIPO",
+   "text_es": "Para cambiar, mantén pulsados PS y el botón de ese dispositivo unos tres segundos, hasta que parpadeen las luces.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "PARA CAMBIAR",
-     "3 SEGUNDOS"
+     "PARA CAMBIAR: PS +",
+     "BOTÓN DEL EQUIPO"
     ],
     "pink": [
-     "3 SEGUNDOS"
+     "BOTÓN DEL EQUIPO"
     ],
     "bg": "photo:media/art/pad-slots-2.jpg",
     "band": "top",

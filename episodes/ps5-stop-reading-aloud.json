@@ -1,0 +1,418 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-stop-reading-aloud",
+ "title": "How to turn off the PS5 voice",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a TV with a settings list and a speech bubble with sound bars, lettering PS5 TALKING? / 2 BUTTONS PAUSE IT",
+ "short_title": "How to turn off the PS5 voice 🔊",
+ "short_title_options": [
+  "How to turn off the PS5 voice 🔊",
+  "PS5 reading everything out loud? Do this",
+  "The PS5 voice that reads your screen"
+ ],
+ "short_description": "If your PS5 reads the screen out loud, its screen reader is on. PlayStation: press the PS button and the triangle button at the same time to pause it or play it again. The setting is in Settings > Accessibility > Screen Reader, under Enable Screen Reader: turn it off there if you don't need it. In the same place you can also change its speed, its voice and its volume. Many players rely on this feature; these steps are for when it was turned on by accident.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (accessibility settings on PS5 consoles).",
+ "pinned_comment": "Did your PS5 ever start talking by itself? 👇",
+ "short_pinned_comment_es": "¿Tu PS5 te habló de repente? Cuéntanos 👇",
+ "tags": [
+  "ps5 turn off voice",
+  "ps5 how to turn off voice assistant",
+  "ps5 screen reader off",
+  "ps5 reading everything out loud",
+  "ps5 talking"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Cómo quitar la voz de la PS5 🔊",
+  "title_options": [
+   "Cómo quitar la voz de la PS5 🔊",
+   "¿Tu PS5 lee todo en voz alta? Haz esto"
+  ],
+  "description": "Si tu PS5 lee la pantalla en voz alta, tiene activado el lector de pantalla. PlayStation: pulsa el botón PS y el botón triángulo al mismo tiempo para pausarlo o para que siga leyendo. El ajuste está en Configuración > Accesibilidad > Lector de pantalla: desactívalo ahí si no lo necesitas. En el mismo lugar puedes cambiar la velocidad, el tipo de voz y el volumen. Muchos jugadores dependen de esta función; estos pasos son para cuando se activó por accidente.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (configuración de accesibilidad en consolas PS5).",
+  "tags": [
+   "ps5 como quitar la voz",
+   "quitar voz ps5",
+   "ps5 lector de pantalla",
+   "ps5 apagar voz",
+   "ps5 habla sola"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-accessibility-settings/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-accessibility-settings/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's page read directly in en-us and es-mx; both say the same. The page explains how to enable the reader; turning the same setting off is our reading. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "PS + triangle pauses the screen reader",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS and Triangle",
+    "pause"
+   ],
+   "keywords_es": [
+    "Triángulo",
+    "pausan"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-accessibility-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + step 1",
+     "quote": "Pause/Play Press the PS button and triangle button at the same time.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f96be8b91b4ee02e",
+      "fetched": "2026-12-25T03:24:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-accessibility-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + step 1 (es)",
+     "quote": "Pausar/reproducir Pulsa el botón PS y el botón triángulo al mismo tiempo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8a5e2c22901e01a9",
+      "fetched": "2026-12-25T03:24:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The voice is the screen reader, an accessibility feature that reads the text on screen",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "screen reader"
+   ],
+   "keywords_es": [
+    "lector de pantalla"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-accessibility-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "what it is",
+     "quote": "The screen reader reads aloud on-screen text.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f96be8b91b4ee02e",
+      "fetched": "2026-12-25T03:24:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-accessibility-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "what it is (es)",
+     "quote": "El lector de pantalla lee en voz alta el texto que hay en la pantalla.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8a5e2c22901e01a9",
+      "fetched": "2026-12-25T03:24:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is switched in Settings, Accessibility, Screen Reader",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Accessibility"
+   ],
+   "keywords_es": [
+    "Accesibilidad"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The page says how to enable it; switching the same setting off is our reading. Not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-accessibility-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "where",
+     "quote": "Go to the home screen and select Settings > Accessibility > Screen Reader. Enable Screen Reader.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f96be8b91b4ee02e",
+      "fetched": "2026-12-25T03:24:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-accessibility-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "where (es)",
+     "quote": "Ve a la pantalla de inicio y selecciona Configuración > Accesibilidad > Lector de pantalla. Activa lector de pantalla.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8a5e2c22901e01a9",
+      "fetched": "2026-12-25T03:24:35Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PS5 TALKING? 2 BUTTONS PAUSE IT",
+   "text": "If your PS5 reads everything out loud, two buttons pause it.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 TALKING?",
+     "2 BUTTONS PAUSE IT"
+    ],
+    "pink": [
+     "2 BUTTONS PAUSE IT"
+    ],
+    "bg": "photo:media/art/tv-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TU PS5 HABLA? PAUSA LA VOZ ASÍ",
+   "text_es": "Si tu PS5 lee todo en voz alta, dos botones pausan la voz.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU PS5 HABLA?",
+     "PAUSA LA VOZ ASÍ"
+    ],
+    "pink": [
+     "PAUSA LA VOZ ASÍ"
+    ],
+    "bg": "photo:media/art/tv-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PS + TRIANGLE AT THE SAME TIME",
+   "text": "Press PS and Triangle at the same time.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS + TRIANGLE",
+     "AT THE SAME TIME"
+    ],
+    "pink": [
+     "PS + TRIANGLE"
+    ],
+    "bg": "photo:media/art/pad-slot-1.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "PS + TRIÁNGULO AL MISMO TIEMPO",
+   "text_es": "Pulsa el botón PS y Triángulo al mismo tiempo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS + TRIÁNGULO",
+     "AL MISMO TIEMPO"
+    ],
+    "pink": [
+     "PS + TRIÁNGULO"
+    ],
+    "bg": "photo:media/art/pad-slot-1.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "THAT VOICE IS THE SCREEN READER",
+   "text": "That voice is the screen reader, an accessibility feature.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THAT VOICE IS",
+     "THE SCREEN READER"
+    ],
+    "pink": [
+     "THE SCREEN READER"
+    ],
+    "bg": "photo:media/art/tv-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ESA VOZ ES EL LECTOR DE PANTALLA",
+   "text_es": "Esa voz es el lector de pantalla, una función de accesibilidad.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESA VOZ ES",
+     "EL LECTOR DE PANTALLA"
+    ],
+    "pink": [
+     "EL LECTOR DE PANTALLA"
+    ],
+    "bg": "photo:media/art/tv-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS ACCESSIBILITY",
+   "text": "To switch it off, open Settings, Accessibility, Screen Reader.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "ACCESSIBILITY"
+    ],
+    "pink": [
+     "ACCESSIBILITY"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONFIGURACIÓN ACCESIBILIDAD",
+   "text_es": "Para quitarla, abre Configuración, Accesibilidad y Lector de pantalla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONFIGURACIÓN",
+     "ACCESIBILIDAD"
+    ],
+    "pink": [
+     "ACCESIBILIDAD"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SCREEN READER TURN IT OFF",
+   "text": "And turn it off there.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCREEN READER",
+     "TURN IT OFF"
+    ],
+    "pink": [
+     "TURN IT OFF"
+    ],
+    "bg": "photo:media/art/tv-talk-off.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LECTOR DE PANTALLA DESACTÍVALO",
+   "text_es": "Y desactívalo ahí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LECTOR DE PANTALLA",
+     "DESACTÍVALO"
+    ],
+    "pink": [
+     "DESACTÍVALO"
+    ],
+    "bg": "photo:media/art/tv-talk-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID YOURS START TALKING?",
+   "text": "Did yours ever start talking by itself?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOURS",
+     "START TALKING?"
+    ],
+    "pink": [
+     "START TALKING?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿LA TUYA TE HABLÓ?",
+   "text_es": "¿La tuya te habló de repente?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LA TUYA",
+     "TE HABLÓ?"
+    ],
+    "pink": [
+     "TE HABLÓ?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

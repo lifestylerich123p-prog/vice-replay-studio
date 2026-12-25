@@ -19,7 +19,7 @@
   "PS5 controller on PC with no cable: 3 steps",
   "PS5 controller won't connect to PC? Do this"
  ],
- "short_description": "Your PS5 controller works on a Windows 10 (64 bit) or Windows 11 PC, by USB-C cable or Bluetooth. PlayStation's own steps for Bluetooth: disconnect the cable, and make sure the player indicator is off (if it's on, press and hold the PS button until it turns off). While holding the create button, press and hold the PS button until the light bar blinks. Turn on Bluetooth on the PC and select the controller from the list (a PC without Bluetooth needs the cable). Haptic feedback on PC needs a USB connection and a game that supports it, and controller support varies from game to game. To use it on your PS5 again, connect it to the console with a USB cable and press the PS button.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
+ "short_description": "Your PS5 controller works on a Windows 10 (64 bit) or Windows 11 PC, by USB-C cable or Bluetooth. PlayStation's own steps for Bluetooth: disconnect the cable, and make sure the player indicator is off (if it's on, press and hold the PS button until it turns off). While holding the create button, press and hold the PS button until the light bar blinks. Turn on Bluetooth on the PC and select the controller from the list (no Bluetooth on your PC? Use the USB cable). Haptic feedback on PC needs a USB connection and a game that supports it, and controller support varies from game to game. To use it on your PS5 again, connect it to the console with a USB cable and press the PS button.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
  "pinned_comment": "Connected? Comment YES 👇 Stuck on a step? Tell us which one.",
  "short_pinned_comment_es": "¿Se conectó? Comenta SÍ 👇 ¿Te atoraste en un paso? Dinos cuál.",
  "tags": [
@@ -40,7 +40,7 @@
    "Cómo conectar el control de PS5 a tu PC 🎮",
    "Control de PS5 en PC sin cable: 3 pasos"
   ],
-  "description": "Tu control de PS5 funciona en una PC con Windows 10 (64 bits) o Windows 11, con cable USB-C o por Bluetooth. Los pasos de PlayStation para Bluetooth: desconecta el cable y revisa que el indicador de jugador esté apagado (si está encendido, mantén pulsado el botón PS hasta que se apague). Mientras mantienes pulsado el botón crear, mantén pulsado el botón PS hasta que la barra luminosa parpadee. Activa el Bluetooth en la PC y selecciona el control en la lista (una PC sin Bluetooth necesita el cable). En PC, la respuesta háptica requiere conexión USB y un juego compatible, y la compatibilidad del control varía según el juego. Para usarlo otra vez en tu PS5, conéctalo a la consola con un cable USB y presiona el botón PS.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
+  "description": "Tu control de PS5 funciona en una PC con Windows 10 (64 bits) o Windows 11, con cable USB-C o por Bluetooth. Los pasos de PlayStation para Bluetooth: desconecta el cable y revisa que el indicador de jugador esté apagado (si está encendido, mantén pulsado el botón PS hasta que se apague). Mientras mantienes pulsado el botón crear, mantén pulsado el botón PS hasta que la barra luminosa parpadee. Activa el Bluetooth en la PC y selecciona el control en la lista (¿tu PC no tiene Bluetooth? Usa el cable USB). En PC, la respuesta háptica requiere conexión USB y un juego compatible, y la compatibilidad del control varía según el juego. Para usarlo otra vez en tu PS5, conéctalo a la consola con un cable USB y presiona el botón PS.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
   "tags": [
    "conectar control ps5 a pc",
    "control ps5 en pc",
@@ -352,7 +352,8 @@
     "locale": "es"
    },
    "payoff": false,
-   "answer": true
+   "answer": true,
+   "say_es": "Tu control de PS5 funciona en tu PC por Blútuz, sin cable."
   },
   {
    "headline": "1. UNPLUG IT LIGHT OFF",
@@ -491,7 +492,8 @@
     "src": "Soporte de PlayStation"
    },
    "payoff": false,
-   "result": true
+   "result": true,
+   "say_es": "En la PC, activa el Blútuz y elige el control en la lista."
   },
   {
    "headline": "BACK TO PS5? CABLE + PS BUTTON",

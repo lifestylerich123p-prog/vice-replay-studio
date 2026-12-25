@@ -20,7 +20,7 @@
   "PS5 suddenly silent? Press this once"
  ],
  "short_description": "One button on the PS5 controller can silence everything. PlayStation: pressing and holding the mute button mutes your mic and turns off the sound from your controller's speaker and your TV. The button turns orange when that happens (it also lights up when only your mic is muted). Press the mute button again and it goes back to how it was. Still quiet? Press the PS button, choose Sound in the control center and check the volume and output device.\n\nDrawings: our own illustrations. Source: PlayStation Support (PS5 console guide; DualSense wireless controller settings).",
- "pinned_comment": "Was it the button? Comment YES 👇 If not, tell us what you hear.",
+ "pinned_comment": "Was it the button? Comment YES 👇 If not, tell us what happens.",
  "short_pinned_comment_es": "¿Era el botón? Comenta SÍ 👇 Si no, cuéntanos qué pasa.",
  "tags": [
   "ps5 no sound",
@@ -285,16 +285,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "ESTE BOTÓN CALLA TU PS5",
+   "headline_es": "ESTE BOTÓN SILENCIA TU PS5",
    "text_es": "Este botón puede dejar tu PS5 sin sonido.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "ESTE BOTÓN",
-     "CALLA TU PS5"
+     "SILENCIA TU PS5"
     ],
     "pink": [
-     "CALLA TU PS5"
+     "SILENCIA TU PS5"
     ],
     "bg": "photo:media/art/mute-tv.jpg",
     "band": "top",
@@ -320,12 +320,12 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "SI LO MANTIENES CALLA LA TELE",
+   "headline_es": "SI LO DEJAS PULSADO CALLA LA TELE",
    "text_es": "Es el botón de silenciado. Si lo mantienes pulsado, se pone naranja y también se calla la tele.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "SI LO MANTIENES",
+     "SI LO DEJAS PULSADO",
      "CALLA LA TELE"
     ],
     "pink": [

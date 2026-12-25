@@ -20,7 +20,7 @@
   "PS5 won't start right? Try Safe Mode"
  ],
  "short_description": "Safe Mode is the PS5's repair menu. PlayStation's own steps: turn off the console by holding the power button for three seconds. Once it's off, press and hold the power button again and let go after the second beep (one sounds when you press, another seven seconds later). Connect the controller with its USB cable and press the PS button. Careful: some Safe Mode options erase data, so back up first and read each option before you pick it. To leave, choose Restart PS5: it ends Safe Mode and restarts the console normally. Don't confuse it with Reset PS5, which deletes all user data.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (How to use Safe Mode on PS5 and PS4 consoles).",
- "pinned_comment": "Did you know this menu? Comment YES or NO 👇",
+ "pinned_comment": "Did you know about this menu? Comment YES or NO 👇",
  "short_pinned_comment_es": "¿Conocías este menú? Comenta SÍ o NO 👇",
  "tags": [
   "ps5 safe mode",
@@ -436,7 +436,7 @@
   },
   {
    "headline": "2. HOLD AGAIN UNTIL BEEP 2",
-   "text": "When the light goes out, hold it again until the second beep.",
+   "text": "When the light goes out, hold it again until the second beep, about seven seconds later.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -451,7 +451,7 @@
     "band_y1": 0.3
    },
    "headline_es": "2. OTRA VEZ HASTA EL PITIDO 2",
-   "text_es": "Cuando se apague la luz, mantenlo presionado otra vez hasta el segundo pitido.",
+   "text_es": "Cuando se apague la luz, mantenlo presionado otra vez hasta el segundo pitido, unos siete segundos después.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -589,12 +589,12 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿YA CONOCES ESTE MENÚ?",
-   "text_es": "¿Ya conoces este menú?",
+   "headline_es": "¿YA CONOCÍAS ESTE MENÚ?",
+   "text_es": "¿Ya conocías este menú?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿YA CONOCES",
+     "¿YA CONOCÍAS",
      "ESTE MENÚ?"
     ],
     "pink": [
