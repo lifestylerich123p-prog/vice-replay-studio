@@ -1,6 +1,6 @@
 {
  "key": "pc-gaming",
- "order": 3,
+ "order": 4,
  "lane": "computer",
  "updated": "2026-12-24",
  "en": {
@@ -9,7 +9,7 @@
   "short": "PC and monitor",
   "h1": "144 Hz monitor? <span>Check that Windows uses it</span>",
   "desc": "Where Windows hides the refresh rate setting, what to do if 144 Hz isn't in the list, what a higher rate changes, and how to use a PS5 controller on a PC.",
-  "from": "from Samsung's and PlayStation's support pages, not tested by us",
+  "from": "from Samsung's, ASUS's and PlayStation's support pages, not tested by us",
   "card": [
    "144 HZ MONITOR?",
    "CHECK THIS SETTING"
@@ -92,6 +92,33 @@
     ]
    },
    {
+    "id": "no-picture",
+    "h2": "PC turns on but the monitor stays black",
+    "q": "The PC is on, the monitor is black",
+    "a": "Check where the cable is plugged in, the monitor's input, your USB devices and the graphics card's power cable.",
+    "pic": [
+     "pc-back",
+     "Our drawing: the back of a PC with the picture cable in the graphics card",
+     "With a graphics card, the cable goes there, not higher up."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "If your PC has a graphics card, the monitor's cable goes <b>into the card</b>. Check that it's firm at both ends.",
+       "Set the monitor to the <b>input</b> you're using (HDMI, DisplayPort...).",
+       "Unplug your <b>USB devices</b> and try again. Picture back? Plug them in one by one until you find the one causing it.",
+       "Turn the PC off and <b>unplug it from the wall</b>. Check that the graphics card is fully in its slot and that its own power cable, if it has one, is plugged in."
+      ]
+     },
+     {
+      "p": "ASUS lists more to check after that: the power supply, the heat inside the case and, if your processor has its own graphics, starting without the card. Not comfortable opening a PC? Ask someone who is, or the store where you bought it."
+     }
+    ],
+    "src": [
+     "asus-display"
+    ]
+   },
+   {
     "id": "controller",
     "h2": "Use a PS5 controller on your PC",
     "q": "Use a PS5 controller on a PC",
@@ -137,7 +164,7 @@
   "short": "PC y monitor",
   "h1": "¿Monitor de 144 Hz? <span>Revisa que Windows los use</span>",
   "desc": "Dónde está la frecuencia de actualización en Windows, qué hacer si no aparecen los 144 Hz, qué cambia con más Hz y cómo usar un control de PS5 en la PC.",
-  "from": "con pasos del soporte de Samsung y PlayStation, no los hemos probado nosotros",
+  "from": "con pasos del soporte de Samsung, ASUS y PlayStation, no los hemos probado nosotros",
   "card": [
    "¿MONITOR DE 144 HZ?",
    "REVISA ESTE AJUSTE"
@@ -214,6 +241,33 @@
     ],
     "src": [
      "samsung"
+    ]
+   },
+   {
+    "id": "sin-imagen",
+    "h2": "La PC enciende pero el monitor sigue en negro",
+    "q": "La PC está encendida y el monitor en negro",
+    "a": "Revisa dónde va el cable, la entrada del monitor, lo que tengas por USB y el cable de corriente de la tarjeta gráfica.",
+    "pic": [
+     "pc-back",
+     "Dibujo propio: la parte de atrás de una PC con el cable de imagen en la tarjeta gráfica",
+     "Si tienes tarjeta gráfica, el cable va ahí, no más arriba."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Si tu PC tiene tarjeta gráfica, el cable del monitor va <b>en la tarjeta</b>. Revisa que esté firme en los dos extremos.",
+       "Pon el monitor en la <b>entrada</b> que usas (HDMI, DisplayPort...).",
+       "Desconecta lo que tengas por <b>USB</b> y prueba otra vez. ¿Volvió la imagen? Conéctalo de uno en uno hasta encontrar el que falla.",
+       "Apaga la PC y <b>desenchúfala</b>. Revisa que la tarjeta gráfica esté bien metida en su ranura y que su propio cable de corriente, si lleva uno, esté conectado."
+      ]
+     },
+     {
+      "p": "Después, ASUS pide revisar más cosas: la fuente de poder, el calor dentro del gabinete y, si tu procesador trae gráficos, arrancar sin la tarjeta. ¿No te animas a abrir la PC? Pídele ayuda a alguien que sepa o a la tienda donde la compraste."
+     }
+    ],
+    "src": [
+     "asus-display"
     ]
    },
    {

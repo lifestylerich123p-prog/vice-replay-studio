@@ -241,6 +241,106 @@
     "name": "Soporte de PlayStation: configuración de accesibilidad",
     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-accessibility-settings/"
    }
+  },
+  "store-policy": {
+   "en": {
+    "name": "PlayStation Store cancellation policy",
+    "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy/"
+   },
+   "es": {
+    "name": "PlayStation Store: política de cancelación",
+    "url": "https://www.playstation.com/es-mx/legal/playstation-store-cancellation-policy/"
+   }
+  },
+  "refund-request": {
+   "en": {
+    "name": "PlayStation Support: how to request a refund",
+    "url": "https://www.playstation.com/en-us/support/store/ps-store-refund-request/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: cómo solicitar un reembolso",
+    "url": "https://www.playstation.com/es-mx/support/store/ps-store-refund-request/"
+   }
+  },
+  "transactions": {
+   "en": {
+    "name": "PlayStation Support: transaction history",
+    "url": "https://www.playstation.com/en-us/support/store/check-ps-store-transaction-subscription-service/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: historial de transacciones",
+    "url": "https://www.playstation.com/es-mx/support/store/check-ps-store-transaction-subscription-service/"
+   }
+  },
+  "pre-orders": {
+   "en": {
+    "name": "PlayStation Support: pre-orders and auto-download",
+    "url": "https://www.playstation.com/en-us/support/games/pre-order-games-automatic-download-ps-store/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: reservas y descarga automática",
+    "url": "https://www.playstation.com/es-mx/support/games/pre-order-games-automatic-download-ps-store/"
+   }
+  },
+  "auto-updates": {
+   "en": {
+    "name": "PlayStation Support: automatic updates",
+    "url": "https://www.playstation.com/en-us/support/games/automatic-updates-playstation/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: actualizaciones automáticas",
+    "url": "https://www.playstation.com/es-mx/support/games/automatic-updates-playstation/"
+   }
+  },
+  "trophies": {
+   "en": {
+    "name": "PlayStation Support: trophies on PlayStation consoles",
+    "url": "https://www.playstation.com/en-us/support/games/how-to-earn-trophies-on-playstation--consoles/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: trofeos en consolas PlayStation",
+    "url": "https://www.playstation.com/es-mx/support/games/how-to-earn-trophies-on-playstation--consoles/"
+   }
+  },
+  "captures": {
+   "en": {
+    "name": "PlayStation Support: screenshots and video clips on PS5",
+    "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: capturas y videoclips en PS5",
+    "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+   }
+  },
+  "discord": {
+   "en": {
+    "name": "PlayStation Support: Discord voice chat on PS5",
+    "url": "https://www.playstation.com/en-us/support/games/discord-voice-chat/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: chat de voz de Discord en PS5",
+    "url": "https://www.playstation.com/es-mx/support/games/discord-voice-chat/"
+   }
+  },
+  "picture-sound": {
+   "en": {
+    "name": "PlayStation Support: picture and sound issues on PS5",
+    "url": "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/"
+   },
+   "es": {
+    "name": "Soporte de PlayStation: problemas de imagen y sonido en PS5",
+    "url": "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/"
+   }
+  },
+  "asus-display": {
+   "en": {
+    "name": "ASUS Support: no display on the monitor",
+    "url": "https://www.asus.com/us/support/faq/1016113/"
+   },
+   "es": {
+    "name": "ASUS, soporte oficial: falta de visualización en el monitor",
+    "url": "https://www.asus.com/latin/support/faq/1016113/"
+   }
   }
  }
 }

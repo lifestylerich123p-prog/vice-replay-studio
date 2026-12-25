@@ -232,7 +232,8 @@
     "Wake it"
    ],
    "keywords_es": [
-    "Enciéndela primero"
+    "primero enciéndela",
+    "enciéndela"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -480,7 +481,7 @@
     "band_y1": 0.3
    },
    "headline_es": "BOTÓN PS > ENCENDIDO APAGAR PS5",
-   "text_es": "¿Está en reposo? Enciéndela primero. Luego botón PS, Encendido y Apagar PS5.",
+   "text_es": "Si está en reposo, primero enciéndela. Después presiona PS, elige Encendido, y Apagar PS5.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

@@ -1,5 +1,5 @@
 """The "Console and PC help" section of vicereplay.com (owner Dec 24, decision brand-lanes-dec24: "add anything needed
-including in the webside"): /help/ + 4 pages and their Spanish pair /es/ayuda/.
+including in the webside"): /help/ + 5 pages and their Spanish pair /es/ayuda/.
 
 All the words live in site/help/*.json (one file per page, English and Spanish side by side, each written for its own
 readers), the sources in sources.json and the pictures in pictures.json. tools/site_guides.py calls `build()`; this

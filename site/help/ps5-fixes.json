@@ -46,6 +46,39 @@
     ]
    },
    {
+    "id": "no-picture",
+    "h2": "PS5 is on but there's no picture",
+    "q": "The PS5 is on, the TV is black",
+    "a": "Check the HDMI cable and the TV input, connect straight to the TV, then turn both off and wait 20 minutes.",
+    "pic": [
+     "no-picture",
+     "Our drawing: a console connected to a TV with an HDMI cable",
+     "Start with the cable: both ends, and the right input on the TV."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Check that the HDMI cable sits firmly in the PS5 and in the TV. If you can, try <b>another cable</b> and <b>another HDMI port</b>.",
+       "On the TV, choose the <b>input</b> the PS5 is plugged into.",
+       "Connect the PS5 <b>straight to the TV</b>, with no sound bar or capture device in between.",
+       "Still black? Turn the TV off. Hold the PS5's <b>power button until it beeps</b> and wait until its light is completely out.",
+       "Unplug both power cables, <b>wait 20 minutes</b>, plug them back in and turn everything on."
+      ]
+     },
+     {
+      "p": "Orange light means rest mode, not off. If the light stays blue or keeps blinking white, the console is frozen: see <a href=\"#unplug\">when it's safe to unplug</a>."
+     },
+     {
+      "p": "Still no picture? PlayStation also says to update the TV's own software, and then sends you to PlayStation Repairs."
+     }
+    ],
+    "src": [
+     "picture-sound",
+     "power-saving",
+     "lights"
+    ]
+   },
+   {
     "id": "safe-mode",
     "h2": "How to start Safe Mode on PS5",
     "q": "The PS5 won't start properly",
@@ -183,7 +216,7 @@
       "p": "PlayStation's warning: if you pull the cord while the light is on or blinking, data can be lost or corrupted and the console can be damaged."
      },
      {
-      "p": "<b>One exception: a frozen console.</b> If the light keeps blinking white and never goes off, or stays blue, PlayStation says to unplug the console, wait <b>3 minutes</b>, plug it back in and turn it on."
+      "p": "<b>One exception: a frozen console.</b> If the light keeps blinking white and never goes off, or stays blue, PlayStation says to unplug the console, wait <b>3 minutes</b>, plug it back in and turn it on. If it keeps happening, PlayStation's next step is to reinstall the system software in Safe Mode. <b>That erases all your data</b>, so back up first if you can."
      }
     ],
     "src": [
@@ -409,6 +442,39 @@
     ]
    },
    {
+    "id": "sin-imagen",
+    "h2": "La PS5 enciende pero no da imagen",
+    "q": "La PS5 está encendida y la tele en negro",
+    "a": "Revisa el cable HDMI y la entrada, conéctala directo a la tele y, si sigue igual, apaga las dos y espera 20 minutos.",
+    "pic": [
+     "no-picture",
+     "Dibujo propio: una consola conectada a una tele con un cable HDMI",
+     "Empieza por el cable: los dos extremos y la entrada correcta en la tele."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Revisa que el cable HDMI esté firme en la PS5 y en la tele. Si puedes, prueba <b>otro cable</b> y <b>otro puerto HDMI</b>.",
+       "En la tele, elige la <b>entrada</b> donde está conectada la PS5.",
+       "Conecta la PS5 <b>directo a la tele</b>, sin barra de sonido ni capturadora en medio.",
+       "¿Sigue en negro? Apaga la tele. Mantén presionado el <b>botón de encendido de la PS5 hasta que pite</b> y espera a que su luz se apague del todo.",
+       "Desenchufa las dos, <b>espera 20 minutos</b>, vuelve a enchufarlas y enciende todo."
+      ]
+     },
+     {
+      "p": "La luz naranja es modo de reposo, no apagada. Si la luz se queda azul o no deja de parpadear en blanco, la consola está bloqueada: mira <a href=\"#desconectar\">cuándo puedes desconectarla</a>."
+     },
+     {
+      "p": "¿Sigue sin imagen? PlayStation también dice que actualices el software de la tele, y después te manda a Reparaciones de PlayStation."
+     }
+    ],
+    "src": [
+     "picture-sound",
+     "power-saving",
+     "lights"
+    ]
+   },
+   {
     "id": "modo-seguro",
     "h2": "Cómo entrar al modo seguro de la PS5",
     "q": "La PS5 no arranca bien",
@@ -549,7 +615,7 @@
       "p": "PlayStation lo advierte: si jalas el cable con la luz encendida o parpadeando, puedes perder o dañar datos, y hasta dañar la consola."
      },
      {
-      "p": "<b>Una excepción: la consola bloqueada.</b> Si la luz parpadea en blanco sin apagarse nunca, o se queda azul, PlayStation dice que desconectes la consola, esperes <b>3 minutos</b>, la vuelvas a enchufar y la enciendas."
+      "p": "<b>Una excepción: la consola bloqueada.</b> Si la luz parpadea en blanco sin apagarse nunca, o se queda azul, PlayStation dice que desconectes la consola, esperes <b>3 minutos</b>, la vuelvas a enchufar y la enciendas. Si vuelve a pasar, el siguiente paso de PlayStation es reinstalar el software del sistema en modo seguro. <b>Eso borra todos tus datos</b>: haz antes una copia si puedes."
      }
     ],
     "src": [

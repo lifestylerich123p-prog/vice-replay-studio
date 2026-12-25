@@ -1,0 +1,312 @@
+{
+ "key": "ps5-settings",
+ "order": 2,
+ "lane": "console",
+ "updated": "2026-12-24",
+ "en": {
+  "path": "help/ps5-settings/",
+  "title": "PS5 Refund, Auto Updates, Trophy Videos and Discord",
+  "short": "PS5 store and settings",
+  "h1": "PS5 store and settings <span>Refunds, updates, Discord</span>",
+  "desc": "When PlayStation Store refunds a game, how to update PS5 games in rest mode, choose which trophy videos it saves, and join a Discord voice chat.",
+  "from": "from PlayStation's own pages, not tested by us",
+  "card": [
+   "REFUND ON PS5?",
+   "DON'T DOWNLOAD IT"
+  ],
+  "card_pic": "no-download",
+  "card_alt": "Our drawing: a game in an online store with a crossed-out download arrow",
+  "lede": "<b>Thinking about a refund?</b> Don't start the download: once it starts, PlayStation Store only refunds a game if it's faulty. Below: the refund steps and three settings people often look for.",
+  "sections": [
+   {
+    "id": "refund",
+    "h2": "How to get a refund from PlayStation Store",
+    "q": "Can I get my money back for a game?",
+    "a": "Yes, within 14 days of buying it, if you haven't started downloading or streaming it.",
+    "pic": [
+     "no-download",
+     "Our drawing: a game in an online store with a crossed-out download arrow",
+     "The download is what ends the refund."
+    ],
+    "blocks": [
+     {
+      "p": "You can cancel a game or add-on <b>within 14 days</b> of buying it, if you haven't started downloading or streaming it. Already started? PlayStation only refunds it if it's faulty."
+     },
+     {
+      "ol": [
+       "On PlayStation's website, sign in to <b>Account Management</b>.",
+       "Open <b>Transaction History</b> and select the purchase.",
+       "Choose <b>Request Refund</b>."
+      ]
+     },
+     {
+      "p": "<b>Pre-orders:</b> with automatic downloads on, the game can start downloading by itself, and then the refund is gone. To stop it on PS5, open <b>Game Library</b>, select the pre-ordered game and its <b>countdown timer</b>, clear <b>Select All</b> and select <b>OK</b>."
+     },
+     {
+      "p": "PlayStation refunds the way you paid when it can, and your wallet when it can't. Subscriptions, wallet top-ups and items like virtual money have their own rules, and the law in your country may give you more rights. This is the US version of the policy."
+     }
+    ],
+    "src": [
+     "store-policy",
+     "refund-request",
+     "transactions",
+     "pre-orders"
+    ]
+   },
+   {
+    "id": "auto-updates",
+    "h2": "How to update PS5 games in rest mode",
+    "q": "My games always need an update",
+    "a": "Keep the PS5 online in rest mode and turn on Auto-Download and Auto-Install.",
+    "pic": [
+     "rest-load",
+     "Our drawing: a console in rest mode downloading a game at night",
+     "It works in rest mode, not when the console is off."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Go to <b>Settings &gt; System &gt; Power Saving &gt; Features Available in Rest Mode</b> and turn on <b>Stay Connected to the Internet</b>.",
+       "Go back to <b>Settings</b>, open <b>Saved Data and Game/App Settings</b> and then <b>Automatic Updates</b>.",
+       "Turn on <b>Auto-Download</b> and <b>Auto-Install in Rest Mode</b>.",
+       "Leave the console in <b>rest mode</b>. When it's off, it can't download or install."
+      ]
+     },
+     {
+      "p": "Did you leave a game paused and want to keep it open? Turn on only <b>Auto-Download</b>: you choose when to install. Some updates may still need your approval."
+     }
+    ],
+    "src": [
+     "auto-updates",
+     "power-saving",
+     "lights"
+    ]
+   },
+   {
+    "id": "trophy-videos",
+    "h2": "Choose which trophy videos your PS5 saves",
+    "q": "My PS5 saves a video for every trophy",
+    "a": "Settings, Captures and Broadcasts, Auto-Captures, Trophies: choose which trophies get a video.",
+    "pic": [
+     "grades",
+     "Our drawing: three trophy cups, and only the gold one keeps its video",
+     "For example: only gold trophies."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Go to <b>Settings &gt; Captures and Broadcasts</b>.",
+       "Select <b>Auto-Captures &gt; Trophies</b>.",
+       "In <b>Save Trophy Videos</b>, choose to save clips of only certain trophy grades (bronze, silver, gold or platinum)."
+      ]
+     },
+     {
+      "p": "<b>Save Trophy Screenshots</b> has the same choice for pictures, and <b>Trophy Video Duration</b> sets how long the clips are."
+     }
+    ],
+    "src": [
+     "trophies",
+     "captures"
+    ]
+   },
+   {
+    "id": "discord",
+    "h2": "How to join a Discord voice chat on PS5",
+    "q": "My friends are on Discord",
+    "a": "Link your Discord account once, then open Game Base in the control center and go to the Discord tab.",
+    "pic": [
+     "call-talk",
+     "Our drawing: a console player and a computer player talking in the same voice chat",
+     "You on the console, your friends on a computer."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "<b>Link</b> your Discord account to your PlayStation account. You only do this once.",
+       "Open the control center, select <b>Game Base</b> and go to the <b>Discord</b> tab.",
+       "Pick a <b>server</b>, select the voice channel and select <b>Join</b>.",
+       "For a friend or group you've chatted with before, select <b>Direct Voice Chats</b> instead."
+      ]
+     },
+     {
+      "ul": [
+       "Discord voices <b>aren't recorded</b> in PS5 captures and broadcasts.",
+       "You can't be in a Discord voice chat and a PlayStation party voice chat at the same time.",
+       "The console needs the latest system software."
+      ]
+     }
+    ],
+    "src": [
+     "discord"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Can I refund a PS5 game after downloading it?",
+    "Only if it's faulty. PlayStation Store says games you have started downloading or streaming aren't eligible for a refund otherwise."
+   ],
+   [
+    "Do PS5 games update when the console is off?",
+    "No. PlayStation says the console can't download or install while it's off. Leave it in rest mode, connected to the internet, with Auto-Download and Auto-Install on."
+   ],
+   [
+    "Can I record Discord voices on PS5?",
+    "No. PlayStation says Discord voice chat isn't recorded in the console's captures and broadcasts."
+   ]
+  ]
+ },
+ "es": {
+  "path": "es/ayuda/ajustes-ps5/",
+  "title": "PS5: reembolso, actualizaciones, trofeos y Discord",
+  "short": "Tienda y ajustes de PS5",
+  "h1": "Tienda y ajustes de PS5 <span>Reembolsos, Discord y más</span>",
+  "desc": "Cuándo te devuelve el dinero PlayStation Store, cómo actualizar juegos en reposo, elegir qué videos de trofeos guarda y entrar a Discord en tu PS5.",
+  "from": "con datos de las páginas de PlayStation, no los hemos probado nosotros",
+  "card": [
+   "¿REEMBOLSO EN PS5?",
+   "NO LO DESCARGUES"
+  ],
+  "card_pic": "no-download",
+  "card_alt": "Dibujo propio: un juego en una tienda en línea con una flecha de descarga tachada",
+  "lede": "<b>¿Piensas pedir un reembolso?</b> No empieces la descarga: después, PlayStation Store solo devuelve el dinero si el juego está defectuoso. Abajo tienes los pasos y tres ajustes que mucha gente busca.",
+  "sections": [
+   {
+    "id": "reembolso",
+    "h2": "Cómo pedir un reembolso en PlayStation Store",
+    "q": "¿Me devuelven el dinero de un juego?",
+    "a": "Sí, hasta 14 días después de la compra, si no empezaste a descargarlo ni a jugarlo por streaming.",
+    "pic": [
+     "no-download",
+     "Dibujo propio: un juego en una tienda en línea con una flecha de descarga tachada",
+     "Lo que acaba con el reembolso es la descarga."
+    ],
+    "blocks": [
+     {
+      "p": "Puedes cancelar la compra de un juego o complemento <b>dentro de los 14 días</b>, si no empezaste a descargarlo ni a jugarlo por streaming. ¿Ya empezaste? PlayStation solo lo reembolsa si está defectuoso."
+     },
+     {
+      "ol": [
+       "En la web de PlayStation, inicia sesión en <b>Administración de cuentas</b>.",
+       "Abre <b>Historial de transacciones</b> y selecciona la compra.",
+       "Elige <b>Solicitar un reembolso</b>."
+      ]
+     },
+     {
+      "p": "<b>Reservas:</b> con las descargas automáticas activadas, el juego puede empezar a bajarse solo, y ahí pierdes el reembolso. Para evitarlo en PS5, abre <b>Biblioteca de juegos</b>, selecciona el juego reservado y su <b>temporizador</b>, desmarca <b>Seleccionar todo</b> y elige <b>Aceptar</b>."
+     },
+     {
+      "p": "El dinero puede volver a tu método de pago o a tu monedero de PSN. Las suscripciones, las recargas del monedero y el dinero virtual de los juegos tienen sus propias reglas, y la ley de tu país puede darte más derechos. Esta es la versión de la política para México."
+     }
+    ],
+    "src": [
+     "store-policy",
+     "refund-request",
+     "transactions",
+     "pre-orders"
+    ]
+   },
+   {
+    "id": "actualizaciones",
+    "h2": "Cómo actualizar juegos de PS5 en modo de reposo",
+    "q": "Mis juegos siempre piden una actualización",
+    "a": "Deja la PS5 con Internet en modo de reposo y activa Descarga automática e Instalación automática.",
+    "pic": [
+     "rest-load",
+     "Dibujo propio: una consola en modo de reposo que descarga un juego de noche",
+     "Funciona en modo de reposo, no con la consola apagada."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Ve a <b>Configuración &gt; Sistema &gt; Ahorro de energía &gt; Funciones disponibles en modo de reposo</b> y activa <b>Mantenerse conectado a Internet</b>.",
+       "Vuelve a <b>Configuración</b>, abre <b>Datos guardados y configuración de juegos y aplicaciones</b> y luego <b>Actualizaciones automáticas</b>.",
+       "Activa <b>Descarga automática</b> e <b>Instalación automática en el modo de reposo</b>.",
+       "Deja la consola en <b>modo de reposo</b>. Apagada no puede descargar ni instalar."
+      ]
+     },
+     {
+      "p": "¿Dejaste un juego pausado y no quieres que se cierre? Activa solo <b>Descarga automática</b>: tú decides cuándo instalar. Algunas actualizaciones pueden pedir tu aprobación."
+     }
+    ],
+    "src": [
+     "auto-updates",
+     "power-saving",
+     "lights"
+    ]
+   },
+   {
+    "id": "videos-trofeos",
+    "h2": "Elige qué videos de trofeos guarda tu PS5",
+    "q": "Mi PS5 guarda un video por cada trofeo",
+    "a": "Configuración, Capturas y transmisiones, Capturas automáticas, Trofeos: elige cuáles llevan video.",
+    "pic": [
+     "grades",
+     "Dibujo propio: tres copas de trofeo y solo la de oro conserva su video",
+     "Por ejemplo: solo los trofeos de oro."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Ve a <b>Configuración &gt; Capturas y transmisiones</b>.",
+       "Selecciona <b>Capturas automáticas &gt; Trofeos</b>.",
+       "En <b>Guardar videos de trofeos</b>, elige guardar clips de solo algunos grados (bronce, plata, oro o platino)."
+      ]
+     },
+     {
+      "p": "<b>Guardar capturas de pantalla de trofeos</b> tiene la misma opción para las imágenes, y <b>Duración de videos de trofeos</b> cambia cuánto duran los clips."
+     }
+    ],
+    "src": [
+     "trophies",
+     "captures"
+    ]
+   },
+   {
+    "id": "discord",
+    "h2": "Cómo entrar a un chat de voz de Discord en PS5",
+    "q": "Mis amigos están en Discord",
+    "a": "Vincula tu cuenta de Discord una vez; después abre Game Base en el centro de control y ve a la pestaña Discord.",
+    "pic": [
+     "call-talk",
+     "Dibujo propio: un jugador en consola y otro en computadora hablando en el mismo chat de voz",
+     "Tú en la consola y tus amigos en computadora."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "<b>Vincula</b> tu cuenta de Discord con tu cuenta de PlayStation. Solo se hace una vez.",
+       "Abre el centro de control, selecciona <b>Game Base</b> y ve a la pestaña <b>Discord</b>.",
+       "Elige un <b>servidor</b>, selecciona el canal de voz y luego <b>Unirse</b>.",
+       "Para un amigo o un grupo con el que ya chateaste, elige <b>Chats de voz directos</b>."
+      ]
+     },
+     {
+      "ul": [
+       "Las voces de Discord <b>no se graban</b> en las capturas ni en las transmisiones de la PS5.",
+       "No puedes estar en un chat de voz de Discord y en uno de grupo de PlayStation al mismo tiempo.",
+       "La consola necesita el software del sistema más reciente."
+      ]
+     }
+    ],
+    "src": [
+     "discord"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "¿Me devuelven el dinero de un juego de PS5 que ya descargué?",
+    "Solo si está defectuoso. PlayStation Store dice que un juego que ya empezaste a descargar o a jugar por streaming no tiene reembolso en los demás casos."
+   ],
+   [
+    "¿Se actualizan los juegos con la PS5 apagada?",
+    "No. PlayStation dice que la consola apagada no puede descargar ni instalar. Déjala en modo de reposo, con Internet, y con Descarga automática e Instalación automática activadas."
+   ],
+   [
+    "¿Se graban las voces de Discord en la PS5?",
+    "No. PlayStation dice que el chat de voz de Discord no se graba en las capturas ni en las transmisiones de la consola."
+   ]
+  ]
+ }
+}
