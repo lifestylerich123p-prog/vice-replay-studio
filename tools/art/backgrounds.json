@@ -91,4 +91,8 @@
 {"name": "clip-len", "scene": "clip", "opts": {"len": 1}},
 {"name": "rest-load", "scene": "rest", "opts": {}},
 {"name": "rest-done", "scene": "rest", "opts": {"done": 1}},
-{"name": "rest-net", "scene": "rest", "opts": {"net": 1}}]
+{"name": "rest-net", "scene": "rest", "opts": {"net": 1}},
+{"name": "call-talk", "scene": "call", "opts": {"m": "talk"}},
+{"name": "call-link", "scene": "call", "opts": {"m": "link"}},
+{"name": "call-rooms", "scene": "call", "opts": {"m": "rooms"}},
+{"name": "call-clip", "scene": "call", "opts": {"m": "clip"}}]

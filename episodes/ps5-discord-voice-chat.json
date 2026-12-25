@@ -1,0 +1,469 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-discord-voice-chat",
+ "title": "Discord on PS5: how to join, and the catch",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of two players talking, one on a console and one on a phone, lettering DISCORD / ON YOUR PS5",
+ "short_title": "Discord on PS5: how to join, and the catch 🎧",
+ "short_title_options": [
+  "Discord on PS5: how to join, and the catch 🎧",
+  "How to join Discord voice chat on PS5",
+  "Your PS5 clips won't record Discord voices"
+ ],
+ "short_description": "Your friends are on computer, you're on PS5? You can join their Discord voice chat from the console. 1) Link your Discord account to your PlayStation account (one time). 2) Open the control center, select Game Base and go to the Discord tab. 3) Pick a server, select the voice channel and select Join. For a friend or group you've already chatted with: Direct Voice Chats. Good to know: your PS5 needs the latest system software, Discord voices aren't recorded in PS5 captures or broadcasts, and you can't be in a Discord voice chat and a PlayStation party voice chat at the same time.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (how to voice chat with Discord on PS5 consoles).",
+ "pinned_comment": "Discord or PlayStation party? 👇",
+ "short_pinned_comment_es": "¿Discord o grupo de PlayStation? 👇",
+ "tags": [
+  "discord on ps5",
+  "how to use discord on ps5",
+  "ps5 discord voice chat",
+  "join discord call on ps5",
+  "discord ps5"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Discord en PS5: cómo entrar, y el detalle 🎧",
+  "title_options": [
+   "Discord en PS5: cómo entrar, y el detalle 🎧",
+   "Cómo usar Discord en PS5 para hablar"
+  ],
+  "description": "¿Tus amigos juegan en computadora y tú en PS5? Puedes entrar a su chat de voz de Discord desde la consola. 1) Vincula tu cuenta de Discord con tu cuenta de PlayStation (una sola vez). 2) Abre el centro de control, selecciona Game Base y ve a la pestaña Discord. 3) Elige un servidor, selecciona el canal de voz y luego Unirse. Para un amigo o un círculo con el que ya chateaste: Chats de voz directos. Ten en cuenta: tu PS5 necesita el software del sistema más reciente, las voces de Discord no se graban en las capturas ni en las transmisiones de la PS5, y no puedes estar en un chat de voz de Discord y en uno de grupo de PlayStation al mismo tiempo.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (cómo iniciar un chat de voz con Discord en consolas PS5).",
+  "tags": [
+   "discord en ps5",
+   "como usar discord en ps5",
+   "discord ps5",
+   "chat de voz discord ps5",
+   "como hablar por discord en ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/discord-voice-chat/",
+  "https://www.playstation.com/es-mx/support/games/discord-voice-chat/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's page read directly in en-us and es-mx. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Discord and PlayStation accounts have to be linked first",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "link"
+   ],
+   "keywords_es": [
+    "vincula"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "To use Discord on your PS5® console, you need to link your account for Discord to your account for PlayStation.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1a577f3ce9532951",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Para utilizar Discord en tu consola PS5®, debes vincular tu cuenta de Discord con tu cuenta de PlayStation.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "deb16ea4083fbdc3",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Game Base in the control center has a Discord tab where you pick a server",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Game Base",
+    "Discord tab"
+   ],
+   "keywords_es": [
+    "Game Base",
+    "pestaña Discord"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Go to the control center and select Game Base . Go to the Discord tab and select a server.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1a577f3ce9532951",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Ve al centro de control y selecciona Game Base . Ve a la pestaña Discord y selecciona un servidor.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "deb16ea4083fbdc3",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Select the voice channel and Join",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Join"
+   ],
+   "keywords_es": [
+    "Unirse",
+    "entrar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Select the voice channel you want to join, and select Join .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1a577f3ce9532951",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Selecciona el canal de voz al que deseas unirte y, luego, Unirse .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "deb16ea4083fbdc3",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Discord voices aren't recorded in PS5 captures and broadcasts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "record"
+   ],
+   "keywords_es": [
+    "graban"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the catch",
+     "quote": "Discord Voice Chat audio isn’t recorded on PS5 console captures and broadcasts.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1a577f3ce9532951",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/discord-voice-chat/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the catch (es)",
+     "quote": "El audio del chat de voz de Discord no se graba en las capturas y transmisiones de la consola PS5.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "deb16ea4083fbdc3",
+      "fetched": "2026-12-25T03:36:48Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "DISCORD ON YOUR PS5",
+   "text": "You can join a Discord voice chat straight from your PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DISCORD",
+     "ON YOUR PS5"
+    ],
+    "pink": [
+     "ON YOUR PS5"
+    ],
+    "bg": "photo:media/art/call-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "DISCORD EN TU PS5",
+   "text_es": "Puedes entrar a un chat de voz de Discord directo desde tu PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DISCORD",
+     "EN TU PS5"
+    ],
+    "pink": [
+     "EN TU PS5"
+    ],
+    "bg": "photo:media/art/call-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "1. LINK BOTH ACCOUNTS",
+   "text": "First, link your Discord account to your PlayStation account.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. LINK",
+     "BOTH ACCOUNTS"
+    ],
+    "pink": [
+     "BOTH ACCOUNTS"
+    ],
+    "bg": "photo:media/art/call-link.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "1. VINCULA LAS DOS CUENTAS",
+   "text_es": "Primero, vincula tu cuenta de Discord con tu cuenta de PlayStation.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. VINCULA",
+     "LAS DOS CUENTAS"
+    ],
+    "pink": [
+     "LAS DOS CUENTAS"
+    ],
+    "bg": "photo:media/art/call-link.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2. GAME BASE DISCORD TAB",
+   "text": "Then, in the control center, open Game Base and the Discord tab.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. GAME BASE",
+     "DISCORD TAB"
+    ],
+    "pink": [
+     "DISCORD TAB"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "2. GAME BASE Y DISCORD",
+   "text_es": "Luego, en el centro de control, abre Game Base y la pestaña Discord.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. GAME BASE",
+     "Y DISCORD"
+    ],
+    "pink": [
+     "Y DISCORD"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "3. VOICE CHANNEL JOIN",
+   "text": "Pick your server and the voice channel, then select Join.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. VOICE CHANNEL",
+     "JOIN"
+    ],
+    "pink": [
+     "JOIN"
+    ],
+    "bg": "photo:media/art/call-rooms.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3. CANAL DE VOZ UNIRSE",
+   "text_es": "Elige tu servidor y el canal de voz, y selecciona Unirse.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. CANAL DE VOZ",
+     "UNIRSE"
+    ],
+    "pink": [
+     "UNIRSE"
+    ],
+    "bg": "photo:media/art/call-rooms.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT IN YOUR CLIPS",
+   "text": "The catch: your PS5 clips won't record Discord voices.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT IN",
+     "YOUR CLIPS"
+    ],
+    "pink": [
+     "YOUR CLIPS"
+    ],
+    "bg": "photo:media/art/call-clip.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "NO SE OYEN EN TUS CLIPS",
+   "text_es": "El detalle: los clips de tu PS5 no graban las voces de Discord.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO SE OYEN",
+     "EN TUS CLIPS"
+    ],
+    "pink": [
+     "EN TUS CLIPS"
+    ],
+    "bg": "photo:media/art/call-clip.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "DISCORD OR PARTY?",
+   "text": "Discord, or PlayStation party?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DISCORD",
+     "OR PARTY?"
+    ],
+    "pink": [
+     "OR PARTY?"
+    ],
+    "bg": "photo:media/art/call-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿DISCORD O GRUPO?",
+   "text_es": "¿Discord, o grupo de PlayStation?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DISCORD",
+     "O GRUPO?"
+    ],
+    "pink": [
+     "O GRUPO?"
+    ],
+    "bg": "photo:media/art/call-talk.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}
