@@ -5948,5 +5948,46 @@
   "heard": "acércate a él en reversa, hasta que se enganche, acelera, y la rástralo hasta que suelte el dinero.",
   "match": 0.91,
   "terms": {}
+ },
+ "0f8d05e3aa4e8eb4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si está en reposo, primero enciéndela. Después presiona PS, elige Encendido, y Apagar pe ese cinco.",
+  "heard": "Si le está en reposo primero enciéndela, después presiona PS, elige encendido y apagar PS5.",
+  "match": 0.97,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "496fda6f44b9b3cd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mételo hasta el fondo en la nueva, pon la cubierta y enciéndela.",
+  "heard": "Mételo hasta el fondo en la nueva, pon la cubierta y enciéndela.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "500014f61fd93a35": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La contraseña de la computadora en GTA 6 es Muffins, Kuin, quince.",
+  "heard": "La contraseña de la computadora en GTA VI es Muffins, Queen, 15.",
+  "match": 0.83,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "14dfe591c4852e74": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está junto a Áunties Pléis, con un moño rosa.",
+  "heard": "está junto a Aunty's Place con un moño rosa.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "f7aa7fea106df4d4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegos de pe ese cinco? No: Sony dice que necesitas un DualSense.",
+  "heard": "Juegos de PS5, no, son y dice que necesitas un DualSense.",
+  "match": 0.86,
+  "terms": {
+   "PS5": true
+  }
  }
 }
