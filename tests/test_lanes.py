@@ -85,6 +85,9 @@ class ElsewhereInTheSystem(unittest.TestCase):
             p.write_text(json.dumps(ep(segments=[{"headline": "X", "text": "x"}])))
             block = longform.checks(p, ("2027-01-16", "7:00 AM"), run_gate=False, store={})[0]
             self.assertTrue(any("never a long video" in b for b in block), block)
+            # Dec 25: a long video at the daily 9:00 PM time crashed this check instead of being refused by it
+            review = longform.checks(p, ("2027-01-16", "9:00 PM"), run_gate=False, store={})[1]
+            self.assertTrue(any("long videos never take it" in r for r in review), review)
             review = approvals.checks(p, "short", "youtube-en", publish="now", store={}, run_gate=False)[1]
             self.assertTrue(any("never posted right away" in r for r in review), review)
 

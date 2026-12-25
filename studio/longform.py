@@ -140,6 +140,7 @@ def week_of(day):
 
 def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform="youtube-en"):
     """(blockers, reviews, info) for one long video. Same contract as approvals.checks()."""
+    from . import lanes  # first: the slot check below already needs it
     ep_path = Path(ep_path)
     ep = json.loads(ep_path.read_text())
     slug, now = ep["slug"], now or dt.datetime.now(ET)
@@ -239,7 +240,6 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
             except (ImportError, OSError):
                 review.append("thumbnail could not be opened to check its size")
     # title + description as sent
-    from . import lanes
     if lanes.lane(ep):  # the owner asked for one daily SHORT; a long one needs the decision changed first
         block.append("a video without GTA 6 is a daily Short for now, never a long video (decision brand-lanes-dec24)")
     if not title:
