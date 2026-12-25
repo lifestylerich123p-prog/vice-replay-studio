@@ -19,7 +19,7 @@
   "New PC, black screen: check this first",
   "PC has no signal? 4 quick checks"
  ],
- "short_description": "Your PC turns on, the monitor stays black? ASUS's checks, easiest first: 1) the picture cable goes from the graphics card to the monitor and sits firmly at both ends (no graphics card? then it goes to the video port on the PC itself). 2) The monitor is set to the input you're using. 3) Unplug every USB device and try again; if the picture comes back, plug them in one by one to find the one causing it. 4) Turn the PC off, unplug it from the wall, and check that the graphics card and its own power cable (if it has one) are fully in. Still nothing? It can be memory, power supply or the card itself: your PC or graphics card maker's support page has the next steps.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (troubleshooting for no display).",
+ "short_description": "Your PC turns on, the monitor stays black? ASUS's checks, easiest first: 1) the monitor cable (HDMI or DisplayPort) goes from the graphics card to the monitor and sits firmly at both ends (no graphics card? then it goes to the video port on the PC itself). 2) The monitor is set to the input you're using. 3) Turn the PC off, unplug every USB device and turn it back on; if the picture comes back, plug them in one by one to find the one causing it. 4) Turn the PC off, unplug it from the wall, and check that the graphics card and its own power cable (if it has one) are fully in. Still nothing? It can be the power supply, heat inside the case or the card itself: your PC or graphics card maker's support page has the next steps.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (troubleshooting for no display).",
  "pinned_comment": "Which one was it: cable, input, USB or power? 👇",
  "short_pinned_comment_es": "¿Qué era: cable, entrada, USB o corriente? 👇",
  "tags": [
@@ -30,17 +30,17 @@
   "new pc no display"
  ],
  "tiktok_hashtags": [
-  "#ps5",
-  "#ps5tips",
+  "#pcgaming",
+  "#pctips",
   "#gamingtips"
  ],
  "short_es": {
-  "title": "¿Tu PC enciende sin imagen? Revisa estas 4 🖥️",
+  "title": "¿Tu PC enciende pero no da imagen? Revisa 4 cosas 🖥️",
   "title_options": [
-   "¿Tu PC enciende sin imagen? Revisa estas 4 🖥️",
+   "¿Tu PC enciende pero no da imagen? Revisa 4 cosas 🖥️",
    "PC enciende pero no da imagen: revisa esto"
   ],
-  "description": "¿Tu PC enciende y el monitor sigue en negro? Las revisiones de ASUS, de la más fácil a la más difícil: 1) el cable de imagen va de la tarjeta gráfica al monitor y queda firme en los dos extremos (¿sin tarjeta gráfica? entonces va al puerto de video de la propia PC). 2) El monitor está en la entrada que usas. 3) Desconecta todo lo que tengas por USB y prueba otra vez; si vuelve la imagen, conéctalo de uno en uno para encontrar el que falla. 4) Apaga la PC, desenchúfala y revisa que la tarjeta gráfica y su propio cable de corriente (si lleva uno) estén bien puestos. ¿Sigue igual? Puede ser la memoria, la fuente o la tarjeta: la página de soporte del fabricante tiene los siguientes pasos.\n\nDibujos: ilustraciones propias, no un producto real. Fuente: ASUS, soporte oficial (falta de visualización).",
+  "description": "¿Tu PC enciende y el monitor sigue en negro? Las revisiones de ASUS, de la más fácil a la más difícil: 1) el cable del monitor (HDMI o DisplayPort) va de la tarjeta gráfica al monitor y queda firme en los dos extremos (¿sin tarjeta gráfica? entonces va al puerto de video de la propia PC). 2) El monitor está en la entrada que usas. 3) Apaga la PC, desconecta todos los dispositivos USB y vuelve a encenderla; si vuelve la imagen, conéctalos de uno en uno para encontrar el que falla. 4) Apaga la PC, desenchúfala y revisa que la tarjeta gráfica y su propio cable de corriente (si lleva uno) estén bien puestos. ¿Sigue igual? Puede ser la fuente de poder, el calor dentro del gabinete o la tarjeta: la página de soporte del fabricante tiene los siguientes pasos.\n\nDibujos: ilustraciones propias, no un producto real. Fuente: ASUS, soporte oficial (falta de visualización).",
   "tags": [
    "pc enciende pero no da imagen",
    "pc sin señal",
@@ -299,7 +299,7 @@
   },
   {
    "headline": "1. CABLE IN THE CARD",
-   "text": "One: the monitor cable goes into the graphics card, firm at both ends.",
+   "text": "One: if you have a graphics card, the monitor cable goes there, firm at both ends.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -315,7 +315,7 @@
     "src": "ASUS Support"
    },
    "headline_es": "1. CABLE EN LA TARJETA",
-   "text_es": "Uno: el cable del monitor va a la tarjeta gráfica, firme en los dos extremos.",
+   "text_es": "Uno: si tienes tarjeta gráfica, el cable del monitor va ahí, firme en los dos extremos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -367,7 +367,7 @@
   },
   {
    "headline": "3. UNPLUG USB DEVICES",
-   "text": "Three: unplug your USB devices and try again.",
+   "text": "Three: turn the PC off, unplug your USB devices and turn it back on.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -381,16 +381,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "3. DESCONECTA TODO EL USB",
-   "text_es": "Tres: desconecta lo que tengas por USB y prueba otra vez.",
+   "headline_es": "3. DESCONECTA DISPOSITIVOS USB",
+   "text_es": "Tres: apaga la PC, desconecta los dispositivos USB y vuelve a encenderla.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "3. DESCONECTA",
-     "TODO EL USB"
+     "DISPOSITIVOS USB"
     ],
     "pink": [
-     "TODO EL USB"
+     "DISPOSITIVOS USB"
     ],
     "bg": "photo:media/art/back-usb.jpg",
     "band": "top",
@@ -400,7 +400,7 @@
   },
   {
    "headline": "4. CARD'S OWN POWER CABLE",
-   "text": "Four: with the PC off and unplugged, check the graphics card's own power cable.",
+   "text": "Four: with the PC off and unplugged, check the graphics card's own power cable, if it has one.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -415,7 +415,7 @@
     "band_y1": 0.3
    },
    "headline_es": "4. CORRIENTE DE LA TARJETA",
-   "text_es": "Cuatro: con la PC apagada y desenchufada, revisa el cable de corriente de la tarjeta.",
+   "text_es": "Cuatro: con la PC apagada y desenchufada, revisa el cable de corriente de la tarjeta, si lleva uno.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

@@ -22,7 +22,7 @@
     "id": "refund",
     "h2": "How to get a refund from PlayStation Store",
     "q": "Can I get my money back for a game?",
-    "a": "Yes, within 14 days of buying it, if you haven't started downloading or streaming it.",
+    "a": "Yes, within 14 days of buying it (a pre-order: any time before release), if you haven't started downloading or streaming it.",
     "pic": [
      "no-download",
      "Our drawing: a game in an online store with a crossed-out download arrow",
@@ -40,10 +40,13 @@
       ]
      },
      {
-      "p": "<b>Pre-orders:</b> with automatic downloads on, the game can start downloading by itself, and then the refund is gone. To stop it on PS5, open <b>Game Library</b>, select the pre-ordered game and its <b>countdown timer</b>, clear <b>Select All</b> and select <b>OK</b>."
+      "p": "No <b>Request Refund</b> button? It doesn't show for every purchase. Contact PlayStation Support and ask for the refund there."
      },
      {
-      "p": "PlayStation refunds the way you paid when it can, and your wallet when it can't. Subscriptions, wallet top-ups and items like virtual money have their own rules, and the law in your country may give you more rights. This is the US version of the policy."
+      "p": "<b>Pre-orders:</b> you can cancel any time before release, even if you paid months ago, as long as the main game hasn't started downloading. Already released? Then it's within 14 days of paying. Careful: with automatic downloads on, the game can start downloading by itself, even before release day, and then the refund is gone. To stop it on PS5, open <b>Game Library</b>, select the pre-ordered game and its <b>countdown timer</b>, uncheck <b>Select All</b> and select <b>OK</b>."
+     },
+     {
+      "p": "Where possible, the money goes back to the payment method you used. If not, it goes to your PlayStation wallet. Subscriptions, wallet top-ups and items like virtual money have their own rules, and the law in your country may give you more rights. This is the US version of the policy."
      }
     ],
     "src": [
@@ -90,7 +93,7 @@
     "pic": [
      "grades",
      "Our drawing: three trophy cups, and only the gold one keeps its video",
-     "For example: only gold trophies."
+     "You can save videos of only some trophy grades."
     ],
     "blocks": [
      {
@@ -113,17 +116,17 @@
     "id": "discord",
     "h2": "How to join a Discord voice chat on PS5",
     "q": "My friends are on Discord",
-    "a": "Link your Discord account once, then open Game Base in the control center and go to the Discord tab.",
+    "a": "Press the PS button and open Game Base, then Discord. The first time, select Link Account there.",
     "pic": [
      "call-talk",
-     "Our drawing: a console player and a computer player talking in the same voice chat",
-     "You on the console, your friends on a computer."
+     "Our drawing: a console player and a friend on a phone or computer talking in the same voice chat",
+     "You on the console, your friends on a phone or a computer."
     ],
     "blocks": [
      {
       "ol": [
-       "<b>Link</b> your Discord account to your PlayStation account. You only do this once.",
-       "Open the control center, select <b>Game Base</b> and go to the <b>Discord</b> tab.",
+       "Press the <b>PS button</b> to open the control center, select <b>Game Base</b> and go to the <b>Discord</b> tab.",
+       "First time? Select <b>Link Account</b> and follow the steps on the screen.",
        "Pick a <b>server</b>, select the voice channel and select <b>Join</b>.",
        "For a friend or group you've chatted with before, select <b>Direct Voice Chats</b> instead."
       ]
@@ -132,12 +135,14 @@
       "ul": [
        "Discord voices <b>aren't recorded</b> in PS5 captures and broadcasts.",
        "You can't be in a Discord voice chat and a PlayStation party voice chat at the same time.",
-       "The console needs the latest system software."
+       "The console needs the latest system software.",
+       "It may not be available on child accounts, depending on age and location, and parents can restrict it in the parental controls."
       ]
      }
     ],
     "src": [
-     "discord"
+     "discord",
+     "discord-link"
     ]
    }
   ],
@@ -165,7 +170,7 @@
   "from": "con datos de las páginas de PlayStation, no los hemos probado nosotros",
   "card": [
    "¿REEMBOLSO EN PS5?",
-   "NO LO DESCARGUES"
+   "NO BAJES EL JUEGO"
   ],
   "card_pic": "no-download",
   "card_alt": "Dibujo propio: un juego en una tienda en línea con una flecha de descarga tachada",
@@ -175,7 +180,7 @@
     "id": "reembolso",
     "h2": "Cómo pedir un reembolso en PlayStation Store",
     "q": "¿Me devuelven el dinero de un juego?",
-    "a": "Sí, hasta 14 días después de la compra, si no empezaste a descargarlo ni a jugarlo por streaming.",
+    "a": "Sí, hasta 14 días después de la compra (una reserva, en cualquier momento antes del lanzamiento), si no empezaste a descargarlo ni a jugarlo por streaming.",
     "pic": [
      "no-download",
      "Dibujo propio: un juego en una tienda en línea con una flecha de descarga tachada",
@@ -193,7 +198,10 @@
       ]
      },
      {
-      "p": "<b>Reservas:</b> con las descargas automáticas activadas, el juego puede empezar a bajarse solo, y ahí pierdes el reembolso. Para evitarlo en PS5, abre <b>Biblioteca de juegos</b>, selecciona el juego reservado y su <b>temporizador</b>, desmarca <b>Seleccionar todo</b> y elige <b>Aceptar</b>."
+      "p": "¿No aparece <b>Solicitar un reembolso</b>? No sale en todas las compras. Comunícate con el soporte de PlayStation y pide ahí el reembolso."
+     },
+     {
+      "p": "<b>Reservas (preórdenes):</b> puedes cancelarlas en cualquier momento antes del lanzamiento, aunque hayas pagado hace meses, si el juego principal no empezó a descargarse. Si ya salió, tienes hasta 14 días desde el pago. Ojo: con las descargas automáticas activadas el juego puede empezar a bajarse solo, incluso antes del lanzamiento, y ahí pierdes el reembolso. Para evitarlo en PS5, abre <b>Biblioteca de juegos</b>, selecciona el juego reservado y su <b>temporizador</b>, desmarca <b>Seleccionar todo</b> y elige <b>Aceptar</b>."
      },
      {
       "p": "El dinero puede volver a tu método de pago o a tu monedero de PSN. Las suscripciones, las recargas del monedero y el dinero virtual de los juegos tienen sus propias reglas, y la ley de tu país puede darte más derechos. Esta es la versión de la política para México."
@@ -243,7 +251,7 @@
     "pic": [
      "grades",
      "Dibujo propio: tres copas de trofeo y solo la de oro conserva su video",
-     "Por ejemplo: solo los trofeos de oro."
+     "Puedes guardar videos de solo algunos grados de trofeo."
     ],
     "blocks": [
      {
@@ -266,17 +274,17 @@
     "id": "discord",
     "h2": "Cómo entrar a un chat de voz de Discord en PS5",
     "q": "Mis amigos están en Discord",
-    "a": "Vincula tu cuenta de Discord una vez; después abre Game Base en el centro de control y ve a la pestaña Discord.",
+    "a": "Presiona el botón PS y abre Game Base y luego Discord. La primera vez, elige ahí Vincular cuenta.",
     "pic": [
      "call-talk",
-     "Dibujo propio: un jugador en consola y otro en computadora hablando en el mismo chat de voz",
-     "Tú en la consola y tus amigos en computadora."
+     "Dibujo propio: un jugador en consola y un amigo en el celular o la computadora hablando en el mismo chat de voz",
+     "Tú en la consola y tus amigos en el celular o la computadora."
     ],
     "blocks": [
      {
       "ol": [
-       "<b>Vincula</b> tu cuenta de Discord con tu cuenta de PlayStation. Solo se hace una vez.",
-       "Abre el centro de control, selecciona <b>Game Base</b> y ve a la pestaña <b>Discord</b>.",
+       "Presiona el <b>botón PS</b> para abrir el centro de control, selecciona <b>Game Base</b> y ve a la pestaña <b>Discord</b>.",
+       "¿Primera vez? Elige <b>Vincular cuenta</b> y sigue los pasos en pantalla.",
        "Elige un <b>servidor</b>, selecciona el canal de voz y luego <b>Unirse</b>.",
        "Para un amigo o un grupo con el que ya chateaste, elige <b>Chats de voz directos</b>."
       ]
@@ -285,12 +293,14 @@
       "ul": [
        "Las voces de Discord <b>no se graban</b> en las capturas ni en las transmisiones de la PS5.",
        "No puedes estar en un chat de voz de Discord y en uno de grupo de PlayStation al mismo tiempo.",
-       "La consola necesita el software del sistema más reciente."
+       "La consola necesita el software del sistema más reciente.",
+       "Puede no estar disponible en cuentas de menores, según la edad y la ubicación, y los padres pueden restringirlo en los controles parentales."
       ]
      }
     ],
     "src": [
-     "discord"
+     "discord",
+     "discord-link"
     ]
    }
   ],

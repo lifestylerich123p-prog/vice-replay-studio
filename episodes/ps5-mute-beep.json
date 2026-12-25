@@ -448,7 +448,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿MOLESTA LA LUZ? BRILLO: TENUE",
-   "text_es": "¿Te molesta la luz? Pon el brillo en Tenue.",
+   "text_es": "¿La luz brilla mucho? Baja el brillo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -480,16 +480,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿CON PITIDO O SIN PITIDO?",
-   "text_es": "¿Con pitido o sin pitido?",
+   "headline_es": "¿LO DEJAS O LO QUITAS?",
+   "text_es": "¿Tú dejas el pitido o lo quitas?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿CON PITIDO",
-     "O SIN PITIDO?"
+     "¿LO DEJAS",
+     "O LO QUITAS?"
     ],
     "pink": [
-     "O SIN PITIDO?"
+     "O LO QUITAS?"
     ],
     "bg": "photo:media/art/tv-game.jpg",
     "band": "top",

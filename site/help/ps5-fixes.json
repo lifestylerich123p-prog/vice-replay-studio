@@ -49,7 +49,7 @@
     "id": "no-picture",
     "h2": "PS5 is on but there's no picture",
     "q": "The PS5 is on, the TV is black",
-    "a": "Check the HDMI cable and the TV input, connect straight to the TV, then turn both off and wait 20 minutes.",
+    "a": "Check the HDMI cable and the TV input, and connect straight to the TV. Still black? Turn both off completely, unplug them and wait 20 minutes.",
     "pic": [
      "no-picture",
      "Our drawing: a console connected to a TV with an HDMI cable",
@@ -66,7 +66,7 @@
       ]
      },
      {
-      "p": "Orange light means rest mode, not off. If the light stays blue or keeps blinking white, the console is frozen: see <a href=\"#unplug\">when it's safe to unplug</a>."
+      "p": "Orange light means rest mode, not off. If the light stays blue (steady or blinking) and never turns white, or keeps blinking white, the console is frozen: see <a href=\"#unplug\">when it's safe to unplug</a>."
      },
      {
       "p": "Still no picture? PlayStation also says to update the TV's own software, and then sends you to PlayStation Repairs."
@@ -216,7 +216,7 @@
       "p": "PlayStation's warning: if you pull the cord while the light is on or blinking, data can be lost or corrupted and the console can be damaged."
      },
      {
-      "p": "<b>One exception: a frozen console.</b> If the light keeps blinking white and never goes off, or stays blue, PlayStation says to unplug the console, wait <b>3 minutes</b>, plug it back in and turn it on. If it keeps happening, PlayStation's next step is to reinstall the system software in Safe Mode. <b>That erases all your data</b>, so back up first if you can."
+      "p": "<b>One exception: a frozen console.</b> If the light keeps blinking white and never goes off, or stays blue (steady or blinking) and never turns white, PlayStation says to unplug the console, wait <b>3 minutes</b>, plug it back in and turn it on. If it keeps happening, PlayStation's next step is to reinstall the system software in Safe Mode. <b>That erases all your data</b>, so back up first if you can."
      }
     ],
     "src": [
@@ -445,7 +445,7 @@
     "id": "sin-imagen",
     "h2": "La PS5 enciende pero no da imagen",
     "q": "La PS5 está encendida y la tele en negro",
-    "a": "Revisa el cable HDMI y la entrada, conéctala directo a la tele y, si sigue igual, apaga las dos y espera 20 minutos.",
+    "a": "Revisa el cable HDMI y la entrada, y conéctala directo a la tele. Si sigue igual, apaga las dos del todo, desenchúfalas y espera 20 minutos.",
     "pic": [
      "no-picture",
      "Dibujo propio: una consola conectada a una tele con un cable HDMI",
@@ -462,7 +462,7 @@
       ]
      },
      {
-      "p": "La luz naranja es modo de reposo, no apagada. Si la luz se queda azul o no deja de parpadear en blanco, la consola está bloqueada: mira <a href=\"#desconectar\">cuándo puedes desconectarla</a>."
+      "p": "La luz naranja es modo de reposo, no apagada. Si la luz se queda azul (fija o parpadeando) y nunca pasa a blanco, o no deja de parpadear en blanco, la consola está bloqueada: mira <a href=\"#desconectar\">cuándo puedes desconectarla</a>."
      },
      {
       "p": "¿Sigue sin imagen? PlayStation también dice que actualices el software de la tele, y después te manda a Reparaciones de PlayStation."
@@ -615,7 +615,7 @@
       "p": "PlayStation lo advierte: si jalas el cable con la luz encendida o parpadeando, puedes perder o dañar datos, y hasta dañar la consola."
      },
      {
-      "p": "<b>Una excepción: la consola bloqueada.</b> Si la luz parpadea en blanco sin apagarse nunca, o se queda azul, PlayStation dice que desconectes la consola, esperes <b>3 minutos</b>, la vuelvas a enchufar y la enciendas. Si vuelve a pasar, el siguiente paso de PlayStation es reinstalar el software del sistema en modo seguro. <b>Eso borra todos tus datos</b>: haz antes una copia si puedes."
+      "p": "<b>Una excepción: la consola bloqueada (trabada).</b> Si la luz parpadea en blanco sin apagarse nunca, o se queda azul (fija o parpadeando) y nunca pasa a blanco, PlayStation dice que desconectes la consola, esperes <b>3 minutos</b>, la vuelvas a enchufar y la enciendas. Si vuelve a pasar, el siguiente paso de PlayStation es reinstalar el software del sistema en modo seguro. <b>Eso borra todos tus datos</b>: haz antes una copia si puedes."
      }
     ],
     "src": [

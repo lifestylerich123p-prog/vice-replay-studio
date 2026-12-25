@@ -98,15 +98,15 @@
     "a": "Check where the cable is plugged in, the monitor's input, your USB devices and the graphics card's power cable.",
     "pic": [
      "pc-back",
-     "Our drawing: the back of a PC with the picture cable in the graphics card",
-     "With a graphics card, the cable goes there, not higher up."
+     "Our drawing: the back of a PC with the monitor cable in the graphics card",
+     "With a graphics card, the cable goes into the card, not into the PC's other video port."
     ],
     "blocks": [
      {
       "ol": [
        "If your PC has a graphics card, the monitor's cable goes <b>into the card</b>. Check that it's firm at both ends.",
        "Set the monitor to the <b>input</b> you're using (HDMI, DisplayPort...).",
-       "Unplug your <b>USB devices</b> and try again. Picture back? Plug them in one by one until you find the one causing it.",
+       "Turn the PC off, unplug your <b>USB devices</b> and turn it back on. Picture back? Plug them in one by one until you find the one causing it.",
        "Turn the PC off and <b>unplug it from the wall</b>. Check that the graphics card is fully in its slot and that its own power cable, if it has one, is plugged in."
       ]
      },
@@ -250,15 +250,15 @@
     "a": "Revisa dónde va el cable, la entrada del monitor, lo que tengas por USB y el cable de corriente de la tarjeta gráfica.",
     "pic": [
      "pc-back",
-     "Dibujo propio: la parte de atrás de una PC con el cable de imagen en la tarjeta gráfica",
-     "Si tienes tarjeta gráfica, el cable va ahí, no más arriba."
+     "Dibujo propio: la parte de atrás de una PC con el cable del monitor en la tarjeta gráfica",
+     "Si tienes tarjeta gráfica, el cable va en ella, no en el otro puerto de video de la PC."
     ],
     "blocks": [
      {
       "ol": [
        "Si tu PC tiene tarjeta gráfica, el cable del monitor va <b>en la tarjeta</b>. Revisa que esté firme en los dos extremos.",
        "Pon el monitor en la <b>entrada</b> que usas (HDMI, DisplayPort...).",
-       "Desconecta lo que tengas por <b>USB</b> y prueba otra vez. ¿Volvió la imagen? Conéctalo de uno en uno hasta encontrar el que falla.",
+       "Apaga la PC, desconecta los <b>dispositivos USB</b> y vuelve a encenderla. ¿Volvió la imagen? Conéctalos de uno en uno hasta encontrar el que falla.",
        "Apaga la PC y <b>desenchúfala</b>. Revisa que la tarjeta gráfica esté bien metida en su ranura y que su propio cable de corriente, si lleva uno, esté conectado."
       ]
      },
