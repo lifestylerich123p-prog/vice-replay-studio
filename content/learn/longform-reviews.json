@@ -156,5 +156,45 @@
    "sync": 5,
    "audio": 4
   }
+ },
+ "gta6-ghost-lady-night": {
+  "date": "2026-12-24",
+  "verdict": "pass",
+  "reviewer": "three independent AI reviewers (facts, viewer, picture and sound), fresh context, Dec 24",
+  "kind": "AI assessment (fresh context, not the producer); not a human listen",
+  "video_sha256": "153c1b37d1526534f12f39856c9e86fe555d22e4e15711d7267a9ef2dc8ac274",
+  "findings": [
+   "optional: checklist page (goes with 7:42): The page is a little firmer than the video about Rita and the ghost. Its opening says Rita 'will have something to say about it', where the video says she 'might bring it up'. Under 'Nothing is happening?' it says 'Game8 has your character tell their partner a",
+   "optional: 7:42-7:49: 'Our guess' appears only in the small text at the right of the screen, which is smaller than most other side notes in the video. The voice gives 'Try your partner first' without calling it a guess. The spoken 'maybe Rita won't mention her' at 6:54 covers it, s",
+   "optional: 2:52-2:54: The 'There is a plan B' map opens with Grayson and South West Lummox County behind the clock box, showing faintly through it, and slides clear a few seconds later. The voice does not point at Grayson here, so nobody gets lost.",
+   "optional: 6:54-7:04: The big on-screen text says 'TELL YOUR PARTNER FIRST' for about 9 seconds while the countdown runs to Rita. Just before, the voice and screen said to go in alone, and at 7:01 the voice says 'We're going in anyway'. The headline reads like an order the video th",
+   "optional: 7:42-7:49: 'Try your partner first...' is labelled as our guess only in the small text at the right ('our guess: let your partner hear about her first'). That text is shrunk to fit and is very hard to read at phone size. The voice doesn't say it is a guess.",
+   "optional: 8:04-8:39: The video takes players into Grayson 'with a ghost or without one', but the last step only makes sense with a haunted car. The only hint is the word 'haunted' in 'Leave a haunted car parked'. 'Nobody there?' then gives randomness and the fifteen minutes as rea",
+   "optional: 5:44-5:51: 'The road north of the sign for Bret's Killtelligence Provisions' plays for 7 seconds over a map with nothing marked, so a player can't tell where to go. The map is also zoomed out far enough to show the poster's grey edges and grid letters at both sides.",
+   "optional: 7:20-7:24: 'Two guides call it optional, one of them for the first time' is hard to follow by ear. It can sound as if one guide is saying it for the first time.",
+   "optional: 6:36-7:12: The same drawing of the house stays for about 35 seconds while the voice goes through several cautions in a row (alone, partner first, after nine, no closing time found). It is the slowest part for someone who isn't playing.",
+   "optional: 7:42-7:49: The only sign that 'Try your partner first' is our own idea is the line 'our guess: let your partner hear about her first', shrunk to the smallest side text in the video. The voice gives it as plain advice, so phone viewers may miss that it is a guess.",
+   "optional: 4:04: True peak reaches -0.8 dBTP, just over the -1 dBTP target, where the bell lands on the spoken 'One twenty one'. No audible clipping was measured. The caption '1:21.' also appears about 0.35 s after the voice starts; at the other clock lines it is on time.",
+   "optional: 2:52-2:56: The 'THERE IS A PLAN B' map opens on Lake Leonida and pans. The name Grayson passes behind the clock box and is only fully clear at about 2:55.8. This is a third map, without a pin, so nobody is misdirected.",
+   "optional: 4:28.3: Within the same shot the standing figure jumps in one frame from behind the car to beside the rear wheel, while the radio waves, glow and eyes vanish together. It looks like a skipped moment rather than a cut.",
+   "optional: 2:12-2:18: The teal RADIO label on the dashboard shows through the headline 'WATCH FOR: GREEN LIGHTS, GREEN FOG', leaving stray teal bits around the second 'GREEN'. The headline is still readable.",
+   "optional: 5:36-5:43: The South West Lummox pin sits on top of the printed town name Grayson, hiding its middle letters.",
+   "optional: 5:08-5:11: On 'One night, she's in the trunk' the picture is only a closed, dark car with the figure beside it. It is the one scare with nothing drawn for it."
+  ],
+  "must_fix": [],
+  "scores": {
+   "accuracy": 5,
+   "sourcing": 4.5,
+   "compliance": 5,
+   "idea_clear_early": 4,
+   "can_follow": 4,
+   "story": 4,
+   "pacing": 4,
+   "title_thumbnail": 4,
+   "visuals": 4,
+   "captions": 4.5,
+   "sync": 4.5,
+   "audio": 4.5
+  }
  }
 }
