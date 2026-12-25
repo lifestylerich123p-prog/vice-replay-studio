@@ -20422,7 +20422,7 @@
   "slug": "gta6-ocelot-jugular-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-21 21:44 ET",
@@ -20507,6 +20507,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-24 7:00 PM ET"
+   ],
+   [
+    "2026-12-24 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -20526,7 +20532,8 @@
   ],
   "video_sha256": "2b05fe1d391d51b1258d123dc7d631fd2e546ffd44c6f72d0154aeb142bd8b8e",
   "evaluated_iso": "2026-12-23T04:00:04-05:00",
-  "video_id": "0xRtGN_YZik"
+  "video_id": "0xRtGN_YZik",
+  "published_verified": "2026-12-24 19:10 ET"
  },
  "gta6-pegassi-toros-es:short:youtube-es": {
   "slug": "gta6-pegassi-toros-es",
