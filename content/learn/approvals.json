@@ -23703,5 +23703,58 @@
   "slot_kind": "routine",
   "video_sha256": "73844309f6a5f5499930f8b8091fb8f2a4088017122bceadb7ee066d4db91577",
   "sent_description_sha256": "e160d988b5efefe2ddf9f68452966b92a82666de9ccfb8b1169509a7993365bf"
+ },
+ "gta6-ghost-ship-night:main:youtube-en": {
+  "slug": "gta6-ghost-ship-night",
+  "item": "main",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-25 00:18 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 00:18 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 00:18 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-25 00:19 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-25 00:19 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-27 7:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-27",
+   "7:00 AM"
+  ],
+  "title": "GTA 6 Ghost Ship: Where to Be at 1:30 AM",
+  "video": "output/gta6-ghost-ship-night/gta6-ghost-ship-night.mp4",
+  "duration": 734.8,
+  "spec_hash": "301ae8141ea6a5162d1228cf1ed7e729440c58c5c97ea9ee19d73f7d8e7a8221",
+  "evaluated_at": "2026-12-25 00:18 ET",
+  "evaluated_iso": "2026-12-25T00:15:04-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "eaf0583afcd35a887e3672998257f6e5921f93486f4cd1eb3a836dd74eedca10",
+  "video_id": "550vibFpKbA"
  }
 }
