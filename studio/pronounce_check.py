@@ -69,6 +69,13 @@ def lines_of(ep):
     return out
 
 
+def spoken_lines(ep):
+    """{where: what the voice really reads}: the voice-only "say_es" when a segment has one (Dec 24: the check read the
+    caption instead, so a voice-only fix was never tested), else the caption."""
+    return {f"{part}[{i}]": (s.get("say_es") or s.get("text_es") or "").strip()
+            for part in ("short", "segments") for i, s in enumerate(ep.get(part) or [])}
+
+
 def _has(word, text):
     w = _fold(word)
     if w in ("guias",):  # guía / guías / guia
@@ -80,8 +87,9 @@ def static(ep, d=None):
     if d is None:
         d, _ = load()
     known = {_fold(e["word"]) for e in d["entries"]}
-    rows = []
+    rows, said = [], spoken_lines(ep)
     for where, text, paid in lines_of(ep):
+        text = said[where]
         r = {"where": where, "text": text, "block": [], "untested": [], "respelled": [], "paid_voice": paid}
         for e in d["entries"]:
             if not _has(e["word"], text):
@@ -116,22 +124,25 @@ def whisper(ep, voice=None, cache_path=None, limit=MAX_LINES):
     cp = Path(cache_path or CACHE)
     cache = json.loads(cp.read_text()) if cp.exists() else {}
     d, _ = load()
-    out = []
+    out, said = [], spoken_lines(ep)
     with tempfile.TemporaryDirectory() as td:
         for where, text, paid in lines_of(ep)[:limit]:
             if paid:
                 out.append({"where": where, "text": text, "skipped": "paid voice file (not re-voiced)"})
                 continue
-            spoken = pronounce.apply(text, "es")
+            say = said[where]
+            spoken = pronounce.apply(say, "es")
             k = _key(voice, spoken)
             if k not in cache:
-                wav = make_video.tts(text, voice, "+8%", Path(td) / k)
+                wav = make_video.tts(say, voice, "+8%", Path(td) / k)
                 words = qc.transcribe(wav, lang="es") or []
                 heard = " ".join(w["w"] for w in words).strip()
                 terms = {e["word"]: voice_eval.heard(e["word"], heard) for e in d["entries"]
                          if e["status"] in ("respelled", "as written") and _has(e["word"], text)}
                 cache[k] = {"voice": voice, "spoken": spoken, "heard": heard,
-                            "match": voice_eval.word_match(text, heard), "terms": terms}
+                            # the viewer must hear the caption; a respelled voice-only line may also come back as written
+                            "match": max(voice_eval.word_match(text, heard), voice_eval.word_match(say, heard)),
+                            "terms": terms}
             r = dict(cache[k], where=where, text=text, cached=True)
             r["flag"] = r["match"] < LINE_MIN_MATCH or not all(r["terms"].values())
             out.append(r)

@@ -455,7 +455,7 @@
     "band_y1": 0.3
    },
    "headline_es": "1. SIN CABLE Y APAGADO",
-   "text_es": "Quita el cable. ¿Luces encendidas? Mantén pulsado PS hasta que se apaguen.",
+   "text_es": "Quita el cable. ¿Encendido? Mantén pulsado PS hasta que se apague.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -523,7 +523,7 @@
     "band_y1": 0.3
    },
    "headline_es": "LISTA BLUETOOTH ELÍGELO",
-   "text_es": "Luego elígelo en la lista de Bluetooth de ese dispositivo.",
+   "text_es": "Elígelo en la lista de Bluetooth de ese dispositivo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -539,7 +539,7 @@
     "locale": "es"
    },
    "payoff": false,
-   "say_es": "Luego elígelo en la lista de Blútuz de ese dispositivo."
+   "say_es": "Elígelo en la lista de Blútuz de ese dispositivo."
   },
   {
    "headline": "TRIANGLE = USUALLY YOUR PS5",
@@ -593,7 +593,7 @@
     "src": "PlayStation Support"
    },
    "headline_es": "PARA CAMBIAR: PS + BOTÓN DEL EQUIPO",
-   "text_es": "Para cambiar, mantén pulsados PS y el botón de ese dispositivo unos tres segundos, hasta que parpadeen las luces.",
+   "text_es": "Para cambiar, mantén pulsados PS y el botón de ese dispositivo tres segundos, hasta que parpadeen las luces.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

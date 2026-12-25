@@ -368,8 +368,33 @@
    "kind": "proper name",
    "status": "respelled",
    "say_as": "pe ese cinco",
-   "tests": [],
-   "note": "respelled since the Nov 26 dictionary; not individually tested yet (test before relying on it in a hook line)"
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "variant": "tu PS5 (2 lines)",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "tu PS5",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    },
+    {
+     "date": "2026-12-24",
+     "variant": "de PS5 (Tu control de PS5 funciona...)",
+     "takes": 4,
+     "heard_right": 0,
+     "heard_as": "de peguece 5 / de peleas es inco",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    },
+    {
+     "date": "2026-12-24",
+     "variant": "de la PS5",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "de la PS5",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    }
+   ],
+   "note": "right after 'tu' or 'la'; slurred after 'de' ('de pe ese'): write 'de la PS5'"
   },
   {
    "word": "Rockstar",
@@ -875,6 +900,57 @@
    ],
    "round_closed": true,
    "note": "Dec 23: narration says 'del desconocido'; cards and descriptions keep the in-game name 'Unknown'."
+  },
+  {
+   "word": "gamer",
+   "kind": "English word",
+   "status": "safe wording",
+   "use_instead": [
+    "a voice-only line (say_es) with guéimer; the caption keeps gamer"
+   ],
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "variant": "Tu monitor gamer quizá...",
+     "takes": 1,
+     "heard_right": 0,
+     "heard_as": "grammar",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    },
+    {
+     "date": "2026-12-24",
+     "variant": "Tu monitor guéimer quizá...",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "gamer",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    }
+   ],
+   "round_closed": true
+  },
+  {
+   "word": "Bluetooth",
+   "kind": "English word",
+   "status": "as written",
+   "tests": [
+    {
+     "date": "2026-12-24",
+     "variant": "... por Bluetooth, sin cable.",
+     "takes": 1,
+     "heard_right": 1,
+     "heard_as": "Bluetooth",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    },
+    {
+     "date": "2026-12-24",
+     "variant": "Blútuz (say_es, 2 lines)",
+     "takes": 2,
+     "heard_right": 2,
+     "heard_as": "Bluetooth",
+     "how": "Piper es_MX-claude-high, one line each, Whisper small"
+    }
+   ],
+   "note": "understood as written, but the voice says four syllables (blu-e-to-ot); Blútuz in a voice-only line (say_es) sounds natural"
   }
  ]
 }

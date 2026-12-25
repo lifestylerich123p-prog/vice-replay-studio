@@ -2,7 +2,10 @@
 'avoid' / 'safe wording' words are blocked in free-voice narration with the approved wording offered; lines voiced
 with a paid file are never re-voiced; the Whisper cache key depends on the exact spoken text and voice only."""
 import json
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from studio import pronounce_check as pc
 
@@ -57,6 +60,21 @@ class Static(unittest.TestCase):
 
     def test_untested_english_name_is_flagged(self):
         self.assertIn("Howe Dairy", pc.static(ep("Cerca de Howe Dairy, al este."))[0]["untested"])
+
+    def test_a_voice_only_line_is_what_gets_checked(self):
+        """Dec 24: the check spoke the caption, so a voice-only fix (say_es) was never tested."""
+        e = ep("Tu monitor gamer va lento.")
+        self.assertTrue(pc.static(e)[0]["block"])
+        e["short"][0]["say_es"] = "Tu monitor guéimer va lento."
+        self.assertEqual(pc.static(e)[0]["block"], [])
+        self.assertEqual(pc.spoken_lines(e), {"short[0]": "Tu monitor guéimer va lento."})
+        said = []
+        with mock.patch("studio.make_video.tts", lambda t, *a: said.append(t) or "x.wav"), \
+                mock.patch("studio.vice.qc.transcribe", lambda *a, **k: [{"w": w} for w in "Tu monitor gamer va lento.".split()]), \
+                tempfile.TemporaryDirectory() as td:
+            r = pc.whisper(e, cache_path=Path(td) / "c.json")[0]
+        self.assertEqual(said, ["Tu monitor guéimer va lento."])
+        self.assertEqual((r["match"], r["text"]), (1.0, "Tu monitor gamer va lento."))
 
     def test_cache_key(self):
         self.assertEqual(pc._key("piper:es", "hola"), pc._key("piper:es", "hola"))
