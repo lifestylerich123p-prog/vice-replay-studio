@@ -2412,6 +2412,30 @@
    "measurement": "After a renderer fix, every affected Short's file is newer than the fix",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-cut-off-render-reported-done",
+   "date": "2026-12-25",
+   "areas": [
+    "editing",
+    "publishing"
+   ],
+   "title": "A Short was cut off at 15 of 26 seconds and the render was reported as finished",
+   "what_happened": "Two renders of the Spanish Scoop containers Short ran at the same time in one work folder; the first to finish deleted cards the other still needed, and the second wrote a video without its last three cards",
+   "expected": "A render either contains every card or fails",
+   "evidence": "Check sheet and file length Dec 25 (14.8 s, script ends at 26.1 s); booked for Jan 4, not uploaded; 185 other renders measured, all complete",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "ffmpeg's joiner exits 0 when a listed card is missing, and nothing stopped two renders of the same episode (reproduced with test clips)"
+   },
+   "correction": "join_clips stops on a missing card or a short result, the quality check fails a video that ends before its script, studio.ship allows one render per episode at a time; the Short is rendered again",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_cut_off_render.py"
+   },
+   "measurement": "No render shorter than its script (quality check 'complete')",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

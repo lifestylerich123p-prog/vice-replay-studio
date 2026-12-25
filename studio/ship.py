@@ -21,6 +21,7 @@ What it does, skipping anything already up to date:
 6. Runs studio.tidy.
 """
 import argparse
+import fcntl
 import json
 import subprocess
 import sys
@@ -45,6 +46,19 @@ def duration(p):
         return float(r.stdout.strip())
     except ValueError:
         return 0.0
+
+
+def one_at_a_time(out):
+    """Only one render of an episode at a time (Dec 25: two shared a work folder; the first to finish deleted the other's
+    cards). A second one waits, then sees the finished files and has nothing to do. The lock ends with the process."""
+    out.mkdir(parents=True, exist_ok=True)
+    lock = open(out / ".render.lock", "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        print(f"another render of {out.name} is running: waiting for it", flush=True)
+        fcntl.flock(lock, fcntl.LOCK_EX)
+    return lock
 
 
 def stale(out, src):
@@ -222,6 +236,7 @@ def main():
     if block:
         print(f"PREFLIGHT: {len(block)} problem(s) skipped ({a.skip_preflight}); the gate will still hold them")
 
+    _lock = one_at_a_time(out)  # noqa: F841 (held until this run ends)
     before = {p: p.stat().st_mtime for p in out.glob("*.mp4")} if out.exists() else {}
     r = run([PY, "-m", "studio.gameplay"])
     print("gameplay:", (r.stdout.strip().splitlines() or ["(nothing new)"])[-1][:120])

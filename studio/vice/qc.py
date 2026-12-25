@@ -282,6 +282,13 @@ def check(path, episode=None, dest="vice-replay", script_key="short", project=No
             add("length", "warn", f"{dur:.0f} s: our data says 16-30 s Shorts do best, 60 s+ dead", "tighten")
         else:
             add("length", "pass", f"{dur:.1f} s")
+    # Dec 25: a render lost its last three cards and nothing but the speech check could have noticed
+    said_until = max((g.get("end", g.get("t1", 0)) or 0 for g in timings or [] if isinstance(g, dict)), default=0)
+    if said_until:
+        ends = min([dur] + [float(s["duration"]) for s in (v, a) if s and s.get("duration")])
+        add("complete", "pass" if ends >= said_until - 0.1 else "fail",
+            f"picture and sound run to {ends:.1f} s, the script ends at {said_until:.1f} s",
+            None if ends >= said_until - 0.1 else "cut off: render it again (python -m studio.ship <episode> --again)")
     errs = decode_errors(path)
     add("decode", "fail" if errs else "pass", "; ".join(errs) if errs else "decodes cleanly",
         "re-render the export" if errs else None)

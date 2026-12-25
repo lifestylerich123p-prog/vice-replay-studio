@@ -35,6 +35,21 @@ def run(cmd):
     return r.stdout
 
 
+def join_clips(lst, clips, out):
+    """Join finished cards without re-encoding, and stop when one is missing. Dec 25: two renders of one Short shared a
+    work folder, a card was gone, and ffmpeg's concat printed an error, wrote the first 15 of 26 seconds and exited 0."""
+    lst.write_text("".join(f"file '{c}'\n" for c in clips))
+    gone = [str(c) for c in clips if not Path(c).exists() or not Path(c).stat().st_size]
+    if gone:
+        sys.exit("Join stopped, missing card(s): " + ", ".join(gone))
+    want = sum(duration(c) for c in clips)
+    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(out)])
+    got = duration(out)
+    if got < want - 0.5:
+        sys.exit(f"Join stopped: {out} is {got:.1f} s, its cards add up to {want:.1f} s")
+    return out
+
+
 def duration(path):
     return float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)]).strip())
 
@@ -850,10 +865,7 @@ def shots_background(i, seg, dur, w, h, work, base):
              "-t", f"{d:.2f}", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", str(out)])
         parts.append(out)
     lst = work / f"shots_{i}.txt"
-    lst.write_text("".join(f"file '{x}'\n" for x in parts))
-    bg = work / f"shots_{i}.mp4"
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(bg)])
-    return bg
+    return join_clips(lst, parts, work / f"shots_{i}.mp4")
 
 
 _CUTS = {}
@@ -1604,9 +1616,7 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
         parts.append(outro)
 
     lst = work / "concat.txt"
-    lst.write_text("".join(f"file '{p}'\n" for p in parts))
-    raw = work / "joined.mp4"
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(raw)])
+    raw = join_clips(lst, parts, work / "joined.mp4")
     # Nov 24: one stream-copy join came out with a 120 fps time base (QC blocks it). Rare, so only then re-time to 30.
     rate = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate",
                            "-of", "csv=p=0", str(raw)], capture_output=True, text=True).stdout.strip()
