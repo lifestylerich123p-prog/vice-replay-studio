@@ -33,6 +33,10 @@ Why two official reads: Rockstar's /VI text is only about 2.6 KB and its Newswir
 are the second signal. Never use the Xbox FAQ page or the store's page text as a platform signal: their menus and
 template text say "Windows 10/11" and "XBOX on PC" on every game.
 
+Since Dec 24 the same run also reads Rockstar's Newswire itself (`studio/officialwatch.py`: headless browser, free), the
+"single-player experience" line at PlayStation and Xbox, and the dates on Rockstar's Mod Guidelines and Terms, plus Spanish
+headlines. Its alerts repeat until `python -m studio.officialwatch handled <key> "note"`.
+
 `python -m studio.site_stale` (and `studio.doctor`, the site build) flags the platform-status pages when their declared
 modified date is older than 7 days (EN + ES PC guides) or 14 days (`/es/guias/donde-se-puede-jugar-gta-6/` and its
 English pair `/guides/where-can-you-play-gta-6/`). It also flags the reported March 2027 window ("early 2027", "before
@@ -61,6 +65,10 @@ Not allowed at any step: a "GTA 6 PC requirements" table or price before Rocksta
 estimate stated as fact, links to or names of unofficial projects, takedown notices or the people in them, piracy,
 download or port angles (or any angle that skips owning the console and the game), leaked material, Rockstar logos,
 new affiliate placements, paid generation, or extra slots beyond 2 a day per channel.
+
+**The day it happens**: `python -m studio.kits pc` prints the fact sheet (every line "not said yet" until it has Rockstar's
+exact quote, page and date: `python -m studio.kits fill pc <line> --quote ... --url ... --en ... --es ...`), the Shorts each
+fact unlocks and the steps for the announcement and the release day. Mods: content/mods-rules.md, rules and safety only.
 
 ## 4. Measurement
 Per language, at 24 h / 72 h / 7 d: Search Console impressions and clicks for queries containing "pc" or "computadora"

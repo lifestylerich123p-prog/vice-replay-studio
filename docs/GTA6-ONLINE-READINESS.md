@@ -10,6 +10,9 @@ Nothing on this page creates a public page, a Short or a post. It only says what
 ## 1. Detection (already automated, free)
 - `python -m studio.patchwatch` (2:04 AM run) prints `ONLINE LEAD (headline only, not a fact)` when a headline names
   GTA 6/VI, online or multiplayer, and an announcement word. It never changes anything.
+- `ONLINE OFFICIAL SIGN` (Dec 24, `studio/officialwatch.py`, same run): PlayStation or Xbox no longer says "single-player
+  experience" about GTA VI. A reason to look at Rockstar's Newswire, not proof. `OFFICIAL NEWS`: a new Newswire post that
+  names GTA 6 and online. Both repeat every night until marked handled.
 - `python -m studio.radar` (breaking-news runs, report-only) and the 1:05 PM report carry the lead to the main chat.
 
 ## 2. Verification (main chat only)
@@ -25,8 +28,8 @@ Nothing on this page creates a public page, a Short or a post. It only says what
 |---|---|---|
 | 1 | Correct the two existing online guides (EN `gta-6-online`, ES `gta-6-online-cuando-sale`) | `tools/site_guides.py` → `python -m studio.release site` |
 | 2 | `site/live.json` line with the official link | site build, `studio.site_stale` |
-| 3 | Re-check booked Shorts that mention online (e.g. `gta6-con-amigos-es`) | `python -m studio.approvals factcheck`; a changed fact = cut or hedge, `cut-claims.json` |
-| 4 | One map/how-to Short per language only if the announcement includes something a viewer can find or do | normal gate, free slots only (`studio.opportunities`), never a news Short (owner Nov 26) |
+| 3 | Re-check every video that mentions online (list: `episodes` in the readiness file, `gta6-con-amigos-es` first) | `python -m studio.approvals factcheck`; a changed fact = cut or hedge, `cut-claims.json` |
+| 4 | One timely Short per language, "GTA 6 online: what Rockstar said" (owner Dec 24, decision brand-lanes-dec24, as for PC), then only Shorts that answer one question Rockstar has answered | `python -m studio.kits online` (fact sheet + which Shorts are unlocked); normal gate, free slots only |
 | 5 | Guides per confirmed area, from `item_template` | 2+ sources rule, official class preferred, EN and ES decided separately |
 
 Not allowed at any step: speculative pages ("what GTA 6 Online could have"), GTA V Online features presented as

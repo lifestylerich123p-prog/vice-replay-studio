@@ -606,6 +606,9 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
                                                    dt.date.fromisoformat(day))
         if wp:
             review.append(wp)
+        sp = item != "main" and when and lanes.slot_problem(ep, "es" if platform == "youtube-es" else "en", when)
+        if sp:
+            review.append(sp)
     from . import lanes
     block.extend(lanes.problems(ep))
     # 1: facts

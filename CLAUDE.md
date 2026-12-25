@@ -105,6 +105,10 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
   first (`studio/cardphotos.py`, config `card_photos`), slow zoom, darkened under the lettering; map spots use the
   official map (`studio/mappins.py`). Still NOT allowed: trailer CLIPS, bare screenshots without our cards, character
   close-ups, guns, revealing poses (`studio.vice publish` blocks non-card footage segments).
+- **Videos that aren't about GTA 6** (owner Dec 24, decision brand-lanes-dec24): console and computer fixes with `"lane"` in the
+  episode (`studio/lanes.py`; how: content/episode-format.md). Own drawings only, no GTA 6 in any public word, How-To slot
+  only, max 3 a week and one a day per language, booked by hand; GTA 6 stays the core. Mods: content/mods-rules.md. The day
+  GTA 6 comes to PC or goes online: `python -m studio.kits pc|online` (official facts only).
 - **Owner gameplay first**: Shorts automatically use the newest gameplay highlights when they exist (`"keep_media":
   true` keeps a segment's own picture; `"use_gameplay": false` turns it off); at 30+ highlights `studio.tidy`
   retires most stock footage (keeps a core for site cards, thumbnails, character news).

@@ -218,6 +218,15 @@ def week_count(name_or_none, lang, day, skip=None, queue=None, episodes=None):
     return max((sum(1 for d in days if 0 <= (d - (day - dt.timedelta(days=6 - k))).days <= 6) for k in range(7)), default=0)
 
 
+def slot_problem(ep, lang, when, config=None):
+    """A lane Short takes only the daily How-To slot (`when` = the slot, a datetime in New York time): the other slots
+    stay with GTA 6."""
+    from . import howto
+    if not lane(ep) or howto.is_howto_slot(lang, when.strftime("%I:%M %p").lstrip("0"), config):
+        return None
+    return f"a video without GTA 6 goes only in the {lang.upper()} How-To slot, not at {when.strftime('%I:%M %p').lstrip('0')}"
+
+
 def week_problem(ep, lang, day, config=None, queue=None, episodes=None):
     """Why this lane Short may not take a slot on `day` (the weekly limit), or None."""
     if not lane(ep):

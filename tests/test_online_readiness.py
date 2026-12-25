@@ -35,6 +35,12 @@ class OnlineReadiness(unittest.TestCase):
         self.assertFalse(REC["item_template"]["public"])
         self.assertEqual(REC["item_template"]["claim_status"], "unconfirmed")
 
+    def test_every_listed_video_exists(self):
+        """Dec 24: the videos to read again (and correct with a comment) the day an online mode is announced."""
+        self.assertIn("gta6-con-amigos-es", [e["slug"] for e in REC["episodes"]])
+        for e in REC["episodes"]:
+            self.assertTrue((ROOT / "episodes" / f"{e['slug']}.json").exists(), e["slug"])
+
     def test_no_site_file_uses_the_internal_record(self):
         for p in (ROOT / "site").rglob("*.json"):
             self.assertNotIn("gta6-online-readiness", p.read_text(errors="ignore"), p)

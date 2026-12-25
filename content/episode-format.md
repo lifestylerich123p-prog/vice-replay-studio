@@ -138,6 +138,19 @@ guidance plus report-only tools.
 - Unchanged: the 75-word cap, the claims ledger, payoff in the first frame, pin lines of 2.5 s or more, one-tap
   prompts, natural Spanish lines.
 
+## Videos that aren't about GTA 6 (Dec 24, decision brand-lanes-dec24)
+`"lane": "console"` or `"lane": "computer"` marks a short fix or how-to about the viewer's console or computer
+(`studio/lanes.py`; words, tags, playlist and badge per lane in config/channel.json `lanes`). Same gate, plus:
+- The title names its own subject (PS5, controller, PC ...). No GTA 6, Rockstar, Vice City or Leonida in any public word.
+- Pictures: our own drawings only, `"bg": "photo:media/art/<name>.jpg"` (names in tools/art/backgrounds.json; draw a new one
+  with `node tools/art/draw.js <list.json> <folder>`). Words for brands, never a logo, a copied menu screen or a photo.
+- How-To slot only, on a fixed date booked by hand; at most 3 a week and one a day per language. They don't count as reserves
+  and `studio.howto fill` never picks them. Never the same topic once with GTA 6 in the title and once without.
+- Facts: the maker's own page in both languages, or two independent pages we opened. The first line is a statement with the
+  answer in the first frame; each Short adds one thing people often miss.
+- `"not_affiliated": {"en": "...", "es": "..."}` replaces the lane's list of brands when a video names others.
+- Mods: content/mods-rules.md first (rules and safety only; links only to our own or official pages).
+
 ## Formats and editing tools (added Nov 20)
 
 Formats that work (scorecard + competitor research): `"format"` = `news`, `tips/discovery`, `comparison` (GTA 5 vs 6),

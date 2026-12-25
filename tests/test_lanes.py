@@ -142,6 +142,14 @@ class Weekly(unittest.TestCase):
             self.assertIn("max 1 a day", lanes.week_problem(ep(slug="c"), "en", dt.date(2027, 1, 4), CFG, q, t))
             self.assertIsNone(lanes.week_problem(ep(slug="c"), "en", dt.date(2027, 1, 5), CFG, q, t))
 
+    def test_only_the_how_to_slot(self):
+        t = lambda h, m=0: dt.datetime(2027, 1, 4, h, m)  # noqa: E731
+        self.assertIsNone(lanes.slot_problem(ep(), "en", t(12), CFG))
+        self.assertIsNone(lanes.slot_problem(ep(), "es", t(16), CFG))
+        self.assertIn("only in the EN How-To slot", lanes.slot_problem(ep(), "en", t(8), CFG))
+        self.assertIn("not at 12:30 PM", lanes.slot_problem(ep(), "es", t(12, 30), CFG))
+        self.assertIsNone(lanes.slot_problem({"slug": "g"}, "en", t(8), CFG))
+
     def test_the_real_settings_keep_gta_6_the_core(self):
         c = lanes.cfg()
         self.assertLessEqual(c["max_per_week"], 3)   # of 21 Shorts a week per language
