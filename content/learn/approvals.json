@@ -23822,5 +23822,209 @@
   "advice": [],
   "video_sha256": "eaf0583afcd35a887e3672998257f6e5921f93486f4cd1eb3a836dd74eedca10",
   "video_id": "550vibFpKbA"
+ },
+ "ps5-controller-tiny-hole:short:youtube-en": {
+  "slug": "ps5-controller-tiny-hole",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-25 04:54 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 04:54 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 04:54 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2026-12-26",
+   "9:00 PM"
+  ],
+  "title": "What is the tiny hole on your PS5 controller? 🎮",
+  "video": "output/ps5-controller-tiny-hole/ps5-controller-tiny-hole-short.mp4",
+  "duration": 21.5,
+  "spec_hash": "9030361718ab45f62e81cee43c662306f7cefcc1f0819ba2c5da7546c387fdb1",
+  "evaluated_at": "2026-12-25 04:54 ET",
+  "evaluated_iso": "2026-12-25T04:54:25-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 headline 'THAT TINY HOLE = RESET BUTTON' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 headline 'ON THE BACK NEXT TO THE LOGO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 4 headline '2. PRESS INSIDE HOLD 5 SECONDS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 4 (Spanish) headline '2. CON UN ALFILER 5 SEGUNDOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "title: 'What is the tiny hole on your PS5 controller? 🎮' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "4dfd66b7ab170a2b2f6fc6b366bfaf1445c89a777360cff777ed158d24d4b01e"
+ },
+ "ps5-controller-tiny-hole:short:youtube-es": {
+  "slug": "ps5-controller-tiny-hole",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-25 04:55 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 04:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 04:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2026-12-26",
+   "9:00 PM"
+  ],
+  "title": "¿Para qué sirve el agujerito de tu control de PS5? 🎮",
+  "video": "output/ps5-controller-tiny-hole/ps5-controller-tiny-hole-short-es.mp4",
+  "duration": 25.0,
+  "spec_hash": "e77eb1db7ea6c869ad08d85ec1e3faee9fdec04f0e56ed6adcf37ad7425a3e50",
+  "evaluated_at": "2026-12-25 04:55 ET",
+  "evaluated_iso": "2026-12-25T04:54:35-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 headline 'THAT TINY HOLE = RESET BUTTON' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 headline 'ON THE BACK NEXT TO THE LOGO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 4 headline '2. PRESS INSIDE HOLD 5 SECONDS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 4 (Spanish) headline '2. CON UN ALFILER 5 SEGUNDOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "title: 'What is the tiny hole on your PS5 controller? 🎮' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "60ec5fc40d70d464b4d2b206e1c4ce77e10df07d23976a705b52873f0b81d6ec",
+  "sent_description_sha256": "7fdc4072b59b1865a3a3c23e1824d743a631e78510f1ff8cfcbe1fbfc08065fb"
+ },
+ "pc-monitor-144hz:short:youtube-en": {
+  "slug": "pc-monitor-144hz",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-25 04:55 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 04:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 04:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2026-12-27",
+   "9:00 PM"
+  ],
+  "title": "How to set your monitor to 144Hz in Windows 🖥️",
+  "video": "output/pc-monitor-144hz/pc-monitor-144hz-short.mp4",
+  "duration": 19.2,
+  "spec_hash": "39465b76318dbd17236ff3aac57df3ad75fb48f7552b6d7307a708617f61a055",
+  "evaluated_at": "2026-12-25 04:55 ET",
+  "evaluated_iso": "2026-12-25T04:55:00-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 headline 'GAMING MONITOR? CHECK THIS NUMBER' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 1 (Spanish) headline '¿MONITOR GAMER? REVISA ESTE NÚMERO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 headline 'RIGHT CLICK DISPLAY SETTINGS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 (Spanish) headline 'CONFIGURACIÓN SISTEMA > PANTALLA' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 headline 'ADVANCED DISPLAY REFRESH RATE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 (Spanish) headline 'PANTALLA AVANZADA FRECUENCIA' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 (Spanish) headline '¿NO SALE 144? REVISA ESTOS 3' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'WHAT NUMBER DID YOU FIND?' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "title: 'How to set your monitor to 144Hz in Windows 🖥️' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "7b6eae604306079faafd34ff1f4d03a197b038eb6b3224c3eaaa1146b9d594c1"
+ },
+ "pc-monitor-144hz:short:youtube-es": {
+  "slug": "pc-monitor-144hz",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-25 04:55 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 04:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 04:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2026-12-27",
+   "9:00 PM"
+  ],
+  "title": "Cómo poner tu monitor a 144 Hz en Windows 🖥️",
+  "video": "output/pc-monitor-144hz/pc-monitor-144hz-short-es.mp4",
+  "duration": 23.2,
+  "spec_hash": "09b1c89a6bc1cda85fb1fbaeb19ce24f3e432e4262ca5d401e2c5719da07af28",
+  "evaluated_at": "2026-12-25 04:55 ET",
+  "evaluated_iso": "2026-12-25T04:55:11-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 headline 'GAMING MONITOR? CHECK THIS NUMBER' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 1 (Spanish) headline '¿MONITOR GAMER? REVISA ESTE NÚMERO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 headline 'RIGHT CLICK DISPLAY SETTINGS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 (Spanish) headline 'CONFIGURACIÓN SISTEMA > PANTALLA' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 headline 'ADVANCED DISPLAY REFRESH RATE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 (Spanish) headline 'PANTALLA AVANZADA FRECUENCIA' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 (Spanish) headline '¿NO SALE 144? REVISA ESTOS 3' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'WHAT NUMBER DID YOU FIND?' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "title: 'How to set your monitor to 144Hz in Windows 🖥️' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "80facfb15470f7f707aebd766b9e0e62812bf2cd31b628402aacc351e575afa7",
+  "sent_description_sha256": "edf9fa5f8795d0a09340cca7cb4a5470c2d8ea00a00ee45215bf8d0185ef6c63"
  }
 }

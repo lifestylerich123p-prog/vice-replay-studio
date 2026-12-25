@@ -26,11 +26,6 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
-| ? | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
-| ? | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
-| ? | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |
-| ? | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
@@ -53,6 +48,11 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
 | 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
+| 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
+| 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
+| 2026-12-25 | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
+| 2026-12-25 | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |
+| 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | - |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
@@ -192,7 +192,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-shoe-store-where | Short | GTA 6 Shoe Store: Where to Buy Shoes | short: CGAd-LB82d4, es short: WvWchuwOPws |
 | 2026-11-24 | gta6-red-dead-easter-eggs | Short | 2 Red Dead Easter Eggs in GTA 6 | - |
 | 2026-11-24 | gta6-money-tier-list | Short | Every Way to Make Money in GTA 6, Ranked | short: iUMOzeRaG7A |
-| 2026-11-24 | gta6-mod-shops | Short | Where to Mod Your Car in GTA 6 | short: EhUFepOB3EA |
+| 2026-11-24 | gta6-mod-shops | Short | Where to Mod Your Car in GTA 6 | short: EhUFepOB3EA, es short: r2kjlcKyFmU |
 | 2026-11-24 | gta6-military-base-jets | Short | Where to Find Fighter Jets in GTA 6 | short: xvdv_rsJNEM |
 | 2026-11-24 | gta6-mapa-oficial-es | Short | El mapa oficial de GTA 6 en HD | es short: BoTLwEKOI6Y |
 | 2026-11-24 | gta6-map-secrets-guide | video | GTA 6 Map: Every Secret and Exactly Where to Find It | main: nbxIU7S67c4 |
