@@ -1200,14 +1200,75 @@
    "status": "listen",
    "sample": "audio-names-samples/es/1fc2007e74c1e672.mp3",
    "sha256": "036c0fc129b4428f63599a15abc5a7233bc19f0d9bff3dc90f30fa1449eb0b27"
+  },
+  "c10422c3f6499b04": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Bayside",
+   "spoken": "Next stop: Bayside.",
+   "heard": "Next stop, base -eyed.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/c10422c3f6499b04.mp3",
+   "sha256": "4f896303942dae053b1ec9f03e359f646764bd5717a4bc6225fcb561855b285c"
+  },
+  "133e28efc1babd07": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Draper Island",
+   "spoken": "Next stop: Draper Island.",
+   "heard": "Next stop, Draper Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/133e28efc1babd07.mp3",
+   "sha256": "6fa6b36b014e65d7e37598eae1f3c1a2861153db978bb2beee428819e7e9d8a7"
+  },
+  "5389b444142c5c5a": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Salton",
+   "spoken": "Next stop: Salton.",
+   "heard": "Next stop, Salton.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/5389b444142c5c5a.mp3",
+   "sha256": "8061e5140f7b6f70b5c3e70960f95d5f24dc4152c8d875f45e61e668a52e9a86"
+  },
+  "c6174e20c7f548e0": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Bayside",
+   "spoken": "Próxima parada: Bayside.",
+   "heard": "Próxima parada, viceide.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/c6174e20c7f548e0.mp3",
+   "sha256": "67ef52b0bdeed6d6513d3a17bc241ce0e8153b01aa0439f0db25c5ad419a5312"
+  },
+  "30ca76a726681a54": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Draper Island",
+   "spoken": "Próxima parada: Draper Island.",
+   "heard": "Próxima parada, Draper Island.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/30ca76a726681a54.mp3",
+   "sha256": "df5c96ebd3788810762b99b7cced940f7bb4b3b9e6e02b195d9b903d4fc7c484"
+  },
+  "432485492d6569a7": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Salton",
+   "spoken": "Próxima parada: Salton.",
+   "heard": "Próxima parada, Saltón.",
+   "status": "ok",
+   "sample": "audio-names-samples/es/432485492d6569a7.mp3",
+   "sha256": "da2deb0717c7e3a79ad080de6e6e332dfc0cb4b9fc97c5117a47aad8ede211ad"
   }
  },
  "summary": {
   "en": {
    "voice": "af_heart",
-   "tested": 60,
+   "tested": 63,
    "listen": [
     "Abismo Key",
+    "Bayside",
     "Belpoint",
     "Cottonmouth Lake",
     "Crosstown",
@@ -1224,9 +1285,10 @@
   },
   "es": {
    "voice": "piper:es_MX-claude-high",
-   "tested": 60,
+   "tested": 63,
    "listen": [
     "Balsero",
+    "Bayside",
     "Belpoint",
     "Belville",
     "Cottonmouth Lake",

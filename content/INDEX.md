@@ -54,7 +54,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
 | 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
-| 2026-12-25 | gta6-six-stars-how | Short | GTA 6: can you escape 6 stars? Do this before | - |
+| 2026-12-25 | gta6-six-stars-how | Short | Can you escape 6 stars in GTA 6? | - |
 | 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
 | 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |

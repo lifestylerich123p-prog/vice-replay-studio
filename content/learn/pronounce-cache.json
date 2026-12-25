@@ -6353,5 +6353,119 @@
   "heard": "y la puedes repetir.",
   "match": 1.0,
   "terms": {}
+ },
+ "292e3bf62c9f8630": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 puedes entrar al aeropuerto y robar un jet.",
+  "heard": "En GTA 6 puedes entrar al aeropuerto y robar un hit.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a6e5d0b76834404f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está al suroeste de Váis Síti.",
+  "heard": "Está al sureste de Vice City.",
+  "match": 0.83,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "56a728de589b6298": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para el trofeo oculto, toma uno conectado a la terminal.",
+  "heard": "Para el trofeo oculto, toma uno conectado a la terminal.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b09f80e823df016d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los que están en la pista no cuentan.",
+  "heard": "los que están en la pista no cuentan.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c31f84de0613097c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Retrocede y despega.",
+  "heard": "Petrocede y despega.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "87dbf42b1a63ce9b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego aléjate más o menos un kilómetro.",
+  "heard": "Luego, aléjate más o menos un kilómetro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a960437f339883ac": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El problema: te persiguen aviones de combate.",
+  "heard": "El problema te persigue en aviones de combate.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "1cf4757060d66bf0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y sin trucos: desactivan los trofeos.",
+  "heard": "y sin trucos, desactiva los trofeos.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "c34197a42b7eee48": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La casa de Mandy en GTA 6 esconde algo raro.",
+  "heard": "La casa de Mandy en GTA 6 esconde algo raro.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "e19e12aa5aeca427": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en Ki Lento, en la misma calle que la casa de Yéison.",
+  "heard": "Está en Quilento, en la misma calle que la casa de Jason.",
+  "match": 0.88,
+  "terms": {
+   "Jason": true,
+   "Key Lento": false
+  }
+ },
+ "2982cc02b226ebd4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca la casa azul claro.",
+  "heard": "Busca la casa azul claro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "539ed8b7f6481a02": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre el maletero del carro de Mandy: cinta, tijeras de jardín y un cuchillo de carnicero.",
+  "heard": "Abre el maletero del carro de Mandy, cinta, tijeras de jardín y un cuchillo de carnicero.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "02bbba0d7796030c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Atrás de la casa, la tierra está recién removida.",
+  "heard": "Atrás de la casa, la tierra está recién removida.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f5243d8456560175": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y no, no puedes salir con ella.",
+  "heard": "y no puede salir con ella.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "a5088eeb574dca4d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Qué crees que pasó aquí?",
+  "heard": "¿Qué crees que pasó aquí?",
+  "match": 1.0,
+  "terms": {}
  }
 }
