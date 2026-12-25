@@ -102,4 +102,12 @@
 {"name": "back-power", "scene": "rear", "opts": {"m": "power"}},
 {"name": "back-usb", "scene": "rear", "opts": {"m": "usb"}},
 {"name": "back-ok", "scene": "rear", "opts": {"m": "ok"}},
-{"name": "grades", "scene": "grades", "opts": {}}]
+{"name": "grades", "scene": "grades", "opts": {}},
+{"name": "lap-slow", "scene": "lap", "opts": {"m": "slow"}},
+{"name": "lap-plug", "scene": "lap", "opts": {"m": "plug"}},
+{"name": "lap-mode", "scene": "lap", "opts": {"m": "mode"}},
+{"name": "lap-fast", "scene": "lap", "opts": {"m": "fast"}},
+{"name": "keys-ask", "scene": "keys", "opts": {"m": "ask"}},
+{"name": "keys-four", "scene": "keys", "opts": {"m": "four"}},
+{"name": "keys-two", "scene": "keys", "opts": {"m": "two"}},
+{"name": "keys-ok", "scene": "keys", "opts": {"m": "ok"}}]

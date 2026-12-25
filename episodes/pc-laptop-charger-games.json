@@ -1,0 +1,452 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-laptop-charger-games",
+ "title": "Laptop slow in games? Check the charger first",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a laptop with a low battery over a stuttering game, lettering LAPTOP SLOW / IN GAMES?",
+ "short_title": "Laptop slow in games? Check the charger first 🔌",
+ "short_title_options": [
+  "Laptop slow in games? Check the charger first 🔌",
+  "Gaming laptop slow? Plug it in, then change this",
+  "Gaming laptop running slow: 2 quick checks"
+ ],
+ "short_description": "Games running slow on your laptop? Start with the charger: ASUS recommends playing with it connected so the processor and graphics keep their high speed. Then type \"power, sleep and battery settings\" into the Windows search bar and set Power mode to Best performance. On ASUS gaming laptops, Turbo mode (in Armoury Crate) is only available with the charger connected. Still slow? Close apps running in the background, lower the game's resolution, and check the game's recommended specs: a charger can't replace the hardware a game needs.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (optimize your gaming experience, Windows 11 and 10).",
+ "pinned_comment": "Plugged in or on battery: how do you play? 👇",
+ "short_pinned_comment_es": "¿Con el cargador o con la batería? 👇",
+ "tags": [
+  "laptop slow in games",
+  "gaming laptop slow",
+  "gaming laptop on battery",
+  "best performance power mode",
+  "laptop gaming tips"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Laptop lenta en los juegos? Revisa el cargador 🔌",
+  "title_options": [
+   "¿Laptop lenta en los juegos? Revisa el cargador 🔌",
+   "Laptop gamer lenta: 2 cosas que revisar primero"
+  ],
+  "description": "¿Los juegos van lentos en tu laptop? Empieza por el cargador: ASUS recomienda jugar con él conectado para que el procesador y la gráfica mantengan su alta velocidad. Después escribe \"energía, suspensión y batería\" en el buscador de Windows y, en Modo de energía, elige Mejor rendimiento. En las laptops gamer de ASUS, el modo Turbo (en Armoury Crate) solo está disponible con el cargador conectado. ¿Sigue lenta? Cierra las aplicaciones en segundo plano, baja la resolución del juego y revisa los requisitos recomendados: el cargador no reemplaza el hardware que pide un juego.\n\nDibujos: ilustraciones propias, no un producto real. Fuente: ASUS, soporte oficial (optimizar la experiencia de juego, Windows 11 y 10).",
+  "tags": [
+   "laptop lenta para jugar",
+   "laptop gamer lenta",
+   "jugar con laptop conectada",
+   "modo mejor rendimiento windows",
+   "mi laptop va lenta en juegos"
+  ]
+ },
+ "sources": [
+  "https://www.asus.com/us/support/faq/1046445/",
+  "https://www.asus.com/latin/support/faq/1046445/",
+  "https://www.asus.com/us/support/faq/1042398/",
+  "https://www.asus.com/latin/support/faq/1042398/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: two ASUS support pages read directly in English and Spanish (latin). Turbo line only for ASUS gaming laptops. Never promise a number of frames. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "ASUS recommends playing with the charger connected",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Plug it in"
+   ],
+   "keywords_es": [
+    "Conéctala"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1046445/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "While playing games, we recommend connecting the AC adapter to provide sufficient performance and keep the CPU and GPU staying with high-frequency status",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "585f554ce6adb246",
+      "fetched": "2026-12-25T04:01:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1046445/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "Mientras juega, recomendamos conectar el adaptador de CA para proporcionar un rendimiento suficiente y mantener la CPU y la GPU en estado de alta frecuencia",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "94906ec028161e29",
+      "fetched": "2026-12-25T04:01:10Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1042398/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "We recommend that you connect the power supply to the device for an optimal performance experience",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "11e20fea59423eea",
+      "fetched": "2026-12-25T04:01:56Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042398/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "Recomendamos que conecte la fuente de alimentación al dispositivo para obtener un rendimiento óptimo",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e6a4b4988c581fed",
+      "fetched": "2026-12-25T04:01:57Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Power mode has a Best performance option in Windows' power settings",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "power mode"
+   ],
+   "keywords_es": [
+    "modo de energía"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1046445/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 3 and 4",
+     "quote": "On the Power mode field, click the scroll-down menu to choose Best performance",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "585f554ce6adb246",
+      "fetched": "2026-12-25T04:01:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1046445/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 3 and 4 (es)",
+     "quote": "haga clic en el menú desplegable para elegir Mejor rendimiento",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "94906ec028161e29",
+      "fetched": "2026-12-25T04:01:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On ASUS gaming laptops Turbo mode needs the charger",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Turbo"
+   ],
+   "keywords_es": [
+    "Turbo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS laptops with Armoury Crate only",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1046445/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Turbo mode is only available when the adapter is connected",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "585f554ce6adb246",
+      "fetched": "2026-12-25T04:01:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1046445/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "el modo Turbo solo está disponible cuando el adaptador está conectado",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "94906ec028161e29",
+      "fetched": "2026-12-25T04:01:10Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "LAPTOP SLOW IN GAMES?",
+   "text": "If games run slow on your laptop, check the charger first.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LAPTOP SLOW",
+     "IN GAMES?"
+    ],
+    "pink": [
+     "IN GAMES?"
+    ],
+    "bg": "photo:media/art/lap-slow.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿LAPTOP LENTA EN LOS JUEGOS?",
+   "text_es": "Si los juegos van lentos en tu laptop, revisa primero el cargador.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LAPTOP LENTA",
+     "EN LOS JUEGOS?"
+    ],
+    "pink": [
+     "EN LOS JUEGOS?"
+    ],
+    "bg": "photo:media/art/lap-slow.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PLUG IT IN WHILE YOU PLAY",
+   "text": "Plug it in while you play: ASUS recommends it for the best performance.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLUG IT IN",
+     "WHILE YOU PLAY"
+    ],
+    "pink": [
+     "WHILE YOU PLAY"
+    ],
+    "bg": "photo:media/art/lap-plug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "CONÉCTALA MIENTRAS JUEGAS",
+   "text_es": "Conéctala mientras juegas: ASUS lo recomienda para un rendimiento óptimo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONÉCTALA",
+     "MIENTRAS JUEGAS"
+    ],
+    "pink": [
+     "MIENTRAS JUEGAS"
+    ],
+    "bg": "photo:media/art/lap-plug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "SEARCH: POWER SETTINGS",
+   "text": "Then type power, sleep and battery settings into the Windows search bar.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEARCH:",
+     "POWER SETTINGS"
+    ],
+    "pink": [
+     "POWER SETTINGS"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "BUSCA: ENERGÍA Y BATERÍA",
+   "text_es": "Luego escribe energía y batería en el buscador de Windows.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BUSCA:",
+     "ENERGÍA Y BATERÍA"
+    ],
+    "pink": [
+     "ENERGÍA Y BATERÍA"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "POWER MODE: BEST PERFORMANCE",
+   "text": "Set the power mode to Best performance.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "POWER MODE:",
+     "BEST PERFORMANCE"
+    ],
+    "pink": [
+     "BEST PERFORMANCE"
+    ],
+    "bg": "photo:media/art/lap-mode.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MODO DE ENERGÍA: MEJOR RENDIMIENTO",
+   "text_es": "En modo de energía, elige Mejor rendimiento.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MODO DE ENERGÍA:",
+     "MEJOR RENDIMIENTO"
+    ],
+    "pink": [
+     "MEJOR RENDIMIENTO"
+    ],
+    "bg": "photo:media/art/lap-mode.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ASUS TURBO? CHARGER ONLY",
+   "text": "Got an ASUS gaming laptop? Its Turbo mode only works with the charger.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ASUS TURBO?",
+     "CHARGER ONLY"
+    ],
+    "pink": [
+     "CHARGER ONLY"
+    ],
+    "bg": "photo:media/art/lap-fast.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TURBO DE ASUS? SOLO CONECTADA",
+   "text_es": "¿Tienes una laptop gamer de ASUS? Su modo Turbo solo funciona con el cargador.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TURBO DE ASUS?",
+     "SOLO CONECTADA"
+    ],
+    "pink": [
+     "SOLO CONECTADA"
+    ],
+    "bg": "photo:media/art/lap-fast.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PLUGGED IN OR BATTERY?",
+   "text": "Do you play plugged in, or on battery?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLUGGED IN",
+     "OR BATTERY?"
+    ],
+    "pink": [
+     "OR BATTERY?"
+    ],
+    "bg": "photo:media/art/lap-slow.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CON CARGADOR O CON BATERÍA?",
+   "text_es": "¿Juegas con el cargador o con la batería?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON CARGADOR",
+     "O CON BATERÍA?"
+    ],
+    "pink": [
+     "O CON BATERÍA?"
+    ],
+    "bg": "photo:media/art/lap-slow.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}
