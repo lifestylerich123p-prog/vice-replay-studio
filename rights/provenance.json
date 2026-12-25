@@ -542,6 +542,66 @@
    "status": "cleared"
   },
   {
+   "file": "media/art/chips-big.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-strong-graphics"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/chips-menu.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-strong-graphics"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/chips-pick.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-strong-graphics"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/chips-small.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-laptop-strong-graphics"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
    "file": "media/art/clip-len.jpg",
    "exists": true,
    "episodes": [
@@ -661,6 +721,82 @@
    "file": "media/art/drive.jpg",
    "exists": true,
    "episodes": [],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/files-back.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-verify-files"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/files-check.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-verify-files"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/files-click.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-move-drive",
+    "pc-steam-verify-files"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/files-crash.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-verify-files"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/files-fine.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-verify-files"
+   ],
    "rights_id": "vice-replay-art",
    "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
    "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
@@ -1016,6 +1152,79 @@
    "exists": true,
    "episodes": [
     "ps5-safe-mode-second-beep"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/move-done.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-move-drive"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/move-full.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-move-drive"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/move-go.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-move-drive"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/move-nodl.jpg",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/move-plus.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-move-drive"
    ],
    "rights_id": "vice-replay-art",
    "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
@@ -1557,6 +1766,66 @@
    "status": "cleared"
   },
   {
+   "file": "media/art/reboot-ask.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-windows-active-hours"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/reboot-hours.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-windows-active-hours"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/reboot-menu.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-windows-active-hours"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/reboot-ok.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-windows-active-hours"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
    "file": "media/art/rest-done.jpg",
    "exists": true,
    "episodes": [
@@ -1592,6 +1861,81 @@
    "exists": true,
    "episodes": [
     "ps5-update-games-rest-mode"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/rewind-ask.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-record-background"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/rewind-cut.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-record-background"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/rewind-loop.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-record-background"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/rewind-on.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-record-background"
+   ],
+   "rights_id": "vice-replay-art",
+   "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+   "creator": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+   "license": "our own work",
+   "license_url": null,
+   "restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+   "attribution": "none needed (our own drawings)",
+   "status": "cleared"
+  },
+  {
+   "file": "media/art/rewind-set.jpg",
+   "exists": true,
+   "episodes": [
+    "pc-steam-record-background"
    ],
    "rights_id": "vice-replay-art",
    "source": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
@@ -2815,6 +3159,7 @@
    "file": "media/official/ambrosia-02.jpg",
    "exists": true,
    "episodes": [
+    "gta6-alien-base-where",
     "gta6-ps5-console-sharing"
    ],
    "rights_id": "rockstar-official-screens",
@@ -2844,7 +3189,8 @@
    "exists": true,
    "episodes": [
     "gta6-pc-remote-play",
-    "gta6-ps5-redeem-code"
+    "gta6-ps5-redeem-code",
+    "gta6-satan-fight-where"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -3003,7 +3349,9 @@
   {
    "file": "media/official/car-canis-one-eyed-willie-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-flip-car-how"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -3082,6 +3430,7 @@
    "file": "media/official/car-grotti-cheetah-02.jpg",
    "exists": true,
    "episodes": [
+    "gta6-1010-murals-trigger",
     "gta6-advanced-tracker-guide",
     "gta6-guess-the-ride",
     "gta6-sell-cars-where",
@@ -3196,6 +3545,7 @@
    "file": "media/official/car-vapid-buggy-02.jpg",
    "exists": true,
    "episodes": [
+    "gta6-demolition-derby-where",
     "gta6-guess-the-ride"
    ],
    "rights_id": "rockstar-official-screens",
@@ -3212,6 +3562,7 @@
    "exists": true,
    "episodes": [
     "gta6-auto-drive-how",
+    "gta6-demolition-derby-where",
     "gta6-drift-how"
    ],
    "rights_id": "rockstar-official-screens",
@@ -3397,6 +3748,7 @@
    "file": "media/official/grassrivers-05.jpg",
    "exists": true,
    "episodes": [
+    "gta6-alien-base-where",
     "gta6-black-bear-where",
     "gta6-huracanes-desbloquear-es",
     "gta6-ps5-download-rest-mode",
@@ -3986,6 +4338,7 @@
    "episodes": [
     "gta6-beginner-tips-nobody-tells-you",
     "gta6-black-panther-where",
+    "gta6-catch-fish-how",
     "gta6-christmas-house-where",
     "gta6-criminal-profile-lower",
     "gta6-is-out",
@@ -4015,6 +4368,7 @@
    "exists": true,
    "episodes": [
     "gta6-buy-houses",
+    "gta6-catch-fish-how",
     "gta6-cheat-codes-that-work",
     "gta6-comprar-casas-es",
     "gta6-correr-controles-es",
@@ -4022,6 +4376,7 @@
     "gta6-launch-day-survival-guide",
     "gta6-mask-where",
     "gta6-new-zealand-trick",
+    "gta6-phoenix-where",
     "gta6-ps5-console-sharing",
     "gta6-skip-time-sleep",
     "gta6-this-week-launch",
@@ -4056,10 +4411,12 @@
    "file": "media/official/leonida-keys-04.jpg",
    "exists": true,
    "episodes": [
+    "gta6-catch-fish-how",
     "gta6-con-amigos-es",
     "gta6-launch-day-survival-guide",
     "gta6-mask-where",
     "gta6-no-mission-replay",
+    "gta6-phoenix-where",
     "gta6-photo-mode-how",
     "gta6-physical-edition-no-disc",
     "gta6-ps4-xbox-one-es"
@@ -4107,6 +4464,7 @@
    "file": "media/official/leonida-keys-07.jpg",
    "exists": true,
    "episodes": [
+    "gta6-catch-fish-how",
     "gta6-ghost-ship-where",
     "gta6-mask-where"
    ],
@@ -4364,6 +4722,7 @@
    "file": "media/official/mount-kalaga-02.jpg",
    "exists": true,
    "episodes": [
+    "gta6-alien-base-where",
     "gta6-backrooms-where",
     "gta6-criminal-profile-lower",
     "gta6-huracanes-desbloquear-es",
@@ -4397,6 +4756,7 @@
    "file": "media/official/mount-kalaga-04.jpg",
    "exists": true,
    "episodes": [
+    "gta6-alien-base-where",
     "gta6-black-bear-where",
     "gta6-heal-how",
     "gta6-hunting-where",
@@ -4504,11 +4864,14 @@
    "exists": true,
    "episodes": [
     "gta6-contenedores-scoop-es",
+    "gta6-karin-futo-where",
     "gta6-map-quiz-places",
     "gta6-moses-sultan-free",
+    "gta6-pawn-shop-safe-code-how",
     "gta6-ps5-download-rest-mode",
     "gta6-red-hulk-where",
     "gta6-robar-cajero-es",
+    "gta6-satan-fight-where",
     "gta6-scoop-containers",
     "gta6-sell-jewelry-where",
     "gta6-swap-plates-how",
@@ -4527,7 +4890,9 @@
   {
    "file": "media/official/postcard-ambrosia-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-satan-fight-where"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -4554,7 +4919,9 @@
    "file": "media/official/postcard-leonida-keys-01.jpg",
    "exists": true,
    "episodes": [
+    "gta6-catch-fish-how",
     "gta6-christmas-house-where",
+    "gta6-mandys-house-where",
     "gta6-ps5-ssd-to-new-ps5"
    ],
    "rights_id": "rockstar-official-screens",
@@ -4582,7 +4949,11 @@
   {
    "file": "media/official/postcard-port-gellhorn-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-karin-futo-where",
+    "gta6-pawn-shop-safe-code-how",
+    "gta6-satan-fight-where"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -4855,8 +5226,10 @@
    "exists": true,
    "episodes": [
     "gta6-auto-drive-how",
+    "gta6-itali-rsx-where",
     "gta6-ps5-ssd-to-new-ps5",
-    "gta6-robar-cajero-es"
+    "gta6-robar-cajero-es",
+    "gta6-six-stars-how"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -4911,6 +5284,7 @@
    "exists": true,
    "episodes": [
     "gta6-shops-guide",
+    "gta6-six-stars-how",
     "gta6-style-magazines-how",
     "gta6-ultimate-edition-shops"
    ],
@@ -5061,7 +5435,9 @@
    "file": "media/official/vice-city-10.jpg",
    "exists": true,
    "episodes": [
+    "gta6-1010-murals-trigger",
     "gta6-advanced-tracker-guide",
+    "gta6-airport-jet-trophy",
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
     "gta6-christmas-house-where",
@@ -5069,11 +5445,14 @@
     "gta6-contenedores-scoop-es",
     "gta6-correr-controles-es",
     "gta6-fast-travel-skip",
+    "gta6-flip-car-how",
     "gta6-guardar-dinero-banco-es",
     "gta6-heal-how",
+    "gta6-itali-rsx-where",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-no-mission-replay",
+    "gta6-pegassi-infernus-where",
     "gta6-ps5-crash-first-steps",
     "gta6-ps5-redeem-code",
     "gta6-ps5-transfer-new-ps5",
@@ -5102,12 +5481,15 @@
    "exists": true,
    "episodes": [
     "gta6-advanced-tracker-guide",
+    "gta6-airport-jet-trophy",
     "gta6-cant-deposit-money",
     "gta6-criminal-profile-lower",
     "gta6-guardar-dinero-banco-es",
+    "gta6-itali-rsx-where",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-map-size-scale",
+    "gta6-pegassi-infernus-where",
     "gta6-photo-mode-how",
     "gta6-ps5-redeem-code",
     "gta6-ps5-transfer-new-ps5",
@@ -5290,10 +5672,12 @@
     "gta6-guardar-dinero-banco-es",
     "gta6-gyms-free-cheapest",
     "gta6-jewelry-store-rob-how",
+    "gta6-ocean-view-hotel-trophy",
     "gta6-pc-remote-play",
     "gta6-ps5-console-sharing",
     "gta6-robar-cajero-es",
     "gta6-silent-hill-hotel",
+    "gta6-six-stars-how",
     "gta6-skip-time-sleep",
     "gta6-ultimate-cars-where"
    ],
@@ -5341,21 +5725,27 @@
    "file": "media/official/vice-city-27.jpg",
    "exists": true,
    "episodes": [
+    "gta6-1010-murals-trigger",
+    "gta6-airport-jet-trophy",
     "gta6-auto-drive-how",
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
     "gta6-christmas-house-where",
+    "gta6-flip-car-how",
     "gta6-guardar-dinero-banco-es",
     "gta6-gyms-free-cheapest",
     "gta6-heal-how",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
+    "gta6-ocean-view-hotel-trophy",
     "gta6-pc-remote-play",
+    "gta6-pegassi-infernus-where",
     "gta6-ps4-xbox-one-es",
     "gta6-ps5-crash-first-steps",
     "gta6-ps5-download-rest-mode",
     "gta6-ps5-transfer-new-ps5",
     "gta6-robar-cajero-es",
+    "gta6-six-stars-how",
     "gta6-skip-time-sleep",
     "gta6-switch-characters-how",
     "gta6-tattoo-shops-count-es",
@@ -9626,7 +10016,7 @@
   "piper-voice": 44,
   "rockstar-official-gameplay": 32,
   "rockstar-official-screens": 184,
-  "vice-replay-art": 114,
+  "vice-replay-art": 137,
   "vice-replay-diagrams": 52,
   "vice-replay-theme": 4,
   "vicereplay-site-recordings": 6
