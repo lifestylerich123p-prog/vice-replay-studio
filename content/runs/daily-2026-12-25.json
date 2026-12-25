@@ -7,13 +7,19 @@
    "step": "topic",
    "message": "Dec 25: ps4-controller-on-ps5 ES line fixed; topicscan + locintel daily + re-verify (renders in progress)",
    "files": 12
+  },
+  {
+   "at": "2026-12-25T10:51:29.149268+00:00",
+   "step": "render",
+   "message": "Dec 25: rendered 13 Shorts for Dec 28-31 (how-to slots + 9 PM PS5 tips + routine)",
+   "files": 4
   }
  ],
  "files": {
   "content/learn/location-registry.json": "6800472a7e8d68d835f57bf371bacc91e97227dd7b479fa4ebeb1a97a9e41bbc",
   "content/learn/locintel-changes.jsonl": "1c8b766beac2188dd5aefe37a690e875e0e8649cb9ea922c33ef64c036164653",
   "content/learn/locintel-state.json": "e8824b2c224eaa290aa867b04229c196fecb98afc0b407c15dbd046d411163b0",
-  "content/learn/preflight-log.jsonl": "32251d3aa97cefd976a8e6fdbae6d39f35d40762f654f70f6b575de7043d076a",
+  "content/learn/preflight-log.jsonl": "dbbb1d268b5a0b19dbd58c1ba523755e768835e59ae2be9a9ff50d37173529ca",
   "content/learn/pronounce-cache.json": "abdc9a7fe0238fcb2f3c3d3b6585cb7fb0f94c08649308f56ee91090dacd5499",
   "content/learn/source-reads.jsonl": "1dfaae04b68d80b0cf6c06a9d8fdc71f38c3c9ff01f9387ced878f7d63bc463d",
   "content/learn/topic-backlog.json": "e4011a7164978801d4647b9152d93770ce4e05bf1c041a28da3e71f290a41d75",
@@ -21,6 +27,9 @@
   "content/research/2026-12-01/locations/loc-c10.json": "d1d2b0bf553c6bc49a24d6d6c2af28f036b13d476003482708d7f7e98ef49501",
   "content/research/2026-12-01/locations/loc-c13.json": "c5ce611a7aa871d90c5ec65ccec1c61d97e9458f03c0618195ea64a21ae2a6c1",
   "content/research/videos-registry.json": "e90026350f40d9fe1505cfc77ad37e8e3ff590038c9ee9c2769ff697b3abc8bc",
-  "episodes/ps4-controller-on-ps5.json": "b38ac3e23238031eae2b2ab6a2589d43bbae6b4dc49b5a2523de6da33a229660"
+  "episodes/ps4-controller-on-ps5.json": "b38ac3e23238031eae2b2ab6a2589d43bbae6b4dc49b5a2523de6da33a229660",
+  "content/learn/quota.json": "53af2530f582ed08123671abaec6752175ecba11ecdfec4e28bdee9f92627aad",
+  "content/runs/daily-2026-12-25-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "4a2f7f39b06dbf5b6746ca142a95d7a43fb2cb4bb72c44052e4e1bef3cbef977"
  }
 }
