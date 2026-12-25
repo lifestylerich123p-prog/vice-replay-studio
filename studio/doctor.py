@@ -140,6 +140,19 @@ def howto_lines(items, load_episode, tomorrow, cfg_by_lang, is_howto, reserve_li
     return warn, ok
 
 
+def lane_line(items, tomorrow, cfg_by_lang, is_lane):
+    """(warn, ok) for tomorrow's slot of the videos without GTA 6 (owner Dec 24: "just put one daily in a different
+    time"; decision brand-lanes-dec24). Empty = a reminder, never a reason for weak content. No network."""
+    if not any(c.get("lane_slots") for c in cfg_by_lang.values()):
+        return [], []
+    gaps = [f"{lang.upper()} {t}" for lang in ("en", "es") for t in cfg_by_lang[lang].get("lane_slots") or []
+            if not any(list(i.get(lang) or [])[:2] == [tomorrow, t] and is_lane(i["slug"]) for i in items)]
+    if gaps:
+        return [f"No video without GTA 6 booked tomorrow ({tomorrow}): {', '.join(gaps)} (python -m studio.schedule place "
+                "<slug> --lang en|es --kind lane; an empty slot is better than weak content)"], []
+    return [], [f"Tomorrow's videos without GTA 6 are booked ({tomorrow})"]
+
+
 def readiness_lines(late):
     """(bad, warn) health lines for readiness.problems() rows. Dec 23 (upgrade scan round 2 GH-5): a long video whose
     local file isn't the one the independent review passed is a WARNING with the right fix (re-rendering makes yet
@@ -339,6 +352,13 @@ def main():
                              (dt.datetime.now(approvals.ET).date() + dt.timedelta(days=1)).isoformat(),
                              {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")},
                              lambda ep: howto.is_howto(ep, cfg_all), reserve.howto_brief_line(root))
+        warn += w_
+        ok += o_
+        from . import lanes
+        w_, o_ = lane_line(json.loads((LEARN / "approved_queue.json").read_text())["items"],
+                           (dt.datetime.now(approvals.ET).date() + dt.timedelta(days=1)).isoformat(),
+                           {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")},
+                           lambda s: lanes.is_lane_slug(s, root / "episodes"))
         warn += w_
         ok += o_
     except Exception as e:  # noqa: BLE001 - the health check must not crash

@@ -201,21 +201,29 @@ def howto_slots(lang="en", cfg=None):
     return tuple(dict.fromkeys(t for t in howto.howto_slots(lang, cfg) if t not in routine))
 
 
+def lane_slots(lang="en", cfg=None):
+    """Owner Dec 24 (decision brand-lanes-dec24): the daily slot of the videos without GTA 6 (studio/lanes.py)."""
+    from . import lanes
+    cfg = _channel_cfg() if cfg is None else cfg
+    held = routine_slots(lang, cfg) + howto_slots(lang, cfg)
+    return tuple(t for t in lanes.lane_slots(lang, cfg) if t not in held)
+
+
 def gate_slots(lang="en"):
-    """Every slot the gate publishes at: the routine slots first, then the How-To slot(s) (Dec 23), no duplicates.
-    `gate_slots(lang)[0]` is a routine slot."""
+    """Every slot the gate publishes at: the routine slots first, then the How-To slot(s) (Dec 23) and the slot of the
+    videos without GTA 6 (Dec 24), no duplicates. `gate_slots(lang)[0]` is a routine slot."""
     cfg = _channel_cfg()
-    return routine_slots(lang, cfg) + howto_slots(lang, cfg)
+    return routine_slots(lang, cfg) + howto_slots(lang, cfg) + lane_slots(lang, cfg)
 
 
 def label(slot, lang="en"):
     """'12:00 PM (How-To)' for a How-To slot, the time alone otherwise (display only; free_slots returns times)."""
-    return f"{slot} (How-To)" if slot in howto_slots(lang) else slot
+    return f"{slot} (How-To)" if slot in howto_slots(lang) else f"{slot} (without GTA 6)" if slot in lane_slots(lang) else slot
 
 
 def slots_for(d, lang="en"):
     """The publishing slots of a day (ET): the gate's slots (same every day; old 9:30/11:00/12:30/3:30/8:30 retired),
-    routine + How-To (Dec 23), in time order."""
+    routine + How-To (Dec 23) + without GTA 6 (Dec 24), in time order."""
     return sorted(gate_slots(lang), key=lambda s: dt.datetime.strptime(s, "%I:%M %p"))
 
 

@@ -102,6 +102,14 @@ def slot_times(channel):
     return {lang: routine[lang] + ht[lang] for lang in ("en", "es")}
 
 
+def lane_times(channel):
+    """{lang: [daily slot of the videos without GTA 6]} (owner Dec 24, decision brand-lanes-dec24): from the config's
+    `lane_slots`. Kept apart from slot_times(): an empty one is never a GTA 6 gap and is never filled from the reserves."""
+    from . import lanes
+    st = slot_times(channel)
+    return {lang: [t for t in lanes.lane_slots(lang, channel) if t not in st[lang]] for lang in ("en", "es")}
+
+
 def howto_pred(channel, root=None):
     """slug -> True when its episode is a How-To (category), read from `root`/episodes with `channel`'s How-To block."""
     from . import howto
@@ -138,12 +146,15 @@ def reserve_pool(reserves, registry, lang, eligible=None):
     return [s for _, s in sorted(rows)]
 
 
-def timeline(queue, registries, reserves, start, days, now, times, eligible=None, howto_times=None, is_howto=None):
+def timeline(queue, registries, reserves, start, days, now, times, eligible=None, howto_times=None, is_howto=None,
+             lane_times=None):
     """{lang: [row]}; row = {slot, kind (uploaded|booked|reserve|gap|passed), slug[, howto]}. Pure: no files, no
     network (`is_howto` is the caller's predicate). Owner Dec 23 (decision howto-daily-dec23): a slot in `howto_times`
     {lang: [time]} is the How-To slot (row "howto": True): a free one takes only a How-To reserve (`is_howto(slug)`,
     oldest first), else it is a GAP (never weaker content); routine slots take non-How-To reserves first, a How-To
-    reserve only when no other is left (it may run at a routine slot). Without howto_times every slot is routine."""
+    reserve only when no other is left (it may run at a routine slot). Without howto_times every slot is routine.
+    `lane_times` {lang: [time]} (Dec 24) adds the slots of the videos without GTA 6 (row "lane": True): booked ones are
+    listed like any other, a free one stays empty (a reserve never fills it)."""
     is_howto = is_howto or (lambda slug: False)
     out = {}
     for lang in ("en", "es"):
@@ -155,15 +166,18 @@ def timeline(queue, registries, reserves, start, days, now, times, eligible=None
         pool_h = [s for s in pool if hset and is_howto(s)] if hset else []
         pool_r = [s for s in pool if s not in pool_h]
         rows = []
-        for s in slots(start, days, times[lang]):
+        lset = [t for t in (lane_times or {}).get(lang) or () if t not in times[lang]]
+        for s in slots(start, days, list(times[lang]) + lset):
             it = book.get(s)
-            at_howto = s[1] in hset
+            at_howto, at_lane = s[1] in hset, s[1] in lset
             if slot_dt(*s) <= now:
                 kind, slug = "passed", it["slug"] if it else None
             elif it and (it["slug"], it.get("item", "short")) in up:
                 kind, slug = "uploaded", it["slug"]
             elif it:
                 kind, slug = "booked", it["slug"]
+            elif at_lane:
+                kind, slug = "gap", None
             elif at_howto and pool_h:
                 kind, slug = "reserve", pool_h.pop(0)
             elif not at_howto and (pool_r or pool_h):
@@ -173,6 +187,8 @@ def timeline(queue, registries, reserves, start, days, now, times, eligible=None
             row = {"slot": list(s), "kind": kind, "slug": slug}
             if at_howto:
                 row["howto"] = True
+            if at_lane:
+                row["lane"] = True
             rows.append(row)
         out[lang] = rows
     return out
@@ -200,10 +216,11 @@ def classify(blockers, reviews, render_status=None):
 
 def cover(rows, slots_a_day=2):
     """(covered slots before the first gap or hold, days of cover at `slots_a_day`: the callers pass the timeline's
-    own number of slot times, 3 a day since the Dec 23 How-To slot). Passed slots are skipped."""
+    own number of slot times, 3 a day since the Dec 23 How-To slot). Passed slots are skipped, and so is the slot of
+    the videos without GTA 6 (Dec 24): it is no GTA 6 cover and an empty one is no gap."""
     n = 0
     for r in rows:
-        if r["kind"] == "passed":
+        if r["kind"] == "passed" or r.get("lane"):
             continue
         if r["kind"] == "gap" or r.get("holds"):
             break
@@ -304,10 +321,11 @@ def dryrun(start=None, days=4, rev=None, recheck=False, now=None):
     regs = {lang: _read(lang, rev) for lang in ("en", "es")}
     channel = _read("channel", rev)
     times, ht, pred = slot_times(channel), howto_times(channel), howto_pred(channel)  # Dec 23: + the How-To slot
+    lt = lane_times(channel)  # Dec 24: + the slot of the videos without GTA 6
     if rev:  # a replay counts what was committed then; the gate's checks read today's files, so they don't run
-        tl = timeline(queue, regs, reserves, start, days, now, times, None, ht, pred)
+        tl = timeline(queue, regs, reserves, start, days, now, times, None, ht, pred, lt)
     else:
-        tl = live_checks(timeline(queue, regs, reserves, start, days, now, times, eligible_reserves(), ht, pred), now,
+        tl = live_checks(timeline(queue, regs, reserves, start, days, now, times, eligible_reserves(), ht, pred, lt), now,
                          recheck)
     per = {lang: len(times[lang]) or 2 for lang in times}
     return {"at": now.isoformat(timespec="minutes"), "start": start.isoformat(), "days": days, "rev": rev,
@@ -328,6 +346,8 @@ def report(res):
                     "passed": "passed"}[r["kind"]]
             if r.get("howto"):  # Dec 23 (howto-daily-dec23): the How-To slot takes How-To Shorts only
                 what = "How-To " + ("slot: GAP: no eligible How-To reserve" if r["kind"] == "gap" else what)
+            if r.get("lane"):
+                what = "without GTA 6: " + ("nothing booked (stays empty)" if r["kind"] == "gap" else what)
             line = f"  {r['slot'][0]} {r['slot'][1]:>8}  {what}" + (f"  {r['slug']}" if r["slug"] else "")
             if r.get("holds"):
                 line += "\n      HOLD: " + "\n      HOLD: ".join(h[:150] for h in r["holds"])
@@ -571,7 +591,7 @@ def due_rows(now, horizon_h, times=None, eligible=None):
     days = int(horizon_h // 24) + 2
     # Dec 23 (howto-daily-dec23): the How-To slot is filled only from How-To reserves (else it stays a GAP)
     tl = timeline(queue, regs, reserves, now.date(), days, now, times, eligible, howto_times(channel),
-                  howto_pred(channel))
+                  howto_pred(channel), lane_times(channel))
     end = now + dt.timedelta(hours=horizon_h)
     return {lang: [r for r in rows if now < slot_dt(*r["slot"]) <= end] for lang, rows in tl.items()}
 
@@ -616,7 +636,7 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
     print(("RUN: " if ok else "SKIP: ") + why, flush=True)
     if not ok:
         return (1 if alarm else 0), {"ran": False, "why": why}
-    from . import approvals, publock, spend
+    from . import approvals, lanes, publock, spend
     fresh = fresh or (lambda: publock.fresh(ROOT))
     log, held, stamped, placed, failed, notes = [], [], [], [], [], []
     uploaded, up_held, skip = [], [], set()  # skip: Dec 23 (upgrade scan round 2 F2), see step 2
@@ -712,7 +732,8 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
                     held.append({"lang": lang, "slot": r["slot"], "slug": r["slug"], "why": f"check failed: {e}"})
                     skip.add(f"{r['slug']}:{PLATFORM[lang]}")
                     continue
-                not_howto = next((m for m in list(block) + list(review) if approvals.HOWTO_ONLY in m), None)
+                not_howto = next((m for m in list(block) + list(review) if approvals.HOWTO_ONLY in m or
+                                  lanes.LANE_ONLY in m or "goes only in its own" in m), None)
                 if not_howto:
                     # Dec 23 (howto-daily-dec23): a non-How-To booked at the How-To slot is held here (never re-checked,
                     # stamped or handed to spend): the gate would hold it too; the slot stays empty

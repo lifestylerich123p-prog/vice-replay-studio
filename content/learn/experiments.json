@@ -1431,6 +1431,38 @@
      "note": "Dec 23 (fun-to-watch upgrade): the renderer gained two opt-in plans, \"sound\": 2 (voice levelled before the bed, tonal hits on reveals, bed starting on a bar line) and \"look\": 2 (no countdown slab that only repeats STEP n, neutral photo rotation + pink/cyan tint alternation). They change a render ONLY when the episode carries the key; an episode without them renders exactly as before (booked and reserve files untouched). Pre-change renderer code hash (git HEAD before the change): bb68a7269dbc; every render made since writes its own hash and keys to <video>.inputs.json \"engine\" and <video>.watch.json (python -m studio.rendercheck). New Spanish tutorial/how-to Shorts from Dec 23 carry the new audio + look (the variant arm), while the control is the unnumbered tutorials from before Dec 21 (silent scaffolds): readouts drop or flag pairs that straddle the change (engine code hash / sound+look keys), or compare only renders on the same side. Spanish step-tutorial targets stay 22-29 s / 55-75 words until this experiment is read."
     }
    ]
+  },
+  {
+   "id": "beyond-gta6-2026-12",
+   "lang": "en+es (evaluated separately)",
+   "variable": "the subject: a console or computer fix without GTA 6 in the title (studio/lanes.py), one a day at its own time (9:00 PM ET), against the channel's GTA 6 How-Tos of the same age",
+   "status": "registered 2026-12-24 (owner Dec 24, decision brand-lanes-dec24: \"just put one daily in a different time and leave everything else the same\"); starts with the first Short booked at the new time",
+   "why": "the owner asked for videos that depend less on GTA 6 without losing the viewers we have. All our numbers so far come from videos with the game's name on them, so nobody knows yet if these are watched without it",
+   "control": "GTA 6 How-To slot Shorts of the same language at the same age; never a map or location Short. They run at another hour, so a small difference says nothing: only the fixed targets below decide",
+   "experiment_slots": {},
+   "measure": {
+    "at": "7 days after posting, matched ages, each language on its own (studio.growth / history.jsonl)",
+    "en_short_counts_if_both": [
+     "it reaches the view target: the lowest quarter of our English GTA 6 How-To slot Shorts at 7 days (provisional 156 from December's GTA 6 Shorts; reset once on Jan 11 from the noon Shorts of Dec 24 - Jan 3, then fixed)",
+     "at least 30% stay past the opening (viewed vs swiped away; only when YouTube reports it, otherwise judged on views alone and marked so)"
+    ],
+    "es_short_counts_if": "it reaches 20 views in 7 days"
+   },
+   "decision_rule": {
+    "first_read": "when 14 Shorts per language are 7 days old",
+    "en": "7 or more of 14 count: go on; 3-6: keep the daily time, only topics like the ones that counted; 0-2: tell the owner, with a proposal (fewer a week or stop)",
+    "es": "same counts with the Spanish target",
+    "before_that": "no verdict; one video never proves or disproves the format"
+   },
+   "harm_check": "GTA 6 Shorts of the same slot and age, 14 days before against 14 days after the first one. The weeks after launch fall by themselves, so also compare with other GTA 6 channels' fall (studio.learn) before blaming the new Short. Say 'no harm seen', never 'no harm'. A clear extra drop: one week without them (lanes.on = false) and tell the owner",
+   "guardrails": [
+    "one a day per language, only at its own time (config/channel.json lane_slots; enforced in studio/approvals.py)",
+    "GTA 6 slots, caps and the 7 How-To reserves per language stay as they were",
+    "no subscriber alert and no Instagram post, so nothing is taken from the GTA 6 Shorts",
+    "not inside other running experiments: no numbered Spanish guide number, no named-next or route-card variant on these Shorts",
+    "running experiments compare Shorts of the same days, so the fourth Short a day falls on both arms; readouts that straddle its first day say so"
+   ],
+   "applied": []
   }
  ],
  "results": [

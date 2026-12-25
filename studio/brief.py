@@ -41,7 +41,7 @@ def lines(root=ROOT, now=None):
     s = safety.stop_state(learn / "emergency-stop.json")
     out.append("- EMERGENCY STOP ON: " + str(s.get("why")) if s.get("stopped") else "- emergency stop: off")
     cfg = _load(root / "config" / "channel.json", {})
-    hslots = howto_slots(cfg)
+    hslots, lslots = howto_slots(cfg), lane_slots(cfg)
     for key, plat in (("auto_publish", "EN"), ("auto_publish_es", "ES")):
         c = cfg.get(key) or {}
         hs = hslots[plat.lower()]
@@ -49,7 +49,9 @@ def lines(root=ROOT, now=None):
                    + (f" (paused: {c.get('paused_reason')})" if c.get("paused_reason") else "")
                    + f", max {c.get('max_per_day', 2)}/day"
                    # owner Dec 23 (decision howto-daily-dec23): the daily How-To slot, on top of the routine cap
-                   + (f" + {howto_per_day(cfg)} How-To at {' / '.join(hs)}" if hs else ""))
+                   + (f" + {howto_per_day(cfg)} How-To at {' / '.join(hs)}" if hs else "")
+                   # owner Dec 24 (decision brand-lanes-dec24): the daily video without GTA 6, a slot of its own
+                   + (f" + 1 without GTA 6 at {' / '.join(lslots[plat.lower()])}" if lslots[plat.lower()] else ""))
     q = _load(learn / "approved_queue.json", {"items": []})
     appr = _load(learn / "approvals.json", {})
     slots, holds = [], []
@@ -61,7 +63,7 @@ def lines(root=ROOT, now=None):
                 st = (appr.get(f"{it['slug']}:{it.get('item', 'short')}:{plat}") or {}).get("state", "booked")
                 when = f"{it[lang][0]} {_t(it[lang][1])}"
                 if when >= now.strftime("%Y-%m-%d %H:%M"):
-                    tag = " How-To" if it[lang][1] in hslots[lang] else ""
+                    tag = " How-To" if it[lang][1] in hslots[lang] else " no-GTA-6" if it[lang][1] in lslots[lang] else ""
                     slots.append((it[lang][0], _t(it[lang][1]), lang.upper() + tag, it["slug"], st))
             h = it.get(f"{lang}_held")
             if isinstance(h, dict) and h.get("slot", ["0"])[0] >= today:
@@ -198,6 +200,15 @@ def rails(root=ROOT):
         out.append("private denylist EMPTY: exact private values are NOT checked before commits/pushes (restore "
                    "~/.config/vice-replay/denylist.txt or set VR_PRIVATE_DENYLIST_VALUES)")
     return out
+
+
+def lane_slots(cfg):
+    """{lang: [daily slot of the videos without GTA 6]} (studio/lanes.py); [] when off or unreadable."""
+    try:
+        from . import lanes
+        return {lang: lanes.lane_slots(lang, cfg) for lang in ("en", "es")}
+    except Exception:  # noqa: BLE001 - the brief never fails
+        return {"en": [], "es": []}
 
 
 def howto_slots(cfg):

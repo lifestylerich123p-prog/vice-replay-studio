@@ -125,7 +125,8 @@ def queue_reels(ep_path, upload_txt, date=None, uploaded=None):
     """Every uploaded Short also goes to Instagram Reels (owner approved Nov 19): add it to
     content/learn/reels_queue.json 5 minutes after its YouTube time and print the wake-ups to schedule. `uploaded`
     (Dec 22, audit PC-4): the items YouTube actually took (output/<slug>/uploaded.json); an "uploading" line whose
-    upload then failed queues nothing."""
+    upload then failed queues nothing. Dec 24 (decision brand-lanes-dec24): a video without GTA 6 stays on YouTube; it
+    would take one of Instagram's 4 posts a day from a GTA 6 Reel or the daily picture post."""
     import datetime as dt
     import json
     import re
@@ -135,6 +136,9 @@ def queue_reels(ep_path, upload_txt, date=None, uploaded=None):
     qf = ROOT / "content" / "learn" / "reels_queue.json"
     q = json.loads(qf.read_text()) if qf.exists() else []
     added = []
+    from . import lanes
+    if lanes.is_lane_slug(Path(ep_path).stem, Path(ep_path).parent):
+        return
     for m in re.finditer(r"uploading (\S+): .*?->\s+(now|\d{1,2}:\d{2} [AP]M)", upload_txt):
         key, when = m.group(1), m.group(2)
         if key in ("main", "replies") or (uploaded is not None and key not in uploaded):

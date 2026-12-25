@@ -144,8 +144,9 @@ guidance plus report-only tools.
 - The title names its own subject (PS5, controller, PC ...). No GTA 6, Rockstar, Vice City or Leonida in any public word.
 - Pictures: our own drawings only, `"bg": "photo:media/art/<name>.jpg"` (names in tools/art/backgrounds.json; draw a new one
   with `node tools/art/draw.js <list.json> <folder>`). Words for brands, never a logo, a copied menu screen or a photo.
-- How-To slot only, on a fixed date booked by hand; at most 3 a week and one a day per language. They don't count as reserves
-  and `studio.howto fill` never picks them. Never the same topic once with GTA 6 in the title and once without.
+- One a day per channel at its own time (`lane_slots` in config/channel.json), nowhere else: `python -m studio.schedule place
+  <slug> --lang en|es --kind lane`. They don't count as reserves and `studio.howto fill` never picks them; an empty slot is
+  better than weak content. Never the same topic once with GTA 6 in the title and once without.
 - Facts: the maker's own page in both languages, or two independent pages we opened. The first line is a statement with the
   answer in the first frame; each Short adds one thing people often miss.
 - `"not_affiliated": {"en": "...", "es": "..."}` replaces the lane's list of brands when a video names others.

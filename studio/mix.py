@@ -71,6 +71,7 @@ def booked(days=14, now=None, slots="routine"):
     end = (now + dt.timedelta(days=days)).date().isoformat()
     q = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())["items"]
     hs = _howto_slots() if slots != "all" else {"en": [], "es": []}
+    from . import lanes  # Dec 24: a video without GTA 6 has its own slot and is in no GTA 6 share
     out = {"en": Counter(), "es": Counter()}
     for it in q:
         for lang in ("en", "es"):
@@ -81,7 +82,10 @@ def booked(days=14, now=None, slots="routine"):
                     continue
                 p = ROOT / "episodes" / f"{it['slug']}.json"
                 if p.exists():
-                    out[lang][category(json.loads(p.read_text()))] += 1
+                    ep = json.loads(p.read_text())
+                    if lanes.lane(ep) and slots != "all":
+                        continue
+                    out[lang][category(ep)] += 1
     return out
 
 

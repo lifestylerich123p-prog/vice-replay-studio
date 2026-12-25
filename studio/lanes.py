@@ -9,10 +9,15 @@ weaker for it: facts, rights, QA, duplicates, slots and daily caps are the same.
 - no Rockstar material anywhere in it: no official screenshot, map, trailer or game capture, in a segment or behind a
   card (automatic card photos are off). Pictures are our own (media/art/, media/diagrams/, media/hardware/) or our set;
 - its own hashtags, tags, playlist, follow badge, subscribe line and "not affiliated with" line;
-- at most `lanes.max_per_week` such Shorts per language in any 7 days and `lanes.max_per_day` a day, so GTA 6 stays the
-  core of the channel. They don't count as reserves and studio.howto fill never picks them: booked by hand, fixed dates.
+- ONE daily time of its own on each channel (config `lane_slots` in auto_publish / auto_publish_es; owner Dec 24: "just put
+  one daily in a different time and leave everything else the same"): these Shorts go nowhere else and nothing about
+  GTA 6 takes that time. The routine and How-To slots and their caps are untouched. It is the LAST slot of the day and
+  the upload doesn't alert subscribers (YouTube sends at most 3 alerts per channel in 24 hours: the GTA 6 Shorts keep
+  theirs). An empty slot is better than weak content;
+- they don't count as reserves and studio.howto fill never picks them: `python -m studio.schedule place <slug> --lang
+  en|es --kind lane`.
 
-    python -m studio.lanes                       # what is booked per lane and language, and the weekly limit
+    python -m studio.lanes                       # the daily time and what is booked there, per language
     python -m studio.lanes check episodes/<slug>.json
 """
 import argparse
@@ -27,6 +32,7 @@ CHANNEL = {"en": "https://www.youtube.com/@ViceReplayTV-q8s", "es": "https://www
 GTA = re.compile(r"\bgta\s*\d*|\bgta(6|vi|v)\b|grand theft auto|rockstar|vice city|leonida", re.I)
 ROCKSTAR_MEDIA = re.compile(r"media/(official|trailer|gameplay|site|campaign)/", re.I)
 ROCKSTAR_CARDS = {"map", "route", "area"}  # cards drawn on Rockstar's official map (studio/mappins.py)
+LANE_ONLY = "is the daily slot for videos without GTA 6"  # the gate's wording; studio.fallback matches on it
 
 
 def cfg(config=None):
@@ -37,8 +43,38 @@ def cfg(config=None):
         except (OSError, ValueError):
             config = {}
     c = config.get("lanes") or {}
-    return {"on": bool(c.get("on")), "max_per_week": int(c.get("max_per_week", 2)),
+    return {"on": bool(c.get("on")), "max_per_week": int(c.get("max_per_week", 7)),
             "max_per_day": int(c.get("max_per_day", 1)), "names": c.get("names") or {}}
+
+
+def lane_slots(lang="en", config=None):
+    """The channel's daily time(s) for videos without GTA 6 ("9:00 PM" style) from config `lane_slots`; [] while
+    `lanes.on` is false. A time that is also a routine or How-To slot stays that slot (GTA 6 first)."""
+    from . import howto
+    if config is None:
+        try:
+            config = json.loads((ROOT / "config" / "channel.json").read_text())
+        except (OSError, ValueError):
+            config = {}
+    if not cfg(config)["on"]:
+        return []
+    lang = howto.lang_of(lang)
+    block = config.get("auto_publish_es" if lang == "es" else "auto_publish") or {}
+    taken = {howto.norm_time(t) for t in block.get("slots") or []} | set(howto.howto_slots(lang, config))
+    out = []
+    for t in block.get("lane_slots") or []:
+        n = howto.norm_time(t)
+        if n and n not in taken and n not in out:
+            out.append(n)
+    return out
+
+
+def is_lane_slug(slug, episodes=None):
+    """True when the episode file exists and has a lane."""
+    try:
+        return bool(lane(json.loads((Path(episodes or ROOT / "episodes") / f"{slug}.json").read_text())))
+    except (OSError, ValueError):
+        return False
 
 
 def lane(ep):
@@ -219,12 +255,15 @@ def week_count(name_or_none, lang, day, skip=None, queue=None, episodes=None):
 
 
 def slot_problem(ep, lang, when, config=None):
-    """A lane Short takes only the daily How-To slot (`when` = the slot, a datetime in New York time): the other slots
-    stay with GTA 6."""
-    from . import howto
-    if not lane(ep) or howto.is_howto_slot(lang, when.strftime("%I:%M %p").lstrip("0"), config):
-        return None
-    return f"a video without GTA 6 goes only in the {lang.upper()} How-To slot, not at {when.strftime('%I:%M %p').lstrip('0')}"
+    """Why this Short may not take the slot `when` (a datetime in New York time), or None: a video without GTA 6 goes only
+    in its own daily slot, and nothing else goes there."""
+    t, own = when.strftime("%I:%M %p").lstrip("0"), lane_slots(lang, config)
+    if lane(ep) and t not in own:
+        return (f"a video without GTA 6 goes only in its own {lang.upper()} slot"
+                f" ({' / '.join(own) or 'none configured'}), not at {t}")
+    if not lane(ep) and t in own:
+        return f"{t} {LANE_ONLY} ({lang.upper()}): a GTA 6 Short takes a routine or How-To slot"
+    return None
 
 
 def week_problem(ep, lang, day, config=None, queue=None, episodes=None):
@@ -258,7 +297,8 @@ def main(argv=None):
         for b in bad:
             print("  BLOCKER", b)
         return 1 if bad else 0
-    print(f"videos without GTA 6: {'on' if c['on'] else 'OFF'}, max {c['max_per_week']} a week per language")
+    print(f"videos without GTA 6: {'on' if c['on'] else 'OFF'}, {c['max_per_day']} a day per language: "
+          + ", ".join(f"{g.upper()} {' / '.join(lane_slots(g)) or 'no slot'}" for g in ("en", "es")) + " ET")
     try:
         items = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text()).get("items") or []
     except (OSError, ValueError):

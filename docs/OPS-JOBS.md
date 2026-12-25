@@ -201,6 +201,10 @@ differs from a consistent record still counts as eligible (renders are NOT byte-
 upgrade scan RESERVE-1): don't re-render, re-evaluate and re-register healthy reserves as a refill step (`place` restores
 and evaluates the exact new file at the slot). Re-register only after a real content change or when `list` shows FIX;
 `list` also prints each language's days of cover and first empty slot.
+2a) **Daily video without GTA 6** (owner Dec 24, decision brand-lanes-dec24): one a day per channel at the last slot of the day
+(`lane_slots` in config/channel.json). The 3:45 AM run uploads it with the others (same gate, facts re-checked within 2 days of
+its slot); it has its own cap and never uses a GTA 6 place. Booking: `python -m studio.schedule place <slug> --lang en|es --kind
+lane`. No subscriber alert, no Instagram Reel. Nothing ready = the slot stays empty; never put a GTA 6 Short or a reserve there.
 2b) **How-To reserves + How-To slots** (owner Dec 23, decision howto-daily-dec23, permanent; docs/HOWTO.md): each channel
 publishes ONE dedicated How-To Short a day at its How-To slot (`howto_slots` in config/channel.json), on top of the 2
 routine slots. Keep **>= 7 eligible, unbooked How-To reserves per language** (config `howto.reserve_minimum`; they count

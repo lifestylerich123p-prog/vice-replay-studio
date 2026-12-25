@@ -216,7 +216,9 @@ def with_subscribe(description, lang="en"):
     return head.rstrip() + "\n\n" + line + ("\n\n" + rest if sep else "")
 
 
-def upload(tok, path, title, description, tags, publish_at=None, privacy="public", es=None, lang="en"):
+def upload(tok, path, title, description, tags, publish_at=None, privacy="public", es=None, lang="en", notify=True):
+    """notify=False (Dec 24, decision brand-lanes-dec24): no subscriber alert for a video without GTA 6. YouTube sends at
+    most 3 alerts per channel in 24 hours, so the daily GTA 6 Shorts keep theirs."""
     description = with_subscribe(description, lang)
     title, description = yt_safe(title), yt_safe(description)
     if es:
@@ -235,7 +237,8 @@ def upload(tok, path, title, description, tags, publish_at=None, privacy="public
         meta["localizations"] = {"es": {"title": es["title"][:100], "description": (es.get("description") or "")[:4900]}}
         parts += ",localizations"
     size = Path(path).stat().st_size
-    _, h = req("POST", f"https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part={parts}",
+    _, h = req("POST", f"https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part={parts}"
+                + ("" if notify else "&notifySubscribers=false"),
                tok, meta, headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
     loc = h["Location"]
     with open(path, "rb") as f:
@@ -645,7 +648,7 @@ def main():
         print(f"uploading {key}: {title}  ->  {'now' if not publish_at else when + ' ET'}")
         approvals.set_state(slug, key, "youtube-en", "UPLOADING", "upload started")
         try:
-            v = upload(tok, path, title, desc, tg, publish_at, es=es)
+            v = upload(tok, path, title, desc, tg, publish_at, es=es, notify=not ep.get("lane"))
         except BaseException as e:  # timeouts included: the next run asks YouTube before trying again
             approvals.set_state(slug, key, "youtube-en", "FAILED", f"upload error: {str(e)[:160]}")
             approvals.upload_result(False, f"{slug} {key}: {str(e)[:100]}")

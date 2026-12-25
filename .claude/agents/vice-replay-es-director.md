@@ -113,6 +113,8 @@ It has its own identity: it is not a translated copy of the English channel. Rea
    routine + How-To: `auto_publish_es.slots` for the 2 routine Shorts a day, `auto_publish_es.howto_slots` for the
    daily How-To; the gate holds any other time; a registered reserve goes in with `python -m studio.reserve place <slug>
    --lang es --slot "<date> <time>"`). Max 2 routine a day + the How-To slot; never publish filler to fill a slot.
+   The last slot of the day (`auto_publish_es.lane_slots`, Dec 24, decision brand-lanes-dec24) belongs to the daily video
+   without GTA 6 (`"lane"` episodes, studio/lanes.py): never book a GTA 6 Short there; those Shorts go nowhere else.
 7. Publishing is automatic and only through the gate: the 3:45 AM run evaluates platform `youtube-es`
    (Spanish render + Spanish title, facts, QA, duplicates, destination channel check in `studio.youtube_es`).
    Check a single video: `python -m studio.approvals evaluate episodes/<slug>.json --platform youtube-es --at

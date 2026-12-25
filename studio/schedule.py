@@ -75,23 +75,33 @@ def is_howto(slug):
     return howto.is_howto_slug(slug, approvals._config_all(), ROOT / "episodes")
 
 
-KINDS_PLACE = ("routine", "howto")
+def is_lane(slug):
+    """A video that isn't about GTA 6 (studio/lanes.py): only its own daily slot (owner Dec 24, brand-lanes-dec24)."""
+    from . import lanes
+    return lanes.is_lane_slug(slug, ROOT / "episodes")
+
+
+KINDS_PLACE = ("routine", "howto", "lane")
 
 
 def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None, uploaded=None, store=None,
           shares=None, targets=None, write=True, free_only=False, kind="routine"):
     """kind="routine" (default): the routine slots only (a non-How-To never lands in, or is moved into, a How-To slot).
     kind="howto" (owner Dec 23, decision howto-daily-dec23): the How-To slot(s) only, How-To slugs only, the first
-    EMPTY one: never moves a booking (place_howto)."""
+    EMPTY one: never moves a booking (place_howto). kind="lane" (owner Dec 24, decision brand-lanes-dec24): the same for
+    the daily slot of the videos without GTA 6; they go nowhere else."""
     if kind not in KINDS_PLACE:
         raise ValueError(f"kind must be one of {', '.join(KINDS_PLACE)}")
+    if (kind == "lane") != is_lane(slug):
+        raise ValueError(f"{slug} is about GTA 6: it can't take the slot of the videos without GTA 6" if kind == "lane" else
+                         f"{slug} is a video without GTA 6: book it with --kind lane")
     now = now or dt.datetime.now(approvals.ET)
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     uploaded = uploaded if uploaded is not None else _registry(lang)
     store = store if store is not None else approvals._load()
     cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
-    if kind == "howto":
-        return place_howto(slug, lang, within, now, q, uploaded, store, cfg, write)
+    if kind in ("howto", "lane"):
+        return place_howto(slug, lang, within, now, q, uploaded, store, cfg, write, kind)
     # Dec 23: routine slots only (the How-To slot is never offered here, so nothing weaker can land in it)
     slots = cfg.get("routine_slots") or [t for t in cfg["slots"] if t not in (cfg.get("howto_slots") or [])]
     targets = targets or mix.targets()
@@ -142,14 +152,18 @@ def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None
     raise ValueError(f"no free or movable {lang} slot in the next {within} days")
 
 
-def place_howto(slug, lang, within, now, q, uploaded, store, cfg, write=True):
+def place_howto(slug, lang, within, now, q, uploaded, store, cfg, write=True, kind="howto"):
     """The first EMPTY How-To slot (config howto_slots) from tomorrow within `within` days for a How-To slug. Never
     moves or replaces a booking; refuses a non-How-To, an uploaded item and one whose gate approval is bound to the slot
-    it holds now. The gate evaluates it at that slot as always (studio.approvals: How-To category + every check)."""
-    hslots = list(cfg.get("howto_slots") or [])
+    it holds now. The gate evaluates it at that slot as always (studio.approvals: How-To category + every check).
+    kind="lane" (Dec 24): the same for the daily slot of the videos without GTA 6 (place() checked the episode)."""
+    name = "How-To slot" if kind == "howto" else "slot for videos without GTA 6"
+    hslots = list(cfg.get(f"{kind}_slots") or [])
+    if not hslots and kind == "lane":
+        raise ValueError(f"no {lang} {name} configured (config/channel.json lane_slots, lanes.on)")
     if not hslots:
         raise ValueError(f"no {lang} How-To slot configured (config/channel.json howto_slots, howto.on)")
-    if not is_howto(slug):
+    if kind == "howto" and not is_howto(slug):
         raise ValueError(f"{slug} is not a How-To (episode \"category\": \"how-to\" or \"tutorial\"): only How-Tos take the How-To slot; "
                          f"book it with --kind routine")
     if (slug, "short") in uploaded:
@@ -172,7 +186,7 @@ def place_howto(slug, lang, within, now, q, uploaded, store, cfg, write=True):
                     q["items"].append(item)
                 item[lang] = [day, t]
                 return _done(q, item, None, write)
-    raise ValueError(f"no free {lang} How-To slot in the next {within} days (bookings are never moved for one)")
+    raise ValueError(f"no free {lang} {name} in the next {within} days (bookings are never moved for one)")
 
 
 def _done(q, item, moved, write):
@@ -262,6 +276,9 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
         # owner Dec 23 (decision howto-daily-dec23): a non-How-To never moves into the How-To slot
         if approvals.slot_kind(new[1], cfg) == "howto" and not is_howto(it["slug"]):
             raise ValueError(f"{it['slug']} is not a How-To: it can't take the How-To slot {new[0]} {new[1]}")
+        if (approvals.slot_kind(new[1], cfg) == "lane") != is_lane(it["slug"]):  # Dec 24 (brand-lanes-dec24)
+            raise ValueError(f"{it['slug']} can't take {new[0]} {new[1]}: videos without GTA 6 have their own daily slot and "
+                             "nothing else goes there")
     for it, new in ((a, b[lang]), (b, a[lang])):
         try:
             exp = json.loads((ROOT / "episodes" / f"{it['slug']}.json").read_text()).get("expires")
@@ -300,7 +317,8 @@ def main(argv=None):
     p.add_argument("--free-only", action="store_true", help="only an empty slot: never move an existing booking")
     p.add_argument("--within", type=int, default=14)
     p.add_argument("--kind", choices=KINDS_PLACE, default="routine",
-                   help="routine (default: routine slots) or howto (the How-To slot, How-To episodes only, empty slots only)")
+                   help="routine (default: routine slots), howto (the How-To slot, How-To episodes only, empty slots only) or "
+                        "lane (the daily slot of the videos without GTA 6, empty slots only)")
     a = ap.parse_args(argv)
     if a.cmd in ("swap", "place"):   # owner Dec 20: never book from a checkout behind GitHub main (studio/publock.py)
         from . import publock

@@ -109,10 +109,11 @@ def es_times():
 
 
 def slot_label(slot, lang):
-    """'2026-12-24 12:00 PM (How-To)' for a booking at the channel's How-To slot (display only)."""
+    """'2026-12-24 12:00 PM (How-To)' for a booking at the channel's How-To slot, '(without GTA 6)' at the lane slot
+    (display only)."""
     from . import approvals
     cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
-    return " ".join(slot) + (" (How-To)" if approvals.slot_kind(slot[1], cfg) == "howto" else "")
+    return " ".join(slot) + {"howto": " (How-To)", "lane": " (without GTA 6)"}.get(approvals.slot_kind(slot[1], cfg), "")
 
 
 def next_es_slot(after, taken):

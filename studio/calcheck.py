@@ -69,7 +69,7 @@ def _is_howto(slug):
 
 
 def check(queue=None, store=None, now=None, year=None):
-    from . import approvals
+    from . import approvals, lanes
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     store = store if store is not None else approvals._load()
     now = now or dt.datetime.now(ET)
@@ -77,6 +77,7 @@ def check(queue=None, store=None, now=None, year=None):
     cfgs = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
     slots = {lang: c["slots"] for lang, c in cfgs.items()}   # Dec 23: routine + How-To slots
     hslots = {lang: list(c.get("howto_slots") or []) for lang, c in cfgs.items()}
+    lslots = {lang: list(c.get("lane_slots") or []) for lang, c in cfgs.items()}  # Dec 24: videos without GTA 6
     uploaded = {}
     for lang, f in (("en", "uploads.json"), ("es", "uploads-es.json")):
         try:
@@ -108,6 +109,13 @@ def check(queue=None, store=None, now=None, year=None):
                 # owner Dec 23 (decision howto-daily-dec23): the How-To slot takes How-To Shorts only
                 problems.append(f"{where}: {label(s[0])} {s[1]} is the How-To slot but {it['slug']} is not a How-To "
                                 "(episode \"category\": \"how-to\"); the gate will hold it")
+            if future and key == "short" and not already and s[1] in slots[lang] and not (
+                    rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")) and (
+                    lanes.is_lane_slug(it["slug"]) != (s[1] in lslots[lang])):
+                problems.append(f"{where}: {label(s[0])} {s[1]} " + (
+                    f"{lanes.LANE_ONLY}, but {it['slug']} is about GTA 6" if s[1] in lslots[lang] else
+                    f"belongs to GTA 6, but {it['slug']} is a video without GTA 6 (its slot: "
+                    f"{' / '.join(lslots[lang]) or 'none configured'})") + "; the gate will hold it")
             if rec and rec.get("publish") and rec["publish"] != "now" and list(rec["publish"]) != list(s) and \
                     rec.get("state") in ("AUTO_APPROVED", "UPLOADING", "SCHEDULED"):
                 problems.append(f"{where}: queue says {label(s[0])} {s[1]} but the gate approved {rec['publish']} "
@@ -176,11 +184,12 @@ def main(argv=None):
     problems, rows = check()
     end = dt.datetime.now(ET) + dt.timedelta(days=a.days)
     from . import approvals
-    hs = {lang: approvals.auto_cfg(p).get("howto_slots") or [] for lang, p in (("en", "youtube-en"), ("es", "youtube-es"))}
+    cf = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
+    tag = {"howto": "  [How-To slot]", "lane": "  [without GTA 6]"}
     print(f"Next {a.days} days (ET, with UTC):")
     for when, lang, slug, lab, t, utc in rows:
         if when <= end:
-            print(f"  {lab} {t:>8} ET  {lang.upper()}  {slug}{'  [How-To slot]' if t in hs[lang] else ''}  ({utc})")
+            print(f"  {lab} {t:>8} ET  {lang.upper()}  {slug}{tag.get(approvals.slot_kind(t, cf[lang]), '')}  ({utc})")
     if a.live:
         problems += live()
     print("\n".join(["PROBLEMS:"] + [f"  - {p}" for p in problems]) if problems else "calendar OK")

@@ -411,6 +411,12 @@ def place(slug, lang="es", replace=None, slot=None):
         raise SystemExit(f"{op}: {slot[1]} {approvals.HOWTO_ONLY} ({lang.upper()}): only a How-To reserve (episode "
                          f"\"category\": \"how-to\") may take it; {slug} is not one. Book a routine slot "
                          f"({' / '.join(quota.routine_slots(lang))})")
+    from . import lanes
+    own = slot[1] in quota.lane_slots(lang)
+    if own != lanes.is_lane_slug(slug, ROOT / "episodes"):  # Dec 24 (decision brand-lanes-dec24), refused before any work
+        raise SystemExit(f"{op}: {slot[1]} {lanes.LANE_ONLY} and {slug} is about GTA 6" if own else
+                         f"{op}: {slug} is a video without GTA 6: only its own slot ({' / '.join(quota.lane_slots(lang))}), "
+                         f"not {slot[1]}")
     new_q, state = plan_queue(queue, slug, lang, slot, replace)  # validates before anything else happens
     if state == "already placed":
         print(f"{op}: already on {list(slot)}; verifying read-back only")

@@ -60,7 +60,8 @@ def check(day, offline=False, now=None):
     cfgs = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
     hs = {l: list(c.get("howto_slots") or []) for l, c in cfgs.items()}  # Dec 23 (howto-daily-dec23)
     add("queue", "PASS" if items else "WAIT", f"{len(items)} Shorts booked {calcheck.label(day)}: "
-        + ", ".join(f"{s} {l.upper()} {t[1]}{' (How-To)' if t[1] in hs[l] else ''}" for s, l, t in items))
+        + ", ".join(f"{s} {l.upper()} {t[1]}{' (How-To)' if t[1] in hs[l] else ' (without GTA 6)' if t[1] in (cfgs[l].get('lane_slots') or []) else ''}"
+                    for s, l, t in items))
     add(*howto_row(day, items, hs))
 
     # 1 overnight fact re-checks: stamped within 2 days of the slot

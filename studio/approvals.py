@@ -120,8 +120,9 @@ def auto_cfg(platform="youtube-en"):
     Owner Dec 23 (decision howto-daily-dec23): `slots` = the routine slots + the daily How-To slot(s) (config
     `howto_slots`, studio/howto.py; [] while the How-To block is off), no duplicates; `routine_slots` / `howto_slots`
     keep them apart. `max_per_day` stays the ROUTINE cap; `howto_per_day` caps the How-To slot (0 without one). A time
-    configured as both stays routine (any qualifying Short may take it)."""
-    from . import howto
+    configured as both stays routine (any qualifying Short may take it). Owner Dec 24 (decision brand-lanes-dec24): +
+    `lane_slots`, the daily time of the videos without GTA 6 (studio/lanes.py), with its own cap `lane_per_day`."""
+    from . import howto, lanes
     key = "auto_publish_es" if platform == "youtube-es" else "auto_publish"
     full = _config_all()
     c = full.get(key) or {}
@@ -129,15 +130,19 @@ def auto_cfg(platform="youtube-en"):
     routine = list(dict.fromkeys(str(t) for t in (c.get("slots") or default)))
     hs = list(dict.fromkeys(t for t in howto.howto_slots("es" if platform == "youtube-es" else "en", full)
                             if t not in routine))
+    ls = [t for t in lanes.lane_slots("es" if platform == "youtube-es" else "en", full) if t not in routine + hs]
     return {"on": bool(c.get("on")), "max_per_day": int(c.get("max_per_day", 2)), "paused_reason": c.get("paused_reason"),
-            "failures": int(c.get("consecutive_failures", 0)), "slots": routine + hs, "routine_slots": routine,
-            "howto_slots": hs, "howto_per_day": howto.settings(full)["per_day"] if hs else 0}
+            "failures": int(c.get("consecutive_failures", 0)), "slots": routine + hs + ls, "routine_slots": routine,
+            "howto_slots": hs, "howto_per_day": howto.settings(full)["per_day"] if hs else 0,
+            "lane_slots": ls, "lane_per_day": lanes.cfg(full)["max_per_day"] if ls else 0}
 
 
 def slot_kind(time_s, cfg):
-    """'howto' when `time_s` ("12:00 PM") is one of the channel's How-To slots in `cfg` (auto_cfg), else 'routine'."""
+    """'howto' when `time_s` ("12:00 PM") is one of the channel's How-To slots in `cfg` (auto_cfg), 'lane' at the daily
+    slot of the videos without GTA 6 (Dec 24), else 'routine'."""
     from . import howto
-    return "howto" if (howto.norm_time(time_s) or str(time_s)) in (cfg.get("howto_slots") or []) else "routine"
+    t = howto.norm_time(time_s) or str(time_s)
+    return "howto" if t in (cfg.get("howto_slots") or []) else "lane" if t in (cfg.get("lane_slots") or []) else "routine"
 
 
 HOWTO_ONLY = "is the How-To slot"  # the gate's wording; studio.fallback / calcheck / schedule / reserve match on it
@@ -159,7 +164,7 @@ def howto_slot_problem(ep, platform, time_s, cfg=None, config=None):
 def _rec_kind(rec, cfg):
     """The cap a gate record counts toward: the slot kind stored at its evaluation, else its slot's kind now ("now"
     approvals have no slot: routine)."""
-    if rec.get("slot_kind") in ("howto", "routine"):
+    if rec.get("slot_kind") in ("howto", "routine", "lane"):
         return rec["slot_kind"]
     p = rec.get("publish")
     return slot_kind(p[1], cfg) if isinstance(p, (list, tuple)) and len(p) == 2 else "routine"
@@ -169,7 +174,8 @@ def cfg_line(cfg):
     """'max 2/day + 1 How-To at 12:00 PM' (status / brief wording)."""
     hs = cfg.get("howto_slots") or []
     return f"max {cfg.get('max_per_day', 2)}/day" + (
-        f" + {cfg.get('howto_per_day', 1)} How-To at {' / '.join(hs)}" if hs else "")
+        f" + {cfg.get('howto_per_day', 1)} How-To at {' / '.join(hs)}" if hs else "") + (
+        f" + {cfg.get('lane_per_day', 1)} without GTA 6 at {' / '.join(cfg['lane_slots'])}" if cfg.get("lane_slots") else "")
 
 
 def _set_cfg(platform="youtube-en", **kw):
@@ -599,14 +605,18 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
             if len(same_day) >= cfg["howto_per_day"]:
                 review.append(f"already {len(same_day)} How-To Short(s) at the How-To slot on {day} "
                               f"(max {cfg['howto_per_day']})")
+        elif kind == "lane":  # its own cap: it never uses up a GTA 6 place
+            if len(same_day) >= cfg["lane_per_day"]:
+                review.append(f"already {len(same_day)} video(s) without GTA 6 on {day} (max {cfg['lane_per_day']})")
         elif len(same_day) >= cfg["max_per_day"]:
             review.append(f"already {len(same_day)} auto-published Shorts on {day} (max {cfg['max_per_day']})")
         from . import lanes  # Dec 24 (decision brand-lanes-dec24): GTA 6 stays the core of both channels
         wp = item != "main" and lanes.week_problem(ep, "es" if platform == "youtube-es" else "en",
-                                                   dt.date.fromisoformat(day))
+                                                   dt.date.fromisoformat(day), _config_all())
         if wp:
             review.append(wp)
-        sp = item != "main" and when and lanes.slot_problem(ep, "es" if platform == "youtube-es" else "en", when)
+        sp = item != "main" and when and lanes.slot_problem(ep, "es" if platform == "youtube-es" else "en", when,
+                                                              _config_all())
         if sp:
             review.append(sp)
     from . import lanes
