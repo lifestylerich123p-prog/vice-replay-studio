@@ -193,14 +193,16 @@ def publishing_consistency(days=7):
         if r.get("result") == "PUBLIC" and str(r.get("slot", ""))[:10] >= since:
             pub.setdefault(r["platform"], set()).add(r["video"])
     from . import approvals  # Dec 23 (howto-daily-dec23): routine + How-To slots, from the config (3 a day)
-    per = {p: len(approvals.auto_cfg(p)["slots"]) for p in ("youtube-en", "youtube-es")}
+    cfgs = {p: approvals.auto_cfg(p) for p in ("youtube-en", "youtube-es")}  # the daily time for videos without GTA 6
+    per = {p: len(set(c["slots"]) - set(c.get("lane_slots") or [])) for p, c in cfgs.items()}  # may stay empty: apart
     rate = (f"{per['youtube-en']} a day per channel = up to {per['youtube-en'] * days} each"
             if per["youtube-en"] == per["youtube-es"] else
             f"EN {per['youtube-en']} / ES {per['youtube-es']} a day = up to {per['youtube-en'] * days} / "
             f"{per['youtube-es'] * days}")
     return _row("Published content consistency",
                 ", ".join(f"{k} {len(v)}" for k, v in sorted(pub.items())) + f" verified public since {since} "
-                f"(slots: {rate})",
+                f"(slots: {rate}" + ("; + 1 a day without GTA 6, may stay empty" if any(c.get("lane_slots") for c in cfgs.values())
+                                     else "") + ")",
                 "publish-verify.jsonl (YouTube status read back)",
                 f"verification log starts {first}: earlier days are not counted (unavailable, not zero); "
                 "owner-posted videos not counted")

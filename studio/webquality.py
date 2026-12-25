@@ -27,7 +27,7 @@ from . import webstats
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
 ET = ZoneInfo("America/New_York")
-SLOTS = {"en": ((8, 0), (18, 0)), "es": ((12, 30), (19, 0))}
+SLOTS = None  # None = every daily time in config/channel.json (routine, How-To, without GTA 6); tests may set their own
 WINDOW = dt.timedelta(minutes=5)
 
 
@@ -69,9 +69,24 @@ def _link(row):
     return None
 
 
+def _slots():
+    """{lang: ((hour, minute), ...)}: a wave of views minutes after a Short went public is likely YouTube's own check.
+    Dec 25: read from the config; the fixed list knew neither the How-To times nor the 9:00 PM one."""
+    if SLOTS is not None:
+        return SLOTS
+    from . import approvals
+    out = {}
+    for lang in ("en", "es"):
+        cfg = approvals.auto_cfg(f"youtube-{lang}")
+        times = [dt.datetime.strptime(str(t).strip().upper(), "%I:%M %p")
+                 for t in dict.fromkeys(list(cfg["slots"]) + list(cfg.get("howto_slots") or []) + list(cfg.get("lane_slots") or []))]
+        out[lang] = tuple((t.hour, t.minute) for t in times)
+    return out
+
+
 def _slot_hit(t):
     et = t.astimezone(ET)
-    for lang, slots in SLOTS.items():
+    for lang, slots in _slots().items():
         for h, m in slots:
             s = et.replace(hour=h, minute=m, second=0, microsecond=0)
             if s <= et <= s + WINDOW:

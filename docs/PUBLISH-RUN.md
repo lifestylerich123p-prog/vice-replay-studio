@@ -22,7 +22,8 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    PUBLIC is diagnosed from YouTube's own fields and logged for the owner right away, never re-uploaded automatically.
    A Short we held on purpose (private, no publish time, listed in approved_queue.json en_held/es_held) is not a failure.
 1. `python -m studio.spend` (plan). For every item in content/learn/approved_queue.json with an English or Spanish slot
-   (the slots in config/channel.json, routine + How-To: `auto_publish` / `auto_publish_es` `slots` + `howto_slots`;
+   (the slots in config/channel.json, routine + How-To + the daily video without GTA 6: `auto_publish` / `auto_publish_es`
+   `slots` + `howto_slots` + `lane_slots`;
    `python -m studio.howto status` lists the How-To ones) today or tomorrow (or later, up to the time `python -m studio.spend
    horizon` prints while a temporary owner override is active) whose re-check in content/learn/factchecks.json is
    older than 2 days: re-check its key facts (official pages first; record how each source was checked: direct page or

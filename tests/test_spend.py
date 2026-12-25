@@ -2,9 +2,11 @@ from studio import spend
 
 
 def test_upload_commands_follow_the_slots():
-    same = {"slug": "x", "item": "short", "en": ["2026-11-26", "9:30 AM"], "es": ["2026-11-26", "9:30 AM"]}
-    assert spend.commands(same, True, True) == [["python", "-m", "studio.ship", "episodes/x.json", "--upload", "short",
-                                                 "--date", "2026-11-26", "--at", "9:30 AM"]]
+    # Dec 25: the same time on both channels (the 9:00 PM slot) still means one command per channel, so a Spanish problem
+    # never stops an English upload
+    same = {"slug": "x", "item": "short", "en": ["2026-11-26", "9:00 PM"], "es": ["2026-11-26", "9:00 PM"]}
+    en, es = spend.commands(same, True, True)
+    assert en[2] == "studio.ship" and en[-2:] == ["--no-es", "--no-es-upload"] and es[2] == "studio.youtube_es"
     split = {"slug": "y", "item": "short", "en": ["2026-11-24", "11:00 AM"], "es": ["2026-11-25", "11:00 AM"]}
     cmds = spend.commands(split, True, True)
     assert cmds[0][-1] == "--no-es-upload" and cmds[1][2] == "studio.youtube_es" and cmds[1][-1] == "11:00 AM"

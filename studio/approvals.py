@@ -892,6 +892,12 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
             if store is None:
                 _save(d)
             raise Blocked(f"{slug} ({item}): {why}: evaluate again at a routine slot")
+    why = lane_hold(ep, item, platform, rec.get("publish"))
+    if why:  # Dec 25 (slot review): switched off, or its own slot changed, after the approval
+        transition(rec, "NEEDS_REVIEW", why)
+        if store is None:
+            _save(d)
+        raise Blocked(f"{slug} ({item}): {why}")
     if rec.get("publish") == "now":
         # Dec 22 (audit PC-7): "now" has no slot to expire with, so it expires on its own: facts, tests and the day's
         # cap were judged at evaluation time, never days later
@@ -1011,6 +1017,19 @@ def diagnose(v, now):
     return st.get("privacyStatus") or "unknown", "unexpected state: report it"
 
 
+def lane_hold(ep, item, platform, publish):
+    """Why an approved Short may no longer take its slot under the rules for videos without GTA 6 (studio/lanes.py), or
+    None. Asked right before an upload and before a scheduled video is made public by hand."""
+    from . import lanes
+    if item == "main":
+        return None
+    config = _config_all()
+    if lanes.lane(ep) and not lanes.cfg(config)["on"]:
+        return "videos without GTA 6 are switched off (config/channel.json lanes.on)"
+    when = _when(publish) if publish and publish != "now" else None
+    return lanes.slot_problem(ep, "es" if platform == "youtube-es" else "en", when, config) if when else None
+
+
 def recovery_hold(r, v, now):
     """Owner Nov 30: "Before performing automatic visibility recovery, verify the current authorization, eligibility,
     intended publication time and absence of an applicable hold." Returns why NOT to recover, or None."""
@@ -1034,7 +1053,11 @@ def recovery_hold(r, v, now):
             return "the item is on the queue's paused list"
     except (OSError, ValueError):
         pass
-    return None
+    try:
+        ep = json.loads((ROOT / "episodes" / f"{r.get('slug')}.json").read_text())
+    except (OSError, ValueError):
+        return None
+    return lane_hold(ep, r.get("item", "short"), r.get("platform", "youtube-en"), r.get("publish"))
 
 
 def queue_holds(queue=None):

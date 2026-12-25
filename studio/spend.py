@@ -236,9 +236,7 @@ def plan(with_rest=False):
 def commands(it, ne, ns):
     ep = f"episodes/{it['slug']}.json"
     key = it.get("item", "short")
-    if ne and ns and it["en"] == it["es"]:
-        return [["python", "-m", "studio.ship", ep, "--upload", key, "--date", it["en"][0], "--at", it["en"][1]]]
-    cmds = []
+    cmds = []  # always one command per channel, also when both slots are the same time (Dec 25: the 9:00 PM slot)
     if ne:  # Dec 22 (audit PC-5): --no-es: the Spanish render, checks and upload go through studio.youtube_es and its
         # own gate, so a Spanish-only pre-render problem never stops an English upload (and the rest of the run)
         cmds.append(["python", "-m", "studio.ship", ep, "--upload", key, "--date", it["en"][0], "--at", it["en"][1],

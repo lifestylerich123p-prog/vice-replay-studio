@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 71,
+ "version": 72,
  "updated": "2026-12-25",
- "sha": "961c0db11d81",
+ "sha": "04570972a688",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1169,7 +1169,7 @@
    "id": "brand-lanes-dec24",
    "project": "vice-replay",
    "since": "2026-12-24",
-   "source": "owner Dec 24 evening (main chat): 'ALSO LOOK FOR A WAy that we do videos and short that dont depend so much on. gta6 and we can start expanding our brand withot alienating views'; 'go onlien and see also add computer for when it comes in computer when it goes online tips and mods'; 'when they finished your approve to do the upgrades and start the process or add anything needed including in the webside'; and at about 11 PM the same evening, after the plan of 3 a week in the How-To slot: 'Yea just put one daily in a different time and leave everything else the same'",
+   "source": "owner Dec 24 evening (main chat): 'ALSO LOOK FOR A WAy that we do videos and short that dont depend so much on. gta6 and we can start expanding our brand withot alienating views'; 'go onlien and see also add computer for when it comes in computer when it goes online tips and mods'; 'when they finished your approve to do the upgrades and start the process or add anything needed including in the webside'; and at about 10 PM ET the same evening, after the plan of 3 a week in the How-To slot: 'Yea just put one daily in a different time and leave everything else the same'",
    "scope": "Vice Replay English + Spanish channels and vicereplay.com. One extra Short a day per channel at a time of its own, nothing else raised: no spending, no licensing exception, no weaker check, no new affiliate links, no other channel's projects",
    "rule": "Some videos may be about consoles or computers instead of GTA 6 (an episode carries \"lane\"; studio/lanes.py). Each channel posts ONE a day at a daily time of its own (config/channel.json lane_slots: the last slot of the day), through the same publishing gate; they go in no other slot and nothing about GTA 6 goes in theirs. Everything else stays the same: the GTA 6 routine and How-To slots, their caps and reserves are untouched, these Shorts never count as GTA 6 reserves, the upload sends no subscriber alert (YouTube allows 3 per channel in 24 hours, the GTA 6 Shorts keep theirs) and they don't take an Instagram post. An empty slot is better than weak content; GTA 6 stays the core. Titles, tags and pictures never use GTA 6 or Rockstar material: our own drawings only. They are measured at 7 days against the channel's GTA 6 How-Tos of the same age; if the GTA 6 Shorts are harmed the main chat pauses them (lanes.on = false) and tells the owner. The main chat may move the time on evidence; more than one a day needs the owner. GTA 6 on PC and GTA 6 online are covered from official announcements only (studio/kits.py: a fact counts only with the maker's own page and exact quote); when Rockstar announces GTA 6 online, one timely Short per language is allowed in a free slot after every normal check, as for PC (growth-autonomy-dec23). Mods only as rules and safety (content/mods-rules.md), never GTA mod showcases, leaks or unofficial ports. The website may get a console, computer and mods help section with checked facts and no Rockstar pictures. Changing the channel's name, tagline or description, or opening a new channel, needs the owner.",
    "enforced_by": [
@@ -1540,6 +1540,11 @@
    "version": 71,
    "date": "2026-12-25",
    "why": "brand-lanes-dec24: one a day per channel at a time of its own (owner: 'just put one daily in a different time and leave everything else the same'); GTA 6 slots, caps, reserves and alerts untouched"
+  },
+  {
+   "version": 72,
+   "date": "2026-12-25",
+   "why": "brand-lanes-dec24: the time of the owner's answer corrected (about 10 PM ET); a switched-off lane now also stops an upload that was already approved"
   }
  ],
  "events": []

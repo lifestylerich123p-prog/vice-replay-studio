@@ -117,6 +117,33 @@ def test_the_gate_holds_the_wrong_kind(cfg, eps, monkeypatch):
         assert any("only in its own EN slot" in x for x in r[1])
 
 
+def test_an_approval_ends_when_the_lane_is_switched_off(cfg, monkeypatch):
+    """Dec 25 (slot review): the direct uploaders and the recovery step ask again, not only the gate."""
+    ep, slot = {"slug": "pc-a", "lane": "computer"}, [DAY, "9:00 PM"]
+    hold = lambda e, p="youtube-en", t=slot, item="short": approvals.lane_hold(e, item, p, t)  # noqa: E731
+    assert hold(ep) is None and hold({"slug": "map-a"}, t=[DAY, "8:00 AM"]) is None and hold(ep, t="now") is None
+    assert "own EN slot" in hold(ep, t=[DAY, "8:00 AM"]) and lanes.LANE_ONLY in hold({"slug": "map-a"})
+    assert "own ES slot" in hold(ep, "youtube-es") and hold(ep, "youtube-es", [DAY, "9:15 PM"]) is None
+    off = copy.deepcopy(CFG)
+    off["lanes"]["on"] = False
+    monkeypatch.setattr(approvals, "_config_all", lambda: off)
+    assert "switched off" in hold(ep) and hold({"slug": "map-a"}, t=[DAY, "8:00 AM"]) is None
+    monkeypatch.setattr(approvals, "spec_hash", lambda *a: "h")
+    store = {approvals.key_of("pc-a", "short", "youtube-en"): {
+        "slug": "pc-a", "item": "short", "platform": "youtube-en", "state": "AUTO_APPROVED", "spec_hash": "h", "title": "T",
+        "publish": slot, "slot_kind": "lane"}}
+    with pytest.raises(approvals.Blocked, match="switched off"):
+        approvals.require("pc-a", "short", "youtube-en", title="T", publish=slot, ep=ep, store=store)
+    assert store[approvals.key_of("pc-a", "short", "youtube-en")]["state"] == "NEEDS_REVIEW"
+
+
+def test_the_gate_never_posts_one_right_away(cfg, eps, monkeypatch):
+    monkeypatch.setattr(lanes, "booked_days", lambda *a, **k: [])
+    f = eps / "episodes" / "pc-a.json"
+    r = approvals.checks(f, "short", "youtube-en", "now", NOW, run_gate=False, store={})
+    assert any("never posted right away" in x for x in r[1]), r[1]
+
+
 def test_booking(cfg, eps, monkeypatch):
     monkeypatch.setattr(schedule, "_registry", lambda lang: set())
     q = {"items": [{"slug": "ps-a", "item": "short", "en": [DAY, "9:00 PM"]}]}

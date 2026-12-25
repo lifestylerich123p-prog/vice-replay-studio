@@ -2,7 +2,7 @@
 description: Post Reels and carousels to the Vice Replay Instagram (@vice.replaytv) - queue, captions, campaign pairs
 ---
 Instagram is connected (content/owner.md: IG_USER_ID, Meta System User token for graph.facebook.com as a network
-secret, never expires). Owner approval (Nov 19): every approved/auto-posted English Short also goes to Reels, plus
+secret, never expires). Owner approval (Nov 19): every approved/auto-posted English Short also goes to Reels (not the daily video without GTA 6, decision brand-lanes-dec24), plus
 campaign clips, plus about one carousel a day. All posts go through ONE queue: `content/learn/reels_queue.json`.
 
 ## Pace (since Nov 19)

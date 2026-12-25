@@ -24,7 +24,7 @@ import re
 import statistics
 from pathlib import Path
 
-from . import scorecard
+from . import lanes, scorecard
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
@@ -256,7 +256,8 @@ def youtube_winners(snap=None, hist=None, ups=None, now=None, days=14, recent_h=
     shorts = [v for v in snap.get("videos", []) if v.get("type") == "Short"
               and now - scorecard.ts(v["published"]) <= dt.timedelta(days=days)
               and scorecard.ts(v["published"]) >= scorecard.LAUNCH_END
-              and scorecard.tags(v)["kind"] != "campaign clip"]
+              and scorecard.tags(v)["kind"] != "campaign clip"
+              and not lanes.is_lane_slug((ups.get(v["id"]) or {}).get("slug"))]  # Dec 25: another audience, not a peer
     fmt = {v["id"]: ("map" if (scorecard.script_tags(v["id"], ups) or {}).get("card") == "map" else "other")
            for v in shorts}
     out = []

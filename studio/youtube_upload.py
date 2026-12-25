@@ -485,7 +485,8 @@ def main():
                     todo.append((when.get(rec["id"], ""), f, key, rec))
         from . import quota
         try:  # new uploads in today's free slots come first; the backfill only gets what's left after them
-            free_today = len(quota.free_slots(quota.scheduled(tok), 1)[0][1])
+            lane = set(quota.lane_slots("en"))  # that daily slot may stay empty: it holds no units back
+            free_today = len([t for t in quota.free_slots(quota.scheduled(tok), 1)[0][1] if t not in lane])
         except SystemExit:
             free_today = 2
         limit = min(a.backfill_limit, quota.spare_units(free_today) // 450)
