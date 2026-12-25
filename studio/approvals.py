@@ -601,6 +601,13 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
                               f"(max {cfg['howto_per_day']})")
         elif len(same_day) >= cfg["max_per_day"]:
             review.append(f"already {len(same_day)} auto-published Shorts on {day} (max {cfg['max_per_day']})")
+        from . import lanes  # Dec 24 (decision brand-lanes-dec24): GTA 6 stays the core of both channels
+        wp = item != "main" and lanes.week_problem(ep, "es" if platform == "youtube-es" else "en",
+                                                   dt.date.fromisoformat(day))
+        if wp:
+            review.append(wp)
+    from . import lanes
+    block.extend(lanes.problems(ep))
     # 1: facts
     if len(ep.get("sources") or []) < 2:
         block.append("fewer than 2 sources in the episode")
@@ -681,6 +688,7 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         except Exception as e:  # noqa: BLE001 - a text the gate can't build is never approved
             block.append(f"sent description: could not be built ({type(e).__name__}): nothing is approved unchecked")
         else:
+            block.extend(lanes.text_problems(ep, sent))
             aff = affscan.gate_problem(sent, "es")
             if aff:
                 block.append("sent description: " + aff)
@@ -724,6 +732,13 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         info["video"], info["duration"] = str(video.relative_to(ROOT)), round(p.get("dur", 0), 1)
         # 6: title and description
         title, desc = _title_desc(video)
+        if ep.get("lane") and desc and platform == "youtube-en":  # + the lines youtube_upload adds when it sends it
+            from .longform import final_description
+            from .youtube_upload import with_subscribe
+            desc_sent = with_subscribe(final_description(ep, desc, root=ROOT), "en")
+        else:
+            desc_sent = desc
+        block.extend(lanes.text_problems(ep, title, desc_sent) + lanes.mod_problems(ep, title, desc_sent))
         want = ep.get("short_title") if item == "short" and platform == "youtube-en" else None
         if platform == "youtube-es":
             want = ((ep.get("short_es") or {}).get("title") if item == "short" else None)
@@ -732,8 +747,10 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         if not title or not desc:
             block.append("rendered title/description missing (render with studio.ship)")
         else:
-            if "GTA" not in title.upper():  # owner Nov 28: natural titles may put "GTA 6" anywhere, never leave it out
-                review.append(f"title doesn't mention GTA 6: {title!r}")
+            from . import lanes  # owner Nov 28: natural titles may put "GTA 6" anywhere, never leave it out; Dec 24:
+            tp = lanes.title_problem(ep, title)  # except in a marked lane video, which must name its own subject
+            if tp:
+                review.append(tp)
             if len(title) > 100:
                 block.append("title longer than 100 characters")
             if want and title.strip() != want.strip() and postguard_norm(title) != postguard_norm(want):

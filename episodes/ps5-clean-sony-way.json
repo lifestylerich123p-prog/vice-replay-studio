@@ -1,0 +1,530 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-clean-sony-way",
+ "title": "How to clean your PS5 the way Sony says",
+ "hook_type": "how-to",
+ "first_frame": "Our drawing of a dusty console from behind with a vacuum nozzle, lettering CLEAN YOUR PS5 / SONY'S WAY",
+ "short_title": "How to clean your PS5, the way Sony says 🧹",
+ "short_title_options": [
+  "How to clean your PS5, the way Sony says 🧹",
+  "PS5 too loud? Clean it like this",
+  "Clean your PS5 in 3 steps, no opening it"
+ ],
+ "short_description": "PlayStation's own advice for a dusty PS5: always disconnect the power cable from the back before cleaning (and only when the power light is off). Use a low-powered vacuum cleaner on and around the air vents. Keep at least 10 cm (about 4 inches) free on each side and don't put the console on a rug with long fibers or in a cramped space. PlayStation says a louder fan can be normal: it is working faster to cool the system.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (PS5 console noise; PS5 console guide).",
+ "pinned_comment": "When did you last clean yours? Be honest 👇",
+ "short_pinned_comment_es": "¿Cuándo limpiaste la tuya por última vez? Sin mentir 👇",
+ "tags": [
+  "how to clean ps5",
+  "ps5 dust",
+  "ps5 loud fan",
+  "clean ps5 vents",
+  "ps5 overheating"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Cómo limpiar tu PS5, según Sony 🧹",
+  "title_options": [
+   "Cómo limpiar tu PS5, según Sony 🧹",
+   "Limpia tu PS5 en 3 pasos y sin abrirla"
+  ],
+  "description": "Los consejos de PlayStation para una PS5 con polvo: desconecta siempre el cable de alimentación de la parte posterior antes de limpiarla (y solo con la luz apagada). Usa una aspiradora de baja potencia en las rejillas de ventilación y alrededor. Deja al menos 10 cm libres a cada lado y no pongas la consola sobre una alfombra de fibras largas ni en un espacio estrecho. PlayStation dice que un ventilador más ruidoso puede ser normal: trabaja más rápido para enfriar la consola.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (ruido de la consola PS5; guía de la consola PS5).",
+  "tags": [
+   "cómo limpiar ps5",
+   "limpiar ps5 sin abrirla",
+   "ps5 polvo",
+   "ps5 hace ruido",
+   "ps5 se calienta"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-console-noise/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-console-noise/",
+  "https://www.playstation.com/en-us/support/hardware/ps5/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Always unplug the PS5 before cleaning it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "unplug"
+   ],
+   "keywords_es": [
+    "desconéctala",
+    "apágala"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "always disconnect the PS5 consoles’ AC power cable from the rear of the system before cleaning.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8b5990870a2d8640",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "siempre desconecta el cable de alimentación de CA de la consola PS5 en la parte posterior del sistema antes de limpiarla.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "32266d6b0e295c65",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Unplug it only when the power light is off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "unplug",
+    "off"
+   ],
+   "keywords_es": [
+    "desconéctala",
+    "apágala"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1, how",
+     "quote": "Disconnect the AC power cord from the electricity supply only when the power indicator is off.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "7f19a22842dd25a0",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1, how (es)",
+     "quote": "Desconecta el cable de alimentación AC de la fuente de electricidad solo cuando el indicador de encendido esté apagado.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "97296e49c69ba67a",
+      "fetched": "2026-12-25T01:30:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Use a low-powered vacuum cleaner on the air vents",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "vacuum",
+    "vents"
+   ],
+   "keywords_es": [
+    "aspiradora"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Use a low-powered vacuum cleaner to remove any dust that has accumulated in and around the air vents.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8b5990870a2d8640",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Utiliza una aspiradora de baja potencia para quitar el polvo que se haya acumulado en las rejillas de ventilación y alrededor de estas.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "32266d6b0e295c65",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Leave at least 10 cm (about four inches) free on each side",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "inches",
+    "side"
+   ],
+   "keywords_es": [
+    "diez centímetros"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Make sure there is at least 10cm of free space around each side of the console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8b5990870a2d8640",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Asegúrate de que haya espacio libre de al menos 10 cm a cada lado de la consola.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "32266d6b0e295c65",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Don't put the console on a rug with long fibers",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "rug"
+   ],
+   "keywords_es": [
+    "alfombra"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "extra",
+     "quote": "Do not place the console on a carpet or rug with long fibres.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8b5990870a2d8640",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-console-noise/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "extra (es)",
+     "quote": "No coloques la consola sobre un tapete o una alfombra de fibras largas.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "32266d6b0e295c65",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CLEAN YOUR PS5 SONY'S WAY",
+   "text": "Here's how Sony says to clean your PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CLEAN YOUR PS5",
+     "SONY'S WAY"
+    ],
+    "pink": [
+     "SONY'S WAY"
+    ],
+    "bg": "photo:media/art/vents-vacuum.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LIMPIA TU PS5 SEGÚN SONY",
+   "text_es": "Así dice Sony que debes limpiar tu PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LIMPIA TU PS5",
+     "SEGÚN SONY"
+    ],
+    "pink": [
+     "SEGÚN SONY"
+    ],
+    "bg": "photo:media/art/vents-vacuum.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "1. TURN IT OFF THEN UNPLUG",
+   "text": "One: turn it off, then unplug it.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. TURN IT OFF",
+     "THEN UNPLUG"
+    ],
+    "pink": [
+     "1. TURN IT OFF"
+    ],
+    "bg": "photo:media/art/vents-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1. APÁGALA Y DESCONÉCTALA",
+   "text_es": "Uno: apágala y desconéctala.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. APÁGALA",
+     "Y DESCONÉCTALA"
+    ],
+    "pink": [
+     "1. APÁGALA"
+    ],
+    "bg": "photo:media/art/vents-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "2. LOW-POWER VACUUM",
+   "text": "Two: run a low power vacuum over the vents.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. LOW-POWER",
+     "VACUUM"
+    ],
+    "pink": [
+     "VACUUM"
+    ],
+    "bg": "photo:media/art/vents-vacuum.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "2. ASPIRADORA BAJA POTENCIA",
+   "text_es": "Dos: pasa una aspiradora de baja potencia por las rejillas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. ASPIRADORA",
+     "BAJA POTENCIA"
+    ],
+    "pink": [
+     "2. ASPIRADORA"
+    ],
+    "bg": "photo:media/art/vents-vacuum.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "3. LEAVE SPACE 4 INCHES",
+   "text": "Three: leave about four inches free on each side.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. LEAVE SPACE",
+     "4 INCHES"
+    ],
+    "pink": [
+     "4 INCHES"
+    ],
+    "bg": "photo:media/art/vents-gap.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3. DEJA ESPACIO 10 CENTÍMETROS",
+   "text_es": "Tres: deja diez centímetros libres a cada lado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. DEJA ESPACIO",
+     "10 CENTÍMETROS"
+    ],
+    "pink": [
+     "10 CENTÍMETROS"
+    ],
+    "bg": "photo:media/art/vents-gap.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "NO SHAGGY RUGS",
+   "text": "And never put it on a shaggy rug.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO",
+     "SHAGGY RUGS"
+    ],
+    "pink": [
+     "SHAGGY RUGS"
+    ],
+    "bg": "photo:media/art/vents-rug.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "NADA DE ALFOMBRAS",
+   "text_es": "Y nunca la pongas sobre una alfombra de pelo largo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NADA DE",
+     "ALFOMBRAS"
+    ],
+    "pink": [
+     "ALFOMBRAS"
+    ],
+    "bg": "photo:media/art/vents-rug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "WHEN DID YOU CLEAN YOURS?",
+   "text": "When did you last clean yours?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHEN DID YOU",
+     "CLEAN YOURS?"
+    ],
+    "pink": [
+     "CLEAN YOURS?"
+    ],
+    "bg": "photo:media/art/vents-dust.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CUÁNDO LIMPIASTE LA TUYA?",
+   "text_es": "¿Cuándo limpiaste la tuya?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁNDO LIMPIASTE",
+     "LA TUYA?"
+    ],
+    "pink": [
+     "LA TUYA?"
+    ],
+    "bg": "photo:media/art/vents-dust.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

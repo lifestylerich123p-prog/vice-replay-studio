@@ -1,0 +1,565 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "ps5-controller-to-pc",
+ "title": "How to connect a PS5 controller to your PC",
+ "hook_type": "how-to",
+ "first_frame": "Our drawing of a lit controller in front of a gaming PC with a wireless link between them, lettering PS5 CONTROLLER / ON YOUR PC",
+ "short_title": "How to connect a PS5 controller to your PC 🎮",
+ "short_title_options": [
+  "How to connect a PS5 controller to your PC 🎮",
+  "PS5 controller on PC with no cable: 3 steps",
+  "PS5 controller won't connect to PC? Do this"
+ ],
+ "short_description": "Your PS5 controller works on a Windows 10 (64 bit) or Windows 11 PC, by USB-C cable or Bluetooth. PlayStation's own steps for Bluetooth: disconnect the cable, and make sure the player indicator is off (if it's on, press and hold the PS button until it turns off). While holding the create button, press and hold the PS button until the light bar blinks. Turn on Bluetooth on the PC and select the controller from the list (a PC without Bluetooth needs the cable). Haptic feedback on PC needs a USB connection and a game that supports it, and controller support varies from game to game. To use it on your PS5 again, connect it to the console with a USB cable and press the PS button.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
+ "pinned_comment": "Connected? Comment YES 👇 Stuck on a step? Tell us which one.",
+ "short_pinned_comment_es": "¿Se conectó? Comenta SÍ 👇 ¿Te atoraste en un paso? Dinos cuál.",
+ "tags": [
+  "ps5 controller to pc",
+  "connect ps5 controller to pc",
+  "ps5 controller pc bluetooth",
+  "dualsense pc",
+  "ps5 controller not connecting to pc"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#pcgaming",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Cómo conectar el control de PS5 a tu PC 🎮",
+  "title_options": [
+   "Cómo conectar el control de PS5 a tu PC 🎮",
+   "Control de PS5 en PC sin cable: 3 pasos"
+  ],
+  "description": "Tu control de PS5 funciona en una PC con Windows 10 (64 bits) o Windows 11, con cable USB-C o por Bluetooth. Los pasos de PlayStation para Bluetooth: desconecta el cable y revisa que el indicador de jugador esté apagado (si está encendido, mantén pulsado el botón PS hasta que se apague). Mientras mantienes pulsado el botón crear, mantén pulsado el botón PS hasta que la barra luminosa parpadee. Activa el Bluetooth en la PC y selecciona el control en la lista (una PC sin Bluetooth necesita el cable). En PC, la respuesta háptica requiere conexión USB y un juego compatible, y la compatibilidad del control varía según el juego. Para usarlo otra vez en tu PS5, conéctalo a la consola con un cable USB y presiona el botón PS.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
+  "tags": [
+   "conectar control ps5 a pc",
+   "control ps5 en pc",
+   "mando ps5 pc bluetooth",
+   "dualsense en pc"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+  "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation Support page read directly in en-us and es-mx; both give the same steps. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The PS5 controller works on Windows PCs over Bluetooth, without a cable",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PC",
+    "cable"
+   ],
+   "keywords_es": [
+    "PC",
+    "cable"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "Devices using the operating systems listed below or later support DualSense® wireless controller Bluetooth and USB connections.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (es)",
+     "quote": "Los dispositivos que utilizan los sistemas operativos mencionados a continuación o versiones posteriores son compatibles con las conexiones Bluetooth y USB del control inalámbrico DualSense®.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Unplug it and make sure the player indicator light is off before pairing",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "unplug",
+    "light"
+   ],
+   "keywords_es": [
+    "cable",
+    "luz",
+    "desconect"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Make sure the player indicator on the controller is off. If the player indicator is on, press and hold the PS button until it turns off. If a USB cable is connected to the controller, disconnect it.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Asegúrate de que el indicador de jugador del control esté apagado. Si el indicador de jugador está encendido, mantén pulsado el botón PS hasta que la luz se apague. Si hay un cable USB conectado al control, desconéctalo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold Create, then hold PS until the light bar blinks",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Create",
+    "PS"
+   ],
+   "keywords_es": [
+    "Crear",
+    "PS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "While pressing and holding the create button, press and hold the PS button until the light bar blinks.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Mientras mantienes pulsado el botón crear, mantén pulsado el botón PS hasta que la barra luminosa parpadee.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn on Bluetooth on the PC and pick the controller from the list",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bluetooth"
+   ],
+   "keywords_es": [
+    "Bluetooth"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Enable Bluetooth on your device, and then select the controller from the list of Bluetooth devices.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Activa la conexión Bluetooth en tu dispositivo y, luego, selecciona el control en la lista de dispositivos Bluetooth.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "To go back to the PS5, plug the controller into the console and press the PS button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Plug it",
+    "PS5"
+   ],
+   "keywords_es": [
+    "conéctalo",
+    "PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "last step",
+     "quote": "connect it to the console with a compatible USB cable and press the PS button on the wireless controller.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "last step (es)",
+     "quote": "conéctalo a la consola con un cable USB compatible y presiona el botón PS en el control inalámbrico.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PS5 CONTROLLER ON YOUR PC",
+   "text": "Your PS5 controller works on your PC with no cable.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 CONTROLLER",
+     "ON YOUR PC"
+    ],
+    "pink": [
+     "ON YOUR PC"
+    ],
+    "bg": "photo:media/art/pad-pc.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONTROL DE PS5 EN TU PC",
+   "text_es": "Tu control de PS5 funciona en tu PC sin cable.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONTROL DE PS5",
+     "EN TU PC"
+    ],
+    "pink": [
+     "EN TU PC"
+    ],
+    "bg": "photo:media/art/pad-pc.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "1. UNPLUG IT LIGHT OFF",
+   "text": "First, unplug it, and make sure its light is off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. UNPLUG IT",
+     "LIGHT OFF"
+    ],
+    "pink": [
+     "1. UNPLUG IT"
+    ],
+    "bg": "photo:media/art/pad-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1. SIN CABLE LUZ APAGADA",
+   "text_es": "Primero, desconecta el cable y revisa que su luz esté apagada.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. SIN CABLE",
+     "LUZ APAGADA"
+    ],
+    "pink": [
+     "1. SIN CABLE"
+    ],
+    "bg": "photo:media/art/pad-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "2. HOLD CREATE + PS BUTTON",
+   "text": "Hold Create, then hold the PS button too,",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. HOLD CREATE",
+     "+ PS BUTTON"
+    ],
+    "pink": [
+     "2. HOLD CREATE"
+    ],
+    "bg": "photo:media/art/pad-create-home.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "2. MANTÉN CREAR + BOTÓN PS",
+   "text_es": "Mantén pulsado Crear y, sin soltarlo, también el botón PS,",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. MANTÉN CREAR",
+     "+ BOTÓN PS"
+    ],
+    "pink": [
+     "2. MANTÉN CREAR"
+    ],
+    "bg": "photo:media/art/pad-create-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "UNTIL IT BLINKS",
+   "text": "until the light bar blinks.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "UNTIL IT",
+     "BLINKS"
+    ],
+    "pink": [
+     "BLINKS"
+    ],
+    "bg": "photo:media/art/pad-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "HASTA QUE PARPADEE",
+   "text_es": "hasta que la barra de luz parpadee.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HASTA QUE",
+     "PARPADEE"
+    ],
+    "pink": [
+     "PARPADEE"
+    ],
+    "bg": "photo:media/art/pad-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "3. BLUETOOTH PICK IT",
+   "text": "On the PC, turn on Bluetooth and pick the controller.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. BLUETOOTH",
+     "PICK IT"
+    ],
+    "pink": [
+     "3. BLUETOOTH"
+    ],
+    "bg": "photo:media/art/pad-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "3. BLUETOOTH ELÍGELO",
+   "text_es": "En la PC, activa el Bluetooth y elige el control en la lista.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. BLUETOOTH",
+     "ELÍGELO"
+    ],
+    "pink": [
+     "3. BLUETOOTH"
+    ],
+    "bg": "photo:media/art/pad-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "BACK TO PS5? CABLE + PS BUTTON",
+   "text": "Back to the PS5? Plug it into the console and press PS.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BACK TO PS5?",
+     "CABLE + PS BUTTON"
+    ],
+    "pink": [
+     "BACK TO PS5?"
+    ],
+    "bg": "photo:media/art/pad-cable-home.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿DE VUELTA A PS5? CABLE + BOTÓN PS",
+   "text_es": "¿De vuelta a la PS5? Conéctalo a la consola y presiona PS.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DE VUELTA A PS5?",
+     "CABLE + BOTÓN PS"
+    ],
+    "pink": [
+     "¿DE VUELTA A PS5?"
+    ],
+    "bg": "photo:media/art/pad-cable-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "CONNECTED? COMMENT YES",
+   "text": "Connected? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CONNECTED?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿SE CONECTÓ? COMENTA SÍ",
+   "text_es": "¿Se conectó? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE CONECTÓ?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

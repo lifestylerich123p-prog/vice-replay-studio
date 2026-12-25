@@ -900,6 +900,8 @@ def _photo_base(path, w, h, tint=None):
     im = im.resize((int(im.width * r) + 1, int(im.height * r) + 1), Image.LANCZOS)
     left, top = (im.width - W) // 2, (im.height - H) // 2
     im = im.crop((left, top, left + W, top + H))
+    if "media/art/" in f.as_posix():  # Dec 24: our own drawings are made dark for lettering already (tools/art/)
+        return im
     # Nov 24 "hook v2" (owner: full creative access): the picture was darkened so much it read as a plain dark set.
     # Brighter and punchier now; the dark band sits only where text goes (logo/slab on top, captions at the bottom).
     im = ImageEnhance.Brightness(im).enhance(0.72)

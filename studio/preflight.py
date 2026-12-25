@@ -116,20 +116,22 @@ def check(ep, langs=("en", "es"), today=None):
     # 2-5: the QA's script checks (hooks, script length, card pictures, layouts, titles with '#<number>')
     vb, vw = viewcheck.check(ep)
     block += ["QA: " + b for b in vb]
+    from . import lanes  # Dec 24 (decision brand-lanes-dec24): videos that aren't about GTA 6
+    block += lanes.problems(ep) + lanes.mod_problems(ep)
     advice += vw
     for key, segs, title_en, title_es in shorts:
         emo = approvals.emoji_on_card(segs)
         if emo:
             block.append(f"{key}: emoji on a card (no emoji glyphs in the card fonts): " + "; ".join(emo[:3]))
-        if "en" in langs and not ep.get("es_only") and title_en and "GTA" not in title_en.upper():
-            block.append(f"{key}: English title doesn't mention GTA 6: {title_en!r}")
+        if "en" in langs and not ep.get("es_only") and title_en and lanes.title_problem(ep, title_en):
+            block.append(f"{key}: English {lanes.title_problem(ep, title_en)}")
         if "es" in langs and wants_spanish(ep):
             if not all(x.get("text_es") for x in segs):
                 block.append(f"{key}: a segment has no Spanish line (text_es)")
             if not title_es:
                 block.append(f"{key}: no Spanish title")
-            elif "GTA" not in title_es.upper():
-                block.append(f"{key}: Spanish title doesn't mention GTA 6: {title_es!r}")
+            elif lanes.title_problem(ep, title_es):
+                block.append(f"{key}: Spanish {lanes.title_problem(ep, title_es)}")
             eng = approvals.english_on_spanish(segs)
             if eng:
                 block.append(f"{key}: English words on the Spanish Short's screen: " + "; ".join(eng[:3]))

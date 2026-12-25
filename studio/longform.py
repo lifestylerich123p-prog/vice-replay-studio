@@ -85,7 +85,8 @@ def final_description(ep, desc, es_channel=True, root=None):
     # a second, uncounted guide link would split the clicks the YouTube -> site measurement relies on. (A /v/ link to
     # something else, e.g. the map, still gets the guide link.)
     if "vicereplay.com/guides" not in desc and f"vicereplay.com/v/{ep['slug']}/" not in desc:
-        desc = desc.rstrip() + (f"\n\nFull guide: {url}" if g else f"\n\nMore GTA 6 guides: {url}")
+        desc = desc.rstrip() + (f"\n\nFull guide: {url}" if g else
+                                 f"\n\n{'More guides' if ep.get('lane') else 'More GTA 6 guides'}: {url}")
     if es_channel and "vicereplayes" not in desc.lower():
         desc = desc.rstrip() + "\n🇪🇸 En español: https://www.youtube.com/@vicereplayes"
     return desc
@@ -235,11 +236,14 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
             except (ImportError, OSError):
                 review.append("thumbnail could not be opened to check its size")
     # title + description as sent
+    from . import lanes
+    block += lanes.mod_problems(ep)
     if not title:
         block.append("no title")
     else:
-        if "GTA" not in title.upper():
-            review.append(f"title doesn't mention GTA 6: {title!r}")
+        if lanes.title_problem(ep, title):
+            review.append(lanes.title_problem(ep, title))
+        block += lanes.problems(ep)
         if len(title) > 100:
             block.append("title longer than 100 characters")
     dfile = out / "description.txt"
@@ -248,7 +252,11 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
     else:
         desc = final_description(ep, dfile.read_text(), root=ap.ROOT)
         info["description"] = desc
-        if not NOT_AFFILIATED.search(desc):
+        if ep.get("lane"):  # Dec 24: it names its own brands, never Rockstar
+            block += lanes.text_problems(ep, title, desc)
+            if "not affiliated with" not in desc.lower():
+                block.append("description lacks the 'not affiliated with ...' line")
+        elif not NOT_AFFILIATED.search(desc):
             block.append("description lacks the 'not affiliated with Rockstar Games' line")
         hits = commercial_hits(desc)
         if hits:

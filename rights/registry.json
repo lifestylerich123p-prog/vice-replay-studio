@@ -558,6 +558,35 @@
   "notes": "Added Dec 8 (owner Dec 7 handoff review #6: an original diagram-based SSD install Short instead of waiting for the owner's photos)."
  },
  {
+  "id": "vice-replay-art",
+  "asset_class": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+  "match": [
+   "media/art/*"
+  ],
+  "owner": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+  "permission": "our own work",
+  "license_url": null,
+  "commercial_use": "yes (our own work)",
+  "creator_restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+  "music_rights": "n/a (stills)",
+  "campaign": null,
+  "attribution": "none needed (our own drawings)",
+  "expires": null,
+  "content_id_risk": "none",
+  "platforms_allowed": [
+   "YouTube",
+   "Instagram",
+   "TikTok",
+   "vicereplay.com"
+  ],
+  "destinations_allowed": [
+   "vice-replay",
+   "vice-replay-es"
+  ],
+  "status": "cleared",
+  "notes": "Added Dec 8 (owner Dec 7 handoff review #6: an original diagram-based SSD install Short instead of waiting for the owner's photos)."
+ },
+ {
   "id": "vice-replay-night-scenes",
   "asset_class": "original animated scenes drawn by our own code (tools/night/scenes.js, tools/night/beach.js, tools/night/road.js, studio/nightwalk.py)",
   "match": [

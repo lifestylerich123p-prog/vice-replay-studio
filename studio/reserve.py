@@ -677,12 +677,22 @@ def eligible_slugs(rows=None, store=None, fast=False, queue=None):
                     out[lang].add(slug)
             except FileNotFoundError:
                 pass
-        return out
+        return {lang: {s for s in v if not in_lane(s)} for lang, v in out.items()}
     for k, probs in (rows if rows is not None else listing(queue)):
         slug, lang = k.rsplit(":", 1)
         if lang in out and eligible(probs):
             out[lang].add(slug)
-    return out
+    return {lang: {s for s in v if not in_lane(s)} for lang, v in out.items()}
+
+
+def in_lane(slug):
+    """A video that isn't about GTA 6 (studio/lanes.py). Never counted as a reserve and never picked by studio.howto
+    fill (Dec 24, decision brand-lanes-dec24): it has its own weekly limit and is booked by hand on a fixed date."""
+    from . import lanes
+    try:
+        return bool(lanes.lane(json.loads((ROOT / "episodes" / f"{slug}.json").read_text())))
+    except (OSError, ValueError):
+        return False
 
 
 def counts(rows=None, store=None, fast=False, queue=None):

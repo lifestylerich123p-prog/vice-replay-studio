@@ -1,0 +1,427 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps4-controller-on-ps5",
+ "title": "Can you use a PS4 controller on a PS5?",
+ "hook_type": "question",
+ "first_frame": "Our drawing of an older controller under two game boxes, one with a tick and one with a cross, lettering PS4 CONTROLLER / ON A PS5?",
+ "short_title": "Can you use a PS4 controller on PS5? 🎮",
+ "short_title_options": [
+  "Can you use a PS4 controller on PS5? 🎮",
+  "PS4 controller on PS5: what works, what doesn't",
+  "Don't throw away your PS4 controller yet"
+ ],
+ "short_description": "Yes, but only for PS4 games. PlayStation says the DUALSHOCK 4 works on PS5 consoles with supported PS4 games, and that PS5 games can only be played with DualSense wireless controllers. To pair it, connect the PS4 controller to the console with a USB cable and press the PS button if it's off. Racing wheels, arcade sticks and flight sticks with an official license are a different case: PlayStation says those work with PS5 games too.\n\nDrawings: our own illustrations. Source: PlayStation Support (Backward compatibility: PS4 games playable on PS5 consoles; PlayStation accessories).",
+ "pinned_comment": "Still using your PS4 controller? YES or NO 👇",
+ "short_pinned_comment_es": "¿Todavía usas tu control de PS4? SÍ o NO 👇",
+ "tags": [
+  "ps4 controller on ps5",
+  "does ps4 controller work on ps5",
+  "dualshock 4 ps5",
+  "ps5 controller",
+  "ps4 games on ps5"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Sirve el control de PS4 en la PS5? 🎮",
+  "title_options": [
+   "¿Sirve el control de PS4 en la PS5? 🎮",
+   "Control de PS4 en PS5: qué funciona y qué no"
+  ],
+  "description": "Sí, pero solo para juegos de PS4. PlayStation dice que el DUALSHOCK 4 funciona en consolas PS5 con los juegos de PS4 compatibles, y que los juegos de PS5 solo se pueden jugar con controles DualSense. Para emparejarlo, conecta el control (o mando) de PS4 a la consola con un cable USB y presiona el botón PS si está apagado. Los volantes, controles de arcade y de vuelo con licencia oficial son otro caso: PlayStation dice que esos también funcionan con juegos de PS5.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (Retrocompatibilidad: juegos de PS4 en consolas PS5; accesorios de PlayStation).",
+  "tags": [
+   "control de ps4 en ps5",
+   "sirve el control de ps4 en ps5",
+   "dualshock 4 ps5",
+   "mando ps4 en ps5",
+   "juegos de ps4 en ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/ps5-backward-compatibility-games/",
+  "https://www.playstation.com/es-mx/support/games/ps5-backward-compatibility-games/",
+  "https://www.playstation.com/en-us/support/hardware/accessories/",
+  "https://www.playstation.com/es-mx/support/hardware/accessories/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "A PS4 controller works on a PS5 with supported PS4 games",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS4 games"
+   ],
+   "keywords_es": [
+    "juegos de PS4"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-backward-compatibility-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + yes",
+     "quote": "DUALSHOCK™4 wireless controller and PlayStation officially licensed third-party gamepad controllers will work on PS5 consoles with supported PS4 games.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea2bad169c1c9013",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-backward-compatibility-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + yes (es)",
+     "quote": "el control inalámbrico DUALSHOCK™4 y los controles de juegos de terceros con licencia oficial de PlayStation funcionarán con los juegos de PS4 compatibles en las consolas PS5.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8cf3653b58ca9418",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 games need a DualSense controller",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS5 games",
+    "DualSense"
+   ],
+   "keywords_es": [
+    "juegos de PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps5-backward-compatibility-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "no",
+     "quote": "PS5 games can only be played with DualSense wireless controllers.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea2bad169c1c9013",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps5-backward-compatibility-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "no (es)",
+     "quote": "Los juegos de PS5 solo se pueden jugar con controles inalámbricos DualSense.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8cf3653b58ca9418",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pair it with a USB cable and the PS button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB cable",
+    "PS button"
+   ],
+   "keywords_es": [
+    "cable USB"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/accessories/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "how",
+     "quote": "Connect DUALSHOCK®4 wireless controller to your console using the included USB cable. If your controller is turned off, press the PS button.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cb47221f20199e37",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/accessories/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "how (es)",
+     "quote": "Conecta el control inalámbrico DUALSHOCK®4 a tu consola con el cable USB incluido. Si el control está apagado, pulsa el botón PS.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "011438da07596315",
+      "fetched": "2026-12-25T01:30:05Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PS4 CONTROLLER ON A PS5?",
+   "text": "Your PS4 controller works on a PS5, with one big limit.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS4 CONTROLLER",
+     "ON A PS5?"
+    ],
+    "pink": [
+     "ON A PS5?"
+    ],
+    "bg": "photo:media/art/old-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONTROL DE PS4 ¿EN LA PS5?",
+   "text_es": "Tu control de PS4 sirve en la PS5, pero con un límite.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONTROL DE PS4",
+     "¿EN LA PS5?"
+    ],
+    "pink": [
+     "¿EN LA PS5?"
+    ],
+    "bg": "photo:media/art/old-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "PS4 GAMES YES",
+   "text": "PS4 games? Yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS4 GAMES",
+     "YES"
+    ],
+    "pink": [
+     "YES"
+    ],
+    "bg": "photo:media/art/old-pad-yes.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "JUEGOS DE PS4 SÍ",
+   "text_es": "¿Juegos de PS4? Sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGOS DE PS4",
+     "SÍ"
+    ],
+    "pink": [
+     "SÍ"
+    ],
+    "bg": "photo:media/art/old-pad-yes.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "PS5 GAMES NO",
+   "text": "PS5 games? No. PlayStation says those need a DualSense.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 GAMES",
+     "NO"
+    ],
+    "pink": [
+     "NO"
+    ],
+    "bg": "photo:media/art/old-pad-no.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "JUEGOS DE PS5 NO",
+   "text_es": "¿Juegos de PS5? No. PlayStation dice que necesitas un DualSense.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGOS DE PS5",
+     "NO"
+    ],
+    "pink": [
+     "NO"
+    ],
+    "bg": "photo:media/art/old-pad-no.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "TO CONNECT USB + PS BUTTON",
+   "text": "To connect it, use a USB cable and press the PS button.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TO CONNECT",
+     "USB + PS BUTTON"
+    ],
+    "pink": [
+     "TO CONNECT"
+    ],
+    "bg": "photo:media/art/pad-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PARA CONECTARLO USB + BOTÓN PS",
+   "text_es": "Para conectarlo, usa un cable USB y presiona el botón PS.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARA CONECTARLO",
+     "USB + BOTÓN PS"
+    ],
+    "pink": [
+     "PARA CONECTARLO"
+    ],
+    "bg": "photo:media/art/pad-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "DON'T THROW IT AWAY",
+   "text": "So keep it for your PS4 games, and for a friend.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DON'T THROW",
+     "IT AWAY"
+    ],
+    "pink": [
+     "DON'T THROW"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "NO LO TIRES TODAVÍA",
+   "text_es": "Así que guárdalo para tus juegos de PS4 y para un amigo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO LO TIRES",
+     "TODAVÍA"
+    ],
+    "pink": [
+     "NO LO TIRES"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "STILL USING YOURS?",
+   "text": "Still using yours?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STILL USING",
+     "YOURS?"
+    ],
+    "pink": [
+     "YOURS?"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TODAVÍA USAS EL TUYO?",
+   "text_es": "¿Todavía usas el tuyo?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TODAVÍA USAS",
+     "EL TUYO?"
+    ],
+    "pink": [
+     "EL TUYO?"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

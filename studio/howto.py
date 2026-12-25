@@ -933,6 +933,9 @@ def learn(now=None, analytics_for=None, offline=False, snaps=None, registries=No
             if ep is None:
                 skipped.append({"video": vid, "slug": slug, "why": "episode file missing"})
                 continue
+            if ep.get("lane"):  # Dec 24: a video that isn't about GTA 6 is its own test (studio/lanes.py), in neither group
+                skipped.append({"video": vid, "slug": slug, "why": "not about GTA 6 (read in its own test)"})
+                continue
             published, src = _published_at(vid, slug, lang, audit_by_id, approvals, queue)
             if published is None:
                 skipped.append({"video": vid, "slug": slug, "why": src})

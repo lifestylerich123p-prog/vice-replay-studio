@@ -283,7 +283,7 @@ def check_short(ep, key, title, segs, gameplay_available=False):
             bg = str((x.get(ck) or {}).get("bg") or "")
             if bg.startswith("photo:"):
                 stem = bg.rsplit("/", 1)[-1].rsplit(".", 1)[0]
-                if stem not in pool:
+                if stem not in pool and not cardphotos.own_art(bg):  # Dec 24: + our own drawings (media/art/)
                     blockers.append(f"picture: Short '{key}' segment {k + 1} ({ck}) uses '{stem}', which isn't in the vetted "
                                     f"card-photo pool (studio/cardphotos.py SAFE): pick a pool photo of the same place")
     # Nov 23: on the GTA 6-style lettering cards a headline that wraps to 2 lines runs into the big lettering

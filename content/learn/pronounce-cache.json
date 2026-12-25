@@ -4875,5 +4875,56 @@
   "terms": {
    "Key Lento": false
   }
+ },
+ "a82729c7ea317880": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu control de pe ese cinco funciona en tu PC sin cable.",
+  "heard": "Tu control de PLS -5 funciona en tu PC sin cable.",
+  "match": 0.86,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "e65ce3b1e18029b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, desconecta el cable y revisa que su luz esté apagada.",
+  "heard": "Primero, desconecta el cable y revisa que su luz esté apagada.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "40628df048bf8169": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén pulsado Crear y, sin soltarlo, también el botón PS,",
+  "heard": "Manten pulsado crear y sin soltarlo, también el botón PS.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5d5572d4ab56ba6d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "hasta que la barra de luz parpadee.",
+  "heard": "hasta que la vara de luz parpadee.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "ab603ebcdf42993a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la PC, activa el Bluetooth y elige el control en la lista.",
+  "heard": "En la PC, activa el Bluetot y elige el control en la lista.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "93b5c5e8d4a0c816": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un detalle: en la PC, la vibración háptica todavía necesita el cable.",
+  "heard": "Un detalle, en la PC, la vibración áptica todavía necesita el cable.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "2724d198d238cd87": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se conectó? Comenta sí.",
+  "heard": "Se conectó. Comenta así.",
+  "match": 0.75,
+  "terms": {}
  }
 }

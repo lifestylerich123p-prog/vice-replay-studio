@@ -27,6 +27,10 @@ three PC outputs, all report-only (docs/GTA6-PC-READINESS.md, docs/NIGHTLY-PREP.
   any "GTA 6 on PC" patch headline or one about running it on PC hardware, which can only be about an unofficial
   build; never a Rockstar-format 1.00x patch or a "memory leak" fix): ONE count line, checked before the patch branch
   so they never show as NEW PATCH HEADLINE. Their titles are never printed, named, linked or stored.
+
+Dec 24 (owner: "computer ... when it goes online tips and mods", decision brand-lanes-dec24): Spanish headlines too, and
+studio.officialwatch reads Rockstar's own Newswire, its mod rules and the console makers' "single-player" line
+(OFFICIAL NEWS / ONLINE OFFICIAL SIGN / RULES CHANGED); each alert repeats nightly until it is marked handled.
 """
 import datetime as dt
 import json
@@ -40,11 +44,16 @@ ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "content" / "learn" / "patches.json"
 QUERIES = ['"GTA 6" patch notes', '"GTA 6" title update', '"GTA 6" hotfix', '"GTA VI" update patch',
            '"GTA 6 Online" OR "GTA VI Online"', '"GTA 6" PC']  # Dec 23: + the PC watch (one more free RSS call)
+# Dec 24 (owner: "computer ... when it goes online"): Spanish outlets often run the news first for our Spanish viewers
+QUERIES_ES = ['"GTA 6" PC fecha OR anuncia OR llega', '"GTA 6 Online" OR "GTA VI Online" OR "GTA 6" multijugador']
 VERSION = re.compile(r"\b0?1\.\d{2,3}(?:\.\d{2,3})?\b|\btitle update \d+\b", re.I)
 GAME = re.compile(r"gta ?(6|vi)\b|grand theft auto (6|vi)\b", re.I)
 PATCHY = re.compile(r"patch|title update|hotfix|update \d|\bfix(es|ed)?\b|nerf|buff", re.I)
 ONLINE = re.compile(r"\bonline\b|multiplayer|multijugador", re.I)
-ANNOUNCE = re.compile(r"announc|reveal|confirm|release date|trailer|launch|newswire|out now|available", re.I)
+ANNOUNCE = re.compile(r"announc|reveal|confirm|release date|trailer|launch|newswire|out now|available|"
+                      # Dec 24: "Introducing Grand Theft Auto VI Online", "GTA 6 Online beta starts ...", Spanish headlines
+                      r"\bintroduc|\bbeta\b|\bstarts?\b|now live|goes live|\banunci|\brevela|\bpresenta\b|\bfecha\b|"
+                      r"tr[aá]iler|\blanzamiento\b|\bllega(?:r[aá])?\b|ya disponible", re.I)
 READINESS = "docs/GTA6-ONLINE-READINESS.md"
 PC_READINESS = "docs/GTA6-PC-READINESS.md"
 ET = ZoneInfo("America/New_York")
@@ -66,7 +75,10 @@ PC = re.compile(r"\bpcs?\b|\bsteam\b|epic games store|\bepic store\b|\bon epic\b
 UNOFFICIAL = re.compile(r"vodka|unofficial|fan.?made|recomp|emulat|dmca|take-?downs?|takes? down|taken down|github|"
                         r"\bcrack|pirat|torrent|repack|(?<!memory )leak|\bprojects?\b|(?<![\d.])v?0\.\d+(?:\.\d+)*\b|"
                         r"(?<!pre-)\bdownload(?!s? size)|\bfor free\b|\bfree download\b|giveaway|\bapk\b|installer|"
-                        r"\b(?:cd|steam|activation|pc) keys?\b", re.I)
+                        r"\b(?:cd|steam|activation|pc) keys?\b|"
+                        # Dec 24, Spanish: the same unofficial / leak / download words
+                        r"no oficial|filtra(?:d|ci)|\bdescarg(?:a|ar|as|ue)\b(?! anticipada)|\bgratis\b|hecho por fans|"
+                        r"\bemulador|\bclaves? (?:de|para)\b", re.I)
 PORT = re.compile(r"\bports?\b", re.I)  # a bare "port": unofficial unless Rockstar / Take-Two / "official" says it
 OFFICIAL_ACTOR = re.compile(r"rockstar|take-?two|\bofficial(?:ly)?\b", re.I)
 ON_PC = re.compile(r"\b(?:on|for) pc\b|\bpc (?:build|version|port)s?\b", re.I)
@@ -265,10 +277,13 @@ def pc_listed(rec):
     return bool(set(names) & PC_PLATFORMS)
 
 
-def pc_lines(rec):
-    """The PC STATUS / PC OFFICIAL CHANGE / PC STATUS unavailable lines for one pc_status() record."""
-    out = []
-    for c in rec.get("changes") or []:
+def pc_lines(rec, handled=None):
+    """The PC STATUS / PC OFFICIAL CHANGE / PC STATUS unavailable lines for one pc_status() record. handled: the "pc" row
+    saved by `python -m studio.officialwatch handled pc "what was done"`; only a change it doesn't list speaks up again."""
+    out, known = [], set((handled or {}).get("changes") or [])
+    if known and rec.get("changes") and set(rec["changes"]) <= known:
+        out.append(f"PC STATUS: the official change is handled since {handled.get('date')} ({handled.get('note')})")
+    for c in [c for c in rec.get("changes") or [] if c not in known]:
         out.append(f"PC OFFICIAL CHANGE: {c} -> re-read Rockstar, PlayStation and the Xbox Store directly, list the "
                    f"tracked pages and episodes ({PC_READINESS}); no Short until verified")
     if rec.get("status") == "no change":
@@ -292,13 +307,14 @@ STOP = {"gta", "the", "and", "for", "with", "new", "patch", "update", "updates",
         "there", "about", "finally", "major", "official", "releases", "patchnotes", "xbox", "series", "ps5", "small", "biggest", "brings", "adds", "removes", "officially"}
 
 
-def fetch(q):
-    """Google News RSS, last 7 days (same feed as studio.radar, longer window)."""
+def fetch(q, lang="en"):
+    """Google News RSS, last 7 days (same feed as studio.radar, longer window). lang "es" = the Mexico edition."""
     import email.utils
     import urllib.request
     import xml.etree.ElementTree as ET
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": f"{q} when:7d", "hl": "en-US", "gl": "US", "ceid": "US:en"})
+        {"q": f"{q} when:7d", **({"hl": "es-419", "gl": "MX", "ceid": "MX:es-419"} if lang == "es" else
+                                 {"hl": "en-US", "gl": "US", "ceid": "US:en"})})
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
         root = ET.fromstring(r.read())
     out = []
@@ -373,9 +389,9 @@ def main(argv=None):
             added_h.append(title)
     items, guides = booked(), sorted((ROOT / "site" / "guides").glob("*.json"))
     new, leads, pc_leads, noise = [], [], [], set()
-    for q in QUERIES:
+    for q, lang in [(q, "en") for q in QUERIES] + [(q, "es") for q in QUERIES_ES]:
         try:
-            rows = fetch(q)
+            rows = fetch(q, lang) if lang != "en" else fetch(q)
         except Exception as e:  # noqa: BLE001 - a failed feed must not stop the nightly run
             print(f"patchwatch: feed '{q}' failed ({type(e).__name__})")
             continue
@@ -414,8 +430,17 @@ def main(argv=None):
               f"the main chat reads Rockstar Newswire / Take-Two directly before anything changes ({READINESS})")
     if len(leads) > 5:
         print(f"  ... {len(leads) - 5} more online headlines")
-    for line in pc_lines(pc):  # Dec 23 (decision pc-coverage-dec23)
+    handled = store.get("handled") if isinstance(store.get("handled"), dict) else {}
+    for line in pc_lines(pc, handled.get("pc")):  # Dec 23 (decision pc-coverage-dec23)
         print(line)
+    from . import officialwatch  # Dec 24 (decision brand-lanes-dec24): Rockstar's Newswire + rules, the single-player line
+    try:
+        official = officialwatch.status(store.get("official"))
+        for line in officialwatch.lines(official, handled):
+            print(line)
+        store["official"] = official
+    except Exception as e:  # noqa: BLE001 - never stops the patch watch; never "no change"
+        print(f"OFFICIAL WATCH unavailable: {type(e).__name__} -> not 'no change': python -m studio.officialwatch")
     for t, src, when in pc_leads[:5]:
         print(f"PC LEAD (headline only, not a fact): {t} ({src}, {when.date() if when else 'date ?'}) -> report only; "
               f"verify on Rockstar's / Take-Two's own pages before anything changes; never state it as a fact "

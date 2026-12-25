@@ -1,0 +1,528 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-safe-mode-second-beep",
+ "title": "Your PS5 has a hidden repair menu",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a console with its power button lit and two beeps numbered 1 and 2, lettering YOUR PS5 HAS A / HIDDEN MENU",
+ "short_title": "Your PS5 has a hidden menu: wait for beep 2 🔧",
+ "short_title_options": [
+  "Your PS5 has a hidden menu: wait for beep 2 🔧",
+  "How to start your PS5 in Safe Mode",
+  "PS5 won't start right? Try Safe Mode"
+ ],
+ "short_description": "Safe Mode is the PS5's repair menu. PlayStation's own steps: turn off the console by holding the power button for three seconds. Once it's off, press and hold the power button again and let go after the second beep (one sounds when you press, another seven seconds later). Connect the controller with its USB cable and press the PS button. Careful: some Safe Mode options erase data, so back up first and read each option before you pick it.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (How to use Safe Mode on PS5 and PS4 consoles).",
+ "pinned_comment": "Did you know this menu? Comment YES or NO 👇",
+ "short_pinned_comment_es": "¿Conocías este menú? Comenta SÍ o NO 👇",
+ "tags": [
+  "ps5 safe mode",
+  "how to start ps5 in safe mode",
+  "ps5 second beep",
+  "ps5 won't turn on",
+  "ps5 repair menu"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "El menú oculto de la PS5: espera el segundo pitido 🔧",
+  "title_options": [
+   "El menú oculto de la PS5: espera el segundo pitido 🔧",
+   "Cómo entrar al modo seguro de la PS5"
+  ],
+  "description": "El modo seguro es el menú de reparación de la PS5. Los pasos de PlayStation: apaga la consola manteniendo presionado el botón de encendido durante tres segundos. Ya apagada, mantén presionado el botón de encendido otra vez y suéltalo después del segundo pitido (uno suena al presionar y otro siete segundos después). Conecta el control (o mando) con su cable USB y pulsa el botón PS. Cuidado: algunas opciones del modo seguro borran datos, así que haz una copia de seguridad y lee cada opción antes de elegirla.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (Cómo usar el modo seguro en consolas PS5 y PS4).",
+  "tags": [
+   "modo seguro ps5",
+   "cómo entrar al modo seguro ps5",
+   "ps5 no enciende",
+   "segundo pitido ps5",
+   "menú oculto ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+  "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Safe Mode is the PS5's basic repair menu",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hidden menu",
+    "repair"
+   ],
+   "keywords_es": [
+    "menú oculto",
+    "reparación"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "The Safe Mode options are designed to help you solve issues",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "503cd042d9b7d92a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (es)",
+     "quote": "Las opciones del modo seguro están diseñadas para ayudarte a resolver problemas",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "dd612c0a65245e6a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn the console off by holding the power button for three seconds",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "three seconds"
+   ],
+   "keywords_es": [
+    "tres segundos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Turn off your console by holding the power button for three seconds.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "503cd042d9b7d92a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "botón de encendido durante tres segundos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "dd612c0a65245e6a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold the power button again and release it after the second beep",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "second beep"
+   ],
+   "keywords_es": [
+    "segundo pitido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Once the console is off, press and hold the power button again. Release it after you hear the second beep",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "503cd042d9b7d92a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "mantén presionado el botón de encendido nuevamente. Suéltalo después de que escuches el segundo pitido",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "dd612c0a65245e6a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Then connect the controller by USB and press the PS button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "controller",
+    "PS button"
+   ],
+   "keywords_es": [
+    "control",
+    "botón PS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Connect the controller with the USB cable and press the PS button on the controller.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "503cd042d9b7d92a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Conecta el control con el cable USB y pulsa el botón PS en el control.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "dd612c0a65245e6a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some Safe Mode options erase data",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "erase",
+    "back up"
+   ],
+   "keywords_es": [
+    "borran"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "warning",
+     "quote": "Some Safe Mode options will result in the loss of data. Be sure to back up data",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "503cd042d9b7d92a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "warning (es)",
+     "quote": "Algunas opciones del modo seguro ocasionarán la pérdida de datos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "dd612c0a65245e6a",
+      "fetched": "2026-12-25T01:34:15Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "YOUR PS5 HAS A HIDDEN MENU",
+   "text": "Your PS5 has a hidden menu for repairs.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR PS5 HAS A",
+     "HIDDEN MENU"
+    ],
+    "pink": [
+     "HIDDEN MENU"
+    ],
+    "bg": "photo:media/art/beep-2.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "TU PS5 TIENE UN MENÚ OCULTO",
+   "text_es": "Tu PS5 tiene un menú oculto de reparación.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU PS5 TIENE UN",
+     "MENÚ OCULTO"
+    ],
+    "pink": [
+     "MENÚ OCULTO"
+    ],
+    "bg": "photo:media/art/beep-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "1. TURN IT OFF HOLD 3 SEC",
+   "text": "First, hold the power button for three seconds to turn it off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. TURN IT OFF",
+     "HOLD 3 SEC"
+    ],
+    "pink": [
+     "1. TURN IT OFF"
+    ],
+    "bg": "photo:media/art/beep-0.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1. APÁGALA 3 SEGUNDOS",
+   "text_es": "Primero, mantén el botón de encendido tres segundos para apagarla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. APÁGALA",
+     "3 SEGUNDOS"
+    ],
+    "pink": [
+     "1. APÁGALA"
+    ],
+    "bg": "photo:media/art/beep-0.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "2. HOLD AGAIN UNTIL BEEP 2",
+   "text": "Hold it again, and don't let go until the second beep.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. HOLD AGAIN",
+     "UNTIL BEEP 2"
+    ],
+    "pink": [
+     "UNTIL BEEP 2"
+    ],
+    "bg": "photo:media/art/beep-2.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "2. OTRA VEZ HASTA EL PITIDO 2",
+   "text_es": "Mantenlo otra vez y no lo sueltes hasta el segundo pitido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. OTRA VEZ",
+     "HASTA EL PITIDO 2"
+    ],
+    "pink": [
+     "HASTA EL PITIDO 2"
+    ],
+    "bg": "photo:media/art/beep-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "3. USB CABLE + PS BUTTON",
+   "text": "Plug in the controller and press the PS button.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. USB CABLE",
+     "+ PS BUTTON"
+    ],
+    "pink": [
+     "3. USB CABLE"
+    ],
+    "bg": "photo:media/art/pad-cable-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "3. CABLE USB + BOTÓN PS",
+   "text_es": "Conecta el control por cable y presiona el botón PS.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. CABLE USB",
+     "+ BOTÓN PS"
+    ],
+    "pink": [
+     "3. CABLE USB"
+    ],
+    "bg": "photo:media/art/pad-cable-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "CAREFUL SOME ERASE DATA",
+   "text": "Careful: some options erase your data. Back up first.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CAREFUL",
+     "SOME ERASE DATA"
+    ],
+    "pink": [
+     "CAREFUL"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CUIDADO ALGUNAS BORRAN",
+   "text_es": "Cuidado: algunas opciones borran tus datos. Haz una copia antes.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CUIDADO",
+     "ALGUNAS BORRAN"
+    ],
+    "pink": [
+     "CUIDADO"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "DID YOU KNOW? YES OR NO",
+   "text": "Did you know this one?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU KNOW?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿LO CONOCÍAS? SÍ O NO",
+   "text_es": "¿Lo conocías?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO CONOCÍAS?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

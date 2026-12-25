@@ -19,7 +19,7 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw
 
-from . import brand
+from . import brand, lanes
 
 ROOT = Path(__file__).resolve().parent.parent
 FPS = 30
@@ -1218,6 +1218,8 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     if vertical and i == 0 and (seg.get("_payoff") or _card_says_it(seg["text"], card)):
         caps = ""  # Nov 24 review: one text layer per idea; the hook lettering already says it (and on a payoff hook the
         # captions ran under the pin and its label)
+    if vertical and seg.get("_look") == 2 and seg.get("cta") and _card_says_it(seg["text"], card):
+        caps = ""  # Dec 24: the closing card already shows these words; the captions ran into the follow badge
     if vertical and caps and (card or {}).get("style", "zoom") != "steps":  # one-pin cards (zoom / route / area)
         from . import charts
         low = charts.pin_under_captions(card, w, h)
@@ -1412,7 +1414,8 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
     # Footage library: every file in media/ (official screenshots, trailer clips, your gameplay).
     # Segments without their own "media" rotate through it; "media": "none" keeps the neon background.
     library = sorted(p for p in (ROOT / "media").rglob("*")
-                     if p.suffix.lower() in VIDEO_EXT | IMAGE_EXT and "raw" not in p.parts)
+                     if p.suffix.lower() in VIDEO_EXT | IMAGE_EXT and "raw" not in p.parts
+                     and p.parent.name != "art")  # Dec 24: our own backgrounds (media/art) are picked by name only
     # The owner's own gameplay is the best stock footage: Shorts use it for every segment whenever highlights
     # exist (newest first), unless a segment sets "keep_media": true or the episode sets "use_gameplay": false.
     gameplay = sorted((p for p in (ROOT / "media" / "gameplay").glob("*") if p.suffix.lower() in VIDEO_EXT),
@@ -1427,6 +1430,10 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
                 if h.get("category") in ("Scenery & cars", "Funny & fails", "Glitches"):
                     calm.add(Path(h["file"]).name)
     calm_clips = [p for p in gameplay if p.name in calm]
+    if ep.get("lane"):  # Dec 24 (decision brand-lanes-dec24): nothing of Rockstar's in a video that isn't about GTA 6
+        library, gameplay, calm_clips = [], [], []
+        for s in segments:
+            s["_card_photos"] = False
     if vertical and gameplay and ep.get("use_gameplay", True):
         g = 0
         for idx, s in enumerate(segments):
@@ -1463,7 +1470,8 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
                                             all(s.get("text") == s.get("text_es") for s in segments if s.get("text_es")))
         # Nov 24 (subscribers): an episode can promise the next one instead, e.g. "cta_es": "PARTE 2 MAÑANA: SÍGUENOS"
         segments[-1]["cta"] = ((ep.get("cta_es") if es else ep.get("cta")) or
-                               ("SÍGUENOS: GTA 6 A DIARIO" if es else "FOLLOW FOR DAILY GTA 6"))
+                               (lanes.badge("es" if es else "en") if ep.get("lane") else
+                                "SÍGUENOS: GTA 6 A DIARIO" if es else "FOLLOW FOR DAILY GTA 6"))
 
     parts, chapters, t = [], [], 0.0
     cuts, impacts, timings = [], [0.0], []  # sound effects: impact on the hook, whoosh on every cut
@@ -1556,7 +1564,8 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
         t += duration(clip)
     if not vertical:
         cuts.append(t)
-        outro = render_card("outro", outro_image(ep.get("outro_card", "New GTA 6 videos every week"), w, h,
+        outro = render_card("outro", outro_image(ep.get("outro_card", "New videos every week" if ep.get("lane") else
+                                                        "New GTA 6 videos every week"), w, h,
                                                  work / "outro.png"), 4.0, work, enc, w, h)
         parts.append(outro)
 
@@ -1733,14 +1742,15 @@ def main():
                 used = json.loads(mp.read_text()).get("used_footage", True) if mp.exists() else True
             else:
                 final, _, used = build(ep, base, slug, sh["segments"], True, a.preview, enc, w, h, voice, rate, name)
-            tags = " ".join("#" + t for t in sh.get("hashtags", ["GTA6", "GTAVI", "Shorts"]))
+            tags = " ".join("#" + t for t in sh.get("hashtags", lanes.hashtags(ep_disk, lang) if ep_disk.get("lane") else
+                                                    ["GTA6", "GTAVI", "Shorts"]))
             lines = ["TITLE", sh.get("title") or ep["title"], "", "DESCRIPTION", sh.get("description", ""), ""]
             if item_key == "short":  # Phase 5: a measurable link per Short (studio/sitelinks.py, /v/<slug>/)
                 from . import sitelinks
                 ln = sitelinks.line(ep_disk, lang)
                 if ln and ln.split(": ", 1)[-1] not in (sh.get("description") or ""):
                     lines[4:5] = [sh.get("description", ""), "", ln]
-            if used:
+            if used and not ep_disk.get("lane"):  # a lane video never holds Rockstar footage (lanes.problems)
                 lines += ["Imágenes de GTA VI: Rockstar Games, usadas para noticias y comentario." if a.es else
                           "GTA VI footage/screenshots: Rockstar Games, used for news and commentary.", ""]
             # cross-promotion (Nov 22): every English Short points Spanish speakers to the sister channel
@@ -1748,8 +1758,11 @@ def main():
                       "🇪🇸 Vice Replay en Español: https://www.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ", ""]
             body = (sh.get("description") or "").lower()
             if not ("no afiliado" in body if a.es else "not affiliated" in body):  # Dec 20: never say it twice
-                lines += ["Vice Replay es un canal de fans, no afiliado con Rockstar Games." if a.es else
+                lines += [lanes.fan_line(ep_disk, lang) if ep_disk.get("lane") else
+                          "Vice Replay es un canal de fans, no afiliado con Rockstar Games." if a.es else
                           "Vice Replay is a fan channel, not affiliated with Rockstar Games.", ""]
+            if ep_disk.get("lane"):  # its own subscribe line (youtube_upload.with_subscribe adds "daily GTA 6" otherwise)
+                lines += [lanes.subscribe_line(lang), ""]
             lines += [tags]
             (out_dir / f"{name}.txt").write_text("\n".join(lines))
             if a.meta_only:
@@ -1777,14 +1790,18 @@ def main():
         desc = [ep.get("description", ep["title"]), ""]
         if len(ch) >= 3:
             desc += ["CHAPTERS"] + [f"{chapter_ts(s)} {n}" for s, n in ch] + [""]
-        if used_footage:
+        if used_footage and not ep.get("lane"):
             desc += ["Grand Theft Auto VI footage and screenshots: Rockstar Games, used for news and commentary.", ""]
         if ep.get("sources"):
             desc += ["SOURCES"] + ep["sources"] + [""]
         desc += affiliate_block(ep)
-        desc += ["Subscribe to Vice Replay for GTA's wildest moments. On replay.", "",
-                 "Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive.", "",
-                 " ".join("#" + tg.replace(" ", "") for tg in ep.get("hashtags", ["GTA6", "GTAVI", "ViceCity"]))]
+        if ep.get("lane"):
+            desc += [lanes.subscribe_line(), "", lanes.fan_line(ep), "",
+                     " ".join("#" + tg.replace(" ", "") for tg in ep.get("hashtags") or lanes.hashtags(ep))]
+        else:
+            desc += ["Subscribe to Vice Replay for GTA's wildest moments. On replay.", "",
+                     "Vice Replay is a fan channel and is not affiliated with Rockstar Games or Take-Two Interactive.", "",
+                     " ".join("#" + tg.replace(" ", "") for tg in ep.get("hashtags", ["GTA6", "GTAVI", "ViceCity"]))]
         (out_dir / "description.txt").write_text("\n".join(desc))
         (out_dir / "tags.txt").write_text(", ".join(ep.get("tags", [])))
     print(f"\nDone: {final}  ({fmt_ts(duration(final))})")

@@ -79,6 +79,10 @@ CLAIM_KINDS = {
 }
 OFFICIAL = re.compile(r"rockstargames\.com|support\.rockstargames|take2games\.com|blog\.playstation\.com|"
                       r"news\.xbox\.com|store\.playstation\.com", re.I)
+# A video that isn't about GTA 6 (studio/lanes.py) is about someone else's product: that maker's own support pages are its
+# official source, as in studio/sources.py (Dec 24)
+OFFICIAL_LANE = re.compile(r"https?://(?:www\.playstation\.com|www\.xbox\.com|support\.xbox\.com|support\.microsoft\.com|"
+                           r"learn\.microsoft\.com|www\.nintendo\.com|en-americas-support\.nintendo\.com)/", re.I)
 THEORY_WORDS = re.compile(r"\b(theor\w*|players think|fans think|unconfirmed|might|may be|could be|rumou?r\w*|"
                           r"teor[ií]a|podr[ií]a|sin confirmar)\b", re.I)
 WHATIF_WORDS = re.compile(r"\b(what if|imagine|qu[eé] pasar[ií]a|imagina)\b", re.I)
@@ -105,7 +109,7 @@ def check_claims(ep, texts):
         return [{"level": "fail", "where": "claim_status", "text": f"sensitive topic ({hit.group(0)!r}) without a claim status",
                  "fix": "set \"claim_status\" to one of: " + "; ".join(f"{k} = {v}" for k, v in CLAIM_KINDS.items())}]
     out = []
-    if kind == "confirmed" and not any(OFFICIAL.search(x) for x in srcs):
+    if kind == "confirmed" and not any(OFFICIAL.search(x) or (ep.get("lane") and OFFICIAL_LANE.search(x)) for x in srcs):
         out.append({"level": "fail", "where": "claim_status", "text": "confirmed, but no official source",
                     "fix": CLAIM_KINDS["confirmed"]})
     if kind == "community-found" and len(_domains(srcs)) < 2:

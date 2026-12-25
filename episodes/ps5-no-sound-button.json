@@ -1,0 +1,397 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-no-sound-button",
+ "title": "PS5 suddenly silent? Check this button",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a TV with its sound off and a controller with one small button lit, lettering THIS BUTTON / SILENCES YOUR PS5",
+ "short_title": "PS5 no sound? Check this controller button 🔇",
+ "short_title_options": [
+  "PS5 no sound? Check this controller button 🔇",
+  "This PS5 button silences everything",
+  "PS5 suddenly silent? Press this once"
+ ],
+ "short_description": "One button on the PS5 controller can silence everything. PlayStation: pressing and holding the mute button mutes your mic and turns off the sound from your controller's speaker and your TV. Press the mute button again and it goes back to how it was. Still quiet? Press the PS button, choose Sound in the control center and check the volume and output device.\n\nDrawings: our own illustrations. Source: PlayStation Support (PS5 console guide; DualSense wireless controller settings).",
+ "pinned_comment": "Was it the button? Comment YES 👇 If not, tell us what you hear.",
+ "short_pinned_comment_es": "¿Era el botón? Comenta SÍ 👇 Si no, cuéntanos qué pasa.",
+ "tags": [
+  "ps5 no sound",
+  "ps5 mute button",
+  "why is my ps5 not making sound",
+  "ps5 sound not working on tv",
+  "ps5 controller mute"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Tu PS5 no se escucha? Revisa este botón 🔇",
+  "title_options": [
+   "¿Tu PS5 no se escucha? Revisa este botón 🔇",
+   "Este botón de tu control de PS5 silencia todo"
+  ],
+  "description": "Un botón del control de PS5 puede silenciar todo. PlayStation: si mantienes pulsado el botón de silenciado, se silencia el micrófono y se apaga el sonido de los altavoces del control y del televisor. Presiona ese botón de nuevo y todo vuelve a como estaba. ¿Sigue sin sonido? Presiona el botón PS, elige Sonido en el centro de control y revisa el volumen y el dispositivo de salida.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (guía de la consola PS5; configuración del control inalámbrico DualSense).",
+  "tags": [
+   "ps5 no se escucha",
+   "ps5 sin sonido",
+   "porque mi ps5 no se escucha",
+   "botón silenciar control ps5",
+   "mando ps5 silenciar"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5/",
+  "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+  "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Holding the mute button mutes the mic and turns off sound from the controller and the TV",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "mute",
+    "TV"
+   ],
+   "keywords_es": [
+    "silenciar",
+    "tele"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + why",
+     "quote": "Press and hold the mute button to mute your mic and to turn off sound output from the speakers on your controller and TV.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "7f19a22842dd25a0",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + why (es)",
+     "quote": "Mantén pulsado el botón de silenciado para silenciar el micrófono y desactivar la salida de sonido de los altavoces del control y del TV.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "97296e49c69ba67a",
+      "fetched": "2026-12-25T01:30:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pressing the mute button again brings the sound back",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "again",
+    "sound comes back"
+   ],
+   "keywords_es": [
+    "otra vez",
+    "sonido regresa"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "fix",
+     "quote": "Press the mute button again to return to the original state.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "7f19a22842dd25a0",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "fix (es)",
+     "quote": "Presiona el botón de silenciado de nuevo para volver al estado original.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "97296e49c69ba67a",
+      "fetched": "2026-12-25T01:30:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Volume and output device are under PS button, Sound in the control center",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS button",
+    "Sound"
+   ],
+   "keywords_es": [
+    "botón PS",
+    "Sonido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "if it's still quiet",
+     "quote": "You can adjust the output device, volume levels and voice chat balance via the control center. Press the PS button to display the control center, select Sound and choose a setting to adjust.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fc5ba7b894bc0b27",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "if it's still quiet (es)",
+     "quote": "Puedes ajustar el dispositivo de salida, el volumen y el balance del chat de voz mediante el centro de control. Pulsa el botón PS para que aparezca el centro de control, selecciona Sonido y elige una configuración para ajustarla.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d188b55a2b5a171d",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "THIS BUTTON SILENCES YOUR PS5",
+   "text": "This one button can silence your PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THIS BUTTON",
+     "SILENCES YOUR PS5"
+    ],
+    "pink": [
+     "SILENCES YOUR PS5"
+    ],
+    "bg": "photo:media/art/mute-tv.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ESTE BOTÓN CALLA TU PS5",
+   "text_es": "Este botón puede dejar tu PS5 sin sonido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESTE BOTÓN",
+     "CALLA TU PS5"
+    ],
+    "pink": [
+     "CALLA TU PS5"
+    ],
+    "bg": "photo:media/art/mute-tv.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "HOLD MUTE = TV GOES QUIET",
+   "text": "It's the mute button. Hold it down, and the TV goes quiet too.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOLD MUTE",
+     "= TV GOES QUIET"
+    ],
+    "pink": [
+     "= TV GOES QUIET"
+    ],
+    "bg": "photo:media/art/pad-mute.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "SI LO MANTIENES CALLA LA TELE",
+   "text_es": "Es el botón de silenciar. Si lo mantienes pulsado, también se calla la tele.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SI LO MANTIENES",
+     "CALLA LA TELE"
+    ],
+    "pink": [
+     "CALLA LA TELE"
+    ],
+    "bg": "photo:media/art/pad-mute.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "PRESS IT AGAIN SOUND'S BACK",
+   "text": "Press it again, and the sound comes back.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PRESS IT AGAIN",
+     "SOUND'S BACK"
+    ],
+    "pink": [
+     "SOUND'S BACK"
+    ],
+    "bg": "photo:media/art/mute-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "PRESIÓNALO OTRA VEZ VUELVE EL SONIDO",
+   "text_es": "Presiónalo otra vez y el sonido regresa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRESIÓNALO OTRA VEZ",
+     "VUELVE EL SONIDO"
+    ],
+    "pink": [
+     "VUELVE EL SONIDO"
+    ],
+    "bg": "photo:media/art/mute-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "STILL QUIET? PS BUTTON > SOUND",
+   "text": "Still quiet? Press the PS button, pick Sound, and check the volume.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STILL QUIET?",
+     "PS BUTTON > SOUND"
+    ],
+    "pink": [
+     "STILL QUIET?"
+    ],
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿SIGUE IGUAL? BOTÓN PS > SONIDO",
+   "text_es": "¿Sigue igual? Presiona el botón PS, elige Sonido y revisa el volumen.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIGUE IGUAL?",
+     "BOTÓN PS > SONIDO"
+    ],
+    "pink": [
+     "¿SIGUE IGUAL?"
+    ],
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "WAS IT THAT? COMMENT YES",
+   "text": "Was it the button? Comment yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WAS IT THAT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿ERA ESO? COMENTA SÍ",
+   "text_es": "¿Era el botón? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ERA ESO?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

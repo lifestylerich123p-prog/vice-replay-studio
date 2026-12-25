@@ -3,6 +3,9 @@ from pathlib import Path
 
 from studio import patchwatch
 
+OFFICIAL = {"checked": "2026-12-24T02:04-05:00", "alerts": [], "new": [], "problems": [], "seen": ["a"],
+            "single_player": {}, "rules": {}, "last_news": "2026-12-11"}
+
 
 class PatchWatch(unittest.TestCase):
     def test_patch_headlines_and_versions(self):
@@ -244,6 +247,7 @@ class PCWatch(unittest.TestCase):
                 mock.patch.object(patchwatch, "STORE", Path(td) / "patches.json"), \
                 mock.patch.object(patchwatch, "fetch", return_value=rows), \
                 mock.patch.object(patchwatch, "booked", return_value=[]), \
+                mock.patch("studio.officialwatch.status", return_value=OFFICIAL), \
                 mock.patch("studio.site_stale.patch_version_warnings", return_value=[]):
             patchwatch.STORE.write_text(json.dumps({"versions": [], "headlines": [old_noise, "GTA 6 sold 40 million"]}))
             out = io.StringIO()
@@ -272,6 +276,7 @@ class PCWatch(unittest.TestCase):
                 mock.patch.object(patchwatch, "STORE", Path(td) / "patches.json"), \
                 mock.patch.object(patchwatch, "fetch", return_value=rows), \
                 mock.patch.object(patchwatch, "booked", return_value=[]), \
+                mock.patch("studio.officialwatch.status", return_value=OFFICIAL), \
                 mock.patch("studio.site_stale.patch_version_warnings", return_value=[]):
             patchwatch.STORE.write_text(json.dumps(store))
             out = io.StringIO()
@@ -303,6 +308,28 @@ class PCWatch(unittest.TestCase):
         for r in rows:
             self.assertIn("NEW PATCH HEADLINE: " + r["title"], text)
         self.assertNotIn("PC NOISE", text)
+
+    def test_dec24_spanish_and_introducing_headlines_are_leads(self):
+        for h in ("Introducing Grand Theft Auto VI Online", "GTA 6 Online beta starts February 12",
+                  "GTA 6 Online ya tiene fecha oficial", "Rockstar anuncia GTA 6 Online",
+                  "Rockstar presenta el multijugador de GTA 6"):
+            self.assertTrue(patchwatch.online_lead(h), h)
+        for h in ("GTA 6 llega a PC: fecha oficial", "Rockstar confirma GTA 6 para PC", "GTA VI en PC: anuncian fecha"):
+            self.assertTrue(patchwatch.pc_lead(h), h)
+            self.assertFalse(patchwatch.pc_noise(h), h)
+        for h in ("Descarga GTA 6 para PC gratis", "Versión no oficial de GTA 6 para PC", "GTA 6 PC: se filtra la versión filtrada"):
+            self.assertTrue(patchwatch.pc_noise(h), h)
+            self.assertFalse(patchwatch.pc_lead(h), h)
+        self.assertFalse(patchwatch.online_lead("Best GTA 6 cars to buy online"))
+
+    def test_dec24_a_handled_pc_change_stops_repeating_and_a_new_one_speaks(self):
+        rec = {"checked": "2027-03-02T02:04-05:00", "status": "change", "changes": ["buy block names PC"], "problems": []}
+        self.assertIn("PC OFFICIAL CHANGE", patchwatch.pc_lines(rec)[0])
+        done = {"date": "2027-03-01", "note": "guides updated", "changes": ["buy block names PC"]}
+        self.assertEqual(patchwatch.pc_lines(rec, done),
+                         ["PC STATUS: the official change is handled since 2027-03-01 (guides updated)"])
+        rec["changes"].append("buy block names Steam")
+        self.assertIn("PC OFFICIAL CHANGE: buy block names Steam", "\n".join(patchwatch.pc_lines(rec, done)))
 
     def test_a_lead_prints_once_across_two_nights(self):
         """Dec 23 review: the store was cut alphabetically to 300 titles, so a new title sorting before
@@ -339,6 +366,7 @@ class PCWatch(unittest.TestCase):
                 mock.patch.object(patchwatch, "pc_status", side_effect=RuntimeError("bug")), \
                 mock.patch.object(patchwatch, "fetch", return_value=rows), \
                 mock.patch.object(patchwatch, "booked", return_value=[]), \
+                mock.patch("studio.officialwatch.status", return_value=OFFICIAL), \
                 mock.patch("studio.site_stale.patch_version_warnings", return_value=[]):
             patchwatch.STORE.write_text(json.dumps({"versions": [], "headlines": [],
                                                     "pc": {"last_ok": {"date": "2026-12-22", "status": "no change"}}}))

@@ -1,0 +1,457 @@
+{
+ "_about": "Release-day kits (owner Dec 24: 'add computer for when it comes in computer when it goes online tips and mods'; decision brand-lanes-dec24). Fact sheets for GTA 6 on PC and GTA 6 online plus the Shorts that wait for them. A line counts as known only with the exact quote, the official page and the date it was read (studio/kits.py checks it, tests/test_kits.py keeps it honest); everything else is printed as 'not said yet'. Nothing here publishes anything: a ready Short is still written, checked and booked through the normal gate, inside the normal limits.",
+ "sheets": {
+  "pc": {
+   "title": "GTA 6 on PC",
+   "facts": [
+    {
+     "key": "announced",
+     "en": "Is a PC version announced?",
+     "es": "¿Está anunciada la versión de PC?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "date",
+     "en": "Release date and hour",
+     "es": "Fecha y hora de salida",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "price",
+     "en": "Price",
+     "es": "Precio",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "console-owners",
+     "en": "Do console owners pay again?",
+     "es": "¿Hay que pagar otra vez si lo tienes en consola?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "stores",
+     "en": "Which stores sell it?",
+     "es": "¿En qué tiendas se vende?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "account",
+     "en": "Which account does it need?",
+     "es": "¿Qué cuenta pide?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "space",
+     "en": "Download size and free space",
+     "es": "Tamaño de descarga y espacio libre",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "minimum",
+     "en": "Minimum parts",
+     "es": "Requisitos mínimos",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "recommended",
+     "en": "Recommended parts",
+     "es": "Requisitos recomendados",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "save-transfer",
+     "en": "Can you move your save?",
+     "es": "¿Puedes pasar tu partida?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "crossplay",
+     "en": "Can you play with console friends?",
+     "es": "¿Puedes jugar con amigos de consola?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "preload",
+     "en": "Can you download it early?",
+     "es": "¿Se puede descargar antes?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "known-issues",
+     "en": "Rockstar's own steps when it won't open",
+     "es": "Los pasos de Rockstar si no abre",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "mods",
+     "en": "Rockstar's mod rules for GTA 6 on PC",
+     "es": "Las reglas de Rockstar sobre mods en PC",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    }
+   ]
+  },
+  "online": {
+   "title": "GTA 6 online",
+   "facts": [
+    {
+     "key": "announced",
+     "en": "Is an online mode announced?",
+     "es": "¿Está anunciado el modo online?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "date",
+     "en": "Opening date and hour",
+     "es": "Fecha y hora de apertura",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "beta",
+     "en": "Beta or full launch, and for whom?",
+     "es": "¿Beta o completo, y para quién?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "price",
+     "en": "Price",
+     "es": "Precio",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "platforms",
+     "en": "Which consoles or PC?",
+     "es": "¿En qué consolas o PC?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "subscription",
+     "en": "Do you need PS Plus or Game Pass?",
+     "es": "¿Necesitas PS Plus o Game Pass?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "account",
+     "en": "Which account does it need?",
+     "es": "¿Qué cuenta pide?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "space",
+     "en": "How much space does it need?",
+     "es": "¿Cuánto espacio pide?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "crossplay",
+     "en": "Can friends on another console join?",
+     "es": "¿Pueden entrar amigos de otra consola?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "character-transfer",
+     "en": "Does your old character move over?",
+     "es": "¿Se pasa tu personaje viejo?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "how-to-start",
+     "en": "How do you start it?",
+     "es": "¿Cómo se entra?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "known-issues",
+     "en": "Official steps when you can't connect",
+     "es": "Pasos oficiales si no conecta",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    },
+    {
+     "key": "bans",
+     "en": "What gets you banned?",
+     "es": "¿Por qué te pueden banear?",
+     "quote": null,
+     "url": null,
+     "read_on": null,
+     "answer_en": null,
+     "answer_es": null
+    }
+   ]
+  }
+ },
+ "shorts": [
+  {
+   "id": "pc-announced",
+   "sheet": "pc",
+   "needs": [
+    "announced"
+   ],
+   "en": "GTA 6 is coming to PC: what Rockstar said",
+   "es": "GTA 6 llega a PC: lo que dijo Rockstar",
+   "note": "One per language, the timely Short approved in growth-autonomy-dec23. No guessed date, price or requirements."
+  },
+  {
+   "id": "pc-requirements",
+   "sheet": "pc",
+   "needs": [
+    "minimum",
+    "recommended"
+   ],
+   "en": "Can your PC run GTA 6? Check these parts",
+   "es": "¿Tu PC corre GTA 6? Revisa estas piezas",
+   "note": "Card with the official parts only."
+  },
+  {
+   "id": "pc-space",
+   "sheet": "pc",
+   "needs": [
+    "space"
+   ],
+   "en": "How much space GTA 6 needs on PC",
+   "es": "Cuánto espacio pide GTA 6 en PC",
+   "note": ""
+  },
+  {
+   "id": "pc-save",
+   "sheet": "pc",
+   "needs": [
+    "save-transfer"
+   ],
+   "en": "Can you move your GTA 6 save to PC?",
+   "es": "¿Puedes pasar tu partida de GTA 6 a PC?",
+   "note": "Yes / no / not said yet card."
+  },
+  {
+   "id": "pc-before-install",
+   "sheet": "pc",
+   "needs": [
+    "date",
+    "space",
+    "stores"
+   ],
+   "en": "Before you install GTA 6 on PC, do this",
+   "es": "Antes de instalar GTA 6 en PC, haz esto",
+   "note": "Published before Rockstar's own release hour."
+  },
+  {
+   "id": "pc-wont-open",
+   "sheet": "pc",
+   "needs": [
+    "known-issues"
+   ],
+   "en": "GTA 6 won't open on PC? Try this first",
+   "es": "¿GTA 6 no abre en PC? Prueba esto primero",
+   "note": "Rockstar's steps, in Rockstar's order. We have no gaming PC: never say we tested it."
+  },
+  {
+   "id": "pc-mod-rules",
+   "sheet": "pc",
+   "needs": [
+    "mods"
+   ],
+   "en": "GTA 6 mods on PC: what the rules allow",
+   "es": "Mods de GTA 6 en PC: lo que permiten las reglas",
+   "note": "Rules and safety only (content/mods-rules.md)."
+  },
+  {
+   "id": "online-announced",
+   "sheet": "online",
+   "needs": [
+    "announced"
+   ],
+   "en": "GTA 6 online: what Rockstar said",
+   "es": "GTA 6 online: lo que dijo Rockstar",
+   "note": "One per language (owner Dec 24, decision brand-lanes-dec24). Never a GTA Online feature shown as a GTA 6 feature."
+  },
+  {
+   "id": "online-need",
+   "sheet": "online",
+   "needs": [
+    "account",
+    "space",
+    "subscription"
+   ],
+   "en": "What you need to play GTA 6 online",
+   "es": "Qué necesitas para jugar GTA 6 online",
+   "note": ""
+  },
+  {
+   "id": "online-friends",
+   "sheet": "online",
+   "needs": [
+    "crossplay"
+   ],
+   "en": "GTA 6 online: can friends on another console join?",
+   "es": "GTA 6 online: ¿pueden entrar amigos de otra consola?",
+   "note": "Yes / no / not said yet card."
+  },
+  {
+   "id": "online-character",
+   "sheet": "online",
+   "needs": [
+    "character-transfer"
+   ],
+   "en": "Does your GTA Online character move to GTA 6?",
+   "es": "¿Tu personaje de GTA Online pasa a GTA 6?",
+   "note": "Yes / no / not said yet card."
+  },
+  {
+   "id": "online-start",
+   "sheet": "online",
+   "needs": [
+    "how-to-start"
+   ],
+   "en": "How to start GTA 6 online",
+   "es": "Cómo entrar a GTA 6 online",
+   "note": ""
+  },
+  {
+   "id": "online-cant-connect",
+   "sheet": "online",
+   "needs": [
+    "known-issues"
+   ],
+   "en": "Can't connect to GTA 6 online? Do this first",
+   "es": "¿No conecta GTA 6 online? Haz esto primero",
+   "note": "Official steps only; read Rockstar's notice before anyone deletes a character."
+  },
+  {
+   "id": "online-bans",
+   "sheet": "online",
+   "needs": [
+    "bans"
+   ],
+   "en": "What gets you banned in GTA 6 online",
+   "es": "Por qué te pueden banear en GTA 6 online",
+   "note": "Re-read from that day's rules."
+  }
+ ],
+ "events": {
+  "pc-announced": [
+   "Open Rockstar's page or post yourself; fill the PC sheet with exact quotes (python -m studio.kits pc).",
+   "Update the English and Spanish PC guides and one line in site/live.json; release the site.",
+   "Re-check every page and video listed in content/learn/gta6-pc-readiness.json (PC Remote Play first: it says there is no PC version). Correct public ones with a comment, never delete them.",
+   "One Short per language (pc-announced) in a free slot, through every normal check.",
+   "Next 14 days: at most one PC Short a day per language, How-To slot first; a missing answer = skip that day. Long videos stay inside 2 a week."
+  ],
+  "pc-released": [
+   "Before Rockstar's release hour: pc-before-install, only if its facts are official.",
+   "After release: re-read Rockstar's page and any known-issues post, then pc-wont-open if the steps are readable. If they are only on Rockstar Support (it does not open for us), ask the owner to open that page, and hold the Short until then.",
+   "Days 2-10: one problem per Short, then saves, controller and the mod rules. Settings advice names 2 independent tests; no frame rates of our own."
+  ],
+  "online-announced": [
+   "Read the post; fill the online sheet (python -m studio.kits online). A dropped 'single-player experience' line at PlayStation or Xbox is a reason to look, not proof.",
+   "Update the English and Spanish online guides and site/live.json.",
+   "Re-check the videos listed in content/learn/gta6-online-readiness.json (gta6-con-amigos-es first).",
+   "One Short per language (online-announced) in a free slot, then at most three more in 14 days, each answering one question Rockstar has answered."
+  ],
+  "online-released": [
+   "Up to the normal 3 Shorts that day: online-start, online-cant-connect, and what you can't change later about your character (only with Rockstar's post, 2 pages we opened, or the owner's own recording).",
+   "Weekly bonuses go on the website first.",
+   "Money tips: legit jobs only, never glitches or mod menus."
+  ]
+ }
+}

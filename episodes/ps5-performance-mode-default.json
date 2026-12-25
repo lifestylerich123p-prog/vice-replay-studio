@@ -1,0 +1,460 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-performance-mode-default",
+ "title": "Set performance mode once on your PS5",
+ "hook_type": "how-to",
+ "first_frame": "Our drawing of a TV with two choices, smooth lines lit and sharp blocks dimmed, lettering PERFORMANCE MODE / SET IT ONCE",
+ "short_title": "PS5 performance mode: set it once like this 🎮",
+ "short_title_options": [
+  "PS5 performance mode: set it once like this 🎮",
+  "One PS5 setting for smoother games",
+  "PS5 Game Presets: the setting to change first"
+ ],
+ "short_description": "The PS5 can choose performance or resolution mode for you before you even open a game. PlayStation's path: Settings > Saved Data and Game/App Settings > Game Presets > Performance Mode or Resolution Mode. Performance mode makes motion smoother; resolution mode gives higher graphic quality. It applies only to PS5 games that offer these modes, and some settings may not apply to every game. In the same menu you can set difficulty, camera, subtitles and who can join your online sessions.\n\nDrawings: our own illustrations, not the real menu. Source: PlayStation Support (How to customize game presets on PS5 consoles).",
+ "pinned_comment": "Smoother or prettier? Pick one 👇",
+ "short_pinned_comment_es": "¿Fluido o con mejores gráficos? Elige uno 👇",
+ "tags": [
+  "ps5 performance mode",
+  "ps5 game presets",
+  "ps5 settings",
+  "performance vs resolution mode",
+  "ps5 smoother games"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Modo rendimiento en PS5: actívalo una sola vez 🎮",
+  "title_options": [
+   "Modo rendimiento en PS5: actívalo una sola vez 🎮",
+   "El ajuste de PS5 para jugar más fluido"
+  ],
+  "description": "La PS5 puede elegir el modo de rendimiento o el de resolución por ti, antes de abrir el juego. La ruta de PlayStation: Configuración > Datos guardados y configuración de juegos/aplicaciones > Configuración predeterminada del juego > Modo de rendimiento o modo de resolución. El de rendimiento hace que el movimiento sea más fluido; el de resolución da una calidad gráfica superior. Se aplica solo a los juegos de PS5 que ofrecen estos modos, y es posible que algunos ajustes no funcionen en todos los juegos.\n\nDibujos: ilustraciones propias, no el menú real. Fuente: PlayStation Support (Cómo personalizar la configuración predeterminada del juego en consolas PS5).",
+  "tags": [
+   "modo rendimiento ps5",
+   "configuración ps5",
+   "ajustes ps5",
+   "ps5 más fluido",
+   "modo resolución ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+  "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The path is Settings, Saved Data and Game/App Settings, then Game Presets",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings",
+    "Game Presets"
+   ],
+   "keywords_es": [
+    "Configuración"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "where",
+     "quote": "select Settings > Saved Data and Game/App Settings . Select Game Presets",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18480cfbfdc07e25",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "where (es)",
+     "quote": "selecciona Configuración > Datos guardados y configuración de juegos/aplicaciones . Selecciona Configuración predeterminada del juego",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2056b19b9c47a803",
+      "fetched": "2026-12-25T01:34:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Performance mode makes motion smoother; resolution mode gives higher graphic quality",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Performance",
+    "Resolution"
+   ],
+   "keywords_es": [
+    "rendimiento",
+    "fluido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "what it does",
+     "quote": "Make motion in your game smoother with performance mode, or have higher graphic quality in resolution mode.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18480cfbfdc07e25",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "what it does (es)",
+     "quote": "Haz que el movimiento en tu juego sea más fluido con el modo de rendimiento, o bien que tenga una calidad gráfica superior en el modo de resolución.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2056b19b9c47a803",
+      "fetched": "2026-12-25T01:34:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It applies only to PS5 games that offer these modes",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "offer"
+   ],
+   "keywords_es": [
+    "ofrecen"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the catch",
+     "quote": "This applies only to games that offer these modes.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18480cfbfdc07e25",
+      "fetched": "2026-12-25T01:34:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the catch (es)",
+     "quote": "Esto se aplica solo a los juegos que ofrecen estos modos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2056b19b9c47a803",
+      "fetched": "2026-12-25T01:34:50Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PERFORMANCE MODE SET IT ONCE",
+   "text": "Your PS5 can pick performance mode for you.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PERFORMANCE MODE",
+     "SET IT ONCE"
+    ],
+    "pink": [
+     "SET IT ONCE"
+    ],
+    "bg": "photo:media/art/menu-smooth.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MODO RENDIMIENTO UNA SOLA VEZ",
+   "text_es": "Tu PS5 puede elegir el modo rendimiento por ti.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MODO RENDIMIENTO",
+     "UNA SOLA VEZ"
+    ],
+    "pink": [
+     "UNA SOLA VEZ"
+    ],
+    "bg": "photo:media/art/menu-smooth.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "1. SETTINGS SAVED DATA",
+   "text": "Go to Settings, Saved Data and Game Settings.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. SETTINGS",
+     "SAVED DATA"
+    ],
+    "pink": [
+     "1. SETTINGS"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1. CONFIGURACIÓN DATOS GUARDADOS",
+   "text_es": "Ve a Configuración y luego a Datos guardados y configuración de juegos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. CONFIGURACIÓN",
+     "DATOS GUARDADOS"
+    ],
+    "pink": [
+     "1. CONFIGURACIÓN"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "2. OPEN GAME PRESETS",
+   "text": "Open Game Presets.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. OPEN",
+     "GAME PRESETS"
+    ],
+    "pink": [
+     "GAME PRESETS"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "2. ABRE PREDETERMINADA",
+   "text_es": "Abre Configuración predeterminada del juego.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. ABRE",
+     "PREDETERMINADA"
+    ],
+    "pink": [
+     "PREDETERMINADA"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "PERFORMANCE = SMOOTHER",
+   "text": "Performance makes it smoother.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PERFORMANCE",
+     "= SMOOTHER"
+    ],
+    "pink": [
+     "= SMOOTHER"
+    ],
+    "bg": "photo:media/art/menu-smooth.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "RENDIMIENTO = MÁS FLUIDO",
+   "text_es": "Rendimiento: más fluido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RENDIMIENTO",
+     "= MÁS FLUIDO"
+    ],
+    "pink": [
+     "= MÁS FLUIDO"
+    ],
+    "bg": "photo:media/art/menu-smooth.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "RESOLUTION BETTER GRAPHICS",
+   "text": "Resolution gives you better graphics.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RESOLUTION",
+     "BETTER GRAPHICS"
+    ],
+    "pink": [
+     "BETTER GRAPHICS"
+    ],
+    "bg": "photo:media/art/menu-sharp.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "RESOLUCIÓN MEJORES GRÁFICOS",
+   "text_es": "Resolución: mejores gráficos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RESOLUCIÓN",
+     "MEJORES GRÁFICOS"
+    ],
+    "pink": [
+     "MEJORES GRÁFICOS"
+    ],
+    "bg": "photo:media/art/menu-sharp.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "ONLY IN GAMES WITH BOTH MODES",
+   "text": "It only works in games that offer both.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONLY IN GAMES",
+     "WITH BOTH MODES"
+    ],
+    "pink": [
+     "WITH BOTH MODES"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "SOLO EN JUEGOS CON LOS DOS",
+   "text_es": "Solo sirve en los juegos que ofrecen los dos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SOLO EN JUEGOS",
+     "CON LOS DOS"
+    ],
+    "pink": [
+     "CON LOS DOS"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "SMOOTHER OR PRETTIER? PICK ONE",
+   "text": "Smoother or prettier? Pick one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SMOOTHER OR PRETTIER?",
+     "PICK ONE"
+    ],
+    "pink": [
+     "PICK ONE"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿FLUIDO O BONITO? ELIGE UNO",
+   "text_es": "¿Más fluido o más bonito? Elige uno.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿FLUIDO O BONITO?",
+     "ELIGE UNO"
+    ],
+    "pink": [
+     "ELIGE UNO"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

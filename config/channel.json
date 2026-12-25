@@ -248,5 +248,107 @@
       "es": 7
     },
     "_note": "Owner Dec 23 'VICE REPLAY - DAILY HOW-TO CONTENT EXPANSION' (decision howto-daily-dec23): a permanent category; each channel (EN, ES) publishes at least one dedicated How-To Short a day at its own How-To slot (auto_publish.howto_slots / auto_publish_es.howto_slots), in addition to the 2 routine slots, which are unchanged (max_per_day stays the routine cap). Only a How-To episode (category in `categories`: 'how-to' or 'tutorial', the step-by-step guides the owner listed) may take a How-To slot, through every normal gate check; a slot whose Short fails a check stays empty (never filled with weaker content). Keep >= reserve_minimum eligible unbooked How-To reserves per language (python -m studio.howto status). `since` = the first day of the How-To slot (studio.howto learn compares routine Shorts before and after it)."
+  },
+  "lanes": {
+    "_note": "Owner Dec 24 (decision brand-lanes-dec24): videos that aren't about GTA 6 (studio/lanes.py). Same gate, slots and daily caps; at most max_per_week per language in any 7 days, so GTA 6 stays the core. on=false stops new ones.",
+    "on": true,
+    "max_per_week": 3,
+    "max_per_day": 1,
+    "names": {
+      "console": {
+        "title_words": [
+          "PS5",
+          "PS4",
+          "PlayStation",
+          "DualSense",
+          "Xbox",
+          "Series X",
+          "Series S",
+          "Switch",
+          "console",
+          "consola",
+          "controller",
+          "SSD"
+        ],
+        "hashtags": {
+          "en": [
+            "PS5",
+            "gaming",
+            "Shorts"
+          ],
+          "es": [
+            "PS5",
+            "gaming",
+            "Shorts"
+          ]
+        },
+        "tags": {
+          "en": [
+            "PS5 tips",
+            "console tips",
+            "gaming tips"
+          ],
+          "es": [
+            "trucos PS5",
+            "ayuda PS5",
+            "consejos para consola"
+          ]
+        },
+        "playlist": {
+          "en": "Console Help",
+          "es": "Ayuda para tu consola"
+        },
+        "not_affiliated": {
+          "en": "Sony Interactive Entertainment, Microsoft or Nintendo",
+          "es": "Sony Interactive Entertainment, Microsoft ni Nintendo"
+        }
+      },
+      "computer": {
+        "title_words": [
+          "PC",
+          "computer",
+          "computadora",
+          "ordenador",
+          "laptop",
+          "Windows",
+          "monitor",
+          "FPS",
+          "graphics card",
+          "tarjeta gráfica"
+        ],
+        "hashtags": {
+          "en": [
+            "PCgaming",
+            "gaming",
+            "Shorts"
+          ],
+          "es": [
+            "PCgaming",
+            "gaming",
+            "Shorts"
+          ]
+        },
+        "tags": {
+          "en": [
+            "PC gaming tips",
+            "PC tips",
+            "gaming tips"
+          ],
+          "es": [
+            "trucos PC",
+            "ayuda PC gaming",
+            "consejos para PC"
+          ]
+        },
+        "playlist": {
+          "en": "PC Gaming Help",
+          "es": "Ayuda para tu PC"
+        },
+        "not_affiliated": {
+          "en": "Microsoft, Sony Interactive Entertainment or any brand mentioned",
+          "es": "Microsoft, Sony Interactive Entertainment ni ninguna marca mencionada"
+        }
+      }
+    }
   }
 }

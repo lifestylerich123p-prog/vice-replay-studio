@@ -1,0 +1,362 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-mods-trophies",
+ "title": "Mods on PS5 can switch off your trophies",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a grey, cracked trophy and a MODS switch turned on, lettering MODS ON PS5 / NO TROPHIES?",
+ "short_title": "Mods on PS5 can switch off your trophies 🏆",
+ "short_title_options": [
+  "Mods on PS5 can switch off your trophies 🏆",
+  "Before you use mods on PS5, do this",
+  "PS5 mods and trophies: read this first"
+ ],
+ "short_description": "Some PS5 games now have official mods inside the game. The catch in Cyberpunk 2077: the patch notes say trophies and achievements can't be earned on console from a modded save, and GamesRadar says that stays that way for that playthrough even if you turn the mods off again. Our advice: make a separate save before you try your first mod, and check each game's own rule before you install anything. Only use the mod menu inside the game or the game maker's official site, and never sign in on a page someone sent you.\n\nDrawings: our own illustrations. Sources: Shacknews (Cyberpunk 2077 patch notes) and GamesRadar.",
+ "pinned_comment": "Trophies or mods? Pick one 👇",
+ "short_pinned_comment_es": "¿Trofeos o mods? Elige uno 👇",
+ "tags": [
+  "ps5 mods",
+  "do mods disable trophies",
+  "cyberpunk 2077 mods ps5",
+  "ps5 mods trophies",
+  "console mods"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "not_affiliated": {
+  "en": "Sony Interactive Entertainment, CD PROJEKT RED or any brand mentioned",
+  "es": "Sony Interactive Entertainment, CD PROJEKT RED ni ninguna marca mencionada"
+ },
+ "short_es": {
+  "title": "Usar mods en PS5 puede desactivar tus trofeos 🏆",
+  "title_options": [
+   "Usar mods en PS5 puede desactivar tus trofeos 🏆",
+   "Antes de usar mods en PS5, haz esto"
+  ],
+  "description": "Algunos juegos de PS5 ya tienen mods oficiales dentro del juego. El detalle en Cyberpunk 2077: las notas del parche dicen que en consola no se ganan trofeos ni logros desde una partida con mods, y GamesRadar dice que esa partida se queda así aunque quites los mods. Nuestro consejo: guarda una partida aparte antes de probar tu primer mod y revisa la regla de cada juego antes de instalar algo. Usa solo el menú de mods del propio juego o el sitio oficial de sus creadores, y nunca inicies sesión en una página que te mandaron.\n\nDibujos: ilustraciones propias. Fuentes: Shacknews (notas del parche de Cyberpunk 2077) y GamesRadar.",
+  "tags": [
+   "mods ps5",
+   "los mods quitan trofeos",
+   "mods cyberpunk 2077 ps5",
+   "trofeos ps5",
+   "mods en consola"
+  ]
+ },
+ "sources": [
+  "https://www.shacknews.com/article/151090/cyberpunk-2077-edgerunners-2-patch-notes",
+  "https://www.gamesradar.com/best-cyberpunk-2077-mods/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: both pages read directly; they agree on trophies. 'Make a separate save' is our advice. Rules and safety only: no mod is named or linked.",
+ "claims": [
+  {
+   "claim": "In Cyberpunk 2077 on console, a modded save can't earn trophies",
+   "material": true,
+   "kind": "mechanic",
+   "keywords": [
+    "trophies",
+    "Cyberpunk"
+   ],
+   "keywords_es": [
+    "trofeos",
+    "Cyberpunk"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Cyberpunk 2077 only; other games have their own rule; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151090/cyberpunk-2077-edgerunners-2-patch-notes",
+     "type": "secondary",
+     "published": "2026-10-21",
+     "checked": "direct",
+     "supports": "hook + example",
+     "quote": "achievements and trophies cannot be earned while playing on console from a modded save file.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "9bae1060ecb4e24d",
+      "fetched": "2026-12-25T01:42:01Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/best-cyberpunk-2077-mods/",
+     "type": "secondary",
+     "published": "2022-10-12",
+     "checked": "direct",
+     "supports": "hook + example",
+     "quote": "playing with mods enabled and active deactivates all achievements and trophies in that playthrough from that point on, even if you disable them again.",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f92e45f28e89d604",
+      "fetched": "2026-12-25T01:42:01Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GamesRadar says that playthrough stays without trophies even after the mods are turned off",
+   "material": false,
+   "kind": "mechanic",
+   "keywords": [
+    "GamesRadar"
+   ],
+   "keywords_es": [
+    "GamesRadar"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "one outlet, named in the line",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/best-cyberpunk-2077-mods/",
+     "type": "secondary",
+     "published": "2022-10-12",
+     "checked": "direct",
+     "supports": "detail",
+     "quote": "playing with mods enabled and active deactivates all achievements and trophies in that playthrough from that point on, even if you disable them again.",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f92e45f28e89d604",
+      "fetched": "2026-12-25T01:42:01Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "MODS ON PS5 NO TROPHIES?",
+   "text": "Mods on PS5 can switch off your trophies.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MODS ON PS5",
+     "NO TROPHIES?"
+    ],
+    "pink": [
+     "NO TROPHIES?"
+    ],
+    "bg": "photo:media/art/trophy-off.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MODS EN PS5 ¿SIN TROFEOS?",
+   "text_es": "Usar mods en PS5 puede desactivar tus trofeos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MODS EN PS5",
+     "¿SIN TROFEOS?"
+    ],
+    "pink": [
+     "¿SIN TROFEOS?"
+    ],
+    "bg": "photo:media/art/trophy-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "CYBERPUNK 2077 MODS = NO TROPHIES",
+   "text": "In Cyberpunk 2077, a save with mods can't earn trophies.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CYBERPUNK 2077",
+     "MODS = NO TROPHIES"
+    ],
+    "pink": [
+     "MODS = NO TROPHIES"
+    ],
+    "bg": "photo:media/art/trophy-saves.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CYBERPUNK 2077 MODS = SIN TROFEOS",
+   "text_es": "En Cyberpunk 2077, una partida con mods no gana trofeos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CYBERPUNK 2077",
+     "MODS = SIN TROFEOS"
+    ],
+    "pink": [
+     "MODS = SIN TROFEOS"
+    ],
+    "bg": "photo:media/art/trophy-saves-es.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "MODS OFF AGAIN? TOO LATE",
+   "text": "According to GamesRadar, it stays that way, even with the mods off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MODS OFF AGAIN?",
+     "TOO LATE"
+    ],
+    "pink": [
+     "TOO LATE"
+    ],
+    "bg": "photo:media/art/trophy-late.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿QUITAS LOS MODS? YA ES TARDE",
+   "text_es": "Según GamesRadar, se queda así aunque quites los mods.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUITAS LOS MODS?",
+     "YA ES TARDE"
+    ],
+    "pink": [
+     "YA ES TARDE"
+    ],
+    "bg": "photo:media/art/trophy-late.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "DO THIS FIRST SEPARATE SAVE",
+   "text": "So before your first mod, make a separate save.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DO THIS FIRST",
+     "SEPARATE SAVE"
+    ],
+    "pink": [
+     "SEPARATE SAVE"
+    ],
+    "bg": "photo:media/art/trophy-saves.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Shacknews, GamesRadar"
+   },
+   "headline_es": "HAZ ESTO ANTES PARTIDA APARTE",
+   "text_es": "Así que antes del primer mod, guarda una partida aparte.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HAZ ESTO ANTES",
+     "PARTIDA APARTE"
+    ],
+    "pink": [
+     "PARTIDA APARTE"
+    ],
+    "bg": "photo:media/art/trophy-saves-es.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Shacknews, GamesRadar"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "EVERY GAME CHECK ITS RULE",
+   "text": "Every game has its own rule, so check before you install.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EVERY GAME",
+     "CHECK ITS RULE"
+    ],
+    "pink": [
+     "CHECK ITS RULE"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CADA JUEGO REVISA SU REGLA",
+   "text_es": "Cada juego tiene su regla. Revísala antes de instalar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CADA JUEGO",
+     "REVISA SU REGLA"
+    ],
+    "pink": [
+     "REVISA SU REGLA"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "TROPHIES OR MODS? PICK ONE",
+   "text": "Trophies or mods? Pick one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TROPHIES OR MODS?",
+     "PICK ONE"
+    ],
+    "pink": [
+     "PICK ONE"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TROFEOS O MODS? ELIGE UNO",
+   "text_es": "¿Trofeos o mods? Elige uno.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TROFEOS O MODS?",
+     "ELIGE UNO"
+    ],
+    "pink": [
+     "ELIGE UNO"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

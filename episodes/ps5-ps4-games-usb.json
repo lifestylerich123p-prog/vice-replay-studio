@@ -1,0 +1,474 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-ps4-games-usb",
+ "title": "Move these games off your PS5 first",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a full console with PS4 and PS5 game tiles on it and a red storage bar, lettering PS5 STORAGE FULL? / MOVE THESE FIRST",
+ "short_title": "PS5 storage full? Move these games first 💾",
+ "short_title_options": [
+  "PS5 storage full? Move these games first 💾",
+  "Your PS4 games don't need PS5 space",
+  "Play PS4 games from USB on your PS5"
+ ],
+ "short_description": "PlayStation says you can play PS4 games directly from USB extended storage on a PS5, so they don't have to fill the console. PS5 games are different: you can keep them on the USB drive, but you have to copy them back to play. The drive must be SuperSpeed USB 5 Gbps or later, 250 GB to 8 TB, and plugged straight into the console, not through a hub. Settings > Storage > USB Extended Storage > Format as USB Extended Storage (formatting erases the drive). To move a game: Game Library, highlight it, options button, Move Games and Apps. To send new PS4 downloads there automatically: Settings > Installation Location.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (USB extended storage on PS5 consoles).",
+ "pinned_comment": "How many PS4 games are still on your PS5? 👇",
+ "short_pinned_comment_es": "¿Cuántos juegos de PS4 tienes en tu PS5? 👇",
+ "tags": [
+  "ps5 storage full",
+  "ps4 games on ps5 usb",
+  "ps5 usb extended storage",
+  "play ps4 games from usb",
+  "free up ps5 storage"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿PS5 llena? Mueve estos juegos primero 💾",
+  "title_options": [
+   "¿PS5 llena? Mueve estos juegos primero 💾",
+   "Tus juegos de PS4 no tienen que ocupar tu PS5"
+  ],
+  "description": "PlayStation dice que en la PS5 puedes jugar títulos de PS4 directamente desde una unidad USB, así que no tienen que llenar la consola. Los juegos de PS5 son otro caso: puedes guardarlos en la unidad, pero hay que copiarlos de vuelta para jugar. La unidad debe ser SuperSpeed USB de 5 Gbps o posterior, de 250 GB a 8 TB, y conectada directo a la consola, sin concentrador. Configuración > Almacenamiento > Almacenamiento ampliado USB > Formatear como almacenamiento ampliado USB (formatear borra la unidad). Para mover un juego: Biblioteca de juegos, selecciónalo, botón de opciones, Mover juegos y aplicaciones. Para que los juegos de PS4 nuevos se instalen ahí: Configuración > Ubicación de instalación.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (Almacenamiento ampliado USB en consolas PS5).",
+  "tags": [
+   "ps5 llena",
+   "liberar espacio ps5",
+   "juegos de ps4 en usb ps5",
+   "almacenamiento ampliado usb ps5",
+   "ps5 sin espacio"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "PS4 games can be played directly from USB extended storage on a PS5",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS4 games",
+    "USB drive"
+   ],
+   "keywords_es": [
+    "juegos de PS4"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "You can play PS4 games directly from your USB extended storage.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "969292c6630b3f5e",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (es)",
+     "quote": "Puedes jugar títulos de PS4 directamente desde tu unidad de almacenamiento ampliado USB.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "013278af0c014553",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Formatting the USB drive as extended storage erases it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "erases"
+   ],
+   "keywords_es": [
+    "borra"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "warning",
+     "quote": "When you format a USB drive, any data saved on the drive is erased.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "969292c6630b3f5e",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "warning (es)",
+     "quote": "Cuando formateas una unidad USB, se borran todos los datos guardados en ella.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "013278af0c014553",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 games can be stored on USB but not played from it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS5 games"
+   ],
+   "keywords_es": [
+    "juegos de PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "limit",
+     "quote": "games can't be played directly from USB extended storage",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "969292c6630b3f5e",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "limit (es)",
+     "quote": "no se pueden jugar directamente desde el almacenamiento ampliado USB",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "013278af0c014553",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "New PS4 games can install straight to the USB drive (Settings, Installation Location)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Installation Location"
+   ],
+   "keywords_es": [
+    "Ubicación de instalación"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "extra",
+     "quote": "You can set PS4 games to install directly to your USB extended storage. Go to Settings . Select Installation Location.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "969292c6630b3f5e",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "extra (es)",
+     "quote": "Puedes configurar los juegos de PS4 para que se instalen directamente en el almacenamiento ampliado USB. Ve a Configuración . Selecciona Ubicación de instalación.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "013278af0c014553",
+      "fetched": "2026-12-25T01:40:46Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PS5 STORAGE FULL? MOVE THESE FIRST",
+   "text": "Your PS4 games don't need to be on your PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 STORAGE FULL?",
+     "MOVE THESE FIRST"
+    ],
+    "pink": [
+     "MOVE THESE FIRST"
+    ],
+    "bg": "photo:media/art/stash-full.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿PS5 LLENA? MUEVE ESTOS PRIMERO",
+   "text_es": "Tus juegos de PS4 no tienen que estar dentro de tu PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PS5 LLENA?",
+     "MUEVE ESTOS PRIMERO"
+    ],
+    "pink": [
+     "MUEVE ESTOS PRIMERO"
+    ],
+    "bg": "photo:media/art/stash-full.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "PS4 GAMES PLAY FROM USB",
+   "text": "They play straight from a USB drive.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS4 GAMES",
+     "PLAY FROM USB"
+    ],
+    "pink": [
+     "PLAY FROM USB"
+    ],
+    "bg": "photo:media/art/stash-run.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "JUEGOS DE PS4 DESDE EL USB",
+   "text_es": "Se juegan directo desde una unidad USB.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGOS DE PS4",
+     "DESDE EL USB"
+    ],
+    "pink": [
+     "DESDE EL USB"
+    ],
+    "bg": "photo:media/art/stash-run.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "FORMAT IT ERASES THE DRIVE",
+   "text": "Format it in Settings, Storage. That erases the drive.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FORMAT IT",
+     "ERASES THE DRIVE"
+    ],
+    "pink": [
+     "ERASES THE DRIVE"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "FORMATEAR BORRA LA UNIDAD",
+   "text_es": "Formatéala en Configuración, Almacenamiento. Eso borra la unidad.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FORMATEAR",
+     "BORRA LA UNIDAD"
+    ],
+    "pink": [
+     "BORRA LA UNIDAD"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "PS5 GAMES STORE, NOT PLAY",
+   "text": "PS5 games can sit there too, but you can't play them there.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 GAMES",
+     "STORE, NOT PLAY"
+    ],
+    "pink": [
+     "STORE, NOT PLAY"
+    ],
+    "bg": "photo:media/art/stash-no.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "JUEGOS DE PS5 SOLO GUARDAR",
+   "text_es": "Los juegos de PS5 también caben, pero ahí no se pueden jugar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGOS DE PS5",
+     "SOLO GUARDAR"
+    ],
+    "pink": [
+     "SOLO GUARDAR"
+    ],
+    "bg": "photo:media/art/stash-no.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "SETTINGS INSTALLATION LOCATION",
+   "text": "And under Installation Location, new PS4 games can go there by themselves.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "INSTALLATION LOCATION"
+    ],
+    "pink": [
+     "SETTINGS"
+    ],
+    "bg": "photo:media/art/stash-go.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONFIGURACIÓN UBICACIÓN DE INSTALACIÓN",
+   "text_es": "Y en Ubicación de instalación, los juegos de PS4 nuevos se van solos al USB.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONFIGURACIÓN",
+     "UBICACIÓN DE INSTALACIÓN"
+    ],
+    "pink": [
+     "CONFIGURACIÓN"
+    ],
+    "bg": "photo:media/art/stash-go.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "HOW MANY DO YOU HAVE?",
+   "text": "How many do you still have?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW MANY",
+     "DO YOU HAVE?"
+    ],
+    "pink": [
+     "DO YOU HAVE?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CUÁNTOS TIENES TÚ?",
+   "text_es": "¿Cuántos tienes todavía?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁNTOS",
+     "TIENES TÚ?"
+    ],
+    "pink": [
+     "TIENES TÚ?"
+    ],
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

@@ -29,6 +29,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from . import lanes
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT.parent / "vicereplay-site"
 # Meta's newer apps use the unified login (Facebook Login for Business, System User token) on graph.facebook.com;
@@ -264,7 +266,10 @@ def episode_reel(path, item="short"):
         sh = next(x for x in ep.get("shorts", []) if x.get("id") == item)
         name, title, desc = f"{slug}-short-{item}", sh.get("title", ep["title"]), sh.get("description", "")
     title = title.replace("#Shorts", "").strip()
-    tags = " ".join(dict.fromkeys(ep.get("tiktok_hashtags", ["#gta6", "#gtavi", "#gaming"]) + ["#gta6news"]))
+    if ep.get("lane"):  # Dec 24 (decision brand-lanes-dec24): no GTA 6 tags on a video that isn't about it
+        tags = " ".join(ep.get("tiktok_hashtags") or ["#" + t for t in lanes.hashtags(ep)])
+    else:
+        tags = " ".join(dict.fromkeys(ep.get("tiktok_hashtags", ["#gta6", "#gtavi", "#gaming"]) + ["#gta6news"]))
     # Meta (help.instagram.com/761121959519495): realistic AI-made audio, e.g. an AI voiceover, must be disclosed; the
     # API can't set the "AI info" label, so the caption says it (Nov 23 research)
     # Nov 24 (studio.ig_stats): our best Reels were practical tips with a save/screenshot nudge ("First 3 settings"
@@ -273,7 +278,7 @@ def episode_reel(path, item="short"):
     if ep.get("series") in ("Map Spots", "How To") or any(w in title.lower() for w in ("where", "how to", "steps")):
         save = "📌 Save this for when you play.\n\n"
     caption = (f"{save}{title}\n\n{desc}\n\n🎙️ AI narration · our own graphics and research\n"
-               f"Follow @vice.replaytv for GTA 6 every day.\n{tags}")
+               f"Follow @vice.replaytv for {'more' if ep.get('lane') else 'GTA 6 every day'}.\n{tags}")
     return str(ROOT / "output" / slug / f"{name}.mp4"), caption
 
 

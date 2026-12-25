@@ -105,6 +105,18 @@ def exact(text, video=False, rotation=False):
     return out
 
 
+def own_art(bg):
+    """Dec 24 (decision brand-lanes-dec24): "photo:media/art/<name>.jpg" is a picture we drew ourselves (tools/art/,
+    list in tools/art/backgrounds.json, rights entry vice-replay-art). Only a name on that list counts."""
+    m = re.fullmatch(r"photo:media/art/([a-z0-9-]+)\.jpg", str(bg or ""))
+    if not m:
+        return False
+    try:
+        return m.group(1) in {x["name"] for x in json.loads((ROOT / "tools" / "art" / "backgrounds.json").read_text())}
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
+
+
 def enabled(ep=None):
     if ep is not None and ep.get("card_photos") is False:
         return False

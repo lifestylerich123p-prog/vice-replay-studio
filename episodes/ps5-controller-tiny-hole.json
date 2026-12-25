@@ -1,0 +1,533 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-controller-tiny-hole",
+ "title": "What is the tiny hole on your PS5 controller?",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of the back of a controller with a lit hole next to a plate that says LOGO and a magnifier under it, lettering THAT TINY HOLE / = RESET BUTTON",
+ "short_title": "What is the tiny hole on your PS5 controller? 🎮",
+ "short_title_options": [
+  "What is the tiny hole on your PS5 controller? 🎮",
+  "Your PS5 controller has a hidden reset button",
+  "PS5 controller acting up? Use the tiny hole"
+ ],
+ "short_description": "The tiny hole on the back of a PS5 controller, next to the Sony logo, holds its reset button. PlayStation's own steps: turn off the PS5 and disconnect the controller from its USB cable. Use a pin or similar tool to press and hold the reset button for at least 5 seconds. Then connect the controller to the console with its USB cable and press the PS button. PlayStation says a reset doesn't affect your pairing settings. It is a first thing to try, not a promise: if a stick or button is worn out, PlayStation's page goes on to updates and repairs.\n\nDrawings: our own illustrations, not to scale. Source: PlayStation Support (How to troubleshoot DualSense wireless controller issues; PlayStation accessories).",
+ "pinned_comment": "Did it fix yours? Comment YES or NO 👇",
+ "short_pinned_comment_es": "¿Se arregló el tuyo? Comenta SÍ o NO 👇",
+ "tags": [
+  "ps5 controller reset button",
+  "what is the hole on the back of a ps5 controller",
+  "reset ps5 controller",
+  "ps5 controller not working",
+  "dualsense reset"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Para qué sirve el agujerito de tu control de PS5? 🎮",
+  "title_options": [
+   "¿Para qué sirve el agujerito de tu control de PS5? 🎮",
+   "Tu control de PS5 tiene un botón escondido"
+  ],
+  "description": "El agujerito en la parte de atrás del control de PS5, junto al logotipo de Sony, guarda el botón de reinicio. Los pasos de PlayStation: apaga la PS5 y desconecta el control de su cable USB. Usa un alfiler o una herramienta similar para mantener pulsado el botón de reinicio al menos 5 segundos. Luego conecta el control (o mando) a la consola con su cable USB y presiona el botón PS. PlayStation dice que esto no afecta el emparejamiento. Es lo primero que conviene probar, no una promesa: si una palanca o un botón está gastado, la página de PlayStation sigue con actualizaciones y reparaciones.\n\nDibujos: ilustraciones propias, no están a escala. Fuente: PlayStation Support (Cómo resolver problemas del control inalámbrico DualSense; Accesorios de PlayStation).",
+  "tags": [
+   "agujero control ps5",
+   "botón reset control ps5",
+   "cómo resetear un control de ps5",
+   "mando ps5 reset",
+   "control ps5 no funciona"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/troubleshoot-dualsense/",
+  "https://www.playstation.com/es-mx/support/hardware/troubleshoot-dualsense/",
+  "https://www.playstation.com/en-us/support/hardware/accessories/",
+  "https://www.playstation.com/es-mx/support/hardware/accessories/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The tiny hole on the back of the PS5 controller, next to the Sony logo, is its reset button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hole",
+    "reset",
+    "logo"
+   ],
+   "keywords_es": [
+    "agujerito",
+    "reinicio",
+    "logo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + where",
+     "quote": "Find the reset button inside the small hole next to the Sony® logo on the back of your controller.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d370f99a175bde78",
+      "fetched": "2026-12-25T01:48:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + where (es)",
+     "quote": "Busca el botón de reinicio dentro del pequeño orificio junto al logotipo de Sony® en la parte posterior del control.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0e14a9a68fc1e353",
+      "fetched": "2026-12-25T01:48:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn the PS5 off and disconnect the controller's cable first",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS5 off"
+   ],
+   "keywords_es": [
+    "Apaga la PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Turn off your PlayStation®5 console. Disconnect the DualSense wireless controller from the official USB cable.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d370f99a175bde78",
+      "fetched": "2026-12-25T01:48:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Apaga la consola PlayStation®5. Desconecta el control inalámbrico DualSense del cable USB oficial.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0e14a9a68fc1e353",
+      "fetched": "2026-12-25T01:48:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold the reset button with a pin for at least five seconds",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pin",
+    "five seconds"
+   ],
+   "keywords_es": [
+    "alfiler",
+    "cinco segundos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Use a pin or a similar tool (not included) to press and hold the reset button for at least 5 seconds.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d370f99a175bde78",
+      "fetched": "2026-12-25T01:48:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Usa un pasador o una herramienta similar (no incluida) para mantener pulsado el botón de reinicio durante al menos 5 segundos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0e14a9a68fc1e353",
+      "fetched": "2026-12-25T01:48:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Then connect the USB cable and press the PS button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB cable",
+    "PS button"
+   ],
+   "keywords_es": [
+    "cable USB",
+    "botón PS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "using the official USB cable that came with your controller, and press the PS button.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d370f99a175bde78",
+      "fetched": "2026-12-25T01:48:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/troubleshoot-dualsense/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "mediante el cable USB oficial que viene con el control y pulsa el botón PS.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "0e14a9a68fc1e353",
+      "fetched": "2026-12-25T01:48:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The reset doesn't affect pairing settings",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "pairings"
+   ],
+   "keywords_es": [
+    "emparejados"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every console model or software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/accessories/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description only",
+     "quote": "This will not reconfigure the controller or affect pairing settings.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cb47221f20199e37",
+      "fetched": "2026-12-25T01:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/accessories/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description only (es)",
+     "quote": "Esto no volverá a configurar el control ni afectará la configuración del emparejamiento.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "011438da07596315",
+      "fetched": "2026-12-25T01:30:05Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "THAT TINY HOLE = RESET BUTTON",
+   "text": "The tiny hole on your PS5 controller is a reset button.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THAT TINY HOLE",
+     "= RESET BUTTON"
+    ],
+    "pink": [
+     "= RESET BUTTON"
+    ],
+    "bg": "photo:media/art/hole-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ESE AGUJERITO = REINICIO",
+   "text_es": "El agujerito de tu control de PS5 es un botón de reinicio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESE AGUJERITO",
+     "= REINICIO"
+    ],
+    "pink": [
+     "= REINICIO"
+    ],
+    "bg": "photo:media/art/hole-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "ON THE BACK NEXT TO THE LOGO",
+   "text": "It's on the back, next to the Sony logo.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ON THE BACK",
+     "NEXT TO THE LOGO"
+    ],
+    "pink": [
+     "NEXT TO THE LOGO"
+    ],
+    "bg": "photo:media/art/hole-near.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ATRÁS JUNTO AL LOGO",
+   "text_es": "Está atrás, junto al logo de Sony.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ATRÁS",
+     "JUNTO AL LOGO"
+    ],
+    "pink": [
+     "JUNTO AL LOGO"
+    ],
+    "bg": "photo:media/art/hole-near.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "1. PS5 OFF CABLE OUT",
+   "text": "Controller acting up? Turn the PS5 off and unplug the controller.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. PS5 OFF",
+     "CABLE OUT"
+    ],
+    "pink": [
+     "1. PS5 OFF"
+    ],
+    "bg": "photo:media/art/pad-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1. APAGA LA PS5 SIN CABLE",
+   "text_es": "¿El control falla? Apaga la PS5 y desconecta el control.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. APAGA LA PS5",
+     "SIN CABLE"
+    ],
+    "pink": [
+     "1. APAGA LA PS5"
+    ],
+    "bg": "photo:media/art/pad-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "2. PIN IN HOLD 5 SECONDS",
+   "text": "Hold a pin in the hole for at least five seconds.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. PIN IN",
+     "HOLD 5 SECONDS"
+    ],
+    "pink": [
+     "HOLD 5 SECONDS"
+    ],
+    "bg": "photo:media/art/hole-pin.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "2. EL ALFILER 5 SEGUNDOS",
+   "text_es": "Mantén un alfiler adentro por lo menos cinco segundos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. EL ALFILER",
+     "5 SEGUNDOS"
+    ],
+    "pink": [
+     "5 SEGUNDOS"
+    ],
+    "bg": "photo:media/art/hole-pin.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "3. USB CABLE + PS BUTTON",
+   "text": "Then plug in the USB cable and press the PS button.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. USB CABLE",
+     "+ PS BUTTON"
+    ],
+    "pink": [
+     "3. USB CABLE"
+    ],
+    "bg": "photo:media/art/pad-cable-home.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3. CABLE USB + BOTÓN PS",
+   "text_es": "Luego conecta el cable USB y presiona el botón PS.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. CABLE USB",
+     "+ BOTÓN PS"
+    ],
+    "pink": [
+     "3. CABLE USB"
+    ],
+    "bg": "photo:media/art/pad-cable-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "DID IT WORK? YES OR NO",
+   "text": "Did that fix yours? Yes or no.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT WORK?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿FUNCIONÓ? SÍ O NO",
+   "text_es": "¿Se arregló el tuyo? Sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿FUNCIONÓ?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/desk-pad.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

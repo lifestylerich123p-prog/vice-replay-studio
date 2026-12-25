@@ -1,0 +1,531 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-controller-four-devices",
+ "title": "One PS5 controller, 4 devices: how to switch",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of one controller linked to a monitor, a laptop, a TV and a phone, lettering 1 CONTROLLER / 4 DEVICES",
+ "short_title": "One PS5 controller, 4 devices: how to switch 🎮",
+ "short_title_options": [
+  "One PS5 controller, 4 devices: how to switch 🎮",
+  "Your PS5 controller can remember 4 devices",
+  "How to switch your PS5 controller between devices"
+ ],
+ "short_description": "A PS5 controller can keep up to four different pairings, one per slot. PlayStation's own steps: disconnect the USB cable and make sure the player indicator and light bar are off. Press and hold the PS button and one action button for over 5 seconds: triangle is slot 1, circle slot 2, cross slot 3, square slot 4. Turn on Bluetooth on the device and select the controller. To switch later, turn on the device and hold the same two buttons for about 3 seconds, until the lights blink. If you let the controller choose the slot, the one you haven't used for the longest time gets replaced.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
+ "pinned_comment": "Which 4 would you save? PC, phone, tablet... 👇",
+ "short_pinned_comment_es": "¿Cuáles 4 guardarías? PC, celular, tableta... 👇",
+ "tags": [
+  "ps5 controller multiple devices",
+  "switch ps5 controller between devices",
+  "dualsense 4 devices",
+  "pair ps5 controller",
+  "ps5 controller tips"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Un control de PS5 para 4 dispositivos: cómo cambiar 🎮",
+  "title_options": [
+   "Un control de PS5 para 4 dispositivos: cómo cambiar 🎮",
+   "Tu control de PS5 recuerda 4 dispositivos"
+  ],
+  "description": "Un control de PS5 puede tener hasta cuatro emparejamientos, uno por ranura. Los pasos de PlayStation: desconecta el cable USB y revisa que el indicador de jugador y la barra luminosa estén apagados. Mantén presionados el botón PS y un botón de acción durante más de 5 segundos: triángulo es la ranura 1, círculo la 2, equis la 3 y cuadrado la 4. Activa el Bluetooth en el dispositivo y selecciona el control. Para cambiar después, enciende el dispositivo y mantén los mismos dos botones unos 3 segundos, hasta que las luces parpadeen. Si dejas que el control elija la ranura, se reemplaza la que llevas más tiempo sin usar.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
+  "tags": [
+   "control ps5 varios dispositivos",
+   "cambiar control ps5 de dispositivo",
+   "emparejar control ps5",
+   "trucos ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+  "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation Support page read directly in en-us and es-mx; both give the same steps and slots. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "One PS5 controller can keep up to four pairings",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "four",
+    "remember"
+   ],
+   "keywords_es": [
+    "cuatro"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook",
+     "quote": "You can have up to four different pairings registered to one controller, and each pairing is assigned a slot.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook (es)",
+     "quote": "Puedes tener hasta cuatro emparejamientos diferentes en un control y a cada emparejamiento se le asigna una ranura.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold PS and an action button for over five seconds to choose a slot",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Triangle",
+    "five seconds"
+   ],
+   "keywords_es": [
+    "Triángulo",
+    "cinco segundos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1",
+     "quote": "Press and hold one of the action buttons and the PS button for over 5 seconds.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1 (es)",
+     "quote": "Mantén presionados uno de los botones de acción y el botón PS durante más de 5 segundos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Then turn on Bluetooth on the device and pick the controller",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bluetooth"
+   ],
+   "keywords_es": [
+    "Bluetooth"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1b",
+     "quote": "Turn on Bluetooth on your device, and select the option to add Bluetooth devices. Select your controller from the list of detected Bluetooth devices.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 1b (es)",
+     "quote": "Activa Bluetooth en tu dispositivo y selecciona la opción para agregar dispositivos Bluetooth. Selecciona tu control de la lista de dispositivos Bluetooth detectados.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Triangle is slot one; Circle, Cross and Square are slots two to four",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Circle",
+    "Cross",
+    "Square"
+   ],
+   "keywords_es": [
+    "Círculo",
+    "Equis",
+    "Cuadrado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "Slot 1 PS button and triangle button One light Slot 2 PS button and circle button Two lights Slot 3 PS button and cross button Three lights Slot 4 PS button and square button Four lights",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "Ranura 1 Botón PS y botón triángulo Una luz Ranura 2 Botón PS y botón círculo Dos luces Ranura 3 Botón PS y botón equis Tres luces Ranura 4 Botón PS y botón cuadrado Cuatro luces",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "To switch, hold the same two buttons for about three seconds",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "switch",
+    "three seconds"
+   ],
+   "keywords_es": [
+    "cambiar",
+    "tres segundos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on every PC, phone or controller software version",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "Press and hold one of the action buttons and the PS button for about 3 seconds.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T01:24:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Mantén presionados uno de los botones de acción y el botón PS durante alrededor de 3 segundos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T01:24:56Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "1 CONTROLLER 4 DEVICES",
+   "text": "Your PS5 controller can remember four devices.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1 CONTROLLER",
+     "4 DEVICES"
+    ],
+    "pink": [
+     "4 DEVICES"
+    ],
+    "bg": "photo:media/art/pad-four.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1 CONTROL 4 DISPOSITIVOS",
+   "text_es": "Tu control de PS5 puede recordar cuatro dispositivos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1 CONTROL",
+     "4 DISPOSITIVOS"
+    ],
+    "pink": [
+     "4 DISPOSITIVOS"
+    ],
+    "bg": "photo:media/art/pad-four.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "PS + TRIANGLE HOLD 5+ SEC",
+   "text": "Unplug it, lights off. Hold PS and Triangle for over five seconds.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS + TRIANGLE",
+     "HOLD 5+ SEC"
+    ],
+    "pink": [
+     "PS + TRIANGLE"
+    ],
+    "bg": "photo:media/art/pad-slot-1.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PS + TRIÁNGULO MÁS DE 5 SEG",
+   "text_es": "Sin cable y con la luz apagada, mantén PS y Triángulo más de cinco segundos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS + TRIÁNGULO",
+     "MÁS DE 5 SEG"
+    ],
+    "pink": [
+     "PS + TRIÁNGULO"
+    ],
+    "bg": "photo:media/art/pad-slot-1.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "BLUETOOTH LIST PICK IT",
+   "text": "Then pick it in that device's Bluetooth list.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BLUETOOTH LIST",
+     "PICK IT"
+    ],
+    "pink": [
+     "PICK IT"
+    ],
+    "bg": "photo:media/art/pad-list.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LISTA BLUETOOTH ELÍGELO",
+   "text_es": "Luego elígelo en la lista de Bluetooth de ese dispositivo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LISTA BLUETOOTH",
+     "ELÍGELO"
+    ],
+    "pink": [
+     "ELÍGELO"
+    ],
+    "bg": "photo:media/art/pad-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "CIRCLE, CROSS, SQUARE = 3 MORE",
+   "text": "Circle, Cross and Square save three more.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CIRCLE, CROSS, SQUARE",
+     "= 3 MORE"
+    ],
+    "pink": [
+     "= 3 MORE"
+    ],
+    "bg": "photo:media/art/pad-slot-2.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CÍRCULO, EQUIS, CUADRADO = 3 MÁS",
+   "text_es": "Círculo, Equis y Cuadrado guardan tres más.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CÍRCULO, EQUIS, CUADRADO",
+     "= 3 MÁS"
+    ],
+    "pink": [
+     "= 3 MÁS"
+    ],
+    "bg": "photo:media/art/pad-slot-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "TO SWITCH HOLD 3 SEC",
+   "text": "To switch, hold the same two buttons for three seconds.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TO SWITCH",
+     "HOLD 3 SEC"
+    ],
+    "pink": [
+     "HOLD 3 SEC"
+    ],
+    "bg": "photo:media/art/pad-slots-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "PARA CAMBIAR 3 SEGUNDOS",
+   "text_es": "Para cambiar, mantén los mismos dos botones unos tres segundos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARA CAMBIAR",
+     "3 SEGUNDOS"
+    ],
+    "pink": [
+     "3 SEGUNDOS"
+    ],
+    "bg": "photo:media/art/pad-slots-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de PlayStation"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "WHICH 4 WOULD YOU SAVE?",
+   "text": "Which four would you save?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH 4",
+     "WOULD YOU SAVE?"
+    ],
+    "pink": [
+     "WHICH 4"
+    ],
+    "bg": "photo:media/art/pad-four.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CUÁLES 4 GUARDARÍAS?",
+   "text_es": "¿Cuáles cuatro guardarías?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁLES 4",
+     "GUARDARÍAS?"
+    ],
+    "pink": [
+     "¿CUÁLES 4"
+    ],
+    "bg": "photo:media/art/pad-four.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

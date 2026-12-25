@@ -31,7 +31,7 @@ import urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import approvals, postguard
+from . import approvals, lanes, postguard
 from .review_page import extra_time, times_for
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -345,7 +345,8 @@ def add_to_playlist(tok, vid, title):
         _playlist_cache.update({p["snippet"]["title"]: p["id"] for p in r.get("items", [])})
     if title not in _playlist_cache:
         r, _ = req("POST", yt + "playlists?part=snippet,status", tok,
-                   {"snippet": {"title": title, "description": f"{title} from Vice Replay: GTA's wildest moments. On replay.",
+                   {"snippet": {"title": title, "description": f"{title} from Vice Replay: GTA's wildest moments. On replay."
+                                if "GTA" in title.upper() else f"{title} · Vice Replay",
                                 "defaultLanguage": "en"}, "status": {"privacyStatus": "public"}})
         _playlist_cache[title] = r["id"]
     try:  # a playlist created a moment ago can answer 404 here for a little while: treat it as empty
@@ -569,9 +570,9 @@ def main():
                 url = first[1] + ("&" if "?" in first[1] else "?") + "tag=" + cfg["tag"]
                 pin_main = f"{pin_main}\n\n{first[0]}: {url} (affiliate link)"
         jobs.append(("main", out / f"{slug}.mp4", title, (out / "description.txt").read_text(),
-                     clean_tags(tags or ep.get("tags")), t_main,
+                     clean_tags(tags or ep.get("tags"), base=lanes.base_tags(ep) if ep.get("lane") else BASE_TAGS), t_main,
                      out / "thumbnail-a.jpg", pin_main, ep.get("es"), out / f"{slug}.timings.json",
-                     ep.get("playlist") or PLAYLISTS["main"]))
+                     ep.get("playlist") or (lanes.playlist(ep) if ep.get("lane") else PLAYLISTS["main"])))
     shorts = ([{"id": "", "pinned_comment": ep.get("short_pinned_comment") or ep.get("pinned_comment"),
                 "playlist": ep.get("short_playlist")}]
               if ep.get("short") else []) + ep.get("shorts", [])
@@ -588,9 +589,11 @@ def main():
             continue
         title, desc = parse_short_txt(out / f"{name}.txt")
         es = sh.get("es") or (ep.get("short_es") if not sh.get("id") else None)
-        playlist = sh.get("playlist") or (PLAYLISTS["short"] if not sh.get("id") else PLAYLISTS["news"])
+        playlist = sh.get("playlist") or (lanes.playlist(ep) if ep.get("lane") else
+                                          PLAYLISTS["short"] if not sh.get("id") else PLAYLISTS["news"])
         jobs.append((key, out / f"{name}.mp4", title or sh.get("title") or ep["title"], desc,
-                     clean_tags(sh.get("tags") or ep.get("tags") or tags),
+                     clean_tags(sh.get("tags") or ep.get("tags") or tags,
+                                base=lanes.base_tags(ep) if ep.get("lane") else BASE_TAGS),
                      # by name first, like studio.youtube_es (Nov 22: a "news" Short listed first landed on the
                      # 10 AM slot next to another IShowSpeed Short); position only for other ids
                      {"short": t_short, "news": t_news, "tips": t_extra}.get(

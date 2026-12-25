@@ -27,7 +27,7 @@ import json
 import sys
 from pathlib import Path
 
-from . import approvals, postguard
+from . import approvals, lanes, postguard
 from .review_page import extra_time, times_for
 from .youtube_upload import (ET, ROOT, SLOT_LEAD, add_to_playlist, clean_tags, comment, req, slot, srt_from_timings,
                              token, shorts_subtitles, token_for, upload, upload_caption, yt_safe)
@@ -211,6 +211,9 @@ def final_description(ep, es):
     these links; the rendered -es.txt is the TikTok/Instagram caption, not what YouTube gets). Dec 23 (upgrade scan
     round 2 GH-4): the youtube-es gate scans this text too and binds it to the approval (approvals.require)."""
     # Nov 26 (owner: connect Spanish videos with vicereplay.com): map Shorts point to the Spanish interactive map
+    if ep.get("lane"):  # Dec 24 (decision brand-lanes-dec24): no GTA 6 lines on a video that isn't about it
+        return yt_safe((es.get("description") or "").strip() + f"\n\n{lanes.subscribe_line('es')}\n"
+                       f"🌴 Guías en español: https://vicereplay.com/es/\n{EN_LINK}\n\n{lanes.fan_line(ep, 'es')}")
     has_map = any((x.get("chart_es") or x.get("chart") or {}).get("type") == "map" for x in ep.get("short") or [])
     site = ("📍 Mapa interactivo de GTA 6 (todos los lugares): https://vicereplay.com/es/guias/mapa-gta-6/\n"
             if has_map else "") + SITE_ES
@@ -375,7 +378,8 @@ def main():
         desc = final_description(ep, es)
         # the topic's own Spanish tags first (es.tags / tags_es), then the channel basics (Nov 22: every Spanish
         # upload had the same 6 generic tags)
-        tags = clean_tags(es.get("tags") or ep.get("tags_es"), base=TAGS_ES)
+        tags = clean_tags(es.get("tags") or ep.get("tags_es"),
+                          base=lanes.base_tags(ep, "es") if ep.get("lane") else TAGS_ES)
         # Owner Nov 26: Vice Replay en Español publishes on its own, ONLY through the publishing gate (studio/approvals.py)
         approvals.reconcile(slug, key, "youtube-es")
         try:
@@ -415,7 +419,7 @@ def main():
         srt = srt_from_timings(out / f"{name}.timings.json", "text")
         for step, fn in (("subtitles", lambda: srt and shorts_subtitles() and upload_caption(tok, vid, srt, lang="es",
                                                                                          name="Español")),
-                         ("playlist", lambda: add_to_playlist(tok, vid, PLAYLIST)),
+                         ("playlist", lambda: add_to_playlist(tok, vid, lanes.playlist(ep, "es") if ep.get("lane") else PLAYLIST)),
                          ("comment", lambda: pin and not publish_at and comment(tok, vid, pin))):
             try:
                 fn()
