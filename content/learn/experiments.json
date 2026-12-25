@@ -814,7 +814,7 @@
    "id": "en-howto-connected-set",
    "lang": "en",
    "variable": "connected tutorial set (each how-to names the next one)",
-   "status": "booked: Dec 15-18 (English)",
+   "status": "read Dec 25: no sign it helps (preliminary, 3 of 4 made)",
    "variant": "4 How To Shorts end on a named next answer: fast travel -> skip time -> photo mode -> switch characters ('NEXT: SKIP TIME · FOLLOW'...); playlist 'GTA 6 How To' once 3+ are public",
    "control": "location Shorts of the same weeks (generic 'SPOT #N NEXT: FOLLOW' badge)",
    "why": "Nov 29 studio.growth: subs per 1,000 engaged views = 0.0 for location Shorts (n=5) that already promise a generic 'next spot'; the only category above 0 is tutorial (1.6, n=1, preliminary); 9,733 search views in 28 d come from people with one question, who leave after the answer",
@@ -827,7 +827,15 @@
     "gta6-skip-time-sleep",
     "gta6-photo-mode-how",
     "gta6-switch-characters-how"
-   ]
+   ],
+   "result": {
+    "read": "2026-12-25",
+    "data": "YouTube Analytics Dec 10-24",
+    "arm": "3 how-tos (fast travel, skip time, switch characters): 231 engaged views, 0 subscribers",
+    "control": "10 location Shorts Dec 10-17: 3,216 engaged views, 3 subscribers (0.93 per 1,000)",
+    "verdict": "Not successful as set (needed to beat the location Shorts). Too few videos and too few subscribers in both groups to say it hurts. The photo-mode Short of the set was never published.",
+    "action": "Keep the generic badge as the default; naming the next video stays optional, not a rule. No new slots for this test."
+   }
   },
   {
    "id": "es-first-questions",
