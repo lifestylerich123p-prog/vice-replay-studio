@@ -3695,6 +3695,7 @@
    "file": "media/official/grassrivers-02.jpg",
    "exists": true,
    "episodes": [
+    "gta6-catch-fish-how",
     "gta6-fast-travel-skip",
     "gta6-heal-how",
     "gta6-huracanes-desbloquear-es",
@@ -4368,7 +4369,6 @@
    "exists": true,
    "episodes": [
     "gta6-buy-houses",
-    "gta6-catch-fish-how",
     "gta6-cheat-codes-that-work",
     "gta6-comprar-casas-es",
     "gta6-correr-controles-es",
@@ -4904,7 +4904,9 @@
   {
    "file": "media/official/postcard-grassrivers-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-catch-fish-how"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",

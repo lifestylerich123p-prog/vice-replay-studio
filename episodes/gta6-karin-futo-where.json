@@ -753,20 +753,19 @@
    }
   },
   {
-   "headline": "YOUR OWN FUTO $4,750",
+   "headline": "COSTS $4,750",
    "text": "Registering your own Futo costs 4,750 dollars.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "YOUR OWN FUTO COSTS",
-     "$4,750"
+     "REGISTERING YOUR OWN",
+     "COSTS $4,750"
     ],
     "pink": [
-     "$4,750"
+     "COSTS $4,750"
     ],
     "seed": 4012,
-    "sub": "to register it",
     "bg": "vice"
    },
    "headline_es": "CUESTA $4,750",

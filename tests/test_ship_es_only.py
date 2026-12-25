@@ -119,3 +119,14 @@ def test_english_only_run_still_writes_an_empty_check_request(tmp_path, monkeypa
     monkeypatch.setattr(sys, "argv", sys.argv + ["--no-es"])
     ship.main()
     assert seen["sheets"] == [("check.jpg", [])] and seen["renders"] == []
+
+
+def test_again_renders_both_languages_although_nothing_changed(tmp_path, monkeypatch):
+    """Dec 25: after the caption fix, two Shorts with an unchanged script kept their old file and ship said exit 0."""
+    seen = _world(tmp_path, monkeypatch, BOTH, status="current", files=("gta6-y-short.mp4", "gta6-y-short-es.mp4"))
+    argv = list(sys.argv)
+    ship.main()
+    assert seen["renders"] == []                      # as before: an up-to-date render is kept
+    monkeypatch.setattr(sys, "argv", argv + ["--again"])
+    ship.main()
+    assert seen["renders"] == [("en", True), ("es", False)]

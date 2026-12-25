@@ -2389,6 +2389,29 @@
    "measurement": "Findings of the independent check per guide batch",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-renderer-fix-not-rerendered",
+   "date": "2026-12-25",
+   "areas": [
+    "editing"
+   ],
+   "title": "After a renderer fix, two Shorts kept their old wrong captions",
+   "what_happened": "The caption fix for door codes was in place, but studio.ship kept the old English files of the laptop password and Infernus Shorts (captions 'CODE 28' and 'CODE 14') and still reported success",
+   "expected": "A Short queued again after a renderer fix is really rendered again",
+   "evidence": "Check sheets Dec 25; file times before the fix; neither Short was uploaded",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "ship renders again only when the episode's own inputs change; a change in the renderer's code is not one of them"
+   },
+   "correction": "Old files moved aside and queued again; studio.ship --again renders every Short of an episode although its script did not change; all booked Shorts with a spoken code were scanned (only these two were affected)",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_ship_es_only.py"
+   },
+   "measurement": "After a renderer fix, every affected Short's file is newer than the fix",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

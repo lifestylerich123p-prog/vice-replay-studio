@@ -127,3 +127,13 @@ def test_follow_button_stays_clear_of_the_captions():
     rows = [y for y in range(900, 1500) if px[540, y][3] > 200]
     assert rows and max(rows) <= 1236  # a spoken word at its largest starts at about y 1250
     assert min(rows) >= 1100  # and the button stays under the card's lettering
+
+
+def test_closing_card_drops_the_small_line_under_the_follow_button():
+    """Dec 25: the button covered 'Health · Stamina · Focus' on the closing card."""
+    from studio.make_video import clear_of_button
+    c = {"type": "kinetic", "lines": ["YOUR REWARD", "PERMANENT BOOST"], "sub": "Health · Stamina · Focus"}
+    assert clear_of_button(c) == {"type": "kinetic", "lines": ["YOUR REWARD", "PERMANENT BOOST"]}
+    assert c["sub"]  # the episode itself is not changed
+    assert clear_of_button(dict(c, band="top"))["sub"]
+    assert clear_of_button({"type": "list", "sub": "x"})["sub"] == "x"

@@ -202,6 +202,8 @@ def main():
     ap.add_argument("--tiktok", action="store_true", help="push the Shorts to the tiktok-files branch (main chat)")
     ap.add_argument("--skip-preflight", metavar="WHY", help="render although the pre-render check fails (logged; the "
                     "publishing gate still runs every check on the rendered file)")
+    ap.add_argument("--again", action="store_true", help="render every Short of this episode again even when its script "
+                    "did not change (Dec 25: after a fix in the renderer the old file was silently kept)")
     a = ap.parse_args()
     ep_path = (ROOT / a.episode).resolve() if not Path(a.episode).is_absolute() else Path(a.episode)
     ep = json.loads(ep_path.read_text())
@@ -237,7 +239,7 @@ def main():
                       (out / f"{slug}-short-{ep['shorts'][0]['id']}{sfx}.mp4", ep["shorts"][0]["id"]))
         st = renderdeps.status(first, ep, key, lang, ep_path)
         cmd = [PY, "-m", "studio.make_video", str(ep_path), "--short"] + (["--es"] if lang == "es" else [])
-        if renderdeps.needs_render(st):  # the episode's own language must render (English; Spanish for es_only)
+        if a.again or renderdeps.needs_render(st):  # the episode's own language must render (English; Spanish for es_only)
             run(cmd, check=(lang == ("es" if es_only else "en")))
         elif st == "stale-package":
             run(cmd + ["--meta-only"])

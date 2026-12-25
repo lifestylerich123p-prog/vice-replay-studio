@@ -947,6 +947,15 @@ def _card_says_it(text, chart):
     return bool(said) and sum(x in card for x in said) / len(said) >= 0.5
 
 
+def clear_of_button(chart):
+    """The closing card without its small line: the follow button is drawn exactly there and covered it (Dec 25,
+    'Health · Stamina · Focus'). Lettering at the top of the frame ("band": "top") keeps it: the button is far below."""
+    if (chart or {}).get("type") != "kinetic" or not chart.get("sub") or chart.get("band") == "top":
+        return chart
+    print(f"  ! closing card: small line {chart['sub']!r} left out (the follow button covers it)")
+    return {k: v for k, v in chart.items() if k != "sub"}
+
+
 _CODE_HASH = []
 RESUME_CODE = ("make_video.py", "charts.py", "vicecards.py", "cardphotos.py", "brand.py", "mappins.py", "sound.py")
 
@@ -1190,6 +1199,8 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
             if not seg.get("chart_es") and chart_words(chart) and chart.get("locale") == "es" and \
                     not seg["chart"].get("locale") == "es":
                 print(f"  ! segment {i}: Spanish render shows the English chart text {chart_words(chart)}; add `chart_es`")
+        if vertical and seg.get("cta"):
+            chart = clear_of_button(chart)
         if vertical and i == 0:  # a Short's first frame is its cover: show the whole hook card at once
             chart = dict(chart, cover=True)
         if vertical and slab and chart.get("type") == "map":  # Dec 22 (audit RV-8): the series badge goes under the
