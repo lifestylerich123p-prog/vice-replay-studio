@@ -1,0 +1,545 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-domestobot-watch-where",
+ "title": "GTA 6 Domestobot location: hidden watch",
+ "first_frame": "Our lettering 'WATCH + $1,800 / INSIDE A ROBOT' on a GTA 6 picture; the official map card with the Balsero pin comes second",
+ "short_title": "GTA 6 Domestobot location: hidden watch 🤖 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Domestobot location: hidden watch 🤖 #GTA6 #Shorts",
+  "GTA 6 talking robot location + hidden watch 🤖 #GTA6 #Shorts",
+  "How to open the robot in GTA 6 🤖 #GTA6 #Shorts"
+ ],
+ "short_description": "The GTA 6 Domestobot is in a warehouse in Balsero, Vice City, south of the gun shop (GamesRadar+ places it between Vice Auto Customs and the Balsero Pay 'n' Spray). Xbox & Play calls the area Salton, right next to it. Break through the gray ground-floor door on the south side (GamesRadar+ says it isn't alarmed), then go through the double doors.\n\n📍 Map Spot #51 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nPut your weapon away, hold L2 and press R1 (LT and RB on Xbox). That rude gesture opens a hidden compartment with a yellow gold and green luxury watch and $1,800 in marked bills, which you clean through a fence.\n\nGTABase says it doesn't work while you're wanted, and GamesRadar+ says only Lucia can wear the watch. If nothing happens, stand right in front of the robot and check that your weapon is away.\n\nMap: Rockstar Games' official Leonida map. Sources: GamesRadar, GTABase, PowerPyx, Xbox & Play (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you open the robot? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya abriste el robot? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Domestobot",
+  "GTA 6 robot",
+  "GTA 6 talking robot location",
+  "GTA 6 hidden watch",
+  "GTA 6 luxury watches",
+  "GTA 6 Balsero",
+  "GTA 6 secrets",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6: dónde está el robot que esconde un reloj 🤖 #GTA6",
+  "title_options": [
+   "GTA 6: dónde está el robot que esconde un reloj 🤖 #GTA6",
+   "Domestobot en GTA 6: ubicación y cómo abrirlo",
+   "Robot secreto en GTA 6: reloj de lujo gratis"
+  ],
+  "description": "El Domestobot de GTA 6 está en una bodega de Balsero, en Vice City, al sur de la armería (GamesRadar+ lo ubica entre Vice Auto Customs y el Pay 'n' Spray de Balsero). Xbox & Play llama a la zona Salton, que está al lado. Rompe la puerta gris de la planta baja, del lado sur (GamesRadar+ dice que no tiene alarma), y cruza la puerta doble.\n\n📍 Lugar #77 de nuestra serie del mapa de GTA 6.\n\nGuarda tu arma, mantén L2 y presiona R1 (LT y RB en Xbox). Ese gesto grosero abre un compartimento secreto con un reloj de lujo dorado y verde y $1,800 en billetes marcados.\n\nGTABase dice que no funciona si te busca la policía, y GamesRadar+ dice que solo Lucia puede usar el reloj. Si no pasa nada, ponte justo frente al robot y revisa que tu arma esté guardada.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GamesRadar, GTABase, PowerPyx, Xbox & Play (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Domestobot GTA 6",
+   "robot GTA 6",
+   "reloj secreto GTA 6",
+   "relojes de lujo GTA 6",
+   "Balsero GTA 6",
+   "secretos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/",
+  "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+  "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
+  "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: the roof route (one source), the other item in the compartment, the $3,000 total (one source).",
+ "proposal_id": "dec25-batchc:gta6-domestobot-watch-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The robot is in a Balsero warehouse south of the gun shop",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Balsero warehouse"
+   ],
+   "keywords_es": [
+    "bodega de Balsero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "You're looking for a warehouse building that is west of Vice Auto Customs, south of Jackson Firearms, and east of the Balsero Pay 'n' Spray.",
+     "quote": "You're looking for a warehouse building that is west of Vice Auto Customs, south of Jackson Firearms, and east of the Balsero Pay 'n' Spray.",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8ddfa7c09397d16c",
+      "q": "e24ff68f7e95",
+      "fetched": "2026-12-25T17:10:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Enter by the ground-floor door of the building next to the construction site, then go through the double doors to the Domestobot.",
+     "quote": "Enter by the ground-floor door of the building next to the construction site, then go through the double doors to the Domestobot.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cb9ba24ce4391646",
+      "q": "f8cc1f83ca56",
+      "fetched": "2026-12-24T18:43:24Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Enter on the south side, then the double doors",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "south side",
+    "double doors"
+   ],
+   "keywords_es": [
+    "lado sur",
+    "puerta doble"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Around the south side of the building, look for this gray door near a dumpster and a few trucks.",
+     "quote": "Around the south side of the building, look for this gray door near a dumpster and a few trucks.",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8ddfa7c09397d16c",
+      "q": "741856d11086",
+      "fetched": "2026-12-25T17:10:50Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "Enter the white building by breaking through the door in the south-east corner on the outside.",
+     "quote": "Enter the white building by breaking through the door in the south-east corner on the outside.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "54ac73a1583dd47b",
+      "q": "c3bcf0312b5c",
+      "fetched": "2026-12-24T18:37:10Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-luxury-watches-locations/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "Then go through the two white doors straight ahead to find a room with a talking robot.",
+     "quote": "Then go through the two white doors straight ahead to find a room with a talking robot.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "54ac73a1583dd47b",
+      "q": "0a2b2d4931ed",
+      "fetched": "2026-12-24T18:37:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Unarmed, hold L2 and press R1 (LT and RB)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "L2",
+    "R1"
+   ],
+   "keywords_es": [
+    "L2",
+    "R1"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "if you are unarmed and hold L2/LT then press R1/RB to flip off Domestobot, he will recognize this",
+     "quote": "if you are unarmed and hold L2/LT then press R1/RB to flip off Domestobot, he will recognize this",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8ddfa7c09397d16c",
+      "q": "7ddcb93efe59",
+      "fetched": "2026-12-25T17:10:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Unarmed, aim at the robot and give it the middle finger (L2 + R1): it opens a compartment with the watch and $1,800 in cash",
+     "quote": "Unarmed, aim at the robot and give it the middle finger (L2 + R1): it opens a compartment with the watch and $1,800 in cash",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cb9ba24ce4391646",
+      "q": "f2c43967cfe2",
+      "fetched": "2026-12-24T18:43:24Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Stand in front of the robot and press and hold L2 followed by R1",
+     "quote": "Stand in front of the robot and press and hold L2 followed by R1",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "fe50cd2cbc82af77",
+      "q": "2dff89168662",
+      "fetched": "2026-12-25T17:10:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Inside: a luxury watch and $1,800 in marked bills",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "luxury watch",
+    "marked bills"
+   ],
+   "keywords_es": [
+    "reloj de lujo",
+    "billetes marcados"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-domestobot/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Marked Bills ($1,800), and a Crowex Submerge Yellow Gold & Green Luxury GTA 6 Watch to add to your collection – though only Lucia can wear it",
+     "quote": "Marked Bills ($1,800), and a Crowex Submerge Yellow Gold & Green Luxury GTA 6 Watch to add to your collection – though only Lucia can wear it",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8ddfa7c09397d16c",
+      "q": "af792d5c310b",
+      "fetched": "2026-12-25T17:10:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=luxury-watch",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "it opens a compartment with the watch and $1,800 in cash",
+     "quote": "it opens a compartment with the watch and $1,800 in cash",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cb9ba24ce4391646",
+      "q": "6fd9d720cc82",
+      "fetched": "2026-12-24T18:43:24Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-domestobot-location-how-to-unlock-his-loot-77687",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "he opens up his chest and you can collect Narcotics , Marked Bills and the Crowex Submerge watch",
+     "quote": "he opens up his chest and you can collect Narcotics , Marked Bills and the Crowex Submerge watch",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "fe50cd2cbc82af77",
+      "q": "e0ffcd6713d8",
+      "fetched": "2026-12-25T17:10:50Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "WATCH + $1,800",
+   "text": "A robot in GTA 6 is hiding a luxury watch.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WATCH + $1,800",
+     "INSIDE A ROBOT"
+    ],
+    "pink": [
+     "INSIDE A ROBOT"
+    ],
+    "seed": 6025
+   },
+   "headline_es": "RELOJ + $1,800",
+   "text_es": "Un robot de GTA 6 esconde un reloj de lujo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RELOJ + $1,800",
+     "DENTRO DE UN ROBOT"
+    ],
+    "pink": [
+     "DENTRO DE UN ROBOT"
+    ],
+    "seed": 6025,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BALSERO",
+   "text": "The Domestobot is in a Balsero warehouse, south of the gun shop.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Domestobot",
+    "n": 1,
+    "src": "GamesRadar+ · GTABase",
+    "dx": 0.012,
+    "dy": 0.013
+   },
+   "headline_es": "BALSERO",
+   "text_es": "El Domestobot está en una bodega de Balsero, al sur de la armería.",
+   "chart_es": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Domestobot",
+    "n": 1,
+    "src": "GamesRadar+ · GTABase",
+    "dx": 0.012,
+    "dy": 0.013,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Break down the south side door, then go through the double doors.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "South side door",
+    "sub": "break it, then the double doors",
+    "seed": 6026,
+    "bg": "photo:media/official/vice-city-15.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Rompe la puerta del lado sur y cruza la puerta doble.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Puerta del lado sur",
+    "sub": "rómpela y cruza la puerta doble",
+    "seed": 6026,
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Face the robot, and put your weapon away.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Empty hands",
+    "sub": "in front of the robot",
+    "seed": 6027,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Ponte frente al robot y guarda tu arma.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Manos vacías",
+    "sub": "frente al robot",
+    "seed": 6027,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Hold L2 and press R1. On Xbox, LT and RB.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Hold L2, tap R1",
+    "sub": "Xbox: hold LT, tap RB",
+    "seed": 6028,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Mantén L2 y presiona R1. En Xbox, LT y RB.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Mantén L2 y toca R1",
+    "sub": "Xbox: mantén LT y toca RB",
+    "seed": 6028,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "RUDE GESTURE IT OPENS UP",
+   "text": "That rude gesture opens a hidden compartment.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RUDE GESTURE",
+     "IT OPENS UP"
+    ],
+    "pink": [
+     "IT OPENS UP"
+    ],
+    "seed": 6029
+   },
+   "headline_es": "UN GESTO GROSERO",
+   "text_es": "Ese gesto grosero abre un compartimento secreto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UN GESTO GROSERO",
+     "Y SE ABRE"
+    ],
+    "pink": [
+     "Y SE ABRE"
+    ],
+    "seed": 6029,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LUXURY WATCH + $1,800",
+   "text": "Inside: a luxury watch and eighteen hundred dollars in marked bills.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LUXURY WATCH",
+     "+ $1,800"
+    ],
+    "pink": [
+     "+ $1,800"
+    ],
+    "seed": 6030,
+    "bg": "vice"
+   },
+   "headline_es": "RELOJ DE LUJO + $1,800",
+   "text_es": "Adentro hay un reloj de lujo y mil ochocientos dólares en billetes marcados.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RELOJ DE LUJO",
+     "+ $1,800"
+    ],
+    "pink": [
+     "+ $1,800"
+    ],
+    "seed": 6030,
+    "bg": "vice",
+    "locale": "es"
+   },
+   "result": true
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 51,
+ "cta": "SPOT #52 NEXT: FOLLOW",
+ "spot_es": 77,
+ "cta_es": "LUGAR #78 PRONTO: SÍGUENOS"
+}

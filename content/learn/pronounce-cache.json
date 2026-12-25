@@ -6650,5 +6650,782 @@
   "heard": "Sal en revesa y despega.",
   "match": 0.8,
   "terms": {}
+ },
+ "ee3b0c7912fda55d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay una pickup escondida en este garaje cerrado de GTA 6.",
+  "heard": "Hay una pick -up escondida en este garaje cerrado de GTA VI.",
+  "match": 0.78,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ffc6f2dffb7efbcd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en Red Apple Orchard, justo al norte de Port Guéljorn.",
+  "heard": "Está en red Apolochark, justo al norte de Port Kilhorn.",
+  "match": 0.76,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "8687619c89c48fe6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El código: tres, seis, cero, siete, ocho, dos.",
+  "heard": "el Código 360782.",
+  "match": 0.36,
+  "terms": {}
+ },
+ "c46929a0de617d08": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro está la Applesauce Bobcat.",
+  "heard": "Adentro está la aplesauce bocat.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "f5679b824726dfbb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de irte, trepa al tractor y entra al altillo del granero.",
+  "heard": "Antes de rite, trepa al tractor y entra al altillo del granero.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "704945c0d43d9167": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay una carta coleccionable que vale dos mil doscientos cincuenta dólares.",
+  "heard": "Hay una carta coleccionable que vale 2 .250 dólares.",
+  "match": 0.7,
+  "terms": {}
+ },
+ "1ba86f4a4b9a7f8e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para quedarte con la pickup, regístrala en un Pei an Sprei desde el capítulo tres.",
+  "heard": "para quedarte con la pick -up, registrala en un pay -and -spray desde el capítulo 3.",
+  "match": 0.77,
+  "terms": {
+   "Pay 'n' Spray": true
+  }
+ },
+ "8c84cd97258ddc41": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA 6 tiene minigolf gratis y un bate único.",
+  "heard": "que te haces tiene Mini Golf gratis y un bate único.",
+  "match": 0.6,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "034bbda71ba0041a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es Dino Golf, justo al sur de Frogswater.",
+  "heard": "es Dinocolf, justo al sur de Froxwater.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "6c53029777587dea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nadie atiende. Toma un palo del suelo y juega.",
+  "heard": "Nadie atiende, toma un palo del suelo y juega.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "14edace271d98563": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de irte, revisa las jaulas de bateo, en el lado norte.",
+  "heard": "Antes de Gitte, revisa las jaulas de bateo en el lado norte.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "ed53709133b7a4de": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahí está el bate Buntosaurus.",
+  "heard": "Ahí está el bate .saurus.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "c7fe50aa3a3f9a76": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para el cien por ciento, termina dos de los tres campos de minigolf.",
+  "heard": "Para el 100%, termina 2 de los 3 campos de mini golf.",
+  "match": 0.56,
+  "terms": {}
+ },
+ "2f6ff66c8b8f51a5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya tienes el bate? Comenta que sí.",
+  "heard": "Ya tienes el bate, comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cceb2881593344df": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay un carro escondido en este garaje cerrado de GTA 6.",
+  "heard": "Hay un carro escondido en este garaje cerrado de GTA 6.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "c5346bd2a012ad3b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está junto a una casa de campo, justo al oeste de Ambrosia.",
+  "heard": "Está junto a una casa de campo, justo al oeste de Ambrosia.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "460a27414dd144fb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Usa el teclado de la puerta lateral.",
+  "heard": "Usa del teclado de la puerta lateral.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "b9dc1d477a61b505": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El código: uno, dos, cero, uno, uno, tres.",
+  "heard": "el código 120113.",
+  "match": 0.36,
+  "terms": {}
+ },
+ "55edbf066b4bf77e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el Emancipator Stallion.",
+  "heard": "Es el emancipator stallidón.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "735dcccdbec947e6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No está? Guarda y carga la partida, según PowerPyx.",
+  "heard": "No está cuarda y carga la partida, según PowerPix.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "7f7a795b8c547a52": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No tiene rastreador: Moses, en Port Guéljorn, lo registra tras su misión del capítulo dos.",
+  "heard": "No tiene rastrador, Moses, en Port Kellhorn, lo registra tras su misión del capítulo 2.",
+  "match": 0.8,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "77ae5d36349f1a49": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, deja el motor prendido y escapa más rápido.",
+  "heard": "En GTA 6, deja el motor prendido y escapa más rápido.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ee5f3fc496c2cbd2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, frena por completo.",
+  "heard": "Primero, frena por completo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "76c5c52192d98ac0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego presiona dos veces triángulo, o i griega en Équisbox.",
+  "heard": "Luego presiona dos veces tridángulo o híbridega en Xbox.",
+  "match": 0.78,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "490c9b49c4c5e0af": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No lo hagas si vas rápido: según GTABase, el carro sigue sin ti.",
+  "heard": "No lo hagas y vas rápido, según GTA base, el carro sí de sin ti.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "0f7280e485fa80e0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "También sirve en un bote: caminas a bordo mientras sigue avanzando.",
+  "heard": "También sibe en un bote, camina a bordo mientras sigue avanzando.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "7bc514ea27e1f668": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya lo probaste en un bote? Sí o no.",
+  "heard": "Ya lo probaste en un bote, si o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "30fc0b72355228ad": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 puedes oír la radio mientras caminas.",
+  "heard": "En GTA 6 puedes oír la radio mientras caminas.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "797c9fbfd6ef5116": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Compra audífonos en Síks Gádyets, en Jámlet, por ciento diecinueve dólares.",
+  "heard": "compra audífonos en 6 gadgets, en Hamlet, por 119 dólares.",
+  "match": 0.73,
+  "terms": {
+   "Hamlet": true
+  }
+ },
+ "0349ab01fe9ae7d5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No los llevas puestos? En la rueda de armas, ve a objetos y póntelos.",
+  "heard": "No los llevas puestos en la rueda de armas, ve a objetos y póntelos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "328efa286e51141b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego mantén izquierda en la cruceta y elige la estación.",
+  "heard": "Luego mantén izquierda en la cruzeta y elige la estación.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "1b2cfbd1a6e7c8c3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No sale la tienda en el mapa? Ve hasta Jámlet y el ícono aparece.",
+  "heard": "Nos sale la tienda en el mapa. Ve hasta Hamlet y el icono aparece.",
+  "match": 0.93,
+  "terms": {
+   "Hamlet": true
+  }
+ },
+ "124bb96d613ff158": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según Guéims Radar, Yéison y Lucía necesitan un par cada uno.",
+  "heard": "Según Keynes Radar, Jason y Lucina necesitan un par cada uno.",
+  "match": 0.82,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "dfc124ea837c9f0b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Este código de GTA 6 solo funciona después de dos fotos.",
+  "heard": "Este código de GTA 6 solo funciona después de dos fotos.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "8f1b3aafa70cd168": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es de una cabaña al oeste del lago Tallaloko.",
+  "heard": "Es de una cabañera al oeste del Lago Tallaloco.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "ae4f70b534cb399a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después del capítulo dos, fotografía el correo en Poppers Convenience, Uátson Bei.",
+  "heard": "Después del capítulo 2, fotografí la área del correo en Poppers Comeniense, Watson Bay.",
+  "match": 0.62,
+  "terms": {
+   "Watson Bay": true
+  }
+ },
+ "6f2cff1886f39473": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego otro correo: bucea bajo una boya amarilla cerca de Mail Zíro.",
+  "heard": "Luego otro correo, bucea bajo una boya amarilla, cerca de mile zero.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6158ecf7ee31e0da": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la cabaña, fuerza la puerta, sube y marca siete, tres, cero, cuatro.",
+  "heard": "En la cabaña, fuerza la puerta, sube y marca 7 -304.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "c29483cd4d5ff412": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro hay un cuchillo único y joyas.",
+  "heard": "Adentro hay un cuchillo único y joyas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0ba9bbbb8e4eeb6a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Registra también el carro de afuera: quizá no vuelva a aparecer.",
+  "heard": "Registra también el carro de afuera. Quizá no vuelva a aparecer.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5e74bee013d89839": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu PC puede mostrarte la contraseña de tu Wi-Fi.",
+  "heard": "Tu PC puede mostrarte la contraseña de tu wifi.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "9d1c79ccaac8b290": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Windows 11, abre Configuración, Red e Internet, y Wi-Fi.",
+  "heard": "En Windows 11, abre configuración, red de Internet y Wifi.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "f9d5f64278294c6b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con la PC conectada, entra a las propiedades de tu red y elige Mostrar.",
+  "heard": "Con la PC conectada, entra a las propiedades de tu red y elige mostrar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "68495d65e47095de": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "O escanea ahí el código QR con tu teléfono, sin escribir nada.",
+  "heard": "O escanea y el código QR con tu teléfono sin escribir nada.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "e113709af005b37a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si es una red anterior, vuelve a Wi-Fi y abre Administrar redes conocidas.",
+  "heard": "Si es una red anterior, vuelve a Wifi y abre administrar redes conocidas.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "f3d5b9e69db17aac": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Transmites? Oculta la contraseña y el código, porque quien los vea puede usarlos.",
+  "heard": "Transmites, oculta, la contraseña y el código, porque quien los vea puede usarlos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "820a035a77130d2d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu PC puede recordar más que lo último que copiaste.",
+  "heard": "Tu PC puede recordar más que lo último que copiaste.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f4d0a2ef48de87a1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona Uíndous y uve, y elige Activar.",
+  "heard": "presiona Windows y UB y le elige activar.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "683764f5f63f4db7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde ese momento guarda las últimas veinticinco cosas que copies.",
+  "heard": "Desde ese momento guarda las últimas 25 cosas que copies.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "81800e95e33ada29": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para pegar una, presiona otra vez Uíndous y uve, y elígela.",
+  "heard": "para pegar una, presiona, otra vez Windows y V, y elígela.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cee02afdb754cb9a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ancla lo que más usas, porque al reiniciar se borra lo demás.",
+  "heard": "ancla lo que más usas, porque al reiniciar se borra lo demás.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a5a672720dfe9b55": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En una PC compartida, borra las contraseñas que copies.",
+  "heard": "en una PC compartida, Bora, las contraseñas que copies.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "660915e8ae6f2c5c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Windows 11 puede grabar tu pantalla con tres teclas.",
+  "heard": "Windows 11 puede grabar tu pantalla con tres teclas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b4a6334636a165da": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona Uíndous, Mayús y erre.",
+  "heard": "Presiona Windows, Manus y Dr.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "3ceb338a7c3c1471": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dibuja un cuadro alrededor de lo que quieres, y empieza a grabar.",
+  "heard": "Dibuja un cuadro alrededor de lo que quieres y empieza a grabar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f19f0d5c057a87d3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Al terminar, elige Detener. Queda en Videos, en la carpeta Grabaciones de pantalla.",
+  "heard": "Al terminar, el eje de tener queda en vídeos, en la carpeta grabaciones de pantalla.",
+  "match": 0.79,
+  "terms": {}
+ },
+ "dd8716e55eda897f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres que se oiga tu voz? Activa el micrófono antes de empezar a grabar.",
+  "heard": "Quieres que se oida tu voz, activa el micrófono antes de empezar a grabar.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "9f22b380d0dd0119": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y cierra tus mensajes privados: graba todo lo que está en el cuadro.",
+  "heard": "Y cierra tus mensajes privados, graba todo lo que está en el cuadro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0ec25f137fa26435": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un amigo puede entrar a tu juego cooperativo sin comprarlo.",
+  "heard": "Un amigo puede entrar a tu juego copelativo sin comprarlo.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "53fdd71ed39419cb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La página del juego en Stim debe decir Rimóut Pley Tugéder.",
+  "heard": "La página del juego en Steam debe decir Remote Play to header.",
+  "match": 0.87,
+  "terms": {
+   "Remote Play": true
+  }
+ },
+ "d619a749702e2552": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre el juego y presiona Mayús y Tab.",
+  "heard": "Abre el juego y presiona mañús y tab.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "184aa3e306c47b7d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En tu lista de amigos, haz clic derecho en tu amigo y elige Rimóut Pley Tugéder.",
+  "heard": "En tu lista de amigos, haz clic derecho en tu amigo y elige Remote Play tu gêder.",
+  "match": 0.91,
+  "terms": {
+   "Remote Play": true
+  }
+ },
+ "4e3d298307aa800d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu amigo, con su sesión de Steam abierta, acepta la invitación y entra.",
+  "heard": "Tu amigo, con sucesión de este ama abierta, acepta la invitación y entra.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "99b5ca2d0cc281d8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El juego corre en tu PC, así que invita solo a gente en quien confías.",
+  "heard": "El juego corre en tu PC, así que invita solo a gente en quien confías.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0d7a4dc0a8e7c218": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Steam te devuelve el dinero si cumples dos reglas.",
+  "heard": "Esteante devuelve el dinero si cumples dos reglas.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "707cc9a73c3bf15c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pídelo dentro de los catorce días de la compra, y con menos de dos horas jugadas.",
+  "heard": "Pídelo dentro de los 14 dilas de la compra y con menos de dos poras jugadas.",
+  "match": 0.81,
+  "terms": {}
+ },
+ "44ed49632ab9a28e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El tiempo sin conexión también cuenta.",
+  "heard": "El tiempo sin conexión también cuenta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "45beeabef4bd2c40": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la Ayuda de Steam, abre Compras, elige el juego y el problema, y pide el reembolso.",
+  "heard": "En la ayuda de Stan, abre compras, elige el juego y el problema y pide el reembolso.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "0ef19087bd4b0c83": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elige la Cartera de Steam, o el método con que pagaste, y envía el formulario.",
+  "heard": "Elige la cartera de STAM o el método con que pagaste y envila el formulario.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "da31d139d7c2e8d0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El dinero puede tardar hasta siete días, a veces más.",
+  "heard": "El dinero puede tardar hasta siete didas, a veces más.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "7ebdbcd57044b60b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una pe ese cinco apagada no puede cargar tu control.",
+  "heard": "Una PS5 apagada no puede cargar tu control.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "f750928fa3eaba0a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En modo de reposo sí, con un ajuste.",
+  "heard": "en modo de reposo si, con un ajuste.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "244146905f6b8994": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre Configuración, Sistema, Ahorro de energía, y Funciones disponibles en modo de reposo.",
+  "heard": "Abre configuración, sistema, a oro de energía y funciones disponibles en modo de reposo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "6398b6d0a2152d29": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pon Suministrar energía a los puertos USB en Siempre, o en tres horas.",
+  "heard": "Pon suministrar energía a los puertos USB en siempre o en tres horas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6f26a74b9e790048": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conecta el control con un cable USB y pon la pe ese cinco en modo de reposo.",
+  "heard": "Conecta el control con un cable USB y pon la P -S5 en modo de reposo.",
+  "match": 0.9,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "8270bf3a85508b1b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La luz del control parpadea lento en naranja mientras carga.",
+  "heard": "la luz del control parpadea lento en naranja mientras carga.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "11be26809d48a4d9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuando termina, esa luz se apaga.",
+  "heard": "cuando termina esa luz se apaga.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "73057b99ce2a7a29": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Este ajuste de la pe ese cinco puede ayudarte a oír los pasos.",
+  "heard": "Este ajuste de la P -S5 puede ayudarte a oír los pasos.",
+  "match": 0.87,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "248178091bba545d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ponte audífonos y baja primero el volumen, porque puede sonar fuerte.",
+  "heard": "Ponte audífonos y baja primero el volumen, porque puede sonar fuerte.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "30d21f0fb08ccca6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Configuración, abre Sonido, Volumen, Enfoque de audio, y actívalo.",
+  "heard": "en configuración, abre sonido, volumen, enfoque de audio y activa -lo.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "32763cca0973abe4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elige Mejorar tono alto.",
+  "heard": "Elige mejorar tono alto.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5043fe3f9470bcc5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sube los sonidos agudos, como los que suelen tener los pasos.",
+  "heard": "Sube los sonidos agudos como los que suelen tener los pasos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ba66b88260c4a147": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con los altavoces de la tele no funciona.",
+  "heard": "con los altavoses de la tele no funciona.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "34145ffbc175f3b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El micrófono de tu pe ese cinco puede empezar silenciado.",
+  "heard": "El micrófono de tu P -S5 puede empezar silenciado.",
+  "match": 0.82,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "bc858dea635f0cab": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona el botón PS y elige Micrófono.",
+  "heard": "presiona el botón PS y elige micrófono.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d86bad048a34aee8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca Estado del micrófono al iniciar sesión, y ponlo en Silenciar.",
+  "heard": "Busca estado del micrófono al iniciar sesión y ponlo en silenciar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ae736bed58810333": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Más abajo, para el chat de voz, elige Cambiar a silenciado.",
+  "heard": "Más abajo para el chat de voz. Elige cambiar a silenciado.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "71ed526b94a264c9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para hablar, presiona una vez el botón de silenciado. Si lo dejas presionado, también se calla la tele.",
+  "heard": "Para hablar, presiona una vez el botón de silenciado. Si lo dejas presionado, también se calla la tele.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "abc45952464a6974": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luz del botón encendida: silenciado. Luz del botón apagada: te escuchan.",
+  "heard": "Luz del botón encendida. Silenciado. Luz del botón apagada. Te escuchan.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "304b2d08a75021e3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Papás, el código parental de la pe ese cinco puede ser cuatro ceros.",
+  "heard": "Papás, el código parental de la PES -5 puede ser 4 -0.",
+  "match": 0.7,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "04b6f324032592bd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra como administrador de la familia. En Configuración, abre Familia y control parental, y Restricciones de la consola pe ese cinco.",
+  "heard": "Entra como administrador de la familia, en configuración, abre familia y control parental, y restricciones de la consola PS5.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "d00d2a6e41e1945f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Escribe los ceros y elige Cambiar tu clave de restricción de la consola.",
+  "heard": "Escribe los ceros y elige cambiar tu clave de restricción de la consola.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c8947d745fa86522": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guárdalo bien. Si se te olvida, hay que restablecer la pe ese cinco, y eso borra usuarios y juegos.",
+  "heard": "Cuárdalo bien, si se te olvida, hay que restablecer la P -S5 y esobora usuarios y juegos.",
+  "match": 0.76,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "1feca31e4ddee755": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahí mismo, pon Creación de usuario y acceso de invitado en No permitido.",
+  "heard": "ahí mismo pon creación de usuario y acceso de invitado en no permitido.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "279f7a31e9d3467c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu pe ese cinco puede pedir tu contraseña antes de cada compra.",
+  "heard": "Tu PLS -5 puede pedir tu contraseña antes de cada compra.",
+  "match": 0.86,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "5b6e95511184da70": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Configuración, abre Usuarios y cuentas, Cuenta, Pago y suscripciones, y Configuración de compra.",
+  "heard": "En configuración, abre usuarios y cuentas, cuenta, pago y suscripciones y configuración de compra.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d71c428d36b77efd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Activa Solicitar contraseña para finalizar la compra.",
+  "heard": "Activa solicitar, contraseña para finalizar la compra.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "943e436afb150d75": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vale para todos los dispositivos donde abres la tienda.",
+  "heard": "Vale para todos los dispositivos donde abres la tienda.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1b9a65d14c0f7676": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si en vez de contraseña usas una clave de acceso, no podrás activarla.",
+  "heard": "Si en vez de contraseña usas una clave de acceso, no podrás activarla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c6232e31b536e45d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la cuenta de un menor no funciona: ahí, pon el límite de gasto en cero.",
+  "heard": "En la cuenta de un menor no funciona, ahí pone el límite de casto en cero.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "05e766c0a8a5c8e6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu amigo, con su sesión de Stim abierta, acepta la invitación y entra.",
+  "heard": "Tu amigo, con su sesión de Steam va abierta, acepta la invitación y entra.",
+  "match": 0.96,
+  "terms": {}
+ },
+ "dd5f9ed3345e1eec": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Stim te devuelve el dinero si cumples dos reglas.",
+  "heard": "Steam te devuelve el dinero si cumples dos reglas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a6cfbb791081c666": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la Ayuda de Stim, abre Compras, elige el juego y el problema, y pide el reembolso.",
+  "heard": "En la ayuda de Steam, abre compras, elige el juego y el problema y pide el reembolso.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c5bcbbb6e38b4186": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elige la Cartera de Stim, o el método con que pagaste, y envía el formulario.",
+  "heard": "Elige la cartera de Steam o el método con qué padaste y envíla el formulario.",
+  "match": 0.87,
+  "terms": {}
  }
 }

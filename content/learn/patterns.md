@@ -8,3 +8,4 @@
 - 2026-11-24: top words finally, one, kpop, got, plays, gangnam, vice, city; caps 8/30; numbers 7/30; Shorts 24/50; #1 "When you Finally take a Break from GTA 6 💀💔 | Kuldeep Singhaniaa #shorts #gta6" (378,297.5/h)
 - 2026-11-26: top words plays, togi, ps5, one, paglu, friend, relatable, comedy; caps 6/30; numbers 11/30; Shorts 24/50; #1 "Togi plays GTA6 🎮 #togi" (350,760.4/h)
 - 2026-12-08: top words hulk, spiderman, game, lucia, hidden, secrets, gangnam, style; caps 9/30; numbers 10/30; Shorts 25/50; #1 "GTA 6-Hulk Vs Spiderman Challenge😱 25 #hulk #spiderman #gta" (233,460.3/h)
+- 2026-12-25: top words lucia, boom, clap, trend, vice, city, gameplay, viral; caps 9/30; numbers 6/30; Shorts 25/50; #1 "Boom Clap Trend  😱 | VICE CITY |GTA 6 GAMEPLAY#shorts #viral" (189,074.9/h)

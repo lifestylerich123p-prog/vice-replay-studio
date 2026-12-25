@@ -1434,13 +1434,18 @@
     "status": "confirmed",
     "text": "Backgrounds were picked for mood (car photos for a car video) and checked by eye card by card; no rule tied a named vehicle to the photo behind it, and the Mamba GT has no official picture, so any car photo was the wrong car. The review-2 fix changed only the card the reviewer named."
    },
-   "correction": "Seg 0 moved to a car-free official shot (vice-city-01); every card naming the Mamba GT sits on a skyline; render 7 goes to a fresh review.",
+   "correction": "Seg 0 moved to a car-free official shot (vice-city-01); every card naming the Mamba GT sits on a skyline; render 7 goes to a fresh review. Dec 25 repeat: new location Shorts (recipe_version 2 with a map card) never take a vehicle picture unless the line names that exact vehicle (cardphotos.reset(no_cars=True)); long videos keep the vehicle_photos gate.",
    "prevention": {
-    "kind": "gate",
-    "ref": "studio/vehicle_photos.py::def problems"
+    "kind": "test",
+    "ref": "tests/test_location_card_vehicles.py::test_a_location_short_never_shows_a_vehicle_its_line_does_not_name"
    },
-   "measurement": "studio.longform check blocks with 'card photo:' when a named vehicle plays over a different vehicle's photo; tests/test_vehicle_photos.py; 0 of 179 episodes flagged today, both failed versions of the guide flagged.",
-   "repeats": [],
+   "measurement": "studio.longform check blocks with 'card photo:' when a named vehicle plays over a different vehicle's photo; tests/test_vehicle_photos.py; 0 of 179 episodes flagged today, both failed versions of the guide flagged. Dec 25: tests/test_location_card_vehicles.py; frame check of every new location Short.",
+   "repeats": [
+    {
+     "date": "2026-12-25",
+     "evidence": "Dec 25 frame check of 15 new Shorts: DRIVESHAFT GAUNTLET over an off-road buggy (EN) and a red sports car (ES), BURNISHED ALVINO (a motorbike) over a red sports car, a cabin's car over a green truck; also the booked Phoenix and Mandy's house Shorts. Cause: the picture rotation answers the word 'car' with any car photo, and the old check only covered long videos and models already on the site. Prevention strengthened: cardphotos.reset(no_cars=True) for new location Shorts, tests/test_location_card_vehicles.py; six videos rendered again."
+    }
+   ],
    "status": "fixed"
   },
   {

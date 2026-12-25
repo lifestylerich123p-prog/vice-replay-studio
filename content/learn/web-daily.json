@@ -11142,19 +11142,27 @@
   "2026-12-25": {
    "window_et": [
     "2026-12-25T00:00-05:00",
-    "2026-12-25T09:23-05:00"
+    "2026-12-25T12:47-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-25T09:23-05:00",
+   "read_at_et": "2026-12-25T12:47-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 11,
-   "visits": 7,
+   "page_views": 17,
+   "visits": 11,
    "bot_page_views": 0,
    "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     4,
+     3
+    ],
     "/guides/gta-6-buy-houses/": [
      3,
      1
+    ],
+    "/guides/gta-6-launch-live/": [
+     2,
+     2
     ],
     "/guides/gta-6-clothing-stores/": [
      2,
@@ -11164,9 +11172,13 @@
      2,
      1
     ],
-    "/guides/gta-6-launch-live/": [
+    "/guides/gta-6-character-customization/": [
      1,
      1
+    ],
+    "/guides/": [
+     1,
+     0
     ],
     "/guides/gta-6-cheats/": [
      1,
@@ -11175,10 +11187,6 @@
     "/links/": [
      1,
      0
-    ],
-    "/guides/gta-6-map-leonida-places/": [
-     1,
-     1
     ]
    },
    "pages_truncated": false,
@@ -11204,11 +11212,11 @@
    ],
    "refs": {
     "": [
-     5,
-     5
+     9,
+     9
     ],
     "vicereplay.com": [
-     4,
+     6,
      0
     ],
     "chatgpt.com": [
@@ -11217,18 +11225,18 @@
     ]
    },
    "devices": {
-    "desktop": 7,
-    "tablet": 2,
-    "mobile": 2
+    "desktop": 10,
+    "mobile": 5,
+    "tablet": 2
    },
    "countries": {
+    "US": [
+     6,
+     3
+    ],
     "AT": [
      3,
      1
-    ],
-    "US": [
-     3,
-     2
     ],
     "MX": [
      2,
@@ -11242,7 +11250,19 @@
      1,
      1
     ],
+    "ES": [
+     1,
+     1
+    ],
+    "GB": [
+     1,
+     1
+    ],
     "DE": [
+     1,
+     1
+    ],
+    "FR": [
      1,
      1
     ]
@@ -11264,6 +11284,30 @@
      "/v/ig/",
      1,
      0
+    ],
+    [
+     "2026-12-25T14:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/links/",
+     1,
+     0
+    ],
+    [
+     "2026-12-25T15:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-25T16:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [

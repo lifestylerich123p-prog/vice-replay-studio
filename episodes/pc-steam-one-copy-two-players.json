@@ -1,0 +1,489 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "use_gameplay": false,
+  "card_photos": false,
+  "claim_status": "confirmed",
+  "series": "How To",
+  "mood": "bright",
+  "sound": 2,
+  "look": 2,
+  "lane": "computer",
+  "slug": "pc-steam-one-copy-two-players",
+  "title": "One PC game, two players: only one buys it",
+  "hook_type": "payoff",
+  "first_frame": "Our drawing of two players in two homes sharing one game, lettering ONE PC GAME / TWO PLAYERS",
+  "short_title": "One PC game, two players: only one buys it 🎮",
+  "short_title_options": [
+    "One PC game, two players: only one buys it 🎮",
+    "Play a PC game with a friend who doesn't own it 🎮",
+    "Steam's Remote Play Together on PC, explained 🎮"
+  ],
+  "short_description": "With Steam's Remote Play Together, a friend can join your local co-op game from their own home, without owning it.\n\n1. Check the game's Steam store page: the details on the right must list Remote Play Together.\n2. Start the game and press Shift + Tab.\n3. In your friends list, right-click your friend and choose Remote Play Together.\n4. Your friend accepts the invite and joins.\n\nYour friend must be on your Steam friends list and signed in to Steam on a supported device. It's for local co-op games, not for every game. Steam recommends a wired connection.\n\nThe game runs on your PC, and Steam says Remote Play allows access to that computer outside of the game, so invite only people you know and trust.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support.",
+  "pinned_comment": "Which game would you play this way? 👇",
+  "short_pinned_comment_es": "¿Qué juego jugarías así? 👇",
+  "tags": [
+    "remote play together steam",
+    "play with friend who doesn't own game",
+    "steam local co-op online",
+    "steam one copy two players",
+    "pc co-op games"
+  ],
+  "tiktok_hashtags": [
+    "#pcgaming",
+    "#pctips",
+    "#windows11"
+  ],
+  "short_es": {
+    "title": "Un juego de PC para dos: solo uno lo compra 🎮",
+    "title_options": [
+      "Un juego de PC para dos: solo uno lo compra 🎮",
+      "Juega en PC con un amigo que no tiene el juego 🎮"
+    ],
+    "description": "Con Remote Play Together de Steam, un amigo puede unirse desde su casa a tu juego cooperativo local, sin tenerlo.\n\n1. Revisa la página del juego en la tienda de Steam: en los detalles de la derecha debe aparecer Remote Play Together.\n2. Abre el juego y presiona Mayús + Tab.\n3. En tu lista de amigos, haz clic derecho en tu amigo y elige Remote Play Together.\n4. Tu amigo acepta la invitación y entra.\n\nTu amigo debe estar en tu lista de amigos de Steam y con la sesión iniciada en un dispositivo compatible. Sirve para juegos con cooperativo local, no para todos. Steam recomienda conexión por cable.\n\nEl juego corre en tu PC, y Steam dice que Remote Play permite acceder a ese equipo y no solo al juego, así que invita solo a gente que conoces y en quien confías.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam.",
+    "tags": [
+      "remote play together",
+      "jugar con un amigo que no tiene el juego",
+      "cooperativo local en línea steam",
+      "steam un juego dos jugadores",
+      "juegos cooperativos pc"
+    ]
+  },
+  "sources": [
+    "https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2",
+    "https://help.steampowered.com/es-419/faqs/view/0689-74B8-92AC-10F2"
+  ],
+  "experiment": {
+    "name": "beyond-gta6-2026-12",
+    "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+  },
+  "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+  "claims": [
+    {
+      "claim": "A friend can join your local co-op without owning the game",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "friend",
+        "co-op"
+      ],
+      "keywords_es": [
+        "amigo",
+        "cooperativo"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "cards 1 and 5",
+          "quote": "you can invite your Steam Friends to join your local co-op sessions remotely, without having to own or launch the game themselves",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "ad54dfa72564486b",
+            "q": "59318ede0fc4",
+            "fetched": "2026-12-25T17:10:05Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "cards 1 and 5 (es)",
+          "quote": "puedes invitar a tus amigos de Steam a unirse a tus sesiones de cooperativo local de forma remota",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "3497677217181f4e",
+            "q": "562d4a581b77",
+            "fetched": "2026-12-25T17:11:13Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "The game's store page must list it",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Steam page"
+      ],
+      "keywords_es": [
+        "página"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 2",
+          "quote": "that will be listed on the game's Steam store page, in the game details on the right side of the page",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "ad54dfa72564486b",
+            "q": "29340f040ccb",
+            "fetched": "2026-12-25T17:10:05Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 2 (es)",
+          "quote": "lo verás indicado en los detalles incluidos en la parte derecha de la página",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "3497677217181f4e",
+            "q": "eba62a0b4932",
+            "fetched": "2026-12-25T17:11:13Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Overlay, friends list, right-click, Remote Play Together",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Shift",
+        "Right-click"
+      ],
+      "keywords_es": [
+        "Mayús",
+        "clic derecho"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "cards 3 and 4",
+          "quote": "From your friends list, right-click your friend and select 'Remote Play Together'.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "ad54dfa72564486b",
+            "q": "06e49909d485",
+            "fetched": "2026-12-25T17:10:05Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 5",
+          "quote": "Once your friend accepts the invite, they will be in-game with you.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "ad54dfa72564486b",
+            "q": "edd6bfa19825",
+            "fetched": "2026-12-25T17:10:05Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 3 (es)",
+          "quote": "Abre la interfaz de Steam en la partida (Mayús+tab)",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "3497677217181f4e",
+            "q": "a7545978a603",
+            "fetched": "2026-12-25T17:11:13Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Remote Play reaches your computer, so invite people you trust",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "trust"
+      ],
+      "keywords_es": [
+        "confías"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/0689-74B8-92AC-10F2",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 6",
+          "quote": "Steam Remote Play allows access to the host computer outside of the game being streamed.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "ad54dfa72564486b",
+            "q": "d1a756bcfdea",
+            "fetched": "2026-12-25T17:10:05Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "ONE PC GAME TWO PLAYERS",
+      "text": "A friend can join your co-op game without buying it.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "ONE PC GAME",
+          "TWO PLAYERS"
+        ],
+        "pink": [
+          "TWO PLAYERS"
+        ],
+        "bg": "photo:media/art/duo-ask.jpg",
+        "band": "top",
+        "band_y1": 0.3
+      },
+      "headline_es": "DOS JUGADORES",
+      "text_es": "Un amigo puede entrar a tu juego cooperativo sin comprarlo.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "UN JUEGO DE PC",
+          "DOS JUGADORES"
+        ],
+        "pink": [
+          "DOS JUGADORES"
+        ],
+        "bg": "photo:media/art/duo-ask.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "REMOTE PLAY TOGETHER",
+      "text": "The game's Steam page must say Remote Play Together.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "LOOK FOR",
+          "REMOTE PLAY TOGETHER"
+        ],
+        "pink": [
+          "REMOTE PLAY TOGETHER"
+        ],
+        "bg": "photo:media/art/menu-row.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "REMOTE PLAY TOGETHER",
+      "text_es": "La página del juego en Steam debe decir Remote Play Together.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "DEBE DECIR",
+          "REMOTE PLAY TOGETHER"
+        ],
+        "pink": [
+          "REMOTE PLAY TOGETHER"
+        ],
+        "bg": "photo:media/art/menu-row.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      },
+      "say_es": "La página del juego en Stim debe decir Rimóut Pley Tugéder."
+    },
+    {
+      "headline": "IN THE GAME SHIFT + TAB",
+      "text": "Start the game, and press Shift and Tab.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "IN THE GAME",
+          "SHIFT + TAB"
+        ],
+        "pink": [
+          "SHIFT + TAB"
+        ],
+        "bg": "photo:media/art/keys-tab.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "EN EL JUEGO MAYÚS + TAB",
+      "text_es": "Abre el juego y presiona Mayús y Tab.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "EN EL JUEGO",
+          "MAYÚS + TAB"
+        ],
+        "pink": [
+          "MAYÚS + TAB"
+        ],
+        "bg": "photo:media/art/keys-tab.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "RIGHT-CLICK YOUR FRIEND",
+      "text": "In your friends list, right-click your friend, and choose Remote Play Together.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "RIGHT-CLICK",
+          "YOUR FRIEND"
+        ],
+        "pink": [
+          "YOUR FRIEND"
+        ],
+        "bg": "photo:media/art/duo-list.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "CLIC DERECHO EN TU AMIGO",
+      "text_es": "En tu lista de amigos, haz clic derecho en tu amigo y elige Remote Play Together.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "CLIC DERECHO",
+          "EN TU AMIGO"
+        ],
+        "pink": [
+          "EN TU AMIGO"
+        ],
+        "bg": "photo:media/art/duo-list.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      },
+      "say_es": "En tu lista de amigos, haz clic derecho en tu amigo y elige Rimóut Pley Tugéder.",
+      "payoff": true
+    },
+    {
+      "headline": "ACCEPTS AND JOINS",
+      "text": "Your friend, signed in to Steam, accepts the invite and joins.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "YOUR FRIEND",
+          "ACCEPTS AND JOINS"
+        ],
+        "pink": [
+          "ACCEPTS AND JOINS"
+        ],
+        "bg": "photo:media/art/duo-play.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "TU AMIGO ACEPTA Y ENTRA",
+      "text_es": "Tu amigo, con su sesión de Steam abierta, acepta la invitación y entra.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "TU AMIGO",
+          "ACEPTA Y ENTRA"
+        ],
+        "pink": [
+          "ACEPTA Y ENTRA"
+        ],
+        "bg": "photo:media/art/duo-play.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      },
+      "say_es": "Tu amigo, con su sesión de Stim abierta, acepta la invitación y entra."
+    },
+    {
+      "headline": "PEOPLE YOU TRUST",
+      "text": "It runs on your PC, so invite only people you trust.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "INVITE ONLY",
+          "PEOPLE YOU TRUST"
+        ],
+        "pink": [
+          "PEOPLE YOU TRUST"
+        ],
+        "bg": "photo:media/art/duo-ask.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "A GENTE DE CONFIANZA",
+      "text_es": "El juego corre en tu PC, así que invita solo a gente en quien confías.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "INVITA SOLO",
+          "A GENTE DE CONFIANZA"
+        ],
+        "pink": [
+          "A GENTE DE CONFIANZA"
+        ],
+        "bg": "photo:media/art/duo-ask.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      }
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "use_gameplay": false,
+  "card_photos": false,
+  "claim_status": "confirmed",
+  "series": "How To",
+  "mood": "bright",
+  "sound": 2,
+  "look": 2,
+  "lane": "computer",
+  "slug": "pc-steam-refund-two-hours",
+  "title": "Bought a bad PC game? Steam's refund rule",
+  "hook_type": "payoff",
+  "first_frame": "Our drawing of a calendar and a stopwatch, lettering STEAM REFUND: / 14 DAYS, UNDER 2 HOURS",
+  "short_title": "Bought a bad PC game? Steam's refund rule ⏱️",
+  "short_title_options": [
+    "Bought a bad PC game? Steam's refund rule ⏱️",
+    "Steam refunds: the two rules for PC games ⏱️",
+    "How to get a PC game refund on Steam ⏱️"
+  ],
+  "short_description": "Steam refunds a game when both are true: you ask within 14 days of buying it, and you played less than 2 hours. Online, offline and shared library time all count.\n\nHow to ask:\n1. Go to help.steampowered.com and sign in.\n2. Open Purchases and pick the game.\n3. Choose the problem you're having, then \"I'd like to request a refund\".\n4. Choose Steam Wallet or your original payment method, and submit the form.\n\nSteam says approved refunds can take up to 7 days, and international payment methods may take longer. Steam Wallet credit may take 24 to 48 hours. Outside the rules you can still ask, but it isn't guaranteed. If the purchase isn't on the list, it can't be refunded.\n\nIt isn't a way to try games for free: Steam can remove the option if it's abused.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support.",
+  "pinned_comment": "Have you ever refunded a game? Yes or no 👇",
+  "short_pinned_comment_es": "¿Alguna vez devolviste un juego? Sí o no 👇",
+  "tags": [
+    "steam refund",
+    "how to refund a game on steam",
+    "steam refund 2 hours",
+    "steam refund 14 days",
+    "pc game refund"
+  ],
+  "tiktok_hashtags": [
+    "#pcgaming",
+    "#pctips",
+    "#windows11"
+  ],
+  "short_es": {
+    "title": "Reembolso en Steam: las dos reglas para juegos de PC ⏱️",
+    "title_options": [
+      "Reembolso en Steam: las dos reglas para juegos de PC ⏱️",
+      "¿Mal juego de PC? Así pides el reembolso en Steam ⏱️"
+    ],
+    "description": "Steam devuelve el dinero si se cumplen dos condiciones: lo pides dentro de los 14 días de la compra y jugaste menos de 2 horas. Cuenta el tiempo en línea, sin conexión y en biblioteca compartida.\n\nCómo pedirlo:\n1. Entra a help.steampowered.com con tu cuenta.\n2. Abre Compras y busca el juego.\n3. Elige el problema que tienes y luego «Me gustaría solicitar un reembolso».\n4. Elige la Cartera de Steam o el método de pago original, y envía el formulario.\n\nSteam dice que los reembolsos aceptados pueden tardar hasta 7 días, y los métodos de pago internacionales pueden tardar más. El crédito en la Cartera de Steam puede tardar entre 24 y 48 horas. Fuera de esas reglas puedes pedirlo, pero no está garantizado. Si la compra no aparece en la lista, ya no se puede devolver.\n\nNo es para probar juegos gratis: Steam puede quitarte esa opción si abusas.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam.",
+    "tags": [
+      "reembolso steam",
+      "devolver juego steam",
+      "steam 2 horas reembolso",
+      "steam 14 días",
+      "cómo pedir reembolso en steam"
+    ]
+  },
+  "sources": [
+    "https://help.steampowered.com/en/faqs/view/5FDE-BA65-ACCE-A411",
+    "https://help.steampowered.com/es-419/faqs/view/5FDE-BA65-ACCE-A411",
+    "https://help.steampowered.com/en/faqs/view/784C-923B-A4A1-C825",
+    "https://help.steampowered.com/es-419/faqs/view/784C-923B-A4A1-C825"
+  ],
+  "experiment": {
+    "name": "beyond-gta6-2026-12",
+    "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+  },
+  "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+  "claims": [
+    {
+      "claim": "Within 14 days and under 2 hours played, offline time included",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "fourteen",
+        "two hours"
+      ],
+      "keywords_es": [
+        "catorce",
+        "dos horas"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "cards 1 to 3",
+          "quote": "within 14 days of purchase and has been played for less than 2 hours",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "9ec0fd064d20ea27",
+            "q": "8113f03ffa61",
+            "fetched": "2026-12-25T17:09:49Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 3",
+          "quote": "this includes online, offline and shared library playtime",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "9ec0fd064d20ea27",
+            "q": "0a50836606a8",
+            "fetched": "2026-12-25T17:09:49Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 3 (es)",
+          "quote": "incluyendo el tiempo de juego en línea, en modo desconectado y en la biblioteca compartida",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "003c9583da5cec14",
+            "q": "68bc294262d1",
+            "fetched": "2026-12-25T17:10:57Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 2 (es)",
+          "quote": "durante los 14 días posteriores a la compra",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "003c9583da5cec14",
+            "q": "f6dc7ca3041b",
+            "fetched": "2026-12-25T17:10:57Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Ask in Steam Help, Purchases; wallet or original payment method",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Purchases",
+        "Wallet"
+      ],
+      "keywords_es": [
+        "Compras",
+        "Cartera"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/784C-923B-A4A1-C825",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 4",
+          "quote": "Find the purchase you would like to refund and click on it.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "59b790334c88d8d5",
+            "q": "c881a72d5cd7",
+            "fetched": "2026-12-25T17:09:50Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/784C-923B-A4A1-C825",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 4",
+          "quote": "Select the problem you are having with the product.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "59b790334c88d8d5",
+            "q": "e6c8690533c6",
+            "fetched": "2026-12-25T17:09:50Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/784C-923B-A4A1-C825",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 5",
+          "quote": "select the Steam Wallet or the original payment method",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "59b790334c88d8d5",
+            "q": "e6750092dd81",
+            "fetched": "2026-12-25T17:09:50Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/784C-923B-A4A1-C825",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 5 (es)",
+          "quote": "seleccionar la Cartera de Steam o el método de pago original",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "1453f9c96d807ab1",
+            "q": "3f5c9762db93",
+            "fetched": "2026-12-25T17:11:13Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Approved refunds can take up to 7 days, sometimes longer",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "seven days"
+      ],
+      "keywords_es": [
+        "siete días"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "The maker's own page; not tested by us",
+      "evidence": [
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 6",
+          "quote": "Approved refunds can take up to 7 days to appear in your account.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "9ec0fd064d20ea27",
+            "q": "3695835b1a5c",
+            "fetched": "2026-12-25T17:09:49Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/en/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 6",
+          "quote": "Refunds to international payment methods may take longer.",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "9ec0fd064d20ea27",
+            "q": "a2b536b75389",
+            "fetched": "2026-12-25T17:09:49Z"
+          }
+        },
+        {
+          "url": "https://help.steampowered.com/es-419/faqs/view/5FDE-BA65-ACCE-A411",
+          "type": "official",
+          "published": null,
+          "checked": "direct",
+          "supports": "card 6 (es)",
+          "quote": "pueden tardar hasta 7 días en aparecer en tu cuenta",
+          "publisher": "Steam Support",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "003c9583da5cec14",
+            "q": "1bfe55eba8c6",
+            "fetched": "2026-12-25T17:10:57Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "14 DAYS, UNDER 2 HOURS",
+      "text": "Steam can refund a game if you meet two rules.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "STEAM REFUND:",
+          "14 DAYS, UNDER 2 HOURS"
+        ],
+        "pink": [
+          "14 DAYS, UNDER 2 HOURS"
+        ],
+        "bg": "photo:media/art/refund-both.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "14 DÍAS Y MENOS DE 2 H",
+      "text_es": "Steam te devuelve el dinero si cumples dos reglas.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "REEMBOLSO EN STEAM:",
+          "14 DÍAS Y MENOS DE 2 H"
+        ],
+        "pink": [
+          "14 DÍAS Y MENOS DE 2 H"
+        ],
+        "bg": "photo:media/art/refund-both.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      },
+      "say_es": "Stim te devuelve el dinero si cumples dos reglas."
+    },
+    {
+      "headline": "PLAY UNDER 2 HOURS",
+      "text": "Ask within fourteen days of buying it, and play less than two hours.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "ASK WITHIN 14 DAYS",
+          "PLAY UNDER 2 HOURS"
+        ],
+        "pink": [
+          "PLAY UNDER 2 HOURS"
+        ],
+        "bg": "photo:media/art/refund-both.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "MENOS DE 2 HORAS",
+      "text_es": "Pídelo dentro de los catorce días de la compra, y con menos de dos horas jugadas.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "DENTRO DE 14 DÍAS",
+          "MENOS DE 2 HORAS"
+        ],
+        "pink": [
+          "MENOS DE 2 HORAS"
+        ],
+        "bg": "photo:media/art/refund-both.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "IT COUNTS",
+      "text": "Offline time counts too.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "PLAYED OFFLINE?",
+          "IT COUNTS"
+        ],
+        "pink": [
+          "IT COUNTS"
+        ],
+        "bg": "photo:media/art/refund-both.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "TAMBIÉN CUENTA",
+      "text_es": "El tiempo sin conexión también cuenta.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿SIN CONEXIÓN?",
+          "TAMBIÉN CUENTA"
+        ],
+        "pink": [
+          "TAMBIÉN CUENTA"
+        ],
+        "bg": "photo:media/art/refund-both.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "STEAM HELP PURCHASES",
+      "text": "In Steam Help, open Purchases, pick the game, then the problem, and request a refund.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "STEAM HELP",
+          "PURCHASES"
+        ],
+        "pink": [
+          "PURCHASES"
+        ],
+        "bg": "photo:media/art/refund-list.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "AYUDA DE STEAM COMPRAS",
+      "text_es": "En la Ayuda de Steam, abre Compras, elige el juego y el problema, y pide el reembolso.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "AYUDA DE STEAM",
+          "COMPRAS"
+        ],
+        "pink": [
+          "COMPRAS"
+        ],
+        "bg": "photo:media/art/refund-list.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      },
+      "payoff": true,
+      "say_es": "En la Ayuda de Stim, abre Compras, elige el juego y el problema, y pide el reembolso."
+    },
+    {
+      "headline": "OR HOW YOU PAID",
+      "text": "Choose Steam Wallet, or the way you paid, and submit the form.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "STEAM WALLET",
+          "OR HOW YOU PAID"
+        ],
+        "pink": [
+          "OR HOW YOU PAID"
+        ],
+        "bg": "photo:media/art/shop-back.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "O COMO PAGASTE",
+      "text_es": "Elige la Cartera de Steam, o el método con que pagaste, y envía el formulario.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "CARTERA DE STEAM",
+          "O COMO PAGASTE"
+        ],
+        "pink": [
+          "O COMO PAGASTE"
+        ],
+        "bg": "photo:media/art/shop-back.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      },
+      "say_es": "Elige la Cartera de Stim, o el método con que pagaste, y envía el formulario."
+    },
+    {
+      "headline": "SOMETIMES LONGER",
+      "text": "The money can take up to seven days, sometimes longer.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "UP TO 7 DAYS",
+          "SOMETIMES LONGER"
+        ],
+        "pink": [
+          "SOMETIMES LONGER"
+        ],
+        "bg": "photo:media/art/refund-wait.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support"
+      },
+      "headline_es": "HASTA 7 DÍAS A VECES MÁS",
+      "text_es": "El dinero puede tardar hasta siete días, a veces más.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "HASTA 7 DÍAS",
+          "A VECES MÁS"
+        ],
+        "pink": [
+          "A VECES MÁS"
+        ],
+        "bg": "photo:media/art/refund-wait.jpg",
+        "band": "top",
+        "band_y1": 0.3,
+        "src": "Steam Support",
+        "locale": "es"
+      }
+    }
+  ]
+}

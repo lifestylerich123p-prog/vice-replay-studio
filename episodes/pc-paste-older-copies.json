@@ -1,0 +1,540 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-paste-older-copies",
+ "title": "Your PC can remember what you copied",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a stack of copied notes behind one note, lettering PC TIP: KEEP / YOUR LAST 25 COPIES",
+ "short_title": "Your PC can remember what you copied 📋",
+ "short_title_options": [
+  "Your PC can remember what you copied 📋",
+  "PC trick: paste something you copied earlier 📋",
+  "Windows + V: the PC shortcut to turn on today 📋"
+ ],
+ "short_description": "Copy one thing, then another, and the first one is gone. Unless you turn on clipboard history.\n\n1. Press Windows + V.\n2. The first time, choose to turn it on.\n3. From then on, Windows + V shows what you copied. Click one to paste it.\n\nMicrosoft says it keeps up to 25 entries, 4 MB each at most: text and pictures. A restart clears the list, except what you pin. It can't bring back things you copied before turning it on.\n\nOur tip: on a shared PC, delete any password you copied, because anyone using it can open the list.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support.",
+ "pinned_comment": "Was yours already on? Yes or no 👇",
+ "short_pinned_comment_es": "¿Ya lo tenías activado? Sí o no 👇",
+ "tags": [
+  "windows clipboard history",
+  "windows v shortcut",
+  "paste older copied text",
+  "copy paste history pc",
+  "windows 11 clipboard"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Tu PC puede recordar lo que copias 📋",
+  "title_options": [
+   "Tu PC puede recordar lo que copias 📋",
+   "Windows + V: el atajo de PC que debes activar 📋"
+  ],
+  "description": "Copias algo, luego otra cosa, y lo primero se pierde. A menos que actives el historial del portapapeles.\n\n1. Presiona Windows + V.\n2. La primera vez, elige activarlo.\n3. Desde ese momento, Windows + V muestra lo que copiaste. Haz clic en algo para pegarlo.\n\nMicrosoft dice que guarda hasta 25 cosas, de 4 MB como máximo cada una: texto e imágenes. Al reiniciar se borra la lista, menos lo que ancles. No recupera lo que copiaste antes de activarlo.\n\nNuestro consejo: en una PC compartida, borra cualquier contraseña que hayas copiado, porque quien la use puede abrir la lista.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Microsoft Support.",
+  "tags": [
+   "historial del portapapeles",
+   "windows v",
+   "pegar algo que copié antes",
+   "portapapeles windows 11",
+   "copiar y pegar pc"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+  "https://support.microsoft.com/es-419/windows/apps/using-the-clipboard",
+  "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+  "https://support.microsoft.com/es-419/accessibility/windows/keyboard-shortcuts-in-windows"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "It's off until you turn it on with Windows + V",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Turn on"
+   ],
+   "keywords_es": [
+    "Activar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Clipboard history isn't turned on by default.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "819472738a241f3b",
+      "q": "01b358f8ff18",
+      "fetched": "2026-12-25T17:10:08Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "To turn your clipboard on for the first time, select Windows logo key + V",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "41b84ef666c87e2e",
+      "q": "bec81755a23c",
+      "fetched": "2026-12-25T17:08:59Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/accessibility/windows/keyboard-shortcuts-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "El historial del Portapapeles no está activado de forma predeterminada.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bf08efa0a6ad4fab",
+      "q": "aaffaa6e79b9",
+      "fetched": "2026-12-25T17:11:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It keeps up to 25 copies",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "twenty-five"
+   ],
+   "keywords_es": [
+    "veinticinco"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Your clipboard history is limited to 25 copied entries.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "41b84ef666c87e2e",
+      "q": "a8fb32dcc3c6",
+      "fetched": "2026-12-25T17:08:59Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "El historial del Portapapeles tiene un límite de 25 entradas copiadas.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "80112fe1fc7862a8",
+      "q": "c6a963b98af4",
+      "fetched": "2026-12-25T17:09:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Windows + V opens the list; text and pictures, up to 4 MB each (description)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Windows"
+   ],
+   "keywords_es": [
+    "Windows"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "You can paste multiple items from your clipboard history",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "41b84ef666c87e2e",
+      "q": "6f47c351b7d9",
+      "fetched": "2026-12-25T17:08:59Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "Your size limitations are 4 MB per item. Text, HTML, and Bitmap file formats are supported.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "41b84ef666c87e2e",
+      "q": "9e7ba258a444",
+      "fetched": "2026-12-25T17:08:59Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Puede pegar varios elementos del historial del portapapeles",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "80112fe1fc7862a8",
+      "q": "4f189eaecbc4",
+      "fetched": "2026-12-25T17:09:00Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "Las limitaciones de tamaño son 4 MB por elemento. Se admiten los formatos de archivo de texto, HTML y mapa de bits.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "80112fe1fc7862a8",
+      "q": "4ca49607453f",
+      "fetched": "2026-12-25T17:09:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A restart clears it, except pinned items",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "restart",
+    "Pin"
+   ],
+   "keywords_es": [
+    "reiniciar",
+    "Ancla"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Clipboard history gets cleared each time you restart your PC, except for the items",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "41b84ef666c87e2e",
+      "q": "49dad77a7625",
+      "fetched": "2026-12-25T17:08:59Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/apps/using-the-clipboard",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "El historial del Portapapeles se borra cada vez que reinicias el PC, excepto los elementos que hayas anclado.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "80112fe1fc7862a8",
+      "q": "d6deed479483",
+      "fetched": "2026-12-25T17:09:00Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "YOUR LAST 25 COPIES",
+   "text": "Your PC can remember more than your last copy.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PC TIP: KEEP",
+     "YOUR LAST 25 COPIES"
+    ],
+    "pink": [
+     "YOUR LAST 25 COPIES"
+    ],
+    "bg": "photo:media/art/paste-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "TUS ÚLTIMAS 25 COPIAS",
+   "text_es": "Tu PC puede recordar más que lo último que copiaste.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TRUCO DE PC: GUARDA",
+     "TUS ÚLTIMAS 25 COPIAS"
+    ],
+    "pink": [
+     "TUS ÚLTIMAS 25 COPIAS"
+    ],
+    "bg": "photo:media/art/paste-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WINDOWS + V TURN ON",
+   "text": "Press Windows and V, and choose Turn on.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + V",
+     "TURN ON"
+    ],
+    "pink": [
+     "TURN ON"
+    ],
+    "bg": "photo:media/art/paste-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "WINDOWS + V ACTIVAR",
+   "text_es": "Presiona Windows y V, y elige Activar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + V",
+     "ACTIVAR"
+    ],
+    "pink": [
+     "ACTIVAR"
+    ],
+    "bg": "photo:media/art/paste-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Presiona Uíndous y uve, y elige Activar.",
+   "payoff": true
+  },
+  {
+   "headline": "UP TO 25 COPIES",
+   "text": "From now on, it keeps the last twenty-five things you copy.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FROM NOW ON:",
+     "UP TO 25 COPIES"
+    ],
+    "pink": [
+     "UP TO 25 COPIES"
+    ],
+    "bg": "photo:media/art/paste-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "HASTA 25 COPIAS",
+   "text_es": "Desde ese momento guarda las últimas veinticinco cosas que copies.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DESDE AHORA:",
+     "HASTA 25 COPIAS"
+    ],
+    "pink": [
+     "HASTA 25 COPIAS"
+    ],
+    "bg": "photo:media/art/paste-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PICK ONE TO PASTE",
+   "text": "To paste one, press Windows and V again, and pick it.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + V AGAIN",
+     "PICK ONE TO PASTE"
+    ],
+    "pink": [
+     "PICK ONE TO PASTE"
+    ],
+    "bg": "photo:media/art/paste-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ELIGE CUÁL PEGAR",
+   "text_es": "Para pegar una, presiona otra vez Windows y V, y elígela.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + V OTRA VEZ",
+     "ELIGE CUÁL PEGAR"
+    ],
+    "pink": [
+     "ELIGE CUÁL PEGAR"
+    ],
+    "bg": "photo:media/art/paste-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Para pegar una, presiona otra vez Uíndous y uve, y elígela."
+  },
+  {
+   "headline": "PIN YOUR FAVORITES",
+   "text": "Pin what you use a lot, because a restart clears the rest.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PIN YOUR",
+     "FAVORITES"
+    ],
+    "pink": [
+     "FAVORITES"
+    ],
+    "bg": "photo:media/art/paste-pin.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ANCLA LO QUE MÁS USAS",
+   "text_es": "Ancla lo que más usas, porque al reiniciar se borra lo demás.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ANCLA LO QUE",
+     "MÁS USAS"
+    ],
+    "pink": [
+     "MÁS USAS"
+    ],
+    "bg": "photo:media/art/paste-pin.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DELETE PASSWORDS",
+   "text": "On a shared PC, delete any password you copied.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SHARED PC?",
+     "DELETE PASSWORDS"
+    ],
+    "pink": [
+     "DELETE PASSWORDS"
+    ],
+    "bg": "photo:media/art/paste-wipe.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "BORRA CONTRASEÑAS",
+   "text_es": "En una PC compartida, borra las contraseñas que copies.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PC COMPARTIDA?",
+     "BORRA CONTRASEÑAS"
+    ],
+    "pink": [
+     "BORRA CONTRASEÑAS"
+    ],
+    "bg": "photo:media/art/paste-wipe.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

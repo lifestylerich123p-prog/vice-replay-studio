@@ -413,7 +413,7 @@ def test_new_recipe_rotation_skips_people_and_vehicle_scenery_and_old_episodes_a
 
 def test_make_video_turns_safe_scenery_on_only_for_the_new_recipe():
     src = Path(mv.__file__).read_text()
-    assert 'int(ep.get("recipe_version") or 0) >= 2' in src and "cardphotos.reset(safe_scenery=_recipe2)" in src
+    assert 'int(ep.get("recipe_version") or 0) >= 2' in src and "cardphotos.reset(safe_scenery=_recipe2," in src
 
 
 def test_photo_runs_follow_back_to_back_fallback_cards():

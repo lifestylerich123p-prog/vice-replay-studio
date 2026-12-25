@@ -1,0 +1,642 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-old-goliath-tree-where",
+ "title": "GTA 6 tree carving location: Jason and Lucia",
+ "first_frame": "Our lettering 'CARVE THIS TREE / JASON + LUCIA' on a GTA 6 picture; the official map card with the tree pin comes second",
+ "short_title": "GTA 6 tree carving location: Jason and Lucia ❤️ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 tree carving location: Jason and Lucia ❤️ #GTA6 #Shorts",
+  "Where to carve the tree in GTA 6 🌳 #GTA6 #Shorts",
+  "GTA 6 Old Goliath tree location 🌳 #GTA6 #Shorts"
+ ],
+ "short_description": "The GTA 6 tree carving location is Old Goliath, a giant tree on Magnolia Road, at the northwest edge of Ambrosia, near Biff's Gun Supply (the shop sells knives too).\n\n📍 Map Spot #53 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nBring both Jason and Lucia and have a knife on you. Hold L2 on PS5 or LT on Xbox to look at the old carvings, walk to the other side of the trunk, then press Triangle or Y. It's a big relationship boost that only works once. You can do it in Chapter 2 once the two can travel together (VICE says starting with the Coffee Break mission). GTABase suggests it if you're trying to reach the top level, Hot Together.\n\nPrompt greyed out? Check that you have a knife.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, GTABase, Game8, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you find the tree? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya encontraste el árbol? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 tree carving",
+  "GTA 6 tree carving location",
+  "GTA 6 Old Goliath",
+  "GTA 6 carve tree",
+  "GTA 6 Jason and Lucia relationship",
+  "GTA 6 Ambrosia",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6: dónde está el árbol de Jason y Lucia 🌳 #GTA6",
+  "title_options": [
+   "GTA 6: dónde está el árbol de Jason y Lucia 🌳 #GTA6",
+   "Árbol para tallar iniciales en GTA 6: ubicación",
+   "Old Goliath en GTA 6: dónde está el árbol"
+  ],
+  "description": "El árbol para tallar las iniciales de Jason y Lucia en GTA 6 es Old Goliath: un árbol gigante en Magnolia Road, al noroeste de Ambrosia, cerca de Biff's Gun Supply (ahí también venden cuchillos).\n\n📍 Lugar #73 de nuestra serie del mapa de GTA 6.\n\nLleva a Jason y a Lucia y un cuchillo. Mantén L2 en PS5 o LT en Xbox para ver lo que ya está tallado, camina al otro lado del tronco y presiona triángulo o Y. Mejora mucho la relación y solo se hace una vez. Se puede hacer en el capítulo 2, cuando los dos ya pueden viajar juntos (VICE dice que desde la misión Coffee Break). GTABase lo recomienda si quieres llegar al nivel más alto, Hot Together.\n\n¿El botón sale en gris? Revisa que lleves un cuchillo.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, GTABase, Game8, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "árbol GTA 6",
+   "dónde está el árbol GTA 6",
+   "tallar iniciales GTA 6",
+   "Old Goliath GTA 6",
+   "Jason y Lucia relación GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+  "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+  "https://game8.co/games/GTA-6/archives/638651",
+  "https://xboxplay.games/gta-6/gta-6-how-to-stop-relationship-decay-amp-lock-hot-together-77908"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: any link to endings, a number for the boost.",
+ "proposal_id": "dec25-batchc:gta6-old-goliath-tree-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Old Goliath is in northwest Ambrosia near Biff's Gun Supply",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "northwest Ambrosia"
+   ],
+   "keywords_es": [
+    "noroeste de Ambrosia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Old Goliath on Magnolia Road at the northwest edge of Ambrosia in Kelly County",
+     "quote": "Old Goliath on Magnolia Road at the northwest edge of Ambrosia in Kelly County",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa242d13caff8364",
+      "q": "9ca516901948",
+      "fetched": "2026-12-25T17:09:24Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "in the northwestern part of Ambrosia, in Kelly County, near Biff's Gun Supply",
+     "quote": "in the northwestern part of Ambrosia, in Kelly County, near Biff's Gun Supply",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "c1116e10f43b",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Go to the Old Goliath tree in northwest Ambrosia of Kelly County",
+     "quote": "Go to the Old Goliath tree in northwest Ambrosia of Kelly County",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "27164f8d55ab3b15",
+      "q": "d2ece576363f",
+      "fetched": "2026-12-20T11:22:13Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Bring both characters and a knife",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "knife"
+   ],
+   "keywords_es": [
+    "cuchillo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Bring both Jason and Lucia to Old Goliath and make sure you have a knife in your inventory.",
+     "quote": "Bring both Jason and Lucia to Old Goliath and make sure you have a knife in your inventory.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa242d13caff8364",
+      "q": "ce1107b6f869",
+      "fetched": "2026-12-25T17:09:24Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Make sure you have a knife in your inventory and bring both characters to the location.",
+     "quote": "Make sure you have a knife in your inventory and bring both characters to the location.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "580510d42404",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Look at the old carvings with L2 or LT, then walk round the trunk",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "L2"
+   ],
+   "keywords_es": [
+    "L2"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Hold L2 on PS5 or LT on Xbox to inspect the carvings.",
+     "quote": "Hold L2 on PS5 or LT on Xbox to inspect the carvings.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa242d13caff8364",
+      "q": "d6fc71af23b8",
+      "fetched": "2026-12-25T17:09:24Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Walk around to the other side of the trunk until you see the Carve prompt.",
+     "quote": "Walk around to the other side of the trunk until you see the Carve prompt.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa242d13caff8364",
+      "q": "9e24892b6cbd",
+      "fetched": "2026-12-25T17:09:24Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Approach the existing carvings on the tree and hold L2 / LT to inspect them.",
+     "quote": "Approach the existing carvings on the tree and hold L2 / LT to inspect them.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "27ce7e756d45",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Press Triangle or Y to carve",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Triangle"
+   ],
+   "keywords_es": [
+    "triángulo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Press Triangle on PS5 or Y on Xbox to carve Jason and Lucia’s initials.",
+     "quote": "Press Triangle on PS5 or Y on Xbox to carve Jason and Lucia’s initials.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa242d13caff8364",
+      "q": "44ddb5a8c4bf",
+      "fetched": "2026-12-25T17:09:24Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Press Triangle / Y to carve Jason and Lucia's initials into the tree.",
+     "quote": "Press Triangle / Y to carve Jason and Lucia's initials into the tree.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "309187de3dea",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is a big relationship boost, from Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "big boost",
+    "Chapter 2"
+   ],
+   "keywords_es": [
+    "Mejora mucho",
+    "capítulo dos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-tree-carving-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "it gives the couple a big relationship boost as early as Chapter 2",
+     "quote": "it gives the couple a big relationship boost as early as Chapter 2",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa242d13caff8364",
+      "q": "a51178400952",
+      "fetched": "2026-12-25T17:09:24Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "One of the biggest relationship boosts you can get comes from a hidden landmark called Old Goliath",
+     "quote": "One of the biggest relationship boosts you can get comes from a hidden landmark called Old Goliath",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "8a4dba99254e",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "You can visit the tree once Jason and Lucia are able to spend time together in Chapter 2.",
+     "quote": "You can visit the tree once Jason and Lucia are able to spend time together in Chapter 2.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "5496984c3152",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It works once",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "only works once"
+   ],
+   "keywords_es": [
+    "solo sirve una vez"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-jason-and-lucia-s-relationship-system-explained",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "This is a one-time interaction , so make sure you do it if you are trying to reach Hot Together.",
+     "quote": "This is a one-time interaction , so make sure you do it if you are trying to reach Hot Together.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "468d0f3ccf6806ea",
+      "q": "dd06a7fd9b72",
+      "fetched": "2026-12-23T22:03:23Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-stop-relationship-decay-amp-lock-hot-together-77908",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Old Goliath (Ambrosia) – One-off Relationship Enhancer",
+     "quote": "Old Goliath (Ambrosia) – One-off Relationship Enhancer",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f180dcb38751f306",
+      "q": "ea21a0aeea9a",
+      "fetched": "2026-12-25T17:22:14Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CARVE THIS TREE",
+   "text": "Carve this GTA 6 tree for a big relationship boost.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CARVE THIS TREE",
+     "JASON + LUCIA"
+    ],
+    "pink": [
+     "JASON + LUCIA"
+    ],
+    "seed": 6013
+   },
+   "headline_es": "TALLA ESTE ÁRBOL",
+   "text_es": "Talla este árbol de GTA 6 para mejorar la relación de Jason y Lucia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TALLA ESTE ÁRBOL",
+     "JASON + LUCIA"
+    ],
+    "pink": [
+     "JASON + LUCIA"
+    ],
+    "seed": 6013,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AMBROSIA",
+   "text": "It's Old Goliath, in northwest Ambrosia, near Biff's Gun Supply.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Old Goliath tree",
+    "n": 1,
+    "src": "VICE · GTABase · Game8",
+    "dx": -0.033,
+    "dy": -0.017
+   },
+   "headline_es": "AMBROSIA",
+   "text_es": "Es Old Goliath, en el noroeste de Ambrosia, cerca de la armería Biff's.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Árbol Old Goliath",
+    "n": 1,
+    "src": "VICE · GTABase · Game8",
+    "dx": -0.033,
+    "dy": -0.017,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "From Chapter 2, bring Jason, Lucia, and a knife.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Bring both + a knife",
+    "sub": "from Chapter 2",
+    "seed": 6014,
+    "bg": "photo:media/official/ambrosia-01.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Desde el capítulo dos, lleva a Jason, a Lucia y un cuchillo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Lleva a los dos",
+    "sub": "y un cuchillo, desde el capítulo 2",
+    "seed": 6014,
+    "bg": "photo:media/official/ambrosia-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Hold L2, or LT, to look at the old carvings.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Look at the carvings",
+    "sub": "hold L2 · Xbox: LT",
+    "seed": 6015,
+    "bg": "photo:media/official/ambrosia-02.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Mantén L2, o LT, para ver lo que ya está tallado.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Mira lo tallado",
+    "sub": "mantén L2 · Xbox: LT",
+    "seed": 6015,
+    "bg": "photo:media/official/ambrosia-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Then walk to the other side, and press Triangle, or Y.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Other side: carve",
+    "sub": "PS5: Triangle · Xbox: Y",
+    "seed": 6016,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Luego ve al otro lado y presiona triángulo, o Y.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Del otro lado: talla",
+    "sub": "PS5: triángulo · Xbox: Y",
+    "seed": 6016,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   },
+   "result": true,
+   "say_es": "Luego ve al otro lado y presiona triángulo, o i griega."
+  },
+  {
+   "headline": "BIG BOOST ONLY ONCE",
+   "text": "It's a big boost, but it only works once.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BIG BOOST",
+     "ONLY ONCE"
+    ],
+    "pink": [
+     "ONLY ONCE"
+    ],
+    "seed": 6017
+   },
+   "headline_es": "GRAN MEJORA SOLO UNA VEZ",
+   "text_es": "La relación mejora mucho, pero solo sirve una vez.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GRAN MEJORA",
+     "SOLO UNA VEZ"
+    ],
+    "pink": [
+     "SOLO UNA VEZ"
+    ],
+    "seed": 6017,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TEAM JASON?",
+   "text": "Team Jason, or team Lucia? Comment.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TEAM JASON?",
+     "OR TEAM LUCIA?"
+    ],
+    "pink": [
+     "OR TEAM LUCIA?"
+    ],
+    "seed": 6018,
+    "bg": "vice"
+   },
+   "headline_es": "¿EQUIPO JASON?",
+   "text_es": "¿Equipo Jason o equipo Lucia? Comenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EQUIPO JASON?",
+     "¿O EQUIPO LUCIA?"
+    ],
+    "pink": [
+     "¿O EQUIPO LUCIA?"
+    ],
+    "seed": 6018,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 53,
+ "cta": "SPOT #54 NEXT: FOLLOW",
+ "spot_es": 73,
+ "cta_es": "LUGAR #74 PRONTO: SÍGUENOS"
+}

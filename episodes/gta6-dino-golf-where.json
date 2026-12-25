@@ -1,0 +1,583 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-dino-golf-where",
+ "title": "GTA 6 free mini golf location + unique bat",
+ "first_frame": "Our lettering 'FREE MINI GOLF / + BUNTOSAURUS BAT' on a GTA 6 picture; the official map card with the Dino Golf pin comes second",
+ "short_title": "GTA 6 free mini golf location + unique bat 🦖 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 free mini golf location + unique bat 🦖 #GTA6 #Shorts",
+  "Where to play free mini golf in GTA 6 🦖 #GTA6 #Shorts",
+  "GTA 6 Buntosaurus Bat location 🦖 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to play free mini golf in GTA 6: Dino Golf, an abandoned dinosaur course just south of Frogswater, in Kelly County. Nobody works there, so there's nothing to pay: pick up a putter from the ground and play.\n\n📍 Map Spot #55 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nBefore you leave, check the batting cages on the north side of the course for the unique Buntosaurus Bat.\n\nThe game has three mini golf courses. The other two (King Gator and Frontier) charge a fee, and finishing two of the three counts toward 100%.\n\nMap: Rockstar Games' official Leonida map. Sources: Xbox & Play, PowerPyx, GTABase, VICE, Game8, egamers (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you find the bat? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya tienes el bate? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 mini golf",
+  "GTA 6 free mini golf",
+  "GTA 6 Dino Golf",
+  "GTA 6 Buntosaurus Bat",
+  "GTA 6 mini golf location",
+  "GTA 6 Frogswater",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6: dónde jugar minigolf gratis + bate único 🦖 #GTA6",
+  "title_options": [
+   "GTA 6: dónde jugar minigolf gratis + bate único 🦖 #GTA6",
+   "Dino Golf en GTA 6: ubicación del minigolf gratis",
+   "Bate Buntosaurus en GTA 6: dónde está"
+  ],
+  "description": "Dónde jugar minigolf gratis en GTA 6: en Dino Golf, un campo abandonado de dinosaurios justo al sur de Frogswater, en Kelly County. Nadie atiende, así que no pagas nada: toma un palo del suelo y juega.\n\n📍 Lugar #79 de nuestra serie del mapa de GTA 6.\n\nAntes de irte, revisa las jaulas de bateo en el lado norte: ahí está el bate único Buntosaurus Bat.\n\nEl juego tiene tres campos de minigolf. Los otros dos (King Gator y Frontier) cobran, y terminar dos de los tres cuenta para el 100%.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Xbox & Play, PowerPyx, GTABase, VICE, Game8, egamers (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "minigolf GTA 6",
+   "minigolf gratis GTA 6",
+   "Dino Golf GTA 6",
+   "bate Buntosaurus GTA 6",
+   "Frogswater GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://xboxplay.games/gta-6/gta-6-all-mini-golf-course-locations-amp-map-guide-77679",
+  "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+  "https://www.gtabase.com/side-missions/gta-6/mini-golf",
+  "https://www.vice.com/en/article/5-of-the-most-ridiculous-things-you-can-buy-in-gta-6-including-20000-grillz/",
+  "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+  "https://game8.co/games/GTA-6/archives/639188",
+  "https://egamers.io/gta-6-golf-and-pool-guide-every-course-table-and-opponent-location/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: prices of the other courses (guides differ), the golf challenges line (one source).",
+ "proposal_id": "dec25-batchc:gta6-dino-golf-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Dino Golf is just south of Frogswater in Kelly County",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "south of Frogswater"
+   ],
+   "keywords_es": [
+    "sur de Frogswater"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-mini-golf-course-locations-amp-map-guide-77679",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Kelly County farmland immediately south of Frogswater",
+     "quote": "Kelly County farmland immediately south of Frogswater",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d01ad413ad193faf",
+      "q": "6dfba70b5513",
+      "fetched": "2026-12-25T17:09:28Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Dino Golf Challenge – Kelly County > Frogswater",
+     "quote": "Dino Golf Challenge – Kelly County > Frogswater",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eece0b4ad8a7fce9",
+      "q": "10a9718da597",
+      "fetched": "2026-12-24T07:53:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/mini-golf",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Dino Golf Challenge is located in Kelly County, south of the Thrillbilly Mud Club.",
+     "quote": "Dino Golf Challenge is located in Kelly County, south of the Thrillbilly Mud Club.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d1fa9a0e668ecdd9",
+      "q": "068c6a14e63a",
+      "fetched": "2026-12-25T17:10:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is free: no staff, pick up a putter from the ground",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "free mini golf",
+    "putter"
+   ],
+   "keywords_es": [
+    "minigolf gratis",
+    "palo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/mini-golf",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "this mini-golf location doesn’t have a vendor that you pay to begin",
+     "quote": "this mini-golf location doesn’t have a vendor that you pay to begin",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d1fa9a0e668ecdd9",
+      "q": "2d282606ca86",
+      "fetched": "2026-12-25T17:10:23Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/mini-golf",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "GTA 6 players should look for one of the abandoned Mini Putters on the ground",
+     "quote": "GTA 6 players should look for one of the abandoned Mini Putters on the ground",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d1fa9a0e668ecdd9",
+      "q": "71814783d8c4",
+      "fetched": "2026-12-25T17:10:23Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-mini-golf-course-locations-amp-map-guide-77679",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Free (derelict site); collect any mini-putter from around the course",
+     "quote": "Free (derelict site); collect any mini-putter from around the course",
+     "publisher": "Xbox & Play",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d01ad413ad193faf",
+      "q": "7a28c4cc72bf",
+      "fetched": "2026-12-25T17:09:28Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/5-of-the-most-ridiculous-things-you-can-buy-in-gta-6-including-20000-grillz/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "it’s very affordable, especially including the abandoned Dino course (which is free)",
+     "quote": "it’s very affordable, especially including the abandoned Dino course (which is free)",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "c70ebd6b43cb1411",
+      "q": "0f4947fba146",
+      "fetched": "2026-12-24T08:31:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Buntosaurus Bat is in the batting cages at the course",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "batting cages",
+    "Buntosaurus"
+   ],
+   "keywords_es": [
+    "jaulas de bateo",
+    "Buntosaurus"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-weapon-variants-locations/",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "Kelly County > Frogswater, at the abandoned Dino Golf minigolf course, inside the batting cages on the northeast side of the area.",
+     "quote": "Kelly County > Frogswater, at the abandoned Dino Golf minigolf course, inside the batting cages on the northeast side of the area.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d98ef83aa36687c",
+      "q": "958b723ee5b1",
+      "fetched": "2026-12-25T05:13:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=unique-weapon",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Unique bat. Pick it up next to the red mesh cage near Dino Golf.",
+     "quote": "Unique bat. Pick it up next to the red mesh cage near Dino Golf.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "377608c863d06e43",
+      "q": "dc3d734e2780",
+      "fetched": "2026-12-25T05:12:54Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639188",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "The batting cages themselves are found on the north side of Dino Golf",
+     "quote": "The batting cages themselves are found on the north side of Dino Golf",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f22750a4c8c70c0a",
+      "q": "d7f0eb50a44e",
+      "fetched": "2026-12-25T17:21:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Two of the three mini golf courses count toward 100%",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two of the three"
+   ],
+   "keywords_es": [
+    "dos de los tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/mini-golf",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "You only need to play 2 of the 3 courses to get 1% toward 100% completion.",
+     "quote": "You only need to play 2 of the 3 courses to get 1% toward 100% completion.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d1fa9a0e668ecdd9",
+      "q": "59ebfe013f7b",
+      "fetched": "2026-12-25T17:10:23Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-golf-and-pool-guide-every-course-table-and-opponent-location/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Two of the mini-golf courses, at minimum.",
+     "quote": "Two of the mini-golf courses, at minimum.",
+     "publisher": "egamers",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8d535775d0713f51",
+      "q": "e7488df7d722",
+      "fetched": "2026-12-24T07:53:04Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-golf-course-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Completing at least 2 of the Mini Golf courses is required for the 100% Completion Checklist",
+     "quote": "Completing at least 2 of the Mini Golf courses is required for the 100% Completion Checklist",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eece0b4ad8a7fce9",
+      "q": "13233d2c3f16",
+      "fetched": "2026-12-24T07:53:04Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FREE MINI GOLF",
+   "text": "GTA 6 has free mini golf, and a unique bat.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FREE MINI GOLF",
+     "+ BUNTOSAURUS BAT"
+    ],
+    "pink": [
+     "+ BUNTOSAURUS BAT"
+    ],
+    "seed": 6019
+   },
+   "headline_es": "MINIGOLF GRATIS",
+   "text_es": "En GTA 6 hay minigolf gratis y un bate único.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MINIGOLF GRATIS",
+     "+ BATE BUNTOSAURUS"
+    ],
+    "pink": [
+     "+ BATE BUNTOSAURUS"
+    ],
+    "seed": 6019,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SOUTH OF FROGSWATER",
+   "text": "It's Dino Golf, just south of Frogswater.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Frogswater",
+    "label": "Dino Golf",
+    "n": 1,
+    "src": "GTABase · PowerPyx · XboxPlay",
+    "dy": 0.0125
+   },
+   "headline_es": "AL SUR DE FROGSWATER",
+   "text_es": "Es Dino Golf, justo al sur de Frogswater.",
+   "chart_es": {
+    "type": "map",
+    "at": "Frogswater",
+    "label": "Dino Golf",
+    "n": 1,
+    "src": "GTABase · PowerPyx · XboxPlay",
+    "dy": 0.0125,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Nobody works here. Pick up a putter from the ground and play.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Grab a putter",
+    "sub": "from the ground: nobody works here",
+    "seed": 6020,
+    "bg": "photo:media/official/mount-kalaga-02.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Nadie atiende. Toma un palo del suelo y juega.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Toma un palo",
+    "sub": "del suelo: nadie atiende",
+    "seed": 6020,
+    "bg": "photo:media/official/mount-kalaga-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Before you leave, check the batting cages, on the north side.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Batting cages",
+    "sub": "on the north side",
+    "seed": 6021,
+    "bg": "photo:media/official/ambrosia-02.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Antes de irte, revisa las jaulas de bateo, en el lado norte.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Jaulas de bateo",
+    "sub": "en el lado norte",
+    "seed": 6021,
+    "bg": "photo:media/official/ambrosia-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BUNTOSAURUS BAT",
+   "text": "That's where the Buntosaurus Bat is.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BUNTOSAURUS BAT",
+     "ONE OF A KIND"
+    ],
+    "pink": [
+     "ONE OF A KIND"
+    ],
+    "seed": 6022
+   },
+   "headline_es": "BATE BUNTOSAURUS",
+   "text_es": "Ahí está el bate Buntosaurus.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BATE BUNTOSAURUS",
+     "ES ÚNICO"
+    ],
+    "pink": [
+     "ES ÚNICO"
+    ],
+    "seed": 6022,
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "GOING FOR 100%?",
+   "text": "For one hundred percent, finish two of the three mini golf courses.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOING FOR 100%?",
+     "FINISH 2 COURSES"
+    ],
+    "pink": [
+     "FINISH 2 COURSES"
+    ],
+    "seed": 6023
+   },
+   "headline_es": "¿VAS POR EL 100%?",
+   "text_es": "Para el cien por ciento, termina dos de los tres campos de minigolf.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VAS POR EL 100%?",
+     "TERMINA 2 CAMPOS"
+    ],
+    "pink": [
+     "TERMINA 2 CAMPOS"
+    ],
+    "seed": 6023,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FOUND THE BAT?",
+   "text": "Found the bat? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUND THE BAT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6024,
+    "bg": "vice"
+   },
+   "headline_es": "¿TIENES EL BATE?",
+   "text_es": "¿Ya tienes el bate? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TIENES EL BATE?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 6024,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 55,
+ "cta": "SPOT #56 NEXT: FOLLOW",
+ "spot_es": 79,
+ "cta_es": "LUGAR #80 PRONTO: SÍGUENOS"
+}

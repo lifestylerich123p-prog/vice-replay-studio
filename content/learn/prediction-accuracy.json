@@ -1,12 +1,33 @@
 {
  "en": {
-  "n": 0,
+  "n": 2,
   "min_n": 8,
-  "verdict": "insufficient (n=0 < 8): keep the starting weights"
+  "audit_at": "2026-12-25T01:11+00:00",
+  "audit_age": "growth audit 2026-12-25 01:11 UTC, 17 h old",
+  "audit_stale": false,
+  "uploaded_not_in_audit": 3,
+  "in_audit_under_72h": 1,
+  "score_missing": 0,
+  "uploaded_not_in_audit_slugs": [
+   "gta6-jewelry-store-rob-how",
+   "gta6-pc-remote-play",
+   "gta6-style-magazines-how"
+  ],
+  "verdict": "insufficient (n=2 < 8): keep the starting weights; 3 uploaded prediction(s) aren't in the growth audit yet"
  },
  "es": {
-  "n": 0,
+  "n": 1,
   "min_n": 8,
-  "verdict": "insufficient (n=0 < 8): keep the starting weights"
+  "audit_at": "2026-12-25T01:11+00:00",
+  "audit_age": "growth audit 2026-12-25 01:11 UTC, 17 h old",
+  "audit_stale": false,
+  "uploaded_not_in_audit": 2,
+  "in_audit_under_72h": 1,
+  "score_missing": 0,
+  "uploaded_not_in_audit_slugs": [
+   "gta6-jewelry-store-rob-how",
+   "gta6-style-magazines-how"
+  ],
+  "verdict": "insufficient (n=1 < 8): keep the starting weights; 2 uploaded prediction(s) aren't in the growth audit yet"
  }
 }

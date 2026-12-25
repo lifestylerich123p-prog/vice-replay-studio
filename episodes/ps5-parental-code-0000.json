@@ -1,0 +1,528 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-parental-code-0000",
+ "title": "Parents: change this PS5 code today",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a keypad showing four zeros, lettering PARENTS: PS5 CODE / STILL 0000?",
+ "short_title": "Parents: change this PS5 code today 🔑",
+ "short_title_options": [
+  "Parents: change this PS5 code today 🔑",
+  "Parents: your PS5 code may still be 0000 🔑",
+  "PS5 parental controls: change the 0000 code 🔑"
+ ],
+ "short_description": "Parents: one code stops kids from changing the PS5's parental controls. PlayStation says that if you never set it, it's 0000.\n\n1. Sign in as the family manager.\n2. Settings > Family and Parental Controls > PS5 Console Restrictions.\n3. Enter 0000, then choose Change Your Console Restriction Passcode.\n4. On the same screen, set User Creation and Guest Login to Not Allowed. If you don't, a child could make a new account without limits.\n5. Set a login passcode on your own account too: Settings > Users and Accounts > Login Settings > Set a PS5 Login Passcode. Without one, PlayStation says kids may be able to avoid the parental controls.\n\nKeep the new code somewhere safe. If you forget it, you have to reset the PS5, and that deletes its users and games. It can't be undone.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "Parents: did you ever change yours? Yes or no 👇",
+ "short_pinned_comment_es": "Papás: ¿ya lo cambiaron? Sí o no 👇",
+ "tags": [
+  "ps5 parental controls code",
+  "ps5 console restriction passcode",
+  "ps5 default parental code",
+  "change ps5 parental passcode",
+  "ps5 for kids"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Papás: cambien hoy este código de la PS5 🔑",
+  "title_options": [
+   "Papás: cambien hoy este código de la PS5 🔑",
+   "Papás: el código de su PS5 puede ser 0000 🔑"
+  ],
+  "description": "Papás: un código evita que los niños cambien el control parental de la PS5. PlayStation dice que, si nunca lo cambiaste, es 0000.\n\n1. Entra como administrador de la familia.\n2. Configuración > Familia y control parental > Restricciones de la consola PS5.\n3. Escribe 0000 y elige Cambiar tu clave de restricción de la consola.\n4. En la misma pantalla, pon Creación de usuario y acceso de invitado en No permitido. Si no, un niño podría crear una cuenta nueva sin límites.\n5. Pon también una clave de inicio de sesión en tu cuenta: Configuración > Usuarios y cuentas > Configuración de inicio de sesión > Establecer una clave de inicio de sesión de PS5. Sin ella, PlayStation avisa que los menores podrían evadir el control parental.\n\nGuarda bien la clave nueva. Si la olvidas, hay que restablecer la PS5, y eso borra usuarios y juegos. No se puede deshacer.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "control parental ps5",
+   "clave de restricción ps5",
+   "código control parental ps5",
+   "ps5 para niños",
+   "cambiar clave ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/",
+  "https://www.playstation.com/es-mx/support/account/prevent-parental-control-change/",
+  "https://www.playstation.com/en-us/support/hardware/restore-default-settings/",
+  "https://www.playstation.com/es-mx/support/hardware/restore-default-settings/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Until you set your own, the code is 0000",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "0000",
+    "zeros"
+   ],
+   "keywords_es": [
+    "ceros"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3",
+     "quote": "If you haven't set one before, the default is 0000.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d8412599bda773a",
+      "q": "4899ca66b67c",
+      "fetched": "2026-12-25T17:08:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3 (es)",
+     "quote": "Si no has establecido una con anterioridad, la predeterminada es 0000.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "ca7baf19c391c0b6",
+      "q": "8de578dd71a4",
+      "fetched": "2026-12-25T17:08:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Where to change it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "family manager",
+    "Console Restrictions"
+   ],
+   "keywords_es": [
+    "administrador",
+    "Restricciones"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Select Change Your Console Restriction Passcode",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d8412599bda773a",
+      "q": "726bf2098158",
+      "fetched": "2026-12-25T17:08:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Selecciona Cambiar tu clave de restricción de la consola",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "ca7baf19c391c0b6",
+      "q": "c6e88e2dd10b",
+      "fetched": "2026-12-25T17:08:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Forgetting the new code means a reset that deletes users and games",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "reset",
+    "deletes"
+   ],
+   "keywords_es": [
+    "restablecer",
+    "borra"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "If you forget your passcode, you need to reset your PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d8412599bda773a",
+      "q": "933d5b6091f1",
+      "fetched": "2026-12-25T17:08:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/restore-default-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "deletes user and game data as well as any personalized settings",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "42b8404456d935c0",
+      "q": "2925dc7725cd",
+      "fetched": "2026-12-25T17:10:10Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Si olvidas tu clave, deberás restablecer tu consola PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "ca7baf19c391c0b6",
+      "q": "c5ad1f55dd29",
+      "fetched": "2026-12-25T17:08:34Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/restore-default-settings/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "elimina los datos de usuario y de juegos",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "cec9a8d509434454",
+      "q": "913bb55c1216",
+      "fetched": "2026-12-25T17:17:06Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn off new users and guests too",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Guest"
+   ],
+   "keywords_es": [
+    "invitado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Select User Creation and Guest Login",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d8412599bda773a",
+      "q": "f51b8e860622",
+      "fetched": "2026-12-25T17:08:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "Otherwise, child family members may be able to avoid parental controls.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d8412599bda773a",
+      "q": "0f693ba0169c",
+      "fetched": "2026-12-25T17:08:24Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Selecciona Creación de usuario y acceso de invitado",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "ca7baf19c391c0b6",
+      "q": "3dfeddd2e80d",
+      "fetched": "2026-12-25T17:08:34Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/prevent-parental-control-change/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "De lo contrario, los miembros menores de la familia podrían evadir el control parental.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "ca7baf19c391c0b6",
+      "q": "fd136895bdcf",
+      "fetched": "2026-12-25T17:08:34Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "STILL 0000?",
+   "text": "Parents, your PS5 parental code may still be four zeros.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PARENTS: PS5 CODE",
+     "STILL 0000?"
+    ],
+    "pink": [
+     "STILL 0000?"
+    ],
+    "bg": "photo:media/art/code-zero.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "¿TODAVÍA 0000?",
+   "text_es": "Papás, el código parental de la PS5 puede ser cuatro ceros.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PAPÁS: CÓDIGO DE LA PS5",
+     "¿TODAVÍA 0000?"
+    ],
+    "pink": [
+     "¿TODAVÍA 0000?"
+    ],
+    "bg": "photo:media/art/code-zero.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PARENTAL CONTROLS",
+   "text": "Sign in as the family manager. In Settings, open Family and Parental Controls, then PS5 Console Restrictions.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FAMILY AND",
+     "PARENTAL CONTROLS"
+    ],
+    "pink": [
+     "PARENTAL CONTROLS"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "CONTROL PARENTAL",
+   "text_es": "Entra como administrador de la familia. En Configuración, abre Familia y control parental, y Restricciones de la consola PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FAMILIA Y",
+     "CONTROL PARENTAL"
+    ],
+    "pink": [
+     "CONTROL PARENTAL"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHANGE IT PICK YOUR OWN",
+   "text": "Type the zeros, and choose Change Your Console Restriction Passcode.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHANGE IT",
+     "PICK YOUR OWN"
+    ],
+    "pink": [
+     "PICK YOUR OWN"
+    ],
+    "bg": "photo:media/art/code-own.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "CÁMBIALO PON EL TUYO",
+   "text_es": "Escribe los ceros y elige Cambiar tu clave de restricción de la consola.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CÁMBIALO",
+     "PON EL TUYO"
+    ],
+    "pink": [
+     "PON EL TUYO"
+    ],
+    "bg": "photo:media/art/code-own.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "FORGET IT? FULL RESET",
+   "text": "Keep it safe. If you forget it, you must reset the PS5, and that deletes users and games.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FORGET IT?",
+     "FULL RESET"
+    ],
+    "pink": [
+     "FULL RESET"
+    ],
+    "bg": "photo:media/art/code-wipe.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "SE BORRA TODO",
+   "text_es": "Guárdalo bien. Si se te olvida, hay que restablecer la PS5, y eso borra usuarios y juegos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE TE OLVIDA?",
+     "SE BORRA TODO"
+    ],
+    "pink": [
+     "SE BORRA TODO"
+    ],
+    "bg": "photo:media/art/code-wipe.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT ALLOWED",
+   "text": "On the same screen, set User Creation and Guest Login to Not Allowed.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NEW USERS, GUESTS",
+     "NOT ALLOWED"
+    ],
+    "pink": [
+     "NOT ALLOWED"
+    ],
+    "bg": "photo:media/art/code-guest.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "NO PERMITIDO",
+   "text_es": "Ahí mismo, pon Creación de usuario y acceso de invitado en No permitido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "USUARIO NUEVO O INVITADO",
+     "NO PERMITIDO"
+    ],
+    "pink": [
+     "NO PERMITIDO"
+    ],
+    "bg": "photo:media/art/code-guest.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  }
+ ]
+}

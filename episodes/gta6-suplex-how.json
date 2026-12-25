@@ -1,0 +1,556 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-suplex-how",
+ "title": "GTA 6: how to do a suplex (PS5 + Xbox)",
+ "first_frame": "Our lettering 'SUPLEX: 3 STEPS / LUCIA CAN'T' on a GTA 6 picture",
+ "short_title": "GTA 6: how to do a suplex (PS5 + Xbox) 🤼 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6: how to do a suplex (PS5 + Xbox) 🤼 #GTA6 #Shorts",
+  "GTA 6 suplex controls 🤼 #GTA6 #Shorts",
+  "How to suplex in GTA 6: only Jason can 🤼 #GTA6 #Shorts"
+ ],
+ "short_description": "How to do a suplex in GTA 6 (Jason only):\n\n1. Get behind your opponent and hold R2 (RT on Xbox) to grab.\n2. Pull the left stick back, away from where Jason is facing.\n3. Press Square (X on Xbox).\n\nDidn't work? After the grab, hold Square (X) for a moment, let go, and then do steps 2 and 3. Guides differ here: Dexerto always starts with that short hold, XboxPlay uses it to turn the opponent around, and GTABase skips it and says to mash the last press. On Classic controls, use Circle (PS5) or B (Xbox) wherever this says Square or X.\n\nLucia has her own moves. It's a video game wrestling move: don't try it in real life.\n\nSources: GTABase, XboxPlay, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did it work? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Te salió? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 suplex",
+  "GTA 6 how to suplex",
+  "GTA 6 German suplex",
+  "GTA 6 wrestling moves",
+  "GTA 6 fighting controls",
+  "GTA 6 Jason moves",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo hacer un suplex en GTA 6 (PS5 y Xbox) 🤼 #GTA6",
+  "title_options": [
+   "Cómo hacer un suplex en GTA 6 (PS5 y Xbox) 🤼 #GTA6",
+   "Suplex en GTA 6: botones para PS5 y Xbox",
+   "Movimientos de lucha en GTA 6: el suplex"
+  ],
+  "description": "Cómo hacer un suplex en GTA 6 (solo con Jason):\n\n1. Ponte detrás de tu rival y mantén R2 (RT en Xbox) para agarrarlo.\n2. Mueve el stick izquierdo hacia atrás, al lado contrario de donde mira Jason.\n3. Presiona cuadrado (X en Xbox).\n\n¿No te sale? Después de agarrar, mantén cuadrado (X) un momento, suéltalo y haz los pasos 2 y 3. Las fuentes no coinciden en esto: Dexerto siempre empieza con ese toque largo, XboxPlay lo usa para girar al rival y GTABase no lo menciona y dice que presiones muchas veces el último botón. Con los controles clásicos, usa círculo (PS5) o B (Xbox) donde aquí dice cuadrado o X.\n\nLucia tiene sus propios movimientos. Es lucha de videojuego: no lo intentes en la vida real.\n\nFuentes: GTABase, XboxPlay, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "suplex GTA 6",
+   "cómo hacer un suplex GTA 6",
+   "lucha GTA 6",
+   "movimientos de pelea GTA 6",
+   "controles pelea GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+  "https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854",
+  "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+  "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: Rock Bottom input (guides differ), any use on pedestrians.",
+ "proposal_id": "dec25-batchc:gta6-suplex-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The suplex is Jason's move",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Only Jason"
+   ],
+   "keywords_es": [
+    "solo Jason"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "When controlling Jason, players can execute a move like a German Suplex .",
+     "quote": "When controlling Jason, players can execute a move like a German Suplex .",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "f8f20da62b7f7b59",
+      "q": "6bfa90ce8d93",
+      "fetched": "2026-12-23T22:03:20Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Unique Attacks for Jason (German Suplex, Body Slam & Rock Bottom)",
+     "quote": "Unique Attacks for Jason (German Suplex, Body Slam & Rock Bottom)",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "070f0dceaf03772f",
+      "q": "a41f96d369c1",
+      "fetched": "2026-12-25T17:10:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Grab from behind with R2 or RT, stick back, then Square or X",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hold R2",
+    "left stick back",
+    "press Square"
+   ],
+   "keywords_es": [
+    "mantén R2",
+    "stick izquierdo",
+    "presiona cuadrado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+     "quote": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bd1c301dc1638fc8",
+      "q": "2667c35b704e",
+      "fetched": "2026-12-25T17:10:09Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Grab from behind with RT, hold X briefly and let go, then pull the left stick back and press X again",
+     "quote": "Grab from behind with RT, hold X briefly and let go, then pull the left stick back and press X again",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bd1c301dc1638fc8",
+      "q": "617ed93f3aa4",
+      "fetched": "2026-12-25T17:10:09Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "To do so, simply get behind an enemy and input R2 + Left Stick Down + Square (mash).",
+     "quote": "To do so, simply get behind an enemy and input R2 + Left Stick Down + Square (mash).",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "f8f20da62b7f7b59",
+      "q": "7904f85b756f",
+      "fetched": "2026-12-23T22:03:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A short hold of Square after the grab helps",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hold Square for a moment"
+   ],
+   "keywords_es": [
+    "mantén cuadrado un momento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+     "quote": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bd1c301dc1638fc8",
+      "q": "2667c35b704e",
+      "fetched": "2026-12-25T17:10:09Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "for sufficient time to turn opponent so that their back is facing Jason",
+     "quote": "for sufficient time to turn opponent so that their back is facing Jason",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "070f0dceaf03772f",
+      "q": "ff65d44e4052",
+      "fetched": "2026-12-25T17:10:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Back means away from where Jason faces",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "away from where Jason"
+   ],
+   "keywords_es": [
+    "donde mira Jason"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "in the opposite direction to that in which Jason is facing",
+     "quote": "in the opposite direction to that in which Jason is facing",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "070f0dceaf03772f",
+      "q": "ac97d7ddbcb6",
+      "fetched": "2026-12-25T17:10:10Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/fighting-moves-combos/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+     "quote": "Grab from behind with R2, hold Square briefly and let go, then pull the left stick back and press Square again",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bd1c301dc1638fc8",
+      "q": "2667c35b704e",
+      "fetched": "2026-12-25T17:10:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On Classic controls the attack button is Circle or B",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Classic controls"
+   ],
+   "keywords_es": [
+    "controles clásicos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-master-melee-combat-in-gta-6-punches-dodges-grapples",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Classic: Press Circle (PS5) or B (Xbox Series X|S) while grappling",
+     "quote": "Classic: Press Circle (PS5) or B (Xbox Series X|S) while grappling",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4c4ab786ef119023",
+      "q": "a70286ba64e9",
+      "fetched": "2026-12-25T17:10:10Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-combat-moves-wrestling-combos-controls-77854",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Chokeout functions are moved from the Square/X buttons to the Circle",
+     "quote": "Chokeout functions are moved from the Square/X buttons to the Circle",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "070f0dceaf03772f",
+      "q": "ea44ff651258",
+      "fetched": "2026-12-25T17:10:10Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SUPLEX: 3 STEPS",
+   "text": "Only Jason can do a suplex in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SUPLEX: 3 STEPS",
+     "LUCIA CAN'T"
+    ],
+    "pink": [
+     "LUCIA CAN'T"
+    ],
+    "seed": 6073
+   },
+   "headline_es": "SUPLEX: 3 PASOS",
+   "text_es": "En GTA 6, solo Jason puede hacer el suplex.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SUPLEX: 3 PASOS",
+     "LUCIA NO PUEDE"
+    ],
+    "pink": [
+     "LUCIA NO PUEDE"
+    ],
+    "seed": 6073,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Get behind your opponent and hold R2, or RT on Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Grab from behind",
+    "sub": "hold R2 · Xbox: RT",
+    "seed": 6074,
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "src": "GTABase · XboxPlay · Dexerto"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Ponte detrás de tu rival y mantén R2, o RT en Xbox.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Agarra por atrás",
+    "sub": "mantén R2 · Xbox: RT",
+    "seed": 6074,
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "locale": "es",
+    "src": "GTABase · XboxPlay · Dexerto"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Pull the left stick back, away from where Jason is facing.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Pull the stick back",
+    "sub": "away from where Jason faces",
+    "seed": 6075,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Mueve el stick izquierdo al lado contrario de donde mira Jason.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Stick hacia atrás",
+    "sub": "al lado contrario de donde mira Jason",
+    "seed": 6075,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Then press Square. On Xbox, X.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Press Square",
+    "sub": "Xbox: X",
+    "seed": 6076,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Luego presiona cuadrado. En Xbox, X.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Presiona cuadrado",
+    "sub": "Xbox: X",
+    "seed": 6076,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "GRAB, THEN HOLD SQUARE",
+   "text": "Didn't work? After the grab, hold Square for a moment, let go, then do steps two and three.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DIDN'T WORK?",
+     "GRAB, THEN HOLD SQUARE"
+    ],
+    "pink": [
+     "GRAB, THEN HOLD SQUARE"
+    ],
+    "seed": 6077
+   },
+   "headline_es": "AGARRA Y MANTÉN CUADRADO",
+   "text_es": "¿No te sale? Después de agarrar, mantén cuadrado un momento, suéltalo y haz los pasos dos y tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO TE SALE?",
+     "AGARRA Y MANTÉN CUADRADO"
+    ],
+    "pink": [
+     "AGARRA Y MANTÉN CUADRADO"
+    ],
+    "seed": 6077,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CLASSIC CONTROLS?",
+   "text": "On Classic controls, use Circle, or B, instead of Square or X.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CLASSIC CONTROLS?",
+     "CIRCLE OR B"
+    ],
+    "pink": [
+     "CIRCLE OR B"
+    ],
+    "seed": 6078
+   },
+   "headline_es": "¿CONTROL CLÁSICO?",
+   "text_es": "Con los controles clásicos, usa círculo, o B, en lugar de cuadrado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CONTROL CLÁSICO?",
+     "CÍRCULO O B"
+    ],
+    "pink": [
+     "CÍRCULO O B"
+    ],
+    "seed": 6078,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID IT WORK? COMMENT YES",
+   "text": "Did it work? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT WORK?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6079,
+    "bg": "vice"
+   },
+   "headline_es": "¿TE SALIÓ? COMENTA SÍ",
+   "text_es": "¿Te salió? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE SALIÓ?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 6079,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

@@ -113,6 +113,14 @@ def classify(v, med):
     return "OK", "at or above the channel's own medians"
 
 
+def rank(shorts):
+    """Shorts 72 h+ old, strongest first by matched-age views (72 h when known, else views per day). A Short whose
+    views YouTube doesn't give yet (None) can't be placed, so it's left out: missing is never 0 and never a crash."""
+    known = [v for v in shorts if v["age_h"] >= 72 and (v["at_72h"] is not None or v["views"] is not None)]
+    return sorted(known, key=lambda v: v["at_72h"] if v["at_72h"] is not None else 72 * v["views"] / max(v["age_h"], 1),
+                  reverse=True)
+
+
 def audit(lang):
     from .retention import curve, curve_points, report
     from .youtube_upload import channel_ids, req, token_for
@@ -192,9 +200,7 @@ def audit(lang):
     for v in public_shorts:
         v["problem"], v["why"] = classify(v, med)
     # strongest / weakest by matched age (72 h when known, else views per day), only Shorts at least 72 h old
-    ranked = [v for v in public_shorts if v["age_h"] >= 72]
-    key = lambda v: v["at_72h"] if v["at_72h"] is not None else 72 * v["views"] / max(v["age_h"], 1)
-    ranked.sort(key=key, reverse=True)
+    ranked = rank(public_shorts)
     top, bottom = ranked[:10], ranked[-10:][::-1] if len(ranked) > 10 else []
     for v in top + bottom:
         if (v["views"] or 0) >= 30:

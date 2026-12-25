@@ -1531,7 +1531,9 @@ def build(ep, base, slug, segments, vertical, preview, enc, w, h, voice, rate, n
         _recipe2 = int(ep.get("recipe_version") or 0) >= 2
     except (TypeError, ValueError):
         _recipe2 = False
-    cardphotos.reset(safe_scenery=_recipe2)  # photo cards: no picture twice in one video
+    # photo cards: no picture twice in one video; a "where is it" Short never shows a vehicle its line doesn't name
+    cardphotos.reset(safe_scenery=_recipe2,
+                     no_cars=_recipe2 and any((s.get("chart") or {}).get("type") == "map" for s in segments))
     from . import charts as _charts
     sound2, look2 = sound_plan(ep), look_plan(ep)
     typed = []  # sound 2: [time, kind] reveal hits (studio/sound.py TYPED)

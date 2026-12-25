@@ -1,0 +1,552 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "series": "How To",
+  "use_gameplay": false,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "hook_type_es": "immediate-answer",
+  "short_playlist": "GTA 6 Shorts",
+  "mood": "bright",
+  "hashtags": [
+    "GTA6"
+  ],
+  "slug": "gta6-fix-railing-how",
+  "title": "GTA 6: how to fix the railing at Jason's house",
+  "first_frame": "Our lettering 'RAILING WON'T FIX? / WRONG SIDE' on a GTA 6 picture",
+  "short_title": "GTA 6: how to fix the railing at Jason's house 🔨 #GTA6 #Shorts",
+  "short_title_options": [
+    "GTA 6: how to fix the railing at Jason's house 🔨 #GTA6 #Shorts",
+    "GTA 6 fix railing location 🔨 #GTA6 #Shorts",
+    "GTA 6 railing won't fix? Do this 🔨 #GTA6 #Shorts"
+  ],
+  "short_description": "How to fix the railing at Jason's house in GTA 6: you can't do it from the upper deck. Go out the sliding glass door by the TV, turn left and take the stairs on your right down to the deck with the gym gear and the barbecue. The gap is between the squat rack and the ladder, and a paintbrush icon marks it.\n\nHold Triangle on PS5 or Y on Xbox to start, then press R2 or RT for the nails.\n\nDo it in Chapter 1, between the missions Gone Fishing and Coming Home. After that, the repair is no longer available. Every repair you finish improves Jason and Lucia's relationship.\n\nSources: GamesRadar, Shacknews, Game8, VICE, PC Gamer, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+  "pinned_comment": "Did you fix it? Reply ✅ — or 😭 👇",
+  "short_pinned_comment_es": "¿Ya lo arreglaste? Comenta ✅ — o 😭 👇",
+  "tags": [
+    "GTA 6 fix railing",
+    "GTA 6 how to fix the railing",
+    "GTA 6 Jason's house repairs",
+    "GTA 6 repair house",
+    "GTA 6 Chapter 1",
+    "GTA 6 tips",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6tips"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "short_es": {
+    "title": "GTA 6: cómo arreglar el barandal de la casa de Jason 🔨 #GTA6",
+    "title_options": [
+      "GTA 6: cómo arreglar el barandal de la casa de Jason 🔨 #GTA6",
+      "Dónde está el barandal en GTA 6",
+      "Reparar la casa de Jason en GTA 6: barandal"
+    ],
+    "description": "Cómo arreglar el barandal de la casa de Jason en GTA 6: no se puede desde la terraza de arriba. Sal por la puerta corrediza de vidrio junto a la tele, gira a la izquierda y baja por las escaleras de la derecha hasta la terraza con las pesas y la parrilla. El hueco está entre el rack de pesas y la escalera de mano, y lo marca un ícono de brocha.\n\nMantén triángulo en PS5 o Y en Xbox para empezar y presiona R2 o RT para los clavos.\n\nHazlo en el capítulo 1, entre las misiones Gone Fishing y Coming Home. Después, la reparación deja de estar disponible. Cada reparación mejora la relación de Jason y Lucia.\n\nFuentes: GamesRadar, Shacknews, Game8, VICE, PC Gamer, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+    "tags": [
+      "arreglar barandal GTA 6",
+      "reparar casa de Jason GTA 6",
+      "barandal GTA 6",
+      "capítulo 1 GTA 6",
+      "trucos GTA 6",
+      "GTA VI"
+    ]
+  },
+  "sources": [
+    "https://www.gamesradar.com/games/grand-theft-auto/how-to-fix-the-railing-in-gta-6/",
+    "https://www.shacknews.com/article/151406/safehouse-repairs-gta6",
+    "https://game8.co/games/GTA-6/archives/638597",
+    "https://www.vice.com/en/article/gta-6-chapter-1-length-missions-missable-content/",
+    "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+    "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6"
+  ],
+  "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: 'lose a heart' (one source), where Lucia comes from.",
+  "proposal_id": "dec25-batchc:gta6-fix-railing-how",
+  "recipe_version": 2,
+  "claims": [
+    {
+      "claim": "It can't be fixed from the upper deck; go down the stairs to the gym gear",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "down the stairs",
+        "from below"
+      ],
+      "keywords_es": [
+        "baja las escaleras",
+        "desde abajo"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/how-to-fix-the-railing-in-gta-6/",
+          "type": "guide",
+          "published": "2026-11-22",
+          "checked": "direct",
+          "supports": "You can't repair it from this side. Turn left and then take the stairs on your right down to the lower decking where the GTA 6 workout equipment and BBQ are.",
+          "quote": "You can't repair it from this side. Turn left and then take the stairs on your right down to the lower decking where the GTA 6 workout equipment and BBQ are.",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "9cf1945345c12249",
+            "q": "c029ea459354",
+            "fetched": "2026-12-25T17:12:33Z"
+          }
+        },
+        {
+          "url": "https://www.shacknews.com/article/151406/safehouse-repairs-gta6",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "You can find the back deck repairs near the workout equipment",
+          "quote": "You can find the back deck repairs near the workout equipment",
+          "publisher": "Shacknews",
+          "copies": null,
+          "accessed": "2026-12-24",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-24",
+            "sha": "bf9e8f3a10a52361",
+            "q": "5df36e468130",
+            "fetched": "2026-12-24T18:39:09Z"
+          }
+        },
+        {
+          "url": "https://game8.co/games/GTA-6/archives/638597",
+          "type": "guide",
+          "published": "2026-11-20",
+          "checked": "direct",
+          "supports": "The Fix Railing task can be found outside the house by the gym area",
+          "quote": "The Fix Railing task can be found outside the house by the gym area",
+          "publisher": "Game8",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "478255d9b66b8cff",
+            "q": "c2d4154ef51f",
+            "fetched": "2026-12-25T17:12:35Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "The gap is between the squat rack and the ladder",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "squat rack"
+      ],
+      "keywords_es": [
+        "entre las pesas"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.vice.com/en/article/gta-6-chapter-1-length-missions-missable-content/",
+          "type": "guide",
+          "published": "2026-11-21",
+          "checked": "direct",
+          "supports": "If you’re missing the railing prompt, look between the squat rack and the ladder.",
+          "quote": "If you’re missing the railing prompt, look between the squat rack and the ladder.",
+          "publisher": "VICE",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "8d4ce1d5ee608795",
+            "q": "bfe55b5c4ca8",
+            "fetched": "2026-12-25T17:12:36Z"
+          }
+        },
+        {
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-fix-railing-house-repairs/",
+          "type": "guide",
+          "published": "2026-11-20",
+          "checked": "direct",
+          "supports": "You'll spot the paintbrush interact icon on the gap in the railings just between where the ladder and weights are",
+          "quote": "You'll spot the paintbrush interact icon on the gap in the railings just between where the ladder and weights are",
+          "publisher": "PC Gamer",
+          "copies": null,
+          "accessed": "2026-12-23",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-23",
+            "sha": "0a830ce478cd1c01",
+            "q": "fc30f363115a",
+            "fetched": "2026-12-23T21:57:48Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Hold Triangle or Y, then R2 or RT",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Triangle",
+        "R2"
+      ],
+      "keywords_es": [
+        "triángulo",
+        "R2"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/how-to-fix-the-railing-in-gta-6/",
+          "type": "guide",
+          "published": "2026-11-22",
+          "checked": "direct",
+          "supports": "Press and hold the interact button (Triangle or Y) to start the railing fix mini-game.",
+          "quote": "Press and hold the interact button (Triangle or Y) to start the railing fix mini-game.",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "9cf1945345c12249",
+            "q": "17e70519fa9f",
+            "fetched": "2026-12-25T17:12:33Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "press R2 ( RT on Xbox) as many times as required",
+          "quote": "press R2 ( RT on Xbox) as many times as required",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-23",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-23",
+            "sha": "8ce6d456a43df868",
+            "q": "16cbfe17a9d3",
+            "fetched": "2026-12-23T21:57:49Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Each repair improves Jason and Lucia's relationship",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "relationship"
+      ],
+      "keywords_es": [
+        "relación"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "Each repair you complete also improves Jason and Lucia's relationship",
+          "quote": "Each repair you complete also improves Jason and Lucia's relationship",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-23",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-23",
+            "sha": "8ce6d456a43df868",
+            "q": "dfef038ab2fb",
+            "fetched": "2026-12-23T21:57:49Z"
+          }
+        },
+        {
+          "url": "https://game8.co/games/GTA-6/archives/638597",
+          "type": "guide",
+          "published": "2026-11-20",
+          "checked": "direct",
+          "supports": "Upon completing this errand, Lucia also gives you an additional heart when she returns in Coming Home.",
+          "quote": "Upon completing this errand, Lucia also gives you an additional heart when she returns in Coming Home.",
+          "publisher": "Game8",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "478255d9b66b8cff",
+            "q": "ec497bb55882",
+            "fetched": "2026-12-25T17:12:35Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "It is only possible in Chapter 1, before Lucia is home",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Chapter 1"
+      ],
+      "keywords_es": [
+        "capítulo uno"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "the house repairs are permanently missable",
+          "quote": "the house repairs are permanently missable",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-23",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-23",
+            "sha": "8ce6d456a43df868",
+            "q": "1b0f12ab86a5",
+            "fetched": "2026-12-23T21:57:49Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-news/how-to-repair-jasons-house-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "Once Lucia returns from prison, the activity is no longer available.",
+          "quote": "Once Lucia returns from prison, the activity is no longer available.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-23",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-23",
+            "sha": "8ce6d456a43df868",
+            "q": "737c7a7ec1b4",
+            "fetched": "2026-12-23T21:57:49Z"
+          }
+        },
+        {
+          "url": "https://game8.co/games/GTA-6/archives/638597",
+          "type": "guide",
+          "published": "2026-11-20",
+          "checked": "direct",
+          "supports": "Do note that you can gain or lose relationship points if you do certain tasks before Coming Home !",
+          "quote": "Do note that you can gain or lose relationship points if you do certain tasks before Coming Home !",
+          "publisher": "Game8",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "478255d9b66b8cff",
+            "q": "5a726a3b1d74",
+            "fetched": "2026-12-25T17:12:35Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "WRONG SIDE",
+      "text": "In GTA 6 Chapter 1, fix Jason's railing from below.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "RAILING WON'T FIX?",
+          "WRONG SIDE"
+        ],
+        "pink": [
+          "WRONG SIDE"
+        ],
+        "seed": 6061,
+        "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+      },
+      "headline_es": "LADO EQUIVOCADO",
+      "text_es": "El barandal de Jason en GTA 6 se arregla desde abajo.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿BARANDAL ROTO?",
+          "LADO EQUIVOCADO"
+        ],
+        "pink": [
+          "LADO EQUIVOCADO"
+        ],
+        "seed": 6061,
+        "locale": "es",
+        "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+      }
+    },
+    {
+      "headline": "STEP 1",
+      "text": "Go out the sliding door and down the stairs to the gym gear.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 1,
+        "of": 3,
+        "label": "Go down the stairs",
+        "sub": "to the gym gear on the back deck",
+        "seed": 6062,
+        "bg": "photo:media/official/safehouse-vehicles-01.jpg",
+        "src": "GamesRadar · Shacknews · Game8"
+      },
+      "headline_es": "PASO 1",
+      "text_es": "Sal por la puerta corrediza y baja las escaleras hasta las pesas.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 1,
+        "of": 3,
+        "label": "Baja las escaleras",
+        "sub": "hasta las pesas, en la terraza",
+        "seed": 6062,
+        "bg": "photo:media/official/safehouse-vehicles-01.jpg",
+        "locale": "es",
+        "src": "GamesRadar · Shacknews · Game8"
+      }
+    },
+    {
+      "headline": "STEP 2",
+      "text": "Look between the squat rack and the ladder.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 2,
+        "of": 3,
+        "label": "Rack and ladder",
+        "sub": "the gap is between them",
+        "seed": 6063,
+        "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
+      },
+      "headline_es": "PASO 2",
+      "text_es": "Busca entre las pesas y la escalera de mano.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 2,
+        "of": 3,
+        "label": "Pesas y escalera",
+        "sub": "el hueco está en medio",
+        "seed": 6063,
+        "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "STEP 3",
+      "text": "Hold Triangle, or Y on Xbox. Then press R2, or RT, for the nails.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 3,
+        "of": 3,
+        "label": "Hold Triangle or Y",
+        "sub": "then R2 or RT for each nail",
+        "seed": 6064,
+        "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+      },
+      "headline_es": "PASO 3",
+      "text_es": "Mantén triángulo, o Y en Xbox. Luego presiona R2, o RT, para clavar.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 3,
+        "of": 3,
+        "label": "Mantén triángulo o Y",
+        "sub": "luego R2 o RT por cada clavo",
+        "seed": 6064,
+        "bg": "photo:media/official/safehouse-vehicles-01.jpg",
+        "locale": "es"
+      },
+      "result": true,
+      "say_es": "Mantén triángulo, o i griega en Xbox. Luego presiona R2, o RT, para clavar."
+    },
+    {
+      "headline": "WHY DO IT?",
+      "text": "It improves Jason and Lucia's relationship.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "WHY DO IT?",
+          "RELATIONSHIP UP"
+        ],
+        "pink": [
+          "RELATIONSHIP UP"
+        ],
+        "seed": 6065,
+        "bg": "photo:media/official/leonida-keys-01.jpg"
+      },
+      "headline_es": "¿PARA QUÉ?",
+      "text_es": "Mejora la relación de Jason y Lucia.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿PARA QUÉ?",
+          "SUBE LA RELACIÓN"
+        ],
+        "pink": [
+          "SUBE LA RELACIÓN"
+        ],
+        "seed": 6065,
+        "locale": "es",
+        "bg": "photo:media/official/leonida-keys-01.jpg"
+      }
+    },
+    {
+      "headline": "BEFORE COMING HOME",
+      "text": "Do it before the mission Coming Home. After that, it's too late.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "BEFORE COMING HOME",
+          "DON'T WAIT"
+        ],
+        "pink": [
+          "DON'T WAIT"
+        ],
+        "seed": 6066,
+        "bg": "vice"
+      },
+      "headline_es": "ANTES DE COMING HOME",
+      "text_es": "Hazlo en el capítulo uno, antes de Coming Home: después ya no se puede.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "ANTES DE COMING HOME",
+          "NO ESPERES"
+        ],
+        "pink": [
+          "NO ESPERES"
+        ],
+        "seed": 6066,
+        "bg": "vice",
+        "locale": "es"
+      },
+      "say_es": "Hazlo en el capítulo uno, antes de Káming Jom: después ya no se puede."
+    }
+  ],
+  "sound": 2,
+  "look": 2
+}

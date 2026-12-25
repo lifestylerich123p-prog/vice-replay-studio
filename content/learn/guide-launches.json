@@ -1204,7 +1204,8 @@
    ],
    "video_read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
    ],
    "video_readouts": {
     "24 h": {
@@ -1301,6 +1302,56 @@
       "8oPQBaq1BQQ": {
        "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
        "short_views": 96,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "7 d": {
+     "window": "2026-12-15..2026-12-22 PT",
+     "long": {
+      "views": 5,
+      "estimatedMinutesWatched": 1,
+      "averageViewDuration": 59,
+      "averageViewPercentage": 37.13,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "YT_SEARCH": 4,
+      "EXT_URL": 1,
+      "NO_LINK_OTHER": 0
+     },
+     "related_from": {},
+     "shorts": {
+      "ICl4UfUd3eg": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "3ZnShxwD4vQ": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "EhUFepOB3EA": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 18,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "ChmiOLulOvo": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "6j7fonCRcvc": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "8oPQBaq1BQQ": {
+       "placement": "related video pending (owner action related:vehicles-guide-6, after 7:00 AM ET Dec 15)",
+       "short_views": 97,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       }
      }
@@ -2120,7 +2171,10 @@
       }
      }
     }
-   }
+   },
+   "read_out": [
+    "24 h"
+   ]
   },
   {
    "id": "rare-cars-2026-12",
@@ -2249,7 +2303,10 @@
       }
      }
     }
-   }
+   },
+   "read_out": [
+    "24 h"
+   ]
   }
  ]
 }

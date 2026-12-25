@@ -1,0 +1,565 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-controller-charge-rest-mode",
+ "title": "PS5 off? Your controller won't charge",
+ "hook_type": "surprise",
+ "first_frame": "Our drawing of a dark console with a controller plugged in and no light, lettering PS5 OFF? / CONTROLLER WON'T CHARGE",
+ "short_title": "PS5 off? Your controller won't charge 🔋",
+ "short_title_options": [
+  "PS5 off? Your controller won't charge 🔋",
+  "Charge your PS5 controller overnight the right way 🔋",
+  "PS5 controller not charging? Check this 🔋"
+ ],
+ "short_description": "PlayStation says it plainly: while the PS5 is off, it can't charge controllers. In rest mode it can.\n\n1. Settings > System > Power Saving > Features Available in Rest Mode.\n2. Set Supply Power to USB Ports to Always or 3 Hours. On CFI-2000 models you may also see Adaptive, which sets the charging time by the controller's battery level.\n3. Put the PS5 in rest mode with the controller plugged in.\n\nThe controller's light bar blinks orange slowly while it charges and goes off when it's done. With 3 Hours, charging can stop before the battery is full: check it under Accessories in the control center.\n\nPlayStation also notes that rest mode features use extra power.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "Rest mode or fully off: what do you use at night? 👇",
+ "short_pinned_comment_es": "¿La dejas en reposo o apagada en la noche? 👇",
+ "tags": [
+  "ps5 controller not charging",
+  "charge ps5 controller in rest mode",
+  "ps5 rest mode usb",
+  "ps5 controller charging light",
+  "ps5 controller battery"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿PS5 apagada? Tu control no se carga 🔋",
+  "title_options": [
+   "¿PS5 apagada? Tu control no se carga 🔋",
+   "Carga tu control de PS5 en la noche así 🔋"
+  ],
+  "description": "PlayStation lo dice claro: apagada, la PS5 no puede cargar los controles. En modo de reposo sí.\n\n1. Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo.\n2. Pon Suministrar energía a los puertos USB en Siempre o 3 horas. En los modelos CFI-2000 también puede aparecer Adaptativa, que ajusta el tiempo de carga según la batería del control.\n3. Deja la PS5 en modo de reposo con el control conectado.\n\nLa barra de luz del control parpadea lento en naranja mientras carga y se apaga al terminar. Con 3 horas, puede dejar de cargar antes de llenar la batería: revísala en Accesorios, en el centro de control.\n\nPlayStation también avisa que el modo de reposo gasta más energía con más funciones activas.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "control ps5 no carga",
+   "cargar control ps5 modo reposo",
+   "ps5 apagada cargar control",
+   "luz naranja control ps5",
+   "batería control ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/",
+  "https://www.playstation.com/en-us/support/hardware/charge-rest-mode/",
+  "https://www.playstation.com/es-mx/support/hardware/charge-rest-mode/",
+  "https://www.playstation.com/en-us/support/hardware/ps5/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5/",
+  "https://www.playstation.com/en-us/support/hardware/power-saving/",
+  "https://www.playstation.com/es-mx/support/hardware/power-saving/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "A PS5 that is off can't charge controllers",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "off",
+    "charge"
+   ],
+   "keywords_es": [
+    "apagada",
+    "cargar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1",
+     "quote": "While off, the console can't charge controllers",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7f1aaff87474691b",
+      "q": "5d3a40b1b0d5",
+      "fetched": "2026-12-25T09:27:53Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1 (es)",
+     "quote": "Mientras está apagada, la consola no puede cargar los controles",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "976d11ac8ead70e7",
+      "q": "b7601dac9ec7",
+      "fetched": "2026-12-25T09:27:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Rest mode can charge it: menu and options",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Rest Mode",
+    "USB"
+   ],
+   "keywords_es": [
+    "reposo",
+    "USB"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/charge-rest-mode/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3",
+     "quote": "Select Power Saving > Features Available in Rest Mode",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f1fc2c8be2261310",
+      "q": "90ebb1a323d6",
+      "fetched": "2026-12-25T17:08:18Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/charge-rest-mode/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Set Supply Power to USB Ports to Always or 3 Hours.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f1fc2c8be2261310",
+      "q": "852b67ab3f43",
+      "fetched": "2026-12-25T17:08:18Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/charge-rest-mode/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "connect a compatible controller or accessory to your console using the included USB cable to start charging",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f1fc2c8be2261310",
+      "q": "a25ca8985411",
+      "fetched": "2026-12-25T17:08:18Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/charge-rest-mode/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Establece Suministrar energía a los puertos USB en Siempre o 3 horas.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "1cd1c2715ad669d2",
+      "q": "2fb149ef6446",
+      "fetched": "2026-12-25T17:08:19Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Slow orange blink while charging, off when done",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "orange"
+   ],
+   "keywords_es": [
+    "naranja"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 5 and 6",
+     "quote": "After charging is complete, the light bar turns off.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7f19a22842dd25a0",
+      "q": "3b93311875dc",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/charge-rest-mode/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "parpadea lentamente en color naranja",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "1cd1c2715ad669d2",
+      "q": "1be1ef875931",
+      "fetched": "2026-12-25T17:08:19Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Rest mode features use more power",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "power"
+   ],
+   "keywords_es": [
+    "energía"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "The more features you enable, the more power your PS5 console consumes while in rest mode.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6198eb595a1b7c03",
+      "q": "cd268dda6b34",
+      "fetched": "2026-12-25T09:27:50Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "Cuantas más funciones habilites, más energía consumirá la consola PS5 en modo de reposo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "928fed50d7649adf",
+      "q": "37b38ec994b2",
+      "fetched": "2026-12-25T09:27:51Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CONTROLLER WON'T CHARGE",
+   "text": "A PS5 that's off can't charge your controller.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 OFF?",
+     "CONTROLLER WON'T CHARGE"
+    ],
+    "pink": [
+     "CONTROLLER WON'T CHARGE"
+    ],
+    "bg": "photo:media/art/charge-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "NO CARGA EL CONTROL",
+   "text_es": "Una PS5 apagada no puede cargar tu control.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PS5 APAGADA?",
+     "NO CARGA EL CONTROL"
+    ],
+    "pink": [
+     "NO CARGA EL CONTROL"
+    ],
+    "bg": "photo:media/art/charge-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "REST MODE CAN CHARGE IT",
+   "text": "Rest mode can, with one setting.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "REST MODE",
+     "CAN CHARGE IT"
+    ],
+    "pink": [
+     "CAN CHARGE IT"
+    ],
+    "bg": "photo:media/art/charge-rest.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "ASÍ SÍ CARGA",
+   "text_es": "En modo de reposo sí, con un ajuste.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MODO DE REPOSO",
+     "ASÍ SÍ CARGA"
+    ],
+    "pink": [
+     "ASÍ SÍ CARGA"
+    ],
+    "bg": "photo:media/art/charge-rest.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SYSTEM POWER SAVING",
+   "text": "Open Settings, System, Power Saving, then Features Available in Rest Mode.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SYSTEM",
+     "POWER SAVING"
+    ],
+    "pink": [
+     "POWER SAVING"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "AHORRO DE ENERGÍA",
+   "text_es": "Abre Configuración, Sistema, Ahorro de energía, y Funciones disponibles en modo de reposo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SISTEMA",
+     "AHORRO DE ENERGÍA"
+    ],
+    "pink": [
+     "AHORRO DE ENERGÍA"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ALWAYS OR 3 HOURS",
+   "text": "Set Supply Power to USB Ports to Always, or three hours.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "USB PORTS",
+     "ALWAYS OR 3 HOURS"
+    ],
+    "pink": [
+     "ALWAYS OR 3 HOURS"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "SIEMPRE O 3 HORAS",
+   "text_es": "Pon Suministrar energía a los puertos USB en Siempre, o en tres horas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PUERTOS USB",
+     "SIEMPRE O 3 HORAS"
+    ],
+    "pink": [
+     "SIEMPRE O 3 HORAS"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "ENTER REST MODE",
+   "text": "Plug the controller in with a USB cable, and put the PS5 in rest mode.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLUG IT IN",
+     "ENTER REST MODE"
+    ],
+    "pink": [
+     "ENTER REST MODE"
+    ],
+    "bg": "photo:media/art/pad-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "Y PONLA EN REPOSO",
+   "text_es": "Conecta el control con un cable USB y pon la PS5 en modo de reposo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONECTA EL CONTROL",
+     "Y PONLA EN REPOSO"
+    ],
+    "pink": [
+     "Y PONLA EN REPOSO"
+    ],
+    "bg": "photo:media/art/pad-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT'S CHARGING",
+   "text": "The controller's light blinks orange slowly while it charges.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CONTROLLER BLINKS ORANGE",
+     "IT'S CHARGING"
+    ],
+    "pink": [
+     "IT'S CHARGING"
+    ],
+    "bg": "photo:media/art/charge-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "ESTÁ CARGANDO",
+   "text_es": "La luz del control parpadea lento en naranja mientras carga.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL CONTROL PARPADEA",
+     "ESTÁ CARGANDO"
+    ],
+    "pink": [
+     "ESTÁ CARGANDO"
+    ],
+    "bg": "photo:media/art/charge-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LIGHT GOES OFF IT'S DONE",
+   "text": "That light goes off when it's done.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LIGHT GOES OFF",
+     "IT'S DONE"
+    ],
+    "pink": [
+     "IT'S DONE"
+    ],
+    "bg": "photo:media/art/charge-rest.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "SE APAGA LA LUZ TERMINÓ",
+   "text_es": "Cuando termina, esa luz se apaga.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SE APAGA LA LUZ",
+     "TERMINÓ"
+    ],
+    "pink": [
+     "TERMINÓ"
+    ],
+    "bg": "photo:media/art/charge-rest.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  }
+ ]
+}

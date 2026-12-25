@@ -1,0 +1,433 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-hear-footsteps-audio-focus",
+ "title": "PS5 headphone setting for footsteps",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a player with headphones and footprints, lettering PS5 TIP: HEAR / FOOTSTEPS BETTER",
+ "short_title": "PS5 headphone setting for footsteps 🎧",
+ "short_title_options": [
+  "PS5 headphone setting for footsteps 🎧",
+  "Can't hear footsteps on PS5? Try this 🎧"
+ ],
+ "short_description": "PS5 has a headphone setting that raises high sounds, the kind you often hear in footsteps.\n\n1. Put on headphones and lower the volume first: PlayStation warns it can get loud.\n2. Settings > Sound > Volume > Audio Focus.\n3. Turn on Use Audio Focus.\n4. Choose Boost High Pitch.\n\nIt raises other high sounds too, like metallic noises. It only works with headphones, not with TV speakers. Don't see it? Update the console's software. Only one user at a time can use it.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "Headphones or TV speakers? 👇",
+ "short_pinned_comment_es": "¿Juegas con audífonos o con la tele? 👇",
+ "tags": [
+  "hear footsteps ps5",
+  "ps5 audio focus",
+  "ps5 boost high pitch",
+  "best ps5 headphone settings",
+  "ps5 sound settings footsteps"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Ajuste de PS5 para oír los pasos con audífonos 🎧",
+  "title_options": [
+   "Ajuste de PS5 para oír los pasos con audífonos 🎧",
+   "Los pasos en PS5: prueba esto con audífonos 🎧"
+  ],
+  "description": "La PS5 tiene un ajuste para audífonos que sube los sonidos agudos, como los que se oyen a menudo en los pasos.\n\n1. Ponte los audífonos y baja primero el volumen: PlayStation avisa que puede sonar fuerte.\n2. Configuración > Sonido > Volumen > Enfoque de audio.\n3. Activa Usar enfoque de audio.\n4. Elige Mejorar tono alto.\n\nTambién sube otros sonidos agudos, como los metálicos. Solo funciona con audífonos, no con los altavoces de la tele. ¿No te aparece? Actualiza la consola. Solo un usuario a la vez puede usarlo.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "escuchar pasos ps5",
+   "enfoque de audio ps5",
+   "mejorar tono alto ps5",
+   "configuración audífonos ps5",
+   "sonido ps5 pasos"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/audio-focus-ps5/",
+  "https://www.playstation.com/es-mx/support/hardware/audio-focus-ps5/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Boost High Pitch raises high sounds, often heard in footsteps",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "footsteps",
+    "high sounds"
+   ],
+   "keywords_es": [
+    "pasos",
+    "agudos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/audio-focus-ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 4 and 5",
+     "quote": "Amplify high-frequency sounds. These sounds can often be heard in footsteps and metallic noises.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f58e621411f42fd1",
+      "q": "8ff06edc0b7a",
+      "fetched": "2026-12-25T17:08:19Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/audio-focus-ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 4 and 5 (es)",
+     "quote": "A menudo, estos sonidos se pueden escuchar en pasos y sonidos metálicos.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "60b4036d99753be0",
+      "q": "51e7d555df73",
+      "fetched": "2026-12-25T17:08:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Where it is",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Audio Focus"
+   ],
+   "keywords_es": [
+    "Enfoque de audio"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/audio-focus-ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Turn on Use Audio Focus",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f58e621411f42fd1",
+      "q": "0cb9087bec3f",
+      "fetched": "2026-12-25T17:08:19Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/audio-focus-ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Activa Usar enfoque de audio",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "60b4036d99753be0",
+      "q": "e472eb95b315",
+      "fetched": "2026-12-25T17:08:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Headphones only, and it can get loud",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "headphones",
+    "loud"
+   ],
+   "keywords_es": [
+    "audífonos",
+    "fuerte"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/audio-focus-ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 6",
+     "quote": "You must use headphones to use audio focus. You may experience loud headphone sounds when using this feature.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f58e621411f42fd1",
+      "q": "1d97dff9fad7",
+      "fetched": "2026-12-25T17:08:19Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/audio-focus-ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 6 (es)",
+     "quote": "Debes usar auriculares para usar el enfoque de audio.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "60b4036d99753be0",
+      "q": "085896a21f96",
+      "fetched": "2026-12-25T17:08:20Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FOOTSTEPS BETTER",
+   "text": "This PS5 setting can help you hear footsteps.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 TIP: HEAR",
+     "FOOTSTEPS BETTER"
+    ],
+    "pink": [
+     "FOOTSTEPS BETTER"
+    ],
+    "bg": "photo:media/art/ears-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MEJOR LOS PASOS",
+   "text_es": "Este ajuste de la PS5 puede ayudarte a oír los pasos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TRUCO DE PS5: OYE",
+     "MEJOR LOS PASOS"
+    ],
+    "pink": [
+     "MEJOR LOS PASOS"
+    ],
+    "bg": "photo:media/art/ears-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "VOLUME DOWN",
+   "text": "Put on headphones, and lower the volume first. It can get loud.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HEADPHONES ON",
+     "VOLUME DOWN"
+    ],
+    "pink": [
+     "VOLUME DOWN"
+    ],
+    "bg": "photo:media/art/ears-low.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "BAJA EL VOLUMEN",
+   "text_es": "Ponte audífonos y baja primero el volumen, porque puede sonar fuerte.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PONTE AUDÍFONOS",
+     "BAJA EL VOLUMEN"
+    ],
+    "pink": [
+     "BAJA EL VOLUMEN"
+    ],
+    "bg": "photo:media/art/ears-low.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AUDIO FOCUS",
+   "text": "In Settings, open Sound, Volume, Audio Focus, and turn it on.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOUND, VOLUME",
+     "AUDIO FOCUS"
+    ],
+    "pink": [
+     "AUDIO FOCUS"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "ENFOQUE DE AUDIO",
+   "text_es": "En Configuración, abre Sonido, Volumen, Enfoque de audio, y actívalo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SONIDO, VOLUMEN",
+     "ENFOQUE DE AUDIO"
+    ],
+    "pink": [
+     "ENFOQUE DE AUDIO"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHOOSE BOOST HIGH PITCH",
+   "text": "Choose Boost High Pitch.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHOOSE",
+     "BOOST HIGH PITCH"
+    ],
+    "pink": [
+     "BOOST HIGH PITCH"
+    ],
+    "bg": "photo:media/art/ears-up.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "ELIGE MEJORAR TONO ALTO",
+   "text_es": "Elige Mejorar tono alto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ELIGE",
+     "MEJORAR TONO ALTO"
+    ],
+    "pink": [
+     "MEJORAR TONO ALTO"
+    ],
+    "bg": "photo:media/art/ears-up.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "HIGH SOUNDS GET LOUDER",
+   "text": "It raises high sounds, the kind you often hear in footsteps.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIGH SOUNDS",
+     "GET LOUDER"
+    ],
+    "pink": [
+     "GET LOUDER"
+    ],
+    "bg": "photo:media/art/ears-up.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "LOS AGUDOS SUENAN MÁS",
+   "text_es": "Sube los sonidos agudos, como los que suelen tener los pasos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LOS AGUDOS",
+     "SUENAN MÁS"
+    ],
+    "pink": [
+     "SUENAN MÁS"
+    ],
+    "bg": "photo:media/art/ears-up.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT WON'T WORK",
+   "text": "It doesn't work with TV speakers.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TV SPEAKERS?",
+     "IT WON'T WORK"
+    ],
+    "pink": [
+     "IT WON'T WORK"
+    ],
+    "bg": "photo:media/art/ears-tv.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "NO FUNCIONA",
+   "text_es": "Con los altavoces de la tele no funciona.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON LA TELE?",
+     "NO FUNCIONA"
+    ],
+    "pink": [
+     "NO FUNCIONA"
+    ],
+    "bg": "photo:media/art/ears-tv.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  }
+ ]
+}

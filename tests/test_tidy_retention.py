@@ -43,7 +43,9 @@ def test_a_folder_another_render_just_made_is_kept(tmp_path, monkeypatch):
     new, old = tmp_path / "output" / "b" / "work_b-short", tmp_path / "output" / "a" / "work_a-short"
     new.mkdir(parents=True)
     old.mkdir(parents=True)
-    hours_ago = time.time() - 3 * 3600
+    now = time.time()  # both times from the test's own clock: GitHub also runs the tests with the date moved forward
+    hours_ago = now - 3 * 3600
+    os.utime(new, (now, now))
     os.utime(old, (hours_ago, hours_ago))
     tidy.clean(False)
     assert new.is_dir() and not old.exists()

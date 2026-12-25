@@ -1,0 +1,559 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "series": "How To",
+  "use_gameplay": false,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "hook_type_es": "immediate-answer",
+  "short_playlist": "GTA 6 Shorts",
+  "mood": "bright",
+  "hashtags": [
+    "GTA6"
+  ],
+  "slug": "gta6-radio-on-foot-how",
+  "title": "GTA 6: how to listen to the radio on foot",
+  "first_frame": "Our lettering 'RADIO ON FOOT / YOU NEED EARBUDS' on a GTA 6 picture",
+  "short_title": "GTA 6: how to listen to the radio on foot 🎧 #GTA6 #Shorts",
+  "short_title_options": [
+    "GTA 6: how to listen to the radio on foot 🎧 #GTA6 #Shorts",
+    "GTA 6 where to buy headphones 🎧 #GTA6 #Shorts",
+    "GTA 6 radio while walking: how to 🎧 #GTA6 #Shorts"
+  ],
+  "short_description": "How to listen to the radio on foot in GTA 6: buy earbuds or headphones at an electronics store. One of the first you can reach is Zeke's Gadgets in Hamlet, the town north of Key Lento. Shacknews and GTABase list $119; GTABase says that's for black or white, and other colors cost $139.\n\nIf they're not on already, hold L1 (LB on Xbox), press R1 (RB) for the items tab and equip them. Then hold left on the D-pad to pick a station, the same as in a car. No sound? Press X (A on Xbox) in that menu to turn it on.\n\nElectronics stores get a headphone icon on the map once you uncover their area. GamesRadar+ says Jason and Lucia each need their own pair.\n\nSources: Shacknews, GTABase, GamesRadar, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+  "pinned_comment": "What do you play while you walk? 👇",
+  "short_pinned_comment_es": "¿Qué escuchas mientras caminas? 👇",
+  "tags": [
+    "GTA 6 radio on foot",
+    "GTA 6 headphones",
+    "GTA 6 where to buy headphones",
+    "GTA 6 earbuds",
+    "GTA 6 Zeke's Gadgets",
+    "GTA 6 Hamlet",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6tips"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "short_es": {
+    "title": "GTA 6: cómo escuchar la radio a pie 🎧 #GTA6",
+    "title_options": [
+      "GTA 6: cómo escuchar la radio a pie 🎧 #GTA6",
+      "Dónde comprar audífonos en GTA 6",
+      "Radio caminando en GTA 6: cómo ponerla"
+    ],
+    "description": "Cómo escuchar la radio a pie en GTA 6: compra audífonos en una tienda de electrónica. Una de las primeras es Zeke's Gadgets, en Hamlet, el pueblo al norte de Key Lento. Shacknews y GTABase ponen $119; según GTABase, es el precio en negro o blanco, y los demás colores cuestan $139.\n\nSi todavía no los llevas puestos, mantén L1 (LB en Xbox), presiona R1 (RB) para ir a objetos y póntelos. Luego mantén izquierda en la cruceta para elegir la estación, igual que en un carro. ¿No suena? Presiona X (A en Xbox) en ese menú para encenderla.\n\nLas tiendas de electrónica salen en el mapa con un ícono de audífonos cuando descubres la zona. GamesRadar+ dice que Jason y Lucia necesitan un par cada uno.\n\nFuentes: Shacknews, GTABase, GamesRadar, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+    "tags": [
+      "radio a pie GTA 6",
+      "audífonos GTA 6",
+      "dónde comprar audífonos GTA 6",
+      "Zeke's Gadgets GTA 6",
+      "Hamlet GTA 6",
+      "GTA VI"
+    ]
+  },
+  "sources": [
+    "https://www.shacknews.com/article/151414/how-to-get-headphones-gta6",
+    "https://www.gtabase.com/gta-6/articles/how-to-listen-to-music-on-foot-in-gta-6",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+    "https://www.powerpyx.com/gta-6-all-electronics-stores-locations/"
+  ],
+  "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: 'they block all sound' (one source), over-ear headphone prices.",
+  "proposal_id": "dec25-batchc:gta6-radio-on-foot-how",
+  "recipe_version": 2,
+  "claims": [
+    {
+      "claim": "Zeke's Gadgets in Hamlet sells them",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Zeke's Gadgets"
+      ],
+      "keywords_es": [
+        "Zeke's Gadgets"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.shacknews.com/article/151414/how-to-get-headphones-gta6",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "One of the first ones you can find is Zeke’s Gadgets in Hamlet.",
+          "quote": "One of the first ones you can find is Zeke’s Gadgets in Hamlet.",
+          "publisher": "Shacknews",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "8cbbcff5176d583c",
+            "q": "05854807c9dd",
+            "fetched": "2026-12-25T17:11:28Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-listen-to-music-on-foot-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-23",
+          "checked": "direct",
+          "supports": "The shop Zeke's Gadgets sells headphones , their only item at the start of the game",
+          "quote": "The shop Zeke's Gadgets sells headphones , their only item at the start of the game",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "87783eb6245a3b3d",
+            "q": "d91aa66f6fa7",
+            "fetched": "2026-12-25T17:09:20Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-listen-to-music-on-foot-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-23",
+          "checked": "direct",
+          "supports": "the nearby built-up area, Hamlet, does contain one of these shops, which is only about 3 miles from Jason's first safehouse",
+          "quote": "the nearby built-up area, Hamlet, does contain one of these shops, which is only about 3 miles from Jason's first safehouse",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "87783eb6245a3b3d",
+            "q": "03555ee66167",
+            "fetched": "2026-12-25T17:09:20Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "The cheapest pair costs $119",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "one hundred nineteen"
+      ],
+      "keywords_es": [
+        "ciento diecinueve"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.shacknews.com/article/151414/how-to-get-headphones-gta6",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "Headphones cost $119 here, and come in six different colors.",
+          "quote": "Headphones cost $119 here, and come in six different colors.",
+          "publisher": "Shacknews",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "8cbbcff5176d583c",
+            "q": "8b9d6193702f",
+            "fetched": "2026-12-25T17:11:28Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-listen-to-music-on-foot-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-23",
+          "checked": "direct",
+          "supports": "They cost $119 for a white or black pair, or $139 for any other color.",
+          "quote": "They cost $119 for a white or black pair, or $139 for any other color.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "87783eb6245a3b3d",
+            "q": "9e0d332935b2",
+            "fetched": "2026-12-25T17:09:20Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Put them on from the items tab of the weapon wheel",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "go to items"
+      ],
+      "keywords_es": [
+        "ve a objetos"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "Hold L1/LB to open your loadout and press R1/RB to navigate to the items tab.",
+          "quote": "Hold L1/LB to open your loadout and press R1/RB to navigate to the items tab.",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "19ee9f147b914b98",
+            "q": "a34843c08aaf",
+            "fetched": "2026-12-25T17:11:28Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-listen-to-music-on-foot-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-23",
+          "checked": "direct",
+          "supports": "You need to first bring up the weapons menu and switch to items.",
+          "quote": "You need to first bring up the weapons menu and switch to items.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "87783eb6245a3b3d",
+            "q": "3f3c778a824f",
+            "fetched": "2026-12-25T17:09:20Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Hold left on the D-pad for the radio",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "hold left"
+      ],
+      "keywords_es": [
+        "mantén izquierda"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.shacknews.com/article/151414/how-to-get-headphones-gta6",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "hold left on the d-pad, just as you would in a vehicle, and press X or A to turn them on",
+          "quote": "hold left on the d-pad, just as you would in a vehicle, and press X or A to turn them on",
+          "publisher": "Shacknews",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "8cbbcff5176d583c",
+            "q": "4f6db4a56ebb",
+            "fetched": "2026-12-25T17:11:28Z"
+          }
+        },
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "holding Left on the D-pad to access the radio stations and on-demand podcasts",
+          "quote": "holding Left on the D-pad to access the radio stations and on-demand podcasts",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "19ee9f147b914b98",
+            "q": "cae776e60b63",
+            "fetched": "2026-12-25T17:11:28Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Electronics stores get a headphone icon once uncovered",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "icon shows up"
+      ],
+      "keywords_es": [
+        "ícono aparece"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/how-to-listen-to-music-on-foot-in-gta-6",
+          "type": "guide",
+          "published": "2026-11-23",
+          "checked": "direct",
+          "supports": "Electronic shops are marked on the map by a pair of headphones.",
+          "quote": "Electronic shops are marked on the map by a pair of headphones.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "87783eb6245a3b3d",
+            "q": "d972450a1865",
+            "fetched": "2026-12-25T17:09:20Z"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-electronics-stores-locations/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "When unfogging the map , they get marked automatically with an orange headphone icon",
+          "quote": "When unfogging the map , they get marked automatically with an orange headphone icon",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "0f49e1eb7dfd9bd3",
+            "q": "f5eb8b9a41e4",
+            "fetched": "2026-12-25T17:12:05Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "GamesRadar says each character needs a pair",
+      "material": false,
+      "kind": "instruction",
+      "keywords": [
+        "According to GamesRadar"
+      ],
+      "keywords_es": [
+        "Según GamesRadar"
+      ],
+      "wording": "hedged",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "remember that both Jason and Lucia will need to purchase their own",
+          "quote": "remember that both Jason and Lucia will need to purchase their own",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "19ee9f147b914b98",
+            "q": "dcf41da7b330",
+            "fetched": "2026-12-25T17:11:28Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "RADIO ON FOOT",
+      "text": "You can play GTA 6's radio while you walk.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "RADIO ON FOOT",
+          "YOU NEED EARBUDS"
+        ],
+        "pink": [
+          "YOU NEED EARBUDS"
+        ],
+        "seed": 6080,
+        "bg": "photo:media/official/vice-city-08.jpg"
+      },
+      "headline_es": "RADIO A PIE",
+      "text_es": "En GTA 6 puedes oír la radio mientras caminas.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "RADIO A PIE",
+          "NECESITAS AUDÍFONOS"
+        ],
+        "pink": [
+          "NECESITAS AUDÍFONOS"
+        ],
+        "seed": 6080,
+        "locale": "es",
+        "bg": "photo:media/official/vice-city-08.jpg"
+      }
+    },
+    {
+      "headline": "STEP 1",
+      "text": "Buy earbuds at Zeke's Gadgets, in Hamlet, for one hundred nineteen dollars.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 1,
+        "of": 3,
+        "label": "Buy earbuds",
+        "sub": "Zeke's Gadgets, in Hamlet: $119",
+        "seed": 6081,
+        "bg": "photo:media/official/leonida-keys-01.jpg",
+        "src": "Shacknews · GTABase"
+      },
+      "headline_es": "PASO 1",
+      "text_es": "Compra audífonos en Zeke's Gadgets, en Hamlet, por ciento diecinueve dólares.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 1,
+        "of": 3,
+        "label": "Compra audífonos",
+        "sub": "Zeke's Gadgets, en Hamlet: $119",
+        "seed": 6081,
+        "bg": "photo:media/official/leonida-keys-01.jpg",
+        "locale": "es",
+        "src": "Shacknews · GTABase"
+      },
+      "say_es": "Compra audífonos en Síks Gádyets, en Hamlet, por ciento diecinueve dólares."
+    },
+    {
+      "headline": "STEP 2",
+      "text": "Not on yet? In the weapon wheel, go to items and equip them.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 2,
+        "of": 3,
+        "label": "Put them on",
+        "sub": "hold L1/LB, press R1/RB for items",
+        "seed": 6082,
+        "bg": "photo:media/official/vice-city-10.jpg"
+      },
+      "headline_es": "PASO 2",
+      "text_es": "¿No los llevas puestos? En la rueda de armas, ve a objetos y póntelos.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 2,
+        "of": 3,
+        "label": "Póntelos",
+        "sub": "mantén L1/LB y presiona R1/RB",
+        "seed": 6082,
+        "bg": "photo:media/official/vice-city-10.jpg",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "STEP 3",
+      "text": "Then hold left on the D-pad, and pick a station.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 3,
+        "of": 3,
+        "label": "Hold D-pad left",
+        "sub": "no sound? PS5: X · Xbox: A",
+        "seed": 6083,
+        "bg": "photo:media/official/vice-city-27.jpg"
+      },
+      "headline_es": "PASO 3",
+      "text_es": "Luego mantén izquierda en la cruceta y elige la estación.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 3,
+        "of": 3,
+        "label": "Cruceta a la izquierda",
+        "sub": "¿no suena? PS5: X · Xbox: A",
+        "seed": 6083,
+        "bg": "photo:media/official/vice-city-27.jpg",
+        "locale": "es"
+      },
+      "result": true
+    },
+    {
+      "headline": "NO SHOP ON THE MAP?",
+      "text": "No shop on your map? Drive to Hamlet, and the icon shows up.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "NO SHOP ON THE MAP?",
+          "DRIVE TO HAMLET"
+        ],
+        "pink": [
+          "DRIVE TO HAMLET"
+        ],
+        "seed": 6084
+      },
+      "headline_es": "¿NO SALE LA TIENDA?",
+      "text_es": "¿No sale la tienda en el mapa? Ve hasta Hamlet y el ícono aparece.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿NO SALE LA TIENDA?",
+          "VE HASTA HAMLET"
+        ],
+        "pink": [
+          "VE HASTA HAMLET"
+        ],
+        "seed": 6084,
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "ONE PAIR EACH",
+      "text": "According to GamesRadar, Jason and Lucia each need their own pair.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "ONE PAIR EACH",
+          "JASON AND LUCIA"
+        ],
+        "pink": [
+          "JASON AND LUCIA"
+        ],
+        "seed": 6085,
+        "bg": "vice"
+      },
+      "headline_es": "UN PAR CADA UNO",
+      "text_es": "Según GamesRadar, Jason y Lucia necesitan un par cada uno.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "UN PAR CADA UNO",
+          "JASON Y LUCIA"
+        ],
+        "pink": [
+          "JASON Y LUCIA"
+        ],
+        "seed": 6085,
+        "bg": "vice",
+        "locale": "es"
+      },
+      "say_es": "Según Guéims Radar, Jason y Lucia necesitan un par cada uno."
+    }
+  ],
+  "sound": 2,
+  "look": 2
+}

@@ -1,0 +1,561 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-emancipator-stallion-where",
+ "title": "GTA 6 Emancipator Stallion location + garage code",
+ "first_frame": "Our lettering 'HIDDEN MUSCLE CAR / CODE 120113' on a GTA 6 picture; the official map card with the area pin comes second",
+ "short_title": "GTA 6 Emancipator Stallion location + garage code 🐎 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Emancipator Stallion location + garage code 🐎 #GTA6 #Shorts",
+  "GTA 6 Ambrosia garage code 120113 🐎 #GTA6 #Shorts",
+  "Where to find the Emancipator Stallion in GTA 6 🐎 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Emancipator Stallion in GTA 6: in a locked garage near a rural house, just west of Ambrosia, on the east side of Frogswater. The keypad is on the side door and the code is 120113. The circle on our map marks the area, not the exact door.\n\n📍 Map Spot #52 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nNot there? XboxPlay found it parked outside the garage, so look around first. PowerPyx says standout vehicles don't always spawn: save and reload until it appears. XboxPlay warns that the locals can turn on you, so don't hang around.\n\nIt has no tracker, so you can take it to Moses in Port Gellhorn once you finish his Chapter 2 mission. The listed fee is $10,650, but your first registration with Moses is free. GamerTweak's tip: use it on a car you want to keep.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, Game8, XboxPlay, GTABase, VICE, GamerTweak (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you find it? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya lo encontraste? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Emancipator Stallion",
+  "GTA 6 120113",
+  "GTA 6 Ambrosia garage code",
+  "GTA 6 garage codes",
+  "GTA 6 Stallion location",
+  "GTA 6 hidden cars",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el Emancipator Stallion en GTA 6 + código 🐎 #GTA6",
+  "title_options": [
+   "Dónde está el Emancipator Stallion en GTA 6 + código 🐎 #GTA6",
+   "Código del garaje de Ambrosia en GTA 6: 120113",
+   "Emancipator Stallion en GTA 6: ubicación"
+  ],
+  "description": "Dónde está el Emancipator Stallion en GTA 6: en un garaje cerrado junto a una casa de campo, justo al oeste de Ambrosia, en el lado este de Frogswater. El teclado está en la puerta lateral y el código es 120113. El círculo del mapa marca la zona, no la puerta exacta.\n\n📍 Lugar #76 de nuestra serie del mapa de GTA 6.\n\n¿No está? XboxPlay lo encontró estacionado afuera del garaje: mira alrededor primero. PowerPyx dice que estos carros especiales no siempre aparecen: guarda y carga la partida. XboxPlay avisa que la gente del lugar te puede atacar: no te quedes mucho.\n\nNo tiene rastreador, así que lo puedes llevar con Moses, en Port Gellhorn, cuando termines su misión del capítulo 2. El costo que ponen es de $10,650, pero tu primer registro con Moses es gratis.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, Game8, XboxPlay, GTABase, VICE, GamerTweak (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Emancipator Stallion GTA 6",
+   "120113 GTA 6",
+   "código garaje Ambrosia GTA 6",
+   "carros escondidos GTA 6",
+   "códigos de garaje GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "https://game8.co/games/GTA-6/archives/639051",
+  "https://game8.co/games/GTA-6/archives/649894",
+  "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+  "https://www.gtabase.com/gta-6/vehicles/emancipator-stallion",
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+  "https://gamertweak.com/keep-register-stolen-cars-gta-6/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: colours and Key Cloner (one source each), where the clue is, exact farm (guides don't agree on the picture).",
+ "proposal_id": "dec25-batchc:gta6-emancipator-stallion-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The garage is just west of Ambrosia, by a rural house",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "west of Ambrosia"
+   ],
+   "keywords_es": [
+    "oeste de Ambrosia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-20",
+     "checked": "direct",
+     "supports": "inside a garage west of Ambrosia. The garage code is 120113",
+     "quote": "inside a garage west of Ambrosia. The garage code is 120113",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9f4981b8233d424d",
+      "q": "e4969a12b380",
+      "fetched": "2026-12-25T14:28:42Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639051",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "An isolated garage can be found near a house in the eastside of Frogswater, just west of Ambrosia",
+     "quote": "An isolated garage can be found near a house in the eastside of Frogswater, just west of Ambrosia",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "db209251c156dfa9",
+      "q": "16803040d0a4",
+      "fetched": "2026-12-25T17:08:06Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/649894",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "is inside a locked garage near a rural house at the west side of Ambrosia",
+     "quote": "is inside a locked garage near a rural house at the west side of Ambrosia",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6e22950a39ba9407",
+      "q": "3f42b82291a0",
+      "fetched": "2026-12-25T17:08:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The keypad is on the side door and the code is 120113",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "side door",
+    "one two zero one one three"
+   ],
+   "keywords_es": [
+    "puerta lateral",
+    "uno, dos, cero, uno, uno, tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-20",
+     "checked": "direct",
+     "supports": "The garage code is 120113, enter the code on the keypad on the side door",
+     "quote": "The garage code is 120113, enter the code on the keypad on the side door",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9f4981b8233d424d",
+      "q": "14a61cf40376",
+      "fetched": "2026-12-25T14:28:42Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/649894",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "enter through the side door and enter the code 120113 in the keypad to get inside the garage",
+     "quote": "enter through the side door and enter the code 120113 in the keypad to get inside the garage",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6e22950a39ba9407",
+      "q": "26b1594f71e5",
+      "fetched": "2026-12-25T17:08:05Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/classique-emancipator-stallion-location-in-gta-6-code-78043",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "To open the locked back garage at the farm in Ambrosia enter code 120113",
+     "quote": "To open the locked back garage at the farm in Ambrosia enter code 120113",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "41edc13733d8314a",
+      "q": "f3f76e6aa75f",
+      "fetched": "2026-12-25T17:08:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PowerPyx says save and reload if it isn't there",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "According to PowerPyx"
+   ],
+   "keywords_es": [
+    "Según PowerPyx"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "If a vehicle doesn’t spawn, try manually saving and reloading until it appears.",
+     "quote": "If a vehicle doesn’t spawn, try manually saving and reloading until it appears.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9f4981b8233d424d",
+      "q": "372f7aad4049",
+      "fetched": "2026-12-25T14:28:42Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It has no tracker",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no tracker"
+   ],
+   "keywords_es": [
+    "no tiene rastreador"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/emancipator-stallion",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "uses a traditional key, so you don't need a Key Cloner to steal it. It has no tracker",
+     "quote": "uses a traditional key, so you don't need a Key Cloner to steal it. It has no tracker",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "589133fc84793b28",
+      "q": "b2212b9cf68f",
+      "fetched": "2026-12-25T17:08:04Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/649894",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "Sell Price $2,900 Cost to Register $10,650 Tracker None",
+     "quote": "Sell Price $2,900 Cost to Register $10,650 Tracker None",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6e22950a39ba9407",
+      "q": "7293108216cf",
+      "fetched": "2026-12-25T17:08:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Moses registers cars without a tracker from Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Moses"
+   ],
+   "keywords_es": [
+    "Moses"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "complete Moses’ main story mission in Chapter 2, then bring a car without a tracker to his garage in Port Gellhorn",
+     "quote": "complete Moses’ main story mission in Chapter 2, then bring a car without a tracker to his garage in Port Gellhorn",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba",
+      "q": "e98dc9ff6326",
+      "fetched": "2026-12-20T15:01:47Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "You can find it in Port Gellhorn, and it becomes available after completing his Chapter 2 story mission. However, Moses only accepts vehicles without trackers",
+     "quote": "You can find it in Port Gellhorn, and it becomes available after completing his Chapter 2 story mission. However, Moses only accepts vehicles without trackers",
+     "publisher": "GamerTweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3de006a05026b90d",
+      "q": "17d6c9f679ee",
+      "fetched": "2026-12-25T17:11:31Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "HIDDEN MUSCLE CAR",
+   "text": "There's a muscle car in this locked GTA 6 garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIDDEN MUSCLE CAR",
+     "CODE 120113"
+    ],
+    "pink": [
+     "CODE 120113"
+    ],
+    "seed": 6037
+   },
+   "headline_es": "CARRO ESCONDIDO",
+   "text_es": "Hay un carro escondido en este garaje cerrado de GTA 6.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CARRO ESCONDIDO",
+     "CÓDIGO 120113"
+    ],
+    "pink": [
+     "CÓDIGO 120113"
+    ],
+    "seed": 6037,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WEST OF AMBROSIA",
+   "text": "It's by a rural house, just west of Ambrosia.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Garage (this area)",
+    "n": 1,
+    "src": "PowerPyx · Game8 · XboxPlay",
+    "dx": -0.041,
+    "dy": 0.0
+   },
+   "headline_es": "AL OESTE DE AMBROSIA",
+   "text_es": "Está junto a una casa de campo, justo al oeste de Ambrosia.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Garaje (esta zona)",
+    "n": 1,
+    "src": "PowerPyx · Game8 · XboxPlay",
+    "dx": -0.041,
+    "dy": 0.0,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Use the keypad on the side door.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Side door keypad",
+    "sub": "not the big door",
+    "seed": 6038,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Usa el teclado de la puerta lateral.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Teclado de la puerta",
+    "sub": "la lateral, no la grande",
+    "seed": 6038,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "The code: one two zero one one three.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Enter 120113",
+    "sub": "six numbers",
+    "seed": 6039,
+    "bg": "photo:media/official/ambrosia-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "El código: uno, dos, cero, uno, uno, tres.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Marca 120113",
+    "sub": "seis números",
+    "seed": 6039,
+    "bg": "photo:media/official/ambrosia-01.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "EMANCIPATOR STALLION",
+   "text": "It's the Emancipator Stallion.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EMANCIPATOR",
+     "STALLION"
+    ],
+    "pink": [
+     "STALLION"
+    ],
+    "seed": 6040
+   },
+   "headline_es": "EMANCIPATOR STALLION",
+   "text_es": "Es el Emancipator Stallion.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EMANCIPATOR",
+     "STALLION"
+    ],
+    "pink": [
+     "STALLION"
+    ],
+    "seed": 6040,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT THERE?",
+   "text": "Not there? According to PowerPyx, you should save and reload.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT THERE?",
+     "SAVE AND RELOAD"
+    ],
+    "pink": [
+     "SAVE AND RELOAD"
+    ],
+    "seed": 6041
+   },
+   "headline_es": "¿NO ESTÁ? GUARDA Y CARGA",
+   "text_es": "¿No está? Guarda y carga la partida, según PowerPyx.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO ESTÁ?",
+     "GUARDA Y CARGA"
+    ],
+    "pink": [
+     "GUARDA Y CARGA"
+    ],
+    "seed": 6041,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO TRACKER",
+   "text": "No tracker, so Moses in Port Gellhorn can register it, after his Chapter 2 mission.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO TRACKER",
+     "TAKE IT TO MOSES"
+    ],
+    "pink": [
+     "TAKE IT TO MOSES"
+    ],
+    "seed": 6042,
+    "bg": "vice"
+   },
+   "headline_es": "SIN RASTREADOR",
+   "text_es": "No tiene rastreador: Moses, en Port Gellhorn, lo registra tras su misión del capítulo dos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN RASTREADOR",
+     "LLÉVALO CON MOSES"
+    ],
+    "pink": [
+     "LLÉVALO CON MOSES"
+    ],
+    "seed": 6042,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 52,
+ "cta": "SPOT #53 NEXT: FOLLOW",
+ "spot_es": 76,
+ "cta_es": "LUGAR #77 PRONTO: SÍGUENOS"
+}

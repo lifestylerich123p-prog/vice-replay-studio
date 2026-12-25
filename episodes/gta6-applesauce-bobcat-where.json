@@ -1,0 +1,620 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-applesauce-bobcat-where",
+ "title": "GTA 6 Applesauce Bobcat location + garage code",
+ "first_frame": "Our lettering 'LOCKED PICKUP / CODE 360782' on a GTA 6 picture; the official map card with the orchard pin comes second",
+ "short_title": "GTA 6 Applesauce Bobcat location + garage code 🍎 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Applesauce Bobcat location + garage code 🍎 #GTA6 #Shorts",
+  "GTA 6 apple orchard garage code 360782 🍎 #GTA6 #Shorts",
+  "GTA 6 Red Apple Orchard garage code 🍎 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Applesauce Bobcat in GTA 6: in the locked garage at the Red Apple Orchard, just north of Port Gellhorn. The garage code is 360782. Drive in and follow the road to the right of the main red barn; the keypad is to the right of the garage door.\n\n📍 Map Spot #58 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nBefore you leave: climb the tractor to reach the loft of the barn. There's a silver Randolph Topolski trading card up there, worth $2,250 at a pawnbroker.\n\nWant to keep the truck? It has a standard tracker, so you need a Pay 'n' Spray, from Chapter 3. Guides list $14,750 to register it.\n\nMap: Rockstar Games' official Leonida map. Sources: Shacknews, Game8, GamesRadar, PowerPyx, GamerTweak, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the truck and the card? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya tienes la pickup y la carta? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Applesauce Bobcat",
+  "GTA 6 360782",
+  "GTA 6 apple orchard garage code",
+  "GTA 6 Red Apple Orchard",
+  "GTA 6 garage codes",
+  "GTA 6 Port Gellhorn",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está la pickup escondida en GTA 6 + código 🍎 #GTA6",
+  "title_options": [
+   "Dónde está la pickup escondida en GTA 6 + código 🍎 #GTA6",
+   "Applesauce Bobcat en GTA 6: ubicación y código",
+   "Código del garaje de Red Apple Orchard en GTA 6"
+  ],
+  "description": "Dónde está la Applesauce Bobcat en GTA 6: en el garaje cerrado de Red Apple Orchard, justo al norte de Port Gellhorn. El código del garaje es 360782. Entra y sigue el camino por la derecha del granero rojo principal; el teclado está a la derecha de la puerta del garaje.\n\n📍 Lugar #78 de nuestra serie del mapa de GTA 6.\n\nAntes de irte, trepa al tractor para llegar al altillo del granero: hay una carta coleccionable de Randolph Topolski (versión plata) que vale $2,250 en una casa de empeño.\n\n¿Te quieres quedar con la pickup? Tiene rastreador estándar, así que necesitas un Pay 'n' Spray, desde el capítulo 3. Las guías ponen $14,750 para registrarla.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Shacknews, Game8, GamesRadar, PowerPyx, GamerTweak, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Applesauce Bobcat GTA 6",
+   "360782 GTA 6",
+   "código garaje GTA 6",
+   "Red Apple Orchard GTA 6",
+   "Port Gellhorn GTA 6",
+   "códigos de garaje GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.shacknews.com/article/151604/applesauce-bobcat-location-gta6",
+  "https://game8.co/games/GTA-6/archives/640767",
+  "https://www.shacknews.com/article/151576/red-apple-orchard-garage-code-gta6",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-apple-farm-garage-code-orchard/",
+  "https://game8.co/games/GTA-6/archives/651205",
+  "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+  "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: where the clue is, the signs and the house, colours and sale price (guides differ).",
+ "proposal_id": "dec25-batchc:gta6-applesauce-bobcat-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The garage is at the Red Apple Orchard, just north of Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Red Apple Orchard",
+    "north of Port Gellhorn"
+   ],
+   "keywords_es": [
+    "Red Apple Orchard",
+    "norte de Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151604/applesauce-bobcat-location-gta6",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "is located in the garage at the Red Apple Orchard just north of Port Gellhorn",
+     "quote": "is located in the garage at the Red Apple Orchard just north of Port Gellhorn",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "554652de21a4c3db",
+      "q": "e88dec407f6a",
+      "fetched": "2026-12-25T17:09:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640767",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "The garage where you input the code is located at the back of Farmer Scrumpy's Red Apple Orchard",
+     "quote": "The garage where you input the code is located at the back of Farmer Scrumpy's Red Apple Orchard",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "1a84950a0bb22071",
+      "q": "87a64289428e",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The code is 360782",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "three six zero seven eight two"
+   ],
+   "keywords_es": [
+    "tres, seis, cero, siete, ocho, dos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151576/red-apple-orchard-garage-code-gta6",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "head back to the barn and input 360782 into the keypad to open the garage",
+     "quote": "head back to the barn and input 360782 into the keypad to open the garage",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3fcb50eae2af3285",
+      "q": "3cd000705ec2",
+      "fetched": "2026-12-25T17:09:52Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-apple-farm-garage-code-orchard/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "Armed with the Apple Orchard garage code 360782 , you can go back and enter it into the keypad to open the shutter",
+     "quote": "Armed with the Apple Orchard garage code 360782 , you can go back and enter it into the keypad to open the shutter",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3f7138d339e006e2",
+      "q": "5834bbf75898",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651205",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "needs the code 360782, near a rural house at the west side of Manifest Canyon, north of Port Gellhorn",
+     "quote": "needs the code 360782, near a rural house at the west side of Manifest Canyon, north of Port Gellhorn",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0b458dbe4a7c06a3",
+      "q": "9a72cddda9a6",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-retro-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-25",
+     "checked": "direct",
+     "supports": "inside a locked garage, code is 360782",
+     "quote": "inside a locked garage, code is 360782",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "938f0aa69cdbfc9a",
+      "q": "419e0048d1d5",
+      "fetched": "2026-12-25T17:08:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Climb the tractor to the barn loft",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "tractor",
+    "barn loft"
+   ],
+   "keywords_es": [
+    "tractor",
+    "altillo del granero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151576/red-apple-orchard-garage-code-gta6",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "climb onto the tractor, then onto the roof, and then into the loft",
+     "quote": "climb onto the tractor, then onto the roof, and then into the loft",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3fcb50eae2af3285",
+      "q": "df95c6cdceba",
+      "fetched": "2026-12-25T17:09:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640767",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Go to the back of Red Apple Orchard and climb up the tractor into the open barn window",
+     "quote": "Go to the back of Red Apple Orchard and climb up the tractor into the open barn window",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "1a84950a0bb22071",
+      "q": "30632f8aa146",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There is a silver card worth $2,250",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two thousand two hundred fifty"
+   ],
+   "keywords_es": [
+    "dos mil doscientos cincuenta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-apple-farm-garage-code-orchard/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "Randolph Topolski (Silver) card worth $2,250 when sold at a pawnbroker",
+     "quote": "Randolph Topolski (Silver) card worth $2,250 when sold at a pawnbroker",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3f7138d339e006e2",
+      "q": "c144474503f1",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640767",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "the Randolph Topolski - Silver card that can be sold for 2,250 dollars",
+     "quote": "the Randolph Topolski - Silver card that can be sold for 2,250 dollars",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "1a84950a0bb22071",
+      "q": "289ef11c56cd",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Standard tracker: register at a Pay 'n' Spray from Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pay 'n' Spray"
+   ],
+   "keywords_es": [
+    "Pay 'n' Spray"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-apple-farm-garage-code-orchard/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "only has a standard tracker, so you can take it to a Pay 'N' Spray and either sell it for $4,400 or register it for $14,750",
+     "quote": "only has a standard tracker, so you can take it to a Pay 'N' Spray and either sell it for $4,400 or register it for $14,750",
+     "publisher": "GamesRadar",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3f7138d339e006e2",
+      "q": "f814fb6bf9d5",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651205",
+     "type": "guide",
+     "published": "2026-12-23",
+     "checked": "direct",
+     "supports": "Sell Price $4,000 Cost to Register $14,750 Tracker Standard",
+     "quote": "Sell Price $4,000 Cost to Register $14,750 Tracker Standard",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0b458dbe4a7c06a3",
+      "q": "8907c06c1142",
+      "fetched": "2026-12-25T17:09:51Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Standard Tracker vehicles become eligible for registration at Pay ‘n’ Spray from Chapter 3",
+     "quote": "Standard Tracker vehicles become eligible for registration at Pay ‘n’ Spray from Chapter 3",
+     "publisher": "GamerTweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "3de006a05026b90d",
+      "q": "578fb80a69de",
+      "fetched": "2026-12-25T17:11:31Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Once you unlock registration at Pay ’n’ Spray in Chapter 3, you can use those shops to keep cars with Standard Trackers",
+     "quote": "Once you unlock registration at Pay ’n’ Spray in Chapter 3, you can use those shops to keep cars with Standard Trackers",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba",
+      "q": "630d195e9d4a",
+      "fetched": "2026-12-20T15:01:47Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "LOCKED PICKUP",
+   "text": "This GTA 6 orchard hides a pickup and a trading card.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LOCKED PICKUP",
+     "CODE 360782"
+    ],
+    "pink": [
+     "CODE 360782"
+    ],
+    "seed": 6049
+   },
+   "headline_es": "PICKUP ESCONDIDA",
+   "text_es": "Hay una pickup escondida en este garaje cerrado de GTA 6.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PICKUP ESCONDIDA",
+     "CÓDIGO 360782"
+    ],
+    "pink": [
+     "CÓDIGO 360782"
+    ],
+    "seed": 6049,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NORTH OF PORT GELLHORN",
+   "text": "It's at the Red Apple Orchard, just north of Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Red Apple Orchard",
+    "n": 1,
+    "src": "Shacknews · Game8 · GamesRadar+",
+    "dx": 0.044,
+    "dy": -0.062
+   },
+   "headline_es": "NORTE DE PORT GELLHORN",
+   "text_es": "Está en Red Apple Orchard, justo al norte de Port Gellhorn.",
+   "chart_es": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Red Apple Orchard",
+    "n": 1,
+    "src": "Shacknews · Game8 · GamesRadar+",
+    "dx": 0.044,
+    "dy": -0.062,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "The code: three six zero seven eight two.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Enter 360782",
+    "sub": "on the garage keypad",
+    "seed": 6050,
+    "bg": "photo:media/official/mount-kalaga-02.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "El código: tres, seis, cero, siete, ocho, dos.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Marca 360782",
+    "sub": "en el teclado del garaje",
+    "seed": 6050,
+    "bg": "photo:media/official/mount-kalaga-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "APPLESAUCE BOBCAT",
+   "text": "Inside is the Applesauce Bobcat.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "APPLESAUCE",
+     "BOBCAT"
+    ],
+    "pink": [
+     "BOBCAT"
+    ],
+    "seed": 6051
+   },
+   "headline_es": "APPLESAUCE BOBCAT",
+   "text_es": "Adentro está la Applesauce Bobcat.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "APPLESAUCE",
+     "BOBCAT"
+    ],
+    "pink": [
+     "BOBCAT"
+    ],
+    "seed": 6051,
+    "locale": "es"
+   },
+   "say_es": "Adentro está la Ápel sos Bóbcat."
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Before you leave, climb the tractor and get into the barn loft.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Climb the tractor",
+    "sub": "into the barn loft",
+    "seed": 6052,
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Antes de irte, trepa al tractor y entra al altillo del granero.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Trepa al tractor",
+    "sub": "y entra al altillo del granero",
+    "seed": 6052,
+    "bg": "photo:media/official/mount-kalaga-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TRADING CARD",
+   "text": "There's a trading card worth two thousand two hundred fifty dollars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TRADING CARD",
+     "WORTH $2,250"
+    ],
+    "pink": [
+     "WORTH $2,250"
+    ],
+    "seed": 6053
+   },
+   "headline_es": "CARTA COLECCIONABLE",
+   "text_es": "Hay una carta coleccionable que vale dos mil doscientos cincuenta dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CARTA COLECCIONABLE",
+     "VALE $2,250"
+    ],
+    "pink": [
+     "VALE $2,250"
+    ],
+    "seed": 6053,
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "KEEP THE TRUCK?",
+   "text": "To keep the truck, register it at a Pay 'n' Spray, from Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KEEP THE TRUCK?",
+     "PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "PAY 'N' SPRAY"
+    ],
+    "seed": 6054,
+    "bg": "vice"
+   },
+   "headline_es": "¿TE LA QUEDAS?",
+   "text_es": "Para quedarte con la pickup, regístrala en un Pay 'n' Spray desde el capítulo tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE LA QUEDAS?",
+     "PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "PAY 'N' SPRAY"
+    ],
+    "seed": 6054,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 58,
+ "cta": "SPOT #59 NEXT: FOLLOW",
+ "spot_es": 78,
+ "cta_es": "LUGAR #79 PRONTO: SÍGUENOS"
+}

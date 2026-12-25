@@ -1,22 +1,22 @@
 {
- "at": "2026-12-25T19:37:53.539325+00:00",
+ "at": "2026-12-25T19:25:56.423928+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
    "id": "jFMmXKz9piE",
    "title": "GTA 6 scuba gear: where to get it #GTA6 #Shorts",
-   "age_h": 78.6,
-   "views": 389,
+   "age_h": 78.4,
+   "views": 408,
    "format": "other",
    "slug": "gta6-scuba-gear-where",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 360,
-   "baseline": 114.0,
-   "baseline_n": 8,
+   "baseline": 110,
+   "baseline_n": 9,
    "baseline_group": "same format",
-   "ratio": 3.2,
+   "ratio": 3.3,
    "family": "map",
    "ready": [],
    "scores": {},
@@ -28,7 +28,7 @@
      "key": "miami-la-perle",
      "eligibility": "RESEARCH_REQUIRED",
      "why": "status research",
-     "potential_score": 0.66
+     "potential_score": 0.662
     }
    ],
    "related_existing": [
@@ -37,11 +37,13 @@
     "gta-tier-list-maps",
     "gta6-alien-base-where",
     "gta6-alligators-where",
+    "gta6-applesauce-bobcat-where",
     "gta6-backrooms-where",
     "gta6-barber-shop-where",
     "gta6-black-bear-where",
     "gta6-black-panther-where",
     "gta6-bravado-banshee-where",
+    "gta6-burnished-alvino-where",
     "gta6-carro-paul-walker-es",
     "gta6-christmas-house-where",
     "gta6-clothing-stores-where",
@@ -49,9 +51,7 @@
     "gta6-demolition-derby-where",
     "gta6-dexter-apartment-map",
     "gta6-dinero-del-loro-es",
-    "gta6-early-helicopter",
-    "gta6-garage-locations",
-    "gta6-ghost-ship-night"
+    "gta6-dino-golf-where"
    ],
    "note": ""
   }

@@ -26,7 +26,8 @@ KNOWN = [("car-grotti-cheetah", "cheetah"), ("car-vapid-stanier", "stanier"),
          ("car-vapid-buggy", "buggy"), ("car-canis-one-eyed-willie", "willie"), ("car-electric-fang", "fang")]
 # Photos of one or more vehicles whose model isn't recorded: never behind a line that names a model.
 UNKNOWN = ("car-", "wyman-car-collection", "rideout-customs", "safehouse-vehicles")
-EXTRA = {"ganado": r"\bganado\b", "willie": r"one[- ]eyed willie", "fang": r"electric fang"}
+# "ganado" alone is Spanish for "won" ("has ganado el trofeo") or "cattle", so that car needs its make.
+EXTRA = {"ganado": r"\bvapid ganado\b", "willie": r"one[- ]eyed willie", "fang": r"electric fang"}
 
 
 def models():

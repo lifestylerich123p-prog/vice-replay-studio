@@ -1,0 +1,394 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "series": "How To",
+  "use_gameplay": false,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "hook_type_es": "immediate-answer",
+  "short_playlist": "GTA 6 Shorts",
+  "mood": "bright",
+  "hashtags": [
+    "GTA6"
+  ],
+  "slug": "gta6-leave-engine-running-how",
+  "title": "GTA 6: how to leave the car engine running",
+  "first_frame": "Our lettering 'GET OUT / ENGINE STAYS ON' on a GTA 6 picture",
+  "short_title": "GTA 6: how to leave the car engine running 🔑 #GTA6 #Shorts",
+  "short_title_options": [
+    "GTA 6: how to leave the car engine running 🔑 #GTA6 #Shorts",
+    "GTA 6 how to get out with the engine on 🔑 #GTA6 #Shorts",
+    "GTA 6 car controls: keep the engine on 🔑 #GTA6 #Shorts"
+  ],
+  "short_description": "How to leave the engine running in GTA 6: stop the car, then double-tap Triangle on PS5 or Y on Xbox to get out. GTABase says the normal exit turns the engine off, so you have to start it again.\n\nStop first: at speed, GTABase says the accelerator jams and the vehicle keeps going forward.\n\nIt also works on boats: double-tap at the wheel and you can walk around the deck while the boat keeps its course and speed. Stay on board, because it won't wait for you.\n\nChanged your controls? Double-tap your own exit button.\n\nSources: GTABase, GamesRadar (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+  "pinned_comment": "Did you know this one? Reply ✅ — or 😭 👇",
+  "short_pinned_comment_es": "¿Ya lo sabías? Comenta ✅ — o 😭 👇",
+  "tags": [
+    "GTA 6 leave engine running",
+    "GTA 6 keep engine on",
+    "GTA 6 car controls",
+    "GTA 6 boat controls",
+    "GTA 6 hidden controls",
+    "GTA 6 tips",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6tips"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "short_es": {
+    "title": "GTA 6: cómo dejar el motor del carro prendido 🔑 #GTA6",
+    "title_options": [
+      "GTA 6: cómo dejar el motor del carro prendido 🔑 #GTA6",
+      "Cómo bajarte sin apagar el motor en GTA 6",
+      "Controles ocultos de GTA 6: motor prendido"
+    ],
+    "description": "Cómo dejar el motor prendido en GTA 6: frena por completo y presiona dos veces triángulo en PS5 o Y en Xbox para bajarte. GTABase dice que con la salida normal el motor se apaga y tienes que volver a encenderlo.\n\nFrena primero: si vas rápido, GTABase dice que el acelerador se queda trabado y el vehículo sigue avanzando.\n\nTambién sirve en los botes: presiona dos veces en el timón y puedes caminar a bordo mientras el bote mantiene el rumbo y la velocidad. No te bajes, porque no te espera.\n\n¿Cambiaste los controles? Presiona dos veces tu botón de salir.\n\nFuentes: GTABase, GamesRadar (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+    "tags": [
+      "dejar motor prendido GTA 6",
+      "controles ocultos GTA 6",
+      "controles carro GTA 6",
+      "bote GTA 6",
+      "trucos GTA 6",
+      "GTA VI"
+    ]
+  },
+  "sources": [
+    "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+    "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
+  ],
+  "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: lights and radio (one source), whether an idling car gets stolen.",
+  "proposal_id": "dec25-batchc:gta6-leave-engine-running-how",
+  "recipe_version": 2,
+  "claims": [
+    {
+      "claim": "Double-tap Triangle or Y to get out with the engine running",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "double-tap Triangle"
+      ],
+      "keywords_es": [
+        "dos veces triángulo"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/gta-6-hidden-controls-you-should-know",
+          "type": "guide",
+          "published": "2026-12-10",
+          "checked": "direct",
+          "supports": "if you double tap Triangle when exiting a car, this leaves the engine running",
+          "quote": "if you double tap Triangle when exiting a car, this leaves the engine running",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-23",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-23",
+            "sha": "f8f20da62b7f7b59",
+            "q": "79df26665721",
+            "fetched": "2026-12-23T22:03:20Z"
+          }
+        },
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+          "type": "guide",
+          "published": "2026-12-08",
+          "checked": "direct",
+          "supports": "Double-tap Triangle/Y to exit a vehicle while leaving the engine running, so you can make a faster getaway after your next robbery.",
+          "quote": "Double-tap Triangle/Y to exit a vehicle while leaving the engine running, so you can make a faster getaway after your next robbery.",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-20",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-20",
+            "sha": "4ec41006d7d4ff21",
+            "q": "65cb9541f299",
+            "fetched": "2026-12-20T15:04:14Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "At speed the car keeps going (GTABase)",
+      "material": false,
+      "kind": "instruction",
+      "keywords": [
+        "according to GTABase"
+      ],
+      "keywords_es": [
+        "según GTABase"
+      ],
+      "wording": "hedged",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+          "type": "guide",
+          "published": "2026-11-22",
+          "checked": "direct",
+          "supports": "You leave the engine running. At speed, the accelerator jams and the vehicle keeps speeding forward.",
+          "quote": "You leave the engine running. At speed, the accelerator jams and the vehicle keeps speeding forward.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "937e6396762bfaa1",
+            "q": "423adf322379",
+            "fetched": "2026-12-25T05:22:41Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "On a boat, the double tap keeps course and speed while you walk",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "walk the deck"
+      ],
+      "keywords_es": [
+        "caminas a bordo"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+          "type": "guide",
+          "published": "2026-12-08",
+          "checked": "direct",
+          "supports": "double-tap Triangle/Y while sailing a boat to step away from the controls while still maintaining current course and speed",
+          "quote": "double-tap Triangle/Y while sailing a boat to step away from the controls while still maintaining current course and speed",
+          "publisher": "GamesRadar",
+          "copies": null,
+          "accessed": "2026-12-20",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-20",
+            "sha": "4ec41006d7d4ff21",
+            "q": "2b0515eed0d0",
+            "fetched": "2026-12-20T15:04:14Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+          "type": "guide",
+          "published": "2026-11-22",
+          "checked": "direct",
+          "supports": "The boat keeps going on its course while you move around the vessel freely.",
+          "quote": "The boat keeps going on its course while you move around the vessel freely.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "937e6396762bfaa1",
+            "q": "d471c50d839e",
+            "fetched": "2026-12-25T05:22:41Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "ENGINE STAYS ON",
+      "text": "Leave your GTA 6 engine running for a faster getaway.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "GET OUT",
+          "ENGINE STAYS ON"
+        ],
+        "pink": [
+          "ENGINE STAYS ON"
+        ],
+        "seed": 6067,
+        "bg": "photo:media/official/car-grotti-cheetah-04.jpg"
+      },
+      "headline_es": "CON EL MOTOR PRENDIDO",
+      "text_es": "En GTA 6, deja el motor prendido y escapa más rápido.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "BÁJATE",
+          "CON EL MOTOR PRENDIDO"
+        ],
+        "pink": [
+          "CON EL MOTOR PRENDIDO"
+        ],
+        "seed": 6067,
+        "locale": "es",
+        "bg": "photo:media/official/car-grotti-cheetah-04.jpg"
+      }
+    },
+    {
+      "headline": "STEP 1",
+      "text": "First, stop the car completely.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 1,
+        "of": 2,
+        "label": "Stop the car",
+        "sub": "all the way",
+        "seed": 6068,
+        "bg": "photo:media/official/car-grotti-cheetah-02.jpg"
+      },
+      "headline_es": "PASO 1",
+      "text_es": "Primero, frena por completo.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 1,
+        "of": 2,
+        "label": "Frena por completo",
+        "sub": "primero",
+        "seed": 6068,
+        "bg": "photo:media/official/car-grotti-cheetah-02.jpg",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "STEP 2",
+      "text": "Then double-tap Triangle, or Y on Xbox.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 2,
+        "of": 2,
+        "label": "Double-tap to exit",
+        "sub": "PS5: Triangle · Xbox: Y",
+        "seed": 6069,
+        "bg": "photo:media/official/car-grotti-cheetah-03.jpg",
+        "src": "GTABase · GamesRadar"
+      },
+      "headline_es": "PASO 2",
+      "text_es": "Luego presiona dos veces triángulo, o Y en Xbox.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 2,
+        "of": 2,
+        "label": "Doble toque para bajar",
+        "sub": "PS5: triángulo · Xbox: Y",
+        "seed": 6069,
+        "bg": "photo:media/official/car-grotti-cheetah-03.jpg",
+        "locale": "es",
+        "src": "GTABase · GamesRadar"
+      },
+      "result": true,
+      "say_es": "Luego presiona dos veces triángulo, o i griega en Xbox."
+    },
+    {
+      "headline": "GOING FAST?",
+      "text": "Don't do it while driving fast: according to GTABase, the car keeps going.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "GOING FAST?",
+          "IT KEEPS GOING"
+        ],
+        "pink": [
+          "IT KEEPS GOING"
+        ],
+        "seed": 6070,
+        "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+      },
+      "headline_es": "¿VAS RÁPIDO?",
+      "text_es": "No lo hagas si vas rápido: según GTABase, el carro sigue sin ti.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿VAS RÁPIDO?",
+          "SE VA SIN TI"
+        ],
+        "pink": [
+          "SE VA SIN TI"
+        ],
+        "seed": 6070,
+        "locale": "es",
+        "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+      }
+    },
+    {
+      "headline": "ON A BOAT WALK THE DECK",
+      "text": "It works on a boat too: walk the deck while it keeps going.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "ON A BOAT",
+          "WALK THE DECK"
+        ],
+        "pink": [
+          "WALK THE DECK"
+        ],
+        "seed": 6071,
+        "bg": "photo:media/official/car-squalo-01.jpg"
+      },
+      "headline_es": "EN UN BOTE",
+      "text_es": "También sirve en un bote: caminas a bordo mientras sigue avanzando.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "EN UN BOTE",
+          "CAMINA A BORDO"
+        ],
+        "pink": [
+          "CAMINA A BORDO"
+        ],
+        "seed": 6071,
+        "bg": "photo:media/official/car-squalo-01.jpg",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "TRIED IT ON A BOAT?",
+      "text": "Tried it on a boat? Yes or no.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "TRIED IT ON A BOAT?",
+          "YES OR NO"
+        ],
+        "pink": [
+          "YES OR NO"
+        ],
+        "seed": 6072,
+        "bg": "vice"
+      },
+      "headline_es": "¿YA LO PROBASTE? SÍ O NO",
+      "text_es": "¿Ya lo probaste en un bote? Sí o no.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿YA LO PROBASTE?",
+          "SÍ O NO"
+        ],
+        "pink": [
+          "SÍ O NO"
+        ],
+        "seed": 6072,
+        "bg": "vice",
+        "locale": "es"
+      }
+    }
+  ],
+  "sound": 2,
+  "look": 2
+}

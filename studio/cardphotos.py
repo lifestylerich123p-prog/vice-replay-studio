@@ -55,7 +55,7 @@ HOOK = ["vice-city-27", "car-grotti-cheetah-01", "vice-city-01", "vice-city-10",
 # last updated Nov 4, 2026 and fully in media/official); never other people's images.
 EXACT = [
     (r"\bcheetah\b|\bgrotti\b", "car-grotti-cheetah"), (r"\bsqualo\b", "car-squalo"),
-    (r"\bstanier\b", "car-vapid-stanier"), (r"\bganado\b", "car-vapid-ganado"), (r"\bbuggy\b", "car-vapid-buggy"),
+    (r"\bstanier\b", "car-vapid-stanier"), (r"\bvapid ganado\b", "car-vapid-ganado"), (r"\bbuggy\b", "car-vapid-buggy"),
     (r"one[- ]eyed willie|\bcanis\b", "car-canis-one-eyed-willie"), (r"electric fang|tattoo", "car-electric-fang"),
     (r"\brideout\b", "rideout-customs"), (r"\bwyman\b", "wyman-car-collection"), (r"sara'?s salon", "saras-salon"),
     (r"stock 305", "stock-305"), (r"port gellhorn", "port-gellhorn"), (r"grassrivers|everglades|swamp", "grassrivers"),
@@ -148,13 +148,23 @@ def brightness(name):
 
 
 _SAFE_SCENERY = [False]
+_NO_CARS = [False]
 
 
-def reset(safe_scenery=False):
+def reset(safe_scenery=False, no_cars=False):
     """Start a new video: pictures may repeat across videos, not within one. safe_scenery (episodes written for the
-    Dec 23 rules, "recipe_version" 2): the look-2 scenery rotation skips SCENERY_SKIP."""
+    Dec 23 rules, "recipe_version" 2): the look-2 scenery rotation skips SCENERY_SKIP. no_cars (Dec 25, recipe_version
+    2 with a map card = a "where is it" Short): the word "car" there means THE car the video leads to, so a picture of
+    another car would be taken for it (DRIVESHAFT GAUNTLET sat on a buggy, a cabin's car on a green truck; lesson
+    L-named-vehicle-wrong-photo): only an exact-name match may show a vehicle, everything else gets a neutral place."""
     _USED.clear()
     _SAFE_SCENERY[0] = bool(safe_scenery)
+    _NO_CARS[0] = bool(no_cars)
+
+
+def shows_vehicle(name):
+    """True for the official pictures whose subject is a car, bike or boat."""
+    return name in POOL["cars"] or name.startswith("car-") or name in VEHICLE_SCENERY
 
 
 def used():
@@ -184,6 +194,10 @@ SCENERY_SKIP = {"mount-kalaga-01", "mount-kalaga-02", "mount-kalaga-06", "ambros
                 "leonida-keys-02", "leonida-keys-04", "leonida-keys-07", "vice-city-15"}   # + divers, a yacht marina
 
 
+VEHICLE_SCENERY = {"mount-kalaga-01", "mount-kalaga-02", "ambrosia-01", "leonida-keys-01", "leonida-keys-02",
+                   "vice-city-15"}   # place shots with a bike, helicopter, seaplane, scooter or yachts up front
+
+
 def falls_back(text):
     """True when pick() would land in the generic fallback: no exact official picture for a name in the text and no
     topic match (text only, so a render and its resume agree)."""
@@ -207,6 +221,8 @@ def pick(text, index, used=(), rotate=None):
             _USED.add(choice)
             return choice
     group = next((g for g, rx in TOPICS if re.search(rx, t)), "city")
+    if _NO_CARS[0] and group == "cars":
+        group = "city"   # a "where is it" Short: a neutral place, never a car the line didn't name
     turn = ROTATION[int(rotate) % len(ROTATION)] if rotate is not None else "city"
     if turn != "city" and group == "city" and index > 0 and not any(re.search(rx, t) for _, rx in TOPICS):
         scenery = [n for n in SCENERY[turn] if _exists(n) and n not in NOT_IN_VIDEO]
@@ -219,8 +235,11 @@ def pick(text, index, used=(), rotate=None):
             return _take(scenery, t, index, used)
     names = [n for n in (HOOK if index == 0 and group == "city" else POOL[group]) if _exists(n)] or \
             [n for g in POOL.values() for n in g if _exists(n)]
+    if _NO_CARS[0]:
+        names = [n for n in names if not shows_vehicle(n)] or [n for n in POOL["city"] if _exists(n) and not shows_vehicle(n)]
     if index == 0:  # Nov 24 hook v2: the opening frame needs a bright, readable picture (night shots read as black)
-        names = [n for n in names if brightness(n) >= HOOK_MIN] or [n for n in HOOK if _exists(n)] or names
+        names = ([n for n in names if brightness(n) >= HOOK_MIN] or
+                 [n for n in HOOK if _exists(n) and not (_NO_CARS[0] and shows_vehicle(n))] or names)
     if not names:
         return None
     h = int(hashlib.md5(f"{t}|{index}".encode()).hexdigest(), 16)

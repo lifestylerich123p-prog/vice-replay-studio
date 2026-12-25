@@ -1,0 +1,435 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-record-screen-shortcut",
+ "title": "Record your PC screen with 3 keys",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a keyboard with three keys lit, lettering WINDOWS 11: / RECORD YOUR SCREEN",
+ "short_title": "Record your PC screen with 3 keys ⏺️",
+ "short_title_options": [
+  "Record your PC screen with 3 keys ⏺️",
+  "Windows 11: record your PC screen for free ⏺️",
+  "The PC screen recorder you already have ⏺️"
+ ],
+ "short_description": "Windows 11 already has a screen recorder: Snipping Tool.\n\n1. Press Windows + Shift + R.\n2. Draw a box around what you want to record.\n3. Press Start, and Stop when you're done.\n\nThe video is saved as an MP4 in Videos > Screen Recordings. To record your voice, turn on the microphone before you start.\n\nIt records whatever is inside the box, so close private messages and passwords first. Microsoft's page talks about recording your voice; it doesn't promise game sound.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support.",
+ "pinned_comment": "Did you know this shortcut? Yes or no 👇",
+ "short_pinned_comment_es": "¿Conocías este atajo? Sí o no 👇",
+ "tags": [
+  "record pc screen windows 11",
+  "windows shift r",
+  "screen record shortcut windows 11",
+  "snipping tool record video",
+  "free screen recorder pc"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Graba la pantalla de tu PC con 3 teclas ⏺️",
+  "title_options": [
+   "Graba la pantalla de tu PC con 3 teclas ⏺️",
+   "Windows 11: graba tu pantalla de PC gratis ⏺️"
+  ],
+  "description": "Windows 11 ya trae una herramienta para grabar la pantalla: Recortes.\n\n1. Presiona Windows + Mayús + R.\n2. Dibuja un cuadro alrededor de lo que quieres grabar.\n3. Empieza a grabar, y elige Detener al terminar.\n\nEl video se guarda como MP4 en Videos > Grabaciones de pantalla. Para grabar tu voz, activa el micrófono antes de empezar.\n\nGraba todo lo que esté dentro del cuadro, así que cierra antes mensajes privados y contraseñas. La página de Microsoft habla de grabar tu voz; no promete el sonido del juego.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Microsoft Support.",
+  "tags": [
+   "grabar pantalla pc windows 11",
+   "windows mayús r",
+   "atajo para grabar pantalla",
+   "recortes grabar video",
+   "grabar pantalla gratis pc"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+  "https://support.microsoft.com/es-419/windows/apps/use-snipping-tool-to-capture-screenshots",
+  "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+  "https://support.microsoft.com/es-419/accessibility/windows/keyboard-shortcuts-in-windows"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "third batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Windows + Shift + R opens the recorder",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Windows",
+    "Shift"
+   ],
+   "keywords_es": [
+    "Windows",
+    "Mayús"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 2",
+     "quote": "press Windows logo key + Shift + R",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "cc78b412570bac19",
+      "q": "01b7eda49f39",
+      "fetched": "2026-12-25T17:09:01Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/accessibility/windows/keyboard-shortcuts-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 to 3 (es)",
+     "quote": "Seleccione una zona de la pantalla para grabar un vídeo.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bf08efa0a6ad4fab",
+      "q": "0b4ac51a39d7",
+      "fetched": "2026-12-25T17:11:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pick an area, Start, Stop; the mic is optional",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "box",
+    "microphone"
+   ],
+   "keywords_es": [
+    "cuadro",
+    "micrófono"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/apps/use-snipping-tool-to-capture-screenshots",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 3 and 5",
+     "quote": "Select the area of your screen you want to record. To record your voice, turn on the microphone.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "cc78b412570bac19",
+      "q": "768b34e9dc7c",
+      "fetched": "2026-12-25T17:09:01Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/apps/use-snipping-tool-to-capture-screenshots",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Para grabar tu voz, activa el micrófono.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "088b10ff1d468a85",
+      "q": "b1f748ee99b8",
+      "fetched": "2026-12-25T17:09:01Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Saved in Videos, Screen Recordings",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Videos"
+   ],
+   "keywords_es": [
+    "Videos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/accessibility/windows/keyboard-shortcuts-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "automatically saved as an MP4 file in the Screen Recordings subfolder of your Videos folder",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "819472738a241f3b",
+      "q": "35c11418c175",
+      "fetched": "2026-12-25T17:10:08Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/accessibility/windows/keyboard-shortcuts-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "se guarda automáticamente como archivo MP4 en la subcarpeta Grabaciones de pantalla",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bf08efa0a6ad4fab",
+      "q": "21dabc597c32",
+      "fetched": "2026-12-25T17:11:29Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "RECORD YOUR SCREEN",
+   "text": "Windows 11 can record your screen with three keys.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS 11:",
+     "RECORD YOUR SCREEN"
+    ],
+    "pink": [
+     "RECORD YOUR SCREEN"
+    ],
+    "bg": "photo:media/art/rec-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "GRABA TU PANTALLA",
+   "text_es": "Windows 11 puede grabar tu pantalla con tres teclas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS 11:",
+     "GRABA TU PANTALLA"
+    ],
+    "pink": [
+     "GRABA TU PANTALLA"
+    ],
+    "bg": "photo:media/art/rec-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WINDOWS + SHIFT + R",
+   "text": "Press Windows, Shift and R.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + SHIFT",
+     "+ R"
+    ],
+    "pink": [
+     "+ R"
+    ],
+    "bg": "photo:media/art/rec-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "WINDOWS + MAYÚS + R",
+   "text_es": "Presiona Windows, Mayús y R.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + MAYÚS",
+     "+ R"
+    ],
+    "pink": [
+     "+ R"
+    ],
+    "bg": "photo:media/art/rec-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Presiona Uíndous, Mayús y erre."
+  },
+  {
+   "headline": "DRAW A BOX PRESS START",
+   "text": "Draw a box around what you want, and press Start.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRAW A BOX",
+     "PRESS START"
+    ],
+    "pink": [
+     "PRESS START"
+    ],
+    "bg": "photo:media/art/rec-box.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "EMPIEZA A GRABAR",
+   "text_es": "Dibuja un cuadro alrededor de lo que quieres, y empieza a grabar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DIBUJA UN CUADRO",
+     "EMPIEZA A GRABAR"
+    ],
+    "pink": [
+     "EMPIEZA A GRABAR"
+    ],
+    "bg": "photo:media/art/rec-box.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "LOOK IN VIDEOS",
+   "text": "When you're done, press Stop. It's in Videos, in the Screen Recordings folder.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DONE? PRESS STOP",
+     "LOOK IN VIDEOS"
+    ],
+    "pink": [
+     "LOOK IN VIDEOS"
+    ],
+    "bg": "photo:media/art/rec-save.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "BUSCA EN VIDEOS",
+   "text_es": "Al terminar, elige Detener. Queda en Videos, en la carpeta Grabaciones de pantalla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LISTO? DETENER",
+     "BUSCA EN VIDEOS"
+    ],
+    "pink": [
+     "BUSCA EN VIDEOS"
+    ],
+    "bg": "photo:media/art/rec-save.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TURN ON THE MIC",
+   "text": "Want your voice in it? Turn on the microphone before you press Start.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WANT YOUR VOICE?",
+     "TURN ON THE MIC"
+    ],
+    "pink": [
+     "TURN ON THE MIC"
+    ],
+    "bg": "photo:media/art/rec-go.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ACTIVA EL MICRÓFONO",
+   "text_es": "¿Quieres que se oiga tu voz? Activa el micrófono antes de empezar a grabar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TAMBIÉN TU VOZ?",
+     "ACTIVA EL MICRÓFONO"
+    ],
+    "pink": [
+     "ACTIVA EL MICRÓFONO"
+    ],
+    "bg": "photo:media/art/rec-go.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THINGS FIRST",
+   "text": "And close private messages: it records everything in the box.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIDE PRIVATE",
+     "THINGS FIRST"
+    ],
+    "pink": [
+     "THINGS FIRST"
+    ],
+    "bg": "photo:media/art/rec-hide.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CIERRA ANTES LO PRIVADO",
+   "text_es": "Y cierra tus mensajes privados: graba todo lo que está en el cuadro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CIERRA ANTES",
+     "LO PRIVADO"
+    ],
+    "pink": [
+     "LO PRIVADO"
+    ],
+    "bg": "photo:media/art/rec-hide.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

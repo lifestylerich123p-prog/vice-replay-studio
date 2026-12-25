@@ -1,0 +1,583 @@
+{
+  "format": "tutorial",
+  "category": "how-to",
+  "series": "How To",
+  "use_gameplay": false,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "hook_type_es": "immediate-answer",
+  "short_playlist": "GTA 6 Shorts",
+  "mood": "bright",
+  "hashtags": [
+    "GTA6"
+  ],
+  "slug": "gta6-car-stuck-reset-how",
+  "title": "GTA 6 car stuck? How to reset it",
+  "first_frame": "Our lettering 'CAR STUCK? / LOOK FOR RESET' on a GTA 6 picture",
+  "short_title": "GTA 6 car stuck? How to reset it 🚙 #GTA6 #Shorts",
+  "short_title_options": [
+    "GTA 6 car stuck? How to reset it 🚙 #GTA6 #Shorts",
+    "GTA 6: how to get your car unstuck 🚙 #GTA6 #Shorts",
+    "GTA 6 stuck vehicle: hold this button 🚙 #GTA6 #Shorts"
+  ],
+  "short_description": "How to get your car unstuck in GTA 6: when the game sees that your vehicle can't move, the word RESET appears at the bottom right of the screen.\n\nPS5: press and hold the touchpad until the screen goes black. A quick tap usually opens the map instead.\nXbox: GamerTweak says to hold the View button. Follow the button your screen shows.\n\nThe vehicle comes back on open ground nearby and you don't have to restart the mission. If RESET doesn't appear, get out, walk into the car from the front or back to push it, and hold Square (X on Xbox) to shove harder.\n\nCar on its roof? That's a different fix: see our Short about flipping it back.\n\nSources: XboxPlay, GamerTweak, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+  "pinned_comment": "Did it work? Reply ✅ — or 😭 👇",
+  "short_pinned_comment_es": "¿Te funcionó? Comenta ✅ — o 😭 👇",
+  "tags": [
+    "GTA 6 car stuck",
+    "GTA 6 reset vehicle",
+    "GTA 6 get car unstuck",
+    "GTA 6 stuck vehicle",
+    "GTA 6 reset car",
+    "GTA 6 tips",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6tips"
+  ],
+  "languages": [
+    "en",
+    "es"
+  ],
+  "short_es": {
+    "title": "Cómo sacar un carro atorado en GTA 6 🚙 #GTA6",
+    "title_options": [
+      "Cómo sacar un carro atorado en GTA 6 🚙 #GTA6",
+      "¿Carro atorado en GTA 6? Mantén este botón",
+      "Reiniciar vehículo en GTA 6: mantén este botón"
+    ],
+    "description": "Cómo sacar un carro atorado en GTA 6: cuando el juego ve que tu vehículo no se puede mover, sale la palabra RESET abajo a la derecha de la pantalla (en español la palabra puede ser otra; en PS5 sale junto al ícono del panel táctil).\n\nPS5: mantén presionado el panel táctil hasta que la pantalla quede negra. Un toque rápido casi siempre abre el mapa.\nXbox: GamerTweak dice que mantengas el botón Vista. Usa el botón que muestra tu pantalla.\n\nEl vehículo reaparece cerca, en un lugar despejado, y no tienes que reiniciar la misión. Si no sale RESET, bájate, camina contra el carro por adelante o por atrás para empujarlo y mantén cuadrado (X en Xbox) para empujar más fuerte.\n\n¿El carro quedó volcado? Eso se arregla de otra forma: mira nuestro Short sobre cómo enderezarlo.\n\nFuentes: XboxPlay, GamerTweak, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+    "tags": [
+      "carro atorado GTA 6",
+      "carro atascado GTA 6",
+      "reiniciar vehículo GTA 6",
+      "sacar carro atorado GTA 6",
+      "RESET GTA 6",
+      "trucos GTA 6",
+      "GTA VI"
+    ]
+  },
+  "sources": [
+    "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+    "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+    "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
+  ],
+  "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers, batch C); quotes machine-checked with studio.sourcecheck. Left out: 'free' and exact seconds (one source each).",
+  "proposal_id": "dec25-batchc:gta6-car-stuck-reset-how",
+  "recipe_version": 2,
+  "claims": [
+    {
+      "claim": "RESET appears bottom right when the vehicle can't move",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "bottom right"
+      ],
+      "keywords_es": [
+        "abajo a la derecha"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "If your vehicle is unable to move itself, the ‘RESET’ message should appear in the bottom right of the screen.",
+          "quote": "If your vehicle is unable to move itself, the ‘RESET’ message should appear in the bottom right of the screen.",
+          "publisher": "XboxPlay",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "c01dd6e4d59e81f1",
+            "q": "a7d3448d3670",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        },
+        {
+          "url": "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+          "type": "guide",
+          "published": "2026-12-15",
+          "checked": "direct",
+          "supports": "Look for the RESET prompt near the bottom-right corner of your screen.",
+          "quote": "Look for the RESET prompt near the bottom-right corner of your screen.",
+          "publisher": "GamerTweak",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "b0ba7e9a417539ff",
+            "q": "d966b6c9c40f",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "On PS5 hold the touchpad; a tap opens the map",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "touchpad"
+      ],
+      "keywords_es": [
+        "panel táctil"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "press and hold the touchpad for ~2.5 seconds (don’t just press it quickly, as it will open the map if you have Default controls enabled)",
+          "quote": "press and hold the touchpad for ~2.5 seconds (don’t just press it quickly, as it will open the map if you have Default controls enabled)",
+          "publisher": "XboxPlay",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "c01dd6e4d59e81f1",
+            "q": "a4f5b2dd47b1",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        },
+        {
+          "url": "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+          "type": "guide",
+          "published": "2026-12-15",
+          "checked": "direct",
+          "supports": "A quick tap on the Touch Pad opens the map, so make sure you hold it when the RESET prompt appears.",
+          "quote": "A quick tap on the Touch Pad opens the map, so make sure you hold it when the RESET prompt appears.",
+          "publisher": "GamerTweak",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "b0ba7e9a417539ff",
+            "q": "2ba8437a2d44",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        },
+        {
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "then press and hold the touchpad on the DualSense controller for approximately 2.5 seconds, until the screen turns black",
+          "quote": "then press and hold the touchpad on the DualSense controller for approximately 2.5 seconds, until the screen turns black",
+          "publisher": "XboxPlay",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "c01dd6e4d59e81f1",
+            "q": "2df5269481b7",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "On Xbox hold View (GamerTweak)",
+      "material": false,
+      "kind": "instruction",
+      "keywords": [
+        "according to GamerTweak"
+      ],
+      "keywords_es": [
+        "según GamerTweak"
+      ],
+      "wording": "hedged",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+          "type": "guide",
+          "published": "2026-12-15",
+          "checked": "direct",
+          "supports": "Xbox: Hold the View button.",
+          "quote": "Xbox: Hold the View button.",
+          "publisher": "GamerTweak",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "b0ba7e9a417539ff",
+            "q": "15f4cdcd32cc",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "The car comes back nearby and the mission continues",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "mission keeps going"
+      ],
+      "keywords_es": [
+        "misión sigue"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "your vehicle will be reset in an open and navigable area",
+          "quote": "your vehicle will be reset in an open and navigable area",
+          "publisher": "XboxPlay",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "c01dd6e4d59e81f1",
+            "q": "6e5f490eb81c",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        },
+        {
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-reset-a-stuck-vehicle-hold-touchpad-77424",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "you do not need to restart your mission or lose progress",
+          "quote": "you do not need to restart your mission or lose progress",
+          "publisher": "XboxPlay",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "c01dd6e4d59e81f1",
+            "q": "37fc59b9bc3f",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        },
+        {
+          "url": "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+          "type": "guide",
+          "published": "2026-12-15",
+          "checked": "direct",
+          "supports": "Your vehicle will then appear in a nearby open location where you can continue driving.",
+          "quote": "Your vehicle will then appear in a nearby open location where you can continue driving.",
+          "publisher": "GamerTweak",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "b0ba7e9a417539ff",
+            "q": "9b51877be684",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        },
+        {
+          "url": "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+          "type": "guide",
+          "published": "2026-12-15",
+          "checked": "direct",
+          "supports": "This option doesn’t charge you for vehicle recovery, and using it during a mission doesn’t automatically restart your progress.",
+          "quote": "This option doesn’t charge you for vehicle recovery, and using it during a mission doesn’t automatically restart your progress.",
+          "publisher": "GamerTweak",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "b0ba7e9a417539ff",
+            "q": "19063e430df8",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Without the prompt, push it by hand",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "push it"
+      ],
+      "keywords_es": [
+        "empújalo"
+      ],
+      "wording": "fact",
+      "confidence": "medium",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+          "type": "guide",
+          "published": "2026-11-22",
+          "checked": "direct",
+          "supports": "Approach a vehicle from the front or back and use L-DIRECTION to push it; hold SQUARE / X to shove harder.",
+          "quote": "Approach a vehicle from the front or back and use L-DIRECTION to push it; hold SQUARE / X to shove harder.",
+          "publisher": "GTABase",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "937e6396762bfaa1",
+            "q": "210ae8d6e92c",
+            "fetched": "2026-12-25T05:22:41Z"
+          }
+        },
+        {
+          "url": "https://gamertweak.com/how-to-get-car-unstuck-gta-6/",
+          "type": "guide",
+          "published": "2026-12-15",
+          "checked": "direct",
+          "supports": "Hold Square on PS5 or X on Xbox to give the vehicle a stronger shove.",
+          "quote": "Hold Square on PS5 or X on Xbox to give the vehicle a stronger shove.",
+          "publisher": "GamerTweak",
+          "copies": null,
+          "accessed": "2026-12-25",
+          "support": "explicit",
+          "quote_verified": {
+            "at": "2026-12-25",
+            "sha": "b0ba7e9a417539ff",
+            "q": "5012f4da15ac",
+            "fetched": "2026-12-25T14:32:14Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "CAR STUCK?",
+      "text": "When your GTA 6 car is stuck, look bottom right.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "CAR STUCK?",
+          "LOOK FOR RESET"
+        ],
+        "pink": [
+          "LOOK FOR RESET"
+        ],
+        "seed": 6086,
+        "bg": "photo:media/official/car-vapid-buggy-01.jpg"
+      },
+      "headline_es": "¿CARRO ATORADO?",
+      "text_es": "Si tu carro se atora en GTA 6, mira abajo a la derecha.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿CARRO ATORADO?",
+          "BUSCA RESET"
+        ],
+        "pink": [
+          "BUSCA RESET"
+        ],
+        "seed": 6086,
+        "locale": "es",
+        "bg": "photo:media/official/car-vapid-buggy-01.jpg"
+      }
+    },
+    {
+      "headline": "STEP 1",
+      "text": "If the game sees you can't move, it shows the word reset.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 1,
+        "of": 2,
+        "label": "Find RESET",
+        "sub": "bottom right corner",
+        "seed": 6087,
+        "bg": "photo:media/official/wyman-car-collection-03.jpg",
+        "src": "XboxPlay · GamerTweak"
+      },
+      "headline_es": "PASO 1",
+      "text_es": "Si el juego ve que no te puedes mover, sale la palabra RESET.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 1,
+        "of": 2,
+        "label": "Busca RESET",
+        "sub": "abajo a la derecha",
+        "seed": 6087,
+        "bg": "photo:media/official/wyman-car-collection-03.jpg",
+        "locale": "es",
+        "src": "XboxPlay · GamerTweak"
+      }
+    },
+    {
+      "headline": "STEP 2",
+      "text": "On PS5, hold the touchpad until the screen goes black.",
+      "keep_media": true,
+      "chart": {
+        "type": "countdown",
+        "n": 2,
+        "of": 2,
+        "label": "Hold the touchpad",
+        "sub": "PS5: until the screen goes black",
+        "seed": 6088,
+        "bg": "photo:media/official/car-vapid-buggy-03.jpg"
+      },
+      "headline_es": "PASO 2",
+      "text_es": "En PS5, mantén presionado el panel táctil hasta que la pantalla quede negra.",
+      "chart_es": {
+        "type": "countdown",
+        "n": 2,
+        "of": 2,
+        "label": "Mantén el panel táctil",
+        "sub": "PS5: hasta que la pantalla quede negra",
+        "seed": 6088,
+        "bg": "photo:media/official/car-vapid-buggy-03.jpg",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "DON'T TAP IT",
+      "text": "Don't just tap it: that usually opens the map.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "DON'T TAP IT",
+          "THE MAP OPENS"
+        ],
+        "pink": [
+          "THE MAP OPENS"
+        ],
+        "seed": 6089,
+        "bg": "photo:media/official/car-vapid-buggy-02.jpg"
+      },
+      "headline_es": "UN TOQUE NO",
+      "text_es": "No le des solo un toque, porque casi siempre abre el mapa.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "UN TOQUE NO",
+          "SE ABRE EL MAPA"
+        ],
+        "pink": [
+          "SE ABRE EL MAPA"
+        ],
+        "seed": 6089,
+        "locale": "es",
+        "bg": "photo:media/official/car-vapid-buggy-02.jpg"
+      }
+    },
+    {
+      "headline": "ON XBOX HOLD VIEW",
+      "text": "On Xbox, hold the View button, according to GamerTweak.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "ON XBOX",
+          "HOLD VIEW"
+        ],
+        "pink": [
+          "HOLD VIEW"
+        ],
+        "seed": 6090,
+        "bg": "photo:media/official/wyman-car-collection-03.jpg"
+      },
+      "headline_es": "EN XBOX MANTÉN VISTA",
+      "text_es": "En Xbox, mantén el botón Vista, según GamerTweak.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "EN XBOX",
+          "MANTÉN VISTA"
+        ],
+        "pink": [
+          "MANTÉN VISTA"
+        ],
+        "seed": 6090,
+        "locale": "es",
+        "bg": "photo:media/official/wyman-car-collection-03.jpg"
+      },
+      "say_es": "En Xbox, mantén el botón Vista, según Guéimer Tuik."
+    },
+    {
+      "headline": "BACK ON THE ROAD",
+      "text": "The car comes back nearby, and your mission keeps going.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "BACK ON THE ROAD",
+          "MISSION CONTINUES"
+        ],
+        "pink": [
+          "MISSION CONTINUES"
+        ],
+        "seed": 6091,
+        "bg": "photo:media/official/car-vapid-buggy-04.jpg"
+      },
+      "headline_es": "OTRA VEZ EN MARCHA",
+      "text_es": "El carro reaparece cerca y tu misión sigue.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "OTRA VEZ EN MARCHA",
+          "LA MISIÓN SIGUE"
+        ],
+        "pink": [
+          "LA MISIÓN SIGUE"
+        ],
+        "seed": 6091,
+        "locale": "es",
+        "bg": "photo:media/official/car-vapid-buggy-04.jpg"
+      },
+      "result": true
+    },
+    {
+      "headline": "NO PROMPT? PUSH IT",
+      "text": "No prompt? Get out and push it.",
+      "keep_media": true,
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "NO PROMPT?",
+          "PUSH IT"
+        ],
+        "pink": [
+          "PUSH IT"
+        ],
+        "seed": 6092,
+        "bg": "vice"
+      },
+      "headline_es": "¿NO SALE RESET? EMPÚJALO",
+      "text_es": "¿No sale RESET? Bájate y empújalo.",
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿NO SALE RESET?",
+          "EMPÚJALO"
+        ],
+        "pink": [
+          "EMPÚJALO"
+        ],
+        "seed": 6092,
+        "bg": "vice",
+        "locale": "es"
+      }
+    }
+  ],
+  "sound": 2,
+  "look": 2
+}
