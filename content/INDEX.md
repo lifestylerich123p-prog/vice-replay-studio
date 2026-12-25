@@ -26,31 +26,6 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | ps5-password-before-buying | Short | Make your PS5 ask before it buys | - |
-| ? | ps5-parental-code-0000 | Short | Parents: change this PS5 code today | - |
-| ? | ps5-mic-start-muted | Short | Make your PS5 mic start muted | - |
-| ? | ps5-hear-footsteps-audio-focus | Short | PS5 headphone setting for footsteps | - |
-| ? | ps5-controller-charge-rest-mode | Short | PS5 off? Your controller won't charge | - |
-| ? | pc-steam-refund-two-hours | Short | Bought a bad PC game? Steam's refund rule | - |
-| ? | pc-steam-one-copy-two-players | Short | One PC game, two players: only one buys it | - |
-| ? | pc-record-screen-shortcut | Short | Record your PC screen with 3 keys | - |
-| ? | pc-paste-older-copies | Short | Your PC can remember what you copied | - |
-| ? | pc-forgot-wifi-password | Short | Forgot your Wi-Fi password? Your PC knows | - |
-| ? | gta6-tallaloko-cabin-code | Short | GTA 6 locked cabin code: Lake Tallaloko | - |
-| ? | gta6-suplex-how | Short | GTA 6: how to do a suplex (PS5 + Xbox) | - |
-| ? | gta6-spiderweb-coquette-where | Short | GTA 6 Spiderweb Coquette location + garage code | - |
-| ? | gta6-radio-on-foot-how | Short | GTA 6: how to listen to the radio on foot | - |
-| ? | gta6-old-goliath-tree-where | Short | GTA 6 tree carving location: Jason and Lucia | - |
-| ? | gta6-leave-engine-running-how | Short | GTA 6: how to leave the car engine running | - |
-| ? | gta6-free-tank-bunker-where | Short | GTA 6 free tank location + bunker codes | - |
-| ? | gta6-fix-railing-how | Short | GTA 6: how to fix the railing at Jason's house | - |
-| ? | gta6-emancipator-stallion-where | Short | GTA 6 Emancipator Stallion location + garage code | - |
-| ? | gta6-driveshaft-gauntlet-where | Short | GTA 6 Dom's Charger lookalike location | - |
-| ? | gta6-domestobot-watch-where | Short | GTA 6 Domestobot location: hidden watch | - |
-| ? | gta6-dino-golf-where | Short | GTA 6 free mini golf location + unique bat | - |
-| ? | gta6-car-stuck-reset-how | Short | GTA 6 car stuck? How to reset it | - |
-| ? | gta6-burnished-alvino-where | Short | GTA 6 fastest motorcycle location (7.6 speed) | - |
-| ? | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
@@ -58,44 +33,69 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | - |
 | 2026-12-25 | ps5-ps4-games-usb | Short | Move these games off your PS5 first | - |
 | 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | - |
+| 2026-12-25 | ps5-password-before-buying | Short | Make your PS5 ask before it buys | - |
+| 2026-12-25 | ps5-parental-code-0000 | Short | Parents: change this PS5 code today | - |
 | 2026-12-25 | ps5-on-no-picture | Short | PS5 on but no picture? Try this first | - |
 | 2026-12-25 | ps5-no-sound-button | Short | PS5 suddenly silent? Check this button | - |
 | 2026-12-25 | ps5-never-unplug-light | Short | Never unplug your PS5 when this light is on | - |
 | 2026-12-25 | ps5-mute-beep | Short | How to turn off the PS5 beep | - |
 | 2026-12-25 | ps5-mods-trophies | Short | Mods on PS5 can switch off your trophies | - |
+| 2026-12-25 | ps5-mic-start-muted | Short | Make your PS5 mic start muted | - |
+| 2026-12-25 | ps5-hear-footsteps-audio-focus | Short | PS5 headphone setting for footsteps | - |
 | 2026-12-25 | ps5-discord-voice-chat | Short | Discord on PS5: how to join, and the catch | - |
 | 2026-12-25 | ps5-controller-to-pc | Short | How to connect a PS5 controller to your PC | - |
 | 2026-12-25 | ps5-controller-tiny-hole | Short | What is the tiny hole on your PS5 controller? | - |
 | 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | - |
+| 2026-12-25 | ps5-controller-charge-rest-mode | Short | PS5 off? Your controller won't charge | - |
 | 2026-12-25 | ps5-clean-sony-way | Short | How to clean your PS5 the way Sony says | - |
 | 2026-12-25 | ps4-controller-on-ps5 | Short | Can you use a PS4 controller on a PS5? | - |
 | 2026-12-25 | pc-windows-active-hours | Short | PC restarts mid-game? Set these hours | - |
 | 2026-12-25 | pc-steam-verify-files | Short | PC game crashing? Check its files | - |
+| 2026-12-25 | pc-steam-refund-two-hours | Short | Bought a bad PC game? Steam's refund rule | - |
 | 2026-12-25 | pc-steam-record-background | Short | Save a PC moment after it happens | - |
+| 2026-12-25 | pc-steam-one-copy-two-players | Short | One PC game, two players: only one buys it | - |
 | 2026-12-25 | pc-steam-move-drive | Short | PC drive full? Move a Steam game | - |
 | 2026-12-25 | pc-screen-four-keys | Short | PC black screen? Try these 4 keys first | - |
+| 2026-12-25 | pc-record-screen-shortcut | Short | Record your PC screen with 3 keys | - |
+| 2026-12-25 | pc-paste-older-copies | Short | Your PC can remember what you copied | - |
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
 | 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | - |
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
+| 2026-12-25 | pc-forgot-wifi-password | Short | Forgot your Wi-Fi password? Your PC knows | - |
 | 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
+| 2026-12-25 | gta6-tallaloko-cabin-code | Short | GTA 6 locked cabin code: Lake Tallaloko | - |
+| 2026-12-25 | gta6-suplex-how | Short | GTA 6: how to do a suplex (PS5 + Xbox) | - |
+| 2026-12-25 | gta6-spiderweb-coquette-where | Short | GTA 6 Spiderweb Coquette location + garage code | - |
 | 2026-12-25 | gta6-six-stars-how | Short | Can you escape 6 stars in GTA 6? | - |
 | 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
+| 2026-12-25 | gta6-radio-on-foot-how | Short | GTA 6: how to listen to the radio on foot | - |
 | 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
 | 2026-12-25 | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | - |
 | 2026-12-25 | gta6-peewees-billboards-where | Short | GTA 6 Peewees billboards: 4 locations + free food | - |
 | 2026-12-25 | gta6-pawn-shop-safe-code-how | Short | GTA 6 pawn shop safe code: ask for it first | - |
+| 2026-12-25 | gta6-old-goliath-tree-where | Short | GTA 6 tree carving location: Jason and Lucia | - |
 | 2026-12-25 | gta6-ocean-view-hotel-trophy | Short | GTA 6 Ocean View Hotel: hidden rooftop trophy | - |
 | 2026-12-25 | gta6-mandys-house-where | Short | GTA 6 Mandy's house location: look in the trunk | - |
+| 2026-12-25 | gta6-leave-engine-running-how | Short | GTA 6: how to leave the car engine running | - |
 | 2026-12-25 | gta6-karin-futo-where | Short | GTA 6 Karin Futo location: the one Moses wants | - |
 | 2026-12-25 | gta6-itali-rsx-where | Short | GTA 6 Grotti Itali RSX location: 2 spots to check | - |
 | 2026-12-25 | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
+| 2026-12-25 | gta6-free-tank-bunker-where | Short | GTA 6 free tank location + bunker codes | - |
 | 2026-12-25 | gta6-flip-car-how | Short | GTA 6: how to flip your car back over | - |
+| 2026-12-25 | gta6-fix-railing-how | Short | GTA 6: how to fix the railing at Jason's house | - |
+| 2026-12-25 | gta6-emancipator-stallion-where | Short | GTA 6 Emancipator Stallion location + garage code | - |
+| 2026-12-25 | gta6-driveshaft-gauntlet-where | Short | GTA 6 Dom's Charger lookalike location | - |
 | 2026-12-25 | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |
+| 2026-12-25 | gta6-domestobot-watch-where | Short | GTA 6 Domestobot location: hidden watch | - |
+| 2026-12-25 | gta6-dino-golf-where | Short | GTA 6 free mini golf location + unique bat | - |
 | 2026-12-25 | gta6-demolition-derby-where | Short | GTA 6 demolition derby location: wreck cars, win money | - |
 | 2026-12-25 | gta6-catch-fish-how | Short | GTA 6: how to catch a fish without losing it | - |
+| 2026-12-25 | gta6-car-stuck-reset-how | Short | GTA 6 car stuck? How to reset it | - |
+| 2026-12-25 | gta6-burnished-alvino-where | Short | GTA 6 fastest motorcycle location (7.6 speed) | - |
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
+| 2026-12-25 | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
 | 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
 | 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
 | 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | - |
