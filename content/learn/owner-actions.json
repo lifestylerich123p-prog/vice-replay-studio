@@ -1236,6 +1236,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-25"
+  },
+  "pin:eX17Isbu4jg": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on eX17Isbu4jg",
+   "link": "https://studio.youtube.com/video/eX17Isbu4jg/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Ya encontraste una revista? Responde ✅ '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-25"
   }
  }
 }

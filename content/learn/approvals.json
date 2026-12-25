@@ -23037,7 +23037,7 @@
   "slug": "gta6-style-magazines-how",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -23104,6 +23104,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-25 4:00 PM ET"
+   ],
+   [
+    "2026-12-25 16:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -23124,7 +23130,8 @@
   "video_sha256": "bf6a44c61580de0f4e07837c1565b946fd31cd8fd384672a7910a38e3c27e228",
   "sent_description_sha256": "8e77c25e266798083ccdd9f4e9500e3ddcde6bbfc54cd4c0052529b5b58c441a",
   "slot_kind": "howto",
-  "video_id": "eX17Isbu4jg"
+  "video_id": "eX17Isbu4jg",
+  "published_verified": "2026-12-25 16:11 ET"
  },
  "gta6-ps5-redeem-code:short:youtube-en": {
   "slug": "gta6-ps5-redeem-code",
