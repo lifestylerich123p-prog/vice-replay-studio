@@ -482,25 +482,33 @@
    }
   },
   {
-   "headline": "STEP 1",
+   "headline": "BEAT CAL",
    "text": "To get it back, finish all of Cal's fishing challenges.",
    "keep_media": true,
    "chart": {
-    "type": "countdown",
-    "n": 1,
-    "of": 2,
-    "label": "Beat Cal at fishing",
+    "type": "kinetic",
+    "lines": [
+     "BEAT CAL",
+     "AT FISHING"
+    ],
+    "pink": [
+     "AT FISHING"
+    ],
     "sub": "all of his challenges",
     "seed": 4037,
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
    },
-   "headline_es": "PASO 1",
+   "headline_es": "GÁNALE A CAL",
    "text_es": "Para recuperarlo, completa todos los retos de pesca de Cal.",
    "chart_es": {
-    "type": "countdown",
-    "n": 1,
-    "of": 2,
-    "label": "Gánale a Cal pescando",
+    "type": "kinetic",
+    "lines": [
+     "GÁNALE A CAL",
+     "PESCANDO"
+    ],
+    "pink": [
+     "PESCANDO"
+    ],
     "sub": "todos sus retos",
     "seed": 4037,
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
