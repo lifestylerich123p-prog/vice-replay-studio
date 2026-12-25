@@ -138,3 +138,14 @@ def test_total_and_absence_claims_ask_for_a_listed_search():
     for text in ("Two ways to get it, according to guides.", "Dos formas de conseguirlo, según las guías.", "Only at night.",
                  "Push it all the way in.", 'Every spot is in the playlist "GTA 6 Map: Where to Find It"'):
         assert not preflight.total_claims({"short_description": text})
+
+
+def test_the_qa_fact_flags_stop_the_script_before_the_render():
+    """Dec 25: "confirmed" with no official source passed here and only stopped at studio.vice publish, after the render."""
+    on_pc = [{"text": "Mods on PC can switch off trophies.", "chart": {"type": "kinetic", "lines": ["MODS ON PC"]}},
+             {"text": "Follow for spot 2.", "chart": {"type": "map", "at": "Key Lento"}}]
+    urls = ["https://one.example/a", "https://two.example/b"]
+    block = preflight.check(_ep(short=on_pc, sources=urls, claim_status="confirmed"), ("en",), today=OLD)[0]
+    assert any("no official source" in b for b in block)
+    assert any("without a claim status" in b for b in preflight.check(_ep(short=on_pc, sources=urls), ("en",), today=OLD)[0])
+    assert preflight.check(_ep(short=on_pc, sources=urls, claim_status="community-found"), ("en",), today=OLD)[0] == []

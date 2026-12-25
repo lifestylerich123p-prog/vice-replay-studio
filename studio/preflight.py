@@ -10,7 +10,7 @@ Spanish cards, titles, a question hook, an 80-word script, a picture outside the
 stale because the script changed after rendering. Catching the text problems first means one render instead of two.
 
 This adds no new rule and changes none: every check is the SAME function the gate (studio.approvals.checks) and the
-QA (studio.vice publish -> viewcheck) already call, so a Short that passes here can still be stopped by the gate, and
+QA (studio.vice publish -> viewcheck, factcheck) already call, so a Short that passes here can still be stopped by the gate, and
 the gate still runs every check on the rendered file. The differences: the claim ledger is required before the
 render (the gate requires it before publishing anyway, from config/channel.json claims_required_from), and (Dec 22,
 audit F7) a hedged material claim whose Spanish line shows none of its keywords needs "keywords_es" before the render,
@@ -69,7 +69,7 @@ def wants_spanish(ep):
 def check(ep, langs=("en", "es"), today=None):
     """(blockers, advice): what the gate would hold on this script, before rendering it."""
     from . import approvals, sourcecheck, sources
-    from .vice import viewcheck
+    from .vice import factcheck, viewcheck
     today = today or dt.date.today()
     block, advice = [], []
     shorts = list(_shorts(ep))
@@ -120,6 +120,9 @@ def check(ep, langs=("en", "es"), today=None):
     block += ["QA: " + b for b in vb]
     from . import lanes  # Dec 24 (decision brand-lanes-dec24): videos that aren't about GTA 6
     block += lanes.problems(ep) + lanes.mod_problems(ep)
+    # Dec 25: "confirmed" without an official source (mods + trophies) only stopped at studio.vice publish, after the render
+    block += [f"facts: {x['where']}: {x['text'][:90]} ({x['fix'][:90]})" for x in factcheck.check_episode(ep)
+              if x["level"] == "fail"]
     advice += vw
     for key, segs, title_en, title_es in shorts:
         emo = approvals.emoji_on_card(segs)
