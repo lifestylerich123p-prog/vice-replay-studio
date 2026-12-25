@@ -1,0 +1,437 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-ocean-view-hotel-trophy",
+ "title": "GTA 6 Ocean View Hotel: hidden rooftop trophy",
+ "first_frame": "Official map card zoomed to Ocean Beach with pin 1 'Ocean View Hotel' under the hook lettering 'ONE DRINK / HIDDEN TROPHY'",
+ "short_title": "GTA 6 Ocean View Hotel: hidden rooftop trophy 🏆 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Ocean View Hotel: hidden rooftop trophy 🏆 #GTA6 #Shorts",
+  "GTA 6 In The Beginning trophy: where to go 🏆 #GTA6 #Shorts",
+  "GTA 6 Ocean Beach hotel + hidden trophy 🏆 #GTA6 #Shorts"
+ ],
+ "short_description": "How to get the hidden trophy In The Beginning in GTA 6: go to the Ocean View Hotel on Shore Drive in Ocean Beach, the hotel that returns from GTA Vice City. At the rooftop bar, order an Apple Martini and drink it standing next to the bar. The trophy text only says to enjoy a cocktail with a view on Ocean Beach.\n\n📍 Map Spot #44 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nCheats turn trophies off, so don't use them for this one.\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, Game8, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the trophy? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya tienes el trofeo? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Ocean View Hotel",
+  "GTA 6 In The Beginning trophy",
+  "GTA 6 hidden trophy",
+  "GTA 6 Ocean Beach",
+  "GTA 6 rooftop bar",
+  "GTA 6 Vice City hotel",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Ocean View Hotel en GTA 6: el trofeo oculto 🏆 #GTA6",
+  "title_options": [
+   "Ocean View Hotel en GTA 6: el trofeo oculto 🏆 #GTA6",
+   "Trofeo In The Beginning en GTA 6: dónde ir",
+   "GTA 6: el hotel de Vice City y su trofeo"
+  ],
+  "description": "Cómo conseguir el trofeo oculto In The Beginning en GTA 6: ve al Ocean View Hotel, en Shore Drive, Ocean Beach, el hotel que regresa de GTA Vice City. En el bar de la azotea pide un Apple Martini y tómatelo junto a la barra. El texto del trofeo solo habla de disfrutar un cóctel con vista en Ocean Beach.\n\n📍 Lugar #67 de nuestra serie del mapa de GTA 6.\n\nLos trucos apagan los trofeos: no los uses para este.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, Game8, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Ocean View Hotel GTA 6",
+   "trofeo In The Beginning GTA 6",
+   "trofeo oculto GTA 6",
+   "Ocean Beach GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/map/?feature=landmark",
+  "https://game8.co/games/GTA-6/archives/649984",
+  "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+  "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: the way up (one source we can't re-read), price, hours, the Miami twin (not from Rockstar), other cocktails (one source).",
+ "proposal_id": "dec25-january:gta6-ocean-view-hotel-trophy",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Ocean View Hotel is in Ocean Beach and returns from GTA Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ocean View Hotel"
+   ],
+   "keywords_es": [
+    "Ocean View Hotel"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=landmark",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "The iconic hotel from GTA Vice City returns, on Shore Drive, Ocean Beach",
+     "quote": "The iconic hotel from GTA Vice City returns, on Shore Drive, Ocean Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1d2d36dd11d898cb",
+      "q": "078831a635d8",
+      "fetched": "2026-12-24T19:22:33Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/649984",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "in front of the Ocean View Hotel along Shore Drive in Ocean Beach",
+     "quote": "in front of the Ocean View Hotel along Shore Drive in Ocean Beach",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d06762efb37a3aa6",
+      "q": "1314e15d394f",
+      "fetched": "2026-12-23T17:15:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "An Apple Martini drunk next to the Ocean View Rooftop Bar unlocks the hidden trophy In The Beginning",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Apple Martini",
+    "next to the bar",
+    "hidden trophy"
+   ],
+   "keywords_es": [
+    "Apple Martini",
+    "junto a la barra",
+    "trofeo oculto"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "Go to Ocean View Rooftop Bar and buy an Apple Martini. Drink it while standing next to the bar to unlock the trophy",
+     "quote": "Go to Ocean View Rooftop Bar and buy an Apple Martini. Drink it while standing next to the bar to unlock the trophy",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea62f429a8e5f674",
+      "q": "633ac47a92b2",
+      "fetched": "2026-12-24T20:28:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Go to the Ocean View Rooftop Bar on Ocean Beach in Vice City, order an Apple Martini and drink it while standing next to the bar",
+     "quote": "Go to the Ocean View Rooftop Bar on Ocean Beach in Vice City, order an Apple Martini and drink it while standing next to the bar",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6b142f9ab730dd3e",
+      "q": "18c9d6a925b3",
+      "fetched": "2026-12-24T08:26:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cheats turn trophies off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cheats"
+   ],
+   "keywords_es": [
+    "trucos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "Cheats disable trophies and saving the game",
+     "quote": "Cheats disable trophies and saving the game",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea62f429a8e5f674",
+      "q": "de94ed3d117b",
+      "fetched": "2026-12-24T20:28:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "using a cheat disables trophies and saving",
+     "quote": "using a cheat disables trophies and saving",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6b142f9ab730dd3e",
+      "q": "a929ec0e7087",
+      "fetched": "2026-12-24T08:26:17Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "ONE DRINK HIDDEN TROPHY",
+   "text": "One drink in GTA 6 unlocks a hidden trophy.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE DRINK",
+     "HIDDEN TROPHY"
+    ],
+    "pink": [
+     "HIDDEN TROPHY"
+    ],
+    "seed": 4019
+   },
+   "headline_es": "UNA BEBIDA TROFEO OCULTO",
+   "text_es": "Una bebida en GTA 6 te da un trofeo oculto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNA BEBIDA",
+     "TROFEO OCULTO"
+    ],
+    "pink": [
+     "TROFEO OCULTO"
+    ],
+    "seed": 4019,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OCEAN BEACH",
+   "text": "Go to the Ocean View Hotel, in Ocean Beach.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ocean Beach",
+    "label": "Ocean View Hotel",
+    "n": 1,
+    "src": "GTABase · Game8 · PowerPyx"
+   },
+   "headline_es": "OCEAN BEACH",
+   "text_es": "Ve al Ocean View Hotel, en Ocean Beach.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ocean Beach",
+    "label": "Ocean View Hotel",
+    "n": 1,
+    "src": "GTABase · Game8 · PowerPyx",
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "FROM VICE CITY IT'S BACK",
+   "text": "Yes, it's the hotel from GTA Vice City.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FROM VICE CITY",
+     "IT'S BACK"
+    ],
+    "pink": [
+     "IT'S BACK"
+    ],
+    "seed": 4020,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "EL DE VICE CITY",
+   "text_es": "Sí, es el hotel de GTA Vice City.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL DE VICE CITY",
+     "ESTÁ DE VUELTA"
+    ],
+    "pink": [
+     "ESTÁ DE VUELTA"
+    ],
+    "seed": 4020,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "At the rooftop bar, order an Apple Martini.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Rooftop bar",
+    "sub": "not just any bar",
+    "seed": 4021,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "En el bar de la azotea, pide un Apple Martini.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Bar de la azotea",
+    "sub": "no sirve cualquiera",
+    "seed": 4021,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Drink it standing next to the bar.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Drink it there",
+    "sub": "next to the bar",
+    "seed": 4022,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Tómatelo ahí mismo, junto a la barra.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Tómalo ahí mismo",
+    "sub": "junto a la barra",
+    "seed": 4022,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IN THE BEGINNING",
+   "text": "The trophy is called In The Beginning.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IN THE BEGINNING",
+     "TROPHY UNLOCKED"
+    ],
+    "pink": [
+     "TROPHY UNLOCKED"
+    ],
+    "seed": 4023
+   },
+   "headline_es": "TROFEO OCULTO",
+   "text_es": "Y listo, ganas el trofeo oculto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TROFEO OCULTO",
+     "¡GANADO!"
+    ],
+    "pink": [
+     "¡GANADO!"
+    ],
+    "seed": 4023,
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "NO CHEATS",
+   "text": "Just don't use cheats: they turn trophies off.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO CHEATS",
+     "TROPHIES TURN OFF"
+    ],
+    "pink": [
+     "TROPHIES TURN OFF"
+    ],
+    "seed": 4024,
+    "bg": "vice"
+   },
+   "headline_es": "SIN TRUCOS",
+   "text_es": "Eso sí, sin trucos: apagan los trofeos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN TRUCOS",
+     "APAGAN LOS TROFEOS"
+    ],
+    "pink": [
+     "APAGAN LOS TROFEOS"
+    ],
+    "seed": 4024,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 44,
+ "cta": "SPOT #45 NEXT: FOLLOW",
+ "spot_es": 67,
+ "cta_es": "LUGAR #68 PRONTO: SÍGUENOS"
+}

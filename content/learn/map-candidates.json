@@ -2428,8 +2428,10 @@
    "family": "easter-eggs",
    "lang": "en+es",
    "topic": "GTA 6 1010 mural locations: where they are and what finding them does",
-   "status": "RESEARCH_REQUIRED",
-   "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Confirm what '1010' refers to in the guides before any title uses the name."
+   "status": "produced",
+   "why": "Lead from the GitHub scan Dec 23 (a small community collectibles checklist that compiles other guides): LEAD ONLY, no fact, total, location or text comes from it. Verify from the original guides read directly (PowerPyx collectible guide, GTABase) plus an independent second source per content/learn/source-lineage.json (GTABase-derived sites count as one origin); 2+ sources agreeing, disagreements stated; re-check against the current title update (studio.patchwatch). Check demand first (python -m studio.oppscore, python -m studio.search_demand) and duplicates (grep found 0 episodes/guides for it on Dec 23). Locations pinned on Rockstar's official map only by printed labels. Confirm what '1010' refers to in the guides before any title uses the name.",
+   "slug": "gta6-1010-murals-trigger",
+   "produced": "2026-12-25: verified from PowerPyx, Shacknews, VICE, GamesRadar+ read directly; booked EN Jan 2 6 PM, ES Jan 3 12:30 PM"
   },
   {
    "key": "auto-drive-how",
@@ -2658,7 +2660,9 @@
    "topic": "Cómo desbloquear el mapa de GTA 6 rápido #GTA6",
    "category": "how-to",
    "status": "verified",
-   "covered_by": {"es": "gta6-revelar-mapa-es"},
+   "covered_by": {
+    "es": "gta6-revelar-mapa-es"
+   },
    "claim_status": "community-found",
    "sources": [
     "https://www.gtabase.com/gta-6/articles/how-to-quickly-reveal-the-full-map-in-gta-6",

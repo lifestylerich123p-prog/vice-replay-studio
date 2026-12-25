@@ -1,0 +1,568 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-mandys-house-where",
+ "title": "GTA 6 Mandy's house location: look in the trunk",
+ "first_frame": "Official map card zoomed to Key Lento under the hook lettering 'MANDY'S HOUSE / CHECK THE TRUNK'",
+ "short_title": "GTA 6 Mandy's house location: look in the trunk 🏠 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Mandy's house location: look in the trunk 🏠 #GTA6 #Shorts",
+  "Where is Mandy's house in GTA 6? 🏠 #GTA6 #Shorts",
+  "GTA 6 Mandy's secret: check her trunk 🏠 #GTA6 #Shorts"
+ ],
+ "short_description": "Where Mandy's house is in GTA 6: on Peach Palm Drive in Key Lento, the same street as Jason's house. Look for the light-blue one. Open the trunk of the car parked out front, then look behind the house, where there is a freshly dug patch of dirt. Players have theories about it. These guides describe what you can see there, not why.\n\n📍 Map Spot #45 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nAnd she isn't a romance option.\n\nMap: Rockstar Games' official Leonida map. Sources: Game8, Dexerto, GTABase, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "What do you think happened here? 👇",
+ "short_pinned_comment_es": "¿Qué crees que pasó aquí? 👇",
+ "tags": [
+  "GTA 6 Mandy",
+  "GTA 6 Mandy's house",
+  "GTA 6 where is Mandy's house",
+  "GTA 6 Mandy trunk",
+  "GTA 6 Key Lento",
+  "GTA 6 easter eggs",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está la casa de Mandy en GTA 6: mira el maletero 🏠 #GTA6",
+  "title_options": [
+   "Dónde está la casa de Mandy en GTA 6: mira el maletero 🏠 #GTA6",
+   "La casa de Mandy en GTA 6: ubicación",
+   "El secreto de Mandy en GTA 6"
+  ],
+  "description": "Dónde está la casa de Mandy en GTA 6: en Peach Palm Drive, en Key Lento, la misma calle que la casa de Jason. Busca la azul claro. Abre el maletero del carro que está enfrente y luego mira atrás de la casa, donde la tierra está recién removida. Los jugadores tienen teorías. Estas páginas describen lo que se ve ahí, no el porqué.\n\n📍 Lugar #66 de nuestra serie del mapa de GTA 6.\n\nY no, no es una opción de romance.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Game8, Dexerto, GTABase, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Mandy GTA 6",
+   "casa de Mandy GTA 6",
+   "dónde está la casa de Mandy GTA 6",
+   "secretos GTA 6",
+   "Key Lento GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638986",
+  "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/mandy-s-secrets/",
+  "https://www.gtabase.com/gta-6/characters/mandy",
+  "https://www.gtabase.com/gta-6/map/?feature=landmark",
+  "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+  "https://www.vice.com/en/article/where-is-mandys-house-in-gta-6/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: acid, bone saw, bleach (one source each), the invitation scene (Chapter 1 only), any explanation (theory).",
+ "proposal_id": "dec25-january:gta6-mandys-house-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Mandy's house is on Peach Palm Drive in Key Lento, the same street as Jason's house",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Lento",
+    "same street"
+   ],
+   "keywords_es": [
+    "Key Lento",
+    "misma calle"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638986",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Mandy's house is located on Peach Palm Drive",
+     "quote": "Mandy's house is located on Peach Palm Drive",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "649f0e7b7f1a8ace",
+      "q": "949abcc78f9e",
+      "fetched": "2026-12-25T14:29:03Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/mandy-s-secrets/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Behind Mandy's light-blue bungalow, Peach Palm Drive, Key Lento, Mariana County",
+     "quote": "Behind Mandy's light-blue bungalow, Peach Palm Drive, Key Lento, Mariana County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19deaf63289872d6",
+      "q": "745a660a4246",
+      "fetched": "2026-12-25T14:29:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/characters/mandy",
+     "type": "guide",
+     "published": "2026-12-05",
+     "checked": "direct",
+     "supports": "She rents one of Brian’s houses on Peach Palm Drive, the same street where Jason lives",
+     "quote": "She rents one of Brian’s houses on Peach Palm Drive, the same street where Jason lives",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "623f153eb498ab1e",
+      "q": "1e8d888e4786",
+      "fetched": "2026-12-25T14:29:06Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is the light-blue house",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "light-blue"
+   ],
+   "keywords_es": [
+    "azul claro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=landmark",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "The light blue house with the wooden deck and the white fence, next to the yellow house",
+     "quote": "The light blue house with the wooden deck and the white fence, next to the yellow house",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1d2d36dd11d898cb",
+      "q": "b933a8ed7dcf",
+      "fetched": "2026-12-24T19:22:33Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/mandy-s-secrets/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Behind Mandy's light-blue bungalow, Peach Palm Drive, Key Lento, Mariana County",
+     "quote": "Behind Mandy's light-blue bungalow, Peach Palm Drive, Key Lento, Mariana County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19deaf63289872d6",
+      "q": "745a660a4246",
+      "fetched": "2026-12-25T14:29:04Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Her car trunk holds tape, garden shears and a cleaver",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "trunk",
+    "shears"
+   ],
+   "keywords_es": [
+    "maletero",
+    "tijeras"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Open the trunk of the car parked in front of Mandy's house: inside are a cleaver, garden shears, tape",
+     "quote": "Open the trunk of the car parked in front of Mandy's house: inside are a cleaver, garden shears, tape",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "908f1386ccc8a465",
+      "q": "b3dd15d8f95e",
+      "fetched": "2026-12-25T05:12:54Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/mandy-s-secrets/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Open her car's boot to find shears, duct tape, bleach and a cleaver",
+     "quote": "Open her car's boot to find shears, duct tape, bleach and a cleaver",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19deaf63289872d6",
+      "q": "14c765d402ac",
+      "fetched": "2026-12-25T14:29:04Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Behind the house there is a freshly dug patch of dirt",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "freshly dug"
+   ],
+   "keywords_es": [
+    "recién removida"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/drugs-and-darker-encounters/mandy-s-secrets/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "out behind the light-blue bungalow there is a freshly dug, grave-sized mound of earth",
+     "quote": "out behind the light-blue bungalow there is a freshly dug, grave-sized mound of earth",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19deaf63289872d6",
+      "q": "3434eb9e4322",
+      "fetched": "2026-12-25T14:29:04Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "a plastic drum big enough to fit a person, next to a body-sized patch of dug-up dirt",
+     "quote": "a plastic drum big enough to fit a person, next to a body-sized patch of dug-up dirt",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "908f1386ccc8a465",
+      "q": "5c69297bfe8a",
+      "fetched": "2026-12-25T05:12:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Mandy isn't a romance option",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "can't date her"
+   ],
+   "keywords_es": [
+    "no puedes salir con ella"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/characters/mandy",
+     "type": "guide",
+     "published": "2026-12-05",
+     "checked": "direct",
+     "supports": "Mandy is not a romance option in GTA 6",
+     "quote": "Mandy is not a romance option in GTA 6",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "623f153eb498ab1e",
+      "q": "c6cfdc12f496",
+      "fetched": "2026-12-25T14:29:06Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/where-is-mandys-house-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "you can’t date GTA 6 Mandy as Jason only has Lucia as a romance option",
+     "quote": "you can’t date GTA 6 Mandy as Jason only has Lucia as a romance option",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4a5230e863f0d847",
+      "q": "338acf543ce9",
+      "fetched": "2026-12-25T14:29:03Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "MANDY'S HOUSE",
+   "text": "Mandy's house in GTA 6 hides something strange.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MANDY'S HOUSE",
+     "CHECK THE TRUNK"
+    ],
+    "pink": [
+     "CHECK THE TRUNK"
+    ],
+    "seed": 4013
+   },
+   "headline_es": "LA CASA DE MANDY",
+   "text_es": "La casa de Mandy en GTA 6 esconde algo raro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA CASA DE MANDY",
+     "REVISA EL MALETERO"
+    ],
+    "pink": [
+     "REVISA EL MALETERO"
+    ],
+    "seed": 4013,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "KEY LENTO",
+   "text": "It's in Key Lento, on the same street as Jason's house.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "Mandy's house",
+    "n": 1,
+    "src": "Game8 · Dexerto · GTABase"
+   },
+   "headline_es": "KEY LENTO",
+   "text_es": "Está en Key Lento, en la misma calle que la casa de Jason.",
+   "chart_es": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "La casa de Mandy",
+    "n": 1,
+    "src": "Game8 · Dexerto · GTABase",
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "LIGHT-BLUE HOUSE",
+   "text": "Look for the light-blue house.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LIGHT-BLUE HOUSE",
+     "PEACH PALM DRIVE"
+    ],
+    "pink": [
+     "PEACH PALM DRIVE"
+    ],
+    "seed": 4014,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   },
+   "headline_es": "CASA AZUL CLARO",
+   "text_es": "Busca la casa azul claro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CASA AZUL CLARO",
+     "PEACH PALM DRIVE"
+    ],
+    "pink": [
+     "PEACH PALM DRIVE"
+    ],
+    "seed": 4014,
+    "bg": "photo:media/official/leonida-keys-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OPEN THE TRUNK",
+   "text": "Open the trunk of the car out front: tape, garden shears and a cleaver.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OPEN THE TRUNK",
+     "TAPE AND SHEARS"
+    ],
+    "pink": [
+     "TAPE AND SHEARS"
+    ],
+    "seed": 4015
+   },
+   "headline_es": "ABRE EL MALETERO",
+   "text_es": "Abre el maletero del carro de enfrente: cinta, tijeras de jardín y un cuchillo de carnicero.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ABRE EL MALETERO",
+     "CINTA Y TIJERAS"
+    ],
+    "pink": [
+     "CINTA Y TIJERAS"
+    ],
+    "seed": 4015,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BEHIND THE HOUSE",
+   "text": "Behind the house, the dirt is freshly dug.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BEHIND THE HOUSE",
+     "FRESHLY DUG DIRT"
+    ],
+    "pink": [
+     "FRESHLY DUG DIRT"
+    ],
+    "seed": 4016
+   },
+   "headline_es": "ATRÁS DE LA CASA",
+   "text_es": "Atrás de la casa, la tierra está recién removida.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ATRÁS DE LA CASA",
+     "TIERRA REMOVIDA"
+    ],
+    "pink": [
+     "TIERRA REMOVIDA"
+    ],
+    "seed": 4016,
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "CAN YOU DATE HER? NO",
+   "text": "And no, you can't date her.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AND NO",
+     "YOU CAN'T DATE HER"
+    ],
+    "pink": [
+     "YOU CAN'T DATE HER"
+    ],
+    "seed": 4017
+   },
+   "headline_es": "¿ROMANCE? NO",
+   "text_es": "Y no, no puedes salir con ella.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "Y NO",
+     "NO ES TU NOVIA"
+    ],
+    "pink": [
+     "NO ES TU NOVIA"
+    ],
+    "seed": 4017,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHAT DO YOU THINK",
+   "text": "What do you think happened here?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHAT DO YOU THINK",
+     "HAPPENED HERE?"
+    ],
+    "pink": [
+     "HAPPENED HERE?"
+    ],
+    "seed": 4018,
+    "bg": "vice"
+   },
+   "headline_es": "¿QUÉ CREES",
+   "text_es": "¿Qué crees que pasó aquí?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ CREES",
+     "QUE PASÓ AQUÍ?"
+    ],
+    "pink": [
+     "QUE PASÓ AQUÍ?"
+    ],
+    "seed": 4018,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 45,
+ "cta": "SPOT #46 NEXT: FOLLOW",
+ "spot_es": 66,
+ "cta_es": "LUGAR #67 PRONTO: SÍGUENOS"
+}

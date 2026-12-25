@@ -1,0 +1,526 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-pawn-shop-safe-code-how",
+ "title": "GTA 6 pawn shop safe code: ask for it first",
+ "first_frame": "Our lettering 'PAWN SHOP SAFE? / ASK FOR THE CODE' on a Vice City picture",
+ "short_title": "GTA 6 pawn shop safe code: ask for it first 🔐 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 pawn shop safe code: ask for it first 🔐 #GTA6 #Shorts",
+  "GTA 6 how to rob a pawn shop (ask this first) 🔐 #GTA6 #Shorts",
+  "GTA 6 Avery Pawn safe code: how to get it 🔐 #GTA6 #Shorts"
+ ],
+ "short_description": "How to get the pawn shop safe code in GTA 6: at Avery Pawn in Port Gellhorn, keep threatening the clerks until the prompt changes to 'Safe Code?'. Not every clerk gives it, so try the other one. Don't kill them, or nobody can tell you. Do it before you break a case or a door, because that calls the cops.\n\nThe code is random in every game, so a code copied from a guide won't help. Pawn shops open after the Chapter 2 mission Coffee Break.\n\nSources: Game8, XboxPlay, VICE, PowerPyx, GTABase, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did they give you the code? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Te dieron el código? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 pawn shop",
+  "GTA 6 pawn shop safe code",
+  "GTA 6 Avery Pawn",
+  "GTA 6 how to rob a pawn shop",
+  "GTA 6 safe codes",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Casa de empeño en GTA 6: cómo sacar el código 🔐 #GTA6",
+  "title_options": [
+   "Casa de empeño en GTA 6: cómo sacar el código 🔐 #GTA6",
+   "Cómo robar una casa de empeño en GTA 6",
+   "Código de la caja fuerte de Avery Pawn en GTA 6"
+  ],
+  "description": "Cómo conseguir el código de la caja fuerte en la casa de empeño de GTA 6: en Avery Pawn, en Port Gellhorn, sigue amenazando a los empleados hasta que el botón cambie a código de la caja fuerte. No todos lo dan: prueba con el otro. No los mates, o nadie te lo puede decir. Hazlo antes de romper una vitrina o una puerta, porque eso llama a la policía.\n\nEl código cambia en cada partida, así que copiar uno de internet no sirve. Las casas de empeño se abren después de la misión Coffee Break, en el capítulo 2.\n\nFuentes: Game8, XboxPlay, VICE, PowerPyx, GTABase, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "casa de empeño GTA 6",
+   "código caja fuerte GTA 6",
+   "Avery Pawn GTA 6",
+   "cómo robar GTA 6",
+   "trucos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/640565",
+  "https://xboxplay.games/gta-6/gta-6-avery-pawn-shop-safe-code-clerk-amp-green-note-guide-77755",
+  "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+  "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+  "https://www.gtabase.com/gta-6/strangers/hit-avery-pawn",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: the payout and star count (guides differ), the green note (guides differ), the back entrance (one source).",
+ "proposal_id": "dec25-january:gta6-pawn-shop-safe-code-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The clerk gives the safe code when you keep threatening until the prompt says Safe Code",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Safe Code"
+   ],
+   "keywords_es": [
+    "código"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640565",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "To get the safe code, aim a gun at the store staff repeatedly until the \"Safe Code?\" prompt option appears.",
+     "quote": "To get the safe code, aim a gun at the store staff repeatedly until the \"Safe Code?\" prompt option appears.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "161389798917c38c",
+      "q": "f457d07499e3",
+      "fetched": "2026-12-25T14:30:09Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-avery-pawn-shop-safe-code-clerk-amp-green-note-guide-77755",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "targeting someone and pressing X/Square whilst holding LT/L2 until ‘Threaten’ becomes ‘Safe Code?’",
+     "quote": "targeting someone and pressing X/Square whilst holding LT/L2 until ‘Threaten’ becomes ‘Safe Code?’",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f29f1b2f659500ec",
+      "q": "85bcbd589f6d",
+      "fetched": "2026-12-25T14:33:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Avery Pawn is in Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Avery Pawn"
+   ],
+   "keywords_es": [
+    "Avery Pawn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-robbery-opportunity-safe-codes/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Avery Pawn in Port Gellhorn",
+     "quote": "Avery Pawn in Port Gellhorn",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aa30428fd79ce9b1",
+      "q": "efd37cfe156d",
+      "fetched": "2026-12-25T14:33:47Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "hitting Avery Pawn in Port Gellhorn",
+     "quote": "hitting Avery Pawn in Port Gellhorn",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6e04d758b34c2cf",
+      "q": "3cffd897384c",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Don't kill the clerks: then you can't get the code from them",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "don't kill them"
+   ],
+   "keywords_es": [
+    "no los mates"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640565",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Do not knock out or kill any staff , otherwise, they won't reveal it to you.",
+     "quote": "Do not knock out or kill any staff , otherwise, they won't reveal it to you.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "161389798917c38c",
+      "q": "708317257cb7",
+      "fetched": "2026-12-25T14:30:09Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-avery-pawn-shop-safe-code-clerk-amp-green-note-guide-77755",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "if you become overwhelmed in a firefight and then kill all of the store’s workers, you will be unable to acquire the code",
+     "quote": "if you become overwhelmed in a firefight and then kill all of the store’s workers, you will be unable to acquire the code",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f29f1b2f659500ec",
+      "q": "96c11a5f9738",
+      "fetched": "2026-12-25T14:33:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Breaking a case or a door calls the cops",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "calls the cops"
+   ],
+   "keywords_es": [
+    "llama a la policía"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "As soon as you break a display case or door, it will call the cops and you’re at 2-star wanted level.",
+     "quote": "As soon as you break a display case or door, it will call the cops and you’re at 2-star wanted level.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6e04d758b34c2cf",
+      "q": "eb4aa97863ca",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/hit-avery-pawn",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "As soon as you break a case or a door, the cops are called, and you get a two-star wanted level.",
+     "quote": "As soon as you break a case or a door, the cops are called, and you get a two-star wanted level.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "14192759f1cf3a46",
+      "q": "156ba58c52bd",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The code is random",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "random"
+   ],
+   "keywords_es": [
+    "cambia en cada partida"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "The Avery Pawn Shop safe code is random for each player. You can threaten the store clerk to get it.",
+     "quote": "The Avery Pawn Shop safe code is random for each player. You can threaten the store clerk to get it.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "08bf92e4d4a3392d",
+      "q": "a78902fd6ed9",
+      "fetched": "2026-12-25T14:27:58Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640565",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "The code will be random per playthrough, so it's best to just get the code by threatening the staff.",
+     "quote": "The code will be random per playthrough, so it's best to just get the code by threatening the staff.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "161389798917c38c",
+      "q": "2cd60e9d4cd7",
+      "fetched": "2026-12-25T14:30:09Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "ASK FOR THE CODE",
+   "text": "In GTA 6, the pawn shop clerk can give you the safe code.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PAWN SHOP SAFE?",
+     "ASK FOR THE CODE"
+    ],
+    "pink": [
+     "ASK FOR THE CODE"
+    ],
+    "seed": 4025
+   },
+   "headline_es": "PIDE EL CÓDIGO",
+   "text_es": "En GTA 6, el empleado de la casa de empeño te puede dar el código.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LA CAJA FUERTE?",
+     "PIDE EL CÓDIGO"
+    ],
+    "pink": [
+     "PIDE EL CÓDIGO"
+    ],
+    "seed": 4025,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PORT GELLHORN",
+   "text": "This is Avery Pawn, in Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Avery Pawn",
+    "n": 1,
+    "src": "Game8 · XboxPlay · VICE"
+   },
+   "headline_es": "PORT GELLHORN",
+   "text_es": "Esta es Avery Pawn, en Port Gellhorn.",
+   "chart_es": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Avery Pawn",
+    "n": 1,
+    "src": "Game8 · XboxPlay · VICE",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: keep threatening until the button says Safe Code.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Keep threatening",
+    "sub": "until it says Safe Code?",
+    "seed": 4026,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: sigue amenazando hasta que el botón cambie a código.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Sigue amenazando",
+    "sub": "hasta que diga el código",
+    "seed": 4026,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: don't kill them, or you lose the code.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Nothing? Try another",
+    "sub": "don't kill them",
+    "seed": 4027,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: no los mates, o pierdes el código.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "¿Nada? Prueba otro",
+    "sub": "no los mates",
+    "seed": 4027,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: get the code before you break the glass, because that calls the cops.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Then the glass",
+    "sub": "breaking it calls the cops",
+    "seed": 4028,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Paso tres: consigue el código antes de romper el vidrio, porque eso llama a la policía.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Luego el vidrio",
+    "sub": "romperlo llama a la policía",
+    "seed": 4028,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "DON'T COPY IT",
+   "text": "Don't copy a code online: it's random in every game.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DON'T COPY IT",
+     "IT'S RANDOM"
+    ],
+    "pink": [
+     "IT'S RANDOM"
+    ],
+    "seed": 4029
+   },
+   "headline_es": "NO LO COPIES ES AL AZAR",
+   "text_es": "No copies un código de internet: cambia en cada partida.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO LO COPIES",
+     "ES AL AZAR"
+    ],
+    "pink": [
+     "ES AL AZAR"
+    ],
+    "seed": 4029,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID YOU GET IT?",
+   "text": "Did they tell you? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU GET IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 4030,
+    "bg": "vice"
+   },
+   "headline_es": "¿TE LO DIERON?",
+   "text_es": "¿Te lo dieron? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE LO DIERON?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 4030,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

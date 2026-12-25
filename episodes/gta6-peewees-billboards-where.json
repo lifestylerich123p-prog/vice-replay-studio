@@ -1,0 +1,658 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-peewees-billboards-where",
+ "title": "GTA 6 Peewees billboards: 4 locations + free food",
+ "first_frame": "Our lettering 'FREE FOOD / 4 BILLBOARDS' on a Vice City picture",
+ "short_title": "GTA 6 Peewees billboards: 4 locations + free food 🍔 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Peewees billboards: 4 locations + free food 🍔 #GTA6 #Shorts",
+  "GTA 6 free food: all 4 Peewees billboards 🍔 #GTA6 #Shorts",
+  "Where are the Peewees billboards in GTA 6? 🍔 #GTA6 #Shorts"
+ ],
+ "short_description": "All 4 Peewees billboard locations in GTA 6: 1) Balsero, by the highway ramp; 2) Grassrivers, between the highway lanes near North Mariana County; 3) the east shore of Lake Leonida, by the golf club; 4) the highway southeast of Grayson. Open the Peewees x Mr Enigma post on Snapmatic first, then scan each one with the WAiNK app (hold Up on the D-pad).\n\n📍 Map Spot #48 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nThe letters in the photos spell Belville. Talk to the manager at the Peewees there to get the cap and T-shirt. Wear both and the food is free at Peewees restaurants.\n\nMap: Rockstar Games' official Leonida map. Sources: GamesRadar+, VICE, PowerPyx, eGamers.io, Xbox & Play Games (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "How many did you find? 1 to 4 👇",
+ "short_pinned_comment_es": "¿Cuántos encontraste? Del 1 al 4 👇",
+ "tags": [
+  "GTA 6 Peewees",
+  "GTA 6 Peewees billboards",
+  "GTA 6 Peewees billboard locations",
+  "GTA 6 free food",
+  "GTA 6 Mr Enigma",
+  "GTA 6 Belville",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Anuncios de Peewees en GTA 6: 4 ubicaciones y comida gratis 🍔 #GTA6",
+  "title_options": [
+   "Anuncios de Peewees en GTA 6: 4 ubicaciones y comida gratis 🍔 #GTA6",
+   "Comida gratis en GTA 6: los 4 anuncios",
+   "Dónde están los anuncios de Peewees en GTA 6"
+  ],
+  "description": "Los 4 anuncios de Peewees en GTA 6: 1) Balsero, junto a la rampa de la autopista; 2) Grassrivers, entre los carriles de la autopista; 3) la orilla este de Lake Leonida, junto al club de golf; 4) la autopista al sureste de Grayson. Primero abre el post de Peewees x Mr Enigma en Snapmatic y luego escanea cada uno con la app WAiNK (mantén arriba en la cruceta).\n\n📍 Lugar #70 de nuestra serie del mapa de GTA 6.\n\nLas letras de las fotos forman Belville. Habla con el gerente del Peewees de ahí para recibir la gorra y la camiseta. Ponte las dos y la comida es gratis en los Peewees.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GamesRadar+, VICE, PowerPyx, eGamers.io, Xbox & Play Games (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Peewees GTA 6",
+   "anuncios Peewees GTA 6",
+   "comida gratis GTA 6",
+   "Belville GTA 6",
+   "secretos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+  "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/",
+  "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+  "https://egamers.io/gta-6-peewees-billboards-all-four-locations-and-the-belville-prize/",
+  "https://xboxplay.games/gta-6/gta-6-all-4-peewees-billboard-locations-waink-guide-77623"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: drinks, whether scanning alone starts it (guides differ), the restaurant's exact spot in Belville.",
+ "proposal_id": "dec25-january:gta6-peewees-billboards-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The quest starts with the Peewees post on Snapmatic",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Peewees post"
+   ],
+   "keywords_es": [
+    "post de Peewees"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "The challenge begins when you see this Snapmatic post",
+     "quote": "The challenge begins when you see this Snapmatic post",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "02d59d8dcb4136dc",
+      "q": "75981a0f1950",
+      "fetched": "2026-12-25T14:36:29Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-peewees-billboards-locations/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Open Snapmatic on your phone and look for the sponsored @Peewees post",
+     "quote": "Open Snapmatic on your phone and look for the sponsored @Peewees post",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "64bca4272771181f",
+      "q": "f99354ff885f",
+      "fetched": "2026-12-25T14:36:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Billboard 1 is in Balsero, by the highway ramp",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Balsero"
+   ],
+   "keywords_es": [
+    "Balsero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Northwest of Ron Stop’n’Snack – Balsero, scan the west side of the billboard on the south of the highway ramp",
+     "quote": "Northwest of Ron Stop’n’Snack – Balsero, scan the west side of the billboard on the south of the highway ramp",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "b7b213791151f10d",
+      "q": "41c9812e5d11",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-peewees-billboards-all-four-locations-and-the-belville-prize/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "You’ll find this billboard on Balsero’s west side",
+     "quote": "You’ll find this billboard on Balsero’s west side",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "26d1ccf7b581a3ee",
+      "q": "29a67ecbea6f",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Billboard 2 is in Grassrivers, between the highway lanes",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Grassrivers"
+   ],
+   "keywords_es": [
+    "Grassrivers"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "East of Richardson Hunting Supplies gun store in Grassrivers, scan the west side of the billboard that is between the highway lanes",
+     "quote": "East of Richardson Hunting Supplies gun store in Grassrivers, scan the west side of the billboard that is between the highway lanes",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "b7b213791151f10d",
+      "q": "a990303ddbc3",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "located directly between the North Mariana County and Grassrivers names on the map, to the southwest of Vice City International Airport",
+     "quote": "located directly between the North Mariana County and Grassrivers names on the map, to the southwest of Vice City International Airport",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "02d59d8dcb4136dc",
+      "q": "9ceac29f9e0c",
+      "fetched": "2026-12-25T14:36:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Billboard 3 is by Lake Leonida, next to the golf club",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Lake Leonida"
+   ],
+   "keywords_es": [
+    "Lake Leonida"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "On the eastern shore of Lake Leonida, near the intersection on the northwest corner of Mount Hailes Club",
+     "quote": "On the eastern shore of Lake Leonida, near the intersection on the northwest corner of Mount Hailes Club",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "b7b213791151f10d",
+      "q": "88f4b153cf8c",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-peewees-billboards-all-four-locations-and-the-belville-prize/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Leonard County: beyond the golf course",
+     "quote": "Leonard County: beyond the golf course",
+     "publisher": "eGamers.io",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "26d1ccf7b581a3ee",
+      "q": "4167797bb876",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Billboard 4 is on the highway southeast of Grayson",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Grayson"
+   ],
+   "keywords_es": [
+    "Grayson"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Southeast of the town of Grayson along the highway, scan the north side of the billboard on the west side of the highway",
+     "quote": "Southeast of the town of Grayson along the highway, scan the north side of the billboard on the west side of the highway",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "b7b213791151f10d",
+      "q": "0b445fa83925",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "in Lummox County is situated to the west of Mount Kalaga, and to the southeast of Grayson",
+     "quote": "in Lummox County is situated to the west of Mount Kalaga, and to the southeast of Grayson",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "02d59d8dcb4136dc",
+      "q": "d2e4d3c7ad0b",
+      "fetched": "2026-12-25T14:36:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The manager at the Belville Peewees gives you the cap and T-shirt",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cap and T-shirt"
+   ],
+   "keywords_es": [
+    "gorra"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-peewees-billboard-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "you can go to the Peewees – Belville location. Speak to the manager inside to receive the Mr Enigma x Peewees Cap and T-Shirt",
+     "quote": "you can go to the Peewees – Belville location. Speak to the manager inside to receive the Mr Enigma x Peewees Cap and T-Shirt",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "b7b213791151f10d",
+      "q": "e70aa33ffde8",
+      "fetched": "2026-12-25T14:36:31Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "approach the manager who is wearing a black shirt, then hold down L2/LT to interact and you should see a COLLECT PRIZE option",
+     "quote": "approach the manager who is wearing a black shirt, then hold down L2/LT to interact and you should see a COLLECT PRIZE option",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "02d59d8dcb4136dc",
+      "q": "331eeeed01ca",
+      "fetched": "2026-12-25T14:36:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Wear the cap and T-shirt and the food is free",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "food is free"
+   ],
+   "keywords_es": [
+    "comida es gratis"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-peewees-billboards/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "ordering at the counter of any Peewees restaurant in Leonida and all of the food options will be completely free",
+     "quote": "ordering at the counter of any Peewees restaurant in Leonida and all of the food options will be completely free",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "02d59d8dcb4136dc",
+      "q": "ece994b43a7f",
+      "fetched": "2026-12-25T14:36:29Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-4-peewees-billboard-locations-waink-guide-77623",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Wearing this set of clothes means that you can enjoy all meals from any Peewees restaurant for free",
+     "quote": "Wearing this set of clothes means that you can enjoy all meals from any Peewees restaurant for free",
+     "publisher": "Xbox & Play Games",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6b596d874af2fa15",
+      "q": "2c00d553e4d6",
+      "fetched": "2026-12-25T14:36:32Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FREE FOOD 4 BILLBOARDS",
+   "text": "Four billboards in GTA 6 get you free food.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FREE FOOD",
+     "4 BILLBOARDS"
+    ],
+    "pink": [
+     "4 BILLBOARDS"
+    ],
+    "seed": 4044
+   },
+   "headline_es": "COMIDA GRATIS 4 ANUNCIOS",
+   "text_es": "Cuatro anuncios en GTA 6 te dan comida gratis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "COMIDA GRATIS",
+     "4 ANUNCIOS"
+    ],
+    "pink": [
+     "4 ANUNCIOS"
+    ],
+    "seed": 4044,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OPEN THE POST THEN SCAN",
+   "text": "First, open the Peewees post on Snapmatic. Then scan these four.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OPEN THE POST",
+     "THEN SCAN"
+    ],
+    "pink": [
+     "THEN SCAN"
+    ],
+    "seed": 4045,
+    "sub": "Up on the D-pad: WAiNK"
+   },
+   "headline_es": "ABRE EL POST",
+   "text_es": "Primero abre el post de Peewees en Snapmatic. Luego escanea estos cuatro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ABRE EL POST",
+     "LUEGO ESCANEA"
+    ],
+    "pink": [
+     "LUEGO ESCANEA"
+    ],
+    "seed": 4045,
+    "sub": "cruceta arriba: WAiNK",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "1: BALSERO",
+   "text": "One: Balsero, by the highway ramp.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Tisha-Wocka Flea Market",
+    "label": "Balsero",
+    "n": 1,
+    "src": "PowerPyx · eGamers",
+    "dx": -0.004,
+    "dy": -0.008
+   },
+   "headline_es": "1: BALSERO",
+   "text_es": "Uno: Balsero, junto a la rampa de la autopista.",
+   "chart_es": {
+    "type": "map",
+    "at": "Tisha-Wocka Flea Market",
+    "label": "Balsero",
+    "n": 1,
+    "src": "PowerPyx · eGamers",
+    "dx": -0.004,
+    "dy": -0.008,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2: GRASSRIVERS",
+   "text": "Two: Grassrivers, between the highway lanes.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Breakwater Quarry",
+    "label": "Between the lanes",
+    "n": 2,
+    "src": "PowerPyx · GamesRadar+",
+    "dy": 0.03
+   },
+   "headline_es": "2: GRASSRIVERS",
+   "text_es": "Dos: Grassrivers, entre los carriles de la autopista.",
+   "chart_es": {
+    "type": "map",
+    "at": "Breakwater Quarry",
+    "label": "Entre los carriles",
+    "n": 2,
+    "src": "PowerPyx · GamesRadar+",
+    "dy": 0.03,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "3: LAKE LEONIDA",
+   "text": "Three: Lake Leonida, by the golf club.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Mount Hailes Country Club",
+    "label": "By the golf club",
+    "n": 3,
+    "src": "PowerPyx · eGamers",
+    "dx": -0.039,
+    "dy": 0.003
+   },
+   "headline_es": "3: LAKE LEONIDA",
+   "text_es": "Tres: Lake Leonida, junto al club de golf.",
+   "chart_es": {
+    "type": "map",
+    "at": "Mount Hailes Country Club",
+    "label": "Junto al club de golf",
+    "n": 3,
+    "src": "PowerPyx · eGamers",
+    "dx": -0.039,
+    "dy": 0.003,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "4: GRAYSON",
+   "text": "Four: the highway southeast of Grayson.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Grayson",
+    "label": "Southeast of Grayson",
+    "n": 4,
+    "src": "PowerPyx · GamesRadar+",
+    "dx": 0.031,
+    "dy": 0.007
+   },
+   "headline_es": "4: GRAYSON",
+   "text_es": "Cuatro: la autopista al sureste de Grayson.",
+   "chart_es": {
+    "type": "map",
+    "at": "Grayson",
+    "label": "Al sureste de Grayson",
+    "n": 4,
+    "src": "PowerPyx · GamesRadar+",
+    "dx": 0.031,
+    "dy": 0.007,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BELVILLE",
+   "text": "Now get your cap and T-shirt at Peewees in Belville.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Peewees: your prize",
+    "n": 5,
+    "src": "GamesRadar+ · PowerPyx"
+   },
+   "headline_es": "BELVILLE",
+   "text_es": "Ahora recoge tu gorra y tu camiseta en el Peewees de Belville.",
+   "chart_es": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Peewees: tu premio",
+    "n": 5,
+    "src": "GamesRadar+ · PowerPyx",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WEAR BOTH EAT FREE",
+   "text": "Wear both, and the food is free.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WEAR BOTH",
+     "EAT FREE"
+    ],
+    "pink": [
+     "EAT FREE"
+    ],
+    "seed": 4046,
+    "bg": "vice"
+   },
+   "headline_es": "PONTE LAS DOS",
+   "text_es": "Ponte las dos y la comida es gratis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PONTE LAS DOS",
+     "COME GRATIS"
+    ],
+    "pink": [
+     "COME GRATIS"
+    ],
+    "seed": 4046,
+    "bg": "vice",
+    "locale": "es"
+   },
+   "result": true
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 48,
+ "cta": "SPOT #49 NEXT: FOLLOW",
+ "spot_es": 70,
+ "cta_es": "LUGAR #71 PRONTO: SÍGUENOS"
+}

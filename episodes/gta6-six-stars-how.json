@@ -1,0 +1,557 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-six-stars-how",
+ "title": "GTA 6: can you escape 6 stars? Do this before",
+ "first_frame": "Our lettering '6 STARS IN GTA 6? / NO NORMAL WAY OUT' on a Vice City picture",
+ "short_title": "GTA 6: can you escape 6 stars? Do this before ⭐ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6: can you escape 6 stars? Do this before ⭐ #GTA6 #Shorts",
+  "GTA 6 how to lose 6 stars (the honest answer) ⭐ #GTA6 #Shorts",
+  "GTA 6 how to lose the cops before 6 stars ⭐ #GTA6 #Shorts"
+ ],
+ "short_description": "Can you escape six stars in GTA 6? Not the normal way. Guides say hiding and changing cars no longer help at six stars, and that the stars go away when you die in the game. So get away before the sixth star: break the police's line of sight in alleys and side streets, leave the search area, then change your clothes and respray or swap your car.\n\nSources: Game8, PC Gamer, GamesRadar+, GTABase, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "How many stars did you escape? 1 to 6 ⭐👇",
+ "short_pinned_comment_es": "¿De cuántas estrellas escapaste? Del 1 al 6 ⭐👇",
+ "tags": [
+  "GTA 6 six stars",
+  "GTA 6 how to lose 6 stars",
+  "GTA 6 escape cops",
+  "GTA 6 wanted level",
+  "GTA 6 5 stars",
+  "GTA 6 how to lose the police",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "¿Se puede escapar de 6 estrellas en GTA 6? ⭐ #GTA6",
+  "title_options": [
+   "¿Se puede escapar de 6 estrellas en GTA 6? ⭐ #GTA6",
+   "Cómo perder a la policía en GTA 6 antes de 6 estrellas",
+   "GTA 6: 6 estrellas y cómo evitarlas"
+  ],
+  "description": "¿Se puede escapar de 6 estrellas en GTA 6? No de la forma normal. Según las guías, esconderte y cambiar de carro ya no ayuda con seis estrellas, y el nivel de búsqueda termina cuando mueres en el juego. Por eso escapa antes de la sexta: que la policía no te vea, usa callejones y calles pequeñas, sal de la zona de búsqueda y luego cambia de ropa y de carro.\n\nFuentes: Game8, PC Gamer, GamesRadar+, GTABase, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "6 estrellas GTA 6",
+   "cómo escapar de la policía GTA 6",
+   "perder estrellas GTA 6",
+   "nivel de búsqueda GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/645655",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/",
+  "https://www.gamesradar.com/games/grand-theft-auto/how-to-get-a-six-star-wanted-level-gta-6/",
+  "https://www.gtabase.com/gta-6/articles/can-you-recover-from-a-6-star-wanted-level-in-gta-6",
+  "https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/",
+  "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: 'only' dying (guides also mention arrest), glitch methods, the cheat code. All six-star pages predate the Dec 8 update: re-check on slot day.",
+ "proposal_id": "dec25-january:gta6-six-stars-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "You can't escape a six-star wanted level the normal way",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "can't escape six stars"
+   ],
+   "keywords_es": [
+    "no puedes escapar de seis estrellas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/645655",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "You cannot escape a 6-star Wanted Level .",
+     "quote": "You cannot escape a 6-star Wanted Level .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e63572bcd15f50aa",
+      "q": "452bc15d3bab",
+      "fetched": "2026-12-24T08:25:59Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "At six stars, you'll no longer be able to lose heat or wanted level.",
+     "quote": "At six stars, you'll no longer be able to lose heat or wanted level.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "11beddda8df28c82",
+      "q": "d8d44e65c33f",
+      "fetched": "2026-12-24T08:28:38Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/how-to-get-a-six-star-wanted-level-gta-6/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The problem with getting a 6-star wanted level in GTA 6 is that there's actually no way to resolve it.",
+     "quote": "The problem with getting a 6-star wanted level in GTA 6 is that there's actually no way to resolve it.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0ad46735d75e9c7b",
+      "q": "1cfb1a116cb2",
+      "fetched": "2026-12-25T14:34:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hiding and switching cars stop working at six stars",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "stop working"
+   ],
+   "keywords_es": [
+    "ya no sirve"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-recover-from-a-6-star-wanted-level-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Ordinary hiding places and vehicle changes are no longer enough to get you out of trouble.",
+     "quote": "Ordinary hiding places and vehicle changes are no longer enough to get you out of trouble.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6f40ae7499d52745",
+      "q": "f5defc84faa4",
+      "fetched": "2026-12-24T08:28:39Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-six-stars/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "At six stars, you'll no longer be able to lose heat or wanted level.",
+     "quote": "At six stars, you'll no longer be able to lose heat or wanted level.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "11beddda8df28c82",
+      "q": "d8d44e65c33f",
+      "fetched": "2026-12-24T08:28:38Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Guides say the stars end when your character dies",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "when you die"
+   ],
+   "keywords_es": [
+    "cuando mueres"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-recover-from-a-6-star-wanted-level-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The stars disappear once your character dies, but other than that, there are no normal ways of dealing with this maximum Wanted Level.",
+     "quote": "The stars disappear once your character dies, but other than that, there are no normal ways of dealing with this maximum Wanted Level.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6f40ae7499d52745",
+      "q": "49adb39b7f1f",
+      "fetched": "2026-12-24T08:28:39Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/645655",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Your Wanted status will only disappear once you're dead , as the cops won't even try to arrest you to be Busted",
+     "quote": "Your Wanted status will only disappear once you're dead , as the cops won't even try to arrest you to be Busted",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e63572bcd15f50aa",
+      "q": "165f96c92680",
+      "fetched": "2026-12-24T08:25:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Break the line of sight and leave the search area",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "sight",
+    "search area"
+   ],
+   "keywords_es": [
+    "que no te vean",
+    "zona de búsqueda"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "break the cops' line of sight",
+     "quote": "break the cops' line of sight",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89665fcbb583cc54",
+      "q": "d037685db4e2",
+      "fetched": "2026-12-24T08:25:34Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-recover-from-a-6-star-wanted-level-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Leaving the search area",
+     "quote": "Leaving the search area",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6f40ae7499d52745",
+      "q": "f30747272b67",
+      "fetched": "2026-12-24T08:28:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Change your clothes and your car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "change your clothes"
+   ],
+   "keywords_es": [
+    "cambia de ropa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-wanted-level-explained-police-system-guide",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "change accessories or hairstyle, change outfit, respray or swap your vehicle, holster or stow your longarm, and split Jason and Lucia up",
+     "quote": "change accessories or hairstyle, change outfit, respray or swap your vehicle, holster or stow your longarm, and split Jason and Lucia up",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "2d9f5577acc4a39a",
+      "q": "168d778863fb",
+      "fetched": "2026-12-20T15:04:13Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-lose-the-police/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Head to a clothing store such as Stock 305 to quickly change outfits",
+     "quote": "Head to a clothing store such as Stock 305 to quickly change outfits",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89665fcbb583cc54",
+      "q": "f74ad75ee6f9",
+      "fetched": "2026-12-24T08:25:34Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "6 STARS: NO WAY OUT",
+   "text": "You can't escape six stars in GTA 6 the normal way.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "6 STARS IN GTA 6?",
+     "NO NORMAL WAY OUT"
+    ],
+    "pink": [
+     "NO NORMAL WAY OUT"
+    ],
+    "seed": 4037
+   },
+   "headline_es": "6 ESTRELLAS",
+   "text_es": "En GTA 6 no puedes escapar de seis estrellas de forma normal.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿6 ESTRELLAS?",
+     "NO HAY SALIDA NORMAL"
+    ],
+    "pink": [
+     "NO HAY SALIDA NORMAL"
+    ],
+    "seed": 4037,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HIDING? STOPS WORKING",
+   "text": "Hiding and switching cars stop working.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIDING?",
+     "STOPS WORKING"
+    ],
+    "pink": [
+     "STOPS WORKING"
+    ],
+    "seed": 4038,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "src": "Game8 · PC Gamer · GamesRadar+"
+   },
+   "headline_es": "¿ESCONDERTE? YA NO SIRVE",
+   "text_es": "Esconderte y cambiar de carro ya no sirve.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ESCONDERTE?",
+     "YA NO SIRVE"
+    ],
+    "pink": [
+     "YA NO SIRVE"
+    ],
+    "seed": 4038,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es",
+    "src": "Game8 · PC Gamer · GamesRadar+"
+   }
+  },
+  {
+   "headline": "GUIDES SAY: YOU DIE",
+   "text": "Guides say it ends when you die.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GUIDES SAY IT ENDS",
+     "WHEN YOU DIE"
+    ],
+    "pink": [
+     "WHEN YOU DIE"
+    ],
+    "seed": 4039
+   },
+   "headline_es": "SEGÚN LAS FUENTES",
+   "text_es": "Según las fuentes, termina cuando mueres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SEGÚN LAS FUENTES",
+     "AL MORIR"
+    ],
+    "pink": [
+     "AL MORIR"
+    ],
+    "seed": 4039,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "So get away before that. First, get out of their sight.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Break the line of sight",
+    "sub": "alleys and side streets",
+    "seed": 4040,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Por eso escapa antes. Primero, que no te vean.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Que no te vean",
+    "sub": "callejones y calles pequeñas",
+    "seed": 4040,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Second, leave the search area.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Leave the area",
+    "sub": "the search area on your map",
+    "seed": 4041,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Segundo, sal de la zona de búsqueda.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Sal de la zona",
+    "sub": "la zona de búsqueda del mapa",
+    "seed": 4041,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Third, change your clothes and your car.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Change how you look",
+    "sub": "clothes, then the car",
+    "seed": 4042,
+    "bg": "photo:media/official/stock-305-03.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Tercero, cambia de ropa y de carro.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Cambia de aspecto",
+    "sub": "ropa y luego el carro",
+    "seed": 4042,
+    "bg": "photo:media/official/stock-305-03.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "YOUR RECORD?",
+   "text": "How many stars did you escape?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR RECORD?",
+     "COMMENT YOUR STARS"
+    ],
+    "pink": [
+     "COMMENT YOUR STARS"
+    ],
+    "seed": 4043,
+    "bg": "vice"
+   },
+   "headline_es": "¿TU RÉCORD?",
+   "text_es": "¿De cuántas estrellas escapaste?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU RÉCORD?",
+     "COMENTA TUS ESTRELLAS"
+    ],
+    "pink": [
+     "COMENTA TUS ESTRELLAS"
+    ],
+    "seed": 4043,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

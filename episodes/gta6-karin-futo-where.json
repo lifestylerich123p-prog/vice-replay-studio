@@ -1,0 +1,698 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-karin-futo-where",
+ "title": "GTA 6 Karin Futo location: the one Moses wants",
+ "first_frame": "Official map card zoomed to Draper Island with pin 1 'Docks lockup' under the hook lettering 'KARIN FUTO / AT THE DOCKS'",
+ "short_title": "GTA 6 Karin Futo location: the one Moses wants 🚗 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Karin Futo location: the one Moses wants 🚗 #GTA6 #Shorts",
+  "Where to find the Karin Futo in GTA 6 🚗 #GTA6 #Shorts",
+  "GTA 6 Karin Futo: Draper Island docks 🚗 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Karin Futo in GTA 6: the one Moses asks you to steal is in a lockup at the docks on the south edge of Draper Island, in the garage area at the west end of the building. The job opens in Chapter 2: after Daily Driver, Moses starts sending you cars to steal. Park before the security gates and jump the fences to stay out of sight, then press the button next to the garage door.\n\n📍 Map Spot #46 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nThis car goes to Moses' shop in Port Gellhorn. It has no tracker. If you find another Futo, registering it as your own costs $4,750.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, Game8, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the Futo? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya tienes el Futo? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Karin Futo",
+  "GTA 6 Karin Futo location",
+  "GTA 6 where is the Futo",
+  "GTA 6 Moses cars",
+  "GTA 6 steal vehicles for Moses",
+  "GTA 6 Draper Island",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el Karin Futo en GTA 6 (el de Moses) 🚗 #GTA6",
+  "title_options": [
+   "Dónde está el Karin Futo en GTA 6 (el de Moses) 🚗 #GTA6",
+   "Karin Futo en GTA 6: ubicación",
+   "GTA 6: el Futo que pide Moses"
+  ],
+  "description": "Dónde está el Karin Futo en GTA 6: el que te pide Moses está en una bodega de los muelles, en la orilla sur de Draper Island, en la zona de garajes al oeste del edificio. El trabajo se abre en el capítulo 2: después de Daily Driver, Moses empieza a pedirte carros. Estaciona antes de la entrada, salta las cercas para que no te vean y toca el botón junto a la puerta del garaje.\n\n📍 Lugar #69 de nuestra serie del mapa de GTA 6.\n\nEste carro se lo llevas a Moses en Port Gellhorn. No tiene rastreador. Si encuentras otro Futo, registrarlo cuesta $4,750.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, Game8, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Karin Futo GTA 6",
+   "dónde está el Futo GTA 6",
+   "carros de Moses GTA 6",
+   "Draper Island GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+  "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+  "https://game8.co/games/GTA-6/archives/639501",
+  "https://www.gtabase.com/gta-6/vehicles/futo",
+  "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: how to handle the worker and guards (guides differ), the pay, 'no Key Cloner needed' (one source).",
+ "proposal_id": "dec25-january:gta6-karin-futo-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Futo Moses asks for is in a lockup at the docks on the south edge of Draper Island",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Draper Island",
+    "docks"
+   ],
+   "keywords_es": [
+    "Draper Island",
+    "muelles"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-17",
+     "checked": "direct",
+     "supports": "There’s a Karin Futo stored in a lockup in the Draper Island Docks.",
+     "quote": "There’s a Karin Futo stored in a lockup in the Draper Island Docks.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1",
+      "q": "2121c37f3492",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The Futo is stored in a lockup at the Draper Island Docks , on the south edge of Draper Island.",
+     "quote": "The Futo is stored in a lockup at the Draper Island Docks , on the south edge of Draper Island.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948",
+      "q": "235cf9eabe16",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639501",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "You can find this warehouse at the docks of Draper Island",
+     "quote": "You can find this warehouse at the docks of Draper Island",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2e675f75570031d3",
+      "q": "66dbb6760d6d",
+      "fetched": "2026-12-25T14:29:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The job opens in Chapter 2, after Daily Driver",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Daily Driver"
+   ],
+   "keywords_es": [
+    "Moses te va a contactar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "After the Chapter 2 main mission Daily Driver , Moses starts sending you specific vehicles to steal.",
+     "quote": "After the Chapter 2 main mission Daily Driver , Moses starts sending you specific vehicles to steal.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948",
+      "q": "8784c3d480a5",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-17",
+     "checked": "direct",
+     "supports": "Moses will then contact you with further vehicles he wants you to steal",
+     "quote": "Moses will then contact you with further vehicles he wants you to steal",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1",
+      "q": "b1d9145e583c",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Park before the gates and jump the fences",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "jump the fence"
+   ],
+   "keywords_es": [
+    "salta la cerca"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-17",
+     "checked": "direct",
+     "supports": "you can park your vehicle before the security gates in the road and then jump over the fences",
+     "quote": "you can park your vehicle before the security gates in the road and then jump over the fences",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1",
+      "q": "ed71d9189164",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "so park before the gates and jump the fences to stay out of sight",
+     "quote": "so park before the gates and jump the fences to stay out of sight",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948",
+      "q": "ae97e67376c6",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The car is at the west end; the button is next to the garage door",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "west end",
+    "button"
+   ],
+   "keywords_es": [
+    "lado oeste",
+    "botón"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-17",
+     "checked": "direct",
+     "supports": "The Futo is located in a garage area on the western end of the building covered by the search area.",
+     "quote": "The Futo is located in a garage area on the western end of the building covered by the search area.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1",
+      "q": "4ddbbf412491",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The car is in the garage area at the western end of the building",
+     "quote": "The car is in the garage area at the western end of the building",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948",
+      "q": "1c3c908b5105",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-17",
+     "checked": "direct",
+     "supports": "The car will be facing one of the garage doors, which you can open with the button beside.",
+     "quote": "The car will be facing one of the garage doors, which you can open with the button beside.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1",
+      "q": "c7a9559f5e49",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Press the button next to the garage door in front of the car to open it.",
+     "quote": "Press the button next to the garage door in front of the car to open it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948",
+      "q": "43690ff4cae2",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Futo has no tracker",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "No tracker"
+   ],
+   "keywords_es": [
+    "rastreador"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/futo",
+     "type": "guide",
+     "published": "2023-12-05",
+     "checked": "direct",
+     "supports": "It has no tracker , so a stolen one won't give away your position to the police.",
+     "quote": "It has no tracker , so a stolen one won't give away your position to the police.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "a1bfb0f70c0fd81e",
+      "q": "217af135b596",
+      "fetched": "2026-12-25T14:29:11Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Mod Shop Specialist Tuner Tracker No Tracker Access Locked Security No Security",
+     "quote": "Mod Shop Specialist Tuner Tracker No Tracker Access Locked Security No Security",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6eeeb421b995ca8b",
+      "q": "1eea45d9de39",
+      "fetched": "2026-12-25T14:31:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You deliver it to Moses",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "goes to Moses"
+   ],
+   "keywords_es": [
+    "para Moses"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-17",
+     "checked": "direct",
+     "supports": "After obtaining a vehicle you deliver them to Moses shop in Port Gellhorn.",
+     "quote": "After obtaining a vehicle you deliver them to Moses shop in Port Gellhorn.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "8e3833493283b0c1",
+      "q": "b2da43f122f4",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/steal-vehicles-for-moses",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "steal it and deliver it to his shop in Port Gellhorn",
+     "quote": "steal it and deliver it to his shop in Port Gellhorn",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "ac661649072ae948",
+      "q": "bb88db461d12",
+      "fetched": "2026-12-20T13:50:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering a Futo of your own costs $4,750",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "4,750"
+   ],
+   "keywords_es": [
+    "cuatro mil setecientos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/futo",
+     "type": "guide",
+     "published": "2023-12-05",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $4,750 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $4,750 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "a1bfb0f70c0fd81e",
+      "q": "ae32e5cb7b86",
+      "fetched": "2026-12-25T14:29:11Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Sell Value $1,175 Cost to Register $4,750",
+     "quote": "Sell Value $1,175 Cost to Register $4,750",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6eeeb421b995ca8b",
+      "q": "c27364541181",
+      "fetched": "2026-12-25T14:31:20Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "KARIN FUTO AT THE DOCKS",
+   "text": "The Karin Futo that Moses wants is on Draper Island.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KARIN FUTO",
+     "AT THE DOCKS"
+    ],
+    "pink": [
+     "AT THE DOCKS"
+    ],
+    "seed": 4007
+   },
+   "headline_es": "KARIN FUTO",
+   "text_es": "El carro que pide Moses está en Draper Island.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "KARIN FUTO",
+     "EN LOS MUELLES"
+    ],
+    "pink": [
+     "EN LOS MUELLES"
+    ],
+    "seed": 4007,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DRAPER ISLAND",
+   "text": "It's locked up at the docks, on the south edge.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Draper Island",
+    "label": "Docks lockup",
+    "n": 1,
+    "src": "PowerPyx · GTABase · Game8",
+    "dy": 0.012
+   },
+   "headline_es": "DRAPER ISLAND",
+   "text_es": "Está en una bodega de los muelles, en la orilla sur.",
+   "chart_es": {
+    "type": "map",
+    "at": "Draper Island",
+    "label": "Bodega del muelle",
+    "n": 1,
+    "src": "PowerPyx · GTABase · Game8",
+    "dy": 0.012,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: in Chapter 2, finish Daily Driver. Then Moses contacts you.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Unlock the job",
+    "sub": "Chapter 2, after Daily Driver",
+    "seed": 4008,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: llega al capítulo dos. Moses te va a contactar.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Desbloquea el trabajo",
+    "sub": "capítulo 2, después de Daily Driver",
+    "seed": 4008,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: park before the gates and jump the fence.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Jump the fence",
+    "sub": "park before the gates",
+    "seed": 4009,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: estaciona antes de la entrada y salta la cerca.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Salta la cerca",
+    "sub": "estaciona antes de la entrada",
+    "seed": 4009,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: the car is at the west end. The button is next to the garage door.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "West end garage",
+    "sub": "button next to the garage door",
+    "seed": 4010,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Paso tres: el carro está en el lado oeste. El botón está junto a la puerta del garaje.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Garaje al oeste",
+    "sub": "botón junto a la puerta",
+    "seed": 4010,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO TRACKER",
+   "text": "No tracker, but this one goes to Moses.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO TRACKER",
+     "TAKE IT TO MOSES"
+    ],
+    "pink": [
+     "TAKE IT TO MOSES"
+    ],
+    "seed": 4011
+   },
+   "headline_es": "SIN RASTREADOR",
+   "text_es": "No tiene rastreador, pero este es para Moses.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN RASTREADOR",
+     "LLÉVALO CON MOSES"
+    ],
+    "pink": [
+     "LLÉVALO CON MOSES"
+    ],
+    "seed": 4011,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ONE OF YOUR OWN $4,750",
+   "text": "Registering your own Futo costs 4,750 dollars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE OF YOUR OWN",
+     "$4,750"
+    ],
+    "pink": [
+     "$4,750"
+    ],
+    "seed": 4012,
+    "sub": "to register it",
+    "bg": "vice"
+   },
+   "headline_es": "UNO PARA TI $4,750",
+   "text_es": "Registrar uno para ti cuesta cuatro mil setecientos cincuenta dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNO PARA TI",
+     "$4,750"
+    ],
+    "pink": [
+     "$4,750"
+    ],
+    "seed": 4012,
+    "sub": "por registrarlo",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "result": true
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "experiment": {
+  "id": "en-route-card-2026-12",
+  "arm": "variant"
+ },
+ "spot": 46,
+ "cta": "SPOT #47 NEXT: FOLLOW",
+ "spot_es": 69,
+ "cta_es": "LUGAR #70 PRONTO: SÍGUENOS"
+}

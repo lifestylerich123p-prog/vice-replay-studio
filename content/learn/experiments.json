@@ -1410,6 +1410,33 @@
       "8:00 AM"
      ],
      "lang": "en"
+    },
+    {
+     "at": "2026-12-25",
+     "slug": "gta6-pegassi-infernus-where",
+     "slot": [
+      "2027-01-01",
+      "6:00 PM"
+     ],
+     "lang": "en"
+    },
+    {
+     "at": "2026-12-25",
+     "slug": "gta6-itali-rsx-where",
+     "slot": [
+      "2027-01-04",
+      "6:00 PM"
+     ],
+     "lang": "en"
+    },
+    {
+     "at": "2026-12-25",
+     "slug": "gta6-karin-futo-where",
+     "slot": [
+      "2027-01-06",
+      "8:00 AM"
+     ],
+     "lang": "en"
     }
    ],
    "note": "Dec 20: the planned 35-50 s length was replaced by the gate's 75-word cap, so the test isolates STRUCTURE (pinned map as the first frame + numbered route steps + value-first title), not length.",

@@ -26,19 +26,14 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | pc-windows-active-hours | Short | PC restarts mid-game? Set these hours | - |
-| ? | pc-steam-verify-files | Short | PC game crashing? Check its files | - |
-| ? | pc-steam-record-background | Short | Save a PC moment after it happens | - |
-| ? | pc-steam-move-drive | Short | PC drive full? Move a Steam game | - |
-| ? | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
-| ? | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
-| ? | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
-| ? | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | - |
-| ? | gta6-flip-car-how | Short | GTA 6: how to flip your car back over | - |
-| ? | gta6-catch-fish-how | Short | GTA 6: how to catch a fish without losing it | - |
-| ? | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
-| ? | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
-| ? | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | - |
+| ? | gta6-six-stars-how | Short | GTA 6: can you escape 6 stars? Do this before | - |
+| ? | gta6-peewees-billboards-where | Short | GTA 6 Peewees billboards: 4 locations + free food | - |
+| ? | gta6-pawn-shop-safe-code-how | Short | GTA 6 pawn shop safe code: ask for it first | - |
+| ? | gta6-ocean-view-hotel-trophy | Short | GTA 6 Ocean View Hotel: hidden rooftop trophy | - |
+| ? | gta6-mandys-house-where | Short | GTA 6 Mandy's house location: look in the trunk | - |
+| ? | gta6-karin-futo-where | Short | GTA 6 Karin Futo location: the one Moses wants | - |
+| ? | gta6-itali-rsx-where | Short | GTA 6 Grotti Itali RSX location: the showroom | - |
+| ? | gta6-demolition-derby-where | Short | GTA 6 demolition derby location: wreck cars, win money | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
@@ -57,15 +52,28 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | - |
 | 2026-12-25 | ps5-clean-sony-way | Short | How to clean your PS5 the way Sony says | - |
 | 2026-12-25 | ps4-controller-on-ps5 | Short | Can you use a PS4 controller on a PS5? | - |
+| 2026-12-25 | pc-windows-active-hours | Short | PC restarts mid-game? Set these hours | - |
+| 2026-12-25 | pc-steam-verify-files | Short | PC game crashing? Check its files | - |
+| 2026-12-25 | pc-steam-record-background | Short | Save a PC moment after it happens | - |
+| 2026-12-25 | pc-steam-move-drive | Short | PC drive full? Move a Steam game | - |
 | 2026-12-25 | pc-screen-four-keys | Short | PC black screen? Try these 4 keys first | - |
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
 | 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | - |
+| 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
 | 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
+| 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
+| 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
+| 2026-12-25 | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | - |
 | 2026-12-25 | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
+| 2026-12-25 | gta6-flip-car-how | Short | GTA 6: how to flip your car back over | - |
 | 2026-12-25 | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |
+| 2026-12-25 | gta6-catch-fish-how | Short | GTA 6: how to catch a fish without losing it | - |
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
+| 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
+| 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
+| 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | - |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | - |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |

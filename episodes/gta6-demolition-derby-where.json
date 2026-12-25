@@ -1,0 +1,554 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-demolition-derby-where",
+ "title": "GTA 6 demolition derby location: wreck cars, win money",
+ "first_frame": "Official map card zoomed to the north of Ambrosia with pin 1 'Ambrosia Raceway' under the hook lettering 'BAD DRIVER? / GET PAID'",
+ "short_title": "GTA 6 demolition derby location: wreck cars, win money 💥 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 demolition derby location: wreck cars, win money 💥 #GTA6 #Shorts",
+  "GTA 6 easy money for bad drivers 💥 #GTA6 #Shorts",
+  "Where is the demolition derby in GTA 6? 💥 #GTA6 #Shorts"
+ ],
+ "short_description": "Where the demolition derby is in GTA 6: at Ambrosia Raceway, on the north side of Ambrosia. There are two demolition races, an oval and a figure eight. You don't need clean laps: wreck the other cars, and when they are all destroyed you come in first. You pay an entry fee and a vehicle rental first, and a win pays more than that. You can repeat them as often as you like.\n\n📍 Map Spot #47 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nThe prize depends on the race, so check the race screen before you pay.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you win? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ganaste? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 demolition derby",
+  "GTA 6 demolition derby location",
+  "GTA 6 Ambrosia Raceway",
+  "GTA 6 easy money",
+  "GTA 6 how to make money",
+  "GTA 6 races",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el derbi de demolición en GTA 6 💥 #GTA6",
+  "title_options": [
+   "Dónde está el derbi de demolición en GTA 6 💥 #GTA6",
+   "GTA 6: gana dinero chocando carros",
+   "Carreras de demolición en GTA 6: ubicación"
+  ],
+  "description": "Dónde está el derbi de demolición en GTA 6: en Ambrosia Raceway, al norte de Ambrosia. Hay dos carreras de demolición, una en óvalo y otra en forma de ocho. No necesitas dar vueltas perfectas: choca a los demás, y cuando todos queden destruidos, quedas en primer lugar. Primero pagas la entrada y la renta del carro, y si ganas te pagan más que eso. Las puedes repetir.\n\n📍 Lugar #68 de nuestra serie del mapa de GTA 6.\n\nEl premio depende de la carrera: revisa la pantalla antes de pagar.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "derbi de demolición GTA 6",
+   "Ambrosia Raceway GTA 6",
+   "ganar dinero GTA 6",
+   "carreras GTA 6",
+   "dinero fácil GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/",
+  "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+  "https://www.gtabase.com/gta-6/map/?feature=race",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: dollar amounts (likely one origin), which race opens the next, the story job at the raceway.",
+ "proposal_id": "dec25-january:gta6-demolition-derby-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The demolition races are at Ambrosia Raceway, in the north of Ambrosia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ambrosia Raceway"
+   ],
+   "keywords_es": [
+    "Ambrosia Raceway"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "in the north of Ambrosia, gets marked on map when you go near it",
+     "quote": "in the north of Ambrosia, gets marked on map when you go near it",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "143e2a5dfe1134d7",
+      "q": "961dbffa9023",
+      "fetched": "2026-12-25T14:31:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "the Demolition Derby at Ambrosia Raceway",
+     "quote": "the Demolition Derby at Ambrosia Raceway",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8021d5a52ea814ea",
+      "q": "51769a7f1efb",
+      "fetched": "2026-12-24T06:52:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There are two demolition races",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two demolition races"
+   ],
+   "keywords_es": [
+    "dos carreras de demolición"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Ambrosia Raceway – Demolition Races (2 Races)",
+     "quote": "Ambrosia Raceway – Demolition Races (2 Races)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "143e2a5dfe1134d7",
+      "q": "b769f1fe7e57",
+      "fetched": "2026-12-25T14:31:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=race",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Ambrosia Raceway demolition races (2)",
+     "quote": "Ambrosia Raceway demolition races (2)",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "fd5e9974d037f363",
+      "q": "f182b82cca16",
+      "fetched": "2026-12-25T14:31:42Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You win when the other cars are destroyed",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "destroyed",
+    "you win"
+   ],
+   "keywords_es": [
+    "destruyes",
+    "ganas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The secret is, you come in first by default when all the other cars have been destroyed.",
+     "quote": "The secret is, you come in first by default when all the other cars have been destroyed.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "8984920e71c7cb62",
+      "q": "59cc847aeeae",
+      "fetched": "2026-12-23T17:38:45Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "These events reward you for wrecking the other cars and surviving until the end.",
+     "quote": "These events reward you for wrecking the other cars and surviving until the end.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8021d5a52ea814ea",
+      "q": "1eefa04c1741",
+      "fetched": "2026-12-24T06:52:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You pay an entry fee and a car rental; a win pays more",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "entry fee",
+    "pays more"
+   ],
+   "keywords_es": [
+    "entrada",
+    "pagan más"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-race-locations-racing-activities/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This costs an entry fee and a vehicle rental fee, but you’ll make a profit by winning the race.",
+     "quote": "This costs an entry fee and a vehicle rental fee, but you’ll make a profit by winning the race.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "143e2a5dfe1134d7",
+      "q": "8d3955df6444",
+      "fetched": "2026-12-25T14:31:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=race",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Each costs an entry fee and a vehicle rental, but a win pays more.",
+     "quote": "Each costs an entry fee and a vehicle rental, but a win pays more.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "fd5e9974d037f363",
+      "q": "4aebd9b71c1e",
+      "fetched": "2026-12-25T14:31:42Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can repeat the races",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "run it again"
+   ],
+   "keywords_es": [
+    "repetir"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can repeat the races as many times as you like",
+     "quote": "you can repeat the races as many times as you like",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "8984920e71c7cb62",
+      "q": "781a878b79c4",
+      "fetched": "2026-12-23T17:38:45Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-money-fast-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Each event can take as little as 5-6 minutes, and you can repeat them as often as you like.",
+     "quote": "Each event can take as little as 5-6 minutes, and you can repeat them as often as you like.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "8021d5a52ea814ea",
+      "q": "1b53df728d2a",
+      "fetched": "2026-12-24T06:52:55Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "BAD DRIVER? GET PAID",
+   "text": "In GTA 6, bad drivers can get paid.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BAD DRIVER?",
+     "GET PAID"
+    ],
+    "pink": [
+     "GET PAID"
+    ],
+    "seed": 4031
+   },
+   "headline_es": "¿MANEJAS MAL?",
+   "text_es": "En GTA 6 puedes ganar dinero por manejar mal.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿MANEJAS MAL?",
+     "GANA DINERO"
+    ],
+    "pink": [
+     "GANA DINERO"
+    ],
+    "seed": 4031,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AMBROSIA RACEWAY",
+   "text": "Go to Ambrosia Raceway, on the north side of Ambrosia.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Ambrosia Raceway",
+    "n": 1,
+    "src": "PowerPyx · GTABase",
+    "dx": -0.012,
+    "dy": -0.043
+   },
+   "headline_es": "AMBROSIA RACEWAY",
+   "text_es": "Ve a Ambrosia Raceway, al norte de Ambrosia.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Ambrosia Raceway",
+    "n": 1,
+    "src": "PowerPyx · GTABase",
+    "dx": -0.012,
+    "dy": -0.043,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "2 RACES HERE",
+   "text": "It has two demolition races.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2 RACES HERE",
+     "DEMOLITION DERBY"
+    ],
+    "pink": [
+     "DEMOLITION DERBY"
+    ],
+    "seed": 4032,
+    "bg": "photo:media/official/car-vapid-buggy-02.jpg"
+   },
+   "headline_es": "HAY 2 CARRERAS",
+   "text_es": "Hay dos carreras de demolición.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HAY 2 CARRERAS",
+     "DE DEMOLICIÓN"
+    ],
+    "pink": [
+     "DE DEMOLICIÓN"
+    ],
+    "seed": 4032,
+    "bg": "photo:media/official/car-vapid-buggy-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FORGET THE LAPS",
+   "text": "Forget the laps: when the other cars are destroyed, you win.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FORGET THE LAPS",
+     "WRECK THE CARS"
+    ],
+    "pink": [
+     "WRECK THE CARS"
+    ],
+    "seed": 4033,
+    "bg": "photo:media/official/car-vapid-buggy-03.jpg"
+   },
+   "headline_es": "OLVIDA LAS VUELTAS",
+   "text_es": "Olvida las vueltas: si destruyes a los demás, ganas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "OLVIDA LAS VUELTAS",
+     "CHOCA A TODOS"
+    ],
+    "pink": [
+     "CHOCA A TODOS"
+    ],
+    "seed": 4033,
+    "bg": "photo:media/official/car-vapid-buggy-03.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "THE CATCH YOU PAY FIRST",
+   "text": "The catch: you pay an entry fee and a car rental first.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE CATCH",
+     "YOU PAY FIRST"
+    ],
+    "pink": [
+     "YOU PAY FIRST"
+    ],
+    "seed": 4034
+   },
+   "headline_es": "EL DETALLE PAGAS PRIMERO",
+   "text_es": "El detalle: primero pagas la entrada y la renta del carro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL DETALLE",
+     "PAGAS PRIMERO"
+    ],
+    "pink": [
+     "PAGAS PRIMERO"
+    ],
+    "seed": 4034,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WIN IT EARN MORE BACK",
+   "text": "A win pays more than that.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WIN IT",
+     "EARN MORE BACK"
+    ],
+    "pink": [
+     "EARN MORE BACK"
+    ],
+    "seed": 4035
+   },
+   "headline_es": "SI GANAS TE QUEDA MÁS",
+   "text_es": "Si ganas, te pagan más que eso.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SI GANAS",
+     "TE QUEDA MÁS"
+    ],
+    "pink": [
+     "TE QUEDA MÁS"
+    ],
+    "seed": 4035,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LIKED IT? RUN IT AGAIN",
+   "text": "And you can run it again.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LIKED IT?",
+     "RUN IT AGAIN"
+    ],
+    "pink": [
+     "RUN IT AGAIN"
+    ],
+    "seed": 4036,
+    "bg": "vice"
+   },
+   "headline_es": "¿TE GUSTÓ? REPÍTELA",
+   "text_es": "Y la puedes repetir.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE GUSTÓ?",
+     "REPÍTELA"
+    ],
+    "pink": [
+     "REPÍTELA"
+    ],
+    "seed": 4036,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 47,
+ "cta": "SPOT #48 NEXT: FOLLOW",
+ "spot_es": 68,
+ "cta_es": "LUGAR #69 PRONTO: SÍGUENOS"
+}
