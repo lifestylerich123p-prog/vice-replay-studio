@@ -4926,5 +4926,674 @@
   "heard": "Se conectó. Comenta así.",
   "match": 0.75,
   "terms": {}
+ },
+ "8133f761fc581309": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El agujerito de atrás de tu control de pe ese cinco es un botón de reinicio.",
+  "heard": "El abujerito de atrás de tu control de PS5 es un botón de reinicio.",
+  "match": 0.93,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "7d85ae77d83e7ade": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está justo al lado del logo de Sony.",
+  "heard": "Está justo al lado del loco de Sony.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "35f1d0f2e5d4774e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿El control falla? Apaga la pe ese cinco y desconecta el control.",
+  "heard": "El control falla, apada, la PS5 y desconecta el control.",
+  "match": 0.9,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "cf0e45890f487899": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con un alfiler, mantén pulsado el botón de adentro al menos cinco segundos.",
+  "heard": "Con un alfiler, mantén pulsado el botón de adentro al menos 5 segundos.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "8fc8a7e0a2859cfc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego conéctalo a la pe ese cinco con su cable USB y presiona el botón PS.",
+  "heard": "Luego, conétalo a la PS5 con su cable USB y presiona el botón PS.",
+  "match": 0.93,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "84a2d241b5dba590": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se arregló el tuyo? Sí o no.",
+  "heard": "Se arregló el tuyo, si o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "9cd43abea8fad0b1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu monitor guéimer quizá va más lento de lo que debería.",
+  "heard": "Tu monitor gamer quizá va más lento de lo que debería.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "09b33625d3c6a25d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Windows, abre Configuración, luego Sistema y Pantalla.",
+  "heard": "En Windows, abre configuración, luego sistema y pantalla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d785bb39c032d55e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra a Pantalla avanzada y busca la frecuencia de actualización.",
+  "heard": "Entra a pantalla, avanzada y busca la frecuencia de actualización.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0e199ecdc81ad28a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Samsung recomienda la más alta que puedas usar.",
+  "heard": "Samsung recomienda la más alta que puedas usar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "18653e2477906677": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No sale 144? El límite puede ser el monitor, la tarjeta gráfica o la resolución.",
+  "heard": "Nos sale 144, el límite puede ser el monitor, la tarjeta gráfica o la resolución.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "afdaa1c630c82468": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Qué número te salió a ti?",
+  "heard": "¿Qué número te salió a ti?",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0ce4fdd81ed932eb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Nunca desconectes tu pe ese cinco con esta luz encendida.",
+  "heard": "Nunca desconectes tu PS5 con esta luz encendida.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "99c7adeed9a8e5e9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Blanca: la consola está encendida.",
+  "heard": "Blanca, la consola está encendida.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c03ad02169372d0c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Naranja: está en modo de reposo.",
+  "heard": "Naranja, está en modo de deposo.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "817545caf05907a2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si la desconectas así, Pléisteishon dice que puedes perder datos o hasta dañar la consola.",
+  "heard": "Si la desconectas así, PlayStation dice que puedes perder datos o hasta dañar la consola.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "2909a30bb18363ec": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Está en reposo? Enciéndela primero. Luego botón PS, Encendido y Apagar pe ese cinco.",
+  "heard": "Está en deposo, enciende la primero, luego botón PS, encendido y apagarpe S5.",
+  "match": 0.64,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "2855d132b70f2506": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se apagó la luz? Ahora sí, desconéctala.",
+  "heard": "Se apagó la luz, ahora sí, desconectala.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "51c6b5a061985cbc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Usas el modo de reposo?",
+  "heard": "Usas el modo de reposo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "62096ae8f803f4e4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así dice Sony que debes limpiar tu pe ese cinco.",
+  "heard": "Así dices Sony que debes limpiar tu Pegas S5.",
+  "match": 0.71,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "fef43ec9d7cbe8bc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Uno: apágala por completo y, cuando se apague la luz, desconéctala.",
+  "heard": "Uno apádala por completo y cuando se apade la luz, desconectala.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "dcfae0a33a8a23eb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dos: pasa una aspiradora de baja potencia por las ranuras de ventilación.",
+  "heard": "2. Pasa una aspiradora de baja potencia por las ranuras de ventilación.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "c1715fb004478205": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: deja al menos diez centímetros libres a cada lado.",
+  "heard": "3. Deja al menos 10 centímetros libres a cada lado.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "7ad58b0715bedbb3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y nunca la pongas sobre una alfombra de pelo largo.",
+  "heard": "Y nunca la pongas sobre una alfombra de pelo largo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e02d4749c3cf1c94": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuándo limpiaste la tuya?",
+  "heard": "cuando limpiaste la tuya.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ebe148d9c1bc92f3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Usar mods en pe ese cinco puede desactivar tus trofeos.",
+  "heard": "Usar mods en P, S5 puede desactivar tus trofeos.",
+  "match": 0.82,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "c79f277954644112": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Cyberpunk 2077, si la partida tiene mods, ya no ganas trofeos.",
+  "heard": "En Cyberpunk 2077, si la partida tiene mods, ya no ganas trofeos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b9c4cae1667d93d4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guéims Radar dice que se queda así aunque quites los mods.",
+  "heard": "Games Radar dice que se queda así aunque quites los mods.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "44c6f19da9510a24": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así que antes del primer mod, guarda una partida aparte y cárgala solo con los mods desactivados.",
+  "heard": "Así que antes del primer mod, cuada una partida parte y cargala solo con los mods desactivados.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "269340f41273ec05": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cada juego tiene su regla. Revísala antes de instalar.",
+  "heard": "Cada juego tiene su regla, pedízala antes de instalar.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "fcb34192a3f19785": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Trofeos o mods? Elige uno.",
+  "heard": "TROFEOSO MOTS ELIGE 1",
+  "match": 0.22,
+  "terms": {}
+ },
+ "3723e7ed30a46da6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu control de pe ese cinco recuerda cuatro dispositivos, contando la pe ese cinco.",
+  "heard": "Tu control de PS5 recuerda 4 dispositivos contando la PS5.",
+  "match": 0.9,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "454a6b1799179f87": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Quita el cable. ¿Encendido? Mantén pulsado PS hasta que se apague.",
+  "heard": "Quita el cable, encendido, mantén pulsado PS hasta que se apare.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "9f68c1655a01c67a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego mantén pulsados PS y Círculo más de cinco segundos.",
+  "heard": "Luego mantén pulsados PS y círculo más de 5 segundos.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "9bcf7977fcf1332b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elígelo en la lista de Blútuz de ese dispositivo.",
+  "heard": "Elígelo en la lista de Bluetooth de ese dispositivo.",
+  "match": 1.0,
+  "terms": {
+   "Bluetooth": true
+  }
+ },
+ "d2749ac3bdd6c1ce": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "También sirven Equis y Cuadrado. Triángulo no: casi siempre es tu pe ese cinco.",
+  "heard": "También sirve en X y cuadrado, tridángulo o no, casi siempre es tu PS5.",
+  "match": 0.69,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "8719e472e949d268": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para cambiar, mantén pulsados PS y el botón de ese dispositivo tres segundos, hasta que parpadeen las luces.",
+  "heard": "para cambiar, mantén pulsados PS y del botón de ese dispositivo 3 segundos hasta que parpadeen las luces.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "502e355bdb9b3cfa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuáles cuatro vas a guardar?",
+  "heard": "¿Cuáles cuatro vas a guardar?",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ecd10fe3402f7f2e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El pitido que hace tu pe ese cinco al encenderla se puede quitar.",
+  "heard": "El pitido que hace tu pega ese cinco al encenderla se puede quitar.",
+  "match": 0.83,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "3e80201e1dcddec3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre Configuración, Sistema, y luego Luz y sonido.",
+  "heard": "Abre configuración, sistema y luego luz y sonido.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1504b026bb8d69c3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahí, elige Silenciar pitido.",
+  "heard": "Ahí, elige silenciar pitido.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e01119898b10bbdf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Solo lo quieres más bajito? Pon Volumen en Bajo.",
+  "heard": "Sólo lo quieres más bajito. Pon volumen en bajo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "949b90395a6e7792": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te molesta la luz? Pon Brillo en Tenue.",
+  "heard": "emolesta la luz, pon brillo en T9.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "62015a6e3f4d441d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los demás pitidos siguen igual.",
+  "heard": "Los demás pitidos siguen igual.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d5e9d84646c1007f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Con pitido o sin pitido?",
+  "heard": "compitido o simpitido.",
+  "match": 0.25,
+  "terms": {}
+ },
+ "efd622cea1cea12f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu pe ese cinco tiene un menú oculto de reparación: el modo seguro.",
+  "heard": "Tu Pegas 5 tiene un menú oculto de reparación, el modo seguro.",
+  "match": 0.87,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "89acf8c835ecc71a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, mantén presionado el botón de encendido tres segundos para apagarla.",
+  "heard": "Primero, mantén presionado el botón de encendido 3 segundos para apagarla.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "04959b83fdf6573f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuando se apague la luz, mantenlo presionado otra vez hasta el segundo pitido, unos siete segundos después.",
+  "heard": "Cuando se apague la luz, manténlo presionado otra vez hasta el segundo pitido, unos 7 segundos después.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "bf497ffb6369651c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conecta el control por cable y presiona el botón PS.",
+  "heard": "Conecta el control por cable y presiona el botón PS.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "799e59990e11099d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuidado: algunas opciones borran tus datos. Haz una copia antes.",
+  "heard": "Cuidado, algunas opciones boran tus datos, haz una copia, antes.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "f9c4052536ab5f54": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para salir, elige Reiniciar pe ese cinco.",
+  "heard": "Para salir, elige reiniciar PS5.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "e2e5fdccf9084732": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya conocías este menú?",
+  "heard": "Ya conocidas este menor.",
+  "match": 0.5,
+  "terms": {}
+ },
+ "acb53caa2db41f6a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Este botón puede dejar tu pe ese cinco sin sonido.",
+  "heard": "Este botón puede dejar tu P -S5 sin sonido.",
+  "match": 0.82,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "65daa007affbfdda": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el botón de silenciado. Si lo mantienes pulsado, se pone naranja y también se calla la tele.",
+  "heard": "Es el botón de silenciado, si lo mantienes pulsado, se pone naranja y también se calla, la tele.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b27bef04fad495f8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiónalo otra vez y el sonido regresa.",
+  "heard": "Presiónalo otra vez y el sonido regresa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "329955b5302e54e1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Sigue igual? Presiona el botón PS,",
+  "heard": "Si de igual presiona el botón PS.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "87506edbf2b1636b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "elige Sonido y revisa el volumen.",
+  "heard": "Elige sonido y revisa el volumen.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "64fe9f13d4f22fe5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Era el botón? Comenta sí.",
+  "heard": "Era el botón. Comenta así.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "80b34a4c046ac727": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu control de la pe ese cinco funciona en tu PC por Blútuz, sin cable.",
+  "heard": "Tu control de la PS5 funciona en tu PC por Bluetooth, sin cable.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "Bluetooth": true
+  }
+ },
+ "a8e5288aa575d9f3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, quita el cable. ¿Luz encendida? Mantén pulsado el botón PS hasta que se apague.",
+  "heard": "Primero, quita el cable, luz encendida, mantén pulsado del botón PS hasta que se apare.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "f1aa67bd79393121": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la PC, activa el Blútuz y elige el control en la lista.",
+  "heard": "En la PC, activa el Bluetooth y elige el control en la lista.",
+  "match": 1.0,
+  "terms": {
+   "Bluetooth": true
+  }
+ },
+ "045f7c850b4fe1c7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿De vuelta a la pe ese cinco? Conéctalo a la consola y presiona PS.",
+  "heard": "De vuelta a la PS5, conectalo a la consola y presión a PS.",
+  "match": 0.88,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "660769c4b5dd8f19": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu pe ese cinco puede elegir el modo rendimiento por ti.",
+  "heard": "Tu P -S5 puede elegir el modo rendimiento por ti.",
+  "match": 0.84,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "096e3ed340a445f6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve a Configuración y luego a Datos guardados y configuración de juegos.",
+  "heard": "Vea configuración y luego a datos guardados y configuración de juegos.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "d75c27ed3291b90a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre Configuración predeterminada del juego y luego Modo de rendimiento o modo de resolución.",
+  "heard": "Abre configuración predeterminada del juego y luego modo de rendimiento o modo de resolución.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "caf59126c01a4618": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Rendimiento: más fluido.",
+  "heard": "Rendimiento más fluido.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cb6a78889a8a2580": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Resolución: mejores gráficos.",
+  "heard": "Resolución. Mejores gráficos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2603c7f6450770ee": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo sirve en los juegos de pe ese cinco que ofrecen los dos.",
+  "heard": "Solo sirven los juegos de PS5 que ofrecen los dos.",
+  "match": 0.86,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "cd13b0493538f62f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Más fluido o más bonito? Elige uno.",
+  "heard": "Más fluido o más bonito. Elige 1.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "a51152c0047a1af9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu control de PS4 sirve en la pe ese cinco, pero con un límite.",
+  "heard": "Tu control de PS4 sirve en la PS5 pero con un límite.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "PS4": true
+  }
+ },
+ "72f64797a595124f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegos de PS4? Sí.",
+  "heard": "Juegos de PS4, sí.",
+  "match": 1.0,
+  "terms": {
+   "PS4": true
+  }
+ },
+ "e89b0655393f8a19": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegos de pe ese cinco? No. Pléisteishon dice que necesitas un DualSense.",
+  "heard": "Juegos de PS5, North Plays te son dice que necesitas un DualSense.",
+  "match": 0.73,
+  "terms": {
+   "PlayStation": false,
+   "PS5": true
+  }
+ },
+ "675890918bb11386": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para conectarlo, usa su cable USB y presiona el botón PS.",
+  "heard": "Para conectarlo, usa su cable USB y presiona el botón PS.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "20a096458cfbdde5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así que guárdalo para tus juegos de PS4, solo o con un amigo.",
+  "heard": "Así que guárdalo para tus juegos de PS4, solo con un amigo.",
+  "match": 0.96,
+  "terms": {
+   "PS4": true
+  }
+ },
+ "4d3915805303cded": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Todavía usas el tuyo?",
+  "heard": "Todavía usas el tuyo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "42a8e172d78ff4c5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tus juegos de PS4 no tienen que estar dentro de tu pe ese cinco.",
+  "heard": "Tus juegos de PS4 no tienen que estar dentro de tu PS5.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "PS4": true
+  }
+ },
+ "e3a53b389bb52bb2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Se juegan directo desde una unidad USB 3 de 250 gigas o más.",
+  "heard": "Se juegan directo desde una unidad USB 3 de 250 gb o más.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "73ba599c044d7931": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Unidad nueva? Dale formato en Configuración, Almacenamiento. Eso borra la unidad.",
+  "heard": "Unidad nueva, dale formato en configuración, almacenamientos, eso bora la unidad.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "b70db279b99dac9e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Biblioteca de juegos, resalta un juego, presiona opciones y luego Mover juegos y aplicaciones.",
+  "heard": "En biblioteca de juegos, resalta un juego, presiona opciones y luego mover juegos y aplicaciones.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5f0c1e9a8fa539fb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la unidad también caben juegos de pe ese cinco, pero no se pueden jugar desde ahí.",
+  "heard": "En la unidad también caben juegos de PS5, pero no se pueden jugar desde ahí.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "ad273a5f58449cba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuántos juegos de PS4 tienes tú?",
+  "heard": "¿Cuántos juegos de PS4 tienes tú?",
+  "match": 1.0,
+  "terms": {
+   "PS4": true
+  }
+ },
+ "57dd4ec1cadbe813": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si tu pe ese cinco lee todo en voz alta, dos botones pausan la voz.",
+  "heard": "Si tú peyes ese cinco, lee todo en voz alta. Dos botones pausa en la voz.",
+  "match": 0.76,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "a49465e9323940d5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pulsa el botón PS y Triángulo al mismo tiempo.",
+  "heard": "pulsa el botón PS y tridángulo al mismo tiempo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "14610954eddf0ffd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Esa voz es el lector de pantalla, una función de accesibilidad.",
+  "heard": "Esa voz es selector de pantalla, una función de accesibilidad.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "2f3b08f0229b4ea6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para quitarla, abre Configuración, Accesibilidad y Lector de pantalla.",
+  "heard": "para quitarla. Abre configuración, accesibilidad y lector de pantalla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "62f212e2e4aeea0a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y desactívalo ahí.",
+  "heard": "y desactíbalo ahí.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "bd3efbb48ab4513d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿La tuya te habló de repente?",
+  "heard": "La tuya te habló de repente.",
+  "match": 1.0,
+  "terms": {}
  }
 }

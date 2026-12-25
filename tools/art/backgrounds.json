@@ -101,4 +101,5 @@
 {"name": "back-input", "scene": "rear", "opts": {"m": "input"}},
 {"name": "back-power", "scene": "rear", "opts": {"m": "power"}},
 {"name": "back-usb", "scene": "rear", "opts": {"m": "usb"}},
-{"name": "back-ok", "scene": "rear", "opts": {"m": "ok"}}]
+{"name": "back-ok", "scene": "rear", "opts": {"m": "ok"}},
+{"name": "grades", "scene": "grades", "opts": {}}]

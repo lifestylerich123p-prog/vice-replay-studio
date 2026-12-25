@@ -17,9 +17,9 @@
  "short_title_options": [
   "Make your PS5 update games in rest mode 🌙",
   "Stop waiting for PS5 game updates",
-  "PS5 updates while you sleep: 2 settings"
+  "PS5 game updates while you sleep"
  ],
- "short_description": "Two settings and your games can be ready when you sit down. 1) Settings > System > Power Saving > Features Available in Rest Mode > Stay Connected to the Internet. 2) Settings > Saved Data and Game/App Settings > Automatic Updates > Auto-Download and Auto-Install in Rest Mode. PlayStation's tip: if you don't want your suspended game to be closed, turn on only Auto-Download; you decide about installing when you go back to it. The more rest mode features you turn on, the more power the console uses while it rests.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (auto-downloads and updates; power-saving settings).",
+ "short_description": "Two settings and your games can be ready when you sit down. 1) Settings > System > Power Saving > Features Available in Rest Mode > Stay Connected to the Internet. 2) Settings > Saved Data and Game/App Settings > Automatic Updates > Auto-Download and Auto-Install in Rest Mode. Then leave the console in rest mode: when it's turned off, it can't download or install. Some updates may still need your approval. PlayStation's tip: if you don't want your suspended game to be closed, turn on only Auto-Download; you decide about installing when you go back to it. The more rest mode features you turn on, the more power the console uses while it rests.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support (auto-downloads and updates; power-saving settings).",
  "pinned_comment": "Automatic updates: ON or OFF? 👇",
  "short_pinned_comment_es": "Actualizaciones automáticas: ¿SÍ o NO? 👇",
  "tags": [
@@ -35,12 +35,12 @@
   "#gamingtips"
  ],
  "short_es": {
-  "title": "Que tu PS5 actualice juegos en reposo 🌙",
+  "title": "Haz que tu PS5 actualice juegos en reposo 🌙",
   "title_options": [
-   "Que tu PS5 actualice juegos en reposo 🌙",
+   "Haz que tu PS5 actualice juegos en reposo 🌙",
    "PS5: no esperes más las actualizaciones"
   ],
-  "description": "Con dos ajustes, tus juegos pueden estar listos cuando te sientes a jugar. 1) Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo > Mantenerse conectado a Internet. 2) Configuración > Datos guardados y configuración de juegos y aplicaciones > Actualizaciones automáticas > Descarga automática e Instalación automática en el modo de reposo. Consejo de PlayStation: si no quieres que se cierre tu juego suspendido, activa solo Descarga automática; al volver decides si instalas la actualización. Cuantas más funciones actives, más energía usa la consola en reposo.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (descargas y actualizaciones automáticas; ahorro de energía).",
+  "description": "Con dos ajustes, tus juegos pueden estar listos cuando te sientes a jugar. 1) Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo > Mantenerse conectado a Internet. 2) Configuración > Datos guardados y configuración de juegos y aplicaciones > Actualizaciones automáticas > Descarga automática e Instalación automática en el modo de reposo. Después deja la consola en modo de reposo: apagada no puede descargar ni instalar. Algunas actualizaciones pueden pedir tu aprobación. Consejo de PlayStation: si no quieres que se cierre tu juego suspendido, activa solo Descarga automática; al volver decides si instalas la actualización. Cuantas más funciones actives, más energía usa la consola en reposo.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support (descargas y actualizaciones automáticas; ahorro de energía).",
   "tags": [
    "ps5 actualizaciones automaticas",
    "ps5 modo reposo descargar",
@@ -51,7 +51,9 @@
  },
  "sources": [
   "https://www.playstation.com/en-us/support/hardware/automatic-updates-playstation/",
-  "https://www.playstation.com/es-mx/support/hardware/automatic-updates-playstation/"
+  "https://www.playstation.com/es-mx/support/hardware/automatic-updates-playstation/",
+  "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/"
  ],
  "experiment": {
   "name": "beyond-gta6-2026-12",
@@ -171,7 +173,8 @@
    ],
    "keywords_es": [
     "Actualizaciones automáticas",
-    "automáticas"
+    "automáticas",
+    "Instalación automática"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -262,16 +265,66 @@
      }
     }
    ]
+  },
+  {
+   "claim": "A PS5 that is turned off can't download or install",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "not off"
+   ],
+   "keywords_es": [
+    "no apagada"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "While off, the console can't charge controllers, download content, or install content.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "7f1aaff87474691b",
+      "fetched": "2026-12-25T03:24:32Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Mientras está apagada, la consola no puede cargar los controles, ni descargar o instalar contenido.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "976d11ac8ead70e7",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    }
+   ]
   }
  ],
  "short": [
   {
-   "headline": "UPDATES DONE WHILE YOU SLEEP",
+   "headline": "GAMES UPDATED WHILE YOU SLEEP",
    "text": "Your PS5 can update your games while it's in rest mode.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "UPDATES DONE",
+     "GAMES UPDATED",
      "WHILE YOU SLEEP"
     ],
     "pink": [
@@ -281,12 +334,12 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "SE ACTUALIZA MIENTRAS DUERMES",
+   "headline_es": "JUEGOS AL DÍA MIENTRAS DUERMES",
    "text_es": "Tu PS5 puede actualizar tus juegos mientras está en reposo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "SE ACTUALIZA",
+     "JUEGOS AL DÍA",
      "MIENTRAS DUERMES"
     ],
     "pink": [
@@ -299,12 +352,12 @@
    }
   },
   {
-   "headline": "1. POWER SAVING STAY CONNECTED",
-   "text": "First, Settings, System, Power Saving, and the rest mode features: turn on Stay Connected to the Internet.",
+   "headline": "1. REST MODE STAY CONNECTED",
+   "text": "First, in Settings, System, Power Saving, open Features Available in Rest Mode and turn on Stay Connected to the Internet.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "1. POWER SAVING",
+     "1. REST MODE",
      "STAY CONNECTED"
     ],
     "pink": [
@@ -315,16 +368,16 @@
     "band_y1": 0.3,
     "src": "PlayStation Support"
    },
-   "headline_es": "1. AHORRO DE ENERGÍA SIGUE CONECTADA",
-   "text_es": "Primero, en Sistema, Ahorro de energía, funciones en reposo, activa Mantenerse conectado a Internet.",
+   "headline_es": "1. MODO DE REPOSO CON INTERNET",
+   "text_es": "Primero, en Configuración, Sistema, Ahorro de energía, abre Funciones disponibles en modo de reposo y activa Mantenerse conectado a Internet.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "1. AHORRO DE ENERGÍA",
-     "SIGUE CONECTADA"
+     "1. MODO DE REPOSO",
+     "CON INTERNET"
     ],
     "pink": [
-     "SIGUE CONECTADA"
+     "CON INTERNET"
     ],
     "bg": "photo:media/art/rest-net.jpg",
     "band": "top",
@@ -335,7 +388,7 @@
   },
   {
    "headline": "2. SAVED DATA AUTOMATIC UPDATES",
-   "text": "Then Saved Data and Game App Settings, Automatic Updates.",
+   "text": "Back in Settings, open Saved Data and Game App Settings, then Automatic Updates.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -350,7 +403,7 @@
     "band_y1": 0.3
    },
    "headline_es": "2. DATOS GUARDADOS ACTUALIZACIONES",
-   "text_es": "Luego, en Datos guardados y configuración de juegos, abre Actualizaciones automáticas.",
+   "text_es": "Vuelve a Configuración, abre Datos guardados y configuración de juegos, y entra en Actualizaciones automáticas.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -367,31 +420,31 @@
    }
   },
   {
-   "headline": "AUTO-DOWNLOAD + AUTO-INSTALL",
-   "text": "Turn on Auto-Download and Auto-Install.",
+   "headline": "REST MODE NOT OFF",
+   "text": "Turn on Auto-Download and Auto-Install. Then leave it in rest mode, not off.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "AUTO-DOWNLOAD",
-     "+ AUTO-INSTALL"
+     "REST MODE",
+     "NOT OFF"
     ],
     "pink": [
-     "+ AUTO-INSTALL"
+     "NOT OFF"
     ],
     "bg": "photo:media/art/rest-load.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "DESCARGA E INSTALACIÓN",
-   "text_es": "Activa la descarga y la instalación automáticas.",
+   "headline_es": "EN REPOSO NO APAGADA",
+   "text_es": "Activa Descarga automática e Instalación automática. Y déjala en reposo, no apagada.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "DESCARGA E",
-     "INSTALACIÓN"
+     "EN REPOSO",
+     "NO APAGADA"
     ],
     "pink": [
-     "INSTALACIÓN"
+     "NO APAGADA"
     ],
     "bg": "photo:media/art/rest-load.jpg",
     "band": "top",
@@ -401,23 +454,23 @@
    "payoff": true
   },
   {
-   "headline": "GAME PAUSED? ONLY DOWNLOAD",
-   "text": "Left a game paused? Only Auto-Download, so it stays open.",
+   "headline": "GAME PAUSED? AUTO-DOWNLOAD ONLY",
+   "text": "Left a game paused? Turn on only Auto-Download, so the game stays open.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "GAME PAUSED?",
-     "ONLY DOWNLOAD"
+     "AUTO-DOWNLOAD ONLY"
     ],
     "pink": [
-     "ONLY DOWNLOAD"
+     "AUTO-DOWNLOAD ONLY"
     ],
     "bg": "photo:media/art/tv-game.jpg",
     "band": "top",
     "band_y1": 0.3
    },
    "headline_es": "¿JUEGO PAUSADO? SOLO DESCARGA",
-   "text_es": "¿Dejaste un juego pausado? Solo la descarga, y no se cierra.",
+   "text_es": "¿Dejaste un juego pausado? Activa solo Descarga automática y no se cierra.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -445,22 +498,22 @@
     "pink": [
      "ON OR OFF?"
     ],
-    "bg": "photo:media/art/desk-pad.jpg",
+    "bg": "photo:media/art/rest-done.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿LAS ACTIVAS O NO?",
-   "text_es": "¿Las activas o no?",
+   "headline_es": "¿AUTOMÁTICAS? SÍ O NO",
+   "text_es": "Actualizaciones automáticas: ¿sí o no?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿LAS ACTIVAS",
-     "O NO?"
+     "¿AUTOMÁTICAS?",
+     "SÍ O NO"
     ],
     "pink": [
-     "O NO?"
+     "SÍ O NO"
     ],
-    "bg": "photo:media/art/desk-pad.jpg",
+    "bg": "photo:media/art/rest-done.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"

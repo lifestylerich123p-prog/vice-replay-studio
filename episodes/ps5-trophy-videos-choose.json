@@ -1,0 +1,420 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-trophy-videos-choose",
+ "title": "PS5 trophy videos: choose which ones it saves",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a video clip with a trophy, lettering TROPHY VIDEOS? / YOU CHOOSE",
+ "short_title": "PS5 trophy videos: choose which it saves 🏆",
+ "short_title_options": [
+  "PS5 trophy videos: choose which it saves 🏆",
+  "Too many PS5 trophy videos? Change this",
+  "PS5 trophy video settings in 3 steps"
+ ],
+ "short_description": "Your PS5 can save a video and a screenshot when you earn a trophy, and you can choose which trophies get one. Settings > Captures and Broadcasts > Auto-Captures > Trophies. In Save Trophy Videos you can save clips of only certain trophy grades (bronze, silver, gold, platinum); Save Trophy Screenshots has the same choice for pictures, and Trophy Video Duration sets how long the clips are.\n\nDrawings: our own illustrations, not the real menus. Sources: PlayStation Support (trophies on PlayStation consoles; captures on PS5).",
+ "pinned_comment": "Trophy videos: all of them, or only some? 👇",
+ "short_pinned_comment_es": "Videos de trofeos: ¿todos o solo algunos? 👇",
+ "tags": [
+  "ps5 trophy videos",
+  "ps5 save trophy videos",
+  "ps5 auto captures",
+  "ps5 trophy settings",
+  "ps5 trophy screenshots"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Videos de trofeos en PS5: elige cuáles 🏆",
+  "title_options": [
+   "Videos de trofeos en PS5: elige cuáles 🏆",
+   "¿Muchos videos de trofeos en tu PS5? Haz esto"
+  ],
+  "description": "Tu PS5 puede guardar un video y una captura de pantalla cuando ganas un trofeo, y puedes elegir de qué trofeos. Configuración > Capturas y transmisiones > Capturas automáticas > Trofeos. En Guardar videos de trofeos puedes guardar clips de solo algunos grados (bronce, plata, oro, platino); Guardar capturas de pantalla de trofeos tiene la misma opción para las imágenes, y otro ajuste cambia la duración de los videos.\n\nDibujos: ilustraciones propias, no los menús reales. Fuentes: PlayStation Support (trofeos en consolas PlayStation; capturas en PS5).",
+  "tags": [
+   "videos de trofeos ps5",
+   "ps5 capturas automaticas",
+   "ps5 trofeos",
+   "guardar videos de trofeos",
+   "ps5 configuracion"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/games/how-to-earn-trophies-on-playstation--consoles/",
+  "https://www.playstation.com/es-mx/support/games/how-to-earn-trophies-on-playstation--consoles/",
+  "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+  "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx. Never say the videos can be switched off completely or made shorter: PlayStation's pages only say certain grades and choose the length. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The PS5 can save a video when you earn a trophy, and you can save only certain trophy grades",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "trophy"
+   ],
+   "keywords_es": [
+    "trofeo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/how-to-earn-trophies-on-playstation--consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + step 3",
+     "quote": "Save Trophy Videos Automatically saves video clips. You can also choose to save video clips of only certain trophy grades.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6261a75aff604e7a",
+      "fetched": "2026-12-25T03:41:25Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/how-to-earn-trophies-on-playstation--consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "hook + step 3 (es)",
+     "quote": "Guardar videos de trofeos Guarda automáticamente videoclips. También puedes optar por guardar videoclips de solo algunos grados de trofeo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cc87d217e927d5e4",
+      "fetched": "2026-12-25T03:41:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Trophy screenshots and the video length have their own settings",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Screenshots"
+   ],
+   "keywords_es": [
+    "capturas de pantalla"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/how-to-earn-trophies-on-playstation--consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 4",
+     "quote": "Save Trophy Screenshots Automatically saves screenshots. You can also choose to save screenshots of only certain trophy grades.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6261a75aff604e7a",
+      "fetched": "2026-12-25T03:41:25Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/how-to-earn-trophies-on-playstation--consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 4 (es)",
+     "quote": "Guardar capturas de pantalla de trofeos Guarda automáticamente capturas de pantalla. También puedes elegir guardar capturas de pantalla de solo algunos grados de trofeo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "cc87d217e927d5e4",
+      "fetched": "2026-12-25T03:41:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The path is Settings, Captures and Broadcasts, Auto-Captures, Trophies",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Captures and Broadcasts",
+    "Auto-Captures"
+   ],
+   "keywords_es": [
+    "Capturas y transmisiones",
+    "Capturas automáticas"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "path",
+     "quote": "Select Auto-Captures > Trophies and adjust the following settings. Save Trophy Screenshots Save Trophy Videos Trophy Video Duration",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fc2c91914a95735b",
+      "fetched": "2026-12-25T03:32:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/capture-ps5-gameplay-screenshots/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "path (es)",
+     "quote": "Selecciona Capturas automáticas > Trofeos y ajusta la siguiente configuración. Guardar capturas de pantalla de trofeos Guardar videos de trofeos Duración de videos de trofeos",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "286784a520d46515",
+      "fetched": "2026-12-25T03:32:48Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "TROPHY VIDEOS? YOU CHOOSE",
+   "text": "Your PS5 can save a video when you win a trophy.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TROPHY VIDEOS?",
+     "YOU CHOOSE"
+    ],
+    "pink": [
+     "YOU CHOOSE"
+    ],
+    "bg": "photo:media/art/clip-on.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "VIDEOS DE TROFEOS TÚ ELIGES",
+   "text_es": "Tu PS5 puede guardar un video cuando ganas un trofeo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "VIDEOS DE TROFEOS",
+     "TÚ ELIGES"
+    ],
+    "pink": [
+     "TÚ ELIGES"
+    ],
+    "bg": "photo:media/art/clip-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "1. SETTINGS CAPTURES",
+   "text": "To choose which ones, open Settings, then Captures and Broadcasts.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. SETTINGS",
+     "CAPTURES"
+    ],
+    "pink": [
+     "CAPTURES"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "1. CONFIGURACIÓN CAPTURAS",
+   "text_es": "Para elegir cuáles, abre Configuración y luego Capturas y transmisiones.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. CONFIGURACIÓN",
+     "CAPTURAS"
+    ],
+    "pink": [
+     "CAPTURAS"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2. AUTO-CAPTURES TROPHIES",
+   "text": "Pick Auto-Captures, then Trophies.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. AUTO-CAPTURES",
+     "TROPHIES"
+    ],
+    "pink": [
+     "TROPHIES"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "2. CAPTURAS AUTOMÁTICAS",
+   "text_es": "Elige Capturas automáticas y luego Trofeos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. CAPTURAS",
+     "AUTOMÁTICAS"
+    ],
+    "pink": [
+     "AUTOMÁTICAS"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "3. SAVE ONLY SOME GRADES",
+   "text": "In Save Trophy Videos, you can save only certain trophy grades.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. SAVE ONLY",
+     "SOME GRADES"
+    ],
+    "pink": [
+     "SOME GRADES"
+    ],
+    "bg": "photo:media/art/grades.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "3. SOLO ALGUNOS GRADOS",
+   "text_es": "En Guardar videos de trofeos, puedes guardar solo algunos grados.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. SOLO",
+     "ALGUNOS GRADOS"
+    ],
+    "pink": [
+     "ALGUNOS GRADOS"
+    ],
+    "bg": "photo:media/art/grades.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "SCREENSHOTS AND LENGTH TOO",
+   "text": "Screenshots have their own setting, and so does the video length.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCREENSHOTS",
+     "AND LENGTH TOO"
+    ],
+    "pink": [
+     "AND LENGTH TOO"
+    ],
+    "bg": "photo:media/art/clip-len.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CAPTURAS Y DURACIÓN",
+   "text_es": "Las capturas de pantalla tienen su propio ajuste, y la duración del video también.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAPTURAS",
+     "Y DURACIÓN"
+    ],
+    "pink": [
+     "Y DURACIÓN"
+    ],
+    "bg": "photo:media/art/clip-len.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHICH TROPHY DESERVES ONE?",
+   "text": "Which trophy deserves a video?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH TROPHY",
+     "DESERVES ONE?"
+    ],
+    "pink": [
+     "DESERVES ONE?"
+    ],
+    "bg": "photo:media/art/clip-on.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿QUÉ TROFEO LO MERECE?",
+   "text_es": "¿Qué trofeo merece un video?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ TROFEO",
+     "LO MERECE?"
+    ],
+    "pink": [
+     "LO MERECE?"
+    ],
+    "bg": "photo:media/art/clip-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

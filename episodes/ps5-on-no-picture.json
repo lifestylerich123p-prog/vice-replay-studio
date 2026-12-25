@@ -16,10 +16,10 @@
  "short_title": "PS5 on but no picture? Try this first 📺",
  "short_title_options": [
   "PS5 on but no picture? Try this first 📺",
-  "PS5 black screen: the 20-minute fix",
+  "PS5 black screen? Try the 20-minute step",
   "PS5 has no signal on TV? Do this"
  ],
- "short_description": "Console on, TV on, no picture? PlayStation's own checklist: 1) check that the HDMI cable is firmly in at both ends, try another cable or another HDMI port on the TV, and make sure the TV is on the right input. 2) Connect the PS5 straight to the TV: disconnect sound bars, home theaters and capture devices to see if that fixes it. 3) Turn the screen and the console off completely, disconnect both power cables, wait 20 minutes, reconnect and turn everything on. 4) Check that the TV has its latest firmware. Still nothing? PlayStation sends you to PlayStation Repairs.\n\nDrawings: our own illustrations. Source: PlayStation Support (picture and sound issues with your PS5 console).",
+ "short_description": "Console on, TV on, no picture? PlayStation's own checklist: 1) check that the HDMI cable is firmly in at both ends, try another cable or another HDMI port on the TV, and make sure the TV is on the right input. 2) Connect the PS5 straight to the TV: disconnect sound bars, home theaters and capture devices to see if that fixes it. 3) Turn the TV off. Hold the PS5's power button until it beeps and wait until its light is completely out (orange is rest mode, not off). Then disconnect both power cables, wait 20 minutes, reconnect and turn everything on. If the light stays blue or keeps blinking white, the console is frozen: PlayStation says to unplug it, wait 3 minutes, plug it back in and turn it on. 4) Check that the TV has its latest firmware. Still nothing? PlayStation sends you to PlayStation Repairs.\n\nDrawings: our own illustrations. Source: PlayStation Support (picture and sound issues with your PS5 console).",
  "pinned_comment": "Did the picture come back? YES or NO 👇",
  "short_pinned_comment_es": "¿Volvió la imagen? SÍ o NO 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "¿PS5 encendida y sin imagen? Haz esto 📺",
    "PS5 no da imagen: prueba esto primero"
   ],
-  "description": "¿La consola y la tele están encendidas y no hay imagen? La lista de PlayStation: 1) revisa que el cable HDMI esté bien conectado en los dos extremos, prueba otro cable u otro puerto HDMI de la tele y elige la entrada correcta. 2) Conecta la PS5 directo a la tele: desconecta barras de sonido, equipos de cine en casa y capturadoras para ver si se arregla. 3) Apaga la pantalla y la consola por completo, desconecta los dos cables de alimentación, espera 20 minutos, vuelve a conectarlos y enciende todo. 4) Revisa que la tele tenga su firmware más reciente. ¿Sigue igual? PlayStation te manda a PlayStation Repairs.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (problemas de imagen y sonido con la consola PS5).",
+  "description": "¿La consola y la tele están encendidas y no hay imagen? La lista de PlayStation: 1) revisa que el cable HDMI esté bien conectado en los dos extremos, prueba otro cable u otro puerto HDMI de la tele y elige la entrada correcta. 2) Conecta la PS5 directo a la tele: desconecta barras de sonido, equipos de cine en casa y capturadoras para ver si se arregla. 3) Apaga la tele. Mantén presionado el botón de encendido de la PS5 hasta que pite y espera a que su luz se apague del todo (naranja es modo de reposo, no apagada). Luego desconecta los dos cables de alimentación, espera 20 minutos, vuelve a conectarlos y enciende todo. Si la luz sigue azul o no deja de parpadear en blanco, la consola está bloqueada: PlayStation dice que la desconectes, esperes 3 minutos, la conectes y la enciendas. 4) Revisa que la tele tenga su firmware más reciente. ¿Sigue igual? PlayStation te manda a Reparaciones de PlayStation.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (problemas de imagen y sonido con la consola PS5).",
   "tags": [
    "ps5 no da imagen",
    "ps5 pantalla negra",
@@ -51,7 +51,11 @@
  },
  "sources": [
   "https://www.playstation.com/en-us/support/hardware/ps5-picture-sound-issues/",
-  "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/"
+  "https://www.playstation.com/es-mx/support/hardware/ps5-picture-sound-issues/",
+  "https://www.playstation.com/en-us/support/hardware/power-saving/",
+  "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+  "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/"
  ],
  "experiment": {
   "name": "beyond-gta6-2026-12",
@@ -208,6 +212,158 @@
      }
     }
    ]
+  },
+  {
+   "claim": "Holding the power button until the beep turns the console off; the light goes out",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "until it beeps",
+    "light is out"
+   ],
+   "keywords_es": [
+    "hasta que pite",
+    "luz apagada"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "press and hold the power button until your console beeps. The screen goes blank, the power indicator flashes white, and then turns off.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6198eb595a1b7c03",
+      "fetched": "2026-12-25T03:15:50Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "mantener presionado el botón de encendido hasta que la consola emita un pitido. La pantalla se queda en blanco, el indicador de encendido parpadea en blanco y, luego, se apaga.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "928fed50d7649adf",
+      "fetched": "2026-12-25T03:15:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Never pull the power cord while the light is lit or blinking",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "unplug"
+   ],
+   "keywords_es": [
+    "desenchufa"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "safety",
+     "quote": "Do not disconnect the AC power cord while the power indicator is lit or blinking. Doing this may cause data loss, corruption, or damage to your console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6198eb595a1b7c03",
+      "fetched": "2026-12-25T03:15:50Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "safety (es)",
+     "quote": "No desconectes el cable de alimentación de CA mientras el indicador de alimentación esté encendido o parpadeando.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "928fed50d7649adf",
+      "fetched": "2026-12-25T03:15:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Exception: a frozen console (light only blinks white, or stays blue) is unplugged for 3 minutes",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "frozen"
+   ],
+   "keywords_es": [
+    "bloqueada"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "In the description only; PlayStation's page, not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "exception",
+     "quote": "Unplug the console. Wait 3 minutes, plug the console back in, and turn it back on.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "7f1aaff87474691b",
+      "fetched": "2026-12-25T03:24:32Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-ps4-power-indicator-lights/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "exception (es)",
+     "quote": "Espera 3 minutos, vuelve a enchufar la consola y enciéndela de nuevo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "976d11ac8ead70e7",
+      "fetched": "2026-12-25T03:24:33Z"
+     }
+    }
+   ]
   }
  ],
  "short": [
@@ -228,7 +384,7 @@
     "band_y1": 0.3
    },
    "headline_es": "PS5 ENCENDIDA ¿SIN IMAGEN?",
-   "text_es": "Tu PS5 está encendida, pero la tele sigue en negro. Prueba esto.",
+   "text_es": "Tu PS5 está encendida, pero la tele sigue en negro.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -245,32 +401,32 @@
    }
   },
   {
-   "headline": "1. HDMI CABLE BOTH ENDS",
-   "text": "Check both ends of the HDMI cable, and the input on your TV.",
+   "headline": "1. HDMI CABLE AND TV INPUT",
+   "text": "Check the HDMI cable at both ends, and pick the right TV input.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "1. HDMI CABLE",
-     "BOTH ENDS"
+     "AND TV INPUT"
     ],
     "pink": [
-     "BOTH ENDS"
+     "AND TV INPUT"
     ],
     "bg": "photo:media/art/nopic-cable.jpg",
     "band": "top",
     "band_y1": 0.3,
     "src": "PlayStation Support"
    },
-   "headline_es": "1. CABLE HDMI LOS DOS EXTREMOS",
-   "text_es": "Revisa los dos extremos del cable HDMI y la entrada de la tele.",
+   "headline_es": "1. CABLE HDMI Y ENTRADA",
+   "text_es": "Revisa los dos extremos del cable HDMI y la entrada elegida en la tele.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "1. CABLE HDMI",
-     "LOS DOS EXTREMOS"
+     "Y ENTRADA"
     ],
     "pink": [
-     "LOS DOS EXTREMOS"
+     "Y ENTRADA"
     ],
     "bg": "photo:media/art/nopic-cable.jpg",
     "band": "top",
@@ -281,7 +437,7 @@
   },
   {
    "headline": "2. STRAIGHT TO THE TV",
-   "text": "Connect it straight to the TV. No sound bar in between.",
+   "text": "Connect the PS5 straight to the TV, no sound bar in between.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -296,7 +452,7 @@
     "band_y1": 0.3
    },
    "headline_es": "2. DIRECTO A LA TELE",
-   "text_es": "Conéctala directo a la tele, sin barra de sonido en medio.",
+   "text_es": "Conecta la PS5 directo a la tele, sin barra de sonido.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -313,12 +469,45 @@
    }
   },
   {
-   "headline": "3. OFF, UNPLUG WAIT 20 MINUTES",
-   "text": "Still black? Turn both off all the way, unplug them, and wait 20 minutes.",
+   "headline": "3. HOLD POWER UNTIL IT BEEPS",
+   "text": "Still black? Turn the TV off, and hold the PS5's power button until it beeps.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "3. OFF, UNPLUG",
+     "3. HOLD POWER",
+     "UNTIL IT BEEPS"
+    ],
+    "pink": [
+     "UNTIL IT BEEPS"
+    ],
+    "bg": "photo:media/art/beep-1.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3. BOTÓN PULSADO HASTA QUE PITE",
+   "text_es": "¿Sigue en negro? Apaga la tele y mantén pulsado el botón de encendido de la PS5 hasta que pite.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. BOTÓN PULSADO",
+     "HASTA QUE PITE"
+    ],
+    "pink": [
+     "HASTA QUE PITE"
+    ],
+    "bg": "photo:media/art/beep-1.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "4. UNPLUG BOTH WAIT 20 MINUTES",
+   "text": "When its light is out, unplug both and wait 20 minutes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "4. UNPLUG BOTH",
      "WAIT 20 MINUTES"
     ],
     "pink": [
@@ -328,12 +517,12 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "3. DESCONECTA ESPERA 20 MINUTOS",
-   "text_es": "¿Sigue en negro? Apaga las dos por completo, desconéctalas y espera 20 minutos.",
+   "headline_es": "4. DESENCHUFA ESPERA 20 MINUTOS",
+   "text_es": "Con la luz apagada, desenchufa las dos y espera 20 minutos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "3. DESCONECTA",
+     "4. DESENCHUFA",
      "ESPERA 20 MINUTOS"
     ],
     "pink": [
@@ -348,7 +537,7 @@
   },
   {
    "headline": "PLUG IN TURN ON",
-   "text": "Then plug both in and turn them on.",
+   "text": "Then plug in and turn on.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -362,12 +551,12 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "CONECTA Y ENCIENDE",
-   "text_es": "Luego conecta las dos y enciéndelas.",
+   "headline_es": "ENCHUFA Y ENCIENDE",
+   "text_es": "Luego enchúfalas y enciéndelas.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "CONECTA",
+     "ENCHUFA",
      "Y ENCIENDE"
     ],
     "pink": [
@@ -396,7 +585,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿VOLVIÓ LA IMAGEN?",
-   "text_es": "¿Volvió la imagen?",
+   "text_es": "¿Volvió la imagen, sí o no?",
    "chart_es": {
     "type": "kinetic",
     "lines": [

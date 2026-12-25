@@ -366,6 +366,39 @@
    "payoff": true
   },
   {
+   "headline": "OTHER BEEPS STAY",
+   "text": "That mutes the beep for on, off, and rest mode. Other beeps stay the same.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OTHER BEEPS",
+     "STAY"
+    ],
+    "pink": [
+     "STAY"
+    ],
+    "bg": "photo:media/art/beep-on.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LOS OTROS PITIDOS SIGUEN IGUAL",
+   "text_es": "Eso quita el pitido al encender, al apagar y al entrar en reposo. Los demás pitidos siguen igual.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LOS OTROS PITIDOS",
+     "SIGUEN IGUAL"
+    ],
+    "pink": [
+     "SIGUEN IGUAL"
+    ],
+    "bg": "photo:media/art/beep-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
    "headline": "JUST QUIETER? VOLUME: LOW",
    "text": "Just want it quieter? Set Volume to Low.",
    "chart": {
@@ -382,7 +415,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿MÁS BAJITO? VOLUMEN: BAJO",
-   "text_es": "¿Solo lo quieres más bajito? Pon Volumen en Bajo.",
+   "text_es": "¿Solo lo quieres más bajito? Pon el volumen en Bajo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -415,7 +448,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿MOLESTA LA LUZ? BRILLO: TENUE",
-   "text_es": "¿Te molesta la luz? Pon Brillo en Tenue.",
+   "text_es": "¿Te molesta la luz? Pon el brillo en Tenue.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -426,39 +459,6 @@
      "BRILLO: TENUE"
     ],
     "bg": "photo:media/art/power-white.jpg",
-    "band": "top",
-    "band_y1": 0.3,
-    "locale": "es"
-   }
-  },
-  {
-   "headline": "OTHER BEEPS STAY",
-   "text": "Other beeps stay the same.",
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "OTHER BEEPS",
-     "STAY"
-    ],
-    "pink": [
-     "STAY"
-    ],
-    "bg": "photo:media/art/beep-on.jpg",
-    "band": "top",
-    "band_y1": 0.3
-   },
-   "headline_es": "LOS DEMÁS SIGUEN IGUAL",
-   "text_es": "Los demás pitidos siguen igual.",
-   "chart_es": {
-    "type": "kinetic",
-    "lines": [
-     "LOS DEMÁS",
-     "SIGUEN IGUAL"
-    ],
-    "pink": [
-     "SIGUEN IGUAL"
-    ],
-    "bg": "photo:media/art/beep-on.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"

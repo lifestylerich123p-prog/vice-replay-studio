@@ -17,9 +17,9 @@
  "short_title_options": [
   "PS5 refund? Don't download the game yet 💸",
   "How to get a PlayStation Store refund",
-  "The PS Store refund rule most people miss"
+  "The PS Store refund rule to know first"
  ],
- "short_description": "PlayStation Store's rule for games and add-ons: you can cancel within 14 days of buying and get a refund, provided you haven't started downloading or streaming it. Once you've started, there's no refund unless the content is faulty. To ask: open your Order details, select the purchase and choose Request Refund. Pre-orders have their own rules, and automatic downloads can start them for you: you can turn that off in the console's settings. Subscriptions and in-game items like virtual money have different rules too. Your country's law may give you more rights than this.\n\nDrawings: our own illustrations. Sources: PlayStation Store cancellation policy (US) and PlayStation Support (refund requests).",
+ "short_description": "PlayStation Store's rule for games and add-ons: you can cancel within 14 days of buying and get a refund, provided you haven't started downloading or streaming it. Once you've started, there's no refund unless the content is faulty. To ask: on PlayStation's website, sign in to Account Management, open Transaction History, select the purchase and choose Request Refund. Pre-orders have their own rules, and an automatic download can start one for you. To stop it on PS5: Game Library, your pre-ordered game, the countdown timer, clear Select All, OK. Subscriptions and in-game items like virtual money have different rules too. Your country's law may give you more rights than this.\n\nDrawings: our own illustrations. Sources: PlayStation Store cancellation policy (US) and PlayStation Support (refunds, transaction history, pre-orders).",
  "pinned_comment": "Ever wanted your money back for a game? Which one? 👇",
  "short_pinned_comment_es": "¿Algún juego que quisieras devolver? ¿Cuál? 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "¿Reembolso en PS5? No descargues el juego 💸",
    "Cómo pedir un reembolso en PlayStation Store"
   ],
-  "description": "La regla de PlayStation Store para juegos y complementos: puedes cancelar la compra dentro de los 14 días y recibir un reembolso, siempre que no hayas comenzado a descargarlo o transmitirlo. Si ya empezaste, no hay reembolso, a menos que el contenido esté defectuoso. Para pedirlo: abre tu historial de transacciones, elige la compra y selecciona Solicitar un reembolso. En la página de México, el dinero vuelve al monedero de PSN. Las reservas tienen sus propias reglas y las descargas automáticas pueden empezarlas solas: puedes desactivarlas en la configuración de la consola. Las suscripciones y el dinero virtual de los juegos tienen otras reglas. La ley de tu país puede darte más derechos.\n\nDibujos: ilustraciones propias. Fuentes: política de cancelación de PlayStation Store (México) y PlayStation Support (cómo solicitar un reembolso).",
+  "description": "La regla de PlayStation Store para juegos y complementos: puedes cancelar la compra dentro de los 14 días y recibir un reembolso, siempre que no hayas comenzado a descargar el juego ni a jugarlo por streaming. Si ya empezaste, no hay reembolso, a menos que el contenido esté defectuoso. Para pedirlo: en la web de PlayStation, inicia sesión en Administración de cuentas, abre Historial de transacciones, elige la compra y selecciona Solicitar un reembolso. El dinero puede volver a tu método de pago o a tu monedero de PSN. Las reservas tienen sus propias reglas y una descarga automática puede empezarlas sola. Para evitarlo en PS5: Biblioteca de juegos, tu juego reservado, el temporizador, desmarca Seleccionar todo, Aceptar. Las suscripciones y el dinero virtual de los juegos tienen otras reglas. La ley de tu país puede darte más derechos.\n\nDibujos: ilustraciones propias. Fuentes: política de cancelación de PlayStation Store (México) y PlayStation Support (reembolsos, historial de transacciones y reservas).",
   "tags": [
    "reembolso ps store",
    "como pedir reembolso playstation store",
@@ -52,8 +52,10 @@
  "sources": [
   "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy/",
   "https://www.playstation.com/es-mx/legal/playstation-store-cancellation-policy/",
-  "https://www.playstation.com/en-us/support/store/ps-store-refund-request/",
-  "https://www.playstation.com/es-mx/support/store/ps-store-refund-request/"
+  "https://www.playstation.com/en-us/support/store/check-ps-store-transaction-subscription-service/",
+  "https://www.playstation.com/es-mx/support/store/check-ps-store-transaction-subscription-service/",
+  "https://www.playstation.com/en-us/support/games/pre-order-games-automatic-download-ps-store/",
+  "https://www.playstation.com/es-mx/support/games/pre-order-games-automatic-download-ps-store/"
  ],
  "experiment": {
   "name": "beyond-gta6-2026-12",
@@ -162,13 +164,15 @@
    ]
   },
   {
-   "claim": "The refund is asked for in the order details with Request Refund",
+   "claim": "The refund is asked for in the Transaction History with Request Refund",
    "material": true,
    "kind": "instruction",
    "keywords": [
+    "Transaction History",
     "Request Refund"
    ],
    "keywords_es": [
+    "Historial de transacciones",
     "Solicitar un reembolso"
    ],
    "wording": "fact",
@@ -176,47 +180,47 @@
    "limitations": "PlayStation's page only; not tested by us on a console",
    "evidence": [
     {
-     "url": "https://www.playstation.com/en-us/support/store/ps-store-refund-request/",
+     "url": "https://www.playstation.com/en-us/support/store/check-ps-store-transaction-subscription-service/",
      "type": "official",
      "published": null,
      "checked": "direct",
      "supports": "how",
-     "quote": "Open your Order details and select an eligible transaction . How to check order details Select Request Refund and follow the on-screen instructions.",
+     "quote": "Select Transaction History . Choose the transaction date range. By default, the history for the past two years is displayed. Select a transaction to view details. You can also select Request Refund from this view.",
      "publisher": "PlayStation Support",
      "copies": null,
      "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "a7d7e0115eec93bb",
-      "fetched": "2026-12-25T03:32:49Z"
+      "sha": "71ded8f3d6b4bd01",
+      "fetched": "2026-12-25T03:41:26Z"
      }
     },
     {
-     "url": "https://www.playstation.com/es-mx/support/store/ps-store-refund-request/",
+     "url": "https://www.playstation.com/es-mx/support/store/check-ps-store-transaction-subscription-service/",
      "type": "official",
      "published": null,
      "checked": "direct",
      "supports": "how (es)",
-     "quote": "Abre tu Historial de transacciones y selecciona una transacción elegible . Cómo verificar el historial de transacciones Selecciona Solicitar un reembolso y sigue las instrucciones en pantalla.",
+     "quote": "Selecciona Historial de transacciones . Elige el rango de fechas de la transacción. De forma predeterminada, se muestra el historial de los últimos dos años. Selecciona una transacción para ver los detalles. También puedes seleccionar Solicitar un reembolso en esta vista.",
      "publisher": "PlayStation Support",
      "copies": null,
      "accessed": "2026-12-24",
      "support": "explicit",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "580c8f6770240efa",
-      "fetched": "2026-12-25T03:32:50Z"
+      "sha": "35ce96b99c2f3947",
+      "fetched": "2026-12-25T03:41:28Z"
      }
     }
    ]
   },
   {
-   "claim": "Automatic downloads can start a pre-order's download",
+   "claim": "Automatic downloads can start a pre-order's download, and a started pre-order can't be refunded",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "automatic downloads"
+    "Automatic downloads"
    ],
    "keywords_es": [
     "descargas automáticas"
@@ -260,6 +264,56 @@
      }
     }
    ]
+  },
+  {
+   "claim": "Auto-download of a pre-order is switched off at its countdown timer in the Game Library",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "countdown timer"
+   ],
+   "keywords_es": [
+    "temporizador"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/pre-order-games-automatic-download-ps-store/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "To turn off auto-download for all content, clear the checkbox for Select All , and then select OK.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a86076fddf048e40",
+      "fetched": "2026-12-25T03:41:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/pre-order-games-automatic-download-ps-store/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "Para desactivar la descarga automática de todo el contenido, desmarca la casilla de verificación Seleccionar todo",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "34d9f3481d745625",
+      "fetched": "2026-12-25T03:41:29Z"
+     }
+    }
+   ]
   }
  ],
  "short": [
@@ -298,7 +352,7 @@
   },
   {
    "headline": "14 DAYS IF NOT DOWNLOADED",
-   "text": "PlayStation Store gives you 14 days for a refund, if you haven't started the download or streamed it.",
+   "text": "PlayStation Store gives you 14 days from purchase for a refund, if you haven't started downloading or streaming the game.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -314,7 +368,7 @@
     "src": "PlayStation Store policy"
    },
    "headline_es": "14 DÍAS SIN DESCARGARLO",
-   "text_es": "PlayStation Store te da 14 días para el reembolso, si no empezaste a descargarlo ni a transmitirlo.",
+   "text_es": "Tienes 14 días desde la compra para pedir el reembolso, si no empezaste a descargar el juego ni a jugarlo por streaming.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -366,12 +420,12 @@
    }
   },
   {
-   "headline": "ORDER DETAILS REQUEST REFUND",
-   "text": "To ask for it, open your order details and choose Request Refund.",
+   "headline": "YOUR HISTORY REQUEST REFUND",
+   "text": "To ask for it, open your Transaction History online, pick the game and choose Request Refund.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "ORDER DETAILS",
+     "YOUR HISTORY",
      "REQUEST REFUND"
     ],
     "pink": [
@@ -381,12 +435,12 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "TRANSACCIONES PIDE EL REEMBOLSO",
-   "text_es": "Para pedirlo, abre tu historial de transacciones y elige Solicitar un reembolso.",
+   "headline_es": "TU HISTORIAL PIDE EL REEMBOLSO",
+   "text_es": "Para pedirlo, abre tu historial de transacciones en la web, elige el juego y Solicitar un reembolso.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "TRANSACCIONES",
+     "TU HISTORIAL",
      "PIDE EL REEMBOLSO"
     ],
     "pink": [
@@ -399,31 +453,31 @@
    }
   },
   {
-   "headline": "PRE-ORDERS CAN DOWNLOAD ALONE",
-   "text": "Careful with pre-orders: automatic downloads can start by themselves.",
+   "headline": "PRE-ORDERS CAN AUTO-DOWNLOAD",
+   "text": "Pre-ordered a game? Automatic downloads can begin on their own, and then the refund is gone.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "PRE-ORDERS CAN",
-     "DOWNLOAD ALONE"
+     "AUTO-DOWNLOAD"
     ],
     "pink": [
-     "DOWNLOAD ALONE"
+     "AUTO-DOWNLOAD"
     ],
     "bg": "photo:media/art/rest-load.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "LAS RESERVAS SE DESCARGAN SOLAS",
-   "text_es": "Cuidado con las reservas: las descargas automáticas pueden empezar solas.",
+   "headline_es": "LAS RESERVAS PUEDEN DESCARGARSE SOLAS",
+   "text_es": "Si reservaste un juego, las descargas automáticas pueden empezar solas y dejarte sin reembolso.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "LAS RESERVAS",
-     "SE DESCARGAN SOLAS"
+     "LAS RESERVAS PUEDEN",
+     "DESCARGARSE SOLAS"
     ],
     "pink": [
-     "SE DESCARGAN SOLAS"
+     "DESCARGARSE SOLAS"
     ],
     "bg": "photo:media/art/rest-load.jpg",
     "band": "top",
