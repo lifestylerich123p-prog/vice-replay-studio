@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 68,
- "updated": "2026-12-24",
- "sha": "a9db7d1e253b",
+ "version": 69,
+ "updated": "2026-12-25",
+ "sha": "b0b5a1e4a878",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1164,6 +1164,20 @@
     "studio/nightwalk.py",
     "tests/test_nightwalk.py"
    ]
+  },
+  {
+   "id": "brand-lanes-dec24",
+   "project": "vice-replay",
+   "since": "2026-12-24",
+   "source": "owner Dec 24 evening (main chat): 'ALSO LOOK FOR A WAy that we do videos and short that dont depend so much on. gta6 and we can start expanding our brand withot alienating views'; 'go onlien and see also add computer for when it comes in computer when it goes online tips and mods'; 'when they finished your approve to do the upgrades and start the process or add anything needed including in the webside'",
+   "scope": "Vice Replay English + Spanish channels and vicereplay.com. No spending, no higher posting cap, no licensing exception, no weaker check, no new affiliate links, no other channel's projects",
+   "rule": "Some videos may be about consoles or computers instead of GTA 6 (an episode carries \"lane\"; studio/lanes.py). They go through the same publishing gate in the existing slots and daily caps, at most config/channel.json lanes.max_per_week per language in any 7 days, never displacing a booked GTA 6 Short; GTA 6 stays the core. Titles, tags and pictures never use GTA 6 or Rockstar material: our own drawings only. They are a measured test against GTA 6 Shorts of the same slot and age; the main chat pauses them (lanes.on = false) if GTA 6 Shorts are harmed. GTA 6 on PC and GTA 6 online are covered from official announcements only; mods only as rules and safety, never GTA mod showcases, leaks or unofficial ports. The website may get a console, computer and mods help section with checked facts and no Rockstar pictures. Changing the channel's name, tagline or description, or opening a new channel, needs the owner.",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/approvals.py",
+    "studio/preflight.py",
+    "studio/longform.py"
+   ]
   }
  ],
  "changelog": [
@@ -1506,6 +1520,11 @@
    "version": 68,
    "date": "2026-12-24",
    "why": "night-pilots-dec24: three test long videos on the game's clock, long-form gate only, cap unchanged"
+  },
+  {
+   "version": 69,
+   "date": "2026-12-25",
+   "why": "owner Dec 24 evening: videos beyond GTA 6 (console, computer), GTA 6 on PC/online coverage, website help section (brand-lanes-dec24)"
   }
  ],
  "events": []
