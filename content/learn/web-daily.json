@@ -10879,35 +10879,302 @@
   "2026-12-24": {
    "window_et": [
     "2026-12-24T00:00-05:00",
-    "2026-12-24T13:07-05:00"
+    "2026-12-25T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-24T13:07-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-25T09:23-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 17,
-   "visits": 16,
-   "bot_page_views": 4,
+   "page_views": 38,
+   "visits": 34,
+   "bot_page_views": 8,
    "pages": {
     "/guides/gta-6-clothing-stores/": [
-     5,
-     4
+     7,
+     6
     ],
     "/guides/gta-6-launch-live/": [
+     6,
+     6
+    ],
+    "/guides/gta-6-cheats/": [
+     5,
+     5
+    ],
+    "/guides/gta-6-map-leonida-places/": [
      4,
-     4
+     3
     ],
     "/guides/gta-6-deals/": [
      3,
      3
     ],
-    "/guides/gta-6-cheats/": [
+    "/es/guias/mapa-gta-6/": [
      2,
      2
+    ],
+    "/v/gta6-secret-radio-posters/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-radio-stations/": [
+     2,
+     0
     ],
     "/guides/gta-6-criminal-profile/": [
      2,
      2
+    ],
+    "/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-character-customization/": [
+     1,
+     1
+    ],
+    "/gear/": [
+     1,
+     1
+    ],
+    "/es/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "": [
+     27,
+     27
+    ],
+    "chatgpt.com": [
+     4,
+     4
+    ],
+    "vicereplay.com": [
+     4,
+     0
+    ],
+    "www.google.com": [
+     2,
+     2
+    ],
+    "www.bing.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "desktop": 20,
+    "mobile": 18
+   },
+   "countries": {
+    "US": [
+     24,
+     20
+    ],
+    "BR": [
+     2,
+     2
+    ],
+    "MX": [
+     2,
+     2
+    ],
+    "DE": [
+     2,
+     2
+    ],
+    "AR": [
+     1,
+     1
+    ],
+    "LV": [
+     1,
+     1
+    ],
+    "CA": [
+     1,
+     1
+    ],
+    "SG": [
+     1,
+     1
+    ],
+    "GB": [
+     1,
+     1
+    ],
+    "GT": [
+     1,
+     1
+    ]
+   },
+   "clicks": [
+    [
+     "2026-12-24T23:00:00Z",
+     "/v/gta6-secret-radio-posters/",
+     "chatgpt.com",
+     2
+    ]
+   ],
+   "funnel": [
+    [
+     "2026-12-24T12:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-24T21:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-24T23:00:00Z",
+     "/gear/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-25T00:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-25T01:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-25T02:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-25T03:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-25T04:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/",
+     1,
+     0
+    ],
+    [
+     "2026-12-25T04:00:00Z",
+     "/",
+     "www.google.com",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-24T23:00:00Z",
+     "/v/gta6-secret-radio-posters/",
+     "chatgpt.com",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2026-12-24T23:00:00Z",
+     "/guides/gta-6-radio-stations/",
+     "vicereplay.com",
+     "/v/gta6-secret-radio-posters/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-25": {
+   "window_et": [
+    "2026-12-25T00:00-05:00",
+    "2026-12-25T09:23-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-25T09:23-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 11,
+   "visits": 7,
+   "bot_page_views": 0,
+   "pages": {
+    "/guides/gta-6-buy-houses/": [
+     3,
+     1
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     2,
+     2
+    ],
+    "/guides/where-can-you-play-gta-6/": [
+     2,
+     1
+    ],
+    "/guides/gta-6-launch-live/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-cheats/": [
+     1,
+     1
+    ],
+    "/links/": [
+     1,
+     0
     ],
     "/guides/gta-6-map-leonida-places/": [
      1,
@@ -10937,52 +11204,45 @@
    ],
    "refs": {
     "": [
-     13,
-     13
+     5,
+     5
+    ],
+    "vicereplay.com": [
+     4,
+     0
     ],
     "chatgpt.com": [
      2,
      2
-    ],
-    "vicereplay.com": [
-     1,
-     0
-    ],
-    "www.bing.com": [
-     1,
-     1
     ]
    },
    "devices": {
-    "desktop": 9,
-    "mobile": 8
+    "desktop": 7,
+    "tablet": 2,
+    "mobile": 2
    },
    "countries": {
-    "US": [
-     10,
-     9
+    "AT": [
+     3,
+     1
     ],
-    "BR": [
-     2,
+    "US": [
+     3,
      2
     ],
-    "LV": [
+    "MX": [
+     2,
+     1
+    ],
+    "UA": [
      1,
      1
     ],
-    "AU": [
+    "IT": [
      1,
      1
     ],
-    "CA": [
-     1,
-     1
-    ],
-    "SG": [
-     1,
-     1
-    ],
-    "AR": [
+    "DE": [
      1,
      1
     ]
@@ -10990,15 +11250,35 @@
    "clicks": [],
    "funnel": [
     [
-     "2026-12-24T12:00:00Z",
+     "2026-12-25T10:00:00Z",
      "/guides/gta-6-map-leonida-places/",
      "",
      "",
      1,
      1
+    ],
+    [
+     "2026-12-25T14:00:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     1,
+     0
     ]
    ],
-   "minutes": [],
+   "minutes": [
+    [
+     "2026-12-25T14:22:00Z",
+     "/links/",
+     "vicereplay.com",
+     "/v/ig/",
+     "Unknown",
+     "Unknown",
+     "mobile",
+     "US",
+     1
+    ]
+   ],
    "events": []
   }
  }
