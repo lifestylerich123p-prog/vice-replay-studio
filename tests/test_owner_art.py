@@ -74,3 +74,17 @@ class OwnerArt(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_every_drawn_scene_has_its_own_name():
+    """Dec 24: a second `A.back` silently replaced the controller drawing; the saved pictures would have changed at the next redraw."""
+    import collections
+    import json
+    import re
+    from pathlib import Path
+    art = Path(__file__).resolve().parents[1] / "tools" / "art"
+    names = re.findall(r"^A\.(\w+) = ", (art / "room.js").read_text(), re.M)
+    assert [n for n, k in collections.Counter(names).items() if k > 1] == []
+    pictures = json.loads((art / "backgrounds.json").read_text())
+    assert [n for n, k in collections.Counter(p["name"] for p in pictures).items() if k > 1] == []
+    assert sorted({p["scene"] for p in pictures} - set(names)) == []

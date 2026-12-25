@@ -1,0 +1,469 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-on-no-picture",
+ "title": "PC turns on but no picture? Check these 4",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of the back of a computer and a dark monitor with a question mark, lettering PC IS ON / NO PICTURE?",
+ "short_title": "PC turns on but no picture? Check these 4 🖥️",
+ "short_title_options": [
+  "PC turns on but no picture? Check these 4 🖥️",
+  "New PC, black screen: check this first",
+  "PC has no signal? 4 quick checks"
+ ],
+ "short_description": "Your PC turns on, the monitor stays black? ASUS's checks, easiest first: 1) the picture cable goes from the graphics card to the monitor and sits firmly at both ends (no graphics card? then it goes to the video port on the PC itself). 2) The monitor is set to the input you're using. 3) Unplug every USB device and try again; if the picture comes back, plug them in one by one to find the one causing it. 4) Turn the PC off, unplug it from the wall, and check that the graphics card and its own power cable (if it has one) are fully in. Still nothing? It can be memory, power supply or the card itself: your PC or graphics card maker's support page has the next steps.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (troubleshooting for no display).",
+ "pinned_comment": "Which one was it: cable, input, USB or power? 👇",
+ "short_pinned_comment_es": "¿Qué era: cable, entrada, USB o corriente? 👇",
+ "tags": [
+  "pc turns on but no display",
+  "pc no signal",
+  "pc black screen",
+  "monitor no signal",
+  "new pc no display"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Tu PC enciende sin imagen? Revisa estas 4 🖥️",
+  "title_options": [
+   "¿Tu PC enciende sin imagen? Revisa estas 4 🖥️",
+   "PC enciende pero no da imagen: revisa esto"
+  ],
+  "description": "¿Tu PC enciende y el monitor sigue en negro? Las revisiones de ASUS, de la más fácil a la más difícil: 1) el cable de imagen va de la tarjeta gráfica al monitor y queda firme en los dos extremos (¿sin tarjeta gráfica? entonces va al puerto de video de la propia PC). 2) El monitor está en la entrada que usas. 3) Desconecta todo lo que tengas por USB y prueba otra vez; si vuelve la imagen, conéctalo de uno en uno para encontrar el que falla. 4) Apaga la PC, desenchúfala y revisa que la tarjeta gráfica y su propio cable de corriente (si lleva uno) estén bien puestos. ¿Sigue igual? Puede ser la memoria, la fuente o la tarjeta: la página de soporte del fabricante tiene los siguientes pasos.\n\nDibujos: ilustraciones propias, no un producto real. Fuente: ASUS, soporte oficial (falta de visualización).",
+  "tags": [
+   "pc enciende pero no da imagen",
+   "pc sin señal",
+   "pc pantalla negra",
+   "monitor sin señal",
+   "mi pc no da imagen"
+  ]
+ },
+ "sources": [
+  "https://www.asus.com/us/support/faq/1016113/",
+  "https://www.asus.com/latin/support/faq/1016113/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: ASUS's support page read directly in English and Spanish (latin). Never tell viewers to open the PC while it is plugged in. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The picture cable runs from the graphics card to the monitor and the monitor's input has to be right",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "graphics card",
+    "input"
+   ],
+   "keywords_es": [
+    "cable del monitor",
+    "entrada",
+    "cable de corriente"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only (for graphics cards); not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "steps 1 and 2",
+     "quote": "Check the wiring connection between the graphics card and the monitor, make sure that the signal cable (VGA / DVI / HDMI / DisplayPort) is connected well on the monitor end, as shown in the figure below, and make sure that the input signal of the monitor is set correctly",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a0f91a5959f66dc7",
+      "fetched": "2026-12-25T03:38:31Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "steps 1 and 2 (es)",
+     "quote": "Verifica la conexión del cableado entre la tarjeta gráfica y el monitor, asegúrate de que el cable de señal (VGA / DVI / HDMI / DisplayPort) esté bien conectado en el extremo del monitor, como se muestra en la figura a continuación, y asegúrate de que la señal de entrada del monitor esté configurada correctamente",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5a6ede84ce9169d1",
+      "fetched": "2026-12-25T03:38:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Taking out the USB devices shows whether one of them is the cause",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB"
+   ],
+   "keywords_es": [
+    "USB"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only (for graphics cards); not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3",
+     "quote": "If it can display normally, maybe the problem comes from the removed external device or cable. Try to insert the external devices or cables one by one",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a0f91a5959f66dc7",
+      "fetched": "2026-12-25T03:38:31Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 3 (es)",
+     "quote": "Si puede mostrar normalmente, tal vez el problema provenga del dispositivo externo o cable retirado. Intenta insertar los dispositivos externos o cables uno por uno",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5a6ede84ce9169d1",
+      "fetched": "2026-12-25T03:38:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The graphics card's own power cable has to be plugged in",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "power cable"
+   ],
+   "keywords_es": [
+    "cable de corriente"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only (for graphics cards); not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 4",
+     "quote": "If the connected graphics card needs to be connected to a 6Pin or 8Pin power cord, make sure that the power cord is plugged in correctly",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a0f91a5959f66dc7",
+      "fetched": "2026-12-25T03:38:31Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 4 (es)",
+     "quote": "Si la tarjeta gráfica conectada necesita ser conectada a un cable de alimentación de 6Pin o 8Pin, asegúrate de que el cable de alimentación esté conectado correctamente",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5a6ede84ce9169d1",
+      "fetched": "2026-12-25T03:38:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Shut down and unplug the computer before touching the card",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "unplugged"
+   ],
+   "keywords_es": [
+    "desenchufada"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only (for graphics cards); not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 4 safety",
+     "quote": "Please shut down the computer and unplug the computer power plug, re-install the graphics card",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a0f91a5959f66dc7",
+      "fetched": "2026-12-25T03:38:31Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1016113/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 4 safety (es)",
+     "quote": "Por favor apaga el ordenador y desconecta el enchufe de alimentación",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5a6ede84ce9169d1",
+      "fetched": "2026-12-25T03:38:32Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PC IS ON NO PICTURE?",
+   "text": "Your PC turns on, but the screen stays black. Check these four.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PC IS ON",
+     "NO PICTURE?"
+    ],
+    "pink": [
+     "NO PICTURE?"
+    ],
+    "bg": "photo:media/art/back-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PC ENCENDIDA ¿SIN IMAGEN?",
+   "text_es": "Tu PC enciende, pero la pantalla sigue en negro. Revisa estas cuatro cosas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PC ENCENDIDA",
+     "¿SIN IMAGEN?"
+    ],
+    "pink": [
+     "¿SIN IMAGEN?"
+    ],
+    "bg": "photo:media/art/back-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "1. CABLE IN THE CARD",
+   "text": "One: the monitor cable goes into the graphics card, firm at both ends.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. CABLE",
+     "IN THE CARD"
+    ],
+    "pink": [
+     "IN THE CARD"
+    ],
+    "bg": "photo:media/art/back-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "1. CABLE EN LA TARJETA",
+   "text_es": "Uno: el cable del monitor va a la tarjeta gráfica, firme en los dos extremos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. CABLE",
+     "EN LA TARJETA"
+    ],
+    "pink": [
+     "EN LA TARJETA"
+    ],
+    "bg": "photo:media/art/back-cable.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2. MONITOR INPUT",
+   "text": "Two: check the input on your monitor.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. MONITOR",
+     "INPUT"
+    ],
+    "pink": [
+     "INPUT"
+    ],
+    "bg": "photo:media/art/back-input.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "2. ENTRADA DEL MONITOR",
+   "text_es": "Dos: revisa la entrada elegida en el monitor.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. ENTRADA",
+     "DEL MONITOR"
+    ],
+    "pink": [
+     "DEL MONITOR"
+    ],
+    "bg": "photo:media/art/back-input.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "3. UNPLUG USB DEVICES",
+   "text": "Three: unplug your USB devices and try again.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. UNPLUG",
+     "USB DEVICES"
+    ],
+    "pink": [
+     "USB DEVICES"
+    ],
+    "bg": "photo:media/art/back-usb.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3. DESCONECTA TODO EL USB",
+   "text_es": "Tres: desconecta lo que tengas por USB y prueba otra vez.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. DESCONECTA",
+     "TODO EL USB"
+    ],
+    "pink": [
+     "TODO EL USB"
+    ],
+    "bg": "photo:media/art/back-usb.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "4. CARD'S OWN POWER CABLE",
+   "text": "Four: with the PC off and unplugged, check the graphics card's own power cable.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "4. CARD'S OWN",
+     "POWER CABLE"
+    ],
+    "pink": [
+     "POWER CABLE"
+    ],
+    "bg": "photo:media/art/back-power.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "4. CORRIENTE DE LA TARJETA",
+   "text_es": "Cuatro: con la PC apagada y desenchufada, revisa el cable de corriente de la tarjeta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "4. CORRIENTE",
+     "DE LA TARJETA"
+    ],
+    "pink": [
+     "DE LA TARJETA"
+    ],
+    "bg": "photo:media/art/back-power.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "WHICH ONE WAS IT?",
+   "text": "Which one was it?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH ONE",
+     "WAS IT?"
+    ],
+    "pink": [
+     "WAS IT?"
+    ],
+    "bg": "photo:media/art/back-ok.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CUÁL ERA?",
+   "text_es": "¿Cuál era en tu caso?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL",
+     "ERA?"
+    ],
+    "pink": [
+     "ERA?"
+    ],
+    "bg": "photo:media/art/back-ok.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}
