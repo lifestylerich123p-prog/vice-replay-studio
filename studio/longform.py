@@ -240,7 +240,8 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
                 review.append("thumbnail could not be opened to check its size")
     # title + description as sent
     from . import lanes
-    block += lanes.mod_problems(ep)
+    if lanes.lane(ep):  # the owner asked for one daily SHORT; a long one needs the decision changed first
+        block.append("a video without GTA 6 is a daily Short for now, never a long video (decision brand-lanes-dec24)")
     if not title:
         block.append("no title")
     else:
@@ -269,6 +270,7 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
         aff = affscan.gate_problem(desc, "en")
         if aff:
             block.append(aff)
+    block += lanes.mod_problems(ep, title, info.get("description"))  # the text as sent, its SOURCES list included
     # counted links must be live (pushed to the site's main branch), or viewers told "the link is below" get a 404
     missing, note = unpublished_links((info.get("description") or "") + "\n" + (ep.get("pinned_comment") or ""))
     if missing:

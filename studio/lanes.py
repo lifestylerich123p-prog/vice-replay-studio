@@ -30,7 +30,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CHANNEL = {"en": "https://www.youtube.com/@ViceReplayTV-q8s", "es": "https://www.youtube.com/@vicereplayes"}
 GTA = re.compile(r"\bgta\s*\d*|\bgta(6|vi|v)\b|grand theft auto|rockstar|vice city|leonida", re.I)
-ROCKSTAR_MEDIA = re.compile(r"media/(official|trailer|gameplay|site|campaign)/", re.I)
+ROCKSTAR_MEDIA = re.compile(r"media/(official(?:-hd)?|trailer|gameplay|site|campaign)/", re.I)
 ROCKSTAR_CARDS = {"map", "route", "area"}  # cards drawn on Rockstar's official map (studio/mappins.py)
 LANE_ONLY = "is the daily slot for videos without GTA 6"  # the gate's wording; studio.fallback matches on it
 
@@ -145,6 +145,13 @@ def problems(ep, config=None):
         bad = next((v for v in _strings(ep.get(key)) if ROCKSTAR_MEDIA.search(v)), None)
         if bad:
             out.append(f"{key}: uses {bad}: no Rockstar material in a video without GTA 6")
+    said = [w for k in PUBLIC_WORDS for x in (ep, *(ep.get("shorts") or [])) for w in _strings(x.get(k))]
+    for _, s in _segments(ep):
+        said += [str(s.get(k) or "") for k in ("text", "text_es", "say", "say_es", "headline", "headline_es")]
+        said += [w for key in ("chart", "chart_es") for k, v in (s.get(key) or {}).items() if k != "bg" for w in _strings(v)]
+    hit = next((m.group(0) for w in said for m in (GTA.search(w),) if m), None)
+    if hit:  # Dec 25 (review R10): the comments, cards and narration too, not only the title and the description
+        out.append(f"a title, comment, card or line of the narration says {hit!r}: not in a video without GTA 6")
     named = [t for key in ("hashtags", "tiktok_hashtags", "tags", "tags_es") for t in ep.get(key) or [] if GTA.search(str(t))]
     named += [t for t in (ep.get("short_es") or {}).get("tags") or [] if GTA.search(str(t))]
     if named:
@@ -152,20 +159,27 @@ def problems(ep, config=None):
     return list(dict.fromkeys(out))
 
 
-MODS = re.compile(r"\bmods?\b|\bmodd(?:ed|ing)\b", re.I)
-LINK = re.compile(r"https?://(?:www\.)?([a-z0-9.-]+)", re.I)
+MODS = re.compile(r"\bmods?\b(?![ -]+shops?\b)|\bmodd(?:ed|ing)\b", re.I)  # a mod shop is a place in GTA 6
+LINK = re.compile(r"https?://(?:www\.)?([a-z0-9.-]+)|(?<![\w@./-])(?:www\.)?((?:[a-z0-9-]+\.)+"
+                  r"(?:com|net|org|gg|io|co|me|app|dev|xyz|to))(?![\w-]|\.[a-z0-9])", re.I)  # with or without https://
 MOD_LINKS_OK = re.compile(r"(^|\.)(vicereplay\.com|youtube\.com|youtu\.be|rockstargames\.com|take2games\.com|playstation\.com|"
                           r"xbox\.com)$", re.I)
+
+
+# every field whose words viewers can read outside the picture (comments, titles, descriptions, both languages)
+PUBLIC_WORDS = ("title", "short_title", "title_options", "short_title_options", "description", "short_description", "pinned_comment",
+                "short_pinned_comment", "pinned_comment_es", "short_pinned_comment_es", "es", "short_es")
 
 
 def mod_problems(ep, *texts):
     """Any video that talks about mods (GTA 6 or not; content/mods-rules.md, Dec 24): its public words link only to our
     own or the platform makers' pages, never to a mod, a mod site or a tool (accounts have been stolen through mods)."""
-    words = [w for k in ("title", "short_title", "short_description", "pinned_comment", "short_pinned_comment_es", "short_es",
-                         "description") for w in _strings(ep.get(k))] + [t for t in texts if t]
+    words = [w for k in PUBLIC_WORDS for w in _strings(ep.get(k))] + [t for t in texts if t]
+    words += [w for sh in ep.get("shorts") or [] for k in PUBLIC_WORDS for w in _strings(sh.get(k))]
     if not any(MODS.search(w) for w in words):
         return []
-    bad = sorted({h.lower() for w in words for h in LINK.findall(w) if not MOD_LINKS_OK.search(h)})
+    hosts = {(a or b).strip(".").lower() for w in words for a, b in LINK.findall(w)}
+    bad = sorted(h for h in hosts if not MOD_LINKS_OK.search(h))
     return [f"a video about mods links to {', '.join(bad)}: only our own and official pages (content/mods-rules.md)"] if bad else []
 
 

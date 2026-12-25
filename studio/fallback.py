@@ -305,13 +305,9 @@ def twin_holds(tl, window_h=None):
 
 
 def eligible_reserves():
+    """{lang: {slug}}: the same list the reserve check counts (Dec 25: a video without GTA 6 is never on it)."""
     from . import reserve
-    out = {"en": set(), "es": set()}
-    for k, probs in reserve.listing():
-        slug, lang = k.rsplit(":", 1)
-        if lang in out and reserve.eligible(probs):  # Dec 23: a re-render of a consistent record counts too (RESERVE-1)
-            out[lang].add(slug)
-    return out
+    return reserve.eligible_slugs(rows=reserve.listing())
 
 
 def dryrun(start=None, days=4, rev=None, recheck=False, now=None):

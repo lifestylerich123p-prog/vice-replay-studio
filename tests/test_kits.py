@@ -34,8 +34,8 @@ class Sheets(unittest.TestCase):
         for f in kits.facts(d, "pc").values():
             f.update(quote=None, url=None, read_on=None, answer_en=None, answer_es=None)
         s = next(x for x in d["shorts"] if x["id"] == "pc-before-install")
-        self.assertEqual(kits.waiting(d, s), ["date", "space", "stores"])
-        for k in s["needs"]:
+        self.assertEqual(kits.waiting(d, s), ["announced", "date", "space", "stores"])
+        for k in ["announced", *s["needs"]]:
             kits.fill(d, "pc", k, **GOOD, today=dt.date(2027, 3, 1))
         self.assertEqual(kits.waiting(d, s), [])
         self.assertIn("pc-before-install", kits.summary(d)[0])
@@ -50,6 +50,26 @@ class Sheets(unittest.TestCase):
     def test_no_never_unlocks_the_announcement(self):
         with self.assertRaises(ValueError):
             kits.fill(copy.deepcopy(self.doc), "pc", "announced", **{**GOOD, "en": "No, only consoles"})
+        for en, es in (("Yesterday Rockstar said nothing", "Sí"), ("Yes", "No, todavía no")):
+            with self.assertRaises(ValueError):
+                kits.fill(copy.deepcopy(self.doc), "pc", "announced", **{**GOOD, "en": en, "es": es})
+
+    def test_an_answer_that_says_unknown_never_counts(self):
+        for en, es in (("Not said yet", "Todavía no"), ("TBA", "Por confirmar"), ("unknown", "Sin fecha"), ("No date yet", "No se sabe"),
+                       ("Not yet announced", "Aún no"), ("No", "No")):
+            with self.assertRaises(ValueError, msg=en):
+                kits.fill(copy.deepcopy(self.doc), "pc", "stores", **{**GOOD, "en": en, "es": es})
+        kits.fill(copy.deepcopy(self.doc), "pc", "stores", **{**GOOD, "en": "Not on Steam at launch, only Rockstar's launcher",
+                                                               "es": "No sale en Steam el primer día, solo en el launcher de Rockstar"})
+
+    def test_filling_every_other_line_never_unlocks_a_short_before_the_announcement(self):
+        d = copy.deepcopy(self.doc)
+        for f in kits.facts(d, "pc").values():
+            f.update(quote=None, url=None, read_on=None, answer_en=None, answer_es=None)
+        for k in kits.facts(d, "pc"):
+            if k != "announced":
+                kits.fill(d, "pc", k, **GOOD)
+        self.assertTrue(all(kits.waiting(d, x) == ["announced"] for x in d["shorts"] if x["sheet"] == "pc"))
 
 
 class Mods(unittest.TestCase):
@@ -58,6 +78,9 @@ class Mods(unittest.TestCase):
         self.assertEqual(lanes.mod_problems(e, youtube_upload.with_subscribe("ok", "en")), [])
         for u in ("https://www.nexus.example/mod/1", "https://playstation.com.example.test/x"):
             self.assertTrue(lanes.mod_problems({**e, "pinned_comment": f"get it: {u}"}), u)
+        for field in ({"short_pinned_comment": "nexus-example.com has it"}, {"pinned_comment_es": "en nexus-example.com/mods"},
+                      {"shorts": [{"id": "b", "description": "www.nexus-example.gg"}]}):
+            self.assertTrue(lanes.mod_problems({**e, **field}), field)
         self.assertEqual(lanes.mod_problems({"slug": "g", "short_title": "GTA 6 map", "pinned_comment": "https://x.example/"}), [])
 
     def test_mod_shops_in_the_game_are_not_blocked(self):

@@ -61,6 +61,62 @@ class Material(unittest.TestCase):
         self.assertTrue(lanes.problems(ep(), {}))
 
 
+    def test_the_hd_folder_counts_as_rockstar_material(self):
+        e = ep(short=[{"headline": "X", "text": "x", "chart": {"type": "text", "bg": "photo:media/official-hd/x.jpg"}}])
+        self.assertTrue(any("official-hd" in b for b in lanes.problems(e)))
+
+    def test_comments_cards_and_narration_never_name_the_game(self):
+        seg = {"headline": "X", "text": "x", "chart": {"type": "text", "lines": ["A"], "bg": "photo:media/art/desk-game.jpg"}}
+        self.assertEqual(lanes.problems(ep(short=[seg])), [])
+        for bad in ({"pinned_comment": "More GTA 6 tricks"}, {"short_pinned_comment_es": "Más trucos de GTA 6"},
+                    {"short_title_options": ["Works in GTA 6 too"]}, {"short": [{**seg, "text": "like in Vice City"}]},
+                    {"short": [{**seg, "chart": {**seg["chart"], "lines": ["WORKS IN GTA 6 TOO"]}}]},
+                    {"shorts": [{"id": "b", "description": "GTA VI", "segments": []}]}):
+            self.assertTrue(any("not in a video without GTA 6" in b for b in lanes.problems(ep(**bad))), bad)
+
+
+class ElsewhereInTheSystem(unittest.TestCase):
+    """Dec 25 review: the tools that judge or list GTA 6 videos leave these alone."""
+
+    def test_never_a_long_video_and_never_posted_right_away(self):
+        from studio import approvals, longform
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "ps5-controller-pc.json"
+            p.write_text(json.dumps(ep(segments=[{"headline": "X", "text": "x"}])))
+            block = longform.checks(p, ("2027-01-16", "7:00 AM"), run_gate=False, store={})[0]
+            self.assertTrue(any("never a long video" in b for b in block), block)
+            review = approvals.checks(p, "short", "youtube-en", publish="now", store={}, run_gate=False)[1]
+            self.assertTrue(any("never posted right away" in r for r in review), review)
+
+    def test_answers_flops_and_title_swaps_skip_them(self):
+        from unittest import mock
+
+        from studio import answers, flops, title_swap
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            (root / "episodes").mkdir()
+            (root / "episodes" / "ps5-controller-pc.json").write_text(json.dumps(ep(short_title_options=["a", "b"])))
+            reg = {"VID": {"slug": "ps5-controller-pc", "item": "short", "title": "t", "uploaded": "2026-12-26"}}
+            got, skipped = answers.build(root=root, public={"en": {"VID"}, "es": set()}, registry={"en": reg, "es": {}}, cut=[])
+            self.assertEqual(got, [])
+            self.assertIn("not about GTA 6", skipped[0][3])
+            (root / "content" / "learn").mkdir(parents=True)
+            (root / "content" / "learn" / "uploads.json").write_text(json.dumps(reg))
+            with mock.patch.object(title_swap, "ROOT", root):
+                self.assertEqual(title_swap.candidates(), {})
+        v = {"id": "VID", "short": True, "views": 3, "published": "2026-12-20T00:00:00Z", "title": "PS5 tip"}
+        with mock.patch.object(flops.scorecard, "tags", return_value={"kind": "short"}), \
+                mock.patch.object(flops.lanes, "is_lane_slug", return_value=True):
+            bad, skipped = flops.review([v], reg, dt.datetime(2026, 12, 25, tzinfo=dt.timezone.utc))
+        self.assertEqual(bad, [])
+        self.assertIn("its own test", skipped[0][1])
+
+    def test_a_reserve_is_refused(self):
+        from studio import reserve
+        with self.assertRaises(SystemExit):
+            reserve.register("ps5-no-sound-button", "en")
+
+
 class Words(unittest.TestCase):
     def test_nothing_public_says_gta(self):
         for name in CFG["lanes"]["names"]:

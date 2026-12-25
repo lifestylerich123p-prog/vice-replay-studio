@@ -159,6 +159,9 @@ def build_record(slug, lang, frames_checked=""):
 
 
 def register(slug, lang="es", frames_checked=""):
+    if in_lane(slug):
+        raise SystemExit(f"{slug}: not about GTA 6, never a reserve (decision brand-lanes-dec24): python -m studio.schedule place "
+                         f"{slug} --lang {lang} --kind lane")
     rec = build_record(slug, lang, frames_checked)
     if rec["claims"]["blockers"]:
         raise SystemExit(f"{slug}: claims have blockers, not a reserve: {rec['claims']['blockers'][:2]}")

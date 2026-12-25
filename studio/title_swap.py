@@ -24,6 +24,7 @@ import json
 import statistics
 from pathlib import Path
 
+from . import lanes
 from .youtube_upload import req, token
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -111,6 +112,8 @@ def candidates():
             ep = json.loads(f.read_text())
         except ValueError:
             continue
+        if ep.get("lane"):  # Dec 25: judged at 7 days in its own test, never against the GTA 6 pace
+            continue
         reg = json.loads((ROOT / "content/learn/uploads.json").read_text()) if (ROOT / "content/learn/uploads.json").exists() else {}
         mine = {vid: r["item"] for vid, r in reg.items() if r.get("slug") == ep.get("slug")}
         for vid, key in mine.items():
@@ -159,6 +162,9 @@ def main():
         kind = "short" if "#shorts" in x["snippet"]["title"].lower() else "long"
         rows.append({"x": x, "hours": hours, "views": views, "vph": views / hours, "kind": kind})
     cands = candidates()
+    f = ROOT / "content/learn/uploads.json"
+    reg = json.loads(f.read_text()) if f.exists() else {}
+    rows = [r for r in rows if not lanes.is_lane_slug((reg.get(r["x"]["id"]) or {}).get("slug"))]
     changed = 0
     for kind in ("short", "long"):
         recent = [r["vph"] for r in rows if r["kind"] == kind and r["hours"] <= 24 * 7]

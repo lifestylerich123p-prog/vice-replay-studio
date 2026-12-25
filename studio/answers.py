@@ -189,6 +189,9 @@ def build(root=None, public=None, registry=None, cut=None):
             if not ep:
                 skipped.append((lang, slug, vid, "episode file missing"))
                 continue
+            if ep.get("lane"):  # the page answers GTA 6 questions
+                skipped.append((lang, slug, vid, "not about GTA 6"))
+                continue
             ok, why, srcs, checked = ledger(ep)
             if not ok:
                 skipped.append((lang, slug, vid, why))

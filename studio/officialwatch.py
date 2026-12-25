@@ -109,7 +109,7 @@ def status(prev=None, now=None, rendered=render, text=_page_text):
     prev = prev if isinstance(prev, dict) else {}
     now = (now or dt.datetime.now(ET)).astimezone(ET)
     rec = {"checked": now.isoformat(timespec="minutes"), "new": [], "problems": [],
-           "alerts": [a for a in prev.get("alerts") or [] if isinstance(a, dict) and a.get("key")][-40:],
+           "alerts": [a for a in prev.get("alerts") or [] if isinstance(a, dict) and a.get("key")],
            "seen": list(prev.get("seen") or []), "single_player": dict(prev.get("single_player") or {}),
            "rules": dict(prev.get("rules") or {}), "last_news": prev.get("last_news")}
     from concurrent.futures import ThreadPoolExecutor
@@ -133,6 +133,9 @@ def status(prev=None, now=None, rendered=render, text=_page_text):
     if not rows:
         rec["problems"].append(f"Rockstar Newswire not read ({why or 'no articles found: layout changed, read it'})")
     else:
+        lost = set(re.findall(r"/newswire/article/([0-9a-z]+)/", page)) - {a["id"] for a in rows} - set(rec["seen"])
+        if lost:  # Dec 25 (review R5): a card in a new shape is reported, never dropped in silence
+            rec["problems"].append(f"{len(lost)} Newswire post(s) could not be read ({', '.join(sorted(lost)[:3])}): open {NEWSWIRE}")
         first = not rec["seen"]
         fresh = [a for a in rows if a["id"] not in rec["seen"]]
         for a in fresh:
@@ -148,9 +151,9 @@ def status(prev=None, now=None, rendered=render, text=_page_text):
             rec["problems"].append(f"{who}'s GTA VI page not read ({why or 'the game is not on it'})")
             continue
         has, old = bool(SINGLE_LINE.search(txt)), (rec["single_player"].get(who) or {}).get("line")
-        if old is True and not has:
+        if not has and old is not False:
             alert(f"single-player-{who.lower()}-{now.date().isoformat()}",
-                  f"ONLINE OFFICIAL SIGN: {who}'s GTA VI page no longer says it is a single-player experience "
+                  f"ONLINE OFFICIAL SIGN: {who}'s GTA VI page {'no longer says' if old else 'does not say'} it is a single-player experience "
                   f"({SINGLE[who]}): read it and Rockstar's Newswire; a sign, not proof")
         rec["single_player"][who] = {"line": has, "read": now.date().isoformat()}
     for name in RULES:
@@ -175,8 +178,10 @@ def lines(rec, handled=None):
     out += [f"NEWSWIRE new: {a['date']} {a['title']}" for a in rec.get("new") or []]
     out += [f"OFFICIAL WATCH unavailable: {p} -> not 'no change'" for p in rec.get("problems") or []]
     if not out:
+        gone = [who for who, v in (rec.get("single_player") or {}).items() if not v.get("line")]
         out = [f"OFFICIAL WATCH: Rockstar's Newswire read (newest post {rec.get('last_news')}), nothing about GTA VI on PC, "
-               "online or mods; PlayStation and Xbox still say single-player; rules unchanged -> QUIET"]
+               f"online or mods; " + (f"{' and '.join(gone)}: no single-player sentence on the page (handled)" if gone else
+                                      "PlayStation and Xbox still say single-player") + "; rules unchanged -> QUIET"]
     return out
 
 

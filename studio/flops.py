@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 from urllib.parse import urlencode
 
-from . import scorecard
+from . import lanes, scorecard
 from .youtube_upload import channel_ids, req, token
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -73,6 +73,8 @@ def review(videos, ups, now=None):
             skipped.append((v, KEEP[v["id"]]))
         elif base["kind"] == "campaign clip":
             skipped.append((v, "campaign clip (submitted to its campaign; owner kept them)"))
+        elif lanes.is_lane_slug((ups.get(v["id"]) or {}).get("slug")):
+            skipped.append((v, "not about GTA 6: judged at 7 days in its own test (beyond-gta6-2026-12)"))
         else:
             flops.append({**v, "age_h": round(age), **base, **scorecard.script_tags(v["id"], ups)})
     return flops, skipped

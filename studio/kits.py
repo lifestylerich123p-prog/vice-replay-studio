@@ -13,11 +13,19 @@ import json
 import re
 import sys
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 STORE = ROOT / "content" / "learn" / "release-day-kits.json"
 OFFICIAL = re.compile(r"^https://(www\.|support\.|store\.|blog\.|news\.|ir\.)?"
                       r"(rockstargames|take2games|playstation|xbox)\.com(/|$)", re.I)
+# Dec 25 (review R3): an answer that says "we don't know" is not a fact and must never unlock a Short
+NOT_AN_ANSWER = re.compile(r"\s*(not (yet|said|announced|known|confirmed)|no (word|date|info\w*) yet|unknown|tb[acd]\b|n/?a\b|"
+                           r"todav[ií]a no|a[uú]n no|sin (confirmar|fecha|anunciar)|por (confirmar|anunciar)|"
+                           r"no (se sabe|confirmad|anunciad)|desconocid)", re.I)
+BARE_NO = re.compile(r"\s*no\W*", re.I)
+# lines where a plain "No" is a real official answer; on every other line it says nothing
+NO_IS_AN_ANSWER = {"crossplay", "save-transfer", "character-transfer", "console-owners", "preload", "subscription"}
 UNKNOWN = {"en": "not said yet", "es": "todavía no lo han dicho"}
 
 
@@ -32,8 +40,13 @@ def problems(fact):
     out = [f"no {k}" for k in ("quote", "url", "read_on", "answer_en", "answer_es") if not fact.get(k)]
     if fact.get("url") and not OFFICIAL.match(fact["url"]):
         out.append(f"{fact['url']} is not Rockstar's, Take-Two's, PlayStation's or Xbox's own page")
-    if fact.get("key") == "announced" and not str(fact.get("answer_en") or "").lower().startswith("yes"):
-        out.append("this line is filled only when it IS announced (the English answer starts with Yes)")
+    answers = [str(fact.get(k) or "") for k in ("answer_en", "answer_es")]
+    if fact.get("key") == "announced" and not (re.match(r"\s*yes\b", answers[0], re.I) and re.match(r"\s*s[ií]\b", answers[1], re.I)):
+        out.append("this line is filled only when it IS announced (the answers start with Yes / Sí)")
+    if any(NOT_AN_ANSWER.match(a) for a in answers):
+        out.append("the answer says it isn't known: leave the line empty until an official page says it")
+    if fact.get("key") not in NO_IS_AN_ANSWER and any(BARE_NO.fullmatch(a) for a in answers):
+        out.append("a bare No says nothing on this line: write what the official page says")
     if fact.get("read_on"):
         try:
             dt.date.fromisoformat(fact["read_on"])
@@ -51,9 +64,9 @@ def facts(doc, sheet):
 
 
 def waiting(doc, short):
-    """The facts a Short still waits for ([] = it may be written)."""
+    """The facts a Short still waits for ([] = it may be written). The announcement itself always comes first."""
     have = facts(doc, short["sheet"])
-    return [k for k in short["needs"] if not known(have[k])]
+    return [k for k in dict.fromkeys(["announced", *short["needs"]]) if not known(have[k])]
 
 
 def answer(fact, lang="en"):
@@ -92,7 +105,7 @@ def sheet_text(doc, name):
 def fill(doc, sheet, key, quote, url, en, es, today=None):
     f = facts(doc, sheet)[key]
     new = {**f, "quote": quote, "url": url, "answer_en": en, "answer_es": es,
-           "read_on": (today or dt.date.today()).isoformat()}
+           "read_on": (today or dt.datetime.now(ZoneInfo("America/New_York")).date()).isoformat()}
     bad = problems(new)
     if bad:
         raise ValueError("; ".join(bad))

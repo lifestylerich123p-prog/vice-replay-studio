@@ -12,6 +12,8 @@ import re
 import shutil
 from pathlib import Path
 
+from . import lanes
+
 ROOT = Path(__file__).resolve().parent.parent
 
 # Posting schedule, US Eastern (CLAUDE.md). Index: Monday=0 ... Sunday=6
@@ -115,7 +117,8 @@ def build(ep_path, day):
         blocks = [copy_block("Title", title, f"s{k}-title"), copy_block("Description", desc, f"s{k}-desc")]
         # TikTok / Instagram Reels: same video, one caption (no #Shorts), hashtags people search on TikTok
         social = re.sub(r"\s*#\w+", "", title).strip()
-        tags = " ".join(sh.get("tiktok_hashtags") or ["#GTA6", "#GTAVI", "#ViceCity", "#gaming", "#gta6news"])
+        own = (ep.get("tiktok_hashtags") or ["#" + t for t in lanes.hashtags(ep) if t.lower() != "shorts"]) if ep.get("lane") else None
+        tags = " ".join(sh.get("tiktok_hashtags") or own or ["#GTA6", "#GTAVI", "#ViceCity", "#gaming", "#gta6news"])
         blocks.append(copy_block("TikTok / Reels caption", f"{social} {tags}", f"s{k}-tiktok"))
         if sh.get("pinned_comment"):
             blocks.append(copy_block("Pinned comment", sh["pinned_comment"], f"s{k}-pin"))

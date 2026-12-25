@@ -110,7 +110,7 @@ def history_factor(c, lang, patterns):
     p = (patterns.get(lang) or {}).get("category") or {}
     cat = CATEGORY.get(c.get("family"), "location")
     row = p.get(cat)
-    allv = [r["views"] for r in p.values() if r.get("views") is not None and r.get("n", 0) >= 3]
+    allv = [r["views"] for k, r in p.items() if r.get("views") is not None and r.get("n", 0) >= 3 and not k.startswith("not GTA 6")]
     if not row or row.get("n", 0) < 3 or row.get("views") is None or not allv:
         return None
     med = sorted(allv)[len(allv) // 2] or 1

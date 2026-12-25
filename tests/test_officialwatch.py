@@ -84,6 +84,25 @@ class OfficialWatch(unittest.TestCase):
         self.assertIn("not proof", text)
         self.assertEqual(len(ow.status(two, NOW, pages(), says(False))["alerts"]), 2)  # kept, not doubled
 
+    def test_the_sentence_missing_on_the_first_read_is_said_and_never_called_unchanged(self):
+        one = ow.status({}, NOW, pages(), says(False))
+        self.assertEqual(sum("does not say it is a single-player" in a["text"] for a in one["alerts"]), 2)
+        done = {a["key"]: {"note": "read"} for a in one["alerts"]}
+        quiet = ow.lines(ow.status(one, NOW, pages(), says(False)), done)[0]
+        self.assertNotIn("still say single-player", quiet)
+        self.assertIn("no single-player sentence", quiet)
+
+    def test_a_post_in_a_new_shape_is_reported_until_it_can_be_read(self):
+        one = ow.status({}, NOW, pages(), says())
+        odd = '<a href="/newswire/article/9z/x"><p>Grand Theft Auto VI Coming to PC</p><b>1 hour ago</b></a>'
+        two = ow.status(one, NOW, pages([odd] + BASE), says())
+        self.assertIn("1 Newswire post(s) could not be read (9z)", "\n".join(ow.lines(two)))
+        self.assertNotIn("9z", two["seen"])
+
+    def test_old_alerts_are_never_dropped_before_someone_handles_them(self):
+        prev = {"alerts": [{"key": f"k{i}", "since": "2026-12-01", "text": "t"} for i in range(60)], "seen": ["1a"]}
+        self.assertEqual(len(ow.status(prev, NOW, pages(), says())["alerts"]), 60)
+
     def test_a_new_date_on_the_rules_is_an_alert(self):
         one = ow.status({}, NOW, pages(), says())
         two = ow.status(one, NOW, pages(mods="March 1, 2027"), says())

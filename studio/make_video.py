@@ -947,11 +947,12 @@ def segment_key(i, seg, w, h, vertical, enc, voice, rate, vo_file=None):
     vo = None
     if vo_file and (ROOT / vo_file).exists():
         vo = hashlib.sha256((ROOT / vo_file).read_bytes()).hexdigest()
-    from . import mappins, pronounce
+    from . import mappins, pronounce, renderdeps
     payload = {"i": i, "seg": seg, "w": w, "h": h, "vertical": vertical, "enc": enc, "voice": voice, "rate": rate,
                "vo": vo, "photos_before": sorted(cardphotos.used()), "code": code_hash(),
                "lexicon": pronounce.terms(pronounce.lang_of_voice(voice)),  # a respelling change re-voices the card
-               "map": mappins.map_identity()}  # Dec 22 (audit RV-6): HD map vs the fallback poster
+               "map": mappins.map_identity(),  # Dec 22 (audit RV-6): HD map vs the fallback poster
+               "art": renderdeps.art_files(seg)}  # Dec 25 (review V1): a drawing corrected under the same name
     return hashlib.sha256(json.dumps(payload, sort_keys=True, default=str).encode()).hexdigest()
 
 

@@ -619,6 +619,8 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
                                                               _config_all())
         if sp:
             review.append(sp)
+        if publish == "now" and lanes.lane(ep):
+            review.append("a video without GTA 6 is never posted right away: only in its own booked daily slot")
     from . import lanes
     block.extend(lanes.problems(ep))
     # 1: facts

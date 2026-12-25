@@ -256,9 +256,13 @@ def patterns(r):
     for v in r.get("shorts", []):
         slug = (reg.get(v["id"]) or {}).get("slug")
         try:
-            cat = mix.category(json.loads((ROOT / "episodes" / f"{slug}.json").read_text())) if slug else "unknown"
+            ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text()) if slug else {}
+            cat = mix.category(ep) if slug else "unknown"
         except (OSError, ValueError):
-            cat = "unknown"
+            ep, cat = {}, "unknown"
+        if ep.get("lane"):  # Dec 25: a row of its own, so these numbers never rank GTA 6 topics
+            out["category"].setdefault(f"not GTA 6 ({ep['lane']})", []).append(v)
+            continue
         length = round(v["avg_sec"] * 100 / v["avg_pct"]) if v.get("avg_sec") and v.get("avg_pct") else None
         band = None if length is None else ("<=18 s" if length <= 18 else "19-30 s" if length <= 30 else "31 s+")
         for dim, key in (("category", cat), ("length", band or "unknown"),

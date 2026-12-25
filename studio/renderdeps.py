@@ -14,6 +14,7 @@ No manifest (renders made before Nov 26) -> the old rule (file times) applies.
 """
 import hashlib
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -22,7 +23,8 @@ SHARED_KEYS = ("use_gameplay", "sfx", "rate", "payoff_hook", "outro_card", "musi
                "mood", "format", "follow_cta", "card_photos", "sources", "map_style", "series_id",
                "promo",  # Nov 29: website promos (studio/promo.py); only episodes that have the key change fingerprint
                "sound", "look",  # Dec 23 fun-to-watch: opt-in engine plans (make_video SOUND_PLAN / LOOK_PLAN); same rule
-               "recipe_version")  # Dec 24: 2 changes the scenery rotation (cardphotos) and pins the voice (make_video)
+               "recipe_version",  # Dec 24: 2 changes the scenery rotation (cardphotos) and pins the voice (make_video)
+               "lane")  # Dec 24: a video without GTA 6 has its own follow badge and no automatic Rockstar photos
 # Phase 10 #4: the series number is per language (English `spot`, Spanish `spot_es`)
 LANG_KEYS = {"en": ("cta", "voice", "voice_override", "spot"), "es": ("cta_es", "voice_es", "rate_es", "spot_es")}
 
@@ -63,14 +65,22 @@ def lexicon_hash(lang):
     return _sha(p) if p.exists() else None
 
 
+def art_files(obj):
+    """{our own drawing: SHA-256} for every "photo:media/art/..." a card uses. Dec 25 (review V1): eight finished Shorts kept
+    an old drawing after it was corrected under the same file name, because only the name was compared."""
+    found = re.findall(r"media/art/[A-Za-z0-9_-]+\.jpg", json.dumps(obj, ensure_ascii=False))
+    return {f: _sha(f) for f in sorted(set(found))}
+
+
 def video_inputs(ep, item="short", lang="en"):
     segs = [seg_view(s, lang) for s in segments(ep, item)]
+    art = art_files(segs)
     audio = sorted({s[k] for s in segs for k in ("audio", "audio_es") if s.get(k)})
     keys = SHARED_KEYS + LANG_KEYS[lang]
     return {"lang": lang, "item": item, "segments": segs,
             "episode": {k: ep[k] for k in keys if k in ep and not (k in ("spot", "spot_es") and item != "short")},
             "voice_config": _cfg_voice(lang), "lexicon": lexicon_hash(lang),
-            "audio_files": {a: _sha(a) for a in audio}}
+            "audio_files": {a: _sha(a) for a in audio}, **({"art": art} if art else {})}
 
 
 def package(ep, item="short", lang="en"):
