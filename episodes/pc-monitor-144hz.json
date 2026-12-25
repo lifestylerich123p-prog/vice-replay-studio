@@ -1,0 +1,393 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-monitor-144hz",
+ "title": "How to set your monitor to 144Hz in Windows",
+ "hook_type": "how-to",
+ "first_frame": "Our drawing of two monitors: a ball drawn in 5 positions at 60 Hz and in 12 positions at 144 Hz, lettering GAMING MONITOR? / CHECK THIS NUMBER",
+ "short_title": "How to set your monitor to 144Hz in Windows 🖥️",
+ "short_title_options": [
+  "How to set your monitor to 144Hz in Windows 🖥️",
+  "Your gaming monitor may be running too slow",
+  "Bought a 144Hz monitor? Check this setting"
+ ],
+ "short_description": "A 144Hz monitor only helps if Windows is set to use it. Right click the desktop, open Display settings, scroll down to Advanced display and find the refresh rate (on some versions it's under Display adapter properties, Monitor tab). Samsung says you'll almost always want the highest setting, and that the highest you can use depends on your monitor, your graphics card and the resolution. If the picture flickers, Samsung says to try a lower one.\n\nDrawings: our own illustrations, not the real menus. The two screens show how many times each one redraws in the same moment: 5 times at 60 Hz, 12 at 144 Hz. Sources: Samsung Support and PC Gamer.",
+ "pinned_comment": "What number did yours show? 👇",
+ "short_pinned_comment_es": "¿Qué número te salió? 👇",
+ "tags": [
+  "how to set monitor to 144hz",
+  "144hz windows 11",
+  "change refresh rate windows",
+  "monitor stuck at 60hz",
+  "gaming monitor settings"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Cómo poner tu monitor a 144 Hz en Windows 🖥️",
+  "title_options": [
+   "Cómo poner tu monitor a 144 Hz en Windows 🖥️",
+   "Tu monitor gamer puede ir más lento de lo que debería"
+  ],
+  "description": "Un monitor de 144 Hz solo sirve si Windows lo está usando así. Abre Configuración > Sistema > Pantalla > Pantalla avanzada y busca Elegir una frecuencia de actualización. Samsung dice que casi siempre conviene la más alta, y que la más alta posible depende del monitor, la tarjeta gráfica y la resolución. Si la imagen parpadea, Samsung dice que puedes probar una más baja.\n\nDibujos: ilustraciones propias, no los menús reales. Las dos pantallas muestran cuántas veces se redibuja cada una en el mismo instante: 5 veces a 60 Hz y 12 a 144 Hz. Fuentes: Soporte de Samsung y PC Gamer.",
+  "tags": [
+   "cómo poner monitor a 144hz",
+   "144 hz windows 11",
+   "cambiar frecuencia de actualización",
+   "monitor a 60hz",
+   "configurar monitor gamer"
+  ]
+ },
+ "sources": [
+  "https://www.samsung.com/us/support/answer/ANS10005246/",
+  "https://www.samsung.com/co/support/displays/all-about-your-samsung-monitors-refresh-rate/",
+  "https://www.pcgamer.com/how-to-overclock-your-60hz-monitor-and-gain-a-gaming-edge/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2027-01",
+  "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
+ },
+ "facts_note": "Dec 24 main chat: three pages read directly. The menu path rests on Samsung and PC Gamer (independent); the Spanish menu names on Samsung Colombia. Never mention overclocking. Never say Windows defaults to 60.",
+ "claims": [
+  {
+   "claim": "In Windows the refresh rate is under Display settings, Advanced display",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Advanced display",
+    "Display settings"
+   ],
+   "keywords_es": [
+    "Pantalla avanzada",
+    "Configuración"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "menu names change a little between Windows versions; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.samsung.com/us/support/answer/ANS10005246/",
+     "type": "secondary",
+     "published": null,
+     "checked": "direct",
+     "supports": "path",
+     "quote": "Right-click on the desktop, and then select Display settings . Scroll down and click Advanced display .",
+     "publisher": "Samsung",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e42dad09d8dc4984",
+      "fetched": "2026-12-25T01:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/how-to-overclock-your-60hz-monitor-and-gain-a-gaming-edge/",
+     "type": "secondary",
+     "published": "2021-04-30",
+     "checked": "direct",
+     "supports": "path",
+     "quote": "Right-click the desktop, select Display Settings, scroll down and select Advanced Display Settings.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "930910043ac2ee22",
+      "fetched": "2026-12-25T01:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.samsung.com/co/support/displays/all-about-your-samsung-monitors-refresh-rate/",
+     "type": "secondary",
+     "published": null,
+     "checked": "direct",
+     "supports": "path (es)",
+     "quote": "Presiona el botón Inicio e ingresa a Configuración > Sistema > Pantalla > Pantalla avanzada . Elige la velocidad que desees junto a Elegir una frecuencia de actualización",
+     "publisher": "Samsung",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "52973d2f1f0e1a61",
+      "fetched": "2026-12-25T01:52:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Samsung says to use the highest refresh rate you can",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "Samsung says"
+   ],
+   "keywords_es": [
+    "Samsung"
+   ],
+   "wording": "hedged",
+   "confidence": "high",
+   "limitations": "Samsung's advice, named in the line; lower it if the picture flickers (in the description)",
+   "evidence": [
+    {
+     "url": "https://www.samsung.com/us/support/answer/ANS10005246/",
+     "type": "secondary",
+     "published": null,
+     "checked": "direct",
+     "supports": "advice + the three limits",
+     "quote": "In order to get the best performance, you'll want to use the highest refresh rate you can, which is determined by your monitor, graphics card, and selected resolution.",
+     "publisher": "Samsung",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e42dad09d8dc4984",
+      "fetched": "2026-12-25T01:50:04Z"
+     }
+    },
+    {
+     "url": "https://www.samsung.com/co/support/displays/all-about-your-samsung-monitors-refresh-rate/",
+     "type": "secondary",
+     "published": null,
+     "checked": "direct",
+     "supports": "advice + the three limits (es)",
+     "quote": "Para obtener el mejor rendimiento, es conveniente usar la frecuencia de actualización más alta posible, que depende del monitor, la tarjeta gráfica y la resolución seleccionada.",
+     "publisher": "Samsung",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "52973d2f1f0e1a61",
+      "fetched": "2026-12-25T01:52:09Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "GAMING MONITOR? CHECK THIS NUMBER",
+   "text": "Your gaming monitor may be running slower than it can.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GAMING MONITOR?",
+     "CHECK THIS NUMBER"
+    ],
+    "pink": [
+     "CHECK THIS NUMBER"
+    ],
+    "bg": "photo:media/art/hz-both.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿MONITOR GAMER? REVISA ESTE NÚMERO",
+   "text_es": "Tu monitor gamer puede ir más lento de lo que debería.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿MONITOR GAMER?",
+     "REVISA ESTE NÚMERO"
+    ],
+    "pink": [
+     "REVISA ESTE NÚMERO"
+    ],
+    "bg": "photo:media/art/hz-both.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false,
+   "answer": true
+  },
+  {
+   "headline": "RIGHT CLICK DISPLAY SETTINGS",
+   "text": "Right click the desktop and open Display settings.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RIGHT CLICK",
+     "DISPLAY SETTINGS"
+    ],
+    "pink": [
+     "DISPLAY SETTINGS"
+    ],
+    "bg": "photo:media/art/hz-mouse.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CONFIGURACIÓN SISTEMA > PANTALLA",
+   "text_es": "Abre Configuración, luego Sistema y Pantalla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONFIGURACIÓN",
+     "SISTEMA > PANTALLA"
+    ],
+    "pink": [
+     "SISTEMA > PANTALLA"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "ADVANCED DISPLAY REFRESH RATE",
+   "text": "Scroll down to Advanced display and find the refresh rate.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ADVANCED DISPLAY",
+     "REFRESH RATE"
+    ],
+    "pink": [
+     "REFRESH RATE"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PANTALLA AVANZADA FRECUENCIA",
+   "text_es": "Entra a Pantalla avanzada y busca la frecuencia de actualización.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PANTALLA AVANZADA",
+     "FRECUENCIA"
+    ],
+    "pink": [
+     "FRECUENCIA"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "PICK THE HIGHEST NUMBER",
+   "text": "Samsung says to use the highest one you can.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PICK THE",
+     "HIGHEST NUMBER"
+    ],
+    "pink": [
+     "HIGHEST NUMBER"
+    ],
+    "bg": "photo:media/art/hz-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Samsung Support"
+   },
+   "headline_es": "ELIGE EL NÚMERO MÁS ALTO",
+   "text_es": "Samsung recomienda la más alta que puedas usar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ELIGE EL",
+     "NÚMERO MÁS ALTO"
+    ],
+    "pink": [
+     "NÚMERO MÁS ALTO"
+    ],
+    "bg": "photo:media/art/hz-list.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "Soporte de Samsung"
+   },
+   "payoff": false,
+   "result": true
+  },
+  {
+   "headline": "NO 144? CHECK THESE 3",
+   "text": "No 144? The limit can be the monitor, the graphics card or the resolution.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO 144?",
+     "CHECK THESE 3"
+    ],
+    "pink": [
+     "CHECK THESE 3"
+    ],
+    "bg": "photo:media/art/hz-limit.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿NO SALE 144? REVISA ESTOS 3",
+   "text_es": "¿No sale 144? El límite puede ser el monitor, la tarjeta gráfica o la resolución.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO SALE 144?",
+     "REVISA ESTOS 3"
+    ],
+    "pink": [
+     "REVISA ESTOS 3"
+    ],
+    "bg": "photo:media/art/hz-limit.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "YOUR NUMBER? COMMENT IT",
+   "text": "What number did you find?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR NUMBER?",
+     "COMMENT IT"
+    ],
+    "pink": [
+     "COMMENT IT"
+    ],
+    "bg": "photo:media/art/desk-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TU NÚMERO? COMÉNTALO",
+   "text_es": "¿Qué número te salió a ti?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU NÚMERO?",
+     "COMÉNTALO"
+    ],
+    "pink": [
+     "COMÉNTALO"
+    ],
+    "bg": "photo:media/art/desk-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  }
+ ]
+}

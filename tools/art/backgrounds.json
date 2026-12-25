@@ -65,4 +65,8 @@
 {"name": "trophy-off", "scene": "trophy", "opts": {"on": 1}},
 {"name": "trophy-saves", "scene": "trophy", "opts": {"two": 1}},
 {"name": "trophy-saves-es", "scene": "trophy", "opts": {"two": 1, "es": 1}},
-{"name": "trophy-late", "scene": "trophy", "opts": {"late": 1}}]
+{"name": "trophy-late", "scene": "trophy", "opts": {"late": 1}},
+{"name": "hz-both", "scene": "hz", "opts": {"k": "both"}},
+{"name": "hz-mouse", "scene": "hz", "opts": {"k": "mouse"}},
+{"name": "hz-list", "scene": "hz", "opts": {"k": "list"}},
+{"name": "hz-limit", "scene": "hz", "opts": {"k": "limit"}}]

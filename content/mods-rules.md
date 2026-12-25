@@ -22,7 +22,7 @@ official pages); the rest is checked by the person or agent who reviews the scri
 10. GTA 6 today: say "We found no official GTA 6 mods. What is going around is unofficial and can cost you your account."
     Never name what is going around.
 11. Never promise mods for GTA 6 on PC. Rockstar's Mod Guidelines (page dated September 10, 2026,
-    https://www.rockstargames.com/legal/mod-guidelines) include: "Do not modify our games to operate on consoles, hardware
+    https://www.rockstargames.com/community-resources/mod-guidelines) include: "Do not modify our games to operate on consoles, hardware
     devices, or other platforms where they have not been officially released by Rockstar Games."
 12. Read the game's official page again within 2 days of publishing. A step that can't be confirmed = hold the Short.
 
