@@ -1260,12 +1260,52 @@
    "status": "ok",
    "sample": "audio-names-samples/es/432485492d6569a7.mp3",
    "sha256": "da2deb0717c7e3a79ad080de6e6e332dfc0cb4b9fc97c5117a47aad8ede211ad"
+  },
+  "1f35913c13815a81": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Ocean Beach",
+   "spoken": "Next stop: Ocean Beach.",
+   "heard": "Next stop, Ocean Beach.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/1f35913c13815a81.mp3",
+   "sha256": "3095b6872665f811a31f4ed4e0d667b2afd0c79823dbaaa69ada3eace00efdca"
+  },
+  "952deb0a0ad4c78f": {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "VCIA",
+   "spoken": "Next stop: VCIA.",
+   "heard": "Next stop, Visia.",
+   "status": "listen",
+   "sample": "audio-names-samples/en/952deb0a0ad4c78f.mp3",
+   "sha256": "fe9cb4dec63439030b0c6faac27bbba2534bbcc571da4636a38151d6490d9c0e"
+  },
+  "02520f6db32e25e3": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Ocean Beach",
+   "spoken": "Próxima parada: Ocean Beach.",
+   "heard": "Próxima parada.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/02520f6db32e25e3.mp3",
+   "sha256": "01dd00cd993e4682910832b26b3a9566733a39a1a8aa86aa34ccdbfd8dfa6ab8"
+  },
+  "212cfe168eaf16ab": {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "VCIA",
+   "spoken": "Próxima parada: VCIA.",
+   "heard": "Próxima parada, desea.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/212cfe168eaf16ab.mp3",
+   "sha256": "6d90693405bd3b75494a1d3b033e3783ac422ec955b6bc95ca7bd5813ea397c0"
   }
  },
  "summary": {
   "en": {
    "voice": "af_heart",
-   "tested": 63,
+   "tested": 65,
    "listen": [
     "Abismo Key",
     "Bayside",
@@ -1279,13 +1319,14 @@
     "Riquezas Keys",
     "Southside",
     "Tequesta Retreat",
+    "VCIA",
     "Ammu-Nation",
     "M.2 SSD"
    ]
   },
   "es": {
    "voice": "piper:es_MX-claude-high",
-   "tested": 63,
+   "tested": 65,
    "listen": [
     "Balsero",
     "Bayside",
@@ -1302,10 +1343,12 @@
     "Lake Tallaloko",
     "Little Hardin Island",
     "Mile Zero Air Station",
+    "Ocean Beach",
     "Pelican Valley",
     "Riquezas Keys",
     "Southside",
     "Southwind",
+    "VCIA",
     "Vespucci Island",
     "Washington Beach",
     "Vercetti",

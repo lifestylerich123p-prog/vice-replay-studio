@@ -1958,6 +1958,146 @@
    "videos": [
     "gta6-phoenix-where"
    ]
+  },
+  {
+   "id": "mandys-house",
+   "cat": "eggs",
+   "at": "Key Lento",
+   "dx": 0.016,
+   "dy": -0.027,
+   "src": [
+    "Dexerto",
+    "GTABase",
+    "Game8"
+   ],
+   "en": {
+    "t": "Mandy's house",
+    "d": "The light-blue house on Peach Palm Drive, the same street as Jason. Look in the trunk of the car out front, then behind the house. The pin marks the area, not the door."
+   },
+   "es": {
+    "t": "La casa de Mandy",
+    "d": "La casa celeste de Peach Palm Drive, la misma calle de Jason. Mira en la cajuela del carro del frente y luego detrás de la casa. El pin marca la zona, no la puerta."
+   },
+   "aliases": [
+    "mandy",
+    "peach palm drive"
+   ],
+   "videos": [
+    "gta6-mandys-house-where"
+   ]
+  },
+  {
+   "id": "ocean-view-rooftop-bar",
+   "cat": "places",
+   "at": "Ocean Beach",
+   "src": [
+    "PowerPyx",
+    "GTABase",
+    "Game8"
+   ],
+   "en": {
+    "t": "Ocean View Hotel rooftop bar",
+    "d": "On Shore Drive, Ocean Beach. Order an Apple Martini and drink it next to the bar for a hidden trophy."
+   },
+   "es": {
+    "t": "Bar de la azotea del hotel Ocean View",
+    "d": "En Shore Drive, Ocean Beach. Pide un Apple Martini y tómalo junto a la barra para un trofeo oculto."
+   },
+   "aliases": [
+    "ocean view",
+    "trophy",
+    "trofeo",
+    "hotel"
+   ],
+   "videos": [
+    "gta6-ocean-view-hotel-trophy"
+   ]
+  },
+  {
+   "id": "airport-gate-jet",
+   "cat": "cars",
+   "at": "VCIA",
+   "src": [
+    "PowerPyx",
+    "GTABase",
+    "Game8"
+   ],
+   "en": {
+    "t": "Passenger jet at the airport gates",
+    "d": "For a hidden trophy, take a jet docked at a boarding bridge, not one out on the airfield. Fighter jets come after you."
+   },
+   "es": {
+    "t": "Avión de pasajeros en las puertas del aeropuerto",
+    "d": "Para un trofeo oculto, llévate un avión conectado a una puerta de embarque, no uno estacionado lejos de las puertas. Te persiguen aviones de combate."
+   },
+   "aliases": [
+    "airport",
+    "aeropuerto",
+    "vcia",
+    "jet",
+    "avion"
+   ],
+   "videos": [
+    "gta6-airport-jet-trophy"
+   ]
+  },
+  {
+   "id": "ambrosia-raceway",
+   "cat": "places",
+   "at": "Ambrosia",
+   "dx": -0.012,
+   "dy": -0.043,
+   "src": [
+    "PowerPyx",
+    "GTABase"
+   ],
+   "en": {
+    "t": "Ambrosia Raceway (demolition derby)",
+    "d": "Two demolition races in the north of Ambrosia. Be the last car left and you win; you pay an entry fee and a rental first."
+   },
+   "es": {
+    "t": "Ambrosia Raceway (derby de demolición)",
+    "d": "Dos carreras de demolición en el norte de Ambrosia. Gana el último carro que quede; primero pagas la entrada y el alquiler."
+   },
+   "aliases": [
+    "derby",
+    "demolition",
+    "carreras",
+    "racing"
+   ],
+   "videos": [
+    "gta6-demolition-derby-where"
+   ]
+  },
+  {
+   "id": "peewees-belville",
+   "cat": "shops",
+   "at": "Belville",
+   "dx": -0.02,
+   "dy": -0.005,
+   "src": [
+    "PowerPyx",
+    "GamesRadar+",
+    "XboxPlay"
+   ],
+   "en": {
+    "t": "Peewees in Belville (free food prize)",
+    "d": "Scan the four Peewees billboards, then ask the manager here for the cap and T-shirt. Wear both and the food is free. The pin marks the area, not the door."
+   },
+   "es": {
+    "t": "Peewees de Belville (premio: comida gratis)",
+    "d": "Escanea los cuatro anuncios de Peewees y pide aquí la gorra y la camiseta. Con las dos puestas, la comida es gratis. El pin marca la zona, no la puerta."
+   },
+   "aliases": [
+    "peewees",
+    "billboards",
+    "anuncios",
+    "free food",
+    "comida gratis"
+   ],
+   "videos": [
+    "gta6-peewees-billboards-where"
+   ]
   }
  ]
 }

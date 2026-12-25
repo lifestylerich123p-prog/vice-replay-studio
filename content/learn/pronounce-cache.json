@@ -6518,5 +6518,137 @@
   "heard": "Ve al hotel Ocean View en Ocean Beach.",
   "match": 1.0,
   "terms": {}
+ },
+ "ca1ea5d6ea69545b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca el Itali RSX de GTA 6 en estos dos lugares.",
+  "heard": "Busca el Italiya RSX de GTA 6 en estos dos lugares.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "eb058bbd230f44e0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero: frente al club Nain Uan Nain, en Dauntaun.",
+  "heard": "Primero, frente al club 919 en downtown.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "3ad691303e6d1329": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Segundo: adentro de Status Auto Imports, en el oeste de Bayside.",
+  "heard": "Segundo, adentro de EstatusAuto Imports, en el oeste de Baiside.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "2bf30eba9e154039": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: el clonador de llaves. Según las fuentes, en el capítulo tres.",
+  "heard": "Paso 1. El clonador de llaves, según las fuentes, en el capítulo 3.",
+  "match": 0.85,
+  "terms": {}
+ },
+ "35dd9d24e1e00a67": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: escanea el carro y clona la llave.",
+  "heard": "Paso 2. Escanea el carro y clona la llave.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "94a8b6439b9f2160": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: maneja rápido, porque tiene rastreador avanzado.",
+  "heard": "Paso 3, maneja rápido porque tiene rastrador avanzado.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "a09fd789bb8541a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Te lo quedas en el capítulo cuatro, por más de cuarenta mil.",
+  "heard": "te lo quedas en el capítulo 4 por más de 40 .000.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "138da9efc6b2a419": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Estaba ahí? Comenta que sí.",
+  "heard": "¡Estaba ahí! Comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cf4b679596c38a24": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuatro anuncios en GTA 6 te dan comida gratis.",
+  "heard": "4 anuncios en GTA 6 te dan comida gratis.",
+  "match": 0.89,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "8929691c101f3061": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén arriba en la cruceta para escanear cada uno, en cualquier orden.",
+  "heard": "mantén arriba en la cruzeta para escanear cada uno en cualquier orden.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "75de2371b79b1852": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Uno: Balsero, junto a la rampa de la autopista.",
+  "heard": "1. Valcero, junto a la rampa de la autopista.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "6a231018667f2716": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dos: Grass Ríver, entre los carriles de la autopista.",
+  "heard": "2. Grass River, entre los carriles de la autopista.",
+  "match": 0.71,
+  "terms": {
+   "Grassrivers": false
+  }
+ },
+ "b6d2030136fb9bba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: Leik Leonida, junto al club de golf.",
+  "heard": "3. Lake Leonida, junto al club de golf.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "4b3d6f5b7e4001ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuatro: la autopista al sureste de Grayson.",
+  "heard": "4. La autopista al sureste de Grayson",
+  "match": 0.86,
+  "terms": {}
+ },
+ "19c4c32c853f6fc3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pídele la gorra y la camiseta al gerente del Peewees de Belville.",
+  "heard": "pídele la gora y la camiseta algerente del POS de Belville.",
+  "match": 0.7,
+  "terms": {}
+ },
+ "b0d2a7b116ebb96b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ponte las dos y la comida es gratis en cualquier Peewees.",
+  "heard": "Ponte las dos y la comida es gratis en cualquier pwes.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "31a177dacd404b84": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los estacionados lejos de las puertas no cuentan.",
+  "heard": "Los estacionados lejos de las puertas no cuentan.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "090968e5a61b3d12": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sal en reversa y despega.",
+  "heard": "Sal en revesa y despega.",
+  "match": 0.8,
+  "terms": {}
  }
 }

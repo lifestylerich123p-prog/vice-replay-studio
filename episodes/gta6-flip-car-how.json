@@ -58,7 +58,6 @@
   ]
  },
  "sources": [
-  "https://www.theclick.gg/gta-6-how-to-flip-a-car/",
   "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/",
   "https://gamertweak.com/how-to-push-flip-car-gta-6/",
@@ -82,21 +81,21 @@
    "confidence": "medium",
    "evidence": [
     {
-     "url": "https://www.theclick.gg/gta-6-how-to-flip-a-car/",
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/",
      "type": "guide",
-     "published": "2026-11-19",
+     "published": "2026-11-22",
      "checked": "direct",
-     "supports": "Unlike GTA 5’s ability to rock a vehicle upright while sitting inside it, GTA 6 lets Jason or Lucia get out and push.",
-     "quote": "Unlike GTA 5’s ability to rock a vehicle upright while sitting inside it, GTA 6 lets Jason or Lucia get out and push.",
-     "publisher": "The Click GG",
+     "supports": "Approach the car or boat and keep walking into it as though trying to push it with your body.",
+     "quote": "Approach the car or boat and keep walking into it as though trying to push it with your body.",
+     "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-23",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-25",
-      "sha": "395708e33d2d47fd",
-      "q": "c6eca4d1f562",
-      "fetched": "2026-12-25T14:29:22Z"
+      "at": "2026-12-23",
+      "sha": "eb903465b3ec0d5c",
+      "q": "16f31221d92b",
+      "fetched": "2026-12-23T21:58:48Z"
      }
     },
     {
@@ -454,7 +453,7 @@
     "sub": "until the pushing starts",
     "seed": 4042,
     "bg": "photo:media/official/vice-city-27.jpg",
-    "src": "The Click GG · GTABase · GamesRadar+"
+    "src": "GTABase · GamesRadar+ · Gamer Tweak"
    },
    "headline_es": "PASO 1",
    "text_es": "Camina contra el costado hasta que tu personaje empiece a empujar.",
@@ -467,7 +466,7 @@
     "seed": 4042,
     "bg": "photo:media/official/vice-city-27.jpg",
     "locale": "es",
-    "src": "The Click GG · GTABase · GamesRadar+"
+    "src": "GTABase · GamesRadar+ · Gamer Tweak"
    }
   },
   {

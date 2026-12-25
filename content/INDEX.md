@@ -64,7 +64,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-ocean-view-hotel-trophy | Short | GTA 6 Ocean View Hotel: hidden rooftop trophy | - |
 | 2026-12-25 | gta6-mandys-house-where | Short | GTA 6 Mandy's house location: look in the trunk | - |
 | 2026-12-25 | gta6-karin-futo-where | Short | GTA 6 Karin Futo location: the one Moses wants | - |
-| 2026-12-25 | gta6-itali-rsx-where | Short | GTA 6 Grotti Itali RSX location: the showroom | - |
+| 2026-12-25 | gta6-itali-rsx-where | Short | GTA 6 Grotti Itali RSX location: 2 spots to check | - |
 | 2026-12-25 | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
 | 2026-12-25 | gta6-flip-car-how | Short | GTA 6: how to flip your car back over | - |
 | 2026-12-25 | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |

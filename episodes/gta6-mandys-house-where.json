@@ -388,7 +388,9 @@
     "at": "Key Lento",
     "label": "Mandy's house",
     "n": 1,
-    "src": "Game8 · Dexerto · GTABase"
+    "src": "Game8 · Dexerto · GTABase",
+    "dx": 0.016,
+    "dy": -0.027
    },
    "headline_es": "KEY LENTO",
    "text_es": "Está en Key Lento, en la misma calle que la casa de Jason.",
@@ -398,7 +400,9 @@
     "label": "La casa de Mandy",
     "n": 1,
     "src": "Game8 · Dexerto · GTABase",
-    "locale": "es"
+    "locale": "es",
+    "dx": 0.016,
+    "dy": -0.027
    },
    "answer": true
   },
