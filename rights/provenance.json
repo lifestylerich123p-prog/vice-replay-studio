@@ -2745,6 +2745,19 @@
    "status": "cleared"
   },
   {
+   "file": "media/gameplay/raw/00 - READ ME - Gameplay Drop Zone.png",
+   "exists": true,
+   "episodes": [],
+   "rights_id": "owner-gameplay",
+   "source": "owner's own gameplay recordings",
+   "creator": "Recording: the owner. Game content: Rockstar Games",
+   "license": "Owner's capture + Rockstar fan policy",
+   "license_url": "https://support.rockstargames.com/articles/7bNaeoMFTV0iUDGhStTXvz",
+   "restrictions": "radio/music OFF when recording; no cutscenes, endings, in-game TV shows; nothing from leaked copies",
+   "attribution": "none required",
+   "status": "cleared"
+  },
+  {
    "file": "media/official/ambrosia-01.jpg",
    "exists": true,
    "episodes": [
@@ -3049,6 +3062,7 @@
    "file": "media/official/car-grotti-cheetah-03.jpg",
    "exists": true,
    "episodes": [
+    "gta6-drift-how",
     "gta6-guess-the-ride",
     "gta6-swap-plates-how"
    ],
@@ -3127,6 +3141,7 @@
    "file": "media/official/car-vapid-buggy-01.jpg",
    "exists": true,
    "episodes": [
+    "gta6-drift-how",
     "gta6-guess-the-ride"
    ],
    "rights_id": "rockstar-official-screens",
@@ -3156,7 +3171,10 @@
   {
    "file": "media/official/car-vapid-buggy-03.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-auto-drive-how",
+    "gta6-drift-how"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -3182,7 +3200,10 @@
   {
    "file": "media/official/car-vapid-ganado-01.jpg",
    "exists": true,
-   "episodes": [],
+   "episodes": [
+    "gta6-auto-drive-how",
+    "gta6-drift-how"
+   ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
    "creator": "Rockstar Games / Take-Two Interactive",
@@ -3197,10 +3218,12 @@
    "exists": true,
    "episodes": [
     "gta6-advanced-tracker-guide",
+    "gta6-auto-drive-how",
     "gta6-cheat-codes-that-work",
     "gta6-cheats-catch",
     "gta6-launch-day-survival-guide",
-    "gta6-storage-full"
+    "gta6-storage-full",
+    "gta6-trunk-outfits-how"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -3283,6 +3306,7 @@
    "exists": true,
    "episodes": [
     "gta6-fast-travel-skip",
+    "gta6-heal-how",
     "gta6-huracanes-desbloquear-es",
     "gta6-ps5-ssd-to-new-ps5",
     "gta6-ps5-transfer-new-ps5",
@@ -4335,6 +4359,7 @@
    "exists": true,
    "episodes": [
     "gta6-black-bear-where",
+    "gta6-heal-how",
     "gta6-hunting-where",
     "gta6-huracanes-desbloquear-es",
     "gta6-map-quiz-places",
@@ -4344,7 +4369,8 @@
     "gta6-ps5-redeem-code",
     "gta6-ps5-ssd-to-new-ps5",
     "gta6-ps5-transfer-new-ps5",
-    "gta6-red-hulk-where"
+    "gta6-red-hulk-where",
+    "gta6-robar-cajero-es"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -4443,6 +4469,7 @@
     "gta6-moses-sultan-free",
     "gta6-ps5-download-rest-mode",
     "gta6-red-hulk-where",
+    "gta6-robar-cajero-es",
     "gta6-scoop-containers",
     "gta6-sell-jewelry-where",
     "gta6-swap-plates-how",
@@ -4686,7 +4713,8 @@
     "gta6-busted-what-you-lose",
     "gta6-buy-houses",
     "gta6-comprar-casas-es",
-    "gta6-shops-guide"
+    "gta6-shops-guide",
+    "gta6-trunk-outfits-how"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -4787,7 +4815,9 @@
    "file": "media/official/site-vice-city-highway-01.jpg",
    "exists": true,
    "episodes": [
-    "gta6-ps5-ssd-to-new-ps5"
+    "gta6-auto-drive-how",
+    "gta6-ps5-ssd-to-new-ps5",
+    "gta6-robar-cajero-es"
    ],
    "rights_id": "rockstar-official-screens",
    "source": "official screenshots",
@@ -5001,6 +5031,7 @@
     "gta6-correr-controles-es",
     "gta6-fast-travel-skip",
     "gta6-guardar-dinero-banco-es",
+    "gta6-heal-how",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-no-mission-replay",
@@ -5009,6 +5040,7 @@
     "gta6-ps5-transfer-new-ps5",
     "gta6-rare-car-locations-guide",
     "gta6-remote-play-phone",
+    "gta6-robar-cajero-es",
     "gta6-safe-codes-how",
     "gta6-sahara-arena-where",
     "gta6-scoop-containers",
@@ -5221,6 +5253,7 @@
     "gta6-jewelry-store-rob-how",
     "gta6-pc-remote-play",
     "gta6-ps5-console-sharing",
+    "gta6-robar-cajero-es",
     "gta6-silent-hill-hotel",
     "gta6-skip-time-sleep",
     "gta6-ultimate-cars-where"
@@ -5269,11 +5302,13 @@
    "file": "media/official/vice-city-27.jpg",
    "exists": true,
    "episodes": [
+    "gta6-auto-drive-how",
     "gta6-bravado-banshee-where",
     "gta6-cant-deposit-money",
     "gta6-christmas-house-where",
     "gta6-guardar-dinero-banco-es",
     "gta6-gyms-free-cheapest",
+    "gta6-heal-how",
     "gta6-jewelry-store-rob-how",
     "gta6-laptop-password-garage",
     "gta6-pc-remote-play",
@@ -5281,6 +5316,7 @@
     "gta6-ps5-crash-first-steps",
     "gta6-ps5-download-rest-mode",
     "gta6-ps5-transfer-new-ps5",
+    "gta6-robar-cajero-es",
     "gta6-skip-time-sleep",
     "gta6-switch-characters-how",
     "gta6-tattoo-shops-count-es",
@@ -5462,6 +5498,7 @@
    "file": "media/official/vintage-vice-city-pack-vapid-stanier-03.jpg",
    "exists": true,
    "episodes": [
+    "gta6-trunk-outfits-how",
     "gta6-vintage-pack-still"
    ],
    "rights_id": "rockstar-official-screens",
@@ -5477,6 +5514,7 @@
    "file": "media/official/vintage-vice-city-pack-vapid-stanier-04.jpg",
    "exists": true,
    "episodes": [
+    "gta6-trunk-outfits-how",
     "gta6-vintage-pack-still"
    ],
    "rights_id": "rockstar-official-screens",
@@ -9545,6 +9583,7 @@
   "ai-backgrounds": 19,
   "everygen-voice": 137,
   "kokoro-voice": 51,
+  "owner-gameplay": 1,
   "piper-voice": 44,
   "rockstar-official-gameplay": 32,
   "rockstar-official-screens": 184,
