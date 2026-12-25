@@ -65,6 +65,73 @@ class Enforcement(unittest.TestCase):
         self.assertIs(got[1]["quote_verified"], False)
 
 
+class NewerProofStays(unittest.TestCase):
+    """Dec 25: `howto fill` ran --apply against older page copies and moved read dates backwards on booked Shorts."""
+    PAGE = "The hidden garage sits behind the old Belville station and opens at night."
+    QUOTE = "The hidden garage sits behind the old Belville station"
+
+    def run_with(self, evidence, fetched, page=None):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "episodes").mkdir()
+            f = root / "episodes" / "x.json"
+            f.write_text(json.dumps({"claims": [{"claim": "c", "evidence": [evidence]}]}))
+            rec = {"status": "readable", "sha": "old", "at": fetched}
+            with mock.patch.object(sourcecheck, "page_text", return_value=(rec, page or self.PAGE)):
+                sourcecheck.verify_episode("x", apply=True, root=root)
+            return json.loads(f.read_text())["claims"][0]["evidence"][0]
+
+    def stamped(self, **over):
+        e = {"url": "https://www.powerpyx.com/a", "quote": self.QUOTE, "checked": "direct", "accessed": "2026-12-25",
+             "quote_verified": {"at": "2026-12-25", "sha": "new", "q": sourcecheck.quote_id(self.QUOTE),
+                                "fetched": "2026-12-25T10:00:00Z"}}
+        e.update(over)
+        return e
+
+    def test_an_older_page_copy_never_moves_the_read_date_back(self):
+        e = self.run_with(self.stamped(), "2026-12-22T10:00:00Z")
+        self.assertEqual((e["accessed"], e["quote_verified"]["at"], e["quote_verified"]["sha"]),
+                         ("2026-12-25", "2026-12-25", "new"))
+
+    def test_same_day_older_copy_keeps_the_later_fetch(self):
+        e = self.run_with(self.stamped(), "2026-12-25T08:00:00Z")
+        self.assertEqual(e["quote_verified"]["fetched"], "2026-12-25T10:00:00Z")
+
+    def test_a_newer_copy_is_stamped_as_before(self):
+        e = self.run_with(self.stamped(), "2026-12-26T15:00:00Z")
+        self.assertEqual((e["accessed"], e["quote_verified"]["sha"]), ("2026-12-26", "old"))
+
+    def test_an_edited_quote_or_a_stamp_without_its_id_is_stamped_from_the_copy_read(self):
+        edited = self.stamped(quote="old Belville station and opens at night")
+        self.assertEqual(self.run_with(edited, "2026-12-22T15:00:00Z")["accessed"], "2026-12-22")
+        legacy = self.stamped()
+        del legacy["quote_verified"]["q"]
+        self.assertEqual(self.run_with(legacy, "2026-12-22T15:00:00Z")["accessed"], "2026-12-22")
+
+    def test_a_quote_missing_from_the_copy_is_still_downgraded(self):
+        e = self.run_with(self.stamped(), "2026-12-22T15:00:00Z", page="Nothing about that place here at all, sorry.")
+        self.assertIs(e["quote_verified"], False)
+
+
+class SteamHelpPages(unittest.TestCase):
+    """Dec 25: Steam's articles sit in a data block, so the page read as menus only and no quote could be found."""
+    def page(self, store):
+        import html
+        return ("<html><body><p>Steam Support</p><div data-userinfo=\"[]\" data-faqstore=\""
+                + html.escape(store, quote=True) + "\"></div></body></html>")
+
+    def test_the_article_text_is_read_without_its_tags(self):
+        store = json.dumps({"faqs": {"1": {"title": "Moving games", "content": "[list] [*]Select the [i]Installed Files[/i]"
+                                           " tab [*]Click [url=https://x.y/z]Move Install Folder...[/url][/list]"}}})
+        txt = sourcecheck.text_of(self.page(store))
+        self.assertTrue(sourcecheck.has_quote(txt, "Select the Installed Files tab Click Move Install Folder..."), txt)
+        self.assertNotIn("[", txt)
+
+    def test_a_broken_block_or_another_page_changes_nothing(self):
+        self.assertEqual(sourcecheck.text_of(self.page("not json")), "Steam Support")
+        self.assertEqual(sourcecheck.steam_faq("<html><body>Hello [there]</body></html>"), "")
+
+
 if __name__ == "__main__":
     unittest.main()
 
@@ -179,7 +246,8 @@ class HonestReadDates(unittest.TestCase):
         e = json.loads((root / "episodes" / "s.json").read_text())["claims"][0]["evidence"][0]
         self.assertEqual(rows[0]["read"], "2026-12-20")
         self.assertEqual(e["accessed"], "2026-12-20")
-        self.assertEqual(e["quote_verified"], {"at": "2026-12-20", "sha": "h", "fetched": "2026-12-20T15:00:00Z"})
+        self.assertEqual(e["quote_verified"], {"at": "2026-12-20", "sha": "h", "fetched": "2026-12-20T15:00:00Z",
+                                               "q": sourcecheck.quote_id(e["quote"])})
 
     def test_episode_refresh_reaches_the_pages(self):
         for argv, refresh in ((["episode", "s", "--refresh", "--apply"], True), (["episode", "s", "--apply"], False)):

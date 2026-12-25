@@ -156,7 +156,23 @@ def meta(html):
     return out
 
 
+def steam_faq(html):
+    """Dec 25: Steam's help pages carry their article only in a data block of the page (data-faqstore, JSON with [tags]),
+    which the page's own script turns into text. Returns that title + article as plain text, or "" on any other page."""
+    m = re.search(r'\bdata-faqstore="([^"]*)"', html or "")
+    if not m:
+        return ""
+    try:
+        faqs = (json.loads(htmlmod.unescape(m.group(1))) or {}).get("faqs") or {}
+        parts = [f"{f.get('title') or ''}. {f.get('content') or ''}" for f in faqs.values()]
+    except (ValueError, AttributeError):
+        return ""
+    txt = re.sub(r"\[url=[^\]]*\]|\[/?[a-z0-9*]+(?:[ =][^\]]*)?\]", " ", " ".join(parts), flags=re.I)
+    return re.sub(r"\s+", " ", txt).strip()
+
+
 def text_of(html):
+    faq = steam_faq(html)
     try:
         from bs4 import BeautifulSoup
         soup = BeautifulSoup(html, "html.parser")
@@ -166,7 +182,7 @@ def text_of(html):
     except Exception:  # bs4 missing: crude fallback
         txt = re.sub(r"<script.*?</script>|<style.*?</style>", " ", html, flags=re.S | re.I)
         txt = re.sub(r"<[^>]+>", " ", txt)
-    return re.sub(r"\s+", " ", htmlmod.unescape(txt)).strip()
+    return (re.sub(r"\s+", " ", htmlmod.unescape(txt)).strip() + (" " + faq if faq else "")).strip()
 
 
 def _cache_path(url):
@@ -240,6 +256,22 @@ def passages(text, pattern, ctx=220, limit=8):
     return out
 
 
+def quote_id(q):
+    return hashlib.sha256(normalize(q).encode()).hexdigest()[:12]
+
+
+def newer_proof(e, rec, day):
+    """Dec 25: True when THIS exact quote already carries a later read than the page copy just checked. Another checkout
+    can hold older page copies; applying them moved read dates backwards on three booked Shorts (howto fill). Only a
+    stamp that names the same quote counts: an edited quote or an older stamp without its id is stamped again."""
+    old = e.get("quote_verified")
+    if not isinstance(old, dict) or old.get("q") != quote_id(e.get("quote") or "") or e.get("checked") != "direct":
+        return False
+    if (old.get("at") or "") != (day or ""):
+        return (old.get("at") or "") > (day or "") and (e.get("accessed") or "") >= (old.get("at") or "")
+    return bool(old.get("fetched")) and old["fetched"] > (rec.get("at") or "")
+
+
 def verify_episode(slug, apply=False, root=ROOT, refresh=False, keep_missing=False):
     """Check every evidence item that carries a `quote`. With apply: found -> checked "direct", accessed + quote_verified
     {at, sha} = the day the page text was fetched (Dec 22, audit F3: a check against an older local copy is not a read
@@ -264,10 +296,12 @@ def verify_episode(slug, apply=False, root=ROOT, refresh=False, keep_missing=Fal
             rows.append({"claim": ci, "url": e["url"], "status": rec.get("status"), "found": ok, "quote": q[:90],
                          "read": day})
             if apply:
-                if ok:
+                if ok and newer_proof(e, rec, day):
+                    e["checked"] = "direct"  # Dec 25: this local copy is older than the read already on record
+                elif ok:
                     e["checked"] = "direct"
                     e["accessed"] = day
-                    e["quote_verified"] = {"at": day, "sha": rec.get("sha")}
+                    e["quote_verified"] = {"at": day, "sha": rec.get("sha"), "q": quote_id(q)}
                     if rec.get("at"):
                         e["quote_verified"]["fetched"] = rec["at"]  # the fetch itself (UTC), so the day can be trusted
                     if rec.get("published") and not e.get("published"):
