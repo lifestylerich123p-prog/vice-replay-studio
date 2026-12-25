@@ -92,6 +92,33 @@
     ]
    },
    {
+    "id": "four-keys",
+    "h2": "PC black screen? Try four keys first",
+    "q": "The screen went black or is glitching",
+    "a": "Hold Windows, Ctrl and Shift, then press B. It resets the display settings.",
+    "pic": [
+     "four-keys",
+     "Our drawing: a black monitor above four lit keys, Windows, Ctrl, Shift and B",
+     "Hold the first three, then press B."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "With the PC on, hold <b>Windows</b>, <b>Ctrl</b> and <b>Shift</b>, then press <b>B</b>. ASUS says this resets the display settings and sometimes fixes the problem.",
+       "Two screens and one is black? Press <b>Windows + P</b> and pick where the picture goes.",
+       "Still the same? Turn the PC off, unplug the <b>extra devices</b> (USB drives, printers, extra monitors) and start it again. <b>Not during an update:</b> ASUS warns against forcing a PC off while its BIOS is updating; keep it plugged in and let it finish."
+      ]
+     },
+     {
+      "p": "The keys only work while Windows is running. If the PC turns on and nothing ever shows up, go to <a href=\"#no-picture\">the next checks</a>: cable, input, USB and power."
+     }
+    ],
+    "src": [
+     "asus-black",
+     "asus-external"
+    ]
+   },
+   {
     "id": "no-picture",
     "h2": "PC turns on but the monitor stays black",
     "q": "The PC is on, the monitor is black",
@@ -116,6 +143,34 @@
     ],
     "src": [
      "asus-display"
+    ]
+   },
+   {
+    "id": "slow-laptop",
+    "h2": "Games run slow on a laptop: check the charger",
+    "q": "Games run slow on my laptop",
+    "a": "Play with the charger connected and set Windows' Power mode to Best performance.",
+    "pic": [
+     "lap-plug",
+     "Our drawing: a laptop with its charger plugged into the wall and a game on the screen",
+     "ASUS recommends playing with the charger connected."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "<b>Plug in the charger</b> while you play. ASUS recommends it so the processor and graphics card can keep running at high speed.",
+       "<b>Windows 11:</b> search for <b>power, sleep and battery settings</b> and open it. In <b>Power mode</b>, choose <b>Best performance</b>. <b>Windows 10:</b> click the battery icon on the taskbar and drag the slider to <b>Best performance</b>.",
+       "Close the apps you aren't using: even in the background they can take power from the game.",
+       "Still slow? Lower the <b>resolution</b> and the graphics in the game itself, and compare your laptop with the game's recommended specs."
+      ]
+     },
+     {
+      "p": "On ASUS gaming laptops, the <b>Turbo</b> mode in Armoury Crate is only available with the charger connected. A charger can't replace the hardware a game asks for."
+     }
+    ],
+    "src": [
+     "asus-gaming",
+     "asus-slow"
     ]
    },
    {
@@ -244,6 +299,33 @@
     ]
    },
    {
+    "id": "cuatro-teclas",
+    "h2": "¿La pantalla de la PC se puso negra? Prueba cuatro teclas",
+    "q": "La pantalla se puso negra o falla",
+    "a": "Mantén presionadas Windows, Ctrl y Shift, y toca la B. Eso restablece la configuración de pantalla.",
+    "pic": [
+     "four-keys",
+     "Dibujo propio: un monitor en negro sobre cuatro teclas encendidas, Windows, Ctrl, Shift y B",
+     "Mantén las tres primeras y toca la B."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Con la PC encendida, mantén presionadas <b>Windows</b>, <b>Ctrl</b> y <b>Shift</b> (Mayús), y toca la <b>B</b>. Según ASUS, así se restablece la configuración de pantalla y a veces se resuelve el problema.",
+       "¿Dos pantallas y una está negra? Presiona <b>Windows + P</b> y elige dónde quieres ver la imagen.",
+       "¿Sigue igual? Apaga la PC, desconecta los <b>dispositivos extra</b> (memorias USB, impresoras, monitores adicionales) y enciéndela otra vez. <b>Nunca durante una actualización:</b> ASUS advierte que no hay que forzar el apagado mientras se actualiza el BIOS; déjala conectada a la corriente hasta que termine."
+      ]
+     },
+     {
+      "p": "Las teclas solo sirven con Windows ya encendido. Si la PC enciende y nunca aparece nada, sigue con <a href=\"#sin-imagen\">las otras revisiones</a>: cable, entrada, USB y corriente."
+     }
+    ],
+    "src": [
+     "asus-black",
+     "asus-external"
+    ]
+   },
+   {
     "id": "sin-imagen",
     "h2": "La PC enciende pero el monitor sigue en negro",
     "q": "La PC está encendida y el monitor en negro",
@@ -268,6 +350,34 @@
     ],
     "src": [
      "asus-display"
+    ]
+   },
+   {
+    "id": "laptop-lenta",
+    "h2": "¿Los juegos corren lento en tu laptop? Revisa el cargador",
+    "q": "Los juegos corren lento en mi laptop",
+    "a": "Juega con el cargador conectado y pon el Modo de energía de Windows en Mejor rendimiento.",
+    "pic": [
+     "lap-plug",
+     "Dibujo propio: una laptop con el cargador enchufado a la pared y un juego en la pantalla",
+     "ASUS recomienda jugar con el cargador conectado."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "<b>Conecta el cargador</b> mientras juegas. ASUS lo recomienda para que el procesador y la tarjeta gráfica sigan trabajando a alta velocidad.",
+       "<b>Windows 11:</b> busca <b>configuración de energía, suspensión y batería</b> y ábrela. En <b>Modo de energía</b>, elige <b>Mejor rendimiento</b>. <b>Windows 10:</b> haz clic en el ícono de la batería en la barra de tareas y mueve el control hasta <b>Mejor rendimiento</b>. Los nombres pueden cambiar un poco según tu versión.",
+       "Cierra las aplicaciones que no uses: aunque estén en segundo plano, le pueden quitar fuerza al juego.",
+       "¿Sigue lenta? Baja la <b>resolución</b> y los gráficos en el propio juego, y compara tu laptop con los requisitos recomendados del juego."
+      ]
+     },
+     {
+      "p": "En las laptops gamer de ASUS, el modo <b>Turbo</b> de Armoury Crate solo está disponible con el cargador conectado. Un cargador no reemplaza el hardware que pide un juego."
+     }
+    ],
+    "src": [
+     "asus-gaming",
+     "asus-slow"
     ]
    },
    {

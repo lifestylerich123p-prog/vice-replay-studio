@@ -351,6 +351,46 @@
     "name": "Soporte de PlayStation: vincular tu cuenta de Discord",
     "url": "https://www.playstation.com/es-mx/support/subscriptions/link-status-discord/"
    }
+  },
+  "asus-black": {
+   "en": {
+    "name": "ASUS Support: no display after boot (black screen)",
+    "url": "https://www.asus.com/us/support/faq/1014276/"
+   },
+   "es": {
+    "name": "ASUS, soporte oficial: sin imagen después de iniciar (pantalla negra)",
+    "url": "https://www.asus.com/latin/support/faq/1014276/"
+   }
+  },
+  "asus-external": {
+   "en": {
+    "name": "ASUS Support: external display problems",
+    "url": "https://www.asus.com/us/support/faq/1047158/"
+   },
+   "es": {
+    "name": "ASUS, soporte oficial: problemas con monitores externos",
+    "url": "https://www.asus.com/latin/support/faq/1047158/"
+   }
+  },
+  "asus-gaming": {
+   "en": {
+    "name": "ASUS Support: how to optimize your gaming experience",
+    "url": "https://www.asus.com/us/support/faq/1046445/"
+   },
+   "es": {
+    "name": "ASUS, soporte oficial: cómo optimizar la experiencia de juego",
+    "url": "https://www.asus.com/latin/support/faq/1046445/"
+   }
+  },
+  "asus-slow": {
+   "en": {
+    "name": "ASUS Support: system is running slowly",
+    "url": "https://www.asus.com/us/support/faq/1042398/"
+   },
+   "es": {
+    "name": "ASUS, soporte oficial: lentitud del sistema",
+    "url": "https://www.asus.com/latin/support/faq/1042398/"
+   }
   }
  }
 }

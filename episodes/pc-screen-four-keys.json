@@ -10,18 +10,18 @@
  "look": 2,
  "lane": "computer",
  "slug": "pc-screen-four-keys",
- "title": "PC screen black? Try these 4 keys first",
+ "title": "PC black screen? Try these 4 keys first",
  "hook_type": "problem",
- "first_frame": "Our drawing of a monitor with a broken picture above four keys, lettering PC SCREEN / BLACK?",
- "short_title": "PC screen black? Try these 4 keys first ⌨️",
+ "first_frame": "Our drawing of a black monitor above four keys, lettering PC SCREEN / BLACK?",
+ "short_title": "PC black screen? Try these 4 keys first ⌨️",
  "short_title_options": [
-  "PC screen black? Try these 4 keys first ⌨️",
-  "Windows screen glitching? Press these 4 keys",
+  "PC black screen? Try these 4 keys first ⌨️",
+  "Windows PC screen glitching? Try these 4 keys",
   "The 4-key trick for a black PC screen"
  ],
- "short_description": "PC screen black or glitching? On Windows 11 or 10, hold Windows + Ctrl + Shift and press B. It resets the display settings, and ASUS says it sometimes fixes the problem on its own. Using a second screen? Press Windows + P and pick which one shows the picture. Still the same? Turn the PC off, unplug the extra devices (USB drives, printers, second monitors) and start it again. If it stays black, check the monitor's cable and input, then your PC maker's support page.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (black screen and external display troubleshooting).",
- "pinned_comment": "Did you know those four keys? Yes or no 👇",
- "short_pinned_comment_es": "¿Conocías esas cuatro teclas? Sí o no 👇",
+ "short_description": "PC screen black or glitching while the PC is on? On Windows 11 or 10, hold Windows + Ctrl + Shift and press B. It resets the display settings, and ASUS says that sometimes resolves display problems. Two screens and only one shows a picture? Press Windows + P and pick which one to use. Still black? First check the monitor's cable, power and input. Then turn the PC off (you'll lose unsaved work), unplug the extra devices (USB drives, printers, extra monitors) and start it again. Still nothing? Go to your PC maker's support page.\n\nDon't force the PC off while it's updating. ASUS also says to wait about 5 to 10 minutes, with the PC plugged in, if you just updated the BIOS or changed the memory, or if the power light is blinking (on a laptop, the battery light): the screen can stay black while the PC works.\n\nDrawings: our own illustrations, not a real product. Source: ASUS Support (black screen and external display troubleshooting).",
+ "pinned_comment": "Did you know this shortcut? Yes or no 👇",
+ "short_pinned_comment_es": "¿Conocías este atajo? Sí o no 👇",
  "tags": [
   "pc black screen",
   "windows ctrl shift b",
@@ -38,9 +38,9 @@
   "title": "¿Pantalla negra en tu PC? Prueba estas 4 teclas ⌨️",
   "title_options": [
    "¿Pantalla negra en tu PC? Prueba estas 4 teclas ⌨️",
-   "Pantalla negra en Windows: 4 teclas que puedes probar"
+   "Pantalla negra en tu PC con Windows: prueba 4 teclas"
   ],
-  "description": "¿La pantalla de tu PC está negra o falla? En Windows 11 o 10, mantén presionadas Windows + Ctrl + Shift (Mayús) y toca la B. Eso restablece la configuración de pantalla y, según ASUS, a veces resuelve el problema. ¿Usas otra pantalla? Presiona Windows + P y elige dónde quieres la imagen. ¿Sigue igual? Apaga la PC, desconecta los dispositivos extra (memorias USB, impresoras, segundos monitores) y enciéndela otra vez. Si sigue en negro, revisa el cable y la entrada del monitor, y luego la página de soporte del fabricante de tu PC.\n\nDibujos: ilustraciones propias, no un producto real. Fuente: ASUS, soporte oficial (pantalla negra y monitores externos).",
+  "description": "¿La pantalla de tu PC está negra o falla, pero la PC está encendida? En Windows 11 o 10, mantén presionadas Windows + Ctrl + Shift (Mayús) y toca la B. Eso restablece la configuración de pantalla y, según ASUS, a veces resuelve el problema. ¿Tienes dos pantallas y solo una da imagen? Presiona Windows + P y elige cuál usar. ¿Sigue en negro? Revisa primero el cable, la corriente y la entrada del monitor. Después apaga la PC (perderás lo que no hayas guardado), desconecta los dispositivos extra (memorias USB, impresoras, otros monitores) y enciéndela otra vez. ¿Todavía nada? Ve a la página de soporte del fabricante de tu PC.\n\nNo apagues la PC a la fuerza mientras se está actualizando. ASUS también pide esperar entre 5 y 10 minutos, con la PC conectada a la corriente, si acabas de actualizar el BIOS o de cambiar la memoria, o si la luz de encendido parpadea (en una laptop, la de la batería): la pantalla puede seguir en negro mientras la PC trabaja.\n\nDibujos: ilustraciones propias, no un producto real. Fuente: ASUS, soporte oficial (pantalla negra y monitores externos).",
   "tags": [
    "pantalla negra pc",
    "pantalla negra windows 11",
@@ -246,6 +246,39 @@
      }
     }
    ]
+  },
+  {
+   "claim": "Never force the computer off during a BIOS update",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "updating"
+   ],
+   "keywords_es": [
+    "actualizándose"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "ASUS's page only; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1014276/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 warning",
+     "quote": "During the BIOS update process, ensure that your device is connected to a power source and avoid forcefully shutting it down",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "00e6d1a3d9f39709",
+      "fetched": "2026-12-25T04:01:58Z"
+     }
+    }
+   ]
   }
  ],
  "short": [
@@ -319,31 +352,31 @@
    "payoff": true
   },
   {
-   "headline": "RESETS THE DISPLAY",
+   "headline": "SOMETIMES IT'S ALL YOU NEED",
    "text": "That resets the display settings, and sometimes it's all you need.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "RESETS",
-     "THE DISPLAY"
+     "SOMETIMES IT'S",
+     "ALL YOU NEED"
     ],
     "pink": [
-     "THE DISPLAY"
+     "ALL YOU NEED"
     ],
     "bg": "photo:media/art/keys-ok.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "RESTABLECE LA PANTALLA",
-   "text_es": "Eso restablece la pantalla, y a veces con eso basta.",
+   "headline_es": "A VECES CON ESO BASTA",
+   "text_es": "Así se restablece la configuración de pantalla, y a veces con eso basta.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "RESTABLECE",
-     "LA PANTALLA"
+     "A VECES",
+     "CON ESO BASTA"
     ],
     "pink": [
-     "LA PANTALLA"
+     "CON ESO BASTA"
     ],
     "bg": "photo:media/art/keys-ok.jpg",
     "band": "top",
@@ -353,7 +386,7 @@
   },
   {
    "headline": "2 SCREENS? WINDOWS + P",
-   "text": "Using a second screen? Press Windows and P, and pick where the picture goes.",
+   "text": "Two screens, one black? Press Windows and P, and pick where the picture goes.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -368,7 +401,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿2 PANTALLAS? WINDOWS + P",
-   "text_es": "¿Usas otra pantalla? Presiona Windows y P, y elige dónde quieres la imagen.",
+   "text_es": "¿Dos pantallas y una negra? Presiona Windows y P, y elige dónde quieres la imagen.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -386,7 +419,7 @@
   },
   {
    "headline": "STILL BLACK? UNPLUG EXTRAS",
-   "text": "Still the same? Turn the PC off, unplug the extra devices, and start it again.",
+   "text": "Still the same? Unless it's updating, turn the PC off, unplug the extra devices, and start it again.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -400,16 +433,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿SIGUE IGUAL? DESCONECTA EXTRAS",
-   "text_es": "¿Sigue igual? Apaga la PC, desconecta los dispositivos extra y enciéndela otra vez.",
+   "headline_es": "¿SIGUE IGUAL? DESCONECTA LO EXTRA",
+   "text_es": "¿Sigue igual? Si la PC no está actualizándose, apágala, desconecta los dispositivos extra y enciéndela otra vez.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿SIGUE IGUAL?",
-     "DESCONECTA EXTRAS"
+     "DESCONECTA LO EXTRA"
     ],
     "pink": [
-     "DESCONECTA EXTRAS"
+     "DESCONECTA LO EXTRA"
     ],
     "bg": "photo:media/art/back-usb.jpg",
     "band": "top",
@@ -418,31 +451,31 @@
    }
   },
   {
-   "headline": "DID YOU KNOW THESE KEYS?",
-   "text": "Did you know those four keys?",
+   "headline": "DID YOU KNOW THIS SHORTCUT?",
+   "text": "Did you know this shortcut?",
    "chart": {
     "type": "kinetic",
     "lines": [
      "DID YOU KNOW",
-     "THESE KEYS?"
+     "THIS SHORTCUT?"
     ],
     "pink": [
-     "THESE KEYS?"
+     "THIS SHORTCUT?"
     ],
     "bg": "photo:media/art/keys-ask.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿CONOCÍAS ESTAS TECLAS?",
-   "text_es": "¿Conocías esas cuatro teclas?",
+   "headline_es": "¿CONOCÍAS ESTE ATAJO?",
+   "text_es": "¿Conocías este atajo?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿CONOCÍAS",
-     "ESTAS TECLAS?"
+     "ESTE ATAJO?"
     ],
     "pink": [
-     "ESTAS TECLAS?"
+     "ESTE ATAJO?"
     ],
     "bg": "photo:media/art/keys-ask.jpg",
     "band": "top",

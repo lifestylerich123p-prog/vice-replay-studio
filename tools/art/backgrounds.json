@@ -106,6 +106,7 @@
 {"name": "lap-slow", "scene": "lap", "opts": {"m": "slow"}},
 {"name": "lap-plug", "scene": "lap", "opts": {"m": "plug"}},
 {"name": "lap-mode", "scene": "lap", "opts": {"m": "mode"}},
+{"name": "lap-search", "scene": "lap", "opts": {"m": "search"}},
 {"name": "lap-fast", "scene": "lap", "opts": {"m": "fast"}},
 {"name": "keys-ask", "scene": "keys", "opts": {"m": "ask"}},
 {"name": "keys-four", "scene": "keys", "opts": {"m": "four"}},
