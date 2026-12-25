@@ -20,7 +20,7 @@
   "GTA 6 how to push a car (and flip it back) 🚗 #GTA6 #Shorts",
   "Car upside down in GTA 6? Do this 🚗 #GTA6 #Shorts"
  ],
- "short_description": "How to flip your car back over in GTA 6: get out, walk into the car until Jason or Lucia starts pushing, then hold Square on PS5 or X on Xbox. If it doesn't turn, wait a few seconds and try again: pushing uses stamina, and it can take more than one shove. Some big vehicles won't move, and flipping doesn't repair the damage.\n\nUsing Classic or custom controls? Follow the button your screen shows. The same push works on a boat stuck on land.\n\nSources: The Click GG, GTABase, GamesRadar+, Gamer Tweak, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "How to flip your car back over in GTA 6: get out, walk into the side of the car until Jason or Lucia starts pushing, then hold Square on PS5 or X on Xbox. If the push doesn't start, click the left stick (L3 on PS5, LS on Xbox) or try the other side. If it doesn't turn, wait a few seconds and try again: pushing uses stamina, and it can take more than one shove. Some big vehicles won't move, and flipping doesn't repair the damage.\n\nUsing Classic or custom controls? Follow the button your screen shows. The same push works on a boat stuck on land.\n\nSources: The Click GG, GTABase, GamesRadar+, Gamer Tweak, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did it work? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Te funcionó? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "Cómo empujar un carro en GTA 6",
    "¿Carro volcado en GTA 6? Haz esto"
   ],
-  "description": "Cómo enderezar un carro volcado en GTA 6: bájate, camina contra el carro hasta que Jason o Lucia empiece a empujar y mantén cuadrado en PS5 o X en Xbox. Si no se voltea, espera unos segundos y prueba otra vez: empujar gasta resistencia. Algunos vehículos grandes no se mueven, y enderezarlo no repara los daños.\n\n¿Usas otros controles? Sigue el botón que muestra tu pantalla. También sirve para un bote atorado en tierra.\n\nFuentes: The Click GG, GTABase, GamesRadar+, Gamer Tweak, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Cómo enderezar un carro volcado en GTA 6: bájate, camina contra el costado del carro hasta que Jason o Lucia empiece a empujar y mantén cuadrado en PS5 o X en Xbox. Si no empieza a empujar, presiona el stick izquierdo (L3 en PS5, LS en Xbox) o prueba del otro lado. Si no se endereza, espera unos segundos y prueba otra vez: empujar gasta resistencia. Algunos vehículos grandes no se mueven, y enderezarlo no repara los daños.\n\n¿Usas la configuración clásica o cambiaste los botones? Usa el botón que muestra tu pantalla. También sirve para un bote atorado en tierra.\n\nFuentes: The Click GG, GTABase, GamesRadar+, Gamer Tweak, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "carro volcado GTA 6",
    "cómo voltear un carro GTA 6",
@@ -120,7 +120,7 @@
    ]
   },
   {
-   "claim": "Walk into the car until the pushing animation starts",
+   "claim": "Walk into the side of the car until the pushing animation starts",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -167,6 +167,24 @@
       "q": "e451ffc3866e",
       "fetched": "2026-12-25T14:27:59Z"
      }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "publisher": "GTABase",
+     "copies": null,
+     "checked": "direct",
+     "supports": "Approach the car from the side while it's flipped over",
+     "quote": "Approach the car from the side while it's flipped over",
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "fd418b41f6b0",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
     }
    ]
   },
@@ -178,7 +196,7 @@
     "hold Square"
    ],
    "keywords_es": [
-    "mantén cuadrado"
+    "mantén presionado"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -426,25 +444,25 @@
   },
   {
    "headline": "STEP 1",
-   "text": "Walk into the car until your character starts pushing.",
+   "text": "Walk into its side until your character starts pushing.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 1,
     "of": 2,
-    "label": "Walk into the car",
+    "label": "Walk into its side",
     "sub": "until the pushing starts",
     "seed": 4042,
     "bg": "photo:media/official/vice-city-27.jpg",
     "src": "The Click GG · GTABase · GamesRadar+"
    },
    "headline_es": "PASO 1",
-   "text_es": "Camina contra el carro hasta que tu personaje empiece a empujar.",
+   "text_es": "Camina contra el costado hasta que tu personaje empiece a empujar.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
     "of": 2,
-    "label": "Camina contra el carro",
+    "label": "Camina contra el costado",
     "sub": "hasta que empiece a empujar",
     "seed": 4042,
     "bg": "photo:media/official/vice-city-27.jpg",
@@ -466,7 +484,7 @@
     "bg": "photo:media/official/vice-city-10.jpg"
    },
    "headline_es": "PASO 2",
-   "text_es": "Luego mantén cuadrado en PS5, o X en Xbox.",
+   "text_es": "Mantén presionado el cuadrado en PS5, o X en Xbox.",
    "chart_es": {
     "type": "countdown",
     "n": 2,
@@ -496,7 +514,7 @@
     "sub": "it uses stamina"
    },
    "headline_es": "¿NO FUNCIONÓ? OTRA VEZ",
-   "text_es": "¿No se volteó? Espera unos segundos y prueba otra vez, porque gasta resistencia.",
+   "text_es": "¿No se enderezó? Espera unos segundos y prueba otra vez, porque gasta resistencia.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -559,7 +577,7 @@
     "seed": 4046
    },
    "headline_es": "SIGUE DAÑADO",
-   "text_es": "Y voltearlo no arregla los daños.",
+   "text_es": "Y enderezarlo no arregla los daños.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

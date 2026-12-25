@@ -20,7 +20,7 @@
   "GTA 6 how to fish: stop reeling when it fights 🎣 #GTA6 #Shorts",
   "Why your fish gets away in GTA 6 🎣 #GTA6 #Shorts"
  ],
- "short_description": "How to catch a fish in GTA 6 without losing it: hold L2 (LT) to hold out the rod, then hold R2 (RT) and release to cast. Turn the right stick slowly to tempt a bite. When the controller shakes and the Hook Fish prompt lights up, press R2 (RT). While the fish fights, don't reel: push the left stick the opposite way until it gets tired. When it rests, turn the right stick. If it fights again, stop again.\n\nFocus (L3 + R3) shows the fish as pale patches in the water. There are free rods on the dock behind Jason's house in Key Lento, and you can fish from Chapter 1.\n\nSources: Dexerto, Game8, GTABase, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "How to catch a fish in GTA 6 without losing it: first equip the rod: hold L1 (LB) and pick it under Equipment. Then hold L2 (LT) to hold it out, hold R2 (RT) and release to cast. Turn the right stick slowly to tempt a bite. When the controller shakes and the Hook Fish prompt lights up, press R2 (RT). While the fish fights, don't reel: push the left stick against the way it swims until it gets tired. When it rests, turn the right stick. If it fights again, stop again.\n\nFocus (L3 + R3) shows the fish as pale patches in the water. There are free rods on the dock behind Jason's house in Key Lento, and you can fish from Chapter 1.\n\nSources: Dexerto, Game8, GTABase, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "What did you catch first? 🐟👇",
  "short_pinned_comment_es": "¿Qué pescaste primero? 🐟👇",
  "tags": [
@@ -48,7 +48,7 @@
    "Cómo pescar en GTA 6: controles",
    "¿Se te escapa el pez en GTA 6? Haz esto"
   ],
-  "description": "Cómo pescar en GTA 6 sin perder el pez: mantén L2 (LT) para sacar la caña, mantén R2 (RT) y suelta para lanzar. Gira el stick derecho despacio para que pique. Cuando el control vibre, toca R2 (RT). Mientras el pez pelea, no recojas: mueve el stick izquierdo al lado contrario hasta que se canse. Cuando descanse, gira el stick derecho. Si pelea otra vez, para otra vez.\n\nConcentración (L3 + R3) muestra los peces como manchas claras en el agua. Hay cañas gratis en el muelle detrás de la casa de Jason en Key Lento, y puedes pescar desde el capítulo 1.\n\nFuentes: Dexerto, Game8, GTABase, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Cómo pescar en GTA 6 sin perder el pez: primero equipa la caña: mantén L1 (LB) y elígela en la sección de equipo. Luego mantén L2 (LT) para sostenerla, mantén R2 (RT) y suelta para lanzar. Gira el stick derecho despacio para que pique. Cuando el control vibre, toca R2 (RT). Mientras el pez pelea, no recojas: mueve el stick izquierdo en dirección contraria al pez hasta que se canse. Cuando descanse, gira el stick derecho. Si pelea otra vez, para otra vez.\n\nConcentración (L3 + R3) muestra los peces como manchas claras en el agua. Hay cañas gratis en el muelle detrás de la casa de Jason en Key Lento, y puedes pescar desde el capítulo 1.\n\nFuentes: Dexerto, Game8, GTABase, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "pescar GTA 6",
    "cómo pescar GTA 6",
@@ -496,7 +496,7 @@
   },
   {
    "headline": "STEP 1",
-   "text": "Step one: hold L2, then hold R2 and release to cast.",
+   "text": "Step one: equip the rod, hold L2, then R2, and release to cast.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -509,7 +509,7 @@
     "src": "Dexerto · Game8 · GTABase"
    },
    "headline_es": "PASO 1",
-   "text_es": "Paso uno: mantén L2, luego R2, y suelta para lanzar.",
+   "text_es": "Paso uno: equipa la caña, mantén L2, luego R2, y suelta para lanzar.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
@@ -576,7 +576,7 @@
   },
   {
    "headline": "STEP 4",
-   "text": "Step four: while it fights, push the left stick the opposite way.",
+   "text": "Step four: as the fish goes one way, push the left stick the other way.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -588,7 +588,7 @@
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
    },
    "headline_es": "PASO 4",
-   "text_es": "Paso cuatro: mientras pelea, mueve el stick izquierdo al lado contrario.",
+   "text_es": "Paso cuatro: si el pez va hacia un lado, mueve el stick izquierdo al otro.",
    "chart_es": {
     "type": "countdown",
     "n": 4,
@@ -603,7 +603,7 @@
   },
   {
    "headline": "WHEN IT RESTS REEL IT IN",
-   "text": "When it rests, reel it in.",
+   "text": "When it rests, turn the right stick.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -618,7 +618,7 @@
     "bg": "photo:media/official/leonida-keys-02.jpg"
    },
    "headline_es": "CUANDO DESCANSE RECOGE",
-   "text_es": "Cuando descanse, recoge.",
+   "text_es": "Cuando descanse, gira el stick derecho.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -655,10 +655,10 @@
     "type": "kinetic",
     "lines": [
      "CAÑAS GRATIS",
-     "ATRÁS DE LA CASA"
+     "EN EL MUELLE DE JASON"
     ],
     "pink": [
-     "ATRÁS DE LA CASA"
+     "EN EL MUELLE DE JASON"
     ],
     "seed": 4054,
     "bg": "vice",

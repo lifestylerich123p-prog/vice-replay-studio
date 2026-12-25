@@ -20,7 +20,7 @@
   "GTA 6 how to rob a pawn shop (ask this first) 🔐 #GTA6 #Shorts",
   "GTA 6 Avery Pawn safe code: how to get it 🔐 #GTA6 #Shorts"
  ],
- "short_description": "How to get the pawn shop safe code in GTA 6: at Avery Pawn in Port Gellhorn, keep threatening the clerks until the prompt changes to 'Safe Code?'. Not every clerk gives it, so try the other one. Don't kill them, or nobody can tell you. Do it before you break a case or a door, because that calls the cops.\n\nThe code is random in every game, so a code copied from a guide won't help. Pawn shops open after the Chapter 2 mission Coffee Break.\n\nSources: Game8, XboxPlay, VICE, PowerPyx, GTABase, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "How to get the pawn shop safe code in GTA 6: at Avery Pawn in Port Gellhorn, keep threatening the clerks until the prompt changes to 'Safe Code?'. Not every clerk gives it, so try the other one. Don't kill them, or they can't tell you. The safe is in the back office. Breaking a case or a door calls the cops, and XboxPlay says the alarm starts as soon as the robbery begins. VICE says the code is also on a green note by the office door; XboxPlay says there is no note.\n\nThe code is random in every game, so a code copied from a guide won't help. This job is marked on the map after the Chapter 2 mission Coffee Break.\n\nSources: Game8, XboxPlay, VICE, PowerPyx, GTABase, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did they give you the code? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Te dieron el código? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "Cómo robar una casa de empeño en GTA 6",
    "Código de la caja fuerte de Avery Pawn en GTA 6"
   ],
-  "description": "Cómo conseguir el código de la caja fuerte en la casa de empeño de GTA 6: en Avery Pawn, en Port Gellhorn, sigue amenazando a los empleados hasta que el botón cambie a código de la caja fuerte. No todos lo dan: prueba con el otro. No los mates, o nadie te lo puede decir. Hazlo antes de romper una vitrina o una puerta, porque eso llama a la policía.\n\nEl código cambia en cada partida, así que copiar uno de internet no sirve. Las casas de empeño se abren después de la misión Coffee Break, en el capítulo 2.\n\nFuentes: Game8, XboxPlay, VICE, PowerPyx, GTABase, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Cómo conseguir el código de la caja fuerte en la casa de empeño de GTA 6: en Avery Pawn, en Port Gellhorn, sigue amenazando a los empleados hasta que el botón cambie a código de la caja fuerte. No todos lo dan: prueba con el otro. No los mates, o ya no te lo pueden decir. La caja fuerte está en la oficina de atrás. Romper una vitrina o una puerta llama a la policía, y XboxPlay dice que la alarma suena desde que empieza el robo. VICE dice que el código también está en una nota verde junto a la puerta de la oficina; XboxPlay dice que no hay nota.\n\nEl código cambia en cada partida, así que copiar uno de internet no sirve. Este robo aparece en el mapa después de la misión Coffee Break, en el capítulo 2.\n\nFuentes: Game8, XboxPlay, VICE, PowerPyx, GTABase, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "casa de empeño GTA 6",
    "código caja fuerte GTA 6",
@@ -99,7 +99,8 @@
       "sha": "161389798917c38c",
       "q": "f457d07499e3",
       "fetched": "2026-12-25T14:30:09Z"
-     }
+     },
+     "note": "Fast Cash shop, same method"
     },
     {
      "url": "https://xboxplay.games/gta-6/gta-6-avery-pawn-shop-safe-code-clerk-amp-green-note-guide-77755",
@@ -117,6 +118,24 @@
       "sha": "f29f1b2f659500ec",
       "q": "85bcbd589f6d",
       "fetched": "2026-12-25T14:33:46Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "checked": "direct",
+     "supports": "the same input should instead change to \"Safe Code?\"",
+     "quote": "the same input should instead change to \"Safe Code?\"",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "08bf92e4d4a3392d",
+      "q": "e2cef19d6bde",
+      "fetched": "2026-12-25T14:27:58Z"
      }
     }
    ]
@@ -201,7 +220,8 @@
       "sha": "161389798917c38c",
       "q": "708317257cb7",
       "fetched": "2026-12-25T14:30:09Z"
-     }
+     },
+     "note": "Fast Cash shop, same method"
     },
     {
      "url": "https://xboxplay.games/gta-6/gta-6-avery-pawn-shop-safe-code-clerk-amp-green-note-guide-77755",
@@ -321,6 +341,58 @@
       "sha": "161389798917c38c",
       "q": "2cd60e9d4cd7",
       "fetched": "2026-12-25T14:30:09Z"
+     },
+     "note": "Fast Cash shop, same method"
+    }
+   ]
+  },
+  {
+   "claim": "The safe is in the back office",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "safe is in the back"
+   ],
+   "keywords_es": [
+    "caja fuerte está atrás"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pawn-shop-safe-code/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "checked": "direct",
+     "supports": "head behind the counter and into the back room",
+     "quote": "head behind the counter and into the back room",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "08bf92e4d4a3392d",
+      "q": "dcf0aa925a32",
+      "fetched": "2026-12-25T14:27:58Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "checked": "direct",
+     "supports": "they may also tell you the combination for the safe in the back",
+     "quote": "they may also tell you the combination for the safe in the back",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6e04d758b34c2cf",
+      "q": "43bbf2869833",
+      "fetched": "2026-12-25T14:29:22Z"
      }
     }
    ]
@@ -343,7 +415,7 @@
     "seed": 4025
    },
    "headline_es": "PIDE EL CÓDIGO",
-   "text_es": "En GTA 6, el empleado de la casa de empeño te puede dar el código.",
+   "text_es": "En GTA 6, en la casa de empeño te pueden dar el código de la caja fuerte.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -366,7 +438,7 @@
     "at": "Port Gellhorn",
     "label": "Avery Pawn",
     "n": 1,
-    "src": "Game8 · XboxPlay · VICE"
+    "src": "PowerPyx · VICE · GTABase"
    },
    "headline_es": "PORT GELLHORN",
    "text_es": "Esta es Avery Pawn, en Port Gellhorn.",
@@ -375,13 +447,13 @@
     "at": "Port Gellhorn",
     "label": "Avery Pawn",
     "n": 1,
-    "src": "Game8 · XboxPlay · VICE",
+    "src": "PowerPyx · VICE · GTABase",
     "locale": "es"
    }
   },
   {
    "headline": "STEP 1",
-   "text": "Step one: keep threatening until the button says Safe Code.",
+   "text": "Step one: aim and threaten until the button says Safe Code.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -393,13 +465,13 @@
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
    },
    "headline_es": "PASO 1",
-   "text_es": "Paso uno: sigue amenazando hasta que el botón cambie a código.",
+   "text_es": "Paso uno: apunta y amenaza hasta que el botón cambie a código.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
     "of": 3,
     "label": "Sigue amenazando",
-    "sub": "hasta que diga el código",
+    "sub": "hasta que el botón cambie",
     "seed": 4026,
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
     "locale": "es"
@@ -407,7 +479,7 @@
   },
   {
    "headline": "STEP 2",
-   "text": "Step two: don't kill them, or you lose the code.",
+   "text": "Step two: nothing? Try another clerk. Don't kill them.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -419,7 +491,7 @@
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    },
    "headline_es": "PASO 2",
-   "text_es": "Paso dos: no los mates, o pierdes el código.",
+   "text_es": "Paso dos: ¿nada? Prueba con otro. No los mates.",
    "chart_es": {
     "type": "countdown",
     "n": 2,
@@ -433,25 +505,25 @@
   },
   {
    "headline": "STEP 3",
-   "text": "Step three: get the code before you break the glass, because that calls the cops.",
+   "text": "Step three: the safe is in the back. Breaking glass or a door calls the cops.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 3,
     "of": 3,
-    "label": "Then the glass",
-    "sub": "breaking it calls the cops",
+    "label": "The safe is in the back",
+    "sub": "breaking glass calls the cops",
     "seed": 4028,
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
    },
    "headline_es": "PASO 3",
-   "text_es": "Paso tres: consigue el código antes de romper el vidrio, porque eso llama a la policía.",
+   "text_es": "Paso tres: la caja fuerte está atrás. Romper un vidrio o una puerta llama a la policía.",
    "chart_es": {
     "type": "countdown",
     "n": 3,
     "of": 3,
-    "label": "Luego el vidrio",
-    "sub": "romperlo llama a la policía",
+    "label": "La caja está atrás",
+    "sub": "romper el vidrio llama a la policía",
     "seed": 4028,
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
     "locale": "es"

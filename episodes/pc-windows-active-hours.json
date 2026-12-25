@@ -17,9 +17,9 @@
  "short_title_options": [
   "PC restarts mid-game? Set these hours ⏰",
   "Windows restarting your PC mid-game? Do this ⏰",
-  "Stop PC update restarts while you play ⏰"
+  "Fewer PC update restarts while you play ⏰"
  ],
- "short_description": "Windows sometimes has to restart your PC to finish an update. Active hours tell it when you're usually on the PC, which helps prevent restarts at a bad time.\n\nOn Windows 11: Start > Settings > Windows Update > Advanced options > Active hours. Choose Manually and set the hours you usually play, or Automatically and Windows adjusts them from your activity.\n\nUpdates still download and install by themselves, so restart the PC yourself when you're done playing.\n\nStill on Windows 10? Microsoft ended free security fixes for it on October 14, 2025, and recommends moving to Windows 11.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support (Keep your PC up to date with active hours).",
+ "short_description": "Windows sometimes has to restart your PC to finish an update. Active hours tell it when you're usually on the PC, which helps prevent restarts at a bad time.\n\nOn Windows 11: Start > Settings > Windows Update > Advanced options > Active hours. Choose Manually and set the hours you usually play, or Automatically and Windows adjusts them from your activity.\n\nUpdates still download and install by themselves, so restart the PC yourself when you're done playing.\n\nStill on Windows 10? Go to Settings > Update & Security > Windows Update > Change active hours. Microsoft ended free security fixes for it on October 14, 2025, and recommends moving to Windows 11.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support (Keep your PC up to date with active hours).",
  "pinned_comment": "Has it ever restarted mid-game? Yes or no 👇",
  "short_pinned_comment_es": "¿Se te ha reiniciado a media partida? Sí o no 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "¿Tu PC se reinicia mientras juegas? ⏰",
    "¿Windows reinicia tu PC a media partida? Haz esto ⏰"
   ],
-  "description": "A veces Windows tiene que reiniciar tu PC para terminar una actualización. Las horas activas le dicen cuándo sueles usarla, y eso ayuda a evitar reinicios en mal momento.\n\nEn Windows 11: Inicio > Configuración > Windows Update > Opciones avanzadas > Horas activas. Elige Manual y pon las horas en que sueles jugar, o Automáticamente y Windows las ajusta según tu actividad.\n\nLas actualizaciones se siguen descargando e instalando solas, así que reinicia la PC tú cuando termines de jugar.\n\n¿Sigues en Windows 10? Microsoft dejó de dar actualizaciones de seguridad gratis el 14 de octubre de 2025 y recomienda pasar a Windows 11.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Microsoft (horas activas).",
+  "description": "A veces Windows tiene que reiniciar tu PC para terminar una actualización. Las horas activas le dicen cuándo sueles usarla, y eso ayuda a evitar reinicios en mal momento.\n\nEn Windows 11: Inicio > Configuración > Windows Update > Opciones avanzadas > Horas activas. Elige Manual y pon las horas en que sueles jugar, o Automáticamente y Windows las ajusta según tu actividad.\n\nLas actualizaciones se siguen descargando e instalando solas, así que reinicia la PC tú cuando termines de jugar.\n\n¿Sigues en Windows 10? Ve a Configuración > Actualización y seguridad > Windows Update > Cambiar horas activas. Microsoft dejó de dar correcciones de seguridad gratis el 14 de octubre de 2025 y recomienda pasar a Windows 11.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Microsoft (horas activas).",
   "tags": [
    "windows se reinicia solo",
    "horas activas windows 11",
@@ -239,7 +239,7 @@
  "short": [
   {
    "headline": "PC RESTARTS MID-GAME?",
-   "text": "Tell Windows when you play, so it tries not to restart then.",
+   "text": "Updates can restart your PC. Tell Windows when you play, so it tries to wait.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -254,7 +254,7 @@
     "band_y1": 0.3
    },
    "headline_es": "A MEDIA PARTIDA?",
-   "text_es": "Dile a Windows a qué hora juegas, para que trate de no reiniciarse.",
+   "text_es": "Una actualización puede reiniciar tu PC. Dile a Windows cuándo juegas, para que trate de esperar.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -288,7 +288,7 @@
     "src": "Microsoft Support"
    },
    "headline_es": "OPCIONES AVANZADAS",
-   "text_es": "En Configuración, abre las actualizaciones de Windows y luego Opciones avanzadas.",
+   "text_es": "En Windows 11, abre Configuración, las actualizaciones de Windows y Opciones avanzadas.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -343,7 +343,7 @@
   },
   {
    "headline": "UPDATES STILL INSTALL",
-   "text": "Updates still install by themselves, so restart it yourself when you're done.",
+   "text": "Updates still install by themselves, so restart the PC when you're done.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -359,7 +359,7 @@
     "src": "Microsoft Support"
    },
    "headline_es": "SE SIGUE ACTUALIZANDO",
-   "text_es": "Las actualizaciones siguen llegando solas, así que reiníciala tú cuando termines.",
+   "text_es": "Las actualizaciones se siguen instalando solas, así que reinicia la PC cuando termines.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

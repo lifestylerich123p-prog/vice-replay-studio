@@ -20,7 +20,7 @@
   "GTA 6 easy money for bad drivers 💥 #GTA6 #Shorts",
   "Where is the demolition derby in GTA 6? 💥 #GTA6 #Shorts"
  ],
- "short_description": "Where the demolition derby is in GTA 6: at Ambrosia Raceway, on the north side of Ambrosia. There are two demolition races, an oval and a figure eight. You don't need clean laps: wreck the other cars, and when they are all destroyed you come in first. You pay an entry fee and a vehicle rental first, and a win pays more than that. You can repeat them as often as you like.\n\n📍 Map Spot #47 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nThe prize depends on the race, so check the race screen before you pay.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where the demolition derby is in GTA 6: at Ambrosia Raceway, on the north side of Ambrosia. The race icon shows up on your map when you get close. There are two demolition races, an oval and a figure eight. You don't need clean laps: wreck the other cars and keep yours alive: when they are all destroyed, you come in first. You pay an entry fee and a vehicle rental first, and a win pays more than that. You can repeat them as often as you like. PowerPyx says playing one race unlocks the next.\n\n📍 Map Spot #47 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nThe prize depends on the race, so check the race screen before you pay.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did you win? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Ganaste? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "GTA 6: gana dinero chocando carros",
    "Carreras de demolición en GTA 6: ubicación"
   ],
-  "description": "Dónde está el derbi de demolición en GTA 6: en Ambrosia Raceway, al norte de Ambrosia. Hay dos carreras de demolición, una en óvalo y otra en forma de ocho. No necesitas dar vueltas perfectas: choca a los demás, y cuando todos queden destruidos, quedas en primer lugar. Primero pagas la entrada y la renta del carro, y si ganas te pagan más que eso. Las puedes repetir.\n\n📍 Lugar #68 de nuestra serie del mapa de GTA 6.\n\nEl premio depende de la carrera: revisa la pantalla antes de pagar.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde está el derbi de demolición en GTA 6: en Ambrosia Raceway, al norte de Ambrosia. El ícono de la carrera aparece en tu mapa cuando te acercas. Hay dos carreras de demolición, una en óvalo y otra en forma de ocho. No necesitas dar vueltas perfectas: choca a los demás y cuida tu carro: cuando todos queden destruidos, quedas en primer lugar. Primero pagas la entrada y la renta del carro, y si ganas te pagan más que eso. Las puedes repetir. PowerPyx dice que al jugar una carrera se abre la siguiente.\n\n📍 Lugar #68 de nuestra serie del mapa de GTA 6.\n\nEl premio depende de la carrera: revisa la pantalla antes de pagar.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "derbi de demolición GTA 6",
    "Ambrosia Raceway GTA 6",
@@ -171,15 +171,15 @@
    ]
   },
   {
-   "claim": "You win when the other cars are destroyed",
+   "claim": "You win when the other cars are destroyed and yours survives",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "destroyed",
+    "last car left",
     "you win"
    ],
    "keywords_es": [
-    "destruyes",
+    "solo queda tu carro",
     "ganas"
    ],
    "wording": "fact",
@@ -420,7 +420,7 @@
   },
   {
    "headline": "FORGET THE LAPS",
-   "text": "Forget the laps: when the other cars are destroyed, you win.",
+   "text": "Forget the laps: be the last car left, and you win.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -435,7 +435,7 @@
     "bg": "photo:media/official/car-vapid-buggy-03.jpg"
    },
    "headline_es": "OLVIDA LAS VUELTAS",
-   "text_es": "Olvida las vueltas: si destruyes a los demás, ganas.",
+   "text_es": "Olvida las vueltas: si solo queda tu carro, ganas.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -482,17 +482,17 @@
    }
   },
   {
-   "headline": "WIN IT EARN MORE BACK",
+   "headline": "WIN IT GET MORE BACK",
    "text": "A win pays more than that.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
      "WIN IT",
-     "EARN MORE BACK"
+     "GET MORE BACK"
     ],
     "pink": [
-     "EARN MORE BACK"
+     "GET MORE BACK"
     ],
     "seed": 4035
    },

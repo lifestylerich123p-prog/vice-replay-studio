@@ -26,14 +26,6 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-six-stars-how | Short | GTA 6: can you escape 6 stars? Do this before | - |
-| ? | gta6-peewees-billboards-where | Short | GTA 6 Peewees billboards: 4 locations + free food | - |
-| ? | gta6-pawn-shop-safe-code-how | Short | GTA 6 pawn shop safe code: ask for it first | - |
-| ? | gta6-ocean-view-hotel-trophy | Short | GTA 6 Ocean View Hotel: hidden rooftop trophy | - |
-| ? | gta6-mandys-house-where | Short | GTA 6 Mandy's house location: look in the trunk | - |
-| ? | gta6-karin-futo-where | Short | GTA 6 Karin Futo location: the one Moses wants | - |
-| ? | gta6-itali-rsx-where | Short | GTA 6 Grotti Itali RSX location: the showroom | - |
-| ? | gta6-demolition-derby-where | Short | GTA 6 demolition derby location: wreck cars, win money | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
@@ -62,13 +54,21 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
 | 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
+| 2026-12-25 | gta6-six-stars-how | Short | GTA 6: can you escape 6 stars? Do this before | - |
 | 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
 | 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
 | 2026-12-25 | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | - |
+| 2026-12-25 | gta6-peewees-billboards-where | Short | GTA 6 Peewees billboards: 4 locations + free food | - |
+| 2026-12-25 | gta6-pawn-shop-safe-code-how | Short | GTA 6 pawn shop safe code: ask for it first | - |
+| 2026-12-25 | gta6-ocean-view-hotel-trophy | Short | GTA 6 Ocean View Hotel: hidden rooftop trophy | - |
+| 2026-12-25 | gta6-mandys-house-where | Short | GTA 6 Mandy's house location: look in the trunk | - |
+| 2026-12-25 | gta6-karin-futo-where | Short | GTA 6 Karin Futo location: the one Moses wants | - |
+| 2026-12-25 | gta6-itali-rsx-where | Short | GTA 6 Grotti Itali RSX location: the showroom | - |
 | 2026-12-25 | gta6-heal-how | Short | GTA 6 how to heal (waiting isn't enough) | - |
 | 2026-12-25 | gta6-flip-car-how | Short | GTA 6: how to flip your car back over | - |
 | 2026-12-25 | gta6-drift-how | Short | GTA 6 how to drift with the handbrake | - |
+| 2026-12-25 | gta6-demolition-derby-where | Short | GTA 6 demolition derby location: wreck cars, win money | - |
 | 2026-12-25 | gta6-catch-fish-how | Short | GTA 6: how to catch a fish without losing it | - |
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
@@ -495,6 +495,7 @@ Read this first instead of searching the repo.
 | 2026-12-23 | /guides/gta-6-rare-car-locations/ | GTA 6 Rare Car Locations: Toros, Thrax, Jugular, Banshee, Stanier |
 | 2026-11-24 | /es/guias/gta-6-records-streaming/ | GTA 6 en directo: los streamers más vistos y todos los récords |
 | 2026-12-24 | /guides/gta-6-safe-codes/ | GTA 6 Safe Codes: The Fixed Ones + How to Find the Rest |
+| 2026-12-25 | /guides/gta-6-secret-missions/ | GTA 6 Secret Missions: Alien Base, Satan Fight, 1010 Murals |
 | 2026-11-24 | /guides/gta-6-shoe-stores/ | GTA 6 Shoe Store: Where to Buy Shoes (Map) |
 | 2026-11-30 | /guides/gta-6-shopping-guide/ | GTA 6 Shopping Guide: Every Store Type and Where to Go |
 | 2026-11-29 | /guides/gta-6-stolen-cars-guide/ | GTA 6 Stolen Cars: How to Keep, Register and Sell (Trackers Explained) |
@@ -508,6 +509,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | /guides/gta-6-xbox-storage-size/ | GTA 6 Xbox Storage Size: Will It Fit on Series S? (Series S vs X) |
 | 2026-11-24 | /es/guias/mapa-gta-6/ | Mapa de GTA 6: mapa oficial en HD e interactivo, con secretos |
 | 2026-11-19 | /es/guias/mejor-ssd-gta-6/ | Mejor SSD para GTA 6 en PS5 (212 GB): qué comprar y qué evitar |
+| 2026-12-25 | /es/guias/misiones-secretas-gta-6/ | Misiones secretas de GTA 6: alien, Satanás y murales 1010 |
 | 2026-12-24 | /es/guias/mujer-fantasma-gta-6/ | Mujer fantasma en GTA 6: dónde, a qué hora y el carro embrujado |
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | Ofertas y códigos de GTA 6: lo que es real (revisado) |
 | 2026-12-24 | /es/guias/ovni-gta-6-vice-beach/ | OVNI en GTA 6: el garaje, 3 azoteas y el elevador del payaso |

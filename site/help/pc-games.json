@@ -96,7 +96,7 @@
       ]
      },
      {
-      "p": "The background recording is temporary: when its space is full, it is overwritten as you play. Clips you save stay. It works with games that support the Steam Overlay; some older games may not work."
+      "p": "The background recording is temporary: when its space is full, it is overwritten as you play. Clips you save stay. It works with games that support the Steam Overlay; some older games may not work. It only records games you play through Steam. Without an NVIDIA or AMD graphics card, recording may slow the game down. Your recordings are also in Steam under <b>View &gt; Recordings &amp; Screenshots</b>."
      }
     ],
     "src": [
@@ -142,7 +142,7 @@
     "pic": [
      "reboot-hours",
      "Our drawing: a clock with the playing hours lit",
-     "Your active hours tell Windows when to leave you alone."
+     "Your active hours tell Windows when you usually use the PC."
     ],
     "blocks": [
      {
@@ -153,10 +153,10 @@
       ]
      },
      {
-      "p": "Microsoft says this <b>helps prevent</b> restarts at a bad time. Updates still install by themselves, so restart the PC yourself when you're done."
+      "p": "Windows sometimes restarts to finish an update. Microsoft says active hours <b>help prevent</b> that at a bad time; they don't fix a PC that crashes. Updates still install by themselves, so restart the PC yourself when you're done."
      },
      {
-      "p": "On Windows 10? Free security fixes ended on October 14, 2025, and Microsoft recommends moving to Windows 11."
+      "p": "On Windows 10? Open <b>Settings &gt; Update &amp; Security &gt; Windows Update &gt; Change active hours</b>. Free security fixes ended on October 14, 2025, and Microsoft recommends moving to Windows 11."
      }
     ],
     "src": [
@@ -209,7 +209,7 @@
       "ol": [
        "<b>Reinicia la PC</b> y abre Steam.",
        "En tu biblioteca, haz clic derecho en el juego y elige <b>Propiedades</b>.",
-       "Abre la pestaña <b>Archivos instalados</b> y haz clic en <b>Verificar integridad de los archivos del juego</b>.",
+       "Abre la pestaña <b>Archivos instalados</b> y haz clic en <b>Verificar integridad de los archivos</b>.",
        "Espera. Steam dice que puede tardar varios minutos."
       ]
      },
@@ -234,14 +234,14 @@
     "blocks": [
      {
       "ol": [
-       "Agrega el otro disco a Steam: <b>Parámetros &gt; Almacenamiento</b> y el botón <b>+</b> de arriba.",
+       "Agrega el otro disco a Steam: <b>Configuraciones &gt; Almacenamiento</b> y el botón <b>+</b> de arriba. En el español de España, el menú se llama <b>Parámetros</b>.",
        "En tu biblioteca, haz clic derecho en el juego y elige <b>Propiedades</b>.",
        "Abre <b>Archivos instalados</b> y haz clic en <b>Mover carpeta de instalación</b>.",
        "Elige el otro disco."
       ]
      },
      {
-      "p": "<b>¿Varios juegos?</b> En <b>Parámetros &gt; Almacenamiento</b>, elige el disco donde están, selecciónalos y haz clic en <b>Mover</b>."
+      "p": "<b>¿Varios juegos?</b> En <b>Configuraciones &gt; Almacenamiento</b>, elige el disco donde están, selecciónalos y haz clic en <b>Mover</b>."
      },
      {
       "p": "Esto mueve juegos, no Steam completo. Antes de mover toda la carpeta de Steam, Steam recomienda hacer una copia de seguridad de la carpeta <b>steamapps</b>."
@@ -265,14 +265,14 @@
     "blocks": [
      {
       "ol": [
-       "En Steam, abre <b>Parámetros &gt; Grabación de partidas</b>.",
+       "En Steam, abre <b>Configuraciones &gt; Grabación de partidas</b>.",
        "Elige <b>Grabar en segundo plano</b>. Steam grabará cada vez que juegues, y tú decides cuánto espacio del disco puede usar.",
-       "Después de la jugada, abre la interfaz superpuesta de Steam, entra a <b>Grabación de partidas</b> y usa el botón <b>Recortar</b>.",
+       "Después de la jugada, abre la interfaz de Steam en el juego, entra a <b>Grabación de partidas</b> y usa el botón <b>Recortar</b>.",
        "Ajusta el inicio y el final, y guarda el clip. También puedes exportarlo como video."
       ]
      },
      {
-      "p": "La grabación en segundo plano es temporal: cuando su espacio se llena, se reemplaza mientras juegas. Los clips que guardas se quedan. Funciona con juegos compatibles con la interfaz superpuesta de Steam; con algunos juegos viejos puede fallar."
+      "p": "La grabación en segundo plano es temporal: cuando su espacio se llena, se reemplaza mientras juegas. Los clips que guardas se quedan. Funciona con juegos compatibles con la interfaz de Steam en la partida; con algunos juegos viejos puede fallar. Solo graba los juegos que abres en Steam. Sin una tarjeta gráfica NVIDIA o AMD, grabar puede hacer más lento el juego. Tus grabaciones también están en Steam, en <b>Ver &gt; Grabaciones y capturas</b>."
      }
     ],
     "src": [
@@ -281,13 +281,13 @@
    },
    {
     "id": "chip-grafico",
-    "h2": "Elige el chip gráfico fuerte de tu laptop",
-    "q": "¿Mi laptop usa su chip gráfico fuerte?",
+    "h2": "Elige el chip gráfico más potente de tu laptop",
+    "q": "¿Mi laptop usa su chip gráfico más potente?",
     "a": "Configuración, Sistema, Pantalla, Gráficos: elige el juego y marca Alto rendimiento.",
     "pic": [
      "chips-pick",
-     "Dibujo propio: tres opciones con la más fuerte elegida",
-     "Alto rendimiento es la opción fuerte."
+     "Dibujo propio: tres opciones con la más potente elegida",
+     "Alto rendimiento es la opción más potente."
     ],
     "blocks": [
      {
@@ -329,10 +329,10 @@
       ]
      },
      {
-      "p": "Microsoft dice que esto <b>ayuda a evitar</b> reinicios en mal momento. Las actualizaciones se siguen instalando solas, así que reinicia la PC tú cuando termines."
+      "p": "A veces Windows se reinicia para terminar una actualización. Microsoft dice que las horas activas <b>ayudan a evitarlo</b> en mal momento; no arreglan una PC que falla. Las actualizaciones se siguen instalando solas, así que reinicia la PC tú cuando termines."
      },
      {
-      "p": "¿Tienes Windows 10? Las correcciones de seguridad gratis terminaron el 14 de octubre de 2025, y Microsoft recomienda pasar a Windows 11."
+      "p": "¿Tienes Windows 10? Abre <b>Configuración &gt; Actualización y seguridad &gt; Windows Update &gt; Cambiar horas activas</b>. Las correcciones de seguridad gratis terminaron el 14 de octubre de 2025, y Microsoft recomienda pasar a Windows 11."
      }
     ],
     "src": [

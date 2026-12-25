@@ -20,7 +20,7 @@
   "Where to find the Imponte Phoenix in GTA 6 🔥 #GTA6 #Shorts",
   "GTA 6 Phoenix: 2 locations 🔥 #GTA6 #Shorts"
  ],
- "short_description": "Where to find the Imponte Phoenix in GTA 6: the one from the Chapter 1 mission goes to Brian's garage, but you can get it back. Finish all of Cal's fishing challenges (they start with his text after the mission Feng Shui, and the last fish is a cobia), then talk to Joey at Coastal Auto Care in Key Lento. The Blazin' Phoenix is behind the shop.\n\n📍 Map Spot #42 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nAnother custom one, the Soaring Phoenix, is in a garage in Watson Bay. Boxes block the door: push them out of the way with a car.\n\nMap: Rockstar Games' official Leonida map. Sources: Game8, EGamers, PowerPyx, GTABase, XboxPlay, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where to find the Imponte Phoenix in GTA 6: the one from the Chapter 1 mission goes to Brian's garage, but you can get it back. Finish all of Cal's fishing challenges (they start with his text after the mission Feng Shui, and the last fish is a giant cobia off Ocean Beach). Wait for Cal's call, then talk to Joey at Coastal Auto Care in Key Lento. The Blazin' Phoenix is behind the shop.\n\n📍 Map Spot #42 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nAnother custom one, the Soaring Phoenix, is in a garage in Watson Bay. Boxes block the door: push them away with a car. If the door is closed, press the button on its right side.\n\nMap: Rockstar Games' official Leonida map. Sources: Game8, EGamers, PowerPyx, GTABase, XboxPlay, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Which Phoenix do you want: 1 or 2? 👇",
  "short_pinned_comment_es": "¿Cuál Phoenix quieres: 1 o 2? 👇",
  "tags": [
@@ -49,7 +49,7 @@
    "Phoenix en GTA 6: 2 ubicaciones",
    "Cómo conseguir el Imponte Phoenix en GTA 6"
   ],
-  "description": "Dónde está el Imponte Phoenix en GTA 6: el de la misión del capítulo 1 se queda en el garaje de Brian, pero puedes recuperarlo. Completa todos los retos de pesca de Cal (empiezan con su mensaje después de la misión Feng Shui y el último pez es una cobia) y habla con Joey en Coastal Auto Care, en Key Lento. El Blazin' Phoenix está detrás del taller.\n\n📍 Lugar #63 de nuestra serie del mapa de GTA 6.\n\nHay otro especial, el Soaring Phoenix, en un garaje de Watson Bay. Unas cajas tapan la puerta: empújalas con un carro.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Game8, EGamers, PowerPyx, GTABase, XboxPlay, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde está el Imponte Phoenix en GTA 6: el de la misión del capítulo 1 se queda en el garaje de Brian, pero puedes recuperarlo. Completa todos los retos de pesca de Cal (empiezan con su mensaje después de la misión Feng Shui y el último pez es una cobia gigante, frente a Ocean Beach). Espera la llamada de Cal y habla con Joey en Coastal Auto Care, en Key Lento. El Blazin' Phoenix está detrás del taller.\n\n📍 Lugar #63 de nuestra serie del mapa de GTA 6.\n\nHay otro especial, el Soaring Phoenix, en un garaje de Watson Bay. Unas cajas tapan la puerta: empújalas con un carro. Si la puerta está cerrada, presiona el botón de la derecha.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Game8, EGamers, PowerPyx, GTABase, XboxPlay, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Phoenix GTA 6",
    "dónde está el Phoenix GTA 6",
@@ -448,7 +448,8 @@
     ],
     "seed": 4035,
     "locale": "es"
-   }
+   },
+   "say_es": "En GTA 6 puedes recuperar tu Fénix."
   },
   {
    "headline": "CHAPTER 1",
@@ -458,10 +459,10 @@
     "type": "kinetic",
     "lines": [
      "CHAPTER 1",
-     "YOU GIVE IT AWAY"
+     "YOU HAND IT OVER"
     ],
     "pink": [
-     "YOU GIVE IT AWAY"
+     "YOU HAND IT OVER"
     ],
     "seed": 4036
    },
@@ -482,7 +483,7 @@
   },
   {
    "headline": "STEP 1",
-   "text": "To win one, finish all of Cal's fishing challenges.",
+   "text": "To get it back, finish all of Cal's fishing challenges.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -494,7 +495,7 @@
     "bg": "photo:media/official/leonida-keys-02.jpg"
    },
    "headline_es": "PASO 1",
-   "text_es": "Para ganar uno, completa todos los retos de pesca de Cal.",
+   "text_es": "Para recuperarlo, completa todos los retos de pesca de Cal.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
@@ -508,7 +509,7 @@
   },
   {
    "headline": "LAST FISH A COBIA",
-   "text": "The last fish is a cobia.",
+   "text": "The last fish is a giant cobia.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -523,7 +524,7 @@
     "bg": "photo:media/official/leonida-keys-04.jpg"
    },
    "headline_es": "EL ÚLTIMO PEZ UNA COBIA",
-   "text_es": "El último pez es una cobia.",
+   "text_es": "El último pez es una cobia gigante.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -540,7 +541,7 @@
   },
   {
    "headline": "KEY LENTO",
-   "text": "Then talk to Joey at Coastal Auto Care, in Key Lento.",
+   "text": "After Cal's call, talk to Joey at Coastal Auto Care, in Key Lento.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -550,7 +551,7 @@
     "src": "PowerPyx · GTABase · XboxPlay"
    },
    "headline_es": "KEY LENTO",
-   "text_es": "Luego habla con Joey en Coastal Auto Care, en Key Lento.",
+   "text_es": "Cuando Cal te llame, habla con Joey en Coastal Auto Care, en Key Lento.",
    "chart_es": {
     "type": "map",
     "at": "Key Lento",
@@ -577,7 +578,7 @@
     "seed": 4039
    },
    "headline_es": "BLAZIN' PHOENIX",
-   "text_es": "El Blazin Phoenix te espera atrás.",
+   "text_es": "Tu Phoenix te espera atrás.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -590,7 +591,8 @@
     "seed": 4039,
     "locale": "es"
    },
-   "result": true
+   "result": true,
+   "say_es": "Tu Fénix te espera atrás."
   },
   {
    "headline": "WATSON BAY",

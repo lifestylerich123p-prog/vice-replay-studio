@@ -20,7 +20,7 @@
   "GTA 6 airport location + hidden jet trophy ✈️ #GTA6 #Shorts",
   "How to steal a jet in GTA 6 (hidden trophy) ✈️ #GTA6 #Shorts"
  ],
- "short_description": "GTA 6's airport is VCIA, on the southwest side of Vice City, and you can walk into the terminal. For the hidden trophy Catch Me If You Can, the jet has to be docked at a departure gate: planes parked out on the airfield don't count. Back it out, take off and fly about 1 km away; the trophy comes a little late.\n\n📍 Map Spot #41 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nExpect trouble: driving onto the airfield can already bring the police, and stealing a jet brings fighter jets. Cheats turn trophies off, so don't use them for this one. You can fly other planes here too, they just don't count for the trophy.\n\nMap: Rockstar Games' official Leonida map. Sources: XboxPlay, PC Gamer, PowerPyx, GTABase, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "GTA 6's airport is VCIA, on the southwest side of Vice City, and you can walk into the terminal. For the hidden trophy Catch Me If You Can, the jet has to be docked at a departure gate: planes parked out on the airfield don't count. Easiest: gates E3 and E4. Walk in through the terminal or use the stairs next to the boarding bridge, then go up to the cockpit. Back it out, take off and fly about 1 km away; the trophy comes a little late.\n\n📍 Map Spot #41 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nExpect trouble: driving onto the airfield can already bring the police, and stealing a jet brings fighter jets. Cheats turn trophies off, so don't use them for this one. You can fly other planes here too, they just don't count for the trophy.\n\nMap: Rockstar Games' official Leonida map. Sources: XboxPlay, PC Gamer, PowerPyx, GTABase, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Got the trophy? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Ya tienes el trofeo? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -49,7 +49,7 @@
    "Dónde está el aeropuerto en GTA 6",
    "Cómo robar un avión en GTA 6 (trofeo oculto)"
   ],
-  "description": "El aeropuerto de GTA 6 es VCIA, al suroeste de Vice City, y puedes entrar caminando a la terminal. Para el trofeo oculto Catch Me If You Can, el jet tiene que estar conectado a una puerta de embarque: los que están en la pista no cuentan. Retrocede, despega y aléjate más o menos 1 km; el trofeo tarda un poco.\n\n📍 Lugar #62 de nuestra serie del mapa de GTA 6.\n\nPrepárate: meterte a la pista en carro ya puede traer a la policía, y robar un jet trae aviones de combate. Los trucos apagan los trofeos.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: XboxPlay, PC Gamer, PowerPyx, GTABase, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "El aeropuerto de GTA 6 es VCIA, al suroeste de Vice City, y puedes entrar caminando a la terminal. Para el trofeo oculto Catch Me If You Can, el jet tiene que estar conectado a una puerta de embarque: los que están en la pista no cuentan. Los más fáciles: puertas E3 y E4. Entra a pie por la terminal o por las escaleras junto a la pasarela de embarque, y sube a la cabina. Retrocede, despega y aléjate más o menos 1 km; el trofeo tarda un poco.\n\n📍 Lugar #62 de nuestra serie del mapa de GTA 6.\n\nPrepárate: meterte a la pista en carro ya puede traer a la policía, y robar un jet trae aviones de combate. Los trucos desactivan los trofeos.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: XboxPlay, PC Gamer, PowerPyx, GTABase, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "aeropuerto GTA 6",
    "dónde está el aeropuerto GTA 6",
@@ -473,8 +473,8 @@
     "type": "countdown",
     "n": 1,
     "of": 3,
-    "label": "Elige uno en la puerta",
-    "sub": "conectado a la terminal",
+    "label": "Elige un jet conectado",
+    "sub": "a una puerta de embarque",
     "seed": 4029,
     "bg": "photo:media/official/vice-city-11.jpg",
     "locale": "es"
@@ -519,7 +519,7 @@
     "n": 2,
     "of": 3,
     "label": "Back out, take off",
-    "sub": "slowly, from the gate",
+    "sub": "in reverse, to the runway",
     "seed": 4031,
     "bg": "photo:media/official/vice-city-10.jpg"
    },
@@ -530,7 +530,7 @@
     "n": 2,
     "of": 3,
     "label": "Retrocede y despega",
-    "sub": "con calma, desde la puerta",
+    "sub": "en reversa hasta la pista",
     "seed": 4031,
     "bg": "photo:media/official/vice-city-10.jpg",
     "locale": "es"
@@ -612,15 +612,15 @@
     "bg": "vice"
    },
    "headline_es": "SIN TRUCOS",
-   "text_es": "Y sin trucos: apagan los trofeos.",
+   "text_es": "Y sin trucos: desactivan los trofeos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "SIN TRUCOS",
-     "APAGAN LOS TROFEOS"
+     "DESACTIVAN LOS TROFEOS"
     ],
     "pink": [
-     "APAGAN LOS TROFEOS"
+     "DESACTIVAN LOS TROFEOS"
     ],
     "seed": 4034,
     "bg": "vice",

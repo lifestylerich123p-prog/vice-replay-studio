@@ -67,7 +67,7 @@
     "files"
    ],
    "keywords_es": [
-    "archivos"
+    "archivos de un juego"
    ],
    "wording": "fact",
    "confidence": "high",
@@ -292,7 +292,7 @@
   },
   {
    "headline": "PROPERTIES",
-   "text": "Restart the PC, open Steam, right-click the game, and choose Properties.",
+   "text": "Restart the PC. In your Steam Library, right-click the game and choose Properties.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -308,7 +308,7 @@
     "src": "Steam Support"
    },
    "headline_es": "CLIC DERECHO PROPIEDADES",
-   "text_es": "Reinicia la PC, abre Steam, haz clic derecho en el juego y elige Propiedades.",
+   "text_es": "Reinicia la PC. En tu biblioteca de Steam, haz clic derecho en el juego y elige Propiedades.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -327,7 +327,7 @@
   },
   {
    "headline": "INSTALLED FILES VERIFY",
-   "text": "Open Installed Files, and click Verify integrity. It takes a few minutes.",
+   "text": "Open Installed Files, and click Verify integrity. It can take several minutes.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -363,7 +363,7 @@
   },
   {
    "headline": "THAT'S NORMAL",
-   "text": "Some files may fail. Steam says that's normal.",
+   "text": "Some files may fail. Steam says it's normal: just ignore it.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -379,7 +379,7 @@
     "src": "Steam Support"
    },
    "headline_es": "¿ALGUNO FALLA? ES NORMAL",
-   "text_es": "Puede que algún archivo falle. Steam dice que es normal.",
+   "text_es": "Puede que algún archivo falle. Es normal, dice Steam: ignora el aviso.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

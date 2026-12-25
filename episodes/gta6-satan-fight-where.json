@@ -20,7 +20,7 @@
   "Where to find Satan in GTA 6 🔥 #GTA6 #Shorts",
   "GTA 6 Satan fight: location and how to win 🔥 #GTA6 #Shorts"
  ],
- "short_description": "Where to find Satan in GTA 6 and how to win: the encounter starts at a house in the north of Port Gellhorn, just up the road from the Kolt & Associates stash house. Go alone. Guides give different hours, but midnight to 1 AM fits all of them, and most say you need Chapter 2. If the garage is shut, drive off and come back later.\n\n📍 Map Spot #40 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIn the fight, clear the small enemies and only attack when his health bar turns red. If you lose, you can retry from the throne at the camp. Pick up the item next to the throne before you leave the camp.\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, Shacknews, GamesRadar+, PowerPyx, GTABase, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where to find Satan in GTA 6 and how to win: the encounter starts at a house in the north of Port Gellhorn, just up the road from the Kolt & Associates stash house. Look for 'Welcome to the Hell hole' painted on the front of the house. Go alone. Guides give different hours, but midnight to 1 AM fits all of them. Most say you need Chapter 2 (GamesRadar+: after the mission Breakfast Run); PowerPyx says any chapter. If the garage is shut, drive off and come back later.\n\n📍 Map Spot #40 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nAfter the fire, follow the path and the green doorways to reach him, and save your health for the fight. In the fight, clear the small enemies and only attack when his health bar turns red. If you lose, you can retry from the throne at the camp. Pick up the item next to the throne before you leave the camp.\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, Shacknews, GamesRadar+, PowerPyx, GTABase, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did you beat him? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Ya le ganaste? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -49,7 +49,7 @@
    "Cómo pelear con Satanás en GTA 6 (ubicación)",
    "Pelea con Satanás en GTA 6: dónde empieza"
   ],
-  "description": "Dónde está Satanás en GTA 6 y cómo ganarle: el encuentro empieza en una casa al norte de Port Gellhorn, muy cerca del escondite de Kolt & Associates. Ve solo. Las guías dan horarios distintos, pero de medianoche a 1 AM coincide con todas, y la mayoría dice que necesitas el capítulo 2. Si el garaje está cerrado, aléjate y vuelve más tarde.\n\n📍 Lugar #60 de nuestra serie del mapa de GTA 6.\n\nEn la pelea, elimina a los enemigos pequeños y atácalo solo cuando su barra de vida se ponga roja. Si pierdes, puedes reintentar desde el trono del campamento.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Dexerto, Shacknews, GamesRadar+, PowerPyx, GTABase, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde está Satanás en GTA 6 y cómo ganarle: el encuentro empieza en una casa en el norte de Port Gellhorn, muy cerca del escondite de Kolt & Associates. Busca la casa que tiene pintado al frente 'Welcome to the Hell hole'. Ve solo. Las guías dan horarios distintos, pero de medianoche a 1 AM coincide con todas. La mayoría dice que necesitas el capítulo 2 (GamesRadar+: después de la misión Breakfast Run); PowerPyx dice que cualquier capítulo. Si el garaje está cerrado, aléjate y vuelve más tarde.\n\n📍 Lugar #60 de nuestra serie del mapa de GTA 6.\n\nDespués del fuego, sigue el camino y las puertas verdes para llegar a él, y cuida tu salud para la pelea. En la pelea, elimina a los enemigos pequeños y atácalo solo cuando su barra de vida se ponga roja. Si pierdes, puedes reintentar desde el trono del campamento. Antes de irte del campamento, recoge el objeto que está junto al trono.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Dexerto, Shacknews, GamesRadar+, PowerPyx, GTABase, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Satanás GTA 6",
    "dónde está Satanás GTA 6",
@@ -131,7 +131,7 @@
     "Kolt"
    ],
    "keywords_es": [
-    "escondite"
+    "Kolt"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -592,7 +592,7 @@
     "seed": 4014
    },
    "headline_es": "SATANÁS EN GTA 6",
-   "text_es": "La pelea con Satanás en GTA 6 empieza al norte de Port Gellhorn.",
+   "text_es": "La pelea con Satanás en GTA 6 empieza en el norte de Port Gellhorn.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -613,46 +613,47 @@
    "chart": {
     "type": "map",
     "at": "Port Gellhorn",
-    "label": "Red garage",
+    "label": "'Hell Hole' house",
     "n": 1,
     "src": "Dexerto · GamesRadar+ · Shacknews",
     "dx": 0.012,
     "dy": -0.03
    },
    "headline_es": "PORT GELLHORN",
-   "text_es": "Busca la casa que está cerca del escondite.",
+   "text_es": "Busca la casa cerca de Kolt & Associates.",
    "chart_es": {
     "type": "map",
     "at": "Port Gellhorn",
-    "label": "Garaje rojo",
+    "label": "Casa 'Hell Hole'",
     "n": 1,
     "src": "Dexerto · GamesRadar+ · Shacknews",
     "dx": 0.012,
     "dy": -0.03,
     "locale": "es"
    },
-   "answer": true
+   "answer": true,
+   "say_es": "Busca la casa cerca de Kolt y Asociados."
   },
   {
    "headline": "STEP 1",
-   "text": "Step one: go alone, around midnight.",
+   "text": "Step one: go alone, between midnight and one.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 1,
     "of": 4,
-    "label": "Go alone at midnight",
+    "label": "Go alone, 12 to 1 AM",
     "sub": "Chapter 2 or later, guides say",
     "seed": 4015,
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    },
    "headline_es": "PASO 1",
-   "text_es": "Paso uno: ve solo, cerca de la medianoche.",
+   "text_es": "Paso uno: ve solo, de medianoche a la una.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
     "of": 4,
-    "label": "Ve solo a medianoche",
+    "label": "Ve solo, de 12 a 1 AM",
     "sub": "desde el capítulo 2, según las guías",
     "seed": 4015,
     "bg": "photo:media/official/port-gellhorn-06.jpg",
@@ -667,7 +668,7 @@
     "type": "countdown",
     "n": 2,
     "of": 4,
-    "label": "Red garage: get in",
+    "label": "Glowing red? Go in",
     "sub": "say you like the music, take the van",
     "seed": 4016,
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
@@ -678,7 +679,7 @@
     "type": "countdown",
     "n": 2,
     "of": 4,
-    "label": "Garaje rojo: entra",
+    "label": "¿Luz roja? Entra",
     "sub": "di que te gusta la música y sube",
     "seed": 4016,
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
@@ -725,7 +726,7 @@
     "bg": "photo:media/official/postcard-ambrosia-01.jpg"
    },
    "headline_es": "PASO 4",
-   "text_es": "Paso cuatro: elimina a los pequeños y atácalo cuando su barra se ponga roja.",
+   "text_es": "Paso cuatro: elimina a los enemigos pequeños y atácalo cuando su barra se ponga roja.",
    "chart_es": {
     "type": "countdown",
     "n": 4,
@@ -738,13 +739,13 @@
    }
   },
   {
-   "headline": "YOU KEEP IT MORE HEALTH",
+   "headline": "YOUR REWARD MORE HEALTH",
    "text": "Your reward: a permanent health boost.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "YOU KEEP IT",
+     "YOUR REWARD",
      "MORE HEALTH"
     ],
     "pink": [
@@ -754,12 +755,12 @@
     "sub": "a permanent boost",
     "bg": "vice"
    },
-   "headline_es": "TE LO QUEDAS MÁS SALUD",
+   "headline_es": "TU PREMIO MÁS SALUD",
    "text_es": "Tu premio: más salud para siempre.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "TE LO QUEDAS",
+     "TU PREMIO",
      "MÁS SALUD"
     ],
     "pink": [

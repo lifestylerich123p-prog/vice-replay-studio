@@ -44,9 +44,17 @@
   [
    "Cómo abrir el modo foto",
    "<p>Según las guías, el modo foto de GTA 6 se llama <b>Photo Studio</b> y está en el <b>menú de pausa</b> (Options en PS5, Menú en Xbox), al parecer desde el prólogo, sin desbloquear nada. No cambia el clima ni la hora: duerme antes en una cama del refugio si quieres una foto de noche (Beebom, Gfinity).</p>"
+  ],
+  [
+   "Cómo enderezar un carro volcado",
+   "<p>Bájate y camina contra el <b>costado</b> del carro hasta que Jason o Lucia empiece a empujar. Luego mantén presionado <b>cuadrado</b> en PS5 o <b>X</b> en Xbox con los controles normales (GamesRadar+, GTABase, Game8). ¿No empieza a empujar? Presiona el stick izquierdo (L3 en PS5, LS en Xbox) o prueba del otro lado (Gamer Tweak). ¿No se enderezó? Empujar gasta resistencia, así que espera unos segundos e inténtalo otra vez. Algunos vehículos grandes no se mueven, y enderezarlo no lo repara (GTABase, Gamer Tweak).</p>"
+  ],
+  [
+   "Cómo pescar sin que se te escape el pez",
+   "<p>Nunca recojas la línea mientras el pez pelea: Dexerto dice que es la razón principal por la que se escapan.</p><ol class=\"list\"><li><b>Lanza:</b> equipa la caña (mantén L1 o LB, en la sección de equipo), mantén L2 (LT), luego mantén R2 (RT) y suelta.</li><li><b>Atráelo:</b> gira despacio el stick derecho.</li><li><b>Engánchalo:</b> cuando vibre el control, presiona R2 (RT).</li><li><b>Cánsalo:</b> mueve el stick izquierdo en dirección contraria al pez hasta que se canse.</li><li><b>Recoge:</b> gira el stick derecho cuando descanse. Si vuelve a pelear, detente otra vez.</li></ol><p>Hay cañas gratis en el muelle detrás de la casa de Jason, en Key Lento (Dexerto, Game8).</p>"
   ]
  ],
- "note": "Los parches pueden cambiar detalles. Revisado el 24 de diciembre de 2026.",
+ "note": "Los parches pueden cambiar detalles. Revisado el 24 de diciembre de 2026. Voltear el carro y pescar se agregaron el 25 de diciembre de 2026.",
  "faq": [
   [
    "¿Cómo se cambia de personaje en GTA 6?",
@@ -63,6 +71,14 @@
   [
    "¿Hay truco para quitar el nivel de búsqueda en GTA 6?",
    "No se conoce ningún truco que lo baje: tienes que escapar y esconderte."
+  ],
+  [
+   "¿Cómo se voltea un carro en GTA 6?",
+   "Bájate, camina contra el carro hasta que tu personaje empiece a empujar y mantén cuadrado en PS5 o X en Xbox."
+  ],
+  [
+   "¿Cómo se pesca en GTA 6?",
+   "Lanza con L2 y R2, gira despacio el stick derecho, presiona R2 cuando vibre el control y nunca recojas mientras el pez pelea: mueve el stick izquierdo al lado contrario hasta que se canse."
   ]
  ],
  "sources": [
@@ -229,8 +245,36 @@
   [
    "Game8: How to Sell Cars",
    "https://game8.co/games/GTA-6/archives/638560"
+  ],
+  [
+   "GamesRadar+: how to flip your car",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/"
+  ],
+  [
+   "GTABase: push a car and flip it over",
+   "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6"
+  ],
+  [
+   "Gamer Tweak: how to push and flip a car",
+   "https://gamertweak.com/how-to-push-flip-car-gta-6/"
+  ],
+  [
+   "Dexerto: fishing",
+   "https://www.dexerto.com/wikis/gta-6/activities/fishing/"
+  ],
+  [
+   "GTABase: how to fish",
+   "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6"
+  ],
+  [
+   "Shacknews: how to go fishing",
+   "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6"
+  ],
+  [
+   "Game8: fishing guide",
+   "https://game8.co/games/GTA-6/archives/638719"
   ]
  ],
- "modified": "2026-12-24",
+ "modified": "2026-12-25",
  "rechecked": "2026-12-24"
 }

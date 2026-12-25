@@ -1743,6 +1743,221 @@
    "videos": [
     "gta6-rare-car-locations-guide"
    ]
+  },
+  {
+   "id": "alien-secret-base",
+   "cat": "eggs",
+   "at": "Hamlet",
+   "dx": 0.004,
+   "dy": 0.052,
+   "src": [
+    "GTABase",
+    "Game8",
+    "PC Gamer",
+    "GamesRadar+",
+    "VICE"
+   ],
+   "en": {
+    "t": "The alien's secret base",
+    "d": "A fenced building with a tall radio tower, south of Hamlet and west of the river. First the UFO has to take you, then sleep until the dream shows you the door code. Turn the four lights green and never use the middle door."
+   },
+   "es": {
+    "t": "Base secreta del alien",
+    "d": "Un edificio cercado con una torre de radio alta, al sur de Hamlet y al oeste del río. Primero te tiene que llevar el OVNI; después duerme hasta que el sueño te muestre el código. Pon las cuatro luces en verde y nunca uses la puerta del medio."
+   },
+   "aliases": [
+    "alien",
+    "ufo",
+    "ovni",
+    "extraterrestre",
+    "secret base"
+   ],
+   "videos": [
+    "gta6-alien-base-where"
+   ]
+  },
+  {
+   "id": "satan-circles-of-hell",
+   "cat": "eggs",
+   "at": "Port Gellhorn",
+   "dx": 0.012,
+   "dy": -0.03,
+   "src": [
+    "Dexerto",
+    "GTABase",
+    "GamesRadar+",
+    "PowerPyx",
+    "VICE",
+    "Shacknews"
+   ],
+   "en": {
+    "t": "Satan fight (Circles of Hell)",
+    "d": "A house in the north of Port Gellhorn, near the Kolt & Associates stash house, with 'Welcome to the Hell hole' on the front. Go alone; it only starts when the garage is open and glowing red. The pin marks the area, not the door.",
+    "when": "Midnight to 1 AM"
+   },
+   "es": {
+    "t": "Pelea con Satanás (Circles of Hell)",
+    "d": "Una casa en el norte de Port Gellhorn, cerca del escondite de Kolt & Associates, con 'Welcome to the Hell hole' al frente. Ve solo; solo empieza cuando el garaje está abierto y brilla en rojo. El pin marca la zona, no la puerta.",
+    "when": "De 12 a 1 de la madrugada"
+   },
+   "aliases": [
+    "satan",
+    "satanas",
+    "diablo",
+    "devil",
+    "hell"
+   ],
+   "videos": [
+    "gta6-satan-fight-where"
+   ]
+  },
+  {
+   "id": "1010-cheetah-garage",
+   "cat": "cars",
+   "at": "Salton",
+   "dx": 0.022,
+   "dy": 0.058,
+   "src": [
+    "PowerPyx",
+    "VICE",
+    "Shacknews",
+    "GamesRadar+",
+    "GTABase"
+   ],
+   "en": {
+    "t": "1010 garage and custom Cheetah",
+    "d": "Southside Storage, at the south end of Salton, just north of Slator Towing. Open the 1010 x Grotti post in Snapmatic (Chapter 3), photograph the five murals and enter 1010."
+   },
+   "es": {
+    "t": "Garaje 1010 y Cheetah especial",
+    "d": "Southside Storage, en el extremo sur de Salton, justo al norte de Slator Towing. Abre la publicación de 1010 x Grotti en Snapmatic (capítulo 3), fotografía los cinco murales y marca 1010."
+   },
+   "aliases": [
+    "1010",
+    "murals",
+    "murales",
+    "cheetah",
+    "grotti",
+    "southside storage"
+   ],
+   "videos": [
+    "gta6-1010-murals-trigger"
+   ]
+  },
+  {
+   "id": "pegassi-infernus",
+   "cat": "cars",
+   "at": "Crosstown",
+   "dx": -0.006,
+   "dy": 0.006,
+   "src": [
+    "PC Gamer",
+    "GTABase",
+    "PowerPyx"
+   ],
+   "en": {
+    "t": "Pegassi Infernus (police garage)",
+    "d": "On the floor with the big painted 7 in the police garage in southwest Crosstown. Get Randy's tip first (Wish List, Chapter 3). There are police inside. Stair door on the south side: code 5270. Key Cloner, Advanced Tracker: drive fast."
+   },
+   "es": {
+    "t": "Pegassi Infernus (garaje de la policía)",
+    "d": "En el piso con el 7 grande pintado del garaje de la policía, en el suroeste de Crosstown. Consigue primero la pista de Randy (lista de deseos, capítulo 3). Adentro hay policías. Puerta de la escalera del lado sur: código 5270. Clonador de llaves y rastreador avanzado: maneja rápido."
+   },
+   "aliases": [
+    "infernus",
+    "pegassi",
+    "police garage"
+   ],
+   "videos": [
+    "gta6-pegassi-infernus-where"
+   ]
+  },
+  {
+   "id": "grotti-itali-rsx",
+   "cat": "cars",
+   "at": "Bayside",
+   "dx": -0.006,
+   "src": [
+    "PowerPyx",
+    "GTABase",
+    "VICE",
+    "Game8",
+    "Dexerto"
+   ],
+   "en": {
+    "t": "Grotti Itali RSX (Status Auto Imports)",
+    "d": "It can be parked inside the Status Auto Imports showroom, in the west of Bayside. Not there? Save, reload and check again. Key Cloner, Advanced Tracker: drive fast."
+   },
+   "es": {
+    "t": "Grotti Itali RSX (Status Auto Imports)",
+    "d": "Puede estar dentro de la agencia Status Auto Imports, en el oeste de Bayside. ¿No está? Guarda, recarga la partida y vuelve. Clonador de llaves y rastreador avanzado: maneja rápido."
+   },
+   "aliases": [
+    "itali",
+    "rsx",
+    "grotti",
+    "status auto imports"
+   ],
+   "videos": [
+    "gta6-itali-rsx-where"
+   ]
+  },
+  {
+   "id": "moses-karin-futo",
+   "cat": "cars",
+   "at": "Draper Island",
+   "dy": 0.012,
+   "src": [
+    "PowerPyx",
+    "GTABase",
+    "Game8"
+   ],
+   "en": {
+    "t": "Karin Futo (the one Moses wants)",
+    "d": "Locked up at the docks, on the south edge of Draper Island, in the garage area at the west end. Chapter 2, after Daily Driver, once you've brought Moses the Yosemite 1500. Park before the gates, jump the fences and go in through the back door."
+   },
+   "es": {
+    "t": "Karin Futo (el que pide Moses)",
+    "d": "En una bodega de los muelles, en la orilla sur de Draper Island, en los garajes del lado oeste. Capítulo 2, después de Daily Driver, cuando ya le llevaste la Yosemite 1500 a Moses. Estaciona antes de la entrada, salta las cercas y entra por la puerta de atrás."
+   },
+   "aliases": [
+    "futo",
+    "karin",
+    "moses"
+   ],
+   "videos": [
+    "gta6-karin-futo-where"
+   ]
+  },
+  {
+   "id": "blazin-phoenix",
+   "cat": "cars",
+   "at": "Key Lento",
+   "dx": 0.016,
+   "dy": -0.004,
+   "src": [
+    "PowerPyx",
+    "GTABase",
+    "XboxPlay"
+   ],
+   "en": {
+    "t": "Blazin' Phoenix (Cal's reward)",
+    "d": "Behind Coastal Auto Care, only after you finish all of Cal's fishing challenges (the last fish is a giant cobia). Wait for his call, then talk to Joey."
+   },
+   "es": {
+    "t": "Blazin' Phoenix (premio de Cal)",
+    "d": "Detrás de Coastal Auto Care, solo cuando completas todos los retos de pesca de Cal (el último pez es una cobia gigante). Espera su llamada y habla con Joey."
+   },
+   "aliases": [
+    "phoenix",
+    "imponte",
+    "cal",
+    "fishing",
+    "pesca"
+   ],
+   "videos": [
+    "gta6-phoenix-where"
+   ]
   }
  ]
 }

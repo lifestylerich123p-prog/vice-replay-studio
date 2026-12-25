@@ -20,7 +20,7 @@
   "GTA 6 In The Beginning trophy: where to go 🏆 #GTA6 #Shorts",
   "GTA 6 Ocean Beach hotel + hidden trophy 🏆 #GTA6 #Shorts"
  ],
- "short_description": "How to get the hidden trophy In The Beginning in GTA 6: go to the Ocean View Hotel on Shore Drive in Ocean Beach, the hotel that returns from GTA Vice City. At the rooftop bar, order an Apple Martini and drink it standing next to the bar. The trophy text only says to enjoy a cocktail with a view on Ocean Beach.\n\n📍 Map Spot #44 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nCheats turn trophies off, so don't use them for this one.\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, Game8, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "How to get the hidden trophy In The Beginning in GTA 6: go to the Ocean View Hotel on Shore Drive in Ocean Beach. At the rooftop bar, order an Apple Martini and drink it standing next to the bar. The trophy text only says to enjoy a cocktail with a view on Ocean Beach.\n\n📍 Map Spot #44 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nCheats turn trophies off, so don't use them for this one.\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, Game8, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Got the trophy? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Ya tienes el trofeo? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -46,9 +46,9 @@
   "title_options": [
    "Ocean View Hotel en GTA 6: el trofeo oculto 🏆 #GTA6",
    "Trofeo In The Beginning en GTA 6: dónde ir",
-   "GTA 6: el hotel de Vice City y su trofeo"
+   "GTA 6: trofeo oculto en un hotel de Ocean Beach 🏆"
   ],
-  "description": "Cómo conseguir el trofeo oculto In The Beginning en GTA 6: ve al Ocean View Hotel, en Shore Drive, Ocean Beach, el hotel que regresa de GTA Vice City. En el bar de la azotea pide un Apple Martini y tómatelo junto a la barra. El texto del trofeo solo habla de disfrutar un cóctel con vista en Ocean Beach.\n\n📍 Lugar #67 de nuestra serie del mapa de GTA 6.\n\nLos trucos apagan los trofeos: no los uses para este.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, Game8, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Cómo conseguir el trofeo oculto In The Beginning en GTA 6: ve al Ocean View Hotel, en Shore Drive, Ocean Beach. En el bar de la azotea pide un Apple Martini y tómatelo junto a la barra. El texto del trofeo solo habla de disfrutar un cóctel con vista en Ocean Beach.\n\n📍 Lugar #67 de nuestra serie del mapa de GTA 6.\n\nLos trucos desactivan los trofeos: no los uses para este.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, Game8, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Ocean View Hotel GTA 6",
    "trofeo In The Beginning GTA 6",
@@ -68,7 +68,7 @@
  "recipe_version": 2,
  "claims": [
   {
-   "claim": "The Ocean View Hotel is in Ocean Beach and returns from GTA Vice City",
+   "claim": "The Ocean View Hotel is on Shore Drive in Ocean Beach",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -280,34 +280,34 @@
    "answer": true
   },
   {
-   "headline": "FROM VICE CITY IT'S BACK",
-   "text": "Yes, it's the hotel from GTA Vice City.",
+   "headline": "ON SHORE DRIVE",
+   "text": "You'll find it on Shore Drive.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "FROM VICE CITY",
-     "IT'S BACK"
+     "ON SHORE DRIVE",
+     "OCEAN BEACH"
     ],
     "pink": [
-     "IT'S BACK"
+     "ON SHORE DRIVE"
     ],
     "seed": 4020,
-    "bg": "photo:media/official/vice-city-26.jpg"
+    "bg": "vice"
    },
-   "headline_es": "EL DE VICE CITY",
-   "text_es": "Sí, es el hotel de GTA Vice City.",
+   "headline_es": "EN SHORE DRIVE",
+   "text_es": "Lo encuentras en Shore Drive.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "EL DE VICE CITY",
-     "ESTÁ DE VUELTA"
+     "EN SHORE DRIVE",
+     "OCEAN BEACH"
     ],
     "pink": [
-     "ESTÁ DE VUELTA"
+     "EN SHORE DRIVE"
     ],
     "seed": 4020,
-    "bg": "photo:media/official/vice-city-26.jpg",
+    "bg": "vice",
     "locale": "es"
    }
   },
@@ -320,7 +320,7 @@
     "n": 1,
     "of": 2,
     "label": "Rooftop bar",
-    "sub": "not just any bar",
+    "sub": "not the pool bar",
     "seed": 4021,
     "bg": "photo:media/official/vice-city-22.jpg"
    },
@@ -331,7 +331,7 @@
     "n": 1,
     "of": 2,
     "label": "Bar de la azotea",
-    "sub": "no sirve cualquiera",
+    "sub": "no el de la piscina",
     "seed": 4021,
     "bg": "photo:media/official/vice-city-22.jpg",
     "locale": "es"
@@ -411,15 +411,15 @@
     "bg": "vice"
    },
    "headline_es": "SIN TRUCOS",
-   "text_es": "Eso sí, sin trucos: apagan los trofeos.",
+   "text_es": "Y sin trucos: desactivan los trofeos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "SIN TRUCOS",
-     "APAGAN LOS TROFEOS"
+     "DESACTIVAN TROFEOS"
     ],
     "pink": [
-     "APAGAN LOS TROFEOS"
+     "DESACTIVAN TROFEOS"
     ],
     "seed": 4024,
     "bg": "vice",

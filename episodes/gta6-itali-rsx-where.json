@@ -20,7 +20,7 @@
   "Where to find the Itali RSX in GTA 6 🏎️ #GTA6 #Shorts",
   "GTA 6 Itali RSX: steal it from the dealership 🏎️ #GTA6 #Shorts"
  ],
- "short_description": "Where to find the Grotti Itali RSX in GTA 6: it can be parked inside Status Auto Imports, the luxury showroom in the west of Bayside, Vice City. Nobody sells you the cars there, but you can take one. You need the Key Cloner. Not there? Leave, save and come back later.\n\n📍 Map Spot #43 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIt has an Advanced Tracker, so keep your speed up. Registering it costs $40,650, and cars with an Advanced Tracker can't be registered before Chapter 4.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, VICE, Game8, Dexerto, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where to find the Grotti Itali RSX in GTA 6: it can be parked inside Status Auto Imports, the luxury showroom in the west of Bayside, Vice City. Nobody sells you the cars there, but you can take one. You need the Key Cloner. Not there? Save, reload and check again.\n\n📍 Map Spot #43 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIt has an Advanced Tracker, so keep your speed up. Registering it costs $40,650, and cars with an Advanced Tracker can't be registered before Chapter 4.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, VICE, Game8, Dexerto, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Was the Itali there? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Estaba el Itali? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "Itali RSX en GTA 6: ubicación en la agencia",
    "Cómo conseguir el Itali RSX en GTA 6"
   ],
-  "description": "Dónde está el Grotti Itali RSX en GTA 6: puede estar adentro de Status Auto Imports, la agencia de carros de lujo al oeste de Bayside, en Vice City. Nadie te vende los carros, pero te puedes llevar uno. Necesitas el clonador de llaves. ¿No está? Vete, guarda y vuelve más tarde.\n\n📍 Lugar #65 de nuestra serie del mapa de GTA 6.\n\nTiene rastreador avanzado: no bajes la velocidad. Registrarlo cuesta $40,650, y los carros con rastreador avanzado no se pueden registrar antes del capítulo 4.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, VICE, Game8, Dexerto, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde está el Grotti Itali RSX en GTA 6: puede estar adentro de Status Auto Imports, la agencia de carros de lujo en el oeste de Bayside, en Vice City. Nadie te vende los carros, pero te puedes llevar uno. Necesitas el clonador de llaves. ¿No está? Guarda, recarga la partida y vuelve.\n\n📍 Lugar #65 de nuestra serie del mapa de GTA 6.\n\nTiene rastreador avanzado: no bajes la velocidad. Registrarlo cuesta $40,650, y los carros con rastreador avanzado no se pueden registrar antes del capítulo 4.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, VICE, Game8, Dexerto, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Itali RSX GTA 6",
    "dónde está el Itali RSX GTA 6",
@@ -66,7 +66,10 @@
   "https://game8.co/games/GTA-6/archives/639125",
   "https://www.gtabase.com/vehicles/gta-6/itali-rsx",
   "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/grotti-itali-rsx/",
-  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/"
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+  "https://www.gtabase.com/gta-6/map/?feature=car-dealership",
+  "https://game8.co/games/GTA-6/archives/638109",
+  "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6"
  ],
  "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: corner of the showroom and exit route (guides differ), the Vespucci Island car (a custom version with another tracker).",
  "proposal_id": "dec25-january:gta6-itali-rsx-where",
@@ -128,7 +131,6 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "Key Cloner",
     "Chapter 3"
    ],
    "wording": "hedged",
@@ -172,7 +174,8 @@
     }
    ],
    "keywords_es": [
-    "clonador"
+    "capítulo tres",
+    "capítulo 3"
    ]
   },
   {
@@ -345,6 +348,108 @@
      }
     }
    ]
+  },
+  {
+   "claim": "Scan the car with WAiNK, then start it with the Key Cloner",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "scan the car"
+   ],
+   "keywords_es": [
+    "escanea el carro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=car-dealership",
+     "type": "guide",
+     "published": "2026-10-06",
+     "publisher": "GTABase",
+     "copies": null,
+     "checked": "direct",
+     "supports": "scan the car with the WAiNK app, start it with the Key Cloner",
+     "quote": "scan the car with the WAiNK app, start it with the Key Cloner",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0d4dbffbf74e821c",
+      "q": "59f3f76d3b4e",
+      "fetched": "2026-12-25T14:30:04Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "checked": "direct",
+     "supports": "You can then steal it with the key cloner",
+     "quote": "You can then steal it with the key cloner",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "53dad6502eb8869b",
+      "q": "645aa1254809",
+      "fetched": "2026-12-25T14:30:03Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cars with an Advanced Tracker can't be registered before Chapter 4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 4"
+   ],
+   "keywords_es": [
+    "capítulo cuatro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "publisher": "Game8",
+     "copies": null,
+     "checked": "direct",
+     "supports": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4",
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "604b187175b8c62f",
+      "q": "181155bd07ef",
+      "fetched": "2026-12-20T15:02:23Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "publisher": "GTABase",
+     "copies": null,
+     "checked": "direct",
+     "supports": "reach Chapter 4 of the main story",
+     "quote": "reach Chapter 4 of the main story",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "a5a9dcb1b1064019",
+      "q": "5a9b6beae68e",
+      "fetched": "2026-12-25T05:43:15Z"
+     }
+    }
+   ]
   }
  ],
  "short": [
@@ -391,7 +496,7 @@
     "dx": -0.006
    },
    "headline_es": "BAYSIDE",
-   "text_es": "Se llama Status Auto Imports, al oeste de Bayside.",
+   "text_es": "Es Status Auto Imports, en el oeste de Bayside.",
    "chart_es": {
     "type": "map",
     "at": "Bayside",
@@ -438,7 +543,7 @@
     "n": 2,
     "of": 3,
     "label": "Scan it, clone it",
-    "sub": "with the WAiNK app",
+    "sub": "WAiNK + Key Cloner",
     "seed": 4003,
     "bg": "photo:media/official/vice-city-11.jpg"
    },
@@ -449,7 +554,7 @@
     "n": 2,
     "of": 3,
     "label": "Escanea y clona",
-    "sub": "con la app WAiNK",
+    "sub": "WAiNK + clonador",
     "seed": 4003,
     "bg": "photo:media/official/vice-city-11.jpg",
     "locale": "es"
@@ -483,7 +588,7 @@
   },
   {
    "headline": "TO KEEP IT $40,650",
-   "text": "Keeping it costs forty thousand, six hundred and fifty dollars.",
+   "text": "You can keep it in Chapter 4, for over forty thousand dollars.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -495,10 +600,10 @@
      "$40,650"
     ],
     "seed": 4005,
-    "sub": "to register it"
+    "sub": "not before Chapter 4"
    },
    "headline_es": "PARA QUEDÁRTELO $40,650",
-   "text_es": "Quedártelo cuesta cuarenta mil seiscientos cincuenta dólares.",
+   "text_es": "Te lo quedas en el capítulo cuatro, por más de cuarenta mil.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -509,7 +614,7 @@
      "$40,650"
     ],
     "seed": 4005,
-    "sub": "por registrarlo",
+    "sub": "desde el capítulo 4",
     "locale": "es"
    },
    "result": true

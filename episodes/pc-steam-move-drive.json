@@ -40,7 +40,7 @@
    "¿Disco lleno en tu PC? Mueve el juego 💾",
    "Mueve un juego de Steam a otro disco en tu PC 💾"
   ],
-  "description": "¿Disco lleno? Puedes pasar un juego de Steam a otro disco de la misma PC sin descargarlo de nuevo.\n\n1. Agrega el otro disco a Steam: Parámetros > Almacenamiento y el botón +.\n2. En tu biblioteca, haz clic derecho en el juego y elige Propiedades.\n3. Abre Archivos instalados y haz clic en «Mover carpeta de instalación».\n4. Elige el otro disco.\n\nPara mover varios juegos, quédate en Parámetros > Almacenamiento, elige el disco donde están, selecciona los juegos y haz clic en Mover.\n\nMover un juego no es lo mismo que mover Steam completo: para eso, Steam recomienda hacer antes una copia de seguridad de la carpeta steamapps.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam.",
+  "description": "¿Disco lleno? Puedes pasar un juego de Steam a otro disco de la misma PC sin descargarlo de nuevo.\n\n1. Agrega el otro disco a Steam: Configuraciones > Almacenamiento y el botón + (en el español de España, el menú se llama Parámetros).\n2. En tu biblioteca, haz clic derecho en el juego y elige Propiedades.\n3. Abre Archivos instalados y haz clic en «Mover carpeta de instalación».\n4. Elige el otro disco.\n\nPara mover varios juegos, quédate en Configuraciones > Almacenamiento, elige el disco donde están, selecciona los juegos y haz clic en Mover.\n\nMover un juego no es lo mismo que mover Steam completo: para eso, Steam recomienda hacer antes una copia de seguridad de la carpeta steamapps.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam.",
   "tags": [
    "mover juego de steam a otro disco",
    "disco lleno pc",
@@ -164,6 +164,24 @@
       "q": "42ca236b13b5",
       "fetched": "2026-12-25T14:42:26Z"
      }
+    },
+    {
+     "url": "https://help.steampowered.com/es-419/faqs/view/4BD4-4528-6B2E-8327",
+     "type": "official",
+     "published": null,
+     "publisher": "Steam Support",
+     "copies": null,
+     "checked": "direct",
+     "supports": "crear una nueva ruta seleccionando el botón \"+\" ubicado en la parte superior",
+     "quote": "crear una nueva ruta seleccionando el botón \"+\" ubicado en la parte superior",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "992b825cf0110a44",
+      "q": "38be976fb36f",
+      "fetched": "2026-12-25T15:04:44Z"
+     }
     }
    ]
   },
@@ -258,7 +276,7 @@
   },
   {
    "headline": "PRESS +",
-   "text": "First add the other drive: Settings, Storage, the plus button.",
+   "text": "First add the other drive in Steam: Settings, Storage, the plus button.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -274,7 +292,7 @@
     "src": "Steam Support"
    },
    "headline_es": "ALMACENAMIENTO BOTÓN +",
-   "text_es": "Primero agrega el otro disco: Parámetros, Almacenamiento y el botón de más.",
+   "text_es": "Agrega el otro disco en Steam: Configuraciones, Almacenamiento y el signo más.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -293,7 +311,7 @@
   },
   {
    "headline": "PROPERTIES",
-   "text": "Now right-click the game, open Properties, then Installed Files.",
+   "text": "In your Library, right-click the game, open Properties, then Installed Files.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -309,7 +327,7 @@
     "src": "Steam Support"
    },
    "headline_es": "CLIC DERECHO PROPIEDADES",
-   "text_es": "Ahora haz clic derecho en el juego, abre Propiedades y luego Archivos instalados.",
+   "text_es": "En tu biblioteca, haz clic derecho en el juego, abre Propiedades y luego Archivos instalados.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

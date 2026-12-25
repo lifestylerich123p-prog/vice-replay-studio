@@ -20,7 +20,7 @@
   "GTA 6 alien base location + door code 👽 #GTA6 #Shorts",
   "How to rescue the alien in GTA 6 👽 #GTA6 #Shorts"
  ],
- "short_description": "Where the alien is in GTA 6: in a secret base under a tall radio tower, just south of Hamlet and west of the river. First you have to be taken by the UFO: alone, at night, in Chapter 2 or later. Then sleep as the same character until the dream comes and count the lines in each symbol above the keypad. That's your door code, and it can be different in your game, so don't copy one from a guide.\n\n📍 Map Spot #38 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nRam the gate or shoot the padlock to get in. Two guides say to bring both Jason and Lucia so both get the boost, but reports conflict: save first.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, Game8, PC Gamer, Dexerto, GTABase, GamesRadar+ (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where the alien is in GTA 6: in a secret base under a tall radio tower, just south of Hamlet and west of the river. First, get taken by the UFO: alone, at night, in Chapter 2 or later. Look for an abandoned car with flashing lights on the road northwest of the Starlet Motel (it can also appear elsewhere in Kelly County). Follow the clothes into the woods, help the woman, then go back to the car. Then sleep as the same character until the dream comes. In the dream, crouch and move slowly past the eggs to reach the keypad, and count the lines in each symbol above the keypad. That's your door code, and it can be different in your game, so don't copy one from a guide.\n\n📍 Map Spot #38 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nRam the gate or shoot the padlock to get in. One guide (GTABase) calls the lights blue. Two guides (VICE and Gamer Tweak) say to bring both Jason and Lucia to the rescue so both get the boost. The others don't mention it, so save first.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, Game8, PC Gamer, Dexerto, GTABase, GamesRadar+, Gamer Tweak (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did you rescue it? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Ya lo rescataste? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -49,7 +49,7 @@
    "Base secreta del alien en GTA 6: ubicación",
    "Cómo rescatar al alien en GTA 6"
   ],
-  "description": "Dónde está el alien en GTA 6: en una base secreta bajo una torre de radio alta, al sur de Hamlet y al oeste del río. Primero te tiene que llevar el OVNI: solo, de noche, desde el capítulo 2. Luego duerme con el mismo personaje hasta que llegue el sueño y cuenta las líneas de cada símbolo. Ese es tu código, y puede ser distinto en tu partida.\n\n📍 Lugar #58 de nuestra serie del mapa de GTA 6.\n\nDos guías dicen que lleves a Jason y a Lucia para que los dos reciban la mejora, pero los reportes no coinciden: guarda antes.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, Game8, PC Gamer, Dexerto, GTABase, GamesRadar+ (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde está el alien en GTA 6: en una base secreta bajo una torre de radio alta, al sur de Hamlet y al oeste del río. Primero te tiene que llevar el OVNI: solo, de noche, desde el capítulo 2. Busca un carro abandonado con las luces parpadeando en la carretera al noroeste del Starlet Motel (también puede aparecer en otros puntos de Kelly County). Sigue la ropa hasta el bosque, ayuda a la mujer y vuelve al carro. Luego duerme con el mismo personaje hasta que llegue el sueño. En el sueño, agáchate y pasa despacio entre los huevos para llegar al teclado, y cuenta las líneas de cada símbolo. Ese es tu código, y puede ser distinto en tu partida: no copies un código de internet. Para entrar a la base, choca contra el portón con un carro o dispárale al candado.\n\n📍 Lugar #58 de nuestra serie del mapa de GTA 6.\n\nUna guía (GTABase) dice que las luces son azules. Dos guías (VICE y Gamer Tweak) dicen que lleves a Jason y a Lucia al rescate para que los dos reciban la mejora. Las demás no lo mencionan, así que guarda antes.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, Game8, PC Gamer, Dexerto, GTABase, GamesRadar+, Gamer Tweak (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "alien GTA 6",
    "dónde está el alien GTA 6",
@@ -265,14 +265,14 @@
    ]
   },
   {
-   "claim": "Match all four lights inside",
+   "claim": "Turn all four lights inside green",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "lights match"
+    "lights green"
    ],
    "keywords_es": [
-    "luces iguales"
+    "luces en verde"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -592,7 +592,7 @@
     "n": 1,
     "of": 4,
     "label": "Get taken by the UFO",
-    "sub": "go alone, at night",
+    "sub": "at night, near Starlet Motel",
     "seed": 4008,
     "bg": "photo:media/official/ambrosia-02.jpg"
    },
@@ -603,7 +603,7 @@
     "n": 1,
     "of": 4,
     "label": "Que te lleve el OVNI",
-    "sub": "solo y de noche",
+    "sub": "de noche, cerca del Starlet Motel",
     "seed": 4008,
     "bg": "photo:media/official/ambrosia-02.jpg",
     "locale": "es"
@@ -618,7 +618,7 @@
     "n": 2,
     "of": 4,
     "label": "Sleep and dream",
-    "sub": "count the lines: that's your code",
+    "sub": "same character, count the lines",
     "seed": 4009,
     "bg": "photo:media/official/grassrivers-05.jpg"
    },
@@ -629,7 +629,7 @@
     "n": 2,
     "of": 4,
     "label": "Duerme y sueña",
-    "sub": "cuenta las líneas: es tu código",
+    "sub": "mismo personaje, cuenta las líneas",
     "seed": 4009,
     "bg": "photo:media/official/grassrivers-05.jpg",
     "locale": "es"
@@ -637,25 +637,25 @@
   },
   {
    "headline": "STEP 3",
-   "text": "Inside, make all four lights match.",
+   "text": "Inside, turn all four lights green.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 3,
     "of": 4,
-    "label": "Match the lights",
-    "sub": "all four, same color",
+    "label": "Turn the lights green",
+    "sub": "all four, then the lever",
     "seed": 4010,
     "bg": "photo:media/official/mount-kalaga-04.jpg"
    },
    "headline_es": "PASO 3",
-   "text_es": "Adentro, pon las cuatro luces iguales.",
+   "text_es": "Adentro, pon las cuatro luces en verde.",
    "chart_es": {
     "type": "countdown",
     "n": 3,
     "of": 4,
-    "label": "Iguala las luces",
-    "sub": "las cuatro del mismo color",
+    "label": "Luces en verde",
+    "sub": "las cuatro, luego la palanca",
     "seed": 4010,
     "bg": "photo:media/official/mount-kalaga-04.jpg",
     "locale": "es"
@@ -663,25 +663,25 @@
   },
   {
    "headline": "STEP 4",
-   "text": "Take the milk to the right door. Never the middle one.",
+   "text": "Carry the milk from the left door to the right. Never the middle.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 4,
     "of": 4,
-    "label": "Milk: right door",
+    "label": "Milk: left door to right",
     "sub": "never the middle door",
     "seed": 4011,
     "bg": "photo:media/official/mount-kalaga-02.jpg"
    },
    "headline_es": "PASO 4",
-   "text_es": "Lleva la leche a la puerta derecha. Nunca la del medio.",
+   "text_es": "Lleva la leche de la puerta izquierda a la derecha. Nunca la del medio.",
    "chart_es": {
     "type": "countdown",
     "n": 4,
     "of": 4,
-    "label": "Leche: puerta derecha",
-    "sub": "nunca la del medio",
+    "label": "Leche: izquierda a derecha",
+    "sub": "nunca la puerta del medio",
     "seed": 4011,
     "bg": "photo:media/official/mount-kalaga-02.jpg",
     "locale": "es"
@@ -701,7 +701,7 @@
      "THEN RUN"
     ],
     "seed": 4012,
-    "sub": "gas drains your health"
+    "sub": "heal first: gas drains health"
    },
    "headline_es": "TOMA AL ALIEN Y CORRE",
    "text_es": "Toma al alien y corre, porque el gas te quita vida.",
@@ -715,7 +715,7 @@
      "Y CORRE"
     ],
     "seed": 4012,
-    "sub": "el gas te quita vida",
+    "sub": "cúrate antes de tomarlo",
     "locale": "es"
    }
   },

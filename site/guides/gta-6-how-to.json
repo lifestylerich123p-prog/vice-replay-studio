@@ -44,9 +44,17 @@
   [
    "How to open photo mode",
    "<p>According to guides, GTA 6's photo mode is called <b>Photo Studio</b> and sits in the <b>pause menu</b> (Options on PS5, Menu on Xbox), reportedly from the prologue with no unlock. It can't change the weather or time of day, so <a href=\"#how-to-skip-time\">sleep in a safehouse bed</a> first for a night shot (Beebom, Gfinity).</p>"
+  ],
+  [
+   "How to flip your car back over",
+   "<p>Get out and walk into the <b>side</b> of the car until Jason or Lucia starts pushing. Then hold <b>Square</b> on PS5 or <b>X</b> on Xbox with the default controls (GamesRadar+, GTABase, Game8). The push doesn't start? Click the left stick (L3 on PS5, LS on Xbox) or try the other side (Gamer Tweak). It didn't turn? Pushing uses stamina, so wait a few seconds and try again. Some big vehicles won't move, and flipping the car doesn't repair it (GTABase, Gamer Tweak).</p>"
+  ],
+  [
+   "How to catch a fish without losing it",
+   "<p>Never reel while the fish is fighting: Dexerto says that's the main reason they escape.</p><ol class=\"list\"><li><b>Cast:</b> equip the rod (hold L1 or LB, under Equipment), hold L2 (LT), then hold R2 (RT) and release.</li><li><b>Tempt a bite:</b> turn the right stick slowly.</li><li><b>Hook it:</b> when the controller shakes, press R2 (RT).</li><li><b>Tire it out:</b> push the left stick against the way it swims until it gets tired.</li><li><b>Reel:</b> turn the right stick when it rests. If it fights again, stop again.</li></ol><p>There are free rods on the dock behind Jason's house in Key Lento (Dexerto, Game8).</p>"
   ]
  ],
- "note": "Patches can change details. Checked December 24, 2026.",
+ "note": "Patches can change details. Checked December 24, 2026. Flipping a car and fishing added December 25, 2026.",
  "faq": [
   [
    "How do you switch characters in GTA 6?",
@@ -63,6 +71,14 @@
   [
    "Is there a cheat to lose your wanted level in GTA 6?",
    "No known cheat lowers your wanted level; you have to escape and lay low."
+  ],
+  [
+   "How do you flip a car over in GTA 6?",
+   "Get out, walk into the car until your character starts pushing, then hold Square on PS5 or X on Xbox."
+  ],
+  [
+   "How do you catch fish in GTA 6?",
+   "Cast with L2 and R2, turn the right stick slowly, press R2 when the controller shakes and never reel while the fish is fighting: push the left stick the opposite way until it tires."
   ]
  ],
  "sources": [
@@ -225,9 +241,37 @@
   [
    "Game8: How to Sell Cars",
    "https://game8.co/games/GTA-6/archives/638560"
+  ],
+  [
+   "GamesRadar+: how to flip your car",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/"
+  ],
+  [
+   "GTABase: push a car and flip it over",
+   "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6"
+  ],
+  [
+   "Gamer Tweak: how to push and flip a car",
+   "https://gamertweak.com/how-to-push-flip-car-gta-6/"
+  ],
+  [
+   "Dexerto: fishing",
+   "https://www.dexerto.com/wikis/gta-6/activities/fishing/"
+  ],
+  [
+   "GTABase: how to fish",
+   "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6"
+  ],
+  [
+   "Shacknews: how to go fishing",
+   "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6"
+  ],
+  [
+   "Game8: fishing guide",
+   "https://game8.co/games/GTA-6/archives/638719"
   ]
  ],
  "pair": "como-hacer-gta-6",
- "modified": "2026-12-24",
+ "modified": "2026-12-25",
  "rechecked": "2026-12-24"
 }

@@ -20,7 +20,7 @@
   "Where to find the Pegassi Infernus in GTA 6 🏎️ #GTA6 #Shorts",
   "GTA 6 Infernus: police garage code 5270 🏎️ #GTA6 #Shorts"
  ],
- "short_description": "Where to find the Pegassi Infernus in GTA 6: on the 7th floor of the police garage in southwest Crosstown, Vice City. Randy sends you the tip as part of his Wish List in Chapter 3, and guides say the car only shows up after it. Use the stair door on the south side (code 5270) and climb to the floor with the big painted 7. You need the Key Cloner. It has an Advanced Tracker, so keep your speed up.\n\n📍 Map Spot #37 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nOne guide (GamesRadar) counts the floor as the 8th: look for the number on the wall.\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "Where to find the Pegassi Infernus in GTA 6: on the 7th floor of the police garage in southwest Crosstown, Vice City. Randy sends you the tip as part of his Wish List in Chapter 3. Guides disagree on whether the car is there before it, so get the tip first. No tip yet? Deliver another car from his list and talk to him again. Use the stair door on the south side (code 5270) and climb to the floor with the big painted 7. There are police inside, so sneak in. You need the Key Cloner. It has an Advanced Tracker, so keep your speed up.\n\n📍 Map Spot #37 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nAn Infernus can also turn up elsewhere, like Starfish Island. One guide (GamesRadar+) counts the floor as the 8th: look for the number on the wall.\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Got the Infernus? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Ya tienes el Infernus? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -49,7 +49,7 @@
    "Pegassi Infernus en GTA 6: código del garaje",
    "Cómo conseguir el Infernus en GTA 6"
   ],
-  "description": "Dónde está el Pegassi Infernus en GTA 6: en el piso 7 del garaje de la policía, al suroeste de Crosstown, en Vice City. Randy te da la pista en el capítulo 3 (lista de deseos) y, según las guías, el carro solo aparece después. Entra por la puerta de las escaleras del lado sur (código 5270) y sube hasta el 7 grande pintado. Necesitas el clonador de llaves. Tiene rastreador avanzado: no bajes la velocidad.\n\n📍 Lugar #59 de nuestra serie del mapa de GTA 6.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PC Gamer, GTABase, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Dónde está el Pegassi Infernus en GTA 6: en el piso 7 del garaje de la policía, en el suroeste de Crosstown, en Vice City. Randy te da la pista en el capítulo 3 (lista de deseos). Las guías no coinciden en si el carro está ahí antes, así que consigue la pista primero. ¿Aún no la tienes? Entrega otro carro de la lista y vuelve a hablar con él. Entra por la puerta de las escaleras del lado sur (código 5270) y sube hasta el 7 grande pintado. Adentro hay policías: entra con cuidado. Necesitas el clonador de llaves. Tiene rastreador avanzado: no bajes la velocidad.\n\n📍 Lugar #59 de nuestra serie del mapa de GTA 6.\n\nUna guía (GamesRadar+) lo cuenta como el piso 8: busca el número pintado en la pared. También puedes encontrar un Infernus en otros lugares, como Starfish Island.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PC Gamer, GTABase, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Pegassi Infernus GTA 6",
    "dónde está el Infernus GTA 6",
@@ -195,7 +195,7 @@
    ]
   },
   {
-   "claim": "Guides say the car is only there after Randy's tip",
+   "claim": "Randy's tip leads to this car; GTABase and PowerPyx say it isn't in this garage before the tip",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -300,7 +300,7 @@
  "short": [
   {
    "headline": "PEGASSI INFERNUS",
-   "text": "GTA 6's Pegassi Infernus is in a police garage.",
+   "text": "There's a Pegassi Infernus in a GTA 6 police garage.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -314,7 +314,7 @@
     "seed": 4001
    },
    "headline_es": "PEGASSI INFERNUS",
-   "text_es": "El Pegassi Infernus de GTA 6 está en un garaje de la policía.",
+   "text_es": "Hay un Pegassi Infernus en un garaje de la policía de GTA 6.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -342,7 +342,7 @@
     "dy": 0.006
    },
    "headline_es": "CROSSTOWN",
-   "text_es": "Está al suroeste de Crosstown, en Vice City.",
+   "text_es": "Está en el suroeste de Crosstown, en Vice City.",
    "chart_es": {
     "type": "map",
     "at": "Crosstown",
@@ -364,7 +364,7 @@
     "n": 1,
     "of": 3,
     "label": "Get Randy's tip",
-    "sub": "it's on his Wish List",
+    "sub": "Chapter 3: his Wish List",
     "seed": 4002,
     "bg": "photo:media/official/vice-city-10.jpg"
    },
@@ -375,7 +375,7 @@
     "n": 1,
     "of": 3,
     "label": "La pista de Randy",
-    "sub": "está en su lista de deseos",
+    "sub": "capítulo 3: lista de deseos",
     "seed": 4002,
     "bg": "photo:media/official/vice-city-10.jpg",
     "locale": "es"
@@ -416,7 +416,7 @@
     "n": 3,
     "of": 3,
     "label": "Climb to floor 7",
-    "sub": "look for the big painted 7",
+    "sub": "careful: police inside",
     "seed": 4004,
     "bg": "photo:media/official/vice-city-11.jpg"
    },
@@ -427,7 +427,7 @@
     "n": 3,
     "of": 3,
     "label": "Sube al piso 7",
-    "sub": "busca el 7 pintado",
+    "sub": "cuidado: hay policías",
     "seed": 4004,
     "bg": "photo:media/official/vice-city-11.jpg",
     "locale": "es"

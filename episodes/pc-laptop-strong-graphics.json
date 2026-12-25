@@ -19,7 +19,7 @@
   "Is your laptop using its strong graphics chip? 💻",
   "Make a game use your laptop's strong graphics 💻"
  ],
- "short_description": "Many modern laptops have two graphics processors: one saves battery and one is for performance. Windows 11 lets you choose which one a game uses.\n\n1. Open Settings > System > Display > Graphics.\n2. Under \"Custom options for apps\", select your game, then Options.\n3. Under Graphics preference, choose High performance.\n4. Save, and restart the game.\n\nYou'll only see a real choice if your PC has more than one graphics processor. High performance uses more battery, so play with the charger connected.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support (Windows 11 graphics settings and Auto display switching).",
+ "short_description": "Many modern laptops have two graphics processors: one saves battery and one is for performance. Windows 11 lets you choose which one a game uses.\n\n1. Open Settings > System > Display > Graphics.\n2. Under \"Custom options for apps\", select your game, then Options. Not in the list? Add the game's .exe file.\n3. Under Graphics preference, choose High performance.\n4. Save, and restart the game.\n\nYou'll only see a real choice if your PC has more than one graphics processor. High performance uses more battery, so play with the charger connected.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support (Windows 11 graphics settings and Auto display switching).",
  "pinned_comment": "Which one was yours on? 👇",
  "short_pinned_comment_es": "¿En cuál estaba la tuya? 👇",
  "tags": [
@@ -38,9 +38,9 @@
   "title": "¿Juegos lentos en tu laptop? Revisa esto 💻",
   "title_options": [
    "¿Juegos lentos en tu laptop? Revisa esto 💻",
-   "¿Tu laptop usa su chip gráfico fuerte? Revísalo 💻"
+   "¿Tu laptop usa su chip gráfico más potente? Revísalo 💻"
   ],
-  "description": "Muchas laptops modernas tienen dos procesadores gráficos: uno ahorra batería y el otro es para rendimiento. En Windows 11 puedes elegir cuál usa cada juego.\n\n1. Abre Configuración > Sistema > Pantalla > Gráficos.\n2. En las opciones personalizadas para aplicaciones, elige tu juego y luego Opciones.\n3. En la preferencia de gráficos, elige Alto rendimiento.\n4. Guarda y reinicia el juego.\n\nSolo verás una diferencia si tu PC tiene más de un procesador gráfico. Alto rendimiento gasta más batería, así que juega con el cargador conectado.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Microsoft (gráficos en Windows 11).",
+  "description": "Muchas laptops modernas tienen dos procesadores gráficos: uno ahorra batería y el otro es para rendimiento. En Windows 11 puedes elegir cuál usa cada juego.\n\n1. Abre Configuración > Sistema > Pantalla > Gráficos.\n2. En las opciones personalizadas para aplicaciones, elige tu juego y luego Opciones. ¿No aparece? Agrega el archivo .exe del juego.\n3. En la preferencia de gráficos, elige Alto rendimiento.\n4. Guarda y reinicia el juego.\n\nSolo verás una diferencia si tu PC tiene más de un procesador gráfico. Alto rendimiento gasta más batería, así que juega con el cargador conectado.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Microsoft (gráficos en Windows 11).",
   "tags": [
    "laptop gamer lenta",
    "alto rendimiento windows 11",
@@ -237,7 +237,7 @@
     "band_y1": 0.3
    },
    "headline_es": "TENER 2 CHIPS",
-   "text_es": "Tu laptop puede tener dos chips gráficos. Elige el fuerte.",
+   "text_es": "Tu laptop puede tener dos chips gráficos. Elige el más potente.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

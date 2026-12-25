@@ -12,17 +12,17 @@
   "GTA6"
  ],
  "slug": "gta6-six-stars-how",
- "title": "GTA 6: can you escape 6 stars? Do this before",
+ "title": "Can you escape 6 stars in GTA 6?",
  "first_frame": "Our lettering '6 STARS IN GTA 6? / NO NORMAL WAY OUT' on a Vice City picture",
- "short_title": "GTA 6: can you escape 6 stars? Do this before ⭐ #GTA6 #Shorts",
+ "short_title": "Can you escape 6 stars in GTA 6? ⭐ #GTA6 #Shorts",
  "short_title_options": [
-  "GTA 6: can you escape 6 stars? Do this before ⭐ #GTA6 #Shorts",
+  "Can you escape 6 stars in GTA 6? ⭐ #GTA6 #Shorts",
   "GTA 6 how to lose 6 stars (the honest answer) ⭐ #GTA6 #Shorts",
   "GTA 6 how to lose the cops before 6 stars ⭐ #GTA6 #Shorts"
  ],
- "short_description": "Can you escape six stars in GTA 6? Not the normal way. Guides say hiding and changing cars no longer help at six stars, and that the stars go away when you die in the game. So get away before the sixth star: break the police's line of sight in alleys and side streets, leave the search area, then change your clothes and respray or swap your car.\n\nSources: Game8, PC Gamer, GamesRadar+, GTABase, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
- "pinned_comment": "How many stars did you escape? 1 to 6 ⭐👇",
- "short_pinned_comment_es": "¿De cuántas estrellas escapaste? Del 1 al 6 ⭐👇",
+ "short_description": "Can you escape six stars in GTA 6? Not the normal way. Guides say hiding and changing cars no longer help at six stars, and that the stars go away when you die in the game. So get away before the sixth star: break the police's line of sight in alleys and side streets, leave the search area, then change your clothes and respray or swap your car. Then stay away from that area for a while: if the police recognize you there, the chase starts again.\n\nSources: Game8, PC Gamer, GamesRadar+, GTABase, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "How many stars did you escape? 1 to 5 ⭐👇",
+ "short_pinned_comment_es": "¿De cuántas estrellas escapaste? Del 1 al 5 ⭐👇",
  "tags": [
   "GTA 6 six stars",
   "GTA 6 how to lose 6 stars",
@@ -48,7 +48,7 @@
    "Cómo perder a la policía en GTA 6 antes de 6 estrellas",
    "GTA 6: 6 estrellas y cómo evitarlas"
   ],
-  "description": "¿Se puede escapar de 6 estrellas en GTA 6? No de la forma normal. Según las guías, esconderte y cambiar de carro ya no ayuda con seis estrellas, y el nivel de búsqueda termina cuando mueres en el juego. Por eso escapa antes de la sexta: que la policía no te vea, usa callejones y calles pequeñas, sal de la zona de búsqueda y luego cambia de ropa y de carro.\n\nFuentes: Game8, PC Gamer, GamesRadar+, GTABase, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "¿Se puede escapar de 6 estrellas en GTA 6? No de la forma normal. Según las guías, esconderte y cambiar de carro ya no ayuda con seis estrellas, y el nivel de búsqueda termina cuando mueres en el juego. Por eso escapa antes de la sexta: que la policía no te vea, usa callejones y calles pequeñas, sal de la zona de búsqueda y luego cambia de ropa y repinta o cambia tu carro. Aléjate de esa zona un rato: si te reconocen ahí, la persecución empieza otra vez.\n\nFuentes: Game8, PC Gamer, GamesRadar+, GTABase, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "6 estrellas GTA 6",
    "cómo escapar de la policía GTA 6",
@@ -391,7 +391,7 @@
     ],
     "seed": 4038,
     "bg": "photo:media/official/vice-city-27.jpg",
-    "src": "Game8 · PC Gamer · GamesRadar+"
+    "src": "GTABase · PC Gamer"
    },
    "headline_es": "¿ESCONDERTE? YA NO SIRVE",
    "text_es": "Esconderte y cambiar de carro ya no sirve.",
@@ -407,12 +407,12 @@
     "seed": 4038,
     "bg": "photo:media/official/vice-city-27.jpg",
     "locale": "es",
-    "src": "Game8 · PC Gamer · GamesRadar+"
+    "src": "GTABase · PC Gamer"
    }
   },
   {
    "headline": "GUIDES SAY: YOU DIE",
-   "text": "Guides say it ends when you die.",
+   "text": "Guides say the chase ends when you die.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -426,15 +426,15 @@
     "seed": 4039
    },
    "headline_es": "SEGÚN LAS FUENTES",
-   "text_es": "Según las fuentes, termina cuando mueres.",
+   "text_es": "Según las fuentes, la persecución termina cuando mueres.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "SEGÚN LAS FUENTES",
-     "AL MORIR"
+     "TERMINA AL MORIR"
     ],
     "pink": [
-     "AL MORIR"
+     "TERMINA AL MORIR"
     ],
     "seed": 4039,
     "locale": "es"

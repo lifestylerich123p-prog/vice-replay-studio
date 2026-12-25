@@ -16,10 +16,10 @@
  "short_title": "Save a PC moment after it happens 🎬",
  "short_title_options": [
   "Save a PC moment after it happens 🎬",
-  "Missed the clip on PC? Steam can go back 🎬",
+  "Keep missing PC clips? Turn this on in Steam 🎬",
   "Steam can record your PC games in the background 🎬"
  ],
- "short_description": "Steam can record your PC games in the background, so you can save a moment after it already happened.\n\n1. In Steam, open Settings > Game Recording.\n2. Choose \"Record in Background\". Steam then records any time you play. You can set how much disk space it may use.\n3. After a great moment, open the Steam Overlay, go to Game Recording, and use the Clip button.\n4. Drag the ends of the clip and save it. You can also export it as an mp4 video.\n\nThe background recording is temporary: when its space is full, it gets overwritten as you play. Clips you save stay.\n\nIt works with games that support the Steam Overlay; some older games may not work.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support (Steam Game Recording).",
+ "short_description": "Steam can record your PC games in the background, so you can save a moment after it already happened.\n\n1. In Steam, open Settings > Game Recording.\n2. Choose \"Record in Background\". Steam then records any time you play. You can set how much disk space it may use.\n3. After a great moment, open the Steam Overlay, go to Game Recording, and use the Clip button.\n4. Drag the ends of the clip and save it. You can also export it as an mp4 video.\n\nThe background recording is temporary: when its space is full, it gets overwritten as you play. Clips you save stay.\n\nIt works with games you play through Steam that support the Steam Overlay; some older games may not work. Without an NVIDIA or AMD graphics card, recording may slow your game down.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support (Steam Game Recording).",
  "pinned_comment": "What moment did you miss? 👇",
  "short_pinned_comment_es": "¿Qué jugada se te escapó? 👇",
  "tags": [
@@ -38,9 +38,9 @@
   "title": "Guarda tu jugada en PC cuando ya pasó 🎬",
   "title_options": [
    "Guarda tu jugada en PC cuando ya pasó 🎬",
-   "¿No grabaste la jugada en PC? Steam puede volver atrás 🎬"
+   "¿Se te escapan jugadas en PC? Activa esto en Steam 🎬"
   ],
-  "description": "Steam puede grabar tus juegos de PC en segundo plano, y así guardas una jugada cuando ya pasó.\n\n1. En Steam, abre Parámetros > Grabación de partidas.\n2. Elige «Grabar en segundo plano». Steam grabará cada vez que juegues. Tú decides cuánto espacio del disco puede usar.\n3. Después de la jugada, abre la interfaz superpuesta de Steam, entra a Grabación de partidas y usa el botón Recortar.\n4. Ajusta el inicio y el final, y guarda el clip. También puedes exportarlo como video.\n\nLa grabación en segundo plano es temporal: cuando su espacio se llena, se va reemplazando mientras juegas. Los clips que guardas se quedan.\n\nFunciona con juegos compatibles con la interfaz superpuesta de Steam; con algunos juegos viejos puede fallar.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam (Grabación de partidas de Steam).",
+  "description": "Steam puede grabar tus juegos de PC en segundo plano, y así guardas una jugada cuando ya pasó.\n\n1. En Steam, abre Configuraciones > Grabación de partidas (en el español de España: Parámetros).\n2. Elige «Grabar en segundo plano». Steam grabará cada vez que juegues. Tú decides cuánto espacio del disco puede usar.\n3. Después de la jugada, abre la interfaz de Steam en el juego, entra a Grabación de partidas y usa el botón Recortar.\n4. Ajusta el inicio y el final, y guarda el clip. También puedes exportarlo como video.\n\nLa grabación en segundo plano es temporal: cuando su espacio se llena, se va reemplazando mientras juegas. Los clips que guardas se quedan.\n\nFunciona con los juegos que abres en Steam y que son compatibles con su interfaz en la partida; con algunos juegos viejos puede fallar. Sin una tarjeta gráfica NVIDIA o AMD, grabar puede hacer más lento el juego.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam (Grabación de partidas de Steam).",
   "tags": [
    "grabación de partidas steam",
    "grabar en segundo plano steam",
@@ -159,6 +159,24 @@
       "sha": "063daa4c97bee244",
       "q": "ba228390cd28",
       "fetched": "2026-12-25T14:42:26Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es-419/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "publisher": "Steam Support",
+     "copies": null,
+     "checked": "direct",
+     "supports": "En el cliente de Steam, ve a \"Steam\" > \"Configuraciones\" > \"Grabación de partidas\"",
+     "quote": "En el cliente de Steam, ve a \"Steam\" > \"Configuraciones\" > \"Grabación de partidas\"",
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0748b3ca41295acf",
+      "q": "6ad591615d5b",
+      "fetched": "2026-12-25T15:04:44Z"
      }
     }
    ]
@@ -322,7 +340,7 @@
   },
   {
    "headline": "SETTINGS GAME RECORDING",
-   "text": "First, in Settings, Game Recording, choose Record in Background.",
+   "text": "Before you play, in Steam Settings, Game Recording, choose Record in Background.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -337,12 +355,12 @@
     "band_y1": 0.3,
     "src": "Steam Support"
    },
-   "headline_es": "PARÁMETROS GRABACIÓN",
-   "text_es": "Antes, en Parámetros, Grabación de partidas, elige Grabar en segundo plano.",
+   "headline_es": "ACTIVA LA GRABACIÓN",
+   "text_es": "Antes de jugar, en Configuraciones de Steam, Grabación de partidas, elige Grabar en segundo plano.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "PARÁMETROS",
+     "CONFIGURACIONES",
      "GRABACIÓN"
     ],
     "pink": [
@@ -357,7 +375,7 @@
   },
   {
    "headline": "WHILE YOU PLAY",
-   "text": "From then on, it records any time you play.",
+   "text": "From then on, it records any time you play on Steam.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -373,7 +391,7 @@
     "src": "Steam Support"
    },
    "headline_es": "MIENTRAS JUEGAS",
-   "text_es": "Desde ahí, graba cada vez que juegas.",
+   "text_es": "Desde ahí, graba cada vez que juegas en Steam.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -392,7 +410,7 @@
   },
   {
    "headline": "PRESS CLIP",
-   "text": "Something happened? Open the Steam overlay, and press Clip.",
+   "text": "Great moment? In the Steam overlay, open Game Recording and press Clip.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -408,7 +426,7 @@
     "src": "Steam Support"
    },
    "headline_es": "RECORTAR",
-   "text_es": "¿Pasó algo bueno? Abre la interfaz de Steam y toca Recortar.",
+   "text_es": "¿Pasó algo bueno? En el juego, abre la interfaz de Steam, Grabación de partidas, y haz clic en Recortar.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
