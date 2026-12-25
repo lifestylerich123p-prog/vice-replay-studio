@@ -30,3 +30,20 @@ def test_youtube_retention_deletes_only_old_other_channel_data(tmp_path, monkeyp
     con = sqlite3.connect(tmp_path / "database" / "vice.db")
     assert [r[0] for r in con.execute("SELECT video_id FROM competitor_videos")] == ["b"]
     assert con.execute("SELECT COUNT(*) FROM metric_snapshots").fetchone()[0] == 1  # our own numbers stay
+
+
+def test_a_folder_another_render_just_made_is_kept(tmp_path, monkeypatch):
+    """Dec 25: two renders side by side; the first one's cleanup removed the second one's new, still empty work folder."""
+    import os
+    import time
+    monkeypatch.setattr(tidy, "ROOT", tmp_path)
+    for name in ("queued_files", "youtube_retention", "retire_stock"):
+        monkeypatch.setattr(tidy, name, lambda *a, **k: set())
+    (tmp_path / "content" / "learn").mkdir(parents=True)
+    new, old = tmp_path / "output" / "b" / "work_b-short", tmp_path / "output" / "a" / "work_a-short"
+    new.mkdir(parents=True)
+    old.mkdir(parents=True)
+    hours_ago = time.time() - 3 * 3600
+    os.utime(old, (hours_ago, hours_ago))
+    tidy.clean(False)
+    assert new.is_dir() and not old.exists()

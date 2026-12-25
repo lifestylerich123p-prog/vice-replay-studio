@@ -1,0 +1,413 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-windows-active-hours",
+ "title": "PC restarts mid-game? Set these hours",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a game covered by a restart arrow, lettering PC RESTARTS / MID-GAME?",
+ "short_title": "PC restarts mid-game? Set these hours ⏰",
+ "short_title_options": [
+  "PC restarts mid-game? Set these hours ⏰",
+  "Windows restarting your PC mid-game? Do this ⏰",
+  "Stop PC update restarts while you play ⏰"
+ ],
+ "short_description": "Windows sometimes has to restart your PC to finish an update. Active hours tell it when you're usually on the PC, which helps prevent restarts at a bad time.\n\nOn Windows 11: Start > Settings > Windows Update > Advanced options > Active hours. Choose Manually and set the hours you usually play, or Automatically and Windows adjusts them from your activity.\n\nUpdates still download and install by themselves, so restart the PC yourself when you're done playing.\n\nStill on Windows 10? Microsoft ended free security fixes for it on October 14, 2025, and recommends moving to Windows 11.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support (Keep your PC up to date with active hours).",
+ "pinned_comment": "Has it ever restarted mid-game? Yes or no 👇",
+ "short_pinned_comment_es": "¿Se te ha reiniciado a media partida? Sí o no 👇",
+ "tags": [
+  "windows restart while gaming",
+  "active hours windows 11",
+  "stop windows update restart",
+  "pc restarts while playing",
+  "windows update gaming"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Tu PC se reinicia mientras juegas? ⏰",
+  "title_options": [
+   "¿Tu PC se reinicia mientras juegas? ⏰",
+   "¿Windows reinicia tu PC a media partida? Haz esto ⏰"
+  ],
+  "description": "A veces Windows tiene que reiniciar tu PC para terminar una actualización. Las horas activas le dicen cuándo sueles usarla, y eso ayuda a evitar reinicios en mal momento.\n\nEn Windows 11: Inicio > Configuración > Windows Update > Opciones avanzadas > Horas activas. Elige Manual y pon las horas en que sueles jugar, o Automáticamente y Windows las ajusta según tu actividad.\n\nLas actualizaciones se siguen descargando e instalando solas, así que reinicia la PC tú cuando termines de jugar.\n\n¿Sigues en Windows 10? Microsoft dejó de dar actualizaciones de seguridad gratis el 14 de octubre de 2025 y recomienda pasar a Windows 11.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Microsoft (horas activas).",
+  "tags": [
+   "windows se reinicia solo",
+   "horas activas windows 11",
+   "evitar reinicio windows update",
+   "pc se reinicia jugando",
+   "actualización de windows"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+  "https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "second batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Active hours help prevent restarts while you usually use the PC",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "active hours"
+   ],
+   "keywords_es": [
+    "horas activas"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3",
+     "quote": "You can set active hours to let us know when you're usually using your PC to help prevent inconvenient restarts",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4cd6f47ce9ba6bfd",
+      "q": "40f95097f7f1",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3 (es)",
+     "quote": "ayudar a evitar que se produzcan reinicios en momentos inconvenientes",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "864003ae8c559b52",
+      "q": "9ec7980b2a23",
+      "fetched": "2026-12-25T14:42:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings, Windows Update, Advanced options, Active hours, Manually",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Advanced options",
+    "Manually"
+   ],
+   "keywords_es": [
+    "Opciones avanzadas",
+    "Manual"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3",
+     "quote": "Select Active hours , then choose Manually from the Adjust active hours dropdown",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4cd6f47ce9ba6bfd",
+      "q": "54130d43f683",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Select Start > Settings > Windows Update > Advanced options",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4cd6f47ce9ba6bfd",
+      "q": "f1998f3d0caa",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3 (es)",
+     "quote": "Selecciona Horas activas y, a continuación, elige Manual en la lista desplegable Ajustar horas activas",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "864003ae8c559b52",
+      "q": "da72276a5b49",
+      "fetched": "2026-12-25T14:42:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Updates still download and install by themselves",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Updates still"
+   ],
+   "keywords_es": [
+    "siguen"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "they'll automatically download and install when they’re available",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4cd6f47ce9ba6bfd",
+      "q": "85cd8865ed30",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "se descargarán e instalarán automáticamente",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "864003ae8c559b52",
+      "q": "5614598b383b",
+      "fetched": "2026-12-25T14:42:12Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PC RESTARTS MID-GAME?",
+   "text": "Tell Windows when you play, so it tries not to restart then.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PC RESTARTS",
+     "MID-GAME?"
+    ],
+    "pink": [
+     "MID-GAME?"
+    ],
+    "bg": "photo:media/art/reboot-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "A MEDIA PARTIDA?",
+   "text_es": "Dile a Windows a qué hora juegas, para que trate de no reiniciarse.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU PC SE REINICIA",
+     "A MEDIA PARTIDA?"
+    ],
+    "pink": [
+     "A MEDIA PARTIDA?"
+    ],
+    "bg": "photo:media/art/reboot-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ADVANCED OPTIONS",
+   "text": "In Windows 11, open Settings, Windows Update, then Advanced options.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS UPDATE",
+     "ADVANCED OPTIONS"
+    ],
+    "pink": [
+     "ADVANCED OPTIONS"
+    ],
+    "bg": "photo:media/art/reboot-menu.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "OPCIONES AVANZADAS",
+   "text_es": "En Configuración, abre las actualizaciones de Windows y luego Opciones avanzadas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS UPDATE",
+     "OPCIONES AVANZADAS"
+    ],
+    "pink": [
+     "OPCIONES AVANZADAS"
+    ],
+    "bg": "photo:media/art/reboot-menu.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ACTIVE HOURS MANUALLY",
+   "text": "Choose active hours, then Manually, and set the hours you usually play.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ACTIVE HOURS",
+     "MANUALLY"
+    ],
+    "pink": [
+     "MANUALLY"
+    ],
+    "bg": "photo:media/art/reboot-hours.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "HORAS ACTIVAS EN MANUAL",
+   "text_es": "Elige horas activas, luego Manual, y pon las horas en que sueles jugar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HORAS ACTIVAS",
+     "EN MANUAL"
+    ],
+    "pink": [
+     "EN MANUAL"
+    ],
+    "bg": "photo:media/art/reboot-hours.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "UPDATES STILL INSTALL",
+   "text": "Updates still install by themselves, so restart it yourself when you're done.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "UPDATES STILL",
+     "INSTALL"
+    ],
+    "pink": [
+     "INSTALL"
+    ],
+    "bg": "photo:media/art/reboot-ok.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "SE SIGUE ACTUALIZANDO",
+   "text_es": "Las actualizaciones siguen llegando solas, así que reiníciala tú cuando termines.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SE SIGUE",
+     "ACTUALIZANDO"
+    ],
+    "pink": [
+     "ACTUALIZANDO"
+    ],
+    "bg": "photo:media/art/reboot-ok.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EVER HAPPENED TO YOU?",
+   "text": "Has it ever happened to you?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EVER HAPPENED",
+     "TO YOU?"
+    ],
+    "pink": [
+     "TO YOU?"
+    ],
+    "bg": "photo:media/art/reboot-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TE HA PASADO?",
+   "text_es": "¿Te ha pasado?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE HA",
+     "PASADO?"
+    ],
+    "pink": [
+     "PASADO?"
+    ],
+    "bg": "photo:media/art/reboot-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

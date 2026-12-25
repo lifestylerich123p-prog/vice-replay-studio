@@ -1,0 +1,434 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-steam-move-drive",
+ "title": "PC drive full? Move a Steam game",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a full drive next to an empty one, lettering DRIVE FULL? / MOVE THE GAME",
+ "short_title": "PC drive full? Move a Steam game 💾",
+ "short_title_options": [
+  "PC drive full? Move a Steam game 💾",
+  "Move a Steam game to another drive on PC 💾",
+  "PC storage full? Move the game, don't delete it 💾"
+ ],
+ "short_description": "PC drive full? You can move a Steam game to another drive in the same computer without downloading it again.\n\n1. Add the other drive to Steam: Settings > Storage, then the + button at the top.\n2. In your Library, right-click the game and choose Properties.\n3. Open Installed Files and click \"Move Install Folder\".\n4. Choose the other drive.\n\nTo move several games, stay in Settings > Storage, pick the drive they're on, select the games and click Move.\n\nMoving one game is not the same as moving Steam itself: for that, Steam strongly recommends a backup of the steamapps folder first.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support (Managing Downloads and Moving a Steam Installation and Games).",
+ "pinned_comment": "How full is your drive? 👇",
+ "short_pinned_comment_es": "¿Qué tan lleno está tu disco? 👇",
+ "tags": [
+  "move steam game to another drive",
+  "steam change install folder",
+  "pc drive full games",
+  "steam storage",
+  "move game to ssd"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Disco lleno en tu PC? Mueve el juego 💾",
+  "title_options": [
+   "¿Disco lleno en tu PC? Mueve el juego 💾",
+   "Mueve un juego de Steam a otro disco en tu PC 💾"
+  ],
+  "description": "¿Disco lleno? Puedes pasar un juego de Steam a otro disco de la misma PC sin descargarlo de nuevo.\n\n1. Agrega el otro disco a Steam: Parámetros > Almacenamiento y el botón +.\n2. En tu biblioteca, haz clic derecho en el juego y elige Propiedades.\n3. Abre Archivos instalados y haz clic en «Mover carpeta de instalación».\n4. Elige el otro disco.\n\nPara mover varios juegos, quédate en Parámetros > Almacenamiento, elige el disco donde están, selecciona los juegos y haz clic en Mover.\n\nMover un juego no es lo mismo que mover Steam completo: para eso, Steam recomienda hacer antes una copia de seguridad de la carpeta steamapps.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam.",
+  "tags": [
+   "mover juego de steam a otro disco",
+   "disco lleno pc",
+   "carpeta de instalación steam",
+   "almacenamiento steam",
+   "pasar juego al ssd"
+  ]
+ },
+ "sources": [
+  "https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C",
+  "https://help.steampowered.com/en/faqs/view/4BD4-4528-6B2E-8327",
+  "https://help.steampowered.com/es/faqs/view/71AB-698D-57EB-178C",
+  "https://help.steampowered.com/es/faqs/view/4BD4-4528-6B2E-8327"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "second batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "A Steam game can move to another drive without a new download",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "downloading"
+   ],
+   "keywords_es": [
+    "descargarlo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1",
+     "quote": "you can move existing games there without requiring new downloads",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9325cc1677e7a3f4",
+      "q": "bfab1dff0bde",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/71AB-698D-57EB-178C",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1 (es)",
+     "quote": "sin necesidad de descargarlos de nuevo",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4166e03d672172b5",
+      "q": "75cd842f8c66",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The other drive is added in Settings, Storage, with the plus button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Storage",
+    "plus"
+   ],
+   "keywords_es": [
+    "Almacenamiento",
+    "más"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/4BD4-4528-6B2E-8327",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "creating a new path by selecting the '+' button at the top",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f41102deb28b7bb9",
+      "q": "ebd1f8bb725e",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/4BD4-4528-6B2E-8327",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "crear una nueva ruta seleccionando el botón «+» en la parte de arriba",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5a15ae188250ffed",
+      "q": "42ca236b13b5",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Properties, Installed Files, Move Install Folder",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Installed Files",
+    "Move"
+   ],
+   "keywords_es": [
+    "Archivos instalados",
+    "Mover"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 3 and 4",
+     "quote": "Select the Installed Files tab Click Move Install Folder... and select the new location",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9325cc1677e7a3f4",
+      "q": "d5a298682a43",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/71AB-698D-57EB-178C",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 3 and 4 (es)",
+     "quote": "Haz clic en Mover carpeta de instalación... y selecciona la nueva ubicación",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4166e03d672172b5",
+      "q": "3e171aa93a94",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "MOVE THE GAME",
+   "text": "You can move a Steam game without downloading it again.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRIVE FULL?",
+     "MOVE THE GAME"
+    ],
+    "pink": [
+     "MOVE THE GAME"
+    ],
+    "bg": "photo:media/art/move-full.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MUEVE EL JUEGO",
+   "text_es": "Puedes mover un juego de Steam sin descargarlo de nuevo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DISCO LLENO?",
+     "MUEVE EL JUEGO"
+    ],
+    "pink": [
+     "MUEVE EL JUEGO"
+    ],
+    "bg": "photo:media/art/move-full.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PRESS +",
+   "text": "First add the other drive: Settings, Storage, the plus button.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS, STORAGE",
+     "PRESS +"
+    ],
+    "pink": [
+     "PRESS +"
+    ],
+    "bg": "photo:media/art/move-plus.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "ALMACENAMIENTO BOTÓN +",
+   "text_es": "Primero agrega el otro disco: Parámetros, Almacenamiento y el botón de más.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ALMACENAMIENTO",
+     "BOTÓN +"
+    ],
+    "pink": [
+     "BOTÓN +"
+    ],
+    "bg": "photo:media/art/move-plus.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PROPERTIES",
+   "text": "Now right-click the game, open Properties, then Installed Files.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RIGHT-CLICK IT",
+     "PROPERTIES"
+    ],
+    "pink": [
+     "PROPERTIES"
+    ],
+    "bg": "photo:media/art/files-click.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "CLIC DERECHO PROPIEDADES",
+   "text_es": "Ahora haz clic derecho en el juego, abre Propiedades y luego Archivos instalados.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CLIC DERECHO",
+     "PROPIEDADES"
+    ],
+    "pink": [
+     "PROPIEDADES"
+    ],
+    "bg": "photo:media/art/files-click.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MOVE INSTALL FOLDER",
+   "text": "Click Move Install Folder, and pick the other drive.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MOVE",
+     "INSTALL FOLDER"
+    ],
+    "pink": [
+     "INSTALL FOLDER"
+    ],
+    "bg": "photo:media/art/move-go.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "DE INSTALACIÓN",
+   "text_es": "Haz clic en Mover carpeta de instalación y elige el otro disco.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MOVER CARPETA",
+     "DE INSTALACIÓN"
+    ],
+    "pink": [
+     "DE INSTALACIÓN"
+    ],
+    "bg": "photo:media/art/move-go.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "USE STORAGE",
+   "text": "To move several, select them in Storage, and click Move.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEVERAL GAMES?",
+     "USE STORAGE"
+    ],
+    "pink": [
+     "USE STORAGE"
+    ],
+    "bg": "photo:media/art/move-done.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "ALMACENAMIENTO",
+   "text_es": "Para mover varios a la vez, selecciónalos en Almacenamiento y haz clic en Mover.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VARIOS JUEGOS?",
+     "ALMACENAMIENTO"
+    ],
+    "pink": [
+     "ALMACENAMIENTO"
+    ],
+    "bg": "photo:media/art/move-done.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HOW FULL IS YOUR DRIVE?",
+   "text": "How full is your drive?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW FULL IS",
+     "YOUR DRIVE?"
+    ],
+    "pink": [
+     "YOUR DRIVE?"
+    ],
+    "bg": "photo:media/art/move-full.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ESTÁ TU DISCO?",
+   "text_es": "¿Qué tan lleno está tu disco?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ TAN LLENO",
+     "ESTÁ TU DISCO?"
+    ],
+    "pink": [
+     "ESTÁ TU DISCO?"
+    ],
+    "bg": "photo:media/art/move-full.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

@@ -1,0 +1,466 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-steam-verify-files",
+ "title": "PC game crashing? Check its files",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a game made of tiles with two missing, lettering GAME CRASHING? / CHECK ITS FILES",
+ "short_title": "PC game crashing? Check its files 🧩",
+ "short_title_options": [
+  "PC game crashing? Check its files 🧩",
+  "Steam game crashing? Do this check first 🧩",
+  "PC game missing textures? Check its files 🧩"
+ ],
+ "short_description": "A Steam game that crashes or shows missing textures may have files that aren't installed correctly. Steam can check them for you.\n\n1. Restart the PC and open Steam.\n2. In your Library, right-click the game and choose Properties.\n3. Open the Installed Files tab and click \"Verify integrity of game files\".\n4. Wait: it can take several minutes.\n\nSteam says one or more files may fail the check, and that this is normal for most Steam games: those are your own settings files. Check one game at a time, and not while the PC is doing other heavy work, like a virus scan.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support (Verify Integrity of Game Files).",
+ "pinned_comment": "Did it fix your game? Yes or no 👇",
+ "short_pinned_comment_es": "¿Te funcionó? Sí o no 👇",
+ "tags": [
+  "steam game crashing",
+  "verify integrity of game files",
+  "pc game keeps crashing",
+  "steam missing textures",
+  "fix steam game"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Se te cierra un juego de PC? Haz esto 🧩",
+  "title_options": [
+   "¿Se te cierra un juego de PC? Haz esto 🧩",
+   "¿Tu juego de Steam se cierra solo? Haz esta revisión 🧩"
+  ],
+  "description": "Si un juego de Steam se cierra solo o le faltan texturas, puede que sus archivos no estén bien instalados. Steam los revisa por ti.\n\n1. Reinicia la PC y abre Steam.\n2. En tu biblioteca, haz clic derecho en el juego y elige Propiedades.\n3. Abre la pestaña Archivos instalados y haz clic en «Verificar integridad de los archivos del juego».\n4. Espera: puede tardar varios minutos.\n\nSteam avisa que uno o más archivos pueden no pasar la revisión y que es normal en la mayoría de los juegos: son tus archivos de configuración. Revisa un juego a la vez, y no mientras la PC hace otro trabajo pesado, como buscar virus.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam (Verificar la integridad de los archivos del juego).",
+  "tags": [
+   "juego de steam se cierra solo",
+   "verificar integridad de los archivos",
+   "juego de pc se cierra",
+   "steam texturas",
+   "arreglar juego steam"
+  ]
+ },
+ "sources": [
+  "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB",
+  "https://help.steampowered.com/es/faqs/view/0C48-FCBD-DA71-93EB"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "second batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Steam can verify a crashing game's files",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "files"
+   ],
+   "keywords_es": [
+    "archivos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3",
+     "quote": "experiencing crashing while playing a game, you can have Steam verify that the game's files are installed correctly on the computer",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "936533abc7b1b11a",
+      "q": "5530a7616aa7",
+      "fetched": "2026-12-25T14:42:24Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3 (es)",
+     "quote": "Steam verificará los archivos del juego",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4de1611e5afbc99d",
+      "q": "5b3a1740e9b9",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Restart, right-click, Properties, Installed Files, Verify integrity",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Properties",
+    "Installed Files"
+   ],
+   "keywords_es": [
+    "Propiedades",
+    "Archivos instalados"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Select the Installed Files tab and click the Verify integrity of game files button",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "936533abc7b1b11a",
+      "q": "e1bafff0e5d2",
+      "fetched": "2026-12-25T14:42:24Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Restart your computer and launch Steam",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "936533abc7b1b11a",
+      "q": "36c1c056347a",
+      "fetched": "2026-12-25T14:42:24Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Selecciona la pestaña Archivos instalados y haz clic en el botón Verificar integridad de los archivos del juego",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4de1611e5afbc99d",
+      "q": "aa0e128e97f9",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some files failing is normal; one game at a time",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "normal",
+    "one game"
+   ],
+   "keywords_es": [
+    "normal",
+    "un juego"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "One or more files may fail to verify. This is normal for most Steam games",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "936533abc7b1b11a",
+      "q": "7b312f351bee",
+      "fetched": "2026-12-25T14:42:24Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Do not run this process for multiple games at the same time",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "936533abc7b1b11a",
+      "q": "8678588160c4",
+      "fetched": "2026-12-25T14:42:24Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/0C48-FCBD-DA71-93EB",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Esto es normal para la mayoría de los juegos",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4de1611e5afbc99d",
+      "q": "1fc8658e8e95",
+      "fetched": "2026-12-25T14:42:25Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CHECK ITS FILES",
+   "text": "Steam can check a crashing game's files.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GAME CRASHING?",
+     "CHECK ITS FILES"
+    ],
+    "pink": [
+     "CHECK ITS FILES"
+    ],
+    "bg": "photo:media/art/files-crash.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "REVISA SUS ARCHIVOS",
+   "text_es": "Steam puede revisar los archivos de un juego que se cierra solo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE CIERRA SOLO?",
+     "REVISA SUS ARCHIVOS"
+    ],
+    "pink": [
+     "REVISA SUS ARCHIVOS"
+    ],
+    "bg": "photo:media/art/files-crash.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PROPERTIES",
+   "text": "Restart the PC, open Steam, right-click the game, and choose Properties.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RIGHT-CLICK IT",
+     "PROPERTIES"
+    ],
+    "pink": [
+     "PROPERTIES"
+    ],
+    "bg": "photo:media/art/files-click.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "CLIC DERECHO PROPIEDADES",
+   "text_es": "Reinicia la PC, abre Steam, haz clic derecho en el juego y elige Propiedades.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CLIC DERECHO",
+     "PROPIEDADES"
+    ],
+    "pink": [
+     "PROPIEDADES"
+    ],
+    "bg": "photo:media/art/files-click.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "INSTALLED FILES VERIFY",
+   "text": "Open Installed Files, and click Verify integrity. It takes a few minutes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "INSTALLED FILES",
+     "VERIFY"
+    ],
+    "pink": [
+     "VERIFY"
+    ],
+    "bg": "photo:media/art/files-check.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "VERIFICAR",
+   "text_es": "Abre Archivos instalados y haz clic en Verificar integridad. Puede tardar unos minutos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ARCHIVOS INSTALADOS",
+     "VERIFICAR"
+    ],
+    "pink": [
+     "VERIFICAR"
+    ],
+    "bg": "photo:media/art/files-check.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "THAT'S NORMAL",
+   "text": "Some files may fail. Steam says that's normal.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOME FILES FAIL?",
+     "THAT'S NORMAL"
+    ],
+    "pink": [
+     "THAT'S NORMAL"
+    ],
+    "bg": "photo:media/art/files-fine.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "¿ALGUNO FALLA? ES NORMAL",
+   "text_es": "Puede que algún archivo falle. Steam dice que es normal.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ALGUNO FALLA?",
+     "ES NORMAL"
+    ],
+    "pink": [
+     "ES NORMAL"
+    ],
+    "bg": "photo:media/art/files-fine.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ONE GAME AT A TIME",
+   "text": "Check one game at a time.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE GAME",
+     "AT A TIME"
+    ],
+    "pink": [
+     "AT A TIME"
+    ],
+    "bg": "photo:media/art/files-back.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "UN JUEGO A LA VEZ",
+   "text_es": "Y revisa un juego a la vez.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UN JUEGO",
+     "A LA VEZ"
+    ],
+    "pink": [
+     "A LA VEZ"
+    ],
+    "bg": "photo:media/art/files-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID IT FIX YOUR GAME?",
+   "text": "Did it fix your game?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT",
+     "FIX YOUR GAME?"
+    ],
+    "pink": [
+     "FIX YOUR GAME?"
+    ],
+    "bg": "photo:media/art/files-back.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TE FUNCIONÓ?",
+   "text_es": "¿Te funcionó?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE",
+     "FUNCIONÓ?"
+    ],
+    "pink": [
+     "FUNCIONÓ?"
+    ],
+    "bg": "photo:media/art/files-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

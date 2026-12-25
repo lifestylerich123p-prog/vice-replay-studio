@@ -1,0 +1,611 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-flip-car-how",
+ "title": "GTA 6: how to flip your car back over",
+ "first_frame": "Our lettering 'CAR ON ITS ROOF? / PUSH IT BACK' on a Vice City picture",
+ "short_title": "GTA 6: how to flip your car back over 🚗 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6: how to flip your car back over 🚗 #GTA6 #Shorts",
+  "GTA 6 how to push a car (and flip it back) 🚗 #GTA6 #Shorts",
+  "Car upside down in GTA 6? Do this 🚗 #GTA6 #Shorts"
+ ],
+ "short_description": "How to flip your car back over in GTA 6: get out, walk into the car until Jason or Lucia starts pushing, then hold Square on PS5 or X on Xbox. If it doesn't turn, wait a few seconds and try again: pushing uses stamina, and it can take more than one shove. Some big vehicles won't move, and flipping doesn't repair the damage.\n\nUsing Classic or custom controls? Follow the button your screen shows. The same push works on a boat stuck on land.\n\nSources: The Click GG, GTABase, GamesRadar+, Gamer Tweak, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did it work? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Te funcionó? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 flip car",
+  "GTA 6 how to flip a car back",
+  "GTA 6 push car",
+  "GTA 6 car upside down",
+  "GTA 6 how to push a car",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo enderezar un carro volcado en GTA 6 🚗 #GTA6",
+  "title_options": [
+   "Cómo enderezar un carro volcado en GTA 6 🚗 #GTA6",
+   "Cómo empujar un carro en GTA 6",
+   "¿Carro volcado en GTA 6? Haz esto"
+  ],
+  "description": "Cómo enderezar un carro volcado en GTA 6: bájate, camina contra el carro hasta que Jason o Lucia empiece a empujar y mantén cuadrado en PS5 o X en Xbox. Si no se voltea, espera unos segundos y prueba otra vez: empujar gasta resistencia. Algunos vehículos grandes no se mueven, y enderezarlo no repara los daños.\n\n¿Usas otros controles? Sigue el botón que muestra tu pantalla. También sirve para un bote atorado en tierra.\n\nFuentes: The Click GG, GTABase, GamesRadar+, Gamer Tweak, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "carro volcado GTA 6",
+   "cómo voltear un carro GTA 6",
+   "empujar carro GTA 6",
+   "trucos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.theclick.gg/gta-6-how-to-flip-a-car/",
+  "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/",
+  "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+  "https://game8.co/games/GTA-6/archives/637441"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: Classic buttons (one source), RESET prompt (not for a car on its roof), a weight rule (guides differ).",
+ "proposal_id": "dec25-january:gta6-flip-car-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "You get out and flip the car by hand",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "get out and push"
+   ],
+   "keywords_es": [
+    "bájate y empújalo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-how-to-flip-a-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Unlike GTA 5’s ability to rock a vehicle upright while sitting inside it, GTA 6 lets Jason or Lucia get out and push.",
+     "quote": "Unlike GTA 5’s ability to rock a vehicle upright while sitting inside it, GTA 6 lets Jason or Lucia get out and push.",
+     "publisher": "The Click GG",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "395708e33d2d47fd",
+      "q": "c6eca4d1f562",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "you cannot easily drive a vehicle back to its upright position once it flips over in GTA 6",
+     "quote": "you cannot easily drive a vehicle back to its upright position once it flips over in GTA 6",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "64e6f945178b",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Walk into the car until the pushing animation starts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "starts pushing"
+   ],
+   "keywords_es": [
+    "empiece a empujar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Approach the car or boat and keep walking into it as though trying to push it with your body.",
+     "quote": "Approach the car or boat and keep walking into it as though trying to push it with your body.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eb903465b3ec0d5c",
+      "q": "16f31221d92b",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Move into the car until Jason or Lucia starts a pushing animation.",
+     "quote": "Move into the car until Jason or Lucia starts a pushing animation.",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "e451ffc3866e",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold Square on PS5 or X on Xbox",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hold Square"
+   ],
+   "keywords_es": [
+    "mantén cuadrado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Hold down Square on a PS5 controller or X on an Xbox controller to flip the car and/or push the boat.",
+     "quote": "Hold down Square on a PS5 controller or X on an Xbox controller to flip the car and/or push the boat.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eb903465b3ec0d5c",
+      "q": "3c079b689833",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "PS5 players hold Square (Default) or Circle (Classic). Xbox Series X|S players hold X (Default) or B (Classic).",
+     "quote": "PS5 players hold Square (Default) or Circle (Classic). Xbox Series X|S players hold X (Default) or B (Classic).",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "fa4d9d30f60d",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637441",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "hold the Square button (PS5) or X button (Xbox) to push it back onto its wheels",
+     "quote": "hold the Square button (PS5) or X button (Xbox) to push it back onto its wheels",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d2bbcb6655bd0b73",
+      "q": "075fba99dc12",
+      "fetched": "2026-12-23T21:58:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It uses stamina; wait and try again",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "stamina"
+   ],
+   "keywords_es": [
+    "resistencia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Pushing a car requires Stamina , so if you're low on Stamina, just wait a few seconds for it to refill.",
+     "quote": "Pushing a car requires Stamina , so if you're low on Stamina, just wait a few seconds for it to refill.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "ec8fbfb97526",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Pushing the car uses stamina. If your character runs out, the attempt may fail.",
+     "quote": "Pushing the car uses stamina. If your character runs out, the attempt may fail.",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "9e1acdfa0534",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some vehicles won't move",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "won't move"
+   ],
+   "keywords_es": [
+    "no se mueven"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "some vehicles cannot be pushed",
+     "quote": "some vehicles cannot be pushed",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "b2159bc6c2a4",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Large vehicles can be difficult or impossible to flip manually",
+     "quote": "Large vehicles can be difficult or impossible to flip manually",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "a62b00fcf441",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Flipping doesn't repair the damage",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fix the damage"
+   ],
+   "keywords_es": [
+    "arregla los daños"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-flip-car/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Keep in mind that this won't repair the damage done to the vehicle in whatever crash overturned it in the first place.",
+     "quote": "Keep in mind that this won't repair the damage done to the vehicle in whatever crash overturned it in the first place.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "eb903465b3ec0d5c",
+      "q": "8264f9825ac6",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Flipping your car only puts it back on its wheels. It doesn’t repair damage from the crash.",
+     "quote": "Flipping your car only puts it back on its wheels. It doesn’t repair damage from the crash.",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "14fa883c1a17",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PUSH IT BACK",
+   "text": "When your car lands on its roof, get out and push it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CAR ON ITS ROOF?",
+     "PUSH IT BACK"
+    ],
+    "pink": [
+     "PUSH IT BACK"
+    ],
+    "seed": 4041
+   },
+   "headline_es": "EMPÚJALO",
+   "text_es": "Si tu carro queda volcado, bájate y empújalo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CARRO VOLCADO?",
+     "EMPÚJALO"
+    ],
+    "pink": [
+     "EMPÚJALO"
+    ],
+    "seed": 4041,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Walk into the car until your character starts pushing.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Walk into the car",
+    "sub": "until the pushing starts",
+    "seed": 4042,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "src": "The Click GG · GTABase · GamesRadar+"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Camina contra el carro hasta que tu personaje empiece a empujar.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Camina contra el carro",
+    "sub": "hasta que empiece a empujar",
+    "seed": 4042,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es",
+    "src": "The Click GG · GTABase · GamesRadar+"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Then hold Square on PS5, or X on Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Hold Square or X",
+    "sub": "PS5: Square · Xbox: X",
+    "seed": 4043,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Luego mantén cuadrado en PS5, o X en Xbox.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Mantén cuadrado o X",
+    "sub": "PS5: cuadrado · Xbox: X",
+    "seed": 4043,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "DIDN'T WORK? TRY AGAIN",
+   "text": "It didn't flip? Wait a few seconds and try again, because it uses stamina.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DIDN'T WORK?",
+     "TRY AGAIN"
+    ],
+    "pink": [
+     "TRY AGAIN"
+    ],
+    "seed": 4044,
+    "sub": "it uses stamina"
+   },
+   "headline_es": "¿NO FUNCIONÓ? OTRA VEZ",
+   "text_es": "¿No se volteó? Espera unos segundos y prueba otra vez, porque gasta resistencia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO FUNCIONÓ?",
+     "OTRA VEZ"
+    ],
+    "pink": [
+     "OTRA VEZ"
+    ],
+    "seed": 4044,
+    "sub": "gasta resistencia",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SOME BIG ONES WON'T MOVE",
+   "text": "Some big vehicles won't move.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOME BIG ONES",
+     "WON'T MOVE"
+    ],
+    "pink": [
+     "WON'T MOVE"
+    ],
+    "seed": 4045,
+    "bg": "photo:media/official/car-canis-one-eyed-willie-01.jpg"
+   },
+   "headline_es": "ALGUNOS GRANDES",
+   "text_es": "Algunos vehículos grandes no se mueven.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ALGUNOS GRANDES",
+     "NO SE MUEVEN"
+    ],
+    "pink": [
+     "NO SE MUEVEN"
+    ],
+    "seed": 4045,
+    "bg": "photo:media/official/car-canis-one-eyed-willie-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STILL BROKEN NO REPAIRS",
+   "text": "And flipping it doesn't fix the damage.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STILL BROKEN",
+     "NO REPAIRS"
+    ],
+    "pink": [
+     "NO REPAIRS"
+    ],
+    "seed": 4046
+   },
+   "headline_es": "SIGUE DAÑADO",
+   "text_es": "Y voltearlo no arregla los daños.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIGUE DAÑADO",
+     "NO LO REPARA"
+    ],
+    "pink": [
+     "NO LO REPARA"
+    ],
+    "seed": 4046,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID IT WORK? COMMENT YES",
+   "text": "Did it work? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT WORK?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 4047,
+    "bg": "vice"
+   },
+   "headline_es": "¿TE FUNCIONÓ? COMENTA SÍ",
+   "text_es": "¿Te funcionó? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE FUNCIONÓ?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 4047,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

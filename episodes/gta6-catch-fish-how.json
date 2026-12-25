@@ -1,0 +1,671 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-catch-fish-how",
+ "title": "GTA 6: how to catch a fish without losing it",
+ "first_frame": "Our lettering 'FISH FIGHTING? / STOP REELING' on a Leonida Keys picture",
+ "short_title": "GTA 6: how to catch a fish without losing it 🎣 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6: how to catch a fish without losing it 🎣 #GTA6 #Shorts",
+  "GTA 6 how to fish: stop reeling when it fights 🎣 #GTA6 #Shorts",
+  "Why your fish gets away in GTA 6 🎣 #GTA6 #Shorts"
+ ],
+ "short_description": "How to catch a fish in GTA 6 without losing it: hold L2 (LT) to hold out the rod, then hold R2 (RT) and release to cast. Turn the right stick slowly to tempt a bite. When the controller shakes and the Hook Fish prompt lights up, press R2 (RT). While the fish fights, don't reel: push the left stick the opposite way until it gets tired. When it rests, turn the right stick. If it fights again, stop again.\n\nFocus (L3 + R3) shows the fish as pale patches in the water. There are free rods on the dock behind Jason's house in Key Lento, and you can fish from Chapter 1.\n\nSources: Dexerto, Game8, GTABase, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "What did you catch first? 🐟👇",
+ "short_pinned_comment_es": "¿Qué pescaste primero? 🐟👇",
+ "tags": [
+  "GTA 6 fishing",
+  "GTA 6 how to fish",
+  "GTA 6 how to catch fish",
+  "GTA 6 fish gets away",
+  "GTA 6 fishing controls",
+  "GTA 6 fishing rod",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo pescar en GTA 6 sin perder el pez 🎣 #GTA6",
+  "title_options": [
+   "Cómo pescar en GTA 6 sin perder el pez 🎣 #GTA6",
+   "Cómo pescar en GTA 6: controles",
+   "¿Se te escapa el pez en GTA 6? Haz esto"
+  ],
+  "description": "Cómo pescar en GTA 6 sin perder el pez: mantén L2 (LT) para sacar la caña, mantén R2 (RT) y suelta para lanzar. Gira el stick derecho despacio para que pique. Cuando el control vibre, toca R2 (RT). Mientras el pez pelea, no recojas: mueve el stick izquierdo al lado contrario hasta que se canse. Cuando descanse, gira el stick derecho. Si pelea otra vez, para otra vez.\n\nConcentración (L3 + R3) muestra los peces como manchas claras en el agua. Hay cañas gratis en el muelle detrás de la casa de Jason en Key Lento, y puedes pescar desde el capítulo 1.\n\nFuentes: Dexerto, Game8, GTABase, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "pescar GTA 6",
+   "cómo pescar GTA 6",
+   "pesca GTA 6 controles",
+   "caña de pescar GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.dexerto.com/wikis/gta-6/activities/fishing/",
+  "https://game8.co/games/GTA-6/archives/638719",
+  "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+  "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: 'the line snaps' (one source), R2 to reel (contradicted), the Reel Button setting (one source).",
+ "proposal_id": "dec25-january:gta6-catch-fish-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Reeling while the fish fights is how you lose it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "stop reeling"
+   ],
+   "keywords_es": [
+    "deja de recoger"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/activities/fishing/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Never reel while the fish is fighting , because this is the main reason fish escape.",
+     "quote": "Never reel while the fish is fighting , because this is the main reason fish escape.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "743552ac4b547c4d",
+      "q": "c2e9dfdd785e",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If it starts thrashing again, stop reeling and tire it out before continuing.",
+     "quote": "If it starts thrashing again, stop reeling and tire it out before continuing.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d22aa178aa9ca88",
+      "q": "14372466f9bd",
+      "fetched": "2026-12-25T14:29:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold L2, then hold R2 and release to cast",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "release to cast"
+   ],
+   "keywords_es": [
+    "suelta para lanzar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Hold R2/RT and release to cast. The longer you hold it, the further the line goes.",
+     "quote": "Hold R2/RT and release to cast. The longer you hold it, the further the line goes.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f83b13b85734f7cd",
+      "q": "1322eb5ade11",
+      "fetched": "2026-12-25T14:28:00Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "hold L2 or Left Trigger, then press R2 or Right Trigger to throw your line in the water",
+     "quote": "hold L2 or Left Trigger, then press R2 or Right Trigger to throw your line in the water",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "de2da6fac5b3b6b7",
+      "q": "d0ff4ef0c5be",
+      "fetched": "2026-12-21T13:02:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn the right stick slowly to tempt a bite",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "right stick slowly"
+   ],
+   "keywords_es": [
+    "stick derecho despacio"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/activities/fishing/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Tempt a bite by turning the right stick slowly",
+     "quote": "Tempt a bite by turning the right stick slowly",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "743552ac4b547c4d",
+      "q": "7aae036f6cc7",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Reel in slowly with the right stick to attract fish",
+     "quote": "Reel in slowly with the right stick to attract fish",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f83b13b85734f7cd",
+      "q": "4cac0d5f0515",
+      "fetched": "2026-12-25T14:28:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Press R2 when the controller shakes",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "controller shakes"
+   ],
+   "keywords_es": [
+    "control vibre"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/activities/fishing/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Hook it by pressing R2/RT as soon as the controller rumbles and the Hook Fish prompt lights up.",
+     "quote": "Hook it by pressing R2/RT as soon as the controller rumbles and the Hook Fish prompt lights up.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "743552ac4b547c4d",
+      "q": "293eb0adb971",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You'll know there's a bite when your controller vibrates lightly and the Hook Fish prompt is highlighted.",
+     "quote": "You'll know there's a bite when your controller vibrates lightly and the Hook Fish prompt is highlighted.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d22aa178aa9ca88",
+      "q": "258283dae87c",
+      "fetched": "2026-12-25T14:29:23Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "When a fish bites, press R2/RT to hook it.",
+     "quote": "When a fish bites, press R2/RT to hook it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f83b13b85734f7cd",
+      "q": "38afc9940c9d",
+      "fetched": "2026-12-25T14:28:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Push the left stick the opposite way while it fights",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "left stick"
+   ],
+   "keywords_es": [
+    "stick izquierdo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can use your Left Stick to pull in the opposite direction the fish is swimming to tire it out.",
+     "quote": "You can use your Left Stick to pull in the opposite direction the fish is swimming to tire it out.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "de2da6fac5b3b6b7",
+      "q": "29ec19f78e79",
+      "fetched": "2026-12-21T13:02:09Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Move the left stick in the opposite direction to the fish to tire it out, then rotate the right stick",
+     "quote": "Move the left stick in the opposite direction to the fish to tire it out, then rotate the right stick",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f83b13b85734f7cd",
+      "q": "02b1ffda19f4",
+      "fetched": "2026-12-25T14:28:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Reel when it rests; stop if it fights again",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "When it rests"
+   ],
+   "keywords_es": [
+    "Cuando descanse"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151389/how-to-go-fishing-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "When the fish takes a break, rotate the Right Stick to reel it in.",
+     "quote": "When the fish takes a break, rotate the Right Stick to reel it in.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-21",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-21",
+      "sha": "de2da6fac5b3b6b7",
+      "q": "1f0cb4c54082",
+      "fetched": "2026-12-21T13:02:09Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/activities/fishing/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "if it starts thrashing again, stop reeling and go back to tiring it out",
+     "quote": "if it starts thrashing again, stop reeling and go back to tiring it out",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "743552ac4b547c4d",
+      "q": "59ba948d4777",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If it starts thrashing again, stop reeling and tire it out before continuing.",
+     "quote": "If it starts thrashing again, stop reeling and tire it out before continuing.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d22aa178aa9ca88",
+      "q": "14372466f9bd",
+      "fetched": "2026-12-25T14:29:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Free rods on the dock behind Jason's house",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Free rods"
+   ],
+   "keywords_es": [
+    "cañas gratis"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/activities/fishing/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Grab a rod from the dock behind Jason's house in Key Lento or from his boat moored beside it.",
+     "quote": "Grab a rod from the dock behind Jason's house in Key Lento or from his boat moored beside it.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "743552ac4b547c4d",
+      "q": "3768b827bdd9",
+      "fetched": "2026-12-25T14:29:22Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "There are a few fishing rods at the dock behind Jason's Safehouse",
+     "quote": "There are a few fishing rods at the dock behind Jason's Safehouse",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5d22aa178aa9ca88",
+      "q": "582b1d7aa5b8",
+      "fetched": "2026-12-25T14:29:23Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FISH FIGHTING?",
+   "text": "When the fish fights in GTA 6, stop reeling.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FISH FIGHTING?",
+     "STOP REELING"
+    ],
+    "pink": [
+     "STOP REELING"
+    ],
+    "seed": 4048,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   },
+   "headline_es": "¿EL PEZ PELEA?",
+   "text_es": "Cuando el pez pelea en GTA 6, deja de recoger.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EL PEZ PELEA?",
+     "DEJA DE RECOGER"
+    ],
+    "pink": [
+     "DEJA DE RECOGER"
+    ],
+    "seed": 4048,
+    "bg": "photo:media/official/leonida-keys-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: hold L2, then hold R2 and release to cast.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Cast the line",
+    "sub": "hold L2, then R2 and release",
+    "seed": 4049,
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "src": "Dexerto · Game8 · GTABase"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: mantén L2, luego R2, y suelta para lanzar.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Lanza la línea",
+    "sub": "mantén L2, luego R2 y suelta",
+    "seed": 4049,
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "locale": "es",
+    "src": "Dexerto · Game8 · GTABase"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: turn the right stick slowly to tempt a bite.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Reel in slowly",
+    "sub": "right stick, to tempt a bite",
+    "seed": 4050,
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: gira el stick derecho despacio para que pique.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Recoge despacio",
+    "sub": "stick derecho, para que pique",
+    "seed": 4050,
+    "bg": "photo:media/official/leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: when the controller shakes, press R2.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "It shakes? Press R2",
+    "sub": "that hooks the fish",
+    "seed": 4051,
+    "bg": "photo:media/official/leonida-keys-07.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Paso tres: cuando el control vibre, toca R2.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "¿Vibra? Toca R2",
+    "sub": "así lo enganchas",
+    "seed": 4051,
+    "bg": "photo:media/official/leonida-keys-07.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 4",
+   "text": "Step four: while it fights, push the left stick the opposite way.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Pull the other way",
+    "sub": "left stick, until it gets tired",
+    "seed": 4052,
+    "bg": "photo:media/official/leonida-keys-06.jpg"
+   },
+   "headline_es": "PASO 4",
+   "text_es": "Paso cuatro: mientras pelea, mueve el stick izquierdo al lado contrario.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Jala al lado contrario",
+    "sub": "stick izquierdo, hasta que se canse",
+    "seed": 4052,
+    "bg": "photo:media/official/leonida-keys-06.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "WHEN IT RESTS REEL IT IN",
+   "text": "When it rests, reel it in.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHEN IT RESTS",
+     "REEL IT IN"
+    ],
+    "pink": [
+     "REEL IT IN"
+    ],
+    "seed": 4053,
+    "bg": "photo:media/official/leonida-keys-02.jpg"
+   },
+   "headline_es": "CUANDO DESCANSE RECOGE",
+   "text_es": "Cuando descanse, recoge.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CUANDO DESCANSE",
+     "RECOGE"
+    ],
+    "pink": [
+     "RECOGE"
+    ],
+    "seed": 4053,
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FREE RODS",
+   "text": "Free rods are on the dock behind Jason's house.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FREE RODS",
+     "BEHIND JASON'S HOUSE"
+    ],
+    "pink": [
+     "BEHIND JASON'S HOUSE"
+    ],
+    "seed": 4054,
+    "bg": "vice"
+   },
+   "headline_es": "CAÑAS GRATIS",
+   "text_es": "Hay cañas gratis en el muelle detrás de la casa de Jason.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAÑAS GRATIS",
+     "ATRÁS DE LA CASA"
+    ],
+    "pink": [
+     "ATRÁS DE LA CASA"
+    ],
+    "seed": 4054,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

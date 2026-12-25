@@ -1,0 +1,498 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-steam-record-background",
+ "title": "Save a PC moment after it happens",
+ "hook_type": "immediate-answer",
+ "first_frame": "Our drawing of a game on a screen with a rewind sign, lettering SAVE IT AFTER / IT HAPPENED",
+ "short_title": "Save a PC moment after it happens 🎬",
+ "short_title_options": [
+  "Save a PC moment after it happens 🎬",
+  "Missed the clip on PC? Steam can go back 🎬",
+  "Steam can record your PC games in the background 🎬"
+ ],
+ "short_description": "Steam can record your PC games in the background, so you can save a moment after it already happened.\n\n1. In Steam, open Settings > Game Recording.\n2. Choose \"Record in Background\". Steam then records any time you play. You can set how much disk space it may use.\n3. After a great moment, open the Steam Overlay, go to Game Recording, and use the Clip button.\n4. Drag the ends of the clip and save it. You can also export it as an mp4 video.\n\nThe background recording is temporary: when its space is full, it gets overwritten as you play. Clips you save stay.\n\nIt works with games that support the Steam Overlay; some older games may not work.\n\nDrawings: our own illustrations, not a real menu. Source: Steam Support (Steam Game Recording).",
+ "pinned_comment": "What moment did you miss? 👇",
+ "short_pinned_comment_es": "¿Qué jugada se te escapó? 👇",
+ "tags": [
+  "steam game recording",
+  "record in background steam",
+  "save pc clip after it happens",
+  "steam clip",
+  "how to clip on pc"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Guarda tu jugada en PC cuando ya pasó 🎬",
+  "title_options": [
+   "Guarda tu jugada en PC cuando ya pasó 🎬",
+   "¿No grabaste la jugada en PC? Steam puede volver atrás 🎬"
+  ],
+  "description": "Steam puede grabar tus juegos de PC en segundo plano, y así guardas una jugada cuando ya pasó.\n\n1. En Steam, abre Parámetros > Grabación de partidas.\n2. Elige «Grabar en segundo plano». Steam grabará cada vez que juegues. Tú decides cuánto espacio del disco puede usar.\n3. Después de la jugada, abre la interfaz superpuesta de Steam, entra a Grabación de partidas y usa el botón Recortar.\n4. Ajusta el inicio y el final, y guarda el clip. También puedes exportarlo como video.\n\nLa grabación en segundo plano es temporal: cuando su espacio se llena, se va reemplazando mientras juegas. Los clips que guardas se quedan.\n\nFunciona con juegos compatibles con la interfaz superpuesta de Steam; con algunos juegos viejos puede fallar.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Steam (Grabación de partidas de Steam).",
+  "tags": [
+   "grabación de partidas steam",
+   "grabar en segundo plano steam",
+   "guardar jugada en pc",
+   "clip de steam",
+   "cómo grabar juegos en pc"
+  ]
+ },
+ "sources": [
+  "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590",
+  "https://help.steampowered.com/es/faqs/view/23B7-49AD-4A28-9590"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "second batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Background recording lets you save moments you didn't plan to record",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Steam can save"
+   ],
+   "keywords_es": [
+    "Steam puede guardar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1",
+     "quote": "captures all gameplay and allows you to save unexpected moments which you may not have thought to record",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d8e140f1d7655ba9",
+      "q": "b6051f96b8ed",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1 (es)",
+     "quote": "captura toda la partida y te permite guardar momentos inesperados",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "063daa4c97bee244",
+      "q": "392771d77dfd",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings, Game Recording, Record in Background; records any time you play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Record in Background"
+   ],
+   "keywords_es": [
+    "segundo plano"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3",
+     "quote": "Record in Background (which will record anytime you play games)",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d8e140f1d7655ba9",
+      "q": "04b69255711c",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3 (es)",
+     "quote": "«Grabar en segundo plano» (que grabará cada vez que juegues)",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "063daa4c97bee244",
+      "q": "ba228390cd28",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Clip button makes the clip in the overlay",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Clip"
+   ],
+   "keywords_es": [
+    "Recortar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "the Clip button will drop a clip suggestion on the timeline",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d8e140f1d7655ba9",
+      "q": "733e3db06a78",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "haz clic en el botón «Recortar»",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "063daa4c97bee244",
+      "q": "3da7a78b8fb4",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Background recordings are overwritten; saved clips are not",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "overwritten"
+   ],
+   "keywords_es": [
+    "reemplaza"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "once that space on your hard drive is full, the recordings will be overwritten as you play",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d8e140f1d7655ba9",
+      "q": "e29aa34523fb",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Clips are the best way to ensure your best moments are saved, and not overwritten",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d8e140f1d7655ba9",
+      "q": "b32fc86351e8",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    },
+    {
+     "url": "https://help.steampowered.com/es/faqs/view/23B7-49AD-4A28-9590",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "las grabaciones se sobrescribirán a medida que vayas jugando",
+     "publisher": "Steam Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "063daa4c97bee244",
+      "q": "0e51ccbfac55",
+      "fetched": "2026-12-25T14:42:26Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "IT HAPPENED",
+   "text": "On PC, Steam can save a moment after it happened.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SAVE IT AFTER",
+     "IT HAPPENED"
+    ],
+    "pink": [
+     "IT HAPPENED"
+    ],
+    "bg": "photo:media/art/rewind-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "GUÁRDALA CUANDO YA PASÓ",
+   "text_es": "En la PC, Steam puede guardar una jugada cuando ya pasó.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GUÁRDALA CUANDO",
+     "YA PASÓ"
+    ],
+    "pink": [
+     "YA PASÓ"
+    ],
+    "bg": "photo:media/art/rewind-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS GAME RECORDING",
+   "text": "First, in Settings, Game Recording, choose Record in Background.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "GAME RECORDING"
+    ],
+    "pink": [
+     "GAME RECORDING"
+    ],
+    "bg": "photo:media/art/rewind-set.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "PARÁMETROS GRABACIÓN",
+   "text_es": "Antes, en Parámetros, Grabación de partidas, elige Grabar en segundo plano.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARÁMETROS",
+     "GRABACIÓN"
+    ],
+    "pink": [
+     "GRABACIÓN"
+    ],
+    "bg": "photo:media/art/rewind-set.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHILE YOU PLAY",
+   "text": "From then on, it records any time you play.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOW IT RECORDS",
+     "WHILE YOU PLAY"
+    ],
+    "pink": [
+     "WHILE YOU PLAY"
+    ],
+    "bg": "photo:media/art/rewind-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "MIENTRAS JUEGAS",
+   "text_es": "Desde ahí, graba cada vez que juegas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AHORA GRABA",
+     "MIENTRAS JUEGAS"
+    ],
+    "pink": [
+     "MIENTRAS JUEGAS"
+    ],
+    "bg": "photo:media/art/rewind-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PRESS CLIP",
+   "text": "Something happened? Open the Steam overlay, and press Clip.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OPEN THE OVERLAY",
+     "PRESS CLIP"
+    ],
+    "pink": [
+     "PRESS CLIP"
+    ],
+    "bg": "photo:media/art/rewind-cut.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "RECORTAR",
+   "text_es": "¿Pasó algo bueno? Abre la interfaz de Steam y toca Recortar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "INTERFAZ DE STEAM",
+     "RECORTAR"
+    ],
+    "pink": [
+     "RECORTAR"
+    ],
+    "bg": "photo:media/art/rewind-cut.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "NOT SAVED? OVERWRITTEN",
+   "text": "Save it, because background recordings get overwritten when their space fills up.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT SAVED?",
+     "OVERWRITTEN"
+    ],
+    "pink": [
+     "OVERWRITTEN"
+    ],
+    "bg": "photo:media/art/rewind-loop.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support"
+   },
+   "headline_es": "SE REEMPLAZA",
+   "text_es": "Guárdala, porque esa grabación se reemplaza cuando se llena su espacio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO LA GUARDASTE?",
+     "SE REEMPLAZA"
+    ],
+    "pink": [
+     "SE REEMPLAZA"
+    ],
+    "bg": "photo:media/art/rewind-loop.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Steam Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID YOU MISS?",
+   "text": "What moment did you miss?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHAT MOMENT",
+     "DID YOU MISS?"
+    ],
+    "pink": [
+     "DID YOU MISS?"
+    ],
+    "bg": "photo:media/art/rewind-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "SE TE ESCAPÓ?",
+   "text_es": "¿Qué jugada se te escapó?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ JUGADA",
+     "SE TE ESCAPÓ?"
+    ],
+    "pink": [
+     "SE TE ESCAPÓ?"
+    ],
+    "bg": "photo:media/art/rewind-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

@@ -227,6 +227,9 @@ class OfficialSource(unittest.TestCase):
         e = {"claim_status": "confirmed", "sources": [url]}
         self.assertIn("no official source", json.dumps(factcheck.check_claims(e, words)))
         self.assertNotIn("no official source", json.dumps(factcheck.check_claims({**e, "lane": "console"}, words)))
+        e["sources"] = ["https://help.steampowered.com/en/faqs/view/x"]    # Steam's own support pages (Dec 25)
+        self.assertNotIn("no official source", json.dumps(factcheck.check_claims({**e, "lane": "computer"}, words)))
+        self.assertIn("no official source", json.dumps(factcheck.check_claims(e, words)))
         e["sources"] = ["https://www.playstation.com.example.test/en-us/"]
         self.assertIn("no official source", json.dumps(factcheck.check_claims({**e, "lane": "console"}, words)))
 

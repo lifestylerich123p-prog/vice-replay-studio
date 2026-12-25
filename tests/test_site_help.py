@@ -16,8 +16,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
 PATHS = {"help/": "es/ayuda/", "help/ps5-fixes/": "es/ayuda/arreglos-ps5/", "help/ps5-settings/": "es/ayuda/ajustes-ps5/",
          "help/ps5-controller/": "es/ayuda/control-ps5/",
-         "help/pc-gaming/": "es/ayuda/pc-gaming/", "help/mods-safety/": "es/ayuda/mods-seguros/"}
-OFFICIAL_OR_OURS = re.compile(r"(^|\.)(vicereplay\.com|rockstargames\.com|playstation\.com|samsung\.com|asus\.com)$")
+         "help/pc-gaming/": "es/ayuda/pc-gaming/", "help/pc-games/": "es/ayuda/juegos-pc/",
+         "help/mods-safety/": "es/ayuda/mods-seguros/"}
+OFFICIAL_OR_OURS = re.compile(r"(^|\.)(vicereplay\.com|rockstargames\.com|playstation\.com|samsung\.com|asus\.com"
+                              r"|help\.steampowered\.com|support\.microsoft\.com)$")
 
 
 def text(doc):
@@ -31,7 +33,7 @@ class HelpData(unittest.TestCase):
     def test_the_shipped_section_has_no_problems(self):
         self.assertEqual(sitehelp.problems(self.data), [])
 
-    def test_six_pages_per_language_paired_both_ways(self):
+    def test_seven_pages_per_language_paired_both_ways(self):
         pairs = sitehelp.alt_pairs(self.data)
         self.assertEqual({k: v for k, v in pairs.items() if k.startswith("help/")}, PATHS)
         self.assertTrue(all(pairs[v] == k for k, v in pairs.items()))
@@ -185,7 +187,7 @@ class HelpBuild(unittest.TestCase):
     def test_search_rows(self):
         for lang, prefix in (("en", "/help/"), ("es", "/es/ayuda/")):
             rows = sitehelp.search_items(lang)
-            self.assertEqual(sum(r[0] == "guide" for r in rows), 6)
+            self.assertEqual(sum(r[0] == "guide" for r in rows), 7)
             self.assertTrue(all(r[3].startswith(prefix) for r in rows))
             self.assertTrue(all(r[3].endswith("#faq") for r in rows if r[0] == "answer"))
             self.assertTrue(all(sitehelp.T[lang]["section"] == r[1] for r in rows if r[0] == "guide"))

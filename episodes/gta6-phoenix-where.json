@@ -1,0 +1,657 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-phoenix-where",
+ "title": "GTA 6 Phoenix location: how to get it back",
+ "first_frame": "Official map card zoomed to Key Lento under the hook lettering 'THE PHOENIX / GET IT BACK'",
+ "short_title": "GTA 6 Phoenix location: how to get it back 🔥 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Phoenix location: how to get it back 🔥 #GTA6 #Shorts",
+  "Where to find the Imponte Phoenix in GTA 6 🔥 #GTA6 #Shorts",
+  "GTA 6 Phoenix: 2 locations 🔥 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Imponte Phoenix in GTA 6: the one from the Chapter 1 mission goes to Brian's garage, but you can get it back. Finish all of Cal's fishing challenges (they start with his text after the mission Feng Shui, and the last fish is a cobia), then talk to Joey at Coastal Auto Care in Key Lento. The Blazin' Phoenix is behind the shop.\n\n📍 Map Spot #42 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nAnother custom one, the Soaring Phoenix, is in a garage in Watson Bay. Boxes block the door: push them out of the way with a car.\n\nMap: Rockstar Games' official Leonida map. Sources: Game8, EGamers, PowerPyx, GTABase, XboxPlay, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which Phoenix do you want: 1 or 2? 👇",
+ "short_pinned_comment_es": "¿Cuál Phoenix quieres: 1 o 2? 👇",
+ "tags": [
+  "GTA 6 Phoenix",
+  "GTA 6 Phoenix location",
+  "GTA 6 Imponte Phoenix",
+  "GTA 6 where is the Phoenix",
+  "GTA 6 Blazin Phoenix",
+  "GTA 6 Cal fishing challenges",
+  "GTA 6 Watson Bay",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el Phoenix en GTA 6 y cómo recuperarlo 🔥 #GTA6",
+  "title_options": [
+   "Dónde está el Phoenix en GTA 6 y cómo recuperarlo 🔥 #GTA6",
+   "Phoenix en GTA 6: 2 ubicaciones",
+   "Cómo conseguir el Imponte Phoenix en GTA 6"
+  ],
+  "description": "Dónde está el Imponte Phoenix en GTA 6: el de la misión del capítulo 1 se queda en el garaje de Brian, pero puedes recuperarlo. Completa todos los retos de pesca de Cal (empiezan con su mensaje después de la misión Feng Shui y el último pez es una cobia) y habla con Joey en Coastal Auto Care, en Key Lento. El Blazin' Phoenix está detrás del taller.\n\n📍 Lugar #63 de nuestra serie del mapa de GTA 6.\n\nHay otro especial, el Soaring Phoenix, en un garaje de Watson Bay. Unas cajas tapan la puerta: empújalas con un carro.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Game8, EGamers, PowerPyx, GTABase, XboxPlay, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Phoenix GTA 6",
+   "dónde está el Phoenix GTA 6",
+   "Imponte Phoenix GTA 6",
+   "retos de pesca Cal GTA 6",
+   "Watson Bay GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/639068",
+  "https://egamers.io/gta-6-unwanted-attention-guide-stealing-the-phoenix-from-the-hamlet-impound/",
+  "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+  "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+  "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+  "https://game8.co/games/GTA-6/archives/648597",
+  "https://www.dexerto.com/wikis/gta-6/vehicles/standout/ripped-shredded/soaring-phoenix/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: 'keep it' as a fact for the Watson Bay car (one source), tracker type, the garage reward, why Joey is there.",
+ "proposal_id": "dec25-january:gta6-phoenix-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "In the Chapter 1 mission you leave the Phoenix at Brian's garage",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Brian's garage"
+   ],
+   "keywords_es": [
+    "garaje de Brian"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639068",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "cannot be kept as the mission requires you to deliver it to Brian's garage",
+     "quote": "cannot be kept as the mission requires you to deliver it to Brian's garage",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "280357cad7ddcb18",
+      "q": "1840bb5e7cc3",
+      "fetched": "2026-12-25T14:30:24Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-unwanted-attention-guide-stealing-the-phoenix-from-the-hamlet-impound/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The job is to grab the car, shake off the police, get it resprayed and leave it at Brian’s garage.",
+     "quote": "The job is to grab the car, shake off the police, get it resprayed and leave it at Brian’s garage.",
+     "publisher": "EGamers",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9b51ac731a68e102",
+      "q": "1f416de9155f",
+      "fetched": "2026-12-25T14:29:14Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Blazin' Phoenix is the reward for all of Cal's fishing challenges",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cal's fishing challenges",
+    "Blazin"
+   ],
+   "keywords_es": [
+    "retos de pesca de Cal",
+    "Blazin"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "Reward for completing all of Cal’s fishing challenges. Starts with optional mission Catch a Bigger Fish",
+     "quote": "Reward for completing all of Cal’s fishing challenges. Starts with optional mission Catch a Bigger Fish",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9f4981b8233d424d",
+      "q": "c7e2348dfb09",
+      "fetched": "2026-12-25T14:28:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Only here as the reward for Cal's fishing challenges: until then the yard just has other cars.",
+     "quote": "Only here as the reward for Cal's fishing challenges: until then the yard just has other cars.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4936fef04bccc26e",
+      "q": "e2c2e5a4031e",
+      "fetched": "2026-12-25T14:28:43Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "receive Cal’s special prize – the Imponte Blazin’ Phoenix car",
+     "quote": "receive Cal’s special prize – the Imponte Blazin’ Phoenix car",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0eba30cee9b9dafd",
+      "q": "d62a2700edff",
+      "fetched": "2026-12-25T14:29:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The last challenge is a cobia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cobia"
+   ],
+   "keywords_es": [
+    "cobia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "For Cal’s last fishing challenge you need to catch a Cobia",
+     "quote": "For Cal’s last fishing challenge you need to catch a Cobia",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0eba30cee9b9dafd",
+      "q": "d03cd3c89dad",
+      "fetched": "2026-12-25T14:29:12Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Finish them all (the last one is a giant cobia off Ocean Beach), then talk to Joey at Coastal Auto Care.",
+     "quote": "Finish them all (the last one is a giant cobia off Ocean Beach), then talk to Joey at Coastal Auto Care.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4936fef04bccc26e",
+      "q": "c0b5bc3e522f",
+      "fetched": "2026-12-25T14:28:43Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Talk to Joey at Coastal Auto Care; the car is outside behind the shop",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Joey",
+    "out back"
+   ],
+   "keywords_es": [
+    "Joey",
+    "atrás"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "After his last fishing challenge you can talk to Joey at Coastal Auto Care to collect, then find this behind the Auto Care as a reward.",
+     "quote": "After his last fishing challenge you can talk to Joey at Coastal Auto Care to collect, then find this behind the Auto Care as a reward.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9f4981b8233d424d",
+      "q": "1c67eef67d49",
+      "fetched": "2026-12-25T14:28:42Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/blazin-phoenix",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Finish them all (the last one is a giant cobia off Ocean Beach), then talk to Joey at Coastal Auto Care. The car is in the yard.",
+     "quote": "Finish them all (the last one is a giant cobia off Ocean Beach), then talk to Joey at Coastal Auto Care. The car is in the yard.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4936fef04bccc26e",
+      "q": "cbf50e827d42",
+      "fetched": "2026-12-25T14:28:43Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "talk to Joey and then go outside to collect your special prize",
+     "quote": "talk to Joey and then go outside to collect your special prize",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0eba30cee9b9dafd",
+      "q": "b8ced05792c0",
+      "fetched": "2026-12-25T14:29:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Another custom Phoenix is in a garage in Watson Bay",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Watson Bay"
+   ],
+   "keywords_es": [
+    "Watson Bay"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648597",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "The Soaring Phoenix is located inside a blocked garage at the northwest side of Watson Bay.",
+     "quote": "The Soaring Phoenix is located inside a blocked garage at the northwest side of Watson Bay.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bc55ad4e7bd60fb1",
+      "q": "dc3c1725c115",
+      "fetched": "2026-12-25T14:28:43Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/ripped-shredded/soaring-phoenix/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "modified with a large supercharger and a custom finish. Discovered in a Watson Bay garage.",
+     "quote": "modified with a large supercharger and a custom finish. Discovered in a Watson Bay garage.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "6f101c4331a30cc1",
+      "q": "0f1ba32b4d97",
+      "fetched": "2026-12-25T14:30:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Boxes block that garage; a car pushes them away",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "boxes"
+   ],
+   "keywords_es": [
+    "cajas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648597",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "The crates can be moved by ramming with a car or pushed by the nearby truck and forklift.",
+     "quote": "The crates can be moved by ramming with a car or pushed by the nearby truck and forklift.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "bc55ad4e7bd60fb1",
+      "q": "cd4c328d41f7",
+      "fetched": "2026-12-25T14:28:43Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-ripped-shredded-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "Then you can scan the vehicle or drive it against the boxes to push them away.",
+     "quote": "Then you can scan the vehicle or drive it against the boxes to push them away.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "9f4981b8233d424d",
+      "q": "804fa243ff7c",
+      "fetched": "2026-12-25T14:28:42Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "THE PHOENIX GET IT BACK",
+   "text": "You can get your Phoenix back in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE PHOENIX",
+     "GET IT BACK"
+    ],
+    "pink": [
+     "GET IT BACK"
+    ],
+    "seed": 4035
+   },
+   "headline_es": "EL PHOENIX RECUPÉRALO",
+   "text_es": "En GTA 6 puedes recuperar tu Phoenix.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL PHOENIX",
+     "RECUPÉRALO"
+    ],
+    "pink": [
+     "RECUPÉRALO"
+    ],
+    "seed": 4035,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHAPTER 1",
+   "text": "In Chapter 1, you leave it at Brian's garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 1",
+     "YOU GIVE IT AWAY"
+    ],
+    "pink": [
+     "YOU GIVE IT AWAY"
+    ],
+    "seed": 4036
+   },
+   "headline_es": "CAPÍTULO 1",
+   "text_es": "En el capítulo uno lo dejas en el garaje de Brian.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAPÍTULO 1",
+     "LO ENTREGAS"
+    ],
+    "pink": [
+     "LO ENTREGAS"
+    ],
+    "seed": 4036,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "To win one, finish all of Cal's fishing challenges.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Beat Cal at fishing",
+    "sub": "all of his challenges",
+    "seed": 4037,
+    "bg": "photo:media/official/leonida-keys-02.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Para ganar uno, completa todos los retos de pesca de Cal.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Gánale a Cal pescando",
+    "sub": "todos sus retos",
+    "seed": 4037,
+    "bg": "photo:media/official/leonida-keys-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LAST FISH A COBIA",
+   "text": "The last fish is a cobia.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LAST FISH",
+     "A COBIA"
+    ],
+    "pink": [
+     "A COBIA"
+    ],
+    "seed": 4038,
+    "bg": "photo:media/official/leonida-keys-04.jpg"
+   },
+   "headline_es": "EL ÚLTIMO PEZ UNA COBIA",
+   "text_es": "El último pez es una cobia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL ÚLTIMO PEZ",
+     "UNA COBIA"
+    ],
+    "pink": [
+     "UNA COBIA"
+    ],
+    "seed": 4038,
+    "bg": "photo:media/official/leonida-keys-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "KEY LENTO",
+   "text": "Then talk to Joey at Coastal Auto Care, in Key Lento.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "Coastal Auto Care",
+    "n": 1,
+    "src": "PowerPyx · GTABase · XboxPlay"
+   },
+   "headline_es": "KEY LENTO",
+   "text_es": "Luego habla con Joey en Coastal Auto Care, en Key Lento.",
+   "chart_es": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "Coastal Auto Care",
+    "n": 1,
+    "src": "PowerPyx · GTABase · XboxPlay",
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "BLAZIN' PHOENIX",
+   "text": "The Blazin' Phoenix is waiting out back.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BLAZIN' PHOENIX",
+     "OUT BACK"
+    ],
+    "pink": [
+     "OUT BACK"
+    ],
+    "seed": 4039
+   },
+   "headline_es": "BLAZIN' PHOENIX",
+   "text_es": "El Blazin Phoenix te espera atrás.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BLAZIN' PHOENIX",
+     "ESTÁ ATRÁS"
+    ],
+    "pink": [
+     "ESTÁ ATRÁS"
+    ],
+    "seed": 4039,
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "WATSON BAY",
+   "text": "There's another custom one in a Watson Bay garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Watson Bay",
+    "label": "Soaring Phoenix",
+    "n": 2,
+    "src": "Game8 · Dexerto · PowerPyx"
+   },
+   "headline_es": "WATSON BAY",
+   "text_es": "Hay otro especial en un garaje de Watson Bay.",
+   "chart_es": {
+    "type": "map",
+    "at": "Watson Bay",
+    "label": "Soaring Phoenix",
+    "n": 2,
+    "src": "Game8 · Dexerto · PowerPyx",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GOT YOURS? COMMENT YES",
+   "text": "Got yours? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT YOURS?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 4040,
+    "bg": "vice"
+   },
+   "headline_es": "¿YA TIENES EL TUYO?",
+   "text_es": "¿Ya tienes el tuyo? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA TIENES EL TUYO?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 4040,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 42,
+ "cta": "SPOT #43 NEXT: FOLLOW",
+ "spot_es": 63,
+ "cta_es": "LUGAR #64 PRONTO: SÍGUENOS"
+}

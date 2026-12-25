@@ -155,7 +155,8 @@ def clean(dry):
                     if age_days(f) > 7 or (uploaded and age_days(f) > 2):
                         rm(f)
             for sub in sorted((p for p in d.rglob("*") if p.is_dir()), reverse=True):
-                if sub.exists() and not any(sub.iterdir()) and not dry:
+                # an empty folder made in the last hour can be a second render's, about to be written to (Dec 25)
+                if sub.exists() and not any(sub.iterdir()) and age_days(sub) >= 1 / 24 and not dry:
                     sub.rmdir()
     raw = ROOT / "media" / "gameplay" / "raw"
     if raw.exists():

@@ -26,6 +26,19 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | pc-windows-active-hours | Short | PC restarts mid-game? Set these hours | - |
+| ? | pc-steam-verify-files | Short | PC game crashing? Check its files | - |
+| ? | pc-steam-record-background | Short | Save a PC moment after it happens | - |
+| ? | pc-steam-move-drive | Short | PC drive full? Move a Steam game | - |
+| ? | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
+| ? | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
+| ? | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
+| ? | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | - |
+| ? | gta6-flip-car-how | Short | GTA 6: how to flip your car back over | - |
+| ? | gta6-catch-fish-how | Short | GTA 6: how to catch a fish without losing it | - |
+| ? | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
+| ? | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
+| ? | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |

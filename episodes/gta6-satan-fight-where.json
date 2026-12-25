@@ -1,0 +1,815 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-satan-fight-where",
+ "title": "GTA 6 how to beat Satan + where to find him",
+ "first_frame": "Official map card zoomed to north Port Gellhorn with pin 1 'Red garage' under the hook lettering 'SATAN IN GTA 6 / STARTS HERE'",
+ "short_title": "GTA 6 how to beat Satan + where to find him 🔥 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 how to beat Satan + where to find him 🔥 #GTA6 #Shorts",
+  "Where to find Satan in GTA 6 🔥 #GTA6 #Shorts",
+  "GTA 6 Satan fight: location and how to win 🔥 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find Satan in GTA 6 and how to win: the encounter starts at a house in the north of Port Gellhorn, just up the road from the Kolt & Associates stash house. Go alone. Guides give different hours, but midnight to 1 AM fits all of them, and most say you need Chapter 2. If the garage is shut, drive off and come back later.\n\n📍 Map Spot #40 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIn the fight, clear the small enemies and only attack when his health bar turns red. If you lose, you can retry from the throne at the camp. Pick up the item next to the throne before you leave the camp.\n\nMap: Rockstar Games' official Leonida map. Sources: Dexerto, Shacknews, GamesRadar+, PowerPyx, GTABase, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you beat him? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya le ganaste? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Satan",
+  "GTA 6 how to beat Satan",
+  "GTA 6 Satan location",
+  "GTA 6 where is Satan",
+  "GTA 6 Port Gellhorn",
+  "GTA 6 easter eggs",
+  "GTA 6 secret boss",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está Satanás en GTA 6 y cómo ganarle 🔥 #GTA6",
+  "title_options": [
+   "Dónde está Satanás en GTA 6 y cómo ganarle 🔥 #GTA6",
+   "Cómo pelear con Satanás en GTA 6 (ubicación)",
+   "Pelea con Satanás en GTA 6: dónde empieza"
+  ],
+  "description": "Dónde está Satanás en GTA 6 y cómo ganarle: el encuentro empieza en una casa al norte de Port Gellhorn, muy cerca del escondite de Kolt & Associates. Ve solo. Las guías dan horarios distintos, pero de medianoche a 1 AM coincide con todas, y la mayoría dice que necesitas el capítulo 2. Si el garaje está cerrado, aléjate y vuelve más tarde.\n\n📍 Lugar #60 de nuestra serie del mapa de GTA 6.\n\nEn la pelea, elimina a los enemigos pequeños y atácalo solo cuando su barra de vida se ponga roja. Si pierdes, puedes reintentar desde el trono del campamento.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Dexerto, Shacknews, GamesRadar+, PowerPyx, GTABase, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Satanás GTA 6",
+   "dónde está Satanás GTA 6",
+   "cómo ganarle a Satanás GTA 6",
+   "Port Gellhorn GTA 6",
+   "easter eggs GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+  "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+  "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+  "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+  "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: exact hours, house count, what the retry involves, the weapon (no gun pictures), one-character boost (single source).",
+ "proposal_id": "dec25-january:gta6-satan-fight-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "It starts at a house in the north of Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Port Gellhorn"
+   ],
+   "keywords_es": [
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "You'll find the Satan Easter egg at a house in northern Port Gellhorn",
+     "quote": "You'll find the Satan Easter egg at a house in northern Port Gellhorn",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "788af1a59744",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Visit a garage in northern Port Gellhorn between midnight and 4:00 a.m",
+     "quote": "Visit a garage in northern Port Gellhorn between midnight and 4:00 a.m",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2aab61537b494a09",
+      "q": "0d1026085d45",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The house is near the Kolt & Associates stash house",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Kolt"
+   ],
+   "keywords_es": [
+    "escondite"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "It's on Gellhorn Avenue by Draper Bay, just north of the Kolt & Associates stash house",
+     "quote": "It's on Gellhorn Avenue by Draper Bay, just north of the Kolt & Associates stash house",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "5e45aba51f19",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "wait until any time between 10pm and 4am and then head to the house just up the road from the Kolt & Associates Stash House",
+     "quote": "wait until any time between 10pm and 4am and then head to the house just up the road from the Kolt & Associates Stash House",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "777ac90953eb7a9d",
+      "q": "fd2c0ab512fe",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Go alone, around midnight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "alone",
+    "midnight"
+   ],
+   "keywords_es": [
+    "solo",
+    "medianoche"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "you must show up alone too – you can do this as Jason or Lucia but the encounter won't trigger if both are present",
+     "quote": "you must show up alone too – you can do this as Jason or Lucia but the encounter won't trigger if both are present",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "777ac90953eb7a9d",
+      "q": "7f80df7234ad",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Turn up alone between midnight and 4AM , as either Jason or Lucia . If the garage door is shut, the party hasn't started yet",
+     "quote": "Turn up alone between midnight and 4AM , as either Jason or Lucia . If the garage door is shut, the party hasn't started yet",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "6904fb09be12",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "you need to go to a specific house in Port Gellhorn solo and at night (between around 8 pm – 5 am)",
+     "quote": "you need to go to a specific house in Port Gellhorn solo and at night (between around 8 pm – 5 am)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4835156624745f1d",
+      "q": "4facd3b4b305",
+      "fetched": "2026-12-25T14:36:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The garage must be open and glowing red",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "glowing red"
+   ],
+   "keywords_es": [
+    "brilla en rojo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "You'll know it's on when the garage is glowing red and blasting metal",
+     "quote": "You'll know it's on when the garage is glowing red and blasting metal",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "5014d4cd160a",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "The mission only starts if the garage is open , with a red light coming out of it",
+     "quote": "The mission only starts if the garage is open , with a red light coming out of it",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aec9401c1df8b42a",
+      "q": "f7b98f9bc008",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Head to the garage in North Port Gellhorn between 10 PM and 4 AM in-game . Look for the red glow",
+     "quote": "Head to the garage in North Port Gellhorn between 10 PM and 4 AM in-game . Look for the red glow",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "419f89107bd7",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Say you like the music, then get in the van",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "music",
+    "van"
+   ],
+   "keywords_es": [
+    "música",
+    "van"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "then choose \"It's Good\" when they ask what you think of the music",
+     "quote": "then choose \"It's Good\" when they ask what you think of the music",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "9411d5e6c68c",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "then when they ask you if you like the song say 'It's Good'",
+     "quote": "then when they ask you if you like the song say 'It's Good'",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "777ac90953eb7a9d",
+      "q": "6b47b1d98f01",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "Agree to hop in the back of the van with Dave and you'll be moved to a ritual site in the woods",
+     "quote": "Agree to hop in the back of the van with Dave and you'll be moved to a ritual site in the woods",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "777ac90953eb7a9d",
+      "q": "b0eaaab960dd",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "At the camp, look into the fire",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "look into the fire"
+   ],
+   "keywords_es": [
+    "mira el fuego"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "when they tell you to, hold the button to look into the fire",
+     "quote": "when they tell you to, hold the button to look into the fire",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aec9401c1df8b42a",
+      "q": "4c27a10c8099",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "Approach the flames and then hold L2/LT to look into the fire when prompted",
+     "quote": "Approach the flames and then hold L2/LT to look into the fire when prompted",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "777ac90953eb7a9d",
+      "q": "56ec042f0eef",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Clear the small enemies; only attack when his health bar is red",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "health bar turns red"
+   ],
+   "keywords_es": [
+    "barra se ponga roja"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Only shoot Satan when his health bar turns red , because any shells you fire before that are wasted",
+     "quote": "Only shoot Satan when his health bar turns red , because any shells you fire before that are wasted",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "87a1a6b5c5f2",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "While his health bar is black, you can't hurt him, so kill the minions he summons around him first",
+     "quote": "While his health bar is black, you can't hurt him, so kill the minions he summons around him first",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aec9401c1df8b42a",
+      "q": "b8754203b79b",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "Shoot the smaller enemies that appear from the sides of the area until the boss health bar on the bottom of the screen turns red",
+     "quote": "Shoot the smaller enemies that appear from the sides of the area until the boss health bar on the bottom of the screen turns red",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4835156624745f1d",
+      "q": "b748ff6f88c6",
+      "fetched": "2026-12-25T14:36:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Reward: a permanent health boost",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "permanent health boost"
+   ],
+   "keywords_es": [
+    "salud para siempre"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "You also get a permanent boost to your maximum Health",
+     "quote": "You also get a permanent boost to your maximum Health",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aec9401c1df8b42a",
+      "q": "08fe5e4953a7",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "you walk away with a permanent Health boost, a cursed shotgun",
+     "quote": "you walk away with a permanent Health boost, a cursed shotgun",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "6522c1936735",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "you'll get a permanent increase to your max Health, plus a shotgun and t-shirt",
+     "quote": "you'll get a permanent increase to your max Health, plus a shotgun and t-shirt",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "78c11ff54e0f6def",
+      "q": "50d3a866c4ad",
+      "fetched": "2026-12-25T14:36:22Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SATAN IN GTA 6",
+   "text": "The Satan fight in GTA 6 starts in north Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SATAN IN GTA 6",
+     "STARTS HERE"
+    ],
+    "pink": [
+     "STARTS HERE"
+    ],
+    "seed": 4014
+   },
+   "headline_es": "SATANÁS EN GTA 6",
+   "text_es": "La pelea con Satanás en GTA 6 empieza al norte de Port Gellhorn.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SATANÁS EN GTA 6",
+     "EMPIEZA AQUÍ"
+    ],
+    "pink": [
+     "EMPIEZA AQUÍ"
+    ],
+    "seed": 4014,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PORT GELLHORN",
+   "text": "Look near the Kolt and Associates stash house.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Red garage",
+    "n": 1,
+    "src": "Dexerto · GamesRadar+ · Shacknews",
+    "dx": 0.012,
+    "dy": -0.03
+   },
+   "headline_es": "PORT GELLHORN",
+   "text_es": "Busca la casa que está cerca del escondite.",
+   "chart_es": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Garaje rojo",
+    "n": 1,
+    "src": "Dexerto · GamesRadar+ · Shacknews",
+    "dx": 0.012,
+    "dy": -0.03,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: go alone, around midnight.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Go alone at midnight",
+    "sub": "Chapter 2 or later, guides say",
+    "seed": 4015,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: ve solo, cerca de la medianoche.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Ve solo a medianoche",
+    "sub": "desde el capítulo 2, según las guías",
+    "seed": 4015,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: garage glowing red? Say you like the music, then get in the van.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Red garage: get in",
+    "sub": "say you like the music, take the van",
+    "seed": 4016,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: si el garaje brilla en rojo, di que te gusta la música y sube a la van.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Garaje rojo: entra",
+    "sub": "di que te gusta la música y sube",
+    "seed": 4016,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: at the camp, look into the fire.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "Look into the fire",
+    "sub": "at the camp",
+    "seed": 4017,
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Paso tres: en el campamento, mira el fuego.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "Mira el fuego",
+    "sub": "en el campamento",
+    "seed": 4017,
+    "bg": "photo:media/official/mount-kalaga-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 4",
+   "text": "Step four: clear the small enemies, then hit him when his health bar turns red.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Wait for the red bar",
+    "sub": "clear the small enemies first",
+    "seed": 4018,
+    "bg": "photo:media/official/mount-kalaga-06.jpg"
+   },
+   "headline_es": "PASO 4",
+   "text_es": "Paso cuatro: elimina a los pequeños y atácalo cuando su barra se ponga roja.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Espera la barra roja",
+    "sub": "primero los enemigos pequeños",
+    "seed": 4018,
+    "bg": "photo:media/official/mount-kalaga-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOU KEEP IT MORE HEALTH",
+   "text": "Your reward: a permanent health boost.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOU KEEP IT",
+     "MORE HEALTH"
+    ],
+    "pink": [
+     "MORE HEALTH"
+    ],
+    "seed": 4019,
+    "sub": "a permanent boost",
+    "bg": "vice"
+   },
+   "headline_es": "TE LO QUEDAS MÁS SALUD",
+   "text_es": "Tu premio: más salud para siempre.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TE LO QUEDAS",
+     "MÁS SALUD"
+    ],
+    "pink": [
+     "MÁS SALUD"
+    ],
+    "seed": 4019,
+    "sub": "mejora permanente",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "DID YOU BEAT HIM?",
+   "text": "Did you win?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU",
+     "BEAT HIM?"
+    ],
+    "pink": [
+     "BEAT HIM?"
+    ],
+    "seed": 4020,
+    "bg": "vice"
+   },
+   "headline_es": "¿YA LE GANASTE?",
+   "text_es": "¿Ya le ganaste?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LE",
+     "GANASTE?"
+    ],
+    "pink": [
+     "GANASTE?"
+    ],
+    "seed": 4020,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 40,
+ "cta": "SPOT #41 NEXT: FOLLOW",
+ "spot_es": 60,
+ "cta_es": "LUGAR #61 PRONTO: SÍGUENOS"
+}

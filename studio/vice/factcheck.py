@@ -82,7 +82,7 @@ OFFICIAL = re.compile(r"rockstargames\.com|support\.rockstargames|take2games\.co
 # A video that isn't about GTA 6 (studio/lanes.py) is about someone else's product: that maker's own support pages are its
 # official source, as in studio/sources.py (Dec 24)
 OFFICIAL_LANE = re.compile(r"https?://(?:www\.playstation\.com|www\.xbox\.com|support\.xbox\.com|support\.microsoft\.com|"
-                           r"learn\.microsoft\.com|www\.nintendo\.com|en-americas-support\.nintendo\.com)/", re.I)
+                           r"help\.steampowered\.com|learn\.microsoft\.com|www\.nintendo\.com|en-americas-support\.nintendo\.com)/", re.I)
 THEORY_WORDS = re.compile(r"\b(theor\w*|players think|fans think|unconfirmed|might|may be|could be|rumou?r\w*|"
                           r"teor[ií]a|podr[ií]a|sin confirmar)\b", re.I)
 WHATIF_WORDS = re.compile(r"\b(what if|imagine|qu[eé] pasar[ií]a|imagina)\b", re.I)

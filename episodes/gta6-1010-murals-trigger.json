@@ -1,0 +1,783 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-1010-murals-trigger",
+ "title": "GTA 6 1010 murals: how to trigger it + garage code",
+ "first_frame": "Our lettering '1010 MURALS / START ON YOUR PHONE' on a Vice City picture",
+ "short_title": "GTA 6 1010 murals: how to trigger it + garage code 🎨 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 1010 murals: how to trigger it + garage code 🎨 #GTA6 #Shorts",
+  "GTA 6 1010 garage code + how to start it 🎨 #GTA6 #Shorts",
+  "How to start the 1010 murals in GTA 6 🎨 #GTA6 #Shorts"
+ ],
+ "short_description": "How to trigger the 1010 murals in GTA 6: in Chapter 3, open Snapmatic, tap the middle tab with the eye and open the 1010 x Grotti post. Do it first, or your photos may not count. The post can disappear as the story moves on, so check as soon as you reach Chapter 3.\n\n📍 Map Spot #39 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nThen photograph the five murals with your normal phone camera: Parlor Apartments (Rockridge), two in Downtown, the painted train at the Crosstown station and Ocean Beach. After all five, enter 1010 at the garage at the south end of Salton, just north of Slator Towing. Inside is a custom '95 Grotti Cheetah, and the garage is free. Guides disagree on whether registering the car costs money.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, GamesRadar+, PowerPyx, Shacknews, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "How many murals do you have? 1 to 5 👇",
+ "short_pinned_comment_es": "¿Cuántos murales tienes? Del 1 al 5 👇",
+ "tags": [
+  "GTA 6 1010 murals",
+  "GTA 6 1010 garage code",
+  "GTA 6 1010 trigger",
+  "GTA 6 how to trigger 1010",
+  "GTA 6 secret Cheetah",
+  "GTA 6 Snapmatic",
+  "GTA 6 free garage",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 murales 1010: cómo activar la misión y código 🎨 #GTA6",
+  "title_options": [
+   "GTA 6 murales 1010: cómo activar la misión y código 🎨 #GTA6",
+   "Garaje 1010 en GTA 6: código y cómo activarlo",
+   "Cheetah secreto en GTA 6: murales 1010"
+  ],
+  "description": "Cómo activar los murales 1010 en GTA 6: en el capítulo 3, abre Snapmatic, toca la pestaña del medio (la del ojo) y abre el post de 1010 x Grotti. Hazlo primero, o tus fotos pueden no contar. El post puede desaparecer cuando avanza la historia.\n\n📍 Lugar #61 de nuestra serie del mapa de GTA 6.\n\nLuego fotografía los cinco murales con la cámara normal del celular: Parlor Apartments (Rockridge), dos en Downtown, el tren pintado de la estación de Crosstown y Ocean Beach. Con los cinco, usa el código 1010 en el garaje al sur de Salton. Adentro hay un Grotti Cheetah especial y el garaje es gratis. Las guías no coinciden en si registrar el carro cuesta dinero.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, GamesRadar+, PowerPyx, Shacknews, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "murales 1010 GTA 6",
+   "código garaje 1010 GTA 6",
+   "cómo activar 1010 GTA 6",
+   "Cheetah secreto GTA 6",
+   "garaje gratis GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+  "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+  "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6",
+  "https://www.gtabase.com/gta-6/properties/southside-storage"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: 'free car' (guides disagree on the registration fee), story percentages, player-report tricks.",
+ "proposal_id": "dec25-january:gta6-1010-murals-trigger",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The quest starts from a 1010 x Grotti post in Snapmatic's eye tab",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Snapmatic"
+   ],
+   "keywords_es": [
+    "Snapmatic"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Open the middle tab with the eye icon on your phone and look for New 1010 X Grotti Collab",
+     "quote": "Open the middle tab with the eye icon on your phone and look for New 1010 X Grotti Collab",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5dfb7d0c743b23ae",
+      "q": "fb488ac74211",
+      "fetched": "2026-12-25T14:36:23Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "scroll through the discovery feed on the Snapmatic app (the middle tab with an eye icon)",
+     "quote": "scroll through the discovery feed on the Snapmatic app (the middle tab with an eye icon)",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2c37f3e7602cf381",
+      "q": "ed60ed825031",
+      "fetched": "2026-12-25T14:36:24Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The post appears in Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 3"
+   ],
+   "keywords_es": [
+    "capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "In GTA 6 , the 1010 Murals Quest can be unlocked in Chapter 3. Start checking Snapmatic immediately after completing the Dealer’s Choice mission",
+     "quote": "In GTA 6 , the 1010 Murals Quest can be unlocked in Chapter 3. Start checking Snapmatic immediately after completing the Dealer’s Choice mission",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5dfb7d0c743b23ae",
+      "q": "f7dad1dd2545",
+      "fetched": "2026-12-25T14:36:23Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Before you can scan the murals, you need the related post on Snapmatic that appears sometime early in Chapter 3 of the main story",
+     "quote": "Before you can scan the murals, you need the related post on Snapmatic that appears sometime early in Chapter 3 of the main story",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "65a8af02c2ede8ba",
+      "q": "d0a4d1a9b5e3",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "This post seems to appear on the social media timeline when you enter Chapter 3. Check Snapmatic each day",
+     "quote": "This post seems to appear on the social media timeline when you enter Chapter 3. Check Snapmatic each day",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "979dcda81a411833",
+      "q": "53d5e0b74792",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Photos don't count without seeing the post first",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "photos may not count"
+   ],
+   "keywords_es": [
+    "pueden no contar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "taking pictures of them without first seeing the snapmatic prompt won’t allow you to collect the murals and earn the reward",
+     "quote": "taking pictures of them without first seeing the snapmatic prompt won’t allow you to collect the murals and earn the reward",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "65a8af02c2ede8ba",
+      "q": "83176e395b9a",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "you need to see the Snapmatic social media post",
+     "quote": "you need to see the Snapmatic social media post",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "979dcda81a411833",
+      "q": "4da3166088f9",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Photograph five murals from the black and white marker",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "five murals"
+   ],
+   "keywords_es": [
+    "cinco murales"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "you’ll need to photograph five murals by the street artist 1010",
+     "quote": "you’ll need to photograph five murals by the street artist 1010",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5dfb7d0c743b23ae",
+      "q": "acb32ca723ae",
+      "fetched": "2026-12-25T14:36:23Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "stand on a black and white marking, and then take a photo using your in-game mobile phone camera of the mural",
+     "quote": "stand on a black and white marking, and then take a photo using your in-game mobile phone camera of the mural",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "979dcda81a411833",
+      "q": "6f84d49e3027",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The garage is at the south end of Salton",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Salton"
+   ],
+   "keywords_es": [
+    "Salton"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This is located on the south tip of Salton in a garage locked with a keypad, directly north of the Slator Towing Inc robbery location",
+     "quote": "This is located on the south tip of Salton in a garage locked with a keypad, directly north of the Slator Towing Inc robbery location",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "65a8af02c2ede8ba",
+      "q": "f0d14d68a3df",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "The 1010xGrotti Cheetah is in Salton, at the southern point of the area, near the Slator Towing Inc Illegal Operation",
+     "quote": "The 1010xGrotti Cheetah is in Salton, at the southern point of the area, near the Slator Towing Inc Illegal Operation",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "979dcda81a411833",
+      "q": "0029cc99857d",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The garage code is 1010",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "1010"
+   ],
+   "keywords_es": [
+    "1010"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "enter the code 1010 to open the door and unlock the Southside Storage garage for your use, along with the 1010 Cheetah inside",
+     "quote": "enter the code 1010 to open the door and unlock the Southside Storage garage for your use, along with the 1010 Cheetah inside",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "65a8af02c2ede8ba",
+      "q": "a96b5accd7fc",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Approach it to find a keypad on the right hand side, and unsurprisingly the keypad code is 1010",
+     "quote": "Approach it to find a keypad on the right hand side, and unsurprisingly the keypad code is 1010",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2c37f3e7602cf381",
+      "q": "f7e44072f95f",
+      "fetched": "2026-12-25T14:36:24Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151516/1010-murals-locations-grotti-snapmatic-gta6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "The garage code? Why, it’s 1010, of course",
+     "quote": "The garage code? Why, it’s 1010, of course",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "979dcda81a411833",
+      "q": "0a903250d30d",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Reward: a custom Grotti Cheetah and a free garage",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cheetah"
+   ],
+   "keywords_es": [
+    "Cheetah"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "There’s a secret ’95 Grotti Cheetah with a custom pink-and-purple paint job in Grand Theft Auto VI , and it comes with a free garage",
+     "quote": "There’s a secret ’95 Grotti Cheetah with a custom pink-and-purple paint job in Grand Theft Auto VI , and it comes with a free garage",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5dfb7d0c743b23ae",
+      "q": "dd91ba9e7a90",
+      "fetched": "2026-12-25T14:36:23Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+     "type": "guide",
+     "published": "2026-12-02",
+     "checked": "direct",
+     "supports": "Not only do you win a unique '95 Grotti Cheetah supercar with a standout livery, but you also get a free garage",
+     "quote": "Not only do you win a unique '95 Grotti Cheetah supercar with a standout livery, but you also get a free garage",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2c37f3e7602cf381",
+      "q": "14ff941b7097",
+      "fetched": "2026-12-25T14:36:24Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/southside-storage",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Find all 5 1010 Murals: the garage is your reward, with the unique 1010 Cheetah parked inside",
+     "quote": "Find all 5 1010 Murals: the garage is your reward, with the unique 1010 Cheetah parked inside",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7bc4714d276eb613",
+      "q": "9d7a806ea29c",
+      "fetched": "2026-12-25T14:36:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The post can disappear as the story moves on",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "disappear"
+   ],
+   "keywords_es": [
+    "desaparecer"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-1010-murals-locations/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "The post can disappear from your feed as you progress, so it’s easy to miss even if you’re still in Chapter 3",
+     "quote": "The post can disappear from your feed as you progress, so it’s easy to miss even if you’re still in Chapter 3",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "5dfb7d0c743b23ae",
+      "q": "4e1b88ef85b0",
+      "fetched": "2026-12-25T14:36:23Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-1010-mural-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This post disappears at some point later in the story, making this MISSABLE if you don’t view the post before then",
+     "quote": "This post disappears at some point later in the story, making this MISSABLE if you don’t view the post before then",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "65a8af02c2ede8ba",
+      "q": "51a4d2c2a69a",
+      "fetched": "2026-12-25T14:36:28Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "1010 MURALS",
+   "text": "The 1010 murals in GTA 6 start on your phone.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1010 MURALS",
+     "START ON YOUR PHONE"
+    ],
+    "pink": [
+     "START ON YOUR PHONE"
+    ],
+    "seed": 4021
+   },
+   "headline_es": "MURALES 1010",
+   "text_es": "Los murales 1010 de GTA 6 empiezan en tu celular.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MURALES 1010",
+     "EMPIEZA EN TU CELULAR"
+    ],
+    "pink": [
+     "EMPIEZA EN TU CELULAR"
+    ],
+    "seed": 4021,
+    "locale": "es"
+   },
+   "say": "The ten ten murals in GTA 6 start on your phone.",
+   "say_es": "Los murales diez diez de GTA 6 empiezan en tu celular."
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: in Chapter 3, open the Grotti post in Snapmatic's eye tab.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Open the 1010 post",
+    "sub": "Snapmatic, the tab with the eye",
+    "seed": 4022,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: en el capítulo tres, abre el post de Grotti en Snapmatic, en la pestaña del ojo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Abre el post de 1010",
+    "sub": "Snapmatic, la pestaña del ojo",
+    "seed": 4022,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OPEN IT FIRST",
+   "text": "Without it, your photos may not count.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO POST?",
+     "PHOTOS MAY NOT COUNT"
+    ],
+    "pink": [
+     "PHOTOS MAY NOT COUNT"
+    ],
+    "seed": 4023
+   },
+   "headline_es": "ÁBRELO PRIMERO",
+   "text_es": "Sin eso, tus fotos pueden no contar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIN EL POST?",
+     "LA FOTO NO CUENTA"
+    ],
+    "pink": [
+     "LA FOTO NO CUENTA"
+    ],
+    "seed": 4023,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: photograph five murals from the black and white markers.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Photograph 5 murals",
+    "sub": "from the black and white marker",
+    "seed": 4024,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: fotografía cinco murales desde las marcas en blanco y negro.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Fotografía 5 murales",
+    "sub": "desde la marca blanca y negra",
+    "seed": 4024,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SOUTH END OF SALTON",
+   "text": "Step three: this garage, at the south end of Salton.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Salton",
+    "label": "Garage: code 1010",
+    "n": 1,
+    "src": "PowerPyx · Shacknews",
+    "dx": 0.022,
+    "dy": 0.058
+   },
+   "headline_es": "AL SUR DE SALTON",
+   "text_es": "Paso tres: este garaje, al sur de Salton.",
+   "chart_es": {
+    "type": "map",
+    "at": "Salton",
+    "label": "Garaje: código 1010",
+    "n": 1,
+    "src": "PowerPyx · Shacknews",
+    "dx": 0.022,
+    "dy": 0.058,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "AFTER ALL FIVE CODE 1010",
+   "text": "After all five, the code is 1010.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AFTER ALL FIVE",
+     "CODE 1010"
+    ],
+    "pink": [
+     "CODE 1010"
+    ],
+    "seed": 4025
+   },
+   "headline_es": "CON LOS CINCO",
+   "text_es": "Con los cinco, el código es 1010.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CON LOS CINCO",
+     "CÓDIGO 1010"
+    ],
+    "pink": [
+     "CÓDIGO 1010"
+    ],
+    "seed": 4025,
+    "locale": "es"
+   },
+   "say": "After all five, the code is ten ten.",
+   "say_es": "Con los cinco, el código es diez diez."
+  },
+  {
+   "headline": "SECRET CHEETAH",
+   "text": "Inside: a custom Cheetah, and the garage is yours.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SECRET CHEETAH",
+     "+ FREE GARAGE"
+    ],
+    "pink": [
+     "+ FREE GARAGE"
+    ],
+    "seed": 4026,
+    "bg": "photo:media/official/car-grotti-cheetah-02.jpg"
+   },
+   "headline_es": "CHEETAH SECRETO",
+   "text_es": "Adentro hay un Cheetah especial, y el garaje es tuyo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CHEETAH SECRETO",
+     "+ GARAJE GRATIS"
+    ],
+    "pink": [
+     "+ GARAJE GRATIS"
+    ],
+    "seed": 4026,
+    "bg": "photo:media/official/car-grotti-cheetah-02.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "DON'T WAIT",
+   "text": "Don't wait: the post can disappear.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DON'T WAIT",
+     "IT CAN DISAPPEAR"
+    ],
+    "pink": [
+     "IT CAN DISAPPEAR"
+    ],
+    "seed": 4027,
+    "bg": "vice"
+   },
+   "headline_es": "NO ESPERES",
+   "text_es": "No esperes: el post puede desaparecer.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO ESPERES",
+     "PUEDE DESAPARECER"
+    ],
+    "pink": [
+     "PUEDE DESAPARECER"
+    ],
+    "seed": 4027,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 39,
+ "cta": "SPOT #40 NEXT: FOLLOW",
+ "spot_es": 61,
+ "cta_es": "LUGAR #62 PRONTO: SÍGUENOS"
+}

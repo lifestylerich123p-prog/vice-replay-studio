@@ -2,10 +2,10 @@
  "key": "hub",
  "order": 0,
  "lane": "console",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "not_affiliated": {
-  "en": "Sony Interactive Entertainment, Microsoft, Samsung, ASUS, Discord or any brand mentioned",
-  "es": "Sony Interactive Entertainment, Microsoft, Samsung, ASUS, Discord ni ninguna otra marca mencionada"
+  "en": "Sony Interactive Entertainment, Microsoft, Samsung, ASUS, Discord, Valve or any brand mentioned",
+  "es": "Sony Interactive Entertainment, Microsoft, Samsung, ASUS, Discord, Valve ni ninguna otra marca mencionada"
  },
  "en": {
   "path": "help/",
@@ -25,6 +25,7 @@
    "ps5-settings": "PS5 store and settings",
    "ps5-controller": "PS5 and PS4 controllers",
    "pc-gaming": "PC and monitor",
+   "pc-games": "PC games",
    "mods-safety": "Mods"
   },
   "note": "<b>Two rules before anything else:</b> don't unplug a PS5 while its light is on, and back up your saves before any option called Reset.",
@@ -48,6 +49,7 @@
    "ps5-settings": "Tienda y ajustes de PS5",
    "ps5-controller": "Controles de PS5 y PS4",
    "pc-gaming": "PC y monitor",
+   "pc-games": "Juegos de PC",
    "mods-safety": "Mods"
   },
   "note": "<b>Dos reglas antes de tocar nada:</b> no desconectes la PS5 con la luz encendida, y guarda una copia de tus partidas antes de usar cualquier opción que diga Restablecer.",

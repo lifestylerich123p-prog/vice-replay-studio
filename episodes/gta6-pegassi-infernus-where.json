@@ -1,0 +1,513 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-pegassi-infernus-where",
+ "title": "GTA 6 Pegassi Infernus location + garage code",
+ "first_frame": "Official map card zoomed to Crosstown with pin 1 'Police garage' under the hook lettering 'PEGASSI INFERNUS / POLICE GARAGE'",
+ "short_title": "GTA 6 Pegassi Infernus location + garage code 🏎️ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Pegassi Infernus location + garage code 🏎️ #GTA6 #Shorts",
+  "Where to find the Pegassi Infernus in GTA 6 🏎️ #GTA6 #Shorts",
+  "GTA 6 Infernus: police garage code 5270 🏎️ #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Pegassi Infernus in GTA 6: on the 7th floor of the police garage in southwest Crosstown, Vice City. Randy sends you the tip as part of his Wish List in Chapter 3, and guides say the car only shows up after it. Use the stair door on the south side (code 5270) and climb to the floor with the big painted 7. You need the Key Cloner. It has an Advanced Tracker, so keep your speed up.\n\n📍 Map Spot #37 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nOne guide (GamesRadar) counts the floor as the 8th: look for the number on the wall.\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the Infernus? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya tienes el Infernus? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 Pegassi Infernus",
+  "GTA 6 Infernus location",
+  "GTA 6 where is Pegassi Infernus",
+  "GTA 6 police garage code",
+  "GTA 6 5270",
+  "GTA 6 Randy wish list",
+  "GTA 6 Crosstown",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el Pegassi Infernus en GTA 6 + código 🏎️ #GTA6",
+  "title_options": [
+   "Dónde está el Pegassi Infernus en GTA 6 + código 🏎️ #GTA6",
+   "Pegassi Infernus en GTA 6: código del garaje",
+   "Cómo conseguir el Infernus en GTA 6"
+  ],
+  "description": "Dónde está el Pegassi Infernus en GTA 6: en el piso 7 del garaje de la policía, al suroeste de Crosstown, en Vice City. Randy te da la pista en el capítulo 3 (lista de deseos) y, según las guías, el carro solo aparece después. Entra por la puerta de las escaleras del lado sur (código 5270) y sube hasta el 7 grande pintado. Necesitas el clonador de llaves. Tiene rastreador avanzado: no bajes la velocidad.\n\n📍 Lugar #59 de nuestra serie del mapa de GTA 6.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PC Gamer, GTABase, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Pegassi Infernus GTA 6",
+   "dónde está el Infernus GTA 6",
+   "código garaje policía GTA 6",
+   "lista de Randy GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/",
+  "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+  "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+  "https://www.gtabase.com/vehicles/gta-6/infernus-classic"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: colour and price of the custom Gold Rope Infernus, the lift, payout, VICE's tracker glitch.",
+ "proposal_id": "dec25-january:gta6-pegassi-infernus-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Infernus is on the 7th floor of the police garage in southwest Crosstown",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Infernus",
+    "Crosstown",
+    "seven"
+   ],
+   "keywords_es": [
+    "Infernus",
+    "Crosstown",
+    "siete"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The car is located on the seventh level of the multi-story police lockup in southwest Crosstown.",
+     "quote": "The car is located on the seventh level of the multi-story police lockup in southwest Crosstown.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f5c09c5ffdf759e1",
+      "q": "89cc3a4cc946",
+      "fetched": "2026-12-25T14:30:23Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "It's on the 7th floor of a police impound parking garage in southwest Crosstown",
+     "quote": "It's on the 7th floor of a police impound parking garage in southwest Crosstown",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "2c0fb9b39290",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Climb up to the 7th floor (you can see the floor with the numbers painted on the wall) then the Infernus should be near the stairwell door.",
+     "quote": "Climb up to the 7th floor (you can see the floor with the numbers painted on the wall) then the Infernus should be near the stairwell door.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "57d86533ddbf",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The stair door on the south side opens with code 5270",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "five two seven zero",
+    "5270"
+   ],
+   "keywords_es": [
+    "cinco, dos, siete, cero",
+    "5270"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "On the south side of the building is a door to the stairs, which you can open with the code 5270 that Randy provided.",
+     "quote": "On the south side of the building is a door to the stairs, which you can open with the code 5270 that Randy provided.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "085ba9cffd65",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "or use the stairwell door on the south side (the keypad code from Randy is 5270 )",
+     "quote": "or use the stairwell door on the south side (the keypad code from Randy is 5270 )",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "69cb5505b198",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Guides say the car is only there after Randy's tip",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Randy's tip"
+   ],
+   "keywords_es": [
+    "pista de Randy"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "These cars are not there until you get the tip",
+     "quote": "These cars are not there until you get the tip",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "10a97a21fd9b",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The locations he gives you won’t have the cars in them beforehand, they only spawn when he gives you that location.",
+     "quote": "The locations he gives you won’t have the cars in them beforehand, they only spawn when he gives you that location.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "b657642c5236",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It has an Advanced Tracker: drive fast",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Advanced Tracker"
+   ],
+   "keywords_es": [
+    "rastreador avanzado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-pegassi-infernus-location/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "you need to drive fast to stop the tracker going off, and if you hear it beeping, you should speed up",
+     "quote": "you need to drive fast to stop the tracker going off, and if you hear it beeping, you should speed up",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f5c09c5ffdf759e1",
+      "q": "c8a187636c80",
+      "fetched": "2026-12-25T14:30:23Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/infernus-classic",
+     "type": "guide",
+     "published": "2026-09-03",
+     "checked": "direct",
+     "supports": "which transmits a stolen one's location to the cops unless you keep moving at high speed",
+     "quote": "which transmits a stolen one's location to the cops unless you keep moving at high speed",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "35640c872f819df5",
+      "q": "4df7dbc916cb",
+      "fetched": "2026-12-25T14:27:41Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "PEGASSI INFERNUS",
+   "text": "GTA 6's Pegassi Infernus is in a police garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PEGASSI INFERNUS",
+     "POLICE GARAGE"
+    ],
+    "pink": [
+     "POLICE GARAGE"
+    ],
+    "seed": 4001
+   },
+   "headline_es": "PEGASSI INFERNUS",
+   "text_es": "El Pegassi Infernus de GTA 6 está en un garaje de la policía.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PEGASSI INFERNUS",
+     "GARAJE DE LA POLICÍA"
+    ],
+    "pink": [
+     "GARAJE DE LA POLICÍA"
+    ],
+    "seed": 4001,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CROSSTOWN",
+   "text": "It's in southwest Crosstown, in Vice City.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Crosstown",
+    "label": "Police garage",
+    "n": 1,
+    "src": "PC Gamer · GTABase · PowerPyx",
+    "dx": -0.006,
+    "dy": 0.006
+   },
+   "headline_es": "CROSSTOWN",
+   "text_es": "Está al suroeste de Crosstown, en Vice City.",
+   "chart_es": {
+    "type": "map",
+    "at": "Crosstown",
+    "label": "Garaje de la policía",
+    "n": 1,
+    "src": "PC Gamer · GTABase · PowerPyx",
+    "dx": -0.006,
+    "dy": 0.006,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Step one: get Randy's tip.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Get Randy's tip",
+    "sub": "it's on his Wish List",
+    "seed": 4002,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Paso uno: consigue la pista de Randy.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "La pista de Randy",
+    "sub": "está en su lista de deseos",
+    "seed": 4002,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Step two: south side door, code five two seven zero.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Door code 5270",
+    "sub": "stairs on the south side",
+    "seed": 4003,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Paso dos: puerta del lado sur, código cinco, dos, siete, cero.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Código 5270",
+    "sub": "escaleras del lado sur",
+    "seed": 4003,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Step three: climb to the big painted seven.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Climb to floor 7",
+    "sub": "look for the big painted 7",
+    "seed": 4004,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Paso tres: sube hasta el siete grande pintado.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Sube al piso 7",
+    "sub": "busca el 7 pintado",
+    "seed": 4004,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "CLONE THE KEY DRIVE FAST",
+   "text": "Clone the key and drive fast: it has an Advanced Tracker.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CLONE THE KEY",
+     "DRIVE FAST"
+    ],
+    "pink": [
+     "DRIVE FAST"
+    ],
+    "seed": 4005,
+    "sub": "Advanced Tracker"
+   },
+   "headline_es": "CLONA LA LLAVE",
+   "text_es": "Clona la llave y maneja rápido: tiene rastreador avanzado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CLONA LA LLAVE",
+     "MANEJA RÁPIDO"
+    ],
+    "pink": [
+     "MANEJA RÁPIDO"
+    ],
+    "seed": 4005,
+    "sub": "rastreador avanzado",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GOT THE INFERNUS?",
+   "text": "Got it? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT THE INFERNUS?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 4006,
+    "bg": "vice"
+   },
+   "headline_es": "¿YA LO TIENES?",
+   "text_es": "¿Ya lo tienes? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LO TIENES?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 4006,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "experiment": {
+  "id": "en-route-card-2026-12",
+  "arm": "variant"
+ },
+ "spot": 37,
+ "cta": "SPOT #38 NEXT: FOLLOW",
+ "spot_es": 59,
+ "cta_es": "LUGAR #60 PRONTO: SÍGUENOS"
+}

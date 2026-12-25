@@ -1,0 +1,358 @@
+{
+ "key": "pc-games",
+ "order": 5,
+ "lane": "computer",
+ "updated": "2026-12-25",
+ "en": {
+  "path": "help/pc-games/",
+  "title": "PC Game Crashing or Drive Full? 5 Free Fixes",
+  "short": "PC games: crashes, space, clips",
+  "h1": "PC games acting up? <span>Five free fixes</span>",
+  "desc": "A Steam game that crashes, a full drive, a clip you missed, the wrong graphics chip or Windows restarting mid-game: the official steps, short and in order.",
+  "from": "from Steam's and Microsoft's support pages, not tested by us",
+  "card": [
+   "PC GAME CRASHING?",
+   "CHECK ITS FILES"
+  ],
+  "card_pic": "files-crash",
+  "card_alt": "Our drawing: a game made of tiles with two tiles missing",
+  "lede": "A game that crashes doesn't always need a new download. <b>Steam can check the game's files for you</b>, and the other fixes here are free settings too.",
+  "sections": [
+   {
+    "id": "verify-files",
+    "h2": "Steam game crashing or missing textures? Check its files",
+    "q": "My Steam game keeps crashing",
+    "a": "Properties, Installed Files, Verify integrity of game files.",
+    "pic": [
+     "files-check",
+     "Our drawing: a list of files with one marked",
+     "Steam checks that the files are installed correctly."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "<b>Restart the PC</b> and open Steam.",
+       "In your Library, right-click the game and choose <b>Properties</b>.",
+       "Open the <b>Installed Files</b> tab and click <b>Verify integrity of game files</b>.",
+       "Wait. Steam says it can take several minutes."
+      ]
+     },
+     {
+      "p": "<b>Some files fail the check?</b> Steam says that is normal for most games: they are your own settings files, and you can ignore the message. Check one game at a time, and not during a virus scan or other heavy work."
+     }
+    ],
+    "src": [
+     "steam-verify"
+    ]
+   },
+   {
+    "id": "move-game",
+    "h2": "Drive full? Move the game to another drive",
+    "q": "My drive is full",
+    "a": "Properties, Installed Files, Move Install Folder. No new download.",
+    "pic": [
+     "move-go",
+     "Our drawing: a game moving from one drive to another",
+     "The game changes drives without a new download."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Add the other drive to Steam: <b>Settings &gt; Storage</b>, then the <b>+</b> button at the top.",
+       "In your Library, right-click the game and choose <b>Properties</b>.",
+       "Open <b>Installed Files</b> and click <b>Move Install Folder</b>.",
+       "Choose the other drive."
+      ]
+     },
+     {
+      "p": "<b>Several games?</b> In <b>Settings &gt; Storage</b>, pick the drive they are on, select them and click <b>Move</b>."
+     },
+     {
+      "p": "This moves games, not Steam itself. Before moving the whole Steam folder, Steam strongly recommends a backup of the <b>steamapps</b> folder."
+     }
+    ],
+    "src": [
+     "steam-downloads",
+     "steam-move"
+    ]
+   },
+   {
+    "id": "save-the-moment",
+    "h2": "Save a moment after it already happened",
+    "q": "I missed the clip",
+    "a": "Turn on Record in Background in Steam's Game Recording settings before you play.",
+    "pic": [
+     "rewind-ask",
+     "Our drawing: a game on a screen with a rewind sign",
+     "With background recording on, you can go back."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "In Steam, open <b>Settings &gt; Game Recording</b>.",
+       "Choose <b>Record in Background</b>. Steam then records any time you play, and you set how much disk space it may use.",
+       "After a great moment, open the Steam Overlay, go to <b>Game Recording</b> and use the <b>Clip</b> button.",
+       "Adjust the start and the end, and save the clip. You can also export it as an mp4 video."
+      ]
+     },
+     {
+      "p": "The background recording is temporary: when its space is full, it is overwritten as you play. Clips you save stay. It works with games that support the Steam Overlay; some older games may not work."
+     }
+    ],
+    "src": [
+     "steam-recording"
+    ]
+   },
+   {
+    "id": "graphics-chip",
+    "h2": "Choose the laptop's strong graphics chip for a game",
+    "q": "Is my laptop using its strong graphics?",
+    "a": "Settings, System, Display, Graphics: choose the game and set High performance.",
+    "pic": [
+     "chips-pick",
+     "Our drawing: three options with the strongest one selected",
+     "High performance is the strong one."
+    ],
+    "blocks": [
+     {
+      "p": "Microsoft says many modern laptops have two graphics processors: one saves power and the other is made for performance. In Windows 11 you can choose one for each game."
+     },
+     {
+      "ol": [
+       "Open <b>Settings &gt; System &gt; Display &gt; Graphics</b>.",
+       "Under <b>Custom options for apps</b>, select the game and then <b>Options</b>.",
+       "Under <b>Graphics preference</b>, choose <b>High performance</b>.",
+       "Select <b>Save</b> and restart the game."
+      ]
+     },
+     {
+      "p": "It only makes a difference if your PC has more than one graphics processor. Still slow? <a href=\"/help/pc-gaming/#slow-laptop\">Check the charger too</a>."
+     }
+    ],
+    "src": [
+     "ms-graphics",
+     "ms-switching"
+    ]
+   },
+   {
+    "id": "active-hours",
+    "h2": "Windows restarts while you play? Set active hours",
+    "q": "My PC restarts while I play",
+    "a": "Windows Update, Advanced options, Active hours: set the hours you usually play.",
+    "pic": [
+     "reboot-hours",
+     "Our drawing: a clock with the playing hours lit",
+     "Your active hours tell Windows when to leave you alone."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Windows 11: open <b>Settings &gt; Windows Update &gt; Advanced options</b>.",
+       "Select <b>Active hours</b> and choose <b>Manually</b>.",
+       "Set the hours you usually play. With <b>Automatically</b>, Windows sets them from your activity."
+      ]
+     },
+     {
+      "p": "Microsoft says this <b>helps prevent</b> restarts at a bad time. Updates still install by themselves, so restart the PC yourself when you're done."
+     },
+     {
+      "p": "On Windows 10? Free security fixes ended on October 14, 2025, and Microsoft recommends moving to Windows 11."
+     }
+    ],
+    "src": [
+     "ms-active"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "Will verifying the files delete my saves?",
+    "Steam's page doesn't say anything about deleting saves. It says some files can fail the check because they are your own settings files, and that those should not be replaced."
+   ],
+   [
+    "Do I have to download the game again to move it?",
+    "No. Steam says existing games can move to another library folder without a new download."
+   ],
+   [
+    "Does Steam record my games by itself?",
+    "Only if you choose it. The options are off, record in the background, or record when you turn it on."
+   ]
+  ]
+ },
+ "es": {
+  "path": "es/ayuda/juegos-pc/",
+  "title": "¿Se cierra un juego de PC? 5 arreglos gratis",
+  "short": "Juegos de PC: cierres, espacio y clips",
+  "h1": "¿Problemas con un juego de PC? <span>Cinco arreglos gratis</span>",
+  "desc": "Un juego de Steam que se cierra solo, un disco lleno, una jugada sin grabar, el chip gráfico equivocado o Windows reiniciando: los pasos oficiales, en orden.",
+  "from": "con pasos del soporte de Steam y Microsoft, no los hemos probado nosotros",
+  "card": [
+   "¿SE CIERRA SOLO?",
+   "REVISA SUS ARCHIVOS"
+  ],
+  "card_pic": "files-crash",
+  "card_alt": "Dibujo propio: un juego hecho de piezas al que le faltan dos",
+  "lede": "Un juego que se cierra solo no siempre necesita otra descarga. <b>Steam puede revisar sus archivos por ti</b>, y los otros arreglos de esta página también son ajustes gratis.",
+  "sections": [
+   {
+    "id": "verificar-archivos",
+    "h2": "¿Un juego de Steam se cierra solo? Revisa sus archivos",
+    "q": "Mi juego de Steam se cierra solo",
+    "a": "Propiedades, Archivos instalados, Verificar integridad de los archivos del juego.",
+    "pic": [
+     "files-check",
+     "Dibujo propio: una lista de archivos con uno marcado",
+     "Steam revisa que los archivos estén bien instalados."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "<b>Reinicia la PC</b> y abre Steam.",
+       "En tu biblioteca, haz clic derecho en el juego y elige <b>Propiedades</b>.",
+       "Abre la pestaña <b>Archivos instalados</b> y haz clic en <b>Verificar integridad de los archivos del juego</b>.",
+       "Espera. Steam dice que puede tardar varios minutos."
+      ]
+     },
+     {
+      "p": "<b>¿Algún archivo no pasa la revisión?</b> Steam dice que es normal en la mayoría de los juegos: son tus archivos de configuración y puedes ignorar el aviso. Revisa un juego a la vez, y no mientras la PC busca virus o hace otro trabajo pesado."
+     }
+    ],
+    "src": [
+     "steam-verify"
+    ]
+   },
+   {
+    "id": "mover-juego",
+    "h2": "¿Disco lleno? Pasa el juego a otro disco",
+    "q": "Mi disco está lleno",
+    "a": "Propiedades, Archivos instalados, Mover carpeta de instalación. Sin otra descarga.",
+    "pic": [
+     "move-go",
+     "Dibujo propio: un juego pasando de un disco a otro",
+     "El juego cambia de disco sin descargarse otra vez."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Agrega el otro disco a Steam: <b>Parámetros &gt; Almacenamiento</b> y el botón <b>+</b> de arriba.",
+       "En tu biblioteca, haz clic derecho en el juego y elige <b>Propiedades</b>.",
+       "Abre <b>Archivos instalados</b> y haz clic en <b>Mover carpeta de instalación</b>.",
+       "Elige el otro disco."
+      ]
+     },
+     {
+      "p": "<b>¿Varios juegos?</b> En <b>Parámetros &gt; Almacenamiento</b>, elige el disco donde están, selecciónalos y haz clic en <b>Mover</b>."
+     },
+     {
+      "p": "Esto mueve juegos, no Steam completo. Antes de mover toda la carpeta de Steam, Steam recomienda hacer una copia de seguridad de la carpeta <b>steamapps</b>."
+     }
+    ],
+    "src": [
+     "steam-downloads",
+     "steam-move"
+    ]
+   },
+   {
+    "id": "guardar-jugada",
+    "h2": "Guarda una jugada cuando ya pasó",
+    "q": "No grabé la jugada",
+    "a": "Antes de jugar, activa Grabar en segundo plano en la Grabación de partidas de Steam.",
+    "pic": [
+     "rewind-ask",
+     "Dibujo propio: un juego en pantalla con el signo de retroceder",
+     "Con la grabación en segundo plano puedes volver atrás."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "En Steam, abre <b>Parámetros &gt; Grabación de partidas</b>.",
+       "Elige <b>Grabar en segundo plano</b>. Steam grabará cada vez que juegues, y tú decides cuánto espacio del disco puede usar.",
+       "Después de la jugada, abre la interfaz superpuesta de Steam, entra a <b>Grabación de partidas</b> y usa el botón <b>Recortar</b>.",
+       "Ajusta el inicio y el final, y guarda el clip. También puedes exportarlo como video."
+      ]
+     },
+     {
+      "p": "La grabación en segundo plano es temporal: cuando su espacio se llena, se reemplaza mientras juegas. Los clips que guardas se quedan. Funciona con juegos compatibles con la interfaz superpuesta de Steam; con algunos juegos viejos puede fallar."
+     }
+    ],
+    "src": [
+     "steam-recording"
+    ]
+   },
+   {
+    "id": "chip-grafico",
+    "h2": "Elige el chip gráfico fuerte de tu laptop",
+    "q": "¿Mi laptop usa su chip gráfico fuerte?",
+    "a": "Configuración, Sistema, Pantalla, Gráficos: elige el juego y marca Alto rendimiento.",
+    "pic": [
+     "chips-pick",
+     "Dibujo propio: tres opciones con la más fuerte elegida",
+     "Alto rendimiento es la opción fuerte."
+    ],
+    "blocks": [
+     {
+      "p": "Microsoft dice que muchas laptops modernas tienen dos procesadores gráficos: uno ahorra energía y el otro está hecho para rendir. En Windows 11 puedes elegir uno para cada juego."
+     },
+     {
+      "ol": [
+       "Abre <b>Configuración &gt; Sistema &gt; Pantalla &gt; Gráficos</b>.",
+       "En las opciones personalizadas para aplicaciones, elige el juego y luego <b>Opciones</b>.",
+       "En la preferencia de gráficos, elige <b>Alto rendimiento</b>.",
+       "Haz clic en <b>Guardar</b> y reinicia el juego."
+      ]
+     },
+     {
+      "p": "Solo cambia algo si tu PC tiene más de un procesador gráfico. ¿Sigue lento? <a href=\"/es/ayuda/pc-gaming/#laptop-lenta\">Revisa también el cargador</a>."
+     }
+    ],
+    "src": [
+     "ms-graphics",
+     "ms-switching"
+    ]
+   },
+   {
+    "id": "horas-activas",
+    "h2": "¿Windows se reinicia mientras juegas? Pon tus horas activas",
+    "q": "Mi PC se reinicia mientras juego",
+    "a": "Windows Update, Opciones avanzadas, Horas activas: pon las horas en que sueles jugar.",
+    "pic": [
+     "reboot-hours",
+     "Dibujo propio: un reloj con las horas de juego iluminadas",
+     "Las horas activas le dicen a Windows cuándo sueles usar la PC."
+    ],
+    "blocks": [
+     {
+      "ol": [
+       "Windows 11: abre <b>Configuración &gt; Windows Update &gt; Opciones avanzadas</b>.",
+       "Elige <b>Horas activas</b> y luego <b>Manual</b>.",
+       "Pon las horas en que sueles jugar. Con <b>Automáticamente</b>, Windows las ajusta según tu actividad."
+      ]
+     },
+     {
+      "p": "Microsoft dice que esto <b>ayuda a evitar</b> reinicios en mal momento. Las actualizaciones se siguen instalando solas, así que reinicia la PC tú cuando termines."
+     },
+     {
+      "p": "¿Tienes Windows 10? Las correcciones de seguridad gratis terminaron el 14 de octubre de 2025, y Microsoft recomienda pasar a Windows 11."
+     }
+    ],
+    "src": [
+     "ms-active"
+    ]
+   }
+  ],
+  "faq": [
+   [
+    "¿Verificar los archivos borra mis partidas?",
+    "La página de Steam no dice nada de borrar partidas. Dice que algunos archivos pueden no pasar la revisión porque son tus archivos de configuración, y que esos no se deben reemplazar."
+   ],
+   [
+    "¿Tengo que descargar el juego otra vez para moverlo?",
+    "No. Steam dice que los juegos que ya tienes pueden pasar a otra carpeta de la biblioteca sin descargarse de nuevo."
+   ],
+   [
+    "¿Steam graba mis juegos solo?",
+    "Solo si lo eliges. Las opciones son no grabar, grabar en segundo plano o grabar cuando tú lo actives."
+   ]
+  ]
+ }
+}

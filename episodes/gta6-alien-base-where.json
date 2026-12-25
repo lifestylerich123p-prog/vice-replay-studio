@@ -1,0 +1,765 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-alien-base-where",
+ "title": "GTA 6 where is the alien? Secret base + door code",
+ "first_frame": "Official map card zoomed south of Hamlet with pin 1 'Alien base' under the hook lettering 'GTA 6'S ALIEN / IS IN THIS BASE'",
+ "short_title": "GTA 6 where is the alien? Secret base + door code 👽 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 where is the alien? Secret base + door code 👽 #GTA6 #Shorts",
+  "GTA 6 alien base location + door code 👽 #GTA6 #Shorts",
+  "How to rescue the alien in GTA 6 👽 #GTA6 #Shorts"
+ ],
+ "short_description": "Where the alien is in GTA 6: in a secret base under a tall radio tower, just south of Hamlet and west of the river. First you have to be taken by the UFO: alone, at night, in Chapter 2 or later. Then sleep as the same character until the dream comes and count the lines in each symbol above the keypad. That's your door code, and it can be different in your game, so don't copy one from a guide.\n\n📍 Map Spot #38 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nRam the gate or shoot the padlock to get in. Two guides say to bring both Jason and Lucia so both get the boost, but reports conflict: save first.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, Game8, PC Gamer, Dexerto, GTABase, GamesRadar+ (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you rescue it? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya lo rescataste? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 alien",
+  "GTA 6 where is the alien",
+  "GTA 6 alien base",
+  "GTA 6 alien door code",
+  "GTA 6 UFO dream code",
+  "GTA 6 easter eggs",
+  "GTA 6 Hamlet",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el alien en GTA 6: base y código 👽 #GTA6",
+  "title_options": [
+   "Dónde está el alien en GTA 6: base y código 👽 #GTA6",
+   "Base secreta del alien en GTA 6: ubicación",
+   "Cómo rescatar al alien en GTA 6"
+  ],
+  "description": "Dónde está el alien en GTA 6: en una base secreta bajo una torre de radio alta, al sur de Hamlet y al oeste del río. Primero te tiene que llevar el OVNI: solo, de noche, desde el capítulo 2. Luego duerme con el mismo personaje hasta que llegue el sueño y cuenta las líneas de cada símbolo. Ese es tu código, y puede ser distinto en tu partida.\n\n📍 Lugar #58 de nuestra serie del mapa de GTA 6.\n\nDos guías dicen que lleves a Jason y a Lucia para que los dos reciban la mejora, pero los reportes no coinciden: guarda antes.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, Game8, PC Gamer, Dexerto, GTABase, GamesRadar+ (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "alien GTA 6",
+   "dónde está el alien GTA 6",
+   "base secreta GTA 6",
+   "código alien GTA 6",
+   "easter eggs GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-alien-abduction-location/",
+  "https://game8.co/games/GTA-6/archives/639367",
+  "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+  "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: fixed codes, button order, light colour, the ending with the UFO and agents.",
+ "proposal_id": "dec25-january:gta6-alien-base-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The alien is in a secret base with a tall radio tower south of Hamlet",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "south of Hamlet",
+    "radio tower"
+   ],
+   "keywords_es": [
+    "sur de Hamlet",
+    "torre de radio"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-alien-abduction-location/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "The radio tower from the alien dream in GTA 6 is south of Hamlet, just west of the river and north of Shoeless Keys",
+     "quote": "The radio tower from the alien dream in GTA 6 is south of Hamlet, just west of the river and north of Shoeless Keys",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "db68f2abcb36c89c",
+      "q": "a7a09bcc52dc",
+      "fetched": "2026-12-25T14:36:12Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "head to the secret base located just south of Hamlet. Look for the tall radio tower in the area and head towards it",
+     "quote": "head to the secret base located just south of Hamlet. Look for the tall radio tower in the area and head towards it",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e94fb58a4fd7170b",
+      "q": "5cfd319bf776",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "you'll want to head south of Hamlet, at this abandoned building just west of the river",
+     "quote": "you'll want to head south of Hamlet, at this abandoned building just west of the river",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8e0e114c5e670fbc",
+      "q": "2d4df77ca8dc",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You must be alone for the UFO abduction",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "alone"
+   ],
+   "keywords_es": [
+    "solo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/ufo-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "make sure you are alone",
+     "quote": "make sure you are alone",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2cce8f174ab19a3f",
+      "q": "a249d45885a7",
+      "fetched": "2026-12-25T14:36:15Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Go alone, without your partner",
+     "quote": "Go alone, without your partner",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "30f01d60e2f1",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The door code comes from your own dream: count the lines",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Count the lines",
+    "door code"
+   ],
+   "keywords_es": [
+    "Cuenta las líneas",
+    "tu código"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The code is drawn above it as groups of lines (two lines = 2, four lines = 4, and so on)",
+     "quote": "The code is drawn above it as groups of lines (two lines = 2, four lines = 4, and so on)",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "d967aad10515",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "simply look at how many lines are in each of the four symbols above the keypad. For me, the code was 3124",
+     "quote": "simply look at how many lines are in each of the four symbols above the keypad. For me, the code was 3124",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8e0e114c5e670fbc",
+      "q": "87d3d278c20c",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-alien-abduction-location/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Use the keypad code from your own dream , since it can vary between players",
+     "quote": "Use the keypad code from your own dream , since it can vary between players",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "db68f2abcb36c89c",
+      "q": "b669fd028a6b",
+      "fetched": "2026-12-25T14:36:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Match all four lights inside",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "lights match"
+   ],
+   "keywords_es": [
+    "luces iguales"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Once all the lights turn green, push the lever on the left",
+     "quote": "Once all the lights turn green, push the lever on the left",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e94fb58a4fd7170b",
+      "q": "397e308757fb",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "keep pushing until all four are the same colour",
+     "quote": "keep pushing until all four are the same colour",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8e0e114c5e670fbc",
+      "q": "059c294bbb35",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "the goal is to make all four lights blue",
+     "quote": "the goal is to make all four lights blue",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "c42804537e3c",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The milk goes behind the right door; the middle door hurts you",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "milk",
+    "middle"
+   ],
+   "keywords_es": [
+    "leche",
+    "medio"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Take the left door, ignore the cows, and grab the bottle of milk from the table",
+     "quote": "Take the left door, ignore the cows, and grab the bottle of milk from the table",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "d8e01cf45b9a",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Don't go through the middle door : the room behind it hurts you",
+     "quote": "Don't go through the middle door : the room behind it hurts you",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "e330ee93d2fb",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Enter through the left door first and grab the bottle of milk on the table",
+     "quote": "Enter through the left door first and grab the bottle of milk on the table",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e94fb58a4fd7170b",
+      "q": "f59458d6709e",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Don't open the middle door since you'll get burned by what's inside it",
+     "quote": "Don't open the middle door since you'll get burned by what's inside it",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e94fb58a4fd7170b",
+      "q": "ee8e351e9ab5",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Gas drains your health once you pick up the alien",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "gas drains"
+   ],
+   "keywords_es": [
+    "gas te quita"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The second you grab the ET poison gas will start flooding the place, and you'll need to get to the lift as fast as possible",
+     "quote": "The second you grab the ET poison gas will start flooding the place, and you'll need to get to the lift as fast as possible",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "98aa1ceacc969595",
+      "q": "57b914fb9f2f",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Take note that you need to escape fast since you'll slowly lose health due to the poisonous gas that has been released",
+     "quote": "Take note that you need to escape fast since you'll slowly lose health due to the poisonous gas that has been released",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e94fb58a4fd7170b",
+      "q": "a3ab64923423",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Reward: a permanent boost to Health, Stamina and Focus",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "permanent stat boost"
+   ],
+   "keywords_es": [
+    "mejora permanente"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "When it's all over you'll have your health, stamina and focus all permanently increased",
+     "quote": "When it's all over you'll have your health, stamina and focus all permanently increased",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "98aa1ceacc969595",
+      "q": "2afcb2b96d37",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Permanent increase to maximum Health, Stamina and Focus",
+     "quote": "Permanent increase to maximum Health, Stamina and Focus",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "42a34ccf3cc6",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "GTA 6'S ALIEN",
+   "text": "GTA 6's alien is in a secret base south of Hamlet.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6'S ALIEN",
+     "IS IN THIS BASE"
+    ],
+    "pink": [
+     "IS IN THIS BASE"
+    ],
+    "seed": 4007
+   },
+   "headline_es": "EL ALIEN DE GTA 6",
+   "text_es": "El alien de GTA 6 está en una base secreta al sur de Hamlet.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL ALIEN DE GTA 6",
+     "ESTÁ EN ESTA BASE"
+    ],
+    "pink": [
+     "ESTÁ EN ESTA BASE"
+    ],
+    "seed": 4007,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SOUTH OF HAMLET",
+   "text": "Look for the tall radio tower.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Hamlet",
+    "label": "Alien base",
+    "n": 1,
+    "src": "VICE · Game8 · PC Gamer",
+    "dx": 0.004,
+    "dy": 0.052
+   },
+   "headline_es": "AL SUR DE HAMLET",
+   "text_es": "Busca la torre de radio alta.",
+   "chart_es": {
+    "type": "map",
+    "at": "Hamlet",
+    "label": "Base del alien",
+    "n": 1,
+    "src": "VICE · Game8 · PC Gamer",
+    "dx": 0.004,
+    "dy": 0.052,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "First, let the UFO take you. Go alone.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Get taken by the UFO",
+    "sub": "go alone, at night",
+    "seed": 4008,
+    "bg": "photo:media/official/grassrivers-02.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Primero, deja que te lleve el OVNI. Ve solo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 4,
+    "label": "Que te lleve el OVNI",
+    "sub": "solo y de noche",
+    "seed": 4008,
+    "bg": "photo:media/official/grassrivers-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Sleep until you dream. Count the lines: that's your door code.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Sleep and dream",
+    "sub": "count the lines: that's your code",
+    "seed": 4009,
+    "bg": "photo:media/official/grassrivers-05.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Luego duerme hasta soñar. Cuenta las líneas: ese es tu código.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 4,
+    "label": "Duerme y sueña",
+    "sub": "cuenta las líneas: es tu código",
+    "seed": 4009,
+    "bg": "photo:media/official/grassrivers-05.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Inside, make all four lights match.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "Match the lights",
+    "sub": "all four, same color",
+    "seed": 4010,
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Adentro, pon las cuatro luces iguales.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 4,
+    "label": "Iguala las luces",
+    "sub": "las cuatro del mismo color",
+    "seed": 4010,
+    "bg": "photo:media/official/mount-kalaga-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 4",
+   "text": "Take the milk to the right door. Never the middle one.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Milk: right door",
+    "sub": "never the middle door",
+    "seed": 4011,
+    "bg": "photo:media/official/mount-kalaga-02.jpg"
+   },
+   "headline_es": "PASO 4",
+   "text_es": "Lleva la leche a la puerta derecha. Nunca la del medio.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 4,
+    "of": 4,
+    "label": "Leche: puerta derecha",
+    "sub": "nunca la del medio",
+    "seed": 4011,
+    "bg": "photo:media/official/mount-kalaga-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GRAB THE ALIEN THEN RUN",
+   "text": "Grab the alien and run: gas drains your health.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GRAB THE ALIEN",
+     "THEN RUN"
+    ],
+    "pink": [
+     "THEN RUN"
+    ],
+    "seed": 4012,
+    "sub": "gas drains your health"
+   },
+   "headline_es": "TOMA AL ALIEN Y CORRE",
+   "text_es": "Toma al alien y corre, porque el gas te quita vida.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TOMA AL ALIEN",
+     "Y CORRE"
+    ],
+    "pink": [
+     "Y CORRE"
+    ],
+    "seed": 4012,
+    "sub": "el gas te quita vida",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR REWARD",
+   "text": "Your reward: a permanent stat boost.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR REWARD",
+     "PERMANENT BOOST"
+    ],
+    "pink": [
+     "PERMANENT BOOST"
+    ],
+    "seed": 4013,
+    "sub": "Health · Stamina · Focus",
+    "bg": "vice"
+   },
+   "headline_es": "TU PREMIO",
+   "text_es": "Tu premio: una mejora permanente.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU PREMIO",
+     "MEJORA PERMANENTE"
+    ],
+    "pink": [
+     "MEJORA PERMANENTE"
+    ],
+    "seed": 4013,
+    "sub": "salud · resistencia · concentración",
+    "bg": "vice",
+    "locale": "es"
+   },
+   "result": true
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 38,
+ "cta": "SPOT #39 NEXT: FOLLOW",
+ "spot_es": 58,
+ "cta_es": "LUGAR #59 PRONTO: SÍGUENOS"
+}

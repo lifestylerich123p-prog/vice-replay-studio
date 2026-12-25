@@ -1,0 +1,431 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-laptop-strong-graphics",
+ "title": "Laptop games slow? Check this setting",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a laptop with a small chip working and a big one off, lettering YOUR LAPTOP MAY / HAVE 2 CHIPS",
+ "short_title": "Laptop games slow? Check this setting 💻",
+ "short_title_options": [
+  "Laptop games slow? Check this setting 💻",
+  "Is your laptop using its strong graphics chip? 💻",
+  "Make a game use your laptop's strong graphics 💻"
+ ],
+ "short_description": "Many modern laptops have two graphics processors: one saves battery and one is for performance. Windows 11 lets you choose which one a game uses.\n\n1. Open Settings > System > Display > Graphics.\n2. Under \"Custom options for apps\", select your game, then Options.\n3. Under Graphics preference, choose High performance.\n4. Save, and restart the game.\n\nYou'll only see a real choice if your PC has more than one graphics processor. High performance uses more battery, so play with the charger connected.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support (Windows 11 graphics settings and Auto display switching).",
+ "pinned_comment": "Which one was yours on? 👇",
+ "short_pinned_comment_es": "¿En cuál estaba la tuya? 👇",
+ "tags": [
+  "laptop use dedicated gpu",
+  "windows 11 high performance graphics",
+  "gaming laptop slow",
+  "graphics preference windows 11",
+  "laptop wrong graphics card"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "¿Juegos lentos en tu laptop? Revisa esto 💻",
+  "title_options": [
+   "¿Juegos lentos en tu laptop? Revisa esto 💻",
+   "¿Tu laptop usa su chip gráfico fuerte? Revísalo 💻"
+  ],
+  "description": "Muchas laptops modernas tienen dos procesadores gráficos: uno ahorra batería y el otro es para rendimiento. En Windows 11 puedes elegir cuál usa cada juego.\n\n1. Abre Configuración > Sistema > Pantalla > Gráficos.\n2. En las opciones personalizadas para aplicaciones, elige tu juego y luego Opciones.\n3. En la preferencia de gráficos, elige Alto rendimiento.\n4. Guarda y reinicia el juego.\n\nSolo verás una diferencia si tu PC tiene más de un procesador gráfico. Alto rendimiento gasta más batería, así que juega con el cargador conectado.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Soporte de Microsoft (gráficos en Windows 11).",
+  "tags": [
+   "laptop gamer lenta",
+   "alto rendimiento windows 11",
+   "tarjeta gráfica dedicada laptop",
+   "preferencia de gráficos windows",
+   "juegos lentos en laptop"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+  "https://support.microsoft.com/en-us/windows/hardware/display-graphics/auto-display-switching-settings",
+  "https://support.microsoft.com/es-es/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "second batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 25 main chat: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Many laptops have two graphics processors: one saves power, one is for performance",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two graphics chips"
+   ],
+   "keywords_es": [
+    "dos chips"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/auto-display-switching-settings",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 4",
+     "quote": "Many modern laptops include both an iGPU (which is power-efficient) and a dGPU (which is performance-focused)",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e9e0fa011e16f08a",
+      "q": "5cff21a48b24",
+      "fetched": "2026-12-25T14:42:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings, System, Display, Graphics, the game, Options, High performance",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Graphics",
+    "High performance"
+   ],
+   "keywords_es": [
+    "Gráficos",
+    "Alto rendimiento"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3",
+     "quote": "If your PC has more than one graphics processor (GPU), select one of the graphics performance setting to use for the app or game",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "23b2b4f502a9a2de",
+      "q": "97aa9ae7deab",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "In Settings , select System > Display > Graphics",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "23b2b4f502a9a2de",
+      "q": "8f7edc2f9632",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-es/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 2 and 3 (es)",
+     "quote": "Si tu PC tiene más de un procesador de gráficos (GPU), selecciona una de las opciones de rendimiento de gráficos",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "be89a2ba2efb9892",
+      "q": "c9add9d93d24",
+      "fetched": "2026-12-25T14:42:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Save and restart the game",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "restart the game"
+   ],
+   "keywords_es": [
+    "reinicia el juego"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Select Save . Restart your game or app",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "23b2b4f502a9a2de",
+      "q": "50ea443969b7",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-es/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Selecciona Guardar . Reinicia el juego o la aplicación",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "be89a2ba2efb9892",
+      "q": "820933f7da74",
+      "fetched": "2026-12-25T14:42:12Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "HAVE 2 CHIPS",
+   "text": "Your laptop may have two graphics chips. Pick the strong one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR LAPTOP MAY",
+     "HAVE 2 CHIPS"
+    ],
+    "pink": [
+     "HAVE 2 CHIPS"
+    ],
+    "bg": "photo:media/art/chips-small.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "TENER 2 CHIPS",
+   "text_es": "Tu laptop puede tener dos chips gráficos. Elige el fuerte.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU LAPTOP PUEDE",
+     "TENER 2 CHIPS"
+    ],
+    "pink": [
+     "TENER 2 CHIPS"
+    ],
+    "bg": "photo:media/art/chips-small.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SYSTEM, DISPLAY GRAPHICS",
+   "text": "In Windows 11, open Settings, System, Display, then Graphics.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SYSTEM, DISPLAY",
+     "GRAPHICS"
+    ],
+    "pink": [
+     "GRAPHICS"
+    ],
+    "bg": "photo:media/art/chips-menu.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "GRÁFICOS",
+   "text_es": "En Windows 11, abre Configuración, Sistema, Pantalla y luego Gráficos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SISTEMA, PANTALLA",
+     "GRÁFICOS"
+    ],
+    "pink": [
+     "GRÁFICOS"
+    ],
+    "bg": "photo:media/art/chips-menu.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HIGH PERFORMANCE",
+   "text": "Select your game, then Options, and choose High performance.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR GAME, OPTIONS",
+     "HIGH PERFORMANCE"
+    ],
+    "pink": [
+     "HIGH PERFORMANCE"
+    ],
+    "bg": "photo:media/art/chips-pick.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ALTO RENDIMIENTO",
+   "text_es": "Elige tu juego, luego Opciones, y marca Alto rendimiento.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU JUEGO, OPCIONES",
+     "ALTO RENDIMIENTO"
+    ],
+    "pink": [
+     "ALTO RENDIMIENTO"
+    ],
+    "bg": "photo:media/art/chips-pick.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "ONE IS FAST",
+   "text": "One chip saves battery. The other is built for performance.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE SAVES POWER",
+     "ONE IS FAST"
+    ],
+    "pink": [
+     "ONE IS FAST"
+    ],
+    "bg": "photo:media/art/chips-big.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "UNO AHORRA EL OTRO CORRE",
+   "text_es": "Un chip ahorra batería. El otro está hecho para rendir.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNO AHORRA",
+     "EL OTRO CORRE"
+    ],
+    "pink": [
+     "EL OTRO CORRE"
+    ],
+    "bg": "photo:media/art/chips-big.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "RESTART THE GAME",
+   "text": "Save it, and restart the game.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SAVE, THEN",
+     "RESTART THE GAME"
+    ],
+    "pink": [
+     "RESTART THE GAME"
+    ],
+    "bg": "photo:media/art/chips-big.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "REINICIA EL JUEGO",
+   "text_es": "Guarda y reinicia el juego.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GUARDA Y",
+     "REINICIA EL JUEGO"
+    ],
+    "pink": [
+     "REINICIA EL JUEGO"
+    ],
+    "bg": "photo:media/art/chips-big.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHICH ONE WAS YOURS ON?",
+   "text": "Which one was yours on?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH ONE WAS",
+     "YOURS ON?"
+    ],
+    "pink": [
+     "YOURS ON?"
+    ],
+    "bg": "photo:media/art/chips-small.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿EN CUÁL ESTABA LA TUYA?",
+   "text_es": "¿En cuál estaba la tuya?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EN CUÁL ESTABA",
+     "LA TUYA?"
+    ],
+    "pink": [
+     "LA TUYA?"
+    ],
+    "bg": "photo:media/art/chips-small.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

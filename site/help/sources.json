@@ -391,6 +391,76 @@
     "name": "ASUS, soporte oficial: lentitud del sistema",
     "url": "https://www.asus.com/latin/support/faq/1042398/"
    }
+  },
+  "steam-verify": {
+   "en": {
+    "name": "Steam Support: verify integrity of game files",
+    "url": "https://help.steampowered.com/en/faqs/view/0C48-FCBD-DA71-93EB"
+   },
+   "es": {
+    "name": "Soporte de Steam: verificar la integridad de los archivos",
+    "url": "https://help.steampowered.com/es/faqs/view/0C48-FCBD-DA71-93EB"
+   }
+  },
+  "steam-downloads": {
+   "en": {
+    "name": "Steam Support: downloads and moving games",
+    "url": "https://help.steampowered.com/en/faqs/view/71AB-698D-57EB-178C"
+   },
+   "es": {
+    "name": "Soporte de Steam: descargas y mover juegos",
+    "url": "https://help.steampowered.com/es/faqs/view/71AB-698D-57EB-178C"
+   }
+  },
+  "steam-move": {
+   "en": {
+    "name": "Steam Support: moving Steam and games",
+    "url": "https://help.steampowered.com/en/faqs/view/4BD4-4528-6B2E-8327"
+   },
+   "es": {
+    "name": "Soporte de Steam: cambiar la ubicación de Steam y los juegos",
+    "url": "https://help.steampowered.com/es/faqs/view/4BD4-4528-6B2E-8327"
+   }
+  },
+  "steam-recording": {
+   "en": {
+    "name": "Steam Support: Game Recording",
+    "url": "https://help.steampowered.com/en/faqs/view/23B7-49AD-4A28-9590"
+   },
+   "es": {
+    "name": "Soporte de Steam: Grabación de partidas",
+    "url": "https://help.steampowered.com/es/faqs/view/23B7-49AD-4A28-9590"
+   }
+  },
+  "ms-graphics": {
+   "en": {
+    "name": "Microsoft Support: graphics settings for games",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11"
+   },
+   "es": {
+    "name": "Soporte de Microsoft: gráficos para juegos en Windows 11",
+    "url": "https://support.microsoft.com/es-es/windows/hardware/display-graphics/optimizations-for-windowed-games-in-windows-11"
+   }
+  },
+  "ms-switching": {
+   "en": {
+    "name": "Microsoft Support: laptops with two graphics processors",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/auto-display-switching-settings"
+   },
+   "es": {
+    "name": "Soporte de Microsoft: laptops con dos procesadores gráficos (en inglés)",
+    "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/auto-display-switching-settings"
+   }
+  },
+  "ms-active": {
+   "en": {
+    "name": "Microsoft Support: active hours",
+    "url": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours"
+   },
+   "es": {
+    "name": "Soporte de Microsoft: horas activas",
+    "url": "https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours"
+   }
   }
  }
 }

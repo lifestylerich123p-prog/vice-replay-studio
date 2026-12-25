@@ -1,0 +1,638 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-airport-jet-trophy",
+ "title": "GTA 6 airport: steal a jet for a hidden trophy",
+ "first_frame": "Official map card zoomed to VCIA with pin 1 'Airport (VCIA)' under the hook lettering 'STEAL A JET / AT THE AIRPORT'",
+ "short_title": "GTA 6 airport: steal a jet for a hidden trophy ✈️ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 airport: steal a jet for a hidden trophy ✈️ #GTA6 #Shorts",
+  "GTA 6 airport location + hidden jet trophy ✈️ #GTA6 #Shorts",
+  "How to steal a jet in GTA 6 (hidden trophy) ✈️ #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6's airport is VCIA, on the southwest side of Vice City, and you can walk into the terminal. For the hidden trophy Catch Me If You Can, the jet has to be docked at a departure gate: planes parked out on the airfield don't count. Back it out, take off and fly about 1 km away; the trophy comes a little late.\n\n📍 Map Spot #41 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nExpect trouble: driving onto the airfield can already bring the police, and stealing a jet brings fighter jets. Cheats turn trophies off, so don't use them for this one. You can fly other planes here too, they just don't count for the trophy.\n\nMap: Rockstar Games' official Leonida map. Sources: XboxPlay, PC Gamer, PowerPyx, GTABase, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the trophy? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Ya tienes el trofeo? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "GTA 6 airport",
+  "GTA 6 airport location",
+  "GTA 6 steal a jet",
+  "GTA 6 Catch Me If You Can",
+  "GTA 6 hidden trophy",
+  "GTA 6 VCIA",
+  "GTA 6 plane location",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Aeropuerto de GTA 6: roba un jet y gana un trofeo ✈️ #GTA6",
+  "title_options": [
+   "Aeropuerto de GTA 6: roba un jet y gana un trofeo ✈️ #GTA6",
+   "Dónde está el aeropuerto en GTA 6",
+   "Cómo robar un avión en GTA 6 (trofeo oculto)"
+  ],
+  "description": "El aeropuerto de GTA 6 es VCIA, al suroeste de Vice City, y puedes entrar caminando a la terminal. Para el trofeo oculto Catch Me If You Can, el jet tiene que estar conectado a una puerta de embarque: los que están en la pista no cuentan. Retrocede, despega y aléjate más o menos 1 km; el trofeo tarda un poco.\n\n📍 Lugar #62 de nuestra serie del mapa de GTA 6.\n\nPrepárate: meterte a la pista en carro ya puede traer a la policía, y robar un jet trae aviones de combate. Los trucos apagan los trofeos.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: XboxPlay, PC Gamer, PowerPyx, GTABase, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "aeropuerto GTA 6",
+   "dónde está el aeropuerto GTA 6",
+   "robar avión GTA 6",
+   "trofeo oculto GTA 6",
+   "VCIA GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://xboxplay.games/gta-6/gta-6-how-to-get-fly-a-passenger-airliner-airport-77491",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/",
+  "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+  "https://www.gtabase.com/gta-6/map/?feature=card-vice-city-narcos",
+  "https://game8.co/games/GTA-6/archives/638536",
+  "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+  "https://www.powerpyx.com/gta-6-helicopter-plane-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=airports"
+ ],
+ "facts_note": "Dec 25 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: star counts (sources differ), gate numbers (one origin), the Chapter 4 heist.",
+ "proposal_id": "dec25-january:gta6-airport-jet-trophy",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The airport is VCIA, on the southwest side of Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "southwest"
+   ],
+   "keywords_es": [
+    "suroeste"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-get-fly-a-passenger-airliner-airport-77491",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "To get to Vice City International Airport , go to Southwest Vice City Dale County",
+     "quote": "To get to Vice City International Airport , go to Southwest Vice City Dale County",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8fa5dcccbf94d7e4",
+      "q": "8edeaa6556dc",
+      "fetched": "2026-12-25T14:29:08Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-airport-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "on the southwest side of the city",
+     "quote": "on the southwest side of the city",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "30623e3712918b16",
+      "q": "228cc16f4ff6",
+      "fetched": "2026-12-25T14:27:57Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can go inside the terminal on foot",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "walk into"
+   ],
+   "keywords_es": [
+    "entrar al aeropuerto"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "You can also enter the plane by going through the airport terminal on foot, you’ll find it docked to departure terminal E3/E4",
+     "quote": "You can also enter the plane by going through the airport terminal on foot, you’ll find it docked to departure terminal E3/E4",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea62f429a8e5f674",
+      "q": "1e7efc27a64a",
+      "fetched": "2026-12-24T20:28:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=card-vice-city-narcos",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "On a black chair against the wall of the central terminal inside VCIA",
+     "quote": "On a black chair against the wall of the central terminal inside VCIA",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "947d06cfc2186e6d",
+      "q": "9c9b539aef16",
+      "fetched": "2026-12-25T14:33:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "For the trophy the jet must be docked at a gate; planes on the airfield don't count",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "docked at a gate",
+    "don't count"
+   ],
+   "keywords_es": [
+    "conectado a la terminal",
+    "no cuentan"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "It doesn’t work with the passenger planes on the airfield, has to be one that’s connected to one of the passenger boarding bridges",
+     "quote": "It doesn’t work with the passenger planes on the airfield, has to be one that’s connected to one of the passenger boarding bridges",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea62f429a8e5f674",
+      "q": "a6feb53f7ef4",
+      "fetched": "2026-12-24T20:28:19Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638536",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "You need to steal a plane that's attached to one of the departure gates of the airport",
+     "quote": "You need to steal a plane that's attached to one of the departure gates of the airport",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "e1e70eb40cb7a770",
+      "q": "e43e392b1444",
+      "fetched": "2026-12-24T20:28:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Back it out, take off and fly about 1 km away",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "one kilometer"
+   ],
+   "keywords_es": [
+    "un kilómetro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "The trophy unlock is a bit delayed, you must fly 1km (0.6 miles) away from the airport",
+     "quote": "The trophy unlock is a bit delayed, you must fly 1km (0.6 miles) away from the airport",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea62f429a8e5f674",
+      "q": "a1fca99f946b",
+      "fetched": "2026-12-24T20:28:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Back it out, take off and get about 1 km away from the airport",
+     "quote": "Back it out, take off and get about 1 km away from the airport",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6b142f9ab730dd3e",
+      "q": "30f231ee66ef",
+      "fetched": "2026-12-24T08:26:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Fighter jets come after you",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fighter jets"
+   ],
+   "keywords_es": [
+    "aviones de combate"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-helicopter-plane-locations/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "stealing jets with trackers from Vice City International Airport will get you a wanted level with fighter jets coming to shoot you down",
+     "quote": "stealing jets with trackers from Vice City International Airport will get you a wanted level with fighter jets coming to shoot you down",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "46ac69249b686202",
+      "q": "f0e02468cb74",
+      "fetched": "2026-12-24T20:33:58Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-get-fly-a-passenger-airliner-airport-77491",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Once airborne, police will send jet planes to pursue you",
+     "quote": "Once airborne, police will send jet planes to pursue you",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8fa5dcccbf94d7e4",
+      "q": "3acd0ba7fad9",
+      "fetched": "2026-12-25T14:29:08Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=airports",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "Jets at Vice City International Airport have trackers, and stealing one sends fighter jets after you",
+     "quote": "Jets at Vice City International Airport have trackers, and stealing one sends fighter jets after you",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "033bd3df51b1c09c",
+      "q": "e452db10d00d",
+      "fetched": "2026-12-25T14:29:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cheats turn trophies off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cheats"
+   ],
+   "keywords_es": [
+    "trucos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "Cheats disable trophies and saving the game",
+     "quote": "Cheats disable trophies and saving the game",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ea62f429a8e5f674",
+      "q": "de94ed3d117b",
+      "fetched": "2026-12-24T20:28:19Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "using a cheat disables trophies and saving",
+     "quote": "using a cheat disables trophies and saving",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6b142f9ab730dd3e",
+      "q": "a929ec0e7087",
+      "fetched": "2026-12-24T08:26:17Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "STEAL A JET",
+   "text": "You can walk into GTA 6's airport and steal a jet.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEAL A JET",
+     "AT THE AIRPORT"
+    ],
+    "pink": [
+     "AT THE AIRPORT"
+    ],
+    "seed": 4028
+   },
+   "headline_es": "ROBA UN JET",
+   "text_es": "En GTA 6 puedes entrar al aeropuerto y robar un jet.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ROBA UN JET",
+     "EN EL AEROPUERTO"
+    ],
+    "pink": [
+     "EN EL AEROPUERTO"
+    ],
+    "seed": 4028,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "VCIA",
+   "text": "It's on the southwest side of Vice City.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "VCIA",
+    "label": "Airport (VCIA)",
+    "n": 1,
+    "src": "PC Gamer · XboxPlay"
+   },
+   "headline_es": "VCIA",
+   "text_es": "Está al suroeste de Vice City.",
+   "chart_es": {
+    "type": "map",
+    "at": "VCIA",
+    "label": "Aeropuerto (VCIA)",
+    "n": 1,
+    "src": "PC Gamer · XboxPlay",
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "STEP 1",
+   "text": "For the hidden trophy, take a jet docked at a gate.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Pick a docked jet",
+    "sub": "connected to a gate",
+    "seed": 4029,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Para el trofeo oculto, toma uno conectado a la terminal.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Elige uno en la puerta",
+    "sub": "conectado a la terminal",
+    "seed": 4029,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT THESE",
+   "text": "Planes out on the airfield don't count.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OUT ON THE FIELD?",
+     "DOESN'T COUNT"
+    ],
+    "pink": [
+     "DOESN'T COUNT"
+    ],
+    "seed": 4030
+   },
+   "headline_es": "ESTOS NO",
+   "text_es": "Los que están en la pista no cuentan.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EN LA PISTA?",
+     "NO CUENTA"
+    ],
+    "pink": [
+     "NO CUENTA"
+    ],
+    "seed": 4030,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Back it out and take off.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Back out, take off",
+    "sub": "slowly, from the gate",
+    "seed": 4031,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Retrocede y despega.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Retrocede y despega",
+    "sub": "con calma, desde la puerta",
+    "seed": 4031,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Then fly about one kilometer away.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Fly 1 km away",
+    "sub": "the trophy is a bit delayed",
+    "seed": 4032,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Luego aléjate más o menos un kilómetro.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Aléjate 1 km",
+    "sub": "el trofeo tarda un poco",
+    "seed": 4032,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "THE CATCH FIGHTER JETS",
+   "text": "The catch: fighter jets come after you.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE CATCH",
+     "FIGHTER JETS"
+    ],
+    "pink": [
+     "FIGHTER JETS"
+    ],
+    "seed": 4033,
+    "sub": "you'll be wanted"
+   },
+   "headline_es": "EL PROBLEMA",
+   "text_es": "El problema: te persiguen aviones de combate.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL PROBLEMA",
+     "AVIONES DE COMBATE"
+    ],
+    "pink": [
+     "AVIONES DE COMBATE"
+    ],
+    "seed": 4033,
+    "sub": "te busca la policía",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO CHEATS",
+   "text": "And no cheats: they turn trophies off.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO CHEATS",
+     "TROPHIES TURN OFF"
+    ],
+    "pink": [
+     "TROPHIES TURN OFF"
+    ],
+    "seed": 4034,
+    "bg": "vice"
+   },
+   "headline_es": "SIN TRUCOS",
+   "text_es": "Y sin trucos: apagan los trofeos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN TRUCOS",
+     "APAGAN LOS TROFEOS"
+    ],
+    "pink": [
+     "APAGAN LOS TROFEOS"
+    ],
+    "seed": 4034,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 41,
+ "cta": "SPOT #42 NEXT: FOLLOW",
+ "spot_es": 62,
+ "cta_es": "LUGAR #63 PRONTO: SÍGUENOS"
+}

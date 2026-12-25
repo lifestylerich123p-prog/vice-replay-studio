@@ -5989,5 +5989,117 @@
   "terms": {
    "PS5": true
   }
+ },
+ "5ec36fd81a1be1de": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Pegassi Infernus de GTA 6 está en un garaje de la policía.",
+  "heard": "El Pegasi Infernos de GTA 6 está en un caraje de la policía.",
+  "match": 0.77,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "b5f5c426fbe769d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está al suroeste de Crosstown, en Váis Síti.",
+  "heard": "está al suroeste de Crosstone, en Vice City.",
+  "match": 0.88,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "1f2c4db30ebed341": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: consigue la pista de Randy.",
+  "heard": "Paso 1. Conside la pista de Randy.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "39fcfbdf872e4b3f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: puerta del lado sur, código cinco, dos, siete, cero.",
+  "heard": "Paso 2, Puerta del Lado Sur, Código 5 -2 -7 -0.",
+  "match": 0.55,
+  "terms": {}
+ },
+ "3e5a59fa08c634c2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: sube hasta el siete grande pintado.",
+  "heard": "Paso 3. Sube hasta el 7 grande pintado.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "e03ad86f132f21af": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Clona la llave y maneja rápido: tiene rastreador avanzado.",
+  "heard": "Clona la llave y maneja rápido. Tiene rastrador avanzado.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "d0cd6fdaa6d5132f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya lo tienes? Comenta que sí.",
+  "heard": "Ya lo tienes. Comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "53b49cae641eb733": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El alien de GTA 6 está en una base secreta al sur de Jámlet.",
+  "heard": "El alien de GTA 6 está en una base secreta al sur de Hamlet.",
+  "match": 1.0,
+  "terms": {
+   "Hamlet": true,
+   "GTA": true
+  }
+ },
+ "f7e16fe68e85ca28": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca la torre de radio alta.",
+  "heard": "Busca la torre de radio alta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "bd714aa2fdb33544": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, deja que te lleve el OVNI. Ve solo.",
+  "heard": "Primero, deja que te lleve el ovni de Solod.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "28782a354ffbfaca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego duerme hasta soñar. Cuenta las líneas: ese es tu código.",
+  "heard": "Luego duerme hasta soñar, cuenta las líneas, ese es tu código.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "76ada35c4ac0411f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro, pon las cuatro luces iguales.",
+  "heard": "Adentro pon las cuatro luces iguales.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8351d358241f7395": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lleva la leche a la puerta derecha. Nunca la del medio.",
+  "heard": "Lleva la leche a la puerta derecha, nunca a la del medio.",
+  "match": 0.96,
+  "terms": {}
+ },
+ "11c8a2c6c7a253b9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toma al alien y corre, porque el gas te quita vida.",
+  "heard": "Toma al alienicorre porque el gas te quita vida.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "2f36c2256e24dd1f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu premio: una mejora permanente.",
+  "heard": "Tu premio, una mejora permanente.",
+  "match": 1.0,
+  "terms": {}
  }
 }
