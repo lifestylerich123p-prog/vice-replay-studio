@@ -1887,7 +1887,11 @@
     "2026-12-31",
     "12:00 PM"
    ],
-   "from_reserve": "2026-12-24"
+   "from_reserve": "2026-12-25",
+   "es": [
+    "2027-01-01",
+    "4:00 PM"
+   ]
   },
   {
    "slug": "gta6-scoop-containers",
@@ -2179,6 +2183,73 @@
     "2027-01-16",
     "9:00 PM"
    ]
+  },
+  {
+   "slug": "gta6-trunk-outfits-how",
+   "item": "short",
+   "en": [
+    "2027-01-02",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-25"
+  },
+  {
+   "slug": "gta6-ps5-console-sharing",
+   "item": "short",
+   "en": [
+    "2027-01-03",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-25",
+   "es": [
+    "2027-01-03",
+    "4:00 PM"
+   ]
+  },
+  {
+   "slug": "gta6-drift-how",
+   "item": "short",
+   "en": [
+    "2027-01-04",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-25"
+  },
+  {
+   "slug": "gta6-advanced-tracker-remove",
+   "item": "short",
+   "en": [
+    "2027-01-05",
+    "12:00 PM"
+   ],
+   "from_reserve": "2026-12-25"
+  },
+  {
+   "slug": "gta6-huracanes-desbloquear-es",
+   "item": "short",
+   "es": [
+    "2027-01-02",
+    "4:00 PM"
+   ],
+   "from_reserve": "2026-12-25"
+  },
+  {
+   "slug": "gta6-contenedores-scoop-es",
+   "item": "short",
+   "es": [
+    "2027-01-04",
+    "4:00 PM"
+   ],
+   "from_reserve": "2026-12-25"
+  },
+  {
+   "slug": "gta6-ps5-download-rest-mode",
+   "item": "short",
+   "es": [
+    "2027-01-05",
+    "4:00 PM"
+   ],
+   "from_reserve": "2026-12-25"
   }
  ],
  "paused": [

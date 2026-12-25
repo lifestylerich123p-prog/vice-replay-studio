@@ -2076,7 +2076,15 @@
     "python -m studio.pronounce_check episodes/gta6-advanced-tracker-remove.json",
     "python -m studio.make_video episodes/gta6-advanced-tracker-remove.json --short",
     "python -m studio.reserve verify gta6-advanced-tracker-remove --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-05",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:09:10-05:00"
+   }
   },
   "gta6-swap-plates-how:en": {
    "slug": "gta6-swap-plates-how",
@@ -3469,7 +3477,15 @@
     "python -m studio.pronounce_check episodes/gta6-contenedores-scoop-es.json",
     "python -m studio.make_video episodes/gta6-contenedores-scoop-es.json --short --es",
     "python -m studio.reserve verify gta6-contenedores-scoop-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-04",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:10:08-05:00"
+   }
   },
   "gta6-scuba-gear-where:es": {
    "slug": "gta6-scuba-gear-where",
@@ -4418,7 +4434,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-download-rest-mode.json",
     "python -m studio.make_video episodes/gta6-ps5-download-rest-mode.json --short --es",
     "python -m studio.reserve verify gta6-ps5-download-rest-mode --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-05",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:10:26-05:00"
+   }
   },
   "gta6-ps5-console-sharing:en": {
    "slug": "gta6-ps5-console-sharing",
@@ -4480,7 +4504,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-console-sharing.json",
     "python -m studio.make_video episodes/gta6-ps5-console-sharing.json --short",
     "python -m studio.reserve verify gta6-ps5-console-sharing --lang en"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-03",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:08:53-05:00"
+   }
   },
   "gta6-ps5-console-sharing:es": {
    "slug": "gta6-ps5-console-sharing",
@@ -4542,7 +4574,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-console-sharing.json",
     "python -m studio.make_video episodes/gta6-ps5-console-sharing.json --short --es",
     "python -m studio.reserve verify gta6-ps5-console-sharing --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-03",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:09:53-05:00"
+   }
   },
   "gta6-correr-controles-es:es": {
    "slug": "gta6-correr-controles-es",
@@ -4742,7 +4782,15 @@
     "python -m studio.pronounce_check episodes/gta6-huracanes-desbloquear-es.json",
     "python -m studio.make_video episodes/gta6-huracanes-desbloquear-es.json --short --es",
     "python -m studio.reserve verify gta6-huracanes-desbloquear-es --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-02",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:09:39-05:00"
+   }
   },
   "gta6-ps5-transfer-new-ps5:en": {
    "slug": "gta6-ps5-transfer-new-ps5",
@@ -5160,7 +5208,15 @@
     "python -m studio.pronounce_check episodes/gta6-ps5-crash-first-steps.json",
     "python -m studio.make_video episodes/gta6-ps5-crash-first-steps.json --short --es",
     "python -m studio.reserve verify gta6-ps5-crash-first-steps --lang es"
-   ]
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-01",
+     "4:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:09:24-05:00"
+   }
   },
   "gta6-thrax-boone-speedway:en": {
    "slug": "gta6-thrax-boone-speedway",
@@ -5345,6 +5401,567 @@
     "python -m studio.pronounce_check episodes/gta6-revelar-mapa-es.json",
     "python -m studio.make_video episodes/gta6-revelar-mapa-es.json --short --es",
     "python -m studio.reserve verify gta6-revelar-mapa-es --lang es"
+   ]
+  },
+  "gta6-trunk-outfits-how:en": {
+   "slug": "gta6-trunk-outfits-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-25T05:05:34-05:00",
+   "episode_sha256": "fbe7a281b2679ecbce3c35233de5362881f95174a6167fa978704ca6e08f3c08",
+   "episode_content_sha256": "b080b60402ff4773a260499d2648ad8c23c68de8d40d71d944e03c6c7f04d9f0",
+   "claims": {
+    "n": 14,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://egamers.io/gta-6-clothing-stores-how-to-change-outfits/",
+     "https://game8.co/games/GTA-6/archives/638732",
+     "https://gamertweak.com/how-to-change-clothes-in-car-gta-6/",
+     "https://gamertweak.com/how-to-store-outfits-in-gta-6-car/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manage-loadout/",
+     "https://www.gtabase.com/gta-6/articles/how-to-change-clothes-and-outfits-in-gta-6"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "ad90b033d7d2567a250c33e96ba3935ce330dc87e8193118a3a3858f7f68d82f"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-vapid-stanier-01.jpg",
+     "media/official/safehouse-vehicles-01.jpg",
+     "media/official/vintage-vice-city-pack-vapid-stanier-03.jpg",
+     "media/official/vintage-vice-city-pack-vapid-stanier-04.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-trunk-outfits-how/gta6-trunk-outfits-how-short.mp4",
+    "bytes": 5796134,
+    "sha256": "ad90b033d7d2567a250c33e96ba3935ce330dc87e8193118a3a3858f7f68d82f",
+    "duration_s": 17.77,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-trunk-outfits-how.json",
+    "python -m studio.make_video episodes/gta6-trunk-outfits-how.json --short",
+    "python -m studio.reserve verify gta6-trunk-outfits-how --lang en"
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-02",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:08:44-05:00"
+   }
+  },
+  "gta6-trunk-outfits-how:es": {
+   "slug": "gta6-trunk-outfits-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-25T05:05:54-05:00",
+   "episode_sha256": "fbe7a281b2679ecbce3c35233de5362881f95174a6167fa978704ca6e08f3c08",
+   "episode_content_sha256": "b080b60402ff4773a260499d2648ad8c23c68de8d40d71d944e03c6c7f04d9f0",
+   "claims": {
+    "n": 14,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://egamers.io/gta-6-clothing-stores-how-to-change-outfits/",
+     "https://game8.co/games/GTA-6/archives/638732",
+     "https://gamertweak.com/how-to-change-clothes-in-car-gta-6/",
+     "https://gamertweak.com/how-to-store-outfits-in-gta-6-car/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-manage-loadout/",
+     "https://www.gtabase.com/gta-6/articles/how-to-change-clothes-and-outfits-in-gta-6"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "8a1d52cff821e739708b466ffd99ccccef471bb43864751d605475accd4add23"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-vapid-stanier-01.jpg",
+     "media/official/safehouse-vehicles-01.jpg",
+     "media/official/vintage-vice-city-pack-vapid-stanier-03.jpg",
+     "media/official/vintage-vice-city-pack-vapid-stanier-04.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-trunk-outfits-how/gta6-trunk-outfits-how-short-es.mp4",
+    "bytes": 9232626,
+    "sha256": "8a1d52cff821e739708b466ffd99ccccef471bb43864751d605475accd4add23",
+    "duration_s": 30.63,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-trunk-outfits-how.json",
+    "python -m studio.make_video episodes/gta6-trunk-outfits-how.json --short --es",
+    "python -m studio.reserve verify gta6-trunk-outfits-how --lang es"
+   ]
+  },
+  "gta6-heal-how:en": {
+   "slug": "gta6-heal-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-25T05:06:03-05:00",
+   "episode_sha256": "c3ebc438d7dde6904fa9895873adbee40433199c1f1b997080191490ead60481",
+   "episode_content_sha256": "4fdc7183ba7355f4ece4db20fd27e5c8ca9921138f9b8944939bc33457806824",
+   "claims": {
+    "n": 11,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637018",
+     "https://game8.co/games/GTA-6/archives/640040",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "https://xboxplay.games/gta-6/gta-6-how-to-heal-amp-regenerate-health-fast-all-ways-77420"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "8222d4c041d94b53edd93adc20ee34673b913da6ad0232838ce923efd35eeea4"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-heal-how/gta6-heal-how-short.mp4",
+    "bytes": 6822795,
+    "sha256": "8222d4c041d94b53edd93adc20ee34673b913da6ad0232838ce923efd35eeea4",
+    "duration_s": 17.22,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-heal-how.json",
+    "python -m studio.make_video episodes/gta6-heal-how.json --short",
+    "python -m studio.reserve verify gta6-heal-how --lang en"
+   ]
+  },
+  "gta6-heal-how:es": {
+   "slug": "gta6-heal-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-25T05:06:29-05:00",
+   "episode_sha256": "c3ebc438d7dde6904fa9895873adbee40433199c1f1b997080191490ead60481",
+   "episode_content_sha256": "4fdc7183ba7355f4ece4db20fd27e5c8ca9921138f9b8944939bc33457806824",
+   "claims": {
+    "n": 11,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/637018",
+     "https://game8.co/games/GTA-6/archives/640040",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-masks-how-to-get-equip/",
+     "https://www.gtabase.com/gta-6/articles/how-to-heal-in-gta-6",
+     "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "https://xboxplay.games/gta-6/gta-6-how-to-heal-amp-regenerate-health-fast-all-ways-77420"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "d8debaad211e6fce8f71c129d7132612b71ba37a7587f37b70ef4dbdce3d5d68"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/grassrivers-02.jpg",
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-heal-how/gta6-heal-how-short-es.mp4",
+    "bytes": 11014751,
+    "sha256": "d8debaad211e6fce8f71c129d7132612b71ba37a7587f37b70ef4dbdce3d5d68",
+    "duration_s": 28.82,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-heal-how.json",
+    "python -m studio.make_video episodes/gta6-heal-how.json --short --es",
+    "python -m studio.reserve verify gta6-heal-how --lang es"
+   ]
+  },
+  "gta6-drift-how:en": {
+   "slug": "gta6-drift-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": null,
+   "registered": "2026-12-25T05:06:38-05:00",
+   "episode_sha256": "a82d71fa29e099222e563a382862c4dbefa05976b15abdee9bdc73828e810815",
+   "episode_content_sha256": "113985aa69b090d3380de4a0f8c49e2ad108b023debcaf12cfc2e872c9c82ec1",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638538",
+     "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "https://xboxplay.games/gta-6/gta-6-how-to-drift-best-drift-cars-tuning-setup-77844"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "dcccdb2068d110b91bf1a7489638c862bef25a04c43c8deb8c04d4d051729a91"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-grotti-cheetah-03.jpg",
+     "media/official/car-vapid-buggy-01.jpg",
+     "media/official/car-vapid-buggy-03.jpg",
+     "media/official/car-vapid-ganado-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-drift-how/gta6-drift-how-short.mp4",
+    "bytes": 5477870,
+    "sha256": "dcccdb2068d110b91bf1a7489638c862bef25a04c43c8deb8c04d4d051729a91",
+    "duration_s": 15.91,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-drift-how.json",
+    "python -m studio.make_video episodes/gta6-drift-how.json --short",
+    "python -m studio.reserve verify gta6-drift-how --lang en"
+   ],
+   "placed": {
+    "slot": [
+     "2027-01-04",
+     "12:00 PM"
+    ],
+    "replaced": null,
+    "at": "2026-12-25T05:09:01-05:00"
+   }
+  },
+  "gta6-drift-how:es": {
+   "slug": "gta6-drift-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": null,
+   "registered": "2026-12-25T05:06:57-05:00",
+   "episode_sha256": "a82d71fa29e099222e563a382862c4dbefa05976b15abdee9bdc73828e810815",
+   "episode_content_sha256": "113985aa69b090d3380de4a0f8c49e2ad108b023debcaf12cfc2e872c9c82ec1",
+   "claims": {
+    "n": 7,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638538",
+     "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "https://xboxplay.games/gta-6/gta-6-how-to-drift-best-drift-cars-tuning-setup-77844"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "39a0ce6c405f1d0b0f040358451d2993fa563c1b0ae67bf123244dd00d6474b2"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-grotti-cheetah-03.jpg",
+     "media/official/car-vapid-buggy-01.jpg",
+     "media/official/car-vapid-buggy-03.jpg",
+     "media/official/car-vapid-ganado-01.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-drift-how/gta6-drift-how-short-es.mp4",
+    "bytes": 7910683,
+    "sha256": "39a0ce6c405f1d0b0f040358451d2993fa563c1b0ae67bf123244dd00d6474b2",
+    "duration_s": 25.11,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-drift-how.json",
+    "python -m studio.make_video episodes/gta6-drift-how.json --short --es",
+    "python -m studio.reserve verify gta6-drift-how --lang es"
+   ]
+  },
+  "gta6-auto-drive-how:en": {
+   "slug": "gta6-auto-drive-how",
+   "lang": "en",
+   "platform": "youtube-en",
+   "proposal_id": "auto-drive-how",
+   "registered": "2026-12-25T05:07:08-05:00",
+   "episode_sha256": "3bdf89421fc7a3f0a84b7ba2f0198aec46afb0511e8b34dd1798b7f2dfe8b286",
+   "episode_content_sha256": "b9f0ba014f20985e7db81fce2745882f29520ff521fb38c47cbc04875c4ac59d",
+   "claims": {
+    "n": 11,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638129",
+     "https://game8.co/games/GTA-6/archives/638696",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+     "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "aa9947505e7aeb13aeeb584479299eb81d8b15490dd3f33d009f8ba48ab53493"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-vapid-buggy-03.jpg",
+     "media/official/car-vapid-ganado-01.jpg",
+     "media/official/car-vapid-stanier-01.jpg",
+     "media/official/site-vice-city-highway-01.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "af_heart",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-auto-drive-how/gta6-auto-drive-how-short.mp4",
+    "bytes": 6261168,
+    "sha256": "aa9947505e7aeb13aeeb584479299eb81d8b15490dd3f33d009f8ba48ab53493",
+    "duration_s": 16.28,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-auto-drive-how.json",
+    "python -m studio.make_video episodes/gta6-auto-drive-how.json --short",
+    "python -m studio.reserve verify gta6-auto-drive-how --lang en"
+   ]
+  },
+  "gta6-auto-drive-how:es": {
+   "slug": "gta6-auto-drive-how",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "auto-drive-how",
+   "registered": "2026-12-25T05:07:46-05:00",
+   "episode_sha256": "3bdf89421fc7a3f0a84b7ba2f0198aec46afb0511e8b34dd1798b7f2dfe8b286",
+   "episode_content_sha256": "b9f0ba014f20985e7db81fce2745882f29520ff521fb38c47cbc04875c4ac59d",
+   "claims": {
+    "n": 11,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://game8.co/games/GTA-6/archives/638129",
+     "https://game8.co/games/GTA-6/archives/638696",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-auto-drive/",
+     "https://www.gtabase.com/gta-6/articles/how-to-auto-drive-in-gta-6"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "a1351f65d2d9522ea452bee03349d7f82437b9e5f0be447207a15d25da8af4bc"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/car-vapid-buggy-03.jpg",
+     "media/official/car-vapid-ganado-01.jpg",
+     "media/official/car-vapid-stanier-01.jpg",
+     "media/official/site-vice-city-highway-01.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-auto-drive-how/gta6-auto-drive-how-short-es.mp4",
+    "bytes": 9409300,
+    "sha256": "a1351f65d2d9522ea452bee03349d7f82437b9e5f0be447207a15d25da8af4bc",
+    "duration_s": 26.35,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-auto-drive-how.json",
+    "python -m studio.make_video episodes/gta6-auto-drive-how.json --short --es",
+    "python -m studio.reserve verify gta6-auto-drive-how --lang es"
+   ]
+  },
+  "gta6-robar-cajero-es:es": {
+   "slug": "gta6-robar-cajero-es",
+   "lang": "es",
+   "platform": "youtube-es",
+   "proposal_id": "backlog:robar cajeros",
+   "registered": "2026-12-25T05:08:10-05:00",
+   "episode_sha256": "fb2df64c5760592ed977c75872e7ef86a73c7173558cf55511d22fa116babd85",
+   "episode_content_sha256": "110436186334994cba29dc9c951b23445e69fb9e2a5e37e52903f5acea2d78a3",
+   "claims": {
+    "n": 13,
+    "blockers": [],
+    "source_policy": "content/learn/source-policy.json",
+    "quotes_verified_on": [
+     "2026-12-25"
+    ],
+    "evidence_urls": [
+     "https://egamers.io/gta-6-winch-guide-fitting-a-tow-rig-to-your-truck-and-pulling-atms/",
+     "https://gamertweak.com/get-use-winch-in-gta-6/",
+     "https://www.dexerto.com/wikis/gta-6/how-to-steal-atms/",
+     "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
+     "https://www.gtabase.com/gta-6/articles/how-to-break-open-atms-in-gta-6",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-steal-cars/",
+     "https://www.vice.com/en/article/gta-6-how-to-tow-atm-get-winch/"
+    ]
+   },
+   "review": {
+    "factcheck_date": "2026-12-25",
+    "factcheck_note": "Dec 25: every cited page read directly, all quotes found, independent reviewer checked the steps",
+    "last_evaluate": {
+     "state": "NEEDS_REVIEW",
+     "blockers": [],
+     "reviews": [
+      "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+     ],
+     "video_sha256": "0b4bc630fb9fe3ffdc692ecfaa0a8d6c9fa715e06039ea0974f0d0ced484ebfc"
+    },
+    "frames_checked": "main chat Dec 25: frame sheets of the whole Short; script checked by an independent reviewer"
+   },
+   "assets": {
+    "official_photos_referenced": [
+     "media/official/mount-kalaga-04.jpg",
+     "media/official/port-gellhorn-06.jpg",
+     "media/official/site-vice-city-highway-01.jpg",
+     "media/official/vice-city-10.jpg",
+     "media/official/vice-city-22.jpg",
+     "media/official/vice-city-27.jpg"
+    ],
+    "media_official": "git-tracked (media/official)",
+    "voice": "piper:es_MX-claude-high",
+    "code_hash": "defef8b7fd0cc387255ba40155938b207f4f60a430dc1524f2aa7b9df6e48d29"
+   },
+   "artifact": {
+    "path": "output/gta6-robar-cajero-es/gta6-robar-cajero-es-short-es.mp4",
+    "bytes": 11887764,
+    "sha256": "0b4bc630fb9fe3ffdc692ecfaa0a8d6c9fa715e06039ea0974f0d0ced484ebfc",
+    "duration_s": 31.51,
+    "stored": "not stored (re-rendered from the record; place() evaluates the new file at the slot)"
+   },
+   "repro": [
+    "python -m studio.pronounce_check episodes/gta6-robar-cajero-es.json",
+    "python -m studio.make_video episodes/gta6-robar-cajero-es.json --short --es",
+    "python -m studio.reserve verify gta6-robar-cajero-es --lang es"
    ]
   }
  }
