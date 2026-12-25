@@ -931,6 +931,12 @@ def _said_by_card(headline, chart, look=None):
     words = _re.findall(r"[A-Z0-9$%]+", headline.upper())
     return bool(words) and all(w_ in card for w_ in words)
 
+def slab_covered(headline, chart, look=None):
+    """True when a Short's pink headline slab must not be drawn: the card already says it, or the card's lettering sits
+    at the top (`band` "top"), right where the slab goes (Dec 25: 'ACTIVA LA GRABACIÓN' covered 'GRABACIÓN')."""
+    return (chart or {}).get("band") == "top" or _said_by_card(headline, chart, look)
+
+
 def _card_says_it(text, chart):
     """True when at least half the spoken words are already in a lettering hook card (then captions only repeat it)."""
     if (chart or {}).get("type") not in ("kinetic", "headline", "text"):
@@ -1169,7 +1175,7 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
     warn_scene_cut(i, seg, dur)
     lang_ = seg.get("_lang", "en")
     slab = seg.get("headline", "")
-    if vertical and seg.get("chart") and slab and (_said_by_card(slab, seg.get("chart_es") if lang_ == "es" and
+    if vertical and seg.get("chart") and slab and (slab_covered(slab, seg.get("chart_es") if lang_ == "es" and
                                                     seg.get("chart_es") else seg["chart"], seg.get("_look")) or
                                                    (i == 0 and seg.get("_payoff"))):
         slab = ""  # Nov 24 hook v2 + review: the card already shouts it; one statement instead of three (any segment)

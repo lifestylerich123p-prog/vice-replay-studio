@@ -180,7 +180,8 @@ def headline_card(text, w, h, vertical=False, cta=None, series=None, lang="en"):
         x = (w - tw) / 2
         # Nov 24 review: at 75.5% the pill sat under YouTube's own title/channel overlay on a phone. Now just above the
         # captions, inside the safe zone (y 288-1248 on a 1920-tall Short).
-        y = int(h * (0.612 if vertical else 0.755))
+        # Dec 25: 0.612 -> 0.602: a caption on the closing card touched the pill's lower edge ('DID YOU ESCAPE?').
+        y = int(h * (0.602 if vertical else 0.755))
         d.rounded_rectangle([x - px, y - py, x + tw + px, y + f.size + py], radius=int(f.size * 0.6), fill=CYAN + (240,))
         d.text((x, y - f.size * 0.04), cta, font=f, fill=(13, 7, 23))
     if text:

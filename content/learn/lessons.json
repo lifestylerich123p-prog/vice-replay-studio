@@ -2342,6 +2342,53 @@
    "measurement": "No release stopped by missing name samples",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-headline-over-top-lettering",
+   "date": "2026-12-25",
+   "areas": [
+    "editing"
+   ],
+   "title": "A pink headline covered the card's own lettering, and a caption touched the follow button",
+   "what_happened": "On a Spanish computer Short the headline 'ACTIVA LA GRABACIÓN' was drawn over the card's own word, and on the six-stars Short the last caption touched the follow button",
+   "expected": "One readable statement at a time; button and caption never touch",
+   "evidence": "Check sheets of pc-steam-record-background (es) and gta6-six-stars-how, Dec 25; neither was uploaded",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The headline was hidden only when the card repeated its words, not when the card's lettering sits at the top; the button ended where a caption's largest word begins"
+   },
+   "correction": "slab_covered in make_video.py, button moved up 1% in brand.py, both Shorts rendered again",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_cardphotos.py"
+   },
+   "measurement": "No covered lettering on the check sheets",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-missing-disagreeing-spot",
+   "date": "2026-12-25",
+   "areas": [
+    "research",
+    "website"
+   ],
+   "title": "A car guide left out the spot that two of its own sources give first",
+   "what_happened": "The Itali RSX guide and script named only the showroom, while PC Gamer (already in the source list) and VICE give the row of cars across from the Nine1Nine club; the alien panel step was also simplified until it was wrong",
+   "expected": "Where guides disagree, every spot is stated",
+   "evidence": "Independent text check Dec 25: 16 findings, the main ones confirmed on the saved pages",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The claim check only proves that each written claim is supported; it cannot see a spot that was left out"
+   },
+   "correction": "Guides EN + ES corrected before they went live, the Itali script rewritten with both spots, pins moved",
+   "prevention": {
+    "kind": "process",
+    "ref": "docs/OPERATIONS.md"
+   },
+   "measurement": "Findings of the independent check per guide batch",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

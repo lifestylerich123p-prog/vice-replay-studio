@@ -671,31 +671,31 @@
    }
   },
   {
-   "headline": "WEAR BOTH EAT FREE",
+   "headline": "THE FOOD IS FREE",
    "text": "Wear both, and the food is free at any Peewees.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
      "WEAR BOTH",
-     "EAT FREE"
+     "THE FOOD IS FREE"
     ],
     "pink": [
-     "EAT FREE"
+     "THE FOOD IS FREE"
     ],
     "seed": 4046,
     "bg": "vice"
    },
-   "headline_es": "PONTE LAS DOS",
+   "headline_es": "LA COMIDA ES GRATIS",
    "text_es": "Ponte las dos y la comida es gratis en cualquier Peewees.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "PONTE LAS DOS",
-     "COME GRATIS"
+     "LA COMIDA ES GRATIS"
     ],
     "pink": [
-     "COME GRATIS"
+     "LA COMIDA ES GRATIS"
     ],
     "seed": 4046,
     "bg": "vice",

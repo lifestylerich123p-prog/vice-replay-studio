@@ -520,31 +520,31 @@
    "result": true
   },
   {
-   "headline": "YOUR RECORD?",
+   "headline": "DID YOU ESCAPE?",
    "text": "How many stars did you escape?",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "YOUR RECORD?",
-     "COMMENT YOUR STARS"
+     "HOW MANY STARS",
+     "DID YOU ESCAPE?"
     ],
     "pink": [
-     "COMMENT YOUR STARS"
+     "DID YOU ESCAPE?"
     ],
     "seed": 4043,
     "bg": "vice"
    },
-   "headline_es": "¿TU RÉCORD?",
+   "headline_es": "ESTRELLAS ESCAPASTE?",
    "text_es": "¿De cuántas estrellas escapaste?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿TU RÉCORD?",
-     "COMENTA TUS ESTRELLAS"
+     "¿DE CUÁNTAS",
+     "ESTRELLAS ESCAPASTE?"
     ],
     "pink": [
-     "COMENTA TUS ESTRELLAS"
+     "ESTRELLAS ESCAPASTE?"
     ],
     "seed": 4043,
     "bg": "vice",

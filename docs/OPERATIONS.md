@@ -49,6 +49,12 @@ the exact file that passed QA right before uploading, and only auto-publishes at
 | 2:47 PM | Momentum (trig_01BDJUjM9FysWFCqmPJsfA4s) | a taking-off Short → a follow-up candidate |
 | 8/11/2/5/8/11 | Breaking news (trig_01MTxMGMgd8nF44C6VxmmFHZ, to Nov 30) | report only |
 
+## New or changed website guides (Dec 25)
+Before `studio.release site`: one independent reader (not the writer) compares every new EN and ES sentence, table row and
+pin with the saved source pages. It reports (1) text no source supports, (2) a spot, step or time that a cited source gives
+and the guide leaves out, (3) EN and ES that say different things. Fix first, then publish. The claim check alone cannot see
+(2): on Dec 25 the Itali RSX guide missed the spot PC Gamer and VICE give first (lesson L-missing-disagreeing-spot).
+
 ## Recovery
 - **Upload error / timeout**: the record goes to FAILED. The next run asks YouTube first (postguard): found → SCHEDULED
   with that id; not found → AUTO_APPROVED again and sent once. Never re-upload blindly.

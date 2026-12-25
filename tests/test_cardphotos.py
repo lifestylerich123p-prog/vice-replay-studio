@@ -108,3 +108,22 @@ def test_new_official_pictures_are_explicit_only():
         for i in range(6):
             cardphotos.reset()
             assert cardphotos.pick(t, i).rsplit("/", 1)[-1][:-4] not in cardphotos.EXPLICIT_ONLY
+
+
+def test_no_pink_headline_over_lettering_at_the_top():
+    """Dec 25: 'ACTIVA LA GRABACIÓN' was drawn over the card's own 'GRABACIÓN' (lettering at the top of the frame)."""
+    from studio.make_video import slab_covered
+    top = {"type": "kinetic", "lines": ["CONFIGURACIONES", "GRABACIÓN"], "band": "top"}
+    assert slab_covered("ACTIVA LA GRABACIÓN", top)
+    assert not slab_covered("ACTIVA LA GRABACIÓN", {k: v for k, v in top.items() if k != "band"})  # room for it: keep
+    assert slab_covered("GRABACIÓN", {k: v for k, v in top.items() if k != "band"})  # the card already says it
+
+
+def test_follow_button_stays_clear_of_the_captions():
+    """Dec 25: the caption 'DID YOU ESCAPE?' touched the lower edge of the follow button on the closing card."""
+    from studio import brand
+    im = brand.headline_card("", 1080, 1920, True, "FOLLOW FOR DAILY GTA 6").convert("RGBA")
+    px = im.load()
+    rows = [y for y in range(900, 1500) if px[540, y][3] > 200]
+    assert rows and max(rows) <= 1236  # a spoken word at its largest starts at about y 1250
+    assert min(rows) >= 1100  # and the button stays under the card's lettering

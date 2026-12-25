@@ -753,13 +753,13 @@
    }
   },
   {
-   "headline": "ONE OF YOUR OWN $4,750",
+   "headline": "YOUR OWN FUTO $4,750",
    "text": "Registering your own Futo costs 4,750 dollars.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "ONE OF YOUR OWN",
+     "YOUR OWN FUTO COSTS",
      "$4,750"
     ],
     "pink": [
@@ -769,19 +769,18 @@
     "sub": "to register it",
     "bg": "vice"
    },
-   "headline_es": "UNO PARA TI $4,750",
+   "headline_es": "CUESTA $4,750",
    "text_es": "Registrar uno para ti cuesta cuatro mil setecientos cincuenta dólares.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "UNO PARA TI",
-     "$4,750"
+     "REGISTRAR UNO PARA TI",
+     "CUESTA $4,750"
     ],
     "pink": [
-     "$4,750"
+     "CUESTA $4,750"
     ],
     "seed": 4012,
-    "sub": "por registrarlo",
     "bg": "vice",
     "locale": "es"
    },
