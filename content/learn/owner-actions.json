@@ -1214,6 +1214,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-25"
+  },
+  "pin:HWi6oB8luSw": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on HWi6oB8luSw",
+   "link": "https://studio.youtube.com/video/HWi6oB8luSw/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Found a style magazine yet? Reply ✅ — or'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-25"
   }
  }
 }

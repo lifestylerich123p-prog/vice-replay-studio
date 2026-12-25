@@ -22938,7 +22938,7 @@
   "slug": "gta6-style-magazines-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -23005,6 +23005,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-25 12:00 PM ET"
+   ],
+   [
+    "2026-12-25 12:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -23024,7 +23030,8 @@
   ],
   "video_sha256": "ed7809a0de416c3f009d88cb95800e76f948f9d16cfde2c16d9e50bf3e878b68",
   "slot_kind": "howto",
-  "video_id": "HWi6oB8luSw"
+  "video_id": "HWi6oB8luSw",
+  "published_verified": "2026-12-25 12:10 ET"
  },
  "gta6-style-magazines-how:short:youtube-es": {
   "slug": "gta6-style-magazines-how",
