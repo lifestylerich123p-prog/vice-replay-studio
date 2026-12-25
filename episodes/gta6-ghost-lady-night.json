@@ -26,7 +26,7 @@
    "greenAt": -9,
    "fog": 0.45,
    "fogAt": -9,
-   "ladyAt": -6,
+   "ladyAt": -4.2,
    "ladySpeed": 0.7
   },
   "cam": [
@@ -227,7 +227,7 @@
     "car": 1
    },
    "noclock": true,
-   "band": "",
+   "band": "NOT PLAYING? LIGHTS OFF",
    "amb": "wind",
    "sub": "the night starts at 1:58"
   },
@@ -383,7 +383,8 @@
    "scene": "road",
    "cut": true,
    "opts": {
-    "speed": 0.7
+    "speed": 0.7,
+    "plain": 1
    },
    "noclock": true,
    "band": "BETWEEN 1 AND 4 AM",
@@ -394,7 +395,8 @@
    "text": "Too early? Sleep in a safehouse, and pick night. You wake up around midnight, and then you drive over. A little late? Start here anyway, and do the steps in order.",
    "scene": "road",
    "opts": {
-    "speed": 0.7
+    "speed": 0.7,
+    "plain": 1
    },
    "noclock": true,
    "band": "TOO EARLY? SLEEP UNTIL NIGHT",
@@ -463,7 +465,7 @@
    "scene": "map",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
-    "z0": 2.1,
+    "z0": 2.3,
     "z1": 2.6,
     "fly": 6,
     "pinPoster": [
@@ -482,7 +484,8 @@
     ],
     "itemsAt": [
      "town"
-    ]
+    ],
+    "near": 0.75
    },
    "band": "THE ROADS AROUND GRAYSON",
    "sub": "watch the street lights"
@@ -885,7 +888,7 @@
     "fog": 0.5,
     "fogAt": -9,
     "seatAt": 3.0,
-    "seatDur": 2.6
+    "seatDur": 3.6
    },
    "band": "",
    "music": "none",
@@ -909,7 +912,9 @@
     "dead": 1,
     "dist0": 3,
     "seatAt": -2.4,
-    "seatDur": "@then+2.4"
+    "seatDur": "@then+2.4",
+    "fog": 0.5,
+    "fogAt": -9
    },
    "band": "RIGHT NEXT TO YOU",
    "music": "night"
@@ -1194,7 +1199,7 @@
    "say": "If you're coming in on S R seventy three, one wiki puts Lennie's Diner just before the welcome sign.",
    "media": "../media/official/leonida-map-poster.jpg",
    "opts": {
-    "z0": 2.1,
+    "z0": 2.3,
     "z1": 2.6,
     "fly": 6,
     "pinPoster": [
@@ -1213,7 +1218,8 @@
     ],
     "itemsAt": [
      "Lennie's"
-    ]
+    ],
+    "near": 0.75
    },
    "band": "LENNIE'S DINER, THEN GRAYSON",
    "sub": "on SR-73, according to one wiki"
@@ -1248,14 +1254,15 @@
    "band": "KEEP GOING"
   },
   {
-   "text": "One guide has directions. Turn right past the Pay 'n' Spray and the gas station, then follow the road.",
+   "text": "One guide has directions. Turn right past the Pay 'n' Spray and the gas station, then follow the road. It doesn't say from which side.",
    "scene": "road",
    "cut": true,
    "opts": {
-    "speed": 0.6
+    "speed": 0.6,
+    "plain": 1
    },
    "band": "RIGHT, PAST THE PAY 'N' SPRAY",
-   "sub": "side of town not stated: look for the sign",
+   "sub": "side not stated: look for the sign",
    "amb": "engine"
   },
   {
@@ -1393,7 +1400,7 @@
    ]
   },
   {
-   "text": "Rita says nothing about her? Go tell your partner first. Then come back alone.",
+   "text": "Rita says nothing about her? Try your partner first. Meet up, let them talk about the ghost, and come back alone.",
    "scene": "reading",
    "opts": {
     "awake": 1,
@@ -1406,12 +1413,11 @@
     1.45
    ],
    "band": "SHE SAYS NOTHING?",
-   "sub": "tell your partner first, then come back alone"
+   "sub": "our guess: let your partner hear about her first"
   },
   {
-   "text": "Game8 also says her reading unlocks two more scares. Two others list those scares without her.",
+   "text": "And Game8 says her reading unlocks two more scares. Two other guides list those scares, and don't say you need Rita for them.",
    "scene": "reading",
-   "say": "Game Eight also says her reading unlocks two more scares. Two others list those scares without her.",
    "opts": {
     "awake": 1,
     "awakeAt": -9,
@@ -1424,7 +1430,8 @@
    ],
    "band": "TWO MORE SCARES",
    "hold": 0.4,
-   "sub": "the back seat and the trunk"
+   "sub": "the back seat and the trunk",
+   "say": "And Game Eight says her reading unlocks two more scares. Two other guides list those scares, and don't say you need Rita for them."
   },
   {
    "text": "So, thank you, Rita. Good night, Rita. And back to the car.",
@@ -1515,19 +1522,22 @@
    "opts": {
     "dead": 1,
     "dist0": 3,
-    "lamps": 0
+    "lamps": 0,
+    "mirror": 1,
+    "mirrorAt": -9
    },
    "cam": [
     960,
-    540,
-    1.0
+    90,
+    3.3
    ],
    "cut": true,
    "band": "THE BACK SEAT",
-   "music": "night"
+   "music": "night",
+   "noclock": true
   },
   {
-   "text": "Nobody there? One guide calls it random. So leave the car longer, or try again another night. The guides we read don't say if they mean game minutes or real ones.",
+   "text": "Nobody there? One guide calls it random. And the guides we read don't say if those fifteen minutes are game minutes or real ones. So leave the car longer, or try again another night.",
    "scene": "stopped",
    "opts": {
     "fog": 0.1,
@@ -3951,7 +3961,7 @@
    "kind": "reporting",
    "keywords": [
     "tell your partner about the ghost first",
-    "Go tell your partner first",
+    "Try your partner first",
     "TELL YOUR PARTNER FIRST",
     "maybe Rita won't mention her"
    ],
@@ -4004,7 +4014,7 @@
    "keywords": [
     "unlocks two more",
     "TWO MORE SCARES",
-    "Two others list those scares without her"
+    "Two other guides list those scares"
    ],
    "wording": "hedged",
    "confidence": "medium",
