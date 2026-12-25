@@ -18881,27 +18881,9 @@
   "slug": "gta6-early-helicopter",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
-    "2026-12-21 08:53 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 08:53 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-21 08:53 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
-   ],
-   [
     "2026-12-21 08:58 ET",
     "NEEDS_REVIEW",
     "RENDERED",
@@ -19044,6 +19026,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -19053,17 +19071,15 @@
   "title": "Dónde encontrar un helicóptero al principio de GTA 6 #GTA6",
   "video": "output/gta6-early-helicopter/gta6-early-helicopter-short-es.mp4",
   "duration": 17.3,
-  "spec_hash": "2cd793f4a6f720c5d647a40c5dbca7e5adf5a17ed2141daf0bb1c2b6a3fb29aa",
-  "evaluated_at": "2026-12-25 04:58 ET",
+  "spec_hash": "3ff8f41a2b8eea5163cd4fdac230992543f7bc13e774b2716772b1491562a0b0",
+  "evaluated_at": "2026-12-25 11:42 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "hook: Short 'short' opens with a question as a TEST ('Looking for a helicopter early in GTA 6?'); compare its % viewed with statement hooks in studio.xplat before using it again"
   ],
   "video_sha256": "a6dfda93652f91fc8828a4f2b51a2d570b28df823790242f1b9506aec060fc43",
-  "evaluated_iso": "2026-12-25T04:57:58-05:00",
+  "evaluated_iso": "2026-12-25T11:42:01-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "81532bc57a3587cd127e22c568d7c2d99216c7fad325c6b8dbb970940139ac3a"
  },
@@ -19129,7 +19145,7 @@
   "slug": "gta6-military-base-jets",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-21 08:54 ET",
@@ -19256,6 +19272,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:40 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:40 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 11:40 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:43 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:43 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:43 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -19265,17 +19317,15 @@
   "title": "Dónde encontrar un avión de combate en GTA 6 #GTA6",
   "video": "output/gta6-military-base-jets/gta6-military-base-jets-short-es.mp4",
   "duration": 19.9,
-  "spec_hash": "1bfac4e3af16bb6d41af4e79bca1f038235fd073af0d37540834ca9afd6b92f6",
-  "evaluated_at": "2026-12-25 04:59 ET",
+  "spec_hash": "7097072190875f56502f25e71c084f5fd1474ddf8bb17ad01608ecb96f8d6de6",
+  "evaluated_at": "2026-12-25 11:43 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 military base: where the fighter jets are ✈️' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "cc9af79102732028e23e098f0a120434bfddb1f0110c0e3fe44be02b79d596e6",
-  "evaluated_iso": "2026-12-25T04:58:28-05:00",
+  "evaluated_iso": "2026-12-25T11:42:41-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "97cd9f2ce0900031079afc76df43cce7c60172640700e515518d32732b3e9bef"
  },
@@ -22719,7 +22769,7 @@
   "slug": "gta6-ps5-redeem-code",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -22846,6 +22896,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -22855,13 +22941,11 @@
   "title": "How to redeem your GTA 6 code on PS5 🎁",
   "video": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short.mp4",
   "duration": 25.7,
-  "spec_hash": "157e427d69c33cfc65f6b89ca4bcaaa4d2a01e0be6c1e77349e6862455983bf2",
-  "evaluated_at": "2026-12-25 04:58 ET",
-  "evaluated_iso": "2026-12-25T04:58:22-05:00",
+  "spec_hash": "b1078a519410cc991ea65bad1f0c9b6620e4b6e1a2baf7edfbf812351895603a",
+  "evaluated_at": "2026-12-25 11:42 ET",
+  "evaluated_iso": "2026-12-25T11:42:26-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
@@ -23624,7 +23708,7 @@
   "slug": "gta6-ps5-transfer-new-ps5",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-24 04:42 ET",
@@ -23697,6 +23781,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -23706,13 +23826,11 @@
   "title": "How to transfer GTA 6 to a new PS5 (save included) 🎮",
   "video": "output/gta6-ps5-transfer-new-ps5/gta6-ps5-transfer-new-ps5-short.mp4",
   "duration": 17.2,
-  "spec_hash": "ed1417db745cb647aab17d7af7dce64996817708b2fc6d41ad9103b427401d86",
-  "evaluated_at": "2026-12-25 04:58 ET",
-  "evaluated_iso": "2026-12-25T04:57:58-05:00",
+  "spec_hash": "337cdc91db59884fbf8cb390bd6586a67a72e7b051b0a256786ea68d810e3c85",
+  "evaluated_at": "2026-12-25 11:42 ET",
+  "evaluated_iso": "2026-12-25T11:41:36-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'How to transfer GTA 6 to a new PS5 (save included) 🎮' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
@@ -23724,7 +23842,7 @@
   "slug": "gta6-ps5-transfer-new-ps5",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-24 04:42 ET",
@@ -23797,6 +23915,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 11:39 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -23806,13 +23960,11 @@
   "title": "Cómo pasar GTA 6 a otra PS5 con tu partida (Guía No. 2)",
   "video": "output/gta6-ps5-transfer-new-ps5/gta6-ps5-transfer-new-ps5-short-es.mp4",
   "duration": 27.6,
-  "spec_hash": "898d87b9207169115aab68b149b4d513a2b830fc23fbb979f69a68bb3dd7bacf",
-  "evaluated_at": "2026-12-25 04:59 ET",
-  "evaluated_iso": "2026-12-25T04:58:21-05:00",
+  "spec_hash": "947858b2174d2b9f8979dda9185924ed9fd41b7f80c17cd13b8a6ac6a3310f86",
+  "evaluated_at": "2026-12-25 11:42 ET",
+  "evaluated_iso": "2026-12-25T11:42:02-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'How to transfer GTA 6 to a new PS5 (save included) 🎮' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
@@ -24322,7 +24474,7 @@
   "slug": "gta6-christmas-house-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-24 04:47 ET",
@@ -24359,6 +24511,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -24368,13 +24556,11 @@
   "title": "GTA 6 Christmas house location 🎄 (3 finds)",
   "video": "output/gta6-christmas-house-where/gta6-christmas-house-where-short.mp4",
   "duration": 19.6,
-  "spec_hash": "80523993fb12717d4bd5b664fc0868b4dad09dba413cc0c913e2db328834124a",
-  "evaluated_at": "2026-12-25 04:58 ET",
-  "evaluated_iso": "2026-12-25T04:57:58-05:00",
+  "spec_hash": "219a417240eea85fef4670184a9a3c27acea3dd7fc7cfad4fd8c17fe10a851ed",
+  "evaluated_at": "2026-12-25 11:42 ET",
+  "evaluated_iso": "2026-12-25T11:41:36-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
   "slot_kind": "routine",
   "video_sha256": "ee559132b2e6b951b8a9c546a349e338fe27766aa41426abeb5bf40d440de25c"
@@ -24585,6 +24771,24 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -24595,8 +24799,8 @@
   "video": "output/ps5-controller-tiny-hole/ps5-controller-tiny-hole-short.mp4",
   "duration": 21.5,
   "spec_hash": "9030361718ab45f62e81cee43c662306f7cefcc1f0819ba2c5da7546c387fdb1",
-  "evaluated_at": "2026-12-25 04:54 ET",
-  "evaluated_iso": "2026-12-25T04:54:25-05:00",
+  "evaluated_at": "2026-12-25 11:37 ET",
+  "evaluated_iso": "2026-12-25T11:37:02-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -24633,6 +24837,24 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -24643,8 +24865,8 @@
   "video": "output/ps5-controller-tiny-hole/ps5-controller-tiny-hole-short-es.mp4",
   "duration": 25.0,
   "spec_hash": "e77eb1db7ea6c869ad08d85ec1e3faee9fdec04f0e56ed6adcf37ad7425a3e50",
-  "evaluated_at": "2026-12-25 04:55 ET",
-  "evaluated_iso": "2026-12-25T04:54:35-05:00",
+  "evaluated_at": "2026-12-25 11:37 ET",
+  "evaluated_iso": "2026-12-25T11:37:02-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -24682,6 +24904,24 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:37 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -24692,8 +24932,8 @@
   "video": "output/pc-monitor-144hz/pc-monitor-144hz-short.mp4",
   "duration": 19.2,
   "spec_hash": "39465b76318dbd17236ff3aac57df3ad75fb48f7552b6d7307a708617f61a055",
-  "evaluated_at": "2026-12-25 04:55 ET",
-  "evaluated_iso": "2026-12-25T04:55:00-05:00",
+  "evaluated_at": "2026-12-25 11:37 ET",
+  "evaluated_iso": "2026-12-25T11:37:26-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -24735,6 +24975,24 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-25 11:38 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -24745,8 +25003,8 @@
   "video": "output/pc-monitor-144hz/pc-monitor-144hz-short-es.mp4",
   "duration": 23.2,
   "spec_hash": "09b1c89a6bc1cda85fb1fbaeb19ce24f3e432e4262ca5d401e2c5719da07af28",
-  "evaluated_at": "2026-12-25 04:55 ET",
-  "evaluated_iso": "2026-12-25T04:55:11-05:00",
+  "evaluated_at": "2026-12-25 11:38 ET",
+  "evaluated_iso": "2026-12-25T11:37:40-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
