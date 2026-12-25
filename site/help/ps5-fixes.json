@@ -83,6 +83,9 @@
     "a": "Two: Reset PS5 and Reset PS5 (Reinstall System Software). Back up before you touch them.",
     "blocks": [
      {
+      "note": "<b>Careful with two names that look alike:</b> <b>Restart PS5</b> only leaves Safe Mode. <b>Reset PS5</b> erases everything."
+     },
+     {
       "table": {
        "head": [
         "Option",
@@ -170,6 +173,7 @@
      },
      {
       "ol": [
+       "In rest mode? Press the <b>PS button</b> or the power button first, to wake the console.",
        "Press the <b>PS button</b> to open the control center and select <b>Power</b>.",
        "Select <b>Turn Off PS5</b>.",
        "The light blinks white. Wait until it goes off, then unplug."
@@ -180,7 +184,8 @@
      }
     ],
     "src": [
-     "ps5-guide"
+     "ps5-guide",
+     "power-saving"
     ]
    },
    {
@@ -478,6 +483,7 @@
      },
      {
       "ol": [
+       "¿Está en modo de reposo? Primero presiona el <b>botón PS</b> o el de encendido para activarla.",
        "Presiona el <b>botón PS</b> para abrir el centro de control y elige <b>Encendido</b>.",
        "Elige <b>Apagar PS5</b>.",
        "La luz parpadea en blanco. Espera a que se apague y desconecta."
@@ -488,7 +494,8 @@
      }
     ],
     "src": [
-     "ps5-guide"
+     "ps5-guide",
+     "power-saving"
     ]
    },
    {

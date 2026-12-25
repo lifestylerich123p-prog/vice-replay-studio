@@ -37,7 +37,7 @@ Commands: `/new-video <topic>`, `/stats` (+ Studio screenshot), `/reply-comments
 | `reports/` | Audit, scan, report, 14-day calendar (`calendar.md/.csv`); `exports/` CSV/JSON (not committed) |
 | `tests/` | `python -m pytest tests -q` |
 | `docs/` | `vice-system.md`: how the system works, what's connected, limits |
-| `site/` | Website data: `guides/*.json` (guide pages written by the daily run) and `live.json` (launch live updates) |
+| `site/` | Website data: `guides/*.json` (guide pages written by the daily run), `help/*.json` (console, computer and mods help, EN + ES, built by `studio/sitehelp.py`) and `live.json` (launch live updates) |
 | `tools/` | `site_guides.py` builds vicereplay.com into the sibling `vicereplay-site` repo; `youtube_auth.py` reconnects YouTube; Nov 24: `map_tiles.py` (zoomable official map for the site), `map_pictures.py` (still map pictures from the pins), `channel_branding.py` (channel description/keywords/trailer), `shoe_store_redirect.py` (one-off) |
 | `content/` | The machine's memory: `episode-format.md` (how to write an episode), `owner.md` (settings, links, standing approvals), `launch-plan.md`, `log.md`, `performance.md`, `learn/` (incl. `reels_queue.json`, `status.md`, `health.md`, `uploads.json`), `affiliate.json`, `campaigns/` (one JSON per campaign, `tracker.md`, scans), `carousels/` (Instagram carousel specs); `archive/` holds finished one-off files |
 | `media/official/` | 175 official GTA 6 screenshots incl. 37 Ultimate Edition shots (strip-club and weapon-focus shots excluded); `media/gameplay/` is pulled from Drive, not committed |

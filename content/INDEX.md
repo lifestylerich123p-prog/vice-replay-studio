@@ -8,6 +8,7 @@ Read this first instead of searching the repo.
 - Latest market report: `content/learn/market-es-2026-12-01.md`
 - Routines: `.claude/commands/` · code: `studio/` · website: `site/` + `tools/site_guides.py` (repo vicereplay-site)
 - Screenshots: `media/official/` (names = place/character/car; 4K copies in `media/official-hd/`, fetched by `studio/officialhd.py`) · gameplay: `media/gameplay/` (+ processed.json)
+- Videos without GTA 6 (Dec 24, decision brand-lanes-dec24; one a day at its own time): rules `studio/lanes.py`, drawings `media/art/` from `tools/art/`, kits for the PC and online announcements `studio/kits.py`, mods rules `content/mods-rules.md` · website help section (EN + ES): text `site/help/*.json`, builder `studio/sitehelp.py`
 - Map (Nov 24): spots `site/map-pins.json` (2+ guides each) · map labels + pictures `studio/mappins.py`, `tools/map_pictures.py` · website tiles `tools/map_tiles.py` · Short card `chart` type `map` · photo picks `studio/cardphotos.py`
 - Ready to upload? `python -m studio.readiness` (every booked video: rendered, 30 fps, checks passed) · search: `content/learn/search-terms.json` (YouTube searches that find us), `content/learn/search-demand-*.md` (Google/Bing) · channel page `tools/channel_branding.py`
 - Owner-only tasks: `docs/OWNER-TODO.md` · gameplay capture plan: `rights/gameplay-capture-plan.md` · competitor audit, formats, 30-day plan: `docs/COMPETITOR-AUDIT.md` · long-form pilot draft: `docs/LONGFORM-PILOT-VEHICLES.md` · map pin -> our video: `site/pin-videos.json` (`studio.related`)
