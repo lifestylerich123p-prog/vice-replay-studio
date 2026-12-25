@@ -19,7 +19,7 @@
   "This PS5 button silences everything",
   "PS5 suddenly silent? Press this once"
  ],
- "short_description": "One button on the PS5 controller can silence everything. PlayStation: pressing and holding the mute button mutes your mic and turns off the sound from your controller's speaker and your TV. Press the mute button again and it goes back to how it was. Still quiet? Press the PS button, choose Sound in the control center and check the volume and output device.\n\nDrawings: our own illustrations. Source: PlayStation Support (PS5 console guide; DualSense wireless controller settings).",
+ "short_description": "One button on the PS5 controller can silence everything. PlayStation: pressing and holding the mute button mutes your mic and turns off the sound from your controller's speaker and your TV. The button turns orange when that happens (it also lights up when only your mic is muted). Press the mute button again and it goes back to how it was. Still quiet? Press the PS button, choose Sound in the control center and check the volume and output device.\n\nDrawings: our own illustrations. Source: PlayStation Support (PS5 console guide; DualSense wireless controller settings).",
  "pinned_comment": "Was it the button? Comment YES 👇 If not, tell us what you hear.",
  "short_pinned_comment_es": "¿Era el botón? Comenta SÍ 👇 Si no, cuéntanos qué pasa.",
  "tags": [
@@ -40,7 +40,7 @@
    "¿Tu PS5 no se escucha? Revisa este botón 🔇",
    "Este botón de tu control de PS5 silencia todo"
   ],
-  "description": "Un botón del control de PS5 puede silenciar todo. PlayStation: si mantienes pulsado el botón de silenciado, se silencia el micrófono y se apaga el sonido de los altavoces del control y del televisor. Presiona ese botón de nuevo y todo vuelve a como estaba. ¿Sigue sin sonido? Presiona el botón PS, elige Sonido en el centro de control y revisa el volumen y el dispositivo de salida.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (guía de la consola PS5; configuración del control inalámbrico DualSense).",
+  "description": "Un botón del control de PS5 puede silenciar todo. PlayStation: si mantienes pulsado el botón de silenciado, se silencia el micrófono y se apaga el sonido de los altavoces del control y del televisor. El botón se pone naranja cuando eso pasa (también se enciende cuando solo está silenciado el micrófono). Presiona ese botón de nuevo y todo vuelve a como estaba. ¿Sigue sin sonido? Presiona el botón PS, elige Sonido en el centro de control y revisa el volumen y el dispositivo de salida.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (guía de la consola PS5; configuración del control inalámbrico DualSense).",
   "tags": [
    "ps5 no se escucha",
    "ps5 sin sonido",
@@ -56,7 +56,7 @@
   "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
@@ -70,7 +70,7 @@
     "TV"
    ],
    "keywords_es": [
-    "silenciar",
+    "silenciado",
     "tele"
    ],
    "wording": "fact",
@@ -91,7 +91,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "7f19a22842dd25a0",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     },
     {
@@ -108,7 +108,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "97296e49c69ba67a",
-      "fetched": "2026-12-25T01:30:05Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     }
    ]
@@ -143,7 +143,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "7f19a22842dd25a0",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     },
     {
@@ -160,7 +160,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "97296e49c69ba67a",
-      "fetched": "2026-12-25T01:30:05Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     }
    ]
@@ -195,7 +195,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "fc5ba7b894bc0b27",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:48Z"
      }
     },
     {
@@ -212,7 +212,57 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "d188b55a2b5a171d",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The mute button turns orange when mic and sound are off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "orange"
+   ],
+   "keywords_es": [
+    "naranja"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "what it looks like",
+     "quote": "When the button turns orange, your mic is muted, and sound output to all speakers is turned off.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fc5ba7b894bc0b27",
+      "fetched": "2026-12-25T03:15:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "what it looks like (es)",
+     "quote": "Cuando el botón se torna de color naranja, el micrófono se silencia y la salida de sonido de todos los altavoces se apaga.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d188b55a2b5a171d",
+      "fetched": "2026-12-25T03:15:48Z"
      }
     }
    ]
@@ -256,7 +306,7 @@
   },
   {
    "headline": "HOLD MUTE = TV GOES QUIET",
-   "text": "It's the mute button. Hold it down, and the TV goes quiet too.",
+   "text": "It's the mute button. Hold it down, it turns orange, and the TV goes quiet too.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -271,7 +321,7 @@
     "band_y1": 0.3
    },
    "headline_es": "SI LO MANTIENES CALLA LA TELE",
-   "text_es": "Es el botón de silenciar. Si lo mantienes pulsado, también se calla la tele.",
+   "text_es": "Es el botón de silenciado. Si lo mantienes pulsado, se pone naranja y también se calla la tele.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -326,33 +376,67 @@
    "result": true
   },
   {
-   "headline": "STILL QUIET? PS BUTTON > SOUND",
-   "text": "Still quiet? Press the PS button, pick Sound, and check the volume.",
+   "headline": "STILL QUIET? PS BUTTON",
+   "text": "Still quiet? Press the PS button,",
    "chart": {
     "type": "kinetic",
     "lines": [
      "STILL QUIET?",
-     "PS BUTTON > SOUND"
+     "PS BUTTON"
     ],
     "pink": [
-     "STILL QUIET?"
+     "PS BUTTON"
     ],
     "bg": "photo:media/art/pad-home.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿SIGUE IGUAL? BOTÓN PS > SONIDO",
-   "text_es": "¿Sigue igual? Presiona el botón PS, elige Sonido y revisa el volumen.",
+   "headline_es": "¿SIGUE IGUAL? BOTÓN PS",
+   "text_es": "¿Sigue igual? Presiona el botón PS,",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿SIGUE IGUAL?",
-     "BOTÓN PS > SONIDO"
+     "BOTÓN PS"
     ],
     "pink": [
-     "¿SIGUE IGUAL?"
+     "BOTÓN PS"
     ],
     "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "PICK SOUND CHECK THE VOLUME",
+   "text": "pick Sound, and check the volume.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PICK SOUND",
+     "CHECK THE VOLUME"
+    ],
+    "pink": [
+     "CHECK THE VOLUME"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ELIGE SONIDO REVISA EL VOLUMEN",
+   "text_es": "elige Sonido y revisa el volumen.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ELIGE SONIDO",
+     "REVISA EL VOLUMEN"
+    ],
+    "pink": [
+     "REVISA EL VOLUMEN"
+    ],
+    "bg": "photo:media/art/menu-row.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"

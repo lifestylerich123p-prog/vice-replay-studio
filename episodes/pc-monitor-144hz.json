@@ -19,7 +19,7 @@
   "Your gaming monitor may be running too slow",
   "Bought a 144Hz monitor? Check this setting"
  ],
- "short_description": "A 144Hz monitor only helps if Windows is set to use it. Right click the desktop, open Display settings, scroll down to Advanced display and find the refresh rate (on some versions it's under Display adapter properties, Monitor tab). Samsung says you'll almost always want the highest setting, and that the highest you can use depends on your monitor, your graphics card and the resolution. If the picture flickers, Samsung says to try a lower one.\n\nDrawings: our own illustrations, not the real menus. The two screens show how many times each one redraws in the same moment: 5 times at 60 Hz, 12 at 144 Hz. Sources: Samsung Support and PC Gamer.",
+ "short_description": "Got a 144Hz monitor? Make sure Windows is really using that number. With more than one monitor, choose the right one first. Right click the desktop, open Display settings, scroll down to Advanced display and find the refresh rate (on some versions it's under Display adapter properties, Monitor tab). Samsung says you'll almost always want the highest setting, and that the highest you can use depends on your monitor, your graphics card and the resolution. If the picture flickers, Samsung says to try a lower one.\n\nDrawings: our own illustrations, not the real menus. The two screens show how many times each one redraws in the same moment: 5 times at 60 Hz, 12 at 144 Hz. Sources: Samsung Support and PC Gamer.",
  "pinned_comment": "What number did yours show? 👇",
  "short_pinned_comment_es": "¿Qué número te salió? 👇",
  "tags": [
@@ -38,9 +38,9 @@
   "title": "Cómo poner tu monitor a 144 Hz en Windows 🖥️",
   "title_options": [
    "Cómo poner tu monitor a 144 Hz en Windows 🖥️",
-   "Tu monitor gamer puede ir más lento de lo que debería"
+   "Tu monitor gamer quizá va más lento de lo que debería"
   ],
-  "description": "Un monitor de 144 Hz solo sirve si Windows lo está usando así. Abre Configuración > Sistema > Pantalla > Pantalla avanzada y busca Elegir una frecuencia de actualización. Samsung dice que casi siempre conviene la más alta, y que la más alta posible depende del monitor, la tarjeta gráfica y la resolución. Si la imagen parpadea, Samsung dice que puedes probar una más baja.\n\nDibujos: ilustraciones propias, no los menús reales. Las dos pantallas muestran cuántas veces se redibuja cada una en el mismo instante: 5 veces a 60 Hz y 12 a 144 Hz. Fuentes: Soporte de Samsung y PC Gamer.",
+  "description": "¿Tienes un monitor de 144 Hz? Revisa que Windows de verdad esté usando ese número. Si usas varios monitores, elige primero el correcto en Elegir pantalla. En algunas versiones de Windows, el ajuste está en las propiedades del adaptador de pantalla, en la pestaña Monitor. Abre Configuración > Sistema > Pantalla > Pantalla avanzada y busca Elegir una frecuencia de actualización. Samsung dice que casi siempre conviene la más alta, y que la más alta posible depende del monitor, la tarjeta gráfica y la resolución. Si la imagen parpadea, Samsung dice que puedes probar una más baja.\n\nDibujos: ilustraciones propias, no los menús reales. Las dos pantallas muestran cuántas veces se redibuja cada una en el mismo instante: 5 veces a 60 Hz y 12 a 144 Hz. Fuentes: Soporte de Samsung y PC Gamer.",
   "tags": [
    "cómo poner monitor a 144hz",
    "144 hz windows 11",
@@ -55,7 +55,7 @@
   "https://www.pcgamer.com/how-to-overclock-your-60hz-monitor-and-gain-a-gaming-edge/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: three pages read directly. The menu path rests on Samsung and PC Gamer (independent); the Spanish menu names on Samsung Colombia. Never mention overclocking. Never say Windows defaults to 60.",
@@ -90,7 +90,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "e42dad09d8dc4984",
-      "fetched": "2026-12-25T01:50:04Z"
+      "fetched": "2026-12-25T03:17:31Z"
      }
     },
     {
@@ -107,7 +107,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "930910043ac2ee22",
-      "fetched": "2026-12-25T01:50:04Z"
+      "fetched": "2026-12-25T03:17:31Z"
      }
     },
     {
@@ -124,7 +124,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "52973d2f1f0e1a61",
-      "fetched": "2026-12-25T01:52:09Z"
+      "fetched": "2026-12-25T03:17:32Z"
      }
     }
    ]
@@ -157,7 +157,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "e42dad09d8dc4984",
-      "fetched": "2026-12-25T01:50:04Z"
+      "fetched": "2026-12-25T03:17:31Z"
      }
     },
     {
@@ -174,7 +174,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "52973d2f1f0e1a61",
-      "fetched": "2026-12-25T01:52:09Z"
+      "fetched": "2026-12-25T03:17:32Z"
      }
     }
    ]
@@ -198,7 +198,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿MONITOR GAMER? REVISA ESTE NÚMERO",
-   "text_es": "Tu monitor gamer puede ir más lento de lo que debería.",
+   "text_es": "Tu monitor gamer quizá va más lento de lo que debería.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -356,31 +356,31 @@
    "payoff": false
   },
   {
-   "headline": "YOUR NUMBER? COMMENT IT",
+   "headline": "WHAT NUMBER DID YOU FIND?",
    "text": "What number did you find?",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "YOUR NUMBER?",
-     "COMMENT IT"
+     "WHAT NUMBER",
+     "DID YOU FIND?"
     ],
     "pink": [
-     "COMMENT IT"
+     "DID YOU FIND?"
     ],
     "bg": "photo:media/art/desk-game.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿TU NÚMERO? COMÉNTALO",
+   "headline_es": "¿QUÉ NÚMERO TE SALIÓ?",
    "text_es": "¿Qué número te salió a ti?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿TU NÚMERO?",
-     "COMÉNTALO"
+     "¿QUÉ NÚMERO",
+     "TE SALIÓ?"
     ],
     "pink": [
-     "COMÉNTALO"
+     "TE SALIÓ?"
     ],
     "bg": "photo:media/art/desk-game.jpg",
     "band": "top",

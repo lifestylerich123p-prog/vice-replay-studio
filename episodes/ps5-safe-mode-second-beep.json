@@ -19,7 +19,7 @@
   "How to start your PS5 in Safe Mode",
   "PS5 won't start right? Try Safe Mode"
  ],
- "short_description": "Safe Mode is the PS5's repair menu. PlayStation's own steps: turn off the console by holding the power button for three seconds. Once it's off, press and hold the power button again and let go after the second beep (one sounds when you press, another seven seconds later). Connect the controller with its USB cable and press the PS button. Careful: some Safe Mode options erase data, so back up first and read each option before you pick it.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (How to use Safe Mode on PS5 and PS4 consoles).",
+ "short_description": "Safe Mode is the PS5's repair menu. PlayStation's own steps: turn off the console by holding the power button for three seconds. Once it's off, press and hold the power button again and let go after the second beep (one sounds when you press, another seven seconds later). Connect the controller with its USB cable and press the PS button. Careful: some Safe Mode options erase data, so back up first and read each option before you pick it. To leave, choose Restart PS5: it ends Safe Mode and restarts the console normally. Don't confuse it with Reset PS5, which deletes all user data.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (How to use Safe Mode on PS5 and PS4 consoles).",
  "pinned_comment": "Did you know this menu? Comment YES or NO 👇",
  "short_pinned_comment_es": "¿Conocías este menú? Comenta SÍ o NO 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "El menú oculto de la PS5: espera el segundo pitido 🔧",
    "Cómo entrar al modo seguro de la PS5"
   ],
-  "description": "El modo seguro es el menú de reparación de la PS5. Los pasos de PlayStation: apaga la consola manteniendo presionado el botón de encendido durante tres segundos. Ya apagada, mantén presionado el botón de encendido otra vez y suéltalo después del segundo pitido (uno suena al presionar y otro siete segundos después). Conecta el control (o mando) con su cable USB y pulsa el botón PS. Cuidado: algunas opciones del modo seguro borran datos, así que haz una copia de seguridad y lee cada opción antes de elegirla.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (Cómo usar el modo seguro en consolas PS5 y PS4).",
+  "description": "El modo seguro es el menú de reparación de la PS5. Los pasos de PlayStation: apaga la consola manteniendo presionado el botón de encendido durante tres segundos. Ya apagada, mantén presionado el botón de encendido otra vez y suéltalo después del segundo pitido (uno suena al presionar y otro siete segundos después). Conecta el control (o mando) con su cable USB y pulsa el botón PS. Cuidado: algunas opciones del modo seguro borran datos, así que haz una copia de seguridad y lee cada opción antes de elegirla. Para salir, elige Reiniciar PS5: finaliza el modo seguro y reinicia la consola normalmente. No la confundas con Restablecer PS5, que elimina todos los datos de usuario.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (Cómo usar el modo seguro en consolas PS5 y PS4).",
   "tags": [
    "modo seguro ps5",
    "cómo entrar al modo seguro ps5",
@@ -54,7 +54,7 @@
   "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
@@ -64,8 +64,7 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "hidden menu",
-    "repair"
+    "hidden repair menu"
    ],
    "keywords_es": [
     "menú oculto",
@@ -89,7 +88,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "503cd042d9b7d92a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     },
     {
@@ -106,7 +105,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "dd612c0a65245e6a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     }
    ]
@@ -139,7 +138,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "503cd042d9b7d92a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     },
     {
@@ -156,7 +155,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "dd612c0a65245e6a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     }
    ]
@@ -189,7 +188,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "503cd042d9b7d92a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     },
     {
@@ -206,7 +205,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "dd612c0a65245e6a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     }
    ]
@@ -241,7 +240,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "503cd042d9b7d92a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     },
     {
@@ -258,7 +257,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "dd612c0a65245e6a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     }
    ]
@@ -292,7 +291,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "503cd042d9b7d92a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
      }
     },
     {
@@ -309,7 +308,57 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "dd612c0a65245e6a",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:15:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Restart PS5 ends Safe Mode and starts the console normally",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Restart PS5"
+   ],
+   "keywords_es": [
+    "Reiniciar PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "how to leave",
+     "quote": "Restart PS5 Ends Safe Mode and restarts the PS5 console normally.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "503cd042d9b7d92a",
+      "fetched": "2026-12-25T03:15:53Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/safe-mode-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "how to leave (es)",
+     "quote": "Reiniciar PS5 Finaliza el modo seguro y reinicia la consola PS5 normalmente.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "dd612c0a65245e6a",
+      "fetched": "2026-12-25T03:15:53Z"
      }
     }
    ]
@@ -318,7 +367,7 @@
  "short": [
   {
    "headline": "YOUR PS5 HAS A HIDDEN MENU",
-   "text": "Your PS5 has a hidden menu for repairs.",
+   "text": "Your PS5 has a hidden repair menu: Safe Mode.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -333,7 +382,7 @@
     "band_y1": 0.3
    },
    "headline_es": "TU PS5 TIENE UN MENÚ OCULTO",
-   "text_es": "Tu PS5 tiene un menú oculto de reparación.",
+   "text_es": "Tu PS5 tiene un menú oculto de reparación: el modo seguro.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -367,13 +416,13 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "1. APÁGALA 3 SEGUNDOS",
-   "text_es": "Primero, mantén el botón de encendido tres segundos para apagarla.",
+   "headline_es": "1. APÁGALA MANTÉN 3 SEGUNDOS",
+   "text_es": "Primero, mantén presionado el botón de encendido tres segundos para apagarla.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "1. APÁGALA",
-     "3 SEGUNDOS"
+     "MANTÉN 3 SEGUNDOS"
     ],
     "pink": [
      "1. APÁGALA"
@@ -387,7 +436,7 @@
   },
   {
    "headline": "2. HOLD AGAIN UNTIL BEEP 2",
-   "text": "Hold it again, and don't let go until the second beep.",
+   "text": "When the light goes out, hold it again until the second beep.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -402,7 +451,7 @@
     "band_y1": 0.3
    },
    "headline_es": "2. OTRA VEZ HASTA EL PITIDO 2",
-   "text_es": "Mantenlo otra vez y no lo sueltes hasta el segundo pitido.",
+   "text_es": "Cuando se apague la luz, mantenlo presionado otra vez hasta el segundo pitido.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -468,22 +517,56 @@
     "pink": [
      "CAREFUL"
     ],
-    "bg": "photo:media/art/menu-row-2.jpg",
+    "bg": "photo:media/art/menu-warn.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "CUIDADO ALGUNAS BORRAN",
+   "headline_es": "ALGUNAS OPCIONES BORRAN DATOS",
    "text_es": "Cuidado: algunas opciones borran tus datos. Haz una copia antes.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "CUIDADO",
-     "ALGUNAS BORRAN"
+     "ALGUNAS OPCIONES",
+     "BORRAN DATOS"
     ],
     "pink": [
-     "CUIDADO"
+     "BORRAN DATOS"
     ],
-    "bg": "photo:media/art/menu-row-2.jpg",
+    "bg": "photo:media/art/menu-warn.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "TO LEAVE RESTART PS5",
+   "text": "To leave, pick Restart PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TO LEAVE",
+     "RESTART PS5"
+    ],
+    "pink": [
+     "RESTART PS5"
+    ],
+    "bg": "photo:media/art/menu-first.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PARA SALIR REINICIAR PS5",
+   "text_es": "Para salir, elige Reiniciar PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARA SALIR",
+     "REINICIAR PS5"
+    ],
+    "pink": [
+     "REINICIAR PS5"
+    ],
+    "bg": "photo:media/art/menu-first.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"
@@ -506,16 +589,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿LO CONOCÍAS? SÍ O NO",
-   "text_es": "¿Lo conocías?",
+   "headline_es": "¿YA CONOCES ESTE MENÚ?",
+   "text_es": "¿Ya conoces este menú?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿LO CONOCÍAS?",
-     "SÍ O NO"
+     "¿YA CONOCES",
+     "ESTE MENÚ?"
     ],
     "pink": [
-     "SÍ O NO"
+     "ESTE MENÚ?"
     ],
     "bg": "photo:media/art/tv-game.jpg",
     "band": "top",

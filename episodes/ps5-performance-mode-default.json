@@ -54,7 +54,7 @@
   "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
@@ -88,7 +88,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "18480cfbfdc07e25",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:15:54Z"
      }
     },
     {
@@ -105,7 +105,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "2056b19b9c47a803",
-      "fetched": "2026-12-25T01:34:50Z"
+      "fetched": "2026-12-25T03:15:55Z"
      }
     }
    ]
@@ -140,7 +140,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "18480cfbfdc07e25",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:15:54Z"
      }
     },
     {
@@ -157,7 +157,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "2056b19b9c47a803",
-      "fetched": "2026-12-25T01:34:50Z"
+      "fetched": "2026-12-25T03:15:55Z"
      }
     }
    ]
@@ -190,7 +190,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "18480cfbfdc07e25",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:15:54Z"
      }
     },
     {
@@ -207,7 +207,41 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "2056b19b9c47a803",
-      "fetched": "2026-12-25T01:34:50Z"
+      "fetched": "2026-12-25T03:15:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the catch",
+     "quote": "These settings apply only to PS5 games.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "18480cfbfdc07e25",
+      "fetched": "2026-12-25T03:15:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/how-to-customize-game-presets-on-ps5-consoles/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "the catch (es)",
+     "quote": "Esta configuración se aplica solo a los juegos de PS5.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "2056b19b9c47a803",
+      "fetched": "2026-12-25T03:15:55Z"
      }
     }
    ]
@@ -285,7 +319,7 @@
   },
   {
    "headline": "2. OPEN GAME PRESETS",
-   "text": "Open Game Presets.",
+   "text": "Open Game Presets, then Performance Mode or Resolution Mode.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -300,12 +334,12 @@
     "band_y1": 0.3,
     "src": "PlayStation Support"
    },
-   "headline_es": "2. ABRE PREDETERMINADA",
-   "text_es": "Abre Configuración predeterminada del juego.",
+   "headline_es": "2. CONFIGURACIÓN PREDETERMINADA",
+   "text_es": "Abre Configuración predeterminada del juego y luego Modo de rendimiento o modo de resolución.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "2. ABRE",
+     "2. CONFIGURACIÓN",
      "PREDETERMINADA"
     ],
     "pink": [
@@ -390,7 +424,7 @@
   },
   {
    "headline": "ONLY IN GAMES WITH BOTH MODES",
-   "text": "It only works in games that offer both.",
+   "text": "It only works in PS5 games that offer both.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -405,7 +439,7 @@
     "band_y1": 0.3
    },
    "headline_es": "SOLO EN JUEGOS CON LOS DOS",
-   "text_es": "Solo sirve en los juegos que ofrecen los dos.",
+   "text_es": "Solo sirve en los juegos de PS5 que ofrecen los dos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

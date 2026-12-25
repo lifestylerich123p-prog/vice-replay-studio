@@ -56,7 +56,7 @@
   "https://www.playstation.com/es-mx/support/hardware/ps5/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
@@ -90,7 +90,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "8b5990870a2d8640",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:34Z"
      }
     },
     {
@@ -107,7 +107,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "32266d6b0e295c65",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:35Z"
      }
     }
    ]
@@ -142,7 +142,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "7f19a22842dd25a0",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     },
     {
@@ -159,7 +159,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "97296e49c69ba67a",
-      "fetched": "2026-12-25T01:30:05Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     }
    ]
@@ -193,7 +193,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "8b5990870a2d8640",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:34Z"
      }
     },
     {
@@ -210,7 +210,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "32266d6b0e295c65",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:35Z"
      }
     }
    ]
@@ -244,7 +244,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "8b5990870a2d8640",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:34Z"
      }
     },
     {
@@ -261,7 +261,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "32266d6b0e295c65",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:35Z"
      }
     }
    ]
@@ -294,7 +294,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "8b5990870a2d8640",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:34Z"
      }
     },
     {
@@ -311,7 +311,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "32266d6b0e295c65",
-      "fetched": "2026-12-25T01:34:15Z"
+      "fetched": "2026-12-25T03:17:35Z"
      }
     }
    ]
@@ -355,7 +355,7 @@
   },
   {
    "headline": "1. TURN IT OFF THEN UNPLUG",
-   "text": "One: turn it off, then unplug it.",
+   "text": "One: turn it off all the way. When the light goes out, unplug it.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -370,7 +370,7 @@
     "band_y1": 0.3
    },
    "headline_es": "1. APÁGALA Y DESCONÉCTALA",
-   "text_es": "Uno: apágala y desconéctala.",
+   "text_es": "Uno: apágala por completo y, cuando se apague la luz, desconéctala.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -405,7 +405,7 @@
     "src": "PlayStation Support"
    },
    "headline_es": "2. ASPIRADORA BAJA POTENCIA",
-   "text_es": "Dos: pasa una aspiradora de baja potencia por las rejillas.",
+   "text_es": "Dos: pasa una aspiradora de baja potencia por las ranuras de ventilación.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -426,7 +426,7 @@
   },
   {
    "headline": "3. LEAVE SPACE 4 INCHES",
-   "text": "Three: leave about four inches free on each side.",
+   "text": "Three: leave at least four inches free on each side.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -441,7 +441,7 @@
     "band_y1": 0.3
    },
    "headline_es": "3. DEJA ESPACIO 10 CENTÍMETROS",
-   "text_es": "Tres: deja diez centímetros libres a cada lado.",
+   "text_es": "Tres: deja al menos diez centímetros libres a cada lado.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -474,16 +474,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "NADA DE ALFOMBRAS",
+   "headline_es": "NO EN ALFOMBRAS DE PELO LARGO",
    "text_es": "Y nunca la pongas sobre una alfombra de pelo largo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "NADA DE",
-     "ALFOMBRAS"
+     "NO EN ALFOMBRAS",
+     "DE PELO LARGO"
     ],
     "pink": [
-     "ALFOMBRAS"
+     "DE PELO LARGO"
     ],
     "bg": "photo:media/art/vents-rug.jpg",
     "band": "top",

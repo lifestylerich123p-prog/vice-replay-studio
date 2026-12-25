@@ -19,7 +19,7 @@
   "Your PS5 controller can remember 4 devices",
   "How to switch your PS5 controller between devices"
  ],
- "short_description": "A PS5 controller can keep up to four different pairings, one per slot. PlayStation's own steps: disconnect the USB cable and make sure the player indicator and light bar are off. Press and hold the PS button and one action button for over 5 seconds: triangle is slot 1, circle slot 2, cross slot 3, square slot 4. Turn on Bluetooth on the device and select the controller. To switch later, turn on the device and hold the same two buttons for about 3 seconds, until the lights blink. If you let the controller choose the slot, the one you haven't used for the longest time gets replaced.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
+ "short_description": "A PS5 controller can keep up to four different pairings, one per slot. PlayStation's own steps: disconnect the USB cable and make sure the player indicator and light bar are off (if they're on, press and hold the PS button until they turn off). Press and hold the PS button and one action button for over 5 seconds: triangle is slot 1, circle slot 2, cross slot 3, square slot 4. Turn on Bluetooth on the device and select the controller. To switch later, turn on the device and hold the same two buttons for about 3 seconds; when the lights blink, let go. Your PS5 takes one of the four slots, usually slot 1 (triangle). Use another button for a new device, or you may have to connect the controller to the PS5 by cable again. If you let the controller choose the slot, the one you haven't used for the longest time gets replaced.\n\nDrawings: our own illustrations of PlayStation's published steps. Source: PlayStation Support (How to use DualSense wireless controllers with PC, Mac and mobile devices).",
  "pinned_comment": "Which 4 would you save? PC, phone, tablet... 👇",
  "short_pinned_comment_es": "¿Cuáles 4 guardarías? PC, celular, tableta... 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "Un control de PS5 para 4 dispositivos: cómo cambiar 🎮",
    "Tu control de PS5 recuerda 4 dispositivos"
   ],
-  "description": "Un control de PS5 puede tener hasta cuatro emparejamientos, uno por ranura. Los pasos de PlayStation: desconecta el cable USB y revisa que el indicador de jugador y la barra luminosa estén apagados. Mantén presionados el botón PS y un botón de acción durante más de 5 segundos: triángulo es la ranura 1, círculo la 2, equis la 3 y cuadrado la 4. Activa el Bluetooth en el dispositivo y selecciona el control. Para cambiar después, enciende el dispositivo y mantén los mismos dos botones unos 3 segundos, hasta que las luces parpadeen. Si dejas que el control elija la ranura, se reemplaza la que llevas más tiempo sin usar.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
+  "description": "Un control de PS5 puede tener hasta cuatro emparejamientos, uno por ranura. Los pasos de PlayStation: desconecta el cable USB y revisa que el indicador de jugador y la barra luminosa estén apagados (si están encendidos, mantén pulsado el botón PS hasta que se apaguen). Mantén presionados el botón PS y un botón de acción durante más de 5 segundos: triángulo es la ranura 1, círculo la 2, equis la 3 y cuadrado la 4. Activa el Bluetooth en el dispositivo y selecciona el control. Para cambiar después, enciende el dispositivo y mantén pulsados los mismos dos botones unos 3 segundos; cuando las luces parpadeen, suéltalos. Tu PS5 ocupa una de las cuatro ranuras, casi siempre la 1 (triángulo). Usa otro botón para el dispositivo nuevo o quizá tengas que volver a conectar el control a la PS5 con el cable. Si dejas que el control elija la ranura, se reemplaza la que llevas más tiempo sin usar.\n\nDibujos: ilustraciones propias de los pasos publicados por PlayStation. Fuente: PlayStation Support (Cómo utilizar los controles inalámbricos DualSense con PC, Mac y dispositivos móviles).",
   "tags": [
    "control ps5 varios dispositivos",
    "cambiar control ps5 de dispositivo",
@@ -50,10 +50,12 @@
  },
  "sources": [
   "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
-  "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/"
+  "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+  "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+  "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation Support page read directly in en-us and es-mx; both give the same steps and slots. Re-check within 2 days of publishing.",
@@ -87,7 +89,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -104,7 +106,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -114,11 +116,11 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "Triangle",
+    "Circle",
     "five seconds"
    ],
    "keywords_es": [
-    "Triángulo",
+    "Círculo",
     "cinco segundos"
    ],
    "wording": "fact",
@@ -139,7 +141,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -156,7 +158,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -189,7 +191,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -206,7 +208,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -216,12 +218,10 @@
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "Circle",
     "Cross",
     "Square"
    ],
    "keywords_es": [
-    "Círculo",
     "Equis",
     "Cuadrado"
    ],
@@ -243,7 +243,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -260,7 +260,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -295,7 +295,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -312,7 +312,91 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Triangle is usually the PS5's own slot",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "usually your PS5"
+   ],
+   "keywords_es": [
+    "casi siempre es tu PS5"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Our reading of two PlayStation pages: the first pairing takes slot one (triangle) and a PS5 takes the next open slot, so on most controllers that is the PS5; no page says it in one sentence",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "The first pairing on your controller is assigned to slot one",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "48ac6eb6d27f5e07",
+      "fetched": "2026-12-25T03:15:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2",
+     "quote": "your controller automatically assigns the paired PS5 console to the next open slot.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fc5ba7b894bc0b27",
+      "fetched": "2026-12-25T03:15:48Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "El primer emparejamiento de tu control se asigna a la ranura uno",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "495c3b0d9b6b5a37",
+      "fetched": "2026-12-25T03:15:49Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "step 2 (es)",
+     "quote": "el control asigna automáticamente la consola PS5 emparejada a la siguiente ranura disponible.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d188b55a2b5a171d",
+      "fetched": "2026-12-25T03:15:48Z"
      }
     }
    ]
@@ -321,7 +405,7 @@
  "short": [
   {
    "headline": "1 CONTROLLER 4 DEVICES",
-   "text": "Your PS5 controller can remember four devices.",
+   "text": "Your PS5 controller can remember four devices, counting the PS5.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -336,7 +420,7 @@
     "band_y1": 0.3
    },
    "headline_es": "1 CONTROL 4 DISPOSITIVOS",
-   "text_es": "Tu control de PS5 puede recordar cuatro dispositivos.",
+   "text_es": "Tu control de PS5 recuerda cuatro dispositivos, contando la PS5.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -355,33 +439,67 @@
    "answer": true
   },
   {
-   "headline": "PS + TRIANGLE HOLD 5+ SEC",
-   "text": "Unplug it, lights off. Hold PS and Triangle for over five seconds.",
+   "headline": "1. UNPLUG IT TURN IT OFF",
+   "text": "Unplug it and turn it off.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "PS + TRIANGLE",
-     "HOLD 5+ SEC"
+     "1. UNPLUG IT",
+     "TURN IT OFF"
     ],
     "pink": [
-     "PS + TRIANGLE"
+     "TURN IT OFF"
     ],
-    "bg": "photo:media/art/pad-slot-1.jpg",
+    "bg": "photo:media/art/pad-unplug.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "PS + TRIÁNGULO MÁS DE 5 SEG",
-   "text_es": "Sin cable y con la luz apagada, mantén PS y Triángulo más de cinco segundos.",
+   "headline_es": "1. SIN CABLE Y APAGADO",
+   "text_es": "Desconéctalo y apágalo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "PS + TRIÁNGULO",
+     "1. SIN CABLE",
+     "Y APAGADO"
+    ],
+    "pink": [
+     "Y APAGADO"
+    ],
+    "bg": "photo:media/art/pad-unplug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "PS + CIRCLE HOLD 5+ SEC",
+   "text": "Then hold PS and Circle for over five seconds.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS + CIRCLE",
+     "HOLD 5+ SEC"
+    ],
+    "pink": [
+     "PS + CIRCLE"
+    ],
+    "bg": "photo:media/art/pad-slot-2.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "PS + CÍRCULO MÁS DE 5 SEG",
+   "text_es": "Luego mantén pulsados PS y Círculo más de cinco segundos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS + CÍRCULO",
      "MÁS DE 5 SEG"
     ],
     "pink": [
-     "PS + TRIÁNGULO"
+     "PS + CÍRCULO"
     ],
-    "bg": "photo:media/art/pad-slot-1.jpg",
+    "bg": "photo:media/art/pad-slot-2.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"
@@ -423,33 +541,33 @@
    "payoff": false
   },
   {
-   "headline": "CIRCLE, CROSS, SQUARE = 3 MORE",
-   "text": "Circle, Cross and Square save three more.",
+   "headline": "TRIANGLE = USUALLY YOUR PS5",
+   "text": "Cross and Square work too. Not Triangle: that's usually your PS5.",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "CIRCLE, CROSS, SQUARE",
-     "= 3 MORE"
+     "TRIANGLE",
+     "= USUALLY YOUR PS5"
     ],
     "pink": [
-     "= 3 MORE"
+     "= USUALLY YOUR PS5"
     ],
-    "bg": "photo:media/art/pad-slot-2.jpg",
+    "bg": "photo:media/art/pad-slots-ps5.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "CÍRCULO, EQUIS, CUADRADO = 3 MÁS",
-   "text_es": "Círculo, Equis y Cuadrado guardan tres más.",
+   "headline_es": "TRIÁNGULO CASI SIEMPRE TU PS5",
+   "text_es": "También sirven Equis y Cuadrado. Triángulo no: casi siempre es tu PS5.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "CÍRCULO, EQUIS, CUADRADO",
-     "= 3 MÁS"
+     "TRIÁNGULO",
+     "CASI SIEMPRE TU PS5"
     ],
     "pink": [
-     "= 3 MÁS"
+     "CASI SIEMPRE TU PS5"
     ],
-    "bg": "photo:media/art/pad-slot-2.jpg",
+    "bg": "photo:media/art/pad-slots-ps5.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"
@@ -458,7 +576,7 @@
   },
   {
    "headline": "TO SWITCH HOLD 3 SEC",
-   "text": "To switch, hold the same two buttons for three seconds.",
+   "text": "To switch, hold the same two for about three seconds, until the lights blink.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -474,7 +592,7 @@
     "src": "PlayStation Support"
    },
    "headline_es": "PARA CAMBIAR 3 SEGUNDOS",
-   "text_es": "Para cambiar, mantén los mismos dos botones unos tres segundos.",
+   "text_es": "Para cambiar, mantén pulsados los mismos dos unos tres segundos, hasta que parpadeen las luces.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -509,13 +627,13 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿CUÁLES 4 GUARDARÍAS?",
-   "text_es": "¿Cuáles cuatro guardarías?",
+   "headline_es": "¿CUÁLES 4 VAS A GUARDAR?",
+   "text_es": "¿Cuáles cuatro vas a guardar?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿CUÁLES 4",
-     "GUARDARÍAS?"
+     "VAS A GUARDAR?"
     ],
     "pink": [
      "¿CUÁLES 4"

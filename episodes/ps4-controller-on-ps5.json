@@ -19,7 +19,7 @@
   "PS4 controller on PS5: what works, what doesn't",
   "Don't throw away your PS4 controller yet"
  ],
- "short_description": "Yes, but only for PS4 games. PlayStation says the DUALSHOCK 4 works on PS5 consoles with supported PS4 games, and that PS5 games can only be played with DualSense wireless controllers. To pair it, connect the PS4 controller to the console with a USB cable and press the PS button if it's off. Racing wheels, arcade sticks and flight sticks with an official license are a different case: PlayStation says those work with PS5 games too.\n\nDrawings: our own illustrations. Source: PlayStation Support (Backward compatibility: PS4 games playable on PS5 consoles; PlayStation accessories).",
+ "short_description": "Yes, but only for PS4 games. PlayStation says the DUALSHOCK 4 works on PS5 consoles with supported PS4 games, and that PS5 games can only be played with DualSense wireless controllers. To pair it, connect the PS4 controller to the console with the USB cable it came with and press the PS button if it's off. It pairs with one console at a time, so to use it on your PS4 again, pair it there again the same way. Racing wheels, arcade sticks and flight sticks with an official license are a different case: PlayStation says those work with PS5 games too.\n\nDrawings: our own illustrations. Source: PlayStation Support (Backward compatibility: PS4 games playable on PS5 consoles; PlayStation accessories).",
  "pinned_comment": "Still using your PS4 controller? YES or NO 👇",
  "short_pinned_comment_es": "¿Todavía usas tu control de PS4? SÍ o NO 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "¿Sirve el control de PS4 en la PS5? 🎮",
    "Control de PS4 en PS5: qué funciona y qué no"
   ],
-  "description": "Sí, pero solo para juegos de PS4. PlayStation dice que el DUALSHOCK 4 funciona en consolas PS5 con los juegos de PS4 compatibles, y que los juegos de PS5 solo se pueden jugar con controles DualSense. Para emparejarlo, conecta el control (o mando) de PS4 a la consola con un cable USB y presiona el botón PS si está apagado. Los volantes, controles de arcade y de vuelo con licencia oficial son otro caso: PlayStation dice que esos también funcionan con juegos de PS5.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (Retrocompatibilidad: juegos de PS4 en consolas PS5; accesorios de PlayStation).",
+  "description": "Sí, pero solo para juegos de PS4. PlayStation dice que el DUALSHOCK 4 funciona en consolas PS5 con los juegos de PS4 compatibles, y que los juegos de PS5 solo se pueden jugar con controles DualSense. Para emparejarlo, conecta el control (o mando) de PS4 a la consola con el cable USB que venía con él y presiona el botón PS si está apagado. Se empareja con una sola consola a la vez: para volver a usarlo en tu PS4, emparéjalo ahí de nuevo de la misma forma. Los volantes, controles de arcade y de vuelo con licencia oficial son otro caso: PlayStation dice que esos también funcionan con juegos de PS5.\n\nDibujos: ilustraciones propias. Fuente: PlayStation Support (Retrocompatibilidad: juegos de PS4 en consolas PS5; accesorios de PlayStation).",
   "tags": [
    "control de ps4 en ps5",
    "sirve el control de ps4 en ps5",
@@ -56,7 +56,7 @@
   "https://www.playstation.com/es-mx/support/hardware/accessories/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
@@ -89,7 +89,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "ea2bad169c1c9013",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:17:36Z"
      }
     },
     {
@@ -106,7 +106,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "8cf3653b58ca9418",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:17:36Z"
      }
     }
    ]
@@ -140,7 +140,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "ea2bad169c1c9013",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:17:36Z"
      }
     },
     {
@@ -157,7 +157,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "8cf3653b58ca9418",
-      "fetched": "2026-12-25T01:34:49Z"
+      "fetched": "2026-12-25T03:17:36Z"
      }
     }
    ]
@@ -191,7 +191,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "cb47221f20199e37",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:58Z"
      }
     },
     {
@@ -208,7 +208,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "011438da07596315",
-      "fetched": "2026-12-25T01:30:05Z"
+      "fetched": "2026-12-25T03:15:59Z"
      }
     }
    ]
@@ -323,7 +323,7 @@
   },
   {
    "headline": "TO CONNECT USB + PS BUTTON",
-   "text": "To connect it, use a USB cable and press the PS button.",
+   "text": "To connect it, use its own USB cable and press the PS button.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -333,12 +333,12 @@
     "pink": [
      "TO CONNECT"
     ],
-    "bg": "photo:media/art/pad-cable.jpg",
+    "bg": "photo:media/art/pad-cable-home.jpg",
     "band": "top",
     "band_y1": 0.3
    },
    "headline_es": "PARA CONECTARLO USB + BOTÓN PS",
-   "text_es": "Para conectarlo, usa un cable USB y presiona el botón PS.",
+   "text_es": "Para conectarlo, usa su cable USB y presiona el botón PS.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -348,7 +348,7 @@
     "pink": [
      "PARA CONECTARLO"
     ],
-    "bg": "photo:media/art/pad-cable.jpg",
+    "bg": "photo:media/art/pad-cable-home.jpg",
     "band": "top",
     "band_y1": 0.3,
     "locale": "es"

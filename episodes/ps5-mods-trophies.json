@@ -19,7 +19,7 @@
   "Before you use mods on PS5, do this",
   "PS5 mods and trophies: read this first"
  ],
- "short_description": "Some PS5 games now have official mods inside the game. The catch in Cyberpunk 2077: the patch notes say trophies and achievements can't be earned on console from a modded save, and GamesRadar says that stays that way for that playthrough even if you turn the mods off again. Our advice: make a separate save before you try your first mod, and check each game's own rule before you install anything. Only use the mod menu inside the game or the game maker's official site, and never sign in on a page someone sent you.\n\nDrawings: our own illustrations. Sources: Shacknews (Cyberpunk 2077 patch notes) and GamesRadar.",
+ "short_description": "Cyberpunk 2077 on PS5 now has a mod menu inside the game. Its maker, CD PROJEKT RED, oversees it, but the mods are made by players. The catch: the patch notes say trophies and achievements can't be earned on console from a modded save, and GamesRadar says that stays that way for that playthrough even if you turn the mods off again. Our advice: make a separate save before you try your first mod, turn mods off before you load it again, and check each game's own rule before you install anything. Back up your saves first, add one mod at a time, and remember that even mods from the game's own menu are at your own risk. Only use the mod menu inside the game or the game maker's official site, and never sign in on a page someone sent you.\n\nDrawings: our own illustrations. Sources: Shacknews (Cyberpunk 2077 patch notes) and GamesRadar.",
  "pinned_comment": "Trophies or mods? Pick one 👇",
  "short_pinned_comment_es": "¿Trofeos o mods? Elige uno 👇",
  "tags": [
@@ -44,7 +44,7 @@
    "Usar mods en PS5 puede desactivar tus trofeos 🏆",
    "Antes de usar mods en PS5, haz esto"
   ],
-  "description": "Algunos juegos de PS5 ya tienen mods oficiales dentro del juego. El detalle en Cyberpunk 2077: las notas del parche dicen que en consola no se ganan trofeos ni logros desde una partida con mods, y GamesRadar dice que esa partida se queda así aunque quites los mods. Nuestro consejo: guarda una partida aparte antes de probar tu primer mod y revisa la regla de cada juego antes de instalar algo. Usa solo el menú de mods del propio juego o el sitio oficial de sus creadores, y nunca inicies sesión en una página que te mandaron.\n\nDibujos: ilustraciones propias. Fuentes: Shacknews (notas del parche de Cyberpunk 2077) y GamesRadar.",
+  "description": "Cyberpunk 2077 en PS5 ya tiene un menú de mods dentro del juego. Lo supervisan sus creadores, CD PROJEKT RED, pero los mods los hacen los jugadores. El detalle: las notas del parche dicen que en consola no se ganan trofeos ni logros desde una partida con mods, y GamesRadar dice que esa partida se queda así aunque quites los mods. Nuestro consejo: guarda una partida aparte antes de probar tu primer mod, desactiva los mods antes de volver a cargarla y revisa la regla de cada juego antes de instalar algo. Antes, haz una copia de seguridad de tus partidas, agrega un mod a la vez y recuerda que hasta los mods del menú del juego son bajo tu propio riesgo. Usa solo el menú de mods del propio juego o el sitio oficial de sus creadores, y nunca inicies sesión en una página que te mandaron.\n\nDibujos: ilustraciones propias. Fuentes: Shacknews (notas del parche de Cyberpunk 2077) y GamesRadar.",
   "tags": [
    "mods ps5",
    "los mods quitan trofeos",
@@ -58,7 +58,7 @@
   "https://www.gamesradar.com/best-cyberpunk-2077-mods/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: both pages read directly; they agree on trophies. 'Make a separate save' is our advice. Rules and safety only: no mod is named or linked.",
@@ -92,8 +92,8 @@
      "support": "explicit",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "9bae1060ecb4e24d",
-      "fetched": "2026-12-25T01:42:01Z"
+      "sha": "0594657026c2e1cb",
+      "fetched": "2026-12-25T03:17:35Z"
      }
     },
     {
@@ -109,8 +109,8 @@
      "support": "explicit",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "f92e45f28e89d604",
-      "fetched": "2026-12-25T01:42:01Z"
+      "sha": "d299f74149a87e04",
+      "fetched": "2026-12-25T03:17:35Z"
      }
     }
    ]
@@ -142,8 +142,8 @@
      "support": "explicit",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "f92e45f28e89d604",
-      "fetched": "2026-12-25T01:42:01Z"
+      "sha": "d299f74149a87e04",
+      "fetched": "2026-12-25T03:17:35Z"
      }
     }
    ]
@@ -199,10 +199,11 @@
     ],
     "bg": "photo:media/art/trophy-saves.jpg",
     "band": "top",
-    "band_y1": 0.3
+    "band_y1": 0.3,
+    "src": "Shacknews, GamesRadar"
    },
    "headline_es": "CYBERPUNK 2077 MODS = SIN TROFEOS",
-   "text_es": "En Cyberpunk 2077, una partida con mods no gana trofeos.",
+   "text_es": "En Cyberpunk 2077, si la partida tiene mods, ya no ganas trofeos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -215,7 +216,8 @@
     "bg": "photo:media/art/trophy-saves-es.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "locale": "es"
+    "locale": "es",
+    "src": "Shacknews, GamesRadar"
    },
    "payoff": false
   },
@@ -236,7 +238,7 @@
     "band_y1": 0.3
    },
    "headline_es": "¿QUITAS LOS MODS? YA ES TARDE",
-   "text_es": "Según GamesRadar, se queda así aunque quites los mods.",
+   "text_es": "GamesRadar dice que se queda así aunque quites los mods.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -251,11 +253,12 @@
     "band_y1": 0.3,
     "locale": "es"
    },
-   "payoff": false
+   "payoff": false,
+   "say_es": "Guéims Radar dice que se queda así aunque quites los mods."
   },
   {
    "headline": "DO THIS FIRST SEPARATE SAVE",
-   "text": "So before your first mod, make a separate save.",
+   "text": "So before your first mod, make a separate save, and only load it with mods off.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -267,11 +270,10 @@
     ],
     "bg": "photo:media/art/trophy-saves.jpg",
     "band": "top",
-    "band_y1": 0.3,
-    "src": "Shacknews, GamesRadar"
+    "band_y1": 0.3
    },
    "headline_es": "HAZ ESTO ANTES PARTIDA APARTE",
-   "text_es": "Así que antes del primer mod, guarda una partida aparte.",
+   "text_es": "Así que antes del primer mod, crea una partida aparte y cárgala solo con los mods desactivados.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -284,8 +286,7 @@
     "bg": "photo:media/art/trophy-saves-es.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "locale": "es",
-    "src": "Shacknews, GamesRadar"
+    "locale": "es"
    },
    "payoff": false,
    "result": true

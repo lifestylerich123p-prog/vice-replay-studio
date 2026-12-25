@@ -19,7 +19,7 @@
   "PS5 light orange? Don't pull the plug",
   "What the PS5 light colors mean"
  ],
- "short_description": "PlayStation's own warning: disconnect the PS5's power cord only when the power indicator is off. If you do it while the light is on or blinking, data might be lost or corrupted and you might damage the console. White light = the console is on. Orange = rest mode. No light = off. To turn it off completely: control center (PS button), Power, Turn Off PS5.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (PS5 console guide; PS5 button functions).",
+ "short_description": "PlayStation's own warning: disconnect the PS5's power cord only when the power indicator is off. If you do it while the light is on or blinking, data might be lost or corrupted and you might damage the console. White light = the console is on. Orange = rest mode. No light = off. To turn it off completely: if it's in rest mode, press the PS button to wake it first; then control center (PS button), Power, Turn Off PS5.\n\nDrawings: our own illustrations, not the real console. Source: PlayStation Support (PS5 console guide; PS5 button functions).",
  "pinned_comment": "Do you use rest mode or turn it off all the way? 👇",
  "short_pinned_comment_es": "¿Usas el modo de reposo o la apagas completa? 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "No desconectes tu PS5 si ves esta luz ⚠️",
    "¿Luz naranja en tu PS5? No la desconectes"
   ],
-  "description": "La advertencia de PlayStation: desconecta el cable de alimentación de la PS5 solo cuando el indicador de encendido esté apagado. Si lo haces con la luz encendida o parpadeando, es posible que los datos se pierdan o se corrompan, y podrías dañar la consola. Luz blanca = la consola está encendida. Naranja = modo de reposo. Sin luz = apagada. Para apagarla por completo: centro de control (botón PS), Encendido, Apagar PS5.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (guía de la consola PS5; funciones de los botones de la PS5).",
+  "description": "La advertencia de PlayStation: desconecta el cable de alimentación de la PS5 solo cuando el indicador de encendido esté apagado. Si lo haces con la luz encendida o parpadeando, es posible que los datos se pierdan o se corrompan, y podrías dañar la consola. Luz blanca = la consola está encendida. Naranja = modo de reposo. Sin luz = apagada. Para apagarla por completo: si está en modo de reposo, presiona el botón PS para encenderla; luego centro de control (botón PS), Encendido, Apagar PS5.\n\nDibujos: ilustraciones propias, no la consola real. Fuente: PlayStation Support (guía de la consola PS5; funciones de los botones de la PS5).",
   "tags": [
    "luz naranja ps5",
    "ps5 modo reposo",
@@ -53,10 +53,12 @@
   "https://www.playstation.com/en-us/support/hardware/ps5/",
   "https://www.playstation.com/es-mx/support/hardware/ps5/",
   "https://www.playstation.com/en-us/support/hardware/ps5-button-functions/",
-  "https://www.playstation.com/es-mx/support/hardware/ps5-button-functions/"
+  "https://www.playstation.com/es-mx/support/hardware/ps5-button-functions/",
+  "https://www.playstation.com/en-us/support/hardware/power-saving/",
+  "https://www.playstation.com/es-mx/support/hardware/power-saving/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation's pages read directly in en-us and es-mx; both say the same. Re-check within 2 days of publishing.",
@@ -94,7 +96,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "7f19a22842dd25a0",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     },
     {
@@ -111,7 +113,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "97296e49c69ba67a",
-      "fetched": "2026-12-25T01:30:05Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     }
    ]
@@ -146,7 +148,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "1c2de166b87afa31",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:17:33Z"
      }
     },
     {
@@ -163,7 +165,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "17f254597d96f9c7",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:17:34Z"
      }
     }
    ]
@@ -198,7 +200,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "7f19a22842dd25a0",
-      "fetched": "2026-12-25T01:30:04Z"
+      "fetched": "2026-12-25T03:15:56Z"
      }
     },
     {
@@ -215,7 +217,57 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "97296e49c69ba67a",
-      "fetched": "2026-12-25T01:30:05Z"
+      "fetched": "2026-12-25T03:15:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In rest mode, wake the console first: press the PS button or the power button",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Wake it"
+   ],
+   "keywords_es": [
+    "Enciéndela primero"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "turning it off",
+     "quote": "To power on your console when it's in rest mode or turned off, press the PS button on a paired controller or press the power button on your PS5 console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6198eb595a1b7c03",
+      "fetched": "2026-12-25T03:15:50Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/power-saving/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "turning it off (es)",
+     "quote": "Para encender la consola cuando está en modo de reposo o apagada, presiona el botón PS en un control emparejado o el botón de encendido en la consola PS5.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "928fed50d7649adf",
+      "fetched": "2026-12-25T03:15:51Z"
      }
     }
    ]
@@ -238,16 +290,16 @@
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿LUZ ENCENDIDA? NO DESCONECTES",
+   "headline_es": "¿LUZ ENCENDIDA? NO DESCONECTAR",
    "text_es": "Nunca desconectes tu PS5 con esta luz encendida.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "¿LUZ ENCENDIDA?",
-     "NO DESCONECTES"
+     "NO DESCONECTAR"
     ],
     "pink": [
-     "NO DESCONECTES"
+     "NO DESCONECTAR"
     ],
     "bg": "photo:media/art/power-stop.jpg",
     "band": "top",
@@ -327,7 +379,7 @@
   },
   {
    "headline": "YOU COULD LOSE YOUR DATA",
-   "text": "PlayStation says pulling the plug then can lose your data, or even damage the console.",
+   "text": "PlayStation says you could lose data that way, or even damage the console.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -361,7 +413,7 @@
   },
   {
    "headline": "PS BUTTON > POWER TURN OFF PS5",
-   "text": "So press the PS button, pick Power, then Turn Off PS5.",
+   "text": "In rest mode? Wake it first. Then PS button, Power, Turn Off PS5.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -376,7 +428,7 @@
     "band_y1": 0.3
    },
    "headline_es": "BOTÓN PS > ENCENDIDO APAGAR PS5",
-   "text_es": "Presiona el botón PS, elige Encendido y luego Apagar PS5.",
+   "text_es": "¿Está en reposo? Enciéndela primero. Luego botón PS, Encendido y Apagar PS5.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -431,31 +483,31 @@
    "result": true
   },
   {
-   "headline": "REST MODE? YES OR NO",
+   "headline": "DO YOU USE REST MODE?",
    "text": "Do you use rest mode?",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "REST MODE?",
-     "YES OR NO"
+     "DO YOU USE",
+     "REST MODE?"
     ],
     "pink": [
-     "YES OR NO"
+     "REST MODE?"
     ],
     "bg": "photo:media/art/desk-pad.jpg",
     "band": "top",
     "band_y1": 0.3
    },
-   "headline_es": "¿MODO REPOSO? SÍ O NO",
+   "headline_es": "¿USAS EL MODO DE REPOSO?",
    "text_es": "¿Usas el modo de reposo?",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿MODO REPOSO?",
-     "SÍ O NO"
+     "¿USAS EL MODO",
+     "DE REPOSO?"
     ],
     "pink": [
-     "SÍ O NO"
+     "DE REPOSO?"
     ],
     "bg": "photo:media/art/desk-pad.jpg",
     "band": "top",

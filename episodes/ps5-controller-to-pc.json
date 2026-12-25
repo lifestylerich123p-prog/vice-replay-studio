@@ -53,7 +53,7 @@
   "https://www.playstation.com/es-mx/support/hardware/pair-dualsense-controller-bluetooth/"
  ],
  "experiment": {
-  "name": "beyond-gta6-2027-01",
+  "name": "beyond-gta6-2026-12",
   "note": "first Shorts without GTA 6 (owner Dec 24, decision brand-lanes-dec24): do people watch when the game's name isn't there?"
  },
  "facts_note": "Dec 24 main chat: PlayStation Support page read directly in en-us and es-mx; both give the same steps. Re-check within 2 days of publishing.",
@@ -88,7 +88,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -105,7 +105,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -141,7 +141,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -158,7 +158,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -193,7 +193,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -210,7 +210,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -243,7 +243,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -260,7 +260,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -295,7 +295,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "48ac6eb6d27f5e07",
-      "fetched": "2026-12-25T01:24:55Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     },
     {
@@ -312,7 +312,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "495c3b0d9b6b5a37",
-      "fetched": "2026-12-25T01:24:56Z"
+      "fetched": "2026-12-25T03:15:49Z"
      }
     }
    ]
@@ -321,7 +321,7 @@
  "short": [
   {
    "headline": "PS5 CONTROLLER ON YOUR PC",
-   "text": "Your PS5 controller works on your PC with no cable.",
+   "text": "Your PS5 controller works on your PC over Bluetooth, no cable.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -336,7 +336,7 @@
     "band_y1": 0.3
    },
    "headline_es": "CONTROL DE PS5 EN TU PC",
-   "text_es": "Tu control de PS5 funciona en tu PC sin cable.",
+   "text_es": "Tu control de PS5 funciona en tu PC por Bluetooth, sin cable.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -356,7 +356,7 @@
   },
   {
    "headline": "1. UNPLUG IT LIGHT OFF",
-   "text": "First, unplug it, and make sure its light is off.",
+   "text": "First, unplug it. Light still on? Hold the PS button until it goes off.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -371,7 +371,7 @@
     "band_y1": 0.3
    },
    "headline_es": "1. SIN CABLE LUZ APAGADA",
-   "text_es": "Primero, desconecta el cable y revisa que su luz esté apagada.",
+   "text_es": "Primero, quita el cable. ¿Luz encendida? Mantén pulsado el botón PS hasta que se apague.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
