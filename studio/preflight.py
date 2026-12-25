@@ -79,6 +79,8 @@ def check(ep, langs=("en", "es"), today=None):
     if found:  # advice only: say it less broadly, or record the search ("total_search": "Dec 24: looked for ... in ...")
         advice.append("total: " + " | ".join(found[:4]) + ": true only if you searched for the others. Reword (\"two ways, "
                       "according to guides\") or record the search in \"total_search\"")
+    from . import countcheck  # Dec 25 (L-absence-claims, repeat 1): "two guides say" against the sites in the ledger
+    advice += [f"count: {x}" for x in countcheck.problems(ep)[0]]
     # 1: facts (gate condition 1): 2+ sources, and the claim ledger BEFORE the render (owner Dec 8)
     if len(ep.get("sources") or []) < 2:
         block.append("fewer than 2 sources in the episode")

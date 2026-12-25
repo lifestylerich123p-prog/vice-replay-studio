@@ -1951,16 +1951,17 @@
    "correction": "Public description corrected and read back, website EN+ES corrected, Spanish Thrax Short re-voiced before publishing. studio.preflight now flags total/absence phrases until the episode records total_search.",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_preflight.py::test_total_and_absence_claims_ask_for_a_listed_search"
+    "ref": "tests/test_longform.py::test_counts_of_guides_need_the_right_number_and_a_recorded_search"
    },
    "measurement": "Reviewer findings of the type 'more exist than stated' per week; target 0",
    "repeats": [
     {
      "date": "2026-12-24",
-     "evidence": "Dec 24, 5:45 PM ET, before anything was published: an audit of every counted line in the three night videos found 11 wrong counts of guides (for example 'two guides say the night runs until 4': three do; 'one guide says after nine': two do; a fee described as one guide against one: two against two). Same cause: the ledger cites one page per site, but the same sites had other pages (an item's own page, a map page, a list page) saying more. The existing check asks for a listed search only for words like 'only' and 'none', not for 'one guide / two guides'. Videos re-voiced and re-rendered, six guide pages corrected. Next: extend the pre-render check to counted lines (code change after the Dec 25 3:45 AM run), and use the count audit in content/drafts/nights/README.md until then."
+     "evidence": "Dec 24, 5:45 PM ET, before anything was published: an audit of every counted line in the three night videos found 11 wrong counts of guides (for example 'two guides say the night runs until 4': three do; 'one guide says after nine': two do; a fee described as one guide against one: two against two). Same cause: the ledger cites one page per site, but the same sites had other pages (an item's own page, a map page, a list page) saying more. The existing check asks for a listed search only for words like 'only' and 'none', not for 'one guide / two guides'. Videos re-voiced and re-rendered, six guide pages corrected. Next: extend the pre-render check to counted lines (code change after the Dec 25 3:45 AM run), and use the count audit in content/drafts/nights/README.md until then.",
+     "resolved": "2026-12-25: studio/countcheck.py: a number of guides above the sites in the ledger blocks a long video (advice for Shorts), and every counted line needs a recorded search of the other pages; the total/absence words keep their own test (tests/test_preflight.py)"
     }
    ],
-   "status": "open"
+   "status": "monitoring"
   },
   {
    "id": "L-expired-certificate-read-as-timeout",
@@ -2263,14 +2264,14 @@
     "status": "confirmed",
     "text": "The quote check proves the words exist, not that the next words agree. 'Only' was added while shortening the line."
    },
-   "correction": "Line changed to 'one of them for the first time'; the full wording saved in the claim. The words after all 272 quotes of the three nights were read: no other case.",
+   "correction": "Line changed to 'one of them for the first time'; the full wording saved in the claim. The words after all 272 quotes of the three nights were read: no other case. Since Dec 25 python -m studio.countcheck <episode> --tails prints the words after every quote, and the long-video gate names that step before a count record is accepted.",
    "prevention": {
-    "kind": "process",
-    "ref": "content/drafts/nights/README.md"
+    "kind": "test",
+    "ref": "tests/test_countcheck.py::test_tails_show_the_words_right_after_a_quote"
    },
    "measurement": "Reviews that find a claim limited by the words after its quote: 0",
    "repeats": [],
-   "status": "open"
+   "status": "monitoring"
   }
  ]
 }

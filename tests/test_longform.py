@@ -70,6 +70,23 @@ def test_all_checks_pass_then_upload_allowed(world):
     ap.require("gta6-shops", "main", "youtube-en", title="GTA 6 Shops Guide: Where to Buy Shoes", publish=SLOT, now=NOW)
 
 
+def test_counts_of_guides_need_the_right_number_and_a_recorded_search(world):
+    """Dec 25 (L-absence-claims repeat 1): "three guides" with two in the ledger blocks; an unsearched count is held."""
+    from studio import countcheck
+    ev = [{"url": f"https://{h}/x", "type": "guide", "quote": "q"} for h in ("game8.co", "vice.com")]
+    claim = {**CLAIM, "keywords": ["shoes"], "evidence": ev}
+    seg = lambda t: [{"text": t, "chart": {"type": "map", "at": "Key Lento"}}]  # noqa: E731
+    edit(world, claims=[claim], segments=seg("Three guides say shoes are here."))
+    assert any("says 3, the ledger shows 2" in b for b in evaluate(world)["blockers"])
+    edit(world, segments=seg("Two guides say shoes are here."))
+    r = evaluate(world)
+    assert not any("count of guides" in b for b in r["blockers"]) and any("nobody recorded searching" in x for x in r["reviews"])
+    ep = json.loads(world["ep"].read_text())
+    world["ep"].write_text(json.dumps(countcheck.record(ep, "Dec 25: every saved page of both sites")))
+    r = evaluate(world)
+    assert not any("count" in x for x in r["blockers"] + r["reviews"])
+
+
 def test_no_independent_review_blocks(world):
     (world["root"] / "content" / "learn" / "longform-reviews.json").write_text("{}")
     r = evaluate(world)

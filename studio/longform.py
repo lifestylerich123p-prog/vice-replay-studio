@@ -287,6 +287,13 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
         block.append("already uploaded (registry)")
     if title and any((r.get("title") or "").strip() == title for r in reg.values()):
         block.append("a video with this exact title is already on the channel")
+    # Dec 25 (L-absence-claims repeat 1, L-quote-cut-before-limit): numbers of guides, and the words right after a quote
+    from . import countcheck
+    wrong, unread = countcheck.problems(ep)
+    block += [f"count of guides: {x}" for x in wrong]
+    if unread:
+        review.append(f"{len(unread)} line(s) count or compare guides and nobody recorded searching the other pages: read them, read "
+                      f"what follows each quote (python -m studio.countcheck episodes/{ep_path.name} --tails), then --record; first: {unread[0]}")
     # independent quality check, bound to this exact file
     rv = (ap._load(reviews_path()).get(slug) or {})
     vsha = _sha(video) if video.exists() else None
