@@ -7642,14 +7642,8 @@
   "slug": "gta6-ghost-ship-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
-   [
-    "2026-12-21 19:13 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-21: re-check within 2 days of the slot"
-   ],
    [
     "2026-12-21 21:45 ET",
     "NEEDS_REVIEW",
@@ -7823,6 +7817,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 12:30 PM ET"
+   ],
+   [
+    "2026-12-26 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -7843,7 +7843,8 @@
   "evaluated_iso": "2026-12-25T03:53:52-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "5e933103a828391b1592ca25278cc16b1f9f00b910b30488d3fbdd74b632d12b",
-  "video_id": "zW8XMSvxGk4"
+  "video_id": "zW8XMSvxGk4",
+  "published_verified": "2026-12-26 12:40 ET"
  },
  "gta6-nombres-espanol-mapa-es:short:youtube-es": {
   "slug": "gta6-nombres-espanol-mapa-es",
