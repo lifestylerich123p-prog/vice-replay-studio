@@ -1,6 +1,6 @@
 {
  "passed": true,
- "summary": "2275 passed, 6 skipped, 33 subtests passed in 177s (30 of 30 parts, 217 files)",
- "code": "8ef5879796527b9bb91501c28bc80718dac9541eb9febb94d835b8515fd64c81",
- "at": "2026-12-26T15:00:58-05:00"
+ "summary": "2277 passed, 5 skipped, 33 subtests passed in 183s (30 of 30 parts, 217 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 978a47dd; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_walkthrough.py:133: no render on this checkout",
+ "code": "60d91b71273351bb304dfb077266a7c3db38f63302c21489cf6f624c66648962",
+ "at": "2026-12-26T15:10:58-05:00"
 }
