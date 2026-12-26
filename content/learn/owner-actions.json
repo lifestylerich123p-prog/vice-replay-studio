@@ -1304,6 +1304,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-26"
+  },
+  "pin:Eb1Lf1h6ml8": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on Eb1Lf1h6ml8",
+   "link": "https://studio.youtube.com/video/Eb1Lf1h6ml8/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got it running on your PC? Reply ✅ — or '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-26"
   }
  }
 }

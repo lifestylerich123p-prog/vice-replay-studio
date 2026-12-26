@@ -22371,14 +22371,8 @@
   "slug": "gta6-pc-remote-play",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
-   [
-    "2026-12-23 17:49 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
-   ],
    [
     "2026-12-23 23:17 ET",
     "NEEDS_REVIEW",
@@ -22552,6 +22546,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 12:00 PM ET"
+   ],
+   [
+    "2026-12-26 12:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -22573,7 +22573,8 @@
   ],
   "video_sha256": "0f59af76cc3b6c6bfba35aca2fa0916879387cb6016bc5debee0d594f5b636b2",
   "slot_kind": "howto",
-  "video_id": "Eb1Lf1h6ml8"
+  "video_id": "Eb1Lf1h6ml8",
+  "published_verified": "2026-12-26 12:10 ET"
  },
  "gta6-laptop-password-garage:short:youtube-en": {
   "slug": "gta6-laptop-password-garage",
