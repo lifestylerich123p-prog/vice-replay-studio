@@ -1337,6 +1337,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-26"
+  },
+  "pin:VIto2W-Xepc": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on VIto2W-Xepc",
+   "link": "https://studio.youtube.com/video/VIto2W-Xepc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Cracked a safe yet? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-26"
   }
  }
 }

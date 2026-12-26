@@ -20205,7 +20205,7 @@
   "slug": "gta6-safe-codes-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-21 20:02 ET",
@@ -20344,6 +20344,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 6:00 PM ET"
+   ],
+   [
+    "2026-12-26 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -20364,7 +20370,8 @@
   "video_sha256": "3a211391c55a6d70394a3cca13adadab8155518a09c54b6186abedef0adbf13c",
   "evaluated_iso": "2026-12-25T03:56:34-05:00",
   "slot_kind": "routine",
-  "video_id": "VIto2W-Xepc"
+  "video_id": "VIto2W-Xepc",
+  "published_verified": "2026-12-26 18:10 ET"
  },
  "gta6-bravado-banshee-where:short:youtube-en": {
   "slug": "gta6-bravado-banshee-where",
