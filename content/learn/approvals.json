@@ -21201,7 +21201,7 @@
   "slug": "gta6-pegassi-toros-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-21 21:44 ET",
@@ -21286,6 +21286,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-25 7:00 PM ET"
+   ],
+   [
+    "2026-12-25 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -21308,7 +21314,8 @@
   "evaluated_iso": "2026-12-24T04:04:49-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "131349e6bb1d1a28100bb3376d92fb9b454289a7894fbe0c444b84fcfc80c797",
-  "video_id": "SVPp8FmF0Bg"
+  "video_id": "SVPp8FmF0Bg",
+  "published_verified": "2026-12-25 19:10 ET"
  },
  "gta6-gyms-free-cheapest:short:youtube-en": {
   "slug": "gta6-gyms-free-cheapest",
