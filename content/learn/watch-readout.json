@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T12:45-05:00",
+ "at": "2026-12-26T13:07-05:00",
  "rule": "matched ages 24 h / 72 h / 7 d (views: our snapshots only); retention only for Shorts 7 d+ old when the retention data was read; each language alone; n < 5 preliminary; missing = null (n/a), never 0; a difference is a reading, never a cause; STRADDLE = renders on both sides of the Dec 23 renderer change (sound/look keys or renderer code hash)",
  "change_day": "2026-12-23",
  "langs": {
@@ -13,7 +13,7 @@
      "intercept": 93.14
     }
    },
-   "published_measured": 103,
+   "published_measured": 106,
    "skipped": [
     {
      "video": "RAs1Sx_7Zh8",
@@ -136,24 +136,34 @@
      "why": "episode file missing"
     },
     {
-     "video": "UeajED2G6kU",
-     "slug": "gta6-moses-sultan-free",
-     "why": "scheduled for 2026-12-25 06:00 PM ET"
-    },
-    {
-     "video": "JLoGycc8gUY",
-     "slug": "gta6-gyms-free-cheapest",
-     "why": "scheduled for 2026-12-26 08:00 AM ET"
-    },
-    {
-     "video": "Eb1Lf1h6ml8",
-     "slug": "gta6-pc-remote-play",
-     "why": "scheduled for 2026-12-26 12:00 PM ET"
-    },
-    {
      "video": "VIto2W-Xepc",
      "slug": "gta6-safe-codes-how",
      "why": "scheduled for 2026-12-26 06:00 PM ET"
+    },
+    {
+     "video": "qrNRyig7sZg",
+     "slug": "ps5-controller-tiny-hole",
+     "why": "scheduled for 2026-12-26 09:00 PM ET"
+    },
+    {
+     "video": "7QHToyG-LBI",
+     "slug": "gta6-christmas-house-where",
+     "why": "scheduled for 2026-12-27 08:00 AM ET"
+    },
+    {
+     "video": "0ZY26nA439I",
+     "slug": "gta6-ps5-transfer-new-ps5",
+     "why": "scheduled for 2026-12-27 12:00 PM ET"
+    },
+    {
+     "video": "JgXxmJOxfkg",
+     "slug": "gta6-ps5-redeem-code",
+     "why": "scheduled for 2026-12-27 06:00 PM ET"
+    },
+    {
+     "video": "DmEhs4KStow",
+     "slug": "pc-monitor-144hz",
+     "why": "scheduled for 2026-12-27 09:00 PM ET"
     }
    ],
    "spanish_note": null,
@@ -163,12 +173,12 @@
      "n_matched": 4,
      "views": {
       "24h": {
-       "median": 140,
-       "n": 5
+       "median": 151.0,
+       "n": 6
       },
       "72h": {
-       "median": 193,
-       "n": 5
+       "median": 202.5,
+       "n": 6
       },
       "7d": {
        "median": 203,
@@ -205,20 +215,20 @@
      "reading": "views (72 h + 7 d): preliminary (n=4 < 5); % viewed: n=5"
     },
     "bed-on": {
-     "n": 92,
-     "n_matched": 43,
+     "n": 94,
+     "n_matched": 44,
      "views": {
       "24h": {
-       "median": 220.0,
-       "n": 72
+       "median": 205,
+       "n": 73
       },
       "72h": {
-       "median": 284.5,
-       "n": 62
+       "median": 292,
+       "n": 63
       },
       "7d": {
-       "median": 339.0,
-       "n": 68
+       "median": 333,
+       "n": 69
       }
      },
      "retention": {
@@ -248,15 +258,15 @@
       "before"
      ],
      "mixed_sides": false,
-     "reading": "views (72 h + 7 d): n=43; % viewed: n=81"
+     "reading": "views (72 h + 7 d): n=44; % viewed: n=81"
     },
     "sound-2": {
-     "n": 1,
+     "n": 2,
      "n_matched": 0,
      "views": {
       "24h": {
-       "median": null,
-       "n": 0
+       "median": 16,
+       "n": 1
       },
       "72h": {
        "median": null,
@@ -299,20 +309,20 @@
    },
    "look": {
     "look-1": {
-     "n": 102,
-     "n_matched": 47,
+     "n": 104,
+     "n_matched": 48,
      "views": {
       "24h": {
        "median": 194,
-       "n": 77
+       "n": 79
       },
       "72h": {
        "median": 267,
-       "n": 67
+       "n": 69
       },
       "7d": {
-       "median": 303,
-       "n": 73
+       "median": 288.5,
+       "n": 74
       }
      },
      "retention": {
@@ -342,9 +352,156 @@
       "before"
      ],
      "mixed_sides": false,
-     "reading": "views (72 h + 7 d): n=47; % viewed: n=86"
+     "reading": "views (72 h + 7 d): n=48; % viewed: n=86"
     },
     "look-2": {
+     "n": 2,
+     "n_matched": 0,
+     "views": {
+      "24h": {
+       "median": 16,
+       "n": 1
+      },
+      "72h": {
+       "median": null,
+       "n": 0
+      },
+      "7d": {
+       "median": null,
+       "n": 0
+      }
+     },
+     "retention": {
+      "pct_viewed": {
+       "median": null,
+       "n": 0
+      },
+      "resid": {
+       "median": null,
+       "n": 0
+      },
+      "at_7s": {
+       "median": null,
+       "n": 0
+      },
+      "drop_4_7": {
+       "median": null,
+       "n": 0
+      },
+      "end_kept": {
+       "median": null,
+       "n": 0
+      }
+     },
+     "retention_median_age_d": null,
+     "sides": [
+      "after"
+     ],
+     "mixed_sides": false,
+     "reading": "views (72 h + 7 d): preliminary (n=0 < 5); % viewed: preliminary (n=0 < 5)"
+    }
+   },
+   "howto_length": {
+    "21-29 s": {
+     "n": 8,
+     "n_matched": 2,
+     "views": {
+      "24h": {
+       "median": 151.0,
+       "n": 6
+      },
+      "72h": {
+       "median": 209.0,
+       "n": 4
+      },
+      "7d": {
+       "median": 169.5,
+       "n": 2
+      }
+     },
+     "retention": {
+      "pct_viewed": {
+       "median": 64.8,
+       "n": 2
+      },
+      "resid": {
+       "median": -9.7,
+       "n": 2
+      },
+      "at_7s": {
+       "median": 78.5,
+       "n": 2
+      },
+      "drop_4_7": {
+       "median": 36.5,
+       "n": 2
+      },
+      "end_kept": {
+       "median": 28.5,
+       "n": 2
+      }
+     },
+     "retention_median_age_d": 17.0,
+     "sides": [
+      "after",
+      "before"
+     ],
+     "mixed_sides": true,
+     "reading": "views (72 h + 7 d): preliminary (n=2 < 5); % viewed: preliminary (n=2 < 5)"
+    }
+   },
+   "howto_sound": {
+    "silent": {
+     "n": 7,
+     "n_matched": 2,
+     "views": {
+      "24h": {
+       "median": 151.0,
+       "n": 6
+      },
+      "72h": {
+       "median": 209.0,
+       "n": 4
+      },
+      "7d": {
+       "median": 169.5,
+       "n": 2
+      }
+     },
+     "retention": {
+      "pct_viewed": {
+       "median": 64.8,
+       "n": 2
+      },
+      "resid": {
+       "median": -9.7,
+       "n": 2
+      },
+      "at_7s": {
+       "median": 78.5,
+       "n": 2
+      },
+      "drop_4_7": {
+       "median": 36.5,
+       "n": 2
+      },
+      "end_kept": {
+       "median": 28.5,
+       "n": 2
+      }
+     },
+     "retention_median_age_d": 17.0,
+     "sides": [
+      "before"
+     ],
+     "mixed_sides": false,
+     "reading": "views (72 h + 7 d): preliminary (n=2 < 5); % viewed: preliminary (n=2 < 5)"
+    },
+    "bed-on": {
+     "n": 0,
+     "reading": "no data yet"
+    },
+    "sound-2": {
      "n": 1,
      "n_matched": 0,
      "views": {
@@ -391,133 +548,29 @@
      "reading": "views (72 h + 7 d): preliminary (n=0 < 5); % viewed: preliminary (n=0 < 5)"
     }
    },
-   "howto_length": {
-    "21-29 s": {
-     "n": 7,
-     "n_matched": 2,
-     "views": {
-      "24h": {
-       "median": 140,
-       "n": 5
-      },
-      "72h": {
-       "median": 193,
-       "n": 3
-      },
-      "7d": {
-       "median": 169.5,
-       "n": 2
-      }
-     },
-     "retention": {
-      "pct_viewed": {
-       "median": 64.8,
-       "n": 2
-      },
-      "resid": {
-       "median": -9.7,
-       "n": 2
-      },
-      "at_7s": {
-       "median": 78.5,
-       "n": 2
-      },
-      "drop_4_7": {
-       "median": 36.5,
-       "n": 2
-      },
-      "end_kept": {
-       "median": 28.5,
-       "n": 2
-      }
-     },
-     "retention_median_age_d": 17.0,
-     "sides": [
-      "before"
-     ],
-     "mixed_sides": false,
-     "reading": "views (72 h + 7 d): preliminary (n=2 < 5); % viewed: preliminary (n=2 < 5)"
-    }
-   },
-   "howto_sound": {
-    "silent": {
-     "n": 7,
-     "n_matched": 2,
-     "views": {
-      "24h": {
-       "median": 140,
-       "n": 5
-      },
-      "72h": {
-       "median": 193,
-       "n": 3
-      },
-      "7d": {
-       "median": 169.5,
-       "n": 2
-      }
-     },
-     "retention": {
-      "pct_viewed": {
-       "median": 64.8,
-       "n": 2
-      },
-      "resid": {
-       "median": -9.7,
-       "n": 2
-      },
-      "at_7s": {
-       "median": 78.5,
-       "n": 2
-      },
-      "drop_4_7": {
-       "median": 36.5,
-       "n": 2
-      },
-      "end_kept": {
-       "median": 28.5,
-       "n": 2
-      }
-     },
-     "retention_median_age_d": 17.0,
-     "sides": [
-      "before"
-     ],
-     "mixed_sides": false,
-     "reading": "views (72 h + 7 d): preliminary (n=2 < 5); % viewed: preliminary (n=2 < 5)"
-    },
-    "bed-on": {
-     "n": 0,
-     "reading": "no data yet"
-    },
-    "sound-2": {
-     "n": 0,
-     "reading": "no data yet"
-    }
-   },
    "comparisons": [
     {
      "a": "silent",
      "b": "bed-on",
      "n_a": 10,
-     "n_b": 92,
-     "views_ratio_24h": 0.64,
-     "views_ratio_72h": 0.68,
-     "views_ratio_7d": 0.6,
+     "n_b": 94,
+     "views_ratio_24h": 0.74,
+     "views_ratio_72h": 0.69,
+     "views_ratio_7d": 0.61,
      "pct_viewed_diff": -7.8,
      "resid_diff": -9.2,
      "at_7s_diff": -10.5,
      "drop_4_7_diff": 12.0,
      "end_kept_diff": 2.0,
      "straddle": null,
-     "reading": "preliminary (views matched 4 vs 43; % viewed 5 vs 81); not a cause"
+     "reading": "preliminary (views matched 4 vs 44; % viewed 5 vs 81); not a cause"
     },
     {
      "a": "sound-2",
      "b": "bed-on",
-     "n_a": 1,
-     "n_b": 92,
-     "views_ratio_24h": null,
+     "n_a": 2,
+     "n_b": 94,
+     "views_ratio_24h": 0.08,
      "views_ratio_72h": null,
      "views_ratio_7d": null,
      "pct_viewed_diff": null,
@@ -525,15 +578,15 @@
      "at_7s_diff": null,
      "drop_4_7_diff": null,
      "end_kept_diff": null,
-     "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)",
-     "reading": "preliminary (views matched 0 vs 43; % viewed 0 vs 81); not a cause"
+     "straddle": "STRADDLE: renders differ in sound/look keys and renders differ in renderer code hash (Dec 23 renderer change)",
+     "reading": "preliminary (views matched 0 vs 44; % viewed 0 vs 81); not a cause"
     },
     {
      "a": "sound-2",
      "b": "silent",
-     "n_a": 1,
+     "n_a": 2,
      "n_b": 10,
-     "views_ratio_24h": null,
+     "views_ratio_24h": 0.11,
      "views_ratio_72h": null,
      "views_ratio_7d": null,
      "pct_viewed_diff": null,
@@ -541,15 +594,15 @@
      "at_7s_diff": null,
      "drop_4_7_diff": null,
      "end_kept_diff": null,
-     "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)",
+     "straddle": "STRADDLE: renders differ in sound/look keys and renders differ in renderer code hash (Dec 23 renderer change)",
      "reading": "preliminary (views matched 0 vs 4; % viewed 0 vs 5); not a cause"
     },
     {
      "a": "look-2",
      "b": "look-1",
-     "n_a": 1,
-     "n_b": 102,
-     "views_ratio_24h": null,
+     "n_a": 2,
+     "n_b": 104,
+     "views_ratio_24h": 0.08,
      "views_ratio_72h": null,
      "views_ratio_7d": null,
      "pct_viewed_diff": null,
@@ -557,8 +610,8 @@
      "at_7s_diff": null,
      "drop_4_7_diff": null,
      "end_kept_diff": null,
-     "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)",
-     "reading": "preliminary (views matched 0 vs 47; % viewed 0 vs 86); not a cause"
+     "straddle": "STRADDLE: renders differ in sound/look keys and renders differ in renderer code hash (Dec 23 renderer change)",
+     "reading": "preliminary (views matched 0 vs 48; % viewed 0 vs 86); not a cause"
     },
     {
      "a": "How-To silent",
@@ -723,10 +776,58 @@
     },
     "sound-2 vs silent": {
      "summary": {
-      "n": 0,
-      "reading": "no data yet"
+      "n": 1,
+      "straddles": 1,
+      "views_ratio_72h": {
+       "median": null,
+       "n": 0
+      },
+      "views_ratio_7d": {
+       "median": null,
+       "n": 0
+      },
+      "pct_viewed_diff": {
+       "median": null,
+       "n": 0
+      },
+      "at_7s_diff": {
+       "median": null,
+       "n": 0
+      },
+      "end_kept_diff": {
+       "median": null,
+       "n": 0
+      },
+      "resid_diff": {
+       "median": null,
+       "n": 0
+      },
+      "reading": "preliminary (n=0 < 5 pairs with both views and % viewed)"
      },
-     "pairs": []
+     "pairs": [
+      {
+       "a": "gta6-pc-remote-play",
+       "b": "gta6-style-magazines-how",
+       "category": "tutorial",
+       "band": "21-29 s",
+       "gap_d": 1.0,
+       "views_72h": [
+        null,
+        null
+       ],
+       "views_ratio_72h": null,
+       "views_7d": [
+        null,
+        null
+       ],
+       "views_ratio_7d": null,
+       "pct_viewed_diff": null,
+       "at_7s_diff": null,
+       "end_kept_diff": null,
+       "resid_diff": null,
+       "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)"
+      }
+     ]
     }
    },
    "rows": [
@@ -1099,7 +1200,7 @@
      "item": "short",
      "title": "",
      "published": "2026-11-17T18:00-05:00",
-     "published_from": "growth-audit.json (YouTube publish time)",
+     "published_from": "content/learn/channel.json",
      "hidden": false,
      "howto": false,
      "category": "experimental",
@@ -1235,7 +1336,7 @@
      "item": "short",
      "title": "",
      "published": "2026-11-17T12:37-05:00",
-     "published_from": "content/learn/channel.json",
+     "published_from": "growth-audit.json (YouTube publish time)",
      "hidden": false,
      "howto": false,
      "category": "experimental",
@@ -4702,8 +4803,7 @@
        "views": 264
       },
       "7d": {
-       "views": null,
-       "status": "not reached"
+       "views": 266
       }
      },
      "retention": {
@@ -5021,8 +5121,7 @@
        "views": 162
       },
       "72h": {
-       "views": null,
-       "status": "not reached"
+       "views": 225
       },
       "7d": {
        "views": null,
@@ -5045,7 +5144,7 @@
      "item": "short",
      "title": "GTA 6 Ocelot Jugular location: the Belville garage #GTA6 #Shorts",
      "published": "2026-12-23T08:00-05:00",
-     "published_from": "gate record's publish slot",
+     "published_from": "growth-audit.json (YouTube publish time)",
      "hidden": false,
      "howto": false,
      "category": "experimental",
@@ -5068,8 +5167,7 @@
        "views": 1003
       },
       "72h": {
-       "views": null,
-       "status": "not reached"
+       "views": 1032
       },
       "7d": {
        "views": null,
@@ -5206,8 +5304,7 @@
      "band": "21-29 s",
      "views": {
       "24h": {
-       "views": null,
-       "status": "not reached"
+       "views": 122
       },
       "72h": {
        "views": null,
@@ -5254,7 +5351,7 @@
      "band": "21-29 s",
      "views": {
       "24h": {
-       "views": 54
+       "views": 55
       },
       "72h": {
        "views": null,
@@ -5301,8 +5398,7 @@
      "band": "21-29 s",
      "views": {
       "24h": {
-       "views": null,
-       "status": "not reached"
+       "views": 16
       },
       "72h": {
        "views": null,
@@ -5349,6 +5445,149 @@
      "band": "21-29 s",
      "views": {
       "24h": {
+       "views": 1088
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "UeajED2G6kU",
+     "slug": "gta6-moses-sultan-free",
+     "item": "short",
+     "title": "GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts",
+     "published": "2026-12-25T18:00-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": false,
+     "category": "location",
+     "sound": "bed-on",
+     "look": "look-1",
+     "keys": {
+      "music": null,
+      "sfx": null,
+      "sound": null,
+      "look": null
+     },
+     "keys_from": "episode as committed before publishing (git ca6cd4ca, 2026-12-24)",
+     "side": "before",
+     "engine": null,
+     "length": 24.3,
+     "length_from": "gate record duration",
+     "band": "21-29 s",
+     "views": {
+      "24h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "JLoGycc8gUY",
+     "slug": "gta6-gyms-free-cheapest",
+     "item": "short",
+     "title": "GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 #Shorts",
+     "published": "2026-12-26T08:00-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": false,
+     "category": "location",
+     "sound": "bed-on",
+     "look": "look-1",
+     "keys": {
+      "music": null,
+      "sfx": null,
+      "sound": null,
+      "look": null
+     },
+     "keys_from": "episode as committed before publishing (git a432a601, 2026-12-24)",
+     "side": "before",
+     "engine": "e40ce6d99a5b",
+     "length": 26.6,
+     "length_from": "gate record duration",
+     "band": "21-29 s",
+     "views": {
+      "24h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "Eb1Lf1h6ml8",
+     "slug": "gta6-pc-remote-play",
+     "item": "short",
+     "title": "How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6",
+     "published": "2026-12-26T12:00-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": true,
+     "category": "tutorial",
+     "sound": "sound-2",
+     "look": "look-2",
+     "keys": {
+      "music": null,
+      "sfx": null,
+      "sound": 2,
+      "look": 2
+     },
+     "keys_from": "episode as committed before publishing (git 68c0498c, 2026-12-24)",
+     "side": "after",
+     "engine": "e40ce6d99a5b",
+     "length": 26.2,
+     "length_from": "gate record duration",
+     "band": "21-29 s",
+     "views": {
+      "24h": {
        "views": null,
        "status": "not reached"
       },
@@ -5383,7 +5622,7 @@
      "intercept": 107.06
     }
    },
-   "published_measured": 69,
+   "published_measured": 72,
    "skipped": [
     {
      "video": "tAFvDxAzXIo",
@@ -5411,21 +5650,6 @@
      "why": "publish time unknown"
     },
     {
-     "video": "eX17Isbu4jg",
-     "slug": "gta6-style-magazines-how",
-     "why": "scheduled for 2026-12-25 04:00 PM ET"
-    },
-    {
-     "video": "SVPp8FmF0Bg",
-     "slug": "gta6-pegassi-toros-es",
-     "why": "scheduled for 2026-12-25 07:00 PM ET"
-    },
-    {
-     "video": "zW8XMSvxGk4",
-     "slug": "gta6-ghost-ship-where",
-     "why": "scheduled for 2026-12-26 12:30 PM ET"
-    },
-    {
      "video": "sxAWT2qs2CU",
      "slug": "gta6-ps5-clips-to-phone",
      "why": "scheduled for 2026-12-26 04:00 PM ET"
@@ -5434,21 +5658,46 @@
      "video": "r2kjlcKyFmU",
      "slug": "gta6-mod-shops",
      "why": "scheduled for 2026-12-26 07:00 PM ET"
+    },
+    {
+     "video": "1_QYL1boHH8",
+     "slug": "ps5-controller-tiny-hole",
+     "why": "scheduled for 2026-12-26 09:00 PM ET"
+    },
+    {
+     "video": "-e6qWUUSASM",
+     "slug": "gta6-ps5-transfer-new-ps5",
+     "why": "scheduled for 2026-12-27 04:00 PM ET"
+    },
+    {
+     "video": "-R2NAebuYKw",
+     "slug": "gta6-early-helicopter",
+     "why": "scheduled for 2026-12-27 12:30 PM ET"
+    },
+    {
+     "video": "e_2XL4G07AU",
+     "slug": "gta6-military-base-jets",
+     "why": "scheduled for 2026-12-27 07:00 PM ET"
+    },
+    {
+     "video": "-hE9rtA42Vw",
+     "slug": "pc-monitor-144hz",
+     "why": "scheduled for 2026-12-27 09:00 PM ET"
     }
    ],
    "spanish_note": "Spanish: average % viewed only (analytics-es.json window averages); no per-second curve, so still watching at 7 s, the 4-7 s drop and end kept are n/a",
    "sound": {
     "silent": {
-     "n": 11,
+     "n": 12,
      "n_matched": 2,
      "views": {
       "24h": {
        "median": 20.5,
-       "n": 6
+       "n": 8
       },
       "72h": {
-       "median": 32.0,
-       "n": 4
+       "median": 29,
+       "n": 5
       },
       "7d": {
        "median": 41.0,
@@ -5485,20 +5734,20 @@
      "reading": "views (72 h + 7 d): preliminary (n=2 < 5); % viewed: n=5"
     },
     "bed-on": {
-     "n": 58,
-     "n_matched": 19,
+     "n": 59,
+     "n_matched": 21,
      "views": {
       "24h": {
        "median": 5.0,
-       "n": 28
+       "n": 30
       },
       "72h": {
-       "median": 13.0,
-       "n": 28
+       "median": 9.0,
+       "n": 30
       },
       "7d": {
-       "median": 15,
-       "n": 29
+       "median": 11,
+       "n": 31
       }
      },
      "retention": {
@@ -5528,29 +5777,71 @@
       "before"
      ],
      "mixed_sides": false,
-     "reading": "views (72 h + 7 d): n=19; % viewed: n=28"
+     "reading": "views (72 h + 7 d): n=21; % viewed: n=28"
     },
     "sound-2": {
-     "n": 0,
-     "reading": "no data yet"
+     "n": 1,
+     "n_matched": 0,
+     "views": {
+      "24h": {
+       "median": null,
+       "n": 0
+      },
+      "72h": {
+       "median": null,
+       "n": 0
+      },
+      "7d": {
+       "median": null,
+       "n": 0
+      }
+     },
+     "retention": {
+      "pct_viewed": {
+       "median": null,
+       "n": 0
+      },
+      "resid": {
+       "median": null,
+       "n": 0
+      },
+      "at_7s": {
+       "median": null,
+       "n": 0
+      },
+      "drop_4_7": {
+       "median": null,
+       "n": 0
+      },
+      "end_kept": {
+       "median": null,
+       "n": 0
+      }
+     },
+     "retention_median_age_d": null,
+     "sides": [
+      "after"
+     ],
+     "mixed_sides": false,
+     "reading": "views (72 h + 7 d): preliminary (n=0 < 5); % viewed: preliminary (n=0 < 5)"
     }
    },
    "look": {
     "look-1": {
-     "n": 69,
-     "n_matched": 21,
+     "n": 71,
+     "n_matched": 23,
      "views": {
       "24h": {
        "median": 7.0,
-       "n": 34
+       "n": 38
       },
       "72h": {
-       "median": 15.0,
-       "n": 32
+       "median": 14,
+       "n": 35
       },
       "7d": {
-       "median": 16,
-       "n": 35
+       "median": 15,
+       "n": 37
       }
      },
      "retention": {
@@ -5580,25 +5871,67 @@
       "before"
      ],
      "mixed_sides": false,
-     "reading": "views (72 h + 7 d): n=21; % viewed: n=33"
+     "reading": "views (72 h + 7 d): n=23; % viewed: n=33"
     },
     "look-2": {
-     "n": 0,
-     "reading": "no data yet"
+     "n": 1,
+     "n_matched": 0,
+     "views": {
+      "24h": {
+       "median": null,
+       "n": 0
+      },
+      "72h": {
+       "median": null,
+       "n": 0
+      },
+      "7d": {
+       "median": null,
+       "n": 0
+      }
+     },
+     "retention": {
+      "pct_viewed": {
+       "median": null,
+       "n": 0
+      },
+      "resid": {
+       "median": null,
+       "n": 0
+      },
+      "at_7s": {
+       "median": null,
+       "n": 0
+      },
+      "drop_4_7": {
+       "median": null,
+       "n": 0
+      },
+      "end_kept": {
+       "median": null,
+       "n": 0
+      }
+     },
+     "retention_median_age_d": null,
+     "sides": [
+      "after"
+     ],
+     "mixed_sides": false,
+     "reading": "views (72 h + 7 d): preliminary (n=0 < 5); % viewed: preliminary (n=0 < 5)"
     }
    },
    "howto_length": {
     "21-29 s": {
-     "n": 3,
+     "n": 4,
      "n_matched": 1,
      "views": {
       "24h": {
-       "median": 2.0,
-       "n": 2
+       "median": 4,
+       "n": 3
       },
       "72h": {
-       "median": 0,
-       "n": 1
+       "median": 7.0,
+       "n": 2
       },
       "7d": {
        "median": 2,
@@ -5639,8 +5972,8 @@
      "n_matched": 0,
      "views": {
       "24h": {
-       "median": 40,
-       "n": 3
+       "median": 36.0,
+       "n": 4
       },
       "72h": {
        "median": 88.0,
@@ -5683,16 +6016,16 @@
    },
    "howto_sound": {
     "silent": {
-     "n": 7,
+     "n": 8,
      "n_matched": 1,
      "views": {
       "24h": {
        "median": 17,
-       "n": 5
+       "n": 7
       },
       "72h": {
-       "median": 35,
-       "n": 3
+       "median": 24.5,
+       "n": 4
       },
       "7d": {
        "median": 31.5,
@@ -5741,33 +6074,66 @@
     {
      "a": "silent",
      "b": "bed-on",
-     "n_a": 11,
-     "n_b": 58,
+     "n_a": 12,
+     "n_b": 59,
      "views_ratio_24h": 4.1,
-     "views_ratio_72h": 2.46,
-     "views_ratio_7d": 2.73,
+     "views_ratio_72h": 3.22,
+     "views_ratio_7d": 3.73,
      "pct_viewed_diff": -16.0,
      "resid_diff": -9.8,
      "at_7s_diff": null,
      "drop_4_7_diff": null,
      "end_kept_diff": null,
      "straddle": null,
-     "reading": "preliminary (views matched 2 vs 19; % viewed 5 vs 28); not a cause"
+     "reading": "preliminary (views matched 2 vs 21; % viewed 5 vs 28); not a cause"
     },
     {
      "a": "sound-2",
      "b": "bed-on",
-     "result": "no data yet (sound-2: none published)"
+     "n_a": 1,
+     "n_b": 59,
+     "views_ratio_24h": null,
+     "views_ratio_72h": null,
+     "views_ratio_7d": null,
+     "pct_viewed_diff": null,
+     "resid_diff": null,
+     "at_7s_diff": null,
+     "drop_4_7_diff": null,
+     "end_kept_diff": null,
+     "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)",
+     "reading": "preliminary (views matched 0 vs 21; % viewed 0 vs 28); not a cause"
     },
     {
      "a": "sound-2",
      "b": "silent",
-     "result": "no data yet (sound-2: none published)"
+     "n_a": 1,
+     "n_b": 12,
+     "views_ratio_24h": null,
+     "views_ratio_72h": null,
+     "views_ratio_7d": null,
+     "pct_viewed_diff": null,
+     "resid_diff": null,
+     "at_7s_diff": null,
+     "drop_4_7_diff": null,
+     "end_kept_diff": null,
+     "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)",
+     "reading": "preliminary (views matched 0 vs 2; % viewed 0 vs 5); not a cause"
     },
     {
      "a": "look-2",
      "b": "look-1",
-     "result": "no data yet (look-2: none published)"
+     "n_a": 1,
+     "n_b": 71,
+     "views_ratio_24h": null,
+     "views_ratio_72h": null,
+     "views_ratio_7d": null,
+     "pct_viewed_diff": null,
+     "resid_diff": null,
+     "at_7s_diff": null,
+     "drop_4_7_diff": null,
+     "end_kept_diff": null,
+     "straddle": "STRADDLE: renders differ in sound/look keys (Dec 23 renderer change)",
+     "reading": "preliminary (views matched 0 vs 23; % viewed 0 vs 33); not a cause"
     },
     {
      "a": "How-To silent",
@@ -5902,7 +6268,7 @@
        "band": "21-29 s",
        "gap_d": 0.3,
        "views_72h": [
-        null,
+        14,
         null
        ],
        "views_ratio_72h": null,
@@ -8511,8 +8877,7 @@
        "views": 2
       },
       "7d": {
-       "views": null,
-       "status": "unavailable: our snapshots don't bracket this age (this readout reads no YouTube Analytics) (snapshots: at least 3)"
+       "views": 3
       }
      },
      "retention": {
@@ -8557,8 +8922,7 @@
        "views": 2
       },
       "7d": {
-       "views": null,
-       "status": "not reached"
+       "views": 2
       }
      },
      "retention": {
@@ -8784,8 +9148,7 @@
        "views": 0
       },
       "72h": {
-       "views": null,
-       "status": "unavailable: our snapshots don't bracket this age (this readout reads no YouTube Analytics)"
+       "views": 0
       },
       "7d": {
        "views": null,
@@ -8831,8 +9194,7 @@
        "views": 0
       },
       "72h": {
-       "views": null,
-       "status": "not reached"
+       "views": 2
       },
       "7d": {
        "views": null,
@@ -8855,7 +9217,7 @@
      "item": "short",
      "title": "Cómo subir el Focus en GTA 6 #GTA6",
      "published": "2026-12-23T19:00-05:00",
-     "published_from": "gate record's publish slot",
+     "published_from": "growth-audit.json (YouTube publish time)",
      "hidden": false,
      "howto": false,
      "category": "tutorial",
@@ -8902,7 +9264,7 @@
      "item": "short",
      "title": "Cómo guardar un clip de GTA 6 en PS5 (Guía No. 1)",
      "published": "2026-12-23T12:30-05:00",
-     "published_from": "gate record's publish slot",
+     "published_from": "growth-audit.json (YouTube publish time)",
      "hidden": false,
      "howto": true,
      "category": "tutorial",
@@ -8925,8 +9287,7 @@
        "views": 4
       },
       "72h": {
-       "views": null,
-       "status": "not reached"
+       "views": 14
       },
       "7d": {
        "views": null,
@@ -8969,8 +9330,7 @@
      "band": "21-29 s",
      "views": {
       "24h": {
-       "views": null,
-       "status": "unavailable: our snapshots don't bracket this age (this readout reads no YouTube Analytics) (snapshots: at least 7)"
+       "views": 7
       },
       "72h": {
        "views": null,
@@ -9017,8 +9377,7 @@
      "band": "21-29 s",
      "views": {
       "24h": {
-       "views": null,
-       "status": "not reached"
+       "views": 7
       },
       "72h": {
        "views": null,
@@ -9063,6 +9422,53 @@
      "length": 30.5,
      "length_from": "gate record duration",
      "band": "30 s+",
+     "views": {
+      "24h": {
+       "views": 32
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "eX17Isbu4jg",
+     "slug": "gta6-style-magazines-how",
+     "item": "short",
+     "title": "Cómo desbloquear peinados en GTA 6 #GTA6",
+     "published": "2026-12-25T16:00-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": true,
+     "category": "tutorial",
+     "sound": "silent",
+     "look": "look-1",
+     "keys": {
+      "music": "none",
+      "sfx": false,
+      "sound": null,
+      "look": null
+     },
+     "keys_from": "episode as committed before publishing (git e732a96b, 2026-12-24)",
+     "side": "before",
+     "engine": null,
+     "length": 29.8,
+     "length_from": "gate record duration",
+     "band": "21-29 s",
      "views": {
       "24h": {
        "views": null,
@@ -9111,6 +9517,101 @@
      "length": 28.7,
      "length_from": "gate record duration",
      "band": "21-29 s",
+     "views": {
+      "24h": {
+       "views": 4
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "SVPp8FmF0Bg",
+     "slug": "gta6-pegassi-toros-es",
+     "item": "short",
+     "title": "Dónde encontrar el Pegassi Toros en GTA 6 (hay uno dorado) #GTA6",
+     "published": "2026-12-25T19:00-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": false,
+     "category": "location",
+     "sound": "bed-on",
+     "look": "look-1",
+     "keys": {
+      "music": null,
+      "sfx": null,
+      "sound": null,
+      "look": null
+     },
+     "keys_from": "episode as committed before publishing (git 7f820ce3, 2026-12-24)",
+     "side": "before",
+     "engine": null,
+     "length": 26.6,
+     "length_from": "gate record duration",
+     "band": "21-29 s",
+     "views": {
+      "24h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "zW8XMSvxGk4",
+     "slug": "gta6-ghost-ship-where",
+     "item": "short",
+     "title": "Cómo ver el barco fantasma en GTA 6 #GTA6",
+     "published": "2026-12-26T12:30-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": false,
+     "category": "secrets",
+     "sound": "sound-2",
+     "look": "look-2",
+     "keys": {
+      "music": null,
+      "sfx": null,
+      "sound": 2,
+      "look": 2
+     },
+     "keys_from": "episode as committed before publishing (git a432a601, 2026-12-24)",
+     "side": "after",
+     "engine": "e40ce6d99a5b",
+     "length": 30.3,
+     "length_from": "gate record duration",
+     "band": "30 s+",
      "views": {
       "24h": {
        "views": null,
