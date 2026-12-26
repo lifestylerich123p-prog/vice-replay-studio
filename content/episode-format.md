@@ -193,7 +193,9 @@ Per-segment keys (all optional) in `short` / `segments`:
   Lento", "label": "Dive here"}]}` numbered stops one by one (how-tos, tutorials) · `"area"`: `{"style": "area",
   "at": "Cottonmouth Lake", "r": 0.025, "label": "Search here"}` a pulsing search circle: use it whenever guides give
   only an area or disagree (honest, instead of a precise-looking pin). Rotate styles across the week; keep intros
-  short (the place on screen in the first 2 s, 25-45 words).
+  short (the place on screen in the first 2 s, 25-45 words). Lines under about 2.5 s spoken need a gentle zoom
+  (`"to": 0.4`): from the whole map to `0.2` in under a second flickers (14 flashes in one second, blocked by the
+  gate's flashing check, Dec 26). On a named shop's card set `bg` yourself: the automatic picture can be another shop's front.
 - **Recipes (Dec 7, owner "move beyond repetitive map animations")**: `python -m studio.formats new <recipe> <slug>
   --title ...` scaffolds the card order, `python -m studio.formats check episodes/<slug>.json` checks it (the gate
   stays the only blocker). `step-tutorial` (English 15-20 s / at most 50 words / at most 3 steps since Dec 23, Spanish

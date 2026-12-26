@@ -1,0 +1,582 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-lose-weight-how",
+ "title": "How to lose weight in GTA 6",
+ "first_frame": "Our lettering 'LOSE WEIGHT / WITH CARDIO' on a GTA 6 picture",
+ "short_title": "How to lose weight in GTA 6 🏃 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to lose weight in GTA 6 🏃 #GTA6 #Shorts",
+  "GTA 6 how to lose weight: cardio + this app 🏃 #GTA6 #Shorts",
+  "Lose the fast food weight in GTA 6 🏃 #GTA6 #Shorts"
+ ],
+ "short_description": "How to lose weight in GTA 6:\n\n1. Do cardio. Running, cycling and swimming count, and cardio burns calories.\n2. Avoid large amounts of fast food. Overeating adds weight.\n3. Open the Fitness app on your in-game phone, go to Body & Nutrition and check your Calorie Balance. If it says \"You will gain weight\", you are eating too much.\n\nCardio also raises your maximum stamina.\n\nAll nine gyms and their prices: vicereplay.com/guides/gta-6-gyms\n\nSources: XboxPlay, GTABase, Game8, PowerPyx, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Who does cardio first, Jason or Lucia? 👇",
+ "short_pinned_comment_es": "¿Quién hace cardio primero, Jason o Lucia? 👇",
+ "tags": [
+  "how to lose weight in GTA 6",
+  "GTA 6 lose weight",
+  "GTA 6 fitness app",
+  "GTA 6 cardio",
+  "GTA 6 calories",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo bajar de peso en GTA 6 🏃 #GTA6",
+  "title_options": [
+   "Cómo bajar de peso en GTA 6 🏃 #GTA6",
+   "Bajar de peso en GTA 6: cardio y esta app",
+   "GTA 6: cómo adelgazar a Jason y Lucia"
+  ],
+  "description": "Cómo bajar de peso en GTA 6:\n\n1. Haz cardio. Correr, andar en bici y nadar cuentan, y el cardio quema calorías.\n2. Evita comer mucha comida rápida. Si te pasas, subes de peso.\n3. Abre la app Fitness en el teléfono del juego y mira tu balance de calorías (en inglés: Body & Nutrition, Calorie Balance). Si dice \"You will gain weight\", vas a subir de peso.\n\nEl cardio también sube tu resistencia máxima.\n\nLos nueve gimnasios y sus precios: vicereplay.com/es/guias/gimnasios-gta-6\n\nFuentes: XboxPlay, GTABase, Game8, PowerPyx, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cómo bajar de peso en GTA 6",
+   "bajar de peso GTA 6",
+   "app Fitness GTA 6",
+   "cardio GTA 6",
+   "trucos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-focus-77428",
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://game8.co/games/GTA-6/archives/638534",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://www.shacknews.com/article/151398/working-out-gta6",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+  "https://game8.co/games/GTA-6/archives/638525",
+  "https://xboxplay.games/gta-6/gta-6-how-to-gain-muscle-amp-work-out-gym-guide-77437",
+  "https://game8.co/games/GTA-6/archives/639191",
+  "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Neutral wording about bodies. Left out: how fast it works, how many runs or days.",
+ "proposal_id": "dec26-followups:gta6-lose-weight-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Cardio burns calories and lowers your character's weight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Cardio",
+    "burns calories"
+   ],
+   "keywords_es": [
+    "cardio",
+    "quemas calorías"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-focus-77428",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Doing cardio exercises will help you lose extra weight.",
+     "quote": "Doing cardio exercises will help you lose extra weight.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "656395ab629a5a0f",
+      "q": "25b784454bbc",
+      "fetched": "2026-12-25T05:23:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Burns calories, helps weight loss",
+     "quote": "Burns calories, helps weight loss",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "df354fe0a9d1",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638534",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "while also burning calories to help with weight loss",
+     "quote": "while also burning calories to help with weight loss",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "6b41cbdc2b1aba82",
+      "q": "54e42a101751",
+      "fetched": "2026-12-26T18:23:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Running, cycling and swimming are cardio",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Run, cycle, or swim"
+   ],
+   "keywords_es": [
+    "Nadar, correr o andar en bici"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can also increase it by running outside in the open world, cycling, or going swimming",
+     "quote": "You can also increase it by running outside in the open world, cycling, or going swimming",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "d6b3971ea7cc",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can also run, cycle, swim, and kayak if you want to train your cardio",
+     "quote": "You can also run, cycle, swim, and kayak if you want to train your cardio",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f9fc2931604bdfcc",
+      "q": "b74ee74d92c6",
+      "fetched": "2026-12-24T06:48:57Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Jason and Lucia can build stamina by running, cycling, swimming, or kayaking around Leonida",
+     "quote": "Jason and Lucia can build stamina by running, cycling, swimming, or kayaking around Leonida",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2f4d22e42eee530",
+      "q": "747b8a6f9e7d",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Overeating, above all fast food, adds weight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fast food",
+    "adds weight"
+   ],
+   "keywords_es": [
+    "comida rápida",
+    "subes de peso"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638525",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Overeating will result in weight gain and further muscle loss, especially when consuming fast food",
+     "quote": "Overeating will result in weight gain and further muscle loss, especially when consuming fast food",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c55f5f6a5756cae7",
+      "q": "dc35bf21e755",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-gain-muscle-amp-work-out-gym-guide-77437",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "In order to avoid unwanted weight gain, avoid eating large quantities of unhealthy foods",
+     "quote": "In order to avoid unwanted weight gain, avoid eating large quantities of unhealthy foods",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "53faed0dbf6da367",
+      "q": "21acb687886e",
+      "fetched": "2026-12-26T18:19:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Fitness app on the phone shows your Calorie Balance",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Fitness app",
+    "Calorie Balance"
+   ],
+   "keywords_es": [
+    "app Fitness",
+    "balance de calorías"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639191",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "you can always check the Fitness app on your phone. Scroll down to Calorie Balance and see if it says",
+     "quote": "you can always check the Fitness app on your phone. Scroll down to Calorie Balance and see if it says",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "7c4b4bf4180fd419",
+      "q": "8c929a760468",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "opening the Fitness app on their in-game phone and going to the Body & Nutrition section",
+     "quote": "opening the Fitness app on their in-game phone and going to the Body & Nutrition section",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "2c88c082c1dfc8a7",
+      "q": "7a9f0c5be00b",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "Calorie Surplus - You will gain weight.",
+     "quote": "Calorie Surplus - You will gain weight.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "2c88c082c1dfc8a7",
+      "q": "65eaf65708f8",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cardio raises maximum stamina",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "max stamina"
+   ],
+   "keywords_es": [
+    "resistencia máxima"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Cardio affects your maximum stamina",
+     "quote": "Cardio affects your maximum stamina",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "caff6470c636",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Strength-based exercises increase Health, while cardio-focused activities improve Stamina",
+     "quote": "Strength-based exercises increase Health, while cardio-focused activities improve Stamina",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "bb2669ec1381",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "LOSE WEIGHT WITH CARDIO",
+   "text": "Cardio is how you lose weight in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LOSE WEIGHT",
+     "WITH CARDIO"
+    ],
+    "pink": [
+     "WITH CARDIO"
+    ],
+    "seed": 6419,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg"
+   },
+   "headline_es": "BAJA DE PESO CON CARDIO",
+   "text_es": "En GTA 6, bajas de peso con cardio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BAJA DE PESO",
+     "CON CARDIO"
+    ],
+    "pink": [
+     "CON CARDIO"
+    ],
+    "seed": 6419,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Run, cycle, or swim. That burns calories.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Run, cycle or swim",
+    "sub": "it burns calories",
+    "seed": 6420,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "src": "XboxPlay · GTABase · Game8"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Nadar, correr o andar en bici: así quemas calorías.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Nadar, correr o bici",
+    "sub": "así quemas calorías",
+    "seed": 6420,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es",
+    "src": "XboxPlay · GTABase · Game8"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Go easy on fast food. Eating too much adds weight.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Less fast food",
+    "sub": "eating too much adds weight",
+    "seed": 6421,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Come menos comida rápida: si te pasas, subes de peso.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Menos comida rápida",
+    "sub": "si te pasas, subes de peso",
+    "seed": 6421,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "On your in-game phone, open the Fitness app and check Calorie Balance.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Check Calorie Balance",
+    "sub": "in-game phone: Fitness app",
+    "seed": 6422,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "En el teléfono del juego, abre la app Fitness y mira tu balance de calorías.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Abre la app Fitness",
+    "sub": "en el teléfono del juego",
+    "seed": 6422,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "BONUS: MORE MAX STAMINA",
+   "text": "Bonus: cardio raises your max stamina too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BONUS:",
+     "MORE MAX STAMINA"
+    ],
+    "pink": [
+     "MORE MAX STAMINA"
+    ],
+    "seed": 6423,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "Y ADEMÁS:",
+   "text_es": "Y además, el cardio sube tu resistencia máxima.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "Y ADEMÁS:",
+     "MÁS RESISTENCIA"
+    ],
+    "pink": [
+     "MÁS RESISTENCIA"
+    ],
+    "seed": 6423,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CARDIO FIRST:",
+   "text": "Who does cardio first, Jason or Lucia?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CARDIO FIRST:",
+     "JASON OR LUCIA?"
+    ],
+    "pink": [
+     "JASON OR LUCIA?"
+    ],
+    "seed": 6424,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿QUIÉN HACE CARDIO?",
+   "text_es": "¿Quién hace cardio primero, Jason o Lucia?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUIÉN HACE CARDIO?",
+     "¿JASON O LUCIA?"
+    ],
+    "pink": [
+     "¿JASON O LUCIA?"
+    ],
+    "seed": 6424,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2,
+ "guide": "gta-6-gyms",
+ "site_target": "/guides/gta-6-gyms/",
+ "site_target_es": "/es/guias/gimnasios-gta-6/"
+}

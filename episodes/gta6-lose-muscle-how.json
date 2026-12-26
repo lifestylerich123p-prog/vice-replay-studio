@@ -1,0 +1,510 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-lose-muscle-how",
+ "title": "How to lose muscle in GTA 6 (or keep it)",
+ "first_frame": "Our lettering 'SKIP WORKOUTS / LOSE MUSCLE' on a GTA 6 picture",
+ "short_title": "How to lose muscle in GTA 6 (or keep it) 💪 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to lose muscle in GTA 6 (or keep it) 💪 #GTA6 #Shorts",
+  "GTA 6: skip the gym and you lose muscle 💪 #GTA6 #Shorts",
+  "GTA 6 muscle loss: how to keep your gains 💪 #GTA6 #Shorts"
+ ],
+ "short_description": "How to lose muscle in GTA 6: stop working out. After a few in-game days without exercise, Jason and Lucia can start losing it. Missing workout windows again and again can also lower your fitness level.\n\nHow to keep it: open the Fitness app on your in-game phone, check your Strength workout window and finish the whole strength workout before it closes. If it closes on an unfinished workout, you can lose that session's gains.\n\nAll nine gyms and their prices: vicereplay.com/guides/gta-6-gyms\n\nSources: Game8, XboxPlay, Dexerto, GTABase, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Keeping the muscle or losing it? 👇",
+ "short_pinned_comment_es": "¿Mantienes el músculo o lo pierdes? 👇",
+ "tags": [
+  "how to lose muscle in GTA 6",
+  "GTA 6 muscle loss",
+  "GTA 6 workout window",
+  "GTA 6 fitness app",
+  "GTA 6 gym",
+  "GTA 6 strength",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo perder músculo en GTA 6 (o mantenerlo) 💪 #GTA6",
+  "title_options": [
+   "Cómo perder músculo en GTA 6 (o mantenerlo) 💪 #GTA6",
+   "GTA 6: si dejas de entrenar, pierdes músculo",
+   "Cómo no perder músculo en GTA 6"
+  ],
+  "description": "Cómo perder músculo en GTA 6: deja de entrenar. Tras unos días del juego sin ejercicio, Jason y Lucia pueden empezar a perderlo. Si te saltas muchas sesiones, también puede bajar tu nivel físico.\n\nCómo mantenerlo: abre la app Fitness en el teléfono del juego, mira cuándo te toca entrenar fuerza y termina ese entrenamiento completo a tiempo. Si lo dejas a medias y se acaba el tiempo, puedes perder lo de esa sesión.\n\nLos nueve gimnasios y sus precios: vicereplay.com/es/guias/gimnasios-gta-6\n\nFuentes: Game8, XboxPlay, Dexerto, GTABase, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cómo perder músculo en GTA 6",
+   "perder músculo GTA 6",
+   "app Fitness GTA 6",
+   "gimnasio GTA 6",
+   "entrenar GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638525",
+  "https://xboxplay.games/gta-6/gta-6-how-to-gain-muscle-amp-work-out-gym-guide-77437",
+  "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://game8.co/games/GTA-6/archives/637047",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. 'Can' and 'may' on purpose. Left out: an exact number of days, overeating as a cause (one source).",
+ "proposal_id": "dec26-followups:gta6-lose-muscle-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Skipping workouts for a few in-game days can make you lose muscle",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cost you muscle",
+    "a few in-game days"
+   ],
+   "keywords_es": [
+    "perder músculo",
+    "unos días dentro del juego"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638525",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "skipping a few workouts may result in muscle loss",
+     "quote": "skipping a few workouts may result in muscle loss",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c55f5f6a5756cae7",
+      "q": "cdd6f736c23b",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-gain-muscle-amp-work-out-gym-guide-77437",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "After missing a few days of exercise in-game, you will begin to lose muscle",
+     "quote": "After missing a few days of exercise in-game, you will begin to lose muscle",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "53faed0dbf6da367",
+      "q": "648ed8482645",
+      "fetched": "2026-12-26T18:19:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Missing workout windows repeatedly can lower your fitness level",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fitness level can drop"
+   ],
+   "keywords_es": [
+    "puede bajar tu nivel"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Regularly missing windows can also cause your fitness levels to drop",
+     "quote": "Regularly missing windows can also cause your fitness levels to drop",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "17ccf1b4378a39ee",
+      "q": "a6fffe2ba0cb",
+      "fetched": "2026-12-26T18:19:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "if you miss it enough times, you risk going down a level",
+     "quote": "if you miss it enough times, you risk going down a level",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "e7d515026093",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637047",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can actually lose Strength if you frequently miss workout windows",
+     "quote": "You can actually lose Strength if you frequently miss workout windows",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "68b46fe2d60247d9",
+      "q": "0727115dc52f",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Fitness app shows your workout window",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Fitness app"
+   ],
+   "keywords_es": [
+    "app Fitness"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637047",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Use the Fitness app on your phone to track your workouts and know when you're about to miss a window",
+     "quote": "Use the Fitness app on your phone to track your workouts and know when you're about to miss a window",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "68b46fe2d60247d9",
+      "q": "29fb2b32e9e2",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "which you can check in the Fitness app",
+     "quote": "which you can check in the Fitness app",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "17ccf1b4378a39ee",
+      "q": "655ec3f72039",
+      "fetched": "2026-12-26T18:19:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Strength exercises increase muscle mass",
+     "quote": "Strength exercises increase muscle mass",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "7e9d940c4d51",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Finish the whole workout before the window closes or you can lose its gains",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "full strength workout"
+   ],
+   "keywords_es": [
+    "entrenamiento de fuerza completo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "If the window closes while a workout is unfinished, you can lose the gains from that session",
+     "quote": "If the window closes while a workout is unfinished, you can lose the gains from that session",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "17ccf1b4378a39ee",
+      "q": "baeed87f97be",
+      "fetched": "2026-12-26T18:19:27Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Make sure you finish the workout to lock in your gains or they will be lost",
+     "quote": "Make sure you finish the workout to lock in your gains or they will be lost",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "b23147b47486",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SKIP WORKOUTS",
+   "text": "In GTA 6, skipping workouts can cost you muscle.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SKIP WORKOUTS",
+     "LOSE MUSCLE"
+    ],
+    "pink": [
+     "LOSE MUSCLE"
+    ],
+    "seed": 6431,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
+   },
+   "headline_es": "SIN ENTRENAR",
+   "text_es": "En GTA 6, si dejas de entrenar puedes perder músculo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN ENTRENAR",
+     "PIERDES MÚSCULO"
+    ],
+    "pink": [
+     "PIERDES MÚSCULO"
+    ],
+    "seed": 6431,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "A FEW DAYS OFF",
+   "text": "It can start after a few in-game days.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "A FEW DAYS OFF",
+     "IT CAN START"
+    ],
+    "pink": [
+     "IT CAN START"
+    ],
+    "seed": 6432,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "src": "XboxPlay · Game8"
+   },
+   "headline_es": "UNOS DÍAS SIN ENTRENAR",
+   "text_es": "Puede empezar tras unos días dentro del juego.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNOS DÍAS SIN ENTRENAR",
+     "Y PUEDE EMPEZAR"
+    ],
+    "pink": [
+     "Y PUEDE EMPEZAR"
+    ],
+    "seed": 6432,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es",
+    "src": "XboxPlay · Game8"
+   }
+  },
+  {
+   "headline": "MISS TOO MANY",
+   "text": "Keep missing workout windows, and your fitness level can drop too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MISS TOO MANY",
+     "YOUR LEVEL CAN DROP"
+    ],
+    "pink": [
+     "YOUR LEVEL CAN DROP"
+    ],
+    "seed": 6433,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "SI FALTAS MUCHO",
+   "text_es": "Y si te saltas muchas sesiones, también puede bajar tu nivel físico.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SI FALTAS MUCHO",
+     "PUEDE BAJAR TU NIVEL"
+    ],
+    "pink": [
+     "PUEDE BAJAR TU NIVEL"
+    ],
+    "seed": 6433,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "To keep it, check your Strength window in the in-game Fitness app.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Check your window",
+    "sub": "Fitness app, in-game phone",
+    "seed": 6434,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Para no perderlo, mira en la app Fitness del juego cuándo te toca entrenar fuerza.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Mira cuándo te toca",
+    "sub": "app Fitness del juego",
+    "seed": 6434,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Then finish a full strength workout before that window closes.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Finish it in time",
+    "sub": "a full strength workout",
+    "seed": 6435,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Luego termina un entrenamiento de fuerza completo antes de que se acabe el tiempo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Termínalo a tiempo",
+    "sub": "un entrenamiento de fuerza",
+    "seed": 6435,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "KEEP IT OR LOSE IT?",
+   "text": "Keep it or lose it? Tell me.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KEEP IT",
+     "OR LOSE IT?"
+    ],
+    "pink": [
+     "OR LOSE IT?"
+    ],
+    "seed": 6436,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿LO MANTIENES",
+   "text_es": "¿Lo mantienes o lo pierdes? Comenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO MANTIENES",
+     "O LO PIERDES?"
+    ],
+    "pink": [
+     "O LO PIERDES?"
+    ],
+    "seed": 6436,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2,
+ "guide": "gta-6-gyms",
+ "site_target": "/guides/gta-6-gyms/",
+ "site_target_es": "/es/guias/gimnasios-gta-6/"
+}

@@ -1405,8 +1405,8 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.5797,
-    "y": 0.8381,
+    "x": 0.5682,
+    "y": 0.83,
     "precision": "district",
     "detail": "placed at the printed label 'Key Lento' and nudged"
    },
@@ -1496,7 +1496,7 @@
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
     "x": 0.6039,
-    "y": 0.2841,
+    "y": 0.2801,
     "precision": "district",
     "detail": "placed at the printed label 'Lake Leonida' and nudged"
    },
@@ -1585,8 +1585,8 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.5617,
-    "y": 0.8101,
+    "x": 0.5804,
+    "y": 0.8164,
     "precision": "district",
     "detail": "placed at the printed label 'Key Lento' and nudged"
    },
@@ -1648,8 +1648,8 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.6363,
-    "y": 0.21,
+    "x": 0.6413,
+    "y": 0.2115,
     "precision": "district",
     "detail": "placed at the printed label 'Lake Tallaloko' and nudged"
    },
@@ -2217,7 +2217,7 @@
    },
    "status": "COMMUNITY_REPORTED",
    "mechanic": {
-    "status": "UNVERIFIED",
+    "status": "COMMUNITY_REPORTED",
     "what": null
    },
    "evidence_classes": [
@@ -2233,7 +2233,7 @@
    "reverified": {
     "file": "content/research/2026-12-01/pins/the-inked-mermaid-tattoo-shop.json",
     "status": "COMMUNITY_REPORTED",
-    "mechanic": "UNVERIFIED",
+    "mechanic": "COMMUNITY_REPORTED",
     "precision": "district",
     "public_text_check": {
      "en": "unsupported-detail: \"closest of the 11 at the start\" has no explicit source; Key Lento itself is GTABase-only (PowerPyx says Mariana County). \"11 shops\", \"orange heart\" and \"Electric Fang in Stockyard is Ultimate Edition only\" are explicit.",
@@ -2268,7 +2268,7 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.5677,
+    "x": 0.5517,
     "y": 0.8461,
     "precision": "district",
     "detail": "placed at the printed label 'Key Lento' and nudged"
@@ -2798,10 +2798,10 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.7954,
-    "y": 0.4736,
+    "x": 0.7908,
+    "y": 0.4787,
     "precision": "district",
-    "detail": "placed at the printed label 'Casanova Island'"
+    "detail": "placed at the printed label 'Casanova Island' and nudged"
    },
    "status": "INDEPENDENTLY_CORROBORATED",
    "mechanic": {
@@ -2846,10 +2846,10 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.8648,
-    "y": 0.595,
+    "x": 0.861,
+    "y": 0.5882,
     "precision": "district",
-    "detail": "placed at the printed label 'Dalton Island'"
+    "detail": "placed at the printed label 'Dalton Island' and nudged"
    },
    "status": "INDEPENDENTLY_CORROBORATED",
    "mechanic": {
@@ -3427,8 +3427,8 @@
    "region": null,
    "coord": {
     "system": "Rockstar official Leonida map (fractions of the printed poster; studio.mappins)",
-    "x": 0.5837,
-    "y": 0.8281,
+    "x": 0.5726,
+    "y": 0.8271,
     "precision": "district",
     "detail": "placed at the printed label 'Key Lento' and nudged"
    },

@@ -1,0 +1,300 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "confirmed",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-xbox-remote-play-test",
+ "title": "GTA 6 Remote Play on Xbox: run this test first",
+ "first_frame": "Our lettering 'TEST IT FIRST / XBOX REMOTE PLAY' on a GTA 6 picture",
+ "short_title": "GTA 6 Remote Play on Xbox: run this test first 📱 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Remote Play on Xbox: run this test first 📱 #GTA6 #Shorts",
+  "GTA 6 on your phone with Xbox: test it first 📱 #GTA6 #Shorts",
+  "How to test Xbox Remote Play for GTA 6 📱 #GTA6 #Shorts"
+ ],
+ "short_description": "Before you play GTA 6 with Xbox Remote Play, your console has an optional test.\n\n1. On Xbox Series X|S: Settings > Devices & connections > Remote features > Enable remote features.\n2. In the same menu, select \"Test remote play\". Xbox says it gives you a sense of the quality you can expect from your connection.\n3. On your phone's browser, go to play.xbox.com/remoteplay, select your console and pick \"Remote Play on This Device\".\n\nXbox lists a 5 GHz Wi-Fi or mobile data connection with 10 Mbps down, and says a copy of Grand Theft Auto VI from the Xbox Store is required.\n\nSources: Xbox Wire, Xbox (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you test it? Comment yes 👇",
+ "tags": [
+  "GTA 6 Xbox Remote Play",
+  "Xbox Remote Play test",
+  "GTA 6 on phone Xbox",
+  "GTA 6 Xbox Series X",
+  "Xbox remote features",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en"
+ ],
+ "sources": [
+  "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+  "https://www.xbox.com/en-US/consoles/remote-play"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. English only: the Spanish menu names aren't confirmed. The test is optional and never graded.",
+ "proposal_id": "dec26-followups:gta6-xbox-remote-play-test",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "On Xbox Series X|S: Settings > Devices & connections > Remote features > Enable remote features",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Devices and connections"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "go to Settings -> Devices & connections -> Remote features",
+     "quote": "go to Settings -> Devices & connections -> Remote features",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff6e9396dd44cdb7",
+      "q": "f25b8bc0a5f4",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Test remote play in the same menu gives a sense of the quality to expect",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Test remote play",
+    "sense of the quality"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "from this same menu to get a sense of the quality you can expect from your connection.",
+     "quote": "from this same menu to get a sense of the quality you can expect from your connection.",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff6e9396dd44cdb7",
+      "q": "8cd271855cf2",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On a phone: play.xbox.com/remoteplay, then pick your console",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "slash remoteplay"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "From your browser go to play.xbox.com/remoteplay and select the console you want to connect to",
+     "quote": "From your browser go to play.xbox.com/remoteplay and select the console you want to connect to",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff6e9396dd44cdb7",
+      "q": "6444070c5468",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Xbox lists 5 GHz Wi-Fi or mobile data with 10 Mbps down (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.xbox.com/en-US/consoles/remote-play",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "5Ghz Wi-Fi or mobile data connection 10Mbps down",
+     "quote": "5Ghz Wi-Fi or mobile data connection 10Mbps down",
+     "publisher": "Xbox",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "b73b239ace81d89d",
+      "q": "d7a7159ab16b",
+      "fetched": "2026-12-23T15:20:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A copy from the Xbox Store is required (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://news.xbox.com/en-us/2026/11/23/grand-theft-auto-vi-xbox-cloud-and-remote-play/",
+     "type": "official",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "a copy of Grand Theft Auto VI from the XBOX Store is required",
+     "quote": "a copy of Grand Theft Auto VI from the XBOX Store is required",
+     "publisher": "Xbox Wire",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "ff6e9396dd44cdb7",
+      "q": "3d4df9d21a42",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "TEST IT FIRST",
+   "text": "Test Xbox Remote Play before you play GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TEST IT FIRST",
+     "XBOX REMOTE PLAY"
+    ],
+    "pink": [
+     "XBOX REMOTE PLAY"
+    ],
+    "seed": 6459,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "On Xbox Series X or S: Settings, Devices and connections, Remote features.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Remote features",
+    "sub": "Settings > Devices & connections",
+    "seed": 6460,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "src": "Xbox Wire, Nov 23"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Turn it on, then pick Test remote play.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Enable, then test",
+    "sub": "pick Test remote play",
+    "seed": 6461,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   }
+  },
+  {
+   "headline": "SEE THE QUALITY",
+   "text": "It gives you a sense of the quality to expect.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEE THE QUALITY",
+     "TO EXPECT"
+    ],
+    "pink": [
+     "TO EXPECT"
+    ],
+    "seed": 6462,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "result": true
+  },
+  {
+   "headline": "STEP 3",
+   "text": "On your phone, open play dot xbox dot com, slash remoteplay, and pick your console.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "On your phone",
+    "sub": "play.xbox.com/remoteplay",
+    "seed": 6463,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   }
+  },
+  {
+   "headline": "TESTED IT? COMMENT YES",
+   "text": "Did you test it? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TESTED IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6464,
+    "bg": "vice"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

@@ -1,0 +1,527 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "confirmed",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-play-away-from-home-ps5",
+ "title": "GTA 6 away from home: set up your PS5 first",
+ "first_frame": "Our lettering 'AWAY FROM HOME? / SET UP YOUR PS5' on a GTA 6 picture",
+ "short_title": "GTA 6 away from home: set up your PS5 first 🎒 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 away from home: set up your PS5 first 🎒 #GTA6 #Shorts",
+  "How to play GTA 6 away from home on PS5 🎒 #GTA6 #Shorts",
+  "GTA 6 Remote Play away from home: PS5 setup 🎒 #GTA6 #Shorts"
+ ],
+ "short_description": "How to play GTA 6 away from home with your own PS5 and the PS Remote Play app. Before you leave:\n\n1. Settings > System > Remote Play > Enable Remote Play.\n2. Settings > System > Power Saving > Features Available in Rest Mode: turn on Stay Connected to the Internet and Enable Turning on PS5 from Network.\n3. Test the app at home, near the console, with the same account.\n4. Leave the PS5 in rest mode.\n\nPlayStation asks for at least 5 Mbps and recommends 15. Remote Play uses a lot more data than most video streaming services, and depending on your carrier you might not be able to use mobile data. To use mobile data on a phone, first turn it on in the app: Settings > Mobile Data > Use Mobile Data.\n\nSources: PlayStation (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Where will you play from? 👇",
+ "short_pinned_comment_es": "¿Desde dónde vas a jugar? 👇",
+ "tags": [
+  "play GTA 6 away from home",
+  "GTA 6 Remote Play",
+  "PS5 Remote Play away from home",
+  "PS5 rest mode Remote Play",
+  "GTA 6 on the go",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 fuera de casa: prepara tu PS5 antes de salir 🎒 #GTA6",
+  "title_options": [
+   "GTA 6 fuera de casa: prepara tu PS5 antes de salir 🎒 #GTA6",
+   "Cómo jugar GTA 6 fuera de casa con tu PS5",
+   "GTA 6 con Uso a distancia fuera de casa"
+  ],
+  "description": "Cómo jugar GTA 6 fuera de casa con tu propia PS5 y la app PS Remote Play. Antes de salir:\n\n1. Configuración > Sistema > Uso a distancia > Activar el Uso a distancia.\n2. Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo: activa Mantenerse conectado a Internet y Activar el encendido de tu PS5 desde la red.\n3. Prueba la app en casa, cerca de la consola, con la misma cuenta.\n4. Deja la PS5 en modo de reposo.\n\nPlayStation pide al menos 5 Mbps y recomienda 15. El Uso a distancia gasta muchos más datos que la mayoría de los servicios de video, y según tu operador quizá no funcione con datos móviles. Para usarlos, primero actívalos en la app: Configuración > Datos móviles > Usar datos móviles.\n\nFuentes: PlayStation (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "jugar GTA 6 fuera de casa",
+   "GTA 6 Uso a distancia",
+   "PS Remote Play fuera de casa",
+   "PS5 modo de reposo",
+   "GTA 6 Remote Play",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+  "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+  "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/",
+  "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-mobile-devices/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. PlayStation's own pages. Data use and speed in the description only.",
+ "proposal_id": "dec26-followups:gta6-play-away-from-home-ps5",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "GTA 6 supports PS Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Remote Play"
+   ],
+   "keywords_es": [
+    "Uso a distancia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Remote Play supported",
+     "quote": "Remote Play supported",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "a4c4f0334a574cb9",
+      "q": "ae72fc83f715",
+      "fetched": "2026-12-26T10:31:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Compatible con el Uso a distancia",
+     "quote": "Compatible con el Uso a distancia",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e0e135202bafbf2e",
+      "q": "485cbc03e7bd",
+      "fetched": "2026-12-25T16:40:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 step: Settings > System > Remote Play > Enable Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings, System, Remote Play"
+   ],
+   "keywords_es": [
+    "Configuración, Sistema, Uso a distancia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "From the home screen, select Settings > System > Remote Play , and then turn on Enable Remote Play",
+     "quote": "From the home screen, select Settings > System > Remote Play , and then turn on Enable Remote Play",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6158b3d07956bb42",
+      "q": "dedb3565be7e",
+      "fetched": "2026-12-24T09:39:52Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "selecciona Configuración > Sistema > Uso a distancia y, luego, habilita Activar el Uso a distancia",
+     "quote": "selecciona Configuración > Sistema > Uso a distancia y, luego, habilita Activar el Uso a distancia",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f43908072ea094f5",
+      "q": "71f79180c2b4",
+      "fetched": "2026-12-24T09:39:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Rest mode: Power Saving > Features Available in Rest Mode, turn on Stay Connected to the Internet and Enable Turning on PS5 from Network",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Features Available in Rest Mode",
+    "Stay Connected to the Internet"
+   ],
+   "keywords_es": [
+    "Funciones disponibles en modo de reposo",
+    "Mantenerse conectado a Internet"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "To start Remote Play while your PS5 console is in rest mode, select Settings > System > Power Saving > Features Available in Rest Mode . Then turn on Stay Connected to the Internet and Enable Turning on PS5 from Network",
+     "quote": "To start Remote Play while your PS5 console is in rest mode, select Settings > System > Power Saving > Features Available in Rest Mode . Then turn on Stay Connected to the Internet and Enable Turning on PS5 from Network",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6158b3d07956bb42",
+      "q": "57edfad5421c",
+      "fetched": "2026-12-24T09:39:52Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "selecciona Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo . A continuación, habilita Mantenerse conectado a Internet y Activar el encendido de tu PS5 desde la red",
+     "quote": "selecciona Configuración > Sistema > Ahorro de energía > Funciones disponibles en modo de reposo . A continuación, habilita Mantenerse conectado a Internet y Activar el encendido de tu PS5 desde la red",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f43908072ea094f5",
+      "q": "2a923b08e082",
+      "fetched": "2026-12-24T09:39:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Test it near the console before connecting from outside",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "at home, near the console"
+   ],
+   "keywords_es": [
+    "en casa, cerca de la consola"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Before trying to connect remotely from outside your home, check that your device connects properly while you're near your console.",
+     "quote": "Before trying to connect remotely from outside your home, check that your device connects properly while you're near your console.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6158b3d07956bb42",
+      "q": "3c94b5c20461",
+      "fetched": "2026-12-24T09:39:52Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Antes de intentar conectarte de forma remota desde fuera de tu hogar, comprueba que tu dispositivo se conecte correctamente mientras estás cerca de la consola.",
+     "quote": "Antes de intentar conectarte de forma remota desde fuera de tu hogar, comprueba que tu dispositivo se conecte correctamente mientras estás cerca de la consola.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f43908072ea094f5",
+      "q": "56f6c21279f7",
+      "fetched": "2026-12-24T09:39:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Remote Play uses more data than most video streaming services (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-mobile-devices/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Remote Play uses a lot more data than most video streaming services.",
+     "quote": "Remote Play uses a lot more data than most video streaming services.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "5cd89563bf78b3ae",
+      "q": "0099dba28dae",
+      "fetched": "2026-12-26T18:31:45Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-mobile-devices/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Uso a distancia utiliza muchos más datos que la mayoría de los servicios de transmisión de video por streaming.",
+     "quote": "Uso a distancia utiliza muchos más datos que la mayoría de los servicios de transmisión de video por streaming.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "fc9bce2f3201c7bf",
+      "q": "511e01a8068d",
+      "fetched": "2026-12-26T18:34:54Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "AWAY FROM HOME?",
+   "text": "Play GTA 6 away from home, streamed from your PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AWAY FROM HOME?",
+     "SET UP YOUR PS5"
+    ],
+    "pink": [
+     "SET UP YOUR PS5"
+    ],
+    "seed": 6454,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "¿FUERA DE CASA?",
+   "text_es": "Puedes jugar GTA 6 fuera de casa conectándote a tu PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿FUERA DE CASA?",
+     "PREPARA TU PS5"
+    ],
+    "pink": [
+     "PREPARA TU PS5"
+    ],
+    "seed": 6454,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Before you leave: Settings, System, Remote Play, turn it on.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Remote Play on",
+    "sub": "Settings > System > Remote Play",
+    "seed": 6455,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "src": "PlayStation Support"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Antes de salir: Configuración, Sistema, Uso a distancia, actívalo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Uso a distancia",
+    "sub": "Configuración > Sistema > Uso a distancia",
+    "seed": 6455,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es",
+    "src": "PlayStation Support"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Then Power Saving, Features Available in Rest Mode.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Rest Mode features",
+    "sub": "Power Saving > Features Available in Rest Mode",
+    "seed": 6456,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Luego, Ahorro de energía, Funciones disponibles en modo de reposo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Modo de reposo",
+    "sub": "Ahorro de energía > Funciones disponibles",
+    "seed": 6456,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TURN BOTH ON",
+   "text": "Turn on Stay Connected to the Internet, and Enable Turning on PS5 from Network.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "title": "TURN BOTH ON",
+    "items": [
+     [
+      "Stay Connected to the Internet",
+      "ON"
+     ],
+     [
+      "Enable Turning on PS5 from Network",
+      "ON"
+     ]
+    ],
+    "good": [
+     "on"
+    ],
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "src": "PlayStation"
+   },
+   "headline_es": "ACTIVA LAS DOS",
+   "text_es": "Activa estas dos: Mantenerse conectado a Internet, y Activar el encendido de tu PS5 desde la red.",
+   "chart_es": {
+    "type": "list",
+    "title": "ACTIVA LAS DOS",
+    "items": [
+     [
+      "Mantenerse conectado a Internet",
+      "SÍ"
+     ],
+     [
+      "Encendido de PS5 desde la red",
+      "SÍ"
+     ]
+    ],
+    "good": [
+     "sí"
+    ],
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "src": "PlayStation",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "STEP 3",
+   "text": "On your phone or PC, test the PS Remote Play app at home, near the console.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Test it at home",
+    "sub": "PS Remote Play app, phone or PC",
+    "seed": 6457,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "En tu celular o PC, prueba la app PS Remote Play en casa, cerca de la consola.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Pruébalo en casa",
+    "sub": "app PS Remote Play, celular o PC",
+    "seed": 6457,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "say_es": "En tu celular o pe ce, prueba la app PS Rimóut Pley en casa, cerca de la consola."
+  },
+  {
+   "headline": "THEN LEAVE IT",
+   "text": "Then leave the PS5 in rest mode.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THEN LEAVE IT",
+     "IN REST MODE"
+    ],
+    "pink": [
+     "IN REST MODE"
+    ],
+    "seed": 6458,
+    "bg": "vice"
+   },
+   "headline_es": "DÉJALA EN REPOSO",
+   "text_es": "Después deja la PS5 en modo de reposo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DÉJALA",
+     "EN REPOSO"
+    ],
+    "pink": [
+     "EN REPOSO"
+    ],
+    "seed": 6458,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

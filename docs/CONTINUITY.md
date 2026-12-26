@@ -779,11 +779,15 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   drawing changes and reviewed again on the exact file; night 3 came out byte-identical to its reviewed file. Uploads: night 2 on Dec 27, night 3 on Dec 29,
   each after its fact check. Don't touch their episode files (a newer JSON makes the render stale).
   Christmas website step done (`content/drafts/dec25-26/README.md` 1-4); steps 5-6 are for Dec 26 morning.
-  Next code batch: `studio.sourcecheck ... --apply` (also run by `studio.howto fill`) stamps the date of the local page copy even when the ledger already
-  has a NEWER read date (seen Dec 25: Dec 25 -> Dec 23); it should never move a date back.
+  Done Dec 25: `studio.sourcecheck ... --apply` never moves a newer read date back (`newer_proof`, tests in test_sourcecheck.py).
 - **Dec 26, 8:25 AM ET (main chat):** owner answered the Windsor question: Search Console stays, TikTok deselected (decision
   windsor-one-account-dec26); reads work again, search rows stored through Dec 24 (that day may still be partial). When the owner reconnects
   TikTok, undo the pause in step 6c of the 1:05 PM report, docs/AUTOMATION.md and docs/OPS-JOBS.md. Owner also set the Related video on the
   three rare-car Shorts (related:rare-cars-3 done).
-  Next code batch, one more: the full test run takes 9 minutes as one process (`approvals.run_tests`); split it into independent parts run side by
-  side on the 4 cores, only if the same tests all run and pass every time (tests that write shared files stay in one part).
+  Done Dec 26, 3 PM ET: the full test run is split into parts that run side by side (`python -m studio.testrun`, used by `approvals.run_tests`):
+  the same tests in about 3 minutes instead of 9. Run one file as before with `python -m pytest -q tests/<file>`.
+- **Dec 26, 3 PM ET (main chat):** 12 follow-up Shorts of the three winners (hairstyles, PC play, gyms) made, reviewed by three independent readers
+  and booked EN Jan 12-21 / ES Jan 12-21 (23 videos; map numbers EN #59-62, ES #81-84). They wait only for the fact re-check of their night. From
+  Dec 31 ~10 AM ET an English swap is free again and can move one or two earlier (evidence: 1,088 views at 24 h for the hairstyles Short). Before
+  Jan 10 nothing else is needed: their counted website links went live with today's site release.
+  Nine website map pins that stood in the water were moved onto land (tests/test_pins_on_land.py).

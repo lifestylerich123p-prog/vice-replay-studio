@@ -2441,6 +2441,30 @@
    "measurement": "No render shorter than its script (quality check 'complete')",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-pins-in-the-water",
+   "date": "2026-12-26",
+   "areas": [
+    "website",
+    "research"
+   ],
+   "title": "Website map pins stood in the water",
+   "what_happened": "Nine of 72 pins on vicereplay.com's interactive map were drawn in the sea, among them four Key Lento shops and two rare cars",
+   "expected": "Every pin of a place on land stands on land, on the side of the town its sources describe",
+   "evidence": "Dec 26: an independent reviewer of the full-beard Short saw its pin off the beach; a colour check of all pins on Rockstar's official map found nine",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Pin offsets (dx, dy) were read by eye from a smaller view and nothing compared them with the map picture"
+   },
+   "correction": "Pins moved to the nearest town ground or to the side a source names; map rebuilt",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_pins_on_land.py::test_every_place_on_land_is_pinned_on_land"
+   },
+   "measurement": "The test finds 0 pins in the water on every release",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

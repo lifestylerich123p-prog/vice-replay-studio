@@ -40,7 +40,7 @@
   "www.ign.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.dexerto.com": {
@@ -70,7 +70,7 @@
   "kotaku.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-22",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.gamesradar.com": {
@@ -142,7 +142,7 @@
   "mobalytics.gg": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-21",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.gfinityesports.com": {
@@ -166,7 +166,7 @@
   "insider-gaming.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.redbull.com": {
@@ -376,13 +376,13 @@
   "support.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-23",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.playstation.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "affiliate-program.amazon.com": {
@@ -418,7 +418,7 @@
   "www.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.razer.com": {
@@ -460,7 +460,7 @@
   "allthings.how": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-25",
+   "tested": "2026-12-26",
    "server": null
   },
   "gtaintel.com": {
@@ -973,7 +973,7 @@
   "nerdschalk.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "www.magicgameworld.com": {
@@ -1578,7 +1578,7 @@
   "gamerblurb.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "nerdsnack.com": {
@@ -1608,7 +1608,7 @@
   "magicgameworld.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-26",
    "server": null
   },
   "op.gg": {
@@ -1621,6 +1621,24 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-24",
+   "server": null
+  },
+  "remoteplay.dl.playstation.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-26",
+   "server": null
+  },
+  "help.steampowered.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-26",
+   "server": null
+  },
+  "playday.one": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-26",
    "server": null
   }
  },

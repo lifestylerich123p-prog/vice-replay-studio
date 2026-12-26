@@ -454,11 +454,14 @@ def run_tests(cmd=None, site=None, save=True):
     checkout, whatever pytest says: tests may read the built site, never write it."""
     env = dict(os.environ, OPENAI_API_KEY="", PEXELS_API_KEY="", PIXABAY_API_KEY="")
     before = site_checkout_state(site)
-    r = subprocess.run(cmd or [sys.executable, "-m", "pytest", "-q", "-x", "tests"], cwd=ROOT, capture_output=True,
-                       text=True, env=env, timeout=1800)
-    tail = (r.stdout.strip().splitlines() or [""])[-1]
+    if cmd:
+        r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, env=env, timeout=1800)
+        tail, passed = (r.stdout.strip().splitlines() or [""])[-1], r.returncode == 0
+    else:  # Dec 26: every test file still runs, in parts side by side (9 minutes as one process)
+        from . import testrun
+        passed, tail = testrun.run(root=ROOT, env=env)
     changed = checkout_change(before, site_checkout_state(site), site)
-    ok = r.returncode == 0 and not changed
+    ok = passed and not changed
     if changed:
         tail = f"{tail} | FAIL: {changed}"
     if save:

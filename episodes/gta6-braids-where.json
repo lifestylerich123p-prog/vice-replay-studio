@@ -1,0 +1,614 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-braids-where",
+ "title": "How to get braids in GTA 6: where to go",
+ "first_frame": "Our lettering 'WANT BRAIDS? / GO TO ROCKRIDGE' on a GTA 6 picture; the official map card with the Rockridge area comes second",
+ "short_title": "How to get braids in GTA 6: where to go 💇 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to get braids in GTA 6: where to go 💇 #GTA6 #Shorts",
+  "GTA 6 braids: the two salons to visit 💇 #GTA6 #Shorts",
+  "Where to get cornrows in GTA 6 💇 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to get braids in GTA 6: go to Rockridge, in Vice City. Two salons there sell braided styles.\n\n📍 Map Spot #59 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n• Salon Belle: Zigzag Cornrows and Tied Box Braids for Jason.\n• Fabiola's Unisex Salon: Cornrows Fade for Jason, plus Long Braided Cornrows and Thick Cornrows & Low Bun for Lucia.\n\nThey are Signature styles, and those differ from salon to salon. Other salons sell braids too: guides also list Lucia's Goddess Box Braids at Crosstown Cutz.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, Game8, GTABase, Dexerto, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Who gets braids first, Jason or Lucia? 👇",
+ "short_pinned_comment_es": "¿A quién le pones trenzas primero, a Jason o a Lucia? 👇",
+ "tags": [
+  "GTA 6 braids",
+  "GTA 6 cornrows",
+  "how to get braids in GTA 6",
+  "GTA 6 Salon Belle",
+  "GTA 6 Fabiola's",
+  "GTA 6 hairstyles",
+  "GTA 6 hair salon",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde hacerse trenzas en GTA 6 💇 #GTA6",
+  "title_options": [
+   "Dónde hacerse trenzas en GTA 6 💇 #GTA6",
+   "Trenzas en GTA 6: los dos salones de Rockridge",
+   "Cómo ponerle trenzas a Jason y Lucia en GTA 6"
+  ],
+  "description": "Dónde hacerse trenzas en GTA 6: ve a Rockridge, en Vice City. Ahí dos salones venden estilos con trenzas.\n\n📍 Lugar #81 de nuestra serie del mapa de GTA 6.\n\n• Salon Belle: trenzas en zigzag (Zigzag Cornrows) y Tied Box Braids para Jason.\n• Fabiola's Unisex Salon: Cornrows Fade para Jason, y Long Braided Cornrows y Thick Cornrows & Low Bun para Lucia.\n\nEscribimos los nombres en inglés, como salen en las fuentes. Los estilos especiales cambian de un salón a otro, y hay otros salones con trenzas.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, Game8, GTABase, Dexerto, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "trenzas GTA 6",
+   "cómo hacer trenzas en GTA 6",
+   "peinados GTA 6",
+   "Salon Belle GTA 6",
+   "peluquería GTA 6",
+   "Rockridge GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/how-to-get-braids-in-gta-6-hair-salon-locations/",
+  "https://game8.co/games/GTA-6/archives/648242",
+  "https://game8.co/games/GTA-6/archives/648241",
+  "https://www.gtabase.com/gta-6/map/?feature=haircut",
+  "https://www.dexerto.com/wikis/gta-6/hairstyles/zigzag-cornrows/",
+  "https://www.dexerto.com/wikis/gta-6/hairstyles/tied-box-braids/",
+  "https://game8.co/games/GTA-6/archives/640779",
+  "https://www.dexerto.com/wikis/gta-6/hairstyles/cornrows-fade/",
+  "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: prices, any 'only here' line, Lucia's standard braided style (Dexerto lists it at three salons, Game8 at all), any early-game promise.",
+ "proposal_id": "dec26-followups:gta6-braids-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Two salons in Rockridge, Vice City sell braids: Salon Belle and Fabiola's Unisex Salon",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Rockridge",
+    "two salons"
+   ],
+   "keywords_es": [
+    "Rockridge",
+    "dos salones"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-braids-in-gta-6-hair-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "visit Fabiola’s Unisex Salon and Salon Belle in Rockridge, or Crosstown Cutz in Vice City",
+     "quote": "visit Fabiola’s Unisex Salon and Salon Belle in Rockridge, or Crosstown Cutz in Vice City",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "49a3bb03d541063e",
+      "q": "d286abd1fd60",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648242",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Salon Belle is a beauty salon located in Rockridge, Vice City",
+     "quote": "Salon Belle is a beauty salon located in Rockridge, Vice City",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "b071ab6069c318be",
+      "q": "b5ee62eec3fd",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648241",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Fabiola’s Unisex Salon is a hair salon located in the Rockridge area of Vice City",
+     "quote": "Fabiola’s Unisex Salon is a hair salon located in the Rockridge area of Vice City",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "58ef57562bb01afd",
+      "q": "6bef1e179180",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Beauty salon known for its trendy braids and curls.",
+     "quote": "Beauty salon known for its trendy braids and curls.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89b31c1e75444112",
+      "q": "448eabff44cd",
+      "fetched": "2026-12-24T08:25:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Salon Belle sells Jason's Zigzag Cornrows and Tied Box Braids",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Zigzag Cornrows",
+    "Tied Box Braids"
+   ],
+   "keywords_es": [
+    "trenzas en zigzag"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648242",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Tied Box Braids Cost : $84 Zigzag Cornrows Cost : $107",
+     "quote": "Tied Box Braids Cost : $84 Zigzag Cornrows Cost : $107",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "b071ab6069c318be",
+      "q": "09c900884486",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/zigzag-cornrows/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Zigzag Cornrows is a Signature hairstyle for Jason in GTA 6, sold at Salon Belle for $107",
+     "quote": "Zigzag Cornrows is a Signature hairstyle for Jason in GTA 6, sold at Salon Belle for $107",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "ebe6472bd86c1eff",
+      "q": "d4e40ff2299c",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/tied-box-braids/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Tied Box Braids is a Signature hairstyle for Jason in GTA 6, sold at Salon Belle for $84",
+     "quote": "Tied Box Braids is a Signature hairstyle for Jason in GTA 6, sold at Salon Belle for $84",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "3dca1f92fb3dfeea",
+      "q": "bfb3bfe586e4",
+      "fetched": "2026-12-26T18:27:43Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-braids-in-gta-6-hair-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Tied Box Braids Salon Belle",
+     "quote": "Tied Box Braids Salon Belle",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "49a3bb03d541063e",
+      "q": "e4456878c870",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Fabiola's sells cornrows for Jason (Cornrows Fade) and Lucia (Long Braided Cornrows, Thick Cornrows & Low Bun)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cornrows for Jason and Lucia"
+   ],
+   "keywords_es": [
+    "trenzas pegadas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640779",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Cornrows Fade Character : Jason Type : Hairstyle Style : Signature Price : $80 Shops : ・ Salon Belle ・ Fabiola’s Unisex Salon",
+     "quote": "Cornrows Fade Character : Jason Type : Hairstyle Style : Signature Price : $80 Shops : ・ Salon Belle ・ Fabiola’s Unisex Salon",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d5e24d4b3d649110",
+      "q": "fd26d3099169",
+      "fetched": "2026-12-24T08:26:16Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/cornrows-fade/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Cornrows Fade is a Signature hairstyle for Jason in GTA 6, sold at Fabiola's Unisex Salon and Salon Belle",
+     "quote": "Cornrows Fade is a Signature hairstyle for Jason in GTA 6, sold at Fabiola's Unisex Salon and Salon Belle",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "4cd660e64ec74025",
+      "q": "586f090609a6",
+      "fetched": "2026-12-26T18:27:42Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-braids-in-gta-6-hair-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Long Braided Cornrows Fabiola’s Unisex Salon $130 Thick Cornrows & Low Bun Fabiola’s Unisex Salon $135",
+     "quote": "Long Braided Cornrows Fabiola’s Unisex Salon $130 Thick Cornrows & Low Bun Fabiola’s Unisex Salon $135",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "49a3bb03d541063e",
+      "q": "d9f22332eae1",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648241",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Long Braided Cornrows Cost : $130 Thick Cornrows & Low Bun Cost : $135",
+     "quote": "Long Braided Cornrows Cost : $130 Thick Cornrows & Low Bun Cost : $135",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "58ef57562bb01afd",
+      "q": "e801a2c6e4df",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Signature styles differ from salon to salon",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Signature styles",
+    "salon to salon"
+   ],
+   "keywords_es": [
+    "estilos especiales",
+    "de un salón a otro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "only the signature styles differ between the stores",
+     "quote": "only the signature styles differ between the stores",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "3abcc7820c6ecd98",
+      "q": "0cbe2f69eb26",
+      "fetched": "2026-12-24T08:25:26Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-braids-in-gta-6-hair-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "some of the more elaborate hairstyles in Grand Theft Auto VI are exclusive to certain stores",
+     "quote": "some of the more elaborate hairstyles in Grand Theft Auto VI are exclusive to certain stores",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "49a3bb03d541063e",
+      "q": "63294262c5e7",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-braids-in-gta-6-hair-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "which can be found under the Signature Styles section of their customization menus",
+     "quote": "which can be found under the Signature Styles section of their customization menus",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "49a3bb03d541063e",
+      "q": "ef515382d57a",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "WANT BRAIDS?",
+   "text": "For braids in GTA 6, go to Rockridge.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WANT BRAIDS?",
+     "GO TO ROCKRIDGE"
+    ],
+    "pink": [
+     "GO TO ROCKRIDGE"
+    ],
+    "seed": 6401
+   },
+   "headline_es": "¿TRENZAS? VE A ROCKRIDGE",
+   "text_es": "Para hacerte trenzas en GTA 6, ve a Rockridge.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TRENZAS?",
+     "VE A ROCKRIDGE"
+    ],
+    "pink": [
+     "VE A ROCKRIDGE"
+    ],
+    "seed": 6401,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ROCKRIDGE",
+   "text": "It's in Vice City, and two salons there sell them.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Rockridge",
+    "label": "Salon Belle + Fabiola's",
+    "n": 1,
+    "src": "VICE · Game8 · GTABase",
+    "style": "area",
+    "r": 0.03,
+    "to": 0.2
+   },
+   "headline_es": "ROCKRIDGE",
+   "text_es": "Está en Vice City. Hay dos salones que las hacen.",
+   "chart_es": {
+    "type": "map",
+    "at": "Rockridge",
+    "label": "Salon Belle + Fabiola's",
+    "n": 1,
+    "src": "VICE · Game8 · GTABase",
+    "style": "area",
+    "r": 0.03,
+    "to": 0.2,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "SALON BELLE",
+   "text": "For Jason, Salon Belle has Zigzag Cornrows and Tied Box Braids.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SALON BELLE",
+     "ZIGZAG + BOX BRAIDS"
+    ],
+    "pink": [
+     "ZIGZAG + BOX BRAIDS"
+    ],
+    "seed": 6402,
+    "sub": "for Jason",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "SALON BELLE",
+   "text_es": "Para Jason, Salon Belle tiene trenzas en zigzag y otro estilo de trenzas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SALON BELLE",
+     "TRENZAS EN ZIGZAG"
+    ],
+    "pink": [
+     "TRENZAS EN ZIGZAG"
+    ],
+    "seed": 6402,
+    "sub": "para Jason",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "say_es": "Para Jason, Salón Bel tiene trenzas en zigzag y otro estilo de trenzas."
+  },
+  {
+   "headline": "FABIOLA'S",
+   "text": "Fabiola's has cornrows for Jason and Lucia.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FABIOLA'S",
+     "CORNROWS FOR BOTH"
+    ],
+    "pink": [
+     "CORNROWS FOR BOTH"
+    ],
+    "seed": 6403
+   },
+   "headline_es": "FABIOLA'S PARA LOS DOS",
+   "text_es": "Fabiola's tiene trenzas pegadas para Jason y para Lucia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FABIOLA'S",
+     "PARA LOS DOS"
+    ],
+    "pink": [
+     "PARA LOS DOS"
+    ],
+    "seed": 6403,
+    "locale": "es"
+   },
+   "say_es": "Fabiolas tiene trenzas pegadas para Jason y para Lucia."
+  },
+  {
+   "headline": "LOOK UNDER",
+   "text": "In the menu, look under Signature styles. They change from salon to salon.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LOOK UNDER",
+     "SIGNATURE STYLES"
+    ],
+    "pink": [
+     "SIGNATURE STYLES"
+    ],
+    "seed": 6404
+   },
+   "headline_es": "NO SON IGUALES",
+   "text_es": "Ojo: los estilos especiales cambian de un salón a otro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO SON IGUALES",
+     "EN CADA SALÓN"
+    ],
+    "pink": [
+     "EN CADA SALÓN"
+    ],
+    "seed": 6404,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BRAIDS FIRST:",
+   "text": "Who gets braids first, Jason or Lucia?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BRAIDS FIRST:",
+     "JASON OR LUCIA?"
+    ],
+    "pink": [
+     "JASON OR LUCIA?"
+    ],
+    "seed": 6405,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿A QUIÉN PRIMERO?",
+   "text_es": "¿A quién se las pones primero, a Jason o a Lucia?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿A QUIÉN PRIMERO?",
+     "¿JASON O LUCIA?"
+    ],
+    "pink": [
+     "¿JASON O LUCIA?"
+    ],
+    "seed": 6405,
+    "locale": "es",
+    "bg": "photo:media/official/vice-city-11.jpg"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 59,
+ "cta": "SPOT #60 NEXT: FOLLOW",
+ "spot_es": 81,
+ "cta_es": "LUGAR #82 PRONTO: SÍGUENOS"
+}

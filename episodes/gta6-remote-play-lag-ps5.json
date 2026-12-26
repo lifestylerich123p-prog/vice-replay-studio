@@ -1,0 +1,663 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "confirmed",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-remote-play-lag-ps5",
+ "title": "GTA 6 Remote Play lag on PS5? Try these first",
+ "first_frame": "Our lettering 'REMOTE PLAY LAG? / CHECK YOUR NETWORK' on a GTA 6 picture",
+ "short_title": "GTA 6 Remote Play lag on PS5? Try these first 📶 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Remote Play lag on PS5? Try these first 📶 #GTA6 #Shorts",
+  "GTA 6 lagging on Remote Play: 4 things to check 📶 #GTA6 #Shorts",
+  "GTA 6 Remote Play lag: check your network 📶 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 lagging on PS Remote Play? These are the checks PlayStation lists:\n\n1. Pause downloads running on other devices on your Wi-Fi.\n2. Use 5 GHz Wi-Fi. On a PC or Mac, try a wired connection.\n3. Connect the PS5 with a LAN cable: PlayStation recommends it.\n4. Speed: at least 5 Mbps up and down, 15 Mbps recommended. Test it on the PS5 in Settings > Network > Connection Status > Test Internet Connection.\n\nIn the PC and Mac app you can also change the resolution in Settings.\n\nSources: PlayStation (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "What speed do you get on Remote Play? 👇",
+ "short_pinned_comment_es": "¿Qué velocidad tienes en Remote Play? 👇",
+ "tags": [
+  "GTA 6 Remote Play lag",
+  "PS5 Remote Play lag",
+  "GTA 6 Remote Play",
+  "GTA 6 lag",
+  "PS Remote Play 5 GHz",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 con lag en Remote Play: prueba esto primero 📶 #GTA6",
+  "title_options": [
+   "GTA 6 con lag en Remote Play: prueba esto primero 📶 #GTA6",
+   "Remote Play con lag en GTA 6: revisa tu red",
+   "GTA 6 Remote Play: 4 cosas contra el lag"
+  ],
+  "description": "¿GTA 6 va con lag en Remote Play (Uso a distancia)? Esto es lo que PlayStation dice que revises:\n\n1. Pausa las descargas de otros dispositivos conectados a tu Wi-Fi.\n2. Usa Wi-Fi de 5 GHz. En PC o Mac, prueba con cable.\n3. Conecta la PS5 con cable LAN: PlayStation lo recomienda.\n4. Velocidad: mínimo 5 Mbps de subida y bajada, y 15 Mbps recomendados. Pruébala en la PS5: Configuración > Red > Estado de conexión > Probar conexión a Internet.\n\nEn la app de PC y Mac también puedes cambiar la resolución en Configuración.\n\nFuentes: PlayStation (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "GTA 6 Remote Play lag",
+   "Uso a distancia PS5 lag",
+   "GTA 6 lag",
+   "Remote Play PS5",
+   "GTA 6 Remote Play",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/",
+  "https://www.playstation.com/es-mx/support/games/ps4-remote-play-connection-troubleshooting/",
+  "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/",
+  "https://www.playstation.com/es-mx/accessories/dualsense-wireless-controller/",
+  "https://www.playstation.com/en-us/support/hardware/psportal-troubleshooting/",
+  "https://www.playstation.com/es-mx/support/hardware/psportal-troubleshooting/",
+  "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+  "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. PlayStation's own checks; never called a fix.",
+ "proposal_id": "dec26-followups:gta6-remote-play-lag-ps5",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "GTA 6 supports PS Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Remote Play"
+   ],
+   "keywords_es": [
+    "Remote Play"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Remote Play supported",
+     "quote": "Remote Play supported",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "a4c4f0334a574cb9",
+      "q": "ae72fc83f715",
+      "fetched": "2026-12-26T10:31:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Compatible con el Uso a distancia",
+     "quote": "Compatible con el Uso a distancia",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e0e135202bafbf2e",
+      "q": "485cbc03e7bd",
+      "fetched": "2026-12-25T16:40:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pause downloads on other devices",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pause downloads"
+   ],
+   "keywords_es": [
+    "Pausa las descargas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Pause any downloads running on other devices connected to your Wi-Fi.",
+     "quote": "Pause any downloads running on other devices connected to your Wi-Fi.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "9ff4f9fe4e6a9a59",
+      "q": "75754c7504b9",
+      "fetched": "2026-12-26T18:34:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Pausa cualquier descarga que se esté ejecutando en dispositivos conectados a tu red de Wi-Fi.",
+     "quote": "Pausa cualquier descarga que se esté ejecutando en dispositivos conectados a tu red de Wi-Fi.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "91c518df8a74f4cc",
+      "q": "b711defe8049",
+      "fetched": "2026-12-26T18:31:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Use 5 GHz Wi-Fi, or a cable on a PC or Mac",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "five gigahertz"
+   ],
+   "keywords_es": [
+    "cinco gigahertz"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Use a 5GHz Wi-Fi to connect your device to the internet. On your PC or Mac, try using a wired connection if possible.",
+     "quote": "Use a 5GHz Wi-Fi to connect your device to the internet. On your PC or Mac, try using a wired connection if possible.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "9ff4f9fe4e6a9a59",
+      "q": "3fa9e5bc5f35",
+      "fetched": "2026-12-26T18:34:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Utiliza una red de Wi-Fi de 5 GHz para conectar tu dispositivo a Internet. En tu PC o Mac, intenta utilizar una conexión por cable si es posible.",
+     "quote": "Utiliza una red de Wi-Fi de 5 GHz para conectar tu dispositivo a Internet. En tu PC o Mac, intenta utilizar una conexión por cable si es posible.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "91c518df8a74f4cc",
+      "q": "e78146200b74",
+      "fetched": "2026-12-26T18:31:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PlayStation recommends a wired PS5",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "a cable for the PS5"
+   ],
+   "keywords_es": [
+    "cable para la PS5"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/accessories/dualsense-wireless-controller/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "A PS4 or PS5 console with a wired connection via a LAN cable is recommended.",
+     "quote": "A PS4 or PS5 console with a wired connection via a LAN cable is recommended.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "00efdaa6325035bf",
+      "q": "7831fa26689c",
+      "fetched": "2026-12-24T05:15:19Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/accessories/dualsense-wireless-controller/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Se recomienda una consola PS4 o PS5 con conexión por cable LAN.",
+     "quote": "Se recomienda una consola PS4 o PS5 con conexión por cable LAN.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "23037cf2f73fe858",
+      "q": "10e78f8e4221",
+      "fetched": "2026-12-26T18:29:02Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/psportal-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "For Remote Play connections, try using a wired connection for your PS5® console.",
+     "quote": "For Remote Play connections, try using a wired connection for your PS5® console.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "8cd8b0f5b686b273",
+      "q": "de88995bc211",
+      "fetched": "2026-12-26T18:34:56Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/psportal-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "En el caso de las conexiones al Uso a distancia, intenta usar una conexión por cable para tu consola PS5®.",
+     "quote": "En el caso de las conexiones al Uso a distancia, intenta usar una conexión por cable para tu consola PS5®.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "58e1f72ac1f3b5aa",
+      "q": "c7ae73507741",
+      "fetched": "2026-12-26T18:34:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "5 Mbps up and down minimum, 15 Mbps recommended",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "five megabits",
+    "fifteen"
+   ],
+   "keywords_es": [
+    "cinco megas",
+    "quince"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "The minimum required connection speed for Remote Play is 5Mbps for both upload and download. For best performance, we recommend a high-speed connection with upload and download speeds of at least 15 Mbps.",
+     "quote": "The minimum required connection speed for Remote Play is 5Mbps for both upload and download. For best performance, we recommend a high-speed connection with upload and download speeds of at least 15 Mbps.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "9ff4f9fe4e6a9a59",
+      "q": "ac28db223326",
+      "fetched": "2026-12-26T18:34:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "recomendamos una conexión de alta velocidad con velocidades de carga y descarga de al menos 15 Mbps",
+     "quote": "recomendamos una conexión de alta velocidad con velocidades de carga y descarga de al menos 15 Mbps",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "91c518df8a74f4cc",
+      "q": "618539abfa9b",
+      "fetched": "2026-12-26T18:31:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Test it on the PS5: Settings > Network > Connection Status > Test Internet Connection (card note and description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Select Test Internet Connection",
+     "quote": "Select Test Internet Connection",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "9ff4f9fe4e6a9a59",
+      "q": "2e55c181ee75",
+      "fetched": "2026-12-26T18:34:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Selecciona Probar conexión a Internet",
+     "quote": "Selecciona Probar conexión a Internet",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "91c518df8a74f4cc",
+      "q": "bf493f4cad67",
+      "fetched": "2026-12-26T18:31:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The PC and Mac app has a resolution setting (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "you can configure video quality settings for Remote Play such as resolution",
+     "quote": "you can configure video quality settings for Remote Play such as resolution",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6158b3d07956bb42",
+      "q": "13535fe01173",
+      "fetched": "2026-12-24T09:39:52Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "puedes ajustar la configuración de calidad de video para el Uso a distancia",
+     "quote": "puedes ajustar la configuración de calidad de video para el Uso a distancia",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f43908072ea094f5",
+      "q": "f5d6f98a8616",
+      "fetched": "2026-12-24T09:39:53Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "REMOTE PLAY LAG?",
+   "text": "For GTA 6 Remote Play lag, check your network first.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "REMOTE PLAY LAG?",
+     "CHECK YOUR NETWORK"
+    ],
+    "pink": [
+     "CHECK YOUR NETWORK"
+    ],
+    "seed": 6449,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "REVISA TU RED",
+   "text_es": "Si GTA 6 tiene lag con Remote Play, primero revisa tu red.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LAG EN REMOTE PLAY?",
+     "REVISA TU RED"
+    ],
+    "pink": [
+     "REVISA TU RED"
+    ],
+    "seed": 6449,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   },
+   "say_es": "Si GTA 6 tiene lag con Rimóut Pley, primero revisa tu red."
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Pause downloads on your other devices.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Pause downloads",
+    "sub": "on your other devices",
+    "seed": 6450,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "src": "PlayStation Support"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Pausa las descargas en tus otros dispositivos.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Pausa las descargas",
+    "sub": "en tus otros dispositivos",
+    "seed": 6450,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es",
+    "src": "PlayStation Support"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Use five gigahertz Wi-Fi, or a network cable for your PC.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "5 GHz Wi-Fi",
+    "sub": "PC or Mac: try a cable",
+    "seed": 6451,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Usa Wi-Fi de cinco gigahertz, o conecta la PC por cable.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Wi-Fi de 5 GHz",
+    "sub": "PC o Mac: prueba con cable",
+    "seed": 6451,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "PlayStation recommends a cable for the PS5 too.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Cable the PS5 too",
+    "sub": "PlayStation recommends it",
+    "seed": 6452,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "PlayStation también recomienda cable para la PS5.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Cable para la PS5",
+    "sub": "lo recomienda PlayStation",
+    "seed": 6452,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SPEED",
+   "text": "It asks for five megabits up and down, and recommends fifteen.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "title": "SPEED, UP AND DOWN",
+    "items": [
+     [
+      "Minimum",
+      "5 Mbps"
+     ],
+     [
+      "Recommended",
+      "15 Mbps"
+     ]
+    ],
+    "note": "Test it on PS5: Settings > Network > Connection Status",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "src": "PlayStation"
+   },
+   "headline_es": "VELOCIDAD",
+   "text_es": "Pide cinco megas para subir y para bajar, y recomienda quince.",
+   "chart_es": {
+    "type": "list",
+    "title": "SUBIDA Y BAJADA",
+    "items": [
+     [
+      "Mínimo",
+      "5 Mbps"
+     ],
+     [
+      "Recomendado",
+      "15 Mbps"
+     ]
+    ],
+    "note": "Pruébala en PS5: Configuración > Red > Estado de conexión",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "src": "PlayStation",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "YOUR SPEED? TELL ME",
+   "text": "What speed do you get? Tell me.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR SPEED?",
+     "TELL ME"
+    ],
+    "pink": [
+     "TELL ME"
+    ],
+    "seed": 6453,
+    "bg": "vice"
+   },
+   "headline_es": "¿TU VELOCIDAD? COMENTA",
+   "text_es": "¿Qué velocidad tienes? Comenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU VELOCIDAD?",
+     "COMENTA"
+    ],
+    "pink": [
+     "COMENTA"
+    ],
+    "seed": 6453,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

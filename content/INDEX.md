@@ -26,6 +26,18 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-xbox-remote-play-test | Short | GTA 6 Remote Play on Xbox: run this test first | - |
+| ? | gta6-workout-together-how | Short | GTA 6 workout together: train one, both gain | - |
+| ? | gta6-workout-buttons-how | Short | How to work out in GTA 6: let go slowly | - |
+| ? | gta6-remote-play-lag-ps5 | Short | GTA 6 Remote Play lag on PS5? Try these first | - |
+| ? | gta6-ps4-stream-from-ps5 | Short | GTA 6 on PS4: stream it from your own PS5 | - |
+| ? | gta6-play-away-from-home-ps5 | Short | GTA 6 away from home: set up your PS5 first | - |
+| ? | gta6-motel-gym-where | Short | GTA 6 Chapter 2 gym: look by the motel pool | - |
+| ? | gta6-lucia-nails-where | Short | How to change Lucia's nails in GTA 6 | - |
+| ? | gta6-lose-weight-how | Short | How to lose weight in GTA 6 | - |
+| ? | gta6-lose-muscle-how | Short | How to lose muscle in GTA 6 (or keep it) | - |
+| ? | gta6-full-beard-where | Short | How to get a full beard in GTA 6 | - |
+| ? | gta6-braids-where | Short | How to get braids in GTA 6: where to go | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |

@@ -1,0 +1,451 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-workout-together-how",
+ "title": "GTA 6 workout together: train one, both gain",
+ "first_frame": "Our lettering 'ONE WORKOUT / TRAINS BOTH' on a GTA 6 picture",
+ "short_title": "GTA 6 workout together: train one, both gain 💪 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 workout together: train one, both gain 💪 #GTA6 #Shorts",
+  "GTA 6 gym trick: one workout trains both 💪 #GTA6 #Shorts",
+  "How to work out together in GTA 6 💪 #GTA6 #Shorts"
+ ],
+ "short_description": "How to work out together in GTA 6: once you can switch between Jason and Lucia (partway through Chapter 2), bring your partner along to a gym. While you train with one, the other completes the workout too.\n\nThe Personal Best trophy or achievement needs maximum Strength on both characters, so this saves you half the sessions.\n\nAll nine gyms and their prices: vicereplay.com/guides/gta-6-gyms\n\nSources: PowerPyx, XboxPlay, GTABase, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you know this one? Comment yes 👇",
+ "short_pinned_comment_es": "¿Lo sabías? Comenta que sí 👇",
+ "tags": [
+  "GTA 6 workout together",
+  "GTA 6 gym",
+  "GTA 6 Personal Best trophy",
+  "GTA 6 max strength",
+  "GTA 6 Jason and Lucia gym",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Entrenar juntos en GTA 6: entrena uno, mejoran los dos 💪 #GTA6",
+  "title_options": [
+   "Entrenar juntos en GTA 6: entrena uno, mejoran los dos 💪 #GTA6",
+   "Truco del gimnasio en GTA 6: entrena uno, mejoran dos",
+   "Cómo entrenar juntos a Jason y Lucia en GTA 6"
+  ],
+  "description": "Cómo entrenar juntos en GTA 6: cuando ya puedes cambiar entre Jason y Lucia (durante el capítulo 2), lleva a tu pareja al gimnasio. Mientras entrenas con uno, el otro también completa el entrenamiento.\n\nEl trofeo o logro Personal Best pide la fuerza al máximo en los dos, así que te ahorras la mitad de las sesiones.\n\nLos nueve gimnasios y sus precios: vicereplay.com/es/guias/gimnasios-gta-6\n\nFuentes: PowerPyx, XboxPlay, GTABase, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "entrenar juntos GTA 6",
+   "gimnasio GTA 6",
+   "trofeo Personal Best GTA 6",
+   "fuerza al máximo GTA 6",
+   "trucos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-heal-amp-regenerate-health-fast-all-ways-77420",
+  "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+  "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+  "https://game8.co/games/GTA-6/archives/638536"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Gyms only (no source covers home or motel equipment). Left out: whether one membership covers both (guides disagree), the mission name.",
+ "proposal_id": "dec26-followups:gta6-workout-together-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "At a gym with your partner along, training one completes the other's workout too",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "bring your partner",
+    "finishes the workout too"
+   ],
+   "keywords_es": [
+    "lleva a tu pareja",
+    "también completa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "while you work out with one character, the other automatically finishes their workout",
+     "quote": "while you work out with one character, the other automatically finishes their workout",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "f130502d710a",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-heal-amp-regenerate-health-fast-all-ways-77420",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "bringing both Jason and Lucia to a gym together trains both characters simultaneously regardless of which protagonist you are actively controlling",
+     "quote": "bringing both Jason and Lucia to a gym together trains both characters simultaneously regardless of which protagonist you are actively controlling",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "58a9b311b1233044",
+      "q": "cd44cf51d047",
+      "fetched": "2026-12-26T18:19:26Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "with your partner along: training one trains the other too",
+     "quote": "with your partner along: training one trains the other too",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "df653673f4d90a13",
+      "q": "dc5dd555fb33",
+      "fetched": "2026-12-26T18:19:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It opens in Chapter 2, once you can switch between both characters",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 2"
+   ],
+   "keywords_es": [
+    "capítulo dos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can only start doing this after Chapter 2 – Main Mission: Coffee Break",
+     "quote": "You can only start doing this after Chapter 2 – Main Mission: Coffee Break",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "403e0a9213ed6c15",
+      "q": "ca150969280e",
+      "fetched": "2026-12-26T18:19:58Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638536",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can get it as early as Chapter 2 once you gain access to both Jason and Lucia",
+     "quote": "you can get it as early as Chapter 2 once you gain access to both Jason and Lucia",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "67aacfbc1dd8a51a",
+      "q": "d240921a5902",
+      "fetched": "2026-12-26T18:19:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Maximum Strength on both unlocks Personal Best, a hidden trophy",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hidden trophy"
+   ],
+   "keywords_es": [
+    "trofeo oculto"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638536",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Personal Best (Hidden) 5 Have both Jason and Lucia at max strength",
+     "quote": "Personal Best (Hidden) 5 Have both Jason and Lucia at max strength",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "67aacfbc1dd8a51a",
+      "q": "b90e50ca4332",
+      "fetched": "2026-12-26T18:19:28Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-grand-theft-auto-vi-trophy-guide-roadmap/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This is unlocked by having maximum strength with both characters Jason & Lucia at the same time",
+     "quote": "This is unlocked by having maximum strength with both characters Jason & Lucia at the same time",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "403e0a9213ed6c15",
+      "q": "095b0b507c88",
+      "fetched": "2026-12-26T18:19:58Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-achievements-trophies-list-ps5-xbox-series",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Max out Strength for both Jason and Lucia",
+     "quote": "Max out Strength for both Jason and Lucia",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "df653673f4d90a13",
+      "q": "073a6be03add",
+      "fetched": "2026-12-26T18:19:26Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "ONE WORKOUT TRAINS BOTH",
+   "text": "One GTA 6 gym workout can train both characters.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE WORKOUT",
+     "TRAINS BOTH"
+    ],
+    "pink": [
+     "TRAINS BOTH"
+    ],
+    "seed": 6425,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "headline_es": "ENTRENA UNO",
+   "text_es": "En GTA 6, un entrenamiento en el gimnasio puede mejorar a los dos personajes.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRENA UNO",
+     "MEJORAN LOS DOS"
+    ],
+    "pink": [
+     "MEJORAN LOS DOS"
+    ],
+    "seed": 6425,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "First, play into Chapter 2, until you can switch between Jason and Lucia.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Play into Chapter 2",
+    "sub": "until you can switch characters",
+    "seed": 6426,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "src": "PowerPyx · XboxPlay · GTABase"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Primero avanza en el capítulo dos hasta que puedas cambiar entre Jason y Lucia.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Avanza en el capítulo 2",
+    "sub": "hasta poder cambiar de personaje",
+    "seed": 6426,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es",
+    "src": "PowerPyx · XboxPlay · GTABase"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Then bring your partner to a gym.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Bring your partner",
+    "sub": "to a gym",
+    "seed": 6427,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Luego lleva a tu pareja a un gimnasio.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Lleva a tu pareja",
+    "sub": "al gimnasio",
+    "seed": 6427,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Train with one. The other finishes the workout too.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Train with one",
+    "sub": "the other finishes too",
+    "seed": 6428,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Entrena con uno, y el otro también completa el entrenamiento.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Entrena con uno",
+    "sub": "el otro también termina",
+    "seed": 6428,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "MAX BOTH HIDDEN TROPHY",
+   "text": "Max Strength on both, and you get a hidden trophy.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MAX BOTH",
+     "HIDDEN TROPHY"
+    ],
+    "pink": [
+     "HIDDEN TROPHY"
+    ],
+    "seed": 6429,
+    "bg": "vice"
+   },
+   "headline_es": "AL MÁXIMO LOS DOS",
+   "text_es": "Con la fuerza al máximo en los dos, ganas un trofeo oculto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AL MÁXIMO LOS DOS",
+     "TROFEO OCULTO"
+    ],
+    "pink": [
+     "TROFEO OCULTO"
+    ],
+    "seed": 6429,
+    "bg": "vice",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID YOU KNOW?",
+   "text": "Did you know? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU KNOW?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6430,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿LO SABÍAS?",
+   "text_es": "¿Lo sabías? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO SABÍAS?",
+     "COMENTA QUE SÍ"
+    ],
+    "pink": [
+     "COMENTA QUE SÍ"
+    ],
+    "seed": 6430,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2,
+ "guide": "gta-6-gyms",
+ "site_target": "/guides/gta-6-gyms/",
+ "site_target_es": "/es/guias/gimnasios-gta-6/"
+}

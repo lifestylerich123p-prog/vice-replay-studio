@@ -1,0 +1,607 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "confirmed",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-ps4-stream-from-ps5",
+ "title": "GTA 6 on PS4: stream it from your own PS5",
+ "first_frame": "Our lettering 'NO PS4 VERSION / STREAM YOUR PS5' on a GTA 6 picture",
+ "short_title": "GTA 6 on PS4: stream it from your own PS5 🎮 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 on PS4: stream it from your own PS5 🎮 #GTA6 #Shorts",
+  "Can you play GTA 6 on PS4? Only like this 🎮 #GTA6 #Shorts",
+  "GTA 6 PS4: use your PS5 with Remote Play 🎮 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 has no PS4 version, and PlayStation says it won't get one. What a PS4 can do is show the game while your own PS5 runs it.\n\n1. On the PS5: Settings > System > Remote Play > Enable Remote Play.\n2. Use the same account for PlayStation on both consoles. PlayStation describes this over a home broadband wired network, with the latest system software. Its page mentions the DualSense controller; we have not tested which controllers work.\n3. On the PS4, open the app called \"PS5 Remote Play\".\n\nYou still need your own PS5 and GTA 6 on it.\n\nSources: PlayStation (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Still using your PS4? Comment yes 👇",
+ "short_pinned_comment_es": "¿Todavía usas tu PS4? Comenta que sí 👇",
+ "tags": [
+  "GTA 6 PS4",
+  "can you play GTA 6 on PS4",
+  "GTA 6 Remote Play",
+  "PS5 Remote Play PS4",
+  "GTA 6 stream to PS4",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 en PS4: solo con tu propia PS5 🎮 #GTA6",
+  "title_options": [
+   "GTA 6 en PS4: solo con tu propia PS5 🎮 #GTA6",
+   "¿GTA 6 en PS4? Solo así",
+   "GTA 6 PS4: usa tu PS5 con Uso a distancia"
+  ],
+  "description": "GTA 6 no tiene versión de PS4, y PlayStation dice que no estará disponible para esa consola. Lo que sí puede hacer una PS4 es mostrar el juego mientras tu propia PS5 lo ejecuta.\n\n1. En la PS5: Configuración > Sistema > Uso a distancia > Activar el Uso a distancia.\n2. Usa la misma cuenta de PlayStation en las dos consolas. PlayStation lo describe con una red cableada en casa y el software del sistema más reciente. Su página menciona el control DualSense; no hemos probado qué controles funcionan.\n3. En la PS4, abre la aplicación \"PS5 Remote Play\".\n\nIgual necesitas tu propia PS5 con GTA 6.\n\nFuentes: PlayStation (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "GTA 6 PS4",
+   "se puede jugar GTA 6 en PS4",
+   "Uso a distancia GTA 6",
+   "PS5 Remote Play PS4",
+   "GTA 6 Remote Play",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/en-us/remote-play/",
+  "https://www.playstation.com/es-mx/remote-play/",
+  "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+  "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. PlayStation's own pages. Left out: which controller works (its pages disagree), a spare TV use, whether Wi-Fi works.",
+ "proposal_id": "dec26-followups:gta6-ps4-stream-from-ps5",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "There is no PS4 version of GTA 6",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no GTA 6 for PS4"
+   ],
+   "keywords_es": [
+    "No hay GTA 6 para PS4"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "It will not be available for PlayStation 4 consoles.",
+     "quote": "It will not be available for PlayStation 4 consoles.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "a4c4f0334a574cb9",
+      "q": "cf82056d9a52",
+      "fetched": "2026-12-26T10:31:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "No estará disponible para consolas PlayStation 4.",
+     "quote": "No estará disponible para consolas PlayStation 4.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e0e135202bafbf2e",
+      "q": "3d507d4a534a",
+      "fetched": "2026-12-25T16:40:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 6 supports PS Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Remote Play"
+   ],
+   "keywords_es": [
+    "Uso a distancia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Remote Play supported",
+     "quote": "Remote Play supported",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "a4c4f0334a574cb9",
+      "q": "ae72fc83f715",
+      "fetched": "2026-12-26T10:31:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Compatible con el Uso a distancia",
+     "quote": "Compatible con el Uso a distancia",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e0e135202bafbf2e",
+      "q": "485cbc03e7bd",
+      "fetched": "2026-12-25T16:40:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A PS5 can stream its games to a PS4 over a home wired network",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "streamed from your own PS5",
+    "home wired network"
+   ],
+   "keywords_es": [
+    "desde tu propia PS5",
+    "red por cable"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Stream your PS5 games to another PS5 or PS4 console",
+     "quote": "Stream your PS5 games to another PS5 or PS4 console",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eaa4308ce5dfc6b3",
+      "q": "5cddf824667d",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Transmite tus juegos de PS5 a otra consola PS5 o PS4",
+     "quote": "Transmite tus juegos de PS5 a otra consola PS5 o PS4",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "451aa293e8eb4fdf",
+      "q": "5ba28ee54fdf",
+      "fetched": "2026-12-24T09:39:56Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "via a home broadband wired network",
+     "quote": "via a home broadband wired network",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eaa4308ce5dfc6b3",
+      "q": "e9e81489d1e1",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "mediante una red cableada de banda ancha doméstica",
+     "quote": "mediante una red cableada de banda ancha doméstica",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "451aa293e8eb4fdf",
+      "q": "3b983c1d4c94",
+      "fetched": "2026-12-24T09:39:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Both consoles need the same PlayStation account",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "same account"
+   ],
+   "keywords_es": [
+    "misma cuenta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "The same account for PlayStation is required to connect both consoles.",
+     "quote": "The same account for PlayStation is required to connect both consoles.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eaa4308ce5dfc6b3",
+      "q": "e3c02b16fb25",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Se requiere la misma cuenta de PlayStation para conectar ambas consolas.",
+     "quote": "Se requiere la misma cuenta de PlayStation para conectar ambas consolas.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "451aa293e8eb4fdf",
+      "q": "096c2944c059",
+      "fetched": "2026-12-24T09:39:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The PS4 app is called PS5 Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS5 Remote Play"
+   ],
+   "keywords_es": [
+    "PS5 Remote Play"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "application on your PS4 screen",
+     "quote": "application on your PS4 screen",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "eaa4308ce5dfc6b3",
+      "q": "3d5d5e2e543a",
+      "fetched": "2026-12-24T09:39:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/remote-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Encontrarás la aplicación PS5 Remote Play en la pantalla de tu PS4.",
+     "quote": "Encontrarás la aplicación PS5 Remote Play en la pantalla de tu PS4.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "451aa293e8eb4fdf",
+      "q": "4ffa2dbce8a6",
+      "fetched": "2026-12-24T09:39:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 step: Settings > System > Remote Play > Enable Remote Play",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings, System, Remote Play"
+   ],
+   "keywords_es": [
+    "Configuración, Sistema, Uso a distancia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "From the home screen, select Settings > System > Remote Play , and then turn on Enable Remote Play",
+     "quote": "From the home screen, select Settings > System > Remote Play , and then turn on Enable Remote Play",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "6158b3d07956bb42",
+      "q": "dedb3565be7e",
+      "fetched": "2026-12-24T09:39:52Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/games/playstation-remote-play-on-pc-and-mac/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "selecciona Configuración > Sistema > Uso a distancia y, luego, habilita Activar el Uso a distancia",
+     "quote": "selecciona Configuración > Sistema > Uso a distancia y, luego, habilita Activar el Uso a distancia",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f43908072ea094f5",
+      "q": "71f79180c2b4",
+      "fetched": "2026-12-24T09:39:53Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "NO PS4 VERSION",
+   "text": "There's no GTA 6 for PS4.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO PS4 VERSION",
+     "STREAM YOUR PS5"
+    ],
+    "pink": [
+     "STREAM YOUR PS5"
+    ],
+    "seed": 6443,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "NO ESTÁ EN PS4",
+   "text_es": "No hay GTA 6 para PS4.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO ESTÁ EN PS4",
+     "SOLO CON TU PS5"
+    ],
+    "pink": [
+     "SOLO CON TU PS5"
+    ],
+    "seed": 6443,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR PS4 CAN SHOW IT",
+   "text": "But your PS4 can show it, streamed from your own PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR PS4",
+     "CAN SHOW IT"
+    ],
+    "pink": [
+     "CAN SHOW IT"
+    ],
+    "seed": 6444,
+    "sub": "from your own PS5",
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "TU PS4 PUEDE MOSTRARLO",
+   "text_es": "Pero tu PS4 puede mostrarlo desde tu propia PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU PS4",
+     "PUEDE MOSTRARLO"
+    ],
+    "pink": [
+     "PUEDE MOSTRARLO"
+    ],
+    "seed": 6444,
+    "sub": "desde tu propia PS5",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "On the PS5: Settings, System, Remote Play, turn it on.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "PS5: Remote Play on",
+    "sub": "Settings > System > Remote Play",
+    "seed": 6445,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "src": "PlayStation"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "En la PS5: Configuración, Sistema, Uso a distancia, actívalo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "PS5: Uso a distancia",
+    "sub": "Configuración > Sistema > Uso a distancia",
+    "seed": 6445,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es",
+    "src": "PlayStation"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Use the same account on both. PlayStation says to use your home wired network.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Same account on both",
+    "sub": "over your home wired network",
+    "seed": 6446,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Usa la misma cuenta en las dos consolas. PlayStation dice que uses la red por cable de tu casa.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "La misma cuenta",
+    "sub": "con la red por cable de casa",
+    "seed": 6446,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Then, on the PS4, open the app called PS5 Remote Play.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "PS4: PS5 Remote Play",
+    "sub": "the app's name on PS4",
+    "seed": 6447,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Y en la PS4, abre la app PS5 Remote Play.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "PS4: PS5 Remote Play",
+    "sub": "así se llama la app en la PS4",
+    "seed": 6447,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true,
+   "say_es": "Y en la PS4, abre la app PS5 Rimóut Pley."
+  },
+  {
+   "headline": "STILL ON PS4?",
+   "text": "Still using your PS4? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STILL ON PS4?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6448,
+    "bg": "vice"
+   },
+   "headline_es": "¿SIGUES EN PS4?",
+   "text_es": "¿Todavía usas tu PS4? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIGUES EN PS4?",
+     "COMENTA QUE SÍ"
+    ],
+    "pink": [
+     "COMENTA QUE SÍ"
+    ],
+    "seed": 6448,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

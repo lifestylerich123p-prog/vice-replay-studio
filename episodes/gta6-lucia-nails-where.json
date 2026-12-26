@@ -1,0 +1,658 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-lucia-nails-where",
+ "title": "How to change Lucia's nails in GTA 6",
+ "first_frame": "Our lettering 'LUCIA'S NAILS / BEAUTY SALONS' on a GTA 6 picture; the official map card with Rockridge comes second",
+ "short_title": "How to change Lucia's nails in GTA 6 💅 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to change Lucia's nails in GTA 6 💅 #GTA6 #Shorts",
+  "GTA 6 nail salon locations for Lucia 💅 #GTA6 #Shorts",
+  "Where to do Lucia's nails in GTA 6 💅 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to change Lucia's nails in GTA 6: only salons with nail service do it, and those are the beauty salons.\n\n📍 Map Spot #62 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Salon Belle, in Rockridge (Vice City)\n2. Hair By Clair, in Capri\n3. A Better You, in Belville\n\nThe same three do her makeup. Guides list eight beauty salons in total, one of them for the Ultimate Edition only (Sara's Unisex Salon). Barnacle Beauties, in Key Lento, does hair and makeup but has no nail service listed.\n\nOn the in-game map, Game8 says salons with nail service show a nail polish icon under Features.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, Game8, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which nail color did you pick for Lucia? 👇",
+ "short_pinned_comment_es": "¿Qué color de uñas le pusiste a Lucia? 👇",
+ "tags": [
+  "GTA 6 Lucia nails",
+  "GTA 6 nail salon",
+  "how to change Lucia's nails GTA 6",
+  "GTA 6 beauty salon",
+  "GTA 6 Salon Belle",
+  "GTA 6 makeup",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo cambiarle las uñas a Lucia en GTA 6 💅 #GTA6",
+  "title_options": [
+   "Cómo cambiarle las uñas a Lucia en GTA 6 💅 #GTA6",
+   "Dónde hacerle las uñas a Lucia en GTA 6",
+   "Salones de uñas en GTA 6: tres ubicaciones"
+  ],
+  "description": "Dónde cambiarle las uñas a Lucia en GTA 6: solo en los salones que tienen ese servicio, que son los salones de belleza.\n\n📍 Lugar #84 de nuestra serie del mapa de GTA 6.\n\n1. Salon Belle, en Rockridge (Vice City)\n2. Hair By Clair, en Capri\n3. A Better You, en Belville\n\nEsos tres también cambian el maquillaje. Las guías cuentan ocho salones de belleza, uno de ellos solo para la Ultimate Edition (Sara's Unisex Salon). Barnacle Beauties, en Key Lento, hace cortes de pelo y maquillaje, pero no aparece con servicio de uñas.\n\nEn el mapa del juego, según Game8, los salones con servicio de uñas muestran un icono de esmalte al ver el lugar.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, Game8, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "uñas Lucia GTA 6",
+   "cómo cambiar las uñas a Lucia en GTA 6",
+   "salón de uñas GTA 6",
+   "salón de belleza GTA 6",
+   "maquillaje GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=haircut",
+  "https://game8.co/games/GTA-6/archives/641961",
+  "https://game8.co/games/GTA-6/archives/648092",
+  "https://game8.co/games/GTA-6/archives/648242",
+  "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: prices, design counts, the steps inside the shop (no readable guide describes them).",
+ "proposal_id": "dec26-followups:gta6-lucia-nails-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Lucia's nails are changed at beauty salons",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "beauty salon"
+   ],
+   "keywords_es": [
+    "salones de belleza"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "In Beauty Salons, Lucia can also change the color of her nails and makeup.",
+     "quote": "In Beauty Salons, Lucia can also change the color of her nails and makeup.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "3abcc7820c6ecd98",
+      "q": "ef1eb315d98a",
+      "fetched": "2026-12-24T08:25:26Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "in beauty salons Lucia can also change her make-up and nail color",
+     "quote": "in beauty salons Lucia can also change her make-up and nail color",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89b31c1e75444112",
+      "q": "6fc8e1a3cecb",
+      "fetched": "2026-12-24T08:25:58Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641961",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "head to a salon that offers nail services",
+     "quote": "head to a salon that offers nail services",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b2a0fba00176d18e",
+      "q": "54c5b1cc9cea",
+      "fetched": "2026-12-24T20:36:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Salon Belle in Rockridge does nails and makeup",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Salon Belle"
+   ],
+   "keywords_es": [
+    "Salon Belle"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648092",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Salon Belle ・ Haircuts (Both) ・ Nails (Lucia) ・ Makeup (Lucia)",
+     "quote": "Salon Belle ・ Haircuts (Both) ・ Nails (Lucia) ・ Makeup (Lucia)",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "93626e7339fb93ce",
+      "q": "874accc3cb70",
+      "fetched": "2026-12-24T20:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "#9 – Salon Belle (Beauty Salon)",
+     "quote": "#9 – Salon Belle (Beauty Salon)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "3abcc7820c6ecd98",
+      "q": "86ad89b42bed",
+      "fetched": "2026-12-24T08:25:26Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648242",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Salon Belle is a beauty salon located in Rockridge, Vice City",
+     "quote": "Salon Belle is a beauty salon located in Rockridge, Vice City",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "b071ab6069c318be",
+      "q": "b5ee62eec3fd",
+      "fetched": "2026-12-26T18:34:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hair By Clair in Capri does nails and makeup",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Hair By Clair"
+   ],
+   "keywords_es": [
+    "Hair By Clair"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648092",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Hair By Clair ・ Haircuts (Both) ・ Creative Hairstyles (Jason) ・ Nails (Lucia) ・ Makeup (Lucia)",
+     "quote": "Hair By Clair ・ Haircuts (Both) ・ Creative Hairstyles (Jason) ・ Nails (Lucia) ・ Makeup (Lucia)",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "93626e7339fb93ce",
+      "q": "e7e3dc164765",
+      "fetched": "2026-12-24T20:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "#3 – Hair By Clair (Beauty Salon)",
+     "quote": "#3 – Hair By Clair (Beauty Salon)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "3abcc7820c6ecd98",
+      "q": "b70fb5b8e396",
+      "fetched": "2026-12-24T08:25:26Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Hair By Clair Capri Luxury beauty salon for timeless cuts and sophisticated styling.",
+     "quote": "Hair By Clair Capri Luxury beauty salon for timeless cuts and sophisticated styling.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89b31c1e75444112",
+      "q": "e83699a4eab8",
+      "fetched": "2026-12-24T08:25:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A Better You in Belville does nails and makeup",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "A Better You"
+   ],
+   "keywords_es": [
+    "A Better You"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648092",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "A Better You ・ Haircuts (Both) ・ Nails (Lucia) ・ Makeup (Lucia)",
+     "quote": "A Better You ・ Haircuts (Both) ・ Nails (Lucia) ・ Makeup (Lucia)",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "93626e7339fb93ce",
+      "q": "e2ac2309a89d",
+      "fetched": "2026-12-24T20:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "#16 – A Better You (Beauty Salon)",
+     "quote": "#16 – A Better You (Beauty Salon)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "3abcc7820c6ecd98",
+      "q": "731d2118ebe8",
+      "fetched": "2026-12-24T08:25:26Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "A Better You Hair and beauty salon in Belville.",
+     "quote": "A Better You Hair and beauty salon in Belville.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b63f9341fd60d224",
+      "q": "4bb173a021fe",
+      "fetched": "2026-12-24T08:25:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Barnacle Beauties in Key Lento does hair and makeup, not nails",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Barnacle Beauties"
+   ],
+   "keywords_es": [
+    "Barnacle Beauties"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648092",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Barnacle Beauties ・ Haircuts (Both) ・ Makeup (Lucia)",
+     "quote": "Barnacle Beauties ・ Haircuts (Both) ・ Makeup (Lucia)",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "93626e7339fb93ce",
+      "q": "c85fd10f744c",
+      "fetched": "2026-12-24T20:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-hair-beauty-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "#1 – Barnacle Beauties (Unisex)",
+     "quote": "#1 – Barnacle Beauties (Unisex)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "3abcc7820c6ecd98",
+      "q": "907810073c6b",
+      "fetched": "2026-12-24T08:25:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Game8: salons with nail service show a nail polish icon (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641961",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Salons with this service will have a nail polish icon under Features when viewing the location.",
+     "quote": "Salons with this service will have a nail polish icon under Features when viewing the location.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b2a0fba00176d18e",
+      "q": "6205bbb4e09b",
+      "fetched": "2026-12-24T20:36:11Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "LUCIA'S NAILS",
+   "text": "Beauty salons do Lucia's nails in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LUCIA'S NAILS",
+     "BEAUTY SALONS"
+    ],
+    "pink": [
+     "BEAUTY SALONS"
+    ],
+    "seed": 6406
+   },
+   "headline_es": "UÑAS DE LUCIA",
+   "text_es": "En GTA 6, las uñas de Lucia se cambian en salones de belleza.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UÑAS DE LUCIA",
+     "SALÓN DE BELLEZA"
+    ],
+    "pink": [
+     "SALÓN DE BELLEZA"
+    ],
+    "seed": 6406,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ROCKRIDGE",
+   "text": "In Vice City, go to Salon Belle, in Rockridge.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Rockridge",
+    "label": "Salon Belle",
+    "n": 1,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.3
+   },
+   "headline_es": "ROCKRIDGE",
+   "text_es": "En Vice City, ve a Salon Belle, en Rockridge.",
+   "chart_es": {
+    "type": "map",
+    "at": "Rockridge",
+    "label": "Salon Belle",
+    "n": 1,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.3,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "En Vice City, ve a Salón Bel, en Rockridge."
+  },
+  {
+   "headline": "CAPRI",
+   "text": "In Capri, it's Hair By Clair.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Capri",
+    "label": "Hair By Clair",
+    "n": 2,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.4
+   },
+   "headline_es": "CAPRI",
+   "text_es": "En Capri, el salón es Hair By Clair.",
+   "chart_es": {
+    "type": "map",
+    "at": "Capri",
+    "label": "Hair By Clair",
+    "n": 2,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.4,
+    "locale": "es"
+   },
+   "say_es": "En Capri, el salón es Jer Bai Cler."
+  },
+  {
+   "headline": "BELVILLE",
+   "text": "And in Belville, A Better You.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Belville",
+    "label": "A Better You",
+    "n": 3,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.4
+   },
+   "headline_es": "BELVILLE",
+   "text_es": "En Belville, busca el salón A Better You.",
+   "chart_es": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Salón en Belville",
+    "n": 3,
+    "src": "PowerPyx · Game8 · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.4,
+    "locale": "es"
+   },
+   "say_es": "En Belville, busca el salón A Béter Yu."
+  },
+  {
+   "headline": "MAKEUP TOO SAME SALONS",
+   "text": "All three do her makeup too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MAKEUP TOO",
+     "SAME SALONS"
+    ],
+    "pink": [
+     "SAME SALONS"
+    ],
+    "seed": 6407
+   },
+   "headline_es": "TAMBIÉN MAQUILLAJE",
+   "text_es": "Los tres también le cambian el maquillaje.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TAMBIÉN",
+     "MAQUILLAJE"
+    ],
+    "pink": [
+     "MAQUILLAJE"
+    ],
+    "seed": 6407,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT HERE:",
+   "text": "Skip Barnacle Beauties in Key Lento. It cuts hair, but no nails.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT HERE:",
+     "BARNACLE BEAUTIES"
+    ],
+    "pink": [
+     "BARNACLE BEAUTIES"
+    ],
+    "seed": 6408,
+    "sub": "hair yes, nails no"
+   },
+   "headline_es": "AQUÍ NO:",
+   "text_es": "Barnacle Beauties, en Key Lento, corta el pelo, pero no hace uñas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AQUÍ NO:",
+     "BARNACLE BEAUTIES"
+    ],
+    "pink": [
+     "BARNACLE BEAUTIES"
+    ],
+    "seed": 6408,
+    "sub": "pelo sí, uñas no",
+    "locale": "es"
+   },
+   "say_es": "Barnacol Biutis, en Key Lento, corta el pelo, pero no hace uñas."
+  },
+  {
+   "headline": "WHICH COLOR FIRST?",
+   "text": "Which color first? Tell me.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH COLOR",
+     "FIRST?"
+    ],
+    "pink": [
+     "FIRST?"
+    ],
+    "seed": 6409,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "¿QUÉ COLOR PRIMERO?",
+   "text_es": "¿Qué color le pones primero? Comenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ COLOR",
+     "PRIMERO?"
+    ],
+    "pink": [
+     "PRIMERO?"
+    ],
+    "seed": 6409,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 62,
+ "cta": "SPOT #63 NEXT: FOLLOW",
+ "spot_es": 84,
+ "cta_es": "LUGAR #85 PRONTO: SÍGUENOS"
+}

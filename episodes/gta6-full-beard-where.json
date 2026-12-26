@@ -1,0 +1,566 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-full-beard-where",
+ "title": "How to get a full beard in GTA 6",
+ "first_frame": "Our lettering 'FULL BEARD / BUY IT HERE' on a GTA 6 picture; the official map card with the Barnacle Beauties pin comes second",
+ "short_title": "How to get a full beard in GTA 6 🧔 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to get a full beard in GTA 6 🧔 #GTA6 #Shorts",
+  "GTA 6 full beard location: two salons 🧔 #GTA6 #Shorts",
+  "Where to buy a full beard for Jason in GTA 6 🧔 #GTA6 #Shorts"
+ ],
+ "short_description": "How to get a full beard in GTA 6: Jason buys it at a salon or barber shop. The style is called Full Beard & Chin Puff.\n\n📍 Map Spot #60 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Barnacle Beauties, in Key Lento\n2. Captain Starlings Barber Shop, in Ambrosia\n\nIt isn't the only full beard: guides also list the Woolly Full Beard at Bellissima Hair Salon, in Balsero.\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, XboxPlay, Game8, Dexerto (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Beard or clean shave for Jason? 👇",
+ "short_pinned_comment_es": "¿Jason con barba o sin barba? 👇",
+ "tags": [
+  "GTA 6 full beard",
+  "GTA 6 beard",
+  "how to get a beard in GTA 6",
+  "GTA 6 Barnacle Beauties",
+  "GTA 6 barber shop",
+  "GTA 6 Captain Starlings",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo ponerle barba completa a Jason en GTA 6 🧔 #GTA6",
+  "title_options": [
+   "Cómo ponerle barba completa a Jason en GTA 6 🧔 #GTA6",
+   "Barba completa en GTA 6: dónde comprarla",
+   "Dónde ponerle barba a Jason en GTA 6"
+  ],
+  "description": "Cómo ponerle barba completa a Jason en GTA 6: se compra en un salón o barbería. En inglés el estilo se llama Full Beard & Chin Puff.\n\n📍 Lugar #82 de nuestra serie del mapa de GTA 6.\n\n1. Barnacle Beauties, en Key Lento\n2. Captain Starlings Barber Shop, en Ambrosia\n\nNo es la única: las guías también ponen la Woolly Full Beard en Bellissima Hair Salon, en Balsero.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, XboxPlay, Game8, Dexerto (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "barba GTA 6",
+   "barba completa GTA 6",
+   "cómo poner barba a Jason en GTA 6",
+   "barbería GTA 6",
+   "Barnacle Beauties GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/map/?feature=haircut",
+  "https://xboxplay.games/gta-6/gta-6-how-to-change-hairstyle-barber-hair-guide-77457",
+  "https://game8.co/games/GTA-6/archives/640779",
+  "https://www.dexerto.com/wikis/gta-6/hairstyles/full-beard-chin-puff/",
+  "https://game8.co/games/GTA-6/archives/648248",
+  "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+  "https://www.dexerto.com/wikis/gta-6/hairstyles/woolly-full-beard/"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: anything about hair growing over time (guides conflict), prices, 'early' or 'closest' wording.",
+ "proposal_id": "dec26-followups:gta6-full-beard-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Salons and barber shops sell beards for Jason",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "buy a full beard"
+   ],
+   "keywords_es": [
+    "barba completa a Jason"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "barbers and salons for new haircuts and beards for Jason",
+     "quote": "barbers and salons for new haircuts and beards for Jason",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89b31c1e75444112",
+      "q": "ad39162655eb",
+      "fetched": "2026-12-24T08:25:58Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-change-hairstyle-barber-hair-guide-77457",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Whilst in this shop, you can also change your facial hair",
+     "quote": "Whilst in this shop, you can also change your facial hair",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "da7ee427c9666b9c",
+      "q": "2d54e359e667",
+      "fetched": "2026-12-24T08:28:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Full Beard & Chin Puff is sold at Barnacle Beauties and Captain Starlings Barber Shop",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Full Beard and Chin Puff",
+    "sells it too"
+   ],
+   "keywords_es": [
+    "Full Beard and Chin Puff",
+    "también lo vende"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640779",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Full Beard & Chin Puff Character : Jason Type : Facial Hair Style Style : Signature Price : $42 Shops : ・ Barnacle Beauties ・ Captain Starlings Barber Shop",
+     "quote": "Full Beard & Chin Puff Character : Jason Type : Facial Hair Style Style : Signature Price : $42 Shops : ・ Barnacle Beauties ・ Captain Starlings Barber Shop",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d5e24d4b3d649110",
+      "q": "25a7f1e8d27f",
+      "fetched": "2026-12-24T08:26:16Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/full-beard-chin-puff/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Full Beard & Chin Puff is a Signature facial hair style for Jason in GTA 6, sold at Barnacle Beauties and Cpt. Starlings Barber",
+     "quote": "Full Beard & Chin Puff is a Signature facial hair style for Jason in GTA 6, sold at Barnacle Beauties and Cpt. Starlings Barber",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "fe672da4931c417a",
+      "q": "7af9b74682a1",
+      "fetched": "2026-12-26T18:34:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Barnacle Beauties is in Key Lento",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Lento"
+   ],
+   "keywords_es": [
+    "Key Lento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648248",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Barnacle Beauties is a hair salon located in Key Lento of the Mariana County",
+     "quote": "Barnacle Beauties is a hair salon located in Key Lento of the Mariana County",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "e2561d857cbef387",
+      "q": "1e482dc9545d",
+      "fetched": "2026-12-26T18:31:44Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "quote": "Barnacle Beauties Hair and beauty salon in Key Lento.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b63f9341fd60d224",
+      "q": "539926c5ba35",
+      "fetched": "2026-12-24T08:25:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Captain Starlings Barber Shop is in Ambrosia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ambrosia"
+   ],
+   "keywords_es": [
+    "Ambrosia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Captain Starlings Barber Shop Barber shop in Ambrosia",
+     "quote": "Captain Starlings Barber Shop Barber shop in Ambrosia",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b63f9341fd60d224",
+      "q": "0cbc1a9fb292",
+      "fetched": "2026-12-24T08:25:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Captain Starlings Barber Shop Ambrosia Classic barbershop favored by bikers and renegades.",
+     "quote": "Captain Starlings Barber Shop Ambrosia Classic barbershop favored by bikers and renegades.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89b31c1e75444112",
+      "q": "39fe39e82a8f",
+      "fetched": "2026-12-24T08:25:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Bellissima Hair Salon, in Balsero, sells the Woolly Full Beard",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bellissima",
+    "Balsero"
+   ],
+   "keywords_es": [
+    "Bellissima",
+    "Balsero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640779",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Woolly Full Beard Character : Jason Type : Facial Hair Style Style : Signature Price : $28 Shops : ・ Lori Scott Hair and Beauty ・ Bellissima Hair Salon",
+     "quote": "Woolly Full Beard Character : Jason Type : Facial Hair Style Style : Signature Price : $28 Shops : ・ Lori Scott Hair and Beauty ・ Bellissima Hair Salon",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "d5e24d4b3d649110",
+      "q": "fd59705f4ec0",
+      "fetched": "2026-12-24T08:26:16Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/hairstyles/woolly-full-beard/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Woolly Full Beard is a Signature facial hair style for Jason in GTA 6, sold at Bellissima Hair Salon",
+     "quote": "Woolly Full Beard is a Signature facial hair style for Jason in GTA 6, sold at Bellissima Hair Salon",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "b8ce811368b6e6c0",
+      "q": "5fe7cdeee959",
+      "fetched": "2026-12-26T18:29:00Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=haircut",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Bellissima Hair Salon Balsero A small hair salon offering quick trims and basic cuts.",
+     "quote": "Bellissima Hair Salon Balsero A small hair salon offering quick trims and basic cuts.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "89b31c1e75444112",
+      "q": "ee48d716656a",
+      "fetched": "2026-12-24T08:25:58Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/barber-and-salon-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Bellissima Hair Salon Hair and beauty salon in Balsero.",
+     "quote": "Bellissima Hair Salon Hair and beauty salon in Balsero.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "b63f9341fd60d224",
+      "q": "40656cefb2e4",
+      "fetched": "2026-12-24T08:25:27Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FULL BEARD BUY IT HERE",
+   "text": "Jason can buy a full beard in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FULL BEARD",
+     "BUY IT HERE"
+    ],
+    "pink": [
+     "BUY IT HERE"
+    ],
+    "seed": 6410
+   },
+   "headline_es": "BARBA COMPLETA",
+   "text_es": "En GTA 6 puedes ponerle barba completa a Jason.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BARBA COMPLETA",
+     "SE COMPRA AQUÍ"
+    ],
+    "pink": [
+     "SE COMPRA AQUÍ"
+    ],
+    "seed": 6410,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "KEY LENTO",
+   "text": "In Key Lento, go to Barnacle Beauties.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "Barnacle Beauties",
+    "n": 1,
+    "src": "Game8 · Dexerto · GTABase",
+    "dx": -0.016,
+    "dy": 0.014
+   },
+   "headline_es": "KEY LENTO",
+   "text_es": "En Key Lento, ve a Barnacle Beauties.",
+   "chart_es": {
+    "type": "map",
+    "at": "Key Lento",
+    "label": "Barnacle Beauties",
+    "n": 1,
+    "src": "Game8 · Dexerto · GTABase",
+    "dx": -0.016,
+    "dy": 0.014,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "En Key Lento, ve a Barnacol Biutis."
+  },
+  {
+   "headline": "PICK THE",
+   "text": "The style is called Full Beard and Chin Puff.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PICK THE",
+     "FULL BEARD & CHIN PUFF"
+    ],
+    "pink": [
+     "FULL BEARD & CHIN PUFF"
+    ],
+    "seed": 6411
+   },
+   "headline_es": "EN INGLÉS:",
+   "text_es": "En inglés, el estilo se llama Full Beard and Chin Puff.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN INGLÉS:",
+     "FULL BEARD & CHIN PUFF"
+    ],
+    "pink": [
+     "FULL BEARD & CHIN PUFF"
+    ],
+    "seed": 6411,
+    "locale": "es"
+   },
+   "say_es": "En inglés, el estilo se llama Ful Bird and Chin Paf."
+  },
+  {
+   "headline": "AMBROSIA",
+   "text": "Captain Starlings, in Ambrosia, sells it too.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Captain Starlings",
+    "n": 2,
+    "src": "Game8 · Dexerto · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.2
+   },
+   "headline_es": "AMBROSIA",
+   "text_es": "Captain Starlings, en Ambrosia, también lo vende.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Captain Starlings",
+    "n": 2,
+    "src": "Game8 · Dexerto · GTABase",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.2,
+    "locale": "es"
+   },
+   "say_es": "Cápten Stárlins, en Ambrosia, también lo vende."
+  },
+  {
+   "headline": "ANOTHER FULL BEARD",
+   "text": "Want another one? Bellissima, in Balsero, has the Woolly Full Beard.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ANOTHER FULL BEARD",
+     "BELLISSIMA, BALSERO"
+    ],
+    "pink": [
+     "BELLISSIMA, BALSERO"
+    ],
+    "seed": 6412,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "OTRA BARBA COMPLETA",
+   "text_es": "¿Quieres otra? El salón Bellissima, en Balsero, tiene una barba completa distinta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "OTRA BARBA COMPLETA",
+     "BELLISSIMA, BALSERO"
+    ],
+    "pink": [
+     "BELLISSIMA, BALSERO"
+    ],
+    "seed": 6412,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BEARD OR CLEAN SHAVE?",
+   "text": "Beard or clean shave? Tell me.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BEARD OR",
+     "CLEAN SHAVE?"
+    ],
+    "pink": [
+     "CLEAN SHAVE?"
+    ],
+    "seed": 6413,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿CON BARBA O SIN BARBA?",
+   "text_es": "¿Con barba o sin barba? Comenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON BARBA",
+     "O SIN BARBA?"
+    ],
+    "pink": [
+     "O SIN BARBA?"
+    ],
+    "seed": 6413,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 60,
+ "cta": "SPOT #61 NEXT: FOLLOW",
+ "spot_es": 82,
+ "cta_es": "LUGAR #83 PRONTO: SÍGUENOS"
+}

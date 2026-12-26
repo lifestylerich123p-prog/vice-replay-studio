@@ -90,7 +90,8 @@ def build(out_path=None):
                    "another creator's gameplay without written permission recorded in rights/registry.json.",
            "files": out, "unregistered": unlicensed, "blocked_in_use": blocked_use,
            "counts": {k: sum(1 for x in out if x["rights_id"] == k) for k in sorted({x["rights_id"] or "-" for x in out})}}
-    out_path.write_text(json.dumps(res, indent=1, ensure_ascii=False) + "\n")
+    from . import safety
+    safety.write_json(out_path, res)  # Dec 26: in one step; the test parts run side by side and read this file
     return res
 
 

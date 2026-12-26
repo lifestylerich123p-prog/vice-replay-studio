@@ -1,0 +1,543 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-motel-gym-where",
+ "title": "GTA 6 Chapter 2 gym: look by the motel pool",
+ "first_frame": "Our lettering 'MOTEL GYM / BY THE POOL' on a GTA 6 picture; the official map card with the area east of Port Gellhorn comes second",
+ "short_title": "GTA 6 Chapter 2 gym: look by the motel pool 💪 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Chapter 2 gym: look by the motel pool 💪 #GTA6 #Shorts",
+  "Where to work out in GTA 6 Chapter 2 💪 #GTA6 #Shorts",
+  "GTA 6 Starlet Motel gym location 💪 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to work out in GTA 6 Chapter 2: by the pool of the Starlet Motel, your safehouse near Port Gellhorn. The equipment there builds Strength, and Strength raises your maximum health.\n\n📍 Map Spot #61 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nFor cardio you don't need a machine: running, cycling and swimming around Leonida raise your stamina too.\n\nThis one is separate from the nine gyms in Vice City. Those and their prices: vicereplay.com/guides/gta-6-gyms\n\nMap: Rockstar Games' official Leonida map. Sources: Game8, GTABase, PowerPyx, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you walk past the motel gym? Comment yes 👇",
+ "short_pinned_comment_es": "¿Ya lo habías visto? Comenta que sí 👇",
+ "tags": [
+  "GTA 6 gym Chapter 2",
+  "GTA 6 Starlet Motel",
+  "GTA 6 motel gym",
+  "where to work out in GTA 6",
+  "GTA 6 strength",
+  "GTA 6 gym location",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Gimnasio en GTA 6, capítulo 2: junto a la piscina 💪 #GTA6",
+  "title_options": [
+   "Gimnasio en GTA 6, capítulo 2: junto a la piscina 💪 #GTA6",
+   "Dónde entrenar en el capítulo 2 de GTA 6",
+   "Motel Starlet en GTA 6: el gimnasio de la piscina"
+  ],
+  "description": "Dónde entrenar en el capítulo 2 de GTA 6: junto a la piscina del motel Starlet, tu refugio cerca de Port Gellhorn. Esas máquinas suben la fuerza, y la fuerza sube tu salud máxima.\n\n📍 Lugar #83 de nuestra serie del mapa de GTA 6.\n\nPara el cardio no necesitas máquinas: correr, andar en bici y nadar por Leonida también suben tu resistencia.\n\nEste va aparte de los nueve gimnasios de Vice City. Esos y sus precios: vicereplay.com/es/guias/gimnasios-gta-6\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Game8, GTABase, PowerPyx, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "gimnasio GTA 6 capítulo 2",
+   "motel Starlet GTA 6",
+   "dónde entrenar en GTA 6",
+   "gimnasio GTA 6",
+   "fuerza GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/639273",
+  "https://www.gtabase.com/gta-6/map/?feature=gym",
+  "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6",
+  "https://game8.co/games/GTA-6/archives/638661",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://www.shacknews.com/article/151398/working-out-gta6",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Area card, not a pin (the motel isn't printed on the map). Left out: 'free', the machine list, what happens after Chapter 2.",
+ "proposal_id": "dec26-followups:gta6-motel-gym-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "There is strength equipment by the pool of the Starlet Motel, usable in Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "by the pool",
+    "Starlet Motel"
+   ],
+   "keywords_es": [
+    "junto a la piscina",
+    "motel Starlet"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Found in the pool area of Starlet Motel. You can use this as your primary free gym in Chapter 2",
+     "quote": "Found in the pool area of Starlet Motel. You can use this as your primary free gym in Chapter 2",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "aa8cb9ac8117529f",
+      "q": "fee258abba14",
+      "fetched": "2026-12-26T18:19:28Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=gym",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Poolside gym (Chapter 2) with a squat rack, kettlebells and a bench press",
+     "quote": "Poolside gym (Chapter 2) with a squat rack, kettlebells and a bench press",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "fd51fe211c8e2562",
+      "q": "3cb253589aad",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "There are exercise machines outside near the motel pool that you can use to improve your character's strength",
+     "quote": "There are exercise machines outside near the motel pool that you can use to improve your character's strength",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "3bdcbbb6f092a747",
+      "q": "e53f3bdf1fcf",
+      "fetched": "2026-12-26T18:19:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The motel is in the Port Gellhorn area",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "near Port Gellhorn"
+   ],
+   "keywords_es": [
+    "cerca de Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/everything-to-do-before-the-final-mission-of-chapter-2-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "away from the Starlet Motel in Port Gellhorn",
+     "quote": "away from the Starlet Motel in Port Gellhorn",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "3bdcbbb6f092a747",
+      "q": "205da08cb457",
+      "fetched": "2026-12-26T18:19:11Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638661",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the Starlet Motel on US-183 east of Port Gellhorn",
+     "quote": "the Starlet Motel on US-183 east of Port Gellhorn",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fa6f228c13abb737",
+      "q": "b02cd7fc99ea",
+      "fetched": "2026-12-24T18:43:11Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Starlet Motel Area : Gellhorn",
+     "quote": "Starlet Motel Area : Gellhorn",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "aa8cb9ac8117529f",
+      "q": "10b97b1a1b24",
+      "fetched": "2026-12-26T18:19:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Strength raises maximum health",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "max health"
+   ],
+   "keywords_es": [
+    "salud máxima"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Strength affects your maximum health",
+     "quote": "Strength affects your maximum health",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "fe44148dcaeb",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Strength-based exercises increase Health, while cardio-focused activities improve Stamina",
+     "quote": "Strength-based exercises increase Health, while cardio-focused activities improve Stamina",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "bb2669ec1381",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Running, cycling and swimming are cardio",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "run, bike, or swim"
+   ],
+   "keywords_es": [
+    "nadar, correr o andar en bici"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can also increase it by running outside in the open world, cycling, or going swimming",
+     "quote": "You can also increase it by running outside in the open world, cycling, or going swimming",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "d6b3971ea7cc",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can also run, cycle, swim, and kayak if you want to train your cardio",
+     "quote": "You can also run, cycle, swim, and kayak if you want to train your cardio",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "f9fc2931604bdfcc",
+      "q": "b74ee74d92c6",
+      "fetched": "2026-12-24T06:48:57Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Jason and Lucia can build stamina by running, cycling, swimming, or kayaking around Leonida",
+     "quote": "Jason and Lucia can build stamina by running, cycling, swimming, or kayaking around Leonida",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2f4d22e42eee530",
+      "q": "747b8a6f9e7d",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "MOTEL GYM BY THE POOL",
+   "text": "Your GTA 6 motel has a gym by the pool.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MOTEL GYM",
+     "BY THE POOL"
+    ],
+    "pink": [
+     "BY THE POOL"
+    ],
+    "seed": 6414
+   },
+   "headline_es": "GIMNASIO EN EL MOTEL",
+   "text_es": "En GTA 6, tu motel tiene gimnasio junto a la piscina.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GIMNASIO",
+     "EN EL MOTEL"
+    ],
+    "pink": [
+     "EN EL MOTEL"
+    ],
+    "seed": 6414,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EAST OF PORT GELLHORN",
+   "text": "It's the Starlet Motel, near Port Gellhorn, in Chapter 2.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Howe Dairy",
+    "label": "Starlet Motel · area",
+    "n": 1,
+    "src": "Game8 · GTABase",
+    "dx": -0.02,
+    "dy": 0.004,
+    "style": "area",
+    "r": 0.045,
+    "to": 0.3
+   },
+   "headline_es": "AL ESTE DE PORT GELLHORN",
+   "text_es": "Es el motel Starlet, cerca de Port Gellhorn, en el capítulo dos.",
+   "chart_es": {
+    "type": "map",
+    "at": "Howe Dairy",
+    "label": "Motel Starlet · zona",
+    "n": 1,
+    "src": "Game8 · GTABase",
+    "dx": -0.02,
+    "dy": 0.004,
+    "style": "area",
+    "r": 0.045,
+    "to": 0.3,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "TRAIN HERE",
+   "text": "Use the equipment there to build Strength.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TRAIN HERE",
+     "BUILD STRENGTH"
+    ],
+    "pink": [
+     "BUILD STRENGTH"
+    ],
+    "seed": 6415,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "ENTRENA AQUÍ",
+   "text_es": "Usa las máquinas de ahí para subir la fuerza.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRENA AQUÍ",
+     "SUBE LA FUERZA"
+    ],
+    "pink": [
+     "SUBE LA FUERZA"
+    ],
+    "seed": 6415,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MORE STRENGTH",
+   "text": "More Strength raises your max health.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MORE STRENGTH",
+     "MORE MAX HEALTH"
+    ],
+    "pink": [
+     "MORE MAX HEALTH"
+    ],
+    "seed": 6416,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "MÁS FUERZA",
+   "text_es": "Con más fuerza, sube tu salud máxima.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MÁS FUERZA",
+     "MÁS SALUD MÁXIMA"
+    ],
+    "pink": [
+     "MÁS SALUD MÁXIMA"
+    ],
+    "seed": 6416,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CARDIO?",
+   "text": "For cardio, just run, bike, or swim anywhere.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CARDIO?",
+     "RUN, BIKE OR SWIM"
+    ],
+    "pink": [
+     "RUN, BIKE OR SWIM"
+    ],
+    "seed": 6417,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
+   },
+   "headline_es": "¿Y EL CARDIO?",
+   "text_es": "Para el cardio, puedes nadar, correr o andar en bici.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿Y EL CARDIO?",
+     "NADA, CORRE O PEDALEA"
+    ],
+    "pink": [
+     "NADA, CORRE O PEDALEA"
+    ],
+    "seed": 6417,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WALKED PAST IT?",
+   "text": "Did you walk past it? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WALKED PAST IT?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6418,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿YA LO VISTE?",
+   "text_es": "¿Ya lo habías visto? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LO VISTE?",
+     "COMENTA QUE SÍ"
+    ],
+    "pink": [
+     "COMENTA QUE SÍ"
+    ],
+    "seed": 6418,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "guide": "gta-6-gyms",
+ "site_target": "/guides/gta-6-gyms/",
+ "site_target_es": "/es/guias/gimnasios-gta-6/",
+ "spot": 61,
+ "cta": "SPOT #62 NEXT: FOLLOW",
+ "spot_es": 83,
+ "cta_es": "LUGAR #84 PRONTO: SÍGUENOS"
+}

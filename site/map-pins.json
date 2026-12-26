@@ -721,8 +721,8 @@
     "t": "Coastal Auto Care",
     "d": "Taller de tuneo en Key Lento."
    },
-   "dx": 0.012,
-   "dy": 0.006,
+   "dx": 0.0005,
+   "dy": -0.0021,
    "aliases": [
     "mod shop",
     "tuning",
@@ -776,7 +776,7 @@
     "d": "Taller de tuneo al norte de Lake Leonida (Ultimate Edition)."
    },
    "dx": 0.0,
-   "dy": -0.028,
+   "dy": -0.032,
    "aliases": [
     "mod shop",
     "tuning",
@@ -819,8 +819,8 @@
    "id": "flip-flop-house-shoe-store",
    "cat": "shops",
    "at": "Key Lento",
-   "dx": -0.006,
-   "dy": -0.022,
+   "dx": 0.0127,
+   "dy": -0.0157,
    "src": [
     "PowerPyx",
     "Gamertweak",
@@ -857,8 +857,8 @@
    "id": "the-backrooms",
    "cat": "eggs",
    "at": "Lake Tallaloko",
-   "dx": 0.008,
-   "dy": 0.005,
+   "dx": 0.013,
+   "dy": 0.0065,
    "src": [
     "GAMES.GG",
     "Xbox Play",
@@ -1066,8 +1066,8 @@
    "id": "black-panther-legendary-animal",
    "cat": "wild",
    "at": "Belpoint",
-   "dx": 0.02,
-   "dy": 0.01,
+   "dx": 0.013,
+   "dy": 0.0136,
    "src": [
     "VGC",
     "Dexerto",
@@ -1238,7 +1238,7 @@
    "id": "barnacle-beauties-barber-salon",
    "cat": "shops",
    "at": "Key Lento",
-   "dx": 0.0,
+   "dx": -0.016,
    "dy": 0.014,
    "src": [
     "Dexerto",
@@ -1534,6 +1534,8 @@
    "id": "lustrous-toros-gold",
    "cat": "cars",
    "at": "Casanova Island",
+   "dx": -0.0046,
+   "dy": 0.0051,
    "src": [
     "GamesRadar",
     "Game8",
@@ -1562,6 +1564,8 @@
    "id": "thrax-dalton-island-club",
    "cat": "cars",
    "at": "Dalton Island",
+   "dx": -0.0038,
+   "dy": -0.0068,
    "src": [
     "Game8",
     "PowerPyx",
@@ -1933,8 +1937,8 @@
    "id": "blazin-phoenix",
    "cat": "cars",
    "at": "Key Lento",
-   "dx": 0.016,
-   "dy": -0.004,
+   "dx": 0.0049,
+   "dy": -0.005,
    "src": [
     "PowerPyx",
     "GTABase",

@@ -35,6 +35,7 @@ Asset classes (owner Dec 1):
 """
 import argparse
 import datetime as dt
+import functools
 import hashlib
 import json
 import re
@@ -210,8 +211,15 @@ def normalize(text):
     """Dec 1 (owner: "a phrase search alone isn't proof that all variations were found"): case, accents, punctuation,
     hyphens and spelled-out numbers (EN + ES) don't hide a claim: 'South-east of Key Lento' = 'southeast of key lento',
     'fourteen to seventeen' = '14 to 17', 'entre catorce y diecisiete' = 'entre 14 y 17'."""
+    return _normalized(str(text or ""))
+
+
+@functools.lru_cache(maxsize=1 << 17)
+def _normalized(text):
+    """Dec 26: remembered per text. An audit asks for the same few thousand lines once per cut claim (5.3 million calls,
+    three of the test suite's nine minutes); the answer depends on the text alone."""
     import unicodedata
-    t = unicodedata.normalize("NFKD", str(text or "")).encode("ascii", "ignore").decode().lower()
+    t = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
     t = re.sub(r"(?<=[a-z])-(?=[a-z])", "", t)          # south-east -> southeast
     t = re.sub(r"[^a-z0-9]+", " ", t)
     return " ".join(str(_NUM[w]) if w in _NUM else w for w in t.split())

@@ -1,0 +1,401 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-workout-buttons-how",
+ "title": "How to work out in GTA 6: let go slowly",
+ "first_frame": "Our lettering 'SQUATS + BENCH / LOWER IT SLOWLY' on a GTA 6 picture",
+ "short_title": "How to work out in GTA 6: let go slowly 🏋️ #GTA6 #Shorts",
+ "short_title_options": [
+  "How to work out in GTA 6: let go slowly 🏋️ #GTA6 #Shorts",
+  "GTA 6 workout controls: PS5 and Xbox 🏋️ #GTA6 #Shorts",
+  "GTA 6 bench press buttons: PS5 + Xbox 🏋️ #GTA6 #Shorts"
+ ],
+ "short_description": "How to work out in GTA 6 (squats and bench press):\n\n1. Hold both triggers to lift: L2 + R2 on PS5, LT + RT on Xbox.\n2. Release them slowly to lower the weight.\n3. Press both again for the next rep.\n\nOn the last hard reps you may also need to tap X on PS5 or A on Xbox. Finish the whole workout to keep your gains.\n\nAll nine gyms and their prices: vicereplay.com/guides/gta-6-gyms\n\nSources: GamesRadar+, GTABase, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did it work for you? Comment yes 👇",
+ "short_pinned_comment_es": "¿Te sirvió? Comenta que sí 👇",
+ "tags": [
+  "how to work out in GTA 6",
+  "GTA 6 workout controls",
+  "GTA 6 bench press",
+  "GTA 6 squats",
+  "GTA 6 gym controls",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo hacer ejercicio en GTA 6: suelta despacio 🏋️ #GTA6",
+  "title_options": [
+   "Cómo hacer ejercicio en GTA 6: suelta despacio 🏋️ #GTA6",
+   "Controles del gimnasio en GTA 6: PS5 y Xbox",
+   "Cómo levantar pesas en GTA 6"
+  ],
+  "description": "Cómo hacer ejercicio en GTA 6 (sentadillas y press de banca):\n\n1. Mantén presionados los dos gatillos para levantar: L2 + R2 en PS5, LT + RT en Xbox.\n2. Suéltalos despacio para bajar la pesa.\n3. Vuelve a presionar los dos para la siguiente repetición.\n\nEn las últimas, quizá también tengas que tocar X en PS5 o A en Xbox. Termina el entrenamiento completo para no perder lo ganado.\n\nLos nueve gimnasios y sus precios: vicereplay.com/es/guias/gimnasios-gta-6\n\nFuentes: GamesRadar+, GTABase, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cómo hacer ejercicio en GTA 6",
+   "controles gimnasio GTA 6",
+   "press de banca GTA 6",
+   "sentadillas GTA 6",
+   "entrenar GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+  "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+  "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-amp-focus-77428"
+ ],
+ "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Not for kettlebells, the treadmill, the bike or the punching bag; releasing fast is never said to fail the set.",
+ "proposal_id": "dec26-followups:gta6-workout-buttons-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "On squats, bench press and most weight exercises: hold both triggers to lift, release slowly to lower, press both again",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hold both triggers",
+    "slowly",
+    "Press both again"
+   ],
+   "keywords_es": [
+    "los dos gatillos",
+    "despacio",
+    "Vuelve a presionar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "hold both triggers to lift the weight (or yourself), then gradually release the triggers to lower back down in a controlled way",
+     "quote": "hold both triggers to lift the weight (or yourself), then gradually release the triggers to lower back down in a controlled way",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "85bfb8a97d3545c2",
+      "q": "9291887bfd8a",
+      "fetched": "2026-12-26T18:19:32Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Strength – Bench Press, Deadlifts, Pull-Ups, and Squats",
+     "quote": "Strength – Bench Press, Deadlifts, Pull-Ups, and Squats",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "85bfb8a97d3545c2",
+      "q": "e9e056ae2479",
+      "fetched": "2026-12-26T18:19:32Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "press L2 + R2 simultaneously on PlayStation or LT + RT on Xbox. Once the bar is lifted, slowly release the triggers",
+     "quote": "press L2 + R2 simultaneously on PlayStation or LT + RT on Xbox. Once the bar is lifted, slowly release the triggers",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "cd3f583c4422aae1",
+      "q": "c2380b512433",
+      "fetched": "2026-12-26T18:19:32Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-amp-focus-77428",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Then slowly release pressure and press down again",
+     "quote": "Then slowly release pressure and press down again",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "656395ab629a5a0f",
+      "q": "8efba1583129",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On the last hard reps you may also need to tap X (PS5) or A (Xbox)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Tap X too"
+   ],
+   "keywords_es": [
+    "toca también X"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You may also need to quickly press X/A to push out the last few difficult reps",
+     "quote": "You may also need to quickly press X/A to push out the last few difficult reps",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "85bfb8a97d3545c2",
+      "q": "79fe1683173c",
+      "fetched": "2026-12-26T18:19:32Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "you will also need to repeatedly press X or A to help Jason complete the repetition",
+     "quote": "you will also need to repeatedly press X or A to help Jason complete the repetition",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "cd3f583c4422aae1",
+      "q": "ff57303b0f3e",
+      "fetched": "2026-12-26T18:19:32Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SQUATS + BENCH",
+   "text": "On GTA 6 squats and bench press, lower the bar slowly.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SQUATS + BENCH",
+     "LOWER IT SLOWLY"
+    ],
+    "pink": [
+     "LOWER IT SLOWLY"
+    ],
+    "seed": 6437,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "SENTADILLAS Y BANCA",
+   "text_es": "En GTA 6, baja la barra despacio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SENTADILLAS Y BANCA",
+     "BAJA DESPACIO"
+    ],
+    "pink": [
+     "BAJA DESPACIO"
+    ],
+    "seed": 6437,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "To lift, hold both triggers.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Hold both triggers",
+    "sub": "PS5: L2 + R2 · Xbox: LT + RT",
+    "seed": 6438,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "src": "GamesRadar+ · GTABase · XboxPlay"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "En sentadillas o press de banca, mantén presionados los dos gatillos para levantar.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Mantén presionados",
+    "sub": "PS5: L2 + R2 · Xbox: LT + RT",
+    "seed": 6438,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es",
+    "src": "GamesRadar+ · GTABase · XboxPlay"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Then let go of both slowly, to bring the weight down.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Let go slowly",
+    "sub": "the weight comes down",
+    "seed": 6439,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Luego suelta los dos despacio, para bajar la pesa.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Suéltalos despacio",
+    "sub": "así baja la pesa",
+    "seed": 6439,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Press both again for the next rep.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Press both again",
+    "sub": "for the next rep",
+    "seed": 6440,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Vuelve a presionar los dos para la siguiente repetición.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Vuelve a presionar",
+    "sub": "para la siguiente repetición",
+    "seed": 6440,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LAST REPS? TAP X OR A",
+   "text": "Last reps getting hard? Tap X too, or A on Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LAST REPS?",
+     "TAP X OR A"
+    ],
+    "pink": [
+     "TAP X OR A"
+    ],
+    "seed": 6441,
+    "sub": "PS5: X · Xbox: A",
+    "bg": "vice"
+   },
+   "headline_es": "¿ÚLTIMAS REPETICIONES?",
+   "text_es": "¿Te cuestan las últimas repeticiones? En la PS5 toca también X, y en Xbox, el botón A.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ÚLTIMAS REPETICIONES?",
+     "TOCA X O A"
+    ],
+    "pink": [
+     "TOCA X O A"
+    ],
+    "seed": 6441,
+    "sub": "PS5: X · Xbox: A",
+    "bg": "vice",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID IT WORK? COMMENT YES",
+   "text": "Did it work? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT WORK?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 6442,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿TE SIRVIÓ?",
+   "text_es": "¿Te sirvió? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE SIRVIÓ?",
+     "COMENTA QUE SÍ"
+    ],
+    "pink": [
+     "COMENTA QUE SÍ"
+    ],
+    "seed": 6442,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2,
+ "guide": "gta-6-gyms",
+ "site_target": "/guides/gta-6-gyms/",
+ "site_target_es": "/es/guias/gimnasios-gta-6/"
+}
