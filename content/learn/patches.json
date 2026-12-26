@@ -360,12 +360,22 @@
   "GTA 6 no existe en PC, pero hoy prometen una beta para 512 jugadores: qué es SixM y por qué debes tener cuidado",
   "GTA 6 funciona en una GTX 1060 y apunta a PC en 2027",
   "Llega el multijugador de GTA VI para 512 jugadores: los modders lo lograron sin la ayuda de Rockstar Games",
-  "Una filtración de GTA 6 Online apunta a juego cruzado entre PS5 y Xbox, juegos de azar y una suscripción desde el día del lanzamiento"
+  "Una filtración de GTA 6 Online apunta a juego cruzado entre PS5 y Xbox, juegos de azar y una suscripción desde el día del lanzamiento",
+  "Rockstar Trademarks GTA VI Online Launcher ‘SixM’",
+  "Take-Two files SixM trademark, as GTA 6 Online PC mod with same name releases",
+  "What is SixM? Take-Two's new trademark fuels GTA 6 Online talk, but nothing is confirmed",
+  "Is the SixM beta official? No, the GTA 6 multiplayer mods using the name are fan projects",
+  "GTA 6 Online Release Date Could Reportedly Be Years Away",
+  "Take-Two Interactive Drops Major GTA 6 Online & PC Release Updates",
+  "Can my PC run GTA 6: How to check if your computer can run the game when it launches",
+  "Fix GTA 6 Installation Issues on PS5 and Xbox Series X",
+  "GTA 6 ha conquistado 2026, pero lo mejor podría estar por llegar en 2027: PC, GTA Online y ¿una expansión?",
+  "Take-Two solicita el registro de la marca SixM coincidiendo con el lanzamiento de un mod del mismo nombre para GTA 6 Online en PC"
  ],
- "checked": "2026-12-25T10:54",
+ "checked": "2026-12-26T07:05",
  "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
  "pc": {
-  "checked": "2026-12-25T05:54-05:00",
+  "checked": "2026-12-26T02:04-05:00",
   "rockstar_platforms": [
    "PlayStation 5",
    "Xbox Series X|S"
@@ -380,10 +390,10 @@
   "changes": [],
   "leads": [],
   "problems": [],
-  "rockstar_read": "2026-12-25",
-  "xbox_read": "2026-12-25",
+  "rockstar_read": "2026-12-26",
+  "xbox_read": "2026-12-26",
   "last_ok": {
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "status": "no change",
    "rockstar_platforms": [
     "PlayStation 5",
@@ -397,39 +407,34 @@
   },
   "headline_leads": [
    {
-    "title": "2026 Gaming Recap: GTA 6 PC Rumors, BioWare Closure, Xbox Restructuring and Sony Disc Reports",
-    "source": "Windows Forum",
-    "date": "2026-12-24"
+    "title": "Take-Two files SixM trademark, as GTA 6 Online PC mod with same name releases",
+    "source": "Notebookcheck",
+    "date": "2026-12-25"
    },
    {
-    "title": "Rockstar confirma GTA 6 en PC y podría llegar en menos de 5 meses",
-    "source": "Generacion Xbox",
-    "date": "2026-12-20"
-   },
-   {
-    "title": "GTA 6 en PC: Rockstar estaría allanando el terreno para su anuncio inminente",
-    "source": "Generacion Xbox",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "GTA VI PC: la posible fecha de lanzamiento que ilusiona a los jugadores en 2027",
-    "source": "DosPuntos.media",
-    "date": "2026-12-21"
-   },
-   {
-    "title": "GTA 6 no existe en PC, pero hoy prometen una beta para 512 jugadores: qué es SixM y por qué debes tener cuidado",
-    "source": "Jointly News",
-    "date": "2026-12-24"
-   },
-   {
-    "title": "GTA 6 funciona en una GTX 1060 y apunta a PC en 2027",
-    "source": "BeritaJejaring.co.id",
+    "title": "Take-Two Interactive Drops Major GTA 6 Online & PC Release Updates",
+    "source": "TechJuice",
     "date": "2026-12-22"
+   },
+   {
+    "title": "Can my PC run GTA 6: How to check if your computer can run the game when it launches",
+    "source": "The Times of India",
+    "date": "2026-12-25"
+   },
+   {
+    "title": "GTA 6 ha conquistado 2026, pero lo mejor podría estar por llegar en 2027: PC, GTA Online y ¿una expansión?",
+    "source": "Vandal",
+    "date": "2026-12-23"
+   },
+   {
+    "title": "Take-Two solicita el registro de la marca SixM coincidiendo con el lanzamiento de un mod del mismo nombre para GTA 6 Online en PC",
+    "source": "Notebookcheck.org",
+    "date": "2026-12-25"
    }
   ]
  },
  "official": {
-  "checked": "2026-12-25T05:54-05:00",
+  "checked": "2026-12-26T02:04-05:00",
   "new": [],
   "problems": [],
   "alerts": [],
@@ -458,21 +463,21 @@
   "single_player": {
    "PlayStation": {
     "line": true,
-    "read": "2026-12-25"
+    "read": "2026-12-26"
    },
    "Xbox": {
     "line": true,
-    "read": "2026-12-25"
+    "read": "2026-12-26"
    }
   },
   "rules": {
    "mod guidelines": {
     "dated": "2026-09-10",
-    "read": "2026-12-25"
+    "read": "2026-12-26"
    },
    "terms of service": {
     "dated": "2025-02-28",
-    "read": "2026-12-25"
+    "read": "2026-12-26"
    }
   },
   "last_news": "2026-12-11"
