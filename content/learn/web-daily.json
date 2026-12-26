@@ -11451,49 +11451,41 @@
   "2026-12-26": {
    "window_et": [
     "2026-12-26T00:00-05:00",
-    "2026-12-26T13:07-05:00"
+    "2026-12-26T14:37-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-26T13:07-05:00",
+   "read_at_et": "2026-12-26T14:37-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 38,
-   "visits": 28,
+   "page_views": 47,
+   "visits": 31,
    "bot_page_views": 5,
    "pages": {
     "/guides/gta-6-rare-car-locations/": [
-     6,
-     1
+     8,
+     2
+    ],
+    "/guides/gta-6-pc-release-date/": [
+     4,
+     0
+    ],
+    "/guides/gta-6-deals/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     3,
+     2
     ],
     "/guides/gta-6-cheats/": [
      3,
      3
     ],
-    "/guides/gta-6-deals/": [
-     3,
-     3
-    ],
-    "/guides/gta-6-map-leonida-places/": [
-     2,
-     2
-    ],
     "/guides/gta-6-gyms/": [
      2,
      0
     ],
-    "/guides/gta-6-pc-release-date/": [
-     2,
-     0
-    ],
     "/es/progreso/": [
-     1,
-     1
-    ],
-    "/es/guias/mapa-gta-6/": [
-     1,
-     1
-    ],
-    "/guides/gta-6-physical-edition/": [
      1,
      1
     ],
@@ -11509,6 +11501,10 @@
      1,
      1
     ],
+    "/guides/gta-6-physical-edition/": [
+     1,
+     1
+    ],
     "/gear/": [
      1,
      1
@@ -11517,17 +11513,25 @@
      1,
      0
     ],
+    "/es/guias/regalos-gta-6/": [
+     1,
+     1
+    ],
     "/es/guias/espacio-gta-6/": [
      1,
      1
     ],
-    "/guides/gta-6-ps5-pro-worth-it/": [
+    "/es/guias/mapa-gta-6/": [
      1,
      1
     ],
-    "/es/equipo/": [
+    "/v/gta6-pc-remote-play/": [
      1,
      1
+    ],
+    "/e/mark/": [
+     1,
+     0
     ],
     "/es/contacto/": [
      1,
@@ -11545,9 +11549,17 @@
      1,
      1
     ],
+    "/es/equipo/": [
+     1,
+     1
+    ],
     "/es/guias/ofertas-gta-6/": [
      1,
      1
+    ],
+    "/e/uncompleted/": [
+     1,
+     0
     ],
     "/es/privacidad/": [
      1,
@@ -11561,7 +11573,7 @@
      1,
      1
     ],
-    "/es/guias/regalos-gta-6/": [
+    "/guides/gta-6-ps5-pro-worth-it/": [
      1,
      1
     ]
@@ -11589,16 +11601,20 @@
    ],
    "refs": {
     "": [
-     25,
-     25
+     27,
+     27
     ],
     "vicereplay.com": [
-     10,
+     16,
      0
     ],
     "www.google.com": [
      2,
      2
+    ],
+    "www.facebook.com": [
+     1,
+     1
     ],
     "duckduckgo.com": [
      1,
@@ -11606,8 +11622,8 @@
     ]
    },
    "devices": {
-    "desktop": 25,
-    "mobile": 13
+    "desktop": 28,
+    "mobile": 19
    },
    "countries": {
     "CN": [
@@ -11618,6 +11634,14 @@
      8,
      1
     ],
+    "DE": [
+     6,
+     2
+    ],
+    "US": [
+     4,
+     2
+    ],
     "IN": [
      3,
      1
@@ -11626,32 +11650,31 @@
      2,
      2
     ],
-    "CA": [
-     2,
-     2
-    ],
     "IQ": [
      2,
      1
     ],
-    "ES": [
+    "CA": [
      2,
      2
     ],
-    "PA": [
-     1,
-     1
-    ],
-    "ZA": [
-     1,
-     1
+    "ES": [
+     2,
+     2
     ],
     "AT": [
      1,
      1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2026-12-26T19:00:00Z",
+     "/v/gta6-pc-remote-play/",
+     "www.facebook.com",
+     1
+    ]
+   ],
    "funnel": [
     [
      "2026-12-26T09:00:00Z",
@@ -11740,6 +11763,14 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-26T18:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/guides/gta-6-rare-car-locations/",
+     1,
+     0
     ]
    ],
    "minutes": [
@@ -11786,6 +11817,28 @@
      "desktop",
      "IN",
      2
+    ],
+    [
+     "2026-12-26T19:09:00Z",
+     "/v/gta6-pc-remote-play/",
+     "www.facebook.com",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2026-12-26T19:09:00Z",
+     "/guides/gta-6-pc-release-date/",
+     "vicereplay.com",
+     "/v/gta6-pc-remote-play/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
     ]
    ],
    "events": [
@@ -11793,6 +11846,18 @@
      "2026-12-26T13:00:00Z",
      "/e/install/",
      "/",
+     1
+    ],
+    [
+     "2026-12-26T18:00:00Z",
+     "/e/mark/",
+     "/guides/gta-6-map-leonida-places/",
+     1
+    ],
+    [
+     "2026-12-26T18:00:00Z",
+     "/e/uncompleted/",
+     "/guides/gta-6-map-leonida-places/",
      1
     ]
    ]
