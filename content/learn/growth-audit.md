@@ -61,28 +61,28 @@
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-12-25T17:47+00:00)
-- Subscribers 3, total views 2751, videos 83 (public 70, scheduled 5, private 8, unlisted 0)
-- Views last 24 h / 48 h / 7 d (our snapshots): 106 / 165 / None
-- Public Shorts 48 h+: 64. Medians: views 15, at 24 h 13.5, 72 h 22, 7 d 22.5; engagement ratio (engaged/views) 36%; % viewed 54.9; subs per 1,000 engaged views 0.0
+## Spanish channel (2026-12-26T15:23+00:00)
+- Subscribers 3, total views 2851, videos 88 (public 72, scheduled 8, private 8, unlisted 0)
+- Views last 24 h / 48 h / 7 d (our snapshots): None / 305 / None
+- Public Shorts 48 h+: 65. Medians: views 15.0, at 24 h 13, 72 h 17, 7 d 18.0; engagement ratio (engaged/views) 36%; % viewed 59.9; subs per 1,000 engaged views 0.0
 - Shorts feed share of views (28 d): 11%
-- Likely problem per Short: A 49, B 2, C 3, OK 10
-- Traffic sources (28 d): YT_SEARCH 2099, SHORTS 267, EXT_URL 149, SUBSCRIBER 7, YT_OTHER_PAGE 7, YT_CHANNEL 4
-- Search terms (28 d): lugares para meditar gta 6 21, gta 6 backrooms 18, como conseguir la camisa de tommy vercetti en gta 6 13, backrooms gta 6 10, tiendas de ropa gta 6 8, gta 6 lugares para meditar 7, zorro blanco gta 6 7, donde meditar gta 6 6, zorro blanco snapmatic 6, como meditar gta 6 5
+- Likely problem per Short: A 49, B 2, C 3, OK 11
+- Traffic sources (28 d): YT_SEARCH 2145, SHORTS 273, EXT_URL 155, SUBSCRIBER 7, YT_OTHER_PAGE 7, YT_CHANNEL 4
+- Search terms (28 d): lugares para meditar gta 6 21, gta 6 backrooms 18, como conseguir la camisa de tommy vercetti en gta 6 13, backrooms gta 6 10, tiendas de ropa gta 6 8, como meditar gta 6 7, gta 6 lugares para meditar 7, zorro blanco gta 6 7, donde meditar gta 6 6, zorro blanco snapmatic 6
 - Restrictions: none found
 
 | Strongest (72 h views or rate) | views | 72 h | eng. ratio | % viewed | hook kept | subs |
 |---|---|---|---|---|---|---|
-| Cómo mover juegos de PS5 a un USB para GTA 6 💾 | 169 | 141 | 23 | 43.5 | 103 | 0 |
-| ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? C | 148 | 104 | 24 | 67.4 | 106 | 1 |
-| ¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Eme | 216 | 98 | 61 | 94.5 | 130 | 0 |
-| Lugares para meditar en GTA 6 (y para qué sirve) #GTA6 | 297 | 77 | 43 | 70.8 | 108 | 0 |
-| GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts | 522 | None | 35 | 54.9 | 101 | 0 |
-| GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts | 119 | 58 | 40 | 134.9 | 176 | 0 |
-| Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6 | 86 | 56 | 35 | 66.7 | 117 | 0 |
+| Cómo mover juegos de PS5 a un USB para GTA 6 💾 | 199 | 141 | 22 | 43.5 | 103 | 0 |
+| ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? C | 149 | 104 | 24 | 67.4 | 106 | 1 |
+| ¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Eme | 225 | 98 | 61 | 95.3 | 130 | 0 |
+| Lugares para meditar en GTA 6 (y para qué sirve) #GTA6 | 312 | 77 | 43 | 69.2 | 106 | 0 |
+| GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts | 532 | None | 35 | 55.3 | 101 | 0 |
+| GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts | 122 | 58 | 41 | 134.1 | 174 | 0 |
+| Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6 | 87 | 56 | 35 | 66.7 | 117 | 0 |
 | Dónde encontrar el ovni en GTA 6 #GTA6 | 53 | 53 | 32 | 36.5 | 100 | 0 |
-| Antes de regalar un PlayStation Portal: necesita una PS | 41 | 41 | 49 | 63.3 | 105 | 0 |
-| Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA | 42 | 39 | 37 | 104.3 | 160 | 0 |
+| Antes de regalar un PlayStation Portal: necesita una PS | 42 | 41 | 49 | 63.3 | 105 | 0 |
+| Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA | 42 | 39 | 36 | 104.3 | 160 | 0 |
 
 | Weakest | views | 72 h | eng. ratio | % viewed | hook kept | problem |
 |---|---|---|---|---|---|---|
@@ -93,31 +93,31 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 | IlloJuan le GANÓ a Rubius en GTA 6 😳 #GTA6 #Shorts | 0 | None | None | None | None | A |
 | Cómo quedarte un carro robado en GTA 6 #GTA6 | 2 | 0 | None | None | None | A |
 | Cómo ponerte fuerte en GTA 6: gimnasios y peso #GTA6 | 0 | 0 | None | None | None | A |
+| Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6 | None | 0 | None | None | None | A |
 | IShowSpeed se EMOCIONÓ con el apellido de su familia en | 1 | None | None | None | None | A |
 | Jugaba GTA 6 para CERO personas... hasta que llegó Ibai | 1 | None | None | None | None | A |
-| GTA 6 esconde a las TORTUGAS NINJA: aquí están 🐢 #GTA6  | 1 | None | None | None | None | A |
 
 | By category | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| secrets | 8 | 69.5 | 56 | 32 | 59.9 | 0.0 | 31.6 |
+| secrets | 8 | 70.0 | 56 | 32 | 59.9 | 0.0 | 31.5 |
 | location | 15 | 27 | 21.5 | 44 | 69.2 | 0.0 | 36.7 |
 | ranking (prelim.) | 4 | 16.0 | 29 | 36.0 | 80.0 | 0.0 | 33.3 |
-| experimental | 25 | 11.0 | 16.0 | 36 | 49.8 | 0.0 | 83.3 |
-| tutorial | 7 | 8 | 17.5 | 29 | 43.5 | 0.0 | 27.8 |
+| experimental | 25 | 11.0 | 15 | 36 | 52.5 | 0.0 | 83.3 |
+| tutorial | 8 | 8.5 | 2 | 28 | 43.5 | 0.0 | 71.4 |
 | map_tutorial (prelim.) | 3 | 5 | 7.5 | 27 | 48.0 | 0.0 | 200.0 |
 | unknown (prelim.) | 1 | 2 | None | None | None | None | 0.0 |
 | map_scale (prelim.) | 1 | 2 | 2 | None | None | None | 1000.0 |
 
 | By length | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| <=18 s | 11 | 63 | 25.0 | 38 | 59.9 | 0.0 | 29.4 |
-| 31 s+ (prelim.) | 4 | 59.0 | 88.0 | 29.5 | 47.9 | 0.0 | 21.9 |
-| 19-30 s | 24 | 28.5 | 38.0 | 36.0 | 65.3 | 0.0 | 35.4 |
-| unknown | 25 | 2.0 | 2 | None | None | None | 500.0 |
+| 31 s+ (prelim.) | 3 | 63 | 88.0 | 28 | 43.5 | 0.0 | 15.9 |
+| <=18 s | 10 | 48.5 | 25.0 | 39.5 | 62.3 | 0.0 | 38.3 |
+| 19-30 s | 26 | 32.5 | 38.0 | 36.0 | 63.0 | 0.0 | 35.0 |
+| unknown | 26 | 2 | 2 | None | None | None | 333.3 |
 
 | By cluster | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
-| standalone | 36 | 16.0 | 35 | 36.0 | 58.3 | 0.0 | 50.0 |
-| clustered | 28 | 15 | 18.5 | 35 | 54.9 | 0.0 | 58.8 |
+| standalone | 37 | 15 | 26.0 | 36.0 | 63.0 | 0.0 | 58.8 |
+| clustered | 28 | 15 | 15 | 35 | 55.3 | 0.0 | 58.8 |
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
