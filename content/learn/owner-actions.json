@@ -1326,6 +1326,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-26"
+  },
+  "pin:sxAWT2qs2CU": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on sxAWT2qs2CU",
+   "link": "https://studio.youtube.com/video/sxAWT2qs2CU/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Lo lograste? Comenta SÍ 👇 ¿Te atoraste '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-26"
   }
  }
 }
