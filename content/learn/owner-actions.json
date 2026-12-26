@@ -1269,6 +1269,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-26"
+  },
+  "pin:xHZ5LRaZkkw": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on xHZ5LRaZkkw",
+   "link": "https://studio.youtube.com/video/xHZ5LRaZkkw/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Which rare car are you grabbing first? R'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-26"
+  },
+  "related:rare-cars-3": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Set the Related video on 3 rare-car Shorts to the rare cars guide",
+   "link": "https://studio.youtube.com/video/Av7I7s4uOlk/edit",
+   "steps": "Signed in as Vice Replay, open each Short: https://studio.youtube.com/video/Av7I7s4uOlk/edit (Ocelot Jugular), https://studio.youtube.com/video/awOx3dEkSpQ/edit (Pegassi Toros), https://studio.youtube.com/video/7XLSoKyp8vE/edit (Thrax) -> Details -> Related video -> pick 'GTA 6 Rare Car Locations: Thrax, Toros and Jugular' (xHZ5LRaZkkw) -> Save. Reply 'done: rare cars'.",
+   "priority": 1,
+   "why": "",
+   "status": "pending",
+   "added": "2026-12-26"
   }
  }
 }

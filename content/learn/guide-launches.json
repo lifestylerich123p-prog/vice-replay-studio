@@ -2307,6 +2307,99 @@
    "read_out": [
     "24 h"
    ]
+  },
+  {
+   "id": "rare-cars-video-2026-12",
+   "published_at": "2026-12-26T07:00:00-05:00",
+   "why": "Long guide #3: 'GTA 6 Rare Car Locations: Thrax, Toros and Jugular' (episode gta6-rare-car-locations-guide). Its own batch because the website pages of rare-cars-2026-12 were published Dec 23; only the video starts now.",
+   "release": {
+    "what": "xHZ5LRaZkkw, long-form gate AUTO_APPROVED, uploaded Dec 24, slot Sat 2026-12-26 7:00 AM ET",
+    "on_done": "24 h / 72 h / 7 d read out by the 1:05 PM report (--due --save); Related-video placements only from the owner's report (no API); pending windows stay pending, never 0; no revenue attribution",
+    "status": "public, confirmed by YouTube Dec 26 7:12 AM ET (studio.approvals verify); first comment posted and read back"
+   },
+   "checkpoints": [
+    [
+     "24 h",
+     1
+    ],
+    [
+     "72 h",
+     3
+    ],
+    [
+     "7 d",
+     7
+    ]
+   ],
+   "pages": [
+    {
+     "path": "/guides/gta-6-rare-car-locations/",
+     "lang": "en",
+     "kind": "route"
+    }
+   ],
+   "videos": {
+    "long": "xHZ5LRaZkkw",
+    "activated_at": "2026-12-26T07:00:00-05:00",
+    "shorts": {
+     "Av7I7s4uOlk": {
+      "title": "GTA 6 Ocelot Jugular location: the Belville garage",
+      "status": "related video pending (owner action related:rare-cars-3)"
+     },
+     "awOx3dEkSpQ": {
+      "title": "GTA 6 Pegassi Toros location: 3 spots (one is gold)",
+      "status": "related video pending (owner action related:rare-cars-3)"
+     },
+     "7XLSoKyp8vE": {
+      "title": "GTA 6 Thrax location: 2 real ways",
+      "status": "related video pending (owner action related:rare-cars-3)"
+     }
+    }
+   },
+   "baseline_windows": {
+    "end": "2026-12-25",
+    "computed": "2026-12-26",
+    "pages": {
+     "/guides/gta-6-rare-car-locations/": {
+      "24 h": {
+       "page_views": 3,
+       "arrivals": 3,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-25..2026-12-25",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 3,
+       "arrivals": 3,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-23..2026-12-25",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 3,
+       "arrivals": 3,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-19..2026-12-25",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      }
+     }
+    }
+   }
   }
  ]
 }

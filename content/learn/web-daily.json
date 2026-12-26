@@ -11142,37 +11142,73 @@
   "2026-12-25": {
    "window_et": [
     "2026-12-25T00:00-05:00",
-    "2026-12-25T12:47-05:00"
+    "2026-12-26T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-25T12:47-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-26T07:13-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 17,
-   "visits": 11,
-   "bot_page_views": 0,
+   "page_views": 52,
+   "visits": 41,
+   "bot_page_views": 4,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
+     6,
+     4
+    ],
+    "/guides/gta-6-jewelry/": [
      4,
      3
+    ],
+    "/guides/gta-6-launch-live/": [
+     4,
+     4
     ],
     "/guides/gta-6-buy-houses/": [
      3,
      1
     ],
-    "/guides/gta-6-launch-live/": [
-     2,
-     2
+    "/guides/gta-6-christmas-house/": [
+     3,
+     3
     ],
     "/guides/gta-6-clothing-stores/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-rare-car-locations/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-stolen-cars-guide/": [
      2,
-     2
+     0
     ],
     "/guides/where-can-you-play-gta-6/": [
      2,
      1
     ],
     "/guides/gta-6-character-customization/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     2,
+     1
+    ],
+    "/guides/gta-6-cheats/": [
+     2,
+     2
+    ],
+    "/map/easter-eggs/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-radio-stations/": [
+     1,
+     1
+    ],
+    "/map/mod-shops/": [
      1,
      1
     ],
@@ -11180,13 +11216,53 @@
      1,
      0
     ],
-    "/guides/gta-6-cheats/": [
+    "/es/respuestas/": [
+     1,
+     1
+    ],
+    "/map/vehicles/": [
+     1,
+     1
+    ],
+    "/map/wildlife/": [
+     1,
+     1
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-golf-courses/": [
+     1,
+     1
+    ],
+    "/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-tattoo-shops/": [
      1,
      1
     ],
     "/links/": [
      1,
      0
+    ],
+    "/map/places/": [
+     1,
+     1
+    ],
+    "/answers/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-deals/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-safe-codes/": [
+     1,
+     1
     ]
    },
    "pages_truncated": false,
@@ -11212,57 +11288,61 @@
    ],
    "refs": {
     "": [
-     9,
-     9
+     38,
+     38
     ],
     "vicereplay.com": [
-     6,
+     11,
      0
     ],
     "chatgpt.com": [
-     2,
-     2
+     3,
+     3
     ]
    },
    "devices": {
-    "desktop": 10,
-    "mobile": 5,
+    "desktop": 33,
+    "mobile": 17,
     "tablet": 2
    },
    "countries": {
+    "CN": [
+     15,
+     15
+    ],
     "US": [
-     6,
-     3
+     15,
+     10
+    ],
+    "DE": [
+     5,
+     2
     ],
     "AT": [
      3,
      1
     ],
+    "FR": [
+     2,
+     2
+    ],
+    "BR": [
+     2,
+     2
+    ],
     "MX": [
      2,
      1
     ],
-    "UA": [
+    "GB": [
+     2,
+     2
+    ],
+    "BE": [
      1,
      1
     ],
     "IT": [
-     1,
-     1
-    ],
-    "ES": [
-     1,
-     1
-    ],
-    "GB": [
-     1,
-     1
-    ],
-    "DE": [
-     1,
-     1
-    ],
-    "FR": [
      1,
      1
     ]
@@ -11308,6 +11388,38 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-25T17:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/guides/gta-6-christmas-house/",
+     1,
+     0
+    ],
+    [
+     "2026-12-25T23:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T03:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T03:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [
@@ -11321,6 +11433,138 @@
      "mobile",
      "US",
      1
+    ],
+    [
+     "2026-12-25T23:00:00Z",
+     "/guides/gta-6-stolen-cars-guide/",
+     "vicereplay.com",
+     "/v/gta6-moses-sultan-free/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "DE",
+     2
+    ]
+   ],
+   "events": []
+  },
+  "2026-12-26": {
+   "window_et": [
+    "2026-12-26T00:00-05:00",
+    "2026-12-26T07:13-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-26T07:13-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 7,
+   "visits": 5,
+   "bot_page_views": 5,
+   "pages": {
+    "/guides/gta-6-deals/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-rare-car-locations/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-cheats/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-jewelry/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "": [
+     4,
+     4
+    ],
+    "vicereplay.com": [
+     2,
+     0
+    ],
+    "duckduckgo.com": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "mobile": 4,
+    "desktop": 3
+   },
+   "countries": {
+    "CA": [
+     2,
+     2
+    ],
+    "BR": [
+     2,
+     0
+    ],
+    "ES": [
+     1,
+     1
+    ],
+    "CY": [
+     1,
+     1
+    ],
+    "PA": [
+     1,
+     1
+    ]
+   },
+   "clicks": [],
+   "funnel": [
+    [
+     "2026-12-26T09:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-26T12:00:00Z",
+     "/guides/gta-6-rare-car-locations/",
+     "vicereplay.com",
+     "/v/gta6-rare-car-locations-guide/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "BR",
+     2
     ]
    ],
    "events": []
