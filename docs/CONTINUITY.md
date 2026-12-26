@@ -785,3 +785,5 @@ alongside; es-opening-map-first after es-title-natural. Readout: `python -m stud
   windsor-one-account-dec26); reads work again, search rows stored through Dec 24 (that day may still be partial). When the owner reconnects
   TikTok, undo the pause in step 6c of the 1:05 PM report, docs/AUTOMATION.md and docs/OPS-JOBS.md. Owner also set the Related video on the
   three rare-car Shorts (related:rare-cars-3 done).
+  Next code batch, one more: the full test run takes 9 minutes as one process (`approvals.run_tests`); split it into independent parts run side by
+  side on the 4 cores, only if the same tests all run and pass every time (tests that write shared files stay in one part).
