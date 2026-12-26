@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 72,
- "updated": "2026-12-25",
- "sha": "04570972a688",
+ "version": 73,
+ "updated": "2026-12-26",
+ "sha": "f2cd1dda9716",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1183,6 +1183,18 @@
     "tests/test_lanes.py",
     "studio/schedule.py"
    ]
+  },
+  {
+   "id": "windsor-one-account-dec26",
+   "project": "vice-replay",
+   "since": "2026-12-26",
+   "rule": "Windsor's free plan reads one account: Search Console stays, TikTok is deselected until the owner reconnects it or asks for it. No TikTok pull and no new snapshot meanwhile: TikTok numbers are \"unavailable (paused by the owner)\", never 0 and never reported as a failure. Never upgrade or pay for the plan. Posting is unchanged (the owner posts TikTok by hand from our prepared files)",
+   "source": "owner Dec 26 ~8:22 AM ET (main chat), answering \"Should I keep Google Search Console connected in Windsor and disconnect TikTok?\": 'Done and disconnect tik tok for the time being will connect some other time'",
+   "enforced_by": [
+    "docs/AUTOMATION.md",
+    "studio/outcomes.py",
+    "tests/test_tiktok_snapshots.py"
+   ]
   }
  ],
  "changelog": [
@@ -1545,6 +1557,11 @@
    "version": 72,
    "date": "2026-12-25",
    "why": "brand-lanes-dec24: the time of the owner's answer corrected (about 10 PM ET); a switched-off lane now also stops an upload that was already approved"
+  },
+  {
+   "version": 73,
+   "date": "2026-12-26",
+   "why": "Windsor keeps Search Console only; TikTok paused by the owner (Dec 26)"
   }
  ],
  "events": []

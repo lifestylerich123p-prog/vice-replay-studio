@@ -153,7 +153,15 @@ def tiktok_growth():
     rows = opportunities.tiktok_videos(snaps[-1])
     views = [v["views"] for v in rows if v.get("views") is not None]
     fol = d.get("total_new_followers_30d_listed") if isinstance(d, dict) else None
-    return _row("TikTok", f"{len(rows)} videos in the snapshot; top views {max(views) if views else NA}; "
+    # Dec 26 (decision windsor-one-account-dec26): the owner paused TikTok in Windsor, so no new snapshot arrives; the
+    # last one says its date and never reads as today's numbers
+    at = snaps[-1].stem[len("tiktok-"):][:10]
+    try:
+        old = (dt.datetime.now(webstats.ET).date() - dt.date.fromisoformat(at)).days > 2
+    except ValueError:
+        old = True
+    when = f"OLD, as of {at} (TikTok numbers are paused by the owner since Dec 26; nothing newer): " if old else ""
+    return _row("TikTok", f"{when}{len(rows)} videos in the snapshot; top views {max(views) if views else NA}; "
                 f"new followers (listed videos, 30 d) {fol if fol is not None else NA}",
                 snaps[-1].name, "comments/shares/saves/profile visits: unavailable through the connector")
 

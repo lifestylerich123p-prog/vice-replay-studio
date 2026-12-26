@@ -60,7 +60,8 @@ Dec 24 a first re-read of the launch-week guides found about 150 lines to correc
 `IG_USER_ID=17841454790873754 python -m studio.promo track episodes/gta6-tracker-promo.json`, `python -m
 studio.webcampaigns`, `python -m studio.webquality`. For each checkpoint reached in this run, one line in ops-alerts.jsonl
 (English and Spanish apart; missing data "unavailable", never 0; no winner on n=1; one next experiment tied to a
-number). TikTok numbers need the Windsor MAIN connector, which only the main chat has (the Social Media connector was
+number). **TikTok numbers are PAUSED since Dec 26** (decision windsor-one-account-dec26: Windsor keeps only Search
+Console until the owner reconnects TikTok): write "TikTok: paused by the owner", no pull, never 0. Before that: they need the Windsor MAIN connector, which only the main chat has (the Social Media connector was
 disabled account-wide Dec 6; never re-add it): write "TikTok: recorded by the main chat" instead of guessing. The
 main chat's 1:05 PM report pulls TikTok once a day (step 6c, restored Dec 6 after conservation mode had dropped it
 Dec 3, which lost the 72 h TikTok checkpoints); a checkpoint reached after 1:05 PM is read by a main-chat send_later.

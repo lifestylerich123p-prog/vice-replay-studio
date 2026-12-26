@@ -58,6 +58,23 @@ class TikTokSnapshots(unittest.TestCase):
         self.assertEqual(len(rows), 3)
         self.assertEqual(rows[2]["views"], None)
         self.assertIn("3 videos in the snapshot; top views 830", g["value"])
+        self.assertTrue(g["value"].startswith("OLD, as of 2026-12-06"))
+
+    def test_fresh_snapshot_is_not_marked_old_and_the_pause_is_on_record(self):
+        """Owner Dec 26 (decision windsor-one-account-dec26): Windsor keeps only Search Console; TikTok is paused."""
+        import datetime as dt
+        from studio import webstats
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / f"tiktok-{dt.datetime.now(webstats.ET).date().isoformat()}.json"
+            p.write_text(json.dumps(TABLE))
+            orig, outcomes.LEARN = outcomes.LEARN, Path(d)
+            try:
+                g = outcomes.tiktok_growth()
+            finally:
+                outcomes.LEARN = orig
+        self.assertTrue(g["value"].startswith("3 videos in the snapshot"))
+        docs = (Path(__file__).resolve().parent.parent / "docs" / "AUTOMATION.md").read_text()
+        self.assertIn("windsor-one-account-dec26", docs)
 
     def test_winners_skip_unreported_views(self):
         with tempfile.TemporaryDirectory() as d:
