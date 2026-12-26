@@ -7427,5 +7427,54 @@
   "heard": "Elige la cartera de Steam o el método con qué padaste y envíla el formulario.",
   "match": 0.87,
   "terms": {}
+ },
+ "bc15e1a01bbc7ccb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si los juegos corren lento en tu laptop, revisa primero el cargador.",
+  "heard": "Si los juegos corren lento en tu laptop, previsa primero el cargador.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "b32b7fe0c4b6dfbc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conéctala mientras juegas: ASUS lo recomienda para que rinda mejor.",
+  "heard": "Conectala mientras juegas, Asus lo recomienda para que rinda mejor.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "217fe19f9c039cea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Windows 11, abre configuración de energía, suspensión y batería desde el buscador.",
+  "heard": "En Windows 11, abre configuración de energía, suspensión y batería desde el buscador.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "73ccc5ffa8782009": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En modo de energía, elige Mejor rendimiento.",
+  "heard": "En modo de energía, elige mejor rendimiento.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1cff4b5664849cac": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tienes una laptop gamer de ASUS? Su modo Turbo solo funciona con el cargador conectado.",
+  "heard": "Tienes una laptop Ramair de Asus, su modo tubo solo funciona con el cargador conectado.",
+  "match": 0.87,
+  "terms": {}
+ },
+ "36fb1cb915bf2a45": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegas con la laptop conectada o con batería?",
+  "heard": "juegas con la laptop conectada o con baterila.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "ad621a51af37c122": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tienes una laptop guéimer de ASUS? Su modo Turbo solo funciona con el cargador conectado.",
+  "heard": "Tienes una laptop gamer de Asus, su modo turbo solo funciona con el cargador conectado.",
+  "match": 1.0,
+  "terms": {}
  }
 }
