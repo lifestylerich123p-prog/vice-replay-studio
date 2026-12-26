@@ -86,3 +86,9 @@ def test_the_release_uses_the_parallel_run(monkeypatch):
     monkeypatch.setattr(testrun, "run", lambda **kw: (False, "1 failed"))
     assert approvals.run_tests(save=False)[0] is False
     assert sys.modules["studio.testrun"] is testrun
+
+
+def test_a_skipped_test_is_named_in_the_summary(tmp_path):
+    d = _suite(tmp_path, a="import pytest\ndef test_ok(): pass\ndef test_gone(): pytest.skip('nothing to test on')\n")
+    ok, text = _run(tmp_path, d)
+    assert ok and "1 skipped" in text and "nothing to test on" in text

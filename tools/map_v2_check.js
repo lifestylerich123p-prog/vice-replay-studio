@@ -311,12 +311,12 @@ async function boxes(page, sel) {
 
   // Dec 23 (option B): zoomed out, one tap on two pins that only separate past zoom 4 now zooms in far enough to give
   // them room (the tap-to-zoom used to stop at 4, leaving them stacked); then each opens its own popup
-  await run('tap-zoom-past-4', browser, {}, async page => {
+  await run('tap-zoom-past-4', browser, {}, async (page, ctx) => {
     await page.goto(BASE + MAP.en, { waitUntil: 'load' });
     await page.waitForSelector('#vrmap .leaflet-marker-icon');
     await page.locator('#vrmap').scrollIntoViewIfNeeded();
     await page.waitForTimeout(300);
-    const pair = await page.evaluate(() => {   // closer than 24 px at zoom 4, apart at 6, no third pin that close
+    const findPair = () => page.evaluate(() => {   // closer than 24 px at zoom 4, apart at 6, no third pin that close
       const D = JSON.parse(document.getElementById('vrpins').textContent), ps = D.pins;
       const d4 = (a, b) => Math.hypot((a.x - b.x) * D.w, (a.y - b.y) * D.h) / 2;
       const best = [];
@@ -328,7 +328,27 @@ async function boxes(page, sel) {
       best.sort((x, y) => x[2] - y[2]);
       return best.length ? { a: best[0][0], b: best[0][1], d4: best[0][2] } : null;
     });
-    if (!pair) return { note: 'no pin pair that separates only past zoom 4' };
+    let pair = await findPair(), made = false;
+    if (!pair) {   // Dec 26: no real pair is that close any more; put the last pin next to the most isolated one, in this page only
+      await ctx.route(BASE + MAP.en, async route => {
+        const r = await route.fetch(), html = await r.text();
+        const body = html.replace(/(<script[^>]*id="vrpins"[^>]*>)([\s\S]*?)(<\/script>)/, (m, open, json, close) => {
+          const D = JSON.parse(json), ps = D.pins, d4 = (a, b) => Math.hypot((a.x - b.x) * D.w, (a.y - b.y) * D.h) / 2;
+          const room = a => Math.min(...ps.filter(c => c !== a).map(c => d4(a, c)));
+          const [A, B] = ps.slice().sort((x, y) => room(y) - room(x));
+          B.x = A.x + 14 * 2 / D.w; B.y = A.y;
+          return open + JSON.stringify(D).replace(/</g, '\\u003c') + close;
+        });
+        await route.fulfill({ response: r, body });
+      });
+      await page.goto('about:blank');
+      await page.goto(BASE + MAP.en, { waitUntil: 'load' });
+      await page.waitForSelector('#vrmap .leaflet-marker-icon');
+      await page.locator('#vrmap').scrollIntoViewIfNeeded();
+      await page.waitForTimeout(300);
+      pair = await findPair(); made = true;
+      if (!pair) throw new Error('the made-up pin pair is not on the map');
+    }
     const pos = n => page.evaluate(num => {
       const e = [...document.querySelectorAll('#vrmap .leaflet-marker-icon')].filter(x => x.querySelector('b').textContent === String(num))[0];
       const m = document.getElementById('vrmap').getBoundingClientRect(), r = e.getBoundingClientRect();
@@ -363,7 +383,7 @@ async function boxes(page, sel) {
       opened.push(t);
       await page.evaluate(() => document.querySelector('#vrmap .leaflet-popup-close-button').click());
     }
-    return { pair: [pair.a.id, pair.b.id], apartAtZoom4: Math.round(pair.d4 * 10) / 10, taps, opened };
+    return { made, pair: [pair.a.id, pair.b.id], apartAtZoom4: Math.round(pair.d4 * 10) / 10, taps, opened };
   });
 
   // Dec 23 (map-overlap-INVESTIGATION.md "tests before release"): EVERY pin opens by tapping where it is drawn, from

@@ -50,15 +50,16 @@ def counts(tail):
 def _part(files, env, root, base, timeout):
     base.mkdir(parents=True)
     (base / "tmp").mkdir()
-    cmd = [sys.executable, "-m", "pytest", "-q", "-x", "-p", "no:cacheprovider", f"--basetemp={base / 'pytest'}",
+    cmd = [sys.executable, "-m", "pytest", "-q", "-x", "-rfEs", "-p", "no:cacheprovider", f"--basetemp={base / 'pytest'}",
            *map(str, files)]
     try:
         r = subprocess.run(cmd, cwd=root, capture_output=True, text=True, env=dict(env, TMPDIR=str(base / "tmp")),
                            timeout=timeout)
     except subprocess.TimeoutExpired:
-        return 1, f"stopped after {timeout} s: {files[0].name} and {len(files) - 1} more", ""
+        return 1, f"stopped after {timeout} s: {files[0].name} and {len(files) - 1} more", "", []
     lines = r.stdout.strip().splitlines() or [(r.stderr.strip().splitlines() or ["no output"])[-1]]
-    return r.returncode, lines[-1], next((ln for ln in lines if ln.startswith(("FAILED", "ERROR"))), "")
+    return (r.returncode, lines[-1], next((ln for ln in lines if ln.startswith(("FAILED", "ERROR"))), ""),
+            [ln for ln in lines if ln.startswith("SKIPPED")])
 
 
 def run(root=ROOT, env=None, workers=None, tests=None, slow=SLOW, timeout=1800):
@@ -68,12 +69,13 @@ def run(root=ROOT, env=None, workers=None, tests=None, slow=SLOW, timeout=1800):
     parts = plan(files, slow)
     if not files or sorted(f for p in parts for f in p) != files:
         return False, "the parts don't cover every test file exactly once"
-    env, t0, bad = dict(env or os.environ), time.time(), []
+    env, t0, bad, skipped = dict(env or os.environ), time.time(), [], []
     with tempfile.TemporaryDirectory(prefix="vrt-", ignore_cleanup_errors=True) as tmp:
         def one(job):
             if bad:
                 return None
-            code, tail, why = _part(job[1], env, root, Path(tmp) / str(job[0]), timeout)
+            code, tail, why, skips = _part(job[1], env, root, Path(tmp) / str(job[0]), timeout)
+            skipped.extend(skips)
             if code:
                 bad.append(f"{why or job[1][0].name}: {tail}")
             return tail
@@ -83,6 +85,8 @@ def run(root=ROOT, env=None, workers=None, tests=None, slow=SLOW, timeout=1800):
     done = sum(t is not None for t in tails)
     said = ", ".join(f"{total[k]} {k}" for k in ("failed", "error", "passed", "skipped", "subtests passed") if total[k])
     text = f"{said or 'no tests'} in {time.time() - t0:.0f}s ({done} of {len(parts)} parts, {len(files)} files)"
+    if skipped:  # named, so a check that quietly stops running is seen (Dec 26: one had lost its pair of map pins)
+        text += "; skipped: " + "; ".join(sorted(re.sub(r"^SKIPPED \[\d+\] (?:tests/)?", "", s)[:90] for s in skipped))
     ok = not bad and done == len(parts) and total["passed"] > 0
     return ok, text if ok else f"{text} | FAIL: {bad[0] if bad else 'not every part ran'}"
 

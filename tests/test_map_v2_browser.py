@@ -142,8 +142,6 @@ class MapV2InTheBrowser(unittest.TestCase):
     def test_a_tap_zooms_past_4_when_pins_only_separate_there(self):
         # Dec 23 (option B): the tap-to-zoom no longer stops at zoom 4 while the tapped pins are still closer than 24 px
         d = self.check("tap-zoom-past-4")
-        if "note" in d:
-            self.skipTest(d["note"])
         self.assertLess(d["apartAtZoom4"], 24)
         self.assertGreaterEqual(d["taps"][-1]["apart"], 24)
         self.assertFalse(any(t["chooser"] for t in d["taps"]))
