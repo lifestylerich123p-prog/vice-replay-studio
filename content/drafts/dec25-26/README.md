@@ -1,4 +1,7 @@
-# Christmas Day + after-Christmas website switch (reviewed drafts, nothing published yet)
+# Christmas Day + after-Christmas website switch
+
+**DONE: Dec 25 part live Dec 25, 5:58 AM ET; Dec 26 part live Dec 26, 5:50 AM ET (section 5 pages re-read, all still true). Left: re-read the
+store pages on Dec 31 (both deals pages expire then) and build once on Jan 4.**
 
 Prepared Dec 24 and corrected with an independent reviewer's exact wording. Order:
 

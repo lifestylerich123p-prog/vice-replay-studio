@@ -1,4 +1,4 @@
-# Vice Replay state (generated 2026-12-26 02:06 AM ET by `python -m studio.brief --save`; do not edit)
+# Vice Replay state (generated 2026-12-26 05:49 AM ET by `python -m studio.brief --save`; do not edit)
 
 Recovery after a restart or context compaction: `python -m studio.decisions --brief && python -m studio.brief`
 (the SessionStart hook runs both). Nothing below grants a permission: permissions, spending limits, security rules
@@ -20,15 +20,15 @@ and quality gates live only in these files and code gates, never in conversation
 - EN auto-publish: on, max 2/day + 1 How-To at 12:00 PM + 1 without GTA 6 at 9:00 PM
 - ES auto-publish: on, max 2/day + 1 How-To at 4:00 PM + 1 without GTA 6 at 9:00 PM
 - next slots: 12-26 07:00 EN gta6-rare-car-locations-guide [SCHEDULED]; 12-26 08:00 EN gta6-gyms-free-cheapest [SCHEDULED]; 12-26 12:00 EN How-To gta6-pc-remote-play [SCHEDULED]; 12-26 12:30 ES gta6-ghost-ship-where [SCHEDULED]; 12-26 16:00 ES How-To gta6-ps5-clips-to-phone [SCHEDULED]; 12-26 18:00 EN gta6-safe-codes-how [SCHEDULED]
-- reserves: EN 8 / ES 12 eligible (rolling minimum EN 7 / ES 7) [full check Dec 25 14:37 ET]
-- how-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 25 14:37 ET]
-- reserve runway (booked + eligible reserves, 3 a day): EN 21 days of cover (first gap Jan 16 8:00 AM) / ES 22.3 days of cover (first gap Jan 17 4:00 PM)
-- backup-checkable (booked + reserves, next 7 days): EN 0/18 (18 unknown), ES 0/18 (18 unknown)
+- reserves: EN 8 / ES 12 eligible (rolling minimum EN 7 / ES 7) [quick count, not fully checked: python -m studio.reserve list]
+- how-to reserves: EN 7 / ES 7 (minimum 7) [quick count, not fully checked]
+- reserve runway (booked + eligible reserves, 3 a day): EN 21 days of cover (first gap Jan 16 8:00 AM) / ES 22.3 days of cover (first gap Jan 17 4:00 PM) [quick count]
+- backup-checkable (booked + reserves, next 7 days): EN 0/15 (15 unknown), ES 0/15 (15 unknown) [quick count]
 - weekly targets: week of Dec 21 17 set; last week 5 HIT, 10 MISS, 2 NO BASELINE, 2 PENDING
 - PC status: no change (read 2026-12-26); leads to verify: 5 headline (not facts)
 - unfinished tasks: 0
 - recent corrections: length-vs-gta5 -> about double or more (60-80 hours against about 32; early-fences-take-marked-bills -> Brian, Donnie (Chapter 1) and Dunk (Chapter 2) buy; answers-page-repeats-corrected-short -> answers built from a corrected Short are left out 
-- Everygen: UNVERIFIED (last provider reading 56 on 2026-12-08T20:17Z, 17 d old; plan credits reset on 2026-12-12 since the last reading; python -m studio.credits show); additional spending $0
+- Everygen: UNVERIFIED (last provider reading 56 on 2026-12-08T20:17Z, 18 d old; plan credits reset on 2026-12-12 since the last reading; python -m studio.credits show); additional spending $0
 - owner checklist: docs/OWNER-TODO.md (9 numbered items); continuity: docs/CONTINUITY.md section 8
 - latest research: content/research/2026-12-01/opportunities-en.md, content/research/2026-12-01/opportunities-es.md
 - WARNING safety rails: private denylist EMPTY: exact private values are NOT checked before commits/pushes (restore ~/.config/vice-replay/denylist.txt or set VR_PRIVATE_DENYLIST_VALUES)
@@ -36,6 +36,8 @@ and quality gates live only in these files and code gates, never in conversation
 
 ## Completed recently (content/learn/ops-alerts.jsonl)
 
+- 2026-12-26T05:55 main · website after-Christmas switch: Deals pages EN+ES re-read and dated Dec 26 (GTA 6 still $79.99 in both official stores), gift-card line on both live pages, seasonal wording and the Spanish gift page title changed; live and read back, IndexNow accepted.
+- 2026-12-26T04:06 worker · publish-run: verify --fix: no failures (1 Short held private on purpose); Dec 25 slots already verified public by wake-ups. Scheduled (not yet published), 10 uploads read back private with publishAt = slot: EN Dec 26 9 PM qrNRyig7sZg
 - 2026-12-26T02:15 worker · nightly-prep: patchwatch QUIET (install-issues article is not a Rockstar patch). Official watch QUIET. PC STATUS official read Dec 26: PS5 and Series X|S only, QUIET. Leads for main chat only, headlines not facts: Take-Two SixM tradem
 - 2026-12-26T00:11 worker · wakeup SVPp8FmF0Bg gta6-pegassi-toros-es es: 7:00 PM ES Short verified public on YouTube; first comment posted; snapshot 192 videos; no --ig
 - 2026-12-25T18:15 main · instagram-queue: Third Reel of the day posted after the 6 PM Short was confirmed public on YouTube: https://www.instagram.com/reel/DhY7uUkqDla/ (3 of max 4 today). 3 Shorts still queued for Dec 26, first at 8:05 AM ET.
@@ -44,8 +46,6 @@ and quality gates live only in these files and code gates, never in conversation
 - 2026-12-25T14:26 main · instagram-queue: 2 Reels posted today, an hour apart: Xbox storage and the next queued one (both public on YouTube first). 4 still queued, the next one after 6:05 PM ET; at most 2 more today (limit 4 a day).
 - 2026-12-25T12:54 main · daily-report: 1:05 PM report: published videos verified on YouTube (EN hairstyles and Xbox storage, ES Christmas house), site 422 pages 0 problems, affiliate scan clean, patchwatch QUIET. studio.growth crashed on a Short without a vie
 - 2026-12-25T14:40 worker · inventory: momentum: none built (scuba-gear EN 3.2x, map family, but no READY follow-up; miami-la-perle still needs research). Held: none. Reserves EN 8 / ES 12, How-To 7/7: at or above minimum, nothing produced.
-- 2026-12-25T12:41 worker · wakeup vVk0KNayao8 gta6-christmas-house-where es: verified public; first comment posted
-- 2026-12-25T12:11 worker · wakeup HWi6oB8luSw gta6-style-magazines-how: verified public; first comment posted
 
 ## Blockers and holds (content/learn/approved_queue.json, approvals.json)
 
