@@ -212,5 +212,20 @@
    "GET commentThreads": 2
   },
   "registry_est": 750
+ },
+ "2026-12-09": {
+  "used": null,
+  "calls": {
+   "GET channels": null,
+   "GET videos": null,
+   "GET playlistItems": null,
+   "GET playlists": null,
+   "POST playlistItems": null,
+   "PUT videos": null,
+   "PUT playlistItems": null,
+   "GET commentThreads": null,
+   "POST commentThreads": null
+  },
+  "registry_est": null
  }
 }
