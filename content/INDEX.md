@@ -59,7 +59,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-record-screen-shortcut | Short | Record your PC screen with 3 keys | - |
 | 2026-12-25 | pc-paste-older-copies | Short | Your PC can remember what you copied | - |
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
-| 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | short: DmEhs4KStow |
+| 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | short: DmEhs4KStow, es short: -hE9rtA42Vw |
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
 | 2026-12-25 | pc-forgot-wifi-password | Short | Forgot your Wi-Fi password? Your PC knows | - |

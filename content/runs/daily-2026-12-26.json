@@ -7,19 +7,29 @@
    "step": "topic",
    "message": "Dec 26: pc-laptop-charger-games ES say_es fix; topicscan + locintel daily + re-verify (renders in progress)",
    "files": 11
+  },
+  {
+   "at": "2026-12-26T10:29:14.301454+00:00",
+   "step": "render",
+   "message": "Dec 26: rendered Jan 1 Shorts (scoop-containers, pegassi-infernus, alien-base ES, pc-laptop-charger-games EN+ES)",
+   "files": 5
   }
  ],
  "files": {
   "content/learn/location-registry.json": "ceb206ac4fb28e90ed7f539a054e4720cd1845b9668ffb5184b20a7386b396da",
   "content/learn/locintel-changes.jsonl": "2972173d28f673627c8f197cc98b83e26563ad11da99003cbaf925b948372ec6",
   "content/learn/locintel-state.json": "dd180ba4ff18d8bbd748f6ec18517497e1a9d9c1bda9d2511554888ca4dfa619",
-  "content/learn/preflight-log.jsonl": "8dcd1f069f6a35d315563d8d5d36f11b8384aa417258a19f90d6d44338ecef6a",
+  "content/learn/preflight-log.jsonl": "98dff4db36dc6187bb618a548307fa8c7d9fca7cedfe35e7a2518fe3cf0dc95b",
   "content/learn/pronounce-cache.json": "a0e4a62c61006d894d547588d489cc11272d7de31fa33fc141af22fc471f9f55",
   "content/learn/source-reads.jsonl": "3c54b93821c9a065b1df372d821f2c629fa2b15fcc190874ece02e1a512198f8",
   "content/learn/topic-backlog.json": "fc95c5a72323a3e8746c121ca6ae6ccd7cbc8089f32ee7c526143189a37ee4c8",
   "content/research/2026-12-01/locations/loc-c14.json": "fca8f53a0e754927f4afc0ab628201372cdee0e5027664ff19d5c2cb1fb6eec0",
   "content/research/2026-12-01/locations/loc-d10.json": "1a22b0b5cc2c4a1f5bccd392c0efbefde56fa144bb1c6500b6aba91bcea2bdc9",
   "content/research/videos-registry.json": "b1ca4996f135c098d000b8eb6db8e2b4cf192857f5294412ff583957fd11e44e",
-  "episodes/pc-laptop-charger-games.json": "69c4ce1c91234647dc81c94fa58cafe1280698cf8ba3b179925d8a3ba0f3ead9"
+  "episodes/pc-laptop-charger-games.json": "69c4ce1c91234647dc81c94fa58cafe1280698cf8ba3b179925d8a3ba0f3ead9",
+  "content/INDEX.md": "3c145017f370da91aab14977c6149e35f682e531a201944fccd74ae5c61079f4",
+  "content/learn/quota.json": "3964ec8641592d188854f87c56aa971889b2ef586be71bad06345b545ba39d80",
+  "content/runs/daily-2026-12-26-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "4bd5f0d2aa7e7658a8e96224b0bbf8c92f0766249473f378703ad44eafbb0a57"
  }
 }
