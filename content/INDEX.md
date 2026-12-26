@@ -44,7 +44,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-hear-footsteps-audio-focus | Short | PS5 headphone setting for footsteps | - |
 | 2026-12-25 | ps5-discord-voice-chat | Short | Discord on PS5: how to join, and the catch | - |
 | 2026-12-25 | ps5-controller-to-pc | Short | How to connect a PS5 controller to your PC | - |
-| 2026-12-25 | ps5-controller-tiny-hole | Short | What is the tiny hole on your PS5 controller? | - |
+| 2026-12-25 | ps5-controller-tiny-hole | Short | What is the tiny hole on your PS5 controller? | short: qrNRyig7sZg, es short: 1_QYL1boHH8 |
 | 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | - |
 | 2026-12-25 | ps5-controller-charge-rest-mode | Short | PS5 off? Your controller won't charge | - |
 | 2026-12-25 | ps5-clean-sony-way | Short | How to clean your PS5 the way Sony says | - |
@@ -59,7 +59,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-record-screen-shortcut | Short | Record your PC screen with 3 keys | - |
 | 2026-12-25 | pc-paste-older-copies | Short | Your PC can remember what you copied | - |
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
-| 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | - |
+| 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | short: DmEhs4KStow |
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
 | 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
 | 2026-12-25 | pc-forgot-wifi-password | Short | Forgot your Wi-Fi password? Your PC knows | - |
@@ -102,14 +102,14 @@ Read this first instead of searching the repo.
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | - |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
-| 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | - |
+| 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | short: 0ZY26nA439I, es short: -e6qWUUSASM |
 | 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | - |
 | 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | - |
 | 2026-12-24 | gta6-ghost-ship-night | video | GTA 6 Ghost Ship: Where to Be at 1:30 AM | main: 550vibFpKbA |
 | 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | - |
-| 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | es short: vVk0KNayao8 |
+| 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | short: 7QHToyG-LBI, es short: vVk0KNayao8 |
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | short: HWi6oB8luSw, es short: eX17Isbu4jg |
-| 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | - |
+| 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | short: JgXxmJOxfkg |
 | 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |
 | 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | - |
 | 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | short: Eb1Lf1h6ml8 |
@@ -239,7 +239,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-red-dead-easter-eggs | Short | 2 Red Dead Easter Eggs in GTA 6 | - |
 | 2026-11-24 | gta6-money-tier-list | Short | Every Way to Make Money in GTA 6, Ranked | short: iUMOzeRaG7A |
 | 2026-11-24 | gta6-mod-shops | Short | Where to Mod Your Car in GTA 6 | short: EhUFepOB3EA, es short: r2kjlcKyFmU |
-| 2026-11-24 | gta6-military-base-jets | Short | Where to Find Fighter Jets in GTA 6 | short: xvdv_rsJNEM |
+| 2026-11-24 | gta6-military-base-jets | Short | Where to Find Fighter Jets in GTA 6 | short: xvdv_rsJNEM, es short: e_2XL4G07AU |
 | 2026-11-24 | gta6-mapa-oficial-es | Short | El mapa oficial de GTA 6 en HD | es short: BoTLwEKOI6Y |
 | 2026-11-24 | gta6-map-secrets-guide | video | GTA 6 Map: Every Secret and Exactly Where to Find It | main: nbxIU7S67c4 |
 | 2026-11-24 | gta6-key-cloner-3-steps | Short | GTA 6's Key Cloner in 3 Steps | - |
@@ -248,7 +248,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-ibai-cero-espectadores-es | Short | Ibai y el streamer de GTA 6 con cero espectadores | es short: cr78tg_xvmw |
 | 2026-11-24 | gta6-giant-crab | Short | GTA 6's Giant Crab Easter Egg | short: sZvpH1td1jU, es short: tPMFnWPspqQ |
 | 2026-11-24 | gta6-easter-eggs-tier-list | Short | GTA 6 Easter Eggs Ranked: Our Tier List | - |
-| 2026-11-24 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | short: zSjPq5V0zuA |
+| 2026-11-24 | gta6-early-helicopter | Short | Where to Find a Helicopter Early in GTA 6 | short: zSjPq5V0zuA, es short: -R2NAebuYKw |
 | 2026-11-24 | gta6-dexter-apartment-map | Short | Dexter's Apartment in GTA 6 | short: JnPmmVmyqgo |
 | 2026-11-24 | gta6-criminal-profile | Short | GTA 6 Criminal Profile: It Can Give Up on You | - |
 | 2026-11-24 | gta6-cops-remember | Short | GTA 6 Cops Remember Your Outfit: How to Lose Them | short: h9gMGI8gUiU |
