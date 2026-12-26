@@ -624,7 +624,7 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
     ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
              "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma", "ufo", "ovni", "ghost-lady", "mujer-fantasma")),  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
-    ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "price", "precio", "physical", "ultimate-edition")),
+    ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "regalo", "price", "precio", "physical", "ultimate-edition")),
     ("tips", ("tips", "consejos", "beginner", "principiantes", "criminal", "perfil", "cheats", "trucos", "how-to", "trophies",
               "darts", "dardos", "online",
               "gyms", "gimnasios", "golf", "safe-codes", "cajas-fuertes")),  # Dec 24: guides behind the gym, golf and safe Shorts
@@ -2984,7 +2984,7 @@ def giftfinder_html(lang="en", razer=False):
              '#vr-gifts #vr-gift-form button{display:none}#vr-gifts:not(.js) #vr-gift-form{display:none}'
              '#vr-gifts .vrgnote{border-left:3px solid #2e8b57;padding:6px 10px}</style>')
     return ("<!--GIFTS-->" + style
-            + f'<section id="vr-gifts" aria-labelledby="vr-gifts-h"><h2 id="vr-gifts-h">🎄 {T["h"]}</h2>'
+            + f'<section id="vr-gifts" aria-labelledby="vr-gifts-h"><h2 id="vr-gifts-h">{T["h"]}</h2>'
             + f'<p class="fine">{T["disc"]}</p><p>{T["intro"]}</p>'
             + f'<form id="vr-gift-form">{"".join(fields)}<button type="submit">{T["show"]}</button></form>'
             + f'<p class="vrgnote" id="vr-gift-unknown" hidden>{T["unknown"]}</p>'
@@ -3039,12 +3039,13 @@ def install_holiday_links():
     done = []
     for lang, pages in HOLIDAY_LINK_PAGES.items():
         if lang == "es":
-            line = ('<p class="box" style="margin:12px 0"><b>🎄 ¿Buscas un regalo para un fan de GTA 6?</b> '
-                    '<a href="/es/guias/regalos-gta-6/">Guía de regalos</a> y <a href="/es/equipo/#vr-gifts">buscador</a>: '
-                    'solo lo que sirve en su consola.</p>')
+            line = ('<p class="box" style="margin:12px 0"><b>🎮 ¿Consola nueva, dinero de regalo o un regalo por comprar?</b> '
+                    '<a href="/es/guias/regalos-gta-6/">Qué configurar primero</a> y <a href="/es/equipo/#vr-gifts">buscador de regalos</a>: '
+                    'solo lo que sirve en cada consola.</p>')
         else:
-            line = ('<p class="box" style="margin:12px 0"><b>🎄 Shopping for a GTA 6 fan?</b> '
-                    '<a href="/guides/gta-6-gift-guide/#vr-gifts">Our gift finder</a> shows only what fits their console.</p>')
+            line = ('<p class="box" style="margin:12px 0"><b>🎮 New console, gift money or a gift to buy?</b> '
+                    '<a href="/guides/gta-6-gift-guide/">What to set up first</a>, and a <a href="/guides/gta-6-gift-guide/#vr-gifts">gift finder</a> '
+                    'that shows only what fits each console.</p>')
         block = ("<!--XMAS-->" + line + "<!--/XMAS-->") if SEASON_NAV[lang] else ""
         for rel in pages:
             fp = os.path.join(SITE, rel)
@@ -3134,7 +3135,7 @@ QUICK_PICKS = {
         "<b>PS5:</b> a DualSense controller or Sony's PULSE wireless headset. <b>Xbox Series X|S:</b> an Xbox Wireless Controller or the Xbox Wireless Headset. Each is the console maker's own, made for that console.",
         [(QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"),
          (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
-        'Other budgets and last-minute digital gifts: <a href="#vr-gifts">Gift finder ↓</a>'),
+        'Other budgets and digital gifts: <a href="#vr-gifts">Gift finder ↓</a>'),
     "es/guias/mejor-ssd-gta-6/": ("es", "lede", "Respuesta rápida",
         "Cualquier PS5 (original, Slim o Pro) usa un <b>SSD M.2 NVMe, PCIe Gen4, con disipador</b> (Sony permite de 250 GB a 8 TB). 1 TB alcanza para GTA 6 y algunos juegos grandes; 2 TB, para toda tu biblioteca.",
         [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)")],

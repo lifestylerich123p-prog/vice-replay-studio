@@ -546,7 +546,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /es/guias/perfil-criminal-gta-6/ | Perfil criminal de GTA 6: todos los niveles y cómo bajarlo |
 | 2026-11-24 | /es/guias/precio-gta-6/ | Precio de GTA 6 en cada país: México, España, Colombia y más |
 | 2026-11-19 | /es/guias/ps5-pro-gta-6-vale-la-pena/ | ¿Vale la pena la PS5 Pro para GTA 6? 30 FPS y lo que cambia |
-| 2026-12-02 | /es/guias/regalos-gta-6/ | Regalos de GTA 6 para Navidad 2026: qué sirve en su consola |
+| 2026-12-02 | /es/guias/regalos-gta-6/ | Regalos de GTA 6: qué sirve en su consola (PS5 o Xbox) |
 | 2026-11-25 | /es/guias/robar-cajeros-gta-6/ | Cómo robar cajeros en GTA 6: el método del cabrestante |
 | 2026-11-24 | /es/guias/secretos-gta-6/ | Easter eggs de GTA 6: todas las ubicaciones (mapa) |
 | 2026-11-24 | /es/guias/tienda-de-zapatos-gta-6/ | Tienda de zapatos de GTA 6: dónde comprar tenis (mapa) |
