@@ -21341,7 +21341,7 @@
   "slug": "gta6-gyms-free-cheapest",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-22 06:07 ET",
@@ -21480,6 +21480,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 8:00 AM ET"
+   ],
+   [
+    "2026-12-26 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -21501,7 +21507,8 @@
   "video_sha256": "2ff57424edcfdffba404babc683888a7f6653cc57370585de883e08118968aa4",
   "evaluated_iso": "2026-12-25T03:48:50-05:00",
   "slot_kind": "routine",
-  "video_id": "JLoGycc8gUY"
+  "video_id": "JLoGycc8gUY",
+  "published_verified": "2026-12-26 08:10 ET"
  },
  "gta6-scuba-gear-where:short:youtube-es": {
   "slug": "gta6-scuba-gear-where",
