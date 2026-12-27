@@ -1,6 +1,6 @@
 # Leonida Passport: design (item 1 of docs/WEB-TRENDS-2026.md)
 
-Status: DESIGN ONLY. Code starts from the new main after the main chat's "release is out" message
+Status: DESIGN APPROVED by the main chat Dec 27 with the changes in "Review changes" below. DESIGN ONLY. Code starts from the new main after the main chat's "release is out" message
 (cheat-finder keys and the vr-map-found read/write rule change in that release). Owner Dec 27:
 "make the app more modern ... truly interactive" + "Do what you think best". Split agreed with the
 main chat: this helper builds the Passport; the main chat does quick jump, transitions, speed budget.
@@ -24,7 +24,7 @@ visitor's browser. Nothing is sent anywhere, nothing is counted on a server, no 
   stamps show as "can't read your saved finds", not as lost.
 - Our own drawings (inline SVG, neon outline). No official art, no map image (licensing hold).
 - Page security policy (studio/csp.py): script in `/js/vr-passport.js`, no inline script.
-- Off switch: "Hide stamps" on the progress page; when off, nothing is drawn and nothing celebrates.
+- Off switches: ours in `config/passport.json` (nothing rendered when off), and the visitor's "Hide stamps" on the progress page; when off, nothing is drawn and nothing celebrates.
 - Privacy pages (EN + ES) name the one new key.
 
 ## Saved data it reads (all existing; names confirmed against new main before coding)
@@ -68,7 +68,7 @@ Category names (EN / ES) reuse the map's own labels so wording matches the map.
 ## Level
 
 Level = share of available stamps earned (so it doesn't break when data grows):
-0-9% Tourist / Turista · 10-29% Local / Local · 30-59% Explorer / Explorador ·
+0-9% Tourist / Turista · 10-29% Local / De aquí · 30-59% Explorer / Explorador ·
 60-89% Insider / Experto · 90-100% Leonida Legend / Leyenda de Leonida.
 
 ## "Next one to find"
@@ -93,9 +93,9 @@ Fine print (both): stamps count this site's cross-checked lists, not the game's 
 
 ## Build plan
 
-- `tools/passport.py`: stamp list from the data files + bilingual texts + section HTML (data in a
+- `studio/passport.py` (like studio/guidenext.py, studio/nightclock.py): stamp list from the data files + bilingual texts + section HTML (data in a
   JSON script tag, CSP-safe type).
-- `site js/vr-passport.js`: reads keys, computes stamps, draws, celebrates new ones (off under
+- `site/assets/vr-passport.js` + `site/assets/vr-passport.css`: reads keys, computes stamps, draws, celebrates new ones (off under
   reduced motion), off switch.
 - One small hook in `tools/site_guides.py` progress_page; privacy page lines.
 - `tests/test_passport.py`: counts from data, every stamp reachable, no spoiler names, ES/EN parity,
@@ -103,3 +103,16 @@ Fine print (both): stamps count this site's cross-checked lists, not the game's 
 - Browser checks: 390 px and 320 px, keyboard only, reduced motion, storage blocked, unreadable
   `vr-map-found` left unchanged, chapter filter, off switch.
 - Hand the branch to the main chat for review + `studio.release site`; rollback = revert.
+
+## Review changes (main chat, Dec 27; these win over anything above)
+
+1. Spot stamps count the progress page's own tracked list (spots listed by 2+ guides, 58 today,
+   the same "x / N" the page shows), not every pin in map-pins.json, so "Half" and "Every spot"
+   match and "all" is reachable. A category with fewer than 3 tracked spots gets one stamp
+   (complete), not three tiers.
+2. Module `studio/passport.py`; script + CSS in `site/assets/`; `config/passport.json` off switch.
+3. If `seen` can't be saved (storage blocked/full), celebrate nothing, rather than on every visit.
+4. Old pin ids: reuse the map's own old-id list (the `old` field the progress page already
+   carries), so earlier finds still count.
+5. Spanish levels: Turista / De aquí / Explorador / Experto / Leyenda de Leonida.
+6. Night clock and guide-step key names arrive with the "release is out" message.
