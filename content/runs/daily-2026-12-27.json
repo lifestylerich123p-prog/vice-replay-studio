@@ -1,0 +1,35 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-27",
+ "checkpoints": [
+  {
+   "at": "2026-12-27T10:18:42.599480+00:00",
+   "step": "topic",
+   "message": "Dec 27: topicscan + locintel daily/weekly + re-verify (renders in progress)",
+   "files": 11
+  },
+  {
+   "at": "2026-12-27T10:38:44.870444+00:00",
+   "step": "render",
+   "message": "Dec 27: rendered Jan 2 Shorts (trunk-outfits, huracanes ES, 1010-murals, satan-fight, ps5-safe-mode) + re-rendered skip-time-sleep and tree-effigies after content changes",
+   "files": 5
+  }
+ ],
+ "files": {
+  "content/learn/location-registry.json": "65460c99228e451a25ef4cddc8a3f438c0fd29066c031e8c26118d18de9b2cfb",
+  "content/learn/locintel-changes.jsonl": "0184070dc1e51fd28e7e007e9d666d4ea3342a3014acb7a3189f7d081e2e6855",
+  "content/learn/locintel-state.json": "26891f0e15e863fb2cd5c3646f3f42f1c233f323b7bdb6142182380626b5783a",
+  "content/learn/locintel-weekly.md": "826906475b55f1eb9d4a2ba566d14e410a459ed3930eb285c2193f594570b06d",
+  "content/learn/preflight-log.jsonl": "d5a594e232930c9f63012fc0ba25d9fbd0661901a36aa58fba4b2b114e84bd3a",
+  "content/learn/pronounce-cache.json": "c560c57ad5fce44cd4540e7741230f7e2c1f3c723cb61945bcc14a73586f8f3c",
+  "content/learn/source-reads.jsonl": "949108aedd801844c050b31ee52a1cdccd4f2e0a32766b0eca5e8c1e55788312",
+  "content/learn/topic-backlog.json": "2450e35f35bf7480537899ebeb8a105e0d6e1fe00b263f35d61001b0dd6d6daa",
+  "content/research/2026-12-01/locations/loc-a01.json": "aa83ae008d291c8e332cd14ed1ec878f573831a473c90c4fcdc0351be186b5c3",
+  "content/research/2026-12-01/locations/loc-d12.json": "26add2f8ab89bcd074978004d9c9947a22280261ab5ad7993da54ab7f0abf547",
+  "content/research/videos-registry.json": "b70a355482d9aa4ff85c0ba042d6538f4b78cb2cdc9af95026c98fc733120172",
+  "content/INDEX.md": "f9a8b7b52593316f997344f1dcc8a06095ee0e28865d44a2d297ea6237bb769f",
+  "content/learn/quota.json": "e172c4677a647521c206cbdf84752062c962498e73bc56bd7f67abe1331a1d08",
+  "content/runs/daily-2026-12-27-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "database/vice.db": "6ea5cc24db275e1680076bc52bf86e5a086f51f05233360c5dc3818ede6f95d1"
+ }
+}

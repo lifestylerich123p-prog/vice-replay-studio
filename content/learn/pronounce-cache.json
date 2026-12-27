@@ -7476,5 +7476,71 @@
   "heard": "Tienes una laptop gamer de Asus, su modo turbo solo funciona con el cargador conectado.",
   "match": 1.0,
   "terms": {}
+ },
+ "a84f5db3f6fe61a8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La pelea con Satanás en GTA 6 empieza en el norte de Port Guéljorn.",
+  "heard": "La pelea con Satanás en GTA 6 empieza en el norte de Port Galehorne.",
+  "match": 0.93,
+  "terms": {
+   "Port Gellhorn": true,
+   "GTA": true
+  }
+ },
+ "ac92490c71c32297": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca la casa cerca de Kolt y Asociados.",
+  "heard": "Busca la casa cerca de Colt y de asociados.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "cb4ab1a6a78481cd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: ve solo, de medianoche a la una.",
+  "heard": "Paso 1. Ve solo, de medianoche a la una.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "82dbc9841343eba9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: si el garaje brilla en rojo, di que te gusta la música y sube a la van.",
+  "heard": "Paso 2. Si del daraje brilla en rojo, di que te gusta la música y sube a la van.",
+  "match": 0.84,
+  "terms": {}
+ },
+ "6544e577f98564b9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: en el campamento, mira el fuego.",
+  "heard": "Paso 3. En el campamento, mira el fuego.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "536423f3b6cc2faf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso cuatro: elimina a los enemigos pequeños y atácalo cuando su barra se ponga roja.",
+  "heard": "Paso 4. Elimina a los enemigos pequeños y atácalo cuando su barra se ponga roja.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "439ae1eda7a8068a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu premio: más salud para siempre.",
+  "heard": "Tu premio, más salud para siempre.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d9800a82b70e850f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya le ganaste?",
+  "heard": "ya le ganaste.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a364115d057c9d3a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Conocías el modo seguro?",
+  "heard": "Conocías el modo seguro.",
+  "match": 1.0,
+  "terms": {}
  }
 }

@@ -49,7 +49,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-parental-code-0000 | Short | Parents: change this PS5 code today | - |
 | 2026-12-25 | ps5-on-no-picture | Short | PS5 on but no picture? Try this first | - |
 | 2026-12-25 | ps5-no-sound-button | Short | PS5 suddenly silent? Check this button | - |
-| 2026-12-25 | ps5-never-unplug-light | Short | Never unplug your PS5 when this light is on | short: Bs1dTYeUpfY |
+| 2026-12-25 | ps5-never-unplug-light | Short | Never unplug your PS5 when this light is on | short: Bs1dTYeUpfY, es short: wdY10WkQ-xY |
 | 2026-12-25 | ps5-mute-beep | Short | How to turn off the PS5 beep | - |
 | 2026-12-25 | ps5-mods-trophies | Short | Mods on PS5 can switch off your trophies | - |
 | 2026-12-25 | ps5-mic-start-muted | Short | Make your PS5 mic start muted | - |
