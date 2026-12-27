@@ -140,7 +140,11 @@ def _snapshot():
 
 def _verify(vid):
     from . import approvals
-    approvals.verify(fix=True)
+    try:
+        approvals.verify(fix=True)
+    except approvals.Blocked as e:  # Dec 27 (F4): approvals.json is damaged: say so; the step fails and can run again
+        print(f"BLOCKED: {e}")
+        return False
     return verified_public(vid)
 
 

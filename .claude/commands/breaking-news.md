@@ -33,15 +33,12 @@ doesn't pass every rule is NOT auto-posted.
    `#GTA6 #Shorts`), `short_description` (facts + sources, end with `#ViceReplayBreaking`), `pinned_comment`,
    `sources`, `short_es` {title, description} and `text_es` on each segment (Spanish), `short` (3-4 segments, 20-40 s, hook in the first 2 seconds, only confirmed facts, say "reportedly"
    for anything not official). Render with `python -m studio.ship episodes/<slug>.json` and read `output/<slug>/check.jpg` once.
-6. **Publish**: between 6 AM and 6 PM ET, publish now: `python -m studio.youtube_upload episodes/<slug>.json --approve
-   short --now` (public immediately, not made for kids, comment posted). **After 6 PM ET** (Nov 24 data: Shorts posted
-   6 PM-6 AM get ~1.9 views/h vs 16 for 6-11 AM), schedule it for **9:30 AM ET the next morning** instead (same
-   command without `--now`, plus `--date <tomorrow> --at "9:30 AM"`), unless it's a 10/10 story everyone will cover
-   tonight. Either way, add it to `content/learn/uploads.json` in your final message (the main chat registers it if
-   you can't push).
-7. **Tell the owner** (PushNotification if available, and a short final message): "Auto-posted breaking Short:
-   <title> <link>. Score <n>/10 because <one line>. Sources: <links>. Pin the comment; delete it in YouTube
-   Studio if you don't want it." Also send the video with SendUserFile so they can repost it on TikTok/Instagram.
+6. **Publish**: this run uploads nothing itself. Breaking-news runs are report-only (owner Nov 26), and a direct uploader
+   call skips the publishing lock (two chats could post the same Short twice). Hand the episode to the main chat: it
+   books a free plan slot in `content/learn/approved_queue.json`, and `python -m studio.spend upload` there runs the
+   gate and uploads it under the lock.
+7. **Tell the owner** (PushNotification if available, and a short final message): "Breaking Short ready, not posted:
+   <title>. Score <n>/10 because <one line>. Sources: <links>." Also send the video with SendUserFile so they can repost it on TikTok/Instagram.
 8. If anything fails (render, upload), don't retry endlessly: report what happened.
 
 **QC gate (Nov 20):** after rendering and before uploading, run `python -m studio.vice publish episodes/<slug>.json`;

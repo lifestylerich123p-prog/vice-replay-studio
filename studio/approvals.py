@@ -37,13 +37,16 @@ Two upload failures in a row switch auto-publishing off and tell the owner (dire
     python -m studio.approvals pause "why" | resume
 """
 import argparse
+import contextlib
 import datetime as dt
+import fcntl
 import hashlib
 import json
 import os
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 from zoneinfo import ZoneInfo
 from . import renderdeps
@@ -98,6 +101,33 @@ def _load(path=None):
         return json.loads(path.read_text())
     except (OSError, ValueError):
         return {}
+
+
+def _load_store():
+    """The gate records. Dec 27 (F4): a damaged approvals.json (conflict markers) read as empty opened the daily cap,
+    and the next save replaced every record with one. Only a missing file is empty; anything else stops here."""
+    try:
+        d = json.loads(STORE.read_text())
+    except FileNotFoundError:
+        return {}
+    except (OSError, ValueError):
+        d = None
+    if not isinstance(d, dict):
+        raise Blocked(f"{STORE.name} is unreadable: restore it from git (nothing was changed)")
+    return d
+
+
+@contextlib.contextmanager
+def _store_lock():
+    """One load-change-save of the gate records at a time on this machine, like quota._one_writer (Dec 27, F8). Never
+    held during a network call, and never taken twice in one call chain (flock would wait for itself)."""
+    name = hashlib.sha256(str(STORE.resolve()).encode()).hexdigest()[:12]
+    with open(Path(tempfile.gettempdir()) / f"vice-replay-approvals-{name}.lock", "a") as f:
+        fcntl.flock(f, fcntl.LOCK_EX)
+        try:
+            yield
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
 
 
 def _save(d, path=None):
@@ -200,8 +230,9 @@ def transition(rec, new, note=""):
     return rec
 
 
+@_store_lock()
 def set_state(slug, item, platform, new, note="", **info):
-    d = _load()
+    d = _load_store()
     rec = d.setdefault(key_of(slug, item, platform), {"slug": slug, "item": item, "platform": platform,
                                                        "state": "PRODUCED"})
     transition(rec, new, note)
@@ -597,7 +628,7 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
             review.append(hp)
     if publish is not None:  # Dec 22 (audit PC-7): "now" counts against today's cap too (it skipped the cap before)
         day = (when or now).date().isoformat()
-        d = store if store is not None else _load()
+        d = store if store is not None else _load_store()
         # Dec 23 (upgrade scan CAP-1): unbooked AUTO_APPROVED records count ON PURPOSE: youtube_upload --now, ship --upload
         # and youtube_es --approve upload without reading approved_queue.json (tests/test_reserve_dec23.py pins it);
         # reserves are evaluated at a far parking slot instead (python -m studio.reserve parking)
@@ -647,6 +678,9 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
     target = (when or now).date()
     if not fc:
         review.append("facts not re-checked before posting (python -m studio.approvals factcheck ...)")
+    elif dt.date.fromisoformat(fc) > now.astimezone(ET).date():  # Dec 27 (F13): a mistyped year never expired
+        review.append(f"facts last re-checked {fc}, a date in the future: re-check (python -m studio.approvals "
+                      f"factcheck ...)")
     elif (target - dt.date.fromisoformat(fc)).days > 2:
         review.append(f"facts last re-checked {fc}: re-check within 2 days of the slot")
     else:
@@ -795,10 +829,15 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
 def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=None, run_gate=True):
     """Runs the checks and records the verdict: AUTO_APPROVED, BLOCKED or NEEDS_REVIEW (with the reasons)."""
     ep = json.loads(Path(ep_path).read_text())
-    slug = ep["slug"]
     now = now or dt.datetime.now(ET)
-    block, review, info = checks(ep_path, item, platform, publish, now, run_gate)
-    d = _load()
+    return _record(ep, item, platform, publish, now, *checks(ep_path, item, platform, publish, now, run_gate))
+
+
+@_store_lock()  # Dec 27 (F8): only the save, after the checks (they take minutes)
+def _record(ep, item, platform, publish, now, block, review, info):
+    """evaluate()'s verdict, written into the gate records."""
+    slug = ep["slug"]
+    d = _load_store()
     k = key_of(slug, item, platform)
     rec = d.get(k) or {"slug": slug, "item": item, "platform": platform, "state": "PRODUCED"}
     if rec.get("state") in DONE:
@@ -835,10 +874,11 @@ def evaluate(ep_path, item="short", platform="youtube-en", publish=None, now=Non
     return rec
 
 
+@_store_lock()
 def require(slug, item, platform, title=None, publish=None, video=None, ep=None, now=None, store=None, description=None):
     """What every uploader asks right before sending. Returns the record or raises Blocked. `description`: the text the
     Spanish uploader is about to send (before the subscribe line); it must be the one the gate checked."""
-    d = store if store is not None else _load()
+    d = store if store is not None else _load_store()
     rec = d.get(key_of(slug, item, platform))
     cfg = auto_cfg(platform)
     from . import safety  # Dec 1: one emergency stop for every channel
@@ -930,13 +970,14 @@ def _since_last_change(rec, now):
     return now - at
 
 
+@_store_lock()
 def reconcile(slug, item, platform, found_id=None, now=None):
     """After a failed or timed-out upload the caller asked the platform: found -> SCHEDULED/PUBLISHED with that id,
     not found -> back to AUTO_APPROVED so the same checked package can be sent once. Dec 22 (audit PC-2): "not found"
     is trusted once the last attempt is UPLOAD_LEASE old (younger, the record stays as it is); an UPLOADING record (the
     run was killed mid-upload, so nothing recorded the failure) then becomes FAILED (counted toward the 2-failure
     pause) before AUTO_APPROVED."""
-    d = _load()
+    d = _load_store()
     rec = d.get(key_of(slug, item, platform))
     if not rec or rec.get("state") not in ("FAILED", "UPLOADING"):
         return rec
@@ -968,7 +1009,7 @@ def reconcile_live(ep_path, item="short", platform="youtube-en"):
     uploader's own lookup: registry + the channel's upload list) and records the answer. Nothing is uploaded here; a
     record that is not found goes back through evaluate() and the uploader's own checks before anything is sent."""
     ep = json.loads(Path(ep_path).read_text())
-    rec = _load().get(key_of(ep["slug"], item, platform)) or {}
+    rec = _load_store().get(key_of(ep["slug"], item, platform)) or {}
     if rec.get("state") not in ("FAILED", "UPLOADING"):
         return f"{ep['slug']} ({item}) on {platform} is {rec.get('state') or 'not in the gate'}: nothing to reconcile"
     if platform == "youtube-es":
@@ -1054,12 +1095,12 @@ def recovery_hold(r, v, now):
         q = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())
         if any((p.get("slug") if isinstance(p, dict) else p) == r.get("slug") for p in q.get("paused") or []):
             return "the item is on the queue's paused list"
-    except (OSError, ValueError):
-        pass
+    except (OSError, ValueError, AttributeError):  # Dec 27 (F12): no readable paused list = no proof of "no hold"
+        return "approved_queue.json unreadable: not recovering"
     try:
         ep = json.loads((ROOT / "episodes" / f"{r.get('slug')}.json").read_text())
     except (OSError, ValueError):
-        return None
+        return "episode file unreadable: not recovering"
     return lane_hold(ep, r.get("item", "short"), r.get("platform", "youtube-en"), r.get("publish"))
 
 
@@ -1100,7 +1141,7 @@ def verify(now=None, fix=False):
     publish time is made public, then read back). Every result is appended to content/learn/publish-verify.jsonl.
     Returns report lines."""
     from .youtube_upload import req, token
-    d, now = _load(), now or dt.datetime.now(ET)
+    d, now = _load_store(), now or dt.datetime.now(ET)
     due = {k: r for k, r in d.items() if r.get("platform") in ("youtube-en", "youtube-es") and r.get("state") == "SCHEDULED"
            and r.get("video_id") and (_when(r.get("publish")) or now) <= now}
     lines = []
@@ -1128,7 +1169,7 @@ def verify(now=None, fix=False):
         res, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet&id={ids}", tok)
         live.update({v["id"]: v for v in res.get("items", [])})
         toks[plat] = tok
-    holds, by_design = queue_holds(), []
+    holds, by_design, public = queue_holds(), [], {}
     for k, r in due.items():
         v = live.get(r["video_id"])
         status = (v or {}).get("status", {}).get("privacyStatus")
@@ -1156,20 +1197,37 @@ def verify(now=None, fix=False):
                 status = ((back.get("items") or [{}])[0].get("status") or {}).get("privacyStatus")
                 entry.update(fix="made public (missed schedule)", after=status)
         if status == "public":
-            transition(r, "PUBLISHED", "verified public on YouTube")
-            r["published_verified"] = now.strftime("%Y-%m-%d %H:%M ET")
+            public[k] = r["video_id"]
             entry["result"] = "PUBLIC" if "fix" not in entry else "PUBLIC after fix"
             lines.append(f"PUBLISHED {r['publish'][0]} {r['publish'][1]} ET  https://youtube.com/shorts/{r['video_id']}  "
                          f"{r.get('title')}" + ("  (fixed: missed schedule, made public)" if "fix" in entry else ""))
         else:
-            lines.append(f"! NOT PUBLIC ({entry.get('kind')}): {r.get('title')} ({r['video_id']}): {entry.get('why')}")
+            lines.append(f"! NOT PUBLIC ({entry.get('kind')}): {r.get('title')} ({r['video_id']}): {entry.get('why')}"
+                         + (f"; not fixed: {entry['fix_refused']}" if entry.get("fix_refused") else ""))
         with open(VERIFY_LOG, "a") as fh:
             fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
     if by_design:
         lines.append(f"{len(by_design)} held private by design (approved_queue.json en_held/es_held; YouTube: private, no "
                      f"publish time): {'; '.join(by_design)}: not public on purpose, record unchanged")
-    _save(d)
+    try:
+        _save_public(public, now)
+    except Blocked as e:  # damaged while YouTube was asked: keep the report, the next run records it
+        lines.append(f"! gate records not updated: {e}")
     return lines
+
+
+@_store_lock()
+def _save_public(public, now):
+    """Dec 27 (F8): verify saved the copy it had loaded before asking YouTube, which erased an upload recorded in
+    between. `public` = {key: video_id}: only those records change, in the store as it is now, and only while they are
+    still SCHEDULED with that video."""
+    d = _load_store() if public else {}
+    recs = [d[k] for k, vid in public.items() if (d.get(k) or {}).get("state") == "SCHEDULED" and d[k].get("video_id") == vid]
+    for r in recs:
+        transition(r, "PUBLISHED", "verified public on YouTube")
+        r["published_verified"] = now.strftime("%Y-%m-%d %H:%M ET")
+    if recs:
+        _save(d)
 
 
 def unbooked_near(slug, item, platform, at, today=None, queue=None):
@@ -1217,6 +1275,13 @@ def stamp_factcheck(ep_path, note):
 
 
 def main():
+    try:
+        _main()
+    except Blocked as e:  # Dec 27 (F4): a damaged approvals.json is one line in every command, never a traceback
+        sys.exit(f"BLOCKED: {e}")
+
+
+def _main():
     from . import decisions
     decisions.loaded()  # owner Nov 30: every scheduled job loads the versioned decisions (prints one line)
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -1232,7 +1297,7 @@ def main():
         at = "now" if a.at == "now" else (tuple(a.at.split(" ", 1)) if a.at else None)
         slug = json.loads(Path(a.target).read_text())["slug"]
         if at is None:  # Dec 6: a diagnostic evaluate without --at erased the booked slot (lesson L-evaluate-keeps-slot)
-            booked = (_load().get(key_of(slug, a.item, a.platform)) or {}).get("publish")
+            booked = (_load_store().get(key_of(slug, a.item, a.platform)) or {}).get("publish")
             if isinstance(booked, list) and len(booked) == 2:
                 at = tuple(booked)
                 print(f"no --at: evaluating at the record's slot {booked[0]} {booked[1]}")
@@ -1284,7 +1349,7 @@ def main():
             cfg = auto_cfg(pf)
             print(f"auto-publishing {pf}: {'ON' if cfg['on'] else 'PAUSED: ' + str(cfg['paused_reason'])}, "
                   f"{cfg_line(cfg)}")
-        for k, r in sorted(_load().items(), key=lambda kv: str(kv[1].get("publish"))):
+        for k, r in sorted(_load_store().items(), key=lambda kv: str(kv[1].get("publish"))):
             print(f"{r.get('state', '?'):14} {k:52} {r.get('publish')}  {(r.get('title') or '')[:50]}")
             for x in (r.get("blockers") or []) + (r.get("reviews") or []):
                 print(f"{'':16}- {x[:110]}")

@@ -29,7 +29,7 @@ import sys
 import time
 from pathlib import Path
 
-from . import quota
+from . import quota, safety
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
@@ -416,6 +416,16 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
     # Owner, Nov 26 ("Autonomous publishing authorization update"): a video posts automatically only when every
     # mandatory check passes (studio/approvals.py); anything uncertain is held for review, never posted.
     from . import approvals
+
+    def damaged(e):  # Dec 27 (F4): never render, approve or upload on gate records that can't be read
+        print(f"! {e}; stopping, nothing more is uploaded in this run")
+        this["failed"] = "approvals.json"
+        _save_progress(prog)
+        return this
+    try:
+        approvals._load_store()
+    except approvals.Blocked as e:
+        return damaged(e)
     ok, why = approvals.tests_ok()
     if not ok:
         print(f"$ python -m studio.approvals tests ({why})")
@@ -477,7 +487,10 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
                     ns = False
                 continue
             k = approvals.key_of(it["slug"], it.get("item", "short"), platform)
-            last = (approvals._load().get(k) or {}).get("state")
+            try:
+                last = (approvals._load_store().get(k) or {}).get("state")
+            except approvals.Blocked as e:
+                return damaged(e)
             if last in ("FAILED", "UPLOADING"):
                 # Dec 22 (audit PC-2): only YouTube can say whether the last attempt reached it, and the gate refuses
                 # both states, so ask first (this never uploads; the gate and the uploader's checks still follow)
@@ -485,7 +498,10 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
                        it.get("item", "short"), "--platform", platform]
                 print("$", " ".join(cmd), f"(the last upload attempt is {last})")
                 run(cmd, cwd=ROOT)
-                rec = approvals._load().get(k) or {}
+                try:
+                    rec = approvals._load_store().get(k) or {}
+                except approvals.Blocked as e:
+                    return damaged(e)
                 if rec.get("state") in ("SCHEDULED", "PUBLISHED"):
                     print(f"{it['slug']} {platform}: already on YouTube ({rec.get('video_id')}): recorded, nothing "
                           f"uploaded")
@@ -544,7 +560,9 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
     # Nov 24: the backup titles (option 2, a "catch" angle on the map Shorts) were never used because nothing ran the
     # swap. Underperformers 24-96 h old get their option-2 title once (owner's standing approval; ~60 units each).
     try:
-        if quota.left_today() > 800:   # module-level import: a local "from . import quota" here made quota local to the
+        if safety.stop_state().get("stopped"):  # Dec 27 (F1): the stop covers title changes too
+            print("title swap skipped: the emergency stop is on")
+        elif quota.left_today() > 800:   # module-level import: a local "from . import quota" here made quota local to the
             # whole function and crashed upload() at its first line (UnboundLocalError, Nov 30 3:45 AM run)
             print("$ python -m studio.title_swap")
             run(["python", "-m", "studio.title_swap"], cwd=ROOT)
