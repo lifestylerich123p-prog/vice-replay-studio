@@ -512,7 +512,11 @@ def _last_look(uid, caption, own=()):
     clips going out together may open with the same words). Returns the account's recent posts."""
     import datetime as dt
     from . import postguard
-    recent = postguard.instagram_recent(call, uid)
+    try:
+        recent = postguard.instagram_recent(call, uid)
+    except (OSError, ValueError, SystemExit):  # one failed read must not end an afternoon's drain (as youtube_public)
+        time.sleep(ASK_AGAIN_S)
+        recent = postguard.instagram_recent(call, uid)
     dup = postguard.instagram_duplicate(caption, [r for r in recent if r[1] not in own])
     if dup:
         raise NotNow("duplicate", f"Already on Instagram (same caption, posted by another chat or run): {dup}. Not re-posted.",
@@ -705,7 +709,7 @@ def _run_queue(uid):
         if late.link:  # another machine posted it while this run was preparing it
             it["posted"], it["found_on_instagram"] = late.link, now
             _save_item(it)
-        print(late)
+        print(f"{late}{_left_note()}")
     elif not did:
         print("No Reel due right now.")
     left = [i for i in _load_queue() if not i.get("posted")]

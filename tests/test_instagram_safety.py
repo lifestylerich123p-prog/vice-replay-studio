@@ -235,6 +235,7 @@ class Posting(unittest.TestCase):
         self.assertEqual(ig.drain("uid", 3, sleep=wait), 1)
         self.assertEqual(len(self.account), 1)
         self.assertEqual(sum(1 for i in self.items() if not i.get("posted")), 2)
+        self.assertEqual(len(self.unhosted), 1)  # the stopped run didn't even put its video on the website
 
     def test_a_stop_while_the_video_is_processing_posts_nothing_and_still_removes_the_file(self):
         self.fill(1)
@@ -287,6 +288,36 @@ class Posting(unittest.TestCase):
         self.assertEqual(ig.run_queue("uid"), "cap")
         self.assertEqual(len(self.account), 4)
         self.assertNotIn("posted", self.items()[0])
+
+    def test_one_failed_read_right_before_publishing_is_asked_again(self):
+        for err in (SystemExit("Instagram API 500"), urllib.error.URLError("reset"), TimeoutError()):
+            self.account.clear()
+            self.fill(1)
+            fail, real = [], self.api
+
+            def api(method, path, params=None):
+                if fail and method == "GET" and path == "uid/media":
+                    raise fail.pop()
+                return real(method, path, params)
+            self.on_host = lambda: fail.append(err)
+            with mock.patch.object(ig, "call", api):
+                self.assertEqual(ig.run_queue("uid"), "posted")
+            self.assertEqual((len(self.account), fail), (1, []))
+            self.on_host = lambda: fail.extend([err, err])  # still no answer: nothing goes out unchecked
+            self.account.clear()
+            self.fill(1)
+            with mock.patch.object(ig, "call", api), self.assertRaises(type(err)):
+                ig.run_queue("uid")
+            self.assertEqual(self.account, [])
+            self.assertNotIn("posted", self.items()[0])
+
+    def test_a_file_left_public_is_named_also_when_nothing_was_posted(self):
+        self.fill(1)
+        self.on_host = self.turn_stop_on
+        out = io.StringIO()
+        with mock.patch.object(ig, "STILL_PUBLIC", ["r/a.mp4"]), contextlib.redirect_stdout(out):
+            ig.run_queue("uid")
+        self.assertIn("r/a.mp4", out.getvalue().splitlines()[-2])  # the line studio.wakeup reports
 
     def test_campaign_clips_of_one_slot_still_go_out_together(self):
         self.queue.write_text(json.dumps([{"at": "2000-01-01 08:00", "video": str(self.video), "campaign": "C",
