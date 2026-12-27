@@ -54,9 +54,10 @@
   "2026-12-21": "all",
   "2026-12-22": "all",
   "2026-12-23": "all",
-  "2026-12-24": "all"
+  "2026-12-24": "all",
+  "2026-12-25": "all"
  },
- "covered_to": "2026-12-24",
+ "covered_to": "2026-12-25",
  "note": "page-level Search Console rows per day (studio.guidelaunch --search-rows). coverage = which pages each day's pull covered ('all' or the page filter); Nov 20-24 come from the 6b pull filtered to the buying pages, so other pages are unavailable on those days (Windsor keeps 30 days, Dec 23 refill covered Nov 25-Dec 21)",
  "pages": {
   "/": {
@@ -224,6 +225,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 5.0
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 2,
+    "position": 7.0
    }
   },
   "/about/": {
@@ -448,6 +454,13 @@
     "position": 8.0
    }
   },
+  "/es/guias/gta-6-pc/": {
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 8.0
+   }
+  },
   "/es/guias/ps5-pro-gta-6-vale-la-pena/": {
    "2026-12-14": {
     "clicks": 0,
@@ -596,6 +609,11 @@
     "clicks": 0,
     "impressions": 2,
     "position": 28.0
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 10,
+    "position": 24.5
    }
   },
   "/guides/gta-6-characters/": {
@@ -705,6 +723,11 @@
     "clicks": 0,
     "impressions": 2,
     "position": 94.0
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 2,
+    "position": 12.5
    }
   },
   "/guides/gta-6-clothing-stores/": {
@@ -960,6 +983,11 @@
     "clicks": 0,
     "impressions": 3,
     "position": 28.3333
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 45.0
    }
   },
   "/guides/gta-6-how-long-to-beat/": {
@@ -1017,6 +1045,11 @@
     "clicks": 0,
     "impressions": 3,
     "position": 8.0
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 9.0
    }
   },
   "/guides/gta-6-launch-checklist/": {
@@ -1184,6 +1217,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 11.0
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 2,
+    "position": 9.0
    }
   },
   "/guides/gta-6-ps5-pro-worth-it/": {
@@ -1331,6 +1369,11 @@
     "clicks": 0,
     "impressions": 4,
     "position": 4.75
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 4,
+    "position": 41.75
    }
   },
   "/guides/gta-6-radio-stations/": {
@@ -1422,6 +1465,11 @@
     "clicks": 0,
     "impressions": 8,
     "position": 28.0
+   },
+   "2026-12-25": {
+    "clicks": 0,
+    "impressions": 7,
+    "position": 22.0
    }
   },
   "/guides/gta-6-storage/": {

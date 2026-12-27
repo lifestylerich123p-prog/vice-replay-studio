@@ -1,26 +1,27 @@
-# System health (2026-12-27 12:16 UTC, `python -m studio.doctor`)
+# System health (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 
-- 🟡 Learner is 1.8 days old (last refresh Dec 25): run python -m studio.learn --mine so the scorecard sees the new Shorts
 - 🟡 Website (soon): guide gta-6-deals expires 2026-12-31 (in 4 days): re-check its deals before then, then move 'expires' (or retire the page)
 - 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-31 (in 4 days): re-check its deals before then, then move 'expires' (or retire the page)
 - 🟡 Website: deal prices last checked Dec 20 (7 days ago): re-check DEALS in tools/site_guides.py
-- 🟡 GitHub tests FAILED on the newest 5 finished runs (since 2026-12-27 02:13 UTC, 9384ece2): read it with `gh run list --workflow tests`; a date-shift failure stops our releases on that date
 - 🟢 YouTube connection works
 - 🟢 A map Short is booked every day for the next 7 days
 - 🟢 Map series numbers match the schedule
 - 🟢 Every video booked in the next 48 h is rendered and passed its checks
 - 🟢 No gate record sits on a slot within 14 days that its Short doesn't hold
 - 🟢 Tomorrow's How-To slots hold a How-To (2026-12-28)
-- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 27 07:16 ET]
+- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 27 10:23 ET]
 - 🟢 Tomorrow's videos without GTA 6 are booked (2026-12-28)
-- 🟢 Growth audit fresh: EN growth audit 2026-12-26 18:10 UTC, 18 h old; ES growth audit 2026-12-26 18:10 UTC, 18 h old
+- 🟢 No empty publishing slot in the next 21 days
+- 🟢 Growth audit fresh: EN growth audit 2026-12-26 18:10 UTC, 24 h old; ES growth audit 2026-12-26 18:10 UTC, 24 h old
+- 🟢 Learner fresh (0 h old)
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
-- 🟢 Instagram @vice.replaytv works (119 posts, 42 followers; 3/100 posts used today)
+- 🟢 Instagram @vice.replaytv works (120 posts, 42 followers; 4/100 posts used today)
 - 🟢 Website is up
 - 🟢 Website check: 458 pages, links/canonical/hreflang/sitemap/affiliate OK
-- 🟢 Description links: all 20 vicereplay.com link(s) in the 21 description(s) booked in the next 72 h are pages on the site (3 booked item(s) NOT checked: gta6-ps5-usb-make-room EN short, gta6-tree-effigies-where EN short, gta6-whistle-how EN short)
+- 🟢 GitHub tests green on 96c3ccd3
+- 🟢 Description links: all 20 vicereplay.com link(s) in the 20 description(s) booked in the next 72 h are pages on the site (5 booked item(s) NOT checked: gta6-ps5-usb-make-room EN short, gta6-tree-effigies-where EN short, gta6-whistle-how EN short ...)
 - 🟢 Dependency advisories (2026-12-23): 136 pinned packages checked, 0 unaccepted (8 accepted risk(s))
 - 🟢 Today's daily run is saved on GitHub and merged
-- 🟢 Disk: 10.3 GB free
+- 🟢 Disk: 9.4 GB free

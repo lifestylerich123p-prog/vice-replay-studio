@@ -145,7 +145,7 @@ def _verify(vid):
 
 
 def _comment(vid, slug, lang):
-    r = subprocess.run([sys.executable, "-m", "studio.comments", "post", vid, "--slug", slug, "--lang", lang],
+    r = subprocess.run([sys.executable, "-m", "studio.comments", "post", "--slug", slug, "--lang", lang, "--", vid],
                        cwd=ROOT, capture_output=True, text=True)
     out = (r.stdout + r.stderr).strip().splitlines()
     return r.returncode == 0 and any("COMMENT POSTED" in x for x in out), (out[-1] if out else "")
@@ -166,7 +166,8 @@ def main(argv=None):
     ap.add_argument("--slug", required=True)
     ap.add_argument("--lang", choices=["en", "es"], default="en")
     ap.add_argument("--ig", action="store_true")
-    a = ap.parse_args(argv)
+    from . import ytid
+    a = ap.parse_args(ytid.argv(argv))
     try:
         line, failed = run(a.video, a.slug, a.lang, a.ig, snapshot=True)
     except safety.Stopped as e:

@@ -589,17 +589,14 @@ NOTICES = {
  "gta-6-unlock-time": 'GTA 6 is out: it unlocked on November 19, 2026. This page explains how the staggered launch worked. What\'s new now: <a href="/guides/gta-6-launch-live/">live updates</a>.',
  "gta-6-new-zealand-trick": 'GTA 6 has been out everywhere since November 19, so there\'s no reason to change your region now. What\'s new: <a href="/guides/gta-6-launch-live/">live updates</a>.',
  "gta-6-launch-checklist": 'Launch week is over. Still useful: storage, settings and the day-one update. The latest update is 1.003.001 (Dec 8): <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
- "gta-6-launch-day-survival-guide": 'Launch day is over. Having problems now? The latest update, 1.003.001 (Dec 8), fixed three missions that wouldn\'t progress, autosaves and more: <a href="/guides/gta-6-patch-notes/">patch notes</a>.',
  "gta-6-launch-streams": 'Launch night is over. Who won it: <a href="/guides/gta-6-streaming-records/">GTA 6 streaming records</a>.',
  "gta-6-game-awards-nominations": 'The show was on December 10. Who won: <a href="/guides/gta-6-game-awards/">GTA 6 at The Game Awards 2026, all the results</a>.',
  "gta-6-reviews": 'Metacritic still shows 99 for the PS5 version, now from 158 critic reviews.',
  "hora-de-lanzamiento-gta-6": 'GTA 6 ya salió: se desbloqueó el 19 de noviembre de 2026. Esta página explica cómo funcionó el lanzamiento. Lo nuevo: <a href="/es/guias/gta-6-lanzamiento-en-vivo/">noticias en vivo</a>.',
- "guia-lanzamiento-gta-6": 'La semana de lanzamiento terminó. ¿Problemas ahora? La actualización 1.003.001 (8 dic) arregló tres misiones que no avanzaban, el autoguardado y más: <a href="/es/guias/gta-6-notas-del-parche/">notas del parche</a>.',
 }
 NOTICE_DATE = {"en": "Update, Nov 24", "es": "Actualización, 24 nov"}
 NOTICE_ISO = "2026-11-24"  # the date those notes were written: the page's visible date, dateModified and sitemap follow it
-NOTICE_ON = {"gta-6-game-awards-nominations": "2026-12-24", "gta-6-launch-checklist": "2026-12-07", "gta-6-launch-day-survival-guide": "2026-12-07",
-             "guia-lanzamiento-gta-6": "2026-12-07"}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
+NOTICE_ON = {"gta-6-game-awards-nominations": "2026-12-24", "gta-6-launch-checklist": "2026-12-07"}  # Dec 6 audit #6: slug -> ISO date a note was rewritten later (its label, dateModified and sitemap follow it)
 
 
 def notice_label(slug, lang):
@@ -612,8 +609,7 @@ def notice_label(slug, lang):
 # Nov 24 review: launch-week pages that are history now. Still online (people link to them), but not recommended
 # as "related", listed last on the guides index, and never on the homepage's latest list.
 ARCHIVE = {"gta-6-unlock-time", "gta-6-new-zealand-trick", "gta-6-launch-checklist", "gta-6-launch-streams",
-           "gta-6-launch-day-survival-guide", "gta-6-game-awards-nominations", "hora-de-lanzamiento-gta-6",
-           "guia-lanzamiento-gta-6",
+           "gta-6-game-awards-nominations", "hora-de-lanzamiento-gta-6",  # Dec 27: the launch-day guide is a current start guide again
            "gta-6-black-friday"}  # Dec 22 (audit WEB-1): a dated Nov 20 record; /guides/gta-6-deals/ is current
 CANONICAL = {"gta-6-game-awards-nominations": "guides/gta-6-game-awards/"}  # near-duplicate: Google gets the full page
 MODIFIED = {}

@@ -210,7 +210,8 @@ def main(argv=None):
     ap.add_argument("video", nargs="?")
     ap.add_argument("image", nargs="?")
     ap.add_argument("--lang", choices=["en", "es"], default="en")
-    a = ap.parse_args(argv)
+    from . import ytid
+    a = ap.parse_args(ytid.argv(argv))
     if a.cmd == "set":
         row = set_thumbnail(a.video, a.image, a.lang)
         print(json.dumps(row, ensure_ascii=False))

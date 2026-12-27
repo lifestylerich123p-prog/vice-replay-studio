@@ -2513,6 +2513,30 @@
    "measurement": "0 booked videos with a card on the wrong background",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-dash-video-id",
+   "date": "2026-12-27",
+   "areas": [
+    "operations",
+    "publishing"
+   ],
+   "title": "A YouTube id that starts with a dash was read as an option",
+   "what_happened": "The first comment on -R2NAebuYKw failed inside studio.wakeup because argparse read the id as an option; the worker posted it by hand",
+   "expected": "Our comment goes out on every Short, whatever its id",
+   "evidence": "content/learn/ops-alerts.jsonl Dec 27 12:43 PM wakeup line",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio/wakeup.py passed the id as a plain argument; about 1 in 64 ids starts with a dash"
+   },
+   "correction": "studio/ytid.py puts such ids behind --; used by wakeup, comments, reschedule and thumbnail_ops",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_ytid.py"
+   },
+   "measurement": "Wake-ups of -e6qWUUSASM (Dec 27 4 PM) and -hE9rtA42Vw (9 PM) post their comment without help",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

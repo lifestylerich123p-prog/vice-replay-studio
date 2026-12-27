@@ -323,7 +323,8 @@ def main(argv=None):
     ap.add_argument("--slug")
     ap.add_argument("--text")
     ap.add_argument("--dry-run", action="store_true")
-    a = ap.parse_args(argv)
+    from . import ytid
+    a = ap.parse_args(ytid.argv(argv))
     text, topic = a.text, ""
     try:
         if a.slug:

@@ -43,7 +43,8 @@ def main():
     ap.add_argument("when", nargs="?", help='new time in US Eastern, "YYYY-MM-DD HH:MM"')
     ap.add_argument("--show", action="store_true")
     ap.add_argument("--unschedule", action="store_true", help="take it off the schedule: stays private, nothing deleted")
-    a = ap.parse_args()
+    from . import ytid
+    a = ap.parse_args(ytid.argv())
     tok = token()
     item = status_of(tok, a.video)
     st, title = item["status"], item["snippet"]["title"]

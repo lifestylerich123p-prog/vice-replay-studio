@@ -1,47 +1,47 @@
 {
  "slug": "gta-6-launch-day-survival-guide",
  "lang": "en",
- "title": "GTA 6 Launch Day Survival Guide: Servers, 30 FPS and Settings",
- "h1": "GTA 6 launch day: <span>survival guide</span>",
- "desc": "GTA 6 is out. What to do if PSN or Xbox won't connect, the PS5 14.23 update, why every console runs at 30 FPS, what PS5 Pro changes, and the first settings to change. No spoilers.",
+ "title": "Starting GTA 6: Updates, 30 FPS and First Settings",
+ "h1": "Starting GTA 6: <span>first night guide</span>",
+ "desc": "New to GTA 6? Update your PS5 and the game, know why every console runs at 30 FPS, what PS5 Pro changes, and the first settings to change. No spoilers.",
  "date": "2026-11-19",
  "video": null,
  "card": [
-  "LAUNCH DAY",
-  "SURVIVAL GUIDE",
+  "START GTA 6",
+  "FIRST NIGHT",
   "vice-city-09.jpg"
  ],
- "lede": "GTA 6 is finally out on PS5 and Xbox Series X|S. Before you lose a night to Leonida, here's how to get in, what performance to expect, and the settings that make the biggest difference. No story spoilers.",
+ "lede": "Starting GTA 6 on PS5 or Xbox Series X|S? Do these five things before your first long session: get connected, update the console and the game, and change the settings that matter most. No story spoilers.",
  "sections": [
   [
    "1. Can't connect? Check the status page first",
-   "<p>PlayStation Network had a large outage hours before launch, with thousands of Downdetector reports. Sony's status page said it was resolved by about 2:30 PM ET on November 18 (Axios), though some players kept reporting problems. Sony hasn't confirmed a cause. If you can't sign in, check the official PSN or Xbox status page before resetting anything.</p>"
+   "<p>If you can't sign in, look at the official PSN or Xbox status page before you reset anything. If the service is down, nothing on your console will fix it.</p>"
   ],
   [
-   "2. Install the PS5 system update",
-   "<p>Sony pushed PS5 system update 26.07-14.23 on November 17 (about 1.2 GB). Outlets report it's mandatory to keep PSN and online features. Go to <b>Settings → System → System Software → System Software Update and Settings → Update System Software</b>.</p>"
+   "2. Update your PS5, then the game",
+   "<p>The newest PS5 system software we found on PlayStation's page on December 27 is <b>26.08-14.42.00</b>. Go to <b>Settings → System → System Software → System Software Update and Settings</b>. If you see Update Available, choose <b>Update System Software</b>.</p><p>Update GTA 6 too: the December 8 patch fixed missions that wouldn't progress and improved autosaves. See <a href=\"/guides/gta-6-patch-notes/\">every fix in the patch notes</a>.</p>"
   ],
   [
    "3. It's 30 FPS on every console",
-   "<p>GTA 6 runs at <b>30 frames per second</b> on PS5, PS5 Pro and Xbox Series X|S. There is no performance mode. Rockstar confirmed the 30 FPS target, and Digital Foundry's launch testing backs it up.</p>"
+   "<p>GTA 6 targets <b>30 frames per second</b> on PS5, PS5 Pro and Xbox Series X|S. There is no performance mode, so there's no hidden setting to look for.</p>"
   ],
   [
    "4. What PS5 Pro actually changes",
-   "<p>Not more frames. According to Digital Foundry, the Pro gets PSSR upscaling that convincingly passes for 4K, ray-traced shadows and steadier performance. The base PS5 can dip into the low 20s in heavy action, and the Xbox Series S struggles the most.</p>"
+   "<p>Not more frames. PlayStation lists PSSR upscaling and ray-traced shadows for PS5 Pro. Digital Foundry's testing, as reported, found a clearer picture that passes for 4K and a steadier 30 FPS. The base PS5 can dip into the low 20s in heavy action, and the Xbox Series S struggles the most. Full comparison: <a href=\"/guides/gta-6-ps5-pro-worth-it/\">is PS5 Pro worth it for GTA 6?</a></p>"
   ],
   [
    "5. First settings to change",
-   "<ul class=\"list\"><li><b>Motion blur:</b> drag it to 0 in the display options; at 30 FPS it smears every turn.</li><li><b>HDR:</b> calibrate it in the game's menu so the sky isn't blown out.</li><li><b>TV Game Mode:</b> on, to cut input lag.</li><li><b>120 Hz output:</b> leave it on Automatic; switch it off only if you see tearing.</li></ul><p>More in our <a href=\"/guides/gta-6-best-settings/\">best settings guide</a>.</p>"
+   "<ul class=\"list\"><li><b>Motion blur:</b> Settings → Display → Motion Blur Strength. Dexerto suggests 0 to 2.</li><li><b>HDR:</b> turn it on only if your TV supports it, then use HDR Calibration in the same menu.</li><li><b>TV Game Mode:</b> on, to cut input lag.</li></ul><p>More in our <a href=\"/guides/gta-6-best-settings/\">best settings guide</a>.</p>"
   ]
  ],
  "faq": [
   [
    "Does GTA 6 have a 60 FPS mode?",
-   "No. GTA 6 runs at 30 FPS on every console, including PS5 Pro, with no performance mode."
+   "No. GTA 6 targets 30 FPS on every console, including PS5 Pro, with no performance mode."
   ],
   [
-   "Is PSN down for GTA 6?",
-   "PSN had a big outage hours before launch; Sony's status page said it was resolved on the afternoon of November 18. Check the official status page if you can't sign in."
+   "What is the latest PS5 system update?",
+   "On December 27, 2026, PlayStation's page listed version 26.08-14.42.00. Your console shows Update Available if it needs it."
   ]
  ],
  "gear": [
@@ -49,28 +49,28 @@
  ],
  "sources": [
   [
-   "Axios: PlayStation outage hours before GTA 6",
-   "https://www.axios.com/2026/11/18/gta-6-playstation-psn-servers"
+   "PlayStation: update your PS5 system software",
+   "https://www.playstation.com/en-us/support/hardware/ps5/system-software/"
   ],
   [
-   "Cybernews: PSN outage reports on launch day",
-   "https://cybernews.com/tech/playstation-outage-gta-6-release/"
+   "PlayStation: latest PS5 system software versions",
+   "https://www.playstation.com/en-us/support/hardware/ps5/system-software-info/"
   ],
   [
-   "GGRecon: PS5 update 14.23 before GTA 6",
-   "https://www.ggrecon.com/articles/ps5-update-14-23-before-gta-6/"
+   "Shacknews: GTA 6 December 8 patch notes",
+   "https://www.shacknews.com/article/151573/grand-theft-auto-6-title-update-930087001-patch-notes"
   ],
   [
-   "MP1st: PS5 update 26.07-14.23",
-   "https://mp1st.com/?p=318481"
+   "PC Gamer: Rockstar on 30 fps and PS5 Pro",
+   "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/"
   ],
   [
-   "TechRadar: Rockstar confirms 30fps limit",
-   "https://techradar.com/gaming/analysts-say-getting-gta-6-to-run-at-60fps-is-extremely-unlikely-on-console-hardware-as-rockstar-confirms-30fps-limit"
+   "PlayStation: GTA 6 features on PS5 and PS5 Pro",
+   "https://www.playstation.com/GTAVIfeatures/"
   ],
   [
-   "GTABoom: Digital Foundry on PS5 Pro",
-   "https://www.gtaboom.com/digital-foundry-finds-that-gta-6-indeed-runs-best-on-ps5-pro-b72f"
+   "Dexerto: Digital Foundry on the PS5 Pro version",
+   "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
   ],
   [
    "Altchar: base PS5 dips to 23fps",
@@ -79,7 +79,13 @@
   [
    "Archyde: all consoles locked at 30 FPS",
    "https://www.archyde.com/digital-foundry-ps5-pro-best-for-gta-6-series-s-struggles-all-consoles-locked-at-30-fps/"
+  ],
+  [
+   "Dexerto: best console settings",
+   "https://www.dexerto.com/wikis/gta-6/best-console-settings/"
   ]
  ],
- "pair": "guia-lanzamiento-gta-6"
+ "pair": "guia-lanzamiento-gta-6",
+ "modified": "2026-12-27",
+ "rechecked": "2026-12-27"
 }
