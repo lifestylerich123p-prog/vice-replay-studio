@@ -7,6 +7,8 @@
 # Job 'keys' always names the 'publishing' environment (so the keys are checked even while the switch is off). It
 # exists (owner, Dec 22, main-only rule): if it is ever deleted, GitHub would re-create it WITHOUT that rule, so
 # re-add the main-only deployment rule before putting the keys back.
+# Actions are pinned by commit here, in publish-fallback.yml and in fallback-rehearsal.yml (Dec 27, GH-7): to update one,
+# change the commit + version comment in all three (tests/test_fallback.py compares them).
 name: backup-keycheck
 on:
   schedule:
@@ -29,12 +31,13 @@ jobs:
       env_switch: ${{ steps.view.outputs.env_switch }}
       secret_seen: ${{ steps.view.outputs.secret_seen }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           sparse-checkout: |
             studio/
             config/
           sparse-checkout-cone-mode: false
+          persist-credentials: false
       - name: Where is PUBLISH_FALLBACK? (on / other / empty and yes / no only, never the value)
         id: view
         env:
@@ -45,7 +48,7 @@ jobs:
         run: |
           echo "env_switch=$SEEN" >> "$GITHUB_OUTPUT"
           echo "secret_seen=$AS_SECRET" >> "$GITHUB_OUTPUT"
-      - uses: actions/setup-python@v6
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6.3.0
         with:
           python-version: "3.13"
       - name: Do the YouTube keys work, and which channel does each open? (uploads nothing; standard library only)
@@ -76,8 +79,9 @@ jobs:
       RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
       GITHUB_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5.1.0
         with:
           sparse-checkout: studio
+          persist-credentials: false
       - name: Switch + keys result; open or close the backup-keys issue (red run = something to fix)
         run: python3 -m studio.keycheck --issue

@@ -2,7 +2,8 @@
 commit and push is scanned BEFORE it leaves the machine.
 
     python -m studio.guard staged                 # pre-commit: staged file names + added lines
-    python -m studio.guard range <from>..<to>     # pre-push: every commit in the range (added lines + author emails)
+    python -m studio.guard message <file>         # commit-msg: the message being written
+    python -m studio.guard range <from>..<to>     # pre-push: every commit in the range (message, added lines, author emails)
     python -m studio.guard tree [path]            # every tracked file of a checkout (used by the release gate)
 
 Detection is by PATTERN, never by storing the real values: credentials, personal email addresses, account/partner/
@@ -27,14 +28,25 @@ SKIP_EXT = (".wav", ".mp3", ".mp4", ".m4a", ".png", ".jpg", ".jpeg", ".webp", ".
 CONTENT = {
     "credential: Google API key": r"AIza[0-9A-Za-z_-]{35}",
     "credential: OpenAI-style key": r"\bsk-(?:proj-)?[A-Za-z0-9_-]{32,}",
-    "credential: GitHub token": r"\bgh[pousr]_[A-Za-z0-9]{36}\b|\bgithub_pat_[A-Za-z0-9_]{30,}",
+    "credential: GitHub token": r"\bgh[pousr]_[A-Za-z0-9_]{36,}|\bgithub_pat_[A-Za-z0-9_]{30,}",
     "credential: Slack token": r"\bxox[baprs]-[A-Za-z0-9-]{10,}",
-    "credential: private key": r"-----BEGIN [A-Z ]*PRIVATE KEY-----",
+    "credential: private key": r"-----BEGIN [A-Z ]*PRIVATE KEY(?: BLOCK)?-----",
     "credential: OAuth value": r"\"(refresh_token|access_token|client_secret|api_key|password)\"\s*:\s*\"[^\"]{12,}\"",
     "credential: Google OAuth token": r"\bya29\.[A-Za-z0-9_-]{20,}",
     "credential: Facebook token": r"\bEAA[A-Za-z0-9]{40,}",
     "credential: AWS key": r"\bAKIA[0-9A-Z]{16}\b",
     "credential: bearer header": r"(?i)authorization:\s*bearer\s+[A-Za-z0-9._~+/=-]{20,}",
+    # Dec 27 (security review GH-1): the formats our own tools print or read, bare or as NAME=value in any quoting
+    "credential: Google client secret": r"\bGOCSPX-[A-Za-z0-9_-]{20,}",
+    "credential: Google refresh token": r"\b1//0[A-Za-z0-9_-]{30,}",
+    "credential: Instagram token": r"\bIG(?:QV|QW|AA)[A-Za-z0-9_-]{40,}",
+    "credential: service API key": r"\bhf_[A-Za-z0-9]{30,}|\bsk_[0-9a-f]{40,}|\b[rs]k_live_[A-Za-z0-9]{16,}",
+    "credential: signed token (JWT)": r"\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}",
+    "credential: password in a URL": r"https?://[^/\s:@\"']{3,}:[^/\s:@\"'{}$]{6,}@",
+    "credential: webhook URL": (r"https://hooks\.slack\.com/(?:services|workflows|triggers)/[A-Za-z0-9/_-]{20,}|"
+                                r"https://(?:\w+\.)?discord(?:app)?\.com/api/(?:v\d+/)?webhooks/\d{15,}/[A-Za-z0-9_-]{30,}"),
+    "credential: named secret value": (r"(?i)(?:refresh_token|access_token|client_secret|app_secret|api_token|api_key|"
+                                       r"secret_access_key|password)[\"']?\s*[:=]\s*[\"']?[A-Za-z0-9_\-./+]{24,}"),
     # labelled account numbers, e.g. "Partner ID: <number>", "Group Offer ID <number>", "account <number>"
     "account identifier": (r"(?i:\b(partner|publisher|media[ -]?partner|merchant|advertiser|group[ -]?offer|offer|"
                            r"affiliate|customer|member|associate|impact|rakuten|cj|awin)\s*(account\s*)?"
@@ -45,7 +57,13 @@ CONTENT = {
     "private correspondence": r"(?im)^(from|to|cc):\s.*@.*\n(?:.*\n){0,3}?(subject|date):\s",
 }
 NAMES = {
-    "sensitive config file": r"(^|/)\.env(\.[^/]*)?$|\.(pem|key|p12|pfx|keystore)$|(token|client[_-]?secret|credentials|service[_-]?account)[^/]*\.json$|(^|/)(secrets|private)/",
+    "sensitive config file": r"(^|/)\.env(\.[^/]*)?$|\.env$|\.(pem|key|p12|pfx|keystore)$|(token|client[_-]?secret|credentials|service[_-]?account)[^/]*\.json$|(^|/)(secrets|private)/",
+    # Dec 27 (GH-8): what sign-in tools and editors drop next to the code
+    "key, login or cookie file": (r"\.(pickle|pkl|token|netrc|npmrc|pypirc)$|(^|/)(_netrc|id_(rsa|dsa|ecdsa|ed25519)[^/]*|"
+                                  r"cookies[^/]*\.txt|denylist[^/]*\.txt|oauth[^/]*\.json)$|creds[^/]*\.json$|"
+                                  r"token[^/]*\.txt$"),
+    # database/vice.db is the one database in git (its content is not scanned as text: SKIP_EXT)
+    "database file": r"^(?!database/vice\.db$).*\.(db|sqlite3?)$|\.(db|sqlite3?)-(journal|wal|shm)$",
     "confidential agreement or tax/finance document": r"(agreement|contract|w-?9|w-?8|1099|tax[_ -]?form|bank|statement|invoice|payout)[^/]*\.(pdf|docx?|xlsx?|csv|txt)$",
     "private correspondence file": r"\.(eml|msg|mbox)$",
     "analytics/revenue export": r"(associates|earnings|orders|commission|impact|rakuten|analytics|search[_ -]?console|performance|payout)[^/]*\.(csv|tsv|xlsx?)$|(^|/)content/revenue/",
@@ -173,12 +191,21 @@ def staged(cwd=ROOT):
     return out
 
 
+def message(path):
+    """The commit message git is about to use (commit-msg hook). `git commit -v` appends the diff below a scissors line:
+    not part of the message, and removed lines there must not block taking a secret out."""
+    text = Path(path).read_text(encoding="utf-8", errors="replace")
+    return scan_text(re.split(r"(?m)^\S+ -+ >8 -+$", text)[0], "commit message")
+
+
 def commit_range(rng, cwd=ROOT):
     out = []
     shas = _git(["rev-list", rng], cwd).stdout.split()
     for sha in shas:
-        meta = _git(["show", "-s", "--format=%ae%n%ce", sha], cwd).stdout.split()
-        for e in meta:
+        # Dec 27 (GH-2): the message is public too, and commit-msg can be skipped (--no-verify, a website merge)
+        ae, ce, msg = (_git(["show", "-s", "--format=%ae%n%ce%n%B", sha], cwd).stdout.split("\n", 2) + ["", ""])[:3]
+        out += [f"commit {sha[:8]}: {x}" for x in scan_text(msg, "message")]
+        for e in (ae.strip(), ce.strip()):
             if EMAIL.fullmatch(e) and e.lower() not in ALLOWED_EMAILS:
                 out.append(f"commit {sha[:8]}: personal email in author/committer ({mask(e)})")
         files = _names(_git(["show", "--name-only", "-z", "--format=", sha], cwd).stdout)
@@ -220,6 +247,8 @@ def main(argv=None):
     here = Path.cwd()  # hooks run from the top of the repository being committed/pushed (studio or website)
     if mode == "staged":
         found = staged(here)
+    elif mode == "message" and len(a) > 1:
+        found = message(a[1])
     elif mode == "range":
         found = commit_range(a[1], here)
     elif mode == "prepush":  # git pre-push hook: stdin lines "<local ref> <local sha> <remote ref> <remote sha>"
@@ -247,6 +276,8 @@ def main(argv=None):
         if len(found) > 60:
             print(f"  … {len(found) - 60} more")
         return 1
+    if mode == "message":  # pre-commit has just printed the status line (denylist warning included)
+        return 0
     if not _denylist():  # Dec 22 (audit OPS-4): patterns passed, but exact private values were not checked
         print("GUARD: no pattern findings. " + denylist_status())
         return 0
