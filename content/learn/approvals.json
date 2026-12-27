@@ -30361,6 +30361,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -30370,9 +30388,9 @@
   "title": "How to change Lucia's nails in GTA 6 💅 #GTA6 #Shorts",
   "video": "output/gta6-lucia-nails-where/gta6-lucia-nails-where-short.mp4",
   "duration": 17.8,
-  "spec_hash": "c48d5578c5af636f3a117f0b8a2e36c03620a899eafb8d222b90493199c1c571",
-  "evaluated_at": "2026-12-26 14:38 ET",
-  "evaluated_iso": "2026-12-26T14:37:56-05:00",
+  "spec_hash": "6bd2b8f9ad59d39662d4b81b1e5a0b4322b8a09f9e240f6f5d48ef286233735d",
+  "evaluated_at": "2026-12-27 10:23 ET",
+  "evaluated_iso": "2026-12-27T10:22:49-05:00",
   "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
@@ -30381,7 +30399,7 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "slot_kind": "routine",
-  "video_sha256": "edbcc32073343113ddb25c930032218f1ac0adc03d8b93e98174b7ae5e4435ff"
+  "video_sha256": "f859e158a029fe9ea16faf29e8dcc36ec34b0ec6d9b482bc825fb04da4cde345"
  },
  "gta6-play-away-from-home-ps5:short:youtube-es": {
   "slug": "gta6-play-away-from-home-ps5",
@@ -30515,6 +30533,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
@@ -30525,8 +30561,8 @@
   "video": "output/gta6-lucia-nails-where/gta6-lucia-nails-where-short-es.mp4",
   "duration": 24.3,
   "spec_hash": "e0adf1fbd3dfe48effbce1e8b7e2913ad75f56b7c8c16b7b8b200092633400c5",
-  "evaluated_at": "2026-12-26 14:38 ET",
-  "evaluated_iso": "2026-12-26T14:37:56-05:00",
+  "evaluated_at": "2026-12-27 10:23 ET",
+  "evaluated_iso": "2026-12-27T10:22:49-05:00",
   "blockers": [],
   "reviews": [
    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
@@ -31114,5 +31150,2736 @@
   "advice": [],
   "video_sha256": "d67a63b0034b47edd348a43661db973e990314c4a4d27e1d165d5c8616a658ec",
   "video_id": "XPy2A-3mPZg"
+ },
+ "gta6-silenced-pistol-where:short:youtube-en": {
+  "slug": "gta6-silenced-pistol-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:23 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-15",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 free silenced pistol location in Chapter 1 🏝️ #GTA6 #Shorts",
+  "video": "output/gta6-silenced-pistol-where/gta6-silenced-pistol-where-short.mp4",
+  "duration": 19.2,
+  "spec_hash": "cf75437034d1129b6a987dbd407b6577cfb22f4112bb14d34b417f02f794a7f8",
+  "evaluated_at": "2026-12-27 10:23 ET",
+  "evaluated_iso": "2026-12-27T10:23:07-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 free silenced pistol location in Chapter 1 🏝️' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "129e6f5e5347e01b4f05658ab647e8a1a03f4ba28dc8933ae1ab83d0ae84dcd5"
+ },
+ "gta6-furry-where:short:youtube-en": {
+  "slug": "gta6-furry-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:23 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-16",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 furry location: where to find him 🦊 #GTA6 #Shorts",
+  "video": "output/gta6-furry-where/gta6-furry-where-short.mp4",
+  "duration": 19.8,
+  "spec_hash": "486b8786da80c493cdd30ce9411412b2d47d57fc08746592698cbc073bcc6e1e",
+  "evaluated_at": "2026-12-27 10:23 ET",
+  "evaluated_iso": "2026-12-27T10:23:23-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "23111d4b149828f876fc67ee3487cd0c9be3c8a6fa071ab95a67ebe510b5507e"
+ },
+ "gta6-silenced-pistol-where:short:youtube-es": {
+  "slug": "gta6-silenced-pistol-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:23 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:23 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-18",
+   "7:00 PM"
+  ],
+  "title": "Dónde hay una pistola con silenciador gratis en GTA 6 🏝️ #GTA6",
+  "video": "output/gta6-silenced-pistol-where/gta6-silenced-pistol-where-short-es.mp4",
+  "duration": 24.4,
+  "spec_hash": "2d1c4cea6b4bb21fe3d7bc20a19e15d41fa487cbba6c3d3b637a47cb5ba8f9f1",
+  "evaluated_at": "2026-12-27 10:23 ET",
+  "evaluated_iso": "2026-12-27T10:23:20-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 free silenced pistol location in Chapter 1 🏝️' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "61fc813c9297669aab02130864c11af7f054160ec30f3d2c429c580905c27568",
+  "sent_description_sha256": "43aaac50b1163ecdc810a9b0fd5aed7d38525371710bacd322539be569a91006"
+ },
+ "gta6-fountain-of-youth-where:short:youtube-en": {
+  "slug": "gta6-fountain-of-youth-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-17",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 Fountain of Youth location ⛲ #GTA6 #Shorts",
+  "video": "output/gta6-fountain-of-youth-where/gta6-fountain-of-youth-where-short.mp4",
+  "duration": 18.2,
+  "spec_hash": "b9cab164dea177ca3ba63a728502c893d74a05e3177eb7b2ec1ab2d24a83d218",
+  "evaluated_at": "2026-12-27 10:24 ET",
+  "evaluated_iso": "2026-12-27T10:23:46-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "8fbce82701c0fe538f1292468a031a06715e0f77a3d40e3725b4ae8e1c58f373"
+ },
+ "gta6-furry-where:short:youtube-es": {
+  "slug": "gta6-furry-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-18",
+   "12:30 PM"
+  ],
+  "title": "Dónde encontrar al furro en GTA 6 🦊 #GTA6",
+  "video": "output/gta6-furry-where/gta6-furry-where-short-es.mp4",
+  "duration": 26.0,
+  "spec_hash": "cdf1a75e9af9c6401336cb734f652dab756a6290df30ee5887b88a1d213ac50e",
+  "evaluated_at": "2026-12-27 10:24 ET",
+  "evaluated_iso": "2026-12-27T10:23:42-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "ebec1a4c6ae860df5e67bdca430f0911a57137efdf23a967c1cc5a8bfdc1e92d",
+  "sent_description_sha256": "4ffcc343ea8370c91fc864d050b52b19ed5f795fed1d3ee790a4445e3b36f3d7"
+ },
+ "gta6-fountain-of-youth-where:short:youtube-es": {
+  "slug": "gta6-fountain-of-youth-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-20",
+   "7:00 PM"
+  ],
+  "title": "Fuente de la Juventud en GTA 6: dónde está y qué hace ⛲ #GTA6",
+  "video": "output/gta6-fountain-of-youth-where/gta6-fountain-of-youth-where-short-es.mp4",
+  "duration": 26.0,
+  "spec_hash": "169e15a73cb66d60b164094d665aff6286d93af6a3ccc5972d6bc77ad6b11986",
+  "evaluated_at": "2026-12-27 10:24 ET",
+  "evaluated_iso": "2026-12-27T10:24:03-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "5a61c1075dd63fc2acacad987f0895b8d81124968000eb0cc04ed34b5decac3b",
+  "sent_description_sha256": "c447275d11840541c9328d0ac92cc96c83ed843860de83c1c4277b779d786713"
+ },
+ "gta6-casino-where:short:youtube-en": {
+  "slug": "gta6-casino-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-18",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 casino location: can you go in? 🎰 #GTA6 #Shorts",
+  "video": "output/gta6-casino-where/gta6-casino-where-short.mp4",
+  "duration": 19.0,
+  "spec_hash": "546ca55e11868bb577513f2ffe3c99dbe7f2d5465bd4e4d831a034c0dcf05a76",
+  "evaluated_at": "2026-12-27 10:24 ET",
+  "evaluated_iso": "2026-12-27T10:24:15-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "slot_kind": "routine",
+  "video_sha256": "25440fe15845b613e73e29ecf1ace4f17d679f3561cfb688e440e298d6f7da78"
+ },
+ "gta6-bulletproof-car-where:short:youtube-en": {
+  "slug": "gta6-bulletproof-car-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-18",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 bulletproof car location: how to get it 🛡️ #GTA6 #Shorts",
+  "video": "output/gta6-bulletproof-car-where/gta6-bulletproof-car-where-short.mp4",
+  "duration": 20.2,
+  "spec_hash": "ddae3fbb0ec3235b9de4b822148d8e88d05fa847d099fffe860561fce897fd83",
+  "evaluated_at": "2026-12-27 10:24 ET",
+  "evaluated_iso": "2026-12-27T10:24:33-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 bulletproof car location: how to get it 🛡️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "e5679c3dde8ee7f2da04eecf805b4c13ad1058e9b20bccf982f935cd70dec55b"
+ },
+ "gta6-casino-where:short:youtube-es": {
+  "slug": "gta6-casino-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:24 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:24 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-19",
+   "7:00 PM"
+  ],
+  "title": "Dónde está el casino en GTA 6 y si se puede entrar 🎰 #GTA6",
+  "video": "output/gta6-casino-where/gta6-casino-where-short-es.mp4",
+  "duration": 22.3,
+  "spec_hash": "6fe52b34bbee3fa57c14e87604e08a561c5c9a81b53424a117c41f5abdf1b8d0",
+  "evaluated_at": "2026-12-27 10:24 ET",
+  "evaluated_iso": "2026-12-27T10:24:32-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "slot_kind": "routine",
+  "video_sha256": "530c4d37792c39d1bf555b142f75b1c43c0307cc5e7b7decb8d2fb29a93f72b2",
+  "sent_description_sha256": "9d8d7e63e276a75cdb9482c8004baacf8e787184fe436d07cadb6ab9a227a77a"
+ },
+ "gta6-luchador-mask-where:short:youtube-en": {
+  "slug": "gta6-luchador-mask-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:25 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-19",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 Luchador Mask location: knock twice 🚪 #GTA6 #Shorts",
+  "video": "output/gta6-luchador-mask-where/gta6-luchador-mask-where-short.mp4",
+  "duration": 18.5,
+  "spec_hash": "11b617e8be33ca564f7833abf48cfc9fa6c49ff3b2b5490a502acc66666f990e",
+  "evaluated_at": "2026-12-27 10:25 ET",
+  "evaluated_iso": "2026-12-27T10:24:57-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "cb79bad2acf931f1d3258d9a574abe48b4a941cd1baed4fd62e7f9a2b31f1153"
+ },
+ "gta6-bulletproof-car-where:short:youtube-es": {
+  "slug": "gta6-bulletproof-car-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:25 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-20",
+   "12:30 PM"
+  ],
+  "title": "Dónde está el carro antibalas en GTA 6 🛡️ #GTA6",
+  "video": "output/gta6-bulletproof-car-where/gta6-bulletproof-car-where-short-es.mp4",
+  "duration": 26.9,
+  "spec_hash": "830c02dc41b1462e62eada9d6ede8239aeb0fa8621cf099a62bc84a9fb24a64f",
+  "evaluated_at": "2026-12-27 10:25 ET",
+  "evaluated_iso": "2026-12-27T10:24:51-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 bulletproof car location: how to get it 🛡️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "7569cf16833c0897f506dd1840c1b1d2829c5031b63c1ba0e84b7a3de31492b2",
+  "sent_description_sha256": "e68aed2954809502c1a0204ba53dc3233d84ef7d6192d5b48817585d215644bc"
+ },
+ "gta6-drifter-elegy-where:short:youtube-en": {
+  "slug": "gta6-drifter-elegy-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:25 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-20",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 Skyline lookalike location: Drifter Elegy 🏁 #GTA6 #Shorts",
+  "video": "output/gta6-drifter-elegy-where/gta6-drifter-elegy-where-short.mp4",
+  "duration": 18.1,
+  "spec_hash": "84f3ae6e7017e155926f7bdab4317b1d0ad0d1112efe5f38f2975391fdfd4c99",
+  "evaluated_at": "2026-12-27 10:25 ET",
+  "evaluated_iso": "2026-12-27T10:25:21-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Skyline lookalike location: Drifter Elegy 🏁' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "190f13e70a6aa6bdaa440dcee388714afc4f77cb9c90b665693be1117f05bff7"
+ },
+ "gta6-luchador-mask-where:short:youtube-es": {
+  "slug": "gta6-luchador-mask-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:25 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-21",
+   "12:30 PM"
+  ],
+  "title": "Máscara de luchador en GTA 6: dónde conseguirla 🚪 #GTA6",
+  "video": "output/gta6-luchador-mask-where/gta6-luchador-mask-where-short-es.mp4",
+  "duration": 24.4,
+  "spec_hash": "fc479e84226133ff01dabf3cf1d8c85aaec589132af495e95463afb3bc5d7d9a",
+  "evaluated_at": "2026-12-27 10:25 ET",
+  "evaluated_iso": "2026-12-27T10:25:13-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "2c65a2d317a6a560d487c0c286934b76b8affc829bea896b1b48db8579a97f51",
+  "sent_description_sha256": "316854a5f2085523d2056035199114f3d0d05529df8f1b19e9258e6600796e1b"
+ },
+ "gta6-ahol-street-art-where:short:youtube-en": {
+  "slug": "gta6-ahol-street-art-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:25 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:25 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-20",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 Ahol street art reward: car + garage 🎨 #GTA6 #Shorts",
+  "video": "output/gta6-ahol-street-art-where/gta6-ahol-street-art-where-short.mp4",
+  "duration": 21.6,
+  "spec_hash": "990453aaa75785892187013d61289caf473b69415e141993679a69524d3a1861",
+  "evaluated_at": "2026-12-27 10:25 ET",
+  "evaluated_iso": "2026-12-27T10:25:40-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "1cad2514fbfef0c0abe254160e43cee1484c13b4050f42f93cd6faa1944ab778"
+ },
+ "gta6-drifter-elegy-where:short:youtube-es": {
+  "slug": "gta6-drifter-elegy-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-21",
+   "7:00 PM"
+  ],
+  "title": "Dónde está el Elegy en GTA 6, el que parece un Skyline 🏁 #GTA6",
+  "video": "output/gta6-drifter-elegy-where/gta6-drifter-elegy-where-short-es.mp4",
+  "duration": 23.1,
+  "spec_hash": "e887b2fe3646b2202eeefb528626945d6848a695752852cca7cb49d04b48debe",
+  "evaluated_at": "2026-12-27 10:26 ET",
+  "evaluated_iso": "2026-12-27T10:25:36-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Skyline lookalike location: Drifter Elegy 🏁' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "cb4ffdd49cfed5eeb2738c7efce127a0dffa9b3f8e00db0af56d7bcec44ae8de",
+  "sent_description_sha256": "67ed7ac6fb43de481265c385cf5fb3c7ad9e18c6225e502f4e9f70bf8c44054d"
+ },
+ "gta6-randy-where-how-to-unlock:short:youtube-en": {
+  "slug": "gta6-randy-where-how-to-unlock",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: QC flashing: 4 flashes in the fastest second (limit 3)"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-21",
+   "8:00 AM"
+  ],
+  "title": "Where is Randy in GTA 6? How to unlock him 📍 #GTA6 #Shorts",
+  "video": "output/gta6-randy-where-how-to-unlock/gta6-randy-where-how-to-unlock-short.mp4",
+  "duration": 19.5,
+  "spec_hash": "3a3d005557c41f2b0bbb4af11029d2de89ef36cddb464af47777dfa50a85c54f",
+  "evaluated_at": "2026-12-27 10:46 ET",
+  "evaluated_iso": "2026-12-27T10:46:12-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "124fcc559e5954a4148087829e97b9e4ed6742861212191cf8b383bbc9b54957"
+ },
+ "gta6-ahol-street-art-where:short:youtube-es": {
+  "slug": "gta6-ahol-street-art-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-22",
+   "7:00 PM"
+  ],
+  "title": "Arte callejero de Ahol en GTA 6: dónde buscar y el premio 🎨 #GTA6",
+  "video": "output/gta6-ahol-street-art-where/gta6-ahol-street-art-where-short-es.mp4",
+  "duration": 28.8,
+  "spec_hash": "b288e8793fc16bd014c91e284d8d8cc53c6760f06325ffd922c9209265fa7370",
+  "evaluated_at": "2026-12-27 10:26 ET",
+  "evaluated_iso": "2026-12-27T10:25:59-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "cb9f2edf2554b0504affaa1f7ac690b67741a1c12bea839bb5f809ff2f733055",
+  "sent_description_sha256": "b75de72e7e35da9637ad3df00fa481566c7b3483f5d3a4a9ed9923eda279b13d"
+ },
+ "gta6-randy-where-how-to-unlock:short:youtube-es": {
+  "slug": "gta6-randy-where-how-to-unlock",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-22",
+   "12:30 PM"
+  ],
+  "title": "Dónde está Randy en GTA 6 y cómo desbloquearlo 📍 #GTA6",
+  "video": "output/gta6-randy-where-how-to-unlock/gta6-randy-where-how-to-unlock-short-es.mp4",
+  "duration": 26.2,
+  "spec_hash": "10c13a46f3bea1d12a8b2f1ac6850701be6c18978c172c84caa35cf26d4469aa",
+  "evaluated_at": "2026-12-27 10:46 ET",
+  "evaluated_iso": "2026-12-27T10:46:12-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "95887ca1616a73b1871e1e20656d32f594743da145abbb28c6f8d5c5bb962abf",
+  "sent_description_sha256": "ad691e24fb6992ce92c246d9c9e41f05ad8e9cd76c60c58106534707edd01dd2"
+ },
+ "gta6-hathaway-zorrusso-where:short:youtube-en": {
+  "slug": "gta6-hathaway-zorrusso-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:26 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:26 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-21",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 Hathaway Apartments: how to get in 🏢 #GTA6 #Shorts",
+  "video": "output/gta6-hathaway-zorrusso-where/gta6-hathaway-zorrusso-where-short.mp4",
+  "duration": 23.4,
+  "spec_hash": "933fc658964e95a15f395a846beb2913e1a9841ebf506403aaf0524c005239ef",
+  "evaluated_at": "2026-12-27 10:26 ET",
+  "evaluated_iso": "2026-12-27T10:26:35-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "1632abbadf02c1ddd8b36c5a92e699b922504f2b809b36d8a0f8aeea3ca38986"
+ },
+ "gta6-baller-std-where:short:youtube-en": {
+  "slug": "gta6-baller-std-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:27 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-22",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 Gallivanter Baller ST-D location for Randy 🚙 #GTA6 #Shorts",
+  "video": "output/gta6-baller-std-where/gta6-baller-std-where-short.mp4",
+  "duration": 19.8,
+  "spec_hash": "7fa0e1fc88279ca0fb835a402246b6e0d292bd08486406af6539e5a6356df3f9",
+  "evaluated_at": "2026-12-27 10:27 ET",
+  "evaluated_iso": "2026-12-27T10:26:53-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Gallivanter Baller ST-D location for Randy 🚙' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "4d62e56f9905c91a06b257949accf67b09a6161a4c6629a782842eec924472a8"
+ },
+ "gta6-hathaway-zorrusso-where:short:youtube-es": {
+  "slug": "gta6-hathaway-zorrusso-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:27 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-23",
+   "7:00 PM"
+  ],
+  "title": "Dónde están los Hathaway Apartments en GTA 6 🏢 #GTA6",
+  "video": "output/gta6-hathaway-zorrusso-where/gta6-hathaway-zorrusso-where-short-es.mp4",
+  "duration": 28.0,
+  "spec_hash": "46925bf3a635feb0992a7d38f2ab9d87e3f5951075519d3b127684e616daf380",
+  "evaluated_at": "2026-12-27 10:27 ET",
+  "evaluated_iso": "2026-12-27T10:26:49-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "5e5bcc9bf52f59af3f2ed3e2542047a43932e536739ba90ebc81396566018f15",
+  "sent_description_sha256": "f05d8fff7a5f10234e6a78e8fa8d8fa330f229c76a13d073b39d03c7734a2a46"
+ },
+ "gta6-final-flush-max-stamina:short:youtube-en": {
+  "slug": "gta6-final-flush-max-stamina",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:27 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: QC flashing: 14.5 flashes in the fastest second (limit 3)"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:46 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-22",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 hidden stamina boost: where to scan the poster #GTA6 #Shorts",
+  "video": "output/gta6-final-flush-max-stamina/gta6-final-flush-max-stamina-short.mp4",
+  "duration": 18.0,
+  "spec_hash": "c34278ef9f4db576d96560d6e936efc57113adbc6339039a562d6c80cca97e10",
+  "evaluated_at": "2026-12-27 10:46 ET",
+  "evaluated_iso": "2026-12-27T10:46:33-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 hidden stamina boost: where to scan the poster' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "61ddee7a533e76c3f6a1e09909bac96fa15b13eb45512260e3d66e33cbb3fc1b"
+ },
+ "gta6-baller-std-where:short:youtube-es": {
+  "slug": "gta6-baller-std-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:27 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:27 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-24",
+   "12:30 PM"
+  ],
+  "title": "Dónde está el Baller ST-D en GTA 6 para Randy 🚙 #GTA6",
+  "video": "output/gta6-baller-std-where/gta6-baller-std-where-short-es.mp4",
+  "duration": 25.0,
+  "spec_hash": "c70edc66258f0fd5e0eb9c58642b8d1ba9d196d41348fc25507cdef18eaa6f9d",
+  "evaluated_at": "2026-12-27 10:27 ET",
+  "evaluated_iso": "2026-12-27T10:27:11-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Gallivanter Baller ST-D location for Randy 🚙' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "ffe001ff554acee00fe0105287459cfa38155cbd01c776ccd9c57d36b47beb23",
+  "sent_description_sha256": "8bc9e071a34b6c0cfb562a0acb158bbbde6f2221f38c66a83206f89c53abb8db"
+ },
+ "gta6-status-auto-imports-where:short:youtube-en": {
+  "slug": "gta6-status-auto-imports-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:28 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-23",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 Windsor Drop and Ascot Paragon location 🔑 #GTA6 #Shorts",
+  "video": "output/gta6-status-auto-imports-where/gta6-status-auto-imports-where-short.mp4",
+  "duration": 21.1,
+  "spec_hash": "839f616f3a265d3b4362f68664d10caa73ac7c86fcc1f8abdf90c7bf26ecc9a0",
+  "evaluated_at": "2026-12-27 10:28 ET",
+  "evaluated_iso": "2026-12-27T10:27:42-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Windsor Drop and Ascot Paragon location 🔑' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "415687dff6aeeee8fc31dfd3937a1153277639f730aab88b6335ca38c94f50a5"
+ },
+ "gta6-final-flush-max-stamina:short:youtube-es": {
+  "slug": "gta6-final-flush-max-stamina",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:28 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "RENDERED",
+    "BLOCKED",
+    "QA: QC flashing: 14.5 flashes in the fastest second (limit 3)"
+   ],
+   [
+    "2026-12-27 10:47 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:47 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-23",
+   "12:30 PM"
+  ],
+  "title": "Cómo subir la resistencia máxima en GTA 6 #GTA6",
+  "video": "output/gta6-final-flush-max-stamina/gta6-final-flush-max-stamina-short-es.mp4",
+  "duration": 23.6,
+  "spec_hash": "860d38771d87a38be75c59199777b975ea8884874b44f6967cc782b4f78cb679",
+  "evaluated_at": "2026-12-27 10:47 ET",
+  "evaluated_iso": "2026-12-27T10:46:44-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 hidden stamina boost: where to scan the poster' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "996e3070db2114d88508c12a15af6b5f172836c65b1917cbdf3d79f9d767a331",
+  "sent_description_sha256": "a413a7925f42b6d117b495f1996960dc9b074684acb9d097857cc2eb3690697f"
+ },
+ "gta6-radio-turn-off-change:short:youtube-en": {
+  "slug": "gta6-radio-turn-off-change",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:28 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-16",
+   "12:00 PM"
+  ],
+  "title": "How to turn off the radio in GTA 6 cars 📻 #GTA6 #Shorts",
+  "video": "output/gta6-radio-turn-off-change/gta6-radio-turn-off-change-short.mp4",
+  "duration": 19.0,
+  "spec_hash": "08dd5d26f8a235edb3003111f479c80438a1f5fb74178f5bb16532cecacb6812",
+  "evaluated_at": "2026-12-27 10:28 ET",
+  "evaluated_iso": "2026-12-27T10:28:05-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "6389d8ea3274f216b764f4f60e9892dc7e8d79c8a8284750d01459cbed4e5208"
+ },
+ "gta6-status-auto-imports-where:short:youtube-es": {
+  "slug": "gta6-status-auto-imports-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:28 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-24",
+   "7:00 PM"
+  ],
+  "title": "Dónde están el Windsor Drop y el Paragon en GTA 6 🔑 #GTA6",
+  "video": "output/gta6-status-auto-imports-where/gta6-status-auto-imports-where-short-es.mp4",
+  "duration": 28.2,
+  "spec_hash": "c9a927bf00228b58521bdbcd7ffd9054d1feaef787f1d6f1ccdaa91e80228f0a",
+  "evaluated_at": "2026-12-27 10:28 ET",
+  "evaluated_iso": "2026-12-27T10:28:00-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Windsor Drop and Ascot Paragon location 🔑' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "ccda34447f5511940cd4c695a01ccb864d27ff6602c98cae1f64fd39a4412ccf",
+  "sent_description_sha256": "e4422a5af3883aa334813a0566ce478e5688d1273288d338a1d871fdf280c99c"
+ },
+ "gta6-radio-turn-off-change:short:youtube-es": {
+  "slug": "gta6-radio-turn-off-change",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:28 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-17",
+   "4:00 PM"
+  ],
+  "title": "Cómo apagar la radio del carro en GTA 6 📻 #GTA6",
+  "video": "output/gta6-radio-turn-off-change/gta6-radio-turn-off-change-short-es.mp4",
+  "duration": 24.1,
+  "spec_hash": "8a23cdf35d79007c4b3b1f17ba2e15432f3c0bd8b07857611aa2d4cc68c11124",
+  "evaluated_at": "2026-12-27 10:28 ET",
+  "evaluated_iso": "2026-12-27T10:28:22-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "5533b86e35f617abf929fd3e1b5bc769445389a72e438376be41aa3fffce68cd",
+  "sent_description_sha256": "7744808086d442dafb7e13d24b6f12dc81dd87b077500346026c672446022c82"
+ },
+ "gta6-aim-better-lock-on:short:youtube-en": {
+  "slug": "gta6-aim-better-lock-on",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:28 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:28 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-18",
+   "12:00 PM"
+  ],
+  "title": "GTA 6 auto aim: how to turn on Lock-On #GTA6 #Shorts",
+  "video": "output/gta6-aim-better-lock-on/gta6-aim-better-lock-on-short.mp4",
+  "duration": 20.6,
+  "spec_hash": "13005ffb020bc1c38b20777ae14e04cce399c8dabc23a3109e412573e471e6cd",
+  "evaluated_at": "2026-12-27 10:28 ET",
+  "evaluated_iso": "2026-12-27T10:28:35-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "6d281a4981b148f70500f5b4952ccc9a878246c6744cb8ce50120f85a5ba8500"
+ },
+ "gta6-nitrous-honks-fix:short:youtube-en": {
+  "slug": "gta6-nitrous-honks-fix",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:29 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-20",
+   "12:00 PM"
+  ],
+  "title": "GTA 6 nitrous not working? It just honks: the fix #GTA6 #Shorts",
+  "video": "output/gta6-nitrous-honks-fix/gta6-nitrous-honks-fix-short.mp4",
+  "duration": 19.8,
+  "spec_hash": "92b66910334fa5caea5e121a3f03b5c5412982771299b75cb331386e2059e506",
+  "evaluated_at": "2026-12-27 10:29 ET",
+  "evaluated_iso": "2026-12-27T10:28:52-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 nitrous not working? It just honks: the fix' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "189a69ccfb39f9a03eef1c35011516ad8942d12231dc2be56bdaa4f704216832"
+ },
+ "gta6-aim-better-lock-on:short:youtube-es": {
+  "slug": "gta6-aim-better-lock-on",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:29 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-16",
+   "4:00 PM"
+  ],
+  "title": "Cómo activar el apuntado automático en GTA 6 #GTA6",
+  "video": "output/gta6-aim-better-lock-on/gta6-aim-better-lock-on-short-es.mp4",
+  "duration": 28.4,
+  "spec_hash": "ed3cfe3c858be51a3f0793f198aa4e743a79b18b2a12bdf7b6ddde32786c3ec5",
+  "evaluated_at": "2026-12-27 10:29 ET",
+  "evaluated_iso": "2026-12-27T10:28:50-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "88904cddcb4353a0d26135fa6693019f129d1882999b3131cba67cfa45a17673",
+  "sent_description_sha256": "58ab74c149d35f4390aa753288f6a2126836f7d7380d2caa0801bf44a66ef339"
+ },
+ "gta6-shirleys-rum-missable-focus:short:youtube-en": {
+  "slug": "gta6-shirleys-rum-missable-focus",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:29 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-22",
+   "12:00 PM"
+  ],
+  "title": "GTA 6 Chapter 1: do this before Tourist Trap #GTA6 #Shorts",
+  "video": "output/gta6-shirleys-rum-missable-focus/gta6-shirleys-rum-missable-focus-short.mp4",
+  "duration": 19.1,
+  "spec_hash": "2da96c977deba6ca44f6e716ff303c99f0d9e1b7934c38fb80889784913bb4ec",
+  "evaluated_at": "2026-12-27 10:29 ET",
+  "evaluated_iso": "2026-12-27T10:29:19-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "4bcbb2e3b96b26cafe39f6f75233dbda62fe667c90511cd4df052155ffe1f57e"
+ },
+ "gta6-nitrous-honks-fix:short:youtube-es": {
+  "slug": "gta6-nitrous-honks-fix",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:29 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-19",
+   "4:00 PM"
+  ],
+  "title": "Cómo usar el nitro en GTA 6 si solo toca la bocina #GTA6",
+  "video": "output/gta6-nitrous-honks-fix/gta6-nitrous-honks-fix-short-es.mp4",
+  "duration": 25.7,
+  "spec_hash": "6abf28508ef9b7a2963b8d8283c33a8de722455b754633a771c9af06a9f50bbf",
+  "evaluated_at": "2026-12-27 10:29 ET",
+  "evaluated_iso": "2026-12-27T10:29:09-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 nitrous not working? It just honks: the fix' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "0abfc2e3b4464a2c82482785a77971d2c47e79447e0df4253f11b94397a6d276",
+  "sent_description_sha256": "604355cb1a5774533bcc295ca0b4a34508b02010543568579182326ce33894b7"
+ },
+ "gta6-mall-rats-code:short:youtube-en": {
+  "slug": "gta6-mall-rats-code",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:29 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:29 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-23",
+   "12:00 PM"
+  ],
+  "title": "GTA 6 Mall Rats safe code and how to start it 🛍️ #GTA6 #Shorts",
+  "video": "output/gta6-mall-rats-code/gta6-mall-rats-code-short.mp4",
+  "duration": 19.5,
+  "spec_hash": "1a57abf173b1c00fdc2ff296f83cdf3cc08bc6567dab403ac9c7527656e17614",
+  "evaluated_at": "2026-12-27 10:29 ET",
+  "evaluated_iso": "2026-12-27T10:29:37-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Mall Rats safe code and how to start it 🛍️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "804c7be7457539966fe24015b69a75574114f105e85a6ae76714a9df526e5d32"
+ },
+ "gta6-shirleys-rum-missable-focus:short:youtube-es": {
+  "slug": "gta6-shirleys-rum-missable-focus",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-20",
+   "4:00 PM"
+  ],
+  "title": "GTA 6 capítulo 1: haz esto antes de Tourist Trap #GTA6",
+  "video": "output/gta6-shirleys-rum-missable-focus/gta6-shirleys-rum-missable-focus-short-es.mp4",
+  "duration": 26.8,
+  "spec_hash": "a55e486fd35f98af6ec566acb7930bf62a4bf48be635bea6562409c58d70d37c",
+  "evaluated_at": "2026-12-27 10:30 ET",
+  "evaluated_iso": "2026-12-27T10:29:36-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "d1318b6b064317d83446025171f354567c4bfe3e3babd3c50a7a4b94a64a839e",
+  "sent_description_sha256": "61dda2541abc4c742c4adcad243f6de10942b345f9686b91b6c7eadf1828c87c"
+ },
+ "gta6-mall-rats-code:short:youtube-es": {
+  "slug": "gta6-mall-rats-code",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-22",
+   "4:00 PM"
+  ],
+  "title": "Código de la caja fuerte de Mall Rats en GTA 6 🛍️ #GTA6",
+  "video": "output/gta6-mall-rats-code/gta6-mall-rats-code-short-es.mp4",
+  "duration": 24.3,
+  "spec_hash": "e6ec94b6ebf974ae9a0cec74061d55c1f53ab788a2b2d31a0d7d10421462b264",
+  "evaluated_at": "2026-12-27 10:30 ET",
+  "evaluated_iso": "2026-12-27T10:29:55-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 Mall Rats safe code and how to start it 🛍️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "142f1b2b5c1fbe47b8c1c3eae0d017c3074188424762cebf8b020a8d1dc340de",
+  "sent_description_sha256": "717324045c196b8ffcc59671cb70e1e3741fd8d469c47b05213402666fb78990"
+ },
+ "gta6-relationship-level-check-in:short:youtube-en": {
+  "slug": "gta6-relationship-level-check-in",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-01-24",
+   "12:00 PM"
+  ],
+  "title": "GTA 6 relationship level: how to check and raise it #GTA6 #Shorts",
+  "video": "output/gta6-relationship-level-check-in/gta6-relationship-level-check-in-short.mp4",
+  "duration": 21.6,
+  "spec_hash": "5eb46665e8f5c7988f8d7d91625df07587d1db4f7f772044234aa14826c74ed0",
+  "evaluated_at": "2026-12-27 10:30 ET",
+  "evaluated_iso": "2026-12-27T10:30:12-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'GTA 6 relationship level: how to check and raise it' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+  ],
+  "slot_kind": "howto",
+  "video_sha256": "739d0bda420036fdd18f58947f7a49ef8a50968843c916981d40726fee01e279"
+ },
+ "ps5-controller-white-lights:short:youtube-en": {
+  "slug": "ps5-controller-white-lights",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-01",
+   "9:00 PM"
+  ],
+  "title": "PS5 controller white lights: what they mean 🎮",
+  "video": "output/ps5-controller-white-lights/ps5-controller-white-lights-short.mp4",
+  "duration": 20.5,
+  "spec_hash": "f3c551da583f5d69ec3fd0706f5085e6b227b81992c71dbecf5738a2703666b8",
+  "evaluated_at": "2026-12-27 10:30 ET",
+  "evaluated_iso": "2026-12-27T10:30:26-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "325e3c3893fe7710b4fb42140951a79913ffc75a15fe31b5d04413c00f1568a0"
+ },
+ "pc-battery-heart:short:youtube-en": {
+  "slug": "pc-battery-heart",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-02",
+   "9:00 PM"
+  ],
+  "title": "Heart on the battery icon in Windows 11: what it means 🔋",
+  "video": "output/pc-battery-heart/pc-battery-heart-short.mp4",
+  "duration": 19.8,
+  "spec_hash": "d8cf81a2e91333e43a2243fa55a2f2dc379df231d82bc4a4c0d4281893c5346d",
+  "evaluated_at": "2026-12-27 10:30 ET",
+  "evaluated_iso": "2026-12-27T10:30:44-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Heart on the battery icon in Windows 11: what it means 🔋' is 56 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "4683d682b7cbe0fdb517fdba22558211c38e7e90a24e95e96761c353d86b7168"
+ },
+ "ps5-controller-white-lights:short:youtube-es": {
+  "slug": "ps5-controller-white-lights",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-01",
+   "9:00 PM"
+  ],
+  "title": "Luces blancas del control de PS5: qué significan 🎮",
+  "video": "output/ps5-controller-white-lights/ps5-controller-white-lights-short-es.mp4",
+  "duration": 25.5,
+  "spec_hash": "76257ba00174365da5bd15067f6a24bfef5ef8b92540d030e050e1b971ab1139",
+  "evaluated_at": "2026-12-27 10:30 ET",
+  "evaluated_iso": "2026-12-27T10:30:32-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "4f26cc57f3cc2caca60cb42a6f866de7f2b8adce2ba241143c81f4f6fa022ae9",
+  "sent_description_sha256": "981cfeb9476803385b63a76a73aff6d3b0d0f08f492cc39b61fbceab52cdeb6e"
+ },
+ "ps5-front-usb-slow:short:youtube-en": {
+  "slug": "ps5-front-usb-slow",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:31 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-03",
+   "9:00 PM"
+  ],
+  "title": "PS5 front USB ports: one is slower 🔌",
+  "video": "output/ps5-front-usb-slow/ps5-front-usb-slow-short.mp4",
+  "duration": 20.6,
+  "spec_hash": "3d33bc7da17392301282bb1f340e77f7ada5bde7ce229304769b5494737b64b5",
+  "evaluated_at": "2026-12-27 10:31 ET",
+  "evaluated_iso": "2026-12-27T10:30:59-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "ec5e4c99b870e19075145a91176657e81c4b7af45cb1c297003d997d0dc47762"
+ },
+ "pc-battery-heart:short:youtube-es": {
+  "slug": "pc-battery-heart",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:31 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-02",
+   "9:00 PM"
+  ],
+  "title": "Corazón en el icono de batería de Windows 11: qué es 🔋",
+  "video": "output/pc-battery-heart/pc-battery-heart-short-es.mp4",
+  "duration": 24.1,
+  "spec_hash": "048a9075949d752cab6f0ba52ca56f708eb3f85fbde270e3d5475e55b7e3fd1c",
+  "evaluated_at": "2026-12-27 10:31 ET",
+  "evaluated_iso": "2026-12-27T10:30:59-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Heart on the battery icon in Windows 11: what it means 🔋' is 56 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "f7b0501ace126c3d99a2418b3e69a7737322fb0f7ce9b009672b217dad9a94b3",
+  "sent_description_sha256": "e0e62fe4984267efb43410f53c13d98824e01f6d23ecd0a5026a194a3e71085a"
+ },
+ "ps5-front-usb-slow:short:youtube-es": {
+  "slug": "ps5-front-usb-slow",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:31 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-03",
+   "9:00 PM"
+  ],
+  "title": "Puertos USB de la PS5: uno de adelante es más lento 🔌",
+  "video": "output/ps5-front-usb-slow/ps5-front-usb-slow-short-es.mp4",
+  "duration": 25.4,
+  "spec_hash": "9cd9f7f7a9dbcfd0815e3569f74df188aa50192c13375a27bf9cd7f679a2f17a",
+  "evaluated_at": "2026-12-27 10:31 ET",
+  "evaluated_iso": "2026-12-27T10:31:15-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "2707ca227260e0f0cf904b71db4d4a9b01aa7e4bf8782c85c873f8041e79637a",
+  "sent_description_sha256": "f73991d3a81bf6434d9558b29353e5c56c1f0ddd5d5f4c221d4a939fdce0457d"
+ },
+ "pc-touchpad-hidden-numbers:short:youtube-en": {
+  "slug": "pc-touchpad-hidden-numbers",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:31 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-04",
+   "9:00 PM"
+  ],
+  "title": "ASUS laptop touchpad: turn on the hidden numbers 🔢",
+  "video": "output/pc-touchpad-hidden-numbers/pc-touchpad-hidden-numbers-short.mp4",
+  "duration": 18.8,
+  "spec_hash": "6867451f6feb15599b23cc5af5d0402eff915035ac566d93a17a54df05ca8fe5",
+  "evaluated_at": "2026-12-27 10:31 ET",
+  "evaluated_iso": "2026-12-27T10:31:28-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'ASUS laptop touchpad: turn on the hidden numbers 🔢' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "0ddf4550c7888a195abe90e50b045da4bb167ffa3e01c99295945255aee3d625"
+ },
+ "pc-webcam-light:short:youtube-en": {
+  "slug": "pc-webcam-light",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:31 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:31 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-05",
+   "9:00 PM"
+  ],
+  "title": "Webcam light on? What it means on your laptop 📷",
+  "video": "output/pc-webcam-light/pc-webcam-light-short.mp4",
+  "duration": 18.4,
+  "spec_hash": "980e1ee938486d15d8698ebc2fe46193fe0dc6397f4f85de3973e841b7fe353a",
+  "evaluated_at": "2026-12-27 10:31 ET",
+  "evaluated_iso": "2026-12-27T10:31:42-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Webcam light on? What it means on your laptop 📷' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "b405a4d4f57e9bf30bf2789c122c6966196015d695bc240948aae745877d900e"
+ },
+ "pc-touchpad-hidden-numbers:short:youtube-es": {
+  "slug": "pc-touchpad-hidden-numbers",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-04",
+   "9:00 PM"
+  ],
+  "title": "Laptop ASUS: activa los números ocultos del touchpad 🔢",
+  "video": "output/pc-touchpad-hidden-numbers/pc-touchpad-hidden-numbers-short-es.mp4",
+  "duration": 24.1,
+  "spec_hash": "b4ae5b457b4356876303f6160d208a70e06f701b069cf5a68a1d0c425a9480f7",
+  "evaluated_at": "2026-12-27 10:32 ET",
+  "evaluated_iso": "2026-12-27T10:31:42-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'ASUS laptop touchpad: turn on the hidden numbers 🔢' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "062f7ac44bca7f97081daf0e128d7fc4363f4fae65413515f96ef620998dd850",
+  "sent_description_sha256": "0a0f13016198f314dcba5463bfb24502d1dd07e12c461c45fdc1164e1d02c325"
+ },
+ "pc-webcam-light:short:youtube-es": {
+  "slug": "pc-webcam-light",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-05",
+   "9:00 PM"
+  ],
+  "title": "Luz de la cámara encendida en tu laptop: qué significa 📷",
+  "video": "output/pc-webcam-light/pc-webcam-light-short-es.mp4",
+  "duration": 22.7,
+  "spec_hash": "442615b2e65f03be530b4f8551273935fe68a275d9ce188278b886ee647c3cd6",
+  "evaluated_at": "2026-12-27 10:32 ET",
+  "evaluated_iso": "2026-12-27T10:31:57-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Webcam light on? What it means on your laptop 📷' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "2f10012ccf35326ce383df77ed2a334d4425cd5013270407b4829fb89407f1f9",
+  "sent_description_sha256": "0cbb03fb697fa78f9ba16866314ed0e7b5c3ace8c58e61488210f13520c06c09"
+ },
+ "ps5-stand-hidden-screw:short:youtube-en": {
+  "slug": "ps5-stand-hidden-screw",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "9:00 PM"
+  ],
+  "title": "PS5 stand screw: the first model hides it in the base 🔩",
+  "video": "output/ps5-stand-hidden-screw/ps5-stand-hidden-screw-short.mp4",
+  "duration": 22.0,
+  "spec_hash": "3d55e1ba9a2247bb23d5cf2f01ef2fbc8e5a6c5983ea893dc4eb80ff0dcacd7c",
+  "evaluated_at": "2026-12-27 10:32 ET",
+  "evaluated_iso": "2026-12-27T10:32:09-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'PS5 stand screw: the first model hides it in the base 🔩' is 55 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "3baf7c19e2bdcd66a5d4f4325aab0022d66d2155f79c7def21281b3e181f489b"
+ },
+ "pc-taskbar-corner:short:youtube-en": {
+  "slug": "pc-taskbar-corner",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-07",
+   "9:00 PM"
+  ],
+  "title": "Hide every window with one click on Windows 11 🖥️",
+  "video": "output/pc-taskbar-corner/pc-taskbar-corner-short.mp4",
+  "duration": 20.3,
+  "spec_hash": "a36daf44ced4fb45ed0435ce092f1005061b4d93611ade627f91f80ecc6079d3",
+  "evaluated_at": "2026-12-27 10:32 ET",
+  "evaluated_iso": "2026-12-27T10:32:25-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Hide every window with one click on Windows 11 🖥️' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "fa56aca3d471558f48530e35695b671a7f6d5e58da7ba55ec1ab3a678fed2e0f"
+ },
+ "ps5-stand-hidden-screw:short:youtube-es": {
+  "slug": "ps5-stand-hidden-screw",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:32 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:32 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-06",
+   "9:00 PM"
+  ],
+  "title": "Tornillo de la base de la primera PS5: está adentro 🔩",
+  "video": "output/ps5-stand-hidden-screw/ps5-stand-hidden-screw-short-es.mp4",
+  "duration": 28.3,
+  "spec_hash": "a782fb243ec3cc0e43034126fab262e7d1f11c174b6717f2bdd837bc2bf0f16d",
+  "evaluated_at": "2026-12-27 10:32 ET",
+  "evaluated_iso": "2026-12-27T10:32:22-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'PS5 stand screw: the first model hides it in the base 🔩' is 55 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "e3f433cd27e2c43a5646dcd09c0edee3fd20c86591fb1fc06ce36b25921b92fd",
+  "sent_description_sha256": "41c0bafeca35d16cce3a4dab94151f38781f327e68fab2b1ef9864dceeeb35f7"
+ },
+ "pc-taskbar-corner:short:youtube-es": {
+  "slug": "pc-taskbar-corner",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-07",
+   "9:00 PM"
+  ],
+  "title": "Esconde todas las ventanas de Windows 11 con un clic 🖥️",
+  "video": "output/pc-taskbar-corner/pc-taskbar-corner-short-es.mp4",
+  "duration": 24.4,
+  "spec_hash": "8ee022df9014ab125accb8220abc6c3ac2a08af8648537a2244fae16140023d0",
+  "evaluated_at": "2026-12-27 10:33 ET",
+  "evaluated_iso": "2026-12-27T10:32:41-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Hide every window with one click on Windows 11 🖥️' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "8d5ef39b540417e9e70a07a5aa3526fecef02209da44002953d93cd7263676a8",
+  "sent_description_sha256": "76eb04b965e1e6ba19d40ce47e6387072a173fca1be826c4360d428c64df1910"
+ },
+ "pc-laptop-orange-light:short:youtube-en": {
+  "slug": "pc-laptop-orange-light",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-08",
+   "9:00 PM"
+  ],
+  "title": "ASUS laptop blinking orange light: what it means 🟠",
+  "video": "output/pc-laptop-orange-light/pc-laptop-orange-light-short.mp4",
+  "duration": 20.6,
+  "spec_hash": "2f915e1840c57ba082991235e3dcbb3da839e8bb541100abc733b887645e2304",
+  "evaluated_at": "2026-12-27 10:33 ET",
+  "evaluated_iso": "2026-12-27T10:32:57-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'ASUS laptop blinking orange light: what it means 🟠' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "ce24774b85ea70bf3403ed807aeabc2e49c81eb2401a9fb3ee784594811477d8"
+ },
+ "pc-caps-lock-beep:short:youtube-en": {
+  "slug": "pc-caps-lock-beep",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-09",
+   "9:00 PM"
+  ],
+  "title": "Make Caps Lock beep on Windows 11 🔔",
+  "video": "output/pc-caps-lock-beep/pc-caps-lock-beep-short.mp4",
+  "duration": 18.7,
+  "spec_hash": "fbf99246222d30366590e1ad940c96c5de876b87377468454e490cb5ecf045c3",
+  "evaluated_at": "2026-12-27 10:33 ET",
+  "evaluated_iso": "2026-12-27T10:33:13-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "85c4a2c1931e2e3e44c5415c2855ef05436b34722f4111769231fe48e902c7c3"
+ },
+ "pc-laptop-orange-light:short:youtube-es": {
+  "slug": "pc-laptop-orange-light",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-08",
+   "9:00 PM"
+  ],
+  "title": "Luz naranja parpadeando en laptop ASUS: qué significa 🟠",
+  "video": "output/pc-laptop-orange-light/pc-laptop-orange-light-short-es.mp4",
+  "duration": 25.9,
+  "spec_hash": "819e7ecd5ae1b59e4d2354712cc11e2e66b0c2aeb09027fc526e8d551eba03cf",
+  "evaluated_at": "2026-12-27 10:33 ET",
+  "evaluated_iso": "2026-12-27T10:33:08-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'ASUS laptop blinking orange light: what it means 🟠' is 50 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 59 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "a04414f36f45fc333d72027423723478273f25b374873e5c26bad81cf3881e1e",
+  "sent_description_sha256": "0a25f56623a6a9e59f63ba2729e6fdc241108657cf261dfd714ea0a40e3c61bc"
+ },
+ "pc-motherboard-four-lights:short:youtube-en": {
+  "slug": "pc-motherboard-four-lights",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-10",
+   "9:00 PM"
+  ],
+  "title": "PC won't start? Check this ASUS motherboard light 💡",
+  "video": "output/pc-motherboard-four-lights/pc-motherboard-four-lights-short.mp4",
+  "duration": 21.0,
+  "spec_hash": "ff72aa0986d37a162ea64775207949cb722c5c54d57086f456ac8ab8f33e5f40",
+  "evaluated_at": "2026-12-27 10:33 ET",
+  "evaluated_iso": "2026-12-27T10:33:34-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'PC won't start? Check this ASUS motherboard light 💡' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "69d33550579f82859fa3a5c038b0ff64b1b36ce2c3acc04185da2de286b97ea4"
+ },
+ "pc-caps-lock-beep:short:youtube-es": {
+  "slug": "pc-caps-lock-beep",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:33 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:33 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-09",
+   "9:00 PM"
+  ],
+  "title": "Haz que Bloq Mayús suene en Windows 11 🔔",
+  "video": "output/pc-caps-lock-beep/pc-caps-lock-beep-short-es.mp4",
+  "duration": 24.7,
+  "spec_hash": "f055b9e5f1016a4310b59113ebf06bc30d9f5b616bdf235cdb5af3251b7cac8a",
+  "evaluated_at": "2026-12-27 10:33 ET",
+  "evaluated_iso": "2026-12-27T10:33:28-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "345758660434dbff42ce7d6080131725e76389ae3585de26a7f920240d9cf6d1",
+  "sent_description_sha256": "e8b2f4b8be9b02f110576bffcb5b3da35856a946758a9b9d8cef12cb1a1acf26"
+ },
+ "pc-keyboard-win-lock-light:short:youtube-en": {
+  "slug": "pc-keyboard-win-lock-light",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:34 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-11",
+   "9:00 PM"
+  ],
+  "title": "Windows key not working? Check this ASUS light ⌨️",
+  "video": "output/pc-keyboard-win-lock-light/pc-keyboard-win-lock-light-short.mp4",
+  "duration": 18.7,
+  "spec_hash": "304770c049b07b1e316e131ea1c9715eceb4cad44daa835e5b3103aea1e860f2",
+  "evaluated_at": "2026-12-27 10:34 ET",
+  "evaluated_iso": "2026-12-27T10:33:55-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'Windows key not working? Check this ASUS light ⌨️' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "2f7454e58e1de6a808f63882fce7585c9a127fc5e5ea098edf0946ca1301ec6c"
+ },
+ "pc-motherboard-four-lights:short:youtube-es": {
+  "slug": "pc-motherboard-four-lights",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-27 10:34 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 10:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 10:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-10",
+   "9:00 PM"
+  ],
+  "title": "¿Tu PC no arranca? Mira esta luz de la placa ASUS 💡",
+  "video": "output/pc-motherboard-four-lights/pc-motherboard-four-lights-short-es.mp4",
+  "duration": 27.0,
+  "spec_hash": "5d94d03b28b25850544988a79e369aca0e6d39635c4990fd73f31c3b8e554d0e",
+  "evaluated_at": "2026-12-27 10:34 ET",
+  "evaluated_iso": "2026-12-27T10:33:51-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [
+   "title: 'PC won't start? Check this ASUS motherboard light 💡' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 68 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "975233c9bbfcead734cd49fa8dbea0341bdadd2a65ab427cef5c7955495a735a",
+  "sent_description_sha256": "d42721247a971ee8e4d0f1415100b6431a5319074364b51bb1f3203f1b976141"
  }
 }
