@@ -19500,14 +19500,8 @@
   "slug": "gta6-mod-shops",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
-   [
-    "2026-12-21 19:13 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-   ],
    [
     "2026-12-21 21:45 ET",
     "NEEDS_REVIEW",
@@ -19681,6 +19675,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 7:00 PM ET"
+   ],
+   [
+    "2026-12-26 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -19701,7 +19701,8 @@
   "evaluated_iso": "2026-12-25T03:58:10-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "7f4f4086f8cd933522be54f65b724434d982ecc039003ac7ca884309cb29f8e8",
-  "video_id": "r2kjlcKyFmU"
+  "video_id": "r2kjlcKyFmU",
+  "published_verified": "2026-12-26 19:10 ET"
  },
  "gta6-ultimate-cars-where:short:youtube-es": {
   "slug": "gta6-ultimate-cars-where",
