@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 73,
- "updated": "2026-12-26",
- "sha": "f2cd1dda9716",
+ "version": 75,
+ "updated": "2026-12-27",
+ "sha": "1ef23059de91",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1050,7 +1050,7 @@
    "project": "vice-replay",
    "since": "2026-12-20",
    "source": "owner Dec 20 (main chat): 'VICE REPLAY — DECEMBER 20 DIRECTIVE'",
-   "scope": "through Jan 31, 2027 for the two schedules; the rest until the owner changes it; keeps every gate, licensing, security, spending and affiliate rule",
+   "scope": "(the Jan 31, 2027 end date of the two schedules is replaced by full-autonomy-dec27: they keep running); the rest until the owner changes it; keeps every gate, licensing, security, spending and affiliate rule",
    "rule": "(1) Automation: the 5:13 AM helper and the 12:41 PM footage intake run through Jan 31, 2027 (cron months 12+1; a one-shot task disables both on Feb 1, 2027 unless a later owner decision extends them); protect against stale schedules, duplicate bookings and simultaneous upload workers; keep the 48 h upload horizon. (2) YouTube: protect existing bookings; restore reserves to 7 eligible Shorts per language, then build toward 10; prioritize Dec 22-26 coverage; 2 Shorts a day per language through the existing gates only; the Spanish tattoo Short stays held. (3) Content: start the route-card experiment; Toros / Thrax / Jugular only once each location is independently verified; numbered Spanish guides; develop the English rare-car locations long-form tutorial (long-form gate); test stronger hooks, searchable titles and immediate visual payoffs; compare feed exposure, retention, search traffic and subscriber conversion before any conclusion. (4) Website: complete the Dec 21 deals review, remove unverified prices and expired offers, restore live.json updates, investigate why YouTube sent only 2 site visits, improve relevant calls to action and affiliate click tracking; all licensing and affiliate restrictions stay. (5) Instagram recovery within the 4/day cap; TikTok files prepared, owner posts by hand; no new publishing methods. (6) Take-Two: permission PENDING; prepare the follow-up for the owner's review; never send it or assume permission. (7) Investigate how production and scheduled publishing can continue during Claude allowance outages, preferring deterministic local automation, without weakening quality, copyright, security or financial protections; $0 additional spending. (8) Update MASTER-TASKS, GitHub and continuity records with verified results; continue eligible work without routine approvals.",
    "enforced_by": [
     "studio/approvals.py",
@@ -1194,6 +1194,22 @@
     "docs/AUTOMATION.md",
     "studio/outcomes.py",
     "tests/test_tiktok_snapshots.py"
+   ]
+  },
+  {
+   "id": "full-autonomy-dec27",
+   "project": "vice-replay",
+   "since": "2026-12-27",
+   "source": "owner Dec 27 ~7:10 AM ET (main chat): 'RUN FULL AUTONOMOUS SYSTEM NO NNED FOR ME TO INTERFERE'",
+   "scope": "Permanent until the owner changes it; EN + ES + website + Instagram. Extends growth-autonomy-dec23 and approve-helpful-changes-dec23 and keeps every gate, fact, source, rights, licensing, spending ($0), affiliate, security and publishing rule and every posting cap. It is NOT an approval to spend, buy, change a plan, accept a contract, send licensing mail, weaken a check, raise a cap, delete or re-upload videos, or touch other channels' projects",
+   "rule": "The system runs without waiting for the owner: research, production, checks, publishing, website, Instagram, replies, fixes and reports continue on schedule and are decided by the main chat and the ops worker. Don't end routine work with a question. Steps only the owner can do (logins, money, contracts, TikTok posting) stay in docs/OWNER-TODO.md, are optional and never hold up other work. (1) The 5:13 AM helper and the 12:41 PM footage intake no longer stop on Jan 31, 2027: they run every month until the owner changes it (replaces that end date in dec20-ops-directive). (2) A red automatic check is found and fixed by a scheduled job, not by the owner. (3) The one daily report stays; an extra message only for a critical failure, a missed slot, a security or money problem, or a decision only the owner can make.",
+   "enforced_by": [
+    "docs/DAILY-REPORT.md",
+    "docs/OPS-JOBS.md",
+    "studio/doctor.py",
+    "studio/openslots.py",
+    "config/operators.json",
+    "tests/test_daily_report_doc.py"
    ]
   }
  ],
@@ -1562,6 +1578,16 @@
    "version": 73,
    "date": "2026-12-26",
    "why": "Windsor keeps Search Console only; TikTok paused by the owner (Dec 26)"
+  },
+  {
+   "version": 74,
+   "date": "2026-12-27",
+   "why": "owner Dec 27: full autonomous system, no owner step needed for routine work"
+  },
+  {
+   "version": 75,
+   "date": "2026-12-27",
+   "why": "dec20 end date replaced; full-autonomy-dec27 enforcement list"
   }
  ],
  "events": []

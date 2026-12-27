@@ -11451,45 +11451,65 @@
   "2026-12-26": {
    "window_et": [
     "2026-12-26T00:00-05:00",
-    "2026-12-26T14:37-05:00"
+    "2026-12-27T00:00-05:00"
    ],
-   "complete": false,
-   "read_at_et": "2026-12-26T14:37-05:00",
+   "complete": true,
+   "read_at_et": "2026-12-27T07:15-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 47,
-   "visits": 31,
-   "bot_page_views": 5,
+   "page_views": 68,
+   "visits": 47,
+   "bot_page_views": 9,
    "pages": {
     "/guides/gta-6-rare-car-locations/": [
      8,
      2
     ],
+    "/guides/gta-6-map-leonida-places/": [
+     5,
+     4
+    ],
     "/guides/gta-6-pc-release-date/": [
      4,
      0
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     4,
+     3
     ],
     "/guides/gta-6-deals/": [
      4,
      4
     ],
-    "/guides/gta-6-map-leonida-places/": [
-     3,
-     2
-    ],
     "/guides/gta-6-cheats/": [
      3,
      3
+    ],
+    "/es/guias/regalos-gta-6/": [
+     3,
+     2
+    ],
+    "/guides/gta-6-safe-codes/": [
+     2,
+     0
     ],
     "/guides/gta-6-gyms/": [
      2,
      0
     ],
-    "/es/progreso/": [
+    "/es/guias/mapa-gta-6/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-launch-live/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-physical-edition/": [
      1,
      1
     ],
-    "/es/guias/ps5-pro-gta-6-vale-la-pena/": [
+    "/es/guias/codigo-gta-6-no-funciona/": [
      1,
      1
     ],
@@ -11497,11 +11517,7 @@
      1,
      1
     ],
-    "/contact/": [
-     1,
-     1
-    ],
-    "/guides/gta-6-physical-edition/": [
+    "/guides/gta-6-shopping-guide/": [
      1,
      1
     ],
@@ -11513,19 +11529,19 @@
      1,
      0
     ],
-    "/es/guias/regalos-gta-6/": [
+    "/es/progreso/": [
      1,
      1
     ],
-    "/es/guias/espacio-gta-6/": [
+    "/guides/gta-6-ps5-pro-worth-it/": [
      1,
      1
     ],
-    "/es/guias/mapa-gta-6/": [
+    "/contact/": [
      1,
      1
     ],
-    "/v/gta6-pc-remote-play/": [
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/": [
      1,
      1
     ],
@@ -11533,11 +11549,19 @@
      1,
      0
     ],
+    "/es/guias/como-ganar-dinero-gta-6/": [
+     1,
+     1
+    ],
     "/es/contacto/": [
      1,
      1
     ],
-    "/guides/gta-6-clothing-stores/": [
+    "/es/guias/espacio-gta-6/": [
+     1,
+     1
+    ],
+    "/v/gta6-safe-codes-how/": [
      1,
      1
     ],
@@ -11545,11 +11569,15 @@
      1,
      1
     ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     1
+    ],
     "/guides/where-can-you-play-gta-6/": [
      1,
      1
     ],
-    "/es/equipo/": [
+    "/es/guias/gta-6-xbox-almacenamiento/": [
      1,
      1
     ],
@@ -11557,11 +11585,19 @@
      1,
      1
     ],
+    "/es/guias/precio-gta-6/": [
+     1,
+     1
+    ],
     "/e/uncompleted/": [
      1,
      0
     ],
-    "/es/privacidad/": [
+    "/v/gta6-pc-remote-play/": [
+     1,
+     1
+    ],
+    "/es/guias/donde-se-puede-jugar-gta-6/": [
      1,
      1
     ],
@@ -11569,13 +11605,21 @@
      1,
      1
     ],
+    "/es/privacidad/": [
+     1,
+     1
+    ],
     "/guides/gta-6-jewelry/": [
      1,
      1
     ],
-    "/guides/gta-6-ps5-pro-worth-it/": [
+    "/es/equipo/": [
      1,
      1
+    ],
+    "/guides/": [
+     1,
+     0
     ]
    },
    "pages_truncated": false,
@@ -11601,12 +11645,20 @@
    ],
    "refs": {
     "": [
-     27,
-     27
+     36,
+     36
     ],
     "vicereplay.com": [
-     16,
+     21,
      0
+    ],
+    "m.baidu.com": [
+     5,
+     5
+    ],
+    "duckduckgo.com": [
+     2,
+     2
     ],
     "www.google.com": [
      2,
@@ -11616,35 +11668,48 @@
      1,
      1
     ],
-    "duckduckgo.com": [
+    "www.ecosia.org": [
      1,
      1
     ]
    },
    "devices": {
-    "desktop": 28,
-    "mobile": 19
+    "desktop": 38,
+    "mobile": 25,
+    "tablet": 5
    },
    "countries": {
     "CN": [
-     15,
-     15
+     20,
+     20
+    ],
+    "US": [
+     9,
+     6
     ],
     "BR": [
      8,
      1
     ],
     "DE": [
-     6,
-     2
+     7,
+     3
     ],
-    "US": [
+    "ES": [
+     5,
+     4
+    ],
+    "BE": [
      4,
      2
     ],
     "IN": [
      3,
      1
+    ],
+    "CA": [
+     3,
+     3
     ],
     "CY": [
      2,
@@ -11653,18 +11718,6 @@
     "IQ": [
      2,
      1
-    ],
-    "CA": [
-     2,
-     2
-    ],
-    "ES": [
-     2,
-     2
-    ],
-    "AT": [
-     1,
-     1
     ]
    },
    "clicks": [
@@ -11672,6 +11725,12 @@
      "2026-12-26T19:00:00Z",
      "/v/gta6-pc-remote-play/",
      "www.facebook.com",
+     1
+    ],
+    [
+     "2026-12-26T23:00:00Z",
+     "/v/gta6-safe-codes-how/",
+     "",
      1
     ]
    ],
@@ -11771,6 +11830,62 @@
      "/guides/gta-6-rare-car-locations/",
      1,
      0
+    ],
+    [
+     "2026-12-26T20:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "vicereplay.com",
+     "/es/guias/regalos-gta-6/",
+     1,
+     0
+    ],
+    [
+     "2026-12-26T20:00:00Z",
+     "/es/guias/regalos-gta-6/",
+     "duckduckgo.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T20:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T20:00:00Z",
+     "/es/guias/gta-6-xbox-almacenamiento/",
+     "m.baidu.com",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T21:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T23:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-26T23:00:00Z",
+     "/es/guias/mapa-gta-6/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [
@@ -11839,6 +11954,28 @@
      "desktop",
      "US",
      2
+    ],
+    [
+     "2026-12-26T23:00:00Z",
+     "/v/gta6-safe-codes-how/",
+     "",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "BE",
+     1
+    ],
+    [
+     "2026-12-26T23:00:00Z",
+     "/guides/gta-6-safe-codes/",
+     "vicereplay.com",
+     "/v/gta6-safe-codes-how/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "BE",
+     2
     ]
    ],
    "events": [
@@ -11861,6 +11998,170 @@
      1
     ]
    ]
+  },
+  "2026-12-27": {
+   "window_et": [
+    "2026-12-27T00:00-05:00",
+    "2026-12-27T07:16-05:00"
+   ],
+   "complete": false,
+   "read_at_et": "2026-12-27T07:16-05:00",
+   "sample_interval": 1.0,
+   "exact": true,
+   "page_views": 11,
+   "visits": 9,
+   "bot_page_views": 4,
+   "pages": {
+    "/": [
+     3,
+     3
+    ],
+    "/guides/gta-6-ghost-ship/": [
+     2,
+     0
+    ],
+    "/guides/gta-6-easter-eggs/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-deals/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-character-customization/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-shoe-stores/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-map-leonida-places/": [
+     1,
+     1
+    ]
+   },
+   "pages_truncated": false,
+   "funnel_paths": [
+    "/progress/",
+    "/es/progreso/",
+    "/links/",
+    "/guides/gta-6-map-leonida-places/",
+    "/es/guias/mapa-gta-6/",
+    "/gear/",
+    "/es/equipo/",
+    "/",
+    "/guides/gta-6-ps5-pro-worth-it/",
+    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/guides/gta-6-gift-guide/",
+    "/guides/gta-6-storage/",
+    "/guides/gta-6-best-ssd/",
+    "/guides/gta-6-xbox-storage-size/",
+    "/es/guias/espacio-gta-6/",
+    "/es/guias/mejor-ssd-gta-6/",
+    "/es/guias/gta-6-xbox-almacenamiento/",
+    "/es/guias/regalos-gta-6/"
+   ],
+   "refs": {
+    "": [
+     8,
+     8
+    ],
+    "vicereplay.com": [
+     2,
+     0
+    ],
+    "yandex.ru": [
+     1,
+     1
+    ]
+   },
+   "devices": {
+    "mobile": 7,
+    "desktop": 4
+   },
+   "countries": {
+    "AU": [
+     3,
+     1
+    ],
+    "CN": [
+     2,
+     2
+    ],
+    "FR": [
+     2,
+     2
+    ],
+    "UA": [
+     1,
+     1
+    ],
+    "US": [
+     1,
+     1
+    ],
+    "HK": [
+     1,
+     1
+    ],
+    "IL": [
+     1,
+     1
+    ]
+   },
+   "clicks": [],
+   "funnel": [
+    [
+     "2026-12-27T05:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-27T11:00:00Z",
+     "/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2026-12-27T11:00:00Z",
+     "/",
+     "yandex.ru",
+     "",
+     1,
+     1
+    ]
+   ],
+   "minutes": [
+    [
+     "2026-12-27T12:00:00Z",
+     "/guides/gta-6-ghost-ship/",
+     "vicereplay.com",
+     "/v/gta6-ghost-ship-night/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "AU",
+     1
+    ],
+    [
+     "2026-12-27T12:00:00Z",
+     "/guides/gta-6-ghost-ship/",
+     "vicereplay.com",
+     "/v/gta6-ghost-ship-night/",
+     "ChromeDerivative",
+     "Windows",
+     "desktop",
+     "AU",
+     1
+    ]
+   ],
+   "events": []
   }
  }
 }

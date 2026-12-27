@@ -361,6 +361,11 @@ def main():
                            lambda s: lanes.is_lane_slug(s, root / "episodes"))
         warn += w_
         ok += o_
+        from . import openslots  # Dec 27: nothing looked further ahead than tomorrow while slots were empty from Jan 13
+        rows = openslots.now_gaps(root=root)
+        warn += [f"{l} (python -m studio.openslots)" for l in openslots.lines(rows)]
+        if not rows:
+            ok.append(f"No empty publishing slot in the next {openslots.DAYS} days")
     except Exception as e:  # noqa: BLE001 - the health check must not crash
         warn.append(f"How-To slot check failed: {type(e).__name__}")
     # 1b0. Dec 23 (round 2 review, DH-4): the growth audit's age (studio.cycle's row), report only

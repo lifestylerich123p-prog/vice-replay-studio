@@ -41,7 +41,7 @@ class HeartbeatSchedule(unittest.TestCase):
         ops = json.loads((ROOT / "config" / "operators.json").read_text())
         self.assertEqual([(j["job"], j["by"]) for j in ops["expected_jobs"]],
                          [("nightly-prep", "04:30"), ("publish-run", "05:30"), ("es-director", "12:30"),
-                          ("inventory", "17:30")])
+                          ("inventory", "17:30"), ("daily-report", "17:30")])  # Dec 27: full-autonomy-dec27
 
 
 if __name__ == "__main__":

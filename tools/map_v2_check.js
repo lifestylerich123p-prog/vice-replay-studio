@@ -311,7 +311,8 @@ async function boxes(page, sel) {
 
   // Dec 23 (option B): zoomed out, one tap on two pins that only separate past zoom 4 now zooms in far enough to give
   // them room (the tap-to-zoom used to stop at 4, leaving them stacked); then each opens its own popup
-  await run('tap-zoom-past-4', browser, {}, async (page, ctx) => {
+  // (serviceWorkers off: with Playwright 1.49 on GitHub sw.js answers the second load, so the made-up pin pair never arrives)
+  await run('tap-zoom-past-4', browser, { ctx: { serviceWorkers: 'block' } }, async (page, ctx) => {
     await page.goto(BASE + MAP.en, { waitUntil: 'load' });
     await page.waitForSelector('#vrmap .leaflet-marker-icon');
     await page.locator('#vrmap').scrollIntoViewIfNeeded();

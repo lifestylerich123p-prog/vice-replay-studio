@@ -14,6 +14,8 @@ Steps, same morning, only after YouTube reports the video public:
 2. One comment on the Short that leads to it, through `studio.comments post` (it checks public state and duplicates):
    - Night 1, on AkMYmj5c4oo: "We made the whole night into one video that runs on your game's clock: the two ghosts, the book, the fog, the knife, then the ship. Press play at 12:30 AM in the game: <link>"
    - Night 2, on 0Dh7v9U0heo: "This one is out in Kelly County. Guides describe a second UFO over Vice Beach, around midnight. The whole night, on your game's clock: <link>"
+   Dec 27: the Night 1 comment was refused as a duplicate (we already have one there). That is final: one comment of ours
+   per video, never a second one. If the Night 2 Short has our comment too, skip this step.
 3. Put the video on its page (`video` in site/guides/<page>.json, English page only), rebuild, `studio.release site`.
 4. Readouts at 24 h, 72 h and 7 days: views, average watch time, where people leave (matched ages only).
 

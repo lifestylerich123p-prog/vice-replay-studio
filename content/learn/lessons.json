@@ -2465,6 +2465,30 @@
    "measurement": "The test finds 0 pins in the water on every release",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-report-prompt-drift",
+   "date": "2026-12-27",
+   "areas": [
+    "operations",
+    "website"
+   ],
+   "title": "The daily report's scheduled text had lost steps other files relied on",
+   "what_happened": "The 1:05 PM task no longer ran the health check, the open GitHub alerts, website freshness, the learner refresh or experiment readouts; GitHub tests were red for 14 hours and routine slots were empty from Jan 13 with nobody told",
+   "expected": "Every check the system has is read by a scheduled job that acts on it",
+   "evidence": "Dec 27 audit (4 auditors, 4 checkers) of the live task text against docs/AUTOMATION.md, docs/OPS-JOBS.md and studio/doctor.py; GitHub runs 978a47dd to bad695b4 failed in the site job",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The checklist lived only in the scheduled task, rewritten several times, while the docs kept promising the old steps; no tool looked further ahead than tomorrow"
+   },
+   "correction": "docs/DAILY-REPORT.md is the checklist and the task only points at it; studio.openslots shows empty slots 21 days ahead in studio.doctor and in three job sheets; the GitHub heartbeat now expects the report's line",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_daily_report_doc.py::test_the_report_keeps_every_step_others_rely_on"
+   },
+   "measurement": "No red health line or GitHub test run older than one day; no routine slot empty within 7 days without an ops-alerts line",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

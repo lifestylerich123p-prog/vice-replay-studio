@@ -26,7 +26,9 @@ make sensible choices, finish the whole run, and explain your choices in the fin
 - No affiliate links unless `python -m studio.affiliate status` says ON and the link matches the video's topic; comments go through `python -m studio.comments post` (never claim a comment is pinned).
 
 **OWNER NOV 29, "Demand-driven growth" (wins over PHASE 3 and everything below for WHAT to make; PHASE 3 still
-governs how runs save):** the calendar is full until mid-December, so the daily run does NOT build inventory for its own sake.
+governs how runs save):** `python -m studio.openslots --days 28` first
+(Dec 27, decision full-autonomy-dec27). While it lists an empty routine or How-To slot, step 2 comes before step 1: make one or two
+new Shorts (EN + ES) for the soonest empty slots. With none empty, the run does NOT build inventory for its own sake.
 1. **Backlog first (most of the run).** `python -m studio.backlog --demand` (booked Shorts by kind + YouTube autocomplete
    demand, EN + ES -> content/learn/backlog-classes.md). For booked Shorts 3-6 days out (the 2:04 AM run owns 0-2 days):
    write/refresh the claims ledger (`python -m studio.sources`; official or visual sources first; evidence judged per claim, never by site type: content/learn/source-policy.json;
@@ -35,7 +37,7 @@ governs how runs save):** the calendar is full until mid-December, so the daily 
    Spanish experiment slots get natural titles, control slots keep the old style; every Spanish headline/card in Spanish
    (`studio.approvals.english_on_spanish`); first frame = the answer. Before rendering Spanish: `python -m studio.pronounce_check episodes/<slug>.json --whisper` (fix BLOCK/LISTEN lines with the dictionary's wording). Never change slots; re-render only what changed.
    Shorts that need the owner's gameplay go into rights/gameplay-capture-plan.md (one plan; never ask clip by clip).
-2. **New Shorts: at most ONE a day, only when it beats what's booked.** First its record in content/learn/proposals.json
+2. **New Shorts: one or two a day while a slot in the next 28 days is empty, else at most ONE and only when it beats what's booked.** First its record in content/learn/proposals.json
    (audience, player question, search phrase, demand {type: observed: our search traffic | observed: YouTube autocomplete |
    observed: Search Console | competitor outlier | estimated}, competition, facts, usefulness, related content, website,
    expected result (a labelled guess), production needs, ONE primary category: search-demand / connected-tutorial /
@@ -91,7 +93,8 @@ over the Nov 23 rules below where they differ):**
 - **Every new Short gets a NEW slug** (never reuse an uploaded one: the uploader would skip it; `studio.doctor` flags it)
   and `short_title_options[1]` = a truthful "catch" title for the automatic swap.
 - **Long videos:** only for big events (Game Awards) until the owner's gameplay arrives (both recent long videos: 0 views).
-- **Before reporting:** `python -m studio.readiness` must show every booked video ready (rendered, 30 fps, checks passed).
+- **Before reporting:** the Shorts you made or changed today are rendered, 30 fps and pass their checks. Don't
+  render the rest of the calendar here: renders stay in this container and the 3:45 AM run makes its own (Dec 27).
 - **Instagram (Nov 24, `studio.ig_stats`):** practical tip / where-to-find Reels win (save nudge is automatic); carousels
   got ~0 likes, so make one only when it's genuinely save-worthy (a map, a checklist), not daily.
 

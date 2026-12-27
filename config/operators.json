@@ -6,7 +6,8 @@
   {"job": "nightly-prep", "by": "04:30", "who": "claude-ops-worker"},
   {"job": "publish-run", "by": "05:30", "who": "claude-ops-worker"},
   {"job": "es-director", "by": "12:30", "who": "claude-ops-worker"},
-  {"job": "inventory", "by": "17:30", "who": "claude-ops-worker"}
+  {"job": "inventory", "by": "17:30", "who": "claude-ops-worker"},
+  {"job": "daily-report", "by": "17:30", "who": "claude-main"}
  ],
  "operators": {
   "claude-main": {"kind": "ai", "provider": "anthropic", "pool": "claude-plan", "env": "claude-cloud", "cost": "included-subscription", "state": "active",

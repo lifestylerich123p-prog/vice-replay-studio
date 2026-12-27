@@ -47,7 +47,8 @@ It has its own identity: it is not a translated copy of the English channel. Rea
   72 h (studio.xplat "by voice"); no winner from 1-2 videos.
 
 ## Owner Nov 29: demand-driven production (wins over the production rules below)
-- The Spanish calendar is full to mid-December: don't build inventory for its own sake. Improve booked Spanish Shorts
+- `python -m studio.openslots --lang es` first (Dec 27): an empty routine or How-To slot in the next 21 days gets a reserve
+  above the minimum of 7, or one new verified Short; with none empty, don't build inventory for its own sake. Improve booked Spanish Shorts
   3-6 days out first (claims ledger, natural title on es-title-natural experiment slots, every card in Spanish, answer-first
   opening); `python -m studio.backlog --demand` shows which booked topics Spanish speakers actually search (autocomplete).
 - Every NEW Spanish Short first gets a record in content/learn/proposals.json (audience, the player's question in their own

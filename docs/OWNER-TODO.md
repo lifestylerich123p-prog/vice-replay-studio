@@ -176,6 +176,10 @@ Closed Dec 5: #21 helicopter. Owner reply "Do what you think best": booked Sun D
 - Cloudflare proxy in front of vicereplay.com for security headers (HSTS, CSP): a free DNS change, only if you want it (HTTPS is already enforced).
 - Bing Webmaster Tools (docs/BING-WEBMASTER-STEPS.md); Test & Compare on the English tutorial thumbnail; Miami landmark filming (docs/COMPETITOR-AUDIT.md section 5).
 
+- **Razer contract re-check (optional, 3 min, in Impact)**: the Razer links switch themselves off on Jan 4 because the contract was last
+  checked on Nov 30. Open the Razer contract in Impact, check it is still active with the same terms and tell the main chat; the
+  links come back with the next site build. Doing nothing is fine: the gear pages work without them.
+
 ## Waiting, nothing to do
 
 Take-Two licensing reply (sent Nov 29; a follow-up draft around Dec 17, never sent for you) · Newegg eligibility (on hold) ·

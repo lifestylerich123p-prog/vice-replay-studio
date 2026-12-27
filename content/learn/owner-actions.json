@@ -1381,6 +1381,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-27"
+  },
+  "pin:550vibFpKbA": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 550vibFpKbA",
+   "link": "https://studio.youtube.com/video/550vibFpKbA/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('What does the voice in the fog say? And '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-27"
   }
  }
 }

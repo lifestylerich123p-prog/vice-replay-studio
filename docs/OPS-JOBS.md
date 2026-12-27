@@ -77,8 +77,8 @@ Spanish 24 h checkpoint 13.8 h late (posts go up at other times); exact-time one
 
 ## es-director (daily 10:23 AM ET)
 Work as `.claude/agents/vice-replay-es-director.md` with its rules unchanged (performance from `python -m studio.growth
---lang es`; one Spanish YouTube research search; backlog in map-candidates.json es_backlog; keep the Spanish line-up 5 days
-ahead only with verified topics through the gate: claims ledger with EXPLICIT quotes (studio.sources), Piper voice +
+--lang es`; one Spanish YouTube research search; backlog in map-candidates.json es_backlog; keep the Spanish line-up 21 days
+ahead (`python -m studio.openslots --lang es`; 7 reserves are no reason to stop while a slot is empty) only with verified topics through the gate: claims ledger with EXPLICIT quotes (studio.sources), Piper voice +
 `python -m studio.pronounce_check <ep> --whisper`, `python -m studio.make_video <ep> --short --es`, frames checked,
 book first (approved_queue.json `"es"`, or, for a registered reserve, `python -m studio.reserve place <slug> --lang es --slot "<date> <time>"`), then
 `python -m studio.approvals evaluate <ep> --platform youtube-es --at "<date> <time>"` only at the slot it holds; evaluate an
@@ -194,6 +194,13 @@ not yet booked; `python -m studio.reserve list --check` prints the count and exi
 their own minimum: the `how-to reserves: ...` line it prints says which, so name routine vs How-To in the alert). Refill from the format verdict in docs/DECEMBER-PLAN.md
 ("Growth phase"): formats the analytics favour first (`python -m studio.oppscore` READY topics; claims ledger, voice,
 render, frames checked, `studio.approvals evaluate`). One or two items per run; never filler; never invent locations.
+**Empty slots come first (Dec 27, decision full-autonomy-dec27):** `python -m studio.openslots` lists every empty slot of the next
+21 days (nothing looked past tomorrow before, and evenings were empty from Jan 13). Soonest empty routine slot first: book an
+eligible non-How-To reserve there while that language keeps its minimum of 7 (`python -m studio.reserve place <slug> --lang en|es
+--slot "<date> <time>"`; `studio.howto fill` for How-To slots). When reserves are at the minimum, this run's one or two items are NEW Shorts for the soonest
+empty slots, even with 7 in reserve. No READY topic: verify one RESEARCH_REQUIRED topic or recurring question (2+ sources) into
+map-candidates.json instead. The ops-alerts line names every routine or How-To slot still empty within 7 days. An empty slot is
+better than weak content; caps and gates never move.
 **Owner Dec 20 (decision dec20-ops-directive):** reserves to 7, then toward 10 per language, English first; Dec 22-26
 coverage before anything else (open English slots on Dec 20 8 AM: Dec 23 8:00 AM, Dec 24 8:00 AM + 6:00 PM, Dec 25 6:00 PM,
 Dec 26 8:00 AM + 6:00 PM; a map/location Short each morning when a verified one exists). A re-check that only rewrites
@@ -206,6 +213,9 @@ and evaluates the exact new file at the slot). Re-register only after a real con
 (`lane_slots` in config/channel.json). The 3:45 AM run uploads it with the others (same gate, facts re-checked within 2 days of
 its slot); it has its own cap and never uses a GTA 6 place. Booking: `python -m studio.schedule place <slug> --lang en|es --kind
 lane`. No subscriber alert, no Instagram Reel. Nothing ready = the slot stays empty; never put a GTA 6 Short or a reserve there.
+   Dec 27: when `studio.openslots` shows an empty slot "without GTA 6" and held items and GTA 6 gaps are done, make at most ONE such
+   Short per run (EN + ES; studio/lanes.py, content/episode-format.md): facts from the maker's own page in both languages or two
+   independent pages, pictures from tools/art/backgrounds.json (a topic that needs a new drawing goes to the main chat).
 2b) **How-To reserves + How-To slots** (owner Dec 23, decision howto-daily-dec23, permanent; docs/HOWTO.md): each channel
 publishes ONE dedicated How-To Short a day at its How-To slot (`howto_slots` in config/channel.json), on top of the 2
 routine slots. Keep **>= 7 eligible, unbooked How-To reserves per language** (config `howto.reserve_minimum`; they count
