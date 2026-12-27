@@ -392,6 +392,7 @@ def write_index():
              "report-only render check `python -m studio.rendercheck <mp4>` (studio.ship runs it) · planned tests `docs/EXPERIMENT-BACKLOG.md`",
              "- Spanish channel (Vice Replay en Español): `content/spanish-channel.md`, registry `content/learn/uploads-es.json`, "
              "`studio/youtube_es.py` · both home pages: `python -m studio.channel_layout` · tags on old videos: `python -m studio.retag`",
+             "- Night clock (Dec 27): `/night/` + `/es/noche/` and the play-along bar: data `site/night.json`, code `studio/nightclock.py`, off switch `config/night-clock.json`, pictures `node tools/night_poster.mjs`",
              "- Reference pack (playbooks, hooks, topic bank): `resources/README.md` (channel rules win over it)",
              "- Finished one-off files: `content/archive/`", "",
              "## Episodes (newest first)", "| Date | Slug | Kind | Title | YouTube ids |", "|---|---|---|---|---|"]

@@ -150,6 +150,8 @@ ALT = {"guides/gta-6-cheats/": "es/guias/trucos-gta-6/", "guides/gta-6-storage/"
 ALT.update({v: k for k, v in list(ALT.items())})
 from studio import sitehelp as _help  # Dec 24 (owner, brand-lanes-dec24): /help/ + /es/ayuda/, words in site/help/*.json
 ALT.update(_help.alt_pairs())
+from studio import nightclock as _night  # Dec 27: /night/ + /es/noche/ and the play-along bar, data in site/night.json
+ALT.update(_night.alt_pairs())
 
 def _shop_pages():
     try:
@@ -1912,10 +1914,11 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map, progress tracker, searches, gift finder, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, the answers search or the gift finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map, progress tracker, searches, gift finder, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, the answers search or the gift finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
+<li><b>Night clock:</b> the time you set, the secrets you mark as found and the steps you tick on the night guides are saved only in this browser and never sent to us.</li>
 <li><b>Affiliate links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
 <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission. Razer links, when shown, open through the Impact affiliate network before Razer's store; Impact and Razer may use cookies under their own privacy policies, and we may earn a commission.</li>
 <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
@@ -1943,10 +1946,11 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscador de regalos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas o el buscador de regalos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscador de regalos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas o el buscador de regalos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
+<li><b>Reloj nocturno:</b> la hora que pones, los secretos que marcas como encontrados y los pasos que marcas en las guías nocturnas se guardan solo en este navegador y nunca se nos envían.</li>
 <li><b>Enlaces de afiliado:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión. Los enlaces de Razer, cuando aparecen, pasan por la red de afiliados Impact antes de abrir la tienda de Razer; Impact y Razer pueden usar cookies según sus propias políticas de privacidad, y podemos ganar una comisión.</li>
 <li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
 <h2 id="no-contar">No contar mis visitas</h2>
@@ -2307,6 +2311,7 @@ ASK_ENTRIES = []
 ANSWERS_LASTMOD = answers_pages()
 MAP_CAT_PAGES = map_category_pages() if MAP_V2 else []  # Dec 7 release only (VR_MAP_V2=1)
 HELP_PAGES = _help.build(SITE, page, STUDIO)  # Dec 24: console and PC help (studio/sitehelp.py), [(path, updated)]
+NIGHT_PAGES = _night.build(SITE, page, STUDIO)  # Dec 27: the night clock (studio/nightclock.py), [(path, updated)]
 
 # Dec 6 audit #6: fallback dates = each page's last real content change in the site history (git log of its text); a
 # build in the site checkout replaces them with the date its words change again (fix_lastmod at the end of the build)
@@ -2316,6 +2321,7 @@ if MAP_V2:  # Dec 7: the category pages are in the sitemaps only in a VR_MAP_V2=
 if ANSWERS_LASTMOD:  # Dec 21: the answer pages, dated by their newest source check
     urls += [("answers/", ANSWERS_LASTMOD), ("es/respuestas/", ANSWERS_LASTMOD)]
 urls += HELP_PAGES
+urls += NIGHT_PAGES
 open(os.path.join(SITE, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
     "".join(f"  <url><loc>{DOMAIN}/{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n")
 # Spanish pages again in their own sitemap (owner Nov 28: diagnose Spanish indexing). Same URLs as in sitemap.xml;
@@ -2677,6 +2683,7 @@ def write_search_index():
                 c = _mapv2.CATEGORY_TEXT[next(k for k in _mapv2.CATEGORY_SLUGS if _mapv2.category_path(k, lang) == path)][lang]
                 items.append(["guide", strip(TOPIC_NAMES[lang]["map"]), c["title"], "/" + path, c["desc"]])
         items += _help.search_items(lang)  # Dec 24: console and PC help, each page + its quick answers
+        items += _night.search_items(lang)  # Dec 27: the night clock
         prog = "/progress/" if lang == "en" else "/es/progreso/"
         for v in vdata.get("vehicles", []):
             items.append(["vehicle", (v.get("category") or {}).get(lang, ""), v["name"], prog + "#vrme-veh", ""])
@@ -3215,6 +3222,7 @@ print("advisor on", install_advisor())
 print("gift finder on", install_giftfinder())
 print("holiday links on", install_holiday_links())
 print("quick answer + pick on", install_quick_picks(), "buying pages")
+print("night clock on", _night.install(SITE), "pages")  # Dec 27: links in + play-along bar, after the guides' fingerprints and before fix_lastmod
 print("fonts self-hosted on", self_host_fonts(), "pages")
 
 

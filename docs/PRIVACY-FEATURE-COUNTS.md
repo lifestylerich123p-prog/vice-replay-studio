@@ -35,6 +35,11 @@ it opens in a new tab, so the guide stays open and loads the count. Off with "do
 /es/privacidad/ say so (updated Dec 8). Our number is page views with a click, **not Amazon's click count** and never
 revenue. Tests: tests/test_affcount.py (a real-browser run that aborts every Amazon/Razer request).
 
+**Dec 27, 2026 (night clock):** 1 count added (`clock`), same blank-page method, once per page view, when a visitor taps
+Start or a bed button. It says only that a clock was started: never the time, the secret, a tick or a return visit. New
+device-only storage, never sent: `vr-night-clock` (the time set), `vr-night-seen` (found secrets without a map pin) and
+`vr-night-steps` (ticks on the night guides); /privacy/ and /es/privacidad/ say so. Off with "don't count my visits".
+
 **Dec 27, 2026 (security review):** /privacy/ and /es/privacidad/ corrected: Razer links go through the Impact affiliate
 network; the answers search (`ask`) and the gift finder (`gift`) are counted; the three once-per-visit counts (`install`,
 `standalone`, `answer`) keep a short sessionStorage note (`vr-ev-*`, `vr-ans`) until the tab closes, never sent; the gear
@@ -63,6 +68,7 @@ Cloudflare counter every page has. Nothing else is sent.
 | answer | an answer opened from the site search; the click leaves a one-time sessionStorage note, the next page counts it (never the query); once per visit | are search answers used? | added Dec 6 |
 | aff | an Amazon affiliate link clicked on one of our pages (delegated click/middle-click listener on `a[rel~=sponsored]`); once per page view | which guides send buyers to Amazon (funnel step before Amazon's own count) | added Dec 8 |
 | affrz | a Razer (Impact) affiliate link clicked on /gear/ or /es/equipo/; once per page view | same, Razer | added Dec 8 |
+| clock | the night clock started (Start or a bed button on /night/, /es/noche/ or the bar on the six night guides); once per page view | is the night clock used at all | added Dec 27; never the time, the secret, a tick or whether the visitor came back |
 | first | first thing marked/saved in a browser with no saved progress | new-user count | **retired Nov 30** (derived from saved progress) |
 | catdone | a category just became fully found | completion | **retired Nov 30** (derived from saved progress) |
 | test | our own end-to-end checks only | monitoring | never reported as use |

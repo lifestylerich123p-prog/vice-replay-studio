@@ -22,7 +22,8 @@ SAID = {"mark": ("a spot marked", "marcar o desmarcar un lugar"), "uncompleted":
         "install": ("installed as an app", "instalar el sitio como app"), "standalone": ("home screen", "pantalla de inicio"),
         "answer": ("an answer opened", "abrir una respuesta"), "ask": ("the answers search", "la búsqueda de respuestas"),
         "aff": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer"),
-        "affrz": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer")}
+        "affrz": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer"),
+        "clock": ("the night clock started", "iniciar el reloj nocturno")}
 
 
 class PolicyTest(unittest.TestCase):
