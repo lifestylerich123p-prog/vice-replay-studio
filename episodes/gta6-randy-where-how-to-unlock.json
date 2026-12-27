@@ -674,7 +674,8 @@
      "CHAPTER 3"
     ],
     "seed": 8514,
-    "sub": "mission: Car Service"
+    "sub": "mission: Car Service",
+    "bg": "photo:media/official/vice-city-26.jpg"
    },
    "headline_es": "LO CONOCES EN",
    "text_es": "Lo conoces en el capítulo tres, en la misión Car Service.",
@@ -689,7 +690,8 @@
     ],
     "seed": 8514,
     "sub": "juegas con Lucia",
-    "locale": "es"
+    "locale": "es",
+    "bg": "photo:media/official/vice-city-26.jpg"
    },
    "say_es": "Lo conoces en el capítulo tres, en la misión Car Sérvis."
   },
@@ -707,7 +709,8 @@
      "RAUL TEXTS YOU"
     ],
     "seed": 8515,
-    "sub": "from a blocked number"
+    "sub": "from a blocked number",
+    "bg": "photo:media/official/vice-city-22.jpg"
    },
    "headline_es": "ESPERA UN DÍA",
    "text_es": "Termina Meet the Heders. Raúl te escribe más o menos un día después.",
@@ -722,7 +725,8 @@
     ],
     "seed": 8515,
     "sub": "de un número bloqueado",
-    "locale": "es"
+    "locale": "es",
+    "bg": "photo:media/official/vice-city-22.jpg"
    },
    "say_es": "Termina Mit de Jéders. Raúl te escribe más o menos un día después."
   },
@@ -739,7 +743,8 @@
     "pink": [
      "TAKE RANDY THE CAR"
     ],
-    "seed": 8516
+    "seed": 8516,
+    "bg": "photo:media/official/vice-city-15.jpg"
    },
    "headline_es": "JUEGA CON LUCIA",
    "text_es": "Con Lucia, consigue el carro y llévaselo a Randy.",
@@ -787,7 +792,8 @@
     ],
     "seed": 8517,
     "sub": "el rastreador normal",
-    "locale": "es"
+    "locale": "es",
+    "bg": "photo:media/official/vice-city-08.jpg"
    }
   },
   {
@@ -804,7 +810,7 @@
      "YES OR NO"
     ],
     "seed": 8518,
-    "bg": "photo:media/official/site-vice-city-port-dusk-01.jpg"
+    "bg": "photo:media/official/vice-city-27.jpg"
    },
    "headline_es": "¿YA LO CONOCES? SÍ O NO",
    "text_es": "¿Ya conociste a Randy? Comenta sí o no.",
@@ -818,7 +824,7 @@
      "SÍ O NO"
     ],
     "seed": 8518,
-    "bg": "photo:media/official/site-vice-city-port-dusk-01.jpg",
+    "bg": "photo:media/official/vice-city-27.jpg",
     "locale": "es"
    }
   }
