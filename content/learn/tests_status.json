@@ -1,6 +1,6 @@
 {
- "passed": true,
- "summary": "2281 passed, 5 skipped, 33 subtests passed in 255s (31 of 31 parts, 219 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline c4876dfb; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_walkthrough.py:133: no render on this checkout",
- "code": "722b868f21b6158d81ca17fe763f799860c3d9714febbda70da3b3ebc33ddf2b",
- "at": "2026-12-27T07:30:54-05:00"
+ "passed": false,
+ "summary": "1 failed, 1304 passed, 4 skipped, 9 subtests passed in 191s (22 of 31 parts, 219 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 78ade2b6; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe | FAIL: FAILED tests/test_owner_art.py::test_every_drawn_scene_has_its_own_name - Ass...: 1 failed, 83 passed in 1.72s",
+ "code": "e4ceabd3b25681535ded415f2141f615adc2197f1b25c573f5b6bcaf683d00f7",
+ "at": "2026-12-27T10:13:56-05:00"
 }

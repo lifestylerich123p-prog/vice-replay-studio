@@ -83,7 +83,9 @@ def test_every_drawn_scene_has_its_own_name():
     import re
     from pathlib import Path
     art = Path(__file__).resolve().parents[1] / "tools" / "art"
-    names = re.findall(r"^A\.(\w+) = ", (art / "room.js").read_text(), re.M)
+    files = re.findall(r'src="(room\d*\.js)"', (art / "scene.html").read_text())  # Dec 27: scenes live in several files
+    assert sorted(files) == sorted(f.name for f in art.glob("room*.js"))
+    names = [n for f in files for n in re.findall(r"^A\.(\w+) = ", (art / f).read_text(), re.M)]
     assert [n for n, k in collections.Counter(names).items() if k > 1] == []
     pictures = json.loads((art / "backgrounds.json").read_text())
     assert [n for n, k in collections.Counter(p["name"] for p in pictures).items() if k > 1] == []
