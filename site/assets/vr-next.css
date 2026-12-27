@@ -16,6 +16,8 @@ color:var(--cyan);font:700 15px/1 var(--body)}
 .vrn-one>.vrn-name,.vrn-card>.vrn-name{padding-top:6px}
 .vrn-act .vrn-b,.vrn-go{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:2px solid #d6006f;background:#d6006f;
 color:#fff;text-decoration:none}
+/* the longer word lies unseen under the other, so the button keeps its size and the map link never slides under a second tap */
+.vrn-act .vrn-b{display:inline-grid}.vrn-act .vrn-b::after{content:attr(data-w);visibility:hidden}.vrn-act .vrn-w,.vrn-act .vrn-b::after{grid-area:1/1}
 .vrn-act .vrn-b[aria-pressed=true],.vrn-more{background:transparent;border:2px solid var(--cyan);color:var(--cyan);padding:11px 18px}
 .vrn-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .vrn-list .vrn-b{display:grid;grid-template-columns:36px 1fr auto;align-items:center;gap:2px 14px;width:100%;padding:8px 14px 8px 12px;

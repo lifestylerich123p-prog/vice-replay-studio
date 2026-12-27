@@ -23,13 +23,13 @@
   var D = JSON.parse(data.textContent), T = D.t, q = function (s) { return root.querySelector(s); };
   var btns = [].slice.call(root.querySelectorAll(".vrn-b")), say = q(".vrn-say"), then = q(".vrn-then"), card = q(".vrn-card");
   var here = btns.map(function (b) { return b.getAttribute("data-spot"); });
-  var list = null, wait = null, failed = false, last = "", turn = 0, tap = 0, first = false, now = [], leaving = false;
+  var list = null, wait = null, failed = false, last = "", turn = 0, tap = 0, first = false, now = [], leaving = false, locked = false;
   function old(b) { return (b.getAttribute("data-old") || "").split(" ").filter(Boolean); }
   function fill(s, o) { return s.replace(/\{(\w+)\}/g, function (m, k) { return o[k]; }); }
 
   function read() {   // the saved spots; null = there is something we can't read, so hands off
     var raw, v;
-    try { raw = localStorage.getItem(KEY); } catch (e) { return {}; }
+    try { raw = localStorage.getItem(KEY); locked = false; } catch (e) { locked = true; return {}; }
     if (!raw) return {};
     try { v = JSON.parse(raw); } catch (e) { return null; }
     return v && typeof v === "object" && !Array.isArray(v) ? v : null;
@@ -73,10 +73,16 @@
     });
     if (bad) tell(T.noRead, true);
     else if (say.textContent.indexOf(T.noRead) === 0) tell("");
-    then.hidden = bad || !any;
-    q(".vrn-first").hidden = !first;
+    then.hidden = !bad && !any;
+    q(".vrn-first").hidden = bad || !first;
     now = [];
     if (then.hidden) return;
+    if (bad) {   // only the way to the tracker, which the message asks for
+      card.hidden = q(".vrn-end").hidden = q(".vrn-pick").hidden = true;
+      q(".vrn-count span").textContent = "";
+      then.classList.add("vrn-stop");
+      return;
+    }
     var pick = list && choose(list, found, here, chapter(), last || here[here.length - 1]);
     q(".vrn-count span").textContent = list ? fill(T.count, {n: total(found), total: D.total}) : "";
     now = pick ? pick.spots : [];
@@ -105,6 +111,7 @@
     b.addEventListener("click", function () {
       var id = b.getAttribute("data-spot"), found = read(), on, was, me = ++tap;
       if (!found) { draw(); return; }
+      if (locked) { draw(); tell(T.noSave, true); return; }   // what we couldn't look at, we never write over
       on = !has(found, id, old(b));
       was = Object.keys(found).length;
       if (on) found[id] = 1; else [id].concat(old(b)).forEach(function (k) { delete found[k]; });

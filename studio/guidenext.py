@@ -136,10 +136,11 @@ def spots_json(lang, known, on):
 
 def block(lang, ids, known):
     t, e, mapurl = T[lang], html.escape, mapv2.MAP_URL[lang]
-    def button(s, inner):
+    def button(s, inner, wide=""):
         old = f' data-old="{e(" ".join(s["old"]))}"' if s["old"] else ""
-        return (f'<button type="button" class="vrn-b" data-spot="{s["id"]}"{old} aria-pressed="false" '
+        return (f'<button type="button" class="vrn-b" data-spot="{s["id"]}"{old}{wide} aria-pressed="false" '
                 f'aria-label="{e(t["say"].format(spot=s["name"]))}">{inner}</button>')
+    wide = f' data-w="{e(t["mark"])}"'   # the longer word keeps the button's size (vr-next.css)
     word = f'<span class="vrn-w">{t["mark"]}</span>'
     pin = lambda s: f'<span class="vrn-pin" aria-hidden="true">{s["n"]}</span>'
     if len(ids) == 1:
@@ -147,7 +148,7 @@ def block(lang, ids, known):
         link = f'{mapurl}#{s["id"]}'
         note = f'<p class="vrn-dim">{t["approx"]}</p>' if s["approx"] else ""
         rows = (f'<div class="vrn-one">{pin(s)}<p class="vrn-name">{e(s["name"])}</p>{note}'
-                f'<p class="vrn-act">{button(s, word)} <a href="{link}">{t["map"]}</a></p></div>')
+                f'<p class="vrn-act">{button(s, word, wide)} <a href="{link}">{t["map"]}</a></p></div>')
     else:
         link = mapurl
         rows = '<ul class="vrn-list">' + "".join(

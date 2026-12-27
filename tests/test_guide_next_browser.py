@@ -25,7 +25,7 @@ class GuideNextInTheBrowser(unittest.TestCase):
         self.assertEqual({k: v for k, v in res.items() if v is not True}, {})
 
     def test_saved_progress(self):
-        self.run_part("one progress|unreadable|breaks|storage|two tabs|chapter", 10)
+        self.run_part("one progress|unreadable|breaks|storage|two tabs|chapter|one spot", 15)
 
     def test_without_script_list_or_network_and_by_keyboard(self):
         self.run_part("spot list|JavaScript|script missing|keyboard|count my|offline", 7)

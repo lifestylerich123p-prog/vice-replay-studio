@@ -76,13 +76,14 @@ const ok = (v, what) => { if (!v) throw Error(what); };
       const p = await go(c, HOUSE);
       ok((await say(p)).startsWith("We couldn't read your saved progress") && await p.locator('.vrn-say').isVisible(), 'the message shows');
       eq(await p.locator('.vrn-b').getAttribute('aria-disabled'), 'true', 'button off');
+      eq([await p.locator('.vrn-count a').isVisible(), await p.locator('.vrn-card').isVisible()], [true, false], 'the tracker link the message asks for, no next card');
       await p.locator('.vrn-b').focus();
       await p.keyboard.press('Enter');
       await p.waitForTimeout(100);
       eq(await saved(p), bad, 'saved value');
       eq(await pressed(p, '.vrn-b'), 'false', 'button');
       await p.evaluate(k => { localStorage.setItem(k, '{}'); dispatchEvent(new StorageEvent('storage', {key: k})); }, KEY);
-      eq([await say(p), await p.locator('.vrn-b').getAttribute('aria-disabled')], ['', 'false'], 'works again once the value is readable');
+      eq([await say(p), await p.locator('.vrn-b').getAttribute('aria-disabled'), await p.locator('.vrn-then').isHidden()], ['', 'false', true], 'works again once the value is readable');
     });
   await check('breaks between opening and tapping: still left alone', {}, async c => {
     const p = await go(c, HOUSE);
@@ -101,6 +102,22 @@ const ok = (v, what) => { if (!v) throw Error(what); };
       eq(await pressed(p, '.vrn-b'), 'false', 'button');
       ok((await say(p)).startsWith('Este navegador no está guardando') && await p.locator('.vrn-say').isVisible(), 'said');
       ok(await p.locator('.vrn-then').isHidden(), 'no next card');
+    });
+  await check('storage we can only write to: nothing is written over', {before: {[KEY]: '{"egg-tower":1}'}}, async c => {
+    const p = await go(c, HOUSE);
+    await p.evaluate(() => { window.real = Storage.prototype.getItem; Storage.prototype.getItem = () => { throw new DOMException('no', 'SecurityError'); }; });
+    await p.click('.vrn-b');
+    ok((await say(p)).startsWith("This browser isn't saving"), 'said');
+    await p.evaluate(() => { Storage.prototype.getItem = window.real; });
+    eq([await saved(p), await pressed(p, '.vrn-b')], ['{"egg-tower":1}', 'false'], 'saved value, button');
+  });
+  for (const [url, width] of [[HOUSE, 390], [CASA, 390], [CASA, 320], [HOUSE, 1280]])
+    await check(`one spot: nothing above the count moves on a tap ${url} ${width}`, {width}, async c => {
+      const p = await go(c, url), at = () => p.evaluate(() => ['.vrn-b', '.vrn-one a'].map(s => { const r = document.querySelector(s).getBoundingClientRect();
+        return [r.left, r.top, r.width, r.height].map(Math.round); }));
+      const was = await at();
+      await p.click('.vrn-b'); await p.locator('.vrn-go').waitFor();
+      eq(await at(), was, 'button and map link');
     });
   await check('two tabs and the back button agree', {}, async c => {
     const a = await go(c, RARE), b = await go(c, '/guides/gta-6-garage-codes/');
