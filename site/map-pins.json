@@ -342,13 +342,13 @@
    ],
    "en": {
     "t": "UFO abduction",
-    "d": "An abandoned car with flashing lights on a country road east of Port Gellhorn, in Kelly County, near the Starlet Motel. Go alone after 2 AM, from Chapter 2. It doesn't happen every night.",
-    "when": "After 2 AM"
+    "d": "An abandoned car with flashing lights on a country road east of Port Gellhorn, in Kelly County, near the Starlet Motel. Go alone, late at night (after 10 PM or after 2 AM, depending on the guide), from Chapter 2. It doesn't happen every night.",
+    "when": "After 10 PM or 2 AM: guides differ"
    },
    "es": {
     "t": "Abducción OVNI",
-    "d": "Un coche abandonado con luces intermitentes en una carretera rural al este de Port Gellhorn, en Kelly County, cerca del Starlet Motel. Ve solo después de las 2 AM, desde el capítulo 2. No pasa todas las noches.",
-    "when": "Después de las 2 AM"
+    "d": "Un carro abandonado con luces intermitentes en una carretera rural al este de Port Gellhorn, en Kelly County, cerca del Starlet Motel. Ve solo, ya tarde en la noche (después de las 10 PM o de las 2 AM, según la guía), desde el capítulo 2. No pasa todas las noches.",
+    "when": "Después de las 10 PM o de las 2 AM: las guías no coinciden"
    },
    "dx": 0.05,
    "dy": 0.0,
@@ -449,9 +449,12 @@
     "d": "A green tuner modelled on his Eclipse from the first Fast & Furious (in-game: Maibatsu Penumbra FF), in a mansion garage near the middle of Vespucci Island."
    },
    "es": {
-    "t": "El coche de Paul Walker",
+    "t": "El carro de Paul Walker",
     "d": "Un deportivo verde inspirado en su Eclipse de la primera Rápidos y Furiosos (en el juego: Maibatsu Penumbra FF), en el garaje de una mansión cerca del centro de Vespucci Island."
    },
+   "aliases": [
+    "coche de paul walker"
+   ],
    "videos": [
     "yt:ChmiOLulOvo",
     "gta6-map-secrets-guide"
@@ -1472,12 +1475,13 @@
     "d": "Moses buys stolen cars without a tracker from Chapter 2. Damage lowers the price. Guides give the town, not an exact spot."
    },
    "es": {
-    "t": "Moses: vende coches robados",
-    "d": "Moses compra coches robados sin rastreador desde el capítulo 2. Los daños bajan el precio. Las guías dan el pueblo, no un punto exacto."
+    "t": "Moses: vende carros robados",
+    "d": "Moses compra carros robados sin rastreador desde el capítulo 2. Los daños bajan el precio. Las guías dan el pueblo, no un punto exacto."
    },
    "aliases": [
     "sell cars",
     "vender coches",
+    "vender carros",
     "moses",
     "stolen cars"
    ],
@@ -1796,12 +1800,12 @@
    ],
    "en": {
     "t": "Satan fight (Circles of Hell)",
-    "d": "A house in the north of Port Gellhorn, near the Kolt & Associates stash house, with 'Welcome to the Hell hole' on the front. Go alone; it only starts when the garage is open and glowing red. The pin marks the area, not the door.",
+    "d": "A house in the north of Port Gellhorn, near the Kolt & Associates stash house, with 'Welcome to the Hellhole' on the front. Go alone; it only starts when the garage is open and glowing red. The pin marks the area, not the door.",
     "when": "Midnight to 1 AM"
    },
    "es": {
     "t": "Pelea con Satanás (Circles of Hell)",
-    "d": "Una casa en el norte de Port Gellhorn, cerca del escondite de Kolt & Associates, con 'Welcome to the Hell hole' al frente. Ve solo; solo empieza cuando el garaje está abierto y brilla en rojo. El pin marca la zona, no la puerta.",
+    "d": "Una casa en el norte de Port Gellhorn, cerca del escondite de Kolt & Associates, con 'Welcome to the Hellhole' al frente. Ve solo; solo empieza cuando el garaje está abierto y brilla en rojo. El pin marca la zona, no la puerta.",
     "when": "De 12 a 1 de la madrugada"
    },
    "aliases": [
