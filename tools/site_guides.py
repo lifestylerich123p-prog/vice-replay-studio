@@ -426,7 +426,9 @@ def page(path, title, desc, body, image=None, jsonld=None, lang="en", canonical=
             {"@type": "ListItem", "position": 1, "name": home[0], "item": home[1]},
             {"@type": "ListItem", "position": 2, "name": hub[0], "item": hub[1]},
             {"@type": "ListItem", "position": 3, "name": title, "item": url}]})
-    ld = "".join(f'<script type="application/ld+json">{json.dumps(j, ensure_ascii=False)}</script>' for j in jsonld)
+    # "</" escaped: text with "</script>" in it can't end the data block early
+    ld = "".join('<script type="application/ld+json">' + json.dumps(j, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+                 for j in jsonld)
     if lang == "es":
         menu, foot = menu_es(path), FOOT_ES
     else:
@@ -1905,16 +1907,17 @@ page("es/contacto/", "Contacto: Vice Replay", "Prensa, correcciones, datos del m
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated December 8, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
+<p class="lede">Last updated December 27, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map and progress tracker):</b> to learn which tools are useful, the map and the tracker count <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the link itself goes straight to the store). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID, and nothing extra is stored on your device for it. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map, progress tracker, searches, gift finder, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, a backup exported or imported, a route shown, the answers search or the gift finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them.</li>
-<li><b>Amazon links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
-<a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission.</li>
+<li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
+<li><b>Affiliate links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
+<a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission. Razer links, when shown, open through the Impact affiliate network before Razer's store; Impact and Razer may use cookies under their own privacy policies, and we may earn a commission.</li>
 <li><b>Embedded YouTube videos</b> are served by YouTube under Google's privacy policy.</li></ul>
 <h2 id="dont-count">Don't count my visits</h2>
 <p>You can switch off all counting (page counts and feature counts) for this browser. It's saved only in this browser: do it once on each phone or browser you use. / <span lang="es">Puedes desactivar todo conteo en este navegador.</span></p>
@@ -1935,15 +1938,16 @@ It is used only by the channel owner. When the owner signs in with Google, the t
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
 
 page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
-<p class="lede">Actualizado el 8 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+<p class="lede">Actualizado el 27 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
 <h2>Este sitio</h2>
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa y progreso):</b> para saber qué herramientas sirven, el mapa y el progreso cuentan <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el enlace va directo a la tienda). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador, y no se guarda nada extra en tu dispositivo. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscador de regalos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas o el buscador de regalos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
-<li><b>Enlaces de Amazon:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión.</li>
+<li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
+<li><b>Enlaces de afiliado:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión. Los enlaces de Razer, cuando aparecen, pasan por la red de afiliados Impact antes de abrir la tienda de Razer; Impact y Razer pueden usar cookies según sus propias políticas de privacidad, y podemos ganar una comisión.</li>
 <li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
 <h2 id="no-contar">No contar mis visitas</h2>
 <p>Puedes desactivar todo conteo (visitas y funciones) en este navegador. Solo se guarda en este navegador: hazlo en cada teléfono o navegador que uses.</p>
@@ -1958,10 +1962,10 @@ b.addEventListener("click",function(){{try{{if(localStorage.getItem("vr-no-count
 <h2>Contacto</h2><p>Preguntas sobre privacidad: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""", lang="es")
 
 page("terms/", "Terms of Use · Vice Replay", "Terms of use for vicereplay.com and Vice Replay.", f"""<h1>Terms <span>of use</span></h1>
-<p class="lede">Last updated November 22, 2026.</p>
+<p class="lede">Last updated December 27, 2026.</p>
 <h2>Fan site</h2><p>Vice Replay is a fan channel and website. It is <b>not affiliated with Rockstar Games or Take-Two Interactive</b>. Grand Theft Auto, GTA and related names and images belong to their owners and are used here for news, commentary and guides.</p>
 <h2>Content</h2><p>Guides and news are for information and entertainment. We check facts against sources and date our pages, but games and prices change: always check the official source before you buy or rely on something.</p>
-<h2>Affiliate links</h2><p>Some links are affiliate links (Amazon Associates, tag vicereplay-20). We may earn a commission at no extra cost to you, and we disclose it where it applies.</p>
+<h2>Affiliate links</h2><p>Some links are affiliate links (Amazon Associates, tag vicereplay-20, and, when shown, Razer through the Impact network). We may earn a commission at no extra cost to you, and we disclose it where it applies.</p>
 <h2>YouTube</h2><p>Our videos are on YouTube and follow the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
 <h2>No warranty</h2><p>The site is provided as is. We aren't responsible for third-party sites we link to.</p>
 <h2>Contact</h2><p><a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a></p>""")
@@ -2269,7 +2273,7 @@ def answers_html(entries, lang):
              'border:1px solid var(--line);background:var(--panel);color:inherit;box-sizing:border-box}'
              '#vr-ask [hidden]{display:none!important}#vr-ask:not(.js) #vr-ask-form{display:none}</style>')
     return (style + f'<div id="vr-ask" data-t="{tjson}"><h1>{T["h1"]}</h1><p class="lede">{T["intro"]}</p>'
-            + f'<form id="vr-ask-form" role="search" onsubmit="return false"><label for="vr-ask-q"><b>{T["label"]}</b></label>'
+            + f'<form id="vr-ask-form" role="search"><label for="vr-ask-q"><b>{T["label"]}</b></label>'
             + f'<input id="vr-ask-q" type="search" placeholder="{html.escape(T["ph"])}" autocomplete="off" enterkeyhint="search"></form>'
             + f'<p id="vr-ask-count" role="status" aria-live="polite">{T["all"].replace("{n}", str(len(mine)))}</p>'
             + "".join(secs) + f'<p class="fine">{T["note"]}</p></div><script src="/js/answers.js" defer></script>')
@@ -2874,7 +2878,7 @@ def advisor_html(lang="en"):
             + f'<p class="fine">{lead}{generic}{html.escape(disc)}</p>'
             + f'<p><b>{h[1]}:</b></p><div class="vrplat" role="group" aria-label="{h[1]}">{btns}'
             + f'<button type="button" class="vrlinkbtn" data-showall>{h[2]}</button></div>' + panels
-            + f'<h3>{h[3]}</h3><form id="vr-calc" onsubmit="return false">{fields}</form><p id="vr-calc-out" aria-live="polite"></p>'
+            + f'<h3>{h[3]}</h3><form id="vr-calc">{fields}</form><p id="vr-calc-out" aria-live="polite"></p>'
             + f'<p class="fine">{assume}</p><h3>{h[4]}</h3>{cards}</section>'
             + f'<script type="application/json" id="vr-advisor-data">{data}</script><script src="/js/gear-advisor.js" defer></script>'
             + "<!--/ADVISOR-->")
@@ -2983,7 +2987,7 @@ def giftfinder_html(lang="en", razer=False):
                      f'<p>{html.escape(t["why"])}{note}</p><p class="meta">{T["works"]}: {plats}</p>'
                      f'<div class="btns">{links}</div></li>')
     payload = json.dumps({"order": order, "dims": dims, "ids": ids, "table": table,
-                          "t": {"found": T["found"], "none": T["none"]}}, ensure_ascii=False, separators=(",", ":"))
+                          "t": {"found": T["found"], "none": T["none"]}}, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     style = ('<style>#vr-gifts .vrgf{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:8px 0}'
              '#vr-gifts legend{font-weight:700;padding:0 4px}#vr-gifts .vrgopt{display:inline-flex;align-items:center;gap:6px;'
              'min-height:44px;margin:2px 12px 2px 0}#vr-gifts select{min-height:44px;font-size:16px;max-width:100%}'
@@ -3329,6 +3333,26 @@ print("app layer added to", _siteapp.apply(SITE, STUDIO), "pages")
 from studio import mapoverlap as _mapoverlap  # Dec 23 (map-overlap-INVESTIGATION.md): pins no zoom separates, every build
 print(_mapoverlap.summary())
 print("sitemap lastmod from page revisions:", fix_lastmod(), "updated")
+def security_txt(today=None):
+    """/.well-known/security.txt (RFC 9116): who to tell about a problem. Expires moves only when under 60 days remain,
+    so a build without other changes stays identical."""
+    import datetime as dt
+    today = today or dt.date.today()
+    f = os.path.join(SITE, ".well-known", "security.txt")
+    try:
+        until = dt.date.fromisoformat(_re.search(r"Expires: (\d{4}-\d\d-\d\d)", open(f).read()).group(1))
+    except (OSError, AttributeError, ValueError):
+        until = today
+    if (until - today).days < 60:
+        until = today + dt.timedelta(days=180)
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    open(f, "w").write(f"Contact: mailto:contact@vicereplay.com\nExpires: {until}T00:00:00Z\nPreferred-Languages: en, es\n"
+                       f"Canonical: {DOMAIN}/.well-known/security.txt\n")
+
+
+security_txt()
+from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
+print("security policy written on", _csp.apply(SITE), "pages")
 print("ok", len(GUIDES))
 
 

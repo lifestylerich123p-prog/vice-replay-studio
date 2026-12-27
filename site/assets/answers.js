@@ -10,6 +10,7 @@
   var input = document.getElementById("vr-ask-q"), count = document.getElementById("vr-ask-count");
   var T = JSON.parse(root.getAttribute("data-t")), all = count.textContent, sent = false;
   var es = (document.documentElement.lang || "").indexOf("es") === 0;
+  if (input.form) input.form.addEventListener("submit", function (e) { e.preventDefault(); });  // Enter must not reload the page
   var STOP = es ? ["el", "la", "los", "las", "de", "del", "en", "un", "una", "como", "donde", "que", "se", "gta", "y", "para",
                    "por", "mi", "tu", "es", "hay", "al", "lo", "puedo", "puede"]
                 : ["the", "an", "in", "to", "of", "how", "do", "is", "where", "gta", "can", "you", "what", "find", "get",

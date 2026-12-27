@@ -292,6 +292,8 @@ def build(site=SITE):
         src = CAMPAIGN_PLATFORMS.get(c["platform"], (None, c["platform"]))[1]
         out.write_text(_redirect(c["lang"], c["target"], c["id"], src, c["kind"], "Vice Replay"))
         n += 1
+    from . import csp   # Dec 27: this command also runs alone, after the page build
+    csp.apply(site)
     return n
 
 

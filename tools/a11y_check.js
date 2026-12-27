@@ -71,7 +71,7 @@ async function scan(page, context) {
   const scans = [], problems = [];
   let version = '';
   for (const [prof, conf] of Object.entries(PROFILES)) {
-    const ctx = await browser.newContext(conf);
+    const ctx = await browser.newContext(Object.assign({bypassCSP: true}, conf));
     await ctx.addInitScript(() => { try { localStorage.setItem('vr-no-count', '1'); } catch (e) { /* storage blocked */ } });
     await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());          // never count our own test runs
     await ctx.route(u => u.pathname.startsWith('/v/'), r => { problems.push('requested a /v/ path: ' + r.request().url()); r.abort(); });

@@ -16,7 +16,7 @@ const URLS = args;
   const browser = await chromium.launch();
   const result = {};
   for (const url of URLS) {
-    const ctx = await browser.newContext(Object.assign({}, devices['iPhone 13']));
+    const ctx = await browser.newContext(Object.assign({bypassCSP: true}, devices['iPhone 13']));
     await ctx.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());   // never count our own runs (Nov 30 privacy rule)
     const page = await ctx.newPage();
     try {

@@ -30,6 +30,7 @@ import sys
 import urllib.parse
 from pathlib import Path
 
+from . import csp
 from . import sources as _src
 from .sources import SAYS_TESTED
 
@@ -525,6 +526,7 @@ def check_site(site=SITE, today=None):
                 json.loads(block)
             except ValueError:
                 problems.append(f"structured data (JSON-LD) does not parse on {url}")
+        problems += csp.problems(url, doc)  # Dec 27 security review
         if redirect or url == "/404.html":
             continue
         if 'name="viewport"' not in doc:
@@ -693,6 +695,8 @@ def check_pins(pins_file=PINS):
             out.append(f"map pin {name}: {len(src)} source(s), needs 2+ guides (or move it to unconfirmed)")
         if not p.get("es", {}).get("t"):
             out.append(f"map pin {name}: no Spanish text")
+        if re.search("[<>]", json.dumps([src, p.get("en"), p.get("es")], ensure_ascii=False)):
+            out.append(f"map pin {name}: < or > in its text (pin text is plain, never markup)")
     return out
 
 

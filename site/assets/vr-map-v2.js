@@ -195,10 +195,10 @@
   function popupHtml(p) {
     var f = !!found[p.id], t = todaySpot();
     return (t.p.id === p.id ? '<span class="vrcount">' + T.today + "</span>" : "") +
-      "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
-      (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
+      "<b>" + p.n + ". " + esc(p.t) + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + esc(p.d) +
+      (p.when ? "<br><i>" + esc(p.when) + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
       (p.st && ST[p.st] ? "<br>" + ST[p.st] : "") + (p.pr && PR[p.pr] ? '<br><small class="vrprec">' + PR[p.pr] + "</small>" : "") +
-      (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + p.s + "</small>" : "") +
+      (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + esc(p.s) + "</small>" : "") +
       // Dec 7 growth phase (G1): the actions are one row; when a long popup scrolls on a phone, that row stays in view
       // at its bottom (map CSS: .leaflet-popup-scrolled .vract), so Mark as found / Copy link / Save never need a scroll.
       '<div class="vract">' + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
@@ -307,7 +307,7 @@
     if (tb && tracked.length) {
       var t = todaySpot();
       tb.setAttribute("data-today", t.p.n);
-      tb.innerHTML = T.today + ": " + t.p.n + ". " + t.p.t + "<small>" + (t.done || found[t.p.id] ? T.todayDone : T.tomorrow) + "</small>";
+      tb.innerHTML = T.today + ": " + t.p.n + ". " + esc(t.p.t) + "<small>" + (t.done || found[t.p.id] ? T.todayDone : T.tomorrow) + "</small>";
     }
     D.cats.forEach(function (c) {
       if (NOTRACK[c.id]) return;
@@ -502,7 +502,7 @@
         used[t.p.id] = 1; out.push(t.p); at = [t.p.x * W, t.p.y * H];
       }
       var ol = box.querySelector(".vrroute");
-      ol.innerHTML = out.map(function (p) { return '<li><a href="#' + p.id + '" data-go="' + p.n + '">' + p.n + ". " + p.t + "</a></li>"; }).join("");
+      ol.innerHTML = out.map(function (p) { return '<li><a href="#' + p.id + '" data-go="' + p.n + '">' + p.n + ". " + esc(p.t) + "</a></li>"; }).join("");
       ol.hidden = !out.length; box.querySelector(".vrroute-note").hidden = !out.length;
       if (!out.length) window.alert(T.none); else vrEvent("route");
     });

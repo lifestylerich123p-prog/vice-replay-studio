@@ -4,6 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from studio import csp
 from studio.sitecheck import check_pins, check_site
 
 D = "https://vicereplay.com"
@@ -23,7 +24,7 @@ def tearDownModule():
 
 def page(title, canon, extra="", alts=""):
     lang = "es" if "/es/" in canon or canon.rstrip("/").endswith("/es") else "en"  # Nov 29: lang must match the section
-    return (f'<html lang="{lang}"><head><meta name="viewport" content="width=device-width"><title>{title}</title>'
+    return (f'<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>{title}</title>'
             f'<meta name="description" content="d"><link rel="canonical" href="{D}{canon}">{alts}</head>'
             f'<body>{extra}<footer>As an Amazon Associate I earn from qualifying purchases.</footer></body></html>')
 
@@ -34,7 +35,7 @@ class SiteCheck(unittest.TestCase):
         for path, doc in pages.items():
             f = tmp / path.lstrip("/") / "index.html" if path.endswith("/") else tmp / path.lstrip("/")
             f.parent.mkdir(parents=True, exist_ok=True)
-            f.write_text(doc)
+            f.write_text(csp.add(doc))   # as the build does last (Dec 27)
         (tmp / "sitemap.xml").write_text("".join(f"<url><loc>{D}{u}</loc></url>" for u in sitemap))
         return tmp
 
@@ -129,7 +130,7 @@ class SiteCheck(unittest.TestCase):
         site = self.build(pages, list(pages))
         for rel, body in (extra or {}).items():
             (site / rel).parent.mkdir(parents=True, exist_ok=True)
-            (site / rel).write_text(body)
+            (site / rel).write_text(csp.add(body))
         old, sc.ROOT = sc.ROOT, tmp
         try:
             return [p for p in check_site(site)["problems"] if p.startswith("cut claim")]
@@ -210,7 +211,7 @@ class RoundTwoSeo(unittest.TestCase):
             (site / "sitemap-es.xml").write_text("".join(f"<url><loc>{D}{u}</loc></url>" for u in sitemap_es))
         for rel, body in (extra or {}).items():
             (site / rel).parent.mkdir(parents=True, exist_ok=True)
-            (site / rel).write_text(body)
+            (site / rel).write_text(csp.add(body))
         return site
 
     @staticmethod
