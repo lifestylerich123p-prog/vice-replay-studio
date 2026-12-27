@@ -208,8 +208,8 @@
   "note": "Dec 24: 19/19 ledger quotes found on the source pages"
  },
  "gta6-scuba-gear-where": {
-  "date": "2026-12-22",
-  "note": "reserve placement 2026-12-22: source quotes re-found, source policy passes"
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-focus-how-to-raise": {
   "date": "2026-12-22",
@@ -272,8 +272,8 @@
   "note": "Dec 22 ops worker: claims re-read directly via sourcecheck --apply, all quotes found, no blockers"
  },
  "gta6-ps5-backup-usb": {
-  "date": "2026-12-22",
-  "note": "reserve placement 2026-12-22: source quotes re-found, source policy passes"
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-ps5-clips-to-phone": {
   "date": "2026-12-24",
@@ -384,12 +384,12 @@
   "note": "Dec 22 ops worker: claims re-read directly via sourcecheck --apply, all quotes found, no blockers"
  },
  "gta6-bravado-banshee-where": {
-  "date": "2026-12-22",
-  "note": "reserve placement 2026-12-22: source quotes re-found, source policy passes"
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-moses-sultan-free": {
-  "date": "2026-12-24",
-  "note": "Dec 24 ops worker: PowerPyx reachable again, 14/14 quotes re-found directly, no blockers"
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-pegassi-toros-where": {
   "date": "2026-12-23",
@@ -440,8 +440,8 @@
   "note": "Dec 25: re-read Sony transfer pages EN + es-MX, 22/22 quotes still on the page"
  },
  "gta6-ps5-ssd-to-new-ps5": {
-  "date": "2026-12-24",
-  "note": "reserve placement 2026-12-24: source quotes re-found, source policy passes"
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-ps5-crash-first-steps": {
   "date": "2026-12-25",
@@ -460,8 +460,8 @@
   "note": "reserve placement 2026-12-24: source quotes re-found, source policy passes"
  },
  "gta6-correr-controles-es": {
-  "date": "2026-12-24",
-  "note": "reserve placement 2026-12-24: source quotes re-found, source policy passes"
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-revelar-mapa-es": {
   "date": "2026-12-24",
@@ -522,5 +522,9 @@
  "ps5-never-unplug-light": {
   "date": "2026-12-26",
   "note": "Dec 26 nightly prep: every ledger quote re-found on the source pages read directly, studio.sources no blockers"
+ },
+ "ps5-controller-to-pc": {
+  "date": "2026-12-27",
+  "note": "Dec 27 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  }
 }
