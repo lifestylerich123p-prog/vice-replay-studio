@@ -174,7 +174,7 @@ class MapV2InTheBrowser(unittest.TestCase):
     def test_a_save_the_browser_refuses_is_reported_on_the_map(self):
         """Dec 7 live audit: in a private window / full storage "Mark as found" looked saved but wasn't."""
         d = self.check("failed-save-warns")
-        self.assertEqual((d["n"], d["href"]), (1, "/progress/"))
+        self.assertEqual((d["n"], d["links"]), (1, 0))   # Dec 27: no link to a backup that would be empty
 
     def test_popups_stay_clear_of_the_map_controls(self):
         """Dec 7 live audit: popups near the top slid under the zoom / full-screen / Layers buttons (phones) and the open

@@ -39,6 +39,28 @@ class ProgressDashboard(unittest.TestCase):
         self.assertIn("f.size > 200000", DASH)
         self.assertNotRegex(DASH, r"localStorage\.clear\(")
 
+    def test_saved_progress_is_never_written_from_an_old_copy(self):
+        """Dec 27: the map read the lists once and wrote them back whole, erasing marks made meanwhile on the Progress
+        page (then Back) or in another tab. tests/test_app_browser.py runs the real thing."""
+        v2 = (A / "vr-map-v2.js").read_text()
+        for js, redraw in ((v2, "resync()"), (DASH, "render()")):
+            self.assertRegex(js, r'window\.addEventListener\("storage", function \(e\) \{ if \(e\.key === null \|\| .*' + re.escape(redraw))
+            self.assertIn('window.addEventListener("pageshow", function (e) { if (e.persisted) ' + redraw, js)
+        for write in ("save(FAV, fav);", "save(KEY, found);\n      if (!found[id])"):
+            i = v2.index(write)
+            self.assertIn("fresh();", v2[i - 160:i], write)          # read again right before every write
+
+    def test_the_chapter_menus_match_the_checked_answer(self):
+        import json
+        ans = json.loads((A.parents[1] / "content/research/2026-12-27/checked-answers.json").read_text())["answers"]["how-many-chapters"]
+        self.assertTrue(ans["research"]["answer_en"].startswith("Five chapters"))
+        v2 = (A / "vr-map-v2.js").read_text()
+        self.assertIn("[1, 2, 3, 4, 5].map(", v2)
+        self.assertRegex(BUILD, r"opts = .*range\(1, 6\)")
+        for js in (v2, DASH):
+            self.assertIn("var LAST = 5;", js)
+        self.assertIn("c >= 1 && c <= 7", DASH)                       # a backup made with the old menu still imports
+
     def test_tracker_is_honest_and_part_of_the_backup(self):
         self.assertIn('"vr-track-vehicles"', DASH)
         self.assertIn("vehicles: Object.keys(owned)", DASH)       # backups carry the vehicle checklist

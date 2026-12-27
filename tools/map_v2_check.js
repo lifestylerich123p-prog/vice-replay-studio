@@ -583,9 +583,9 @@ async function boxes(page, sel) {
     const before = await page.locator('.vrwarn').count();
     await page.click('.leaflet-popup-content [data-found]');
     await page.waitForSelector('.vrwarn', { timeout: 3000 });
-    const w = await page.evaluate(() => ({ n: document.querySelectorAll('.vrwarn').length, href: document.querySelector('.vrwarn a').getAttribute('href'),
+    const w = await page.evaluate(() => ({ n: document.querySelectorAll('.vrwarn').length, links: document.querySelectorAll('.vrwarn a').length,
       text: document.querySelector('.vrwarn').textContent, counter: (document.querySelector('.vrlegend .vrcount') || {}).textContent }));
-    if (before || w.n !== 1 || w.href !== PROGRESS.en) throw new Error('warning: ' + JSON.stringify(w));
+    if (before || w.n !== 1 || w.links || !/until you close this page/.test(w.text)) throw new Error('warning: ' + JSON.stringify(w));
     if (!/\b1\//.test(w.counter || '')) throw new Error('this visit lost the spot it marked: ' + w.counter);
     return w;
   });

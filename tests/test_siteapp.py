@@ -83,6 +83,26 @@ class WorkerRulesTest(unittest.TestCase):
         self.assertIn('res.type!=="basic"||res.redirected||res.status!==200', self.sw)
         self.assertIn("MAXP=40,MAXF=150", self.sw)
         self.assertIn("no-store", self.sw)
+        self.assertIn('TILES="vr-tiles-v1",MAXT=250', self.sw)   # Dec 27: map tiles can't push the scripts out
+        self.assertIn("keep(tile(u)?TILES:FILES,tile(u)?MAXT:MAXF", self.sw)
+
+    def test_a_saved_copy_replaces_server_errors_and_silence_only(self):
+        """Dec 27: before, a 503 was shown as it came and a silent connection never fell back to the saved copy."""
+        self.assertEqual(self.sw.count("return res.status<500?res:"), 2)
+        self.assertRegex(self.sw, r"WAIT=8000;")
+        silent = self.sw[self.sw.index("function unlessSilent"):self.sw.index('self.addEventListener("fetch"')]
+        self.assertIn("if(hit)ok(hit)", silent)                  # no saved copy: keep waiting for the network
+        self.assertNotIn("/offline/", silent)
+
+    def test_home_map_and_progress_are_never_trimmed(self):
+        rx = re.compile(re.search(r"var HOMES=/(.+)/;", self.sw).group(1).replace("\\/", "/"))
+        bar = [re.search(rf'[,{{]{k}:"([^"]+)"', part).group(1) for part in siteapp.APP_JS.split(":{upd:") for k in "HMP"]
+        self.assertEqual(len(bar), 6)
+        for u in bar:
+            self.assertTrue(rx.match(u), u)
+        for u in ("/guides/", "/es/guias/", "/guides/gta-6-cheats/", "/progress/x/"):
+            self.assertFalse(rx.match(u), u)
+        self.assertIn("if(name===PAGES)ks=ks.filter(", self.sw)
 
     def test_update_waits_for_the_visitor(self):
         self.assertNotRegex(self.sw.split('addEventListener("message"')[0], r"skipWaiting")
@@ -114,6 +134,34 @@ class AppScriptTest(unittest.TestCase):
         from studio.sitelinks import EVENTS
         for name in re.findall(r'ev\("(\w+)"\)', siteapp.APP_JS):
             self.assertIn(name, EVENTS)
+
+    def test_the_off_switch_deletes_the_saved_copies_too(self):
+        for js in (siteapp.sw_js(False), siteapp.APP_OFF):       # whichever of the two runs first
+            self.assertIn('k.indexOf("vr-")===0', js)
+            self.assertIn('caches["delete"](k)', js)
+
+    def test_bar_and_notices_sit_above_the_map(self):
+        """Dec 27: Leaflet's layers go up to 1000 and covered the Back button; the full-screen map (9999) stays on top."""
+        z = [int(x) for x in re.findall(r"\.vr-(?:bar|toast)\{[^}]*z-index:(\d+)", siteapp.APP_JS)]
+        self.assertEqual(len(z), 2)
+        self.assertTrue(all(1000 < x < 9999 for x in z), z)
+
+    def test_the_first_page_copy_never_asks_for_a_counter(self):
+        js = siteapp.APP_JS
+        self.assertIn(r"/\.(?:js|css|json|webp|avif|png|jpe?g|svg|woff2)$/i.test(u.pathname))fetch(", js)
+
+    def test_later_is_remembered_only_until_the_tab_closes(self):
+        self.assertIn("sessionStorage.setItem(LATER", siteapp.APP_JS)
+        self.assertNotRegex(siteapp.APP_JS, r"localStorage\.setItem")   # the app layer writes nothing lasting
+
+    def test_the_continue_line_finds_its_place_on_both_home_pages(self):
+        site = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
+        if not (site / "index.html").exists():
+            self.skipTest("no site checkout")
+        self.assertRegex((site / "index.html").read_text(), r'class="hact".*?<a class="hbtn" href="/progress/">[^<]*<small>')
+        self.assertRegex((site / "es/index.html").read_text(), r'<li><a href="/es/progreso/">[^<]*</a>[^<]+</li>')
+        for page in ("index.html", "es/index.html"):
+            self.assertIn('<input type="search" id="vs"', (site / page).read_text())   # the bar's Search opens it
 
     def test_both_languages(self):
         js = siteapp.APP_JS
