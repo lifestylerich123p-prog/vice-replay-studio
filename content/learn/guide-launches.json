@@ -2402,6 +2402,765 @@
      }
     }
    }
+  },
+  {
+   "id": "search-gaps-2026-12-27",
+   "published_at": "2026-12-27T17:15:00-05:00",
+   "why": "Searches people type that no page of ours answered (studio.search_demand Dec 27 and the topic backlog): 6 EN + 7 ES guides from independently checked facts (content/research/2026-12-27/checked-answers.json).",
+   "checkpoints": [
+    [
+     "24 h",
+     1
+    ],
+    [
+     "72 h",
+     3
+    ],
+    [
+     "7 d",
+     7
+    ],
+    [
+     "28 d",
+     28
+    ]
+   ],
+   "pages": [
+    {
+     "path": "/guides/gta-6-garage-codes/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/codigos-de-garajes-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    },
+    {
+     "path": "/guides/gta-6-hidden-cars/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/carros-escondidos-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    },
+    {
+     "path": "/guides/gta-6-workout-weight/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/ejercicio-y-peso-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    },
+    {
+     "path": "/guides/gta-6-questions-answered/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/preguntas-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    },
+    {
+     "path": "/guides/gta-6-controls-moves/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/controles-y-trucos-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    },
+    {
+     "path": "/guides/gta-6-where-is/",
+     "lang": "en",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/donde-esta-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    },
+    {
+     "path": "/es/guias/peinados-gta-6/",
+     "lang": "es",
+     "kind": "new"
+    }
+   ],
+   "baseline_windows": {
+    "end": "2026-12-26",
+    "computed": "2026-12-27",
+    "pages": {
+     "/guides/gta-6-garage-codes/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/codigos-de-garajes-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/guides/gta-6-hidden-cars/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/carros-escondidos-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/guides/gta-6-workout-weight/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/ejercicio-y-peso-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/guides/gta-6-questions-answered/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/preguntas-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/guides/gta-6-controls-moves/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/controles-y-trucos-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/guides/gta-6-where-is/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/donde-esta-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     },
+     "/es/guias/peinados-gta-6/": {
+      "24 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-26..2026-12-26",
+       "complete_days": 1,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 1 of 1 days)",
+       "from_links": "unavailable (referring-page rows not collected on 1 of 1 days)"
+      },
+      "72 h": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-24..2026-12-26",
+       "complete_days": 3,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 3 of 3 days)",
+       "from_links": "unavailable (referring-page rows not collected on 3 of 3 days)"
+      },
+      "7 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-12-20..2026-12-26",
+       "complete_days": 7,
+       "affiliate_click_views": 0,
+       "from_home": "unavailable (referring-page rows not collected on 7 of 7 days)",
+       "from_links": "unavailable (referring-page rows not collected on 7 of 7 days)"
+      },
+      "28 d": {
+       "page_views": 0,
+       "arrivals": 0,
+       "internal_arrivals": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_video_links": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "to_map_or_tracker": 0,
+       "days": "2026-11-29..2026-12-26",
+       "complete_days": 28,
+       "affiliate_click_views": 0,
+       "affiliate_click_views_note": "measured on 18 of 28 days (count starts 2026-12-09)",
+       "from_home": "unavailable (referring-page rows not collected on 28 of 28 days)",
+       "from_links": "unavailable (referring-page rows not collected on 28 of 28 days)"
+      }
+     }
+    }
+   }
   }
  ]
 }

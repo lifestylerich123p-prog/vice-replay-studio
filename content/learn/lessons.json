@@ -2537,6 +2537,30 @@
    "measurement": "Wake-ups of -e6qWUUSASM (Dec 27 4 PM) and -hE9rtA42Vw (9 PM) post their comment without help",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-correction-vs-correction",
+   "date": "2026-12-27",
+   "areas": [
+    "research",
+    "website"
+   ],
+   "title": "A new correction must be checked against older corrections",
+   "what_happened": "Dec 27 re-read: a checked fix said 'up to 212 GB' for GTA 6 on Xbox, wording we had removed on Dec 6 because PlayStation's page says 'at least 212 GB'",
+   "expected": "Checkers know which wordings were already cut and why",
+   "evidence": "studio.sitecheck flagged 7 problems before publishing; nothing wrong went live",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The re-read agents weren't given content/learn/cut-claims.json"
+   },
+   "correction": "Page now gives the attributed figure without up to/at least; guide writers and checkers read cut-claims.json first",
+   "prevention": {
+    "kind": "gate",
+    "ref": "studio/sitecheck.py"
+   },
+   "measurement": "No cut wording reaches a site build check from a later correction",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

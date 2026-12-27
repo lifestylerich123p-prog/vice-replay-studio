@@ -30,6 +30,18 @@
    "<p>GTA 6 targets <b>30 fps</b> on every console, including PS5 Pro, and there's no 60 fps option in the menu (PC Gamer, Dexerto, TheClick). Rockstar's Rob Nelson told IGN that a 60 fps mode would have meant \"too many compromises\" (quoted by PC Gamer).</p>"
   ],
   [
+   "Make aiming easier",
+   "<p>For the easiest shooting, go to Settings → Gameplay → Combat and set <b>Targeting</b> to <b>Lock-On</b> (XboxPlay, Game8). Turn on <b>Lock-On Target Switch</b>, <b>Shooting Assist</b> and <b>Drive-By Assist</b> too. Does it feel too automatic? Try <b>Partial</b>, which helps without locking on. That's the one Gamer Tweak recommends.</p><p>For sensitivity, start around 8 for looking and 5 for aiming (Dexerto, Gamer Tweak). Change one step at a time and test it at a shooting range.</p>"
+  ],
+  [
+   "Make driving easier",
+   "<ul class=\"list\"><li><b>See more of the road:</b> Settings → Camera → Land &amp; Water Vehicles, then set <b>Height (All Vehicles)</b> to <b>High</b> (Gamer Tweak, XboxPlay).</li><li><b>Brake first, then turn.</b> Slow down in a straight line. If you brake while turning, the car pushes wide (Game8).</li><li><b>Handbrake:</b> use it briefly for sharp turns. With the default controls it's X on PS5 and A on Xbox, while R1 and RB shoot (Gamer Tweak).</li><li><b>Tight spot?</b> Game8 says you can click both sticks to use Focus and slow time for a moment while driving.</li></ul>"
+  ],
+  [
+   "Turn down blood and gore",
+   "<p>You can lower it, but the guides we read don't list a way to turn blood off completely. Go to Settings → Display → Visual Effects. Set <b>Blood &amp; Gore Intensity</b> to its lowest level and turn <b>Dismemberment</b> off (Dexerto, eGamers; Game8 also lists Dismemberment). We couldn't confirm whether this changes story scenes.</p>"
+  ],
+  [
    "5. Sound",
    "<p>Headphones help in a game this dense. On PS5, try the 3D Audio setting for headphones. And if you stream or record clips to share, turn on Settings → Audio → Mute Licensed Music: it silences the licensed songs, which helps you avoid copyright claims (Shacknews, TheClick).</p>"
   ]
@@ -38,6 +50,18 @@
   [
    "Does GTA 6 run at 60fps?",
    "No. It targets 30 fps on every console, including PS5 Pro, and there's no 60 fps option in the settings."
+  ],
+  [
+   "What are the best aim settings in GTA 6?",
+   "For the easiest shooting, set Targeting to Lock-On under Settings, Gameplay, Combat. For less help, choose Partial. Start sensitivity around 8 for looking and 5 for aiming."
+  ],
+  [
+   "Which button is the handbrake in GTA 6?",
+   "X on PS5 and A on Xbox. R1 and RB fire your weapon from the car."
+  ],
+  [
+   "Can you turn off blood in GTA 6?",
+   "You can lower it, but the guides we read don't list an Off option. Use Blood & Gore Intensity and Dismemberment under Settings, Display, Visual Effects."
   ]
  ],
  "gear": [
@@ -79,8 +103,44 @@
   [
    "Shacknews: How to mute licensed music in GTA 6",
    "https://www.shacknews.com/article/151392/how-to-mute-licensed-music-gta6"
+  ],
+  [
+   "Game8: best settings for PS5 and Xbox",
+   "https://game8.co/games/GTA-6/archives/638129"
+  ],
+  [
+   "XboxPlay: best aim settings",
+   "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405"
+  ],
+  [
+   "Gamer Tweak: best settings for PS5 and Xbox",
+   "https://gamertweak.com/best-gta-6-settings-ps5-xbox/"
+  ],
+  [
+   "Dexerto: best controller settings",
+   "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
+  ],
+  [
+   "Game8: how to drive",
+   "https://game8.co/games/GTA-6/archives/638624"
+  ],
+  [
+   "Gamer Tweak: how to drive cars",
+   "https://gamertweak.com/how-to-drive-cars-gta-6/"
+  ],
+  [
+   "GTABase: driving tips",
+   "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
+  ],
+  [
+   "XboxPlay: best driving settings",
+   "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-camera-77763"
+  ],
+  [
+   "eGamers: accessibility settings list",
+   "https://egamers.io/gta-6-accessibility-settings-subtitles-colorblind-modes-tap-and-hold-assists-and-more/"
   ]
  ],
- "modified": "2026-12-24",
+ "modified": "2026-12-27",
  "rechecked": "2026-12-24"
 }
