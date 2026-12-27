@@ -32,7 +32,9 @@ MAX_SAME = 2        # the same text at most twice in one run
 # our own site, exactly vicereplay.com or www.vicereplay.com ("vicereplay.com.evil.com" and "x@..." never match)
 OUR_LINK = re.compile(r"(?<![\w.@/\\-])(?:https?://)?(?:www\.)?vicereplay\.com(?![\w@-]|\.\w)(?:[/?#][\w/?#=&%+-]*)?", re.I)
 # any other link or bare domain; the last part needs 2+ letters, so 1.003.001 and 7 p.m. aren't links
-ANY_LINK = re.compile(r"://|\bwww\.|[\w-]\.(?:xn--[\w-]+|[^\W\d_]{2,})(?![\w-])", re.I)
+ANY_LINK = re.compile(r"://|\bwww\.|[\w-]\.(?:xn--|[^\W\d_]{2,})", re.I)
+# never a domain: "EE.UU." and file names a PC answer needs (commandline.txt); none of these endings is a web address
+NOT_LINK = re.compile(r"(?<![\w.@/\\-])(?:EE\.UU|[\w-]+\.(?:exe|dll|ini|cfg|txt|xml))(?![\w@/-]|\.\w)", re.I)
 
 
 def problems(text, sent=()):
@@ -50,7 +52,7 @@ def problems(text, sent=()):
         out.append(f"{len(text)} characters (keep it under {MAX_CHARS})")
     if "@" in t:
         out.append("contains '@' (no mentions or addresses)")
-    if ANY_LINK.search(OUR_LINK.sub(" ", t)):
+    if ANY_LINK.search(NOT_LINK.sub(" ", OUR_LINK.sub(" ", t))):
         out.append("a link that isn't vicereplay.com (or a missing space after a full stop)")
     out += affiliate.check(t)
     if list(sent).count(text) >= MAX_SAME:

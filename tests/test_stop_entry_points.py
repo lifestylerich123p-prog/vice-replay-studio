@@ -10,7 +10,7 @@ import unittest
 from pathlib import Path
 from unittest import mock
 
-from studio import comments, quota, replies, safety, title_swap, youtube_es
+from studio import comments, doctor, quota, replies, safety, title_swap, youtube_es
 from studio import youtube_upload as yu
 
 CH = "UC_TEST"
@@ -130,6 +130,21 @@ class StopEverywhere(unittest.TestCase):
         with self.assertRaises(SystemExit):
             yu.comment("t", "V1", "Which door?")
         self.assertEqual(self.writes, [])
+
+    def test_the_health_check_still_finishes_during_a_stop(self):      # the daily run starts with doctor --fix
+        learn = self.d / "content" / "learn"
+        learn.mkdir(parents=True)
+        (self.d / "episodes").mkdir()
+        (self.d / "episodes" / "x.json").write_text(json.dumps({"pinned_comment": "Which door?"}))
+        (learn / "uploads.json").write_text(json.dumps({"V1": {"slug": "x", "item": "short"}}))
+        self.ours = False
+        with mock.patch.object(doctor, "ROOT", self.d), mock.patch.object(doctor, "LEARN", learn), \
+                mock.patch("subprocess.run", side_effect=OSError("no git here")):
+            for on in (True, False):
+                self.stop(on)
+                self.run_cmd(doctor, "--fix")
+                self.assertEqual(len(self.writes), 0 if on else 1)
+                self.assertIn("EMERGENCY STOP" if on else "Posted the missing comment", (learn / "health.md").read_text())
 
     def test_test_upload(self):
         self.check(yu, "--test")

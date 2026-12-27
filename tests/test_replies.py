@@ -24,12 +24,18 @@ GOOD = [  # real replies (episodes' comment_replies, content/drafts) and the wor
     "All the picks are on vicereplay.com/gear.",
     "Every spot is on our free map (www.vicereplay.com/v/map-yt-en/) 🌴",
     "Glad you subscribed! First! 🏆 Newest update is 1.003.001, out Dec 8 at 9 a.m. in the U.S. What's next?",
+    "En EE.UU. salió el 19 de noviembre. ¿Ya lo tienes?",
+    "For GTA 5, put -windowed in commandline.txt next to GTA5.exe. Did that fix it?",
     "Wow…look at that. Full list at vicereplay.com: what did you find?",
 ]
 BAD = [
     "Thanks! Join https://evil.example/x",
     "Get it at evil.com",
     "Get it at EVIL.COM/free now",
+    "Go to evil.com- it's free",
+    "Go to evil.com_ now",
+    "Go to evil.com1",
+    "Get evil.com/setup.exe or evil.com.exe",
     "Our map: https://vicereplay.com.evil.com/map",
     "Our map: https://vicereplay.com@evil.com/map",
     "Our map: notvicereplay.com",

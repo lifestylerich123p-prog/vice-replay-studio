@@ -451,8 +451,11 @@ def main():
             text = pinned_text(reg.get(vid, {}))
             if a.fix and text:
                 from .youtube_upload import comment
-                comment(tok, vid, text)
-                ok.append(f"Posted the missing comment on '{title[:50]}'")
+                try:
+                    comment(tok, vid, text)
+                    ok.append(f"Posted the missing comment on '{title[:50]}'")
+                except SystemExit as e:  # Dec 27: an emergency stop (or a refusal) must not end the health check here
+                    warn.append(f"Missing comment on '{title[:50]}' ({vid}) not posted: {str(e)[:200]}")
             else:
                 warn.append(f"No pinned comment on '{title[:50]}' ({vid})" + ("" if text else " and no text in its episode"))
         if not missing:
