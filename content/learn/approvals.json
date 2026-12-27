@@ -8166,24 +8166,6 @@
   "state": "NEEDS_REVIEW",
   "history": [
    [
-    "2026-11-28 03:57 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-   ],
-   [
-    "2026-11-29 04:02 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-11-29 04:02 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
     "2026-11-29 04:02 ET",
     "QA_PASSED",
     "NEEDS_REVIEW",
@@ -8344,6 +8326,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-27 07:42 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 07:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 07:42 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -8353,8 +8353,8 @@
   "title": "3 lugares secretos de GTA 6 que quizás no viste #GTA6",
   "video": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
   "duration": 26.8,
-  "spec_hash": "857a8ebc0303b7a87483a7ee454f415d6df43e7c1db1e2a1a9de65131195fa7e",
-  "evaluated_at": "2026-12-27 07:35 ET",
+  "spec_hash": "2fef539b03875be2d7045b6bb3faaffcef275baaa28656d3a1bb0d14eee07b13",
+  "evaluated_at": "2026-12-27 07:42 ET",
   "blockers": [],
   "reviews": [
    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
@@ -8362,9 +8362,9 @@
   "advice": [
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "48f757dc16554c6e84a1c63b79b3333a8c6b069bb9435731f2a36dbfbf9dfe00",
-  "evaluated_iso": "2026-12-27T07:35:03-05:00",
-  "sent_description_sha256": "c14e80144bd5a6cb1f8326faa6132f7fb1be121dfdb2063237709eef4d177e57",
+  "video_sha256": "ee60122023f9a01064926afe08f4cc8da5a0e7b0f346505caabb72ab4712c5ce",
+  "evaluated_iso": "2026-12-27T07:42:28-05:00",
+  "sent_description_sha256": "61209211e7ee89b495d1b85d8245a02ed8ff843ffac8dba02fe8fcc8de7c9a3d",
   "slot_kind": "routine"
  },
  "gta6-black-bear-where:short:youtube-en": {

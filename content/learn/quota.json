@@ -201,12 +201,12 @@
   "registry_est": 1350
  },
  "2026-12-27": {
-  "used": 267,
+  "used": 204,
   "calls": {
-   "GET channels": 56,
-   "GET videos": 67,
-   "GET commentThreads": 44,
-   "POST commentThreads": 2
+   "GET channels": 54,
+   "GET videos": 59,
+   "GET commentThreads": 41,
+   "POST commentThreads": 1
   }
  }
 }
