@@ -849,7 +849,8 @@
      "STEP INSIDE"
     ],
     "seed": 8504,
-    "sub": "leave first = no boost"
+    "sub": "leave first = no boost",
+    "bg": "photo:media/official/vice-city-15.jpg"
    },
    "headline_es": "LA ÚLTIMA SALA",
    "text_es": "Al final, en la planta de tratamiento, entra tú mismo a la cámara.",
@@ -864,7 +865,8 @@
     ],
     "seed": 8504,
     "sub": "si te vas antes, no hay premio",
-    "locale": "es"
+    "locale": "es",
+    "bg": "photo:media/official/vice-city-15.jpg"
    }
   },
   {

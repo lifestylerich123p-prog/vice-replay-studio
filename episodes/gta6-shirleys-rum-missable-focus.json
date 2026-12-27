@@ -738,7 +738,8 @@
     "pink": [
      "TO SHIRLEY"
     ],
-    "seed": 8511
+    "seed": 8511,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
    },
    "headline_es": "LLÉVALE EL RON A SHIRLEY",
    "text_es": "Luego llévale el ron a Shirley.",
@@ -752,7 +753,8 @@
      "A SHIRLEY"
     ],
     "seed": 8511,
-    "locale": "es"
+    "locale": "es",
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
    },
    "result": true,
    "say_es": "Luego llévale el ron a Shirli."
