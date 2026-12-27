@@ -920,6 +920,17 @@ def _photo_base(path, w, h, tint=None):
     return Image.composite(shade, im, grad.resize((W, H)))
 
 
+def _card_photo(bgname, w, h, tint=None):
+    """The picture a card names ("photo:<file>"), or None for a card without one. A named picture that isn't there stops
+    the render (Dec 27: a git sync during a render removed two for a moment; the cards came out on the plain sunset)."""
+    if not bgname.startswith("photo:"):
+        return None
+    photo = _photo_base(bgname[6:], w, h, tint)
+    if photo is None:
+        raise FileNotFoundError(f"card picture missing: {bgname[6:]} (is a git sync running? render again)")
+    return photo
+
+
 def _photo_frame(base, p, w, h, t=None, hook=False, beat=None):
     """Slow push-in over the card. On a Short's hook card (hook=True) the camera first punches in fast during the first
     0.45 s, so the opening frame moves (Nov 22 data: Shorts that open on motion got ~5x the views)."""
@@ -946,11 +957,11 @@ def still(spec, w, h, out, seed=0):
     kind = spec.get("type")
     draw = vicecards.DRAW.get(kind) or DRAW.get(kind, bars_frame)
     bgname = str(spec.get("bg", "vice" if kind in vicecards.DRAW else "gradient"))
-    photo = _photo_base(bgname[6:], w, h, spec.get("_tint")) if bgname.startswith("photo:") else None
+    photo = _card_photo(bgname, w, h, spec.get("_tint"))
     sd = spec.get("seed", seed)
     if photo is not None:
         bg = _photo_frame(photo, 1.0, w, h)
-    elif bgname == "vice" or bgname.startswith("photo:"):
+    elif bgname == "vice":
         sk, horizon = vicecards.sky(w, h, sd)
         bg = vicecards.frame_bg(sk, horizon, 5.0, w, h)
     else:
@@ -980,13 +991,13 @@ def render(spec, dur, w, h, out, seed=0):
     kind = spec.get("type")
     draw = vicecards.DRAW.get(kind) or DRAW.get(kind, bars_frame)
     bgname = str(spec.get("bg", "vice" if kind in vicecards.DRAW else "gradient"))
-    photo = _photo_base(bgname[6:], w, h, spec.get("_tint")) if bgname.startswith("photo:") else None
+    photo = _card_photo(bgname, w, h, spec.get("_tint"))
     shade = None
     still_img = None
     if bgname.startswith("still:") and Path(bgname[6:]).exists():  # payoff hook: the next card's finished picture
         still_img = Image.open(bgname[6:]).convert("RGB").resize((w, h), Image.LANCZOS)
         shade = _top_shade(w, h, upto=float(spec.get("band_y1", 0.285)) + 0.12)
-    vice = bgname == "vice" or (bgname[:6] in ("photo:", "still:") and photo is None)
+    vice = bgname == "vice" or bgname.startswith("still:")
     sd = spec.get("seed", seed)
     if vice:
         still, horizon = vicecards.sky(w, h, sd)

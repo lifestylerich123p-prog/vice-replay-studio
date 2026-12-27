@@ -2489,6 +2489,30 @@
    "measurement": "No red health line or GitHub test run older than one day; no routine slot empty within 7 days without an ops-alerts line",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-sync-during-render",
+   "date": "2026-12-27",
+   "areas": [
+    "editing",
+    "operations"
+   ],
+   "title": "Never sync the repository while videos are rendering",
+   "what_happened": "Dec 27 9:13 AM ET: git pull --rebase ran for the night 2 upload while two Shorts were rendering. The rebase took the new, unpushed drawings out of the folder for a moment; the renderer found no picture and drew the plain sunset instead, without an error (ps5-front-usb-slow ES card 5, ps5-stand-hidden-screw EN card 7).",
+   "expected": "A card that names a picture is drawn with it, or the render fails",
+   "evidence": "Drawing file times 14:13 UTC = the pull; the other language of each video has the drawing; a scan of 1,174 cards in 243 booked videos found only these two",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "charts.render fell back to the default background when a named picture was missing"
+   },
+   "correction": "Both Shorts rendered again before their gate check; a missing picture now stops the render",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_charts.py::test_a_missing_card_picture_stops_the_render"
+   },
+   "measurement": "0 booked videos with a card on the wrong background",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

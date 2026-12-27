@@ -192,3 +192,14 @@ def test_map_source_line_is_readable_and_clear_of_the_series_badge():
     # the 16:9 / no-badge placement keeps its plate too
     plain = charts._source_line(charts._backdrop(w, h, 2), {"type": "bars", "src": "VGC · Metacritic"}, w, h)
     assert plain.size == (w, h)
+
+
+def test_a_missing_card_picture_stops_the_render(tmp_path):
+    """Dec 27: a git sync during a render took two drawings away for a moment and the cards came out on the plain
+    sunset without a word. A card that names a picture is never drawn without it."""
+    import pytest
+    card = {"type": "kinetic", "lines": ["HI"], "bg": "photo:media/art/no-such-picture.jpg"}
+    with pytest.raises(FileNotFoundError, match="no-such-picture"):
+        charts.render(card, 0.2, 108, 192, tmp_path / "k.mp4")
+    with pytest.raises(FileNotFoundError, match="no-such-picture"):
+        charts.still(card, 108, 192, tmp_path / "s.png")
