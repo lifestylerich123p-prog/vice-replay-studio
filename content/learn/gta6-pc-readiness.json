@@ -197,6 +197,8 @@
    "states": "a performance-mode-before-PC sentence that could not be verified (to be cut; content/learn/cut-claims.json)"},
   {"page": "/es/guias/ps5-pro-gta-6-vale-la-pena/", "lang": "es", "source": "site/guides/ps5-pro-gta-6-vale-la-pena.json", "slug": "ps5-pro-gta-6-vale-la-pena",
    "states": "the same sentence in Spanish (to be cut)"},
+  {"page": "/guides/gta-6-questions-answered/", "lang": "en", "source": "site/guides/gta-6-questions-answered.json", "slug": "gta-6-questions-answered", "states": "'No PC version yet' in the table; 'Rockstar lists only PS5 and Xbox Series X|S' in the Switch section"},
+  {"page": "/es/guias/preguntas-gta-6/", "lang": "es", "source": "site/guides/preguntas-gta-6.json", "slug": "preguntas-gta-6", "states": "the same in Spanish ('Todavía no hay versión de PC')"},
   {"page": "Spanish FAQ block (_ES_FAQ, shown on Spanish pages)", "lang": "es", "source": "tools/site_guides.py", "symbol": "_ES_FAQ",
    "states": "'Todavía no hay versión para PC'"}
  ],
