@@ -35,6 +35,13 @@ it opens in a new tab, so the guide stays open and loads the count. Off with "do
 /es/privacidad/ say so (updated Dec 8). Our number is page views with a click, **not Amazon's click count** and never
 revenue. Tests: tests/test_affcount.py (a real-browser run that aborts every Amazon/Razer request).
 
+**Dec 27, 2026 (security review):** /privacy/ and /es/privacidad/ corrected: Razer links go through the Impact affiliate
+network; the answers search (`ask`) and the gift finder (`gift`) are counted; the three once-per-visit counts (`install`,
+`standalone`, `answer`) keep a short sessionStorage note (`vr-ev-*`, `vr-ans`) until the tab closes, never sent; the gear
+page keeps the chosen console in this browser. So the earlier statement "nothing is stored for counting except the
+opt-out flag" has not been true since Dec 6: those notes hold no identifier and exist only to count LESS.
+tests/test_csp.py fails when a counted event or an enabled merchant is missing from either privacy page.
+
 ## Inventory (what each count sends)
 Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
 blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
