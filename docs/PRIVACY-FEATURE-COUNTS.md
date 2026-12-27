@@ -42,6 +42,12 @@ page keeps the chosen console in this browser. So the earlier statement "nothing
 opt-out flag" has not been true since Dec 6: those notes hold no identifier and exist only to count LESS.
 tests/test_csp.py fails when a counted event or an enabled merchant is missing from either privacy page.
 
+**Dec 27, 2026 (owner: interactive features):** 1 count added (`next`): the next spot was opened from the "Found it? Next
+one" block on a guide (studio/guidenext.py, site/assets/vr-next.js). Assessed first: a fixed name, about the tap itself, never
+which spot, no query string, nothing stored, off with "don't count my visits"; the next spot is chosen on the device from a list
+every visitor gets the same. The block's button reuses `mark` and `uncompleted`, so those two now also come from guide pages (the
+blank page's referrer is the guide's path, as with every count). Both privacy pages say so.
+
 ## Inventory (what each count sends)
 Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
 blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
@@ -49,12 +55,13 @@ Cloudflare counter every page has. Nothing else is sent.
 
 | Count | Exact trigger | Purpose | Status |
 |---|---|---|---|
-| mark | a spot marked found (map popup or tracker) | is the tracker used? | kept |
+| mark | a spot marked found (map popup, tracker or, since Dec 27, a guide) | is the tracker used? | kept |
 | uncompleted | a found spot unmarked | do people correct mistakes? | kept |
 | filter | a layer, "hide found", "only saved", chapter or search change | are filters/search used? | kept |
 | reset | progress reset on the map | reset use (and accidental resets) | kept |
 | vehicle | a vehicle marked owned (tracker) | vehicle checklist use | kept |
 | guide | a guide link opened from a map popup | map -> guide navigation | kept |
+| next | the next spot opened from a guide's "Found it?" block; once per page view | does the block lead people on? | added Dec 27 |
 | export | a progress backup downloaded | backup use | kept |
 | import | a progress backup restored | restore use | kept |
 | route | the approximate route shown | route feature use | kept |
