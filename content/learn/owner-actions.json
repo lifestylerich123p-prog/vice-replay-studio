@@ -1425,6 +1425,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-27"
+  },
+  "pin:-e6qWUUSASM": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on -e6qWUUSASM",
+   "link": "https://studio.youtube.com/video/-e6qWUUSASM/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Tu partida de GTA 6 llegó a la PS5 nuev'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-27"
   }
  }
 }
