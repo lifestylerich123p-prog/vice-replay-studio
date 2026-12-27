@@ -1,0 +1,598 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-touchpad-hidden-numbers",
+ "title": "ASUS laptop touchpad: turn on the hidden numbers",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a laptop touchpad with a glowing number grid and a lit icon in its corner, lettering ASUS TOUCHPAD: / HIDDEN NUMBERS",
+ "short_title": "ASUS laptop touchpad: turn on the hidden numbers 🔢",
+ "short_title_options": [
+  "ASUS laptop touchpad: turn on the hidden numbers 🔢",
+  "The number pad hidden in some ASUS laptops 🔢",
+  "ASUS laptop NumberPad: how to turn it on 🔢"
+ ],
+ "short_description": "ASUS NumberPad: some ASUS laptops hide a number pad in the touchpad. Hold the icon in the top right corner of the touchpad for one second and the numbers light up.\n\n1. Look for the small icon in the touchpad's top right corner. Not every ASUS laptop has it.\n2. Hold it for one second: the numbers light up. Hold it again for one second to get the normal touchpad back.\n3. Tap a number to type it. Slide your finger more than 5 mm to move the pointer.\n4. Swipe from the top left icon to open the calculator, and again to close it.\n\nNew laptop? ASUS says to remove the transparent number sticker first. Icon there but no numbers? In the MyASUS app, set NumberPad Lock to Unlock (ASUS says that setting isn't on gaming laptops).\n\nDrawings: our own illustrations, not a real menu. Source: ASUS Support.",
+ "pinned_comment": "Does your laptop have the icon? Yes or no 👇",
+ "short_pinned_comment_es": "¿Tu laptop tiene el icono? Sí o no 👇",
+ "tags": [
+  "asus touchpad number pad",
+  "asus numberpad turn on",
+  "icon in corner of laptop touchpad",
+  "asus laptop numbers on touchpad",
+  "numberpad lock myasus"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Laptop ASUS: activa los números ocultos del touchpad 🔢",
+  "title_options": [
+   "Laptop ASUS: activa los números ocultos del touchpad 🔢",
+   "El teclado numérico oculto de algunas laptops ASUS 🔢"
+  ],
+  "description": "NumberPad de ASUS: algunas laptops ASUS esconden un teclado numérico en el touchpad. Mantén un segundo el icono de la esquina superior derecha del touchpad y se encienden los números.\n\n1. Busca el icono pequeño en la esquina superior derecha del touchpad. No todas las laptops ASUS lo tienen.\n2. Mantenlo un segundo: se encienden los números. Otra vez un segundo, y vuelve el touchpad normal.\n3. Toca un número para escribirlo. Desliza el dedo más de 5 mm para mover el puntero.\n4. Desliza desde el icono superior izquierdo para abrir la calculadora, y otra vez para cerrarla.\n\n¿Laptop nueva? ASUS pide quitar primero la calcomanía transparente con números. ¿Tiene el icono, pero no salen los números? En la app MyASUS, pon Bloqueo del teclado numérico en Desbloquear (ASUS dice que esa opción no está en las laptops para juegos).\n\nDibujos: ilustraciones propias, no un menú real. Fuente: ASUS Support.",
+  "tags": [
+   "touchpad con números asus",
+   "activar teclado numérico touchpad asus",
+   "numberpad asus",
+   "icono en el touchpad laptop",
+   "números en el panel táctil"
+  ]
+ },
+ "sources": [
+  "https://www.asus.com/us/support/faq/1038283/",
+  "https://www.asus.com/latin/support/faq/1038283/",
+  "https://www.asus.com/support/faq/1042539/",
+  "https://www.asus.com/latin/support/faq/1042539/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Holding the top right icon for one second lights up a number keypad; the same again turns it off (ASUS laptops with NumberPad)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "top right corner",
+    "one second",
+    "ASUS"
+   ],
+   "keywords_es": [
+    "esquina superior derecha",
+    "un segundo",
+    "ASUS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 to 3",
+     "quote": "Tap the NumberPad icon for one second at the top right corner of the touchpad , and an illuminated numeric keypad appears.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6696c43b432f595c",
+      "q": "f1091b2144f3",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Press the NumberPad icon for one second again to return to normal Touchpad Mode.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6696c43b432f595c",
+      "q": "dd229894d450",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 to 3 (es)",
+     "quote": "Toque el icono NumberPad durante un segundo en la esquina superior derecha del panel táctil y aparecerá un teclado numérico iluminado.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4925a06c055e7708",
+      "q": "55227e58c6d2",
+      "fetched": "2026-12-27T12:35:09Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Presione el icono NumberPad durante un segundo nuevamente para volver al modo normal del panel táctil.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4925a06c055e7708",
+      "q": "70ca9f6d27f8",
+      "fetched": "2026-12-27T12:35:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Tap a number to type it; slide a finger to move the pointer",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Tap",
+    "Slide"
+   ],
+   "keywords_es": [
+    "Toca",
+    "Desliza"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Input number: touch the number gently on the number to input it.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6696c43b432f595c",
+      "q": "b059e92b51f5",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Cursor moving: touch numberpad with one finger and slide it (more than 5mm) to move the mouse.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6696c43b432f595c",
+      "q": "3bdb0176ddc0",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Incluso cuando el NumberPad está activado, el panel táctil conserva su función de cursor.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4925a06c055e7708",
+      "q": "d29782a5aa4f",
+      "fetched": "2026-12-27T12:35:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "If the numbers don't light up, MyASUS has a NumberPad Lock setting: set it to Unlock (not on gaming laptops)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "MyASUS",
+    "NumberPad Lock"
+   ],
+   "keywords_es": [
+    "MyASUS",
+    "teclado numérico"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1042539/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "If your ASUS laptop is equipped with a touchpad that supports a numeric keypad, there will be a [NumberPad Lock] setting in MyASUS. If you can't use the numeric keypad on the touchpad, set it to",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6901f689847d50b3",
+      "q": "ccd1875fd003",
+      "fetched": "2026-12-27T12:52:57Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1042539/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "NumberPad Lock is not supported on gaming laptops.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6901f689847d50b3",
+      "q": "b46422c29e43",
+      "fetched": "2026-12-27T12:52:57Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042539/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "habrá una configuración de [Bloqueo del teclado numérico] en MyASUS. Si no puedes usar el teclado numérico en el panel táctil, configúralo en \"Desbloquear\"",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "eb4020f1873cf7c6",
+      "q": "50025c43ee77",
+      "fetched": "2026-12-27T12:47:31Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042539/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "NumberPad Lock no es compatible con portátiles para juegos.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "eb4020f1873cf7c6",
+      "q": "d9b818b781df",
+      "fetched": "2026-12-27T12:47:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Swipe from the top left icon to open the calculator; remove the transparent sticker first (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "Swipe from the top left icon towards any direction on the touchpad",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6696c43b432f595c",
+      "q": "7c74ca0b7d0a",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "There is a transparent number key sticker on the numberpad. Please remove this sticker first.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6696c43b432f595c",
+      "q": "236d6f29ff1b",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1038283/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "Deslice el dedo desde el icono superior izquierdo hacia cualquier dirección en el panel táctil",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4925a06c055e7708",
+      "q": "faade876eed0",
+      "fetched": "2026-12-27T12:35:09Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "HIDDEN NUMBERS",
+   "text": "Some ASUS laptops hide numbers in the touchpad.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ASUS TOUCHPAD:",
+     "HIDDEN NUMBERS"
+    ],
+    "pink": [
+     "HIDDEN NUMBERS"
+    ],
+    "bg": "photo:media/art/numpad-lit.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "NÚMEROS OCULTOS",
+   "text_es": "Algunas laptops de ASUS esconden números en el touchpad.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TOUCHPAD ASUS:",
+     "NÚMEROS OCULTOS"
+    ],
+    "pink": [
+     "NÚMEROS OCULTOS"
+    ],
+    "bg": "photo:media/art/numpad-lit.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   },
+   "say_es": "Algunas laptops de Ásus esconden números en el tachpad.",
+   "payoff": true
+  },
+  {
+   "headline": "TOP RIGHT CORNER",
+   "text": "Look for a small icon in its top right corner.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIND THE ICON",
+     "TOP RIGHT CORNER"
+    ],
+    "pink": [
+     "TOP RIGHT CORNER"
+    ],
+    "bg": "photo:media/art/numpad-icon.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "ARRIBA A LA DERECHA",
+   "text_es": "Busca un icono pequeño en la esquina superior derecha.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BUSCA EL ICONO",
+     "ARRIBA A LA DERECHA"
+    ],
+    "pink": [
+     "ARRIBA A LA DERECHA"
+    ],
+    "bg": "photo:media/art/numpad-icon.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HOLD AGAIN: OFF",
+   "text": "Hold it one second: numbers on. Hold it again: numbers off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOLD 1 SECOND: ON",
+     "HOLD AGAIN: OFF"
+    ],
+    "pink": [
+     "HOLD AGAIN: OFF"
+    ],
+    "bg": "photo:media/art/numpad-press.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "OTRO SEGUNDO: APAGA",
+   "text_es": "Mantenlo un segundo: se encienden los números. Otra vez, y se apagan.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UN SEGUNDO: PRENDE",
+     "OTRO SEGUNDO: APAGA"
+    ],
+    "pink": [
+     "OTRO SEGUNDO: APAGA"
+    ],
+    "bg": "photo:media/art/numpad-press.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SLIDE TO MOVE",
+   "text": "Tap to type. Slide your finger to move the pointer.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TAP TO TYPE",
+     "SLIDE TO MOVE"
+    ],
+    "pink": [
+     "SLIDE TO MOVE"
+    ],
+    "bg": "photo:media/art/numpad-slide.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "DESLIZA: MUEVES",
+   "text_es": "Toca para escribir. Desliza el dedo para mover el puntero.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TOCA: ESCRIBES",
+     "DESLIZA: MUEVES"
+    ],
+    "pink": [
+     "DESLIZA: MUEVES"
+    ],
+    "bg": "photo:media/art/numpad-slide.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MYASUS: UNLOCK",
+   "text": "Nothing lights up? In MyASUS, set NumberPad Lock to Unlock.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO NUMBERS?",
+     "MYASUS: UNLOCK"
+    ],
+    "pink": [
+     "MYASUS: UNLOCK"
+    ],
+    "bg": "photo:media/art/numpad-lock.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "MYASUS: DESBLOQUEAR",
+   "text_es": "¿No salen los números? En la app MyASUS, desbloquea el teclado numérico.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO SALEN NÚMEROS?",
+     "MYASUS: DESBLOQUEAR"
+    ],
+    "pink": [
+     "MYASUS: DESBLOQUEAR"
+    ],
+    "bg": "photo:media/art/numpad-lock.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   },
+   "say_es": "¿No salen los números? En la app Mai Ásus, desbloquea el teclado numérico."
+  },
+  {
+   "headline": "GOT THE ICON? YES OR NO",
+   "text": "Does your laptop have the icon? Yes or no?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT THE ICON?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/numpad-icon.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "SÍ O NO",
+   "text_es": "¿Tu laptop tiene ese icono? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TIENES EL ICONO?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/numpad-icon.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

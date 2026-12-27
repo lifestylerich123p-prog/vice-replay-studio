@@ -1,0 +1,369 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-keyboard-win-lock-light",
+ "title": "Windows key not working? Check this ASUS light",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of five small keyboard lights with the W one lit, and a Windows key next to a padlock, lettering ASUS KEYBOARD: W LIGHT / WINDOWS KEY LOCKED",
+ "short_title": "Windows key not working? Check this ASUS light ⌨️",
+ "short_title_options": [
+  "Windows key not working? Check this ASUS light ⌨️",
+  "ASUS keyboard W light: what it means on Windows ⌨️",
+  "Windows key locked on an ASUS keyboard? Do this ⌨️"
+ ],
+ "short_description": "Windows key not working on an ASUS keyboard? If the light marked W, or with an icon, is on, the key is locked and can't open the Start menu.\n\n1. Look at the small lights, usually on the right side of the keyboard or in its upper right corner. On ASUS's examples (ROG Strix Scope keyboards) they are 1, A, S, F and W or an icon.\n2. W light on: press Fn and the Windows key at the same time.\n3. Light off: the Windows key opens Start again.\n\nASUS says key names and places change by keyboard, so check your own model. This is only about that light: if it's off and the key still does nothing, the cause is something else. On an ASUS gaming laptop, the Windows key can also be switched off in the Armoury Crate app: look under System Configuration.\n\nDrawings: our own illustrations, not a real menu. Source: ASUS Support.",
+ "pinned_comment": "Is your W light on? Yes or no 👇",
+ "tags": [
+  "windows key not working",
+  "asus keyboard win lock light",
+  "win lock keyboard",
+  "windows key locked fn",
+  "w light on keyboard"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "sources": [
+  "https://www.asus.com/us/support/faq/1054285/",
+  "https://www.asus.com/support/faq/1015071/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: ASUS's own pages read directly in English. English only: the keyboard-lights page doesn't open in Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "On ASUS keyboards, the Win lock light (W or an icon) on means the Windows key is locked and can't open Start",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ASUS light",
+    "Windows key"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1",
+     "quote": "LED on: Win key is locked, Win key cannot call up Windows Start Menu.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "c3d5f9dabf3f",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Win lock indicator：W or icon",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "f4001f996aef",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The lights are generally on the right side of the keyboard or in its upper right corner",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "on the right"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Generally, the indicator LEDs are located on the right side of the keyboard or in the upper right corner",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "1d65999b9ea9",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Fn + the Windows key turns the lock on or off; light off means the key opens Start",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Fn",
+    "opens Start"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Press “Fn” + “Win Key” at the same time to turn the function on/off.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "8db2d837ac36",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "LED off: Win key is available, press Win key to call up Windows Start Menu.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "a13f4975f3f2",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Key names and places change by keyboard: check your model",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "by model"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Note: Different keyboard designs may have different key names or locations",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "f225d2e60674",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/us/support/faq/1054285/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Please refer to the specific model you purchased.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "82d58bcf2c2538f2",
+      "q": "8c9b05fef6df",
+      "fetched": "2026-12-27T12:38:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On ASUS gaming laptops the Windows key can also be disabled in Armoury Crate, System Configuration (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1015071/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "please check whether the Win key function is disabled in System Configuration of the Armoury Crate application.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c7d42d4cece2ed1b",
+      "q": "e7850ae01032",
+      "fetched": "2026-12-27T12:47:38Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "WINDOWS KEY LOCKED",
+   "text": "This ASUS light means the Windows key won't open Start.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ASUS KEYBOARD: W LIGHT",
+     "WINDOWS KEY LOCKED"
+    ],
+    "pink": [
+     "WINDOWS KEY LOCKED"
+    ],
+    "bg": "photo:media/art/winlock-on.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   }
+  },
+  {
+   "headline": "ON THE RIGHT",
+   "text": "Look for a W or an icon, usually on the right.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "W OR AN ICON",
+     "ON THE RIGHT"
+    ],
+    "pink": [
+     "ON THE RIGHT"
+    ],
+    "bg": "photo:media/art/winlock-lights.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   }
+  },
+  {
+   "headline": "TO UNLOCK IT",
+   "text": "Light on? The key is only locked. Press Fn and the Windows key together.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PRESS FN + WINDOWS",
+     "TO UNLOCK IT"
+    ],
+    "pink": [
+     "TO UNLOCK IT"
+    ],
+    "bg": "photo:media/art/winlock-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "START OPENS AGAIN",
+   "text": "Light off: the key opens Start again.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LIGHT OFF:",
+     "START OPENS AGAIN"
+    ],
+    "pink": [
+     "START OPENS AGAIN"
+    ],
+    "bg": "photo:media/art/winlock-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   }
+  },
+  {
+   "headline": "CHECK YOUR MODEL",
+   "text": "Key names and places change by model, so check yours.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT THE SAME?",
+     "CHECK YOUR MODEL"
+    ],
+    "pink": [
+     "CHECK YOUR MODEL"
+    ],
+    "bg": "photo:media/art/winlock-model.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   }
+  },
+  {
+   "headline": "YES OR NO",
+   "text": "Is your W light on? Yes or no?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IS YOUR W LIGHT ON?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/winlock-lights.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   }
+  }
+ ],
+ "languages": [
+  "en"
+ ]
+}

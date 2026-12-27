@@ -1,0 +1,537 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-battery-heart",
+ "title": "Heart on the battery icon in Windows 11: what it means",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a big battery on its charger with a pink heart on it, filled short of the top; lettering HEART ON BATTERY = / SMART CHARGING ON",
+ "short_title": "Heart on the battery icon in Windows 11: what it means 🔋",
+ "short_title_options": [
+  "Heart on the battery icon in Windows 11: what it means 🔋",
+  "Why your laptop stops charging before 100% 🔋",
+  "Windows 11 battery heart, explained 🔋"
+ ],
+ "short_description": "Heart on the battery icon in Windows 11: it means Smart charging is on. Your laptop may stop charging before 100%, even while plugged in. Microsoft says that is intentional and helps protect the battery.\n\nWhy: keeping a battery at 100% all the time can make it wear out faster.\n\nOnly some laptop makers turn Smart charging on, and each one does it its own way. On Microsoft's own Surface laptops it limits the charge to 80%. For other brands, check the maker's page for the number.\n\nNeed the full battery for a trip? Your laptop maker's support page explains how to turn it off. Microsoft's tip for Surface: charge to 100% several hours before you need it.\n\nIf you spend the day at a desk with the laptop plugged in, Microsoft suggests keeping it on.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support.",
+ "pinned_comment": "Do you see the heart? YES or NO 👇",
+ "short_pinned_comment_es": "¿Te sale el corazón? SÍ o NO 👇",
+ "tags": [
+  "heart on battery icon windows 11",
+  "laptop not charging to 100",
+  "smart charging windows 11",
+  "laptop stops charging at 80",
+  "battery icon heart"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Corazón en el icono de batería de Windows 11: qué es 🔋",
+  "title_options": [
+   "Corazón en el icono de batería de Windows 11: qué es 🔋",
+   "¿Tu laptop no carga al 100 %? Mira si hay un corazón 🔋"
+  ],
+  "description": "Corazón en el icono de batería de Windows 11: significa que la carga inteligente está activada. Tu laptop puede dejar de cargar antes del 100 %, aunque siga conectada. Microsoft dice que es a propósito y que ayuda a proteger la batería.\n\nPor qué: tener la batería siempre al 100 % puede desgastarla más rápido.\n\nSolo algunos fabricantes activan la carga inteligente, y cada uno lo hace a su manera. En las Surface de Microsoft limita la carga al 80 %. En otras marcas, busca el número en la página del fabricante.\n\n¿Necesitas toda la batería para un viaje? La página de soporte del fabricante explica cómo desactivarla. Consejo de Microsoft para las Surface: cárgala al 100 % varias horas antes de usarla.\n\nSi pasas el día en un escritorio con la laptop conectada, Microsoft sugiere dejarla activada.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Microsoft Support.",
+  "tags": [
+   "corazón en el icono de batería",
+   "mi laptop no carga al 100",
+   "carga inteligente windows 11",
+   "laptop deja de cargar en 80",
+   "icono de batería windows 11"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+  "https://support.microsoft.com/es-419/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+  "https://support.microsoft.com/en-us/surface/battery/smart-charging-on-surface",
+  "https://support.microsoft.com/es-419/surface/battery/smart-charging-on-surface"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "A heart on the Windows 11 battery icon means Smart charging is on",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "heart",
+    "Smart charging"
+   ],
+   "keywords_es": [
+    "corazón",
+    "carga inteligente"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 6",
+     "quote": "When Smart charging is on, you’ll see a heart on the Battery icon in the following places—on the right side of the taskbar and in Power & battery settings.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ae5b755e8b3e80b5",
+      "q": "683a3b93f8b3",
+      "fetched": "2026-12-27T12:39:55Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 6 (es)",
+     "quote": "Cuando la carga inteligente esté activada, verás un corazón en el icono de batería en los siguientes lugares: en el lado derecho de la barra de tareas",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a3f28c99215157c8",
+      "q": "a239fb3279f3",
+      "fetched": "2026-12-27T12:39:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The laptop may stop before 100% on purpose",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "on purpose"
+   ],
+   "keywords_es": [
+    "a propósito"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "In this case, the battery level may be lower than 100%. This is intentional and helps protect your battery.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ae5b755e8b3e80b5",
+      "q": "0c03fa4ea55b",
+      "fetched": "2026-12-27T12:39:55Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "En este caso, el nivel de batería puede ser inferior al 100 %. Esto es intencionado y ayuda a proteger la batería.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a3f28c99215157c8",
+      "q": "053a7ae983b1",
+      "fetched": "2026-12-27T12:39:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Always staying at 100% can wear the battery faster",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "wear"
+   ],
+   "keywords_es": [
+    "desgastarla"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Keeping the battery charged to 100% all the time can cause it to deteriorate faster.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ae5b755e8b3e80b5",
+      "q": "0ef36baa0a12",
+      "fetched": "2026-12-27T12:39:55Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Es posible que tu dispositivo no se cargue al 100 %, lo que ayuda a mantener la batería en mejor estado a largo plazo.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a3f28c99215157c8",
+      "q": "d6b94582afba",
+      "fetched": "2026-12-27T12:39:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On Microsoft Surface the limit is 80%",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Surface"
+   ],
+   "keywords_es": [
+    "Surface"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/surface/battery/smart-charging-on-surface",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "When smart charging is turned on, your battery discharges and limits its maximum charge to 80%. A heart icon will appear over the battery icon in the system tray",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1941236bcd77c424",
+      "q": "a2821af9561c",
+      "fetched": "2026-12-27T12:47:39Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/surface/battery/smart-charging-on-surface",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Cuando la carga inteligente está activada, la batería se descarga y limita su carga máxima al 80 %.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "607b6331de802360",
+      "q": "297f590250ce",
+      "fetched": "2026-12-27T12:47:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The laptop maker's page explains how to turn it off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "maker"
+   ],
+   "keywords_es": [
+    "fabricante"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "visit your device manufacturer’s website to learn how to turn it off for your device.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ae5b755e8b3e80b5",
+      "q": "029738df61c9",
+      "fetched": "2026-12-27T12:39:55Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/use-smart-charging-in-windows-2ac1b4ba-6027-410a-b80e-f6767d867002",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "visite el sitio web del fabricante de su dispositivo para saber cómo desactivarla en su dispositivo.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a3f28c99215157c8",
+      "q": "056bacad9c80",
+      "fetched": "2026-12-27T12:39:56Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SMART CHARGING ON",
+   "text": "A heart on your battery icon means Smart charging is on.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HEART ON BATTERY =",
+     "SMART CHARGING ON"
+    ],
+    "pink": [
+     "SMART CHARGING ON"
+    ],
+    "bg": "photo:media/art/batt-heart.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "CARGA INTELIGENTE",
+   "text_es": "Un corazón en la batería: la carga inteligente está activada.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CORAZÓN EN BATERÍA =",
+     "CARGA INTELIGENTE"
+    ],
+    "pink": [
+     "CARGA INTELIGENTE"
+    ],
+    "bg": "photo:media/art/batt-heart.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ON PURPOSE",
+   "text": "On Windows 11, your laptop may stop before 100, on purpose.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STOPS BEFORE 100%",
+     "ON PURPOSE"
+    ],
+    "pink": [
+     "ON PURPOSE"
+    ],
+    "bg": "photo:media/art/batt-stop.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "PUEDE NO LLEGAR AL 100 %",
+   "text_es": "Tu laptop puede dejar de cargar antes del cien por ciento, a propósito.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN WINDOWS 11:",
+     "PUEDE NO LLEGAR AL 100 %"
+    ],
+    "pink": [
+     "PUEDE NO LLEGAR AL 100 %"
+    ],
+    "bg": "photo:media/art/batt-stop.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "IT WEARS FASTER",
+   "text": "Always at 100 can wear the battery out faster.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ALWAYS AT 100%?",
+     "IT WEARS FASTER"
+    ],
+    "pink": [
+     "IT WEARS FASTER"
+    ],
+    "bg": "photo:media/art/batt-wear.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "SE DESGASTA MÁS",
+   "text_es": "Tenerla siempre al cien puede desgastarla más rápido.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIEMPRE AL 100 %?",
+     "SE DESGASTA MÁS"
+    ],
+    "pink": [
+     "SE DESGASTA MÁS"
+    ],
+    "bg": "photo:media/art/batt-wear.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LIMIT: 80%",
+   "text": "On Microsoft's Surface laptops, the limit is 80.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MICROSOFT SURFACE",
+     "LIMIT: 80%"
+    ],
+    "pink": [
+     "LIMIT: 80%"
+    ],
+    "bg": "photo:media/art/batt-eighty.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "LÍMITE: 80 %",
+   "text_es": "En las Surface de Microsoft, el límite es ochenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MICROSOFT SURFACE",
+     "LÍMITE: 80 %"
+    ],
+    "pink": [
+     "LÍMITE: 80 %"
+    ],
+    "bg": "photo:media/art/batt-eighty.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "En las Sérfis de Máicrosoft, el límite es ochenta."
+  },
+  {
+   "headline": "YOU CAN TURN IT OFF",
+   "text": "Going on a trip? The laptop maker's page shows how to turn it off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOING ON A TRIP?",
+     "YOU CAN TURN IT OFF"
+    ],
+    "pink": [
+     "YOU CAN TURN IT OFF"
+    ],
+    "bg": "photo:media/art/batt-trip.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "SE PUEDE DESACTIVAR",
+   "text_es": "¿Vas de viaje? La página del fabricante explica cómo desactivar la carga inteligente.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VAS DE VIAJE?",
+     "SE PUEDE DESACTIVAR"
+    ],
+    "pink": [
+     "SE PUEDE DESACTIVAR"
+    ],
+    "bg": "photo:media/art/batt-trip.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SEE THE HEART? YES OR NO",
+   "text": "Do you see the heart? Yes or no.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEE THE HEART?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/batt-bar.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿VES EL CORAZÓN? SÍ O NO",
+   "text_es": "¿Ves el corazón en la tuya? Sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VES EL CORAZÓN?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/batt-bar.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

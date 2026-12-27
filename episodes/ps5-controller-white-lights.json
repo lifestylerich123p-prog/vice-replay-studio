@@ -1,0 +1,524 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-controller-white-lights",
+ "title": "PS5 controller white lights: what they mean",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a controller with its small lights enlarged, three of four lit, and the number 3; lettering 3 SMALL LIGHTS / = CONTROLLER 3",
+ "short_title": "PS5 controller white lights: what they mean 🎮",
+ "short_title_options": [
+  "PS5 controller white lights: what they mean 🎮",
+  "The small lights on your PS5 controller, explained 🎮",
+  "PS5 controller lights: count them 🎮"
+ ],
+ "short_description": "PS5 controller white lights: they are the controller's number. Count the ones that are on.\n\n1 light = controller 1\n2 lights = controller 2\n3 lights = controller 3\n4 lights = controller 4\n\nPress the PS button to assign the numbers. You can use up to 4 controllers at once.\n\nPlaying a PS4 game? The big light bar glows blue, red, green or pink, by the order the controllers connected. PlayStation says that is separate from the small lights, which it calls the player indicator.\n\nBlinking while you switch the controller to another console it's paired with? Then the lights show the slot number you picked.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "How many lights are on: 1, 2, 3 or 4? 👇",
+ "short_pinned_comment_es": "¿Cuántas luces tienes encendidas: 1, 2, 3 o 4? 👇",
+ "tags": [
+  "ps5 controller lights meaning",
+  "ps5 controller white lights",
+  "ps5 controller player number",
+  "ps5 controller light colors",
+  "ps5 controller blinking"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Luces blancas del control de PS5: qué significan 🎮",
+  "title_options": [
+   "Luces blancas del control de PS5: qué significan 🎮",
+   "Las lucecitas de tu control de PS5, explicadas 🎮"
+  ],
+  "description": "Luces blancas del control de PS5: son el número del control. Cuenta las que están encendidas.\n\n1 luz = control 1\n2 luces = control 2\n3 luces = control 3\n4 luces = control 4\n\nPresiona el botón PS para asignar los números. Puedes usar hasta cuatro controles a la vez.\n\n¿Juegas un juego de PS4? La barra luminosa grande se ilumina en azul, rojo, verde o rosa, según el orden en que se conectaron los controles. PlayStation dice que eso es independiente de las lucecitas, que llama indicador de jugador.\n\n¿Parpadean al cambiar a otra consola ya emparejada? Entonces muestran el número de ranura que elegiste.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "luces control ps5",
+   "qué significan las luces del control ps5",
+   "luces blancas control ps5",
+   "número de control ps5",
+   "control ps5 parpadea"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5/",
+  "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+  "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The number of lit lights is the controller's number, up to four",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "lights",
+    "controller"
+   ],
+   "keywords_es": [
+    "lucecitas",
+    "control"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 2 and 6",
+     "quote": "Numbers are assigned in order from 1, and you can determine your controller’s number by the number of lights that turn on.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7f19a22842dd25a0",
+      "q": "6f3be7f15807",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "You can use up to 4 controllers at once.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7f19a22842dd25a0",
+      "q": "ad1739a796ba",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 2 and 6 (es)",
+     "quote": "Los números se asignan en orden a partir del 1 y puedes determinar el número de tu control por el número de luces que se encienden.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "97296e49c69ba67a",
+      "q": "0884e3795ccc",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "Puedes usar hasta cuatro controles a la vez.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "97296e49c69ba67a",
+      "q": "1de09c1c3468",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The PS button assigns the numbers",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS button"
+   ],
+   "keywords_es": [
+    "botón PS"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Press the PS button to assign numbers to your controllers.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7f19a22842dd25a0",
+      "q": "7777a1a6d1b9",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Presiona el botón PS para asignar los números a los controles.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "97296e49c69ba67a",
+      "q": "d6c2a8457c5a",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In a PS4 game the light bar is blue, red, green or pink by connection order, apart from the small lights",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS4",
+    "connection order"
+   ],
+   "keywords_es": [
+    "PS4",
+    "conexión"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "When you play a PS4 game, your controller’s light bar glows blue, red, green, or pink based on the order that the controller is connected. This is separate from the player indicator.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7f19a22842dd25a0",
+      "q": "a927f8b7398b",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Cuando juegas un juego para PS4, la barra luminosa de tu control se ilumina en azul, rojo, verde o rosa según el orden en que está conectado el control. Esto es independiente del indicador de jugador.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "97296e49c69ba67a",
+      "q": "17eebe3a6ceb",
+      "fetched": "2026-12-25T09:27:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "While switching to another paired console the lights blink the slot number",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Blinking",
+    "slot"
+   ],
+   "keywords_es": [
+    "Parpadean",
+    "ranura"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "press the PS button for 3 seconds until the player indicator on the controller blinks according to the slot number you selected.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "fc5ba7b894bc0b27",
+      "q": "f54cef7d970c",
+      "fetched": "2026-12-25T09:27:36Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/dualsense-controller-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "presiona el botón PS durante 3 segundos hasta que el indicador de jugador del control parpadee según el número de ranura que hayas seleccionado.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d188b55a2b5a171d",
+      "q": "a4f9feab3e15",
+      "fetched": "2026-12-25T09:27:36Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "= CONTROLLER 3",
+   "text": "Three small lights mean your PS5 controller is number three.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3 SMALL LIGHTS",
+     "= CONTROLLER 3"
+    ],
+    "pink": [
+     "= CONTROLLER 3"
+    ],
+    "bg": "photo:media/art/lights-three.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "3 LUCECITAS = CONTROL 3",
+   "text_es": "Tres lucecitas: tu control de PS5 es el número tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3 LUCECITAS",
+     "= CONTROL 3"
+    ],
+    "pink": [
+     "= CONTROL 3"
+    ],
+    "bg": "photo:media/art/lights-three.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "COUNT THEM 1 TO 4",
+   "text": "One light, controller one. It goes up to four.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "COUNT THEM",
+     "1 TO 4"
+    ],
+    "pink": [
+     "1 TO 4"
+    ],
+    "bg": "photo:media/art/lights-rows.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "CUÉNTALAS DEL 1 AL 4",
+   "text_es": "Una luz es el control uno, y así hasta cuatro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CUÉNTALAS",
+     "DEL 1 AL 4"
+    ],
+    "pink": [
+     "DEL 1 AL 4"
+    ],
+    "bg": "photo:media/art/lights-rows.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GIVES THE NUMBER",
+   "text": "Press the PS button to assign the numbers.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS BUTTON",
+     "GIVES THE NUMBER"
+    ],
+    "pink": [
+     "GIVES THE NUMBER"
+    ],
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "ASIGNA EL NÚMERO",
+   "text_es": "Presiona el botón PS para asignar los números.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL BOTÓN PS",
+     "ASIGNA EL NÚMERO"
+    ],
+    "pink": [
+     "ASIGNA EL NÚMERO"
+    ],
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PS4 GAME? THE BIG LIGHT",
+   "text": "In PS4 games, the big light glows blue, red, green or pink, by connection order.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS4 GAME?",
+     "THE BIG LIGHT"
+    ],
+    "pink": [
+     "THE BIG LIGHT"
+    ],
+    "bg": "photo:media/art/lights-colors.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "LA LUZ GRANDE",
+   "text_es": "En juegos de PS4, la luz grande es azul, roja, verde o rosa, por orden de conexión.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿JUEGO DE PS4?",
+     "LA LUZ GRANDE"
+    ],
+    "pink": [
+     "LA LUZ GRANDE"
+    ],
+    "bg": "photo:media/art/lights-colors.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SLOT NUMBER",
+   "text": "Blinking while you switch consoles? That's the slot that console is saved in.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SMALL ONES BLINK?",
+     "SLOT NUMBER"
+    ],
+    "pink": [
+     "SLOT NUMBER"
+    ],
+    "bg": "photo:media/art/lights-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "NÚMERO DE RANURA",
+   "text_es": "¿Parpadean al cambiar de consola? Es la ranura donde está guardada esa consola.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PARPADEAN?",
+     "NÚMERO DE RANURA"
+    ],
+    "pink": [
+     "NÚMERO DE RANURA"
+    ],
+    "bg": "photo:media/art/lights-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HOW MANY LIGHTS ARE ON?",
+   "text": "How many lights are on yours?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW MANY LIGHTS",
+     "ARE ON?"
+    ],
+    "pink": [
+     "ARE ON?"
+    ],
+    "bg": "photo:media/art/lights-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CUÁNTAS LUCES TIENES?",
+   "text_es": "¿Cuántas luces tiene encendidas el tuyo?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁNTAS LUCES",
+     "TIENES?"
+    ],
+    "pink": [
+     "TIENES?"
+    ],
+    "bg": "photo:media/art/lights-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

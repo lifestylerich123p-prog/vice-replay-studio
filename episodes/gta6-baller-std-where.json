@@ -1,0 +1,759 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-baller-std-where",
+ "title": "GTA 6 Gallivanter Baller ST-D location for Randy",
+ "first_frame": "Our lettering 'BALLER ST-D / LOOK IN SOUTHSIDE' on a Vice City picture; the official map card with the southeast corner of Southside comes second",
+ "short_title": "GTA 6 Gallivanter Baller ST-D location for Randy 🚙 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Gallivanter Baller ST-D location for Randy 🚙 #GTA6 #Shorts",
+  "GTA 6 Baller ST-D location: where to look 🚙 #GTA6 #Shorts",
+  "Where to find Randy's Baller ST-D in GTA 6 🚙 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Gallivanter Baller ST-D in GTA 6: look outside the Gallivanter dealership in Southside. It's the SUV that looks like a Range Rover, and it's on Randy's list.\n\n📍 Map Spot #73 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Get the Key Cloner first. It comes in Chapter 3.\n2. Check the SUVs parked outside. PC Gamer puts the dealership in the southeast corner of Southside, beside the highway and across from Peacock Bay.\n3. Scan the car before you take it: Randy wants the ST-D, not the normal Baller.\n\nIt isn't guaranteed to be there. Save, reload and look again, or try the mansions on Starfish Island.\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, VICE, GTABase, XboxPlay, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you find it? Yes or no 👇",
+ "short_pinned_comment_es": "¿Lo encontraste? Sí o no 👇",
+ "tags": [
+  "GTA 6 Baller ST-D",
+  "GTA 6 Gallivanter Baller ST-D location",
+  "GTA 6 Range Rover",
+  "GTA 6 Randy cars",
+  "GTA 6 Randy's Wish List",
+  "GTA 6 Southside",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el Baller ST-D en GTA 6 para Randy 🚙 #GTA6",
+  "title_options": [
+   "Dónde está el Baller ST-D en GTA 6 para Randy 🚙 #GTA6",
+   "Gallivanter Baller ST-D en GTA 6: dónde buscarlo",
+   "Baller ST-D en GTA 6: ubicación para Randy"
+  ],
+  "description": "Dónde está el Gallivanter Baller ST-D en GTA 6: búscalo afuera de la concesionaria Gallivanter, en Southside. Es la camioneta que parece una Range Rover, y está en la lista de Randy.\n\n📍 Lugar #97 de nuestra serie del mapa de GTA 6.\n\n1. Primero consigue el clonador de llaves. Llega en el capítulo 3.\n2. Revisa las camionetas estacionadas afuera. PC Gamer ubica la concesionaria en la esquina sureste de Southside, junto a la autopista y frente a Peacock Bay.\n3. Escanéalo antes de llevártelo: Randy quiere el ST-D, no el Baller normal.\n\nNo es seguro que esté ahí. Guarda, vuelve a cargar y busca otra vez, o prueba en las mansiones de Starfish Island.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PC Gamer, VICE, GTABase, XboxPlay, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Baller ST-D GTA 6",
+   "Gallivanter Baller ST-D GTA 6",
+   "dónde está el Baller ST-D en GTA 6",
+   "Range Rover GTA 6",
+   "carros de Randy GTA 6",
+   "Southside GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+  "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+  "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+  "https://xboxplay.games/gta-6/gta-6-gallivanter-baller-st-d-locations-randy-guide-77912",
+  "https://www.gtabase.com/vehicles/gta-6/baller-st-d",
+  "https://game8.co/games/GTA-6/archives/639123"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Area circle, not a pin: only PC Gamer names the exact corner. Kept apart from the pegassi-toros-southside showrooms in the northeast corner. Left out: the street name, 'you can't go in', payouts, the register price, any tracker line.",
+ "proposal_id": "dec27-slots:gta6-baller-std-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Baller ST-D can be parked outside the Gallivanter dealership in Southside",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Southside",
+    "Gallivanter dealership"
+   ],
+   "keywords_es": [
+    "Southside",
+    "concesionaria Gallivanter"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "You can find the Gallivanter Baller ST-D at the Gallivanter dealership in Southside.",
+     "quote": "You can find the Gallivanter Baller ST-D at the Gallivanter dealership in Southside.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2b31829892902313",
+      "q": "047d51565455",
+      "fetched": "2026-12-27T12:34:32Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "you can also check outside the Gallivanter showroom on El Joven Boulevard in Southside , where the vehicle has a chance of spawning",
+     "quote": "you can also check outside the Gallivanter showroom on El Joven Boulevard in Southside , where the vehicle has a chance of spawning",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "97a2837f7eec",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "It also shows up outside the Gallivanter dealership in Southside",
+     "quote": "It also shows up outside the Gallivanter dealership in Southside",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "d26906093c9b",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Randy wants the ST-D, not the normal Baller",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "wants the ST-D",
+    "normal Baller"
+   ],
+   "keywords_es": [
+    "quiere el ST-D",
+    "Baller normal"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Randy is looking for the painfully named ST-D model, not the regular Gallivanter Baller.",
+     "quote": "Randy is looking for the painfully named ST-D model, not the regular Gallivanter Baller.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2b31829892902313",
+      "q": "29361deeca12",
+      "fetched": "2026-12-27T12:34:32Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-gallivanter-baller-st-d-locations-randy-guide-77912",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Randy will not accept non- ST-D Ballers",
+     "quote": "Randy will not accept non- ST-D Ballers",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "471780f7c29ae798",
+      "q": "05c700eeeab6",
+      "fetched": "2026-12-27T12:34:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Scan it before you take it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "scan it"
+   ],
+   "keywords_es": [
+    "Escanéalo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-gallivanter-baller-st-d-locations-randy-guide-77912",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "always use the WAiNK app to check the type of car before stealing it",
+     "quote": "always use the WAiNK app to check the type of car before stealing it",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "471780f7c29ae798",
+      "q": "40f77dea9588",
+      "fetched": "2026-12-27T12:34:33Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "Scan the vehicle to confirm it’s the Gallivanter Baller ST-D.",
+     "quote": "Scan the vehicle to confirm it’s the Gallivanter Baller ST-D.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "09cb54a818be",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You need the Key Cloner, unlocked in Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Cloner",
+    "Chapter 3"
+   ],
+   "keywords_es": [
+    "clonador de llaves",
+    "capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "you need to have the Key Cloner app unlocked on your phone. You get access to this feature in Chapter 3",
+     "quote": "you need to have the Key Cloner app unlocked on your phone. You get access to this feature in Chapter 3",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "07dac213594a",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/baller-st-d",
+     "type": "guide",
+     "published": "2025-05-10",
+     "checked": "direct",
+     "supports": "The Baller ST-D is keyless, so you'll need a Key Cloner to steal it.",
+     "quote": "The Baller ST-D is keyless, so you'll need a Key Cloner to steal it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a8516f22c58e933c",
+      "q": "07ea359a2fef",
+      "fetched": "2026-12-27T12:38:12Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Randy's Wish List opens in Chapter 3",
+     "quote": "Randy's Wish List opens in Chapter 3",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "b101a6d952c1",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Not there? Save and reload",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Save and reload"
+   ],
+   "keywords_es": [
+    "Guarda y carga la partida"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "I recommend creating a manual save and reload your game to try to refresh the vehicle spawn",
+     "quote": "I recommend creating a manual save and reload your game to try to refresh the vehicle spawn",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "df2cb4b90d1f",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639123",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "If they aren't spawned yet, you can save and reload, then come back to check again.",
+     "quote": "If they aren't spawned yet, you can save and reload, then come back to check again.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "49b0a97e13ed361b",
+      "q": "4317e3f75ff2",
+      "fetched": "2026-12-27T12:40:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Starfish Island's mansions are another place to look",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Starfish Island"
+   ],
+   "keywords_es": [
+    "Starfish Island"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "The Gallivanter Baller ST-D can be found inside a mansion garage on Starfish Island in GTA 6",
+     "quote": "The Gallivanter Baller ST-D can be found inside a mansion garage on Starfish Island in GTA 6",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "6710b6bb0e81",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "the high-end homes of the Rialto Islands and Starfish Island. Payout: about $20,200",
+     "quote": "the high-end homes of the Rialto Islands and Starfish Island. Payout: about $20,200",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "2d18721798ba",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-gallivanter-baller-st-d-locations-randy-guide-77912",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Parked on the western side of Starfish Island",
+     "quote": "Parked on the western side of Starfish Island",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "471780f7c29ae798",
+      "q": "581c655b752c",
+      "fetched": "2026-12-27T12:34:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It looks like a Range Rover (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "you’ll need to track down Rockstar’s version of the Range Rover",
+     "quote": "you’ll need to track down Rockstar’s version of the Range Rover",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "beec8b052cf6",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/baller-st-d",
+     "type": "guide",
+     "published": "2025-05-10",
+     "checked": "direct",
+     "supports": "is based on a real life Fifth-generation Range Rover",
+     "quote": "is based on a real life Fifth-generation Range Rover",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a8516f22c58e933c",
+      "q": "07d178fd3fd3",
+      "fetched": "2026-12-27T12:38:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PC Gamer: southeast corner of Southside, beside the highway, across from Peacock Bay (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "It's in the southeasternmost corner of the neighborhood, right beside the highway and across from Peacock Bay.",
+     "quote": "It's in the southeasternmost corner of the neighborhood, right beside the highway and across from Peacock Bay.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2b31829892902313",
+      "q": "4ce783200ab7",
+      "fetched": "2026-12-27T12:34:32Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "BALLER ST-D",
+   "text": "Look for GTA 6's Baller ST-D in Southside.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BALLER ST-D",
+     "LOOK IN SOUTHSIDE"
+    ],
+    "pink": [
+     "LOOK IN SOUTHSIDE"
+    ],
+    "seed": 8324,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "BALLER ST-D",
+   "text_es": "En GTA 6, el Baller ST-D puede estar en Southside.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BALLER ST-D",
+     "BUSCA EN SOUTHSIDE"
+    ],
+    "pink": [
+     "BUSCA EN SOUTHSIDE"
+    ],
+    "seed": 8324,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   },
+   "say_es": "En GTA 6, el Báler ese te de puede estar en Sáuzsaid."
+  },
+  {
+   "headline": "SOUTHSIDE",
+   "text": "Check the SUVs parked outside the Gallivanter dealership.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Southside",
+    "label": "Gallivanter",
+    "n": 1,
+    "src": "PC Gamer · VICE · GTABase",
+    "dx": 0.0155,
+    "dy": 0.001,
+    "style": "area",
+    "r": 0.014,
+    "to": 0.24
+   },
+   "headline_es": "SOUTHSIDE",
+   "text_es": "Revisa las camionetas afuera de la concesionaria Gallivanter.",
+   "chart_es": {
+    "type": "map",
+    "at": "Southside",
+    "label": "Gallivanter",
+    "n": 1,
+    "src": "PC Gamer · VICE · GTABase",
+    "dx": 0.0155,
+    "dy": 0.001,
+    "style": "area",
+    "r": 0.014,
+    "to": 0.24,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Revisa las camionetas afuera de la concesionaria Gálivanter."
+  },
+  {
+   "headline": "IT MUST SAY ST-D",
+   "text": "Randy wants the ST-D. The normal Baller doesn't count.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT MUST SAY ST-D",
+     "NOT JUST BALLER"
+    ],
+    "pink": [
+     "NOT JUST BALLER"
+    ],
+    "seed": 8325,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "DEBE DECIR ST-D",
+   "text_es": "Randy quiere el ST-D. El Baller normal no cuenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DEBE DECIR ST-D",
+     "NO SOLO BALLER"
+    ],
+    "pink": [
+     "NO SOLO BALLER"
+    ],
+    "seed": 8325,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "say_es": "Randy quiere el ese te de. El Báler normal no cuenta."
+  },
+  {
+   "headline": "SCAN IT",
+   "text": "So scan it before you take it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCAN IT",
+     "BEFORE YOU TAKE IT"
+    ],
+    "pink": [
+     "BEFORE YOU TAKE IT"
+    ],
+    "seed": 8326,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "ESCANÉALO",
+   "text_es": "Escanéalo antes de llevártelo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESCANÉALO",
+     "ANTES DE LLEVÁRTELO"
+    ],
+    "pink": [
+     "ANTES DE LLEVÁRTELO"
+    ],
+    "seed": 8326,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "KEY CLONER CHAPTER 3",
+   "text": "You need the Key Cloner, from Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KEY CLONER",
+     "CHAPTER 3"
+    ],
+    "pink": [
+     "CHAPTER 3"
+    ],
+    "seed": 8327,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "CLONADOR DE LLAVES",
+   "text_es": "Necesitas el clonador de llaves, del capítulo tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CLONADOR DE LLAVES",
+     "CAPÍTULO 3"
+    ],
+    "pink": [
+     "CAPÍTULO 3"
+    ],
+    "seed": 8327,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STARFISH ISLAND",
+   "text": "Not there? Save and reload, or try Starfish Island's mansions.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Starfish Island",
+    "label": "Starfish Island",
+    "n": 2,
+    "src": "VICE · GTABase · XboxPlay",
+    "style": "area",
+    "r": 0.018,
+    "to": 0.24
+   },
+   "headline_es": "STARFISH ISLAND",
+   "text_es": "¿No está? Guarda y carga la partida, o busca en las mansiones de Starfish Island.",
+   "chart_es": {
+    "type": "map",
+    "at": "Starfish Island",
+    "label": "Starfish Island",
+    "n": 2,
+    "src": "VICE · GTABase · XboxPlay",
+    "style": "area",
+    "r": 0.018,
+    "to": 0.24,
+    "locale": "es"
+   },
+   "say_es": "¿No está? Guarda y carga la partida, o busca en las mansiones de Stárfish Áiland."
+  },
+  {
+   "headline": "DID YOU FIND IT?",
+   "text": "Did you find it? Yes or no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU FIND IT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8328,
+    "bg": "vice"
+   },
+   "headline_es": "¿LO ENCONTRASTE? SÍ O NO",
+   "text_es": "¿Lo encontraste? Sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO ENCONTRASTE?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8328,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 73,
+ "cta": "SPOT #74 NEXT: FOLLOW",
+ "spot_es": 97,
+ "cta_es": "LUGAR #98 PRONTO: SÍGUENOS"
+}

@@ -1,0 +1,546 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-caps-lock-beep",
+ "title": "Make Caps Lock beep on Windows 11",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a big Caps Lock key with a speaker playing a sound, lettering MAKE CAPS LOCK / BEEP",
+ "short_title": "Make Caps Lock beep on Windows 11 🔔",
+ "short_title_options": [
+  "Make Caps Lock beep on Windows 11 🔔",
+  "Windows 11 can beep when you press Caps Lock 🔔",
+  "Caps Lock sound on Windows 11: turn it on 🔔"
+ ],
+ "short_description": "Caps Lock sound on Windows 11: turn on Toggle keys and your PC plays a sound every time you press Caps Lock, Num Lock or Scroll Lock.\n\n1. Press Windows + U (or Start > Settings > Accessibility).\n2. Select Keyboard.\n3. Turn on Toggle keys.\n\nShortcut: hold Num Lock for five seconds to turn it on or off. Windows has settings that can switch this shortcut off or show a warning first, so if nothing happens, use the menu. No Num Lock key on your laptop? The menu works too.\n\nThe password tip is ours, not Microsoft's: if you hear the sound, look at your keyboard before you type a password.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support.",
+ "pinned_comment": "Would you turn it on? Yes or no 👇",
+ "short_pinned_comment_es": "¿Tú lo activarías? Sí o no 👇",
+ "tags": [
+  "caps lock sound windows 11",
+  "caps lock beep",
+  "toggle keys windows 11",
+  "hold num lock 5 seconds",
+  "keyboard sound caps lock"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Haz que Bloq Mayús suene en Windows 11 🔔",
+  "title_options": [
+   "Haz que Bloq Mayús suene en Windows 11 🔔",
+   "Sonido de Bloq Mayús en Windows 11: actívalo así 🔔"
+  ],
+  "description": "Sonido de Bloq Mayús en Windows 11: activa las teclas de alternancia y tu PC suena cada vez que presionas Bloq Mayús, Bloq Num o Bloq Despl.\n\n1. Presiona Windows + U (o Inicio > Configuración > Accesibilidad).\n2. Elige Teclado.\n3. Activa las teclas de alternancia.\n\nAtajo: mantén presionada Bloq Num cinco segundos para activarlo o desactivarlo. Windows tiene opciones que pueden apagar este atajo o mostrar antes una advertencia, así que si no pasa nada, usa el menú. ¿Tu laptop no tiene Bloq Num? El menú también sirve.\n\nEl consejo de la contraseña es nuestro, no de Microsoft: si oyes el sonido, mira tu teclado antes de escribir una contraseña.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Microsoft Support.",
+  "tags": [
+   "sonido bloq mayús windows 11",
+   "teclas de alternancia windows",
+   "teclado suena al presionar mayúsculas",
+   "bloq num cinco segundos",
+   "aviso de mayúsculas pc"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+  "https://support.microsoft.com/es-419/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+  "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
+  "https://support.microsoft.com/es-419/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
+  "https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-backup-settings-catalog",
+  "https://support.microsoft.com/es-419/windows/experience/backup-recovery/windows-backup-settings-catalog"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "With Toggle keys on, Windows plays a sound whenever you press Caps Lock, Num Lock or Scroll Lock",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Caps Lock",
+    "Toggle keys",
+    "beep"
+   ],
+   "keywords_es": [
+    "mayúsculas",
+    "teclas de alternancia"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 3 and 4",
+     "quote": "Turn on the Toggle keys switch to play a sound whenever you press the Caps lock, Num lock, or Scroll lock keys.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "16121f7784e96dce",
+      "q": "6d0f8f1c7b9a",
+      "fetched": "2026-12-25T17:09:47Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 3 and 4 (es)",
+     "quote": "Activa el interruptor de teclas de alternancia para reproducir un sonido cada vez que presiones las teclas Bloq Mayús, Bloq Num o Bloq Despl.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2639e154cd346594",
+      "q": "26943c4ce1c1",
+      "fetched": "2026-12-25T17:09:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The menu way: Windows + U, then Keyboard",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Windows and U",
+    "Keyboard"
+   ],
+   "keywords_es": [
+    "Teclado"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "To go to the Accessibility settings on your computer, press the Windows logo key+ U or select Start > Settings > Accessibility . Select Keyboard",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "16121f7784e96dce",
+      "q": "d0a97813d7e2",
+      "fetched": "2026-12-25T17:09:47Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/accessibility/windows/make-your-mouse-keyboard-and-other-input-devices-easier-to-use",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "presiona la tecla del logotipo de Windows + U o selecciona > Iniciar configuración > Accesibilidad . Seleccione Teclado",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2639e154cd346594",
+      "q": "217abd702c22",
+      "fetched": "2026-12-25T17:09:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Holding Num Lock for five seconds turns Toggle Keys on or off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Num Lock",
+    "five seconds"
+   ],
+   "keywords_es": [
+    "bloqueo numérico",
+    "cinco segundos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Num lock for five seconds Turn Toggle Keys on or off",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "cefc09d6ecd338ae",
+      "q": "0c3e085451ee",
+      "fetched": "2026-12-25T14:28:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/accessibility/windows/windows-keyboard-shortcuts-for-accessibility",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Bloq Num durante cinco segundos Activar o desactivar las teclas de alternancia",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "087485425b62da29",
+      "q": "d509f58f5c40",
+      "fetched": "2026-12-25T17:09:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Windows has settings to allow that shortcut and to show a warning first, so it can be off or ask",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ask you to confirm"
+   ],
+   "keywords_es": [
+    "pedirte que confirmes"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-backup-settings-catalog",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 6",
+     "quote": "Allow the shortcut key to start Toggle Keys",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "171b12ebadef0a48",
+      "q": "09ebfb5407a3",
+      "fetched": "2026-12-27T12:47:39Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-backup-settings-catalog",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 6",
+     "quote": "Show a warning message when turning on Sticky, Filter, or Toggle Keys from the keyboard",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "171b12ebadef0a48",
+      "q": "8558728f60d3",
+      "fetched": "2026-12-27T12:47:39Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/experience/backup-recovery/windows-backup-settings-catalog",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 6 (es)",
+     "quote": "Mostrar un mensaje de advertencia al activar las teclas rápidas, filtrar o alternar teclas desde el teclado",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "45673b4d82d110cc",
+      "q": "2ae559e7baff",
+      "fetched": "2026-12-27T12:47:40Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "MAKE CAPS LOCK BEEP",
+   "text": "Windows can beep every time you press Caps Lock.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MAKE CAPS LOCK",
+     "BEEP"
+    ],
+    "pink": [
+     "BEEP"
+    ],
+    "bg": "photo:media/art/caps-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "QUE BLOQ MAYÚS SUENE",
+   "text_es": "Windows puede sonar cada vez que bloqueas las mayúsculas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "QUE BLOQ MAYÚS",
+     "SUENE"
+    ],
+    "pink": [
+     "SUENE"
+    ],
+    "bg": "photo:media/art/caps-ask-es.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Uíndous puede sonar cada vez que bloqueas las mayúsculas.",
+   "payoff": true
+  },
+  {
+   "headline": "OPEN KEYBOARD",
+   "text": "Press Windows and U, then open Keyboard.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + U",
+     "OPEN KEYBOARD"
+    ],
+    "pink": [
+     "OPEN KEYBOARD"
+    ],
+    "bg": "photo:media/art/caps-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "WINDOWS + U ABRE TECLADO",
+   "text_es": "Presiona Windows y la letra U, y abre Teclado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS + U",
+     "ABRE TECLADO"
+    ],
+    "pink": [
+     "ABRE TECLADO"
+    ],
+    "bg": "photo:media/art/caps-keys.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Presiona Uíndous y la letra u, y abre Teclado."
+  },
+  {
+   "headline": "TOGGLE KEYS ON",
+   "text": "Turn on Toggle keys.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TOGGLE KEYS",
+     "ON"
+    ],
+    "pink": [
+     "ON"
+    ],
+    "bg": "photo:media/art/caps-switch.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ACTÍVALAS",
+   "text_es": "Activa las teclas de alternancia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TECLAS DE ALTERNANCIA",
+     "ACTÍVALAS"
+    ],
+    "pink": [
+     "ACTÍVALAS"
+    ],
+    "bg": "photo:media/art/caps-switch.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOU TYPE A PASSWORD",
+   "text": "Now you hear it before typing a password in capitals.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HEAR IT BEFORE",
+     "YOU TYPE A PASSWORD"
+    ],
+    "pink": [
+     "YOU TYPE A PASSWORD"
+    ],
+    "bg": "photo:media/art/caps-pass.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "DE TU CONTRASEÑA",
+   "text_es": "Así lo escuchas antes de escribir una contraseña en mayúsculas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESCÚCHALO ANTES",
+     "DE TU CONTRASEÑA"
+    ],
+    "pink": [
+     "DE TU CONTRASEÑA"
+    ],
+    "bg": "photo:media/art/caps-pass.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HOLD 5 SECONDS",
+   "text": "Shortcut: hold Num Lock for five seconds.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SHORTCUT: NUM LOCK",
+     "HOLD 5 SECONDS"
+    ],
+    "pink": [
+     "HOLD 5 SECONDS"
+    ],
+    "bg": "photo:media/art/caps-hold.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "5 SEGUNDOS",
+   "text_es": "Atajo: deja presionada la tecla de bloqueo numérico cinco segundos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ATAJO: BLOQ NUM",
+     "5 SEGUNDOS"
+    ],
+    "pink": [
+     "5 SEGUNDOS"
+    ],
+    "bg": "photo:media/art/caps-hold-es.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOTHING? USE THE MENU",
+   "text": "Windows may ask you to confirm. Nothing happens? Use the menu.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS MAY ASK",
+     "NOTHING? USE THE MENU"
+    ],
+    "pink": [
+     "NOTHING? USE THE MENU"
+    ],
+    "bg": "photo:media/art/caps-confirm.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "¿NADA? USA EL MENÚ",
+   "text_es": "Windows puede pedirte que confirmes. ¿No pasa nada? Usa el menú.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS PUEDE PREGUNTAR",
+     "¿NADA? USA EL MENÚ"
+    ],
+    "pink": [
+     "¿NADA? USA EL MENÚ"
+    ],
+    "bg": "photo:media/art/caps-confirm.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Uíndous puede pedirte que confirmes. ¿No pasa nada? Usa el menú."
+  },
+  {
+   "headline": "YES OR NO",
+   "text": "Would you turn it on? Yes or no?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WOULD YOU USE IT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/caps-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿LO ACTIVARÍAS? SÍ O NO",
+   "text_es": "¿Tú lo activarías? ¿Sí o no?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO ACTIVARÍAS?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/caps-ask-es.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

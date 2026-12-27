@@ -1,0 +1,851 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-furry-where",
+ "title": "GTA 6 furry location: where to find him",
+ "first_frame": "Our lettering 'FIND THE FURRY / CROSSTOWN, AT NIGHT' on the official map with the Crosstown and Bayside area marked",
+ "short_title": "GTA 6 furry location: where to find him 🦊 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 furry location: where to find him 🦊 #GTA6 #Shorts",
+  "Where to find the furry in GTA 6 🦊 #GTA6 #Shorts",
+  "GTA 6 furry location and reward 🦊 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 furry location: most guides send you to Crosstown, in Vice City. Drive around Mirimar Drive (GTABase writes it Miramar), opposite your Chapter 3 apartment. Game8 lists him in Bayside, right next door, so check both.\n\n📍 Map Spot #64 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Go between about 9 PM and 4 AM. Most guides say from Chapter 3.\n2. It's random and has no map marker, so come back another night if he isn't there.\n3. Be in a vehicle. When you see a man in a fox costume surrounded by police, stop only when you're ready: hold Up on the D-pad and choose Offer Ride. If you stop and wait too long, the job is gone for good.\n4. Drive into the parking garage he sends you to. That clears your wanted level.\n5. Take the van to the hideout and pick your reward: the Furry DW-9, which guides say you can't get anywhere else, or cash, up to $15,000.\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, Dexerto, XboxPlay, Game8, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Cash or the unique gun? 👇",
+ "short_pinned_comment_es": "¿Dinero o el arma única? 👇",
+ "tags": [
+  "GTA 6 furry location",
+  "GTA 6 where is the furry",
+  "GTA 6 furry",
+  "GTA 6 No Paws Clause",
+  "GTA 6 Furry DW-9",
+  "GTA 6 Crosstown",
+  "GTA 6 easter eggs",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde encontrar al furro en GTA 6 🦊 #GTA6",
+  "title_options": [
+   "Dónde encontrar al furro en GTA 6 🦊 #GTA6",
+   "Furro en GTA 6: ubicación y recompensa",
+   "GTA 6: dónde sale el furro y a qué hora"
+  ],
+  "description": "Dónde encontrar al furro en GTA 6: la mayoría de las guías te manda a Crosstown, en Vice City. Da vueltas por Mirimar Drive (GTABase la escribe Miramar), frente a tu apartamento del capítulo 3. Game8 lo pone en Bayside, justo al lado, así que revisa las dos zonas.\n\n📍 Lugar #86 de nuestra serie del mapa de GTA 6.\n\n1. Ve entre las 9 de la noche y las 4 de la mañana. La mayoría dice que desde el capítulo 3.\n2. Sale al azar y no tiene marcador en el mapa: si no está, vuelve otra noche.\n3. Ve en un vehículo. Cuando veas a un hombre disfrazado de zorro rodeado de policías, frena solo si estás listo: mantén arriba en la cruceta y elige ofrecerle llevarlo (en inglés: Offer Ride). Si te detienes y tardas demasiado, pierdes la misión para siempre.\n4. Entra al estacionamiento que te indica: así se borra tu nivel de búsqueda.\n5. Lleva la camioneta al escondite y elige: la Furry DW-9, que según las guías no se consigue en otro lugar, o dinero, hasta 15,000 dólares.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, Dexerto, XboxPlay, Game8, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "furro GTA 6",
+   "dónde está el furro en GTA 6",
+   "furry GTA 6",
+   "Furry DW-9 GTA 6",
+   "Crosstown GTA 6",
+   "secretos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+  "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/no-paws-clause/",
+  "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+  "https://game8.co/games/GTA-6/archives/640192",
+  "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough/"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Area card on purpose: random encounter, guides disagree between Crosstown and Bayside. Left out: the adult-club landmark, what the police do, 'lose the police' (the garage does it), any tip about harming the group, the gun as 'default' reward.",
+ "proposal_id": "dec27-slots:gta6-furry-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The furry encounter shows up at night around Mirimar Drive in Crosstown, opposite the Chapter 3 apartment",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Crosstown",
+    "Chapter 3 apartment"
+   ],
+   "keywords_es": [
+    "Crosstown",
+    "apartamento del capítulo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "drive around Miramar Drive in Crosstown",
+     "quote": "drive around Miramar Drive in Crosstown",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "c689d48f8197",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/no-paws-clause/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Mirimar Drive, Crosstown, opposite the Chapter 3 apartment, Vice-Dale County",
+     "quote": "Mirimar Drive, Crosstown, opposite the Chapter 3 apartment, Vice-Dale County",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "12426b5893c869ce",
+      "q": "fd9b5c67c620",
+      "fetched": "2026-12-27T12:34:26Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "This is opposite your Chapter 3 apartment",
+     "quote": "This is opposite your Chapter 3 apartment",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "585f0e91723b1580",
+      "q": "e7138d770839",
+      "fetched": "2026-12-25T17:09:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It has also been found in Bayside, next door",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bayside"
+   ],
+   "keywords_es": [
+    "Bayside"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640192",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "at night in Bayside, Vice City",
+     "quote": "at night in Bayside, Vice City",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c9845af160d1a57c",
+      "q": "b630b6a1763b",
+      "fetched": "2026-12-27T12:44:52Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "you should drive down the road running along the water in Bayside starting around 9 pm",
+     "quote": "you should drive down the road running along the water in Bayside starting around 9 pm",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6c592fa9fceb3f57",
+      "q": "852a0f7f5b95",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Some players have also found it in Bayside",
+     "quote": "Some players have also found it in Bayside",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "ebdcf199e989",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is random and happens at night, from about 9 PM to 4 AM",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "nine PM and four AM",
+    "9 PM and 4 AM",
+    "random"
+   ],
+   "keywords_es": [
+    "nueve de la noche",
+    "al azar",
+    "9 de la noche"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "between about 9 PM and 4 AM",
+     "quote": "between about 9 PM and 4 AM",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "25c3c6534aee",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/cults-and-weirdos/no-paws-clause/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Night (9pm to 4am)",
+     "quote": "Night (9pm to 4am)",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "12426b5893c869ce",
+      "q": "6055b3d35cee",
+      "fetched": "2026-12-27T12:34:26Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "entirely random",
+     "quote": "entirely random",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "585f0e91723b1580",
+      "q": "dfbf7e746ff6",
+      "fetched": "2026-12-25T17:09:26Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "unlike other missions this doesn’t have a map marker",
+     "quote": "unlike other missions this doesn’t have a map marker",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6c592fa9fceb3f57",
+      "q": "aafedc58a843",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "From a vehicle, hold Up on the D-pad and choose Offer Ride",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Offer Ride"
+   ],
+   "keywords_es": [
+    "ofrécele llevarlo",
+    "ofrecerle llevarlo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "hold Up on the D-pad and choose Offer Ride",
+     "quote": "hold Up on the D-pad and choose Offer Ride",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "258980f1dc08",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640192",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Make sure you're in a vehicle and approach the Fox, hold the Up D-pad and choose Offer Ride",
+     "quote": "Make sure you're in a vehicle and approach the Fox, hold the Up D-pad and choose Offer Ride",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c9845af160d1a57c",
+      "q": "c862215fe176",
+      "fetched": "2026-12-27T12:44:52Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "press and hold Up on the D-Pad",
+     "quote": "press and hold Up on the D-Pad",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "585f0e91723b1580",
+      "q": "2981e7a3a233",
+      "fetched": "2026-12-25T17:09:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "If you stop and wait too long without offering the ride, the job is lost for good",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "only when you're ready",
+    "wait too long"
+   ],
+   "keywords_es": [
+    "solo si estás listo",
+    "tardas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "if you stand around too long without offering a ride, which permanently fails the mission",
+     "quote": "if you stand around too long without offering a ride, which permanently fails the mission",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6c592fa9fceb3f57",
+      "q": "c4728011e1bd",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "and the mission is gone",
+     "quote": "and the mission is gone",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "2cb92a7061ed",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "you will forever lose access to this mission",
+     "quote": "you will forever lose access to this mission",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "585f0e91723b1580",
+      "q": "d36274bff5b8",
+      "fetched": "2026-12-25T17:09:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Driving into the garage he sends you to clears the wanted level",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "clear your stars",
+    "clears your wanted level"
+   ],
+   "keywords_es": [
+    "se van tus estrellas",
+    "nivel de búsqueda"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Driving into the garage clears your wanted level",
+     "quote": "Driving into the garage clears your wanted level",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "3be4fce62e8b",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "entering the highlighted garage itself removes your wanted status",
+     "quote": "entering the highlighted garage itself removes your wanted status",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "585f0e91723b1580",
+      "q": "a5ef0641419c",
+      "fetched": "2026-12-25T17:09:26Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640192",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "You don't need to escape the police on your own",
+     "quote": "You don't need to escape the police on your own",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c9845af160d1a57c",
+      "q": "8b47f1f1f23d",
+      "fetched": "2026-12-27T12:44:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The reward is a choice: cash, up to $15,000, or the one-of-a-kind Furry DW-9",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "one-of-a-kind gun",
+    "cash"
+   ],
+   "keywords_es": [
+    "arma única",
+    "dinero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-no-paws-clause-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "Furry DW-9 weapon variant OR up to $15,000 dependent on when the mission is done",
+     "quote": "Furry DW-9 weapon variant OR up to $15,000 dependent on when the mission is done",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6c592fa9fceb3f57",
+      "q": "21546d0d5760",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "It's a one-of-a-kind weapon you can't get anywhere else",
+     "quote": "It's a one-of-a-kind weapon you can't get anywhere else",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "2b9e4ff53377",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640192",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Chase will then give you a choice between 15,000 Cash or a unique furry-themed SMG as a reward",
+     "quote": "Chase will then give you a choice between 15,000 Cash or a unique furry-themed SMG as a reward",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c9845af160d1a57c",
+      "q": "67926d83f132",
+      "fetched": "2026-12-27T12:44:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Police surround the man you are looking for",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "police around him"
+   ],
+   "keywords_es": [
+    "rodeado de policías"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/no-paws-clause",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "You'll see the police surrounding a man in a fox costume",
+     "quote": "You'll see the police surrounding a man in a fox costume",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c9407c9a0377db85",
+      "q": "3528df51be57",
+      "fetched": "2026-12-25T17:09:25Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-where-to-find-the-furries-furry-dw-9-location-77540",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "encircled by police",
+     "quote": "encircled by police",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "585f0e91723b1580",
+      "q": "0f521ff5bc6b",
+      "fetched": "2026-12-25T17:09:26Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FIND THE FURRY",
+   "text": "Look for the GTA 6 furry in Crosstown at night.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIND THE FURRY",
+     "CROSSTOWN, AT NIGHT"
+    ],
+    "pink": [
+     "CROSSTOWN, AT NIGHT"
+    ],
+    "seed": 8101
+   },
+   "headline_es": "EL FURRO DE GTA 6",
+   "text_es": "El furro de GTA 6 aparece de noche en Crosstown.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL FURRO DE GTA 6",
+     "CROSSTOWN, DE NOCHE"
+    ],
+    "pink": [
+     "CROSSTOWN, DE NOCHE"
+    ],
+    "seed": 8101,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CROSSTOWN + BAYSIDE",
+   "text": "Drive around your Chapter 3 apartment, and Bayside next door.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Crosstown",
+    "label": "Around here, random",
+    "n": 1,
+    "src": "GTABase · PowerPyx · Game8",
+    "dx": 0.0137,
+    "dy": -0.0121,
+    "style": "area",
+    "r": 0.03,
+    "to": 0.3
+   },
+   "headline_es": "CROSSTOWN Y BAYSIDE",
+   "text_es": "Busca cerca de tu apartamento del capítulo tres y en Bayside, al lado.",
+   "chart_es": {
+    "type": "map",
+    "at": "Crosstown",
+    "label": "Por esta zona, al azar",
+    "n": 1,
+    "src": "GTABase · PowerPyx · Game8",
+    "dx": 0.0137,
+    "dy": -0.0121,
+    "style": "area",
+    "r": 0.03,
+    "to": 0.3,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Busca cerca de tu apartamento del capítulo tres y en Béisaid, al lado."
+  },
+  {
+   "headline": "9 PM TO 4 AM IT'S RANDOM",
+   "text": "He's random, with police around him, between nine PM and four AM.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "9 PM TO 4 AM",
+     "IT'S RANDOM"
+    ],
+    "pink": [
+     "IT'S RANDOM"
+    ],
+    "seed": 8102,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "DE 9 PM A 4 AM",
+   "text_es": "Sale al azar, rodeado de policías, de nueve de la noche a cuatro de la mañana.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DE 9 PM A 4 AM",
+     "SALE AL AZAR"
+    ],
+    "pink": [
+     "SALE AL AZAR"
+    ],
+    "seed": 8102,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OFFER RIDE",
+   "text": "Stop only when you're ready: hold Up and choose Offer Ride.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OFFER RIDE",
+     "HOLD UP ON THE D-PAD"
+    ],
+    "pink": [
+     "HOLD UP ON THE D-PAD"
+    ],
+    "seed": 8103,
+    "sub": "wait too long and the job is gone",
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "OFRÉCELE LLEVARLO",
+   "text_es": "Frena solo si estás listo: mantén arriba en la cruceta y ofrécele llevarlo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "OFRÉCELE LLEVARLO",
+     "MANTÉN ARRIBA"
+    ],
+    "pink": [
+     "MANTÉN ARRIBA"
+    ],
+    "seed": 8103,
+    "sub": "si tardas mucho, pierdes la misión",
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HIS GARAGE",
+   "text": "Drive into the garage he picks to clear your stars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIS GARAGE",
+     "CLEARS YOUR STARS"
+    ],
+    "pink": [
+     "CLEARS YOUR STARS"
+    ],
+    "seed": 8104,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "ENTRA A SU GARAJE",
+   "text_es": "Entra al garaje que te indica y se van tus estrellas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRA A SU GARAJE",
+     "Y ADIÓS ESTRELLAS"
+    ],
+    "pink": [
+     "Y ADIÓS ESTRELLAS"
+    ],
+    "seed": 8104,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CASH OR THE UNIQUE GUN?",
+   "text": "Your reward: cash, or a one-of-a-kind gun?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CASH OR",
+     "THE UNIQUE GUN?"
+    ],
+    "pink": [
+     "THE UNIQUE GUN?"
+    ],
+    "seed": 8105,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg"
+   },
+   "headline_es": "¿DINERO O EL ARMA ÚNICA?",
+   "text_es": "Al final eliges: dinero o un arma única. ¿Qué prefieres?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DINERO",
+     "O EL ARMA ÚNICA?"
+    ],
+    "pink": [
+     "O EL ARMA ÚNICA?"
+    ],
+    "seed": 8105,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 64,
+ "cta": "SPOT #65 NEXT: FOLLOW",
+ "spot_es": 86,
+ "cta_es": "LUGAR #87 PRONTO: SÍGUENOS"
+}

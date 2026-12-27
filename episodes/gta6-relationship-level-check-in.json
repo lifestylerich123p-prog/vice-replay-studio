@@ -1,0 +1,590 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-relationship-level-check-in",
+ "title": "GTA 6 relationship level: how to check and raise it",
+ "first_frame": "Our lettering 'RELATIONSHIP LEVEL / HOLD D-PAD RIGHT' on a GTA 6 picture",
+ "short_title": "GTA 6 relationship level: how to check and raise it #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 relationship level: how to check and raise it #GTA6 #Shorts",
+  "How to increase relationship level in GTA 6 #GTA6 #Shorts",
+  "GTA 6 Hot Together: check your level #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 relationship level: hold Right on the D-pad to see it. The top level is Hot Together (4 out of 4).\n\nTo raise it:\n1. Apart? Text or call your partner, and answer when they write. Long periods apart lower the level.\n2. Together? Walk next to your partner and hold R2 (PS5) or RT (Xbox) when the prompt appears to hold hands.\n3. For affection, hold L2 on your partner and press Square. On Xbox: LT, then X.\n4. Switch characters and do the same as the other one. Jason and Lucia both have to put in effort.\n\nThis works once you can play as both characters. XboxPlay says there is also a Check In option in the menu you open by holding Right on the D-pad.\n\nSources: VICE, Gamertweak, GamesRadar+, Shacknews, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "What's your level, out of 4? 👇",
+ "tags": [
+  "GTA 6 relationship level",
+  "GTA 6 Hot Together",
+  "how to increase relationship GTA 6",
+  "Jason and Lucia relationship",
+  "GTA 6 tips",
+  "GTA 6 controls",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en"
+ ],
+ "sources": [
+  "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+  "https://gamertweak.com/all-relationship-levels-gta-6-romance-guide/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/",
+  "https://www.shacknews.com/article/151424/jason-lucia-relationship-exlained-gta6",
+  "https://xboxplay.games/gta-6/gta-6-how-to-stop-relationship-decay-lock-hot-together-77908"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. English only: gta6-relacion-jason-lucia-es already covers this in Spanish. Left out: the 15 seconds (VICE only), minutes before it drops (XboxPlay only), the second level's name (guides differ), breakups, endings and the trophy.",
+ "proposal_id": "dec27-slots:gta6-relationship-level-check-in",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Hold Right on the D-pad to see the relationship level, out of 4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "D-pad right",
+    "relationship level",
+    "out of four"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Hold Right on the D-pad to open the Partner Menu and check your current relationship level.",
+     "quote": "Hold Right on the D-pad to open the Partner Menu and check your current relationship level.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "69a00619c58fe269",
+      "q": "3db03d25156e",
+      "fetched": "2026-12-26T18:16:49Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/all-relationship-levels-gta-6-romance-guide/",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Hold Right on the D-pad to bring up the relationship indicator during gameplay.",
+     "quote": "Hold Right on the D-pad to bring up the relationship indicator during gameplay.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "0eae3107ce22e31a",
+      "q": "e2b3735bdbf4",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "relationship status at any time by holding right on the d-pad",
+     "quote": "relationship status at any time by holding right on the d-pad",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1660c755c2236c7a",
+      "q": "0af29094169a",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/all-relationship-levels-gta-6-romance-guide/",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "with the level ranging from (0/4) to (4/4)",
+     "quote": "with the level ranging from (0/4) to (4/4)",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "0eae3107ce22e31a",
+      "q": "2e1b10f1347f",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Hot Together is the highest relationship level at 4/4",
+     "quote": "Hot Together is the highest relationship level at 4/4",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "69a00619c58fe269",
+      "q": "963a665a2e79",
+      "fetched": "2026-12-26T18:16:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Jason and Lucia both have to contribute",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "both have to put in effort",
+    "as the other one"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Jason and Lucia both need to put effort into the relationship.",
+     "quote": "Jason and Lucia both need to put effort into the relationship.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "69a00619c58fe269",
+      "q": "6f38ea4cd754",
+      "fetched": "2026-12-26T18:16:49Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151424/jason-lucia-relationship-exlained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Just be sure to play as both characters, since both must contribute to reach and maintain the Hot Together level.",
+     "quote": "Just be sure to play as both characters, since both must contribute to reach and maintain the Hot Together level.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6786e5f2b1d7a6c7",
+      "q": "560694362f82",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "both Jason and Lucia need to contribute to it.",
+     "quote": "both Jason and Lucia need to contribute to it.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1660c755c2236c7a",
+      "q": "2f4703745878",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Texting and calling your partner while apart helps; long periods apart lower the level",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Text or call"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151424/jason-lucia-relationship-exlained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Texting and calling each other",
+     "quote": "Texting and calling each other",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6786e5f2b1d7a6c7",
+      "q": "9d4f963ed489",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "Check in on your partner by messaging them on WhatUp.",
+     "quote": "Check in on your partner by messaging them on WhatUp.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1660c755c2236c7a",
+      "q": "1ba8983712f0",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "When Jason and Lucia are apart, answer their texts and calls.",
+     "quote": "When Jason and Lucia are apart, answer their texts and calls.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "69a00619c58fe269",
+      "q": "f77c0e8b5db8",
+      "fetched": "2026-12-26T18:16:49Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/all-relationship-levels-gta-6-romance-guide/",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Spending long periods apart without checking in.",
+     "quote": "Spending long periods apart without checking in.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "0eae3107ce22e31a",
+      "q": "285bd8101de1",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "Spending lots of time apart",
+     "quote": "Spending lots of time apart",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1660c755c2236c7a",
+      "q": "e21753656c1a",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold R2 or RT next to your partner to hold hands",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "R2, or RT",
+    "hold hands"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-relationship-status-romance/",
+     "type": "guide",
+     "published": "2026-12-21",
+     "checked": "direct",
+     "supports": "Hold R2 while next to your partner to hold their hand.",
+     "quote": "Hold R2 while next to your partner to hold their hand.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1660c755c2236c7a",
+      "q": "fcf56278ae9d",
+      "fetched": "2026-12-27T12:36:45Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Walk next to your partner, hold R2 when the prompt appears",
+     "quote": "Walk next to your partner, hold R2 when the prompt appears",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "69a00619c58fe269",
+      "q": "14c6594518bd",
+      "fetched": "2026-12-26T18:16:49Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151424/jason-lucia-relationship-exlained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "holding hands in public when the opportunity presents (R2 or Right Trigger)",
+     "quote": "holding hands in public when the opportunity presents (R2 or Right Trigger)",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6786e5f2b1d7a6c7",
+      "q": "f922289d7f48",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Affection: hold L2 on your partner and press Square; LT and X on Xbox",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "L2 on your partner",
+    "LT and X"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-get-hot-together-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Hold L2 to highlight Jason or Lucia, then press Square when the Affection prompt is available.",
+     "quote": "Hold L2 to highlight Jason or Lucia, then press Square when the Affection prompt is available.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "69a00619c58fe269",
+      "q": "aff2efb3f00b",
+      "fetched": "2026-12-26T18:16:49Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151424/jason-lucia-relationship-exlained-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "showing affection now and then (L2 or Left Trigger + Square or X)",
+     "quote": "showing affection now and then (L2 or Left Trigger + Square or X)",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6786e5f2b1d7a6c7",
+      "q": "a00eadc9f58e",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "XboxPlay: a Check In option opens from holding D-pad Right (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-stop-relationship-decay-lock-hot-together-77908",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "pressing and holding the Right button on the D-pad and choosing the ‘Check In’ option",
+     "quote": "pressing and holding the Right button on the D-pad and choosing the ‘Check In’ option",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "579e2621f4acc262",
+      "q": "20fe27cc6db0",
+      "fetched": "2026-12-27T12:35:08Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "RELATIONSHIP LEVEL",
+   "text": "Hold D-pad right in GTA 6 for your relationship level.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RELATIONSHIP LEVEL",
+     "HOLD D-PAD RIGHT"
+    ],
+    "pink": [
+     "HOLD D-PAD RIGHT"
+    ],
+    "seed": 8526,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   }
+  },
+  {
+   "headline": "BOTH COUNT JASON + LUCIA",
+   "text": "Jason and Lucia both have to put in effort.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BOTH COUNT",
+     "JASON + LUCIA"
+    ],
+    "pink": [
+     "JASON + LUCIA"
+    ],
+    "seed": 8527,
+    "src": "VICE · GamesRadar · Shacknews"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Apart? Text or call your partner.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Apart? Text or call",
+    "sub": "answer when your partner writes",
+    "seed": 8528,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Together? Hold R2, or RT, to hold hands.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Together? Hold hands",
+    "sub": "PS5: hold R2 · Xbox: hold RT",
+    "seed": 8529,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "For affection, hold L2 on your partner and press Square. On Xbox, LT and X.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Affection: face partner",
+    "sub": "PS5: hold L2 + Square · Xbox: LT + X",
+    "seed": 8530,
+    "bg": "photo:media/official/vice-city-15.jpg"
+   }
+  },
+  {
+   "headline": "NOW SWITCH",
+   "text": "Then switch, and do the same as the other one.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOW SWITCH",
+     "AND DO THE SAME"
+    ],
+    "pink": [
+     "AND DO THE SAME"
+    ],
+    "seed": 8531
+   },
+   "result": true
+  },
+  {
+   "headline": "YOUR LEVEL OUT OF 4?",
+   "text": "What's your level, out of four?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR LEVEL",
+     "OUT OF 4?"
+    ],
+    "pink": [
+     "OUT OF 4?"
+    ],
+    "seed": 8532,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

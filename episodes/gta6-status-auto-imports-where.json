@@ -1,0 +1,833 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-status-auto-imports-where",
+ "title": "GTA 6 Windsor Drop and Ascot Paragon location",
+ "first_frame": "Our lettering '2 RANDY CARS / 1 DEALERSHIP' on a Vice City picture; the official map card with the Bayside pin (the same spot as our Itali RSX Short) comes second",
+ "short_title": "GTA 6 Windsor Drop and Ascot Paragon location 🔑 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Windsor Drop and Ascot Paragon location 🔑 #GTA6 #Shorts",
+  "GTA 6 Ascot Paragon location: one stop, two cars 🔑 #GTA6 #Shorts",
+  "GTA 6 Randy cars: two in one dealership 🔑 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find the Windsor Drop and the Ascot Paragon in GTA 6: both can be inside Status Auto Imports, the dealership in western Bayside. Both are on Randy's list.\n\n📍 Map Spot #75 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Get the Key Cloner first. It comes in Chapter 3, with the mission that starts Randy's list.\n2. Look inside the dealership for the two cars. You can't buy them, you have to take them.\n3. Drive fast to Randy: the cars on his list usually have Advanced Trackers.\n\nThey aren't guaranteed: Game8 says vehicle spawns are random, so save, reload and check again. PowerPyx and GTABase also list a Buckingham Jubilee and Benefactor Dubstas at this dealership.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, Game8, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which one first, Windsor or Paragon? 👇",
+ "short_pinned_comment_es": "¿Cuál primero, el Windsor o el Paragon? 👇",
+ "tags": [
+  "GTA 6 Windsor Drop location",
+  "GTA 6 Ascot Paragon location",
+  "GTA 6 Randy cars",
+  "GTA 6 Status Auto Imports",
+  "GTA 6 Randy's Wish List",
+  "GTA 6 Bayside",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde están el Windsor Drop y el Paragon en GTA 6 🔑 #GTA6",
+  "title_options": [
+   "Dónde están el Windsor Drop y el Paragon en GTA 6 🔑 #GTA6",
+   "Ascot Paragon en GTA 6: dónde encontrarlo",
+   "Carros de Randy en GTA 6: dos en un solo lugar"
+  ],
+  "description": "Dónde están el Windsor Drop y el Ascot Paragon en GTA 6: los dos pueden estar dentro de Status Auto Imports, la concesionaria del oeste de Bayside. Los dos son de la lista de Randy.\n\n📍 Lugar #98 de nuestra serie del mapa de GTA 6.\n\n1. Primero consigue el clonador de llaves. Llega en el capítulo 3, con la misión que abre la lista de Randy.\n2. Busca los dos carros dentro de la concesionaria. No se pueden comprar: hay que llevárselos.\n3. Maneja rápido hasta el local de Randy: los carros de su lista normalmente tienen rastreador avanzado.\n\nNo es seguro que estén: Game8 dice que los vehículos aparecen al azar, así que guarda, vuelve a cargar y revisa otra vez. PowerPyx y GTABase también ponen un Buckingham Jubilee y varios Benefactor Dubsta en esta concesionaria.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, Game8, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Windsor Drop GTA 6",
+   "Ascot Paragon GTA 6",
+   "carros de Randy GTA 6",
+   "Status Auto Imports GTA 6",
+   "dónde está el Ascot Paragon en GTA 6",
+   "Bayside GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+  "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+  "https://game8.co/games/GTA-6/archives/639123",
+  "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+  "https://game8.co/games/GTA-6/archives/639287",
+  "https://www.gtabase.com/vehicles/gta-6/windsor-drop",
+  "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Rebuilt around two cars, as the checker asked. Left out: payouts (guides disagree), 'always', the spot inside the showroom, driving through the wall. Same pin as grotti-itali-rsx: add this video to that pin.",
+ "proposal_id": "dec27-slots:gta6-status-auto-imports-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Windsor Drop can be inside Status Auto Imports in western Bayside",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Status Auto Imports",
+    "Bayside",
+    "Windsor Drop"
+   ],
+   "keywords_es": [
+    "Status Auto Imports",
+    "Bayside",
+    "Windsor Drop"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Windsor Drops can be found inside the car dealership located in Bayside west of Dynamix Fitness.",
+     "quote": "Windsor Drops can be found inside the car dealership located in Bayside west of Dynamix Fitness.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "cdefa07b30ba",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "It's also inside Status Auto Imports in Bayside",
+     "quote": "It's also inside Status Auto Imports in Bayside",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "78c6b4af739f",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Ascot Paragon can be inside the same dealership",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ascot Paragon"
+   ],
+   "keywords_es": [
+    "Ascot Paragon"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "A Paragon can be found inside the car dealership located in Bayside west of Dynamix Fitness.",
+     "quote": "A Paragon can be found inside the car dealership located in Bayside west of Dynamix Fitness.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "251593e50854",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "at the Status Auto Imports dealership in western Bayside",
+     "quote": "at the Status Auto Imports dealership in western Bayside",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "40521cad8129",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Both are cars on Randy's list",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Randy's cars"
+   ],
+   "keywords_es": [
+    "carros de la lista de Randy"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "#7 – Ascot Paragon",
+     "quote": "#7 – Ascot Paragon",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "5b053fd1d0dc",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "#4 – Buckingham Windsor Drop",
+     "quote": "#4 – Buckingham Windsor Drop",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "e9ac72083e7f",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Grotti Itali RSX Buckingham Windsor Drop Pegassi Toros",
+     "quote": "Grotti Itali RSX Buckingham Windsor Drop Pegassi Toros",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "6265b008ecbc",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639123",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "All Randy’s Wishlist Vehicle Locations",
+     "quote": "All Randy’s Wishlist Vehicle Locations",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "49b0a97e13ed361b",
+      "q": "e40e8ea3b23d",
+      "fetched": "2026-12-27T12:40:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cars can't be bought in GTA 6",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "can't buy"
+   ],
+   "keywords_es": [
+    "No se pueden comprar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Unfortunately, you are currently unable to buy cars and other vehicles in GTA 6",
+     "quote": "Unfortunately, you are currently unable to buy cars and other vehicles in GTA 6",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f70efdc07783b600",
+      "q": "c7e6b07e39dd",
+      "fetched": "2026-12-25T17:11:56Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "The only known way to obtain and own a car is by stealing one and pay a fee to have it registered.",
+     "quote": "The only known way to obtain and own a car is by stealing one and pay a fee to have it registered.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ae81cbe40f2dc856",
+      "q": "b47663a923c7",
+      "fetched": "2026-12-27T12:38:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You need the Key Cloner, which comes in Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Cloner",
+    "Chapter 3"
+   ],
+   "keywords_es": [
+    "clonador de llaves",
+    "capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639123",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "The Paragon cannot be driven until you unlock the Key Cloner option. Cloned keys are unlocked while progressing through Chapter 3 of the main story",
+     "quote": "The Paragon cannot be driven until you unlock the Key Cloner option. Cloned keys are unlocked while progressing through Chapter 3 of the main story",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "49b0a97e13ed361b",
+      "q": "41678ecb1ff6",
+      "fetched": "2026-12-27T12:40:09Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/windsor-drop",
+     "type": "guide",
+     "published": "2026-10-16",
+     "checked": "direct",
+     "supports": "The Windsor Drop is keyless, so you'll need a Key Cloner to steal it.",
+     "quote": "The Windsor Drop is keyless, so you'll need a Key Cloner to steal it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "8f7bc9bacaf797c8",
+      "q": "84c63557730c",
+      "fetched": "2026-12-27T12:38:13Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Delivering it gets you the Key Cloner",
+     "quote": "Delivering it gets you the Key Cloner",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "9402fb4b6963",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Delivering this is what unlocks the Key Cloner and starts Randy’s Wish List quest.",
+     "quote": "Delivering this is what unlocks the Key Cloner and starts Randy’s Wish List quest.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "491ce634a17c",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cars on Randy's list usually have Advanced Trackers: drive fast",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Advanced Trackers",
+    "drive fast"
+   ],
+   "keywords_es": [
+    "rastreador avanzado",
+    "maneja rápido"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "The requested vehicles will typically have Advanced Trackers, so you need to quickly deliver them to Randy’s showroom",
+     "quote": "The requested vehicles will typically have Advanced Trackers, so you need to quickly deliver them to Randy’s showroom",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "f0556cd61cae",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Most of these cars have an Advanced Tracker, so drive them straight to Randy's showroom",
+     "quote": "Most of these cars have an Advanced Tracker, so drive them straight to Randy's showroom",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "b5fbeeecd0bf",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Not there? Save and reload",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Save, reload"
+   ],
+   "keywords_es": [
+    "Guarda, vuelve a cargar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639123",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "If they aren't spawned yet, you can save and reload, then come back to check again.",
+     "quote": "If they aren't spawned yet, you can save and reload, then come back to check again.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "49b0a97e13ed361b",
+      "q": "4317e3f75ff2",
+      "fetched": "2026-12-27T12:40:09Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-gallivanter-baller-st-d-location/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "I recommend creating a manual save and reload your game to try to refresh the vehicle spawn",
+     "quote": "I recommend creating a manual save and reload your game to try to refresh the vehicle spawn",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1969e9c4e79c4f06",
+      "q": "df2cb4b90d1f",
+      "fetched": "2026-12-27T12:36:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Game8: spawns are random (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639123",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Specific vehicle spawns are random per session / every time you visit a location.",
+     "quote": "Specific vehicle spawns are random per session / every time you visit a location.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "49b0a97e13ed361b",
+      "q": "56c56417054e",
+      "fetched": "2026-12-27T12:40:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PowerPyx and GTABase also list a Jubilee and Dubstas here (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "A Jubilee can be found inside the car dealership located in Bayside west of Dynamix Fitness.",
+     "quote": "A Jubilee can be found inside the car dealership located in Bayside west of Dynamix Fitness.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "77cd4d515ad0",
+      "fetched": "2026-12-24T08:53:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/randys-wish-list",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are always two parked to the left of the entrance of Status Auto Imports in Bayside.",
+     "quote": "There are always two parked to the left of the entrance of Status Auto Imports in Bayside.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "540b419677da7358",
+      "q": "5b285e323170",
+      "fetched": "2026-12-24T12:20:52Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "2 RANDY CARS",
+   "text": "One GTA 6 dealership can have two of Randy's cars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2 RANDY CARS",
+     "1 DEALERSHIP"
+    ],
+    "pink": [
+     "1 DEALERSHIP"
+    ],
+    "seed": 8318,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "2 CARROS DE RANDY",
+   "text_es": "En GTA 6, una concesionaria puede tener dos carros de la lista de Randy.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2 CARROS DE RANDY",
+     "1 CONCESIONARIA"
+    ],
+    "pink": [
+     "1 CONCESIONARIA"
+    ],
+    "seed": 8318,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BAYSIDE",
+   "text": "It's Status Auto Imports, in western Bayside.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Bayside",
+    "label": "Status Auto Imports",
+    "n": 1,
+    "src": "PowerPyx · GTABase",
+    "dx": -0.012,
+    "to": 0.24,
+    "style": "area",
+    "r": 0.014
+   },
+   "headline_es": "BAYSIDE",
+   "text_es": "Es Status Auto Imports, en el oeste de Bayside.",
+   "chart_es": {
+    "type": "map",
+    "at": "Bayside",
+    "label": "Status Auto Imports",
+    "n": 1,
+    "src": "PowerPyx · GTABase",
+    "dx": -0.012,
+    "to": 0.24,
+    "locale": "es",
+    "style": "area",
+    "r": 0.014
+   },
+   "answer": true,
+   "say_es": "Es Stéitus Auto Imports, en el oeste de Béisaid."
+  },
+  {
+   "headline": "WINDSOR DROP",
+   "text": "Look inside for the Windsor Drop and the Ascot Paragon.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDSOR DROP",
+     "ASCOT PARAGON"
+    ],
+    "pink": [
+     "ASCOT PARAGON"
+    ],
+    "seed": 8319,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "WINDSOR DROP",
+   "text_es": "Busca adentro el Windsor Drop y el Ascot Paragon.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "WINDSOR DROP",
+     "ASCOT PARAGON"
+    ],
+    "pink": [
+     "ASCOT PARAGON"
+    ],
+    "seed": 8319,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   },
+   "say_es": "Busca adentro el Uínsor Drop y el Áscot Páragon."
+  },
+  {
+   "headline": "NOT FOR SALE",
+   "text": "You can't buy them. Get the Key Cloner, in Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT FOR SALE",
+     "GET THE KEY CLONER"
+    ],
+    "pink": [
+     "GET THE KEY CLONER"
+    ],
+    "seed": 8320,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "NO SE VENDEN",
+   "text_es": "No se pueden comprar. Consigue el clonador de llaves, en el capítulo tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO SE VENDEN",
+     "CLONADOR DE LLAVES"
+    ],
+    "pink": [
+     "CLONADOR DE LLAVES"
+    ],
+    "seed": 8320,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DRIVE FAST",
+   "text": "Then drive fast. Randy's cars usually have Advanced Trackers.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRIVE FAST",
+     "ADVANCED TRACKERS"
+    ],
+    "pink": [
+     "ADVANCED TRACKERS"
+    ],
+    "seed": 8321,
+    "bg": "photo:media/official/site-vice-city-port-dusk-01.jpg"
+   },
+   "headline_es": "MANEJA RÁPIDO",
+   "text_es": "Luego maneja rápido: los carros de Randy suelen tener rastreador avanzado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MANEJA RÁPIDO",
+     "SUELEN TRAER RASTREADOR"
+    ],
+    "pink": [
+     "SUELEN TRAER RASTREADOR"
+    ],
+    "seed": 8321,
+    "bg": "photo:media/official/site-vice-city-port-dusk-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT THERE?",
+   "text": "Not there? Save, reload, and look again.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT THERE?",
+     "SAVE AND RELOAD"
+    ],
+    "pink": [
+     "SAVE AND RELOAD"
+    ],
+    "seed": 8322,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿NO ESTÁN?",
+   "text_es": "¿No están? Guarda, vuelve a cargar y busca otra vez.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO ESTÁN?",
+     "GUARDA Y CARGA"
+    ],
+    "pink": [
+     "GUARDA Y CARGA"
+    ],
+    "seed": 8322,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WINDSOR OR PARAGON?",
+   "text": "Windsor or Paragon first?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDSOR",
+     "OR PARAGON?"
+    ],
+    "pink": [
+     "OR PARAGON?"
+    ],
+    "seed": 8323,
+    "bg": "vice"
+   },
+   "headline_es": "¿WINDSOR O PARAGON?",
+   "text_es": "¿Cuál primero, el Windsor o el Paragon?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿WINDSOR",
+     "O PARAGON?"
+    ],
+    "pink": [
+     "O PARAGON?"
+    ],
+    "seed": 8323,
+    "bg": "vice",
+    "locale": "es"
+   },
+   "say_es": "¿Cuál primero, el Uínsor o el Páragon?"
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 75,
+ "cta": "SPOT #76 NEXT: FOLLOW",
+ "spot_es": 98,
+ "cta_es": "LUGAR #99 PRONTO: SÍGUENOS"
+}

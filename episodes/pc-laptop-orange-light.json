@@ -1,0 +1,552 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-laptop-orange-light",
+ "title": "ASUS laptop blinking orange light: what it means",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a laptop's front edge with one light blinking orange under an almost empty battery marked under 10%; lettering ASUS: BLINKS ORANGE / = UNDER 10%",
+ "short_title": "ASUS laptop blinking orange light: what it means 🟠",
+ "short_title_options": [
+  "ASUS laptop blinking orange light: what it means 🟠",
+  "ASUS laptop battery light: every color explained 🟠",
+  "Orange light on your ASUS laptop? Read it like this 🟠"
+ ],
+ "short_description": "ASUS laptop blinking orange light: the battery light blinks orange when the laptop runs on battery with less than 10% left.\n\nThe whole list, from ASUS Support:\n- Blinking orange: on battery, less than 10%.\n- Solid orange: plugged in and charging, less than 95%.\n- Solid white: plugged in, between 95% and 100%.\n- Off: laptop running on battery, between 10% and 100%.\n\nASUS asks you to plug in when the battery is lower than 5%, so you don't lose unsaved work.\n\nDon't mix it up with the power light: that one blinks slowly when the laptop is in sleep mode. Blinking orange with the charger connected isn't on this list: ask ASUS Support.\n\nThis is for ASUS laptops, and ASUS notes the information may not suit every model. Another brand? Check its own support page.\n\nDrawings: our own illustrations, not a real menu. Source: ASUS Support.",
+ "pinned_comment": "Your battery light now: ORANGE, WHITE or OFF? 👇",
+ "short_pinned_comment_es": "Tu luz ahora: ¿NARANJA, BLANCA o APAGADA? 👇",
+ "tags": [
+  "asus laptop orange light blinking",
+  "asus battery light",
+  "laptop orange light meaning",
+  "asus laptop charging light",
+  "asus laptop white light"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Luz naranja parpadeando en laptop ASUS: qué significa 🟠",
+  "title_options": [
+   "Luz naranja parpadeando en laptop ASUS: qué significa 🟠",
+   "Laptop ASUS: qué dice cada color de la luz de batería 🟠"
+  ],
+  "description": "Luz naranja parpadeando en una laptop ASUS: la luz de batería parpadea en naranja cuando la laptop funciona sin cargador y le queda menos del 10 %.\n\nLa lista completa, de ASUS:\n- Naranja parpadeando: con batería, menos del 10 %.\n- Naranja fija: conectada y cargando, menos del 95 %.\n- Blanca fija: conectada, entre 95 % y 100 %.\n- Apagada: laptop encendida, con batería, entre 10 % y 100 %.\n\nASUS pide conectarla cuando la batería baja del 5 %, para no perder lo que no guardaste.\n\nNo la confundas con la luz de encendido: esa parpadea lento cuando la laptop está en suspensión. Si parpadea en naranja con el cargador conectado, eso no está en esta lista: pregunta al soporte de ASUS.\n\nEsto es para laptops ASUS, y ASUS avisa que la información puede no servir para todos los modelos. ¿Otra marca? Mira su página de soporte.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: ASUS Support.",
+  "tags": [
+   "luz naranja laptop asus",
+   "luz naranja parpadeando laptop",
+   "luz de batería asus",
+   "laptop asus no carga luz naranja",
+   "luz blanca laptop asus"
+  ]
+ },
+ "sources": [
+  "https://www.asus.com/us/support/faq/1041254/",
+  "https://www.asus.com/latin/support/faq/1041254/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "ASUS: blinking orange = on battery, under 10%",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "blinking orange",
+    "10 percent"
+   ],
+   "keywords_es": [
+    "naranja parpadeando",
+    "diez por ciento"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 2",
+     "quote": "Blinking Orange : The Notebook PC is running on battery mode and the battery power is less than 10%.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "46e69806d12cb820",
+      "q": "1b4b9fe87fe0",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 2 (es)",
+     "quote": "Naranja parpadeante: el equipo portátil está funcionando en modo batería y la energía de la batería es inferior al 10%.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "b5e7afdf9c1e98a1",
+      "q": "8c7d2011c1d2",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "ASUS: solid orange = plugged in and charging",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Steady orange",
+    "charging"
+   ],
+   "keywords_es": [
+    "Naranja fija",
+    "cargando"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "The Notebook PC is plugged to a power source,charging its battery,and the battery power is less than 95%.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "46e69806d12cb820",
+      "q": "d0b24be1f609",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Naranja sólido: el equipo portátil está conectado a una fuente de alimentación, cargando la batería y la energía de la batería es inferior al 95%.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "b5e7afdf9c1e98a1",
+      "q": "3935c1d56826",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "ASUS: solid white = plugged in, 95 to 100%",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Steady white"
+   ],
+   "keywords_es": [
+    "Blanca fija"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "The Notebook PC is plugged to a power source and the battery power is between 95% and 100%.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "46e69806d12cb820",
+      "q": "2024be4bd23b",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Blanco fijo: el equipo portátil está conectado a una fuente de alimentación y la batería tiene una carga del 95%",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "b5e7afdf9c1e98a1",
+      "q": "a60b6700ec9b",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "ASUS: light off = on battery, 10 to 100%",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no light"
+   ],
+   "keywords_es": [
+    "sin luz"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Lights off : The Notebook PC is running on battery mode and the battery power is between 10% to 100%.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "46e69806d12cb820",
+      "q": "a2aa23b94a8d",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Luces apagadas: el equipo portátil funciona en modo batería y la energía de la misma se encontrará entre 10% y 100% de nivel de carga.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "b5e7afdf9c1e98a1",
+      "q": "abdb664e86d1",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The information may not suit every model",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "brand"
+   ],
+   "keywords_es": [
+    "marca"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/us/support/faq/1041254/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 6 and the description",
+     "quote": "This information may not suitable for all the products from the same category/series.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "46e69806d12cb820",
+      "q": "240c46db801d",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "= UNDER 10%",
+   "text": "An ASUS battery light blinking orange means under 10 percent.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ASUS: BLINKS ORANGE",
+     "= UNDER 10%"
+    ],
+    "pink": [
+     "= UNDER 10%"
+    ],
+    "bg": "photo:media/art/led-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "= MENOS DEL 10 %",
+   "text_es": "Laptop ASUS con luz naranja parpadeando: queda menos del diez por ciento de batería.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ASUS: NARANJA PARPADEA",
+     "= MENOS DEL 10 %"
+    ],
+    "pink": [
+     "= MENOS DEL 10 %"
+    ],
+    "bg": "photo:media/art/led-blink.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": true,
+   "say_es": "Laptop Ásus con luz naranja parpadeando: queda menos del diez por ciento de batería."
+  },
+  {
+   "headline": "PLUG IT IN",
+   "text": "That's with no charger connected, so plug it in.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RUNNING ON BATTERY",
+     "PLUG IT IN"
+    ],
+    "pink": [
+     "PLUG IT IN"
+    ],
+    "bg": "photo:media/art/led-plug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "CONÉCTALA",
+   "text_es": "Eso pasa sin el cargador: conéctala.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESTÁ SIN CARGADOR",
+     "CONÉCTALA"
+    ],
+    "pink": [
+     "CONÉCTALA"
+    ],
+    "bg": "photo:media/art/led-plug.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEADY ORANGE = CHARGING",
+   "text": "Steady orange: it's plugged in and charging.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEADY ORANGE",
+     "= CHARGING"
+    ],
+    "pink": [
+     "= CHARGING"
+    ],
+    "bg": "photo:media/art/led-steady.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "NARANJA FIJA = CARGANDO",
+   "text_es": "Naranja fija: está conectada y cargando.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NARANJA FIJA",
+     "= CARGANDO"
+    ],
+    "pink": [
+     "= CARGANDO"
+    ],
+    "bg": "photo:media/art/led-steady.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "= 95% OR MORE",
+   "text": "Steady white: plugged in, 95 percent or more.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STEADY WHITE",
+     "= 95% OR MORE"
+    ],
+    "pink": [
+     "= 95% OR MORE"
+    ],
+    "bg": "photo:media/art/led-white.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "BLANCA FIJA = 95 % O MÁS",
+   "text_es": "Blanca fija: conectada, con el noventa y cinco por ciento o más.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BLANCA FIJA",
+     "= 95 % O MÁS"
+    ],
+    "pink": [
+     "= 95 % O MÁS"
+    ],
+    "bg": "photo:media/art/led-white.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "= 10% OR MORE",
+   "text": "Laptop on, no charger, no light? You have 10 percent or more.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ON, NO CHARGER, NO LIGHT",
+     "= 10% OR MORE"
+    ],
+    "pink": [
+     "= 10% OR MORE"
+    ],
+    "bg": "photo:media/art/led-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "= 10 % O MÁS",
+   "text_es": "¿Encendida, sin cargador y sin luz? Te queda el diez por ciento o más.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENCENDIDA Y SIN LUZ",
+     "= 10 % O MÁS"
+    ],
+    "pink": [
+     "= 10 % O MÁS"
+    ],
+    "bg": "photo:media/art/led-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHECK ITS PAGE",
+   "text": "Another brand? Check its own support page.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ANOTHER BRAND?",
+     "CHECK ITS PAGE"
+    ],
+    "pink": [
+     "CHECK ITS PAGE"
+    ],
+    "bg": "photo:media/art/lap-search.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MIRA SU PÁGINA",
+   "text_es": "¿Otra marca? Mira su página de soporte.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿OTRA MARCA?",
+     "MIRA SU PÁGINA"
+    ],
+    "pink": [
+     "MIRA SU PÁGINA"
+    ],
+    "bg": "photo:media/art/lap-search.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR LIGHT: WHAT COLOR?",
+   "text": "What color is yours right now?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR LIGHT:",
+     "WHAT COLOR?"
+    ],
+    "pink": [
+     "WHAT COLOR?"
+    ],
+    "bg": "photo:media/art/led-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "TU LUZ: ¿DE QUÉ COLOR?",
+   "text_es": "¿De qué color está la tuya ahora?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU LUZ:",
+     "¿DE QUÉ COLOR?"
+    ],
+    "pink": [
+     "¿DE QUÉ COLOR?"
+    ],
+    "bg": "photo:media/art/led-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

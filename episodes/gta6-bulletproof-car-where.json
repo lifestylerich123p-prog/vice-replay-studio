@@ -1,0 +1,900 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-bulletproof-car-where",
+ "title": "GTA 6 bulletproof car location: how to get it",
+ "first_frame": "Our lettering 'BULLETPROOF CAR / AND YOU CAN KEEP IT' on a GTA 6 picture; the official map card with the Ambrosia area comes second",
+ "short_title": "GTA 6 bulletproof car location: how to get it 🛡️ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 bulletproof car location: how to get it 🛡️ #GTA6 #Shorts",
+  "GTA 6 Devil's Rope Gauntlet location 🛡️ #GTA6 #Shorts",
+  "Where to find a bulletproof car in GTA 6 🛡️ #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find a bulletproof car in GTA 6: the Devil's Rope Gauntlet is inside the Hog Stars Garage in Ambrosia.\n\n📍 Map Spot #67 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Go around the back. The place is guarded, so be careful.\n2. Climb the ladder to the roof and drop through the open skylight.\n3. Get in and drive it out. You don't need the Key Cloner.\n\nTo keep it, registering costs $8,500. Pay 'n' Spray shops do that from Chapter 3, and according to VICE you need a free vehicle slot. GTABase says the car has no tracker, and VICE says cars with no tracker can already be registered at Moses' garage in Chapter 2.\n\nThink before you sell it: PC Gamer says that if you give it to Randy for his Gauntlet Hellfire order, it won't come back.\n\nBulletproof doesn't mean indestructible: VICE says explosions can still destroy it.\n\nMap: Rockstar Games' official Leonida map. Sources: PC Gamer, GTABase, VICE, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Would you keep it or sell it? 👇",
+ "short_pinned_comment_es": "¿Te lo quedas o lo vendes? 👇",
+ "tags": [
+  "GTA 6 bulletproof car",
+  "GTA 6 Devil's Rope Gauntlet",
+  "GTA 6 bulletproof car location",
+  "GTA 6 armored car",
+  "GTA 6 Hog Stars Garage",
+  "GTA 6 Ambrosia",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el carro antibalas en GTA 6 🛡️ #GTA6",
+  "title_options": [
+   "Dónde está el carro antibalas en GTA 6 🛡️ #GTA6",
+   "Carro antibalas en GTA 6: ubicación y cómo sacarlo",
+   "Devil's Rope Gauntlet en GTA 6: dónde está"
+  ],
+  "description": "Dónde está el carro antibalas en GTA 6: el Devil's Rope Gauntlet está dentro del Hog Stars Garage, en Ambrosia.\n\n📍 Lugar #89 de nuestra serie del mapa de GTA 6.\n\n1. Ve por atrás. El lugar está vigilado, así que ten cuidado.\n2. Sube por la escalera al techo y baja por el tragaluz abierto.\n3. Súbete y sal manejando. No necesitas el clonador de llaves.\n\nPara quedártelo, registrarlo cuesta $8,500. Los Pay 'n' Spray lo hacen desde el capítulo 3, y según VICE necesitas un espacio libre para vehículos. GTABase dice que no tiene rastreador, y VICE dice que los carros sin rastreador ya se pueden registrar en el garaje de Moses en el capítulo 2.\n\nPiénsalo antes de venderlo: según PC Gamer, si se lo das a Randy para su pedido del Gauntlet Hellfire, ya no vuelve a aparecer.\n\nAntibalas no quiere decir indestructible: según VICE, una explosión todavía lo puede destruir.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PC Gamer, GTABase, VICE, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "carro antibalas GTA 6",
+   "dónde está el carro antibalas en GTA 6",
+   "Devil's Rope Gauntlet GTA 6",
+   "carro a prueba de balas GTA 6",
+   "Ambrosia GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+  "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+  "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+  "https://game8.co/games/GTA-6/archives/639406",
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+  "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: the tires (guides disagree), a compass side for the ladder (guides disagree), the gang's name (reads like a story chapter), the other loot, sell value.",
+ "proposal_id": "dec27-slots:gta6-bulletproof-car-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Devil's Rope Gauntlet is a bulletproof car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "bulletproof car",
+    "Devil's Rope Gauntlet"
+   ],
+   "keywords_es": [
+    "carro antibalas",
+    "Devil's Rope Gauntlet"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "The Devil's Rope Gauntlet is one of several bulletproof cars in GTA 6",
+     "quote": "The Devil's Rope Gauntlet is one of several bulletproof cars in GTA 6",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "b5628cdc0b10",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "its windows and body can't be shot through",
+     "quote": "its windows and body can't be shot through",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60f2b6601157cfdb",
+      "q": "c0a8d6899c18",
+      "fetched": "2026-12-27T12:35:43Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is inside the Hog Stars Garage in Ambrosia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ambrosia",
+    "Hog Stars Garage"
+   ],
+   "keywords_es": [
+    "Ambrosia",
+    "Hog Stars Garage"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "The Bravado Devil's Rope Gauntlet is at the Hog Stars Garage in Ambrosia.",
+     "quote": "The Bravado Devil's Rope Gauntlet is at the Hog Stars Garage in Ambrosia.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "8a75a0380a1f",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "The Devil’s Rope Gauntlet is inside Hog Stars Garage Illegal Operation in Ambrosia, Kelly County.",
+     "quote": "The Devil’s Rope Gauntlet is inside Hog Stars Garage Illegal Operation in Ambrosia, Kelly County.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "2702c91047d7",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639406",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "The Devil's Rope Gauntlet is parked inside the Hog Stars Garage Illegal Operations at the middle part of Ambrosia.",
+     "quote": "The Devil's Rope Gauntlet is parked inside the Hog Stars Garage Illegal Operations at the middle part of Ambrosia.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "34a259559cdee8ee",
+      "q": "fa38e4823d3f",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "No Key Cloner is needed",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "No Key Cloner",
+    "don't need the Key Cloner"
+   ],
+   "keywords_es": [
+    "no necesitas el clonador de llaves"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "you can steal it without the Key Cloner",
+     "quote": "you can steal it without the Key Cloner",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "ebf8f29942d7",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "uses a traditional key, so you don't need a Key Cloner to steal it",
+     "quote": "uses a traditional key, so you don't need a Key Cloner to steal it",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60f2b6601157cfdb",
+      "q": "8c7b23b7e5b5",
+      "fetched": "2026-12-27T12:35:43Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The garage is guarded",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "guarded"
+   ],
+   "keywords_es": [
+    "vigilado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "There's one guard here, but you can sneak up on him",
+     "quote": "There's one guard here, but you can sneak up on him",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "70263681f6f8",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "where you will find a guard standing in front of a door",
+     "quote": "where you will find a guard standing in front of a door",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "f59df0fc3737",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Go around the back, climb the ladder to the roof and drop through the open skylight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ladder",
+    "around the back",
+    "open skylight"
+   ],
+   "keywords_es": [
+    "escalera",
+    "tragaluz abierto"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Climb the ladder, then drop in through the open skylight.",
+     "quote": "Climb the ladder, then drop in through the open skylight.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "3963bfb6fed6",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Enter from the back of the building",
+     "quote": "Enter from the back of the building",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "1496edb2216b",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Climb up the Ladder next to the guard to access the roof. Look for the open skylight and drop down it to enter the garage.",
+     "quote": "Climb up the Ladder next to the guard to access the roof. Look for the open skylight and drop down it to enter the garage.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "28ce5c28a003",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Go Around the Back of Hog Stars Garage",
+     "quote": "Go Around the Back of Hog Stars Garage",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "8f03593074b2",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering it to keep it costs $8,500",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "eighty-five hundred",
+    "$8,500"
+   ],
+   "keywords_es": [
+    "ocho mil quinientos",
+    "$8,500"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "It's one of the best getaway cars in GTA 6, and you can register it for $8,500.",
+     "quote": "It's one of the best getaway cars in GTA 6, and you can register it for $8,500.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "df7d8eb6c32d",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "It costs $8,500 to register the Devil’s Rope Gauntlet as your personal vehicle.",
+     "quote": "It costs $8,500 to register the Devil’s Rope Gauntlet as your personal vehicle.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "593762f638cf",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $8,500 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $8,500 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60f2b6601157cfdb",
+      "q": "4c83b035067c",
+      "fetched": "2026-12-27T12:35:43Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pay 'n' Spray shops register cars from Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pay 'n' Spray",
+    "from Chapter 3"
+   ],
+   "keywords_es": [
+    "Pay 'n' Spray",
+    "desde el capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Once you unlock registration at Pay ’n’ Spray in Chapter 3",
+     "quote": "Once you unlock registration at Pay ’n’ Spray in Chapter 3",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba",
+      "q": "9cf4975cc0aa",
+      "fetched": "2026-12-20T15:01:47Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "In Chapter 3, you could use Randy or a generic Pay 'n' Spray.",
+     "quote": "In Chapter 3, you could use Randy or a generic Pay 'n' Spray.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f70efdc07783b600",
+      "q": "78f36c3c8312",
+      "fetched": "2026-12-25T17:11:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "VICE: you need a free vehicle slot (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "You’ll need a free vehicle slot.",
+     "quote": "You’ll need a free vehicle slot.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba",
+      "q": "14b6d47d9e07",
+      "fetched": "2026-12-20T15:01:47Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "If you have a free garage slot, you can take it to the Pay ’n’ Spray",
+     "quote": "If you have a free garage slot, you can take it to the Pay ’n’ Spray",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "4651708bf3e1",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTABase: no tracker; VICE: cars with no tracker can be registered at Moses' garage in Chapter 2 (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It has no tracker",
+     "quote": "It has no tracker",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60f2b6601157cfdb",
+      "q": "e02b5267dfc2",
+      "fetched": "2026-12-27T12:35:43Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "bring a car without a tracker to his garage in Port Gellhorn",
+     "quote": "bring a car without a tracker to his garage in Port Gellhorn",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba",
+      "q": "c59fe68ad35a",
+      "fetched": "2026-12-20T15:01:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "VICE: explosions can still destroy it (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "the car itself can still take damage and be destroyed by explosions",
+     "quote": "the car itself can still take damage and be destroyed by explosions",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "1a7043d48310e454",
+      "q": "871953407f32",
+      "fetched": "2026-12-27T12:36:25Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PC Gamer: sold to Randy for his order, it won't respawn (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "If you sell it to Randy to fulfill his order for a Gauntlet Hellfire, it won't respawn.",
+     "quote": "If you sell it to Randy to fulfill his order for a Gauntlet Hellfire, it won't respawn.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "7d49c4590f05a70e",
+      "q": "43c20348edf1",
+      "fetched": "2026-12-20T15:03:44Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "BULLETPROOF CAR",
+   "text": "GTA 6 has a bulletproof car you can keep.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BULLETPROOF CAR",
+     "AND YOU CAN KEEP IT"
+    ],
+    "pink": [
+     "AND YOU CAN KEEP IT"
+    ],
+    "seed": 8301,
+    "bg": "photo:media/official/ambrosia-02.jpg"
+   },
+   "headline_es": "CARRO ANTIBALAS",
+   "text_es": "En GTA 6 hay un carro antibalas, y te lo puedes quedar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CARRO ANTIBALAS",
+     "Y TE LO QUEDAS"
+    ],
+    "pink": [
+     "Y TE LO QUEDAS"
+    ],
+    "seed": 8301,
+    "bg": "photo:media/official/ambrosia-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AMBROSIA",
+   "text": "It's in Ambrosia, inside the Hog Stars Garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Hog Stars Garage",
+    "n": 1,
+    "src": "PC Gamer · VICE · Game8",
+    "style": "area",
+    "r": 0.022,
+    "to": 0.3
+   },
+   "headline_es": "AMBROSIA",
+   "text_es": "Está en Ambrosia, dentro del Hog Stars Garage.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ambrosia",
+    "label": "Hog Stars Garage",
+    "n": 1,
+    "src": "PC Gamer · VICE · Game8",
+    "style": "area",
+    "r": 0.022,
+    "to": 0.3,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Está en Ambrosia, dentro del Jog Stars Garásh."
+  },
+  {
+   "headline": "DEVIL'S ROPE",
+   "text": "It's the Devil's Rope Gauntlet. No Key Cloner needed.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DEVIL'S ROPE GAUNTLET",
+     "NO KEY CLONER"
+    ],
+    "pink": [
+     "NO KEY CLONER"
+    ],
+    "seed": 8302,
+    "bg": "photo:media/official/postcard-ambrosia-01.jpg"
+   },
+   "headline_es": "DEVIL'S ROPE",
+   "text_es": "Es el Devil's Rope Gauntlet, y no necesitas el clonador de llaves.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DEVIL'S ROPE GAUNTLET",
+     "SIN CLONADOR"
+    ],
+    "pink": [
+     "SIN CLONADOR"
+    ],
+    "seed": 8302,
+    "bg": "photo:media/official/postcard-ambrosia-01.jpg",
+    "locale": "es"
+   },
+   "say_es": "Es el Dévils Roup Góntlet, y no necesitas el clonador de llaves."
+  },
+  {
+   "headline": "STEP 1",
+   "text": "It's guarded. Climb the ladder around the back.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Climb to the roof",
+    "sub": "ladder around the back",
+    "seed": 8303,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "El lugar está vigilado. Sube por la escalera de atrás.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Sube al techo",
+    "sub": "hay una escalera atrás",
+    "seed": 8303,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Drop through the open skylight and drive it out.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Drop through the skylight",
+    "sub": "it's open",
+    "seed": 8304,
+    "bg": "photo:media/official/ambrosia-02.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Baja por el tragaluz abierto y sal manejando.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Entra por el tragaluz",
+    "sub": "está abierto",
+    "seed": 8304,
+    "bg": "photo:media/official/ambrosia-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "REGISTER IT $8,500",
+   "text": "Keep it for eighty-five hundred dollars at a Pay 'n' Spray, from Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "REGISTER IT",
+     "$8,500"
+    ],
+    "pink": [
+     "$8,500"
+    ],
+    "seed": 8305,
+    "sub": "Pay 'n' Spray, Chapter 3 on",
+    "bg": "vice"
+   },
+   "headline_es": "REGÍSTRALO $8,500",
+   "text_es": "Para quedártelo, paga ocho mil quinientos dólares en un Pay 'n' Spray, desde el capítulo tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "REGÍSTRALO",
+     "$8,500"
+    ],
+    "pink": [
+     "$8,500"
+    ],
+    "seed": 8305,
+    "sub": "Pay 'n' Spray, desde el capítulo 3",
+    "bg": "vice",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "KEEP IT OR SELL IT?",
+   "text": "Keep it or sell it?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KEEP IT",
+     "OR SELL IT?"
+    ],
+    "pink": [
+     "OR SELL IT?"
+    ],
+    "seed": 8306,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "headline_es": "¿TE LO QUEDAS",
+   "text_es": "¿Te lo quedas o lo vendes?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE LO QUEDAS",
+     "O LO VENDES?"
+    ],
+    "pink": [
+     "O LO VENDES?"
+    ],
+    "seed": 8306,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 67,
+ "cta": "SPOT #68 NEXT: FOLLOW",
+ "spot_es": 89,
+ "cta_es": "LUGAR #90 PRONTO: SÍGUENOS"
+}

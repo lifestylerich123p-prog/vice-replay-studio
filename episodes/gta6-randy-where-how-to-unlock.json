@@ -1,0 +1,831 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-randy-where-how-to-unlock",
+ "title": "Where is Randy in GTA 6? How to unlock him",
+ "first_frame": "Our lettering 'FIND RANDY / IN BALSERO' on a GTA 6 picture; the official map card with the Balsero area comes second",
+ "short_title": "Where is Randy in GTA 6? How to unlock him 📍 #GTA6 #Shorts",
+ "short_title_options": [
+  "Where is Randy in GTA 6? How to unlock him 📍 #GTA6 #Shorts",
+  "How to meet Randy in GTA 6: place + mission 📍 #GTA6 #Shorts",
+  "GTA 6 Randy location: Leonida Auto World 📍 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find Randy in GTA 6: Leonida Auto World, in Balsero, in the northwest corner of Vice City. You meet him in the Chapter 3 mission Car Service.\n\n📍 Map Spot #71 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Reach Chapter 3 and finish Meet the Heders.\n2. Wait about a day for a message from Raul, from a blocked number.\n3. Play Car Service as Lucia. It starts at the marker in Salton, in the south of Vice City. Get the car Raul wants and deliver it to Leonida Auto World.\n4. After that, Randy takes cars with standard trackers and cars from his request list.\n\nHis Wish List opens later, after Clonin' Keys, Makin' Gs. Gamertweak says that going to the dealership before Car Service won't trigger the introduction.\n\nThe circle on the map marks Balsero, not the exact door.\n\nMap: Rockstar Games' official Leonida map. Sources: Gamertweak, PowerPyx, GTABase, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Have you met Randy yet? Yes or no 👇",
+ "short_pinned_comment_es": "¿Ya conociste a Randy? Comenta sí o no 👇",
+ "tags": [
+  "GTA 6 Randy",
+  "where is Randy GTA 6",
+  "how to unlock Randy GTA 6",
+  "GTA 6 Leonida Auto World",
+  "GTA 6 Balsero",
+  "GTA 6 Car Service",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está Randy en GTA 6 y cómo desbloquearlo 📍 #GTA6",
+  "title_options": [
+   "Dónde está Randy en GTA 6 y cómo desbloquearlo 📍 #GTA6",
+   "Cómo desbloquear a Randy en GTA 6",
+   "Randy en GTA 6: ubicación en el mapa"
+  ],
+  "description": "Dónde está Randy en GTA 6: en Leonida Auto World, en Balsero, en la esquina noroeste de Vice City. Lo conoces en la misión Car Service, del capítulo 3.\n\n📍 Lugar #93 de nuestra serie del mapa de GTA 6.\n\n1. Llega al capítulo 3 y termina Meet the Heders.\n2. Espera más o menos un día el mensaje de Raúl, desde un número bloqueado.\n3. Juega Car Service con Lucia. Empieza en el marcador de Salton, en el sur de Vice City. Consigue el carro que quiere Raúl y llévalo a Leonida Auto World.\n4. Después, Randy acepta carros con rastreador normal y los de su lista de pedidos.\n\nSu lista de deseos (Wish List) se abre más adelante, después de Clonin' Keys, Makin' Gs. Según Gamertweak, ir al concesionario antes de Car Service no activa el encuentro.\n\nEl círculo del mapa marca Balsero, no la puerta exacta. Los nombres de las misiones van en inglés, como salen en las fuentes.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: Gamertweak, PowerPyx, GTABase, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Randy GTA 6",
+   "dónde está Randy GTA 6",
+   "desbloquear a Randy GTA 6",
+   "Leonida Auto World",
+   "Balsero GTA 6",
+   "Car Service GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://gamertweak.com/how-to-meet-gta-6-randy/",
+  "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+  "https://www.gtabase.com/gta-6/missions/car-service",
+  "https://game8.co/games/GTA-6/archives/639270",
+  "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Pin is the printed Balsero label as an area, never the showroom's exact spot. Left out: the gang yard and weapons, the gas station tip (PowerPyx only), advanced-tracker cars (later step).",
+ "proposal_id": "dec27-slots:gta6-randy-where-how-to-unlock",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Randy's business is Leonida Auto World in Balsero, in the northwest corner of Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Randy is in Balsero",
+    "Leonida Auto World",
+    "northwest Vice City"
+   ],
+   "keywords_es": [
+    "Randy está en Balsero",
+    "Leonida Auto World",
+    "noroeste de Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Randy’s business is called Leonida Auto World, located in Balsero, Vice City.",
+     "quote": "Randy’s business is called Leonida Auto World, located in Balsero, Vice City.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "54b19474c957",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "head to Leonida Auto World, which is in the very northwest corner of the city",
+     "quote": "head to Leonida Auto World, which is in the very northwest corner of the city",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "035f98cd718c",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "she delivers it to auto dealer Randy Kozlov in Balsero",
+     "quote": "she delivers it to auto dealer Randy Kozlov in Balsero",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "8ae4b385a783",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/car-service",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Drive to Leonida Auto World in the far northwest corner of Vice City.",
+     "quote": "Drive to Leonida Auto World in the far northwest corner of Vice City.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2af5a44c02d82957",
+      "q": "39c20c652aa7",
+      "fetched": "2026-12-27T12:36:44Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639270",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "she delivers it to auto dealer Randy Kozlov in Balsero.",
+     "quote": "she delivers it to auto dealer Randy Kozlov in Balsero.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "804217c81e07e12d",
+      "q": "2c5b53ce1ab8",
+      "fetched": "2026-12-27T12:36:44Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You meet Randy in the Chapter 3 mission Car Service, played as Lucia",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 3",
+    "Car Service",
+    "As Lucia"
+   ],
+   "keywords_es": [
+    "capítulo tres",
+    "Car Service",
+    "Con Lucia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "You meet Randy for the first time during the Car Service mission in Chapter 3.",
+     "quote": "You meet Randy for the first time during the Car Service mission in Chapter 3.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "24e0fcd0e99d",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "play as Lucia, complete the required missions leading up to Car Service",
+     "quote": "play as Lucia, complete the required missions leading up to Car Service",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "099b38994b73",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Can Be Started By: Lucia Reward: $3000 + Randy unlocked as Drop-off",
+     "quote": "Can Be Started By: Lucia Reward: $3000 + Randy unlocked as Drop-off",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "8b0115d109c5",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/car-service",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Chapter Chapter 3 Mission Giver Raul Bautista Protagonist (Playable) Lucia Caminos",
+     "quote": "Chapter Chapter 3 Mission Giver Raul Bautista Protagonist (Playable) Lucia Caminos",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2af5a44c02d82957",
+      "q": "b15bb53d56d0",
+      "fetched": "2026-12-27T12:36:44Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It opens after Meet the Heders, about a day later, with a message from Raul from a blocked number",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Meet the Heders",
+    "about a day",
+    "Raul's message"
+   ],
+   "keywords_es": [
+    "Meet the Heders",
+    "un día después",
+    "Raúl te escribe"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "After completing “Meet the Heders” you will receive a message from Raul on a blocked number after around a day asking to steal another car.",
+     "quote": "After completing “Meet the Heders” you will receive a message from Raul on a blocked number after around a day asking to steal another car.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "4678bf5cb06b",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/car-service",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Completing Meet the Heders and waiting about a day for a message from Raul on a blocked number",
+     "quote": "Completing Meet the Heders and waiting about a day for a message from Raul on a blocked number",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2af5a44c02d82957",
+      "q": "327e6ae0d1d8",
+      "fetched": "2026-12-27T12:36:44Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "After Meet the Heders, Raul contacts Lucia about a vehicle theft job.",
+     "quote": "After Meet the Heders, Raul contacts Lucia about a vehicle theft job.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "55ff273b9ba0",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In the mission you get a car for Raul and deliver it to Leonida Auto World",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "get the car",
+    "bring it to Randy"
+   ],
+   "keywords_es": [
+    "consigue el carro",
+    "llévaselo a Randy"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "You must then deliver the stolen car to Leonida Auto World in Balsero",
+     "quote": "You must then deliver the stolen car to Leonida Auto World in Balsero",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "37945b6956cc",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Steal the Schafter V12 Escape the area Deliver the car to Leonida Auto World",
+     "quote": "Steal the Schafter V12 Escape the area Deliver the car to Leonida Auto World",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "e0a8df028afd",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Afterwards Randy takes cars with standard trackers and cars from his request list",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "standard trackers"
+   ],
+   "keywords_es": [
+    "rastreador normal"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You then unlock Randy as a Vehicle Drop-off, and he will take vehicles with Standard Trackers or items off his request list.",
+     "quote": "You then unlock Randy as a Vehicle Drop-off, and he will take vehicles with Standard Trackers or items off his request list.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "b2aab84024bd",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "You can bring him eligible stolen cars, including vehicles with Standard Trackers.",
+     "quote": "You can bring him eligible stolen cars, including vehicles with Standard Trackers.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "f08c2ec4d7bd",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/car-service",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "he takes cars with standard trackers and items from his request list.",
+     "quote": "he takes cars with standard trackers and items from his request list.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2af5a44c02d82957",
+      "q": "19f4933d0420",
+      "fetched": "2026-12-27T12:36:44Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "His Wish List opens after Clonin' Keys, Makin' Gs (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Randy’s Wish List becomes available after completing Clonin’ Keys, Makin’ Gs",
+     "quote": "Randy’s Wish List becomes available after completing Clonin’ Keys, Makin’ Gs",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "19fb8375ef1a",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "After completing the Chapter 3 main mission “ Clonin’ Keys, Makin’ Gs “, Randy introduces you to his Wish List.",
+     "quote": "After completing the Chapter 3 main mission “ Clonin’ Keys, Makin’ Gs “, Randy introduces you to his Wish List.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "aaabf09dcdb8f56e",
+      "q": "540b6ee3614b",
+      "fetched": "2026-12-24T12:21:04Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Gamertweak: going there before Car Service won't trigger the introduction (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "simply travelling there before completing Car Service won’t trigger the introduction",
+     "quote": "simply travelling there before completing Car Service won’t trigger the introduction",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "82acfc52605c",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Car Service starts at the marker in Salton, south Vice City (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/car-service",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The mission starts near the marker in Salton, south Vice City",
+     "quote": "The mission starts near the marker in Salton, south Vice City",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2af5a44c02d82957",
+      "q": "819462f10862",
+      "fetched": "2026-12-27T12:36:44Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "in Salton in southern Vice City",
+     "quote": "in Salton in southern Vice City",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6edb653b64a87735",
+      "q": "0620d5d45121",
+      "fetched": "2026-12-27T12:36:43Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FIND RANDY IN BALSERO",
+   "text": "In GTA 6, Randy is in Balsero.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIND RANDY",
+     "IN BALSERO"
+    ],
+    "pink": [
+     "IN BALSERO"
+    ],
+    "seed": 8513,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "RANDY ESTÁ EN BALSERO",
+   "text_es": "Randy está en Balsero, en GTA 6.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RANDY ESTÁ",
+     "EN BALSERO"
+    ],
+    "pink": [
+     "EN BALSERO"
+    ],
+    "seed": 8513,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BALSERO",
+   "text": "Look for Leonida Auto World, in northwest Vice City.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Leonida Auto World",
+    "n": 1,
+    "src": "PowerPyx · Gamertweak · Game8",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.2
+   },
+   "headline_es": "BALSERO",
+   "text_es": "Busca Leonida Auto World, en el noroeste de Vice City.",
+   "chart_es": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Leonida Auto World",
+    "n": 1,
+    "src": "PowerPyx · Gamertweak · Game8",
+    "style": "area",
+    "r": 0.025,
+    "to": 0.2,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Busca Leonida Auto Uorld, en el noroeste de Vice City."
+  },
+  {
+   "headline": "MEET HIM IN CHAPTER 3",
+   "text": "You meet him in Chapter 3, in Car Service.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MEET HIM IN",
+     "CHAPTER 3"
+    ],
+    "pink": [
+     "CHAPTER 3"
+    ],
+    "seed": 8514,
+    "sub": "mission: Car Service"
+   },
+   "headline_es": "LO CONOCES EN",
+   "text_es": "Lo conoces en el capítulo tres, en la misión Car Service.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LO CONOCES EN",
+     "EL CAPÍTULO 3"
+    ],
+    "pink": [
+     "EL CAPÍTULO 3"
+    ],
+    "seed": 8514,
+    "sub": "juegas con Lucia",
+    "locale": "es"
+   },
+   "say_es": "Lo conoces en el capítulo tres, en la misión Car Sérvis."
+  },
+  {
+   "headline": "WAIT ABOUT A DAY",
+   "text": "After Meet the Heders, wait about a day for Raul's message.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WAIT ABOUT A DAY",
+     "RAUL TEXTS YOU"
+    ],
+    "pink": [
+     "RAUL TEXTS YOU"
+    ],
+    "seed": 8515,
+    "sub": "from a blocked number"
+   },
+   "headline_es": "ESPERA UN DÍA",
+   "text_es": "Termina Meet the Heders. Raúl te escribe más o menos un día después.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESPERA UN DÍA",
+     "Y RAÚL TE ESCRIBE"
+    ],
+    "pink": [
+     "Y RAÚL TE ESCRIBE"
+    ],
+    "seed": 8515,
+    "sub": "de un número bloqueado",
+    "locale": "es"
+   },
+   "say_es": "Termina Mit de Jéders. Raúl te escribe más o menos un día después."
+  },
+  {
+   "headline": "PLAY AS LUCIA",
+   "text": "As Lucia, get the car and bring it to Randy.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLAY AS LUCIA",
+     "TAKE RANDY THE CAR"
+    ],
+    "pink": [
+     "TAKE RANDY THE CAR"
+    ],
+    "seed": 8516
+   },
+   "headline_es": "JUEGA CON LUCIA",
+   "text_es": "Con Lucia, consigue el carro y llévaselo a Randy.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGA CON LUCIA",
+     "LLÉVASELO A RANDY"
+    ],
+    "pink": [
+     "LLÉVASELO A RANDY"
+    ],
+    "seed": 8516,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THEN HE TAKES",
+   "text": "After that, Randy takes cars with standard trackers.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THEN HE TAKES",
+     "STANDARD-TRACKER CARS"
+    ],
+    "pink": [
+     "STANDARD-TRACKER CARS"
+    ],
+    "seed": 8517,
+    "sub": "request-list cars too"
+   },
+   "headline_es": "DESPUÉS ACEPTA",
+   "text_es": "Después, Randy acepta carros con rastreador normal.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DESPUÉS ACEPTA",
+     "CARROS CON RASTREADOR"
+    ],
+    "pink": [
+     "CARROS CON RASTREADOR"
+    ],
+    "seed": 8517,
+    "sub": "el rastreador normal",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MET RANDY YET? YES OR NO",
+   "text": "Met Randy yet? Yes or no?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MET RANDY YET?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8518,
+    "bg": "photo:media/official/site-vice-city-port-dusk-01.jpg"
+   },
+   "headline_es": "¿YA LO CONOCES? SÍ O NO",
+   "text_es": "¿Ya conociste a Randy? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LO CONOCES?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8518,
+    "bg": "photo:media/official/site-vice-city-port-dusk-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 71,
+ "cta": "SPOT #72 NEXT: FOLLOW",
+ "spot_es": 93,
+ "cta_es": "LUGAR #94 PRONTO: SÍGUENOS"
+}

@@ -1,0 +1,580 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-radio-turn-off-change",
+ "title": "How to turn off the radio in GTA 6 cars",
+ "first_frame": "Our lettering 'CAR RADIO / HOLD D-PAD LEFT' on a GTA 6 picture",
+ "short_title": "How to turn off the radio in GTA 6 cars 📻 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to turn off the radio in GTA 6 cars 📻 #GTA6 #Shorts",
+  "How to change radio in GTA 6: PS5 and Xbox 📻 #GTA6 #Shorts",
+  "GTA 6 radio: stop it starting in every car 📻 #GTA6 #Shorts"
+ ],
+ "short_description": "How to turn off the radio in GTA 6 cars: hold Left on the D-pad and, while you hold it, press X (PS5) or A (Xbox).\n\nTo change the station, keep holding Left and use L1 and R1 on PS5, or LB and RB on Xbox. Let go when you find the one you want. If you see vehicle controls instead of stations, move to the Radio section.\n\nDon't want it to start every time you get in? Go to Settings > Audio > Vehicle Radio and choose Off. Gamertweak notes you can still open the menu and pick a station yourself.\n\nThis is about radios in vehicles. For the radio on foot, you need headphones or earbuds.\n\nSources: Gamertweak, GamesRadar+, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Do you drive with the radio on or off? 👇",
+ "short_pinned_comment_es": "¿Manejas con radio o sin radio? 👇",
+ "tags": [
+  "how to turn off radio GTA 6",
+  "how to change radio GTA 6",
+  "GTA 6 radio",
+  "GTA 6 Vehicle Radio",
+  "GTA 6 radio stations",
+  "GTA 6 settings",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo apagar la radio del carro en GTA 6 📻 #GTA6",
+  "title_options": [
+   "Cómo apagar la radio del carro en GTA 6 📻 #GTA6",
+   "Cómo cambiar la radio en GTA 6: PS5 y Xbox",
+   "Radio en GTA 6: que no se prenda sola"
+  ],
+  "description": "Cómo apagar la radio del carro en GTA 6: mantén izquierda en la cruceta y, sin soltarla, presiona X (PS5) o A (Xbox).\n\nPara cambiar de estación, sigue manteniendo izquierda y usa L1 y R1 en PS5, o LB y RB en Xbox. Suelta cuando encuentres la que quieres. Si ves los controles del vehículo y no las estaciones, pasa a la sección de radio.\n\n¿No quieres que se prenda cada vez que te subes? En los ajustes de audio, desactiva la opción de radio del vehículo (en inglés, Vehicle Radio). Según Gamertweak, igual puedes abrir el menú y elegir una estación.\n\nEsto es para la radio de los vehículos. A pie necesitas audífonos.\n\nFuentes: Gamertweak, GamesRadar+, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "apagar la radio GTA 6",
+   "cambiar la radio GTA 6",
+   "radio GTA 6",
+   "estaciones de radio GTA 6",
+   "ajustes GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://gamertweak.com/how-to-change-gta-6-radio/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+  "https://game8.co/games/GTA-6/archives/638129"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. No game music or station audio. Left out: 'for good', the double tap shortcut (one source we read), the right stick detail (Gamertweak only). Spanish setting name isn't confirmed on a Spanish page, so it is described.",
+ "proposal_id": "dec27-slots:gta6-radio-turn-off-change",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Hold Left on the D-pad in a vehicle to open the radio",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "D-pad left"
+   ],
+   "keywords_es": [
+    "izquierda en la cruceta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Hold Left on the D-pad to open the radio and vehicle controls.",
+     "quote": "Hold Left on the D-pad to open the radio and vehicle controls.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "b697137fd848",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "When you're driving a car you'll want to hold Left on the D-pad to access the radio controls.",
+     "quote": "When you're driving a car you'll want to hold Left on the D-pad to access the radio controls.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19ee9f147b914b98",
+      "q": "07d1c9963e25",
+      "fetched": "2026-12-25T17:11:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In that menu, X (PS5) or A (Xbox) turns the radio off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "press X, or A on Xbox"
+   ],
+   "keywords_es": [
+    "presiona X, o A en Xbox"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Press X on PS5 or A on Xbox to turn the radio off.",
+     "quote": "Press X on PS5 or A on Xbox to turn the radio off.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "325ec73f229c",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You can also go into this menu and press X/A to turn off the radio entirely.",
+     "quote": "You can also go into this menu and press X/A to turn off the radio entirely.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19ee9f147b914b98",
+      "q": "e579be60e3ff",
+      "fetched": "2026-12-25T17:11:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "L1/R1 or LB/RB change the station",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "L1 and R1",
+    "LB and RB"
+   ],
+   "keywords_es": [
+    "L1 y R1",
+    "LB y RB"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Press L1 or R1 on PS5, or LB or RB on Xbox, to browse the available stations.",
+     "quote": "Press L1 or R1 on PS5, or LB or RB on Xbox, to browse the available stations.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "a3002297e3fc",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "you can scroll between all of the radio stations either with L1/LB and R1/RB",
+     "quote": "you can scroll between all of the radio stations either with L1/LB and R1/RB",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19ee9f147b914b98",
+      "q": "5ca8eb7f3ac4",
+      "fetched": "2026-12-25T17:11:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings > Audio > Vehicle Radio > Off stops the radio starting when you get in",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "start in every car",
+    "Vehicle Radio to Off"
+   ],
+   "keywords_es": [
+    "se prenda sola",
+    "radio del vehículo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Find Vehicle Radio under the Setup section. Choose Off .",
+     "quote": "Find Vehicle Radio under the Setup section. Choose Off .",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "7a4aa42e5fb8",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "This setting prevents automatic radio playback when you enter a vehicle.",
+     "quote": "This setting prevents automatic radio playback when you enter a vehicle.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "8020a2f6df9d",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638129",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Vehicle Radio User Preference Choose whether the radio is on or off when entering vehicles.",
+     "quote": "Vehicle Radio User Preference Choose whether the radio is on or off when entering vehicles.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7c4cd1f8c022caaf",
+      "q": "ff301faf9dc7",
+      "fetched": "2026-12-25T05:22:42Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Gamertweak: you can still open the menu and pick a station (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "you can still open the radio menu and select a station manually whenever you want",
+     "quote": "you can still open the radio menu and select a station manually whenever you want",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "35159f3ac4f5",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On foot you need headphones or earbuds (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-change-gta-6-radio/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "you’ll need to buy and equip a pair of headphones or earbuds first",
+     "quote": "you’ll need to buy and equip a pair of headphones or earbuds first",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "c5de92eb3fb7bff1",
+      "q": "94b6fead883e",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-headphones-music-radio-podcasts-how-to-use/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "From there, it's as easy as holding Left on the D-pad to access the radio stations and on-demand podcasts.",
+     "quote": "From there, it's as easy as holding Left on the D-pad to access the radio stations and on-demand podcasts.",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "19ee9f147b914b98",
+      "q": "94534ea7ceca",
+      "fetched": "2026-12-25T17:11:28Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CAR RADIO",
+   "text": "For the radio in GTA 6 cars, hold D-pad left.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CAR RADIO",
+     "HOLD D-PAD LEFT"
+    ],
+    "pink": [
+     "HOLD D-PAD LEFT"
+    ],
+    "seed": 8533,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "RADIO DEL CARRO",
+   "text_es": "Para la radio del carro en GTA 6, mantén izquierda en la cruceta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RADIO DEL CARRO",
+     "IZQUIERDA EN CRUCETA"
+    ],
+    "pink": [
+     "IZQUIERDA EN CRUCETA"
+    ],
+    "seed": 8533,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TURN IT OFF PRESS X OR A",
+   "text": "Keep holding, and press X, or A on Xbox, to turn it off.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TURN IT OFF",
+     "PRESS X OR A"
+    ],
+    "pink": [
+     "PRESS X OR A"
+    ],
+    "seed": 8534,
+    "sub": "PS5: X · Xbox: A",
+    "src": "Gamertweak · GamesRadar · Game8"
+   },
+   "headline_es": "PARA APAGARLA",
+   "text_es": "Sin soltar, presiona X, o A en Xbox, para apagarla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARA APAGARLA",
+     "PRESIONA X O A"
+    ],
+    "pink": [
+     "PRESIONA X O A"
+    ],
+    "seed": 8534,
+    "sub": "PS5: X · Xbox: A",
+    "locale": "es",
+    "src": "Gamertweak · GamesRadar · Game8"
+   }
+  },
+  {
+   "headline": "CHANGE STATION L1 AND R1",
+   "text": "L1 and R1 change the station. On Xbox, LB and RB.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHANGE STATION",
+     "L1 AND R1"
+    ],
+    "pink": [
+     "L1 AND R1"
+    ],
+    "seed": 8535,
+    "sub": "Xbox: LB and RB",
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "CAMBIA DE ESTACIÓN",
+   "text_es": "Con L1 y R1 cambias de estación. En Xbox, con LB y RB.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAMBIA DE ESTACIÓN",
+     "L1 Y R1"
+    ],
+    "pink": [
+     "L1 Y R1"
+    ],
+    "seed": 8535,
+    "sub": "Xbox: LB y RB",
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ON IN EVERY CAR?",
+   "text": "Don't want it to start in every car?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ON IN EVERY CAR?",
+     "CHANGE ONE SETTING"
+    ],
+    "pink": [
+     "CHANGE ONE SETTING"
+    ],
+    "seed": 8536
+   },
+   "headline_es": "¿SE PRENDE SOLA?",
+   "text_es": "¿No quieres que se prenda sola en cada carro?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE PRENDE SOLA?",
+     "CAMBIA UN AJUSTE"
+    ],
+    "pink": [
+     "CAMBIA UN AJUSTE"
+    ],
+    "seed": 8536,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "VEHICLE RADIO",
+   "text": "In the Audio settings, set Vehicle Radio to Off.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "VEHICLE RADIO",
+     "SET IT TO OFF"
+    ],
+    "pink": [
+     "SET IT TO OFF"
+    ],
+    "seed": 8537,
+    "sub": "Settings > Audio",
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "RADIO DEL VEHÍCULO",
+   "text_es": "En los ajustes de audio, desactiva la radio del vehículo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RADIO DEL VEHÍCULO",
+     "DESACTÍVALA"
+    ],
+    "pink": [
+     "DESACTÍVALA"
+    ],
+    "seed": 8537,
+    "sub": "Ajustes > Audio",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "RADIO ON OR OFF? TELL ME",
+   "text": "Do you drive with the radio on or off?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RADIO ON OR OFF?",
+     "TELL ME"
+    ],
+    "pink": [
+     "TELL ME"
+    ],
+    "seed": 8538,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "¿CON RADIO O SIN RADIO?",
+   "text_es": "¿Manejas con radio o sin radio? Comenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON RADIO",
+     "O SIN RADIO?"
+    ],
+    "pink": [
+     "O SIN RADIO?"
+    ],
+    "seed": 8538,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

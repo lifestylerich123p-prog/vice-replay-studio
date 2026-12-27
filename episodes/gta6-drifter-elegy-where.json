@@ -1,0 +1,850 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-drifter-elegy-where",
+ "title": "GTA 6 Skyline lookalike location: Drifter Elegy",
+ "first_frame": "Our lettering 'SKYLINE LOOKALIKE / BUILT TO DRIFT' on a GTA 6 skyline picture; the official map card with Gellhorn Raceway comes second",
+ "short_title": "GTA 6 Skyline lookalike location: Drifter Elegy 🏁 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Skyline lookalike location: Drifter Elegy 🏁 #GTA6 #Shorts",
+  "GTA 6 Drifter Elegy location 🏁 #GTA6 #Shorts",
+  "Where to find the Skyline lookalike in GTA 6 🏁 #GTA6 #Shorts"
+ ],
+ "short_description": "Where to find GTA 6's Skyline lookalike: the Drifter Elegy is in a garage at Gellhorn Raceway, just south of Port Gellhorn. The Elegy looks like a Nissan Skyline GT-R, and this one is already modified for drifting.\n\n📍 Map Spot #69 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nGood to know:\n• The raceway is big. PowerPyx puts the garage in its north-west, Game8 in the central part.\n• Game8 calls the garage locked, while PowerPyx says to open the garage door, so you may have to find a way in.\n• It has one seat.\n• It has a Standard Tracker. From Chapter 3 you can register it at a Pay 'n' Spray for $14,250 and keep it.\n\nGTABase says it slides far more easily than the normal Elegy, but it's harder to control if you're not used to drifting.\n\nMap: Rockstar Games' official Leonida map. Sources: GTABase, PowerPyx, Dexerto, Game8, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Would you drift it? Yes or no 👇",
+ "short_pinned_comment_es": "¿Lo usarías para derrapar? Sí o no 👇",
+ "tags": [
+  "GTA 6 Skyline",
+  "GTA 6 GTR location",
+  "GTA 6 Drifter Elegy",
+  "GTA 6 Elegy location",
+  "GTA 6 drift car",
+  "GTA 6 Gellhorn Raceway",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el Elegy en GTA 6, el que parece un Skyline 🏁 #GTA6",
+  "title_options": [
+   "Dónde está el Elegy en GTA 6, el que parece un Skyline 🏁 #GTA6",
+   "GTA 6: dónde está el carro que parece un Skyline",
+   "Drifter Elegy en GTA 6: ubicación y precio"
+  ],
+  "description": "Dónde está el carro que parece un Skyline en GTA 6: el Drifter Elegy está en un garaje de Gellhorn Raceway, justo al sur de Port Gellhorn. El Elegy se parece al Nissan Skyline GT-R, y este ya viene modificado para derrapar.\n\n📍 Lugar #92 de nuestra serie del mapa de GTA 6.\n\nBueno saberlo:\n• El autódromo es grande. PowerPyx ubica el garaje en el noroeste, y Game8 en la parte central.\n• Game8 dice que el garaje está cerrado con llave y PowerPyx dice que abras la puerta, así que quizá tengas que buscar cómo entrar.\n• Tiene un solo asiento.\n• Tiene rastreador estándar. Desde el capítulo 3 lo puedes registrar en un Pay 'n' Spray por $14,250 y quedártelo.\n\nSegún GTABase, derrapa mucho más fácil que el Elegy normal, pero cuesta más controlarlo si no tienes práctica.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: GTABase, PowerPyx, Dexerto, Game8, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Skyline GTA 6",
+   "dónde está el Skyline en GTA 6",
+   "Drifter Elegy GTA 6",
+   "Elegy GTA 6 ubicación",
+   "carro para derrapar GTA 6",
+   "Gellhorn Raceway GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+  "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+  "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+  "https://game8.co/games/GTA-6/archives/648589",
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+  "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Area circle on the printed Gellhorn Raceway label. Left out: the colour (PowerPyx only), where inside the raceway (guides disagree), sell value (guides disagree), any way into the garage.",
+ "proposal_id": "dec27-slots:gta6-drifter-elegy-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Elegy in GTA 6 looks like a Nissan Skyline",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Skyline lookalike"
+   ],
+   "keywords_es": [
+    "parece un Skyline"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "The design of the Annis Drifter Elegy in GTA 6 is based on a real life Nissan Skyline GT-R",
+     "quote": "The design of the Annis Drifter Elegy in GTA 6 is based on a real life Nissan Skyline GT-R",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "0a76f30488ca",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "It looks like a purple Nissan Skyline",
+     "quote": "It looks like a purple Nissan Skyline",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e8fee4490cee23cd",
+      "q": "72c63cce1e43",
+      "fetched": "2026-12-25T17:08:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Drifter Elegy is specially modified for drifting",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "built to drift"
+   ],
+   "keywords_es": [
+    "listo para derrapar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "specially modified for drifting, discovered in a garage at Gellhorn International Raceway",
+     "quote": "specially modified for drifting, discovered in a garage at Gellhorn International Raceway",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2624e9b78241227",
+      "q": "1778c88c2d33",
+      "fetched": "2026-12-27T12:36:01Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648589",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Annis Elegy specially modified for drifting",
+     "quote": "Annis Elegy specially modified for drifting",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "368e7bf37f1125b4",
+      "q": "6ca0db107426",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It also comes with a built-in drift chassis",
+     "quote": "It also comes with a built-in drift chassis",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "29de611fae35",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Drifter Elegy is in a garage at Gellhorn Raceway",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Gellhorn Raceway",
+    "Drifter Elegy",
+    "garage"
+   ],
+   "keywords_es": [
+    "Gellhorn Raceway",
+    "Drifter Elegy",
+    "garaje"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648589",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "The Drifter Elegy is located inside a locked garage at the central part of the Gellhorn International Raceway.",
+     "quote": "The Drifter Elegy is located inside a locked garage at the central part of the Gellhorn International Raceway.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "368e7bf37f1125b4",
+      "q": "2bede112c46e",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "parked in a garage in the north-west of Port Gellhorn Raceway, open the garage door to reach it.",
+     "quote": "parked in a garage in the north-west of Port Gellhorn Raceway, open the garage door to reach it.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e8fee4490cee23cd",
+      "q": "260db473eab9",
+      "fetched": "2026-12-25T17:08:28Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "discovered in a garage at Gellhorn International Raceway",
+     "quote": "discovered in a garage at Gellhorn International Raceway",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "7f9e9300ab92",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The garage may be locked (guides differ)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "may be locked"
+   ],
+   "keywords_es": [
+    "quizá esté cerrado"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648589",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "The Drifter Elegy is located inside a locked garage",
+     "quote": "The Drifter Elegy is located inside a locked garage",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "368e7bf37f1125b4",
+      "q": "774351e67203",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Tracker Standard Tracker Access Locked",
+     "quote": "Tracker Standard Tracker Access Locked",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2624e9b78241227",
+      "q": "56189f806839",
+      "fetched": "2026-12-27T12:36:01Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "open the garage door to reach it",
+     "quote": "open the garage door to reach it",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e8fee4490cee23cd",
+      "q": "88378dcf1723",
+      "fetched": "2026-12-25T17:08:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It has one seat",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "one seat"
+   ],
+   "keywords_es": [
+    "un solo asiento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648589",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Seats 1 Storage 2",
+     "quote": "Seats 1 Storage 2",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "368e7bf37f1125b4",
+      "q": "2700e3fcb163",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Type Coupe Seats 1 Storage 2",
+     "quote": "Type Coupe Seats 1 Storage 2",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2624e9b78241227",
+      "q": "9c5a5d4fde39",
+      "fetched": "2026-12-27T12:36:01Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Seats 1 Storage 2",
+     "quote": "Seats 1 Storage 2",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "2700e3fcb163",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering it costs $14,250",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fourteen thousand two hundred fifty",
+    "$14,250"
+   ],
+   "keywords_es": [
+    "catorce mil doscientos cincuenta",
+    "$14,250"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $14,250 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $14,250 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "b768d1dccc01",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Cost to Register $14,250",
+     "quote": "Cost to Register $14,250",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2624e9b78241227",
+      "q": "c6e217253a70",
+      "fetched": "2026-12-27T12:36:01Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It has a Standard Tracker, and Pay 'n' Spray registers those from Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "from Chapter 3"
+   ],
+   "keywords_es": [
+    "desde el capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "fitted with a Standard Tracker",
+     "quote": "fitted with a Standard Tracker",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "e2004f0f1f80",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Tracker Standard Tracker",
+     "quote": "Tracker Standard Tracker",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2624e9b78241227",
+      "q": "3e4ce10b0500",
+      "fetched": "2026-12-27T12:36:01Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Once you unlock registration at Pay ’n’ Spray in Chapter 3, you can use those shops to keep cars with Standard Trackers.",
+     "quote": "Once you unlock registration at Pay ’n’ Spray in Chapter 3, you can use those shops to keep cars with Standard Trackers.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-20",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-20",
+      "sha": "387b690a347751ba",
+      "q": "58396b1fac7a",
+      "fetched": "2026-12-20T15:01:47Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Registering cars with Trackers or Advanced Trackers will require progressing through Chapters 3 and 4, respectively.",
+     "quote": "Registering cars with Trackers or Advanced Trackers will require progressing through Chapters 3 and 4, respectively.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f70efdc07783b600",
+      "q": "3bd9d6754c26",
+      "fetched": "2026-12-25T17:11:56Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTABase: slides more easily, harder to control (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "it starts and holds deep sideways angles far more easily than a standard Elegy with drift tires, but it's harder to control if you're not used to drifting",
+     "quote": "it starts and holds deep sideways angles far more easily than a standard Elegy with drift tires, but it's harder to control if you're not used to drifting",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d7a45965dea684a9",
+      "q": "4e51fa3c6ff8",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PowerPyx puts the garage in the north-west of the raceway (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-street-racer-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "in the north-west of Port Gellhorn Raceway",
+     "quote": "in the north-west of Port Gellhorn Raceway",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e8fee4490cee23cd",
+      "q": "e87cb21c5d69",
+      "fetched": "2026-12-25T17:08:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Game8 puts the garage in the central part of the raceway (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648589",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "central part of the Gellhorn International Raceway",
+     "quote": "central part of the Gellhorn International Raceway",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "368e7bf37f1125b4",
+      "q": "ce0e926c1e69",
+      "fetched": "2026-12-27T12:36:00Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SKYLINE LOOKALIKE",
+   "text": "GTA 6 has a Skyline lookalike built to drift.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SKYLINE LOOKALIKE",
+     "BUILT TO DRIFT"
+    ],
+    "pink": [
+     "BUILT TO DRIFT"
+    ],
+    "seed": 8313,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PARECE UN SKYLINE",
+   "text_es": "En GTA 6 hay un carro que parece un Skyline, listo para derrapar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARECE UN SKYLINE",
+     "HECHO PARA DERRAPAR"
+    ],
+    "pink": [
+     "HECHO PARA DERRAPAR"
+    ],
+    "seed": 8313,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   },
+   "say_es": "En GTA 6 hay un carro que parece un Skáilain, listo para derrapar."
+  },
+  {
+   "headline": "GELLHORN RACEWAY",
+   "text": "It's at Gellhorn Raceway, just south of Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Gellhorn",
+    "label": "Gellhorn Raceway",
+    "n": 1,
+    "src": "Game8 · PowerPyx · GTABase",
+    "dx": -0.059,
+    "dy": -0.02,
+    "style": "area",
+    "r": 0.032,
+    "to": 0.28
+   },
+   "headline_es": "GELLHORN RACEWAY",
+   "text_es": "Está en Gellhorn Raceway, justo al sur de Port Gellhorn.",
+   "chart_es": {
+    "type": "map",
+    "at": "Gellhorn",
+    "label": "Gellhorn Raceway",
+    "n": 1,
+    "src": "Game8 · PowerPyx · GTABase",
+    "dx": -0.059,
+    "dy": -0.02,
+    "style": "area",
+    "r": 0.032,
+    "to": 0.28,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Está en Guéljorn Réisuei, justo al sur de Port Gellhorn."
+  },
+  {
+   "headline": "DRIFTER ELEGY",
+   "text": "It's the Drifter Elegy, in a garage that may be locked.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRIFTER ELEGY",
+     "IN A GARAGE"
+    ],
+    "pink": [
+     "IN A GARAGE"
+    ],
+    "seed": 8314,
+    "bg": "vice"
+   },
+   "headline_es": "DRIFTER ELEGY",
+   "text_es": "Es el Drifter Elegy, en un garaje que quizá esté cerrado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DRIFTER ELEGY",
+     "EN UN GARAJE"
+    ],
+    "pink": [
+     "EN UN GARAJE"
+    ],
+    "seed": 8314,
+    "bg": "vice",
+    "locale": "es"
+   },
+   "say_es": "Es el Drífter Élegui, en un garaje que quizá esté cerrado."
+  },
+  {
+   "headline": "ONE SEAT COME ALONE",
+   "text": "It only has one seat, so come alone.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE SEAT",
+     "COME ALONE"
+    ],
+    "pink": [
+     "COME ALONE"
+    ],
+    "seed": 8315,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
+   },
+   "headline_es": "UN SOLO ASIENTO VE SOLO",
+   "text_es": "Tiene un solo asiento, así que ve solo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UN SOLO ASIENTO",
+     "VE SOLO"
+    ],
+    "pink": [
+     "VE SOLO"
+    ],
+    "seed": 8315,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TO KEEP IT $14,250",
+   "text": "Register it for fourteen thousand two hundred fifty dollars, from Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TO KEEP IT",
+     "$14,250"
+    ],
+    "pink": [
+     "$14,250"
+    ],
+    "seed": 8316,
+    "sub": "at a Pay 'n' Spray",
+    "bg": "vice"
+   },
+   "headline_es": "PARA QUEDÁRTELO $14,250",
+   "text_es": "Regístralo por catorce mil doscientos cincuenta dólares, desde el capítulo tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARA QUEDÁRTELO",
+     "$14,250"
+    ],
+    "pink": [
+     "$14,250"
+    ],
+    "seed": 8316,
+    "sub": "en un Pay 'n' Spray",
+    "bg": "vice",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WOULD YOU DRIFT IT?",
+   "text": "Would you drift it? Yes or no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WOULD YOU DRIFT IT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8317,
+    "bg": "vice"
+   },
+   "headline_es": "¿LO USARÍAS? SÍ O NO",
+   "text_es": "¿Lo usarías para derrapar? Sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO USARÍAS?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8317,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 69,
+ "cta": "SPOT #70 NEXT: FOLLOW",
+ "spot_es": 92,
+ "cta_es": "LUGAR #93 PRONTO: SÍGUENOS"
+}

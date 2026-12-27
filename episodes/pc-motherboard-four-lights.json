@@ -1,0 +1,703 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-motherboard-four-lights",
+ "title": "PC won't start? Check this ASUS motherboard light",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of four small lights marked CPU, DRAM, VGA and BOOT with an arrow on the lit one, lettering ASUS MOTHERBOARD LIGHT / SHOWS WHERE TO LOOK",
+ "short_title": "PC won't start? Check this ASUS motherboard light 💡",
+ "short_title_options": [
+  "PC won't start? Check this ASUS motherboard light 💡",
+  "ASUS motherboard lights: what your PC is telling you 💡",
+  "PC won't start: CPU, DRAM, VGA and BOOT lights 💡"
+ ],
+ "short_description": "PC won't start? Some ASUS motherboards have four small lights, CPU, DRAM, VGA and BOOT (ASUS calls them Q-LED). The one that stays on shows where to look first.\n\nCPU = the processor.\nDRAM = the memory.\nVGA = the graphics card, or the processor if your PC has no separate card.\nBOOT = the drive it starts from.\n\nASUS says the lights are usually near the big 24-pin power plug or the memory slots. On some older boards each one is next to its part.\n\nIt's a clue, not a verdict: write down which light stays on and tell the repair shop. Our advice: just look. If you can't see the lights from outside, don't open a PC that's plugged in; check the motherboard's manual or ask a shop.\n\nNo four lights? Not every board has them, so that doesn't mean the PC is fine. Some ASUS boards blink the PC's power light instead (Q-LED Core).\n\nDrawings: our own illustrations, not a real motherboard. Source: ASUS Support.",
+ "pinned_comment": "Does your PC have these lights? Yes or no 👇",
+ "short_pinned_comment_es": "¿Tu PC tiene estas luces? Sí o no 👇",
+ "tags": [
+  "motherboard lights cpu dram vga boot",
+  "dram light stays on",
+  "asus q-led lights",
+  "pc wont start light on motherboard",
+  "vga light on motherboard"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "¿Tu PC no arranca? Mira esta luz de la placa ASUS 💡",
+  "title_options": [
+   "¿Tu PC no arranca? Mira esta luz de la placa ASUS 💡",
+   "Luces de la placa madre ASUS de tu PC: qué dicen 💡"
+  ],
+  "description": "¿Tu PC no arranca? Algunas placas madre ASUS tienen cuatro lucecitas, CPU, DRAM, VGA y BOOT (ASUS las llama Q-LED). La que se queda encendida te dice dónde buscar primero.\n\nCPU = el procesador.\nDRAM = la memoria.\nVGA = la tarjeta gráfica, o el procesador si tu PC no tiene tarjeta aparte.\nBOOT = el disco desde el que arranca.\n\nASUS dice que las luces suelen estar cerca del conector grande de corriente de 24 pines o de las ranuras de memoria. En algunas placas más viejas, cada una está junto a su pieza.\n\nEs una pista, no un veredicto: anota cuál se queda encendida y díselo al taller. Nuestro consejo: solo mira. Si no ves las luces desde afuera, no abras una PC enchufada; revisa el manual de la placa o pregunta en un taller.\n\n¿No tienes esas cuatro luces? No todas las placas las traen, así que eso no quiere decir que la PC esté bien. En algunas placas ASUS parpadea la luz de encendido (Q-LED Core).\n\nDibujos: ilustraciones propias, no una placa real. Fuente: ASUS Support.",
+  "tags": [
+   "luces de la placa madre",
+   "luz dram encendida",
+   "la pc no arranca luz placa madre",
+   "luz vga placa madre",
+   "q-led asus"
+  ]
+ },
+ "sources": [
+  "https://www.asus.com/support/faq/1042678/",
+  "https://www.asus.com/latin/support/faq/1042678/",
+  "https://www.asus.com/support/faq/1047023/",
+  "https://www.asus.com/latin/support/faq/1047023/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "Some ASUS motherboards have Q-LED lights that show which part to check when the PC doesn't start",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ASUS motherboards",
+    "stays on"
+   ],
+   "keywords_es": [
+    "placas ASUS",
+    "se queda encendida"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3",
+     "quote": "you can check if the Q-LED light of the motherboard is always ON",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "b39f00d74b4d",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1",
+     "quote": "Please confirm whether the motherboard supports Q-LED indicator",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "e4ca6cbc4114",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3 (es)",
+     "quote": "debe verificar si alguna luz Q-LED de la placa base está siempre encendida.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "bfc3f7ace8a5",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 1 (es)",
+     "quote": "Confirme si la placa base admite el indicador Q-LED",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "9ebb65a897be",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "They are usually near the 24-pin power plug or the memory slots",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "power plug",
+    "memory"
+   ],
+   "keywords_es": [
+    "cerca de la memoria"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "which is usually near the 24pin power supply interface or memory slot of the motherboard",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "d2eeaa16632e",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "Generalmente está cerca de la interfaz de la fuente de alimentación de 24 pines o la ranura de memoria de la placa base",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "d7f07d23ab4f",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "CPU = processor, DRAM = memory, VGA = graphics, BOOT = the drive it starts from",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "CPU",
+    "DRAM",
+    "VGA",
+    "BOOT"
+   ],
+   "keywords_es": [
+    "CPU",
+    "DRAM",
+    "VGA",
+    "BOOT"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "CPU LED light is always ON after power on(indicates no CPU or CPU faulty)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "e6d6a1b14bfc",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "DRAM LED light is always ON after power on(indicates no Memory or Memory faulty)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "bd90a681ca54",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "VGA LED light is always ON after power on(indicates no Graphics Card or Graphics Card faulty)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "bc11e00868f8",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "BOOT LED light is always ON after power on(indicates no boot device or boot device faulty)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "8050061153c4",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "La luz LED DRAM siempre está ENCENDIDA después del encendido (indica que no hay memoria o memoria defectuosa)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "71b6f493fe33",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "La luz LED VGA siempre está ENCENDIDA después del encendido (indica que no hay tarjeta gráfica o tarjeta gráfica defectuosa)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "ce2a1b6e5123",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "La luz LED de ARRANQUE siempre está ENCENDIDA después del encendido (indica que no hay dispositivo de arranque o dispositivo de arranque defectuoso)",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "a47655f34684",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The light is a clue, not a verdict: for a PC without a separate graphics card, ASUS's VGA steps point to the processor",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "clue"
+   ],
+   "keywords_es": [
+    "pista"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Integrated Graphics(On-board) output is not normal. Please try to re-install the CPU",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "e80cd2e8f805",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "La salida de las gráficas integradas (en placa) no es normal. Intente reinstalar la CPU.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "67c3c50f7590507d",
+      "q": "5cd3758fc212",
+      "fetched": "2026-12-27T12:35:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some ASUS boards use the power light instead (Q-LED Core); on some older boards each light is next to its part (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.asus.com/support/faq/1047023/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "The Q-LED Core function helps check the issues of components indicated by power LED during the Power-On Self Test (POST).",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "65eb86cc798b9a53",
+      "q": "52f64d074f55",
+      "fetched": "2026-12-27T12:47:38Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1047023/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "Not all motherboards have this function.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "65eb86cc798b9a53",
+      "q": "663ec78834b6",
+      "fetched": "2026-12-27T12:47:38Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/support/faq/1042678/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "Q-LED light will be next to corresponding slot",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a0785519570c2810",
+      "q": "b06d7d522ac9",
+      "fetched": "2026-12-27T12:35:05Z"
+     }
+    },
+    {
+     "url": "https://www.asus.com/latin/support/faq/1047023/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "No todas las placas base tienen esta función.",
+     "publisher": "ASUS Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ab5843a2a22b7276",
+      "q": "3b8b25456144",
+      "fetched": "2026-12-27T12:52:59Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SHOWS WHERE TO LOOK",
+   "text": "PC won't start: some ASUS motherboards show where to look.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ASUS MOTHERBOARD LIGHT",
+     "SHOWS WHERE TO LOOK"
+    ],
+    "pink": [
+     "SHOWS WHERE TO LOOK"
+    ],
+    "bg": "photo:media/art/mobo-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "DICE DÓNDE BUSCAR",
+   "text_es": "La PC no arranca: algunas placas ASUS dicen dónde buscar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LUZ DE LA PLACA ASUS",
+     "DICE DÓNDE BUSCAR"
+    ],
+    "pink": [
+     "DICE DÓNDE BUSCAR"
+    ],
+    "bg": "photo:media/art/mobo-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   },
+   "payoff": true,
+   "say_es": "La PC no arranca: algunas placas Ásus dicen dónde buscar."
+  },
+  {
+   "headline": "MEMORY OR POWER PLUG",
+   "text": "There are four, usually by the memory or the big power plug.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUR LIGHTS BY THE",
+     "MEMORY OR POWER PLUG"
+    ],
+    "pink": [
+     "MEMORY OR POWER PLUG"
+    ],
+    "bg": "photo:media/art/mobo-where.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "CERCA DE LA MEMORIA",
+   "text_es": "Son cuatro luces, cerca de la memoria o del conector grande de corriente.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SON CUATRO LUCES",
+     "CERCA DE LA MEMORIA"
+    ],
+    "pink": [
+     "CERCA DE LA MEMORIA"
+    ],
+    "bg": "photo:media/art/mobo-where.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHICH ONE STAYS ON?",
+   "text": "Power it on, and note the one that stays on.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PC WON'T START?",
+     "WHICH ONE STAYS ON?"
+    ],
+    "pink": [
+     "WHICH ONE STAYS ON?"
+    ],
+    "bg": "photo:media/art/mobo-stay.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "¿CUÁL QUEDA PRENDIDA?",
+   "text_es": "Enciéndela y fíjate cuál se queda encendida.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO ARRANCA LA PC?",
+     "¿CUÁL QUEDA PRENDIDA?"
+    ],
+    "pink": [
+     "¿CUÁL QUEDA PRENDIDA?"
+    ],
+    "bg": "photo:media/art/mobo-stay.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHAT EACH ONE MEANS",
+   "text": "CPU is the processor, DRAM the memory, VGA the graphics, BOOT the drive.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CPU, DRAM, VGA, BOOT",
+     "WHAT EACH ONE MEANS"
+    ],
+    "pink": [
+     "WHAT EACH ONE MEANS"
+    ],
+    "bg": "photo:media/art/mobo-parts.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support"
+   },
+   "headline_es": "QUÉ ES CADA UNA",
+   "text_es": "CPU: el procesador. DRAM: la memoria. VGA: los gráficos. BOOT: el disco.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CPU, DRAM, VGA, BOOT",
+     "QUÉ ES CADA UNA"
+    ],
+    "pink": [
+     "QUÉ ES CADA UNA"
+    ],
+    "bg": "photo:media/art/mobo-parts.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "ASUS Support",
+    "locale": "es"
+   },
+   "say_es": "Ce pe u: el procesador. De ram: la memoria. Ve ge a: los gráficos. But: el disco."
+  },
+  {
+   "headline": "TELL THE REPAIR SHOP",
+   "text": "It's a clue: don't touch anything, write it down and tell the repair shop.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT'S ONLY A CLUE",
+     "TELL THE REPAIR SHOP"
+    ],
+    "pink": [
+     "TELL THE REPAIR SHOP"
+    ],
+    "bg": "photo:media/art/mobo-note.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "DILE AL TALLER",
+   "text_es": "Es una pista: no toques nada, anótala y dile al taller.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ES SOLO UNA PISTA",
+     "DILE AL TALLER"
+    ],
+    "pink": [
+     "DILE AL TALLER"
+    ],
+    "bg": "photo:media/art/mobo-note.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YES OR NO",
+   "text": "Does your PC have these lights? Yes or no?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT THESE LIGHTS?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/mobo-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "SÍ O NO",
+   "text_es": "¿Tu PC tiene estas luces? ¿Sí o no?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TIENES ESTAS LUCES?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/mobo-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

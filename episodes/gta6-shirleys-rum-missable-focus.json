@@ -1,0 +1,795 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-shirleys-rum-missable-focus",
+ "title": "GTA 6 Chapter 1: do this before Tourist Trap",
+ "first_frame": "Our lettering 'BEFORE TOURIST TRAP / GET SHIRLEY'S RUM' on a GTA 6 picture",
+ "short_title": "GTA 6 Chapter 1: do this before Tourist Trap #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Chapter 1: do this before Tourist Trap #GTA6 #Shorts",
+  "GTA 6 missable mission: Get Shirley's Rum #GTA6 #Shorts",
+  "GTA 6 Shirley's rum: how to get it in time #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Chapter 1: before you start Tourist Trap, do the side mission Get Shirley's Rum. It raises Jason's Focus, and it disappears for good once you start Tourist Trap.\n\n1. Shirley is Jason's neighbor in Key Lento. She calls out to you when you're nearby, around the mission Pipework. Agree to help her.\n2. Go south to Three Sheets Liquor. It gets marked on your map.\n3. Look at the clerk, hold L2 (PS5) or LT (Xbox), then press X or A to ask for Shirley's rum.\n4. Take it back to Shirley.\n\nOption greyed out? Shacknews says to come back at the other time of day.\n\nAlready past Tourist Trap? Then you can't do it in that game. It isn't needed for any trophy or for 100%.\n\nSources: PowerPyx, VICE, GTABase, Gamertweak, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you miss Shirley's rum? Yes or no 👇",
+ "short_pinned_comment_es": "¿Se te pasó el ron de Shirley? Comenta sí o no 👇",
+ "tags": [
+  "GTA 6 Chapter 1",
+  "GTA 6 missable missions",
+  "GTA 6 Shirley's rum",
+  "GTA 6 Tourist Trap",
+  "GTA 6 Focus",
+  "GTA 6 Three Sheets Liquor",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 capítulo 1: haz esto antes de Tourist Trap #GTA6",
+  "title_options": [
+   "GTA 6 capítulo 1: haz esto antes de Tourist Trap #GTA6",
+   "La misión de GTA 6 que puedes perder: el ron de Shirley",
+   "GTA 6: cómo conseguir el ron de Shirley"
+  ],
+  "description": "GTA 6, capítulo 1: antes de empezar Tourist Trap, haz la misión secundaria Get Shirley's Rum (el ron de Shirley). Sube la concentración (Focus) de Jason y desaparece para siempre cuando empiezas Tourist Trap.\n\n1. Shirley es la vecina de Jason en Key Lento. Te llama cuando pasas cerca, más o menos cuando toca la misión Pipework. Acepta ayudarla.\n2. Ve al sur, a la licorería Three Sheets Liquor. Queda marcada en tu mapa.\n3. Mira al empleado, mantén L2 (PS5) o LT (Xbox) y presiona X o A para pedirle el ron de Shirley.\n4. Llévaselo a Shirley.\n\n¿La opción sale en gris? Shacknews dice que vuelvas a otra hora: de noche si fuiste de día, o al revés.\n\n¿Ya pasaste Tourist Trap? Entonces ya no se puede hacer en esa partida. No hace falta para ningún trofeo ni para el 100%.\n\nLos nombres de las misiones van en inglés, como salen en las fuentes.\n\nFuentes: PowerPyx, VICE, GTABase, Gamertweak, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "GTA 6 capítulo 1",
+   "misiones que se pierden GTA 6",
+   "ron de Shirley GTA 6",
+   "Tourist Trap GTA 6",
+   "concentración GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+  "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+  "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+  "https://gamertweak.com/all-permanent-stat-upgrades-gta-6/",
+  "https://www.shacknews.com/article/151404/"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: the size of the boost, the four earlier missions (guides and a reader disagree), the bird noises behind the store (another Short), what Tourist Trap is.",
+ "proposal_id": "dec27-slots:gta6-shirleys-rum-missable-focus",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Get Shirley's Rum raises Jason's Focus",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Shirley's rum",
+    "Jason's Focus"
+   ],
+   "keywords_es": [
+    "ron de Shirley",
+    "Focus de Jason"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Reward: Focus Increase, Professional Criminal Rating Increase",
+     "quote": "Reward: Focus Increase, Professional Criminal Rating Increase",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "caf3b5607afe",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "is a Chapter 1 side mission that gives Jason a Focus increase",
+     "quote": "is a Chapter 1 side mission that gives Jason a Focus increase",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "61d4cb0c3822",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Rewards Focus increase Unlocked",
+     "quote": "Rewards Focus increase Unlocked",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2afe66df4673557e",
+      "q": "a4a3c5813ad7",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is a Chapter 1 side mission that disappears for good once Tourist Trap starts",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "before Tourist Trap",
+    "gone once you start"
+   ],
+   "keywords_es": [
+    "antes de Tourist Trap",
+    "desaparece"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "It disappears as soon as you start “Tourist Trap.”",
+     "quote": "It disappears as soon as you start “Tourist Trap.”",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "a69aee0870da",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The two Shirley Side Missions can only be completed in Chapter 1, once you start the main mission Tourist Trap (Take Up Mattia’s Offer) these objectives disappear",
+     "quote": "The two Shirley Side Missions can only be completed in Chapter 1, once you start the main mission Tourist Trap (Take Up Mattia’s Offer) these objectives disappear",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "80fb17ec0c12",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "can only be completed in Chapter 1 and disappear for good once you start Tourist Trap",
+     "quote": "can only be completed in Chapter 1 and disappear for good once you start Tourist Trap",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2afe66df4673557e",
+      "q": "8ab7859ad3ab",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/all-permanent-stat-upgrades-gta-6/",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "You must finish this activity before starting Tourist Trap.",
+     "quote": "You must finish this activity before starting Tourist Trap.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "eba05bda6499cc69",
+      "q": "28289612a4f0",
+      "fetched": "2026-12-26T18:19:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Shirley is Jason's neighbor in Key Lento and calls out to him nearby around Pipework",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Jason's neighbor",
+    "Key Lento"
+   ],
+   "keywords_es": [
+    "vecina de Jason",
+    "Key Lento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Shirley is Jason’s neighbour in Key Lento and will call out to you when you are nearby",
+     "quote": "Shirley is Jason’s neighbour in Key Lento and will call out to you when you are nearby",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "5135f1b2e881",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "When Shirley calls out to Jason near her house in Key Lento on the way to “Pipework,” stop and talk to her",
+     "quote": "When Shirley calls out to Jason near her house in Key Lento on the way to “Pipework,” stop and talk to her",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "780e4b1cf65c",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Shirley is Jason's neighbour in Key Lento. Once Pipework is unlocked, she calls out to you when you walk past.",
+     "quote": "Shirley is Jason's neighbour in Key Lento. Once Pipework is unlocked, she calls out to you when you walk past.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2afe66df4673557e",
+      "q": "d16d9a73d733",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Three Sheets Liquor is to the south and gets marked on the map",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Three Sheets Liquor"
+   ],
+   "keywords_es": [
+    "licorería"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you agree to get Shirley’s rum the store Three Sheets Liquor to the south will be marked",
+     "quote": "Once you agree to get Shirley’s rum the store Three Sheets Liquor to the south will be marked",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "bb0deaf8a72f",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The Three Sheets Liquor store to the south is marked on the map",
+     "quote": "The Three Sheets Liquor store to the south is marked on the map",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2afe66df4673557e",
+      "q": "0a54d12eff85",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Head south to Three Sheets Liquor, ask the clerk for her rum",
+     "quote": "Head south to Three Sheets Liquor, ask the clerk for her rum",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "cbd3a00e65e3",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold L2 or LT on the clerk, then press X or A to ask for the rum",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "L2 or LT",
+    "X or A"
+   ],
+   "keywords_es": [
+    "mirando al empleado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "look at the Clerk with L2/LT, then press X/A to ask him for the rum",
+     "quote": "look at the Clerk with L2/LT, then press X/A to ask him for the rum",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "337a5b0326e7",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151404/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "hold the left trigger to interact with the store clerk, then hit A on Xbox or X on PlayStation to ask for Shirley's rum",
+     "quote": "hold the left trigger to interact with the store clerk, then hit A on Xbox or X on PlayStation to ask for Shirley's rum",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e19eae392668c941",
+      "q": "cbc1394e9cc0",
+      "fetched": "2026-12-27T12:41:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Take the rum back to Shirley to finish it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "take her the rum"
+   ],
+   "keywords_es": [
+    "llévale el ron"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can then head back to Shirley and give her the rum to complete the side mission",
+     "quote": "You can then head back to Shirley and give her the rum to complete the side mission",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "f7a8c9f0b08e",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Head back to Shirley and hand over the rum to complete the mission",
+     "quote": "Head back to Shirley and hand over the rum to complete the mission",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2afe66df4673557e",
+      "q": "456b5e6550a6",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "then bring the bottle back to Shirley",
+     "quote": "then bring the bottle back to Shirley",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "1141f5ec349e",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Shacknews: if the option is greyed out, come back at the other time of day (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151404/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "If it's daytime, return at night, and if it's nighttime, come back during the day.",
+     "quote": "If it's daytime, return at night, and if it's nighttime, come back during the day.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e19eae392668c941",
+      "q": "edb332e428cf",
+      "fetched": "2026-12-27T12:41:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It isn't needed for any trophy or 100% (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "It’s not needed for any trophies or completion requirements",
+     "quote": "It’s not needed for any trophies or completion requirements",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "4d01cf8a75dcc6cd",
+      "q": "7df21eea6592",
+      "fetched": "2026-12-27T12:36:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/get-shirleys-rum",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "They aren't needed for any trophy or for 100% completion.",
+     "quote": "They aren't needed for any trophy or for 100% completion.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "2afe66df4673557e",
+      "q": "3789b8daf37e",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "BEFORE TOURIST TRAP",
+   "text": "In GTA 6, get Shirley's rum before Tourist Trap.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BEFORE TOURIST TRAP",
+     "GET SHIRLEY'S RUM"
+    ],
+    "pink": [
+     "GET SHIRLEY'S RUM"
+    ],
+    "seed": 8506,
+    "sub": "Chapter 1",
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
+   },
+   "headline_es": "ANTES DE TOURIST TRAP",
+   "text_es": "En GTA 6, consigue el ron de Shirley antes de Tourist Trap.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ANTES DE TOURIST TRAP",
+     "EL RON DE SHIRLEY"
+    ],
+    "pink": [
+     "EL RON DE SHIRLEY"
+    ],
+    "seed": 8506,
+    "sub": "capítulo 1",
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
+    "locale": "es"
+   },
+   "say_es": "En GTA 6, consigue el ron de Shirli antes de Túrist Trap."
+  },
+  {
+   "headline": "JASON'S FOCUS",
+   "text": "It raises Jason's Focus, and it's gone once you start that mission.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JASON'S FOCUS",
+     "YOU CAN MISS IT"
+    ],
+    "pink": [
+     "YOU CAN MISS IT"
+    ],
+    "seed": 8507,
+    "sub": "Focus boost",
+    "src": "PowerPyx · VICE · GTABase"
+   },
+   "headline_es": "SUBE EL FOCUS",
+   "text_es": "Es una misión que sube el Focus de Jason, y desaparece cuando empiezas Tourist Trap.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SUBE EL FOCUS",
+     "MISIÓN QUE SE PIERDE"
+    ],
+    "pink": [
+     "MISIÓN QUE SE PIERDE"
+    ],
+    "seed": 8507,
+    "sub": "Focus de Jason",
+    "locale": "es",
+    "src": "PowerPyx · VICE · GTABase"
+   },
+   "say_es": "Es una misión que sube el Focus de Jason, y desaparece cuando empiezas Túrist Trap."
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Talk to Shirley, Jason's neighbor in Key Lento.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Talk to Shirley",
+    "sub": "Jason's neighbor, in Key Lento",
+    "seed": 8508,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Habla con Shirley, la vecina de Jason en Key Lento.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Habla con Shirley",
+    "sub": "la vecina de Jason, en Key Lento",
+    "seed": 8508,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg",
+    "locale": "es"
+   },
+   "say_es": "Habla con Shirli, la vecina de Jason en Key Lento."
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Go south to Three Sheets Liquor.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Three Sheets Liquor",
+    "sub": "south, marked on your map",
+    "seed": 8509,
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Ve al sur, a la licorería que marca el mapa.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Three Sheets Liquor",
+    "sub": "al sur, marcada en tu mapa",
+    "seed": 8509,
+    "bg": "photo:media/official/leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Hold L2 or LT on the clerk, then press X or A.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Ask the clerk",
+    "sub": "PS5: hold L2, then X · Xbox: LT, A",
+    "seed": 8510,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Mantén L2, o LT, mirando al empleado, y presiona X, o A.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Pídeselo al empleado",
+    "sub": "PS5: mantén L2 y X · Xbox: LT y A",
+    "seed": 8510,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TAKE IT BACK TO SHIRLEY",
+   "text": "Then take her the rum.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TAKE IT BACK",
+     "TO SHIRLEY"
+    ],
+    "pink": [
+     "TO SHIRLEY"
+    ],
+    "seed": 8511
+   },
+   "headline_es": "LLÉVALE EL RON A SHIRLEY",
+   "text_es": "Luego llévale el ron a Shirley.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LLÉVALE EL RON",
+     "A SHIRLEY"
+    ],
+    "pink": [
+     "A SHIRLEY"
+    ],
+    "seed": 8511,
+    "locale": "es"
+   },
+   "result": true,
+   "say_es": "Luego llévale el ron a Shirli."
+  },
+  {
+   "headline": "DID YOU MISS IT?",
+   "text": "Did you miss it? Yes or no?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU MISS IT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8512,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿SE TE PASÓ? SÍ O NO",
+   "text_es": "¿Se te pasó? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE TE PASÓ?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8512,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

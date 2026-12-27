@@ -1,0 +1,653 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-aim-better-lock-on",
+ "title": "GTA 6 auto aim: how to turn on Lock-On",
+ "first_frame": "Our lettering 'LOCK-ON AIM / CHANGE TARGETING' on a GTA 6 picture, no weapons",
+ "short_title": "GTA 6 auto aim: how to turn on Lock-On #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 auto aim: how to turn on Lock-On #GTA6 #Shorts",
+  "How to aim better in GTA 6: one setting #GTA6 #Shorts",
+  "GTA 6 lock on not working? Check this setting #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 auto aim: go to Settings > Gameplay > Combat > Targeting and choose Lock-On.\n\n1. Partial moves or slows your aim near a target, but doesn't lock on. The Click says the game starts on Partial.\n2. Lock-On aims at the nearest target when you aim with L2 (PS5) or LT (Xbox).\n3. Then turn on Lock-On Target Switch, which makes it easier to change targets.\n\nIt is the easier option, not the best one for everyone: Gamertweak recommends Partial as a middle ground and Lock-On if you struggle. Want no help at all? That is Free Aim.\n\nSources: Game8, Gamertweak, XboxPlay, The Click (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Partial or Lock-On: which do you use? 👇",
+ "short_pinned_comment_es": "¿Cuál usas tú: parcial o fijo? 👇",
+ "tags": [
+  "GTA 6 auto aim",
+  "GTA 6 lock on",
+  "how to aim better GTA 6",
+  "GTA 6 aim settings",
+  "GTA 6 Targeting",
+  "GTA 6 best settings",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo activar el apuntado automático en GTA 6 #GTA6",
+  "title_options": [
+   "Cómo activar el apuntado automático en GTA 6 #GTA6",
+   "Cómo apuntar mejor en GTA 6: un ajuste",
+   "GTA 6: ajuste para fijar el objetivo"
+  ],
+  "description": "Cómo activar el apuntado automático en GTA 6: en los ajustes de jugabilidad, en la parte de combate, cambia el tipo de apuntado (en inglés, Targeting) a la opción que fija el objetivo (Lock-On).\n\n1. La ayuda parcial (Partial) acerca la mira al objetivo o la frena, pero no lo fija. Según The Click, el juego empieza así.\n2. Con Lock-On, la mira va al objetivo más cercano cuando apuntas con L2 (PS5) o LT (Xbox).\n3. Activa también el cambio de objetivo (Lock-On Target Switch), para pasar de uno a otro más fácil.\n\nEs la opción más fácil, no la mejor para todos: Gamertweak recomienda la parcial como punto medio, y Lock-On si te cuesta apuntar. ¿No quieres ayuda? Esa opción es Free Aim.\n\nEscribimos los nombres en inglés, como salen en las fuentes.\n\nFuentes: Game8, Gamertweak, XboxPlay, The Click (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "apuntado automático GTA 6",
+   "autoapuntado GTA 6",
+   "cómo apuntar mejor en GTA 6",
+   "ajustes GTA 6",
+   "fijar objetivo GTA 6",
+   "mejores ajustes GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638129",
+  "https://gamertweak.com/how-to-change-difficulty-gta-6/",
+  "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405",
+  "https://www.theclick.gg/gta-6-best-ps5-settings/",
+  "https://gamertweak.com/best-gta-6-settings-ps5-xbox/"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: 'full auto aim', the right stick flick (XboxPlay only), any Aim Assist Strength number (guides disagree). 'Starts on Partial' is attributed to The Click in the description only. Spanish menu names aren't confirmed, so they are described.",
+ "proposal_id": "dec27-slots:gta6-aim-better-lock-on",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Targeting has a Lock-On mode that locks your aim onto the nearest target",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "lock-on aim",
+    "Targeting to Lock-On"
+   ],
+   "keywords_es": [
+    "elige fijar el objetivo",
+    "cambia un ajuste"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638129",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Lock-On: Your cursor will always lock-on to the nearest target when aiming.",
+     "quote": "Lock-On: Your cursor will always lock-on to the nearest target when aiming.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7c4cd1f8c022caaf",
+      "q": "7a4d40cfea6f",
+      "fetched": "2026-12-25T05:22:42Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-change-difficulty-gta-6/",
+     "type": "guide",
+     "published": "2026-12-26",
+     "checked": "direct",
+     "supports": "Lock-On Automatically locks your aim onto nearby enemies.",
+     "quote": "Lock-On Automatically locks your aim onto nearby enemies.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "3463cc7ebefe706e",
+      "q": "a763db09fabd",
+      "fetched": "2026-12-27T12:35:11Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Lock-on will allow you to instantly target enemies",
+     "quote": "Lock-on will allow you to instantly target enemies",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "cede81dd2b5bd206",
+      "q": "a685738e3a6b",
+      "fetched": "2026-12-27T12:35:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Partial helps your aim but doesn't lock on",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Partial setting",
+    "doesn't lock on"
+   ],
+   "keywords_es": [
+    "ayuda parcial",
+    "no lo fija"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638129",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Partial: The cursor moves to a nearby target but will not lock-on.",
+     "quote": "Partial: The cursor moves to a nearby target but will not lock-on.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7c4cd1f8c022caaf",
+      "q": "c4aa64d0637f",
+      "fetched": "2026-12-25T05:22:42Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-change-difficulty-gta-6/",
+     "type": "guide",
+     "published": "2026-12-26",
+     "checked": "direct",
+     "supports": "Partial Provides some aiming assistance without fully locking onto targets.",
+     "quote": "Partial Provides some aiming assistance without fully locking onto targets.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "3463cc7ebefe706e",
+      "q": "d8677d50b1ca",
+      "fetched": "2026-12-27T12:35:11Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-best-ps5-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "which nudges your aim towards targets without locking on",
+     "quote": "which nudges your aim towards targets without locking on",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "acace06081c667e4",
+      "q": "ca10c2053f8a",
+      "fetched": "2026-12-24T08:27:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The path is Settings > Gameplay > Combat > Targeting",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Settings, then Gameplay",
+    "find Combat"
+   ],
+   "keywords_es": [
+    "ajustes de jugabilidad",
+    "combate"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Select settings, and then select gameplay. From here, select the following options found within combat.",
+     "quote": "Select settings, and then select gameplay. From here, select the following options found within combat.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "cede81dd2b5bd206",
+      "q": "b2008f360431",
+      "fetched": "2026-12-27T12:35:10Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-change-difficulty-gta-6/",
+     "type": "guide",
+     "published": "2026-12-26",
+     "checked": "direct",
+     "supports": "change the Targeting option under the Combat section of Gameplay settings",
+     "quote": "change the Targeting option under the Combat section of Gameplay settings",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "3463cc7ebefe706e",
+      "q": "cdc021725962",
+      "fetched": "2026-12-27T12:35:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Lock-On Target Switch, when on, makes it easier to change targets",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Lock-On Target Switch"
+   ],
+   "keywords_es": [
+    "cambio de objetivo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638129",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Lock-On Target Switch On This option allows you to easily switch targets",
+     "quote": "Lock-On Target Switch On This option allows you to easily switch targets",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "7c4cd1f8c022caaf",
+      "q": "dbd11ec23210",
+      "fetched": "2026-12-25T05:22:42Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Ensure Lock On Target Switch , Shooting Assistance , Drive By Assistance and Quick Draw are turned on.",
+     "quote": "Ensure Lock On Target Switch , Shooting Assistance , Drive By Assistance and Quick Draw are turned on.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "cede81dd2b5bd206",
+      "q": "ae793495aa3e",
+      "fetched": "2026-12-27T12:35:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Lock-On is the easier option; guides recommend Partial as a middle ground",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "easier option",
+    "best one for everyone"
+   ],
+   "keywords_es": [
+    "opción más fácil",
+    "mejor para todos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "If you’re struggling with shootouts, switch to Lock-On for stronger aiming assistance.",
+     "quote": "If you’re struggling with shootouts, switch to Lock-On for stronger aiming assistance.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "4742a61d5f28",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "Partial targeting is a good middle ground between automatic aiming and full manual control.",
+     "quote": "Partial targeting is a good middle ground between automatic aiming and full manual control.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "b538abae0d2b",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "To play the game easily, change Targeting to lock-on",
+     "quote": "To play the game easily, change Targeting to lock-on",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "cede81dd2b5bd206",
+      "q": "10edcce1abe3",
+      "fetched": "2026-12-27T12:35:10Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This is best suited for beginner players.",
+     "quote": "This is best suited for beginner players.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "cede81dd2b5bd206",
+      "q": "f1fda43a0f20",
+      "fetched": "2026-12-27T12:35:10Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Click: Targeting starts on Partial (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-best-ps5-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Targeting defaults to Partial",
+     "quote": "Targeting defaults to Partial",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "acace06081c667e4",
+      "q": "82834785ac0c",
+      "fetched": "2026-12-24T08:27:39Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "LOCK-ON AIM",
+   "text": "For lock-on aim in GTA 6, change Targeting.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LOCK-ON AIM",
+     "CHANGE TARGETING"
+    ],
+    "pink": [
+     "CHANGE TARGETING"
+    ],
+    "seed": 8539,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "LA MIRA SE FIJA SOLA",
+   "text_es": "Para que la mira se fije sola en GTA 6, cambia un ajuste.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA MIRA SE FIJA SOLA",
+     "CAMBIA UN AJUSTE"
+    ],
+    "pink": [
+     "CAMBIA UN AJUSTE"
+    ],
+    "seed": 8539,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PARTIAL DOESN'T LOCK ON",
+   "text": "The Partial setting nudges your aim, but doesn't lock on.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PARTIAL",
+     "DOESN'T LOCK ON"
+    ],
+    "pink": [
+     "DOESN'T LOCK ON"
+    ],
+    "seed": 8540,
+    "src": "Game8 · Gamertweak · XboxPlay"
+   },
+   "headline_es": "LA AYUDA PARCIAL",
+   "text_es": "La ayuda parcial acerca la mira al objetivo, pero no lo fija.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA AYUDA PARCIAL",
+     "NO FIJA EL OBJETIVO"
+    ],
+    "pink": [
+     "NO FIJA EL OBJETIVO"
+    ],
+    "seed": 8540,
+    "locale": "es",
+    "src": "Game8 · Gamertweak · XboxPlay"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Open Settings, then Gameplay, and find Combat.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Open the Combat settings",
+    "sub": "Settings > Gameplay > Combat",
+    "seed": 8541,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Abre los ajustes de jugabilidad y busca la parte de combate.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Abre los ajustes",
+    "sub": "jugabilidad, sección de combate",
+    "seed": 8541,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Set Targeting to Lock-On.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Targeting: Lock-On",
+    "sub": "instead of Partial",
+    "seed": 8542,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "En el tipo de apuntado, elige fijar el objetivo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Elige fijar objetivo",
+    "sub": "en vez de la ayuda parcial",
+    "seed": 8542,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Then turn on Lock-On Target Switch, to change targets more easily.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Lock-On Target Switch",
+    "sub": "turn it on",
+    "seed": 8543,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Activa también el cambio de objetivo, para pasar de uno a otro más fácil.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Cambio de objetivo",
+    "sub": "actívalo también",
+    "seed": 8543,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EASIER AIM",
+   "text": "It's the easier option, not the best one for everyone.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EASIER AIM",
+     "NOT FOR EVERYONE"
+    ],
+    "pink": [
+     "NOT FOR EVERYONE"
+    ],
+    "seed": 8544
+   },
+   "headline_es": "ES MÁS FÁCIL",
+   "text_es": "Es la opción más fácil, no la mejor para todos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ES MÁS FÁCIL",
+     "NO ES PARA TODOS"
+    ],
+    "pink": [
+     "NO ES PARA TODOS"
+    ],
+    "seed": 8544,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHICH ONE?",
+   "text": "Which do you use, Partial or Lock-On?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH ONE?",
+     "PARTIAL OR LOCK-ON"
+    ],
+    "pink": [
+     "PARTIAL OR LOCK-ON"
+    ],
+    "seed": 8545,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "¿CUÁL USAS?",
+   "text_es": "¿Cuál usas tú, parcial o fijo?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL USAS?",
+     "PARCIAL O FIJO"
+    ],
+    "pink": [
+     "PARCIAL O FIJO"
+    ],
+    "seed": 8545,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

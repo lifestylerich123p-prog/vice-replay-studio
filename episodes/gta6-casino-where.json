@@ -1,0 +1,857 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-casino-where",
+ "title": "GTA 6 casino location: can you go in?",
+ "first_frame": "Our lettering 'GTA 6 CASINOS / BOTH ARE LOCKED' on the official map with the Merlin's Palace area marked",
+ "short_title": "GTA 6 casino location: can you go in? 🎰 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 casino location: can you go in? 🎰 #GTA6 #Shorts",
+  "Where is the casino in GTA 6? Both spots 🎰 #GTA6 #Shorts",
+  "GTA 6 casinos: where they are and why they're shut 🎰 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 casino location: guides count two casino buildings, and you can't go into either one in Story Mode.\n\n📍 Map Spot #66 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Merlin's Palace Casino: in the south of Balsero, in Vice City. A sign says it's temporarily closed for restoration.\n2. Vice City Casino: just east of Belville, south of Waning Sands. Look for the big sign.\n\nFinishing the story doesn't open them, and there are no casino games: no poker, blackjack, roulette or slot machines. According to eGamers, some pool games do take small bets. GTABase's map also lists a Kowaachobee Hotel & Casino in Buckskin Swamp, but no guide we read says whether you can go in.\n\nWill they open later? Rockstar hasn't announced it.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, Gamer Tweak, Game8, GTABase, eGamers (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Should Rockstar open the casinos? Yes or no 👇",
+ "short_pinned_comment_es": "¿Quieres que Rockstar abra los casinos? Sí o no 👇",
+ "tags": [
+  "GTA 6 casino",
+  "GTA 6 casino location",
+  "where is the casino in GTA 6",
+  "can you go in the casino in GTA 6",
+  "GTA 6 Merlin's Palace",
+  "GTA 6 Vice City Casino",
+  "GTA 6 gambling",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el casino en GTA 6 y si se puede entrar 🎰 #GTA6",
+  "title_options": [
+   "Dónde está el casino en GTA 6 y si se puede entrar 🎰 #GTA6",
+   "Casino en GTA 6: ¿se puede entrar?",
+   "Los dos casinos de GTA 6: dónde están"
+  ],
+  "description": "Dónde está el casino en GTA 6: las guías cuentan dos edificios de casino, y en el modo historia no se puede entrar a ninguno.\n\n📍 Lugar #88 de nuestra serie del mapa de GTA 6.\n\n1. Merlin's Palace Casino: en el sur de Balsero, en Vice City. Un letrero dice que está cerrado temporalmente por restauración.\n2. Vice City Casino: justo al este de Belville, al sur de Waning Sands. Busca el letrero grande.\n\nTerminar la historia no los abre, y no hay juegos de casino: ni póker, ni blackjack, ni ruleta, ni tragamonedas. Según eGamers, algunas partidas de billar sí aceptan apuestas pequeñas. El mapa de GTABase también pone un Kowaachobee Hotel & Casino en Buckskin Swamp, pero ninguna guía que leímos dice si se puede entrar.\n\n¿Los abrirán después? Rockstar no lo ha anunciado.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, Gamer Tweak, Game8, GTABase, eGamers (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "casino GTA 6",
+   "dónde está el casino en GTA 6",
+   "se puede entrar al casino en GTA 6",
+   "Merlin's Palace GTA 6",
+   "Vice City Casino GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+  "https://gamertweak.com/locked-casino-reason-gta-6/",
+  "https://game8.co/games/GTA-6/archives/638718",
+  "https://game8.co/games/GTA-6/archives/638661",
+  "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+  "https://egamers.io/gta-6-casino-is-there-one/",
+  "https://www.gtabase.com/gta-6/map/?feature=landmark"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Two area cards (neither casino is printed on the map). Left out: the collectible card on the roof (adult-club set, weapon landmark, no route), the northern tower, the Lowballer direction, any future opening, the Kotaku quote.",
+ "proposal_id": "dec27-slots:gta6-casino-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "GTA 6 has two casino buildings and you can't enter either one",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "both are locked",
+    "two casino buildings"
+   ],
+   "keywords_es": [
+    "dos casinos",
+    "están cerrados"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "There are two casinos that players can find on the Leonida Map",
+     "quote": "There are two casinos that players can find on the Leonida Map",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "b87027d50976",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/locked-casino-reason-gta-6/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "There are two major casino buildings in GTA 6",
+     "quote": "There are two major casino buildings in GTA 6",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78b2a36bb39ff197",
+      "q": "eb3f496b326b",
+      "fetched": "2026-12-27T12:35:52Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/locked-casino-reason-gta-6/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "neither has an accessible interior in Story Mode",
+     "quote": "neither has an accessible interior in Story Mode",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78b2a36bb39ff197",
+      "q": "2ec94eb38bc8",
+      "fetched": "2026-12-27T12:35:52Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638718",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "but its interior is inaccessible to players",
+     "quote": "but its interior is inaccessible to players",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "86ddd23a8ce78f42",
+      "q": "817e63fe41a3",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Merlin's Palace Casino is in the south of Balsero",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Merlin's Palace",
+    "Balsero"
+   ],
+   "keywords_es": [
+    "Merlin's Palace",
+    "Balsero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "is located in southern Balsero in Vice-Dale County",
+     "quote": "is located in southern Balsero in Vice-Dale County",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "2a8646b66aba",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638718",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Merlin's Palace Casino is located in Balsero",
+     "quote": "Merlin's Palace Casino is located in Balsero",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "86ddd23a8ce78f42",
+      "q": "a0ffc790a548",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638661",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Merlin's Palace casino on NW 15th Ave in south Balsero",
+     "quote": "Merlin's Palace casino on NW 15th Ave in south Balsero",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "fa6f228c13abb737",
+      "q": "d83463e01bb7",
+      "fetched": "2026-12-24T18:43:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Vice City Casino is just east of Belville, south of Waning Sands",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Vice City Casino",
+    "Belville"
+   ],
+   "keywords_es": [
+    "Vice City Casino",
+    "Belville"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "The Vice City Casino is located in southern Leonard County, just east of Bellville and south of Waning Sands",
+     "quote": "The Vice City Casino is located in southern Leonard County, just east of Bellville and south of Waning Sands",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "af71e5257587",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=vehicle-spawn",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "in the parking lot of the Vice City Casino stadium in Belville",
+     "quote": "in the parking lot of the Vice City Casino stadium in Belville",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1ebe1c276b2dfa91",
+      "q": "fbb4b2352c1c",
+      "fetched": "2026-12-24T08:35:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A sign at Merlin's Palace says temporarily closed for restoration",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "closed for restoration"
+   ],
+   "keywords_es": [
+    "cerrado por restauración",
+    "por restauración"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "the business is temporarily closed for restoration",
+     "quote": "the business is temporarily closed for restoration",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "6afe7f1ebe40",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/locked-casino-reason-gta-6/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "a sign outside indicating that the casino is temporarily closed for restoration",
+     "quote": "a sign outside indicating that the casino is temporarily closed for restoration",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78b2a36bb39ff197",
+      "q": "fc34723eea1f",
+      "fetched": "2026-12-27T12:35:52Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-casino-is-there-one/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Merlin’s Palace hangs a temporarily closed for restoration sign",
+     "quote": "Merlin’s Palace hangs a temporarily closed for restoration sign",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "12a08f9ba8909b06",
+      "q": "0b940b944f69",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Finishing the story doesn't open them",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Finishing the story"
+   ],
+   "keywords_es": [
+    "Terminar la historia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Even after completing all five chapters, the casinos will remain locked",
+     "quote": "Even after completing all five chapters, the casinos will remain locked",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "bf46c62450ad",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/locked-casino-reason-gta-6/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "Completing the main story doesn’t unlock either casino",
+     "quote": "Completing the main story doesn’t unlock either casino",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78b2a36bb39ff197",
+      "q": "70125d8428fb",
+      "fetched": "2026-12-27T12:35:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There are no casino games in Story Mode",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no blackjack",
+    "no casino games"
+   ],
+   "keywords_es": [
+    "no hay ruleta",
+    "no hay juegos de casino"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "there are no playable casino games such as poker, blackjack, roulette, or slot machines",
+     "quote": "there are no playable casino games such as poker, blackjack, roulette, or slot machines",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "f99987ca4bcf",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-casino-is-there-one/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "No poker, blackjack, roulette or slots showed up at launch",
+     "quote": "No poker, blackjack, roulette or slots showed up at launch",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "12a08f9ba8909b06",
+      "q": "e846d37bad31",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638718",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You cannot play casino games in GTA 6 with its release",
+     "quote": "You cannot play casino games in GTA 6 with its release",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "86ddd23a8ce78f42",
+      "q": "0267c7d184ad",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Rockstar hasn't announced an opening",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "hasn't announced"
+   ],
+   "keywords_es": [
+    "no lo ha anunciado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/locked-casino-reason-gta-6/",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "Rockstar hasn’t announced any plans for them",
+     "quote": "Rockstar hasn’t announced any plans for them",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78b2a36bb39ff197",
+      "q": "fb1e139ac88e",
+      "fetched": "2026-12-27T12:35:52Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "nothing has been officially confirmed yet",
+     "quote": "nothing has been officially confirmed yet",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "dcf7427a8b8fd461",
+      "q": "563b6d10b01c",
+      "fetched": "2026-12-27T12:35:50Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-casino-is-there-one/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Rockstar has said nothing about casino games",
+     "quote": "Rockstar has said nothing about casino games",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "12a08f9ba8909b06",
+      "q": "ee95ef1c6f1c",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTABase's map also lists a Kowaachobee Hotel & Casino in Buckskin Swamp",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "GTABase's map also lists"
+   ],
+   "keywords_es": [
+    "El mapa de GTABase también"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=landmark",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Kowaachobee Hotel & Casino Buckskin Swamp Hotel and casino",
+     "quote": "Kowaachobee Hotel & Casino Buckskin Swamp Hotel and casino",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "1d2d36dd11d898cb",
+      "q": "764145687936",
+      "fetched": "2026-12-24T19:22:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some pool games take small bets (eGamers)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "According to eGamers"
+   ],
+   "keywords_es": [
+    "Según eGamers"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-casino-is-there-one/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "A handful of pool games take wagers",
+     "quote": "A handful of pool games take wagers",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "12a08f9ba8909b06",
+      "q": "c1be2d1cdac2",
+      "fetched": "2026-12-27T12:35:51Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "GTA 6 CASINOS",
+   "text": "Guides count two GTA 6 casinos, and both are locked.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 CASINOS",
+     "BOTH ARE LOCKED"
+    ],
+    "pink": [
+     "BOTH ARE LOCKED"
+    ],
+    "seed": 8117
+   },
+   "headline_es": "CASINOS DE GTA 6",
+   "text_es": "GTA 6 tiene dos casinos, según las fuentes, y están cerrados.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CASINOS DE GTA 6",
+     "LOS DOS CERRADOS"
+    ],
+    "pink": [
+     "LOS DOS CERRADOS"
+    ],
+    "seed": 8117,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BALSERO",
+   "text": "Merlin's Palace is in the south of Balsero.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Merlin's Palace",
+    "n": 1,
+    "src": "VICE · Game8",
+    "dy": 0.016,
+    "style": "area",
+    "r": 0.022,
+    "to": 0.35
+   },
+   "headline_es": "BALSERO",
+   "text_es": "Merlin's Palace está en el sur de Balsero.",
+   "chart_es": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Merlin's Palace",
+    "n": 1,
+    "src": "VICE · Game8",
+    "dy": 0.016,
+    "style": "area",
+    "r": 0.022,
+    "to": 0.35,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Mérlins Pálas está en el sur de Balsero."
+  },
+  {
+   "headline": "TEMPORARILY CLOSED",
+   "text": "Its sign says temporarily closed for restoration.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TEMPORARILY CLOSED",
+     "FOR RESTORATION"
+    ],
+    "pink": [
+     "FOR RESTORATION"
+    ],
+    "seed": 8118,
+    "bg": "photo:media/official/vice-city-15.jpg"
+   },
+   "headline_es": "CERRADO POR RESTAURACIÓN",
+   "text_es": "Su letrero dice: cerrado temporalmente por restauración.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CERRADO POR",
+     "RESTAURACIÓN"
+    ],
+    "pink": [
+     "RESTAURACIÓN"
+    ],
+    "seed": 8118,
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EAST OF BELVILLE",
+   "text": "The Vice City Casino is just east of Belville.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Vice City Casino",
+    "n": 2,
+    "src": "VICE · GTABase",
+    "dx": 0.0665,
+    "dy": 0.0014,
+    "style": "area",
+    "r": 0.022,
+    "to": 0.35
+   },
+   "headline_es": "AL ESTE DE BELVILLE",
+   "text_es": "El Vice City Casino está justo al este de Belville.",
+   "chart_es": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Vice City Casino",
+    "n": 2,
+    "src": "VICE · GTABase",
+    "dx": 0.0665,
+    "dy": 0.0014,
+    "style": "area",
+    "r": 0.022,
+    "to": 0.35,
+    "locale": "es"
+   },
+   "say_es": "El Vice City Casino está justo al este de Bélvil."
+  },
+  {
+   "headline": "BEAT THE STORY?",
+   "text": "Finishing the story doesn't open them.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BEAT THE STORY?",
+     "STILL LOCKED"
+    ],
+    "pink": [
+     "STILL LOCKED"
+    ],
+    "seed": 8119,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿YA LO TERMINASTE?",
+   "text_es": "Terminar la historia no los abre.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LO TERMINASTE?",
+     "SIGUEN CERRADOS"
+    ],
+    "pink": [
+     "SIGUEN CERRADOS"
+    ],
+    "seed": 8119,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO BLACKJACK NO SLOTS",
+   "text": "So no blackjack, no roulette, no slots.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO BLACKJACK",
+     "NO SLOTS"
+    ],
+    "pink": [
+     "NO SLOTS"
+    ],
+    "seed": 8120,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg"
+   },
+   "headline_es": "NO HAY RULETA",
+   "text_es": "Así que no hay ruleta ni tragamonedas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO HAY RULETA",
+     "NI TRAGAMONEDAS"
+    ],
+    "pink": [
+     "NI TRAGAMONEDAS"
+    ],
+    "seed": 8120,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SHOULD THEY OPEN?",
+   "text": "Should Rockstar open them? Yes or no?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SHOULD THEY OPEN?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8121,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "headline_es": "¿QUE LOS ABRAN? SÍ O NO",
+   "text_es": "¿Quieres que Rockstar los abra? ¿Sí o no?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUE LOS ABRAN?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8121,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 66,
+ "cta": "SPOT #67 NEXT: FOLLOW",
+ "spot_es": 88,
+ "cta_es": "LUGAR #89 PRONTO: SÍGUENOS"
+}

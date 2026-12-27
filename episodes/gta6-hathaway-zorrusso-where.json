@@ -1,0 +1,765 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-hathaway-zorrusso-where",
+ "title": "GTA 6 Hathaway Apartments: how to get in",
+ "first_frame": "Our lettering 'HATHAWAY APTS / CLIMB THE WALL' on the official map with Ocean Beach marked",
+ "short_title": "GTA 6 Hathaway Apartments: how to get in 🏢 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Hathaway Apartments: how to get in 🏢 #GTA6 #Shorts",
+  "Where is Hathaway Apartments in GTA 6? 🏢 #GTA6 #Shorts",
+  "GTA 6 Randy's Zorrusso location: climb the wall 🏢 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Hathaway Apartments location: Ocean Beach. GTABase puts the building at the corner of Seaview Blvd and Shore Dr. Randy sends you there in Chapter 3 to get a Zorrusso.\n\n📍 Map Spot #72 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. The parking garage is walled in, so climb over the wall.\n2. The Zorrusso is on the ground floor, on the east side.\n3. When Randy explains it, install the Key Cloner on your phone, then use it at the car door.\n4. Keep your speed up. If you drive too slowly, the tracker bar fills and your position goes to the police. It switches off near Randy's showroom.\n\nIt pays $21,250, plus a $10,000 bonus if the car arrives in good condition. The car is for Randy: you don't keep it.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, Gamer Tweak (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you get the $10,000 bonus? Yes or no 👇",
+ "short_pinned_comment_es": "¿Te dieron los 10,000 extra? Sí o no 👇",
+ "tags": [
+  "GTA 6 Hathaway Apartments",
+  "GTA 6 Hathaway Apartments location",
+  "GTA 6 Zorrusso",
+  "GTA 6 Randy Zorrusso",
+  "GTA 6 Clonin' Keys Makin' Gs",
+  "GTA 6 Key Cloner",
+  "GTA 6 Ocean Beach",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde están los Hathaway Apartments en GTA 6 🏢 #GTA6",
+  "title_options": [
+   "Dónde están los Hathaway Apartments en GTA 6 🏢 #GTA6",
+   "Hathaway Apartments en GTA 6: cómo entrar",
+   "Dónde está el Zorrusso de Randy en GTA 6"
+  ],
+  "description": "Dónde están los Hathaway Apartments en GTA 6: en Ocean Beach. GTABase ubica el edificio en la esquina de Seaview Blvd y Shore Dr. Randy te manda ahí en el capítulo 3 por un Zorrusso.\n\n📍 Lugar #96 de nuestra serie del mapa de GTA 6.\n\n1. El estacionamiento está rodeado por un muro: trépalo.\n2. El Zorrusso está en la planta baja, del lado este.\n3. Cuando Randy te lo explique, instala la clonadora de llaves en tu celular y úsala en la puerta del carro.\n4. No bajes la velocidad. Si vas muy lento, se llena la barra del rastreador y la policía recibe tu ubicación. Se apaga cerca del local de Randy.\n\nPaga 21,250 dólares, más 10,000 extra si el carro llega en buen estado. El carro es para Randy: no te lo quedas.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, Gamer Tweak (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Hathaway Apartments GTA 6",
+   "dónde están los Hathaway Apartments en GTA 6",
+   "Zorrusso GTA 6",
+   "Randy GTA 6",
+   "clonadora de llaves GTA 6",
+   "Ocean Beach GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+  "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+  "https://gamertweak.com/how-to-meet-gta-6-randy/",
+  "https://www.gtabase.com/gta-6/map/?feature=waink-noflusher"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Area card (the street corner has one origin). Left out: the previous mission's name (guides disagree), 'undamaged', the 2-star detail (GTABase only). Low priority: the game marks the mission itself.",
+ "proposal_id": "dec27-slots:gta6-hathaway-zorrusso-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Hathaway Apartments is in Ocean Beach, and Randy sends you there for a Zorrusso",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Hathaway Apartments",
+    "Ocean Beach"
+   ],
+   "keywords_es": [
+    "Hathaway Apartments",
+    "Ocean Beach"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "which is located in Hathaway Apartments in Ocean Beach",
+     "quote": "which is located in Hathaway Apartments in Ocean Beach",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "f2903875a529",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Randy then asks you to steal a car parked at the Hathaway Apartments in Ocean Beach",
+     "quote": "Randy then asks you to steal a car parked at the Hathaway Apartments in Ocean Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "3bd9319b7faa",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "contact you about stealing a high-end car from the Hathaway Apartments in Ocean Beach",
+     "quote": "contact you about stealing a high-end car from the Hathaway Apartments in Ocean Beach",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "fc7ba7aefdd1",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The parking garage is walled in: climb over the wall",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "climb over"
+   ],
+   "keywords_es": [
+    "trépalo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can climb over the wall to enter the area",
+     "quote": "you can climb over the wall to enter the area",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "823402b43cf0",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Climb over the wall to get in",
+     "quote": "Climb over the wall to get in",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "4a1b94b32699",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Zorrusso is on the ground floor, east side",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ground floor"
+   ],
+   "keywords_es": [
+    "planta baja"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "It is on the ground level on the east side of the area",
+     "quote": "It is on the ground level on the east side of the area",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "b5eb008da0b9",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The Zorrusso is on the ground floor, on the east side",
+     "quote": "The Zorrusso is on the ground floor, on the east side",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "531e3bc6b9d4",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Find and steal the Zorrusso on the ground floor",
+     "quote": "Find and steal the Zorrusso on the ground floor",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "8195f72a35ee",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Install the Key Cloner on your phone and use it to clone the key",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Key Cloner"
+   ],
+   "keywords_es": [
+    "clonadora"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You’ll first need to install the Key Cloner on your phone",
+     "quote": "You’ll first need to install the Key Cloner on your phone",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "52513511da05",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Open your phone and choose the option to install key_cloner_v1.6.9",
+     "quote": "Open your phone and choose the option to install key_cloner_v1.6.9",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "b3a846f37a8e",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-meet-gta-6-randy/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Install the Key Cloner app from Randy’s message",
+     "quote": "Install the Key Cloner app from Randy’s message",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "986218aaff239d71",
+      "q": "ef924db9b79e",
+      "fetched": "2026-12-27T12:35:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Driving too slowly fills the tracker bar and sends your position to the police",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Too slow",
+    "drive too slowly"
+   ],
+   "keywords_es": [
+    "si vas lento",
+    "muy lento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "If you aren’t driving fast enough the bar around it will slowly fill up",
+     "quote": "If you aren’t driving fast enough the bar around it will slowly fill up",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "34de1435e258",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "if you drive too slowly, its bar fills, and your position is sent to the police",
+     "quote": "if you drive too slowly, its bar fills, and your position is sent to the police",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "947b8a170d75",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It pays $21,250 plus a $10,000 bonus if the car arrives in good condition",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "good condition",
+    "$21,250"
+   ],
+   "keywords_es": [
+    "buen estado",
+    "21,250"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "$21,250 + $10,000 bonus if car is delivered in good condition",
+     "quote": "$21,250 + $10,000 bonus if car is delivered in good condition",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "0b672fabab8d",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "$21,250 + $10,000 bonus if the car is delivered in good condition",
+     "quote": "$21,250 + $10,000 bonus if the car is delivered in good condition",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "f54665a324a4",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTABase puts the building at Seaview Blvd and Shore Dr",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "GTABase puts the building"
+   ],
+   "keywords_es": [
+    "GTABase ubica el edificio"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=waink-noflusher",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "On the sidewalk at the corner of Seaview Blvd and Shore Dr, outside the Hathaway Apartments",
+     "quote": "On the sidewalk at the corner of Seaview Blvd and Shore Dr, outside the Hathaway Apartments",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d2b6cb25d70406b4",
+      "q": "08e8935a1dec",
+      "fetched": "2026-12-27T12:45:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Randy asks for the Zorrusso in a Chapter 3 mission",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "In Chapter 3"
+   ],
+   "keywords_es": [
+    "En el capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Chapter: Chapter 3 Quest Giver: Randy",
+     "quote": "Chapter: Chapter 3 Quest Giver: Randy",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "444453368259e65b",
+      "q": "8d90da762c49",
+      "fetched": "2026-12-27T12:37:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/clonin-keys-makin-gs",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Chapter 3 Mission Giver Randy",
+     "quote": "Chapter 3 Mission Giver Randy",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f492dc11b586b0b5",
+      "q": "10290a557084",
+      "fetched": "2026-12-27T12:37:59Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "HATHAWAY APARTMENTS",
+   "text": "In GTA 6, Hathaway Apartments is in Ocean Beach.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HATHAWAY APTS",
+     "CLIMB THE WALL"
+    ],
+    "pink": [
+     "CLIMB THE WALL"
+    ],
+    "seed": 8134
+   },
+   "headline_es": "HATHAWAY APARTMENTS",
+   "text_es": "En GTA 6, los Hathaway Apartments están en Ocean Beach.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HATHAWAY APTS",
+     "TREPA EL MURO"
+    ],
+    "pink": [
+     "TREPA EL MURO"
+    ],
+    "seed": 8134,
+    "locale": "es"
+   },
+   "say_es": "En GTA 6, los Játagüey Apártments están en Óushen Bich."
+  },
+  {
+   "headline": "OCEAN BEACH",
+   "text": "The garage is walled in, so climb over.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Ocean Beach",
+    "label": "Hathaway Apartments (area)",
+    "n": 1,
+    "src": "PowerPyx · GTABase · Gamer Tweak",
+    "dx": -0.0117,
+    "dy": 0.007,
+    "style": "area",
+    "r": 0.028,
+    "to": 0.35
+   },
+   "headline_es": "OCEAN BEACH",
+   "text_es": "El estacionamiento tiene un muro: trépalo.",
+   "chart_es": {
+    "type": "map",
+    "at": "Ocean Beach",
+    "label": "Hathaway Apartments (zona)",
+    "n": 1,
+    "src": "PowerPyx · GTABase · Gamer Tweak",
+    "dx": -0.0117,
+    "dy": 0.007,
+    "style": "area",
+    "r": 0.028,
+    "to": 0.35,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "GROUND FLOOR EAST SIDE",
+   "text": "In Chapter 3, Randy's Zorrusso is on the ground floor, east side.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GROUND FLOOR",
+     "EAST SIDE"
+    ],
+    "pink": [
+     "EAST SIDE"
+    ],
+    "seed": 8135,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PLANTA BAJA LADO ESTE",
+   "text_es": "En el capítulo tres, el Zorrusso de Randy está en la planta baja, del lado este.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PLANTA BAJA",
+     "LADO ESTE"
+    ],
+    "pink": [
+     "LADO ESTE"
+    ],
+    "seed": 8135,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CLONE THE KEY",
+   "text": "Install the Key Cloner on your phone, then use it at the door.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CLONE THE KEY",
+     "WITH YOUR PHONE"
+    ],
+    "pink": [
+     "WITH YOUR PHONE"
+    ],
+    "seed": 8136,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "CLONA LA LLAVE",
+   "text_es": "Instala la clonadora en tu celular y clona la llave.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CLONA LA LLAVE",
+     "CON TU CELULAR"
+    ],
+    "pink": [
+     "CON TU CELULAR"
+    ],
+    "seed": 8136,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DRIVE FAST",
+   "text": "Then drive fast. Too slow, and the police get your position.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRIVE FAST",
+     "THE TRACKER IS ON"
+    ],
+    "pink": [
+     "THE TRACKER IS ON"
+    ],
+    "seed": 8137,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "MANEJA RÁPIDO",
+   "text_es": "Maneja rápido: si vas lento, el rastreador avisa a la policía.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MANEJA RÁPIDO",
+     "TRAE RASTREADOR"
+    ],
+    "pink": [
+     "TRAE RASTREADOR"
+    ],
+    "seed": 8137,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "$21,250 + $10,000 BONUS",
+   "text": "Take it to Randy in good condition for ten thousand dollars extra.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "$21,250",
+     "+ $10,000 BONUS"
+    ],
+    "pink": [
+     "+ $10,000 BONUS"
+    ],
+    "seed": 8138,
+    "bg": "photo:media/official/vice-city-26.jpg"
+   },
+   "headline_es": "$21,250 + $10,000 EXTRA",
+   "text_es": "Llévaselo a Randy en buen estado y te dan diez mil dólares extra.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "$21,250",
+     "+ $10,000 EXTRA"
+    ],
+    "pink": [
+     "+ $10,000 EXTRA"
+    ],
+    "seed": 8138,
+    "bg": "photo:media/official/vice-city-26.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GOT THE BONUS? YES OR NO",
+   "text": "Did you get the bonus? Yes or no?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT THE BONUS?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8139,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg"
+   },
+   "headline_es": "¿TE DIERON EL EXTRA?",
+   "text_es": "¿Te dieron el extra? ¿Sí o no?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE DIERON EL EXTRA?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8139,
+    "bg": "photo:media/official/postcard-vice-city-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 72,
+ "cta": "SPOT #73 NEXT: FOLLOW",
+ "spot_es": 96,
+ "cta_es": "LUGAR #97 PRONTO: SÍGUENOS"
+}

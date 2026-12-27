@@ -1,0 +1,555 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-webcam-light",
+ "title": "Webcam light on? What it means on your laptop",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of the top of a laptop with its camera and one bright light circled beside it; lettering THAT TINY LIGHT / = CAMERA ON",
+ "short_title": "Webcam light on? What it means on your laptop 📷",
+ "short_title_options": [
+  "Webcam light on? What it means on your laptop 📷",
+  "The tiny light by your laptop camera, explained 📷",
+  "Laptop camera light: what it's telling you 📷"
+ ],
+ "short_description": "Webcam light on? If your laptop has a camera light, Microsoft says it turns on when the camera is active.\n\n- Signing in with your face (Windows Hello) uses the camera, even if camera access for apps is off. So the light at the sign-in screen can be normal.\n- No camera light on your laptop? Windows shows a notification when the camera turns on or off.\n- A microphone icon in the taskbar, near the clock, means an app is using your mic.\n\nChoose which apps can use the camera in Windows 11: Start > Settings > Privacy & security > Camera. In Windows 10: Settings > Privacy > Camera.\n\nGood to know: desktop programs share one switch, Let desktop apps access your camera. Browsers and video call apps such as Microsoft Edge and Teams need it on. Microsoft also says some desktop programs might still reach the camera with it off.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support.",
+ "pinned_comment": "Is your camera light on right now? YES or NO 👇",
+ "short_pinned_comment_es": "¿Tu luz de cámara está encendida ahora? SÍ o NO 👇",
+ "tags": [
+  "webcam light on",
+  "laptop camera light",
+  "camera light on laptop windows 11",
+  "microphone icon taskbar",
+  "camera privacy settings windows 11"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Luz de la cámara encendida en tu laptop: qué significa 📷",
+  "title_options": [
+   "Luz de la cámara encendida en tu laptop: qué significa 📷",
+   "La lucecita de la cámara de tu laptop, explicada 📷"
+  ],
+  "description": "Luz de la cámara encendida en tu laptop: si tu equipo tiene esa luz, Microsoft dice que se enciende cuando la cámara está activa.\n\n- Entrar con tu cara (Windows Hello) usa la cámara, aunque el acceso de las aplicaciones esté desactivado. Por eso la luz en la pantalla de inicio puede ser normal.\n- ¿Tu laptop no tiene luz de cámara? Windows muestra una notificación cuando la cámara se activa o se desactiva.\n- Un icono de micrófono en la barra de tareas, cerca del reloj, significa que una aplicación lo está usando.\n\nPara elegir qué aplicaciones usan la cámara, entra en Configuración, en la parte de privacidad, y busca Cámara.\n\nTen en cuenta: los programas de escritorio comparten un solo permiso. Los navegadores y las aplicaciones de videollamadas, como Microsoft Edge y Teams, lo necesitan activado. Microsoft también dice que algunos programas de escritorio podrían usar la cámara aunque lo desactives.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Microsoft Support.",
+  "tags": [
+   "luz de la cámara encendida laptop",
+   "luz webcam encendida",
+   "icono de micrófono barra de tareas",
+   "privacidad de cámara windows 11",
+   "cámara de laptop activa"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/privacy/windows-camera-microphone-and-privacy",
+  "https://support.microsoft.com/es-419/windows/privacy/windows-camera-microphone-and-privacy",
+  "https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows",
+  "https://support.microsoft.com/es-419/windows/privacy/manage-app-permissions-for-a-camera-in-windows"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The camera light turns on when the camera is active",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "light",
+    "camera"
+   ],
+   "keywords_es": [
+    "lucecita",
+    "cámara"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 6",
+     "quote": "If your device has a camera light, the light turns on when the camera is active.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6b4692d09cd9f2d6",
+      "q": "c34e7f80f298",
+      "fetched": "2026-12-27T12:35:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 6 (es)",
+     "quote": "Si el dispositivo tiene una luz de cámara, la luz se enciende cuando la cámara está activa.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9738de7fdb8a074c",
+      "q": "8d67757b9d75",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Signing in with your face uses the camera",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "face"
+   ],
+   "keywords_es": [
+    "cara"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "If you turn on Windows Hello, it will use your camera to sign you in even if the setting that allows apps to access your camera is turned off.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6b4692d09cd9f2d6",
+      "q": "81433760dc43",
+      "fetched": "2026-12-27T12:35:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "Si activa Windows Hello, usará la cámara para iniciar sesión, incluso si la configuración que permite que las aplicaciones accedan a la cámara está desactivada.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9738de7fdb8a074c",
+      "q": "e4d5beec266f",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A microphone icon near the clock means an app is using the mic",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Microphone",
+    "mic"
+   ],
+   "keywords_es": [
+    "micrófono"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "A microphone icon appears in the notification area of the taskbar when an app is using the microphone.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6b4692d09cd9f2d6",
+      "q": "b84b23bedfec",
+      "fetched": "2026-12-27T12:35:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Aparece un icono de micrófono en el área de notificación de la barra de tareas cuando una aplicación lo está usando.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9738de7fdb8a074c",
+      "q": "05a141144c6d",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Where to choose the apps that can use the camera",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Privacy and security"
+   ],
+   "keywords_es": [
+    "privacidad"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Select Start > Settings > Privacy & security > Camera",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6b4692d09cd9f2d6",
+      "q": "602102e91159",
+      "fetched": "2026-12-27T12:35:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Asegúrate de que el acceso a la cámara , Permitir que las aplicaciones accedan a la cámara",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9738de7fdb8a074c",
+      "q": "aaf56af86826",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some desktop programs may still reach the camera with the switch off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "desktop programs"
+   ],
+   "keywords_es": [
+    "programas de escritorio"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "might still be able to access your camera or microphone even when these settings are turned off.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6b4692d09cd9f2d6",
+      "q": "70b3927fdd36",
+      "fetched": "2026-12-27T12:35:16Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/en-us/windows/privacy/manage-app-permissions-for-a-camera-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "Internet browsers, like Microsoft Edge, and video conferencing apps, like Microsoft Teams, are desktop apps that need this setting turned on.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "825307441095ab85",
+      "q": "e515e7615a69",
+      "fetched": "2026-12-25T17:09:48Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/privacy/windows-camera-microphone-and-privacy",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "proporciona un control limitado sobre las aplicaciones de escritorio que acceden a la cámara y al micrófono",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9738de7fdb8a074c",
+      "q": "af851cc05893",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "= CAMERA ON",
+   "text": "The light by your webcam means the camera is on.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THAT TINY LIGHT",
+     "= CAMERA ON"
+    ],
+    "pink": [
+     "= CAMERA ON"
+    ],
+    "bg": "photo:media/art/cam-light.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "= CÁMARA ACTIVA",
+   "text_es": "La lucecita junto a tu cámara: la cámara está activa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESA LUCECITA",
+     "= CÁMARA ACTIVA"
+    ],
+    "pink": [
+     "= CÁMARA ACTIVA"
+    ],
+    "bg": "photo:media/art/cam-light.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "FACE SIGN-IN USES IT TOO",
+   "text": "Signing in with your face uses the camera too.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FACE SIGN-IN",
+     "USES IT TOO"
+    ],
+    "pink": [
+     "USES IT TOO"
+    ],
+    "bg": "photo:media/art/cam-face.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "TAMBIÉN LA USA",
+   "text_es": "Entrar con tu cara también usa la cámara.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRAR CON TU CARA",
+     "TAMBIÉN LA USA"
+    ],
+    "pink": [
+     "TAMBIÉN LA USA"
+    ],
+    "bg": "photo:media/art/cam-face.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AN APP IS USING IT",
+   "text": "Microphone icon near the clock? An app is using your mic.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MIC NEAR THE CLOCK?",
+     "AN APP IS USING IT"
+    ],
+    "pink": [
+     "AN APP IS USING IT"
+    ],
+    "bg": "photo:media/art/cam-mic.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "UNA APP LO USA",
+   "text_es": "¿Un micrófono junto al reloj? Una aplicación lo está usando.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VES UN MICRÓFONO?",
+     "UNA APP LO USA"
+    ],
+    "pink": [
+     "UNA APP LO USA"
+    ],
+    "bg": "photo:media/art/cam-mic.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHOOSE YOUR APPS",
+   "text": "Pick which apps can use the camera: Settings, Privacy and security, Camera.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS 11:",
+     "CHOOSE YOUR APPS"
+    ],
+    "pink": [
+     "CHOOSE YOUR APPS"
+    ],
+    "bg": "photo:media/art/cam-apps.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ELIGE LAS APPS",
+   "text_es": "En Configuración, privacidad, elige qué aplicaciones usan la cámara.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONFIGURACIÓN:",
+     "ELIGE LAS APPS"
+    ],
+    "pink": [
+     "ELIGE LAS APPS"
+    ],
+    "bg": "photo:media/art/cam-apps.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MAY STILL GET IN",
+   "text": "Even then, some desktop programs may still use it.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DESKTOP PROGRAMS",
+     "MAY STILL GET IN"
+    ],
+    "pink": [
+     "MAY STILL GET IN"
+    ],
+    "bg": "photo:media/art/cam-desk.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "PODRÍAN USARLA IGUAL",
+   "text_es": "Aun así, algunos programas de escritorio podrían usarla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ALGUNOS PROGRAMAS",
+     "PODRÍAN USARLA IGUAL"
+    ],
+    "pink": [
+     "PODRÍAN USARLA IGUAL"
+    ],
+    "bg": "photo:media/art/cam-desk.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ON OR OFF?",
+   "text": "Is your light on right now?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR LIGHT NOW:",
+     "ON OR OFF?"
+    ],
+    "pink": [
+     "ON OR OFF?"
+    ],
+    "bg": "photo:media/art/cam-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿LUZ ENCENDIDA? SÍ O NO",
+   "text_es": "¿Tu lucecita está encendida ahora?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LUZ ENCENDIDA?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/cam-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

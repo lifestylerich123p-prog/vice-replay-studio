@@ -1,0 +1,687 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-nitrous-honks-fix",
+ "title": "GTA 6 nitrous not working? It just honks: the fix",
+ "first_frame": "Our lettering 'NITROUS HONKS? / GAS FIRST' on a GTA 6 picture",
+ "short_title": "GTA 6 nitrous not working? It just honks: the fix #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 nitrous not working? It just honks: the fix #GTA6 #Shorts",
+  "How to use nitrous in GTA 6: PS5 and Xbox #GTA6 #Shorts",
+  "GTA 6 nitrous: why it only honks #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 nitrous not working and it just honks? Nitrous shares its button with the horn, so hold the accelerator all the way first.\n\n1. Hold R2 (PS5) or RT (Xbox) all the way.\n2. While you hold it, press and hold the left stick: L3 on PS5, LS on Xbox.\n3. Still honking? Press Down on the D-pad. A blue gauge next to the fuel gauge means the car has nitrous. No blue gauge means it isn't installed.\n\nTo add it, go to a mod shop that takes your vehicle: Performance > Boost > Nitrous Boost. The usual price is $5,000 per vehicle, so check the price shown. It refills by itself, in about 30 seconds.\n\nPrefer one press? Settings > Gameplay > Nitrous: change Hold to Press. You still have to be accelerating.\n\nSources: VICE, Gamertweak, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did it work for you? Comment yes 👇",
+ "short_pinned_comment_es": "¿Te funcionó? Comenta que sí 👇",
+ "tags": [
+  "GTA 6 nitrous",
+  "GTA 6 nitrous not working",
+  "how to use nitrous GTA 6",
+  "GTA 6 controls",
+  "GTA 6 mod shop",
+  "GTA 6 racing tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo usar el nitro en GTA 6 si solo toca la bocina #GTA6",
+  "title_options": [
+   "Cómo usar el nitro en GTA 6 si solo toca la bocina #GTA6",
+   "Nitro en GTA 6: botones en PS5 y Xbox",
+   "El nitro no funciona en GTA 6: qué revisar"
+  ],
+  "description": "Cómo usar el nitro en GTA 6 si solo toca la bocina: el nitro y la bocina comparten botón, así que primero acelera a fondo.\n\n1. Mantén R2 (PS5) o RT (Xbox) hasta el fondo.\n2. Sin soltarlo, mantén presionado el stick izquierdo: L3 en PS5, LS en Xbox.\n3. ¿Sigue la bocina? Presiona abajo en la cruceta. Un medidor azul junto al de la gasolina indica que el carro tiene nitro. Si no sale, no lo tiene instalado.\n\nPara ponerlo, ve a un taller de modificaciones que acepte tu vehículo y búscalo en las mejoras de rendimiento. El precio normal es de $5,000 por vehículo; revisa el que te muestre el menú. Se recarga solo en unos 30 segundos.\n\n¿Prefieres tocar el botón una sola vez? En los ajustes de jugabilidad puedes cambiar el nitro de mantener a presionar. Igual tienes que ir acelerando.\n\nFuentes: VICE, Gamertweak, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "nitro GTA 6",
+   "cómo usar el nitro en GTA 6",
+   "el nitro no funciona GTA 6",
+   "controles GTA 6",
+   "talleres GTA 6",
+   "carreras GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+  "https://gamertweak.com/use-nitrous-in-gta-6/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-use-nitrous-in-vehicles-controls-unlock-77547"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Left out: 'wins races', the biggest-difference line (PowerPyx only), when shops open (guides disagree), how much speed it adds. Spanish menu names aren't confirmed, so they are described, not quoted.",
+ "proposal_id": "dec27-slots:gta6-nitrous-honks-fix",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "Nitrous shares a button with the horn; without holding the accelerator you just honk",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "nitrous only honks",
+    "hold the gas first"
+   ],
+   "keywords_es": [
+    "solo toca la bocina",
+    "acelera primero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "the boost shares a button with the horn",
+     "quote": "the boost shares a button with the horn",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "5ce96513e262",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "If you hear the horn, make sure you’re holding the accelerator and that your vehicle has Nitrous Boost installed.",
+     "quote": "If you hear the horn, make sure you’re holding the accelerator and that your vehicle has Nitrous Boost installed.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "50c70d7bf51e",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "If you click the left stick without meeting this requirement, your character may simply sound the vehicle’s horn.",
+     "quote": "If you click the left stick without meeting this requirement, your character may simply sound the vehicle’s horn.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "de39c9490f7a",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold R2 or RT all the way, then hold the left stick in: L3 on PS5, LS on Xbox",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "R2, or RT",
+    "left stick"
+   ],
+   "keywords_es": [
+    "R2, o RT",
+    "stick izquierdo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "hold R2 and click and hold the left stick (L3) on PS5. On Xbox Series X|S, hold RT and click and hold the left stick (LS).",
+     "quote": "hold R2 and click and hold the left stick (L3) on PS5. On Xbox Series X|S, hold RT and click and hold the left stick (LS).",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "6fc0bfec5750",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "While maintaining full throttle, press and hold L3 on PS5 or LS on Xbox.",
+     "quote": "While maintaining full throttle, press and hold L3 on PS5 or LS on Xbox.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "5ca378296acc",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Down on the D-pad shows a blue nitrous gauge if the car has nitrous",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "down on the D-pad",
+    "blue gauge"
+   ],
+   "keywords_es": [
+    "abajo en la cruceta",
+    "medidor azul"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Press the Down button on the D-pad to check the vehicle information. If you see the blue nitrous gauge, the system is already installed.",
+     "quote": "Press the Down button on the D-pad to check the vehicle information. If you see the blue nitrous gauge, the system is already installed.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "76ed82fa767e",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-use-nitrous-in-vehicles-controls-unlock-77547",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "users can press Down on the D-Pad in order to view information regarding their current nitrous level. This information is shown via a blue icon which sits adjacent to the fuel icon",
+     "quote": "users can press Down on the D-Pad in order to view information regarding their current nitrous level. This information is shown via a blue icon which sits adjacent to the fuel icon",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e6a9dd7260d86555",
+      "q": "15691f404986",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A mod shop installs it under Performance > Boost, usually for $5,000 per vehicle",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "mod shop",
+    "five thousand dollars"
+   ],
+   "keywords_es": [
+    "taller",
+    "cinco mil dólares"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "You can buy Nitrous Boost for $5,000 per vehicle at a mod shop.",
+     "quote": "You can buy Nitrous Boost for $5,000 per vehicle at a mod shop.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "d4b532f7bbec",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The standard listed price is $5,000 per vehicle.",
+     "quote": "The standard listed price is $5,000 per vehicle.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "8d384b5c0a2e",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Select the Performance tab. Open the Boost section.",
+     "quote": "Select the Performance tab. Open the Boost section.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "3cec532237fa",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "Open the Performance tab in the mod shop menu. Scroll down to Boost",
+     "quote": "Open the Performance tab in the mod shop menu. Scroll down to Boost",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "e62e2930c264",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-use-nitrous-in-vehicles-controls-unlock-77547",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "the cost of fitting nitrous remains the same at $5,000",
+     "quote": "the cost of fitting nitrous remains the same at $5,000",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e6a9dd7260d86555",
+      "q": "7e148e959fe9",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It refills by itself in about 30 seconds (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "It generally takes about 30 seconds or less to fully recharge.",
+     "quote": "It generally takes about 30 seconds or less to fully recharge.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "71df0ac2ed59",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-use-nitrous-in-vehicles-controls-unlock-77547",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "This occurs within a period of no more than 30 seconds",
+     "quote": "This occurs within a period of no more than 30 seconds",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e6a9dd7260d86555",
+      "q": "861cdcea23ae",
+      "fetched": "2026-12-27T12:36:36Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "The nitrous meter refills automatically",
+     "quote": "The nitrous meter refills automatically",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "c48d8b94b468",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Settings > Gameplay > Nitrous changes Hold to Press; you still have to accelerate (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-use-nitrous/",
+     "type": "guide",
+     "published": "2026-12-06",
+     "checked": "direct",
+     "supports": "Open Settings → Gameplay → Nitrous and change Hold to Press . You’ll still need to be accelerating when you click the left stick.",
+     "quote": "Open Settings → Gameplay → Nitrous and change Hold to Press . You’ll still need to be accelerating when you click the left stick.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "77cc0c811b6e919f",
+      "q": "e7589a782195",
+      "fetched": "2026-12-25T17:11:57Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/use-nitrous-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Change the setting from Hold to Press",
+     "quote": "Change the setting from Hold to Press",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "04c9969870db020a",
+      "q": "d5f79c538ae1",
+      "fetched": "2026-12-25T17:11:58Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "NITROUS HONKS? GAS FIRST",
+   "text": "If GTA 6 nitrous only honks, hold the gas first.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NITROUS HONKS?",
+     "GAS FIRST"
+    ],
+    "pink": [
+     "GAS FIRST"
+    ],
+    "seed": 8519,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "¿SOLO TOCA BOCINA?",
+   "text_es": "Si el nitro de GTA 6 solo toca la bocina, acelera primero.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SOLO TOCA BOCINA?",
+     "ACELERA PRIMERO"
+    ],
+    "pink": [
+     "ACELERA PRIMERO"
+    ],
+    "seed": 8519,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Press R2, or RT, all the way down.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Hold the gas all the way",
+    "sub": "PS5: R2 · Xbox: RT",
+    "seed": 8520,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "src": "VICE · Gamertweak · XboxPlay"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Presiona R2, o RT, hasta el fondo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Acelera a fondo",
+    "sub": "PS5: R2 · Xbox: RT",
+    "seed": 8520,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es",
+    "src": "VICE · Gamertweak · XboxPlay"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Without letting go, hold the left stick in.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Hold the left stick in",
+    "sub": "PS5: L3 · Xbox: LS",
+    "seed": 8521,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Sin soltarlo, mantén presionado hacia adentro el stick izquierdo.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Hunde el stick izquierdo",
+    "sub": "mantenlo · PS5: L3 · Xbox: LS",
+    "seed": 8521,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Still honking? Press down on the D-pad.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Still honking? Check",
+    "sub": "D-pad Down: blue gauge",
+    "seed": 8522,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "¿Sigue la bocina? Presiona abajo en la cruceta.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "¿Sigue igual? Revisa",
+    "sub": "abajo en la cruceta: medidor azul",
+    "seed": 8522,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO BLUE GAUGE?",
+   "text": "No blue gauge means the car doesn't have nitrous yet.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO BLUE GAUGE?",
+     "NO NITROUS YET"
+    ],
+    "pink": [
+     "NO NITROUS YET"
+    ],
+    "seed": 8523
+   },
+   "headline_es": "¿NO HAY MEDIDOR AZUL?",
+   "text_es": "Si no sale un medidor azul, ese carro todavía no tiene nitro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO HAY MEDIDOR AZUL?",
+     "NO TIENE NITRO"
+    ],
+    "pink": [
+     "NO TIENE NITRO"
+    ],
+    "seed": 8523,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "MOD SHOP ABOUT $5,000",
+   "text": "A mod shop adds it, usually for five thousand dollars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MOD SHOP",
+     "ABOUT $5,000"
+    ],
+    "pink": [
+     "ABOUT $5,000"
+    ],
+    "seed": 8524,
+    "sub": "Performance > Boost",
+    "bg": "photo:media/official/rideout-customs-03.jpg"
+   },
+   "headline_es": "NITRO: UNOS $5,000",
+   "text_es": "Un taller de modificaciones se lo pone, normalmente por cinco mil dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TALLER DE MODIFICACIONES",
+     "UNOS $5,000"
+    ],
+    "pink": [
+     "UNOS $5,000"
+    ],
+    "seed": 8524,
+    "sub": "en las mejoras de rendimiento",
+    "bg": "photo:media/official/rideout-customs-03.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DID IT WORK? COMMENT YES",
+   "text": "Did it work? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT WORK?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 8525,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "¿TE FUNCIONÓ?",
+   "text_es": "¿Te funcionó? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE FUNCIONÓ?",
+     "COMENTA QUE SÍ"
+    ],
+    "pink": [
+     "COMENTA QUE SÍ"
+    ],
+    "seed": 8525,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

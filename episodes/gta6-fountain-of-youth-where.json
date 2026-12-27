@@ -1,0 +1,731 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-fountain-of-youth-where",
+ "title": "GTA 6 Fountain of Youth location",
+ "first_frame": "Our lettering 'FOUNTAIN OF YOUTH / 3 BOOSTS, 1 DRINK' on the official map with the south end of Capri marked",
+ "short_title": "GTA 6 Fountain of Youth location ⛲ #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Fountain of Youth location ⛲ #GTA6 #Shorts",
+  "Where is the Fountain of Youth in GTA 6? ⛲ #GTA6 #Shorts",
+  "GTA 6 Fountain of Youth: is it permanent? ⛲ #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Fountain of Youth location: the south end of Capri, close to the gun shop. Look for a drinking fountain under a gazebo.\n\n📍 Map Spot #65 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nTake a drink and your Health, Stamina and Focus all get a boost at the same time. It's temporary: it doesn't raise your maximum stats for good. We don't have a reliable number for how long it lasts, so we don't give one.\n\nGuides say you can come back a few in-game days later. You can already use it in Chapter 1, after the prologue, once you have a car.\n\nThe boost goes to the character who drinks, according to The Click, so Jason and Lucia each need their own drink.\n\nMap: Rockstar Games' official Leonida map. Sources: The Click, XboxPlay, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you already drink from it? Yes or no 👇",
+ "short_pinned_comment_es": "¿Ya bebiste de ella? Sí o no 👇",
+ "tags": [
+  "GTA 6 Fountain of Youth",
+  "GTA 6 Fountain of Youth location",
+  "where is the Fountain of Youth in GTA 6",
+  "GTA 6 Capri",
+  "GTA 6 Capri secrets",
+  "GTA 6 Health Stamina Focus",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Fuente de la Juventud en GTA 6: dónde está y qué hace ⛲ #GTA6",
+  "title_options": [
+   "Fuente de la Juventud en GTA 6: dónde está y qué hace ⛲ #GTA6",
+   "Dónde está la Fuente de la Juventud en GTA 6",
+   "Fuente de la Juventud en GTA 6: ¿es permanente?"
+  ],
+  "description": "Fuente de la Juventud en GTA 6: está en el sur de Capri, cerca de la armería. Busca un bebedero bajo un quiosco de jardín.\n\n📍 Lugar #90 de nuestra serie del mapa de GTA 6.\n\nCon un trago te suben la salud, la resistencia y el Focus al mismo tiempo. Es temporal: no aumenta tus estadísticas para siempre. No hay un dato confiable de cuánto dura, así que no lo damos.\n\nLas guías dicen que puedes volver unos días después, dentro del juego. Ya se puede usar en el capítulo 1, después del prólogo, cuando tienes carro.\n\nSegún The Click, el efecto es para el personaje que bebe, así que Jason y Lucia tienen que beber cada uno. También según The Click, la placa dice \"Fuente de la Eterna Juventud\", en español.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: The Click, XboxPlay, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Fuente de la Juventud GTA 6",
+   "dónde está la Fuente de la Juventud en GTA 6",
+   "Fuente de la Eterna Juventud GTA 6",
+   "Capri GTA 6",
+   "secretos GTA 6",
+   "Focus GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+  "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+  "https://www.gtabase.com/gta-6/map/?feature=easter-eggs"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Corrects the old Spanish lead dec6-es-2, which had it as permanent. Left out: compass direction from the shop and 'small park' (The Click only), any duration or cooldown number, the Capri police warning.",
+ "proposal_id": "dec27-slots:gta6-fountain-of-youth-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The Fountain of Youth is in the south of Capri, close to the gun shop",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Fountain of Youth",
+    "near the gun shop"
+   ],
+   "keywords_es": [
+    "Fuente de la Juventud",
+    "cerca de la armería"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "The GTA 6 Fountain of Youth location is a small park in southern Capri, just northwest of Woodhatch gun shop",
+     "quote": "The GTA 6 Fountain of Youth location is a small park in southern Capri, just northwest of Woodhatch gun shop",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "a833661a7ea3",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "The Fountain of Youth can be found in the south of Capri",
+     "quote": "The Fountain of Youth can be found in the south of Capri",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60dae2d227993c7d",
+      "q": "2e1688e31909",
+      "fetched": "2026-12-27T12:36:11Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "The Fountain of Youth is in fact very close to this store",
+     "quote": "The Fountain of Youth is in fact very close to this store",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60dae2d227993c7d",
+      "q": "eb2882c8bd6b",
+      "fetched": "2026-12-27T12:36:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is under a gazebo",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "gazebo"
+   ],
+   "keywords_es": [
+    "quiosco"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "You’re looking for an open gazebo with a dark roof, not a large ornamental fountain",
+     "quote": "You’re looking for an open gazebo with a dark roof, not a large ornamental fountain",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "176d7a135345",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "A water fountain under a gazebo",
+     "quote": "A water fountain under a gazebo",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "908f1386ccc8a465",
+      "q": "c14298e48ffd",
+      "fetched": "2026-12-25T05:12:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "One drink boosts Health, Stamina and Focus together",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Health, Stamina, and Focus",
+    "at the same time"
+   ],
+   "keywords_es": [
+    "la salud, la resistencia",
+    "al mismo tiempo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "your active character receives temporary boosts to Health, Stamina and Focus at the same time",
+     "quote": "your active character receives temporary boosts to Health, Stamina and Focus at the same time",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "127d2c0062d0",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "This will instantly re-buff your Health , Stamina and Focus",
+     "quote": "This will instantly re-buff your Health , Stamina and Focus",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60dae2d227993c7d",
+      "q": "29f5c377420b",
+      "fetched": "2026-12-27T12:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "a quick drink fills health, stamina and the third bar to their temporary max",
+     "quote": "a quick drink fills health, stamina and the third bar to their temporary max",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "908f1386ccc8a465",
+      "q": "a8724edcaaca",
+      "fetched": "2026-12-25T05:12:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The boost is temporary, not permanent",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "temporary",
+    "not permanent"
+   ],
+   "keywords_es": [
+    "temporal",
+    "no es una mejora permanente"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Despite its name, the fountain does not permanently raise your maximum stats",
+     "quote": "Despite its name, the fountain does not permanently raise your maximum stats",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "4c677ada8ca8",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "these are not a permanent solution",
+     "quote": "these are not a permanent solution",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60dae2d227993c7d",
+      "q": "bc8e1c0c1754",
+      "fetched": "2026-12-27T12:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=easter-eggs",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "to their temporary max",
+     "quote": "to their temporary max",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "908f1386ccc8a465",
+      "q": "8bf420a5a8ac",
+      "fetched": "2026-12-25T05:12:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can drink again a few in-game days later",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "a few in-game days later"
+   ],
+   "keywords_es": [
+    "unos días después"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "a player must return to Capri a few in-game days later",
+     "quote": "a player must return to Capri a few in-game days later",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60dae2d227993c7d",
+      "q": "97b21c1f718b",
+      "fetched": "2026-12-27T12:36:11Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "It has worked again after several in-game days",
+     "quote": "It has worked again after several in-game days",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "72719669e2e1",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is usable from Chapter 1, after the prologue, once you have a car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 1"
+   ],
+   "keywords_es": [
+    "capítulo uno",
+    "capítulo 1"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "You can visit from Chapter 1 once the prologue is over and you have access to a car",
+     "quote": "You can visit from Chapter 1 once the prologue is over and you have access to a car",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "d26b46b95aec",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-fountain-of-youth-location-in-capri-amp-stat-buffs-77678",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "it can be accessed from as early as Chapter 1",
+     "quote": "it can be accessed from as early as Chapter 1",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "60dae2d227993c7d",
+      "q": "726902ebf74b",
+      "fetched": "2026-12-27T12:36:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The effect goes to the character who drinks (The Click)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "according to The Click"
+   ],
+   "keywords_es": [
+    "Según The Click"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "The effect applies to the character who drinks",
+     "quote": "The effect applies to the character who drinks",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "edf8902a4987",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-fountain-of-youth-location/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "there’s a plaque headed Fuente de la Eterna Juventud",
+     "quote": "there’s a plaque headed Fuente de la Eterna Juventud",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "632f23c4c107c849",
+      "q": "c4962bce8799",
+      "fetched": "2026-12-25T17:09:27Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "FOUNTAIN OF YOUTH",
+   "text": "The Fountain of Youth in GTA 6 is in Capri.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUNTAIN OF YOUTH",
+     "SOUTH END OF CAPRI"
+    ],
+    "pink": [
+     "SOUTH END OF CAPRI"
+    ],
+    "seed": 8111
+   },
+   "headline_es": "FUENTE DE LA JUVENTUD",
+   "text_es": "La Fuente de la Juventud de GTA 6 está en Capri.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA FUENTE DE",
+     "LA JUVENTUD: CAPRI"
+    ],
+    "pink": [
+     "LA JUVENTUD: CAPRI"
+    ],
+    "seed": 8111,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CAPRI",
+   "text": "Go south, near the gun shop: a drinking fountain under a gazebo.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Capri",
+    "label": "South end of Capri",
+    "n": 1,
+    "src": "The Click · XboxPlay · GTABase",
+    "dx": 0.009,
+    "dy": 0.0175,
+    "style": "area",
+    "r": 0.02,
+    "to": 0.3
+   },
+   "headline_es": "CAPRI",
+   "text_es": "Ve al sur, cerca de la armería: es un bebedero bajo un quiosco de jardín.",
+   "chart_es": {
+    "type": "map",
+    "at": "Capri",
+    "label": "Sur de Capri",
+    "n": 1,
+    "src": "The Click · XboxPlay · GTABase",
+    "dx": 0.009,
+    "dy": 0.0175,
+    "style": "area",
+    "r": 0.02,
+    "to": 0.3,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "ONE DRINK",
+   "text": "One drink boosts Health, Stamina, and Focus together.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE DRINK",
+     "BOOSTS ALL THREE"
+    ],
+    "pink": [
+     "BOOSTS ALL THREE"
+    ],
+    "seed": 8112,
+    "sub": "Health + Stamina + Focus",
+    "bg": "photo:media/official/leonida-keys-01.jpg"
+   },
+   "headline_es": "BEBE UNA VEZ",
+   "text_es": "Bebe una vez y te suben la salud, la resistencia y el Focus.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BEBE UNA VEZ",
+     "SUBE LAS TRES"
+    ],
+    "pink": [
+     "SUBE LAS TRES"
+    ],
+    "seed": 8112,
+    "sub": "salud, resistencia y Focus",
+    "bg": "photo:media/official/leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT WEARS OFF",
+   "text": "It's temporary, not permanent.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT WEARS OFF",
+     "NOT PERMANENT"
+    ],
+    "pink": [
+     "NOT PERMANENT"
+    ],
+    "seed": 8113,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
+   },
+   "headline_es": "SE ACABA",
+   "text_es": "Pero es temporal: no es una mejora permanente.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SE ACABA",
+     "NO ES PERMANENTE"
+    ],
+    "pink": [
+     "NO ES PERMANENTE"
+    ],
+    "seed": 8113,
+    "bg": "photo:media/official/postcard-port-gellhorn-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DRINK AGAIN",
+   "text": "Come back a few in-game days later for more.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRINK AGAIN",
+     "A FEW DAYS LATER"
+    ],
+    "pink": [
+     "A FEW DAYS LATER"
+    ],
+    "seed": 8114,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "BEBE OTRA VEZ",
+   "text_es": "Vuelve unos días después, dentro del juego, y bebe otra vez.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BEBE OTRA VEZ",
+     "UNOS DÍAS DESPUÉS"
+    ],
+    "pink": [
+     "UNOS DÍAS DESPUÉS"
+    ],
+    "seed": 8114,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHAPTER 1? YES, ALREADY",
+   "text": "You can use it from Chapter 1.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 1?",
+     "YES, ALREADY"
+    ],
+    "pink": [
+     "YES, ALREADY"
+    ],
+    "seed": 8115,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "headline_es": "¿CAPÍTULO 1?",
+   "text_es": "Se puede usar desde el capítulo uno.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CAPÍTULO 1?",
+     "SÍ, YA SE PUEDE"
+    ],
+    "pink": [
+     "SÍ, YA SE PUEDE"
+    ],
+    "seed": 8115,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TRIED IT YET? YES OR NO",
+   "text": "Tried it yet? Yes or no?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TRIED IT YET?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 8116,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
+   },
+   "headline_es": "¿YA LA PROBASTE?",
+   "text_es": "¿Ya probaste la fuente? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LA PROBASTE?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 8116,
+    "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 65,
+ "cta": "SPOT #66 NEXT: FOLLOW",
+ "spot_es": 90,
+ "cta_es": "LUGAR #91 PRONTO: SÍGUENOS"
+}

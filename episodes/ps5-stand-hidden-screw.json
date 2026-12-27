@@ -1,0 +1,572 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-stand-hidden-screw",
+ "title": "PS5 stand screw: the first model hides it in the base",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a round stand from below with a glowing screw stored inside and a coin beside it; lettering FIRST PS5: / SCREW IN THE STAND",
+ "short_title": "PS5 stand screw: the first model hides it in the base 🔩",
+ "short_title_options": [
+  "PS5 stand screw: the first model hides it in the base 🔩",
+  "Where is the PS5 stand screw? Inside the base 🔩",
+  "First PS5: the stand keeps its own screw 🔩"
+ ],
+ "short_description": "PS5 stand screw: on the first PS5 (CFI-1000), the round base stores the screw inside, and it has a place for the console's small screw cap.\n\nTo stand it up, from PlayStation's set-up page:\n1. Rotate the top and bottom of the base in opposite directions until it clicks.\n2. With the back of the console facing up, take the cap off the screw hole.\n3. Store the cap in the bottom of the base and take the screw out.\n4. Attach the base and tighten the screw by hand or with a coin.\n\nFirst turn the console off and lay it on a soft cloth. Our own advice: unplug every cable too.\n\nIf your PS5 already stands up, the screw is in use, so not finding it in the base is normal. Slim and Pro don't work this way: their vertical stand is sold separately.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "Is your PS5 standing or flat? 👇",
+ "short_pinned_comment_es": "¿Tu PS5 está en vertical o en horizontal? 👇",
+ "tags": [
+  "ps5 stand screw",
+  "where is the ps5 stand screw",
+  "ps5 base screw",
+  "ps5 vertical stand",
+  "ps5 screw hole cap"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Tornillo de la base de la primera PS5: está adentro 🔩",
+  "title_options": [
+   "Tornillo de la base de la primera PS5: está adentro 🔩",
+   "La base de la primera PS5 guarda su tornillo 🔩"
+  ],
+  "description": "Tornillo de la base de PS5: en la primera PS5 (CFI-1000), la base redonda guarda el tornillo adentro y tiene un lugar para la tapita del orificio de la consola.\n\nPara ponerla en vertical, según la página de PlayStation:\n1. Gira la parte de arriba y la de abajo de la base en direcciones opuestas hasta oír un clic.\n2. Con la parte de atrás de la consola hacia arriba, quita la tapa del orificio del tornillo.\n3. Guarda la tapa en la parte de abajo de la base y saca el tornillo.\n4. Pon la base y aprieta el tornillo con la mano o con una moneda.\n\nPrimero apaga la consola y ponla sobre un paño suave. Consejo nuestro: desconecta también todos los cables.\n\nSi tu PS5 ya está en vertical, el tornillo está en uso: es normal no encontrarlo en la base. La Slim y la Pro no funcionan así: su soporte vertical se vende por separado.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "tornillo base ps5",
+   "dónde está el tornillo de la ps5",
+   "base ps5 vertical",
+   "soporte vertical ps5",
+   "poner ps5 parada"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-get-started-set-up/",
+  "https://www.playstation.com/en-us/support/hardware/ps5-vertical-stand/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-vertical-stand/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "On the first PS5 the screw is stored in the bottom of the base, where the cap goes",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "screw",
+    "cap"
+   ],
+   "keywords_es": [
+    "tornillo",
+    "tapita"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 2 and 4",
+     "quote": "Store the cap in the bottom of the base, and then remove the screw from the bottom of the base.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d406c632b548f88c",
+      "q": "82527132a619",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1, 2 and 4 (es)",
+     "quote": "Guarda la tapa en la parte inferior de la base y, luego, quita el tornillo de la parte inferior de la base.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c448799b5a11d96e",
+      "q": "da368bea196b",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The base turns until it clicks",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "clicks"
+   ],
+   "keywords_es": [
+    "clic"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "by rotating the top and bottom parts of the base in opposite directions. Keep rotating until you hear a \"click\".",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d406c632b548f88c",
+      "q": "2f96b60f12fb",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "gira las partes superior e inferior de la base en direcciones opuestas. Sigue girándolas hasta que escuches un “clic”.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c448799b5a11d96e",
+      "q": "532b3c342fad",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The console must be off first",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Turn it off"
+   ],
+   "keywords_es": [
+    "Apágala"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-vertical-stand/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Go to the control center and select Power > Turn Off PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "11d2272bb09b2153",
+      "q": "7622ab8a8142",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-vertical-stand/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Ve al centro de control y selecciona Encendido > Apagar PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "efb6e9bd440f8c26",
+      "q": "f3980117963a",
+      "fetched": "2026-12-27T12:39:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The screw can be tightened with a coin",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "coin"
+   ],
+   "keywords_es": [
+    "moneda"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Attach the base, and then secure it with the screw using your hand. You can also use a coin to tighten the screw.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d406c632b548f88c",
+      "q": "46b82cee9210",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Inserta la base y, luego, fíjala con el tornillo usando la mano. También puedes usar una moneda para apretar el tornillo.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c448799b5a11d96e",
+      "q": "b5ddd84341e7",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Slim and Pro need a vertical stand sold separately",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Slim"
+   ],
+   "keywords_es": [
+    "Slim"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 6",
+     "quote": "you’ll need to use the vertical stand (sold separately).",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "d406c632b548f88c",
+      "q": "83fb1fe65da8",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 6 (es)",
+     "quote": "deberás utilizar el soporte vertical (se vende por separado).",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c448799b5a11d96e",
+      "q": "e94568713b15",
+      "fetched": "2026-12-27T12:38:29Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SCREW IN THE STAND",
+   "text": "The first PS5's round stand stores its own screw.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST PS5:",
+     "SCREW IN THE STAND"
+    ],
+    "pink": [
+     "SCREW IN THE STAND"
+    ],
+    "bg": "photo:media/art/stand-hide.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "TORNILLO EN LA BASE",
+   "text_es": "La base redonda de la primera PS5 guarda su tornillo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRIMERA PS5:",
+     "TORNILLO EN LA BASE"
+    ],
+    "pink": [
+     "TORNILLO EN LA BASE"
+    ],
+    "bg": "photo:media/art/stand-hide.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT'S STILL INSIDE",
+   "text": "PS5 lying flat? The screw should still be in there.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 LYING FLAT?",
+     "IT'S STILL INSIDE"
+    ],
+    "pink": [
+     "IT'S STILL INSIDE"
+    ],
+    "bg": "photo:media/art/stand-flat.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "DEBE SEGUIR AHÍ",
+   "text_es": "¿Tu PS5 está acostada? El tornillo debería seguir ahí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PS5 ACOSTADA?",
+     "DEBE SEGUIR AHÍ"
+    ],
+    "pink": [
+     "DEBE SEGUIR AHÍ"
+    ],
+    "bg": "photo:media/art/stand-flat.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ROTATE: CLICK",
+   "text": "Turn it off and unplug it. With the base off, turn its halves until it clicks.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. TURN IT OFF",
+     "ROTATE: CLICK"
+    ],
+    "pink": [
+     "ROTATE: CLICK"
+    ],
+    "bg": "photo:media/art/stand-twist.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "GIRA HASTA EL CLIC",
+   "text_es": "Apágala y desconéctala. Con la base fuera, gira sus mitades hasta oír un clic.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. APÁGALA",
+     "GIRA HASTA EL CLIC"
+    ],
+    "pink": [
+     "GIRA HASTA EL CLIC"
+    ],
+    "bg": "photo:media/art/stand-twist.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SCREW COMES OUT",
+   "text": "The cap from the console's screw hole goes in, and the screw comes out.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. CAP GOES IN",
+     "SCREW COMES OUT"
+    ],
+    "pink": [
+     "SCREW COMES OUT"
+    ],
+    "bg": "photo:media/art/stand-swap.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "SACA EL TORNILLO",
+   "text_es": "Guarda en la base la tapita de la consola y saca el tornillo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. GUARDA LA TAPITA",
+     "SACA EL TORNILLO"
+    ],
+    "pink": [
+     "SACA EL TORNILLO"
+    ],
+    "bg": "photo:media/art/stand-swap.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WITH A COIN",
+   "text": "Attach the base, and tighten the screw with a coin.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. TIGHTEN IT",
+     "WITH A COIN"
+    ],
+    "pink": [
+     "WITH A COIN"
+    ],
+    "bg": "photo:media/art/stand-coin.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "CON UNA MONEDA",
+   "text_es": "Pon la base y aprieta el tornillo con una moneda.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. APRIÉTALO",
+     "CON UNA MONEDA"
+    ],
+    "pink": [
+     "CON UNA MONEDA"
+    ],
+    "bg": "photo:media/art/stand-coin.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "SOLD SEPARATELY",
+   "text": "For Slim and Pro, the stand is sold separately.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SLIM OR PRO?",
+     "SOLD SEPARATELY"
+    ],
+    "pink": [
+     "SOLD SEPARATELY"
+    ],
+    "bg": "photo:media/art/stand-buy.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "SE VENDE APARTE",
+   "text_es": "Para la Slim y la Pro, el soporte se vende aparte.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SLIM O PRO?",
+     "SE VENDE APARTE"
+    ],
+    "pink": [
+     "SE VENDE APARTE"
+    ],
+    "bg": "photo:media/art/stand-buy.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "say_es": "Para la Eslim y la Pro, el soporte se vende aparte."
+  },
+  {
+   "headline": "STANDING OR FLAT?",
+   "text": "Is yours standing or flat?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR PS5:",
+     "STANDING OR FLAT?"
+    ],
+    "pink": [
+     "STANDING OR FLAT?"
+    ],
+    "bg": "photo:media/art/stand-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿VERTICAL U HORIZONTAL?",
+   "text_es": "¿Tienes tu PS5 en vertical o en horizontal?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU PS5:",
+     "¿VERTICAL U HORIZONTAL?"
+    ],
+    "pink": [
+     "¿VERTICAL U HORIZONTAL?"
+    ],
+    "bg": "photo:media/art/stand-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

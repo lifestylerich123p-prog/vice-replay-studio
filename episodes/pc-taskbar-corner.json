@@ -1,0 +1,452 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "computer",
+ "slug": "pc-taskbar-corner",
+ "title": "Hide every window with one click on Windows 11",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a screen full of windows with an arrow on a glowing button in the bottom right corner, lettering WINDOWS 11 CORNER / HIDES EVERY WINDOW",
+ "short_title": "Hide every window with one click on Windows 11 🖥️",
+ "short_title_options": [
+  "Hide every window with one click on Windows 11 🖥️",
+  "Windows 11: the corner that hides every window 🖥️",
+  "Show the desktop in one click on Windows 11 🖥️"
+ ],
+ "short_description": "Windows 11 show desktop button: the far corner of the taskbar hides every open window with one click.\n\n1. Move the mouse to the far end of the taskbar, past the clock.\n2. Click once: the open windows are minimized and you see the desktop.\n3. Click the same spot again: they come back the way they were.\n\nNothing happens? It's a setting, and it can be off. Right-click the taskbar > Taskbar settings > Taskbar behaviors > turn on Select the far corner of the taskbar to show the desktop.\n\n\"Past the clock\" is how we describe a normal Windows 11 screen; Microsoft just calls it the far corner.\n\nDrawings: our own illustrations, not a real menu. Source: Microsoft Support.",
+ "pinned_comment": "Did you know this corner? Yes or no 👇",
+ "short_pinned_comment_es": "¿Conocías esta esquina? Sí o no 👇",
+ "tags": [
+  "windows 11 show desktop button",
+  "hide all windows fast",
+  "minimize all windows windows 11",
+  "taskbar corner windows 11",
+  "show desktop windows 11"
+ ],
+ "tiktok_hashtags": [
+  "#pcgaming",
+  "#pctips",
+  "#windows11"
+ ],
+ "short_es": {
+  "title": "Esconde todas las ventanas de Windows 11 con un clic 🖥️",
+  "title_options": [
+   "Esconde todas las ventanas de Windows 11 con un clic 🖥️",
+   "Cómo mostrar el escritorio en Windows 11 con un clic 🖥️"
+  ],
+  "description": "Mostrar el escritorio en Windows 11: la esquina más alejada de la barra de tareas esconde todas las ventanas abiertas con un clic.\n\n1. Lleva el mouse a la punta de la barra de tareas, después del reloj.\n2. Haz un clic: las ventanas abiertas se minimizan y ves el escritorio.\n3. Otro clic en el mismo lugar: vuelven como estaban.\n\n¿No pasa nada? Es una opción y puede estar apagada. Clic derecho en la barra de tareas > Configuración de la barra de tareas > Comportamientos de la barra de tareas > activa la opción de la esquina más alejada para mostrar el escritorio.\n\n\"Después del reloj\" es nuestra forma de explicarlo en una pantalla normal de Windows 11; Microsoft solo dice la esquina más alejada.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: Microsoft Support.",
+  "tags": [
+   "mostrar escritorio windows 11",
+   "minimizar todas las ventanas",
+   "esconder ventanas windows 11",
+   "barra de tareas windows 11",
+   "botón mostrar escritorio"
+  ]
+ },
+ "sources": [
+  "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows",
+  "https://support.microsoft.com/es-419/windows/experience/personalization/customize-the-taskbar-in-windows"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "One click on the far corner of the Windows 11 taskbar minimizes all open windows and shows the desktop",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "corner",
+    "taskbar",
+    "desktop"
+   ],
+   "keywords_es": [
+    "esquina",
+    "barra de tareas",
+    "escritorio"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 to 3",
+     "quote": "This small area on the side of the taskbar is useful for quickly accessing the desktop by minimizing all open windows.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "fef5b11e54b6270f",
+      "q": "074054de5618",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/experience/personalization/customize-the-taskbar-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 to 3 (es)",
+     "quote": "Esta pequeña área situada en el lateral de la barra de tareas es útil para acceder rápidamente al escritorio minimizando todas las ventanas abiertas.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78af6830e2992c58",
+      "q": "5a9082ac14cd",
+      "fetched": "2026-12-27T12:35:18Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Selecting it again brings the windows back as they were",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "again"
+   ],
+   "keywords_es": [
+    "Otro clic"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Select it again to restore the open windows to their previous state.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "fef5b11e54b6270f",
+      "q": "041f52f103d2",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/experience/personalization/customize-the-taskbar-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Selecciónala de nuevo para restaurar las ventanas abiertas a su estado anterior.",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78af6830e2992c58",
+      "q": "7b0b57c1b7e3",
+      "fetched": "2026-12-27T12:35:18Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is an option in Taskbar settings, under Taskbar behaviors, and it can be off",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Taskbar settings",
+    "Taskbar behaviors"
+   ],
+   "keywords_es": [
+    "Comportamientos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Expand the section Taskbar behaviors , then enable or disable the option Select the far corner of the taskbar to show the desktop",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "fef5b11e54b6270f",
+      "q": "d876c84eff6e",
+      "fetched": "2026-12-27T12:35:17Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/experience/personalization/customize-the-taskbar-in-windows",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Expanda la sección Comportamientos de la barra de tareas",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "78af6830e2992c58",
+      "q": "53388e347462",
+      "fetched": "2026-12-27T12:35:18Z"
+     }
+    },
+    {
+     "url": "https://support.microsoft.com/es-419/windows/experience/backup-recovery/windows-backup-settings-catalog",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Seleccionar la esquina más alejada de la barra de tareas para mostrar el escritorio",
+     "publisher": "Microsoft Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "45673b4d82d110cc",
+      "q": "88fb52664e53",
+      "fetched": "2026-12-27T12:47:40Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "HIDES EVERY WINDOW",
+   "text": "Windows 11 has a corner that hides every window.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WINDOWS 11 CORNER",
+     "HIDES EVERY WINDOW"
+    ],
+    "pink": [
+     "HIDES EVERY WINDOW"
+    ],
+    "bg": "photo:media/art/corner-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ESCONDE LAS VENTANAS",
+   "text_es": "Windows 11 tiene una esquina que esconde todas las ventanas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESQUINA DE WINDOWS 11",
+     "ESCONDE LAS VENTANAS"
+    ],
+    "pink": [
+     "ESCONDE LAS VENTANAS"
+    ],
+    "bg": "photo:media/art/corner-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   },
+   "say_es": "Uíndous once tiene una esquina que esconde todas las ventanas.",
+   "payoff": true
+  },
+  {
+   "headline": "PAST THE CLOCK",
+   "text": "It's the far end of the taskbar, just past the clock.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "END OF THE TASKBAR",
+     "PAST THE CLOCK"
+    ],
+    "pink": [
+     "PAST THE CLOCK"
+    ],
+    "bg": "photo:media/art/corner-zoom.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "DESPUÉS DEL RELOJ",
+   "text_es": "Está en la punta de la barra de tareas, después del reloj.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PUNTA DE LA BARRA",
+     "DESPUÉS DEL RELOJ"
+    ],
+    "pink": [
+     "DESPUÉS DEL RELOJ"
+    ],
+    "bg": "photo:media/art/corner-zoom.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SEE YOUR DESKTOP",
+   "text": "Click it once, and you see your desktop.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE CLICK",
+     "SEE YOUR DESKTOP"
+    ],
+    "pink": [
+     "SEE YOUR DESKTOP"
+    ],
+    "bg": "photo:media/art/corner-clear.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "VES EL ESCRITORIO",
+   "text_es": "Haz un clic ahí, y ves el escritorio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UN CLIC",
+     "VES EL ESCRITORIO"
+    ],
+    "pink": [
+     "VES EL ESCRITORIO"
+    ],
+    "bg": "photo:media/art/corner-clear.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THEY COME BACK",
+   "text": "Click the same spot again, and your windows come back.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CLICK AGAIN",
+     "THEY COME BACK"
+    ],
+    "pink": [
+     "THEY COME BACK"
+    ],
+    "bg": "photo:media/art/corner-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "VUELVEN TUS VENTANAS",
+   "text_es": "Otro clic en el mismo lugar, y vuelven tus ventanas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "OTRO CLIC",
+     "VUELVEN TUS VENTANAS"
+    ],
+    "pink": [
+     "VUELVEN TUS VENTANAS"
+    ],
+    "bg": "photo:media/art/corner-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TURN ON FAR CORNER",
+   "text": "Nothing happens? Right-click the taskbar, open Taskbar settings, Taskbar behaviors, and turn on the far corner.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOTHING HAPPENS?",
+     "TURN ON FAR CORNER"
+    ],
+    "pink": [
+     "TURN ON FAR CORNER"
+    ],
+    "bg": "photo:media/art/corner-set.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support"
+   },
+   "headline_es": "ACTIVA LA ESQUINA",
+   "text_es": "¿No pasa nada? Clic derecho en la barra, Configuración, Comportamientos, y activa la esquina más alejada.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO PASA NADA?",
+     "ACTIVA LA ESQUINA"
+    ],
+    "pink": [
+     "ACTIVA LA ESQUINA"
+    ],
+    "bg": "photo:media/art/corner-set.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "Microsoft Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YES OR NO",
+   "text": "Did you know this corner? Yes or no?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU KNOW IT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "bg": "photo:media/art/corner-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿LA CONOCÍAS? SÍ O NO",
+   "text_es": "¿Conocías esta esquina? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LA CONOCÍAS?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "bg": "photo:media/art/corner-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

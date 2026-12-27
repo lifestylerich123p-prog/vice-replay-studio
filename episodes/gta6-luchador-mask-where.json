@@ -1,0 +1,888 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-luchador-mask-where",
+ "title": "GTA 6 Luchador Mask location: knock twice",
+ "first_frame": "Our lettering 'LUCHADOR MASK / WIN IT IN HAMLET' on our own neon card, no map behind it (clearly different from the Boone Speedway Thrax Short, whose first frame is a pin on the same map area)",
+ "short_title": "GTA 6 Luchador Mask location: knock twice 🚪 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Luchador Mask location: knock twice 🚪 #GTA6 #Shorts",
+  "Where to get the Luchador Mask in GTA 6 🚪 #GTA6 #Shorts",
+  "GTA 6 backyard wrestling location + free mask 🚪 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Luchador Mask location: in a trailer beside the backyard wrestling ring in Hamlet, just east of Boone Speedway. VICE puts it behind the houses on Grisette Avenue.\n\n📍 Map Spot #68 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n1. Save your game first.\n2. Knock on the trailer door. Nobody comes out, so wait a few seconds and knock again.\n3. In the match, follow the button prompts to break his holds. Dodge when he jumps, climb the turnbuckle and land the flying elbow.\n4. Go into the trailer and take the Luchador Mask from the table at the far end.\n\nNobody answers? Two guides say to go in the daytime. According to XboxPlay, the door may not respond in Chapter 1, so try again in Chapter 2.\n\nBefore you leave, check the bleachers by the ring: there's a collectible card.\n\nJason can wear the mask.\n\nMap: Rockstar Games' official Leonida map. Sources: VICE, XboxPlay, Game8, Shacknews, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Got the mask yet? Comment yes 👇",
+ "short_pinned_comment_es": "¿Ya tienes la máscara? Comenta que sí 👇",
+ "tags": [
+  "GTA 6 Luchador Mask",
+  "GTA 6 Luchador Mask location",
+  "GTA 6 backyard wrestling",
+  "GTA 6 backyard wrestling location",
+  "GTA 6 wrestling",
+  "GTA 6 Hamlet",
+  "GTA 6 masks",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Máscara de luchador en GTA 6: dónde conseguirla 🚪 #GTA6",
+  "title_options": [
+   "Máscara de luchador en GTA 6: dónde conseguirla 🚪 #GTA6",
+   "Dónde está la lucha libre en GTA 6",
+   "GTA 6: cómo ganar la máscara de luchador"
+  ],
+  "description": "Máscara de luchador en GTA 6: está en un remolque junto al ring de lucha de Hamlet, justo al este de Boone Speedway. VICE lo ubica detrás de las casas de Grisette Avenue.\n\n📍 Lugar #91 de nuestra serie del mapa de GTA 6.\n\n1. Guarda tu partida antes.\n2. Toca la puerta del remolque. Al principio nadie sale: espera unos segundos y vuelve a tocar.\n3. En la pelea, sigue los botones que salen en pantalla para soltarte. Esquiva cuando salte, súbete a la esquina del ring y remata con el codazo.\n4. Entra al remolque y toma la máscara de la mesa del fondo.\n\n¿Nadie contesta? Dos fuentes dicen que vayas de día. Según XboxPlay, la puerta puede no responder en el capítulo 1: inténtalo otra vez en el capítulo 2.\n\nAntes de irte, revisa las gradas junto al ring: hay una carta coleccionable.\n\nJason puede usar la máscara.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: VICE, XboxPlay, Game8, Shacknews, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "máscara de luchador GTA 6",
+   "lucha libre GTA 6",
+   "dónde está la lucha libre en GTA 6",
+   "ring de lucha GTA 6",
+   "Hamlet GTA 6",
+   "secretos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526",
+  "https://game8.co/games/GTA-6/archives/648577",
+  "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+  "https://www.gtabase.com/gta-6/map/?feature=clothing-pickups",
+  "https://www.gtabase.com/gta-6/articles/where-to-buy-masks-in-gta-6-and-how-to-equip-them-for-robberies"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Merged with the vehicles-items checker of luchador-mask-wrestling-where. Left out: 'only Jason' (VICE alone), the house colour, the other loot in the trailer, a firm daytime rule. 'payoff': false on card 1 on purpose: next to gta6-thrax-boone-speedway (Jan 13).",
+ "proposal_id": "dec27-slots:gta6-luchador-mask-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The backyard wrestling ring is in Hamlet, just east of Boone Speedway",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Hamlet",
+    "Boone Speedway"
+   ],
+   "keywords_es": [
+    "Hamlet",
+    "Boone Speedway"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "just east of Boone Speedway",
+     "quote": "just east of Boone Speedway",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "3071c292a04d",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "By travelling to Hamlet , slightly to the east of Boone Speedway",
+     "quote": "By travelling to Hamlet , slightly to the east of Boone Speedway",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "418491d0d0fcb3f5",
+      "q": "06160ae2a7df",
+      "fetched": "2026-12-27T12:34:49Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648577",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Go to the backyard wrestling ring in Hamlet",
+     "quote": "Go to the backyard wrestling ring in Hamlet",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "854dc9c64f131409",
+      "q": "5109f5baf922",
+      "fetched": "2026-12-27T12:35:41Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "To start backyard wrestling in GTA 6, head to Hamlet",
+     "quote": "To start backyard wrestling in GTA 6, head to Hamlet",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2559d662fd43246",
+      "q": "dee14e9fcd35",
+      "fetched": "2026-12-26T18:17:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Nobody answers the first knock on the trailer: wait a few seconds and knock again",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "knock again"
+   ],
+   "keywords_es": [
+    "vuelve a tocar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Nobody will answer, so give a few seconds and knock again",
+     "quote": "Nobody will answer, so give a few seconds and knock again",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2559d662fd43246",
+      "q": "21e066fc96df",
+      "fetched": "2026-12-26T18:17:39Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "Wait a few seconds and knock on the door a second time",
+     "quote": "Wait a few seconds and knock on the door a second time",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "f5ef3c2fd2f5",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=clothing-pickups",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Knock on the door twice and beat the wrestler first",
+     "quote": "Knock on the door twice and beat the wrestler first",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a955c5b6f1bc0337",
+      "q": "15e892b3709f",
+      "fetched": "2026-12-24T22:40:07Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Save first, and go in the daytime",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "save first",
+    "go by day",
+    "Save your game first",
+    "in the daytime"
+   ],
+   "keywords_es": [
+    "guarda antes",
+    "ve de día",
+    "Guarda tu partida",
+    "vayas de día"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "I highly recommend making a manual save",
+     "quote": "I highly recommend making a manual save",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "2dcc5260b912",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "try returning during the daytime",
+     "quote": "try returning during the daytime",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "602765ce01d7",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "save your game just outside of the backyard arena",
+     "quote": "save your game just outside of the backyard arena",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "418491d0d0fcb3f5",
+      "q": "e4c9497f2405",
+      "fetched": "2026-12-27T12:34:49Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "it is daytime hours with music coming from the trailer",
+     "quote": "it is daytime hours with music coming from the trailer",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "418491d0d0fcb3f5",
+      "q": "6c35a3718102",
+      "fetched": "2026-12-27T12:34:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Dodge his turnbuckle jump, then climb it and finish with the flying elbow",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "flying elbow",
+    "dodge his jump"
+   ],
+   "keywords_es": [
+    "codazo",
+    "esquiva su salto"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "climb the turnbuckle and deliver a flying elbow",
+     "quote": "climb the turnbuckle and deliver a flying elbow",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2559d662fd43246",
+      "q": "0d80417f1237",
+      "fetched": "2026-12-26T18:17:39Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If you don’t move out of the way, you’ll lose the match",
+     "quote": "If you don’t move out of the way, you’ll lose the match",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2559d662fd43246",
+      "q": "f3cacd066e93",
+      "fetched": "2026-12-26T18:17:39Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "immediately climb onto the turnbuckle yourself",
+     "quote": "immediately climb onto the turnbuckle yourself",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "7c26ef7a8854",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "Perform a flying elbow drop to win the wrestling match",
+     "quote": "Perform a flying elbow drop to win the wrestling match",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "3f6102fe7538",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The prize is the Luchador Mask, on a table in his trailer: you take it yourself",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Luchador Mask",
+    "take the mask from the table"
+   ],
+   "keywords_es": [
+    "máscara de luchador",
+    "máscara de la mesa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You should grab the Luchador Mask off the table at the far end of the trailer",
+     "quote": "You should grab the Luchador Mask off the table at the far end of the trailer",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2559d662fd43246",
+      "q": "ec8f19989a30",
+      "fetched": "2026-12-26T18:17:39Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "The wrestling mask can be found sitting on a table at the far end of the trailer",
+     "quote": "The wrestling mask can be found sitting on a table at the far end of the trailer",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "a38aba8b3e7e",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=clothing-pickups",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "On a table in the trailer at the backyard wrestling ring",
+     "quote": "On a table in the trailer at the backyard wrestling ring",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "a955c5b6f1bc0337",
+      "q": "2986d2ba4e9b",
+      "fetched": "2026-12-24T22:40:07Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/648577",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Head inside his trailer to loot the mask",
+     "quote": "Head inside his trailer to loot the mask",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "854dc9c64f131409",
+      "q": "b69c8ce17e2a",
+      "fetched": "2026-12-27T12:35:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Jason can wear the mask",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Jason can wear the mask"
+   ],
+   "keywords_es": [
+    "Jason puede usar la máscara"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "the Luchador Mask is exclusive to Jason",
+     "quote": "the Luchador Mask is exclusive to Jason",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "5018ad2bad90",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/where-to-buy-masks-in-gta-6-and-how-to-equip-them-for-robberies",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "which Jason can wear afterward",
+     "quote": "which Jason can wear afterward",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "976444349c12035c",
+      "q": "8b831deb3121",
+      "fetched": "2026-12-27T12:36:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There is a collectible card on the bleachers by the ring",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "collectible card"
+   ],
+   "keywords_es": [
+    "carta coleccionable"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151430/backyard-wrestling-gta6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "check the bleachers for a collectible card",
+     "quote": "check the bleachers for a collectible card",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2559d662fd43246",
+      "q": "b7f3637d969f",
+      "fetched": "2026-12-26T18:17:39Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Here you can instantly collect the Chico Bonez card",
+     "quote": "Here you can instantly collect the Chico Bonez card",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "418491d0d0fcb3f5",
+      "q": "fd01704f5d4f",
+      "fetched": "2026-12-27T12:34:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The door may not respond in Chapter 1 (XboxPlay)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "According to XboxPlay"
+   ],
+   "keywords_es": [
+    "Según XboxPlay"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-backyard-wrestle-location-controls-77526",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "if you attempt to do so in Chapter 1 you may not be able to",
+     "quote": "if you attempt to do so in Chapter 1 you may not be able to",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "418491d0d0fcb3f5",
+      "q": "a496110a20a7",
+      "fetched": "2026-12-27T12:34:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "VICE names Grisette Avenue",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "VICE puts it"
+   ],
+   "keywords_es": [
+    "VICE lo ubica"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-backyard-wrestling-location-luchador-mask/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "is behind a white and green house on Grisette Avenue in western Hamlet",
+     "quote": "is behind a white and green house on Grisette Avenue in western Hamlet",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "1f118ce9f1a49c1a",
+      "q": "74f1c354f8ce",
+      "fetched": "2026-12-26T18:17:40Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "LUCHADOR MASK",
+   "text": "You can win a Luchador Mask in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LUCHADOR MASK",
+     "WIN IT IN HAMLET"
+    ],
+    "pink": [
+     "WIN IT IN HAMLET"
+    ],
+    "seed": 8106,
+    "bg": "vice"
+   },
+   "headline_es": "MÁSCARA DE LUCHADOR",
+   "text_es": "En GTA 6 puedes ganarte una máscara de luchador.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MÁSCARA DE LUCHADOR",
+     "GÁNALA EN HAMLET"
+    ],
+    "pink": [
+     "GÁNALA EN HAMLET"
+    ],
+    "seed": 8106,
+    "bg": "vice",
+    "locale": "es"
+   },
+   "payoff": false
+  },
+  {
+   "headline": "HAMLET",
+   "text": "Find the backyard ring in Hamlet, just east of Boone Speedway.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Hamlet",
+    "label": "Backyard wrestling ring",
+    "n": 1,
+    "src": "VICE · XboxPlay · Game8",
+    "dx": 0.0015,
+    "dy": 0.0142,
+    "style": "area",
+    "r": 0.02,
+    "to": 0.3
+   },
+   "headline_es": "HAMLET",
+   "text_es": "Busca el ring en un patio de Hamlet, al este de Boone Speedway.",
+   "chart_es": {
+    "type": "map",
+    "at": "Hamlet",
+    "label": "Ring de lucha",
+    "n": 1,
+    "src": "VICE · XboxPlay · Game8",
+    "dx": 0.0015,
+    "dy": 0.0142,
+    "style": "area",
+    "r": 0.02,
+    "to": 0.3,
+    "locale": "es"
+   },
+   "answer": true,
+   "say_es": "Busca el ring en un patio de Hamlet, al este de Bun Spídwei."
+  },
+  {
+   "headline": "KNOCK TWICE",
+   "text": "Knock on the trailer, wait, and knock again.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KNOCK TWICE",
+     "NO ANSWER AT FIRST"
+    ],
+    "pink": [
+     "NO ANSWER AT FIRST"
+    ],
+    "seed": 8107,
+    "sub": "save first, and go by day",
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "TOCA DOS VECES",
+   "text_es": "Toca la puerta del remolque, espera unos segundos y vuelve a tocar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TOCA DOS VECES",
+     "PRIMERO NADIE SALE"
+    ],
+    "pink": [
+     "PRIMERO NADIE SALE"
+    ],
+    "seed": 8107,
+    "sub": "guarda antes y ve de día",
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DODGE HIS JUMP",
+   "text": "A wrestler comes out: dodge his jump, climb the turnbuckle, land the flying elbow.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DODGE HIS JUMP",
+     "THEN FLYING ELBOW"
+    ],
+    "pink": [
+     "THEN FLYING ELBOW"
+    ],
+    "seed": 8108,
+    "bg": "photo:media/official/ambrosia-04.jpg"
+   },
+   "headline_es": "ESQUIVA SU SALTO",
+   "text_es": "Sale un luchador: esquiva su salto, súbete a la esquina y tírale el codazo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESQUIVA SU SALTO",
+     "Y LUEGO EL CODAZO"
+    ],
+    "pink": [
+     "Y LUEGO EL CODAZO"
+    ],
+    "seed": 8108,
+    "bg": "photo:media/official/ambrosia-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TAKE THE MASK",
+   "text": "Then take the mask from the table in his trailer.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TAKE THE MASK",
+     "IT'S ON THE TABLE"
+    ],
+    "pink": [
+     "IT'S ON THE TABLE"
+    ],
+    "seed": 8109,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "TOMA LA MÁSCARA",
+   "text_es": "Después entra a su remolque y toma la máscara de la mesa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TOMA LA MÁSCARA",
+     "ESTÁ EN LA MESA"
+    ],
+    "pink": [
+     "ESTÁ EN LA MESA"
+    ],
+    "seed": 8109,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GOT THE MASK?",
+   "text": "Got the mask yet? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT THE MASK?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 8110,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿YA LA TIENES?",
+   "text_es": "¿Ya tienes la máscara? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA LA TIENES?",
+     "COMENTA QUE SÍ"
+    ],
+    "pink": [
+     "COMENTA QUE SÍ"
+    ],
+    "seed": 8110,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 68,
+ "cta": "SPOT #69 NEXT: FOLLOW",
+ "spot_es": 91,
+ "cta_es": "LUGAR #92 PRONTO: SÍGUENOS"
+}

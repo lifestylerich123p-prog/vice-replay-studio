@@ -1,0 +1,614 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-front-usb-slow",
+ "title": "PS5 front USB ports: one is slower",
+ "hook_type": "payoff",
+ "first_frame": "Our drawing of a console face with two ports, a snail over the wide one and a lightning bolt over the small one; lettering PS5 FRONT USB / ONE IS SLOWER",
+ "short_title": "PS5 front USB ports: one is slower 🔌",
+ "short_title_options": [
+  "PS5 front USB ports: one is slower 🔌",
+  "Which PS5 USB port is the slow one? 🔌",
+  "PS5 USB ports: where to plug your games drive 🔌"
+ ],
+ "short_description": "PS5 front USB ports are not the same: one is Hi-Speed USB, the slower one, and the other is SuperSpeed USB.\n\nFirst PS5 (CFI-1000): the front USB-A port is Hi-Speed and the front USB-C port is SuperSpeed.\nPS5 Slim and Pro (CFI-2000 and CFI-7000): both front ports are USB-C, one Hi-Speed and one SuperSpeed.\nBack: both USB-A ports are SuperSpeed on all of these models.\n\nPlayStation says a USB drive with your games should go in a SuperSpeed port, so the back works on any of them. If you use PS VR2, keep the front SuperSpeed USB-C port for it.\n\nBefore you unplug a drive, turn the PS5 completely off and wait for its light to go out. With the console on, use Settings > Storage > USB Extended Storage > Safely Remove from PS5. PlayStation warns that a drive that isn't disconnected properly can lose data.\n\nPS5 games can be stored on a USB drive, but not played from it: copy them back to the console first.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "Your drive: FRONT or BACK? 👇",
+ "short_pinned_comment_es": "Tu disco: ¿ADELANTE o ATRÁS? 👇",
+ "tags": [
+  "ps5 usb ports difference",
+  "ps5 front usb port",
+  "ps5 external hard drive port",
+  "ps5 superspeed usb port",
+  "ps5 usb c port front"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Puertos USB de la PS5: uno de adelante es más lento 🔌",
+  "title_options": [
+   "Puertos USB de la PS5: uno de adelante es más lento 🔌",
+   "¿Qué puerto USB de tu PS5 es el lento? 🔌"
+  ],
+  "description": "Los puertos USB de adelante de la PS5 no son iguales: uno es Hi-Speed USB, el más lento, y el otro es SuperSpeed USB.\n\nPrimera PS5 (CFI-1000): el USB-A de adelante es Hi-Speed y el USB-C es SuperSpeed.\nPS5 Slim y Pro (CFI-2000 y CFI-7000): los dos de adelante son USB-C, uno Hi-Speed y otro SuperSpeed.\nAtrás: los dos USB-A son SuperSpeed en todos estos modelos.\n\nPlayStation dice que el disco USB con tus juegos debe ir en un puerto SuperSpeed, así que los de atrás sirven en cualquiera de ellos. Si usas PS VR2, deja libre para él el USB-C SuperSpeed de adelante.\n\nAntes de desconectar un disco, apaga la PS5 por completo y espera a que se apague su luz. Con la consola encendida: Configuración > Almacenamiento > Almacenamiento ampliado USB > Quitar de forma segura de la PS5. PlayStation avisa que, si no se desconecta bien, se pueden perder datos.\n\nLos juegos de PS5 se pueden guardar en un disco USB, pero no jugar desde ahí: primero cópialos otra vez a la consola.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "puertos usb ps5",
+   "puerto usb ps5 más rápido",
+   "disco externo ps5 dónde conectar",
+   "usb c ps5 adelante",
+   "superspeed usb ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-usb-ports-guide/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-usb-ports-guide/",
+  "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Dec 27 research workflow: the maker's own pages read directly in English and Spanish. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The front ports have different speeds: one Hi-Speed, one SuperSpeed",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "front",
+    "slower"
+   ],
+   "keywords_es": [
+    "adelante",
+    "lento"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3",
+     "quote": "PS5 consoles have four USB ports that support different connection speeds",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "95904ba5bbd717f1",
+      "q": "cff49f495733",
+      "fetched": "2026-12-27T12:34:16Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "USB Type-C® port (Hi-Speed USB). USB Type-C® port (SuperSpeed USB 10Gbps) *.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "95904ba5bbd717f1",
+      "q": "8d80f41ad497",
+      "fetched": "2026-12-27T12:34:16Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 3 (es)",
+     "quote": "Las consolas PS5 tienen cuatro puertos USB que admiten diferentes velocidades de conexión",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "80a5ce677e1a1cff",
+      "q": "7e1522ec31cf",
+      "fetched": "2026-12-27T12:34:17Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3 (es)",
+     "quote": "Puerto USB Type-C® (Hi-Speed USB). Puerto USB Type-C® (SuperSpeed USB 10 Gbps)*.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "80a5ce677e1a1cff",
+      "q": "b393ba67ca80",
+      "fetched": "2026-12-27T12:34:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On the first PS5 the slower front port is the USB-A one",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "USB-A"
+   ],
+   "keywords_es": [
+    "USB-A"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Front USB ports 1 USB type-A, Hi-Speed USB. 1 USB type-C, SuperSpeed USB (10Gbps)*.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "95904ba5bbd717f1",
+      "q": "783efa88acc0",
+      "fetched": "2026-12-27T12:34:16Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2 (es)",
+     "quote": "Puertos USB frontales 1 USB Type-A, Hi-Speed USB. 1 USB Type-C, SuperSpeed USB (10 Gbps)*.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "80a5ce677e1a1cff",
+      "q": "a0864020e35c",
+      "fetched": "2026-12-27T12:34:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Both back ports are SuperSpeed, and a drive with games belongs in a SuperSpeed port",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "back",
+    "SuperSpeed"
+   ],
+   "keywords_es": [
+    "atrás",
+    "SuperSpeed"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Back USB ports 2 USB type-A, SuperSpeed USB (10Gbps).",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "95904ba5bbd717f1",
+      "q": "dca5ac3964cc",
+      "fetched": "2026-12-27T12:34:16Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "USB extended storage should be connected to a SuperSpeed USB port",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "95904ba5bbd717f1",
+      "q": "7ed7c8908bee",
+      "fetched": "2026-12-27T12:34:16Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "Puertos USB posteriores 2 USB Type-A, SuperSpeed USB (10 Gbps).",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "80a5ce677e1a1cff",
+      "q": "3335f85f7bea",
+      "fetched": "2026-12-27T12:34:17Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-usb-ports-guide/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4 (es)",
+     "quote": "El almacenamiento ampliado USB debe estar conectado a un puerto SuperSpeed USB",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "80a5ce677e1a1cff",
+      "q": "d086b3315849",
+      "fetched": "2026-12-27T12:34:17Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turn the console completely off before unplugging the drive",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "completely off"
+   ],
+   "keywords_es": [
+    "por completo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "make sure your console's power indicator is completely off before disconnecting the USB extended storage from your console.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "969292c6630b3f5e",
+      "q": "54fcfa2d5562",
+      "fetched": "2026-12-25T09:27:37Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "asegúrate de que el indicador de encendido de la consola esté completamente apagado antes de desconectar el almacenamiento ampliado de la consola.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "013278af0c014553",
+      "q": "080190deb061",
+      "fetched": "2026-12-25T09:27:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5 games can be stored on a USB drive but not played from it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "played from it"
+   ],
+   "keywords_es": [
+    "jugar desde ahí"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "PlayStation®5 games can't be played directly from USB extended storage",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "969292c6630b3f5e",
+      "q": "2ebbd6b5adeb",
+      "fetched": "2026-12-25T09:27:37Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-extended-storage/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "Los juegos de PlayStation®5 no se pueden jugar directamente desde el almacenamiento ampliado USB",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "013278af0c014553",
+      "q": "9e135f5dfeff",
+      "fetched": "2026-12-25T09:27:37Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "ONE IS SLOWER",
+   "text": "One front USB port on your PS5 is slower.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5 FRONT USB",
+     "ONE IS SLOWER"
+    ],
+    "pink": [
+     "ONE IS SLOWER"
+    ],
+    "bg": "photo:media/art/usb-old.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "UNO ES MÁS LENTO",
+   "text_es": "Un puerto USB de adelante de tu PS5 es más lento.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "USB DE ADELANTE",
+     "UNO ES MÁS LENTO"
+    ],
+    "pink": [
+     "UNO ES MÁS LENTO"
+    ],
+    "bg": "photo:media/art/usb-old.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   },
+   "say_es": "Un puerto u ese be de adelante de tu PS5 es más lento."
+  },
+  {
+   "headline": "FIRST PS5 USB-A = SLOWER",
+   "text": "On the first PS5, it's the big USB-A one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST PS5",
+     "USB-A = SLOWER"
+    ],
+    "pink": [
+     "USB-A = SLOWER"
+    ],
+    "bg": "photo:media/art/usb-wide.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "USB-A = LENTO",
+   "text_es": "En la primera PS5 es el USB-A, el grande.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRIMERA PS5",
+     "USB-A = LENTO"
+    ],
+    "pink": [
+     "USB-A = LENTO"
+    ],
+    "bg": "photo:media/art/usb-wide.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "say_es": "En la primera PS5 es el u ese be A, el grande."
+  },
+  {
+   "headline": "THEY LOOK THE SAME",
+   "text": "Slim or Pro? Both front ports are USB-C, but one is still slower.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SLIM OR PRO?",
+     "THEY LOOK THE SAME"
+    ],
+    "pink": [
+     "THEY LOOK THE SAME"
+    ],
+    "bg": "photo:media/art/usb-same.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "SE VEN IGUALES",
+   "text_es": "¿Slim o Pro? Los dos son USB-C, pero uno también es más lento.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SLIM O PRO?",
+     "SE VEN IGUALES"
+    ],
+    "pink": [
+     "SE VEN IGUALES"
+    ],
+    "bg": "photo:media/art/usb-same.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "say_es": "¿Eslim o Pro? Los dos son u ese be ce, pero uno también es más lento."
+  },
+  {
+   "headline": "USE THE BACK",
+   "text": "Games drive? Use the back: both USB ports there are SuperSpeed.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GAMES DRIVE?",
+     "USE THE BACK"
+    ],
+    "pink": [
+     "USE THE BACK"
+    ],
+    "bg": "photo:media/art/usb-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "CONÉCTALO ATRÁS",
+   "text_es": "¿Disco con juegos? Conéctalo atrás: los dos USB de ahí son SuperSpeed.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DISCO DE JUEGOS?",
+     "CONÉCTALO ATRÁS"
+    ],
+    "pink": [
+     "CONÉCTALO ATRÁS"
+    ],
+    "bg": "photo:media/art/usb-back.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   },
+   "say_es": "¿Disco con juegos? Conéctalo atrás: los dos u ese be de ahí son súper espid.",
+   "payoff": true
+  },
+  {
+   "headline": "PS5 OFF FIRST",
+   "text": "Before you move it, turn the PS5 completely off.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MOVING THE DRIVE?",
+     "PS5 OFF FIRST"
+    ],
+    "pink": [
+     "PS5 OFF FIRST"
+    ],
+    "bg": "photo:media/art/usb-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "PRIMERO APAGA LA PS5",
+   "text_es": "Antes de moverlo, apaga la PS5 por completo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO VAS A MOVER?",
+     "PRIMERO APAGA LA PS5"
+    ],
+    "pink": [
+     "PRIMERO APAGA LA PS5"
+    ],
+    "bg": "photo:media/art/usb-off.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FRONT OR BACK?",
+   "text": "Where's your drive: front or back?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR DRIVE:",
+     "FRONT OR BACK?"
+    ],
+    "pink": [
+     "FRONT OR BACK?"
+    ],
+    "bg": "photo:media/art/usb-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿ADELANTE O ATRÁS?",
+   "text_es": "¿Dónde tienes tu disco: adelante o atrás?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU DISCO:",
+     "¿ADELANTE O ATRÁS?"
+    ],
+    "pink": [
+     "¿ADELANTE O ATRÁS?"
+    ],
+    "bg": "photo:media/art/usb-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}

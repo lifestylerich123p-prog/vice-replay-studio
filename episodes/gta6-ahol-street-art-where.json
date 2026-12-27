@@ -1,0 +1,878 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-ahol-street-art-where",
+ "title": "GTA 6 Ahol street art reward: car + garage",
+ "first_frame": "Our lettering 'SCAN ALL 112 / GET CAR + GARAGE' on the official map with the Salton area marked",
+ "short_title": "GTA 6 Ahol street art reward: car + garage 🎨 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Ahol street art reward: car + garage 🎨 #GTA6 #Shorts",
+  "GTA 6 Ahol street art: where to look 🎨 #GTA6 #Shorts",
+  "GTA 6 Ahol Blista location: how to unlock it 🎨 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Ahol street art locations and reward: scan all 112 pieces and you get the unique Ahol Blista in a free one-car garage, Diablo Roofing, in Salton.\n\n📍 Map Spot #70 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nWhat to look for: trash painted with eyes. Fridges, pallets, cones, buckets, wheels, mattresses, chairs. They're outdoors across Vice City, with many in Ocean Beach.\n\nHow to scan: when the game says a scan is nearby, hold Up on the D-pad to bring up the WAiNK app, then aim and scan. The Click gives the scan button as R1 on PlayStation or RB on Xbox.\n\nCheck your count under Ahol Street Art in the collections menu. A piece you already scanned disappears after you reload, according to GTABase, so a missing one may already be done.\n\nIt doesn't count toward 100% or a trophy. It's a different set from the five 1010 murals, which unlock another garage.\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, GTABase, The Click, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "How many pieces do you have? 👇",
+ "short_pinned_comment_es": "¿Cuántas piezas llevas? 👇",
+ "tags": [
+  "GTA 6 Ahol street art",
+  "GTA 6 Ahol street art locations",
+  "GTA 6 Ahol Blista",
+  "GTA 6 Geographies of Trash",
+  "GTA 6 Diablo Roofing garage",
+  "GTA 6 Salton",
+  "GTA 6 free garage",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Arte callejero de Ahol en GTA 6: dónde buscar y el premio 🎨 #GTA6",
+  "title_options": [
+   "Arte callejero de Ahol en GTA 6: dónde buscar y el premio 🎨 #GTA6",
+   "Ahol Blista en GTA 6: cómo conseguirlo",
+   "Las 112 piezas de Ahol en GTA 6: el premio"
+  ],
+  "description": "Arte callejero de Ahol en GTA 6: si escaneas las 112 piezas te dan el Ahol Blista, un carro único, en un garaje gratis de un solo espacio, Diablo Roofing, en Salton.\n\n📍 Lugar #94 de nuestra serie del mapa de GTA 6.\n\nQué buscar: basura pintada con ojos. Refrigeradores, tarimas, conos, cubetas, ruedas, colchones y sillas. Están al aire libre por todo Vice City, y muchas en Ocean Beach.\n\nCómo escanear: cuando el juego avise que hay algo cerca, mantén arriba en la cruceta para sacar la app WAiNK, apunta y escanea. The Click indica R1 en PlayStation o RB en Xbox.\n\nRevisa cuántas llevas en la sección Ahol Street Art del menú de colecciones. Según GTABase, una pieza ya escaneada desaparece al recargar la partida, así que la que falta puede que ya la tengas.\n\nNo cuenta para el 100% ni para un trofeo. Es una colección distinta de los cinco murales 1010, que dan otro garaje.\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, GTABase, The Click, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "Ahol GTA 6",
+   "arte callejero GTA 6",
+   "Ahol Blista GTA 6",
+   "garaje gratis GTA 6",
+   "Diablo Roofing GTA 6",
+   "Salton GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations/",
+  "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage",
+  "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+  "https://www.powerpyx.com/gta-6-all-garage-locations/",
+  "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=ahol-street-art",
+  "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+  "https://www.gtabase.com/gta-6/map/?feature=garages"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. The name Ahol is never spoken (it can be heard as a swear word); it is in the title, cards and description. Area card, not a pin: only GTABase places the garage inside Salton. Left out: the $25,000 and chapter split (GTABase only), the car's paint.",
+ "proposal_id": "dec27-slots:gta6-ahol-street-art-where",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "There are 112 Ahol street art pieces to scan, and scanning all of them unlocks a free garage",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "112"
+   ],
+   "keywords_es": [
+    "ciento doce",
+    "112"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "a total of 112 Geographies of Trash Scans",
+     "quote": "a total of 112 Geographies of Trash Scans",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "26a8e350f047bfec",
+      "q": "ea441ead0222",
+      "fetched": "2026-12-27T12:38:56Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage",
+     "type": "guide",
+     "published": "2026-12-25",
+     "checked": "direct",
+     "supports": "Scan all 112 Ahol Street Art pieces with WAiNK: the garage is your reward",
+     "quote": "Scan all 112 Ahol Street Art pieces with WAiNK: the garage is your reward",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9f5740f477d90eb5",
+      "q": "42e34e14a78f",
+      "fetched": "2026-12-27T12:38:26Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "After scanning all 112 Geographies of Trash objects, collect the unique Dinka Ahol Blista from Diablo Roofing, the free one-space garage in central Vice City",
+     "quote": "After scanning all 112 Geographies of Trash objects, collect the unique Dinka Ahol Blista from Diablo Roofing, the free one-space garage in central Vice City",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "e6130f261f40",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-garage-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Reward for scanning all Ahol Street Art (Geographies of Trash)",
+     "quote": "Reward for scanning all Ahol Street Art (Geographies of Trash)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8e32b64cabb86d13",
+      "q": "fbfbe2117f8b",
+      "fetched": "2026-12-25T14:30:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The one-of-a-kind Ahol Blista is inside the garage, in Salton",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Salton",
+    "Blista"
+   ],
+   "keywords_es": [
+    "Salton",
+    "Blista"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-fine-art-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-13",
+     "checked": "direct",
+     "supports": "Then you can find it in a garage in Salton district",
+     "quote": "Then you can find it in a garage in Salton district",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "60d35592382a5c82",
+      "q": "142148382580",
+      "fetched": "2026-12-25T17:08:30Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage",
+     "type": "guide",
+     "published": "2026-12-25",
+     "checked": "direct",
+     "supports": "with the unique Ahol Blista inside",
+     "quote": "with the unique Ahol Blista inside",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9f5740f477d90eb5",
+      "q": "322425dfa3b4",
+      "fetched": "2026-12-27T12:38:26Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/diablo-roofing-garage",
+     "type": "guide",
+     "published": "2026-12-25",
+     "checked": "direct",
+     "supports": "Location Salton, Vice City",
+     "quote": "Location Salton, Vice City",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "9f5740f477d90eb5",
+      "q": "942ab0611aa8",
+      "fetched": "2026-12-27T12:38:26Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The pieces are trash painted with eyes: fridges, pallets and more",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "eyes painted on trash",
+    "painted with eyes"
+   ],
+   "keywords_es": [
+    "ojos pintados",
+    "pintada con ojos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "They are trash items such as fridges or wooden pallets with images of eyes painted on them",
+     "quote": "They are trash items such as fridges or wooden pallets with images of eyes painted on them",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "26a8e350f047bfec",
+      "q": "e773b2e1f276",
+      "fetched": "2026-12-27T12:38:56Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "has decorated discarded mattresses, wheels, fridges and furniture with his distinctive eye motif",
+     "quote": "has decorated discarded mattresses, wheels, fridges and furniture with his distinctive eye motif",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "87cc3cda46ac",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=ahol-street-art",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "A pallet with painted eyes",
+     "quote": "A pallet with painted eyes",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c8a5819730fb1a41",
+      "q": "4190e2f32005",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "They are spread over Vice City, Ocean Beach included",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Ocean Beach"
+   ],
+   "keywords_es": [
+    "Ocean Beach"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Ahol Street Art scan locations are found exclusively in Vice City outside of buildings",
+     "quote": "Ahol Street Art scan locations are found exclusively in Vice City outside of buildings",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "26a8e350f047bfec",
+      "q": "3f3863483cb8",
+      "fetched": "2026-12-27T12:38:56Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "scattered through Vice City and Vice Beach",
+     "quote": "scattered through Vice City and Vice Beach",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "1b5b6fc8b7e9",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Mattress 62 Ocean Beach",
+     "quote": "Mattress 62 Ocean Beach",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "816354bf7787",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=ahol-street-art",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "in Ocean Beach",
+     "quote": "in Ocean Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c8a5819730fb1a41",
+      "q": "41aa6cb68188",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The scan button is R1 on PlayStation or RB on Xbox (The Click)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "The Click gives"
+   ],
+   "keywords_es": [
+    "The Click indica"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "holding R1 on PlayStation or RB on Xbox until the scan registers",
+     "quote": "holding R1 on PlayStation or RB on Xbox until the scan registers",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "f77381e27c4a",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "When a scan alert appears, hold Up on the D-pad to open WAiNK and scan it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "scan alert",
+    "hold Up on the D-pad"
+   ],
+   "keywords_es": [
+    "salga el aviso",
+    "mantén arriba"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "a notification on the bottom right of the screen saying that a scan is nearby",
+     "quote": "a notification on the bottom right of the screen saying that a scan is nearby",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "26a8e350f047bfec",
+      "q": "31e253138318",
+      "fetched": "2026-12-27T12:38:56Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "bring up the scanner with Up on the D-pad and aim it at the painted object",
+     "quote": "bring up the scanner with Up on the D-pad and aim it at the painted object",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "409bc1ddb921",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151396/gta6-ps5-controls",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Waink App Hold D-pad Up",
+     "quote": "Waink App Hold D-pad Up",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "33706fabc49dcd2f",
+      "q": "332f1d08d655",
+      "fetched": "2026-12-25T05:31:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "They don't count toward 100% completion or a trophy",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "doesn't count"
+   ],
+   "keywords_es": [
+    "No cuenta para"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "Scanning these is not required for 100% completion or trophies/achievements",
+     "quote": "Scanning these is not required for 100% completion or trophies/achievements",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "26a8e350f047bfec",
+      "q": "f257baabe520",
+      "fetched": "2026-12-27T12:38:56Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "rather than contributing to the main completion percentage",
+     "quote": "rather than contributing to the main completion percentage",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "d2225b378ed8",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A scanned piece disappears after a reload (GTABase)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "according to GTABase"
+   ],
+   "keywords_es": [
+    "Según GTABase"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=ahol-street-art",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "A piece you've scanned is no longer in its spot after you reload the game",
+     "quote": "A piece you've scanned is no longer in its spot after you reload the game",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c8a5819730fb1a41",
+      "q": "448b1017673c",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is a different set from the 1010 murals",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "different set"
+   ],
+   "keywords_es": [
+    "colección distinta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-ahol-street-art-locations/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "The five 1010 murals also belong to a different set",
+     "quote": "The five 1010 murals also belong to a different set",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "5f3f108db5c30448",
+      "q": "b2eb1fd5cf1b",
+      "fetched": "2026-12-27T12:38:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=garages",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Southside Storage: find all 5 1010 Murals",
+     "quote": "Southside Storage: find all 5 1010 Murals",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "40e761536ba24544",
+      "q": "51d0a1e7e804",
+      "fetched": "2026-12-27T12:44:18Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SCAN ALL 112",
+   "text": "Scan 112 street art pieces in GTA 6, get a garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCAN ALL 112",
+     "GET CAR + GARAGE"
+    ],
+    "pink": [
+     "GET CAR + GARAGE"
+    ],
+    "seed": 8122
+   },
+   "headline_es": "ESCANEA LAS 112",
+   "text_es": "En GTA 6, escanea ciento doce piezas de arte callejero y te dan un garaje.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESCANEA LAS 112",
+     "CARRO + GARAJE"
+    ],
+    "pink": [
+     "CARRO + GARAJE"
+    ],
+    "seed": 8122,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THE PRIZE: SALTON",
+   "text": "It's in Salton, with a one-of-a-kind Blista inside.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Salton",
+    "label": "Diablo Roofing garage (area)",
+    "n": 1,
+    "src": "PowerPyx · GTABase · The Click",
+    "dx": -0.008,
+    "dy": 0.008,
+    "style": "area",
+    "r": 0.022,
+    "to": 0.35
+   },
+   "headline_es": "EL PREMIO: SALTON",
+   "text_es": "Está en Salton, con un Blista único adentro.",
+   "chart_es": {
+    "type": "map",
+    "at": "Salton",
+    "label": "Garaje Diablo Roofing (zona)",
+    "n": 1,
+    "src": "PowerPyx · GTABase · The Click",
+    "dx": -0.008,
+    "dy": 0.008,
+    "style": "area",
+    "r": 0.022,
+    "to": 0.35,
+    "locale": "es"
+   },
+   "answer": true
+  },
+  {
+   "headline": "LOOK FOR EYES",
+   "text": "Look for eyes painted on trash, like fridges.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LOOK FOR EYES",
+     "PAINTED ON TRASH"
+    ],
+    "pink": [
+     "PAINTED ON TRASH"
+    ],
+    "seed": 8123,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "BUSCA OJOS",
+   "text_es": "Busca ojos pintados en basura, como refrigeradores y tarimas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BUSCA OJOS",
+     "PINTADOS EN BASURA"
+    ],
+    "pink": [
+     "PINTADOS EN BASURA"
+    ],
+    "seed": 8123,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "VICE CITY AND THE BEACH",
+   "text": "They're around Vice City, and in Ocean Beach too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "VICE CITY",
+     "AND THE BEACH"
+    ],
+    "pink": [
+     "AND THE BEACH"
+    ],
+    "seed": 8124,
+    "bg": "photo:media/official/vice-city-15.jpg"
+   },
+   "headline_es": "VICE CITY Y LA PLAYA",
+   "text_es": "Hay por todo Vice City, y también en Ocean Beach.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "VICE CITY",
+     "Y LA PLAYA"
+    ],
+    "pink": [
+     "Y LA PLAYA"
+    ],
+    "seed": 8124,
+    "bg": "photo:media/official/vice-city-15.jpg",
+    "locale": "es"
+   },
+   "say_es": "Hay por todo Vice City, y también en Óushen Bich."
+  },
+  {
+   "headline": "SCAN ALERT?",
+   "text": "When a scan alert appears, hold Up on the D-pad, aim, and scan it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCAN ALERT?",
+     "HOLD D-PAD UP, SCAN"
+    ],
+    "pink": [
+     "HOLD D-PAD UP, SCAN"
+    ],
+    "seed": 8125,
+    "sub": "that opens the WAiNK app",
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿SALE EL AVISO?",
+   "text_es": "Cuando salga el aviso, mantén arriba en la cruceta y escanea la pieza.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SALE EL AVISO?",
+     "MANTÉN ARRIBA"
+    ],
+    "pink": [
+     "MANTÉN ARRIBA"
+    ],
+    "seed": 8125,
+    "sub": "así se abre la app WAiNK",
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT FOR 100%",
+   "text": "It doesn't count for one hundred percent. Do it for the car.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT FOR 100%",
+     "DO IT FOR THE CAR"
+    ],
+    "pink": [
+     "DO IT FOR THE CAR"
+    ],
+    "seed": 8126,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "NO SUMA AL 100%",
+   "text_es": "No cuenta para el cien por ciento: hazlo por el carro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO SUMA AL 100%",
+     "HAZLO POR EL CARRO"
+    ],
+    "pink": [
+     "HAZLO POR EL CARRO"
+    ],
+    "seed": 8126,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HOW MANY SO FAR?",
+   "text": "How many do you have?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW MANY SO FAR?",
+     "TYPE YOUR NUMBER"
+    ],
+    "pink": [
+     "TYPE YOUR NUMBER"
+    ],
+    "seed": 8127,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿CUÁNTAS LLEVAS?",
+   "text_es": "¿Cuántas llevas? Escribe tu número.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁNTAS LLEVAS?",
+     "ESCRIBE TU NÚMERO"
+    ],
+    "pink": [
+     "ESCRIBE TU NÚMERO"
+    ],
+    "seed": 8127,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "music": "none",
+ "sfx": false,
+ "music_reason": "English map/location Shorts keep the pre-Dec 23 sound while en-route-card-2026-12 and en-named-next run",
+ "spot": 70,
+ "cta": "SPOT #71 NEXT: FOLLOW",
+ "spot_es": 94,
+ "cta_es": "LUGAR #95 PRONTO: SÍGUENOS"
+}
