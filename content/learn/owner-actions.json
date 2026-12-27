@@ -1403,6 +1403,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-27"
+  },
+  "pin:0ZY26nA439I": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 0ZY26nA439I",
+   "link": "https://studio.youtube.com/video/0ZY26nA439I/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did your GTA 6 save make it to the new P'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-27"
   }
  }
 }

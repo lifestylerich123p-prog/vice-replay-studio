@@ -24412,7 +24412,7 @@
   "slug": "gta6-ps5-transfer-new-ps5",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-24 04:42 ET",
@@ -24551,6 +24551,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-27 12:00 PM ET"
+   ],
+   [
+    "2026-12-27 12:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -24571,7 +24577,8 @@
   ],
   "slot_kind": "howto",
   "video_sha256": "914a2a1308dfddd41cab5d7dd538a6f269503e9ef05c70742d33151f2cd8201e",
-  "video_id": "0ZY26nA439I"
+  "video_id": "0ZY26nA439I",
+  "published_verified": "2026-12-27 12:10 ET"
  },
  "gta6-ps5-transfer-new-ps5:short:youtube-es": {
   "slug": "gta6-ps5-transfer-new-ps5",
