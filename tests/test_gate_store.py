@@ -190,3 +190,12 @@ def test_f1_no_title_swap_while_the_emergency_stop_is_on(monkeypatch, tmp_path, 
     monkeypatch.setattr(spend.quota, "left_today", lambda *a: 9000)
     spend.upload(now=SPEND_NOW, run=run, clock=lambda: 0.0, items=[])
     assert any("studio.title_swap" in c for c in calls) != stopped
+
+
+def test_f4_booking_and_calendar_stop_on_a_damaged_store(world):  # noqa: F811
+    from studio import calcheck, schedule
+    was = _damage({KEY: _sched(VID)})
+    for act in (lambda: schedule.place("a", "en"), lambda: calcheck.check(queue={"items": []}), lambda: calcheck.live()):
+        with pytest.raises(ap.Blocked, match="unreadable"):
+            act()
+    assert ap.STORE.read_bytes() == was

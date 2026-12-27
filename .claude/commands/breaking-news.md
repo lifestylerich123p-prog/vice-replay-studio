@@ -1,9 +1,9 @@
 ---
-description: Check for big GTA 6 news and auto-post a Short when it's big and confirmed (owner's standing approval)
+description: Check for big GTA 6 news and report it; a Short may be prepared, never posted from this run (report-only since Nov 26)
 ---
-Breaking-news run for Vice Replay. Nobody is watching live. The owner gave STANDING APPROVAL (see
-`content/owner.md`) to publish breaking-news Shorts without asking, ONLY under the rules below. Anything that
-doesn't pass every rule is NOT auto-posted.
+Breaking-news run for Vice Replay. Nobody is watching live. REPORT-ONLY since Nov 26 (owner; CLAUDE.md
+"Standing approvals"): this run posts nothing. It may prepare a Short that passes every rule below and hands it to the
+main chat, which decides on a free slot.
 
 0. **Free radar first (saves usage)**: before reading anything else, run `python -m studio.radar`.
    - Exit code 1 (QUIET): reply only "Nothing big right now (radar: quiet)." and stop. Don't read other files,
@@ -22,10 +22,10 @@ doesn't pass every rule is NOT auto-posted.
    - +2 huge reach (affects every player, or a top streamer, or a record number)
    - +2 people are searching it now (it, or its topic, shows in today's `market-*.md`, or many outlets cover it)
    - +1 it has a clear number, quote or verdict we can put on a lettering card (or a gameplay highlight)
-4. **Auto-post ONLY if all are true**: score >= 8; confirmed by 2+ reputable sources; no story spoilers; not a
+4. **Prepare a Short ONLY if all are true**: score >= 8; confirmed by 2+ reputable sources; no story spoilers; not a
    topic we already posted (check the CHANNEL's last 72 h of uploads, not only the registry: a run that can't push
    leaves uploads.json stale, and on Nov 23 two runs posted "39 million PS5 players" twice in 3 hours; the uploader
-   now blocks the same story automatically, never pass `--force` to get around it); fewer than 2 breaking auto-posts
+   now blocks the same story automatically, never pass `--force` to get around it); fewer than 2 breaking Shorts posted
    in the last 24 hours; and it isn't about a real person's private life, a tragedy, or anything legal/medical.
    Otherwise: if score >= 6, make the Short anyway and deliver it for approval like daily-video.md step 3
    (no upload); if lower, send a 2-line "nothing big" note and stop.

@@ -23,6 +23,8 @@ posting/recommendations (Account Status), pause the queue and tell him first.
   (title without #Shorts, short_description, tiktok_hashtags, "Follow @vice.replaytv").
 - Manual: `--episode episodes/<slug>.json [--item news|tips]`, `--carousel content/carousels/<slug>.json`,
   `<video.mp4> --caption "..."`. Media is hosted for a few minutes on vicereplay.com/r/ (site repo) and removed.
+  Same checks as the queue (cap, spacing, duplicate, public on YouTube); `--force` skips those four only when the owner
+  asks for that post, never the emergency stop.
 
 ## Queue items
 `{"at": "YYYY-MM-DD HH:MM" (ET), "episode": "episodes/x.json", "item": "short|news|tips"}`

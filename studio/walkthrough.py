@@ -355,8 +355,9 @@ def publish(ep_path, lang, at_et, now=None):
     Registers the id before anything else can fail, so a retry can never upload it twice."""
     import datetime as dt
     from . import postguard, youtube_es
-    from .youtube_upload import (ET, channel_ids, clean_tags, register_upload, req, set_thumbnail, token, token_for,
-                                 upload)
+    from .youtube_upload import (ET, channel_ids, clean_tags, register_upload, req, set_thumbnail, stop_check, token,
+                                 token_for, upload)
+    stop_check("tutorial upload")   # Dec 27: the emergency stop covers uploads by hand too
     ep = json.loads(Path(ep_path).read_text())
     slug, w = ep["slug"], ep["walkthrough"][lang]
     video, thumb = OUT / slug / f"{slug}-{lang}.mp4", OUT / slug / f"thumb-{lang}.jpg"
