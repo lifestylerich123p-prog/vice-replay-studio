@@ -79,7 +79,15 @@ class SearchIndex(unittest.TestCase):
                     for d in json.loads(block) if block.strip().startswith("[") else [json.loads(block)]:
                         if d.get("@type") == "FAQPage":
                             faq.update({e["name"]: e["acceptedAnswer"]["text"] for e in d["mainEntity"]})
-                self.assertEqual(faq.get(q), a, f"{url}: {q}")
+                full = faq.get(q)
+                self.assertTrue(full, f"{url}: {q}")
+                self.assertFalse([c for c in cut if c in full.lower()], url)
+                # Dec 27: a long answer is indexed as the part the results list shows: the exact start of the published one
+                if len(full) > 180:
+                    self.assertTrue(a.endswith("…") and len(a) > 100, f"{url}: {q}")
+                    self.assertTrue(full.startswith(a[:-1] + " "), f"{url}: {q}")
+                else:
+                    self.assertEqual(full, a, f"{url}: {q}")
 
 
 if __name__ == "__main__":

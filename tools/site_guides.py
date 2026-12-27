@@ -2622,6 +2622,16 @@ def one_answer_per_question(items):
     return [it for i, it in enumerate(items) if it[0] != "answer" or i in keep]
 
 
+def shown_answer(a):
+    """Dec 27: the results list shows an answer's first ~170 characters (VS_JS: longer than 180 = cut at the last space, then
+    "…"), so the index carries exactly that text and the full answer stays on its page. Six new FAQ pages had pushed the
+    file past its 40 KB budget with text nobody was shown."""
+    if len(a) <= 180:
+        return a
+    c = a.rfind(" ", 0, 171)
+    return a[:c if c > 0 else 170] + "…"
+
+
 def write_search_index():
     """Nov 30 (owner: universal search over existing structured data, language-specific, spoiler-safe, free, client-side):
     /js/search-<lang>.json = every indexable guide + map pin + vehicle IN THAT LANGUAGE, as [kind, category, title, url,
@@ -2671,7 +2681,7 @@ def write_search_index():
                                                 "place": ("Map places" if lang == "en" else "Zonas del mapa"),
                                                 "vehicle": ("Vehicles" if lang == "en" else "Vehículos"),
                                                 "answer": ("Answers" if lang == "en" else "Respuestas")},
-               "items": one_answer_per_question(items)}
+               "items": [[*it[:4], shown_answer(it[4]), *it[5:]] if it[0] == "answer" else it for it in one_answer_per_question(items)]}
         os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
         with open(os.path.join(SITE, "js", f"search-{lang}.json"), "w") as f:
             json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

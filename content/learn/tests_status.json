@@ -1,6 +1,6 @@
 {
  "passed": false,
- "summary": "1 failed, 1327 passed, 4 skipped, 9 subtests passed in 199s (22 of 31 parts, 220 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 8ba2d050; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe | FAIL: FAILED tests/test_pc_readiness.py::PCReadiness::test_every_json_guide_that_states_the_platform_list_next_to_pc_is_tracked: 1 failed, 106 passed in 1.93s",
+ "summary": "1 failed, 1922 passed, 4 skipped, 28 subtests passed in 191s (27 of 31 parts, 220 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline b5e426bc; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe | FAIL: FAILED tests/test_search_index.py::SearchIndex::test_small_enough_to_load_on_demand: 1 failed, 34 passed, 7 subtests passed in 0.55s",
  "code": "ee152eaa2720e5068507ff2b0d0928fac1e8adc738e7c6904a48ee619cd80a7a",
- "at": "2026-12-27T15:58:38-05:00"
+ "at": "2026-12-27T16:05:33-05:00"
 }
