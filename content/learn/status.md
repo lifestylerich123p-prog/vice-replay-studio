@@ -1,4 +1,4 @@
-# Vice Replay status (Sun Dec 27, 1:22 PM ET, `python -m studio.status`)
+# Vice Replay status (Sun Dec 27, 2:37 PM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
@@ -7,8 +7,6 @@ Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 - 🟡 Website: deal prices last checked Dec 20 (7 days ago): re-check DEALS in tools/site_guides.py
 
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
-- Sat 11:25 AM es-director [worker]: ES How-To slots booked through Jan 1 with 7 How-To reserves (at minimum); ES reserves 12 eligible (above target 7); calcheck OK; booked ahead incl. 9 PM lane: n
-- Sat 12:12 PM wakeup Eb1Lf1h6ml8 gta6-pc-remote-play [worker]: 12:00 PM EN How-To Short verified public on YouTube; first comment posted; snapshot 195 videos; no --ig
 - Sat 12:42 PM wakeup zW8XMSvxGk4 gta6-ghost-ship-where es [worker]: 12:30 PM ES Short verified public on YouTube; first comment posted; snapshot 196 videos; no --ig
 - Sat 1:10 PM daily-report [main]: 1:05 PM report: published videos verified on YouTube (long guide, gyms EN, PC remote play EN, ghost ship ES), site live 14/14 OK, affiliate scan clean, 7-day we
 - Sat 2:40 PM inventory [worker]: momentum: none built. Taking off vs a low median: PC remote play, gyms, hairstyles (hairstyles 9.5x matched baseline) but no READY verified follow-up (its title
@@ -38,16 +36,16 @@ Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 - ⏰ Mon 9:00 PM: Never unplug your PS5 when this light is on ⚠️
 - ⏰ Tue 7:00 AM: GTA 6 UFO: Be on This Garage Roof at Midnight
 - 1,025 views: GTA 6 Christmas house location 🎄 (3 finds)
-- 863 views: What is the tiny hole on your PS5 controller? 🎮
-- 129 views: GTA 6 safe codes: where to find them 🔐 #GTA6 #Shorts
-- 5 views: How to transfer GTA 6 to a new PS5 (save included) 🎮
+- 858 views: What is the tiny hole on your PS5 controller? 🎮
+- 130 views: GTA 6 safe codes: where to find them 🔐 #GTA6 #Shorts
+- 106 views: How to transfer GTA 6 to a new PS5 (save included) 🎮
 - 1 views: GTA 6 Ghost Ship: Where to Be at 1:30 AM
-- 🔥 TAKING OFF: GTA 6 Christmas house location 🎄 (3 finds) (1,025 views, 191/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: What is the tiny hole on your PS5 controller? 🎮 (863 views, 53/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6 (1,011 views, 40/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 # (963 views, 33/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
-- 🧊 NOT TAKING OFF: GTA 6 Ghost Ship: Where to Be at 1:30 AM (1 views after 6 h): swiped past; check its first 2 seconds
-- Quota: ~8,135 units usable today (~54 uploads), resets 3 AM ET
+- 🔥 TAKING OFF: GTA 6 Christmas house location 🎄 (3 finds) (1,025 views, 155/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: What is the tiny hole on your PS5 controller? 🎮 (858 views, 49/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6 (1,038 views, 39/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 # (963 views, 31/h vs 4/h median): make a follow-up (.claude/commands/momentum.md)
+- 🧊 NOT TAKING OFF: GTA 6 Ghost Ship: Where to Be at 1:30 AM (1 views after 8 h): swiped past; check its first 2 seconds
+- Quota: ~8,123 units usable today (~54 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
 - 3 subscribers, 3100 views, 77 videos
@@ -55,8 +53,8 @@ Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 - 43 views: Cómo cambiar de personaje en GTA 6 (Jason y Lucía) #GTA6
 - 3 views: ¿Dónde está el carro de Paul Walker en GTA 6? En una isla #G
 - 2 views: ¿Vas a regalar almacenamiento para Xbox? #GTA6
-- 47 views: Cómo instalar un SSD en PS5 para GTA 6 🔧
-- 235 views: Cómo mover juegos de PS5 a un USB para GTA 6 💾
+- 46 views: Cómo instalar un SSD en PS5 para GTA 6 🔧
+- 230 views: Cómo mover juegos de PS5 a un USB para GTA 6 💾
 - 42 views: Antes de regalar un PlayStation Portal: necesita una PS5 #GT
 - 53 views: Cómo regalar GTA 6 en digital en PlayStation #GTA6
 - 1 views: Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6
@@ -65,15 +63,15 @@ Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 - 3 views: Cómo subir el Focus en GTA 6 #GTA6
 - 24 views: Cómo tomar capturas de pantalla de GTA 6 en PS5 📸
 - 74 views: Cómo robar una joyería en GTA 6 #GTA6
-- 11 views: Dónde encontrar el Ocelot Jugular en GTA 6 (Belville) #GTA6
+- 10 views: Dónde encontrar el Ocelot Jugular en GTA 6 (Belville) #GTA6
 - 5 views: Dónde está la casa navideña en GTA 6 🎄
 - 54 views: Cómo desbloquear peinados en GTA 6 #GTA6
 - 23 views: Dónde encontrar el Pegassi Toros en GTA 6 (hay uno dorado) #
 - 8 views: Cómo ver el barco fantasma en GTA 6 #GTA6
 - 10 views: Cómo pasar clips de GTA 6 de la PS5 al celular 📱
 - 5 views: Dónde tunear tu carro en GTA 6 #GTA6
-- 13 views: ¿Para qué sirve el agujerito de tu control de PS5? 🎮
-- 0 views: Dónde encontrar un helicóptero al principio de GTA 6 #GTA6
+- 17 views: ¿Para qué sirve el agujerito de tu control de PS5? 🎮
+- 1 views: Dónde encontrar un helicóptero al principio de GTA 6 #GTA6
 - ⏰ Sun 4:00 PM: Cómo pasar GTA 6 a otra PS5 con tu partida (Guía No. 2)
 - ⏰ Sun 7:00 PM: Dónde encontrar un avión de combate en GTA 6 #GTA6
 - ⏰ Sun 9:00 PM: Cómo poner tu monitor a 144 Hz en Windows 🖥️
@@ -95,8 +93,8 @@ Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 - Website, last 7 complete days ET (Dec 20-Dec 26): 424 page views, 348 visits (arrivals from outside, not people)
 - Previous 7 days (Dec 13-Dec 19): 227 page views, 147 visits; change +87% page views, +137% visits
 - Without verified automated sweeps (Dec 19 21 (unidentified automated loader); Dec 20 95 (unidentified automated loader); Dec 21 73 (unidentified automated loader)): 256 vs 206 page views (+24%), 180 vs 126 visits (+43%); sweep sizes are estimates, small numbers
-- Counter health: OK, 553 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 1:22 PM ET): 25 page views, 16 visits
+- Counter health: OK, 554 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 2:37 PM ET): 28 page views, 18 visits
 - Visits by source: Direct / none 316, Other 16, Facebook 4, DuckDuckGo 4, Google 4, YouTube 2, Bing 2 (sum 348)
 - Top landing pages (visits): /guides/gta-6-launch-live/ 56, /guides/gta-6-gift-guide/ 45, /gear/ 45, /guides/ 41, /guides/gta-6-map-leonida-places/ 21, / 16
 - Spanish pages: 41 page views; redirect clicks (/v/ + typed short paths): 8
@@ -111,7 +109,7 @@ Last check (2026-12-27 18:06 UTC, `python -m studio.doctor`)
 - Corrections after production: 73 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED, no estimate (plan credits reset on 2026-12-12 since the last reading). Last provider reading 2026-12-08T20:17:37Z (454.1 h ago): 56 credits then; the balance is unknown until get_credit_balance is read and recorded
+- Everygen: UNVERIFIED, no estimate (plan credits reset on 2026-12-12 since the last reading). Last provider reading 2026-12-08T20:17:37Z (455.3 h ago): 56 credits then; the balance is unknown until get_credit_balance is read and recorded
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18
