@@ -25348,7 +25348,7 @@
   "slug": "gta6-christmas-house-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-24 04:47 ET",
@@ -25451,6 +25451,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-27 8:00 AM ET"
+   ],
+   [
+    "2026-12-27 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -25468,7 +25474,8 @@
   "advice": [],
   "slot_kind": "routine",
   "video_sha256": "0ae89997faea33804025f9547029cb20b328782eee5fa61f2c54c7ab53bbe9fe",
-  "video_id": "7QHToyG-LBI"
+  "video_id": "7QHToyG-LBI",
+  "published_verified": "2026-12-27 08:10 ET"
  },
  "gta6-rare-car-locations-guide:main:youtube-en": {
   "slug": "gta6-rare-car-locations-guide",
