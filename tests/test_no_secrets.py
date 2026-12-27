@@ -17,6 +17,8 @@ FAKE_ID = "9" + "0" * 5 + "1"                               # a made-up 7-digit 
 FAKE_GMAIL = "someone.example" + "@" + "gmail.com"
 FAKE_KEY = "AIza" + "S" * 35
 FAKE_GHP = "ghp_" + "a1" * 18
+FAKE_LONG = "aB3_dE5gH7jK9mN1pQ" * 3                         # 54 made-up characters
+FAKE_REFRESH = "1/" + "/0" + FAKE_LONG
 
 
 class GuardPatterns(unittest.TestCase):
@@ -35,6 +37,45 @@ class GuardPatterns(unittest.TestCase):
         self.assertTrue(self.found("routing number: 0" + "21000021"))
         self.assertTrue(self.found("SSN: 0" + "00-00-0000"))
 
+    def test_the_key_formats_our_own_tools_use(self):
+        """Dec 27 (security review GH-1): each of these passed the guard before."""
+        hexa, plain = "0123456789abcdef" * 3, "aB3dE5gH7jK9mN1pQ" * 3
+        jwt = ".".join(["eyJ" + plain, "eyJ" + plain, plain])
+        fakes = {
+            "client secret": "GOC" + "SPX-" + FAKE_LONG[:28],
+            "refresh token": f"YT_REFRESH_TOKEN={FAKE_REFRESH}",
+            "single quotes": "{'refresh_" + f"token': '{FAKE_LONG}'}}",
+            "uppercase JSON": '"ACCESS_' + f'TOKEN": "{FAKE_LONG}"',
+            "Instagram": "IG" + "AA" + FAKE_LONG,
+            "Instagram basic": "IG" + "QV" + FAKE_LONG,
+            "app secret": "FB_APP_" + f"SECRET={hexa[:32]}",
+            "API token": "CLOUDFLARE_API_" + f"TOKEN={FAKE_LONG[:40]}",
+            "API key": "PEXELS_API_" + f"KEY: {plain}",
+            "long GitHub token": "gh" + "s_" + FAKE_LONG,
+            "Hugging Face": "hf" + "_" + plain,
+            "voice service": "sk" + "_" + hexa,
+            "Stripe": "sk" + "_live_" + plain,
+            "JWT": jwt,
+            "URL login": "https" + "://someone:" + "pass-w0rd@example.com/x.git",
+            "Slack webhook": "https://hooks." + "slack.com/services/" + f"T000/B000/{plain}",
+            "Discord webhook": "https://discord" + ".com/api/webhooks/" + "1" * 18 + "/" + FAKE_LONG,
+            "PGP": "-----BEGIN PGP " + "PRIVATE KEY BLOCK-----",
+            "RSA": "-----BEGIN RSA " + "PRIVATE KEY-----",
+        }
+        for name, line in fakes.items():
+            hits = self.found(line)
+            self.assertTrue(any("credential" in h for h in hits), name)
+            self.assertNotIn(line, " ".join(hits), name)  # printed masked
+
+    def test_code_and_docs_about_keys_pass(self):
+        """The unattended publishing run commits through this scan: naming a setting or reading it is not a finding."""
+        for line in ("YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}", "client_secret = os.environ['YT_CLIENT_SECRET']",
+                     "YT_REFRESH_TOKEN  = the refresh token this prints", '"access_token": tok, "api_key": None',
+                     "password=... (typed by the owner)", "https://user:${TOKEN}@github.com/o/r.git",
+                     "https://vicereplay.com/guides/?a=1:2#x", "http://127.0.0.1:8765/index.html",
+                     "saved 1//0 of 3 files", "IGAA hf_ sk_live_ GOCSPX- eyJ"):
+            self.assertEqual(self.found(line), [], line)
+
     def test_allowed_and_ordinary_text_pass(self):
         for line in ("Co-Authored-By: Claude <noreply@anthropic.com>", "contact@vicereplay.com", "account_status: active",
                      "40 clicks, 1 ordered item", "pin #12 of 52", f"example {FAKE_ID} guard:allow"):
@@ -45,6 +86,25 @@ class GuardPatterns(unittest.TestCase):
                      "newegg-agreement.pdf", "w9.pdf", "mail.eml", "yt-token.json", "client_secret_123.json"):
             self.assertTrue(guard.scan_name(name), name)
         self.assertEqual(guard.scan_name("site/affiliates.json"), [])
+
+    STRAY = ("token.pickle", "oauth.json", "tools/yt_creds.json", "cookies.txt", "id_rsa", "id_ed25519.pub", ".netrc",
+             ".npmrc", "prod.env", "service-account.json", "yt_token.txt", "youtube.token", "denylist.txt",
+             "database/vice.db-journal", "database/vice.db-wal", "backup.sqlite", "database/copy.db")
+    WANTED = ("database/vice.db", "content/learn/credits.json", "episodes/gta6-secrets.json", "studio/keycheck.py",
+              "docs/cookies.md", "requirements-lock.txt", "robots.txt")
+
+    def test_stray_login_files_by_name(self):
+        """Dec 27 (GH-8): names that sign-in tools, editors and SQLite leave behind; binary ones skip the content scan."""
+        for name in self.STRAY:
+            self.assertTrue(guard.scan_name(name), name)
+        for name in self.WANTED:
+            self.assertEqual(guard.scan_name(name), [], name)
+
+    def test_stray_login_files_are_git_ignored_and_nothing_tracked_is(self):
+        for name in self.STRAY:
+            self.assertEqual(_git(["check-ignore", "-q", "--no-index", name], ROOT).returncode, 0, name)
+        self.assertEqual(_git(["check-ignore", "-q", "--no-index", "database/vice.db"], ROOT).returncode, 1)
+        self.assertEqual(_git(["ls-files", "-ci", "--exclude-standard"], ROOT).stdout, "")
 
     def test_private_denylist_from_environment(self):
         with mock.patch.dict(os.environ, {"VR_PRIVATE_DENYLIST_VALUES": f"{FAKE_ID},other", "VR_PRIVATE_DENYLIST": "/nonexistent"}):
@@ -75,10 +135,10 @@ class HooksBlockForReal(unittest.TestCase):
         _git(["config", "user.email", "noreply@anthropic.com"], self.repo)
         self.env = dict(os.environ, VR_PRIVATE_DENYLIST="/nonexistent", VR_PRIVATE_DENYLIST_VALUES="")
 
-    def commit(self, name, text, **extra):
+    def commit(self, name, text, msg="t", flags=(), **extra):
         (self.repo / name).write_text(text)
         _git(["add", name], self.repo)
-        return _git(["commit", "-qm", "t"], self.repo, env=dict(self.env, **extra))
+        return _git(["commit", "-qm", msg, *flags], self.repo, env=dict(self.env, **extra))
 
     def test_pre_commit_blocks_account_id_and_allows_clean(self):
         bad = self.commit("a.md", f"Partner ID: {FAKE_ID}\n")
@@ -94,6 +154,43 @@ class HooksBlockForReal(unittest.TestCase):
         p = _git(["push", "-q", "origin", "HEAD:main"], self.repo, env=self.env)
         self.assertNotEqual(p.returncode, 0)
         self.assertEqual(_git(["ls-remote", str(self.remote)], self.tmp).stdout.strip(), "")  # nothing reached the remote
+
+    def test_commit_message_is_scanned_before_the_commit_exists(self):
+        """Dec 27 (GH-2): messages were never read, so a key quoted in one went public."""
+        for secret in (FAKE_GHP, f"YT_REFRESH_TOKEN={FAKE_REFRESH}", f"write to {FAKE_GMAIL}", f"Partner ID: {FAKE_ID}"):
+            bad = self.commit("d.md", "fine text\n", msg=f"Fix the upload\n\nran with {secret}")
+            self.assertNotEqual(bad.returncode, 0, secret)
+            self.assertIn("BLOCKED", bad.stdout + bad.stderr)
+            self.assertNotIn(secret, bad.stdout + bad.stderr)
+        self.assertNotEqual(_git(["rev-parse", "-q", "--verify", "HEAD"], self.repo).returncode, 0)  # no commit was made
+        ok = self.commit("d.md", "fine text\n", msg="ops: publish run 2026-12-27 (2 Shorts, all checks passed)\n\n"
+                         "Co-Authored-By: Claude <noreply@anthropic.com>")
+        self.assertEqual(ok.returncode, 0, ok.stdout + ok.stderr)
+
+    def test_a_message_that_skipped_the_commit_hook_is_stopped_at_push_and_release(self):
+        r = self.commit("e.md", "fine text\n", msg=f"Fix\n\n{FAKE_GHP}", flags=["--no-verify"])
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        p = _git(["push", "-q", "origin", "HEAD:main"], self.repo, env=self.env)
+        self.assertNotEqual(p.returncode, 0)
+        self.assertEqual(_git(["ls-remote", str(self.remote)], self.tmp).stdout.strip(), "")
+        with mock.patch.dict(os.environ, self.env):
+            found = guard.commit_range("HEAD", self.repo)  # what studio.release's security step calls
+        self.assertEqual(len(found), 1, found)
+        self.assertIn("message", found[0])
+
+    def test_taking_a_secret_out_is_never_blocked_by_the_verbose_diff(self):
+        f = self.tmp / "MSG"
+        f.write_text("Remove the old key\n# ------------------------ >8 ------------------------\n"
+                     f"diff --git a/x b/x\n-{FAKE_GHP}\n")
+        self.assertEqual(guard.message(f), [])
+        f.write_text(f"Remove {FAKE_GHP}\n")
+        self.assertEqual(len(guard.message(f)), 1)
+
+    def test_every_hook_is_executable(self):
+        """git skips a hook file without the executable bit, silently apart from a hint."""
+        listed = _git(["ls-files", "-s", ".githooks"], ROOT).stdout.splitlines()
+        self.assertEqual({ln.split("\t")[1]: ln.split()[0] for ln in listed},
+                         {f".githooks/{h}": "100755" for h in ("commit-msg", "pre-commit", "pre-push")})
 
 
 class ReleaseOrder(unittest.TestCase):

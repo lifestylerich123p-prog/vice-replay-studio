@@ -1,0 +1,4 @@
+#!/bin/sh
+# Vice Replay guard (Dec 27, GH-2): a commit message is public too, so it gets the same content scan as the files.
+G="$(cd "$(dirname "$0")/.." && pwd)/studio/guard.py"
+exec python3 "$G" message "$1"

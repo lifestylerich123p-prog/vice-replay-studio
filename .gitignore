@@ -47,3 +47,32 @@ content/revenue/*.json
 secrets/
 private/
 .claude/worktrees/
+
+# Dec 27 (security review GH-8): what sign-in tools, editors and SQLite drop next to the code (same names in studio/guard.py)
+*.env
+*.pickle
+*.pkl
+*.token
+*token*.txt
+*creds*.json
+oauth*.json
+*service*account*.json
+*.netrc
+_netrc
+.npmrc
+.pypirc
+id_rsa*
+id_dsa*
+id_ecdsa*
+id_ed25519*
+cookies*.txt
+denylist*.txt
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.sqlite*-*
+# database/vice.db is the one database in git
+*.db
+!database/vice.db
