@@ -1,8 +1,8 @@
 # Growth audit (studio.growth; heuristic problem codes, the channel's own medians)
 
-## English channel (2026-12-27T18:15+00:00)
+## English channel (2026-12-27T18:21+00:00)
 - Subscribers 22, total views 75211, videos 172 (public 140, scheduled 7, private 25, unlisted 0)
-- Views last 24 h / 48 h / 7 d (our snapshots): 2813 / 5487 / 10294
+- Views last 24 h / 48 h / 7 d (our snapshots): 2806 / 5480 / 10287
 - Public Shorts 48 h+: 117. Medians: views 326, at 24 h 195.0, 72 h 277, 7 d 345; engagement ratio (engaged/views) 36.5%; % viewed 70.7; subs per 1,000 engaged views 0.0
 - Shorts feed share of views (28 d): 72%
 - Likely problem per Short: A 16, B 11, C 7, OK 83
@@ -61,7 +61,7 @@
 
 Unavailable through the API: Shorts feed impressions (shown in feed); Studio's exact viewed-vs-swiped-away %; returning viewers; copyright claims (Studio only).
 
-## Spanish channel (2026-12-27T18:15+00:00)
+## Spanish channel (2026-12-27T18:21+00:00)
 - Subscribers 3, total views 3100, videos 92 (public 77, scheduled 7, private 8, unlisted 0)
 - Views last 24 h / 48 h / 7 d (our snapshots): None / None / None
 - Public Shorts 48 h+: 69. Medians: views 15, at 24 h 11, 72 h 16.0, 7 d 19; engagement ratio (engaged/views) 35.5%; % viewed 57.8; subs per 1,000 engaged views 0.0
@@ -76,7 +76,7 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 | Cómo mover juegos de PS5 a un USB para GTA 6 💾 | 230 | 141 | 21 | 40.0 | 94 | 0 |
 | ¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? C | 150 | 104 | 24 | 67.4 | 106 | 1 |
 | ¿Dónde encontrar el zorro blanco en GTA 6? Cerca de Eme | 240 | 98 | 60 | 95.7 | 130 | 0 |
-| Lugares para meditar en GTA 6 (y para qué sirve) #GTA6 | 327 | 77 | 43 | 68.9 | 105 | 0 |
+| Lugares para meditar en GTA 6 (y para qué sirve) #GTA6 | 326 | 77 | 43 | 68.9 | 105 | 0 |
 | GTA 6: dónde comprar ROPA 👕 #GTA6 #Shorts | 539 | None | 35 | 55.7 | 101 | 0 |
 | GTA 6: ¿está HIALEAH en el mapa? 🇨🇺 #GTA6 #Shorts | 132 | 58 | 40 | 140.7 | 181 | 0 |
 | Dónde encontrar a Pie Grande en GTA 6 🦍 #GTA6 | 87 | 56 | 35 | 66.7 | 117 | 0 |
@@ -111,7 +111,7 @@ Unavailable through the API: Shorts feed impressions (shown in feed); Studio's e
 | By length | n | median views | at 72 h | eng. ratio | % viewed | subs/1k | engagement/1k |
 |---|---|---|---|---|---|---|---|
 | 31 s+ (prelim.) | 3 | 63 | 88.0 | 28 | 40.0 | 0.0 | 15.9 |
-| <=18 s | 10 | 50.0 | 25.0 | 39.0 | 62.3 | 0.0 | 38.3 |
+| <=18 s | 10 | 49.5 | 25.0 | 39.0 | 62.3 | 0.0 | 38.3 |
 | 19-30 s | 27 | 35 | 38.0 | 36 | 63.3 | 0.0 | 33.3 |
 | unknown | 29 | 2 | 2.0 | None | None | None | 333.3 |
 
