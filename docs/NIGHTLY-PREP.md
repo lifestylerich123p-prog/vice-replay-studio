@@ -17,6 +17,8 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
    listed Short due in the next 2 days or guide, check whether a claim it makes is no longer true. Changed: cut or correct
    the claim (re-render, vice publish), add its phrase to content/learn/cut-claims.json with the reason, evidence and date,
    and note the guide for the 1 PM run to fix; unchanged: say so in one line. QUIET = continue.
+   A new patch also means re-checking the hours in `site/night.json` (the night clock on /night/ and /es/noche/, Dec 27): a changed
+   hour is corrected in the guide first, then there; a closing hour no guide gives stays `null`.
    **Official lines** (Dec 24, decision brand-lanes-dec24, `studio/officialwatch.py`, run by patchwatch), report-only:
    `OFFICIAL NEWS` (a new Rockstar Newswire post that names GTA 6 with PC, online or mods), `ONLINE OFFICIAL SIGN` (PlayStation
    or Xbox no longer says "single-player experience") and `RULES CHANGED` (a new date on Rockstar's Mod Guidelines or Terms)
