@@ -1,16 +1,27 @@
 {
  "_note": "Which hosts the GitHub backup's runner could read in the backup rehearsals (python -m studio.rehearsal import-access). A host not listed was never tested: unknown, never assumed readable. Read by studio.preflight (advice only).",
  "hosts": {
-  "game8.co": {
-   "found": null,
-   "pages": null,
-   "quotes": null,
-   "run": "file:run2-rehearse.log",
-   "status": "unreadable",
+  "egamers.io": {
+   "found": 4,
+   "pages": "1/1",
+   "quotes": 4,
+   "run": "52157231990",
+   "status": "readable",
    "statuses": {
-    "error-202": null
+    "readable": 1
    },
-   "tested": "2026-12-23"
+   "tested": "2026-12-27"
+  },
+  "game8.co": {
+   "found": 0,
+   "pages": "0/8",
+   "quotes": 32,
+   "run": "52157231990",
+   "status": "blocked",
+   "statuses": {
+    "bot-protected": 9
+   },
+   "tested": "2026-12-27"
   },
   "kotaku.com": {
    "found": null,
@@ -22,6 +33,83 @@
     "bot-protected": null
    },
    "tested": "2026-12-23"
+  },
+  "www.dexerto.com": {
+   "found": 31,
+   "pages": "3/3",
+   "quotes": 31,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 3
+   },
+   "tested": "2026-12-27"
+  },
+  "www.gamesradar.com": {
+   "found": 23,
+   "pages": "4/4",
+   "quotes": 23,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 5
+   },
+   "tested": "2026-12-27"
+  },
+  "www.gtabase.com": {
+   "found": 34,
+   "pages": "10/10",
+   "quotes": 34,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 12
+   },
+   "tested": "2026-12-27"
+  },
+  "www.pcgamer.com": {
+   "found": 18,
+   "pages": "3/3",
+   "quotes": 18,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 5
+   },
+   "tested": "2026-12-27"
+  },
+  "www.playstation.com": {
+   "found": 132,
+   "pages": "16/16",
+   "quotes": 132,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 28
+   },
+   "tested": "2026-12-27"
+  },
+  "www.powerpyx.com": {
+   "found": 47,
+   "pages": "9/9",
+   "quotes": 47,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 11
+   },
+   "tested": "2026-12-27"
+  },
+  "www.vice.com": {
+   "found": 5,
+   "pages": "1/1",
+   "quotes": 5,
+   "run": "52157231990",
+   "status": "readable",
+   "statuses": {
+    "readable": 1
+   },
+   "tested": "2026-12-27"
   },
   "www.videogameschronicle.com": {
    "found": null,
