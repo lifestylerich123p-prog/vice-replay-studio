@@ -25478,7 +25478,7 @@
   "slug": "ps5-controller-tiny-hole",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 04:54 ET",
@@ -25545,6 +25545,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 9:00 PM ET"
+   ],
+   [
+    "2026-12-26 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -25569,13 +25575,14 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "d7d447a13fbd0cd03f224f4ca6d345effed4c1d41e0c298ed48d2745ecd80831",
-  "video_id": "qrNRyig7sZg"
+  "video_id": "qrNRyig7sZg",
+  "published_verified": "2026-12-26 21:10 ET"
  },
  "ps5-controller-tiny-hole:short:youtube-es": {
   "slug": "ps5-controller-tiny-hole",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 04:55 ET",
@@ -25642,6 +25649,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-26 9:00 PM ET"
+   ],
+   [
+    "2026-12-26 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -25667,7 +25680,8 @@
   "slot_kind": "lane",
   "video_sha256": "a3590664349da72d14416f06adadaa718ac7dec652971574a5c340bb8e2b3918",
   "sent_description_sha256": "7fdc4072b59b1865a3a3c23e1824d743a631e78510f1ff8cfcbe1fbfc08065fb",
-  "video_id": "1_QYL1boHH8"
+  "video_id": "1_QYL1boHH8",
+  "published_verified": "2026-12-26 21:10 ET"
  },
  "pc-monitor-144hz:short:youtube-en": {
   "slug": "pc-monitor-144hz",
