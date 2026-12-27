@@ -43,8 +43,25 @@
   // Dec 27: when this browser refuses to save, this page keeps working from memory until it is closed (a mark used to
   // disappear at once), so "download a backup before you close it" is true; the note also shows at the top.
   var mem = false;
+  var held = {};   // what this browser refused to save: for a list {id: 1 or 0} (marked or unmarked), else the value
   function save(k, v) {
-    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { if (!mem) { mem = true; topNote(); } return false; }
+    try { localStorage.setItem(k, JSON.stringify(v)); delete held[k]; return true; } catch (e) {
+      hold(k, v); if (!mem) { mem = true; topNote(); } return false;
+    }
+  }
+  function hold(k, v) {   // keep only the difference: it is put back on top of what is saved, never instead of it
+    held[k] = v;
+    if (!v || typeof v !== "object") return;
+    var old = load(k, {}), h = held[k] = {}, i;
+    for (i in v) if (!old[i]) h[i] = 1;
+    for (i in old) if (!v[i]) h[i] = 0;
+  }
+  function now(k, d) {
+    var v = load(k, d), h = held[k], i;
+    if (h === undefined) return v;
+    if (typeof d !== "object") return h;
+    for (i in h) if (h[i]) v[i] = 1; else delete v[i];
+    return v;
   }
   function topNote() {
     var p = document.createElement("p");
@@ -70,11 +87,10 @@
     return obj;
   }
   function read() {
-    if (mem && found) return;
-    found = migrate(load(KEY, {}) || {}, KEY);
-    fav = migrate(load(FAV, {}) || {}, FAV);
-    chap = Math.min(+load(CHAP, 0) || 0, LAST);
-    owned = load(VEH, {}) || {};
+    found = migrate(now(KEY, {}), KEY);
+    fav = migrate(now(FAV, {}), FAV);
+    chap = Math.min(+now(CHAP, 0) || 0, LAST);
+    owned = now(VEH, {});
   }
   function open(p) { return !(chap && p.ch && p.ch > chap); }
   function todaySpot() {  // the same pick as the map's "Today's spot"
@@ -244,7 +260,7 @@
       (Array.isArray(d.vehicles) ? d.vehicles : []).forEach(function (k) {  // v2 backups; v1 files have none
         if (typeof k === "string" && vehIds[k]) owned[k] = 1; else skipped++;
       });
-      var ok = save(KEY, found) && save(FAV, fav) && save(VEH, owned);
+      var ok = [save(KEY, found), save(FAV, fav), save(VEH, owned)].indexOf(false) < 0;   // all three, also when one is refused
       var c = +d.chapter;
       if (!chap && c >= 1 && c <= 7) { chap = Math.min(c, LAST); save(CHAP, chap); }   // older backups can say 6 or 7
       e.target.value = "";

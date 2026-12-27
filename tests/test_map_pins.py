@@ -42,6 +42,20 @@ class MapPins(unittest.TestCase):
             for k in ("speed", "top_speed", "price", "acceleration"):
                 self.assertNotIn(k, v, f"{v['id']}: no invented stats")
 
+    def test_the_ufo_hours_are_the_same_everywhere(self):
+        """Dec 27: guides give two hours (after 10 PM / after 2 AM); the map, its FAQ and the easter egg guides said one."""
+        for f in ("gta-6-easter-eggs", "secretos-gta-6", "gta-6-map-leonida-places", "mapa-gta-6", "gta-6-secret-missions",
+                  "misiones-secretas-gta-6"):
+            text = (ROOT / f"site/guides/{f}.json").read_text()
+            self.assertGreaterEqual(text.count("2 AM"), 1, f)
+            for part in text.split("2 AM")[:-1]:
+                self.assertIn("10 PM", part[-90:], f)
+        ufo = next(p for p in PINS if p["id"] == "ufo-abduction")
+        for lang in ("en", "es"):
+            for k in ("d", "when"):
+                self.assertIn("10 PM", ufo[lang][k])
+                self.assertIn("2 AM", ufo[lang][k])
+
 
 if __name__ == "__main__":
     unittest.main()

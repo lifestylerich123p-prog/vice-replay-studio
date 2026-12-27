@@ -135,6 +135,11 @@ class AppScriptTest(unittest.TestCase):
         for name in re.findall(r'ev\("(\w+)"\)', siteapp.APP_JS):
             self.assertIn(name, EVENTS)
 
+    def test_the_off_switch_deletes_the_saved_copies_too(self):
+        for js in (siteapp.sw_js(False), siteapp.APP_OFF):       # whichever of the two runs first
+            self.assertIn('k.indexOf("vr-")===0', js)
+            self.assertIn('caches["delete"](k)', js)
+
     def test_bar_and_notices_sit_above_the_map(self):
         """Dec 27: Leaflet's layers go up to 1000 and covered the Back button; the full-screen map (9999) stays on top."""
         z = [int(x) for x in re.findall(r"\.vr-(?:bar|toast)\{[^}]*z-index:(\d+)", siteapp.APP_JS)]

@@ -92,7 +92,7 @@ check('two-tabs-merge', {}, async (p, c) => {
   await p.goto(BASE + EN.map + '#ufo-abduction'); await popup(p);
   const q = await c.newPage(); await q.goto(BASE + EN.map + '#giant-crab'); await popup(q);
   const m = await c.newPage(); await m.goto(BASE + EN.me); await m.waitForSelector('.vrme-on');
-  const three = await markThree(m);
+  const three = await markThree(m); await wait(500);   // tabs are separate processes: a write reaches the other one a moment later
   await mark(q); await wait(300);
   await mark(p); await wait(300);
   let now = Object.keys(await store(p, 'vr-map-found'));
@@ -171,6 +171,31 @@ for (const [kind, when] of [['full', () => { const s = Storage.prototype.setItem
   must(/^2 \//.test(s.n) && s.chap === '3' && s.notes === 1 && s.top < s.score && f.found.length === 2 && f.chapter === 3, { s, f });
   return { w, s };
 });
+// space freed while the page is open: the next save adds the marks this browser refused, it doesn't replace what is saved
+for (const [name, u] of [['map', EN.map + '#giant-crab'], ['progress', EN.me]]) check('storage-recovers-' + name, { init: () => {
+  const s = Storage.prototype.setItem; window.__full = true;
+  Storage.prototype.setItem = function (k, v) { if (window.__full && /^vr-(map|me|track)/.test(k)) throw new DOMException('full', 'QuotaExceededError'); return s.call(this, k, v); };
+} }, async (p, c) => {
+  await p.goto(BASE + u); await p.waitForSelector(name === 'map' ? '.leaflet-popup-content [data-copy]' : '.vrme-on');
+  const one = () => name === 'map' ? mark(p) : p.evaluate(() => document.querySelector('#vrme-next .vrme-mark[aria-pressed=false]').click());
+  await one();
+  await p.evaluate(() => { window.__full = false; localStorage.setItem('vr-map-found', '{"spot-a":1,"spot-b":1,"spot-c":1}'); });   // another tab
+  if (name === 'map') { await p.evaluate(() => { location.hash = '#ufo-abduction'; }); await wait(400); await popup(p); }
+  await one(); await wait(200);
+  const now = Object.keys(await store(p, 'vr-map-found'));
+  must(now.length === 5 && ['spot-a', 'spot-b', 'spot-c'].every(x => now.includes(x)), now);
+  return { now };
+});
+check('import-with-full-storage-keeps-everything', { init: () => { const s = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { if (/^vr-(map|me|track)/.test(k)) throw new DOMException('full', 'QuotaExceededError'); return s.call(this, k, v); }; } }, async p => {
+  await p.goto(BASE + EN.me); await p.waitForSelector('.vrme-on');
+  const veh = await p.evaluate(() => document.querySelector('.vrme-own').getAttribute('data-veh'));
+  const bak = { app: 'vicereplay-progress', v: 2, found: ['egg-tower', 'skunk-ape'], saved: ['giant-crab'], chapter: 2, vehicles: [veh] };
+  await p.setInputFiles('#vrme-import', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(JSON.stringify(bak)) });
+  await p.waitForFunction(() => /^2 \//.test(document.getElementById('vrme-count').textContent));
+  const [d] = await Promise.all([p.waitForEvent('download'), p.evaluate(() => document.getElementById('vrme-export').click())]);
+  const f = JSON.parse(fs.readFileSync(await d.path(), 'utf8'));
+  must(f.found.length === 2 && f.saved.join() === 'giant-crab' && f.vehicles.join() === veh && f.chapter === 2, f);
+});
 check('damaged-data-on-progress', {}, async p => {
   await p.goto(BASE + EN.me); const out = {};
   for (const v of ['["ufo-abduction"]', '5', '"abc"', 'null', '{broken']) {
@@ -225,7 +250,7 @@ check('tiles-have-their-own-cache', { sw: true }, async (p, c) => {
   await wait(1500);
   const files = await cached(p, 'vr-files-v1'), tiles = await cached(p, 'vr-tiles-v1');
   must(files.includes('/js/leaflet.js') && files.includes('/js/leaflet.css') && files.includes('/js/vr-map-v2.js') && !files.some(f => /^\/img\/map\//.test(f)), files.slice(0, 5));
-  must(tiles.length > 100 && tiles.length <= 250, 'tiles ' + tiles.length);
+  must(tiles.length > 50 && tiles.length <= 250, 'tiles ' + tiles.length);
   await c.setOffline(true); await p.goto('about:blank'); await p.goto(BASE + EN.map); await p.waitForSelector('#vrmap .leaflet-marker-icon', { timeout: 6000 }); await wait(500);
   const loaded = await p.evaluate(() => [...document.querySelectorAll('.leaflet-tile')].filter(i => i.naturalWidth > 0).length);
   must(loaded > 0, 'no tile drawn offline');

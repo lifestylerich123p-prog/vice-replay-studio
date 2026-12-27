@@ -133,8 +133,10 @@ return k.indexOf("vr-")===0}).map(function(k){return caches["delete"](k)}))}).th
 """
 
 # Kill switch for pages still holding the old script in a browser cache: unregister instead of registering.
+# Dec 27: it deletes our caches too (unregistering here can win the race against SW_OFF, which then never cleaned up).
 APP_OFF = """/* Vice Replay app layer: switched off (studio/siteapp.py APP_ENABLED = False) */
 if("serviceWorker" in navigator)navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister()})})["catch"](function(){});
+if(window.caches)window.addEventListener("load",function(){caches.keys().then(function(ks){ks.forEach(function(k){if(k.indexOf("vr-")===0)caches["delete"](k)})})["catch"](function(){})});
 """
 
 # Dec 27 (app review): the first page a visitor opens is saved too (the worker only starts after it loaded; the list of

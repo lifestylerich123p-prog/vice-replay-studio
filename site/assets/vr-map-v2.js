@@ -67,8 +67,25 @@
   // still works for this visit (kept in memory); the first failed save says so once. Dec 27: without the old link to a
   // backup: the Progress page can't see marks this browser refuses to save, so that backup was empty.
   var warned = false;
+  var held = {};   // what this browser refused to save: for a list {id: 1 or 0} (marked or unmarked), else the value
   function save(k, v) {
-    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { if (!warned) { warned = true; noSave(); } return false; }
+    try { localStorage.setItem(k, JSON.stringify(v)); delete held[k]; return true; } catch (e) {
+      hold(k, v); if (!warned) { warned = true; noSave(); } return false;
+    }
+  }
+  function hold(k, v) {   // keep only the difference: it is put back on top of what is saved, never instead of it
+    held[k] = v;
+    if (!v || typeof v !== "object") return;
+    var old = load(k, {}), h = held[k] = {}, i;
+    for (i in v) if (!old[i]) h[i] = 1;
+    for (i in old) if (!v[i]) h[i] = 0;
+  }
+  function now(k, d) {
+    var v = load(k, d), h = held[k], i;
+    if (h === undefined) return v;
+    if (typeof d !== "object") return h;
+    for (i in h) if (h[i]) v[i] = 1; else delete v[i];
+    return v;
   }
   function noSave() {
     var w = L.DomUtil.create("div", "vrwarn", el);
@@ -290,8 +307,7 @@
   // next tap. Marks or an imported backup added meanwhile on the Progress page (then Back) or in a second tab were
   // erased. Now every tap starts from what is saved at that moment, and the map redraws when that changed.
   function fresh() {
-    if (warned) return;   // this browser saves nothing: what we hold in memory is all there is
-    found = load(KEY, {}); fav = load(FAV, {}); hideFound = load(HIDE, false); myChap = Math.min(load(CHAP, 0), LAST);
+    found = now(KEY, {}); fav = now(FAV, {}); hideFound = now(HIDE, false); myChap = Math.min(now(CHAP, 0), LAST);
   }
   function resync() {
     fresh();
