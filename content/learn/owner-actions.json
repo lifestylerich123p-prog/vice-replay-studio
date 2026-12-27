@@ -1436,6 +1436,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-27"
+  },
+  "pin:JgXxmJOxfkg": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on JgXxmJOxfkg",
+   "link": "https://studio.youtube.com/video/JgXxmJOxfkg/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got your GTA 6 code working? Reply ✅ — o'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-27"
   }
  }
 }
