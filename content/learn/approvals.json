@@ -31464,6 +31464,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-27 16:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 16:01 ET",
+    "RENDERED",
+    "BLOCKED",
+    "gta6-casino-where-short.mp4: title/description changed: python -m studio.make_video episodes/gta6-casino-where.json --short --meta-only"
+   ],
+   [
+    "2026-12-27 16:01 ET",
+    "BLOCKED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 16:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 16:01 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -31473,12 +31503,13 @@
   "title": "GTA 6 casino location: can you go in? 🎰 #GTA6 #Shorts",
   "video": "output/gta6-casino-where/gta6-casino-where-short.mp4",
   "duration": 19.0,
-  "spec_hash": "546ca55e11868bb577513f2ffe3c99dbe7f2d5465bd4e4d831a034c0dcf05a76",
-  "evaluated_at": "2026-12-27 10:24 ET",
-  "evaluated_iso": "2026-12-27T10:24:15-05:00",
+  "spec_hash": "c3351dc38368a66308f7088e6c6dd4fbdb65c09fd94886837bf31fa7fc41d3df",
+  "evaluated_at": "2026-12-27 16:01 ET",
+  "evaluated_iso": "2026-12-27T16:01:35-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [],
   "slot_kind": "routine",
@@ -31554,6 +31585,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-27 16:02 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 16:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 16:02 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
    ]
   ],
   "publish": [
@@ -31563,17 +31612,18 @@
   "title": "Dónde está el casino en GTA 6 y si se puede entrar 🎰 #GTA6",
   "video": "output/gta6-casino-where/gta6-casino-where-short-es.mp4",
   "duration": 22.3,
-  "spec_hash": "6fe52b34bbee3fa57c14e87604e08a561c5c9a81b53424a117c41f5abdf1b8d0",
-  "evaluated_at": "2026-12-27 10:24 ET",
-  "evaluated_iso": "2026-12-27T10:24:32-05:00",
+  "spec_hash": "eacf1a39877536ec50ac4d2c996cdef64d170b109aa8c616ce6b549f1b297878",
+  "evaluated_at": "2026-12-27 16:02 ET",
+  "evaluated_iso": "2026-12-27T16:01:50-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
+   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
   ],
   "advice": [],
   "slot_kind": "routine",
   "video_sha256": "530c4d37792c39d1bf555b142f75b1c43c0307cc5e7b7decb8d2fb29a93f72b2",
-  "sent_description_sha256": "9d8d7e63e276a75cdb9482c8004baacf8e787184fe436d07cadb6ab9a227a77a"
+  "sent_description_sha256": "5fd2d8b4a58c953f86ff434b3a4f371fa8b337c1430b38872ecbcc68efb9dbde"
  },
  "gta6-luchador-mask-where:short:youtube-en": {
   "slug": "gta6-luchador-mask-where",
