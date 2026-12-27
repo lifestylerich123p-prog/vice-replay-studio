@@ -21,6 +21,7 @@ SAID = {"mark": ("a spot marked", "marcar o desmarcar un lugar"), "uncompleted":
         "route": ("a route shown", "ver una ruta"), "gift": ("the gift finder used", "buscador de regalos"),
         "install": ("installed as an app", "instalar el sitio como app"), "standalone": ("home screen", "pantalla de inicio"),
         "answer": ("an answer opened", "abrir una respuesta"), "ask": ("the answers search", "la búsqueda de respuestas"),
+        "next": ("the next spot opened from a guide", "abrir el siguiente lugar desde una guía"),
         "aff": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer"),
         "affrz": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer")}
 

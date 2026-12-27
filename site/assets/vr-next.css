@@ -1,0 +1,39 @@
+/* Dec 27: "Found it? Next one" (studio/guidenext.py). A tick runs a dashed line down to the next spot's pin. */
+.vrn{display:grid;position:relative;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:32px 0}
+.vrn-plain,.vrn-js{grid-area:1/1;min-width:0}.vrn-plain{margin:0}.vrn-js{display:none}
+@media (scripting:enabled){.vrn-js{display:block;visibility:hidden}}
+.vrn-live .vrn-js{display:block;visibility:visible}.vrn-live .vrn-plain{display:none}
+.vrn [hidden]{display:none!important}.vrn p{margin:0}.vrn h2{margin:0 0 14px}
+.vrn a:not(.vrn-go){display:inline-flex;align-items:center;min-height:44px}
+.vrn button,.vrn-go{font:700 15px/1.2 var(--body);min-height:44px;border-radius:10px;cursor:pointer;touch-action:manipulation}
+.vrn button:focus-visible,.vrn a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:10px}
+.vrn-pin{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border:2px solid var(--cyan);border-radius:50%;
+color:var(--cyan);font:700 15px/1 var(--body)}
+.vrn-pin.vrn-on{background:var(--cyan);color:var(--bg);font-size:0}.vrn-pin.vrn-on::before{content:"✓";font-size:20px}
+.vrn-name{font-weight:700;font-size:18px;line-height:1.3;overflow-wrap:anywhere}.vrn-dim{color:var(--muted);font-size:14px;line-height:1.5}
+.vrn-act{font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;padding-top:10px}
+.vrn-one,.vrn-card{position:relative;padding-left:50px}.vrn-one>.vrn-pin,.vrn-card>.vrn-pin{position:absolute;left:0;top:0}
+.vrn-one>.vrn-name,.vrn-card>.vrn-name{padding-top:6px}
+.vrn-act .vrn-b,.vrn-go{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border:2px solid #d6006f;background:#d6006f;
+color:#fff;text-decoration:none}
+/* the longer word lies unseen under the other, so the button keeps its size and the map link never slides under a second tap */
+.vrn-act .vrn-b{display:inline-grid}.vrn-act .vrn-b::after{content:attr(data-w);visibility:hidden}.vrn-act .vrn-w,.vrn-act .vrn-b::after{grid-area:1/1}
+.vrn-act .vrn-b[aria-pressed=true],.vrn-more{background:transparent;border:2px solid var(--cyan);color:var(--cyan);padding:11px 18px}
+.vrn-list{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.vrn-list .vrn-b{display:grid;grid-template-columns:36px 1fr auto;align-items:center;gap:2px 14px;width:100%;padding:8px 14px 8px 12px;
+text-align:left;color:var(--fg);background:var(--panel-2);border:0}
+.vrn-list .vrn-name{font-size:16px}.vrn-list .vrn-w{color:var(--cyan);font-size:14px}.vrn-list .vrn-dim{padding:4px 0 0 62px}
+.vrn-b[aria-disabled=true]{opacity:.55;cursor:not-allowed}
+.vrn-say{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.vrn .vrn-bad{position:static;width:auto;height:auto;clip-path:none;white-space:normal;margin-top:14px;padding:10px 14px;
+border-left:4px solid var(--pink);background:var(--panel-2)}
+.vrn-then{position:relative;padding-top:12px}.vrn-list~.vrn-then{margin-left:12px}
+.vrn-count,.vrn-first,.vrn-end,.vrn-pick{padding-left:50px}.vrn-count{display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;font-size:15px}
+.vrn-card{margin-top:14px;min-height:134px;background:var(--panel)}.vrn-wait>*{visibility:hidden}
+.vrn-card .vrn-pin{background:var(--pink);border-color:var(--pink);color:var(--bg)}.vrn-card .vrn-dim span{display:block}
+/* the line starts under the spots and ends behind the card, at the next pin */
+.vrn-then::before{content:"";position:absolute;left:17px;top:6px;bottom:0;border-left:2px dashed var(--pink)}.vrn-stop::before{display:none}
+@media (max-width:480px){.vrn-list .vrn-b{grid-template-columns:36px 1fr}.vrn-list .vrn-pin{grid-row:1/3}
+.vrn-card{min-height:172px}.vrn-card .vrn-act{gap:6px 8px}.vrn-act .vrn-go,.vrn-act .vrn-more{padding:11px 10px;font-size:14px}}
+@media (prefers-reduced-motion:no-preference){.vrn-then::before{animation:vrn-run .45s ease-out;transform-origin:top}
+.vrn-card .vrn-pin{animation:vrn-land .3s .3s ease-out backwards}@keyframes vrn-run{from{transform:scaleY(0)}}@keyframes vrn-land{from{transform:scale(.4);opacity:0}}}
