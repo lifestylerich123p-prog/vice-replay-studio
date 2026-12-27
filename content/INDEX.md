@@ -26,6 +26,36 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-27 | ps5-stand-hidden-screw | Short | PS5 stand screw: the first model hides it in the base | - |
+| 2026-12-27 | ps5-front-usb-slow | Short | PS5 front USB ports: one is slower | - |
+| 2026-12-27 | ps5-controller-white-lights | Short | PS5 controller white lights: what they mean | - |
+| 2026-12-27 | pc-webcam-light | Short | Webcam light on? What it means on your laptop | - |
+| 2026-12-27 | pc-touchpad-hidden-numbers | Short | ASUS laptop touchpad: turn on the hidden numbers | - |
+| 2026-12-27 | pc-taskbar-corner | Short | Hide every window with one click on Windows 11 | - |
+| 2026-12-27 | pc-motherboard-four-lights | Short | PC won't start? Check this ASUS motherboard light | - |
+| 2026-12-27 | pc-laptop-orange-light | Short | ASUS laptop blinking orange light: what it means | - |
+| 2026-12-27 | pc-keyboard-win-lock-light | Short | Windows key not working? Check this ASUS light | - |
+| 2026-12-27 | pc-caps-lock-beep | Short | Make Caps Lock beep on Windows 11 | - |
+| 2026-12-27 | pc-battery-heart | Short | Heart on the battery icon in Windows 11: what it means | - |
+| 2026-12-27 | gta6-status-auto-imports-where | Short | GTA 6 Windsor Drop and Ascot Paragon location | - |
+| 2026-12-27 | gta6-silenced-pistol-where | Short | GTA 6 free silenced pistol location in Chapter 1 | - |
+| 2026-12-27 | gta6-shirleys-rum-missable-focus | Short | GTA 6 Chapter 1: do this before Tourist Trap | - |
+| 2026-12-27 | gta6-relationship-level-check-in | Short | GTA 6 relationship level: how to check and raise it | - |
+| 2026-12-27 | gta6-randy-where-how-to-unlock | Short | Where is Randy in GTA 6? How to unlock him | - |
+| 2026-12-27 | gta6-radio-turn-off-change | Short | How to turn off the radio in GTA 6 cars | - |
+| 2026-12-27 | gta6-nitrous-honks-fix | Short | GTA 6 nitrous not working? It just honks: the fix | - |
+| 2026-12-27 | gta6-mall-rats-code | Short | GTA 6 Mall Rats safe code and how to start it | - |
+| 2026-12-27 | gta6-luchador-mask-where | Short | GTA 6 Luchador Mask location: knock twice | - |
+| 2026-12-27 | gta6-hathaway-zorrusso-where | Short | GTA 6 Hathaway Apartments: how to get in | - |
+| 2026-12-27 | gta6-furry-where | Short | GTA 6 furry location: where to find him | - |
+| 2026-12-27 | gta6-fountain-of-youth-where | Short | GTA 6 Fountain of Youth location | - |
+| 2026-12-27 | gta6-final-flush-max-stamina | Short | GTA 6 hidden stamina boost: where to scan the poster | - |
+| 2026-12-27 | gta6-drifter-elegy-where | Short | GTA 6 Skyline lookalike location: Drifter Elegy | - |
+| 2026-12-27 | gta6-casino-where | Short | GTA 6 casino location: can you go in? | - |
+| 2026-12-27 | gta6-bulletproof-car-where | Short | GTA 6 bulletproof car location: how to get it | - |
+| 2026-12-27 | gta6-baller-std-where | Short | GTA 6 Gallivanter Baller ST-D location for Randy | - |
+| 2026-12-27 | gta6-aim-better-lock-on | Short | GTA 6 auto aim: how to turn on Lock-On | - |
+| 2026-12-27 | gta6-ahol-street-art-where | Short | GTA 6 Ahol street art reward: car + garage | - |
 | 2026-12-26 | gta6-xbox-remote-play-test | Short | GTA 6 Remote Play on Xbox: run this test first | - |
 | 2026-12-26 | gta6-workout-together-how | Short | GTA 6 workout together: train one, both gain | - |
 | 2026-12-26 | gta6-workout-buttons-how | Short | How to work out in GTA 6: let go slowly | - |
