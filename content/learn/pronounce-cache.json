@@ -7542,5 +7542,335 @@
   "heard": "Conocías el modo seguro.",
   "match": 1.0,
   "terms": {}
+ },
+ "88eedc958ceab836": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una misión oculta de GTA 6 sube tu resistencia máxima para siempre.",
+  "heard": "Una misión oculta de GTA 6 sube tu resistencia máxima para siempre.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "b09dacb2d2abd8db": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza en Córser Ki, justo al noreste de Ki Lento.",
+  "heard": "Empieza en Corsair Kick justo al noreste de Key lento.",
+  "match": 0.9,
+  "terms": {
+   "Key Lento": true
+  }
+ },
+ "54b95d1f1e2d4953": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el baño de hombres, escanea el póster y contesta el mensaje.",
+  "heard": "En el baño de hombres, escanea el posterior y contesta el mensaje.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "318efee0cb955854": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "De noche, busca al hombre en Franks Uáfols y elige el código.",
+  "heard": "De noche, busca al hombre en Frank's Waffles y elige el código.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "656222baab2e9b1f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Al final, entra tú mismo a la cámara.",
+  "heard": "Al final, entra tú mismo a la cámara.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8cfa8a8412dab3f2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste el póster? Comenta que sí.",
+  "heard": "Encontraste el póster, comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "df3fcc849498a9c9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, consigue el ron de Shirli antes de Túrist Trap.",
+  "heard": "En GTA 6, concede el ron de Sirly antes de Tourist Trap.",
+  "match": 0.83,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "b91e8ce66655a536": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sube la concentración de Yéison, y desaparece cuando empiezas esa misión.",
+  "heard": "Sube la concentración de Jason y desaparece cuando empiezas esa misión.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "2bedf57fd0f576c6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Habla con Shirli, la vecina de Yéison en Ki Lento.",
+  "heard": "Habla con Shirley, la vecina de Jason en Key lento.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true,
+   "Key Lento": true
+  }
+ },
+ "d3988468ba01a563": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve al sur, a la licorería que marca el mapa.",
+  "heard": "Ve al sur a la dicorerina que marca el mapa.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "4f5873d77a533618": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén L2, o LT, mirando al empleado, y presiona X, o A.",
+  "heard": "Manten L2 o LT mirando al empleado y presiona X o A.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "efd237ca3112a947": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego llévale el ron a Shirli.",
+  "heard": "Luego, llévale el ron a Sirly.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "ad1e2040b5cc3411": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se te pasó? Comenta sí o no.",
+  "heard": "Se te pasó, comenta sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "fb8b6d7a8a42c92f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, Randy está en Balsero.",
+  "heard": "En GTA VI, Randy le está en Valcero.",
+  "match": 0.67,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "37c99b47672cb306": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca Leonida Auto Uorld, en el noroeste de Váis Síti.",
+  "heard": "busca Leonida Out of World en el noroeste de Vice City.",
+  "match": 0.86,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "e758a91cd92c7930": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo conoces en el capítulo tres, en la misión Car Sérvis.",
+  "heard": "lo conoces en el capítulo 3 en la misión Car Service.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "bf8988bd22258f80": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después de Mit de Jéders, espera como un día el mensaje de Raúl.",
+  "heard": "Después de Meet eHeaders, espera como hundila el mensaje de Raul.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "c87cc79fcee8d482": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con Lucía, consigue el carro y llévalo a su negocio.",
+  "heard": "Con lucida, concede el carro y llévalo a su negocio.",
+  "match": 0.8,
+  "terms": {
+   "Lucia": true
+  }
+ },
+ "eb822cacf8914779": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después, él acepta carros con rastreador normal.",
+  "heard": "Después, el acepta carros con rastrador normal.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "23a63e8764505b97": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya conociste a Randy? Comenta sí o no.",
+  "heard": "Ya conociste a Randy, comenta sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "16d9939c0de6980c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después de Mit de Jéders, espera un día, más o menos, el mensaje de Raúl.",
+  "heard": "Después de Meet the Headers, espera Gundila, más o menos, el mensaje de Raúl.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "9b8ca067314323c3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si el nitro de GTA 6 solo toca la bocina, acelera primero.",
+  "heard": "Si el nitro de GTA 6 solo toca, la bocina acelera primero.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "0a64e2cdbaf79a8a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona R2, o RT, hasta el fondo.",
+  "heard": "presiona R2 o RT hasta el fondo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ebdba644039ab0e2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sin soltarlo, mantén presionado hacia adentro el stick izquierdo.",
+  "heard": "Sin soltarlo, mantén presionado hacia dentro el stick izquierdo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "fc272a3cdabbd4dc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Sigue la bocina? Presiona abajo en la cruceta.",
+  "heard": "Side la bocina, presiona abajo en la cruzeta.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "17b76adc892602bb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si no sale un medidor azul, ese carro todavía no tiene nitro.",
+  "heard": "Si no sale un medidor azul, ese carro todavía no tiene nitro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "9d81e7bf9f1db641": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un taller se lo pone, normalmente por cinco mil dólares.",
+  "heard": "Un taller se lo pone normalmente por $5 ,000.",
+  "match": 0.74,
+  "terms": {}
+ },
+ "ae4cc884616a78aa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te funcionó? Comenta que sí.",
+  "heard": "¿Qué funcionó? Comenta que sí.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "e85ab701cc93b675": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para la radio del carro en GTA 6, mantén izquierda en la cruceta.",
+  "heard": "Para la radio del carro, en GTA 6 mantén izquierda en la cruzeta.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "df2d32987385d5a9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona X, o A en Équisbox, para apagarla.",
+  "heard": "presiona de X o en Xbox para apagarla.",
+  "match": 0.88,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "1339bf26b75945f4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con L1 y R1 cambias de estación. En Équisbox, con LB y RB.",
+  "heard": "Con L1 y R1 cambias de estación en Xbox, con LB y RB.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "b625ef82788598e8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No quieres que se prenda sola en cada carro?",
+  "heard": "No quieres que se prenda sola en cada carro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "953bab24d2225e2e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En los ajustes de audio, desactiva la radio del vehículo.",
+  "heard": "En los ajustes de audio, desactiva la radio del vehículo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "365b9b3d4b0c064d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Manejas con radio o sin radio? Comenta.",
+  "heard": "Manejas con radio o sin radio. Comenta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b68362b9f357b034": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para apuntar mejor en GTA 6, cambia un ajuste.",
+  "heard": "Para apuntar mejor en GTA 6, cambia un ajuste.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "9d79844e4f338f28": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La ayuda parcial te acerca al objetivo, pero no lo fija.",
+  "heard": "La ayuda parcial te acerca al objetivo, pero no lo fija.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1beafeb8e0fbc395": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre los ajustes de jugabilidad y busca la parte de combate.",
+  "heard": "Abre los ajustes de jugabilidad y busca la parte de combate.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "fa4f60f56360e2d0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el tipo de apuntado, elige fijar el objetivo.",
+  "heard": "En el tipo de apuntado, elige fijar el objetivo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d924c9e276a713a0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Activa también el cambio de objetivo, para pasar de uno a otro más fácil.",
+  "heard": "Activa también el cambio de objetivo para pasar de uno a otro más fácil.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2e81188f11232931": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es la opción más fácil, no la mejor para todos.",
+  "heard": "Es la opción más fácil, no la mejor para todos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "9cf5794790c94188": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál usas tú, parcial o fijo?",
+  "heard": "¿Cuál usas tu parcial o fijo?",
+  "match": 1.0,
+  "terms": {}
+ },
+ "60716985ed73b6f2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Randy está en Balsero, en GTA 6.",
+  "heard": "Randy le está en Balcero, en GTA VI.",
+  "match": 0.67,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "246de7f0ac6721f9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Termina Mit de Jéders. Raúl te escribe más o menos un día después.",
+  "heard": "Termina mid de headers. Raúl te escribe más o menos un día después.",
+  "match": 0.85,
+  "terms": {}
  }
 }
