@@ -1356,4 +1356,7 @@ def _main():
 
 
 if __name__ == "__main__":
-    main()
+    # Dec 27: run the imported module, not this second copy of it: longform and the uploaders raise studio.approvals.Blocked,
+    # which the copy's `except Blocked` doesn't know (a long video's evaluate ended in a traceback)
+    from studio import approvals
+    approvals.main()

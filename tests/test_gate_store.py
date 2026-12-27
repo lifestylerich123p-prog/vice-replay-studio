@@ -4,6 +4,7 @@ the upload run's title swap (F1). All with stubs: nothing here contacts YouTube.
 import datetime as dt
 import json
 import multiprocessing
+import runpy
 import sys
 
 import pytest
@@ -62,6 +63,20 @@ def test_f4_long_videos_and_the_wake_up_say_so_too(long_world, monkeypatch, caps
         longform.main()
     assert str(e.value).startswith("BLOCKED: approvals.json is unreadable")
     assert wakeup._verify(VID) is False and "BLOCKED: approvals.json is unreadable" in capsys.readouterr().out
+
+
+@pytest.mark.filterwarnings("ignore:.*found in sys.modules")
+def test_f4_the_real_command_catches_what_longform_raises(long_world, monkeypatch):  # noqa: F811
+    """`python -m studio.approvals` is a second copy of the module with its own Blocked class, so the one longform raises
+    got past it: the command must run the imported module."""
+    _damage({})
+    monkeypatch.setattr(sys, "argv", ["approvals", "evaluate", str(long_world["ep"]), "--item", "main", "--at", " ".join(LF_SLOT)])
+    with pytest.raises(SystemExit, match="^BLOCKED: approvals.json is unreadable"):
+        ap.main()
+    monkeypatch.setattr(ap, "main", lambda: sys.exit("the imported module"))
+    monkeypatch.setattr(sys, "argv", ["approvals", "--help"])  # harmless if the second copy ever runs again
+    with pytest.raises(SystemExit, match="the imported module"):
+        runpy.run_module("studio.approvals", run_name="__main__")
 
 
 def test_f4_the_upload_run_stops_before_doing_anything(monkeypatch, tmp_path, capsys):
