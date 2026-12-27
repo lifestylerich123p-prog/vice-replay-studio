@@ -16,7 +16,7 @@
  "sections": [
   [
    "Todos los tiempos, en una tabla",
-   "<table style=\"width:100%;border-collapse:collapse;font-size:15px\"><thead><tr><th style=\"text-align:left;border-bottom:1px solid var(--line);padding:6px\">Quién / qué</th><th style=\"text-align:left;border-bottom:1px solid var(--line);padding:6px\">Tiempo</th><th style=\"text-align:left;border-bottom:1px solid var(--line);padding:6px\">Nota</th></tr></thead><tbody>\n<tr><td style=\"padding:6px\">Historia de GTA 5 (HowLongToBeat)</td><td style=\"padding:6px\"><b>~32 h</b></td><td style=\"padding:6px\">para comparar</td></tr>\n<tr><td style=\"padding:6px\">BrycexD (streamer de Nueva Zelanda)</td><td style=\"padding:6px\"><b>~39.5 h</b></td><td style=\"padding:6px\">según reportes el primero; zona horaria adelantada</td></tr>\n<tr><td style=\"padding:6px\">Jeff Gerstmann (vía Kotaku)</td><td style=\"padding:6px\"><b>~45-50 h</b></td><td style=\"padding:6px\">historia, contando algunas recargas</td></tr>\n<tr><td style=\"padding:6px\">Análisis de Screen Rant</td><td style=\"padding:6px\"><b>50 h 42 min</b></td><td style=\"padding:6px\">créditos</td></tr>\n<tr><td style=\"padding:6px\">IShowSpeed (un solo directo)</td><td style=\"padding:6px\"><b>52 h 31 min</b></td><td style=\"padding:6px\">en vivo, sin parar a dormir</td></tr>\n<tr><td style=\"padding:6px\">Análisis de VGC</td><td style=\"padding:6px\"><b>~60 h</b></td><td style=\"padding:6px\">solo historia principal</td></tr>\n<tr><td style=\"padding:6px\">Rob Nelson, de Rockstar North</td><td style=\"padding:6px\"><b>~80 h</b></td><td style=\"padding:6px\">incluye objetivos opcionales</td></tr>\n<tr><td style=\"padding:6px\">100% (estimaciones)</td><td style=\"padding:6px\"><b>150-200 h</b></td><td style=\"padding:6px\">estimaciones de guías, con la historia incluida (GamesRadar, Game8, PowerPyx)</td></tr>\n</tbody></table>"
+   "<table style=\"width:100%;border-collapse:collapse;font-size:15px\"><thead><tr><th style=\"text-align:left;border-bottom:1px solid var(--line);padding:6px\">Quién / qué</th><th style=\"text-align:left;border-bottom:1px solid var(--line);padding:6px\">Tiempo</th><th style=\"text-align:left;border-bottom:1px solid var(--line);padding:6px\">Nota</th></tr></thead><tbody>\n<tr><td style=\"padding:6px\">Historia de GTA 5 (HowLongToBeat)</td><td style=\"padding:6px\"><b>~32 h</b></td><td style=\"padding:6px\">para comparar</td></tr>\n<tr><td style=\"padding:6px\">EBen (speedrun, sin saltarse misiones)</td><td style=\"padding:6px\"><b>21 h 38 min</b></td><td style=\"padding:6px\">16 de diciembre; mejor tiempo en Speedrun.com al 19 de diciembre. Él modera esa tabla y verificó su propia partida (Dexerto)</td></tr>\n<tr><td style=\"padding:6px\">BrycexD (streamer de Nueva Zelanda)</td><td style=\"padding:6px\"><b>~39.5 h</b></td><td style=\"padding:6px\">según reportes el primero; zona horaria adelantada</td></tr>\n<tr><td style=\"padding:6px\">Jeff Gerstmann (vía Kotaku)</td><td style=\"padding:6px\"><b>~45-50 h</b></td><td style=\"padding:6px\">historia, contando algunas recargas</td></tr>\n<tr><td style=\"padding:6px\">Análisis de Screen Rant</td><td style=\"padding:6px\"><b>50 h 42 min</b></td><td style=\"padding:6px\">créditos</td></tr>\n<tr><td style=\"padding:6px\">IShowSpeed (un solo directo)</td><td style=\"padding:6px\"><b>52 h 31 min</b></td><td style=\"padding:6px\">en vivo, sin parar a dormir</td></tr>\n<tr><td style=\"padding:6px\">Análisis de VGC</td><td style=\"padding:6px\"><b>~60 h</b></td><td style=\"padding:6px\">solo historia principal</td></tr>\n<tr><td style=\"padding:6px\">Rob Nelson, de Rockstar North</td><td style=\"padding:6px\"><b>~80 h</b></td><td style=\"padding:6px\">incluye objetivos opcionales</td></tr>\n<tr><td style=\"padding:6px\">100% (estimaciones)</td><td style=\"padding:6px\"><b>150-200 h</b></td><td style=\"padding:6px\">estimaciones de guías, con la historia incluida (GamesRadar, Game8, PowerPyx)</td></tr>\n</tbody></table>"
   ],
   [
    "Lo que dice Rockstar",
@@ -114,8 +114,12 @@
   [
    "Game8: how long to beat GTA 6",
    "https://game8.co/games/GTA-6/archives/640511"
+  ],
+  [
+   "Dexerto: la primera partida de GTA 6 en menos de 24 horas",
+   "https://www.dexerto.com/gaming/gta-6-speedrunner-becomes-first-to-beat-the-game-in-under-24-hours-3438206/"
   ]
  ],
- "modified": "2026-12-24",
+ "modified": "2026-12-27",
  "rechecked": "2026-12-24"
 }
