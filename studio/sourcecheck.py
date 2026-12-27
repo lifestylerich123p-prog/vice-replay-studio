@@ -118,17 +118,34 @@ def classify(code, body, curl_rc=0):
     return f"error-{code or curl_rc}"
 
 
+MAX_PAGE = 15_000_000  # Dec 27 (security review F11): expanded bytes; the longest article text we ever cached is 0.4 MB
+
+
+def _run_capped(cmd, **_):
+    """subprocess.run for curl, but at most MAX_PAGE bytes of (decompressed) page: a small compressed answer could grow
+    to hundreds of MB in memory. Above it the read counts as failed (63, curl's own "file size exceeded"): unreadable."""
+    with subprocess.Popen(cmd, stdout=subprocess.PIPE, stderr=subprocess.DEVNULL) as p:
+        data = p.stdout.read(MAX_PAGE + 1)
+        if len(data) > MAX_PAGE:
+            p.kill()
+    if len(data) > MAX_PAGE:
+        return subprocess.CompletedProcess(cmd, 63, "\n000")
+    text = data.decode("utf-8", "ignore").replace("\r\n", "\n").replace("\r", "\n")
+    return subprocess.CompletedProcess(cmd, p.returncode, text)
+
+
 CERT_TRIES = 4  # Dec 24: attempts when the site's certificate check fails (curl 60)
 
 
-def fetch_raw(url, timeout=30, run=subprocess.run, sleep=time.sleep):
+def fetch_raw(url, timeout=30, run=_run_capped, sleep=time.sleep):
     """(http code, body, curl exit code). Dec 24: one of PowerPyx's servers sent an expired certificate, so about half
     the requests failed (curl 60) and two Shorts were held for "timeouts"; the same address answered normally on a
     healthy server a second later. A failed certificate check is tried again, never accepted: verification stays on, and
     a site whose every server fails it stays unread."""
     for n in range(CERT_TRIES):
         r = run(["curl", "-sL", "--compressed", "--max-time", str(timeout), "-A", UA,
-                 "-H", "Accept-Language: en-US,en;q=0.9,es;q=0.8", "-o", "-", "-w", "\n%{http_code}", url],
+                 "-H", "Accept-Language: en-US,en;q=0.9,es;q=0.8", "--proto", "=http,https", "--proto-redir", "=http,https",
+                 "-o", "-", "-w", "\n%{http_code}", "--", url],
                 capture_output=True, text=True, errors="ignore")
         if r.returncode != 60 or n == CERT_TRIES - 1:
             break
