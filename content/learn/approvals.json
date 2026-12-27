@@ -31061,5 +31061,58 @@
   "video_sha256": "e3bcecd9d17168da048391335f67d16a58ca278c09babf37768ece426a8c8398",
   "sent_description_sha256": "77d09890537c43a16283b6ebffd27726d6af943c9ca159775d7f9f05001d3429",
   "video_id": "wdY10WkQ-xY"
+ },
+ "gta6-ufo-elevator-night:main:youtube-en": {
+  "slug": "gta6-ufo-elevator-night",
+  "item": "main",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-27 09:19 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 09:19 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-27 09:19 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-27 09:22 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-27 09:22 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 7:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "7:00 AM"
+  ],
+  "title": "GTA 6 UFO: Be on This Garage Roof at Midnight",
+  "video": "output/gta6-ufo-elevator-night/gta6-ufo-elevator-night.mp4",
+  "duration": 539.8,
+  "spec_hash": "1abd03e0d9909de1f2c8c653df2d18971b95743d7fcb84e39476e342d5edc48e",
+  "evaluated_at": "2026-12-27 09:19 ET",
+  "evaluated_iso": "2026-12-27T09:13:19-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "d67a63b0034b47edd348a43661db973e990314c4a4d27e1d165d5c8616a658ec",
+  "video_id": "XPy2A-3mPZg"
  }
 }

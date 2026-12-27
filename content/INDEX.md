@@ -141,7 +141,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
 | 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
 | 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | - |
-| 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | - |
+| 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | main: XPy2A-3mPZg |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
 | 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | short: 0ZY26nA439I, es short: -e6qWUUSASM |
