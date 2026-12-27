@@ -131,8 +131,7 @@ class Links(unittest.TestCase):
             self.assertEqual(read(), once)
             ship = once[site / "guides/gta-6-ghost-ship/index.html"]
             self.assertIn('href="/night/"', ship)
-            self.assertLess(ship.index('id="nb-data"'), ship.rindex("<ul"))
-            self.assertGreater(ship.index('id="nb-data"'), ship.index("<ul"))
+            self.assertGreater(ship.index('id="nb-data"'), ship.rindex("</ul>"))   # after the checklist, before the rest: no jump
             self.assertIn('href="/es/noche/"', once[site / "es/guias/ovni-gta-6-vice-beach/index.html"])
             self.assertNotIn("nb-data", once[site / "guides/gta-6-easter-eggs/index.html"])
             (root / "config/night-clock.json").write_text('{"enabled": false}')
@@ -154,7 +153,7 @@ class Links(unittest.TestCase):
             self.assertIn("/es/guias/secretos-gta-6/", (t / "es/noche/index.html").read_text())
 
 
-@unittest.skipUnless((SITE / "night" / "index.html").exists(), "no built site with the night clock")
+@unittest.skipUnless(night.enabled() and (SITE / "night" / "index.html").exists(), "no built site with the night clock")
 class BuiltSite(unittest.TestCase):
     def test_links_resolve(self):
         for p in night.PATHS.values():
@@ -197,6 +196,17 @@ class BuiltSite(unittest.TestCase):
         for lang, p in night.PATHS.items():
             self.assertIn(f"https://vicereplay.com/{p}<", maps)
             self.assertIn(f'"/{p}"', (SITE / f"js/search-{lang}.json").read_text())
+
+
+@unittest.skipUnless(not night.enabled() and (SITE / "night" / "index.html").exists(), "the night clock is on")
+class SwitchedOffSite(unittest.TestCase):
+    """The off switch must be publishable: with it the tests above rest and the built site must carry nothing of the clock."""
+    def test_nothing_is_left(self):
+        for p in night.PATHS.values():
+            self.assertIn("noindex", (SITE / p / "index.html").read_text())
+        for f in [*SITE.glob("sitemap*.xml"), *SITE.glob("js/search-*.json"), *SITE.glob("**/index.html")]:
+            if f.parent.relative_to(SITE).as_posix() not in ("night", "es/noche"):
+                self.assertNotRegex(f.read_text(), r"NIGHTLINK|/night/|/es/noche/|vr-night", f)
 
 
 if __name__ == "__main__":

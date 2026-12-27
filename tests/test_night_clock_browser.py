@@ -6,11 +6,12 @@ import subprocess
 import unittest
 from pathlib import Path
 
+from studio import nightclock as night
 from tests.test_map_v2_browser import chromium_ready, serve
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
-PARTS = ("layout en", "layout es", "states,clock,count,peek,found,chapter,storage", "keyboard,readers,motion,hidden,without,offline",
+PARTS = ("layout en", "layout es", "states,clock,count,peek,found,chapter,storage,elsewhere,tab", "keyboard,readers,motion,hidden,without,offline",
          "picture,links,dots,fast", "bar")
 
 
@@ -19,6 +20,8 @@ class NightClockInTheBrowser(unittest.TestCase):
     def setUpClass(cls):
         if not (SITE / "night" / "index.html").exists():
             raise unittest.SkipTest("no built site with the night clock")
+        if not night.enabled():
+            raise unittest.SkipTest("the night clock is switched off")
         why = chromium_ready()
         if why:
             raise unittest.SkipTest(why)

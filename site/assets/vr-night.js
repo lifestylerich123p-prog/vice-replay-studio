@@ -24,7 +24,14 @@
     if (c && N.stale(c, Date.now())) { $("nc-old").hidden = false; c = null; }
     return c;
   }
-  function keep(g, p) { clock = {v: 1, g: N.mod(g), r: Date.now(), p: p ? 1 : 0}; peek = null; $("nc-old").hidden = true; save(CLOCK, clock); }
+  // the clock may have changed elsewhere (other tab, a guide's bar before the back button, a phone asleep for hours): read
+  // it again. Without a clock a leftover peek would hold the dial, so its hour becomes the free look.
+  function again() {
+    var had = clock; if (stores) clock = read(); else if (clock && N.stale(clock, Date.now())) { clock = null; $("nc-old").hidden = false; }
+    if (!clock) { if (peek !== null) look = peek; else if (had) look = N.now(had, Date.now()); peek = null; }
+    chapter = Number(load(CHAP)) || 0; render(true);
+  }
+  function keep(g, p) { clock = {v: 1, g: N.mod(g), r: Date.now(), p: p ? 1 : 0}; peek = null; $("nc-old").hidden = true; stores = save(CLOCK, clock); $("nc-nostore").hidden = stores; }
   function game() { return N.now(clock, Date.now()); }
   function minute() { return peek !== null ? peek : clock ? game() : look; }
   function found(s) { return !!(s.pin ? obj(load(FOUND))[s.pin] : obj(load(SEEN))[s.id]) || !!memory[s.id]; }
@@ -58,7 +65,7 @@
     mark.addEventListener("click", function () {
       var k = s.pin ? FOUND : SEEN, id = s.pin || s.id, all = obj(load(k)), on = !found(s);   // read fresh, change one key, keep the rest
       if (on) all[id] = 1; else delete all[id];
-      if (!save(k, all)) memory[s.id] = on; render(true);
+      memory[s.id] = !save(k, all) && on; render(true);
     });
     row[s.id] = {li: li, state: state, mark: mark};
   });
@@ -134,8 +141,8 @@
 
   /* ---- the picture: loaded last; if it can't run, the poster stays and the clock and cards work the same ---- */
   var dots = $("nc-dots"), cv = $("nc-canvas"), seenCam = null;
-  S.forEach(function (s) { var b = make("button", "nc-dot"); b.type = "button"; b.tabIndex = -1; b.hidden = true; b.appendChild(make("span", "", s.t)); b.addEventListener("click", function () { go(s); if (s.li !== document.activeElement) row[s.id].li.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }); dots.appendChild(b); s.el = b; });
-  function place() { if (!seenCam) return; var c = seenCam; S.forEach(function (s) { var p = s.scene.dot, x = (p[0] - c[0]) * c[1], on = s.dot && x > 24 && x < c[2] - 24; if (s.el.hidden === on) s.el.hidden = !on; if (on) s.el.style.transform = "translate(" + Math.round(x - 22) + "px," + Math.round(p[1] * c[1] - 22) + "px)"; }); }
+  S.forEach(function (s) { var b = make("button", "nc-dot"); b.type = "button"; b.tabIndex = -1; b.hidden = true; b.appendChild(make("span", "", s.t)); b.addEventListener("click", function () { go(s); row[s.id].li.scrollIntoView({block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth"}); }); dots.appendChild(b); s.el = b; });
+  function place() { if (!seenCam) return; var c = seenCam; S.forEach(function (s) { var p = s.scene.dot, x = (p[0] - c[0]) * c[1], on = s.dot && x > 24 && x < c[2] - 24; if (s.el.hidden === on) s.el.hidden = !on; if (on) s.el.classList.toggle("nc-flip", x > c[2] - 190); if (on) s.el.style.transform = "translate(" + Math.round(x - 22) + "px," + Math.round(p[1] * c[1] - 22) + "px)"; }); }
   function picture() {
     var net = navigator.connection; if (net && net.saveData || !cv.getContext) return;
     var j = document.createElement("script"); j.src = "/js/vr-night-scene.js"; j.async = true;
@@ -170,10 +177,11 @@
   }
   clock = read(); hash(); render(true); if (wanted) glowing(wanted.id);
   document.documentElement.classList.add("nc-js");
-  setInterval(function () { if (clock && !clock.p && !document.hidden) { if (N.stale(clock, Date.now())) { look = game(); peek = null; clock = null; $("nc-old").hidden = false; render(true); } else render(); } }, 1000);
-  document.addEventListener("visibilitychange", function () { if (document.hidden) return; if (want && !lock) grab(); if (clock && N.stale(clock, Date.now())) { clock = null; $("nc-old").hidden = false; } render(true); });
+  setInterval(function () { if (clock && !clock.p && !document.hidden) { if (N.stale(clock, Date.now())) again(); else render(); } }, 1000);
+  document.addEventListener("visibilitychange", function () { if (document.hidden) return; if (want && !lock) grab(); again(); });
+  addEventListener("pageshow", function (e) { if (e.persisted) again(); });
   addEventListener("hashchange", function () { hash(); render(true); if (wanted) go(wanted); });
-  addEventListener("storage", function (e) { if ([CLOCK, SEEN, FOUND, CHAP].indexOf(e.key) < 0) return; if (e.key === CLOCK) clock = read(); chapter = Number(load(CHAP)) || 0; render(true); });
+  addEventListener("storage", function (e) { if (e.key === null || [CLOCK, SEEN, FOUND, CHAP].indexOf(e.key) >= 0) again(); });
   function idle(f) { if (window.requestIdleCallback) requestIdleCallback(f, {timeout: 1500}); else setTimeout(f, 300); }
   function later2() {
     idle(picture);

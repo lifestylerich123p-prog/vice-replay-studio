@@ -4,13 +4,13 @@
 (function () {
   "use strict";
   var dataEl = document.getElementById("nb-data"), N = window.VRNight; if (!dataEl || !N) return;
-  var D = JSON.parse(dataEl.textContent), T = D.t, list = dataEl.nextElementSibling;
-  while (list && list.tagName !== "UL") list = list.nextElementSibling;
+  var D = JSON.parse(dataEl.textContent), T = D.t, list = dataEl.previousElementSibling;
+  while (list && list.tagName !== "UL") list = list.previousElementSibling;
   var items = list ? [].slice.call(list.children) : [], ticks = list ? [].slice.call(list.querySelectorAll("input[type=checkbox]")) : [];
   if (items.length !== D.steps.length || ticks.length !== items.length) return;   // the page changed: leave it alone
-  var CLOCK = "vr-night-clock", STEPS = "vr-night-steps";
+  var CLOCK = "vr-night-clock", STEPS = "vr-night-steps", stores = true;
   function load(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
-  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage is off: it works for this visit */ } }
+  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); stores = true; } catch (e) { stores = false; /* storage is off: it works for this visit */ } }
   function obj(v) { return v && typeof v === "object" && !Array.isArray(v) ? v : {}; }
   function make(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; if (tag === "button") e.type = "button"; return e; }
   function put(e, s) { if (e.textContent !== s) e.textContent = s; }
@@ -55,13 +55,15 @@
   less.addEventListener("click", function () { keep(N.now(clock, Date.now()) - 1, clock.p); render(); });
   more.addEventListener("click", function () { keep(N.now(clock, Date.now()) + 1, clock.p); render(); });
   function mine() { return obj(obj(load(STEPS))[D.slug]); }
-  var kept = mine(); ticks.forEach(function (t, i) {
-    if (kept[i]) t.checked = true;
+  function shown() { var me = mine(); ticks.forEach(function (t, i) { t.checked = !!me[i]; }); }
+  function again() { if (stores) { read(); shown(); } render(); }   // other tab, back button, phone unlocked; without storage this visit's clock and ticks stay
+  if (load(STEPS)) shown(); ticks.forEach(function (t, i) {
     t.addEventListener("change", function () { var all = obj(load(STEPS)), me = obj(all[D.slug]); if (t.checked) me[i] = 1; else delete me[i]; all[D.slug] = me; save(STEPS, all); render(); });
   });
   over.addEventListener("click", function () { var all = obj(load(STEPS)); delete all[D.slug]; save(STEPS, all); ticks.forEach(function (t) { t.checked = false; }); render(); });
   read(); render();
-  setInterval(function () { if (clock && !clock.p && !document.hidden) { if (N.stale(clock, Date.now())) { clock = null; old.hidden = false; } render(); } }, 1000);
-  document.addEventListener("visibilitychange", function () { if (!document.hidden) { read(); render(); } });
-  addEventListener("storage", function (e) { if (e.key === CLOCK) { read(); render(); } if (e.key === STEPS) { var me = mine(); ticks.forEach(function (t, i) { t.checked = !!me[i]; }); render(); } });
+  setInterval(function () { if (clock && !clock.p && !document.hidden) { if (N.stale(clock, Date.now())) { clock = null; setting = false; old.hidden = false; } render(); } }, 1000);
+  document.addEventListener("visibilitychange", function () { if (!document.hidden) again(); });
+  addEventListener("pageshow", function (e) { if (e.persisted) again(); });
+  addEventListener("storage", function (e) { if (e.key === null || e.key === CLOCK || e.key === STEPS) again(); });
 })();

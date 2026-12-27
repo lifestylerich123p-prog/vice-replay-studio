@@ -35,7 +35,7 @@ W = {
         "desc": "Set your GTA 6 clock and see which night secrets guides say you can find now, how many real minutes are left and what comes next. Free, no account.",
         "h1": "Leonida After Dark", "app": "Leonida After Dark: GTA 6 night clock",
         "intro": "Some GTA 6 secrets only show up at certain hours. Set the time your game shows and this page keeps up with you.",
-        "picture": "Our drawing of the Leonida coast at night: neon hotels, palms and the moon over the water",
+        "picture": "Our drawing of the Leonida coast at night: neon buildings, palms and the moon over the water",
         "dial": "Time in your game", "nudge": ("10 min back", "1 min back", "1 min ahead", "10 min ahead"),
         "slept": "I just slept until:", "sleep": ("7 AM", "12:30 PM", "6 PM", "Midnight"),
         "ticks": ("12 PM", "6 PM", "12 AM", "6 AM", "12 PM"),
@@ -329,10 +329,11 @@ def _card(lang):
 
 
 def _bar(data, slug, lang):
-    """The bar's own data and scripts, right before the timed checklist; the script draws the bar, so without it nothing changes."""
+    """The bar's own data and scripts, right after the timed checklist and not deferred: the bar is in place before anything
+    below it exists, so a link to a later heading doesn't jump. The script draws the bar; without it nothing changes."""
     d = {"slug": slug, "steps": data["steps"][slug], "until": 300 if slug != "gta-6-ghost-ship" else 240, "t": W[lang]["bar"]}
     return (f'<link rel="stylesheet" href="/js/vr-night.css"><script type="application/json" id="nb-data">{_json(d)}</script>'
-            '<script src="/js/vr-night-core.js" defer></script><script src="/js/vr-night-bar.js" defer></script>')
+            '<script src="/js/vr-night-core.js"></script><script src="/js/vr-night-bar.js"></script>')
 
 
 def install(site, root=ROOT):
@@ -349,7 +350,7 @@ def install(site, root=ROOT):
         for g in (eggs, secret, *night):
             jobs[f"{hub}/{g}"] = [(lede, 1, P(lang, "guide"))]
         for en, es in data["pairs"].items():
-            jobs[f"{hub}/{en if lang == 'en' else es}"].append(("bar", 0, _bar(data, en, lang)))
+            jobs[f"{hub}/{en if lang == 'en' else es}"].append(("bar", 1, _bar(data, en, lang)))
         jobs[f"{hub}/{big}"] = [(lede, 1, P(lang, "map"))]
         jobs[hub] = [(lede, 1, P(lang, "guide"))]
     jobs["progress"] = [(re.compile(r'<div class="vrme-how">'), 0, _card("en"))]
