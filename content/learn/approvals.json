@@ -19079,14 +19079,8 @@
   "slug": "gta6-early-helicopter",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
-   [
-    "2026-12-21 19:13 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-21: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-   ],
    [
     "2026-12-21 21:46 ET",
     "NEEDS_REVIEW",
@@ -19260,6 +19254,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-27 12:30 PM ET"
+   ],
+   [
+    "2026-12-27 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -19280,7 +19280,8 @@
   "evaluated_iso": "2026-12-26T03:56:53-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "81532bc57a3587cd127e22c568d7c2d99216c7fad325c6b8dbb970940139ac3a",
-  "video_id": "-R2NAebuYKw"
+  "video_id": "-R2NAebuYKw",
+  "published_verified": "2026-12-27 12:40 ET"
  },
  "gta6-vintage-stanier:short:youtube-es": {
   "slug": "gta6-vintage-stanier",

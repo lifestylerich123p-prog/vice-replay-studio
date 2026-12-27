@@ -2801,6 +2801,28 @@
    "attempts": 0,
    "last_error": null,
    "retry_after": null
+  },
+  "verify:-R2NAebuYKw": {
+   "input": "b813d76500d7b714",
+   "status": "done",
+   "started": "2026-12-27T17:40:42Z",
+   "deps": [],
+   "output": "public",
+   "verification": "YouTube privacyStatus=public",
+   "last_success": "2026-12-27T17:40:43Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:-R2NAebuYKw": {
+   "input": "b813d76500d7b714",
+   "status": "failed",
+   "started": "2026-12-27T17:40:43Z",
+   "deps": [],
+   "attempts": 1,
+   "last_error": "python -m studio.comments: error: the following arguments are required: video",
+   "retry_after": "2026-12-27T17:45:43Z"
   }
  }
 }
