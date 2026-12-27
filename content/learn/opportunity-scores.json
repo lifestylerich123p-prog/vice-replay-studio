@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T12:19",
+ "at": "2026-12-27T12:33",
  "weights": {
   "search": 25,
   "freshness": 20,
@@ -433,6 +433,24 @@
    "explore": false
   },
   {
+   "key": "fast-travel-skip",
+   "lang": "es",
+   "score": 86,
+   "coverage_pct": 60,
+   "rank_value": 52,
+   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 1.0,
+    "history": 0.84,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
    "key": "map-scale",
    "lang": "es",
    "score": 86,
@@ -483,24 +501,6 @@
     "competition": null,
     "website": null,
     "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "fast-travel-skip",
-   "lang": "es",
-   "score": 83,
-   "coverage_pct": 60,
-   "rank_value": 50,
-   "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.9,
-    "history": 0.84,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.0
    },
    "explore": false
   },
@@ -579,13 +579,13 @@
   {
    "key": "fast-travel-skip",
    "lang": "en",
-   "score": 76,
+   "score": 80,
    "coverage_pct": 60,
-   "rank_value": 46,
+   "rank_value": 48,
    "gate": "COVERED by gta6-fast-travel-skip (only a genuinely new angle)",
    "factors": {
     "search": null,
-    "freshness": 0.9,
+    "freshness": 1.0,
     "history": 0.64,
     "usefulness": 1.0,
     "competition": null,
@@ -775,6 +775,24 @@
    "explore": false
   },
   {
+   "key": "rare-outfits",
+   "lang": "es",
+   "score": 62,
+   "coverage_pct": 60,
+   "rank_value": 37,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.2,
+    "history": 0.84,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
+   },
+   "explore": false
+  },
+  {
    "key": "ps5-gta6-crash-first-steps",
    "lang": "en",
    "score": 62,
@@ -817,24 +835,6 @@
    "coverage_pct": 60,
    "rank_value": 35,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.84,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "rare-outfits",
-   "lang": "es",
-   "score": 59,
-   "coverage_pct": 60,
-   "rank_value": 35,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.1,
@@ -897,6 +897,24 @@
     "competition": null,
     "website": null,
     "monetization": 0.0
+   },
+   "explore": false
+  },
+  {
+   "key": "rare-outfits",
+   "lang": "en",
+   "score": 55,
+   "coverage_pct": 60,
+   "rank_value": 33,
+   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
+   "factors": {
+    "search": null,
+    "freshness": 0.2,
+    "history": 0.64,
+    "usefulness": 1.0,
+    "competition": null,
+    "website": null,
+    "monetization": 0.3
    },
    "explore": false
   },
@@ -997,24 +1015,6 @@
    "coverage_pct": 60,
    "rank_value": 31,
    "gate": "COVERED by gta6-clothing-stores-where (only a genuinely new angle)",
-   "factors": {
-    "search": null,
-    "freshness": 0.1,
-    "history": 0.64,
-    "usefulness": 1.0,
-    "competition": null,
-    "website": null,
-    "monetization": 0.3
-   },
-   "explore": false
-  },
-  {
-   "key": "rare-outfits",
-   "lang": "en",
-   "score": 52,
-   "coverage_pct": 60,
-   "rank_value": 31,
-   "gate": "COVERED by gta6-lucia-outfits (only a genuinely new angle)",
    "factors": {
     "search": null,
     "freshness": 0.1,

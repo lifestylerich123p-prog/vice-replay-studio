@@ -8166,24 +8166,6 @@
   "state": "NEEDS_REVIEW",
   "history": [
    [
-    "2026-11-27 04:19 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-11-26: re-check within 2 days of the slot"
-   ],
-   [
-    "2026-11-28 03:57 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-11-28 03:57 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
     "2026-11-28 03:57 ET",
     "QA_PASSED",
     "NEEDS_REVIEW",
@@ -8344,26 +8326,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2027-02-06",
-   "12:30 PM"
+   "2027-01-16",
+   "7:00 PM"
   ],
   "title": "3 lugares secretos de GTA 6 que quizás no viste #GTA6",
   "video": "output/gta6-3-lugares-secretos-es/gta6-3-lugares-secretos-es-short-es.mp4",
   "duration": 26.8,
-  "spec_hash": "c9294e08611b62d297e84d43d5e548576de7e9416e0705c4254ec59ddd118221",
-  "evaluated_at": "2026-12-23 23:38 ET",
+  "spec_hash": "857a8ebc0303b7a87483a7ee454f415d6df43e7c1db1e2a1a9de65131195fa7e",
+  "evaluated_at": "2026-12-27 07:35 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-23: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "48f757dc16554c6e84a1c63b79b3333a8c6b069bb9435731f2a36dbfbf9dfe00",
-  "evaluated_iso": "2026-12-23T23:38:10-05:00",
+  "evaluated_iso": "2026-12-27T07:35:03-05:00",
   "sent_description_sha256": "c14e80144bd5a6cb1f8326faa6132f7fb1be121dfdb2063237709eef4d177e57",
   "slot_kind": "routine"
  },
@@ -10961,24 +10961,6 @@
   "state": "NEEDS_REVIEW",
   "history": [
    [
-    "2026-11-30 13:47 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-11-30 13:47 ET",
-    "RENDERED",
-    "BLOCKED",
-    "no rendered video gta6-comprar-casas-es-short-es.mp4"
-   ],
-   [
-    "2026-11-30 13:50 ET",
-    "BLOCKED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
     "2026-11-30 13:50 ET",
     "RENDERED",
     "QA_PASSED",
@@ -11139,24 +11121,42 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2027-02-06",
-   "12:30 PM"
+   "2027-01-15",
+   "7:00 PM"
   ],
   "title": "¿Se pueden comprar casas en GTA 6? #GTA6",
   "video": "output/gta6-comprar-casas-es/gta6-comprar-casas-es-short-es.mp4",
   "duration": 25.3,
-  "spec_hash": "a373bcb93ceb9bd296fb34d1b460f4ec3080b014139c2f88168d90d24e1bd09d",
-  "evaluated_at": "2026-12-23 23:39 ET",
+  "spec_hash": "094b5b17463424a7dd8cfbe1bfee7b9ce24a69916e3ea71477d090197f85fad9",
+  "evaluated_at": "2026-12-27 07:35 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
   ],
   "advice": [],
   "video_sha256": "d2cb916e88a16b00a1e7c115dd53fdf330a22d9a23c3d714382ac4b2cf16e33d",
-  "evaluated_iso": "2026-12-23T23:39:35-05:00",
+  "evaluated_iso": "2026-12-27T07:34:43-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "11efa1cac99e669deade830382ec973e5d2563f7a56bc2152e532d6f0df1f6ed"
  },
@@ -12330,26 +12330,44 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-27 07:34 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 07:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 07:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2027-02-06",
-   "12:30 PM"
+   "2027-01-13",
+   "7:00 PM"
   ],
   "title": "GTA 6 en primera persona: lo que sí se puede #GTA6",
   "video": "output/gta6-primera-persona-es/gta6-primera-persona-es-short-es.mp4",
   "duration": 24.4,
-  "spec_hash": "18188c02dabb02ae3432426e0ebebf8abe915f9aed520ee4940fa896183958c4",
-  "evaluated_at": "2026-12-23 23:40 ET",
+  "spec_hash": "1f68908c21b07b3bf6d503e48ad507785f8c047765c0611d9f30948a04f934ac",
+  "evaluated_at": "2026-12-27 07:34 ET",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "89ed406dc7cc291f87bfc9cc6e92c397dc05254fc18af5ebf23c2ba980b3890a",
-  "evaluated_iso": "2026-12-23T23:39:48-05:00",
+  "evaluated_iso": "2026-12-27T07:34:16-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "39a89a252bb1cdd8b74183e3b026b33255a02c375ba1572e76611595664a5e28"
  },
@@ -25210,21 +25228,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-27 07:34 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 07:34 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 07:34 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2027-02-07",
-   "8:00 AM"
+   "2027-01-13",
+   "6:00 PM"
   ],
   "title": "GTA 6 Thrax location: check this trailer 🏁",
   "video": "output/gta6-thrax-boone-speedway/gta6-thrax-boone-speedway-short.mp4",
   "duration": 19.6,
-  "spec_hash": "80fba1bb2b8abb5b93d995e99bf93cd982eef340fc5a04ef662bd13b0f50a089",
-  "evaluated_at": "2026-12-24 04:45 ET",
-  "evaluated_iso": "2026-12-24T04:45:51-05:00",
+  "spec_hash": "cf7b2d72a3652987d377c559c06a908597192892f2bfd98112021c414450f66d",
+  "evaluated_at": "2026-12-27 07:34 ET",
+  "evaluated_iso": "2026-12-27T07:34:02-05:00",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
@@ -25267,21 +25303,39 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-27 07:35 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
-   "2027-02-07",
-   "12:30 PM"
+   "2027-01-17",
+   "7:00 PM"
   ],
   "title": "Dónde sale el Thrax en GTA 6: revisa este remolque 🏁",
   "video": "output/gta6-thrax-boone-speedway/gta6-thrax-boone-speedway-short-es.mp4",
   "duration": 27.2,
-  "spec_hash": "ab0d760ec5d5b198f5dc86a489e80c520a4096add7b95b79753400114e7419f2",
-  "evaluated_at": "2026-12-24 04:46 ET",
-  "evaluated_iso": "2026-12-24T04:45:59-05:00",
+  "spec_hash": "b136992186fbf1a138047370a6bbc624c5e2a53d0e92435506df59e01fb6261a",
+  "evaluated_at": "2026-12-27 07:35 ET",
+  "evaluated_iso": "2026-12-27T07:35:29-05:00",
   "blockers": [],
   "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   "facts last re-checked 2026-12-27: re-check within 2 days of the slot"
   ],
   "advice": [
    "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"

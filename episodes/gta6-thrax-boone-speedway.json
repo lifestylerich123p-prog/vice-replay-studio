@@ -349,8 +349,9 @@
      "support_why": "Names the car, the trailer, the lot and the town",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "c34e013007e1d5e9",
-      "fetched": "2026-12-24T08:18:12Z"
+      "sha": "35f3562cd6267c9a",
+      "q": "16caea96505c",
+      "fetched": "2026-12-24T12:20:58Z"
      }
     },
     {
@@ -368,7 +369,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "27b127b9ec5a",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -386,6 +388,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "6c01bf54bef50d2e",
+      "q": "da24ff74f576",
       "fetched": "2026-12-24T08:18:13Z"
      }
     }
@@ -423,7 +426,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "39665277db26",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -441,6 +445,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "6c01bf54bef50d2e",
+      "q": "b6749a8bccbd",
       "fetched": "2026-12-24T08:18:13Z"
      }
     }
@@ -479,7 +484,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "e047680495dc",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -497,7 +503,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "18f09f7c40bb",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -514,8 +521,9 @@
      "support_why": "Save and reload",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "c34e013007e1d5e9",
-      "fetched": "2026-12-24T08:18:12Z"
+      "sha": "35f3562cd6267c9a",
+      "q": "ee6a997e1892",
+      "fetched": "2026-12-24T12:20:58Z"
      }
     },
     {
@@ -533,6 +541,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "6c01bf54bef50d2e",
+      "q": "5727cf271233",
       "fetched": "2026-12-24T08:18:13Z"
      }
     }
@@ -568,8 +577,9 @@
      "support_why": "Advanced Tracker",
      "quote_verified": {
       "at": "2026-12-24",
-      "sha": "c34e013007e1d5e9",
-      "fetched": "2026-12-24T08:18:12Z"
+      "sha": "35f3562cd6267c9a",
+      "q": "d00992f31a59",
+      "fetched": "2026-12-24T12:20:58Z"
      }
     },
     {
@@ -587,7 +597,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "53444791fa14",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -605,6 +616,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "6c01bf54bef50d2e",
+      "q": "529fa3ec2bc3",
       "fetched": "2026-12-24T08:18:13Z"
      }
     }
@@ -643,7 +655,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "9bb039285a3a",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -661,7 +674,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "fce488515714",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -679,6 +693,7 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "6c01bf54bef50d2e",
+      "q": "a7ee57d111e8",
       "fetched": "2026-12-24T08:18:13Z"
      }
     }
@@ -715,7 +730,8 @@
      "quote_verified": {
       "at": "2026-12-24",
       "sha": "c5d7ea2879af5d2a",
-      "fetched": "2026-12-24T07:56:28Z"
+      "q": "d9b85e07adb2",
+      "fetched": "2026-12-24T12:20:54Z"
      }
     },
     {
@@ -727,13 +743,14 @@
      "quote": "It can be registered as your own for $100,000",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-23",
+     "accessed": "2026-12-24",
      "support": "explicit",
      "support_why": "Price",
      "quote_verified": {
-      "at": "2026-12-23",
+      "at": "2026-12-24",
       "sha": "b7fcfb5ef822d42f",
-      "fetched": "2026-12-23T17:15:19Z"
+      "q": "d241d0606cd9",
+      "fetched": "2026-12-24T12:20:56Z"
      }
     }
    ]
