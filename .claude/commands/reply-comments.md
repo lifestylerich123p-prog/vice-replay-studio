@@ -15,3 +15,5 @@ Affiliate links in replies: ONLY when a commenter asks what to buy or use (an SS
 capture card, where to get the game), answer the question and add the one matching link from
 `content/affiliate.json` (with `?tag=`/`&tag=` added) plus "(affiliate link)". Also offer the gear page:
 https://vicereplay.com/gear/. Never add links to replies that didn't ask for a product.
+An affiliate link is only for a reply the owner pastes by hand: `studio.replies` refuses every link except
+vicereplay.com, any '@' and anything over 500 characters.

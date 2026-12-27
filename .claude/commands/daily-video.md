@@ -320,8 +320,8 @@ its "generic or repetitive" rule hits same-template channels. So, every day:
 3. **Deliver for review**:
    - Put `title_options` (3 titles, best first) and `pinned_comment` in the episode JSON. From
      `content/learn/comments.json`, take up to 8 recent comments without a reply (skip spam/hate) and add
-     `comment_replies`: [{`author`, `comment`, `url`, `reply`}] with replies in the Vice Replay voice (short,
-     friendly, hyped, a question when it helps; Spanish reply to a Spanish comment). Then run
+     `comment_replies`: [{`url`, `reply`}] (no viewer names or comment texts: the episode file is public) with
+     replies in the Vice Replay voice (short, friendly, hyped, a question when it helps; Spanish reply to a Spanish comment). Then run
      `python -m studio.review_page episodes/<slug>.json`. It builds `output/<slug>/review/` (index.html plus
      the videos and thumbnails, with posting times for today's weekday).
    - Update the owner's pinned review page (URL in `content/owner.md`) with the Artifact tool: first
@@ -334,8 +334,10 @@ its "generic or repetitive" rule hits same-template channels. So, every day:
      per Short (3-5 hashtags people search on TikTok right now).
    - Also send the main .mp4, every Short .mp4 and thumbnail-a/b/c.jpg with SendUserFile (status
      `proactive`) so the owner can save them to upload.
-   - "approve" / "approve all" also posts the `comment_replies` (the uploader's `replies` item); "approve the Shorts"
-     doesn't. Show the replies on the review page so the owner can change or drop any before approving.
+   - "approve" / "approve all" also posts the `comment_replies` (the uploader's `replies` item), only after the video
+     passed its gate and each reply passed the checks of studio.replies (no '@', no link except vicereplay.com, 500
+     characters); "approve the Shorts" doesn't. Show the replies on the review page so the owner can change or drop
+     any before approving.
    - Final message starts with: **Reply "approve" in the main chat ("🎬 Vice Replay Studio (main control)") to schedule
      everything on YouTube** (this scheduled chat can't upload) (or
      "approve the Shorts", "approve, use title 2", or ask for changes first). Then: the review page link, the posting plan (times from the page), the recommended title, and
