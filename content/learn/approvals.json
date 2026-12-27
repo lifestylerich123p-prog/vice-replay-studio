@@ -14695,38 +14695,8 @@
   "slug": "gta6-ps5-usb-make-room",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-07 22:38 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-07: re-check within 2 days of the slot"
-   ],
-   [
-    "2026-12-20 07:08 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-20 07:08 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-20 07:08 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "already 2 auto-published Shorts on 2026-12-20 (max 2)"
-   ],
-   [
-    "2026-12-20 07:08 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
    [
     "2026-12-20 07:08 ET",
     "RENDERED",
@@ -14876,6 +14846,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -14886,7 +14886,7 @@
   "video": "output/gta6-ps5-usb-make-room/gta6-ps5-usb-make-room-short.mp4",
   "duration": 29.4,
   "spec_hash": "d5e299bc7d4b43325da9331e20a5cb7e383179d9861129965c7c14daa9676cec",
-  "evaluated_at": "2026-12-26 22:57 ET",
+  "evaluated_at": "2026-12-26 23:02 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -14896,8 +14896,9 @@
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "35bd725c3b88c417e2edd21b195b10d2f1f65065403e3dadb80230db78f799d3",
-  "evaluated_iso": "2026-12-26T22:57:21-05:00",
-  "slot_kind": "routine"
+  "evaluated_iso": "2026-12-26T23:02:10-05:00",
+  "slot_kind": "routine",
+  "video_id": "3FQaYxlmSqI"
  },
  "gta6-ps5-save-clip:short:youtube-en": {
   "slug": "gta6-ps5-save-clip",
@@ -17873,20 +17874,8 @@
   "slug": "gta6-whistle-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-20 11:44 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-20 11:44 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-20 11:44 ET",
     "QA_PASSED",
@@ -18036,6 +18025,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -18046,7 +18065,7 @@
   "video": "output/gta6-whistle-how/gta6-whistle-how-short.mp4",
   "duration": 25.3,
   "spec_hash": "b974121fa918e341d20bb053ebaa6bb7aa9f8dbe0703120f205a7c52091fac94",
-  "evaluated_at": "2026-12-26 22:58 ET",
+  "evaluated_at": "2026-12-26 23:00 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -18054,8 +18073,9 @@
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "video_sha256": "1b19b2094d8d2f96dda5995a4bf80920d3005f0e6eb570ac3798b7d22813e121",
-  "evaluated_iso": "2026-12-26T22:58:13-05:00",
-  "slot_kind": "howto"
+  "evaluated_iso": "2026-12-26T23:00:36-05:00",
+  "slot_kind": "howto",
+  "video_id": "OLq1jiuI8Ss"
  },
  "gta6-advanced-tracker-remove:short:youtube-en": {
   "slug": "gta6-advanced-tracker-remove",
@@ -18834,38 +18854,8 @@
   "slug": "gta6-black-bear-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-22 12:37 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-22 12:37 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-22 12:37 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts last re-checked 2026-12-22: re-check within 2 days of the slot; the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-   ],
-   [
-    "2026-12-22 12:45 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-22 12:45 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-22 12:45 ET",
     "QA_PASSED",
@@ -19015,6 +19005,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:01 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -19025,16 +19045,17 @@
   "video": "output/gta6-black-bear-where/gta6-black-bear-where-short-es.mp4",
   "duration": 13.6,
   "spec_hash": "212b0053d7e9ce7ae3d61bbe9263f1e68b046ee00682f46152733e3b74b125f7",
-  "evaluated_at": "2026-12-26 22:57 ET",
+  "evaluated_at": "2026-12-26 23:01 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 legendary animals: black bear location 🐻' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "39cba7c4467398f07c744e5591dddc497414849695c12bbf22fda72fb3bbca5b",
-  "evaluated_iso": "2026-12-26T22:57:08-05:00",
+  "evaluated_iso": "2026-12-26T23:01:19-05:00",
   "slot_kind": "routine",
-  "sent_description_sha256": "cc776188b4b1eee3635ed9181b27b388a5cd61912b3eaec8a712124d10856ade"
+  "sent_description_sha256": "cc776188b4b1eee3635ed9181b27b388a5cd61912b3eaec8a712124d10856ade",
+  "video_id": "BPbcgptYLNQ"
  },
  "gta6-early-helicopter:short:youtube-es": {
   "slug": "gta6-early-helicopter",
@@ -19720,20 +19741,8 @@
   "slug": "gta6-ultimate-cars-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-21 08:54 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 08:54 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-21 08:54 ET",
     "QA_PASSED",
@@ -19883,6 +19892,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -19893,16 +19932,17 @@
   "video": "output/gta6-ultimate-cars-where/gta6-ultimate-cars-where-short-es.mp4",
   "duration": 23.0,
   "spec_hash": "06593cf204c1088296f797632d039ab2f3e8829bcc506d9465ecebe756ff6d39",
-  "evaluated_at": "2026-12-26 22:57 ET",
+  "evaluated_at": "2026-12-26 23:03 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 Ultimate Edition cars: where to get them 🚗' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "aa384d8855ab70392689fdb80f69602f5ae924d4427d8aaa5ce8db8f7000756f",
-  "evaluated_iso": "2026-12-26T22:56:30-05:00",
+  "evaluated_iso": "2026-12-26T23:02:52-05:00",
   "slot_kind": "routine",
-  "sent_description_sha256": "6381a6bf35ae124c821ab864bb9489ceabd5cc8396aa659cea9c6f784a7c7010"
+  "sent_description_sha256": "6381a6bf35ae124c821ab864bb9489ceabd5cc8396aa659cea9c6f784a7c7010",
+  "video_id": "MJzcaiTy1sU"
  },
  "gta6-whistle-how:short:youtube-es": {
   "slug": "gta6-whistle-how",
@@ -20045,38 +20085,8 @@
   "slug": "gta6-tree-effigies-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-21 19:44 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 19:44 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-21 19:44 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-   ],
-   [
-    "2026-12-21 19:45 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-21 19:45 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-21 19:45 ET",
     "QA_PASSED",
@@ -20226,6 +20236,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:00 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -20236,15 +20276,16 @@
   "video": "output/gta6-tree-effigies-where/gta6-tree-effigies-where-short.mp4",
   "duration": 17.8,
   "spec_hash": "fefc3417c15af8d33ea13ca1e7c8999cbbdf3dc9a8d49ec99e96a37af259cc38",
-  "evaluated_at": "2026-12-26 22:57 ET",
+  "evaluated_at": "2026-12-26 23:00 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 tree effigies location: Pelican Valley 🌳' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "video_sha256": "e9a34dca582fb21949d93c8fe6ac3c65d8310265430ca8bb82eca6aaea7d3694",
-  "evaluated_iso": "2026-12-26T22:57:38-05:00",
-  "slot_kind": "routine"
+  "evaluated_iso": "2026-12-26T22:59:53-05:00",
+  "slot_kind": "routine",
+  "video_id": "tAlIpQe7bBM"
  },
  "gta6-safe-codes-how:short:youtube-en": {
   "slug": "gta6-safe-codes-how",
@@ -23439,7 +23480,7 @@
   "slug": "gta6-ps5-redeem-code",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -23578,6 +23619,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -23588,8 +23659,8 @@
   "video": "output/gta6-ps5-redeem-code/gta6-ps5-redeem-code-short-es.mp4",
   "duration": 34.5,
   "spec_hash": "e2269b3fd7e42b3e8ab7df334201800f01b6d9a489a92946716c4894d8a9430f",
-  "evaluated_at": "2026-12-26 22:58 ET",
-  "evaluated_iso": "2026-12-26T22:57:50-05:00",
+  "evaluated_at": "2026-12-26 23:02 ET",
+  "evaluated_iso": "2026-12-26T23:01:38-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -23597,7 +23668,8 @@
   ],
   "video_sha256": "cdeb466801465841b19b30463539b7a4e5de520fc6952b1741817dc8c62852bf",
   "sent_description_sha256": "6d6251a6bfb515112908320d908a801f73211ae4e274cefe68c0e802a5f34cb7",
-  "slot_kind": "howto"
+  "slot_kind": "howto",
+  "video_id": "wyCahWRRKsA"
  },
  "gta6-ps5-download-rest-mode:short:youtube-en": {
   "slug": "gta6-ps5-download-rest-mode",
@@ -30769,7 +30841,7 @@
   "slug": "ps5-never-unplug-light",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-26 22:58 ET",
@@ -30788,6 +30860,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:04 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:04 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 9:00 PM ET"
    ]
   ],
   "publish": [
@@ -30798,8 +30900,8 @@
   "video": "output/ps5-never-unplug-light/ps5-never-unplug-light-short.mp4",
   "duration": 20.3,
   "spec_hash": "7b29c592065f34ed1c68536fba7e8bdcfd27b0a044cb2806448a781df25eda52",
-  "evaluated_at": "2026-12-26 22:58 ET",
-  "evaluated_iso": "2026-12-26T22:58:27-05:00",
+  "evaluated_at": "2026-12-26 23:03 ET",
+  "evaluated_iso": "2026-12-26T23:03:16-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -30810,13 +30912,14 @@
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "lane",
-  "video_sha256": "a6cd759c48c24a9e82de9416f837b5a76733e6ee28f599d05ca653a73ccdeef4"
+  "video_sha256": "a6cd759c48c24a9e82de9416f837b5a76733e6ee28f599d05ca653a73ccdeef4",
+  "video_id": "Bs1dTYeUpfY"
  },
  "ps5-never-unplug-light:short:youtube-es": {
   "slug": "ps5-never-unplug-light",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-26 22:58 ET",
@@ -30835,6 +30938,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-26 23:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-26 23:04 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-26 23:04 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-28 9:00 PM ET"
    ]
   ],
   "publish": [
@@ -30845,8 +30978,8 @@
   "video": "output/ps5-never-unplug-light/ps5-never-unplug-light-short-es.mp4",
   "duration": 26.7,
   "spec_hash": "e41e3606d62896faa0e324a3fae2c6dd2170937b1b9d221f928e3a08020c13dc",
-  "evaluated_at": "2026-12-26 22:58 ET",
-  "evaluated_iso": "2026-12-26T22:58:38-05:00",
+  "evaluated_at": "2026-12-26 23:03 ET",
+  "evaluated_iso": "2026-12-26T23:03:27-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -30858,6 +30991,7 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "e3bcecd9d17168da048391335f67d16a58ca278c09babf37768ece426a8c8398",
-  "sent_description_sha256": "77d09890537c43a16283b6ebffd27726d6af943c9ca159775d7f9f05001d3429"
+  "sent_description_sha256": "77d09890537c43a16283b6ebffd27726d6af943c9ca159775d7f9f05001d3429",
+  "video_id": "wdY10WkQ-xY"
  }
 }

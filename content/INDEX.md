@@ -26,18 +26,18 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-xbox-remote-play-test | Short | GTA 6 Remote Play on Xbox: run this test first | - |
-| ? | gta6-workout-together-how | Short | GTA 6 workout together: train one, both gain | - |
-| ? | gta6-workout-buttons-how | Short | How to work out in GTA 6: let go slowly | - |
-| ? | gta6-remote-play-lag-ps5 | Short | GTA 6 Remote Play lag on PS5? Try these first | - |
-| ? | gta6-ps4-stream-from-ps5 | Short | GTA 6 on PS4: stream it from your own PS5 | - |
-| ? | gta6-play-away-from-home-ps5 | Short | GTA 6 away from home: set up your PS5 first | - |
-| ? | gta6-motel-gym-where | Short | GTA 6 Chapter 2 gym: look by the motel pool | - |
-| ? | gta6-lucia-nails-where | Short | How to change Lucia's nails in GTA 6 | - |
-| ? | gta6-lose-weight-how | Short | How to lose weight in GTA 6 | - |
-| ? | gta6-lose-muscle-how | Short | How to lose muscle in GTA 6 (or keep it) | - |
-| ? | gta6-full-beard-where | Short | How to get a full beard in GTA 6 | - |
-| ? | gta6-braids-where | Short | How to get braids in GTA 6: where to go | - |
+| 2026-12-26 | gta6-xbox-remote-play-test | Short | GTA 6 Remote Play on Xbox: run this test first | - |
+| 2026-12-26 | gta6-workout-together-how | Short | GTA 6 workout together: train one, both gain | - |
+| 2026-12-26 | gta6-workout-buttons-how | Short | How to work out in GTA 6: let go slowly | - |
+| 2026-12-26 | gta6-remote-play-lag-ps5 | Short | GTA 6 Remote Play lag on PS5? Try these first | - |
+| 2026-12-26 | gta6-ps4-stream-from-ps5 | Short | GTA 6 on PS4: stream it from your own PS5 | - |
+| 2026-12-26 | gta6-play-away-from-home-ps5 | Short | GTA 6 away from home: set up your PS5 first | - |
+| 2026-12-26 | gta6-motel-gym-where | Short | GTA 6 Chapter 2 gym: look by the motel pool | - |
+| 2026-12-26 | gta6-lucia-nails-where | Short | How to change Lucia's nails in GTA 6 | - |
+| 2026-12-26 | gta6-lose-weight-how | Short | How to lose weight in GTA 6 | - |
+| 2026-12-26 | gta6-lose-muscle-how | Short | How to lose muscle in GTA 6 (or keep it) | - |
+| 2026-12-26 | gta6-full-beard-where | Short | How to get a full beard in GTA 6 | - |
+| 2026-12-26 | gta6-braids-where | Short | How to get braids in GTA 6: where to go | - |
 | 2026-12-25 | ps5-update-games-rest-mode | Short | Make your PS5 update games while it sleeps | - |
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
@@ -49,7 +49,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-parental-code-0000 | Short | Parents: change this PS5 code today | - |
 | 2026-12-25 | ps5-on-no-picture | Short | PS5 on but no picture? Try this first | - |
 | 2026-12-25 | ps5-no-sound-button | Short | PS5 suddenly silent? Check this button | - |
-| 2026-12-25 | ps5-never-unplug-light | Short | Never unplug your PS5 when this light is on | - |
+| 2026-12-25 | ps5-never-unplug-light | Short | Never unplug your PS5 when this light is on | short: Bs1dTYeUpfY |
 | 2026-12-25 | ps5-mute-beep | Short | How to turn off the PS5 beep | - |
 | 2026-12-25 | ps5-mods-trophies | Short | Mods on PS5 can switch off your trophies | - |
 | 2026-12-25 | ps5-mic-start-muted | Short | Make your PS5 mic start muted | - |
@@ -121,7 +121,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | - |
 | 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | short: 7QHToyG-LBI, es short: vVk0KNayao8 |
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | short: HWi6oB8luSw, es short: eX17Isbu4jg |
-| 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | short: JgXxmJOxfkg |
+| 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | short: JgXxmJOxfkg, es short: wyCahWRRKsA |
 | 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |
 | 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | - |
 | 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | short: Eb1Lf1h6ml8 |
@@ -130,14 +130,14 @@ Read this first instead of searching the repo.
 | 2026-12-23 | gta6-huracanes-desbloquear-es | Short | GTA 6 how to unlock hurricanes (Spanish) | - |
 | 2026-12-23 | gta6-guardar-dinero-banco-es | Short | Cómo guardar dinero en el banco en GTA 6 | - |
 | 2026-12-23 | gta6-correr-controles-es | Short | GTA 6: how to run and switch to classic controls (Spanish) | - |
-| 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | - |
+| 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | short: tAlIpQe7bBM |
 | 2026-12-22 | gta6-scoop-containers | Short | GTA 6 how to open containers (SCOOP) + cars inside | - |
 | 2026-12-22 | gta6-red-hulk-where | Short | GTA 6 Red Hulk location: McKittrick Farm | - |
 | 2026-12-22 | gta6-criminal-profile-lower | Short | GTA 6 how to lower your criminal profile | - |
 | 2026-12-22 | gta6-contenedores-scoop-es | Short | GTA 6: where the SCOOP containers with cars are (Spanish) | - |
 | 2026-12-22 | gta6-cant-deposit-money | Short | Why can't I deposit money in GTA 6 | - |
 | 2026-12-22 | gta6-bravado-banshee-where | Short | GTA 6 Bravado Banshee location: Southside showroom | - |
-| 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | - |
+| 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | short: OLq1jiuI8Ss |
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
 | 2026-12-20 | gta6-secret-radio-posters | Short | GTA 6 secret radio stations: all 5 poster locations | short: yIIm8_Cu-Uw |
@@ -157,7 +157,7 @@ Read this first instead of searching the repo.
 | 2026-12-11 | gta6-game-awards-goty-win | Short | GTA 6 Wins Game of the Year at The Game Awards 2026 | short: Gz3qqmgAV9I, es short: Y_xunC3RaAc |
 | 2026-12-09 | gta6-snap-gun-how-to | Short | GTA 6 Snap Gun: how to get it | short: ujCG1HU2UN0, es short: Bg5xj3Lcfj0 |
 | 2026-12-08 | gta6-shops-guide | video | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | main: bE_jtmXjhaY |
-| 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | es short: W-UrZVaDJeg |
+| 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | short: 3FQaYxlmSqI, es short: W-UrZVaDJeg |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | short: 8S8uTKjHBv8, es short: 47b24g2QMa0 |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | short: S_R8CQMxDLw, es short: VxL5gzzwovA |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | es short: sxAWT2qs2CU |
@@ -226,7 +226,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | gta6-clothing-stores-where | Short | Where to Buy Clothes in GTA 6 | short: kKtexV69F-Q, es short: _JbXp_B8p1g |
 | 2026-11-26 | gta6-car-dealership | Short | Is There a Car Dealership in GTA 6? | short: 6j7fonCRcvc, es short: b-qtu45Pnf0 |
 | 2026-11-26 | gta6-black-panther-where | Short | GTA 6 Legendary Animals: Where to Find the Black Panther | - |
-| 2026-11-26 | gta6-black-bear-where | Short | GTA 6 Legendary Animals: Where to Find the Black Bear | short: VFz0YZBT7gg |
+| 2026-11-26 | gta6-black-bear-where | Short | GTA 6 Legendary Animals: Where to Find the Black Bear | short: VFz0YZBT7gg, es short: BPbcgptYLNQ |
 | 2026-11-26 | gta6-barber-shop-where | Short | Where to Get a Haircut in GTA 6 | short: WvHbn0jE1Ms, es short: AIm2QYbVff8 |
 | 2026-11-26 | gta6-backrooms-where | Short | Where to Find the Backrooms in GTA 6 | short: yBc7KGUJWsc, es short: 3N6MvIZAN1Q |
 | 2026-11-26 | gta6-alligators-where | Short | Where to Find Alligators in GTA 6 | - |
@@ -240,7 +240,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | gta6-vs-gta5-leads | Short | GTA 6 vs GTA 5: Two Leads Instead of Three | - |
 | 2026-11-24 | gta6-vintage-stanier | Short | GTA 6 Vintage Pack Car: Where to Find the '55 Stanier | short: KMB747OGgkQ |
 | 2026-11-24 | gta6-vercetti-portal | Short | GTA 6's Tommy Vercetti Portal | short: txzA3kZageg, es short: PqW97ApTpx0 |
-| 2026-11-24 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ |
+| 2026-11-24 | gta6-ultimate-cars-where | Short | Where Your GTA 6 Ultimate Edition Cars Are | short: 3ZnShxwD4vQ, es short: MJzcaiTy1sU |
 | 2026-11-24 | gta6-ufo-where | Short | Where to Find the UFO in GTA 6 | short: 0Dh7v9U0heo, es short: XoBFswmrvuQ |
 | 2026-11-24 | gta6-trading-cards | Short | GTA 6 Has 480 Trading Cards: How to Cash Them | - |
 | 2026-11-24 | gta6-sunken-treasure | Short | GTA 6 Sunken Treasure: Easy Early Money | short: Ocu-HYE9Ygw |
