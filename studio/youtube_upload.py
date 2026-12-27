@@ -252,8 +252,19 @@ def set_thumbnail(tok, vid, jpg):
             Path(jpg).read_bytes(), ctype="image/jpeg")
 
 
+def stop_check(what):
+    """End with a clean message while the emergency stop is on. Dec 27 (decision emergency-stop): called where something
+    goes out, not inside req(), because making a video private and removing links must keep working during a stop."""
+    from . import safety
+    try:
+        safety.check(what)
+    except safety.Stopped as e:
+        sys.exit(str(e))
+
+
 def comment(tok, vid, text):
     if text:
+        stop_check("comment")
         req("POST", "https://youtube.googleapis.com/youtube/v3/commentThreads?part=snippet", tok,
             {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": text}}}})
 
@@ -274,20 +285,23 @@ def reply(tok, parent_id, text):
 
 
 def post_replies(tok, ep, done, done_file):
-    """Post the approved comment_replies (each has the comment's url with &lc=<comment id>). Skips ones already sent."""
-    sent = done.setdefault("replies", [])
-    for r in ep.get("comment_replies", []):
-        cid = parse_qs(urlparse(r.get("url", "")).query).get("lc", [None])[0]
-        if not cid or not r.get("reply") or cid in sent:
-            continue
-        try:
-            reply(tok, cid, r["reply"])
-            sent.append(cid)
-            print(f"replied to {r.get('author', '?')}: {r['reply'][:60]}")
-        except SystemExit as e:
-            print(f"! reply to {r.get('author', '?')} failed: {e}")
-    done_file.parent.mkdir(parents=True, exist_ok=True)
-    done_file.write_text(json.dumps(done, indent=2))
+    """Post the approved comment_replies (each has the comment's url with &lc=<comment id>). Skips ones already sent
+    (here or by studio.replies). Dec 27: same checks, cap, stop and one-send rule as studio.replies (send_all)."""
+    from . import replies
+    items = [{"id": parse_qs(urlparse(r.get("url", "")).query).get("lc", [None])[0], "reply": r.get("reply"),
+              "author": r.get("author")} for r in ep.get("comment_replies", [])]
+    seen = set(done.get("replies", [])) | replies.load_done()
+    ids = set(done.get("replies", [])) | {i["id"] for i in items if i["id"]}
+
+    def save():
+        done["replies"] = sorted(ids & seen)
+        done_file.parent.mkdir(parents=True, exist_ok=True)
+        done_file.write_text(json.dumps(done, indent=2))
+        replies.save_done(seen)
+    _, stopped = replies.send_all(tok, [i for i in items if i["id"]], seen, save)
+    if stopped:
+        print(f"! {stopped}")
+    save()
 
 
 def spanish_srt(timings_file):
@@ -514,15 +528,17 @@ def main():
         return
 
     if a.comment:
+        from . import comments  # Dec 27: every check of studio.comments (stop, public, ours, duplicate, text, links)
         for vid, text in a.comment:
             try:
-                comment(tok, vid, text)
+                comments.post(vid, text, "en", req=req, tok=tok)
                 print(f"commented on {vid}")
-            except SystemExit as e:
+            except (comments.Fail, SystemExit) as e:
                 print(f"! comment on {vid} failed: {e}")
         return
 
     if a.test:
+        stop_check("test upload")
         clip = ROOT / "output" / "_upload_test.mp4"
         clip.parent.mkdir(exist_ok=True)
         os.system(f"ffmpeg -v error -y -f lavfi -i color=c=0x0d0717:s=1080x1920:d=5 -f lavfi -i anullsrc=r=48000:cl=stereo "
@@ -555,8 +571,6 @@ def main():
     done = json.loads(done_file.read_text()) if done_file.exists() else {}
     tags = [t.strip() for t in (out / "tags.txt").read_text().split(",")] if (out / "tags.txt").exists() else []
 
-    if allow("replies"):
-        post_replies(tok, ep, done, done_file)
     jobs = []
     if allow("main") and (out / f"{slug}.mp4").exists():
         titles = ep.get("title_options") or [ep["title"]]
@@ -612,9 +626,11 @@ def main():
     from . import longform
     guard = None
     recent = None
+    passed, blocked = [], []     # what the gate said about each item, for the replies below
     for key, path, title, desc, tg, when, thumb, pin, es, timings, playlist in jobs:
         desc = longform.final_description(ep, desc, es_channel=bool(channel_ids().get("es")), root=ROOT)
         if key in done:
+            passed.append(key)   # it went through the gate when it was uploaded
             print(f"skip {key}: already uploaded ({done[key]['url']})")
             continue
         if not a.force:  # other chats/runs have their own output/ folder: ask GitHub and the channel itself
@@ -640,7 +656,9 @@ def main():
                               publish="now" if a.now else (day.isoformat(), when))
         except approvals.Blocked as e:
             print(f"BLOCKED {key}: {e}")
+            blocked.append(key)
             continue
+        passed.append(key)
         publish_at = None if a.now else slot(day, when)
         if publish_at is None and not a.now:  # Dec 22 (audit, publish chain): never public before its slot
             print(f"HOLD {key}: the {day} {when} ET slot is less than {int(SLOT_LEAD.total_seconds() // 60)} min away: "
@@ -689,6 +707,16 @@ def main():
                 done[key][step] = f"failed: {e}"
                 print(f"  ! {step} failed for {key}: {e}")
             done_file.write_text(json.dumps(done, indent=2))
+    if allow("replies") and ep.get("comment_replies"):
+        # Dec 27: they used to go out before any gate call, even when the video itself was then BLOCKED
+        if not jobs:             # --approve replies: the video must have been uploaded (through the gate) before
+            passed = [k for k, d in done.items() if isinstance(d, dict) and d.get("id")]
+        if passed and not blocked:
+            post_replies(tok, ep, done, done_file)
+        else:
+            print("HOLD replies: " + (f"{', '.join(blocked)} did not pass the gate" if blocked else
+                                      "no item of this episode passed the gate here") +
+                  "; no reply sent (python -m studio.replies answers comments on its own)")
     print(json.dumps(done, indent=2))
     later = [(d["id"], d["comment_text"], d["scheduled_et"]) for d in done.values()
              if isinstance(d, dict) and str(d.get("comment", "")).startswith("pending") and d.get("comment_text")]

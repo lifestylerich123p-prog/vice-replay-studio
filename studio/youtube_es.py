@@ -337,14 +337,12 @@ def main():
         sys.exit(0 if set_trailer(tok, cid, a.rest[0] if a.rest else None,
                                   *(["youtube_es trailer: " + a.rest[1]] if len(a.rest) > 1 else [])) else 1)
     if a.episode == "comment":  # python -m studio.youtube_es comment VIDEO_ID "texto" (as the Spanish channel)
+        from . import comments
         vid, text = a.rest[0], a.rest[1]
-        v, _ = req("GET", f"https://youtube.googleapis.com/youtube/v3/videos?part=status,snippet&id={vid}", tok)
-        it = (v.get("items") or [{}])[0]
-        if it.get("snippet", {}).get("channelId") != cid:
-            sys.exit(f"{vid} is not a video of the Spanish channel: no comment posted.")
-        if it.get("status", {}).get("privacyStatus") != "public":
-            sys.exit(f"{vid} isn't public yet: post the comment after it goes live.")
-        comment(tok, vid, text)
+        try:  # Dec 27: every check of studio.comments (stop, public, ours, duplicate, text, links), then read back
+            comments.post(vid, text, "es", req=req, tok=tok)
+        except comments.Fail as e:
+            sys.exit(f"no comment posted on {vid}: {e}")
         print(f"commented on {vid} (Spanish channel)")
         return
     ep = json.loads(Path(a.episode).read_text())

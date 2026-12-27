@@ -9,6 +9,9 @@ pinning has actually been verified.").
     python -m studio.comments correct <video_id> --text "Correction: ..." [--lang en|es]   # owner Nov 30
     python -m studio.comments clean <video_id> [--dry-run]   # Dec 1: drop Amazon-link lines (channel not a listed property)
 
+The emergency stop (studio.safety) refuses post, correct and clean. A correction or clean-up that is part of handling
+the incident itself: add --during-stop (correct and clean only).
+
 Steps (stops at the first failure, prints COMMENT FAILED: <step>: <why>, records it, exits 1):
   1 token: the token belongs to the expected channel (English: Vice Replay, Spanish: Vice Replay en Español)
   2 video: exists, is OURS on that channel, and is public
@@ -119,13 +122,17 @@ def preflight(vid, lang, req=None, tok=None):
     return tok, sn
 
 
-def post(vid, text, lang="en", topic="", req=None, tok=None, dry=False):
-    if not dry:
-        from . import safety
-        try:
-            safety.check("comment")
-        except safety.Stopped as e:
-            raise Fail("stopped", str(e))
+def stop_check(what):
+    from . import safety
+    try:
+        safety.check(what)
+    except safety.Stopped as e:
+        raise Fail("stopped", str(e))
+
+
+def post(vid, text, lang="en", topic="", req=None, tok=None, dry=False, during_stop=False):
+    if not (dry or during_stop):     # during_stop: only correct() below, when nothing of ours is there to edit
+        stop_check("comment")
     req = req or _req()
     tok, sn = preflight(vid, lang, req, tok)
     check_text(text, topic or sn.get("title", "") + " " + sn.get("description", "")[:300])
@@ -190,11 +197,14 @@ def audit_close(rid, **fields):
     save(led)
 
 
-def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
+def correct(vid, correction, lang="en", req=None, tok=None, dry=False, during_stop=False):
     """A correction on a video that's already public (owner Nov 30: "a clear pinned correction ... do not delete or
     reupload"). Our existing top-level comment is EDITED so the correction comes first and the old text follows (a
     comment the owner already pinned stays pinned); with no comment of ours yet, one is posted. Channel, ownership and
-    read-back as in post(); recorded under "corrections" in content/learn/our-comments.json. Never says "pinned"."""
+    read-back as in post(); recorded under "corrections" in content/learn/our-comments.json. Never says "pinned".
+    during_stop (Dec 27): a correction can be exactly what an incident needs; the caller has to ask for it."""
+    if not (dry or during_stop):
+        stop_check("correction")
     req = req or _req()
     want = channel_id(lang)
     try:
@@ -220,7 +230,7 @@ def correct(vid, correction, lang="en", req=None, tok=None, dry=False):
     if not ours:
         if dry:
             return {"video": vid, "would_post": correction}
-        rec = post(vid, correction, lang=lang, req=req, tok=tok)
+        rec = post(vid, correction, lang=lang, req=req, tok=tok, during_stop=during_stop)
         rec = {"video": vid, "comment_id": rec["comment_id"], "action": "posted", "text": rec["text"]}
     else:
         c = ours[-1]                                    # the oldest of ours (the one that may be pinned)
@@ -323,8 +333,12 @@ def main(argv=None):
     ap.add_argument("--slug")
     ap.add_argument("--text")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--during-stop", action="store_true",
+                    help="correct/clean only: go ahead while the emergency stop is on (incident corrections)")
     from . import ytid
     a = ap.parse_args(ytid.argv(argv))
+    if a.during_stop and a.cmd not in ("correct", "clean"):
+        ap.error("--during-stop is only for correct and clean")
     text, topic = a.text, ""
     try:
         if a.slug:
@@ -338,6 +352,8 @@ def main(argv=None):
                   + (f"; text ok: {text!r}" if text else ""))
             return
         if a.cmd == "clean":
+            if not (a.dry_run or a.during_stop):  # here, not in clean(): affscan --fix must remove links during a stop
+                stop_check("comment clean-up")
             res = clean(a.video, a.lang, dry=a.dry_run)
             for r in res or [{"video": a.video, "note": "nothing to remove"}]:
                 print(("DRY RUN: " if a.dry_run else "CLEANED: ") + json.dumps(
@@ -346,7 +362,7 @@ def main(argv=None):
         if a.cmd == "correct":
             if not a.text:
                 raise Fail("text", "correct needs --text \"Correction: ...\"")
-            rec = correct(a.video, a.text, a.lang, dry=a.dry_run)
+            rec = correct(a.video, a.text, a.lang, dry=a.dry_run, during_stop=a.during_stop)
             if a.dry_run:
                 print(f"DRY RUN OK: {json.dumps(rec, ensure_ascii=False)}")
                 return
