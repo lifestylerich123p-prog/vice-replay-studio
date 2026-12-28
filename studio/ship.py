@@ -313,7 +313,10 @@ def main():
                 print(f"RENDER FAILED ({lang.upper()}): any {sfx or 'English'} file below is an OLDER render, not this script\n  "
                       + "\n  ".join((done.stderr or "").strip().splitlines()[-4:]))
         elif st == "stale-package":
-            run(cmd + ["--meta-only"])
+            done = run(cmd + ["--meta-only"])
+            if getattr(done, "returncode", 0):
+                print(f"TITLE/DESCRIPTION REFRESH FAILED ({lang.upper()}): the {sfx or 'English'} .txt below is an OLDER one\n  "
+                      + "\n  ".join((done.stderr or "").strip().splitlines()[-4:]))
     for w in out.glob("work*"):
         run(["rm", "-rf", str(w)])
 

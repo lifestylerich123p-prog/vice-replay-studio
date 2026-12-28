@@ -15,14 +15,14 @@ node = pytest.mark.skipif(not shutil.which("node"), reason="node not installed")
 
 HARNESS = """
 const fs = require('fs'); const [, , file, input] = process.argv; const { args, replies } = JSON.parse(input);
-const calls = [], src = fs.readFileSync(file, 'utf8').replace('export const meta', 'const meta');
+const calls = [], said = [], src = fs.readFileSync(file, 'utf8').replace('export const meta', 'const meta');
 const agent = async (prompt, o) => { calls.push({ type: o.agentType, effort: o.effort, label: o.label, prompt });
   const r = replies[o.agentType] !== undefined ? replies[o.agentType] : replies[o.label];
   if (r && r.error) throw Error(r.error); return r === undefined ? null : r; };
 const parallel = ts => Promise.all(ts.map(t => t().catch(() => null)));
 const F = Object.getPrototypeOf(async () => {}).constructor;
-new F('args', 'agent', 'parallel', 'phase', 'log', src)(args, agent, parallel, () => {}, () => {})
-  .then(out => console.log(JSON.stringify({ out, calls })), e => console.log(JSON.stringify({ refused: e.message, calls })));
+new F('args', 'agent', 'parallel', 'phase', 'log', src)(args, agent, parallel, () => {}, m => said.push(m))
+  .then(out => console.log(JSON.stringify({ out, calls, said })), e => console.log(JSON.stringify({ refused: e.message, calls })));
 """
 
 
@@ -74,8 +74,9 @@ def test_bad_input_is_refused_before_any_agent_starts(name, args):
 
 @node
 def test_a_review_without_an_answer_is_not_a_pass():
-    r = play("vr-review", {"items": ITEM, "checks": ["c"]})["out"]
-    assert r["reviewed"] == [] and "NOT REVIEWED" in r["not_checked"][0]
+    full = play("vr-review", {"items": ITEM, "checks": ["c"]})
+    r = full["out"]
+    assert "0 of 1 reviewed" in full["said"][-1] and r["reviewed"] == [] and "NOT REVIEWED" in r["not_checked"][0]
     half = {**OK, "checks": [{"n": 1, "result": "UNKNOWN", "evidence": "-"}]}
     assert "UNKNOWN 1. c" in play("vr-review", {"items": ITEM, "checks": ["c"]}, {"one": half})["out"]["not_checked"][0]
 

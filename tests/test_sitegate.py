@@ -1,5 +1,6 @@
 """One website check command (Dec 28): a check that crashed, timed out, checked nothing or gave no answer is never a pass."""
 import json
+import sys
 import urllib.request
 
 import pytest
@@ -39,10 +40,35 @@ def test_an_old_answer_and_a_slow_check_are_not_a_pass(tmp_path, monkeypatch):
     monkeypatch.setattr(g.subprocess, "run", lambda *a, **k: type("P", (), {"stdout": "", "stderr": "", "returncode": 0})())
     assert g.run_one("a11y", g.CHECKS["a11y"], "s", "u", tmp_path, {})["state"] == "DID NOT RUN"
 
+    (tmp_path / "look").mkdir()
+    (tmp_path / "look" / "log.txt").write_text("everything passed, yesterday")
+
     def slow(*a, **k):
+        assert k["timeout"] == g.LIMIT
         raise g.subprocess.TimeoutExpired("node", 1)
     monkeypatch.setattr(g.subprocess, "run", slow)
     assert g.run_one("look", g.CHECKS["look"], "s", "u", tmp_path, {})["state"] == "DID NOT RUN"
+    log = (tmp_path / "look" / "log.txt").read_text()
+    assert "stopped after" in log and "yesterday" not in log
+
+
+def test_odd_bytes_from_a_tool_do_not_stop_the_other_checks(tmp_path, monkeypatch):
+    real = g.subprocess.run
+    monkeypatch.setattr(g.subprocess, "run", lambda cmd, **k: real(
+        [sys.executable, "-c", "import sys; sys.stdout.buffer.write(b'\\xff\\n{\"a\": true}')"], **k))
+    assert g.run_one("look", g.CHECKS["look"], "s", "u", tmp_path, {})["state"] == "PASS"
+
+
+@pytest.mark.parametrize("state, code, word", [("PASS", 0, "ALL PASSED"), ("FAIL", 1, "FAILED"), ("DID NOT RUN", 2, "INCOMPLETE")])
+def test_the_command_itself_ends_with_the_right_code(tmp_path, monkeypatch, capsys, state, code, word):
+    (tmp_path / "index.html").write_text("x")
+    monkeypatch.setattr(g, "run_one", lambda n, *a, **k: {"name": n, "state": state, "problems": [], "note": "", "seconds": 1})
+    assert g.main([str(tmp_path), "--only", "look", "--out", str(tmp_path / "o")]) == code
+    assert word in capsys.readouterr().out
+
+
+def test_a_missing_page_is_not_scanned_as_if_it_were_ours():
+    assert "res.status() >= 400) throw" in (g.ROOT / "tools" / "a11y_check.js").read_text()
 
 
 def test_exit_codes_and_missing_site(tmp_path, capsys):

@@ -59,5 +59,5 @@ if (serious.length) {
   serious.forEach(f => { const x = by.get(f.id); f.second_look = x ? `${x.verdict}: ${x.evidence}` : 'NOT RE-CHECKED' })
 }
 const real = findings.filter(f => !String(f.second_look || '').startsWith('WRONG'))
-log(`${a.items.length} reviewed, ${failed_checks.length} checks failed, ${real.length} findings stand, ${findings.length - real.length} disproved, ${not_checked.length} not checked`)
+log(`${got.filter(Boolean).length} of ${a.items.length} reviewed, ${failed_checks.length} checks failed, ${real.length} findings stand, ${findings.length - real.length} disproved, ${not_checked.length} not checked`)
 return { failed_checks, stands: real, disproved: findings.filter(f => !real.includes(f)), not_checked, reviewed: a.items.filter((_, n) => got[n]).map(i => i.name) }

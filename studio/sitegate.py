@@ -100,15 +100,18 @@ def run_one(name, spec, site, url, out, env, limit=LIMIT):
     args, kind = spec
     mine = out / name
     mine.mkdir(parents=True, exist_ok=True)
-    (mine / "result.json").unlink(missing_ok=True)  # our own answer of an earlier run must not be read as today's
+    for old in ("result.json", "log.txt"):  # our own answer of an earlier run must not be read as today's
+        (mine / old).unlink(missing_ok=True)
     cmd = ["node", *[a.format(site=site, url=url, out=mine) for a in args]]
     t = time.monotonic()
     try:
-        p = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, timeout=limit)
+        p = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, encoding="utf-8", errors="replace", timeout=limit)
         text, code = p.stdout, p.returncode
-        (mine / "log.txt").write_text(p.stdout + "\n--- errors ---\n" + p.stderr)
+        (mine / "log.txt").write_text(p.stdout + "\n--- errors ---\n" + p.stderr, encoding="utf-8")
         state, bad, note = read_answer(kind, text, code, mine)
-    except subprocess.TimeoutExpired:
+    except subprocess.TimeoutExpired as e:
+        part = [x.decode("utf-8", "replace") if isinstance(x, bytes) else x or "" for x in (e.stdout, e.stderr)]
+        (mine / "log.txt").write_text(f"stopped after {limit} s\n" + "\n--- errors ---\n".join(part), encoding="utf-8")
         state, bad, note = "DID NOT RUN", [f"stopped after {limit} s"], ""
     except OSError as e:
         state, bad, note = "DID NOT RUN", [str(e)], ""

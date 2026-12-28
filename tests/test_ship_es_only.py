@@ -130,3 +130,18 @@ def test_again_renders_both_languages_although_nothing_changed(tmp_path, monkeyp
     monkeypatch.setattr(sys, "argv", argv + ["--again"])
     ship.main()
     assert seen["renders"] == [("en", True), ("es", False)]
+
+
+@pytest.mark.parametrize("status, word", [("stale-video", "RENDER FAILED (ES)"), ("stale-package", "TITLE/DESCRIPTION REFRESH FAILED (ES)")])
+def test_a_failed_spanish_step_is_said_out_loud(tmp_path, monkeypatch, capsys, status, word):
+    """Dec 28: both used to fail without a word, next to a sheet or title of the OLDER file."""
+    _world(tmp_path, monkeypatch, BOTH, status=status)
+    fine = ship.run
+
+    def run(args, check=False):
+        r = fine(args, check)
+        return types.SimpleNamespace(returncode=1, stdout="", stderr="boom: line 7") if "--es" in args else r
+    monkeypatch.setattr(ship, "run", run)
+    ship.main()
+    out = capsys.readouterr().out
+    assert word in out and "boom: line 7" in out

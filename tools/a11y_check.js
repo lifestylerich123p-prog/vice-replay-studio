@@ -81,6 +81,7 @@ async function scan(page, context) {
       page.on('pageerror', e => errors.push(String(e.message || e).slice(0, 160)));
       try {
         const res = await page.goto(BASE + p, { waitUntil: 'load', timeout: 45000 });
+        if (!res || res.status() >= 400) throw new Error('HTTP ' + (res ? res.status() : 0) + ': not our page, nothing scanned');
         await page.waitForTimeout(700);
         const r = await scan(page);
         version = r.version;
