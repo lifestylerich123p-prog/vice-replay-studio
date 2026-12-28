@@ -59,7 +59,9 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
         const rgb = s => s.match(/[\d.]+/g).map(Number), bad = [];
         document.querySelectorAll('#passport h2,#passport p,#passport span,#passport a,#passport button,#passport b').forEach(e => {
           if (!e.offsetParent || !e.textContent.trim()) return;
-          let o = 1, bg = null; for (let n = e; n; n = n.parentElement) { o *= +getComputedStyle(n).opacity; const b = rgb(getComputedStyle(n).backgroundColor); if (!bg && (b[3] === undefined || b[3] > 0)) bg = b; }
+          // see-through backgrounds are laid over what is behind them, as the eye sees them (Dec 28: the 12% cyan under a pointer was read as solid cyan)
+          let o = 1, bg = null; const over = []; for (let n = e; n; n = n.parentElement) { o *= +getComputedStyle(n).opacity; const b = rgb(getComputedStyle(n).backgroundColor), a = b[3] === undefined ? 1 : b[3]; if (!bg && a === 1) bg = b.slice(0, 3); else if (!bg && a > 0) over.unshift(b); }
+          bg = over.reduce((under, b) => under.map((x, i) => b[i] * b[3] + x * (1 - b[3])), bg || [255, 255, 255]);
           if (e.closest('.vpp-on')) bg = [66, 22, 57];   // the lightest part of an earned stamp
           const f = rgb(getComputedStyle(e).color).slice(0, 3).map((x, i) => x * o + bg[i] * (1 - o)), a = lum(f), b = lum(bg), r = (Math.max(a, b) + .05) / (Math.min(a, b) + .05);
           if (r < 4.5) bad.push([e.className, +r.toFixed(2)]);
@@ -75,6 +77,8 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
       await p.reload(); await p.click('.vpp-all');
       eq([await p.locator('.vpp-st:visible').count(), await p.getAttribute('.vpp-all', 'aria-expanded')], [28, 'true'], 'whole passport open');
       eq(await look(), [], 'contrast, 44 px and width, open');
+      await p.hover('.vpp-all'); ok(await p.evaluate(() => getComputedStyle(document.querySelector('.vpp-all')).backgroundColor !== 'rgba(0, 0, 0, 0)'), 'no answer to a pointer');
+      eq(await look(), [], 'contrast, 44 px and width, under a pointer');
       await shot(p, `${lang}-${w}-all`); await p.click('.vpp-all'); await shot(p, `${lang}-${w}-some`);
     });
   }
