@@ -2561,6 +2561,77 @@
    "measurement": "No cut wording reaches a site build check from a later correction",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-damaged-records-read-as-empty",
+   "date": "2026-12-28",
+   "areas": [
+    "publishing",
+    "operations"
+   ],
+   "title": "A damaged gate-record file must stop the gate, never read as empty",
+   "what_happened": "Dec 27 security review: approvals.json with conflict markers read as {}, which reopened the daily cap and let the next save replace every record",
+   "expected": "Unreadable records stop uploads, bookings and the calendar check with one clear line",
+   "evidence": "Reproduced on a scratch copy; no real upload was affected",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "One forgiving loader was shared by optional files and the gate records"
+   },
+   "correction": "approvals._load_store() refuses anything but a missing file; used by the gate, spend, longform, schedule, calcheck and cycle",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_gate_store.py"
+   },
+   "measurement": "No gate, booking or calendar command runs on an unreadable approvals.json",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-stop-switch-coverage",
+   "date": "2026-12-28",
+   "areas": [
+    "publishing",
+    "operations"
+   ],
+   "title": "The emergency stop must cover every public action, not only uploads",
+   "what_happened": "Dec 27 security review: replies, comment corrections, title swaps and the last step of an Instagram post did not ask the emergency stop",
+   "expected": "One switch halts everything the public can see",
+   "evidence": "Code review with a second independent check; the switch was off, so nothing went out during a stop",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Each new public action was added without a shared list of entry points"
+   },
+   "correction": "stop_check at every listed entry point; Instagram asks again as the very last step",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_stop_entry_points.py"
+   },
+   "measurement": "Every new public action appears in the entry-point test",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-stale-page-overwrites-progress",
+   "date": "2026-12-28",
+   "areas": [
+    "website"
+   ],
+   "title": "An older open page must not overwrite newer saved progress",
+   "what_happened": "Dec 27 app review: the map read the saved spots once; after Back or in a second tab, one tap wrote the old list over newer marks",
+   "expected": "Marks from every page and tab add up",
+   "evidence": "Reproduced in Chromium: 3 saved spots became 1. How many visitors were affected is unknown",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Progress was read at page load and written whole on each tap, with no storage or pageshow listener"
+   },
+   "correction": "The map reads fresh before every write and when the page comes back; same rule in the next-spot bar",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_app_browser.py"
+   },
+   "measurement": "Back-button and two-tab browser checks keep every mark",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
