@@ -141,6 +141,8 @@ Sizes: `config/perf-budgets.json` (raise one only with the reason written there)
 (Chromium 131), this machine has a newer one. Install that pair in a scratch folder, point `NODE_PATH` at it and run the `site` job's test list. There
 `page.waitForFunction` fails under our security policy (poll with `evaluate` instead), and `setOffline` does not cut the app's worker (make the test
 server refuse connections). `test_cross_fade` can end with "browser has been closed" in a local copy of that browser; GitHub's run decides.
+A crash is not a pass (Dec 28: it hid a failure): run its page-return check there again without the fade (`tools/look_check.js --only "back and
+forward" --style` with `look.PRESS` plus the comment `/*@view-transition*/`) before the release.
 
 ## The menu
 `studio/skin/menu.py`, dict `W`: the words, tabs, pictured rows and list of both languages. A link shows only if its page exists; Gifts only while the
