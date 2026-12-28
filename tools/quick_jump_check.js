@@ -7,6 +7,7 @@ const TYPE = {html: 'text/html; charset=utf-8', js: 'text/javascript', css: 'tex
   png: 'image/png', avif: 'image/avif', svg: 'image/svg+xml', woff2: 'font/woff2', webmanifest: 'application/manifest+json'};
 const server = http.createServer((q, r) => {
   let f = path.join(SITE, decodeURIComponent(new URL(q.url, 'http://x').pathname));
+  if (server.down) return q.socket.destroy();   // no connection at all, for the page and for its background worker
   if (f.endsWith('/')) f += 'index.html';
   if (!fs.existsSync(f) || fs.statSync(f).isDirectory()) { r.writeHead(404); return r.end(); }
   r.writeHead(200, {'Content-Type': TYPE[f.split('.').pop()] || 'application/octet-stream', 'Cache-Control': 'no-cache'});
@@ -40,16 +41,18 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
   async function type(p, q) {   // types and waits until the box has answered
     await p.fill('.vrj-d input', q);
     await p.waitForTimeout(200);
-    await p.waitForFunction(() => !/…$/.test(document.querySelector('.vrj-say').textContent));
+    await until(p, () => !/…$/.test(document.querySelector('.vrj-say').textContent));
   }
   // Waits for the right end state (up to 5 s) instead of a fixed pause, which a busy machine outlasts; a wrong end state still fails
   async function soon(read, want, what) { let v; for (let t = 0; t < 50; t++) { v = await read(); if (JSON.stringify(v) === JSON.stringify(want)) return; await new Promise(go => setTimeout(go, 100)); } eq(v, want, what); }
+  // Asks again from out here: Playwright 1.49's own wait needs eval in the page, which our security policy rightly blocks
+  async function until(p, fn, what) { for (let t = 0; t < 60; t++) { if (await p.evaluate(fn).catch(() => false)) return; await new Promise(go => setTimeout(go, 100)); } throw Error('never: ' + (what || fn)); }
   const hits = p => p.locator('.vrj-list a').evaluateAll(as => as.map(a => a.getAttribute('href')));
   async function check(name, o, fn) {
     if (arg('--only') && !RegExp(arg('--only')).test(name)) return;
     const c = await start(o);
     try { await fn(c); eq(c.bad, [], 'page errors'); out[name] = true; } catch (e) { out[name] = e.message.slice(0, 1400); }
-    await c.close();
+    server.down = false; await c.close();
   }
 
   for (const [lang, url, n] of [['en', EN, 6], ['es', ES, 6]])
@@ -95,7 +98,7 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     }
     ok(await p.getAttribute('.vrj', 'aria-keyshortcuts') && /\//.test(await p.getAttribute('.vrj', 'title')), 'shortcut on the button');
     await p.keyboard.press(' ');
-    ok(await shown(p) && await p.locator('.vrj-tip').isVisible(), 'space on the button opens it; the hint shows');
+    await soon(async () => [await shown(p), await p.locator('.vrj-tip').isVisible()], [true, true], 'space on the button opens it; the hint shows');
   });
   await check('keys: the home page has them too', {}, async c => {
     const p = await go(c, '/');
@@ -162,7 +165,7 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
   });
   await check('the page we are on already: it opens without the box', {}, async c => {
     const p = await go(c, '/about/'); await p.goto(BASE + '/progress/'); await p.click('.vrj'); await p.waitForTimeout(150);
-    await p.evaluate(() => { window.old = 1; }); await p.click('.vrj-list a[href="/progress/"]'); await p.waitForFunction(() => !window.old && document.readyState === 'complete');
+    await p.evaluate(() => { window.old = 1; }); await p.click('.vrj-list a[href="/progress/"]'); await until(p, () => !window.old && document.readyState === 'complete');
     await p.waitForTimeout(200); eq([await shown(p), await here(p), await p.evaluate(() => history.state)], [false, '/progress/', null], 'box closed');
   });
   await check('nothing found: said, with the map and the guides', {}, async c => {
@@ -183,13 +186,13 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     c.fixed = true; await type(p, 'crab'); ok(/^\d+ results?$/.test(await say(p)), await say(p));
   });
   await check('offline: the saved list works, without one it says so', {sw: true}, async c => {
-    const p = await go(c, EN); await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForFunction(() => navigator.serviceWorker.controller); await p.waitForTimeout(600);
-    await c.setOffline(true); await p.click('.vrj'); await p.waitForTimeout(500);
+    const p = await go(c, EN); await p.evaluate(() => navigator.serviceWorker.ready); await until(p, () => navigator.serviceWorker.controller); await p.waitForTimeout(600);
+    server.down = true; await c.setOffline(true); await p.click('.vrj'); await until(p, () => document.querySelector('.vrj-say').textContent);
     ok(/offline/.test(await say(p)) && (await hits(p)).length >= 5, 'without a copy: ' + await say(p));
-    await p.keyboard.press('Escape'); await c.setOffline(false); await p.waitForTimeout(100);
+    await p.keyboard.press('Escape'); server.down = false; await c.setOffline(false); await p.waitForTimeout(100);
     await p.click('.vrj'); await type(p, 'crab'); await p.waitForTimeout(400); ok(/result/.test(await say(p)), 'online again: ' + await say(p));
     await p.keyboard.press('Escape'); await p.waitForTimeout(100);
-    await c.setOffline(true); await p.reload(); await p.click('.vrj'); await type(p, 'crab'); ok(/result/.test(await say(p)), 'with a copy: ' + await say(p));
+    server.down = true; await c.setOffline(true); await p.reload(); await p.click('.vrj'); await type(p, 'crab'); ok(/result/.test(await say(p)), 'with a copy: ' + await say(p));
   });
   await check('without JavaScript it is a link to the search box', {noJs: true}, async c => {
     for (const [url, home] of [[EN, '/'], [ES, '/es/'], ['/gear/', '/']]) {
