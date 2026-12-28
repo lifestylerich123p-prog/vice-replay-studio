@@ -17,6 +17,7 @@ SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site"
 B = json.loads((ROOT / "config/perf-budgets.json").read_text())["per_page"]
 SKIP = re.compile(r"^(?:e|v|r|\.git)/")   # counted pages and redirects
 TAG = re.compile(r"<(link|script|img|source)\b([^>]*)>")
+OWN = re.compile(r"^https://(?:www\.)?vicereplay\.com(?=/)")   # guides name their lead picture by its full address
 NAMED = re.compile(r"""["'(](/[\w/.-]+\.(?:js|css|json))["')?]""")
 
 
@@ -50,7 +51,7 @@ def weigh(site, rel):
     files, blocking, images, eager, unsized = [], [], {}, 0, []
     here = lambda u: site / re.sub(r"[?#].*", "", u).lstrip("/")
     for name, tag in TAG.findall(doc):
-        src = attr(tag, "href" if name == "link" else "src")
+        src = OWN.sub("", attr(tag, "href" if name == "link" else "src") or "") or None
         if name == "link" and "stylesheet" in (attr(tag, "rel") or ""):
             files.append(src)
             blocking += [src] * (attr(tag, "media") != "print")
@@ -58,7 +59,7 @@ def weigh(site, rel):
             files.append(src)
             blocking += [src] * (not re.search(r"\s(?:defer|async)\b", tag) and attr(tag, "type") != "module")
         elif name in ("img", "source"):
-            for u in {src, *(x.split()[0] for x in (attr(tag, "srcset") or "").split(",") if x.strip())} - {None}:
+            for u in {src, *(OWN.sub("", x.split()[0]) for x in (attr(tag, "srcset") or "").split(",") if x.strip())} - {None}:
                 if u.startswith("/") and here(u).exists():
                     images[u] = here(u).stat().st_size / 1024
             if name == "img":
@@ -90,8 +91,8 @@ def problems(site, budget=B):
             out.append(f"{name}: {total:.1f} KB of code, {total - limit['code_kb']:.1f} KB over the limit of {limit['code_kb']} (heaviest: {top})")
         if len(w["blocking"]) > limit["blocking"]:
             out.append(f"{name}: waits for {len(w['blocking'])} files, {len(w['blocking']) - limit['blocking']} over the limit of {limit['blocking']}: " + ", ".join(w["blocking"]))
-        if w["eager"] > budget["eager_images_kb"]:
-            out.append(f"{name}: {w['eager']:.0f} KB of pictures at once, {w['eager'] - budget['eager_images_kb']:.0f} KB over the limit of {budget['eager_images_kb']} (loading=\"lazy\" below the first screen)")
+        if w["eager"] > limit["eager_images_kb"]:
+            out.append(f"{name}: {w['eager']:.0f} KB of pictures at once, {w['eager'] - limit['eager_images_kb']:.0f} KB over the limit of {limit['eager_images_kb']} (loading=\"lazy\" below the first screen)")
         out += [f"{name}: {u} is {v:.0f} KB, {v - budget['image_kb']:.0f} KB over the limit of {budget['image_kb']} for one picture" for u, v in w["images"].items() if v > budget["image_kb"]]
         out += [f"{name}: a picture without width and height, the page will jump: <img {t}>" for t in w["unsized"]]
     for pattern, most in budget["on_demand_kb_max"].items():
@@ -128,6 +129,12 @@ class SpeedBudget(unittest.TestCase):
             out = self.site(tmp, '<script src="/js/a.js" defer></script>', files={"js/a.js": 'load("/js/b.js")', "js/b.js": os.urandom(60 * 1024).hex()}.items())
         self.assertEqual(len(out), 1, out)
         self.assertIn("b.js 6", out[0])
+
+    def test_a_picture_named_by_its_full_address_counts_too(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            out = "\n".join(self.site(tmp, '<img src="https://vicereplay.com/og/a.jpg" width="9" height="9">', files={"og/a.jpg": os.urandom(400 * 1024)}.items()))
+        self.assertIn("/og/a.jpg is 400 KB", out)
+        self.assertIn(f"400 KB of pictures at once, {400 - B['kinds']['guide']['eager_images_kb']} KB over", out)
 
     def test_blocking_files_big_pictures_and_pictures_without_size(self):
         files = {f"js/{i}.js": "1" for i in range(9)} | {"img/big.webp": os.urandom(900 * 1024), "img/ok.webp": b"1"}
