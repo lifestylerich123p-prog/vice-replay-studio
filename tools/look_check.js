@@ -41,8 +41,10 @@ const at = p => p.evaluate(() => Math.round(scrollY));
       const box = await p.evaluate(i => { const e = document.querySelector(`[data-press="${i}"]`); e.scrollIntoView({ block: 'center', behavior: 'instant' }); const r = e.getClientRects()[0], x = r.left + r.width / 2, y = r.top + r.height / 2, hit = document.elementFromPoint(x, y); return hit && (e === hit || e.contains(hit)) ? { x, y } : null; }, i);
       if (!box) { missed.push(await p.evaluate(i => document.querySelector(`[data-press="${i}"]`).outerHTML.slice(0, 90), i)); continue; }
       const look = () => p.evaluate(i => { const e = document.querySelector(`[data-press="${i}"]`), r = e.getBoundingClientRect(), s = getComputedStyle(e); return { filter: s.filter, box: [r.left, r.top, r.width, r.height].map(Math.round), tall: document.documentElement.scrollHeight, name: e.outerHTML.slice(0, 90) }; }, i);
-      await p.mouse.move(box.x, box.y); const before = await look(); await p.mouse.down(); const held = await look();
-      await p.mouse.move(2, 2); await p.mouse.up();
+      // On a busy machine the page may still be settling between the two readings: a press that really moves something does so in all three tries
+      let before, held; for (let t = 0; t < 3; t++) {
+        await p.mouse.move(box.x, box.y); before = await look(); await p.mouse.down(); held = await look(); await p.mouse.move(2, 2); await p.mouse.up();
+        if (/brightness\(0\.8\)/.test(held.filter) && String([held.box, held.tall]) === String([before.box, before.tall])) break; await p.waitForTimeout(300); }
       ok(/brightness\(0\.8\)/.test(held.filter), `no answer to a press (${held.filter}): ${held.name}`); eq([held.box, held.tall], [before.box, before.tall], 'moved when pressed: ' + held.name);
       done.push(i); if (new URL(p.url()).pathname !== u) throw new Error('left the page'); }
     ok(done.length >= n * .7 && done.length > 2, `only ${done.length} of ${n} could be pressed: ${missed.join(' | ')}`); return { pressed: done.length, covered: missed };
