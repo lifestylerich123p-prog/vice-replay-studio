@@ -1,0 +1,27 @@
+.vrj-d{position:fixed;inset:0 0 auto;width:100%;max-width:640px;max-height:var(--vrj-h,100dvh);margin:0 auto;padding:0;border:solid #3a2357;border-width:0 0 1px;overflow:hidden;
+background:#0d0717;color:#f4eefc;font:16px/1.35 var(--body,sans-serif)}
+.vrj-d[open]{display:flex;flex-direction:column}
+.vrj-d::backdrop{background:#05020bcc}
+.vrj-d *{box-sizing:border-box;margin:0}
+.vrj-top{display:flex;flex:none;padding-top:env(safe-area-inset-top,0);border-bottom:3px solid #ff1f8e}
+.vrj-top input{flex:1;min-width:0;height:64px;padding:0 0 0 16px;border:0;outline:0;background:none;color:#f4eefc;caret-color:#ff1f8e;font:400 28px/1.3 var(--display,sans-serif)}
+.vrj-top input::placeholder{color:#b7a9cf;opacity:1}
+.vrj-top button{padding:0 16px;border:0;background:none;color:#00e5d2;font:700 15px var(--body,sans-serif);cursor:pointer}
+.vrj-top button:focus-visible{outline:2px solid #00e5d2;outline-offset:-4px}
+.vrj-say,.vrj-tip{flex:none;padding:10px 16px 0;color:#b7a9cf;font-size:14px}.vrj-say:empty{padding:0}
+.vrj-list{overflow-y:auto;overscroll-behavior:contain;padding:8px 0 calc(12px + env(safe-area-inset-bottom,0px))}
+.vrj-list h2{margin:12px 16px 2px;color:#00e5d2;font:700 14px/1.4 var(--body,sans-serif)}.vrj-list h2::before{content:none}
+.vrj-list ul{padding:0;list-style:none}
+.vrj-list a{display:block;min-height:44px;padding:9px 16px;color:#f4eefc;text-decoration:none;outline:2px solid transparent;outline-offset:-2px;overflow-wrap:anywhere}
+.vrj-list b,.vrj-list span,.vrj-list small{display:block}
+.vrj-list span{margin:3px 0;font-size:15px;line-height:1.45}
+.vrj-list small{color:#b7a9cf;font-size:13px}
+.vrj-list a:hover,.vrj-d:has(input:focus) .vrj-1{background:#21123a}
+.vrj-list a:focus{background:#d6006f}.vrj-list a:focus small{color:#fff}
+.vrj-tip{display:none}
+@media(min-width:600px){.vrj-d{top:9vh;max-height:78vh;border-width:1px;border-radius:14px}
+.vrj-go{display:grid;grid-template-columns:1fr 1fr}}
+@media(hover:hover) and (pointer:fine){.vrj-tip{display:block;padding:10px 16px;border-top:1px solid #3a2357}
+.vrj-tip kbd{padding:0 6px;border:1px solid;border-radius:5px;color:#f4eefc;font:inherit}}
+@media(pointer:coarse){html:has(.vrj-d[open]){overflow:hidden}}
+@media(prefers-reduced-motion:no-preference){.vrj-d[open]{animation:vrj .16s ease-out}@keyframes vrj{from{transform:translateY(-14px);opacity:0}}}

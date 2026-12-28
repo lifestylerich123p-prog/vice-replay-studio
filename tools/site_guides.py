@@ -1657,8 +1657,12 @@ VS_T = {"en": {"ph": "Ask or search: how much space, crab, garage, cheats...", "
                "all": "Todo", "guide": "Guías", "map": "Mapa", "vehicle": "Vehículos", "answer": "Respuestas", "upd": "actualizado",
                "none": "Sin resultados. Prueba con menos palabras o usa la búsqueda del mapa.", "err": "La búsqueda no está disponible ahora."}}
 # own(): the word as typed beats a synonym, so "cheats" finds the Cheats guide before Safe Codes (Dec 27 review)
+# Dec 28: everything between the /*find*/ marks (loading the list, matching, ranking, how an answer is cut) is also what
+# Quick jump runs: studio/quickjump.py copies those lines into /js/vr-jump.js at build time, so the two can't disagree.
+# They use L (language), K (kinds to keep), D and P (the loaded list) from the script around them, nothing else.
 VS_JS = r"""<script>(function(){var b=document.querySelector("[data-vs]");if(!b)return;var L=b.getAttribute("data-vs"),K=(b.getAttribute("data-kinds")||"guide,spot,place,vehicle").split(","),
 T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind="all",D=null,P=null,tm=0;
+/*find*/
 var SYN={coche:"carro",coches:"carro",auto:"carro",autos:"carro",carros:"carro",vehiculo:"carro",vehiculos:"carro",car:"carro",cars:"carro",vehicle:"carro",vehicles:"carro",
 garaje:"cochera",garajes:"cochera",cocheras:"cochera",garage:"cochera",garages:"cochera",truco:"cheat",trucos:"cheat",cheats:"cheat",codes:"cheat",dinero:"money",plata:"money"};
 var STOP={gta:1,"6":1,vi:1,the:1,a:1,de:1,la:1,el:1,en:1,los:1,las:1,in:1,of:1,to:1,how:1,where:1,donde:1,como:1,is:1,y:1,and:1,un:1,una:1};
@@ -1671,15 +1675,19 @@ if(a.length===c.length&&a[i]===c[j+1]&&a[i+1]===c[j]){i+=2;j+=2;continue}if(a.le
 function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],a:x[0]==="answer"?x[4]:"",d:x[5]||"",tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
 function sc(it,q){var s=0;for(var i=0;i<q.length;i++){var t=q[i],m=0,a,w;for(a=0;a<it.tw.length;a++){w=it.tw[a];if(w===t)m=Math.max(m,5);else if(w.indexOf(t)===0)m=Math.max(m,4);else if(t.length>3&&e1(w,t))m=Math.max(m,3)}
 if(m<3)for(a=0;a<it.w.length;a++){w=it.w[a];if(w===t||w.indexOf(t)===0)m=Math.max(m,2);else if(t.length>3&&e1(w,t))m=Math.max(m,1)}if(!m)return 0;s+=m}return s}
-function own(it){var t=" "+n(it.t),s=0;n(b.value).split(" ").forEach(function(w){if(w&&!STOP[w]&&t.indexOf(" "+w)>=0)s+=.5});return s}
-function ok(k){return kind==="all"||(kind==="map"?(k==="spot"||k==="place"):k===kind)}
-function run(){var q=W(b.value).filter(function(w){return !STOP[w]});if(!q.length){o.innerHTML="";o.hidden=true;return}
-load().then(function(d){var na=0,r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s+own(y.it)-x.s-own(x.it)})
-.filter(function(x){return x.it.k!=="answer"||kind==="answer"||++na<=4}).slice(0,12);o.hidden=false;
+function own(it,v){var t=" "+n(it.t),s=0;n(v).split(" ").forEach(function(w){if(w&&!STOP[w]&&t.indexOf(" "+w)>=0)s+=.5});return s}
+function ok(k,f){return f==="all"||(f==="map"?(k==="spot"||k==="place"):k===f)}
+function ask(v){return W(v).filter(function(w){return !STOP[w]})}
+function find(d,v,f){var q=ask(v),na=0;return d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k,f)}).sort(function(x,y){return y.s+own(y.it,v)-x.s-own(x.it,v)})
+.filter(function(x){return x.it.k!=="answer"||f==="answer"||++na<=4}).slice(0,12)}
+function cut(a){var c=a.lastIndexOf(" ",170);return a.length>180?a.slice(0,c>0?c:170)+"…":a}
+/*/find*/
+function run(){var v=b.value;if(!ask(v).length){o.innerHTML="";o.hidden=true;return}
+load().then(function(d){var r=find(d,v,kind);o.hidden=false;
 var qe=document.getElementById("qe");if(qe&&r.length)qe.hidden=true;if(qe&&!r.length){o.hidden=true;return}
 o.textContent="";if(!r.length){none(T.none);return}r.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a"),t=document.createElement("b"),m=document.createElement("small");
 a.setAttribute("href",x.it.u);t.textContent=x.it.t;m.textContent=T[x.it.k==="place"||x.it.k==="spot"?"map":x.it.k]+(x.it.c?" · "+x.it.c:"")+(x.it.d?" · "+T.upd+" "+x.it.d:"");a.appendChild(t);
-if(x.it.a){var s=document.createElement("span"),c=x.it.a.lastIndexOf(" ",170);s.className="vs-a";s.textContent=x.it.a.length>180?x.it.a.slice(0,c>0?c:170)+"…":x.it.a;a.appendChild(s);
+if(x.it.a){var s=document.createElement("span");s.className="vs-a";s.textContent=cut(x.it.a);a.appendChild(s);
 a.addEventListener("click",function(){try{sessionStorage.setItem("vr-ans","1")}catch(e){}})}a.appendChild(m);li.appendChild(a);o.appendChild(li)})})
 ["catch"](function(){o.hidden=false;o.textContent="";none(T.err)})}
 function none(msg){var li=document.createElement("li");li.className="vs-none";li.textContent=msg;o.appendChild(li)}
@@ -3239,7 +3247,9 @@ print("affiliate click count on", aff_count_everywhere(), "pages")
 
 
 def page_words(doc):
-    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup."""
+    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup. Dec 28: nor the menu's
+    search button (studio/quickjump.py), which sits inside <main> on the hand-written /gear/: it isn't a revision of the page."""
+    doc = _re.sub(r"(?s)<!--JUMP-->.*?<!--/JUMP-->", "", doc)
     m = _re.search(r"(?s)<main>(.*)</main>", doc) or _re.search(r"(?s)<body[^>]*>(.*)</body>", doc)
     t = _re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", m.group(1) if m else doc)
     return " ".join(html.unescape(_re.sub(r"<[^>]+>", " ", t)).split())
@@ -3335,6 +3345,8 @@ def security_txt(today=None):
 from studio import guidenext as _next  # Dec 27 (owner: interactive features): "Found it? Next one", after dates and fingerprints
 print("found it bar on", _next.install(SITE, pin_meta), "guides")
 print("cheat finder on", _cheats.install(SITE), "pages")
+from studio import quickjump as _jump  # Dec 28: search from any page, in the shared menu; it runs the home search's own matcher
+print("quick jump on", _jump.install(SITE, VS_JS), "pages")
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")
