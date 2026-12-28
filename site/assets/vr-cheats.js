@@ -123,6 +123,7 @@
       }
     });
     groups.forEach(function (g) { g.box.hidden = g.head.hidden = !seen[g.key]; });
+    root.classList.toggle("ct-word", !!asked && !seq);   // looking for a word: the pad steps aside, so the cheats found are right under the box
     typed.classList.toggle("ct-off", !seq);
     q(".ct-know").classList.toggle("ct-off", !!seq);
     typed.textContent = seq;
@@ -148,6 +149,11 @@
   q(".ct-clear").addEventListener("click", function () { seq = ""; look(); });
   q(".ct-reset").addEventListener("click", function () { reset(); input.focus({preventScroll: true}); });
   input.addEventListener("input", function () { count("cheats"); look(true); });
+  input.addEventListener("keydown", function (e) {   // Enter: on to the first cheat found (and the phone's keyboard closes)
+    if (e.key !== "Enter" || e.isComposing) return;
+    var r = rows.filter(function (x) { return !x.el.hidden; })[0];
+    if (input.value.trim() && r) { e.preventDefault(); r.a.focus({preventScroll: true}); r.el.scrollIntoView({block: "center"}); }
+  });
   chips.forEach(function (b) { b.addEventListener("click", function () { count("cheats"); chip(b.getAttribute("data-show")); look(); }); });
   // the arrow keys belong to the page: the finder takes them only on its own pad, or after "Use my keyboard's arrows"
   q(".ct-find .ct-pad").addEventListener("keydown", function (e) {
@@ -177,11 +183,12 @@
 
   // ---------- the Big view ----------
   var cur = null, from = null, code = q(".ctb-code"), talk = q(".ctb-say"), leaving = false, then = null, lock = null, turn = 0, run = null;
-  function drawing(a) {   // our own block arrow, pointing up, turned by its class
+  function drawing(a) {   // our own block arrow. Its direction is in the drawing, never in the stylesheet: a late or missing .css must not show a wrong code
     var ns = "http://www.w3.org/2000/svg", s = document.createElementNS(ns, "svg"), p = document.createElementNS(ns, "path");
     s.setAttribute("viewBox", "0 0 24 24");
     s.setAttribute("class", "ctb-" + {"↑": "u", "↓": "d", "←": "l", "→": "r"}[a]);
     p.setAttribute("d", "M12 1.5 22 12.5H16.2V22.5H7.8V12.5H2Z");
+    p.setAttribute("transform", "rotate(" + {"↑": 0, "→": 90, "↓": 180, "←": 270}[a] + " 12 12)");
     s.appendChild(p);
     return s;
   }

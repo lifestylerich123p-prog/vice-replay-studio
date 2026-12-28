@@ -81,6 +81,21 @@ const COPY = how => `Object.defineProperty(navigator,'clipboard',{configurable:t
       await p.click('[data-show=world]'); eq(await p.locator('.cheats:visible').getAttribute('data-g'), 'world', 'group');
     });
 
+  for (const [url, w] of [[EN, 'car'], [ES, 'carro']])
+    await check('search on a phone shows the cheats under the box, Enter goes to the first ' + url, {touch: true, height: 700}, async c => {
+      const p = await go(c, url), pad = p.locator('.ct-find'), top = l => l.evaluate(e => e.getBoundingClientRect().top);
+      await p.evaluate(() => document.querySelector('.ct-lab').scrollIntoView());
+      await p.fill('#ct-q', w);
+      eq(await pad.isVisible(), false, 'the pad steps aside for a word');
+      ok(await top(p.locator('.cheat:visible').first()) < 640, 'the first cheat found is on the screen: ' + await top(p.locator('.cheat:visible').first()));
+      const first = await p.locator('.cheat:visible').first().getAttribute('id');
+      await p.locator('#ct-q').press('Enter');
+      eq([await focus(p), await big(p)], [first + ' cheat-c', false], 'Enter');
+      await p.fill('#ct-q', 'zzz'); await p.locator('#ct-q').press('Enter'); eq(await p.evaluate(() => document.activeElement.id), 'ct-q', 'nothing found: stay in the box');
+      await p.fill('#ct-q', ''); eq(await pad.isVisible(), true, 'the pad is back');
+      await p.click('.ct-find [data-k="↑"]'); await p.fill('#ct-q', w); eq(await pad.isVisible(), true, 'arrows already entered stay in view');
+    });
+
   await check('save keeps the focus and other tabs, and survives a reload', {before: {[FAV]: '{"uuuu":1}'}}, async c => {
     const p = await go(c), two = await go(c, ES);
     await p.locator(STAR).focus();
@@ -163,6 +178,23 @@ const COPY = how => `Object.defineProperty(navigator,'clipboard',{configurable:t
     ok(await big(p), 'a reloaded tab comes back to the code');
     await p.click('.ctb-close'); await p.waitForFunction(() => !(history.state && history.state.cheat)); eq(p.url(), url, 'and still closes');
   });
+  const LIST = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'site', 'cheats.json'))).cheats;
+  for (const [l, u] of [['en', EN], ['es', ES]])
+    for (const css of [true, false])
+      await check(`big view draws every code as in cheats.json, ${l}${css ? '' : ', stylesheet missing'}`, {}, async c => {
+        if (!css) await c.route(/\/js\/vr-cheats\.css/, r => r.abort());
+        const p = await go(c, u), seen = {};
+        for (let i = 0; i < LIST.length; i++) {
+          const [name, code] = await p.evaluate(n => {   // where each arrow's tip really points on the screen
+            document.querySelectorAll('.cheat-c')[n].click();
+            return [document.querySelector('#ctb-n').textContent, [...document.querySelectorAll('.ctb-code path')].map(x => { const m = x.getScreenCTM(); return Math.abs(m.c) > Math.abs(m.d) ? (m.c > 0 ? '←' : '→') : m.d > 0 ? '↑' : '↓'; }).join('')];
+          }, i);
+          seen[name] = code;
+          await p.evaluate(() => document.querySelector('.ctb-close').click());
+          await p.waitForFunction(() => !(history.state && history.state.cheat));
+        }
+        LIST.forEach(x => eq(seen[x[l]], x.code, x[l]));
+      });
   await check('big view: screen lock comes back and has a plain fallback', {init: LOCK(true)}, async c => {
     const p = await go(c);
     await p.click(CODE); await p.waitForFunction(() => locks.length === 1);

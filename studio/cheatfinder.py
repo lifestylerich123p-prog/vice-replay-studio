@@ -68,7 +68,7 @@ T = {
            "bad": "Wrong arrow. Start again.", "done": "Done in {s} s.", "first": "That's your best so far.", "best": "Your best: {s} s.",
            "awake": "Your screen stays on while this is open.",
            "dark": "If your screen turns off, set a longer screen timeout in your device's settings."},
-    "es": {"h": "Buscador de trucos", "intro": "Toca un código y llena tu pantalla, para leerlo desde el sillón mientras lo marcas.",
+    "es": {"h": "Buscador de trucos", "intro": "Toca un código para verlo en toda la pantalla y leerlo desde el sillón mientras lo marcas.",
            "search": "Busca un truco por nombre", "ph": "dinero, carro, filtro", "show": "Mostrar", "all": "Todos", "fav": "Guardados",
            "groups": {"player": "Jugador", "combat": "Combate", "vehicles": "Vehículos", "world": "Hora y clima", "filters": "Filtros"},
            "pad": "Cruceta", "know": "¿Sabes las flechas pero no el nombre? Tócalas aquí.", "undo": "Deshacer", "clear": "Borrar",
@@ -82,12 +82,12 @@ T = {
            "noSave": "Este navegador no está guardando (¿ventana privada?). No se guardó nada.",
            "noRead": "No pudimos leer lo que este navegador tenía guardado, así que no lo tocamos.",
            "big": "Vista grande", "close": "Cerrar",
-           "how": "Fuera de misiones, presiona arriba en la cruceta para sacar el teléfono. Mantén L1 y presiona R1 (LB y RB en Xbox). No sueltes y marca:",
+           "how": "Fuera de misiones, presiona arriba en la cruceta para sacar el teléfono. Mantén L1 y presiona R1 (LB y RB en Xbox). Sin soltarlos, marca:",
            "copy": "Copiar código", "copied": "Copiado.", "noCopy": "Tu navegador no permitió copiar. Selecciónalo aquí: {code}",
            "practice": "Practicar", "stop": "Dejar de practicar", "ready": "Márcalo en esta cruceta. El reloj empieza con tu primera flecha.",
            "bad": "Flecha equivocada. Empieza otra vez.", "done": "Listo en {s} s.", "first": "Es tu mejor tiempo hasta ahora.", "best": "Tu mejor tiempo: {s} s.",
            "awake": "Tu pantalla queda encendida mientras esto esté abierto.",
-           "dark": "Si tu pantalla se apaga, dale más tiempo en los ajustes de tu dispositivo."},
+           "dark": "Si tu pantalla se apaga, aumenta el tiempo de espera en los ajustes de tu dispositivo."},
 }
 # what the script needs; the rest is only in the page
 JS_WORDS = ("one", "many", "start1", "start", "exact", "noArrows", "noWord", "noAll", "noFav", "kbOn", "kbOff", "save", "saved", "gone", "kept",

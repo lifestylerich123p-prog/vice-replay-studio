@@ -145,10 +145,10 @@ class InTheBrowser(unittest.TestCase):
         self.assertEqual({k: v for k, v in res.items() if v is not True}, {})
 
     def test_finding_and_saving(self):
-        self.run_part("^find|^search|^save|^nothing saved|^damaged|^storage|arrow keys|two languages|count my", 14)
+        self.run_part("^find|^search|^save|^nothing saved|^damaged|^storage|arrow keys|two languages|count my", 16)
 
     def test_big_view_copy_and_practice(self):
-        self.run_part("^big view|^copy|^practice|shak", 9)
+        self.run_part("^big view|^copy|^practice|shak", 13)
 
     def test_links_no_script_and_loading(self):
         self.run_part("^a link|JavaScript|^script missing|loading", 5)
