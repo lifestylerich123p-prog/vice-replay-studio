@@ -544,198 +544,8 @@ def watchmore(vid, lang="en"):
 # Dec 24, 2026: the full list is data (site/cheats.json). It was on hold Nov 30-Dec 24 because the codes had only been
 # cross-checked through search summaries; on Dec 24 every code was compared in GamesRadar, PowerPyx and Game8 read
 # directly (each is in at least two of the three). Guide-reported, not official, not tested by us: the page says so.
-CHEAT_GROUPS = [("player", "Player cheats", "Trucos de jugador"), ("combat", "Weapon and combat cheats", "Trucos de armas y combate"),
-                ("vehicles", "Vehicle cheats", "Trucos de vehículos"), ("world", "Time and weather cheats", "Trucos de hora y clima"),
-                ("filters", "Screen filter cheats", "Trucos de filtros de pantalla")]
-_ARROWS = {"en": {"↑": "Up", "↓": "Down", "←": "Left", "→": "Right"},
-           "es": {"↑": "Arriba", "↓": "Abajo", "←": "Izquierda", "→": "Derecha"}}
-
-
-def cheat_list():
-    return json.load(open(os.path.join(STUDIO, "site", "cheats.json")))["cheats"]
-
-
-# Dec 27, 2026 (owner: "make the app more modern ... tips and codes ... truly interactive"): an interactive finder on
-# top of the full list. Same verified data (site/cheats.json) and the same tips the page already prints (its quick
-# answers), nothing new is claimed. Tap or type the arrows to find a cheat, search, filter by group, save favourites
-# and practise a code against the clock. Favourites and best times stay in this browser (localStorage keys
-# vr-cheat-fav / vr-cheat-best), nothing is sent. Without JavaScript the full list below is the page, as before.
-CHEAT_TOOL_T = {
-    "en": {"h": "Cheat finder", "empty": "Your arrows appear here", "intro": "Tap the arrows (or use your keyboard's arrow keys) to find the cheat you're entering, or search by name.",
-           "pad": "D-pad", "up": "Up", "down": "Down", "left": "Left", "right": "Right", "back": "Undo last arrow",
-           "clear": "Clear", "search": "Search cheats: money, armor, car, weather...", "all": "All", "fav": "★ Saved",
-           "groups": {"player": "Player", "combat": "Combat", "vehicles": "Vehicles", "world": "Time & weather", "filters": "Filters"},
-           "n1": "1 cheat", "nn": "{n} cheats", "none": "No cheat starts with those arrows. Undo the last one or clear.",
-           "match": "That's it:", "save": "Save", "saved": "Saved", "copy": "Copy code", "copied": "Copied",
-           "practice": "Practice", "unlock": "Unlock", "tgt": "Enter this code on the pad:", "ok": "Correct!",
-           "bad": "Wrong arrow, start again", "done": "Done in {s} s", "best": "Your best: {s} s", "stop": "Stop practice",
-           "tip": "Tip", "next": "Next tip", "list": "Show the printable list", "hide": "Hide the printable list",
-           "note": "Codes from the guides we compared (not official, not tested by us). Saved cheats and best times stay on this device."},
-    "es": {"h": "Buscador de trucos", "empty": "Tus flechas aparecen aquí", "intro": "Toca las flechas (o usa las flechas del teclado) para encontrar el truco que estás marcando, o búscalo por nombre.",
-           "pad": "Cruceta", "up": "Arriba", "down": "Abajo", "left": "Izquierda", "right": "Derecha", "back": "Borrar la última flecha",
-           "clear": "Borrar todo", "search": "Busca trucos: dinero, armadura, auto, clima...", "all": "Todos", "fav": "★ Guardados",
-           "groups": {"player": "Jugador", "combat": "Combate", "vehicles": "Vehículos", "world": "Hora y clima", "filters": "Filtros"},
-           "n1": "1 truco", "nn": "{n} trucos", "none": "Ningún truco empieza con esas flechas. Borra la última o empieza de nuevo.",
-           "match": "Es este:", "save": "Guardar", "saved": "Guardado", "copy": "Copiar código", "copied": "Copiado",
-           "practice": "Practicar", "unlock": "Se desbloquea", "tgt": "Marca este código en la cruceta:", "ok": "¡Correcto!",
-           "bad": "Flecha equivocada, empieza otra vez", "done": "Listo en {s} s", "best": "Tu mejor tiempo: {s} s", "stop": "Dejar de practicar",
-           "tip": "Consejo", "next": "Otro consejo", "list": "Ver la lista para imprimir", "hide": "Ocultar la lista para imprimir",
-           "note": "Códigos de las guías que comparamos (no oficiales, no probados por nosotros). Tus trucos guardados y tiempos quedan en este dispositivo."},
-}
-
-CHEAT_TOOL_CSS = """<style id="ct-css">
-.ct{background:linear-gradient(160deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:18px;padding:18px;margin:18px 0 24px;box-shadow:0 10px 40px rgba(255,31,142,.08)}
-.ct h2{margin:0 0 4px}.ct .ct-intro{color:var(--muted);margin:0 0 14px;font-size:15px}
-.ct-top{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
-@media(max-width:620px){.ct-top{grid-template-columns:1fr;justify-items:center}}
-.ct-pad{display:grid;grid-template-columns:repeat(3,56px);grid-template-rows:repeat(3,56px);gap:6px}
-.ct-pad button{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:14px;font-size:24px;cursor:pointer;transition:transform .08s,background .15s,border-color .15s;touch-action:manipulation}
-.ct-pad button:hover{border-color:var(--cyan)}.ct-pad button:active,.ct-pad button.hit{transform:scale(.92);background:var(--cyan);color:var(--bg)}
-.ct-pad button:focus-visible,.ct button:focus-visible,.ct input:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
-.ct-pad .u{grid-area:1/2}.ct-pad .l{grid-area:2/1}.ct-pad .r{grid-area:2/3}.ct-pad .d{grid-area:3/2}.ct-pad .b{grid-area:2/2;font-size:16px}
-.ct-seq{min-height:44px;font-size:30px;letter-spacing:6px;color:var(--cyan);word-break:break-all;font-family:system-ui,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif}
-.ct-seq:empty::before{content:attr(data-empty);font-family:var(--body);font-size:15px;letter-spacing:0;color:var(--muted);line-height:44px}
-.ct-st{font-size:15px;color:var(--muted);min-height:24px}.ct-st b{color:var(--pink)}
-.ct-row{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}
-.ct input[type=search]{width:100%;min-height:46px;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);font:inherit}
-.ct-chip{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}
-.ct-chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#fff}
-.ct-small{border:1px solid var(--line);background:transparent;color:var(--fg);border-radius:10px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;min-height:36px}
-.ct-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin-top:10px;max-height:640px;overflow:auto;padding:2px}
-.ct-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:12px;transition:border-color .15s,box-shadow .15s}
-.ct-card.exact{border-color:var(--cyan);box-shadow:0 0 0 2px rgba(0,229,210,.35)}
-.ct-card b{display:block}.ct-card .w{color:var(--muted);font-size:14px}
-.ct-card .c{font-size:22px;letter-spacing:4px;color:var(--cyan);margin:4px 0;font-family:system-ui,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;word-break:break-all}
-.ct-card .c i{font-style:normal;color:var(--pink)}
-.ct-card .un{color:var(--muted);font-size:13px}.ct-card .act{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
-.ct-card .act button[aria-pressed=true]{color:var(--pink);border-color:var(--pink)}
-.ct-pr{display:none;margin-top:14px;padding:14px;border:1px dashed var(--cyan);border-radius:14px}.ct-pr.on{display:block}
-.ct-pr .t{font-size:28px;letter-spacing:6px;font-family:system-ui,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif}
-.ct-pr .t span{color:var(--muted)}.ct-pr .t span.ok{color:var(--cyan)}.ct-pr .t span.now{color:var(--fg);text-decoration:underline}
-.ct-pr.bad{animation:ctshake .35s}@keyframes ctshake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
-.ct-tip{display:flex;gap:10px;align-items:flex-start;margin-top:16px;padding:12px 14px;border-radius:14px;background:rgba(255,31,142,.08);border:1px solid rgba(255,31,142,.35)}
-.ct-tip p{margin:0;flex:1;font-size:15px}.ct-note{color:var(--muted);font-size:13px;margin:12px 0 0}
-.ct-hide .cheats,.ct-hide .cheat-h{display:none}
-@media(prefers-reduced-motion:reduce){.ct *{transition:none!important;animation:none!important}}
-</style>"""
-
-CHEAT_TOOL_JS = r"""<script>(function(){var R=document.getElementById("ct");if(!R)return;
-var D=JSON.parse(document.getElementById("ct-data").textContent),T=D.t,C=D.cheats,TIPS=D.tips,W=D.words;
-var $=function(s){return R.querySelector(s)},seq="",grp="all",q="",fav={},best={},prac=null,ti=0;
-function ld(k){try{return JSON.parse(localStorage.getItem(k)||"{}")}catch(e){return{}}}
-function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-fav=ld("vr-cheat-fav");best=ld("vr-cheat-best");
-function say(c){return c.split("").map(function(x){return W[x]}).join(", ")}
-function esc(s){return String(s).replace(/[&<>"]/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[m]})}
-var list=$(".ct-list"),st=$(".ct-st"),sq=$(".ct-seq");
-function render(){var n=0,ex=null,out=[],ql=q.toLowerCase();
-C.forEach(function(c){if(grp==="fav"?!fav[c.id]:(grp!=="all"&&c.group!==grp))return;
-if(ql&&(c.name+" "+c.alt+" "+c.what).toLowerCase().indexOf(ql)<0)return;
-if(seq&&c.code.indexOf(seq)!==0)return;n++;if(seq&&c.code===seq)ex=c;
-var code=seq?'<i>'+esc(c.code.slice(0,seq.length))+'</i>'+esc(c.code.slice(seq.length)):esc(c.code);
-out.push('<div class="ct-card'+(seq&&c.code===seq?' exact':'')+'" data-id="'+c.id+'"><b>'+esc(c.name)+'</b>'+(c.what?'<span class="w">'+esc(c.what)+'</span>':'')+
-'<div class="c" role="img" aria-label="'+esc(say(c.code))+'">'+code+'</div><div class="un">'+esc(T.unlock)+': '+esc(c.unlock)+'</div>'+
-'<div class="act"><button type="button" class="ct-small" data-a="fav" aria-pressed="'+(fav[c.id]?"true":"false")+'">'+(fav[c.id]?"★ "+T.saved:"☆ "+T.save)+'</button>'+
-'<button type="button" class="ct-small" data-a="copy">'+esc(T.copy)+'</button><button type="button" class="ct-small" data-a="prac">'+esc(T.practice)+'</button></div></div>')});
-list.innerHTML=out.join("");
-st.innerHTML=ex?esc(T.match)+' <b>'+esc(ex.name)+'</b>':(n?esc(n===1?T.n1:T.nn.replace("{n}",n)):esc(T.none));
-sq.textContent=seq;sq.setAttribute("aria-label",seq?say(seq):"")}
-function press(a){var b=R.querySelector('.ct-pad [data-k="'+a+'"]');if(b){b.classList.add("hit");setTimeout(function(){b.classList.remove("hit")},120)}
-if(prac){practice(a);return}seq+=a;render()}
-function practice(a){var p=$(".ct-pr"),t=prac.c.code;if(!prac.t0)prac.t0=Date.now();
-if(t.charAt(prac.i)===a){prac.i++;if(prac.i===t.length){var s=((Date.now()-prac.t0)/1000).toFixed(1);
-if(best[prac.c.id]===undefined||+s<best[prac.c.id]){best[prac.c.id]=+s;sv("vr-cheat-best",best)}
-$(".ct-pr .m").textContent=T.done.replace("{s}",s)+" · "+T.best.replace("{s}",best[prac.c.id]);prac.i=0;prac.t0=0}
-else $(".ct-pr .m").textContent=T.ok}else{prac.i=0;prac.t0=0;$(".ct-pr .m").textContent=T.bad;p.classList.remove("bad");void p.offsetWidth;p.classList.add("bad")}
-drawT()}
-function drawT(){var t=prac.c.code,h="";for(var i=0;i<t.length;i++)h+='<span class="'+(i<prac.i?"ok":(i===prac.i?"now":""))+'">'+esc(t[i])+'</span>';$(".ct-pr .t").innerHTML=h}
-function startP(c){prac={c:c,i:0,t0:0};var p=$(".ct-pr");p.classList.add("on");$(".ct-pr .n").textContent=c.name;
-$(".ct-pr .t").setAttribute("aria-label",say(c.code));$(".ct-pr .m").textContent=best[c.id]!==undefined?T.best.replace("{s}",best[c.id]):"";drawT();
-R.querySelector('.ct-pad [data-k="↑"]').focus();p.scrollIntoView({block:"nearest"})}
-function stopP(){prac=null;$(".ct-pr").classList.remove("on")}
-R.querySelectorAll(".ct-pad [data-k]").forEach(function(b){b.addEventListener("click",function(){press(b.getAttribute("data-k"))})});
-$(".ct-pad .b").addEventListener("click",function(){if(prac){prac.i=0;prac.t0=0;drawT();return}seq=seq.slice(0,-1);render()});
-$(".ct-clear").addEventListener("click",function(){seq="";if(prac)stopP();render()});
-var K={ArrowUp:"↑",ArrowDown:"↓",ArrowLeft:"←",ArrowRight:"→"};
-R.addEventListener("keydown",function(e){if(e.target.tagName==="INPUT")return;if(K[e.key]){e.preventDefault();press(K[e.key])}
-else if(e.key==="Backspace"){e.preventDefault();$(".ct-pad .b").click()}else if(e.key==="Escape"){seq="";stopP();render()}});
-$(".ct input").addEventListener("input",function(){q=this.value.trim();render()});
-R.querySelectorAll(".ct-chip").forEach(function(b){b.addEventListener("click",function(){grp=b.getAttribute("data-g");
-R.querySelectorAll(".ct-chip").forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});render()})});
-list.addEventListener("click",function(e){var b=e.target.closest("button[data-a]");if(!b)return;var id=b.closest(".ct-card").getAttribute("data-id"),c=C.filter(function(x){return x.id===id})[0],a=b.getAttribute("data-a");
-if(a==="fav"){if(fav[id])delete fav[id];else fav[id]=1;sv("vr-cheat-fav",fav);render()}
-else if(a==="copy"){var txt=c.name+": "+c.code+" ("+say(c.code)+")";var ok=function(){b.textContent=T.copied;setTimeout(function(){b.textContent=T.copy},1400)};
-if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(ok,function(){});else ok()}
-else if(a==="prac")startP(c)});
-$(".ct-stop").addEventListener("click",stopP);
-var tp=$(".ct-tip p");function tip(){if(!TIPS.length){$(".ct-tip").hidden=true;return}tp.innerHTML="<b>"+esc(TIPS[ti][0])+"</b> "+esc(TIPS[ti][1]);ti=(ti+1)%TIPS.length}
-$(".ct-next").addEventListener("click",tip);ti=new Date().getDate()%Math.max(TIPS.length,1);tip();
-var lb=$(".ct-listbtn"),art=R.parentNode;art.classList.add("ct-hide");lb.hidden=false;
-lb.addEventListener("click",function(){var h=art.classList.toggle("ct-hide");lb.textContent=h?T.list:T.hide;lb.setAttribute("aria-expanded",h?"false":"true")});
-R.hidden=false;render()})();</script>"""
-
-
-def cheat_tool(lang="en"):
-    """The interactive finder (hidden until its script runs, so no-JS visitors and crawlers get the plain list)."""
-    L = "es" if lang == "es" else "en"
-    t = CHEAT_TOOL_T[L]
-    rows = []
-    for i, c in enumerate(cheat_list()):
-        rows.append({"id": f"c{i}", "group": c["group"], "code": c["code"], "name": c[L],
-                     "alt": c["en"] if L == "es" else "", "what": c[f"what_{L}"], "unlock": c[f"unlock_{L}"]})
-    if L == "es":
-        try:
-            tips = json.load(open(os.path.join(STUDIO, "site", "guides", "trucos-gta-6.json"))).get("faq") or []
-        except (OSError, ValueError):
-            tips = []
-    else:
-        tips = globals().get("FAQS", {}).get("gta-6-cheats", [])
-    data = {"t": {k: v for k, v in t.items() if k != "groups"}, "cheats": rows, "tips": [list(x) for x in tips], "words": _ARROWS[L]}
-    blob = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
-    chips = (f'<button type="button" class="ct-chip" data-g="all" aria-pressed="true">{t["all"]}</button>'
-             + "".join(f'<button type="button" class="ct-chip" data-g="{k}" aria-pressed="false">{html.escape(v)}</button>' for k, v in t["groups"].items())
-             + f'<button type="button" class="ct-chip" data-g="fav" aria-pressed="false">{t["fav"]}</button>')
-    pad = (f'<div class="ct-pad" role="group" aria-label="{t["pad"]}">'
-           f'<button type="button" class="u" data-k="↑" aria-label="{t["up"]}">↑</button>'
-           f'<button type="button" class="l" data-k="←" aria-label="{t["left"]}">←</button>'
-           f'<button type="button" class="b" aria-label="{t["back"]}">⌫</button>'
-           f'<button type="button" class="r" data-k="→" aria-label="{t["right"]}">→</button>'
-           f'<button type="button" class="d" data-k="↓" aria-label="{t["down"]}">↓</button></div>')
-    return (CHEAT_TOOL_CSS + f'<section class="ct" id="ct" hidden aria-labelledby="ct-h"><h2 id="ct-h">{t["h"]}</h2>'
-            f'<p class="ct-intro">{t["intro"]}</p><div class="ct-top">{pad}<div>'
-            f'<div class="ct-seq" aria-live="polite" data-empty="{html.escape(t["empty"])}"></div>'
-            f'<div class="ct-st" aria-live="polite"></div><button type="button" class="ct-small ct-clear">{t["clear"]}</button></div></div>'
-            f'<div class="ct-pr" aria-live="polite"><div>{t["tgt"]} <b class="n"></b></div><div class="t" role="img"></div>'
-            f'<div class="m"></div><button type="button" class="ct-small ct-stop">{t["stop"]}</button></div>'
-            f'<div class="ct-row"><input type="search" placeholder="{html.escape(t["search"])}" aria-label="{html.escape(t["search"])}" autocomplete="off"></div>'
-            f'<div class="ct-row" role="group">{chips}</div><div class="ct-list" aria-live="polite"></div>'
-            f'<div class="ct-tip"><span aria-hidden="true">💡</span><p></p><button type="button" class="ct-small ct-next">{t["next"]}</button></div>'
-            f'<p class="ct-note">{t["note"]}</p><button type="button" class="ct-small ct-listbtn" hidden aria-expanded="false">{t["list"]}</button>'
-            f'<script type="application/json" id="ct-data">{blob}</script></section>' + CHEAT_TOOL_JS)
-
-
-def cheat_table(lang="en"):
-    """Every cheat, grouped: name, what it does, the D-pad code (arrows read out as words by screen readers), unlock."""
-    es = lang == "es"
-    L = "es" if es else "en"
-    unlock = "Se desbloquea" if es else "Unlock"
-    code = ("font-family:system-ui,-apple-system,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;color:var(--cyan);"
-            "font-size:22px;letter-spacing:5px;line-height:1.3;margin:3px 0;word-break:break-word")
-    out = [cheat_tool(L)]
-    for key, en_h, es_h in CHEAT_GROUPS:
-        rows = [c for c in cheat_list() if c["group"] == key]
-        out.append(f'<h2 class="cheat-h">{es_h if es else en_h}</h2><div class="box cheats" style="padding:4px 16px">')
-        for i, c in enumerate(rows):
-            say = ", ".join(_ARROWS[L][x] for x in c["code"])
-            what = c[f"what_{L}"]
-            if es and c["es"] != c["en"]:   # the guides (and an English menu) use the English name
-                what = c["en"] + (": " + what if what else "")
-            out.append(f'<div style="padding:12px 0{";border-top:1px solid var(--line)" if i else ""}"><b>{html.escape(c[L])}</b>'
-                       + (f' <span style="color:var(--muted)">· {html.escape(what)}</span>' if what else "")
-                       + f'<div role="img" aria-label="{say}" style="{code}">{c["code"]}</div>'
-                       f'<div style="color:var(--muted);font-size:15px">{unlock}: {html.escape(c[f"unlock_{L}"])}</div></div>')
-        out.append("</div>")
-    return "".join(out)
+# Dec 27: the list and the finder above it live in studio/cheatfinder.py (installed near the end, like the "Found it?" block).
+from studio import cheatfinder as _cheats
 
 GUIDES = []
 ANSWERS = {"en": [], "es": []}  # Dec 6 companion #6: (slug, path, title, updated, faq) of every guide with quick answers
@@ -1328,7 +1138,7 @@ guide("gta-6-cheats", "GTA 6 Cheats: All 61 Codes for PS5 and Xbox",
 <div class="box"><h3>How to enter a cheat</h3><ol class="list" style="margin:0"><li>Finish the story, then open <b>Progress &gt; Cheats</b> in the menu to see which cheats you've unlocked.</li><li>In free roam, press <b>Up</b> on the D-pad to take out your phone and stay on its home screen.</li><li>Hold <b>L1</b> and press <b>R1</b> (on Xbox, hold <b>LB</b> and press <b>RB</b>). Keep holding both.</li><li>Enter the arrows on the <b>D-pad</b>.</li></ol></div>
 <h2>What cheats turn off</h2>
 <ul class="list"><li><b>No saving and no trophies or achievements</b> until you quit the game, even if you switch the cheat off (xboxplay, GTABase).</li><li><b>To go back to normal:</b> close the game, start it again and load a save from before the cheat. Anything you did after the cheat is lost (VICE, GTABase).</li><li>Some cheats can't run together, like Attack force and Unlimited Focus (GTABase).</li></ul>
-{cheat_table("en")}
+{_cheats.table("en")}
 <h2>Is there a money cheat?</h2>
 <p>Yes, one: <b>$250,000</b>, once the story is done. You can't save after using it, so the cash doesn't stay in your save (VICE). Want money that stays? See <a href="/guides/gta-6-make-money/">how to make money in GTA 6</a>. Any site offering a "money generator", or asking for your PlayStation or Xbox login, is a scam.</p>
 <h2>How we checked this list</h2>
@@ -1811,7 +1621,7 @@ for g in _JSON:
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
-                    .replace("<!--CHEATS-->", cheat_table(g.get("lang", "en")) if "<!--CHEATS-->" in b else "")
+                    .replace("<!--CHEATS-->", _cheats.table(g.get("lang", "en")) if "<!--CHEATS-->" in b else "")
                      for h, b in g.get("sections", []))
     body += f'<div class="note">{g["note"]}</div>' if g.get("note") else ""
     body += gearbox(items, "Enlaces (Amazon EE. UU.):" if es else "Getting GTA 6 or making room for it? Links go to current listings:") if items else ""
@@ -1915,6 +1725,7 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
      + '<div class="box"><h3>Empieza aquí</h3><ul class="list" style="margin:0"><li><a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a>: los lugares marcados en el mapa oficial de Rockstar, con filtros y búsqueda.</li>'
        '<li><a href="/es/progreso/">Tu progreso</a>: marca lo que ya encontraste; se guarda en tu navegador, sin cuenta, con copia de seguridad.</li>'
        '<li><a href="/es/guias/mapa-gta-6/?layer=shops">Tiendas en el mapa</a>: ropa, zapatos, máscaras, tatuajes y salón.</li>'
+       + ('<li><a href="/es/guias/trucos-gta-6/">Trucos de GTA 6</a>: toca un código y llena tu pantalla, para leerlo desde el sillón.</li>' if _cheats.enabled() else "") +
        '<li><a href="/es/respuestas/">Respuestas rápidas</a>: dónde está, cómo se hace y qué consola, con fuentes.</li></ul></div>'
      + f'<h2 class="cat">Lo más buscado</h2><div class="cards">{_es_pop}</div>'
      + f'<p><a href="/es/guias/">Ver todas las guías en español ({len(GUIDES_ES)}) →</a></p>' + VS_CSS + VS_JS, lang="es")
@@ -2025,7 +1836,7 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>All 61 codes: money, armor, ammo, cars and filters</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>{_cheats.LINKS_NOTE[_cheats.enabled()]}</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/">GTA 6 guides<small>Unlock times, storage, the map</small><span aria-hidden="true">→</span></a>
 {_help.link_item("en")}
 {_help.link_item("es")}
@@ -2071,9 +1882,10 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map, progress tracker, searches, gift finder, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search or the gift finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map, progress tracker, searches, gift and cheat finders, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search, the gift finder or the cheat finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them. If you tap Later on the notice about a new version, a short note keeps it quiet until you close the tab.</li>
+<li><b>Cheat finder:</b> the cheats you save and your best practice times are saved only in this browser, on your device. They are never sent to us, and neither is which cheat you looked at. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
 <li><b>Affiliate links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
 <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon's privacy notice</a>, and we may earn a commission. Razer links, when shown, open through the Impact affiliate network before Razer's store; Impact and Razer may use cookies under their own privacy policies, and we may earn a commission.</li>
@@ -2102,9 +1914,10 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscador de regalos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas o el buscador de regalos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscadores de regalos y de trucos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas, el buscador de regalos o el de trucos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan. Si tocas Después en el aviso de versión nueva, una nota corta evita que vuelva a salir hasta que cierres la pestaña.</li>
+<li><b>Buscador de trucos:</b> los trucos que guardas y tus mejores tiempos de práctica se guardan solo en este navegador, en tu dispositivo. Nunca se nos envían, ni tampoco qué truco viste. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
 <li><b>Enlaces de afiliado:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión. Los enlaces de Razer, cuando aparecen, pasan por la red de afiliados Impact antes de abrir la tienda de Razer; Impact y Razer pueden usar cookies según sus propias políticas de privacidad, y podemos ganar una comisión.</li>
 <li><b>Videos de YouTube incrustados:</b> los sirve YouTube según la política de privacidad de Google.</li></ul>
@@ -3511,6 +3324,7 @@ def security_txt(today=None):
 
 from studio import guidenext as _next  # Dec 27 (owner: interactive features): "Found it? Next one", after dates and fingerprints
 print("found it bar on", _next.install(SITE, pin_meta), "guides")
+print("cheat finder on", _cheats.install(SITE), "pages")
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")
