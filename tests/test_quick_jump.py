@@ -184,10 +184,10 @@ class InTheBrowser(unittest.TestCase):
         self.run_part("^open|^same|^keys|^arrows", 8)
 
     def test_history_map_offline_and_no_script(self):
-        self.run_part("^Back|^Escape|^a map|^nothing|^an answer|^the list|^offline|^without|^the page", 9)
+        self.run_part("^Back|^Escape|^a map|^nothing|^an answer|^the list|^offline|^without|^the page", 10)
 
     def test_sizes(self):
-        self.run_part("^sizes", 5)
+        self.run_part("^sizes", 6)
 
 
 if __name__ == "__main__":

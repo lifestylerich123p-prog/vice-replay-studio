@@ -37,7 +37,7 @@ W = {
            "else": [{"u": mapv2.MAP_URL["en"], "t": "The map and its own search"},
                     {"u": "/guides/", "t": "All guides"}]},
     "es": {"word": "Buscar", "name": "Buscar en Vice Replay", "ph": "¿A dónde vas?", "close": "Cerrar", "keys": "Buscar (tecla /)",
-           "guide": "Guías", "map": "En el mapa", "vehicle": "Vehículos", "answer": "Respuestas rápidas", "upd": "actualizado",
+           "guide": "Guías", "map": "En el mapa", "vehicle": "Vehículos", "answer": "Respuestas rápidas", "upd": "actualizado el",
            "wait": "Cargando la lista…", "one": "1 resultado", "many": "{n} resultados", "top": "Los {n} mejores resultados",
            "none": "No hay nada aquí para “{q}”. Prueba con menos palabras o mira en:",
            "off": "No tienes conexión y la búsqueda todavía no está guardada en este dispositivo. Las páginas que ya abriste siguen funcionando.",
@@ -60,13 +60,13 @@ PLAIN_CHEATS = {"Cheat finder": ("Cheat codes", "The full list"), "Buscador de t
 # In the menu's first row next to the name on phones; an icon between the name and the links where everything is one row
 # (584-959 px, the links move 7 px closer to make its room); beside the 720 px column on wider screens, so nothing that
 # was there moves. It never adds height: it takes the row's 39.6 px and its tap area reaches 44.
-CSS = (".vrj{position:relative;display:inline-flex;align-items:center;gap:7px;height:36px;margin:1px 0 1px auto;padding:0 13px 0 11px;border:1px solid #5b4b70;"
+CSS = (".vrj{position:relative;box-sizing:border-box;display:inline-flex;align-items:center;gap:7px;height:36px;margin:1px 0 1px auto;padding:0 13px 0 11px;border:1px solid #5b4b70;"
        "border-radius:18px;color:#f4eefc;font:700 14px/1 var(--body);text-decoration:none;white-space:nowrap}.vrj::after{content:\"\";position:absolute;inset:-5px}"
        ".vrj svg{flex:none;width:17px;height:17px;fill:none;stroke:#00e5d2;stroke-width:2.4;stroke-linecap:round}.vrj:hover{border-color:#ff1f8e}"
        ".vrj:focus-visible{outline:2px solid #00e5d2;outline-offset:2px}main:has(>.vrj-g){position:relative}.vrj-g{position:absolute;top:26px;right:max(16px,env(safe-area-inset-right,0px))}"
        "@media(min-width:584px) and (max-width:959px){nav .menu{gap:2px 9px}nav .vrj{width:36px;padding:0;margin-inline:auto -8px;justify-content:center;border-color:transparent}"
        "nav .vrj span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}"
-       "@media(min-width:960px){nav:has(>.vrj){position:relative}nav .vrj{position:absolute;left:100%;top:1px;margin:0 0 0 14px}}")
+       "@media(min-width:960px){nav{position:relative}nav .vrj{position:absolute;left:100%;top:1px;margin:0 0 0 14px}}")
 
 
 def enabled(config=None):

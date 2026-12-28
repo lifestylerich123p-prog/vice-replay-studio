@@ -38,7 +38,7 @@
     found.forEach(function (x) {
       var it = x.it, k = it.k === "place" || it.k === "spot" ? "map" : it.k;
       if (!by[k]) { by[k] = []; order.push(k); }
-      by[k].push({u: it.u, t: it.t, a: it.a && cut(it.a), m: it.c + (it.d ? ", " + T.upd + " " + it.d : ""), ans: !!it.a});
+      by[k].push({u: it.u, t: it.t, a: it.a && cut(it.a), m: [it.c !== T[k] && it.c, it.d && T.upd + " " + it.d].filter(Boolean).join(", "), ans: !!it.a});
     });
     list.textContent = "";
     list.scrollTop = 0;
@@ -72,6 +72,7 @@
     if (a.hasAttribute("data-ans")) try { sessionStorage.setItem("vr-ans", "1"); } catch (e) { /* private window */ }
     away = true;
     dlg.close();
+    history.replaceState(null, "");   // the page we are on already: it loads again, without the box
     location.replace(url);
     if (here) dispatchEvent(new Event("hashchange"));   // the same map spot again: the map opens it again
   }

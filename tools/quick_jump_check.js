@@ -156,6 +156,11 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     await p.click('.vrj'); await type(p, 'giant crab'); await p.locator('.leaflet-popup-close-button').evaluate(b => b.click()); await p.waitForTimeout(400);
     await p.locator(`.vrj-list a[href^="${MAP}#"]`).first().click(); await p.locator('.leaflet-popup').waitFor();   // the same spot again
   });
+  await check('the page we are on already: it opens without the box', {}, async c => {
+    const p = await go(c, '/about/'); await p.goto(BASE + '/progress/'); await p.click('.vrj'); await p.waitForTimeout(150);
+    await p.evaluate(() => { window.old = 1; }); await p.click('.vrj-list a[href="/progress/"]'); await p.waitForFunction(() => !window.old && document.readyState === 'complete');
+    await p.waitForTimeout(200); eq([await shown(p), await here(p), await p.evaluate(() => history.state)], [false, '/progress/', null], 'box closed');
+  });
   await check('nothing found: said, with the map and the guides', {}, async c => {
     const p = await go(c, ES); await p.click('.vrj'); await type(p, '<b>zzzz');
     ok((await say(p)).includes('“<b>zzzz”'), await say(p));
@@ -220,6 +225,23 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
       eq([await p.getAttribute('.vrj', 'title'), await p.getAttribute('.vrj', 'aria-keyshortcuts'), await p.locator('.vrj-tip').isVisible()], [null, null, false], 'no keyboard talk on a phone');
       await p.tap('.vrj-list a'); await p.waitForTimeout(300); ok(await here(p) !== url, 'a tap opens it');
     });
+  await check('sizes: sideways, above a tablet keyboard, and the same look on pages with their own style', {}, async c => {
+    const look = p => p.evaluate(() => { const g = s => { const e = document.querySelector(s), c = getComputedStyle(e), r = e.getBoundingClientRect(); return [c.textTransform, c.letterSpacing, Math.round(r.height)]; };
+      return JSON.stringify([g('.vrj-list h2'), g('.vrj-list li:last-child'), g('.vrj-list ul')]); });
+    let want;
+    for (const url of [EN, '/gear/', '/']) {
+      const p = await go(c, url); await p.evaluate(() => document.fonts.ready); await p.keyboard.press('/'); await type(p, 'garage');
+      if (!want) want = await look(p); else eq(await look(p), want, url);
+    }
+    const p = await go(c, EN); await p.click('.vrj'); await type(p, 'garage');
+    const box = () => p.evaluate(() => { const r = document.querySelector('.vrj-d').getBoundingClientRect(); return [Math.round(r.top), r.bottom]; });
+    await p.setViewportSize({width: 800, height: 304}); await p.waitForTimeout(100);
+    let b = await box(); ok(b[0] === 0 && b[1] <= 304, 'sideways ' + b); ok(await p.evaluate(() => document.querySelector('.vrj-list').clientHeight) > 190, 'room for the list sideways');
+    await p.setViewportSize({width: 768, height: 1024}); await p.waitForTimeout(100);
+    await p.evaluate(() => document.querySelector('.vrj-d').style.setProperty('--vrj-h', '560px'));   // what is left above the keyboard
+    b = await box(); ok(b[1] <= 560, 'above the keyboard ' + b);
+    await type(p, 'x'.repeat(300)); ok(await p.evaluate(() => { const e = document.querySelector('.vrj-say'); return e.scrollWidth <= e.clientWidth; }), 'a very long word wraps');
+  });
   await browser.close(); server.close();
   console.log(JSON.stringify(out));
 })().catch(e => { console.error(e.message); process.exit(3); });
