@@ -28,7 +28,8 @@ the owner directly except the urgent cases named below. A job that fails twice: 
 
 ## slot-check [footage]  (six fixed runs a day since Dec 28, owner: "run on leess credits but but work even better than now")
 One command, nothing else: `python -m studio.slotcheck --by worker` (12:40 PM run: add `--footage`, it does the daily intake
-too), as a background command with timeout 3600000 (normally under 2 minutes; about 12 when the tests must run again). It pulls, finds every Short whose slot passed 8 minutes to 30 hours ago and that isn't confirmed public or has no first
+too), one foreground call with timeout 600000 (normally under 2 minutes). Cut off by that limit = the tests had to run again: run the
+same command once more in the background (timeout 3600000); it finishes and pushes what is left. It pulls, finds every Short whose slot passed 8 minutes to 30 hours ago and that isn't confirmed public or has no first
 comment yet, runs studio.wakeup for each, reads the views once, writes the ops-alerts line, commits and releases.
 - "nothing due", or exit 0: stop. Reply with the printed lines only.
 - "REFUSED" or "release stopped": run it once more; the same answer again = one ops-alerts line for the main chat, stop.
