@@ -26,6 +26,15 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-28 | gta6-y-hotel-where | Short | GTA 6 Y Hotel location: yes, you can walk in | - |
+| 2026-12-28 | gta6-skyline-gtr-where | Short | GTA 6 GT-R location: locked in a Capri container | - |
+| 2026-12-28 | gta6-push-a-car-how | Short | How to push a car in GTA 6 when you're out of gas | - |
+| 2026-12-28 | gta6-hyde-island-where | Short | GTA 6 Hyde Island location: save before you go | - |
+| 2026-12-28 | gta6-how-many-chapters | Short | How many chapters in GTA 6? No spoilers | - |
+| 2026-12-28 | gta6-escape-cops-hide-how | Short | How to hide from cops in GTA 6: duck in your car | - |
+| 2026-12-28 | gta6-driving-settings-how | Short | GTA 6 driving settings: see more of the road | - |
+| 2026-12-28 | gta6-dog-island-where | Short | GTA 6 Dog Island location: a dog takes you there | - |
+| 2026-12-28 | gta6-bank-limit-how | Short | GTA 6 bank limit: how to raise it to $2 million | - |
 | 2026-12-27 | ps5-stand-hidden-screw | Short | PS5 stand screw: the first model hides it in the base | - |
 | 2026-12-27 | ps5-front-usb-slow | Short | PS5 front USB ports: one is slower | - |
 | 2026-12-27 | ps5-controller-white-lights | Short | PS5 controller white lights: what they mean | - |
@@ -371,39 +380,41 @@ Read this first instead of searching the repo.
 ## Channel uploads (from the last learn run)
 | YouTube id | Title | Views |
 |---|---|---|
-| qrNRyig7sZg | What is the tiny hole on your PS5 controller? 🎮 | 752 |
-| Eb1Lf1h6ml8 | How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6 | 967 |
-| JLoGycc8gUY | GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 #Shorts | 948 |
-| HWi6oB8luSw | How to unlock new hairstyles in GTA 6 💇 #GTA6 | 1095 |
-| aYBokm3TIYE | LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 10182 |
+| 7QHToyG-LBI | GTA 6 Christmas house location 🎄 (3 finds) | 1024 |
+| qrNRyig7sZg | What is the tiny hole on your PS5 controller? 🎮 | 857 |
+| Eb1Lf1h6ml8 | How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6 | 1017 |
+| JLoGycc8gUY | GTA 6 gyms: one is free, the cheapest is $250 💪 #GTA6 #Shorts | 951 |
+| HWi6oB8luSw | How to unlock new hairstyles in GTA 6 💇 #GTA6 | 1099 |
+| aYBokm3TIYE | LACY found a shoe store in GTA 6 👟😭 #LACY #GTA6 #Shorts | 10183 |
 | Av7I7s4uOlk | GTA 6 Ocelot Jugular location: the Belville garage #GTA6 #Shorts | 1032 |
-| VIto2W-Xepc | GTA 6 safe codes: where to find them 🔐 #GTA6 #Shorts | 91 |
+| 0ZY26nA439I | How to transfer GTA 6 to a new PS5 (save included) 🎮 | 8 |
+| VIto2W-Xepc | GTA 6 safe codes: where to find them 🔐 #GTA6 #Shorts | 123 |
 | awOx3dEkSpQ | GTA 6 Pegassi Toros location: 3 spots (one is gold) #GTA6 #Shorts | 481 |
 | zSjPq5V0zuA | Where to Find a Helicopter Early in GTA 6 #GTA6 #Shorts | 941 |
-| VFz0YZBT7gg | GTA 6 legendary animals: black bear location 🐻 #GTA6 #Shorts | 2142 |
+| VFz0YZBT7gg | GTA 6 legendary animals: black bear location 🐻 #GTA6 #Shorts | 2153 |
 | oYqPC06109w | Lacy's INSANE GTA 6 Marathon Plan 💀🔥 #lacy | 5333 |
 | Vdiky02PsqY | How to install an SSD in PS5 for GTA 6 🔧 | 802 |
 | ntwA5pjSZwg | GTA 6 secrets: Paul Walker's car + 3 more 🚗 #GTA6 #Shorts | 555 |
-| yIIm8_Cu-Uw | GTA 6 secret radio stations: all 5 poster locations #GTA6 #Shorts | 232 |
 | txzA3kZageg | GTA 6 Vice City portal: where to find it 🌀 #GTA6 #Shorts | 1214 |
-| jFMmXKz9piE | GTA 6 scuba gear: where to get it #GTA6 #Shorts | 412 |
+| yIIm8_Cu-Uw | GTA 6 secret radio stations: all 5 poster locations #GTA6 #Shorts | 234 |
 | AraCKANiXk0 | GTA 6 map size: how big Leonida really is 🗺️ #GTA6 #Shorts | 1127 |
+| jFMmXKz9piE | GTA 6 scuba gear: where to get it #GTA6 #Shorts | 412 |
 | nNZJRpb-oes | GTA 6 Silent Hill easter egg + safe code 🌫️ #GTA6 #Shorts | 1146 |
 | NtvmrXs00o8 | GTA 6 map quiz: name these 3 places 🗺️ #GTA6 #Shorts | 708 |
 | 3ZnShxwD4vQ | GTA 6 Ultimate Edition cars: where to get them 🚗 #GTA6 #Shorts | 1365 |
-| UeajED2G6kU | GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts | 90 |
+| KMB747OGgkQ | GTA 6 Vapid Stanier location: the Vintage Pack '55 🚗 #GTA6 #Shorts | 929 |
+| WvHbn0jE1Ms | GTA 6 barber shop location: the closest one 💈 #GTA6 #Shorts | 1557 |
+| UeajED2G6kU | GTA 6 Moses' Sultan: how to get it free 🚗 #GTA6 #Shorts | 91 |
 | ujCG1HU2UN0 | How to get the Snap Gun in GTA 6 #GTA6 #Shorts | 475 |
-| KMB747OGgkQ | GTA 6 Vapid Stanier location: the Vintage Pack '55 🚗 #GTA6 #Shorts | 928 |
-| S_R8CQMxDLw | How to save a GTA 6 clip on PS5 after it happened 🎬 | 233 |
 | 8oPQBaq1BQQ | GTA 6: can you buy houses? Here's what you can own 🏠 #GTA6 #Shorts | 653 |
-| WvHbn0jE1Ms | GTA 6 barber shop location: the closest one 💈 #GTA6 #Shorts | 1523 |
-| CGAd-LB82d4 | GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1614 |
-| yqlYG-kIQgI | Don't buy the wrong SSD for PS5 #GTA6 #Shorts | 985 |
+| CGAd-LB82d4 | GTA 6 shoe store: where to buy shoes 👟 #GTA6 #Shorts | 1623 |
+| S_R8CQMxDLw | How to save a GTA 6 clip on PS5 after it happened 🎬 | 234 |
 | ty0KP7MLaKU | LACY tried to pet a GTA 6 alligator 🐊😭 #LACY #GTA6 #Shorts | 1865 |
+| yqlYG-kIQgI | Don't buy the wrong SSD for PS5 #GTA6 #Shorts | 985 |
 | 5FjdsEt3kjg | GTA 6 on phone: play it with Remote Play 📱 #GTA6 | 1032 |
+| AkMYmj5c4oo | GTA 6 ghost ship easter egg location 👻 #GTA6 #Shorts | 492 |
 | yBc7KGUJWsc | GTA 6 Backrooms location: here it is 🚪 #GTA6 #Shorts | 1155 |
 | 8S8uTKjHBv8 | How to take GTA 6 screenshots on PS5 📸 | 140 |
-| AkMYmj5c4oo | GTA 6 ghost ship easter egg location 👻 #GTA6 #Shorts | 492 |
 | b4pWGuZNPJY | GTA 6 already made $1.65 BILLION #GTA6 #Shorts | 1380 |
 | DG_MpuSMDV8 | GTA 6 is already OUT in New Zealand (the catch) #GTA6 #Shorts | 1307 |
 | YKR0s2dWJ8o | GTA 6 NZ trick: 18 hours early? #GTA6 #Shorts | 1345 |
@@ -412,41 +423,41 @@ Read this first instead of searching the repo.
 | Z8jQK8nZ1cQ | GTA 6 on PS5 vs PS5 Pro: the verdict is in #GTA6 #Shorts | 1190 |
 | vlPV5Yre8T8 | GTA 6 cheats are real... but there's a catch #GTA6 #Shorts | 1173 |
 | _5ZWAUY75y4 | Lucia's actress is CONFIRMED before launch #GTA6 #Shorts | 1223 |
-| vDO2HxGrJeQ | GTA 6 how to rob a jewelry store 💎 #GTA6 | 78 |
 | 9TN_YeuP1Xk | GTA 6 interactive map: every spot, free 🗺️ #GTA6 #Shorts | 598 |
 | S5L5Mah6LIU | GTA 6 just got a 99 on Metacritic #GTA6 #Shorts | 1075 |
-| WIjcIcp3jn4 | GTA 6 ATM robbery: steal the whole ATM 🏧 #GTA6 #Shorts | 473 |
+| vDO2HxGrJeQ | GTA 6 how to rob a jewelry store 💎 #GTA6 | 78 |
 | EhUFepOB3EA | GTA 6 mod shop locations: start with these 2 🔧 #GTA6 #Shorts | 601 |
 | Eikozi0uFec | LACY tried to lose the cops in a drive-thru 🍔😭 #LACY #GTA6 #shorts | 1009 |
 | Wl6K3f5FtVU | GTA 6 says NOT ENOUGH SPACE? Do this first #GTA6 #Shorts | 989 |
 | gvIH1aLtJuc | IShowSpeed heads to New Zealand for GTA 6? #GTA6 #Shorts | 1001 |
 | fvh7YL7d4mg | GTA 6 where to sell cars (Chapter 2) 🚗 #GTA6 #Shorts | 276 |
 | XSN-LAzeXkQ | GTA 6 Wins Game of the Year, Then Justice Drops the Score | 356 |
-| OUEzOTD0zSI | Gifting GTA 6 digitally? Do this #GTA6 #Shorts | 123 |
+| WIjcIcp3jn4 | GTA 6 ATM robbery: steal the whole ATM 🏧 #GTA6 #Shorts | 473 |
+| OUEzOTD0zSI | Gifting GTA 6 digitally? Do this #GTA6 #Shorts | 124 |
 | DBlAdqc1orw | GTA 6 is OUT: do these 3 things first #GTA6 #Shorts | 835 |
-| OSUwFGRDp-U | Gifting a PlayStation Portal? It needs a PS5 #GTA6 #Shorts | 173 |
-| ZLwBq7i72Hs | GTA 6 Sahara Arena location 🏀 #GTA6 #Shorts | 508 |
+| ZLwBq7i72Hs | GTA 6 Sahara Arena location 🏀 #GTA6 #Shorts | 510 |
 | jQbv5GPR3dk | GTA 6 tier list: Vice City is only B tier #GTA6 #Shorts | 619 |
 | Egb3otGWJIg | The first person to finish GTA 6 wasn't IShowSpeed #GTA6 #Shorts | 663 |
 | 6bPAn80dKno | 7 MILLION people watched GTA 6 at once #GTA6 #Shorts | 779 |
 | Y4AT3Y4kcmg | GTA 6 at 9 PM the night before? #GTA6 #Shorts | 798 |
-| Qciehvj31BE | Xbox Series X|S storage: USB vs expansion card #GTA6 #Shorts | 35 |
+| Qciehvj31BE | Xbox Series X|S storage: USB vs expansion card #GTA6 #Shorts | 37 |
+| OSUwFGRDp-U | Gifting a PlayStation Portal? It needs a PS5 #GTA6 #Shorts | 173 |
 | Z3274fnz-6Y | GTA 6 how to skip time: sleep 🛏️ #GTA6 #Shorts | 171 |
 | SvfJV_165WU | GTA 6 fast travel: the $100 skip 🚕 #GTA6 #Shorts | 194 |
-| VNb02-qFeWU | GTA 6 hunting: where to start 🦌 #GTA6 #Shorts | 190 |
 | nklvEI0B65E | GTA 6 Bigfoot location (Skunk Ape) 👣 #GTA6 #Shorts | 256 |
 | xvdv_rsJNEM | GTA 6 military base: where the fighter jets are ✈️ #GTA6 #Shorts | 347 |
-| 0Dh7v9U0heo | GTA 6 UFO location: here's where 👽 #GTA6 #Shorts | 340 |
 | tvpqPOgIyJY | GTA 6 sell jewelry to Yasmani: the best rate 💎 #GTA6 | 415 |
 | cz0qm5w73AE | GTA 6 map checklist: track every spot you find ✅ #GTA6 #Shorts | 479 |
 | YlVyesTxTZg | GTA 6 mask location: your first one is here 🎭 #GTA6 #Shorts | 472 |
 | vkvg5KPqb70 | Don't grind money in GTA 6 Chapter 1 (here's the catch) #GTA6 #Shorts | 587 |
+| VNb02-qFeWU | GTA 6 hunting: where to start 🦌 #GTA6 #Shorts | 190 |
+| 0Dh7v9U0heo | GTA 6 UFO location: here's where 👽 #GTA6 #Shorts | 340 |
 | UEZZx84mzQI | GTA maps ranked: Los Santos is only B tier 😬 #GTA6 #Shorts | 391 |
 | Isga_2KMNTc | Rockstar's games ranked: Red Dead 2 isn't S tier 😤 #GTA6 #Shorts | 405 |
-| xHZ5LRaZkkw | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | 11 |
 | EvXCsH-n8vc | GTA 6 how to open a bank vault 🏦 #GTA6 | 204 |
 | sZvpH1td1jU | GTA 6 giant crab location + password 🦀 #GTA6 #Shorts | 326 |
 | Ocu-HYE9Ygw | GTA 6's easiest early money is underwater 💰 #GTA6 #Shorts | 404 |
+| xHZ5LRaZkkw | GTA 6 Rare Car Locations: Thrax, Toros and Jugular | 12 |
 | 6j7fonCRcvc | GTA 6 car dealership: you can't buy cars there 🚗 #GTA6 #Shorts | 159 |
 | Q2nchRdrpBo | Is PS5 Pro worth it for GTA 6? Who should buy #GTA6 | 225 |
 | kKtexV69F-Q | GTA 6 clothing store location: buy clothes here 👕 #GTA6 #Shorts | 264 |
@@ -459,15 +470,16 @@ Read this first instead of searching the repo.
 | wPPhLBHS7-M | GTA 6 in 3 days: what you need to know #GTA6 #Shorts | 379 |
 | Gz3qqmgAV9I | GTA 6 won 7 of its 8 Game Awards nominations #GTA6 #Shorts | 101 |
 | JnPmmVmyqgo | GTA 6 has Dexter's apartment, with one catch #GTA6 #Shorts | 134 |
-| ICl4UfUd3eg | How to keep a stolen car in GTA 6 #GTA6 | 138 |
 | iUMOzeRaG7A | Every way to make money in GTA 6, ranked 💰 #GTA6 #Shorts | 233 |
 | bVoHzywwvgc | IShowSpeed beat GTA 6 in 52 HOURS... then lost his save #GTA6 #Shorts | 268 |
 | yKISW4fJj3Y | Those GTA 6 cheat codes are FAKE #GTA6 #Shorts | 240 |
 | ZUcedkldfsE | Kai Cenat's 130 HOUR GTA warm-up is over #GTA6 #Shorts | 277 |
 | pcoMWOraJA4 | GTA 6 Unlock Time in Every Time Zone (US, UK, EU, Australia) | 297 |
 | DIFRHVF6T0E | YouTube is streaming GTA 6 for 24 HOURS #GTA6 #Shorts | 254 |
+| 550vibFpKbA | GTA 6 Ghost Ship: Where to Be at 1:30 AM | 1 |
 | LO_CoEgjwQU | How to raise Focus in GTA 6 #GTA6 #Shorts | 72 |
 | 7XLSoKyp8vE | GTA 6 Thrax: where to find the Bugatti #GTA6 #Shorts | 120 |
+| ICl4UfUd3eg | How to keep a stolen car in GTA 6 #GTA6 | 138 |
 | _t_fxQHTfE8 | GTA 6 Vintage Vice City Pack: you can still get it 🌴 #GTA6 | 103 |
 | uIeNI5YNApI | GTA 6 easter egg: players found this house in a 2021 game 🏠 #GTA6 #Shorts | 92 |
 | 3BaP7cJUbNI | GTA 6 tattoo shops: the first one 🖋️ #GTA6 #Shorts | 106 |
@@ -481,7 +493,7 @@ Read this first instead of searching the repo.
 | KlelqBLnEUI | GTA 6 made $3.79 BILLION in ONE day (official) #GTA6 #Shorts | 199 |
 | kLxIVUzSOaI | GTA 6 Is More Than Vice City! 🌴 6 Locations to Explore | 175 |
 | L40wbOLcOYU | GTA 6 fishing location + why it pays $0 🎣 #GTA6 #Shorts | 47 |
-| i8oDacRQUK8 | How to Track Your GTA 6 Progress — Free Interactive Map | 87 |
+| i8oDacRQUK8 | How to Track Your GTA 6 Progress — Free Interactive Map | 89 |
 | fmE0eA1ayf4 | GTA 6's hacker got 7 years, then walked free 😳 #GTA6 #Shorts | 47 |
 | Zb40bCmejBQ | GTA 6's first trailer STILL wins (309M views) #GTA6 #Shorts | 112 |
 | fckK4qbyd48 | GTA 6's Platinum trophy is already taken #GTA6 #Shorts | 72 |
@@ -490,10 +502,9 @@ Read this first instead of searching the repo.
 | Rt18FhG-DYk | GTA 6 details: the video game store going bust #GTA6 #Shorts | 78 |
 | rhf1qryjRSM | Rockstar sent GTA 6 packages to streamers #GTA6 #Shorts | 98 |
 | -C9KX5Afwgw | GTA 6 New Zealand Trick: Play Early or Risk Your Account? | 106 |
-| 550vibFpKbA | GTA 6 Ghost Ship: Where to Be at 1:30 AM | 0 |
 | 8r0zwaZrGd4 | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | 6 |
 | bE_jtmXjhaY | GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them | 8 |
-| nbxIU7S67c4 | GTA 6: 12 Secrets on the Official Map (Where + When) | 10 |
+| nbxIU7S67c4 | GTA 6: 12 Secrets on the Official Map (Where + When) | 11 |
 | n78uk6y2gKE | GTA 6: How to Rob ATMs With a Winch, Step by Step | 11 |
 | h9gMGI8gUiU | GTA 6 cops remember your outfit #GTA6 #Shorts | 26 |
 | Aln9RLi-KjY | GTA 6 fans paid $100, not $80. Here's why #GTA6 #Shorts | 12 |
@@ -516,18 +527,23 @@ Read this first instead of searching the repo.
 | Date | Page | Title |
 |---|---|---|
 | 2026-12-24 | /es/guias/barco-fantasma-gta-6/ | Barco fantasma en GTA 6: lista paso a paso y horas |
+| 2026-12-27 | /es/guias/carros-escondidos-gta-6/ | Carros escondidos en GTA 6: dónde están y cómo quedártelos |
 | 2026-12-23 | /es/guias/carros-raros-gta-6/ | Carros raros en GTA 6: dónde encontrar el Toros, el Thrax y el Jugular |
 | 2026-11-29 | /es/guias/carros-robados-gta-6/ | Carros robados en GTA 6: cómo registrarlos y venderlos |
 | 2026-12-24 | /es/guias/casa-de-navidad-gta-6/ | Casa de Navidad en GTA 6: dónde está y qué escanear |
 | 2026-12-24 | /es/guias/codigo-gta-6-no-funciona/ | ¿Tu código de GTA 6 no funciona? Canjéalo en PS5 y Xbox |
 | 2026-12-24 | /es/guias/codigos-cajas-fuertes-gta-6/ | Códigos de cajas fuertes en GTA 6: lista y dónde buscar |
+| 2026-12-27 | /es/guias/codigos-de-garajes-gta-6/ | Códigos de garajes en GTA 6: garajes, búnkeres y puertas |
 | 2026-11-24 | /es/guias/como-ganar-dinero-gta-6/ | Cómo ganar dinero rápido en GTA 6: las mejores formas |
 | 2026-11-24 | /es/guias/como-hacer-gta-6/ | GTA 6 cómo hacer: cambiar personaje, llaves, depósito y policía |
 | 2026-11-30 | /es/guias/comprar-casas-gta-6/ | ¿Se pueden comprar casas en GTA 6? Garajes y refugios |
 | 2026-11-20 | /es/guias/consejos-gta-6-principiantes/ | Consejos de GTA 6 para principiantes: 6 cosas que no te dice |
+| 2026-12-27 | /es/guias/controles-y-trucos-gta-6/ | Controles de GTA 6: botones útiles en PS5 y Xbox |
 | 2026-11-21 | /es/guias/cuanto-dura-gta-6/ | ¿Cuánto dura GTA 6? Horas de historia y del 100% (sin spoilers) |
 | 2026-11-22 | /es/guias/dardos-gta-6/ | ¿GTA 6 tiene dardos? No, y Rockstar explica por qué |
+| 2026-12-27 | /es/guias/donde-esta-gta-6/ | Dónde está el casino en GTA 6, Hyde Island y más lugares |
 | 2026-11-30 | /es/guias/donde-se-puede-jugar-gta-6/ | ¿Dónde se puede jugar GTA 6? PS4, Xbox One, PC y nube |
+| 2026-12-27 | /es/guias/ejercicio-y-peso-gta-6/ | Cómo hacer ejercicio en GTA 6 y bajar de peso |
 | 2026-12-24 | /es/guias/gimnasios-gta-6/ | Gimnasios en GTA 6: los 9, precios y cuál es gratis |
 | 2026-12-24 | /es/guias/golf-gta-6/ | Dónde jugar golf en GTA 6: los campos y el minigolf |
 | 2026-11-25 | /guides/gta-6-atm-robbery/ | GTA 6 ATM Robbery: How to Steal ATMs With a Winch (and the Catch) |
@@ -542,22 +558,25 @@ Read this first instead of searching the repo.
 | 2026-11-22 | /es/guias/gta-6-cifras-semana-lanzamiento/ | Ventas y récords de GTA 6: las cifras del lanzamiento |
 | 2026-11-26 | /guides/gta-6-clothing-stores/ | GTA 6 Clothing Stores: Where to Buy Clothes (Map) |
 | 2026-12-24 | /guides/gta-6-code-not-working/ | GTA 6 Code Not Working? Redeem It on PS5 and Xbox |
+| 2026-12-27 | /guides/gta-6-controls-moves/ | GTA 6 Controls People Miss: PS5 and Xbox Buttons |
 | 2026-11-24 | /guides/gta-6-criminal-profile/ | GTA 6 Criminal Profile: All Levels and How to Lower It |
 | 2026-11-22 | /guides/gta-6-darts/ | Does GTA 6 Have Darts? No, and Rockstar Explains Why (Pool Is In) |
 | 2026-11-24 | /guides/gta-6-deals/ | GTA 6 Deals and Discount Codes: What's Real (Checked) |
 | 2026-11-24 | /guides/gta-6-easter-eggs/ | GTA 6 Easter Eggs: Every Location So Far (Map) |
 | 2026-11-23 | /guides/gta-6-game-awards/ | GTA 6 Wins Game of the Year at The Game Awards 2026: All Results |
+| 2026-12-27 | /guides/gta-6-garage-codes/ | GTA 6 Garage Codes: Locked Garages, Bunkers and Doors |
 | 2026-12-24 | /guides/gta-6-ghost-lady/ | GTA 6 Ghost Lady: Location, Time and the Haunted Car |
 | 2026-12-24 | /guides/gta-6-ghost-ship/ | GTA 6 Ghost Ship: Step-by-Step Checklist and Times |
 | 2026-11-18 | /guides/gta-6-gift-guide/ | GTA 6 Gift Guide 2026: Best Gifts for a GTA 6 Fan (PS5 and Xbox) |
 | 2026-12-24 | /guides/gta-6-golf-courses/ | GTA 6 Golf Courses: Where to Play Golf and Mini-Golf |
 | 2026-12-24 | /guides/gta-6-gyms/ | GTA 6 Gym Locations: All 9, Prices and the Free One |
 | 2026-11-24 | /guides/gta-6-hacker-sentence/ | Did They Catch the GTA 6 Hacker? Arion Kurtaj's Sentence Explained (Nov 2026) |
+| 2026-12-27 | /guides/gta-6-hidden-cars/ | GTA 6 Hidden Cars: Where They Are and How to Keep Them |
 | 2026-11-21 | /guides/gta-6-how-long-to-beat/ | How Long Is GTA 6? Story Length, Real Finish Times and 100% (No Spoilers) |
 | 2026-11-24 | /guides/gta-6-how-to/ | GTA 6 How To: Switch Characters, Key Cloner, Impound and Losing the Cops |
 | 2026-11-30 | /guides/gta-6-jewelry/ | GTA 6 Jewelry: Where to Buy It and Where to Sell It |
-| 2026-11-19 | /es/guias/guia-lanzamiento-gta-6/ | GTA 6 ya salió: guía de supervivencia (servidores y ajustes) |
-| 2026-11-19 | /guides/gta-6-launch-day-survival-guide/ | GTA 6 Launch Day Survival Guide: Servers, 30 FPS and Settings |
+| 2026-11-19 | /es/guias/guia-lanzamiento-gta-6/ | Empezar GTA 6: actualizaciones, 30 FPS y primeros ajustes |
+| 2026-11-19 | /guides/gta-6-launch-day-survival-guide/ | Starting GTA 6: Updates, 30 FPS and First Settings |
 | 2026-11-22 | /guides/gta-6-launch-week-numbers/ | GTA 6 Sales and Records: Every Launch Week Number vs GTA 5 (Checked) |
 | 2026-11-24 | /guides/gta-6-make-money/ | How to Make Money Fast in GTA 6: The Best Ways, Early to Late Game |
 | 2026-11-24 | /guides/gta-6-map-leonida-places/ | GTA 6 Map: Official HD Leonida Map, Interactive, With Secret Spots |
@@ -570,6 +589,7 @@ Read this first instead of searching the repo.
 | 2026-11-18 | /guides/gta-6-physical-edition/ | GTA 6 Physical Edition: No Disc in the Box? What You're Actually Buying |
 | 2026-11-23 | /es/guias/gta-6-premios-game-awards/ | GTA 6 gana el Juego del Año en The Game Awards 2026 |
 | 2026-11-19 | /guides/gta-6-ps5-pro-worth-it/ | Is PS5 Pro Worth It for GTA 6? FPS, PSSR and Who Should Buy |
+| 2026-12-27 | /guides/gta-6-questions-answered/ | GTA 6 FAQ: Chapters, Voices, Co-Op and More |
 | 2026-11-24 | /guides/gta-6-radio-stations/ | GTA 6 Radio Stations: Every Station and Its Hosts (V-Rock, Flash FM and More) |
 | 2026-12-23 | /guides/gta-6-rare-car-locations/ | GTA 6 Rare Car Locations: Toros, Thrax, Jugular, Banshee, Stanier |
 | 2026-11-24 | /es/guias/gta-6-records-streaming/ | GTA 6 en directo: los streamers más vistos y todos los récords |
@@ -584,6 +604,8 @@ Read this first instead of searching the repo.
 | 2026-12-24 | /guides/gta-6-ufo-vice-beach/ | GTA 6 UFO in Vice Beach: Garage, 3 Rooftops, Clown Elevator |
 | 2026-11-21 | /guides/gta-6-ultimate-edition/ | Is GTA 6 Ultimate Edition Worth It? The 5 Shops Only It Unlocks (No Spoilers) |
 | 2026-11-18 | /guides/gta-6-vs-gta-5/ | GTA 6 vs GTA 5: The Biggest Differences Explained |
+| 2026-12-27 | /guides/gta-6-where-is/ | Where Is Hyde Island in GTA 6? Casinos, Dog Island, Banks |
+| 2026-12-27 | /guides/gta-6-workout-weight/ | GTA 6 Workout Guide: Buttons, Weight Loss and Muscle |
 | 2026-11-26 | /es/guias/gta-6-xbox-almacenamiento/ | GTA 6 en Xbox: cuánto espacio ocupa y si cabe en la Series S |
 | 2026-11-26 | /guides/gta-6-xbox-storage-size/ | GTA 6 Xbox Storage Size: Will It Fit on Series S? (Series S vs X) |
 | 2026-11-24 | /es/guias/mapa-gta-6/ | Mapa de GTA 6: mapa oficial en HD e interactivo, con secretos |
@@ -592,8 +614,10 @@ Read this first instead of searching the repo.
 | 2026-12-24 | /es/guias/mujer-fantasma-gta-6/ | Mujer fantasma en GTA 6: dónde, a qué hora y el carro embrujado |
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | Ofertas y códigos de GTA 6: lo que es real (revisado) |
 | 2026-12-24 | /es/guias/ovni-gta-6-vice-beach/ | OVNI en GTA 6: el garaje, 3 azoteas y el elevador del payaso |
+| 2026-12-27 | /es/guias/peinados-gta-6/ | Peinados en GTA 6: trenzas, barba, uñas y cambio de look |
 | 2026-11-24 | /es/guias/perfil-criminal-gta-6/ | Perfil criminal de GTA 6: todos los niveles y cómo bajarlo |
 | 2026-11-24 | /es/guias/precio-gta-6/ | Precio de GTA 6 en cada país: México, España, Colombia y más |
+| 2026-12-27 | /es/guias/preguntas-gta-6/ | GTA 6 en español: ¿tiene voces? Y más preguntas |
 | 2026-11-19 | /es/guias/ps5-pro-gta-6-vale-la-pena/ | ¿Vale la pena la PS5 Pro para GTA 6? 30 FPS y lo que cambia |
 | 2026-12-02 | /es/guias/regalos-gta-6/ | Regalos de GTA 6: qué sirve en su consola (PS5 o Xbox) |
 | 2026-11-25 | /es/guias/robar-cajeros-gta-6/ | Cómo robar cajeros en GTA 6: el método del cabrestante |
