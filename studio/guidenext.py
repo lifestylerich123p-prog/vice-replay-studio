@@ -27,7 +27,7 @@ NOT_ON_PAGE = {"UNVERIFIED", "CONFLICTING", "OUTDATED"}   # an APPROXIMATE spot 
 EXCLUDED = {
     "gta-6-ps5-pro-worth-it": "running experiment (Dec 27): the page stays as it is",
     "gta-6-map-leonida-places": "the map itself already marks spots", "mapa-gta-6": "the map itself already marks spots",
-    "gta-6-where-is": "its only spot is not verified yet", "donde-esta-gta-6": "its only spot is not verified yet",
+    "gta-6-where-is": "its only spot was not verified when this list was agreed (Dec 27)", "donde-esta-gta-6": "its only spot was not verified when this list was agreed (Dec 27)",
     "gta-6-radio-stations": "links a place name, not a spot to find",
     "gta-6-clothing-stores": "the linked shoe store isn't what the page is about",
     "gta-6-shopping-guide": "the linked shoe store isn't what the page is about",

@@ -60,13 +60,18 @@ class Lists(unittest.TestCase):
         self.assertEqual(G.spots("en", ns["pin_meta"]), self.known["en"])
 
     def test_a_map_link_added_or_removed_changes_the_list(self):
+        # its own unverified spot: a real one gets verified one day (it did, Dec 27) and stopped a release
+        known = {k: dict(v) for k, v in self.known["en"].items()}
+        known["cool-dog-on-a-jet-ski"]["status"] = "UNVERIFIED"
+        for i in ("ocelot-jugular", "christmas-house"):
+            known[i]["status"] = "INDEPENDENTLY_CORROBORATED"
         with tempfile.TemporaryDirectory() as t:
             f = Path(t) / "x.json"
             link = '<a href="/guides/gta-6-map-leonida-places/?layer=cars#%s">m</a>'
             for ids in (["ocelot-jugular"], ["ocelot-jugular", "christmas-house"], ["cool-dog-on-a-jet-ski", "ambrosia-raceway"], []):
                 f.write_text(json.dumps({"slug": "x", "lang": "en", "sections": [["a", link % i] for i in ids + ids]}))
                 want = [i for i in ids if i in ("ocelot-jugular", "christmas-house")]
-                self.assertEqual(G.pages("en", folder=t), {"x": want} if want else {})
+                self.assertEqual(G.pages("en", known, folder=t), {"x": want} if want else {})
 
     def test_the_list_the_script_loads(self):
         for lang in ("en", "es"):
