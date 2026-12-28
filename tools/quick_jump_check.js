@@ -128,6 +128,7 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     await p.keyboard.press('ArrowDown'); await soon(row, 0, 'down'); await p.keyboard.press('ArrowDown'); await soon(row, 1, 'down again');
     await p.keyboard.press('ArrowUp'); await p.keyboard.press('ArrowUp'); await soon(() => at(p), 'INPUT', 'up, back in the box');
     await p.keyboard.press('ArrowDown'); await p.keyboard.type('s'); eq(await p.inputValue('.vrj-d input'), 'ghost ships', 'typing on goes in the box');
+    await p.evaluate(() => document.querySelector('.vrj-d input').dispatchEvent(new KeyboardEvent('keydown', {key: 'ArrowDown', bubbles: true, cancelable: true}))); await p.waitForTimeout(400); eq(await row(), 0, 'down right after typing: still on the first result once the new list stands');
     for (let i = 0; i < 30; i++) await p.keyboard.press('ArrowDown');
     ok(await row() === (await hits(p)).length - 1, 'stops at the last');
     await p.focus('.vrj-d input'); await type(p, ''); eq((await hits(p)).length >= 5, true, 'empty box: the quick links');
