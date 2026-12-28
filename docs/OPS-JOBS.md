@@ -60,6 +60,20 @@ Re-read the oldest one or two a day against current sources (EN + its Spanish pa
 set `"rechecked": "YYYY-MM-DD"` even when nothing changed, log corrections in content/learn/corrections-log.jsonl. Why: on
 Dec 24 a first re-read of the launch-week guides found about 150 lines to correct (lesson L-launch-week-pages-not-reread).
 
+## Agent runs: which one, and when an extra reviewer is worth it (Dec 28, owner: fewer credits, better work)
+- **Saved runs** in `.claude/workflows/` (small agent types, bad input refused, "no answer" is never a pass): `vr-review`
+  (`{items: [{name, what}], checks}`: independent review, serious findings re-checked once) and `vr-facts`
+  (`{claims: [{id, claim}]}`: exact quotes from opened pages; a lead, the claims ledger and the gate still decide). Start with
+  Workflow `{name: "vr-review", args}`, or `{scriptPath}` where the name isn't known. Write a new script only when neither fits, always with
+  `agentType`: without it an agent starts at about 87k tokens (539 of our runs did), a small one at 20-25k.
+- **Yes, one reviewer**: publishing-gate, upload or security code; a new page template; map, tracker, home page or shared CSS;
+  the claims and the Spanish wording of a new script. **No extra reviewer**: renames, schedule moves, data, price or date lines,
+  a guide on an existing template, a re-render with unchanged text: the tests and gates are the check.
+- At most 2 rounds. A serious fault left after round 2 = hold the work and say so. Every review a gate or an owner decision
+  requires stays, including the independent check of a long video's exact file.
+- 4 or more renders in one go: one `vr-checker` reads all the check sheets and names the faulty tiles; the chat opens only those.
+- Cost per type and start size: `python -m studio.usage --agents`.
+
 ## footage-mail (part 1 runs inside the 12:40 PM slot-check; the main chat's 1:05 PM report does the mail)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":
    stop this part silently. New recordings: follow rights/gameplay-test-session.md "Sending the recordings" (draft test

@@ -10,6 +10,7 @@ session).
     python -m studio.usage                 # today + last 7 days, by model and kind
     python -m studio.usage --save          # also writes content/learn/ai-usage.json (daily rollup, no text)
     python -m studio.usage --days 30
+    python -m studio.usage --agents        # subagents by type: runs, calls, start size, context, output
 
 Project attribution: every session in this container works on Vice Replay (EN + ES + site). What If Arena runs on the
 owner's computer and is measured there, never from here (owner: keep the projects independent).
@@ -19,6 +20,7 @@ import datetime as dt
 import json
 from collections import defaultdict
 from pathlib import Path
+from statistics import median
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -86,6 +88,56 @@ def scan(base=PROJECTS):
     return days
 
 
+def agents(base=PROJECTS, days=7, today=None):
+    """[{type, runs, calls, start, read, new, out}] per subagent type: which kind of helper costs what, and how big it is
+    before its first word (median). The type comes from Claude Code's own <agent>.meta.json; without it: "unavailable"."""
+    today = today or dt.datetime.now(ET).date()
+    first = (today - dt.timedelta(days=days - 1)).isoformat()
+    rows = defaultdict(lambda: {"runs": 0, "calls": 0, "starts": [], "read": 0, "new": 0, "out": 0})
+    for f in _files(base):
+        if "subagents" not in f.parts:
+            continue
+        answers, began = {}, None
+        for line in f.open(errors="ignore"):
+            if '"usage"' not in line:
+                continue
+            try:
+                d = json.loads(line)
+                m = d.get("message") or {}
+                u = m.get("usage") if isinstance(m, dict) else None
+                if not u or m.get("model") in (None, "<synthetic>"):
+                    continue
+                began = began or dt.datetime.fromisoformat(d["timestamp"].replace("Z", "+00:00")).astimezone(ET).date().isoformat()
+            except (ValueError, KeyError, AttributeError):
+                continue
+            had = answers.setdefault(m.get("id") or d.get("uuid"), dict.fromkeys(FIELDS, 0))
+            for k in FIELDS:
+                had[k] = max(had[k], u.get(k) or 0)
+        if not answers or not began or began < first:
+            continue
+        try:
+            kind = json.loads(f.with_name(f.stem + ".meta.json").read_text()).get("agentType") or "unavailable"
+        except (OSError, ValueError, AttributeError):
+            kind = "unavailable"
+        us, r = list(answers.values()), rows[kind]
+        r["runs"] += 1
+        r["calls"] += len(us)
+        r["starts"].append(sum(us[0][k] for k in FIELDS[:3]))
+        r["new"] += sum(x["cache_creation_input_tokens"] for x in us)
+        r["read"] += sum(x["cache_read_input_tokens"] for x in us)
+        r["out"] += sum(x["output_tokens"] for x in us)
+    out = [{"type": k, **{a: b for a, b in r.items() if a != "starts"}, "start": int(median(r["starts"]))} for k, r in rows.items()]
+    return sorted(out, key=lambda r: -r["read"])
+
+
+def agent_report(days=7):
+    lines = [f"Subagents by type, last {days} day(s) (runs that began in them); start = tokens before the first word, median"]
+    for r in agents(days=days):
+        lines.append(f"  {r['type']:34} {r['runs']:4} runs | {r['calls'] / r['runs']:5.0f} calls each | start {r['start']:>7,} | "
+                     f"context read {r['read'] / 1e6:7.0f}M | new {r['new'] / 1e6:5.1f}M | out {r['out'] / 1e6:5.2f}M")
+    return "\n".join(lines)
+
+
 def rollup(days):
     out = {}
     for day, rows in sorted(days.items()):
@@ -149,8 +201,9 @@ def main(argv=None):
     ap = argparse.ArgumentParser(prog="python -m studio.usage")
     ap.add_argument("--days", type=int, default=7)
     ap.add_argument("--save", action="store_true")
+    ap.add_argument("--agents", action="store_true")
     a = ap.parse_args(argv)
-    print(report(a.days, a.save))
+    print(agent_report(a.days) if a.agents else report(a.days, a.save))
 
 
 if __name__ == "__main__":

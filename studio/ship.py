@@ -65,32 +65,71 @@ def stale(out, src):
     return not out.exists() or out.stat().st_mtime < src.stat().st_mtime
 
 
+TILE = {True: (378, 672), False: (640, 360)}  # upright / wide: big enough to read the lettering (Dec 28: 152 px wide was not)
+
+
+def card_times(timings, d):
+    """One moment per card (settled, just before it leaves) plus the real opening frame; None when the saved card times
+    are missing, too many for one sheet, or belong to another render."""
+    try:
+        ends = [(float(c["start"]), float(c["end"])) for c in timings]
+    except (TypeError, KeyError, ValueError):
+        return None
+    if not 1 <= len(ends) <= 7 or ends[-1][1] > d + 0.5 or ends[-1][1] < d * 0.6:
+        return None
+    return [0.0] + [round(max(0.0, min(e - 0.15, s + 0.7 * (e - s), d - 0.1)), 2) for s, e in ends]
+
+
+def also(pages):
+    return "".join(f"\n  + {p}" for p in pages)
+
+
+def video_sheet(video, dest):
+    """One readable sheet of one video: a tile per card with its time. False = no frame could be read."""
+    d = duration(video)
+    side = video.with_name(video.stem + ".timings.json")
+    try:
+        timings = json.loads(side.read_text())
+    except (OSError, ValueError):
+        timings = None
+    times = card_times(timings, d) or [0.0, d * 0.35, d * 0.65, max(0.1, d - 1.5)]
+    frames = []
+    for k, t in enumerate(times):
+        f = dest.parent / f"_f{k}.jpg"
+        run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1", "-q:v", "2", str(f)])
+        if f.exists():
+            im = Image.open(f).convert("RGB")
+            frames.append((t, im.resize(TILE[im.height > im.width])))
+            f.unlink()
+        else:
+            frames.append((t, None))
+    seen = [im for _, im in frames if im]
+    if not seen:
+        return False
+    w, h = seen[0].size
+    cols = min(len(frames), 2 if w > h else 4)
+    sheet = Image.new("RGB", (cols * w, 20 + -(-len(frames) // cols) * (h + 16)), "black")
+    draw = ImageDraw.Draw(sheet)
+    draw.text((4, 4), f"{video.name}  {d:.0f}s", fill="yellow")
+    for k, (t, im) in enumerate(frames):
+        x, y = k % cols * w, 20 + k // cols * (h + 16)
+        draw.text((x + 4, y + 2), f"{t:.1f}s" + ("" if im else "  NO FRAME"), fill="yellow")
+        if im:
+            sheet.paste(im, (x, y + 16))
+    sheet.save(dest, quality=88)
+    return True
+
+
 def check_sheet(videos, dest):
-    rows = []
+    """check.jpg for the first video, check-2.jpg ... for the others; returns the files written."""
+    for old in dest.parent.glob(f"{dest.stem}-[0-9]*{dest.suffix}"):
+        old.unlink()  # our own pages of an earlier render
+    made = []
     for v in videos:
-        d = duration(v)
-        frames = []
-        for k, t in enumerate([0.5, d * 0.35, d * 0.65, max(0.5, d - 1.5)]):
-            f = dest.parent / f"_f{k}.jpg"
-            run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", str(v), "-frames:v", "1",
-                 "-vf", "scale=-2:270", str(f)])
-            if f.exists():
-                frames.append(Image.open(f).convert("RGB"))
-                f.unlink()
-        if frames:
-            w = sum(i.width for i in frames)
-            row = Image.new("RGB", (w, 290), "black")
-            x = 0
-            for i in frames:
-                row.paste(i, (x, 20))
-                x += i.width
-            ImageDraw.Draw(row).text((4, 3), f"{v.name}  {d:.0f}s", fill="yellow")
-            rows.append(row)
-    if rows:
-        sheet = Image.new("RGB", (max(r.width for r in rows), 290 * len(rows)), "black")
-        for k, r in enumerate(rows):
-            sheet.paste(r, (0, 290 * k))
-        sheet.save(dest, quality=80)
+        page = dest if not made else dest.with_name(f"{dest.stem}-{len(made) + 1}{dest.suffix}")
+        if video_sheet(v, page):
+            made.append(page)
+    return made
 
 
 def watch(videos, ep_path=None, check=None):
@@ -264,20 +303,20 @@ def main():
     videos = sorted(p for p in out.glob("*.mp4") if "preview" not in p.name)
     english = [v for v in videos if not v.name.endswith("-es.mp4") and not unneeded_english(v, ep)]
     if english or not es_only:
-        check_sheet(english, out / "check.jpg")
+        more = (check_sheet(english, out / "check.jpg") or [])[1:]
     spanish = [v for v in videos if v.name.endswith("-es.mp4")]
     if spanish:
-        check_sheet(spanish, out / "check-es.jpg")
+        more_es = (check_sheet(spanish, out / "check-es.jpg") or [])[1:]
     print(f"\nFILES ({out.relative_to(ROOT)}):")
     for v in videos:
         note = "  (not needed: Spanish-only episode; not checked)" if unneeded_english(v, ep) else ""
         print(f"- {v.name}  {duration(v):.0f}s{note}")
     if english or not es_only:
-        print(f"CHECK SHEET: {out / 'check.jpg'}  (read it once: captions, headlines, black bars)")
+        print(f"CHECK SHEET: {out / 'check.jpg'}  (read it once: captions, headlines, black bars)" + also(more))
     else:
         print("CHECK SHEET: no English render (Spanish-only episode); read the Spanish sheet")
     if spanish:
-        print(f"CHECK SHEET (Spanish): {out / 'check-es.jpg'}  (same read for the Spanish renders)")
+        print(f"CHECK SHEET (Spanish): {out / 'check-es.jpg'}  (same read for the Spanish renders)" + also(more_es))
     watch([v for v in videos if needs_watch(v, before) and not unneeded_english(v, ep)], ep_path)
     for t in sorted(out.glob("*.txt")):
         if t.name in ("tags.txt",):

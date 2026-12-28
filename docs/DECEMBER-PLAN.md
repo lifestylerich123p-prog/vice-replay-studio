@@ -396,6 +396,8 @@ Where the use goes (Dec 21-28, corrected meter and the sessions' own records):
 | Subagents | about three quarters of all calls; a default agent starts with 86k tokens before its first word (tool, plugin and skill lists), Explore 65k, an agent limited to Read/Grep/Glob 20k | agents with a short tool list (`.claude/agents/vr-checker.md`, `vr-researcher.md`), fewer of them, a stated limit of calls |
 | Check after each slot | 8 one-shots a day, about 5 calls each, in a session holding about 451k tokens | `studio.slotcheck`: 6 fixed runs, one command each, in a small session |
 | 1:05 PM report | about 25 commands one by one in the main chat | `studio.dailyrun`: one command, about 9 KB of result; full outputs on disk |
+| Big default agents | 539 of our runs used the default type (start 87k); small types start at 20-25k (`studio.usage --agents`) | saved runs `vr-review` and `vr-facts` that only start small types; `omitClaudeMd`, `maxTurns` and evidence rules in both agents |
+| Render check picture | 4 frames, 152 px wide, small lettering unreadable | one 378 px tile per card plus the first frame: costs more to read (about 2,700 against 240 tokens), finds faults before upload |
 | The meter | counted answers several times | one answer = one call (tests/test_usage.py) |
 Same checks, same gates, same slots. Read the effect with `python -m studio.usage --days 7` each Sunday against Dec 21-27
 (recounted), next to posts confirmed public and faults; other work in the week changes the total too.

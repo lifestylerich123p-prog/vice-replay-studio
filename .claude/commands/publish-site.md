@@ -14,7 +14,8 @@ exact contents (allowed: `site/live.json`, `site/guides/*.json`, `episodes/*.jso
    videos; it feeds /answers/ and /es/respuestas/. If it fails, build with the cache as it is: a stale cache can only
    leave a newly public Short out). Then run `python tools/site_guides.py` from the studio checkout (needs Pillow;
    `pip install pillow` if missing). It must print `ok`.
-4. Commit and push both repos to `main` with the message "Website: <short summary>".
+4. Commit both repos with the message "Website: <short summary>", then push only with `python -m studio.release studio` and
+   `python -m studio.release site`.
 5. Wait for https://vicereplay.com/ to serve the change, then run `python tools/site_guides.py --ping` (tells Bing
    about the pages through IndexNow; free). Then (curl until the new page returns 200, at most 5 minutes) and
    report the new/updated URLs, or the exact error if a push was refused. Do not upload anything to YouTube.

@@ -52,6 +52,21 @@ class Meter(unittest.TestCase):
         self.assertNotIn("method", m["2026-12-13"])
         self.assertEqual(m["2026-12-21"]["total"]["calls"], 48)
 
+    def test_agents_are_counted_by_type_with_their_start_size(self):
+        import datetime as dt
+        base = Path(tempfile.mkdtemp())
+        sub = base / "p" / "s" / "subagents" / "workflows" / "w"
+        sub.mkdir(parents=True)
+        two = [line("a", "2026-12-01T15:00:00Z", "m"), line("b", "2026-12-01T15:01:00Z", "m", cr=5000)]
+        (sub / "agent-1.jsonl").write_text("\n".join(two))
+        (sub / "agent-1.meta.json").write_text('{"agentType": "vr-checker"}')
+        (sub / "agent-2.jsonl").write_text(two[0].replace('"a"', '"z"'))
+        (sub / "agent-3.jsonl").write_text(line("old", "2026-11-01T15:00:00Z", "m"))
+        (base / "p" / "s.jsonl").write_text(line("c", "2026-12-01T15:00:00Z", "m"))   # the main chat is no agent
+        rows = {r["type"]: r for r in usage.agents(base, days=2, today=dt.date(2026, 12, 2))}
+        self.assertEqual(set(rows), {"vr-checker", "unavailable"})
+        self.assertEqual((rows["vr-checker"]["runs"], rows["vr-checker"]["calls"], rows["vr-checker"]["start"]), (1, 2, 1060))
+
     def test_report_never_prices_tokens(self):
         self.assertNotIn("$", usage.report.__doc__ or "")
         self.assertIn("not dollars", usage.report(days=1))
