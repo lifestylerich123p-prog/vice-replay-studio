@@ -315,7 +315,7 @@ its "generic or repetitive" rule hits same-template channels. So, every day:
    doing with GTA 6 right now (launch marathons, records, viral moments, reactions), else the most-talked-
    about GTA 6 news of the day; it must be a different story from the main video. Then ONE command renders
    everything (gameplay pull, main video, all Shorts, Spanish-voice Shorts, check sheet): `python -m studio.ship
-   episodes/<slug>.json`. Read `output/<slug>/check.jpg` once (every card, with its time: captions readable, headlines not clipped, no black
+   episodes/<slug>.json`. Read the check sheets it prints (`output/<slug>/check.jpg` ...) once (every card, with its time: captions readable, headlines not clipped, no black
    frames); fix the episode and re-run only if something is wrong.
 3. **Deliver for review**:
    - Put `title_options` (3 titles, best first) and `pinned_comment` in the episode JSON. From

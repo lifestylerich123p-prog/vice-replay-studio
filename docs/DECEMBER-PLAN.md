@@ -398,7 +398,19 @@ Where the use goes (Dec 21-28, corrected meter and the sessions' own records):
 | 1:05 PM report | about 25 commands one by one in the main chat | `studio.dailyrun`: one command, about 9 KB of result; full outputs on disk |
 | Big default agents | 539 of our runs used the default type (start 87k); small types start at 20-25k (`studio.usage --agents`) | saved runs `vr-review` and `vr-facts` that only start small types; `omitClaudeMd`, `maxTurns` and evidence rules in both agents |
 | Render check picture | 4 frames, 152 px wide, small lettering unreadable | one 378 px tile per card plus the first frame: costs more to read (about 2,700 against 240 tokens), finds faults before upload |
+| Website browser checks | a dozen tools, started one by one, long printouts | `studio.sitegate`: one line per check, 11 of 11 passed on its first run in 4 min 20 s (default set shorter) |
 | The meter | counted answers several times | one answer = one call (tests/test_usage.py) |
+
+**Research Dec 28 evening** (owner: "search online for new ideas how to implement the Opus 5.6 high ultracode ... and implement
+them"): 45 ideas from the official docs, engineering posts and practice, each re-opened at its source and compared with this repo
+by a sceptic: 11 to do, 13 later, 21 dropped. Built: saved small runs, agent limits and evidence rules, cost per agent type, readable
+check sheets, one website command, when a reviewer is worth it. First real use: the saved review found 10 true faults in this
+very work with 3 small agents (253k tokens; our big review runs of Dec 21-24 read 100M+ of context). Parked, with the condition:
+- medium effort for researchers: only after a fixed exam (known true and cut claims) shows no cut claim comes back confirmed;
+- routine jobs out of the big main chat: after the small slot-check session has a proven full day;
+- script and first-frame critique before rendering: next search, tested with fair pairs in content/learn/experiments.json;
+- path-scoped rule files, 1 h agent cache, agent memory: no proven gain here.
+
 Same checks, same gates, same slots. Read the effect with `python -m studio.usage --days 7` each Sunday against Dec 21-27
 (recounted), next to posts confirmed public and faults; other work in the week changes the total too.
 

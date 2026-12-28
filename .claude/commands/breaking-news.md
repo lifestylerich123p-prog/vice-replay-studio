@@ -32,7 +32,7 @@ main chat, which decides on a free slot.
 5. **Make the Short** following CLAUDE.md: episode JSON with `title`, `slug`, `short_title` (end with
    `#GTA6 #Shorts`), `short_description` (facts + sources, end with `#ViceReplayBreaking`), `pinned_comment`,
    `sources`, `short_es` {title, description} and `text_es` on each segment (Spanish), `short` (3-4 segments, 20-40 s, hook in the first 2 seconds, only confirmed facts, say "reportedly"
-   for anything not official). Render with `python -m studio.ship episodes/<slug>.json` and read `output/<slug>/check.jpg` once.
+   for anything not official). Render with `python -m studio.ship episodes/<slug>.json` and read the check sheets it prints (`output/<slug>/check.jpg` ...) once.
 6. **Publish**: this run uploads nothing itself. Breaking-news runs are report-only (owner Nov 26), and a direct uploader
    call skips the publishing lock (two chats could post the same Short twice). Hand the episode to the main chat: it
    books a free plan slot in `content/learn/approved_queue.json`, and `python -m studio.spend upload` there runs the

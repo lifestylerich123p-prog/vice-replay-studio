@@ -62,7 +62,7 @@ Dec 24 a first re-read of the launch-week guides found about 150 lines to correc
 
 ## Agent runs: which one, and when an extra reviewer is worth it (Dec 28, owner: fewer credits, better work)
 - **Saved runs** in `.claude/workflows/` (small agent types, bad input refused, "no answer" is never a pass): `vr-review`
-  (`{items: [{name, what}], checks}`: independent review, serious findings re-checked once) and `vr-facts`
+  (`{items: [{name, what}], checks: ["..."]}`: independent review, serious findings re-checked once) and `vr-facts`
   (`{claims: [{id, claim}]}`: exact quotes from opened pages; a lead, the claims ledger and the gate still decide). Start with
   Workflow `{name: "vr-review", args}`, or `{scriptPath}` where the name isn't known. Write a new script only when neither fits, always with
   `agentType`: without it an agent starts at about 87k tokens (539 of our runs did), a small one at 20-25k.
@@ -72,6 +72,8 @@ Dec 24 a first re-read of the launch-week guides found about 150 lines to correc
 - At most 2 rounds. A serious fault left after round 2 = hold the work and say so. Every review a gate or an owner decision
   requires stays, including the independent check of a long video's exact file.
 - 4 or more renders in one go: one `vr-checker` reads all the check sheets and names the faulty tiles; the chat opens only those.
+- **Website**: `python -m studio.sitegate` (`--all` for every tool) = one pass/fail line per browser check on the local copy, full
+  output in files; run it after a template, script, CSS, map or tracker change, fix, repeat until green, then release.
 - Cost per type and start size: `python -m studio.usage --agents`.
 
 ## footage-mail (part 1 runs inside the 12:40 PM slot-check; the main chat's 1:05 PM report does the mail)

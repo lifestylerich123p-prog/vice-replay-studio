@@ -6,7 +6,7 @@ description: >
 tools: Read, Grep, Glob, Bash
 model: inherit
 effort: high
-maxTurns: 25
+maxTurns: 32
 omitClaudeMd: true
 ---
 

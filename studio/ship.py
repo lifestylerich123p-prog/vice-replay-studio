@@ -10,9 +10,9 @@ What it does, skipping anything already up to date:
 2. Renders the main video (if the episode has segments), every Short, and the Spanish-voice Shorts. Dec 24: a
    Spanish-only episode ("es_only": true) renders only its Spanish Short (the English one is never used), the Spanish
    render is the one that must succeed, and no check sheet, rendercheck or TikTok push looks for an English Short.
-3. Writes output/<slug>/check.jpg: 4 frames from each video on one sheet, so ONE image read checks everything
-   (captions readable, headlines not clipped, no black bars or black frames); the Spanish renders get their own
-   output/<slug>/check-es.jpg (Dec 23).
+3. Writes output/<slug>/check.jpg: the opening frame and every card at a readable size (Dec 28), to be read once
+   (captions readable, headlines not clipped, no black bars or black frames). More videos or many cards continue on
+   check-2.jpg ...: read every page ship prints. The Spanish renders get check-es.jpg, check-es-2.jpg ... (Dec 23).
 3b. Dec 23 (fun-to-watch P7): `python -m studio.rendercheck` on every render this run made (English and Spanish) and on
    any render without a current <video>.watch.json: motion per card, still opening, visible cuts, dead air, bed level,
    renderer code hash. REPORT-ONLY: it prints warnings to read and never stops ship, QC or the gate.
@@ -66,70 +66,84 @@ def stale(out, src):
 
 
 TILE = {True: (378, 672), False: (640, 360)}  # upright / wide: big enough to read the lettering (Dec 28: 152 px wide was not)
+PAGE = 12       # tiles on one sheet
+MOST = 35       # cards shown one by one (three sheets); a longer video gets four moments, and the sheet says so
 
 
 def card_times(timings, d):
-    """One moment per card (settled, just before it leaves) plus the real opening frame; None when the saved card times
-    are missing, too many for one sheet, or belong to another render."""
+    """The opening frame plus one moment per card, a fifth of a second before the card leaves (a route card lands on its
+    last pin at 90%); None when the saved card times are missing, too many, or belong to another render."""
     try:
         ends = [(float(c["start"]), float(c["end"])) for c in timings]
     except (TypeError, KeyError, ValueError):
         return None
-    if not 1 <= len(ends) <= 7 or ends[-1][1] > d + 0.5 or ends[-1][1] < d * 0.6:
+    if not 1 <= len(ends) <= MOST or ends[-1][1] > d + 0.5 or ends[-1][1] < d * 0.6:
         return None
-    return [0.0] + [round(max(0.0, min(e - 0.15, s + 0.7 * (e - s), d - 0.1)), 2) for s, e in ends]
+    return [0.0] + [round(max(s, min(e + 0.05, d - 0.1)), 2) for s, e in ends]
 
 
-def also(pages):
-    return "".join(f"\n  + {p}" for p in pages)
-
-
-def video_sheet(video, dest):
-    """One readable sheet of one video: a tile per card with its time. False = no frame could be read."""
+def video_sheets(video, folder):
+    """Readable sheets of one video, a tile per card with its time; [] = no frame could be read."""
     d = duration(video)
-    side = video.with_name(video.stem + ".timings.json")
     try:
-        timings = json.loads(side.read_text())
+        timings = json.loads(video.with_name(video.stem + ".timings.json").read_text())
     except (OSError, ValueError):
         timings = None
-    times = card_times(timings, d) or [0.0, d * 0.35, d * 0.65, max(0.1, d - 1.5)]
+    times, note = card_times(timings, d), "opening + every card"
+    if not times:
+        times, note = [0.0, d * 0.35, d * 0.65, max(0.0, d - 1.5)], "ONLY 4 MOMENTS, not every card"
     frames = []
-    for k, t in enumerate(times):
-        f = dest.parent / f"_f{k}.jpg"
+    for t in times:
+        f = folder / "_frame.jpg"
+        f.unlink(missing_ok=True)
         run(["ffmpeg", "-v", "error", "-y", "-ss", f"{t:.2f}", "-i", str(video), "-frames:v", "1", "-q:v", "2", str(f)])
+        im = None
         if f.exists():
             im = Image.open(f).convert("RGB")
-            frames.append((t, im.resize(TILE[im.height > im.width])))
+            im = im.resize(TILE[im.height > im.width])
             f.unlink()
-        else:
-            frames.append((t, None))
-    seen = [im for _, im in frames if im]
-    if not seen:
-        return False
-    w, h = seen[0].size
-    cols = min(len(frames), 2 if w > h else 4)
-    sheet = Image.new("RGB", (cols * w, 20 + -(-len(frames) // cols) * (h + 16)), "black")
-    draw = ImageDraw.Draw(sheet)
-    draw.text((4, 4), f"{video.name}  {d:.0f}s", fill="yellow")
-    for k, (t, im) in enumerate(frames):
-        x, y = k % cols * w, 20 + k // cols * (h + 16)
-        draw.text((x + 4, y + 2), f"{t:.1f}s" + ("" if im else "  NO FRAME"), fill="yellow")
-        if im:
-            sheet.paste(im, (x, y + 16))
-    sheet.save(dest, quality=88)
-    return True
+        frames.append((t, im))
+    size = next((im.size for _, im in frames if im), None)
+    if not size:
+        return []
+    (w, h), sheets = size, []
+    for first in range(0, len(frames), PAGE):
+        part = frames[first:first + PAGE]
+        cols = min(len(part), 2 if w > h else 4)
+        sheet = Image.new("RGB", (cols * w, 20 + -(-len(part) // cols) * (h + 16)), "black")
+        draw = ImageDraw.Draw(sheet)
+        draw.text((4, 4), f"{video.name}  {d:.0f}s  {note}  {first + 1}-{first + len(part)} of {len(frames)}", fill="yellow")
+        for k, (t, im) in enumerate(part):
+            x, y = k % cols * w, 20 + k // cols * (h + 16)
+            draw.text((x + 4, y + 2), f"{t:.1f}s" + ("" if im else "  NO FRAME"), fill="yellow")
+            if im:
+                sheet.paste(im, (x, y + 16))
+        sheets.append(sheet)
+    return sheets
 
 
 def check_sheet(videos, dest):
-    """check.jpg for the first video, check-2.jpg ... for the others; returns the files written."""
-    for old in dest.parent.glob(f"{dest.stem}-[0-9]*{dest.suffix}"):
-        old.unlink()  # our own pages of an earlier render
+    """check.jpg, then check-2.jpg ... when one page isn't enough (several videos, many cards). Returns the pages. Pages of an
+    earlier render go first, so an old picture is never read as today's; a video that can't be read is named."""
+    for old in [dest, *dest.parent.glob(f"{dest.stem}-[0-9]*{dest.suffix}")]:
+        old.unlink(missing_ok=True)
     made = []
     for v in videos:
-        page = dest if not made else dest.with_name(f"{dest.stem}-{len(made) + 1}{dest.suffix}")
-        if video_sheet(v, page):
+        sheets = video_sheets(v, dest.parent)
+        if not sheets:
+            print(f"CHECK SHEET FAILED: {v.name}: no frame could be read, so this video is NOT checked")
+        for im in sheets:
+            page = dest if not made else dest.with_name(f"{dest.stem}-{len(made) + 1}{dest.suffix}")
+            im.save(page, quality=88)
             made.append(page)
     return made
+
+
+def sheet_line(label, pages, dest, what):
+    """What to read, or that there is nothing to read. None = a stand-in made no list (tests): the usual line."""
+    if pages is not None and not pages:
+        return f"{label}: NONE, nothing was checked"
+    return f"{label}: {dest}  ({what})" + "".join(f"\n  + {p}" for p in (pages or [])[1:])
 
 
 def watch(videos, ep_path=None, check=None):
@@ -294,7 +308,10 @@ def main():
         st = renderdeps.status(first, ep, key, lang, ep_path)
         cmd = [PY, "-m", "studio.make_video", str(ep_path), "--short"] + (["--es"] if lang == "es" else [])
         if a.again or renderdeps.needs_render(st):  # the episode's own language must render (English; Spanish for es_only)
-            run(cmd, check=(lang == ("es" if es_only else "en")))
+            done = run(cmd, check=(lang == ("es" if es_only else "en")))
+            if getattr(done, "returncode", 0):  # Dec 28: this used to pass without a word, next to a sheet of the old file
+                print(f"RENDER FAILED ({lang.upper()}): any {sfx or 'English'} file below is an OLDER render, not this script\n  "
+                      + "\n  ".join((done.stderr or "").strip().splitlines()[-4:]))
         elif st == "stale-package":
             run(cmd + ["--meta-only"])
     for w in out.glob("work*"):
@@ -303,20 +320,20 @@ def main():
     videos = sorted(p for p in out.glob("*.mp4") if "preview" not in p.name)
     english = [v for v in videos if not v.name.endswith("-es.mp4") and not unneeded_english(v, ep)]
     if english or not es_only:
-        more = (check_sheet(english, out / "check.jpg") or [])[1:]
+        pages = check_sheet(english, out / "check.jpg")
     spanish = [v for v in videos if v.name.endswith("-es.mp4")]
     if spanish:
-        more_es = (check_sheet(spanish, out / "check-es.jpg") or [])[1:]
+        pages_es = check_sheet(spanish, out / "check-es.jpg")
     print(f"\nFILES ({out.relative_to(ROOT)}):")
     for v in videos:
         note = "  (not needed: Spanish-only episode; not checked)" if unneeded_english(v, ep) else ""
         print(f"- {v.name}  {duration(v):.0f}s{note}")
     if english or not es_only:
-        print(f"CHECK SHEET: {out / 'check.jpg'}  (read it once: captions, headlines, black bars)" + also(more))
+        print(sheet_line("CHECK SHEET", pages, out / "check.jpg", "read it once: captions, headlines, black bars"))
     else:
         print("CHECK SHEET: no English render (Spanish-only episode); read the Spanish sheet")
     if spanish:
-        print(f"CHECK SHEET (Spanish): {out / 'check-es.jpg'}  (same read for the Spanish renders)" + also(more_es))
+        print(sheet_line("CHECK SHEET (Spanish)", pages_es, out / "check-es.jpg", "same read for the Spanish renders"))
     watch([v for v in videos if needs_watch(v, before) and not unneeded_english(v, ep)], ep_path)
     for t in sorted(out.glob("*.txt")):
         if t.name in ("tags.txt",):

@@ -57,14 +57,14 @@ def test_the_two_small_agents_skip_the_long_rule_file_and_know_where_it_is():
 
 
 ITEM = [{"name": "one", "what": "studio/x.py"}]
-OK = {"checks": [{"what": "c", "result": "PASS", "evidence": "x.py:1"}], "findings": [], "not_checked": []}
+OK = {"checks": [{"n": 1, "result": "PASS", "evidence": "x.py:1"}], "findings": [], "not_checked": []}
 BAD = {"where": "x.py:2", "problem": "p", "evidence": "e", "severity": "blocker", "fix": "f"}
 
 
 @node
 @pytest.mark.parametrize("name, args", [
-    ("vr-review", None), ("vr-review", {"items": [], "checks": "c"}), ("vr-review", {"items": ITEM}),
-    ("vr-review", {"items": ITEM * 7, "checks": "c"}), ("vr-review", {"items": ITEM * 2, "checks": "c"}),
+    ("vr-review", None), ("vr-review", {"items": [], "checks": ["c"]}), ("vr-review", {"items": ITEM}),
+    ("vr-review", {"items": ITEM * 7, "checks": ["c"]}), ("vr-review", {"items": ITEM * 2, "checks": ["c"]}),
     ("vr-facts", {}), ("vr-facts", {"claims": [{"id": "a"}]}),
     ("vr-facts", {"claims": [{"id": str(i), "claim": "c"} for i in range(25)]})])
 def test_bad_input_is_refused_before_any_agent_starts(name, args):
@@ -74,30 +74,40 @@ def test_bad_input_is_refused_before_any_agent_starts(name, args):
 
 @node
 def test_a_review_without_an_answer_is_not_a_pass():
-    r = play("vr-review", {"items": ITEM, "checks": "c"})["out"]
+    r = play("vr-review", {"items": ITEM, "checks": ["c"]})["out"]
     assert r["reviewed"] == [] and "NOT REVIEWED" in r["not_checked"][0]
-    half = {**OK, "checks": [{"what": "c", "result": "UNKNOWN", "evidence": "-"}]}
-    assert "UNKNOWN c" in play("vr-review", {"items": ITEM, "checks": "c"}, {"one": half})["out"]["not_checked"][0]
+    half = {**OK, "checks": [{"n": 1, "result": "UNKNOWN", "evidence": "-"}]}
+    assert "UNKNOWN 1. c" in play("vr-review", {"items": ITEM, "checks": ["c"]}, {"one": half})["out"]["not_checked"][0]
 
 
 @node
 def test_serious_findings_get_one_second_look_and_only_disproved_ones_go():
     say = lambda v: {"one": {**OK, "findings": [BAD]}, "refute": v}
-    r = play("vr-review", {"items": ITEM, "checks": "c"}, say({"verdicts": [{"id": 0, "verdict": "WRONG", "evidence": "x.py:9"}]}))
+    r = play("vr-review", {"items": ITEM, "checks": ["c"]}, say({"verdicts": [{"id": 0, "verdict": "WRONG", "evidence": "x.py:9"}]}))
     assert r["out"]["stands"] == [] and len(r["out"]["disproved"]) == 1 and len(r["calls"]) == 2
     for v in (None, {"verdicts": []}, {"verdicts": [{"id": 0, "verdict": "UNSURE", "evidence": "?"}]}):
-        assert len(play("vr-review", {"items": ITEM, "checks": "c"}, say(v))["out"]["stands"]) == 1
-    assert len(play("vr-review", {"items": ITEM, "checks": "c"}, {"one": OK})["calls"]) == 1  # nothing found = no second agent
-    failed = {**OK, "checks": [{"what": "c", "result": "FAIL", "evidence": "e"}]}
-    assert len(play("vr-review", {"items": ITEM, "checks": "c"}, {"one": failed})["out"]["stands"]) == 1
+        assert len(play("vr-review", {"items": ITEM, "checks": ["c"]}, say(v))["out"]["stands"]) == 1
+    assert len(play("vr-review", {"items": ITEM, "checks": ["c"]}, {"one": OK})["calls"]) == 1  # nothing found = no second agent
+    failed = {**OK, "checks": [{"n": 1, "result": "FAIL", "evidence": "e"}]}
+    minor = {**failed, "findings": [{**BAD, "severity": "minor"}]}
+    for answer in (failed, minor):  # a failed check never hides behind another finding
+        assert play("vr-review", {"items": ITEM, "checks": ["c"]}, {"one": answer})["out"]["failed_checks"][0]["what"] == "c"
+    lost = play("vr-review", {"items": ITEM, "checks": ["c"]}, say({"error": "usage limit"}))["out"]["stands"]
+    assert lost[0]["second_look"] == "NOT RE-CHECKED"  # a finished review survives a failed second look
+
+
+@node
+def test_a_criterion_nobody_answered_is_listed():
+    r = play("vr-review", {"items": ITEM, "checks": ["c", "d"]}, {"one": OK})["out"]
+    assert r["not_checked"] == ["one: UNKNOWN 2. d"]
 
 
 @node
 def test_a_session_without_our_types_uses_the_small_stand_in_and_nothing_bigger():
     gone = {"error": "agent type 'vr-checker' not found"}
-    r = play("vr-review", {"items": ITEM, "checks": "c"}, {"vr-checker": gone, "claude-code-toolkit:reviewer": OK})
+    r = play("vr-review", {"items": ITEM, "checks": ["c"]}, {"vr-checker": gone, "claude-code-toolkit:reviewer": OK})
     assert [c["type"] for c in r["calls"]] == ["vr-checker", "claude-code-toolkit:reviewer"] and r["out"]["reviewed"] == ["one"]
-    other = play("vr-review", {"items": ITEM, "checks": "c"}, {"vr-checker": {"error": "usage limit"}})
+    other = play("vr-review", {"items": ITEM, "checks": ["c"]}, {"vr-checker": {"error": "usage limit"}})
     assert [c["type"] for c in other["calls"]] == ["vr-checker"] and other["out"]["reviewed"] == []
 
 
@@ -108,5 +118,9 @@ def test_facts_missing_and_one_site_answers_are_marked():
     r = play("vr-facts", {"claims": [{"id": i, "claim": i} for i in "abc"]},
              {"claims 1-3": {"claims": [ans("a", ["x.com", "y.com"]), ans("b", ["x.com", "www.x.com"])]}})
     a, b, c = r["out"]["claims"]
+    relabelled = ans("a", ["x.com"])
+    relabelled["sources"].append({**src("www.x.com"), "site": "X Magazine"})
+    got = play("vr-facts", {"claims": [{"id": i, "claim": i} for i in "ab"]}, {"claims 1-2": {"claims": [relabelled, ans("b", [])]}})
+    assert got["out"]["claims"][0]["one_site"] is True and got["out"]["claims"][1]["verdict"] == "NOT_CHECKED"
     assert a["one_site"] is False and b["one_site"] is True and c["verdict"] == "NOT_CHECKED"
     assert len(play("vr-facts", {"claims": [{"id": str(i), "claim": "c"} for i in range(13)]})["calls"]) == 3

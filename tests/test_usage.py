@@ -58,6 +58,9 @@ class Meter(unittest.TestCase):
         sub = base / "p" / "s" / "subagents" / "workflows" / "w"
         sub.mkdir(parents=True)
         two = [line("a", "2026-12-01T15:00:00Z", "m"), line("b", "2026-12-01T15:01:00Z", "m", cr=5000)]
+        twin = json.loads(two[1])  # the same answer written as a second line: still one call
+        two[1] = json.dumps({**twin, "message": {**twin["message"], "id": "msg_9"}})
+        two.append(json.dumps({**twin, "uuid": "b2", "message": {**twin["message"], "id": "msg_9"}}))
         (sub / "agent-1.jsonl").write_text("\n".join(two))
         (sub / "agent-1.meta.json").write_text('{"agentType": "vr-checker"}')
         (sub / "agent-2.jsonl").write_text(two[0].replace('"a"', '"z"'))
@@ -66,6 +69,7 @@ class Meter(unittest.TestCase):
         rows = {r["type"]: r for r in usage.agents(base, days=2, today=dt.date(2026, 12, 2))}
         self.assertEqual(set(rows), {"vr-checker", "unavailable"})
         self.assertEqual((rows["vr-checker"]["runs"], rows["vr-checker"]["calls"], rows["vr-checker"]["start"]), (1, 2, 1060))
+        self.assertEqual([rows["vr-checker"][k] for k in ("read", "new", "out")], [6000, 100, 40])
 
     def test_report_never_prices_tokens(self):
         self.assertNotIn("$", usage.report.__doc__ or "")
