@@ -19,5 +19,22 @@
  "files_kb_max": {"img/art/*.avif": 110, "img/art/*.webp": 180, "og/*.jpg": 200},
  "html_kb_max": 64,
  "html_pages": ["index.html", "es/index.html", "guides/index.html", "about/index.html", "es/acerca/index.html", "progress/index.html", "es/progreso/index.html"],
- "max_high_priority_images": 1
+ "max_high_priority_images": 1,
+ "per_page": {
+  "_note": "Dec 28: tests/test_speed_budget.py, over every built page. code_kb = the page + every style and script it loads by itself, gzipped; blocking = files the page waits for. Limits sit slightly above the heaviest page of each kind on Dec 28 (today_kb). Raise one only with the reason written here.",
+  "today_kb": {"home": 14.6, "guide": 26.5, "night guide": 28.5, "map": 104.3, "cheats": 27.0, "night": 40.3, "progress": 20.0, "other": 26.9},
+  "kinds": {
+   "home": {"code_kb": 17, "blocking": 1},
+   "guide": {"code_kb": 29, "blocking": 2},
+   "night guide": {"code_kb": 31, "blocking": 5},
+   "map": {"code_kb": 110, "blocking": 6},
+   "cheats": {"code_kb": 30, "blocking": 2},
+   "night": {"code_kb": 43, "blocking": 4},
+   "progress": {"code_kb": 22, "blocking": 1},
+   "other": {"code_kb": 30, "blocking": 1}
+  },
+  "eager_images_kb": 95,
+  "image_kb": 370,
+  "on_demand_kb_max": {"js/search-*.json": 45}
+ }
 }
