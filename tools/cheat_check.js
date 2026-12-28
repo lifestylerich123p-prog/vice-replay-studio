@@ -280,6 +280,15 @@ const COPY = how => `Object.defineProperty(navigator,'clipboard',{configurable:t
           await p.click('.ctb-close'); await p.waitForFunction(() => !(history.state && history.state.cheat));
         }
       });
+  for (const [l, u] of [['en', EN], ['es', ES]])
+    await check('sizes sideways with the browser bars ' + l, {touch: true}, async c => {   // 844x390 is a phone without them
+      const p = await go(c, u);
+      for (const [w, h] of [[844, 340], [800, 304], [667, 320], [568, 320]]) for (const id of [MONEY, 'ddurrullll']) {
+        await p.setViewportSize({width: w, height: h}); await p.click(`#cheat-${id} .cheat-c`); await p.waitForTimeout(60);
+        eq(await p.evaluate(() => [...document.querySelectorAll('.ctb-code svg')].every(s => { const r = s.getBoundingClientRect(); return r.top >= -1 && r.bottom <= innerHeight + 1 && r.width > 40; })), true, `${w}x${h} ${id}: the code fits without scrolling`);
+        await p.click('.ctb-close'); await p.waitForFunction(() => !(history.state && history.state.cheat));
+      }
+    });
   for (const slow of [0, 1200])
     await check('nothing moves while loading' + (slow ? ', slow script' : ''), {touch: true,
       init: 'window.moved=0;new PerformanceObserver(l=>l.getEntries().forEach(e=>{if(!e.hadRecentInput)moved+=e.value})).observe({type:"layout-shift",buffered:true})'}, async c => {

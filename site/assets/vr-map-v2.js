@@ -106,7 +106,7 @@
   // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting.
   // Nov 30 privacy gate: "first" and "catdone" were RETIRED because they were derived from the progress saved in
   // the browser (no tracker progress may leave the device without consent). Only the action itself is counted.
-  var EVENTS = {mark: 1, uncompleted: 1, filter: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
+  var EVENTS = {mark: 1, uncompleted: 1, filter: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = window.vrSent = window.vrSent || {};   // shared with the "Found it?" block when both are on one page
   function vrEvent(name) {
     if (!EVENTS[name] || SENT[name]) return;
     SENT[name] = 1;
@@ -422,6 +422,7 @@
       forced = 0;           // "Hide found" may hide the spot just marked
       map.closePopup();     // its text is built again each time it opens
       refresh();
+      window.dispatchEvent(new StorageEvent("storage", {key: KEY}));   // a "Found it?" block on this page hears it here
     }
   }, true);
 
@@ -554,7 +555,7 @@
     var tb = box.querySelector("[data-today]");
     if (tb) tb.addEventListener("click", function () { go(+tb.getAttribute("data-today"), true); });
     box.querySelector("[data-reset]").addEventListener("click", function () {
-      if (window.confirm(T.sure)) { found = {}; save(KEY, found); vrEvent("reset"); refresh(); }
+      if (window.confirm(T.sure)) { found = {}; save(KEY, found); vrEvent("reset"); refresh(); window.dispatchEvent(new StorageEvent("storage", {key: KEY})); }
     });
     return box;
   };

@@ -1656,6 +1656,7 @@ VS_T = {"en": {"ph": "Ask or search: how much space, crab, garage, cheats...", "
         "es": {"ph": "Pregunta o busca: cuánto pesa, cangrejo, cochera, trucos...", "lbl": "Buscar en Vice Replay",
                "all": "Todo", "guide": "Guías", "map": "Mapa", "vehicle": "Vehículos", "answer": "Respuestas", "upd": "actualizado",
                "none": "Sin resultados. Prueba con menos palabras o usa la búsqueda del mapa.", "err": "La búsqueda no está disponible ahora."}}
+# own(): the word as typed beats a synonym, so "cheats" finds the Cheats guide before Safe Codes (Dec 27 review)
 VS_JS = r"""<script>(function(){var b=document.querySelector("[data-vs]");if(!b)return;var L=b.getAttribute("data-vs"),K=(b.getAttribute("data-kinds")||"guide,spot,place,vehicle").split(","),
 T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind="all",D=null,P=null,tm=0;
 var SYN={coche:"carro",coches:"carro",auto:"carro",autos:"carro",carros:"carro",vehiculo:"carro",vehiculos:"carro",car:"carro",cars:"carro",vehicle:"carro",vehicles:"carro",
@@ -1670,9 +1671,10 @@ if(a.length===c.length&&a[i]===c[j+1]&&a[i+1]===c[j]){i+=2;j+=2;continue}if(a.le
 function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],a:x[0]==="answer"?x[4]:"",d:x[5]||"",tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
 function sc(it,q){var s=0;for(var i=0;i<q.length;i++){var t=q[i],m=0,a,w;for(a=0;a<it.tw.length;a++){w=it.tw[a];if(w===t)m=Math.max(m,5);else if(w.indexOf(t)===0)m=Math.max(m,4);else if(t.length>3&&e1(w,t))m=Math.max(m,3)}
 if(m<3)for(a=0;a<it.w.length;a++){w=it.w[a];if(w===t||w.indexOf(t)===0)m=Math.max(m,2);else if(t.length>3&&e1(w,t))m=Math.max(m,1)}if(!m)return 0;s+=m}return s}
+function own(it){var t=" "+n(it.t),s=0;n(b.value).split(" ").forEach(function(w){if(w&&!STOP[w]&&t.indexOf(" "+w)>=0)s+=.5});return s}
 function ok(k){return kind==="all"||(kind==="map"?(k==="spot"||k==="place"):k===kind)}
 function run(){var q=W(b.value).filter(function(w){return !STOP[w]});if(!q.length){o.innerHTML="";o.hidden=true;return}
-load().then(function(d){var na=0,r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s-x.s})
+load().then(function(d){var na=0,r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s+own(y.it)-x.s-own(x.it)})
 .filter(function(x){return x.it.k!=="answer"||kind==="answer"||++na<=4}).slice(0,12);o.hidden=false;
 var qe=document.getElementById("qe");if(qe&&r.length)qe.hidden=true;if(qe&&!r.length){o.hidden=true;return}
 o.textContent="";if(!r.length){none(T.none);return}r.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a"),t=document.createElement("b"),m=document.createElement("small");
@@ -2130,12 +2132,12 @@ def progress_page(lang="en"):
     # Nov 29 (owner: tracker adoption): a visitor from a promo lands on 0 found. Say in three steps how to start and
     # how to come back, before anything else. No new data is collected: it's the same browser-only storage.
     how = (('Cómo funciona', ('Abre el mapa y toca un lugar, o elige uno de la lista de abajo.',
-                              'Toca <b>Marcar encontrado</b> (o ☆ Guardar para después).',
+                              'Toca <b>Marcar como encontrado</b> (o ☆ Guardar para después).',
                               'Vuelve a esta página: aquí se suma todo.'),
             'Para volver: guarda esta página en favoritos. Tu progreso se queda en este navegador.', 'Empezar en el mapa →')
            if es else
            ('How it works', ('Open the map and tap a spot, or pick one from the list below.',
-                             'Tap <b>Mark found</b> (or ☆ Save for later).',
+                             'Tap <b>Mark as found</b> (or ☆ Save for later).',
                              'Come back to this page: everything adds up here.'),
             'To come back: bookmark this page. Your progress stays in this browser.', 'Start on the map →'))
     howto = (f'<div class="vrme-how"><h2>{how[0]}</h2><ol>' + "".join(f"<li>{x}</li>" for x in how[1])

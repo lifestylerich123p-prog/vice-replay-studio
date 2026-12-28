@@ -34,7 +34,19 @@
   function keep(g, p) { clock = {v: 1, g: N.mod(g), r: Date.now(), p: p ? 1 : 0}; peek = null; $("nc-old").hidden = true; stores = save(CLOCK, clock); $("nc-nostore").hidden = stores; }
   function game() { return N.now(clock, Date.now()); }
   function minute() { return peek !== null ? peek : clock ? game() : look; }
-  function found(s) { return !!(s.pin ? obj(load(FOUND))[s.pin] : obj(load(SEEN))[s.id]) || !!memory[s.id]; }
+  // Saved marks as a plain object. A list of ids counts as marks, and text we can't read is kept as a copy before
+  // anything is written: the same rules as the map and the progress page.
+  function marks(k) {
+    var raw = null, v;
+    try { raw = localStorage.getItem(k); } catch (e) {}
+    if (!raw) return {};
+    try { v = JSON.parse(raw); } catch (e) {}
+    if (Array.isArray(v)) { var o = {}; v.forEach(function (x) { if (typeof x === "string") o[x] = 1; }); return o; }
+    if (v && typeof v === "object") return v;
+    try { if (v !== null && !localStorage.getItem(k + "-unreadable")) localStorage.setItem(k + "-unreadable", JSON.stringify(raw)); } catch (e) {}
+    return {};
+  }
+  function found(s) { return !!(s.pin ? marks(FOUND)[s.pin] : marks(SEEN)[s.id]) || !!memory[s.id]; }
 
   /* ---- counted once per page view: that a clock was started, nothing else ("don't count me" on /privacy/ wins) ---- */
   var sent = false;
@@ -63,7 +75,7 @@
     acts.appendChild(mark); li.appendChild(acts);
     name.addEventListener("click", function () { go(s); });
     mark.addEventListener("click", function () {
-      var k = s.pin ? FOUND : SEEN, id = s.pin || s.id, all = obj(load(k)), on = !found(s);   // read fresh, change one key, keep the rest
+      var k = s.pin ? FOUND : SEEN, id = s.pin || s.id, all = marks(k), on = !found(s);   // read fresh, change one key, keep the rest
       if (on) all[id] = 1; else delete all[id];
       memory[s.id] = !save(k, all) && on; render(true);
     });

@@ -217,6 +217,27 @@ const ok = (v, what) => { if (!v) throw Error(what); };
       }
       eq(bad, [], 'pages');
     });
+  // Dec 27 review: the one page with both the map and this block. A tap in one shows in the other, a button does what it
+  // says, and one page view still counts each action once.
+  await check('two tools on one page: the map and the block agree', {width: 1280}, async c => {
+    const p = await c.newPage(); await p.goto(BASE + '/es/guias/secretos-gta-6/');
+    const id = await p.locator('.vrn-b').first().getAttribute('data-spot'), b = p.locator(`.vrn-b[data-spot="${id}"]`), pin = p.locator(`.leaflet-popup [data-found="${id}"]`);
+    const open = async () => { await p.evaluate(() => { location.hash = ''; }); await p.evaluate(h => { location.hash = h; }, id); await pin.waitFor(); };
+    await open(); await pin.evaluate(e => e.click());
+    eq(await b.getAttribute('aria-pressed'), 'true', 'the block after a mark in the map');
+    ok(/1\/\d+/.test(await p.locator('.vrlegend .vrcount').textContent()), 'the map counts it');
+    await b.click(); eq(JSON.parse(await saved(p)), {}, 'saved after the block takes it off');
+    ok(/0\/\d+/.test(await p.locator('.vrlegend .vrcount').textContent()), 'the map hears the block');
+    await b.click(); eq(Object.keys(JSON.parse(await saved(p))), [id], 'saved after marking in the block');
+    await open(); await pin.evaluate(e => e.click()); eq(await b.getAttribute('aria-pressed'), 'false', 'the block after the map takes it off');
+    await p.waitForTimeout(200);
+    eq(c.events.filter(e => /mark|uncomp/.test(e)).sort(), ['/e/mark/', '/e/uncompleted/'], 'counted once each');
+  });
+  await check('one spot marked elsewhere: a button does what it says', {}, async c => {
+    const p = await go(c, HOUSE), id = await p.locator('.vrn-b').getAttribute('data-spot');
+    await p.evaluate(([k, i]) => localStorage.setItem(k, JSON.stringify({[i]: 1})), [KEY, id]);   // saved, the page was not told
+    await p.click('.vrn-b'); eq(Object.keys(JSON.parse(await saved(p))), [id], '"Mark as found" never unmarks');
+  });
   await check('offline after a visit with a tap', {sw: true}, async c => {
     const p = await go(c, HOUSE);
     await p.evaluate(() => navigator.serviceWorker.ready); await p.waitForTimeout(300);

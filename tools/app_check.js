@@ -158,10 +158,10 @@ check('reduced-motion', { ctx: { reducedMotion: 'reduce' } }, async p => {
 for (const [kind, when] of [['full', () => { const s = Storage.prototype.setItem; Storage.prototype.setItem = function (k, v) { if (/^vr-(map|me|track)/.test(k)) throw new DOMException('full', 'QuotaExceededError'); return s.call(this, k, v); }; }],
   ['blocked', () => { Object.defineProperty(window, 'localStorage', { get() { throw new DOMException('no', 'SecurityError'); } }); }]]) check('storage-' + kind, { init: when }, async p => {
   await p.goto(BASE + EN.map + '#giant-crab'); await popup(p); await mark(p); await p.waitForSelector('.vrwarn');
-  const w = await p.evaluate(() => ({ t: document.querySelector('.vrwarn').textContent, links: document.querySelectorAll('.vrwarn a').length, c: document.querySelector('.vrcount').textContent }));
+  const w = await p.evaluate(() => ({ t: document.querySelector('.vrwarn').textContent, links: document.querySelectorAll('.vrwarn a').length, c: document.querySelector('.vrlegend .vrcount').textContent }));
   must(!w.links && /until you close this page/.test(w.t) && /\b1\//.test(w.c), w);
   await p.evaluate(() => { location.hash = '#egg-tower'; }); await popup(p); await wait(300); await mark(p);
-  must(/\b2\//.test(await p.evaluate(() => document.querySelector('.vrcount').textContent)), 'the second mark lost the first');
+  must(/\b2\//.test(await p.evaluate(() => document.querySelector('.vrlegend .vrcount').textContent)), 'the second mark lost the first');
   await p.goto(BASE + EN.me); await p.waitForSelector('.vrme-on');
   for (let i = 0; i < 2; i++) await p.evaluate(() => document.querySelector('#vrme-next .vrme-mark[aria-pressed=false]').click());
   await p.selectOption('#vrme-chap', '3');
@@ -255,6 +255,19 @@ check('tiles-have-their-own-cache', { sw: true }, async (p, c) => {
   const loaded = await p.evaluate(() => [...document.querySelectorAll('.leaflet-tile')].filter(i => i.naturalWidth > 0).length);
   must(loaded > 0, 'no tile drawn offline');
   return { files: files.length, tiles: tiles.length, loaded };
+});
+check('older-tiles-still-drawn-offline', { sw: true }, async (p, c) => {   // tiles saved before Dec 27 are in vr-files-v1
+  await p.goto(BASE + EN.map); await ready(p); await p.reload(); await p.waitForSelector('#vrmap .leaflet-marker-icon'); await wait(1500);
+  const moved = await p.evaluate(async () => { const t = await caches.open('vr-tiles-v1'), f = await caches.open('vr-files-v1'); let n = 0; for (const k of await t.keys()) { await f.put(k, await t.match(k)); await t.delete(k); n++; } return n; });
+  await c.setOffline(true); await p.goto('about:blank'); await p.goto(BASE + EN.map); await p.waitForSelector('#vrmap .leaflet-marker-icon', { timeout: 6000 }); await wait(500);
+  const drawn = await p.evaluate(() => [...document.querySelectorAll('.leaflet-tile')].filter(i => i.naturalWidth > 0).length);
+  must(moved > 0 && drawn > 0, { moved, drawn });
+  return { moved, drawn };
+});
+check('home-search-word-as-typed', {}, async p => {   // "cheats" used to list Garage and Safe Codes first
+  const first = async (u, q) => { await p.goto(BASE + u); await p.fill('[data-vs]', q); await p.waitForSelector('#vs-out a'); await wait(250); return p.evaluate(() => document.querySelector('#vs-out a').getAttribute('href')); };
+  for (const q of ['cheats', 'cheat', 'cheat codes']) { const h = await first(EN.home, q); must(h === '/guides/gta-6-cheats/', q + ' -> ' + h); }
+  const es = await first(ES.home, 'trucos'); must(es === '/es/guias/trucos-gta-6/', 'trucos -> ' + es);
 });
 check('home-map-progress-stay-saved', { sw: true }, async p => {
   const six = [EN.home, EN.map, EN.me, ES.home, ES.map, ES.me];

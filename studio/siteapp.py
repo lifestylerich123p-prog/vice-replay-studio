@@ -105,7 +105,7 @@ caches.open(name).then(function(c){return c.put(k,copy)}).then(function(){return
 function oldPage(u){return caches.match(key(u),{cacheName:PAGES}).then(function(hit){
 return hit||(/\\/$|\\.[a-z0-9]+$/i.test(u.pathname)?hit:caches.match(key(u)+"/",{cacheName:PAGES}))})}
 function tile(u){return /^\\/img\\/map\\//.test(u.pathname)}
-function oldFile(u){return caches.match(key(u),{cacheName:tile(u)?TILES:FILES})}
+function oldFile(u){return caches.match(key(u),{cacheName:tile(u)?TILES:FILES}).then(function(hit){return hit||(tile(u)?caches.match(key(u),{cacheName:FILES}):hit)})}
 function page(req,u){return fetch(req).then(function(res){keep(PAGES,MAXP,key(u),res);
 return res.status<500?res:oldPage(u).then(function(hit){return hit||res})})["catch"](function(){
 return oldPage(u).then(function(hit){return hit||caches.match("/offline/")}).then(function(hit){

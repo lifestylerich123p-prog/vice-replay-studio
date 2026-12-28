@@ -154,7 +154,7 @@ class InTheBrowser(unittest.TestCase):
         self.run_part("^a link|JavaScript|^script missing|loading", 5)
 
     def test_sizes(self):
-        self.run_part("^sizes", 8)
+        self.run_part("^sizes", 10)
 
 
 if __name__ == "__main__":

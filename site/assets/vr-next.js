@@ -40,7 +40,7 @@
     say.textContent = text && text === say.textContent ? text + "\u00a0" : text;
   }
   // counts only THAT something was used, once per page view (docs/PRIVACY-FEATURE-COUNTS.md); true = a count is loading
-  var EVENTS = {mark: 1, uncompleted: 1, next: 1}, SENT = {};
+  var EVENTS = {mark: 1, uncompleted: 1, next: 1}, SENT = window.vrSent = window.vrSent || {};   // shared with the map when both are on one page
   function count(name, done) {
     if (!EVENTS[name] || SENT[name]) return false;
     SENT[name] = 1;
@@ -112,7 +112,7 @@
       var id = b.getAttribute("data-spot"), found = read(), on, was, me = ++tap;
       if (!found) { draw(); return; }
       if (locked) { draw(); tell(T.noSave, true); return; }   // what we couldn't look at, we never write over
-      on = !has(found, id, old(b));
+      on = b.getAttribute("aria-pressed") !== "true";   // do what the button says, never the opposite of a newer save
       was = Object.keys(found).length;
       if (on) found[id] = 1; else [id].concat(old(b)).forEach(function (k) { delete found[k]; });
       try { localStorage.setItem(KEY, JSON.stringify(found)); } catch (e) { draw(); tell(T.noSave, true); return; }
@@ -120,6 +120,7 @@
       last = on ? id : last === id ? "" : last;
       turn = 0;
       count(on ? "mark" : "uncompleted");
+      dispatchEvent(new StorageEvent("storage", {key: KEY}));   // the browser tells other tabs only: a map on this page hears it here
       draw();
       tell("");
       if (!on) { tell(T.unmarked); return; }

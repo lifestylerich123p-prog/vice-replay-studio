@@ -64,6 +64,7 @@ grid-template:"top top" auto "how how" auto "code act" 1fr "code pad" auto "code
 .ctb-act button{flex:none}.ctb .ctb-say{grid-area:say}.ctb .ctb-say:empty{min-height:0}.ctb-awake{grid-area:awake;max-width:200px;font-size:13px}.ct .ctb h2{font-size:28px}.ct .ctb-close{min-height:44px}
 .ctb-pad .ct-pad{--k:56px}.ctb-on .ctb-awake{display:none}}
 @media (max-width:359px){.ct-pad{--k:48px}.ct-find{gap:12px}.ct-star{width:96px}}
+@media (orientation:landscape) and (max-height:380px){.ctb-awake{display:none}}
 @media (max-height:640px) and (orientation:portrait){.ctb-pad .ct-pad{--k:52px}.ctb-on .ctb-awake{display:none}}
 @media (prefers-reduced-motion:no-preference){.ctb-no{animation:ctb-no .3s}@keyframes ctb-no{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}}
 @media print{.ct,.ct-star{display:none!important}}
