@@ -1,0 +1,711 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-bank-limit-how",
+ "title": "GTA 6 bank limit: how to raise it to $2 million",
+ "first_frame": "Our lettering 'BANK LIMIT / $15,000 TO $2 MILLION' on a Vice City picture",
+ "short_title": "GTA 6 bank limit: how to raise it to $2 million 🏦 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 bank limit: how to raise it to $2 million 🏦 #GTA6 #Shorts",
+  "How to increase your bank limit in GTA 6 🏦 #GTA6 #Shorts",
+  "GTA 6 max bank limit: every step #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 bank limit: it goes up as you play the story, from $15,000 to a maximum of $2 million.\n\n- Chapter 1, after Buck Me: $15,000\n- Chapter 2, after Coffee Break: $100,000\n- Chapter 3, after Credit Check: $500,000\n- Chapter 4: $2 million, the maximum. VICE and GTABase say at the start of the chapter, Game8 says during Ocean Beach.\n\nPowerPyx says each Family Savings level raises the limit too; the other guides tie it to the story.\n\nPayment pending? It's held, not lost. Spend from checking until there's room for the full amount. You can also move money to Family Savings, but you can never take that money back out. Still in Chapter 1? PC Gamer says the money you've saved is gone at the end of that chapter, except what's in Family Savings.\n\nSources: VICE, Game8, GTABase, PowerPyx, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which chapter are you on? Comment the number 👇",
+ "tags": [
+  "GTA 6 bank limit",
+  "GTA 6 max bank limit",
+  "how to increase bank limit GTA 6",
+  "GTA 6 BuckMe limit",
+  "GTA 6 BuckMe",
+  "GTA 6 pending payment",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en"
+ ],
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+  "https://game8.co/games/GTA-6/archives/640504",
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+  "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. English only: the Spanish channel's gta6-guardar-dinero-banco-es (Dec 31) already lists the same limits. Left out: the money glitch on VICE's page, what Family Savings changes later (spoiler), the Key Lento branch and the half-day wait (PowerPyx only).",
+ "proposal_id": "dec27-slots:gta6-bank-limit-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The checking limit goes up as you progress through the story",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "bank limit goes up with the story"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "To increase your bank limit in GTA 6 , progress through the main story to unlock BuckMe upgrades.",
+     "quote": "To increase your bank limit in GTA 6 , progress through the main story to unlock BuckMe upgrades.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "5979181e67f0",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "checking account limit starts at $15,000 and increases as you progress through the story",
+     "quote": "checking account limit starts at $15,000 and increases as you progress through the story",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "q": "556afaadcf17",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Increasing the BuckMe limit in GTA 6 is accomplished by progressing further in the mainline storyline.",
+     "quote": "Increasing the BuckMe limit in GTA 6 is accomplished by progressing further in the mainline storyline.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "q": "1ad4ac5080c6",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It starts at $15,000 after Buck Me in Chapter 1",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "fifteen thousand",
+    "Buck Me",
+    "$15,000"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "You start with a $15,000 Checking limit after the “Buck Me” mission in Chapter 1.",
+     "quote": "You start with a $15,000 Checking limit after the “Buck Me” mission in Chapter 1.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "39cab75bb5be",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $15K: Automatically available after completing Chapter 1's Buck Me mission",
+     "quote": "Checking Limit $15K: Automatically available after completing Chapter 1's Buck Me mission",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "q": "29e3812926d6",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Regular $15,000 After Buck Me ( Chapter 1 )",
+     "quote": "Regular $15,000 After Buck Me ( Chapter 1 )",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "q": "14cab42f33aa",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It rises to $100,000 after Coffee Break in Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Coffee Break",
+    "one hundred thousand"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "It rises to $100,000 after “Coffee Break” in Chapter 2",
+     "quote": "It rises to $100,000 after “Coffee Break” in Chapter 2",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "0149a515fcff",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $100K: Becomes available after completing Chapter 2's Coffee Break",
+     "quote": "Checking Limit $100K: Becomes available after completing Chapter 2's Coffee Break",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "q": "4a82a9f81a5a",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Silver $100,000 After Coffee Break ( Chapter 2 )",
+     "quote": "Silver $100,000 After Coffee Break ( Chapter 2 )",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "q": "dadb92be7eda",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It rises to $500,000 after Credit Check in Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Credit Check",
+    "five hundred thousand"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "$100,000 $500,000 Chapter 3, after “Credit Check”",
+     "quote": "$100,000 $500,000 Chapter 3, after “Credit Check”",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "1c2194303812",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $500K: Becomes available after completing Chapter 3's Credit Check",
+     "quote": "Checking Limit $500K: Becomes available after completing Chapter 3's Credit Check",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "q": "c49e7c78aedf",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Gold $500,000 After Credit Check ( Chapter 3 )",
+     "quote": "Gold $500,000 After Credit Check ( Chapter 3 )",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "q": "ecb7f23ddffc",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The maximum is $2 million, reached in Chapter 4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "In Chapter 4",
+    "two million, the maximum"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "The maximum bank limit in GTA 6 is $2 million dollars.",
+     "quote": "The maximum bank limit in GTA 6 is $2 million dollars.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "50a4d6994c3a",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "automatically at the start of GTA 6 Chapter 4, even if you haven’t hit the $500,000 Family Savings goal",
+     "quote": "automatically at the start of GTA 6 Chapter 4, even if you haven’t hit the $500,000 Family Savings goal",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "d39eeaf28cc9",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Checking Limit $2M: Becomes available after beginning Chapter 4.",
+     "quote": "Checking Limit $2M: Becomes available after beginning Chapter 4.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "q": "3260e82da15a",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Premium $2,000,000 During Ocean Beach ( Chapter 4 )",
+     "quote": "Premium $2,000,000 During Ocean Beach ( Chapter 4 )",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "q": "e9e5099b41ce",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Payments over the limit are held until there is room, not lost",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "doesn't fit isn't lost",
+    "It waits"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-buckme-limit-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "Instead, the payments become pending until you have room in your account for them.",
+     "quote": "Instead, the payments become pending until you have room in your account for them.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "7b5ed5cfad9120ff",
+      "q": "84142d27d427",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/640504",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "any new transfers you receive will be put on hold until there's enough space for the deposit to go through",
+     "quote": "any new transfers you receive will be put on hold until there's enough space for the deposit to go through",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "6d04fa599147721c",
+      "q": "5fb9337797f9",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "spend money from your Checking at stores until there’s enough room for the full payout",
+     "quote": "spend money from your Checking at stores until there’s enough room for the full payout",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "ba261b1d5170",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Money in Family Savings can never be taken back out (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Money deposited into Family Savings cannot be withdrawn, ever.",
+     "quote": "Money deposited into Family Savings cannot be withdrawn, ever.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6d3b8547ae511fa0",
+      "q": "23149d921735",
+      "fetched": "2026-12-27T20:23:46Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-increase-bank-limit/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Any money you move into Family Savings stays there permanently.",
+     "quote": "Any money you move into Family Savings stays there permanently.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "3597d66e16b45488",
+      "q": "dcab8982c26a",
+      "fetched": "2026-12-23T23:06:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PowerPyx: each savings level raises the limit too (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Each savings level increases your checking account limit.",
+     "quote": "Each savings level increases your checking account limit.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6d3b8547ae511fa0",
+      "q": "52436e0af388",
+      "fetched": "2026-12-27T20:23:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PC Gamer: saved money is lost at the end of Chapter 1, except Family Savings (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "PC Gamer says the money you've saved"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "you'll lose any money you've saved at the end of Chapter 1, so make sure to fill up your BuckMe family savings to the limit (which you don't lose)",
+     "quote": "you'll lose any money you've saved at the end of Chapter 1, so make sure to fill up your BuckMe family savings to the limit (which you don't lose)",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "51480bdecc9fbe4a",
+      "q": "3de4a847ea10",
+      "fetched": "2026-12-27T20:24:28Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "BANK LIMIT",
+   "text": "Your GTA 6 bank limit goes up with the story.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BANK LIMIT",
+     "$15,000 TO $2 MILLION"
+    ],
+    "pink": [
+     "$15,000 TO $2 MILLION"
+    ],
+    "seed": 9308,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   }
+  },
+  {
+   "headline": "CHAPTER 1 $15,000",
+   "text": "It starts at fifteen thousand, after the Buck Me mission.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 1",
+     "$15,000"
+    ],
+    "pink": [
+     "$15,000"
+    ],
+    "seed": 9309,
+    "sub": "after the Buck Me mission",
+    "src": "VICE · GTABase · Game8"
+   }
+  },
+  {
+   "headline": "CHAPTER 2 $100,000",
+   "text": "Finish Coffee Break in Chapter 2: one hundred thousand.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 2",
+     "$100,000"
+    ],
+    "pink": [
+     "$100,000"
+    ],
+    "seed": 9310,
+    "sub": "after Coffee Break"
+   }
+  },
+  {
+   "headline": "CHAPTER 3 $500,000",
+   "text": "Then Credit Check in Chapter 3: five hundred thousand.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 3",
+     "$500,000"
+    ],
+    "pink": [
+     "$500,000"
+    ],
+    "seed": 9311,
+    "sub": "after Credit Check"
+   }
+  },
+  {
+   "headline": "CHAPTER 4",
+   "text": "In Chapter 4, you get two million, the maximum.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 4",
+     "$2 MILLION: THE MAX"
+    ],
+    "pink": [
+     "$2 MILLION: THE MAX"
+    ],
+    "seed": 9312,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "result": true
+  },
+  {
+   "headline": "PAYMENT PENDING?",
+   "text": "A payment that doesn't fit isn't lost. It waits.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PAYMENT PENDING?",
+     "IT ISN'T LOST"
+    ],
+    "pink": [
+     "IT ISN'T LOST"
+    ],
+    "seed": 9313,
+    "sub": "until there's room"
+   }
+  },
+  {
+   "headline": "YOUR CHAPTER?",
+   "text": "Which chapter are you on? Comment the number.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR CHAPTER?",
+     "COMMENT 1 TO 5"
+    ],
+    "pink": [
+     "COMMENT 1 TO 5"
+    ],
+    "seed": 9314,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

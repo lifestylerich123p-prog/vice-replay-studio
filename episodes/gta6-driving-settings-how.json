@@ -1,0 +1,684 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-driving-settings-how",
+ "title": "GTA 6 driving settings: see more of the road",
+ "first_frame": "Our lettering 'SEE MORE ROAD / RAISE THE CAMERA' on GTA 6's highway picture",
+ "short_title": "GTA 6 driving settings: see more of the road 🚗 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 driving settings: see more of the road 🚗 #GTA6 #Shorts",
+  "How to drive better in GTA 6: 3 quick changes 🚗 #GTA6 #Shorts",
+  "GTA 6 driving: the handbrake isn't R1 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 driving settings: go to Settings > Camera > Land & Water Vehicles and set Height (All Vehicles) to High. The camera sits higher, so you see more of the road and the traffic.\n\n1. Camera: XboxPlay says the default is Medium, and your own car fills most of the screen.\n2. Brake in a straight line before the corner, then turn. Game8 says that braking while you turn makes the car push wide.\n3. Sharp corner? Use the handbrake: X on PS5, A on Xbox. Gamertweak says to tap it or hold it briefly, because holding it too long can spin the car.\n4. R1 and RB shoot, so don't use them as a handbrake.\n\nButtons are for the default controls. You can check your layout under Settings > Control Scheme.\n\nIn a tight spot, Game8 suggests clicking both sticks to use Focus and slow time for a moment.\n\nSources: Gamertweak, XboxPlay, Game8, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which camera height do you use: High or Medium? 👇",
+ "short_pinned_comment_es": "¿Qué cámara usas: alta o media? 👇",
+ "tags": [
+  "GTA 6 driving settings",
+  "how to drive better GTA 6",
+  "GTA 6 best driving settings",
+  "GTA 6 handbrake",
+  "GTA 6 camera settings",
+  "GTA 6 controls",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Ajustes de manejo en GTA 6 para ver más camino 🚗 #GTA6",
+  "title_options": [
+   "Ajustes de manejo en GTA 6: ve más camino 🚗 #GTA6",
+   "Cómo manejar mejor en GTA 6: 3 cambios 🚗",
+   "GTA 6: el freno de mano no es R1"
+  ],
+  "description": "Ajustes de manejo en GTA 6: en los ajustes de cámara, en la parte de vehículos (en inglés, Land & Water Vehicles), pon la altura (Height, All Vehicles) en alto (High). La cámara queda más arriba y ves más camino y más tráfico.\n\n1. Cámara: según XboxPlay, el juego empieza en la opción media (Medium), y tu propio carro ocupa casi toda la pantalla.\n2. Frena en línea recta antes de la curva y luego gira. Game8 explica que, si frenas mientras giras, el carro se abre en la curva.\n3. ¿Curva cerrada? Usa el freno de mano: X en PS5, A en Xbox. Gamertweak recomienda un toque o mantenerlo poco tiempo, porque si lo mantienes mucho el carro puede dar un trompo.\n4. R1 y RB disparan, así que no sirven de freno de mano.\n\nLos botones son los de los controles normales. Puedes revisar los tuyos en los ajustes, en el esquema de control.\n\nEn un momento difícil, Game8 sugiere presionar los dos sticks para usar la concentración (Focus) y hacer más lento el tiempo por un momento.\n\nEscribimos los nombres de los ajustes en inglés, como salen en las fuentes.\n\nFuentes: Gamertweak, XboxPlay, Game8, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "ajustes de manejo GTA 6",
+   "cómo manejar mejor en GTA 6",
+   "mejores ajustes GTA 6",
+   "freno de mano GTA 6",
+   "cámara GTA 6",
+   "controles GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+  "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-camera-77763",
+  "https://game8.co/games/GTA-6/archives/638624",
+  "https://gamertweak.com/how-to-drive-cars-gta-6/",
+  "https://gamertweak.com/how-to-drift-gta-6/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Leads with the camera setting because gta6-drift-how already gives the handbrake button. Left out: deadzone numbers (guides disagree), Follow Delay (one page). Spanish menu names aren't confirmed, so they are described in the narration.",
+ "proposal_id": "dec27-slots:gta6-driving-settings-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "A higher vehicle camera shows more of the road: Settings > Camera > Land & Water Vehicles > Height (All Vehicles) > High",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "raise the car camera",
+    "Land and Water Vehicles",
+    "Height, All Vehicles, to High"
+   ],
+   "keywords_es": [
+    "subes la cámara",
+    "ajustes de cámara",
+    "altura de la cámara"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "Height (All Vehicles): High A higher vehicle camera gives you a better view of the road and nearby traffic.",
+     "quote": "Height (All Vehicles): High A higher vehicle camera gives you a better view of the road and nearby traffic.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "f095dbe25f9e",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-camera-77763",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Height (All Vehicles) High Camera - Land & Water Vehicles",
+     "quote": "Height (All Vehicles) High Camera - Land & Water Vehicles",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "7d940803fd1f533d",
+      "q": "a0ff50f8ba4d",
+      "fetched": "2026-12-27T20:22:55Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-camera-77763",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Altering Height (All Vehicles) to High positions the camera neatly above your car, so that you can easily view on-coming traffic",
+     "quote": "Altering Height (All Vehicles) to High positions the camera neatly above your car, so that you can easily view on-coming traffic",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "7d940803fd1f533d",
+      "q": "3078b6473c4f",
+      "fetched": "2026-12-27T20:22:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Brake in a straight line before you turn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "brake in a straight line, then turn"
+   ],
+   "keywords_es": [
+    "frena en línea recta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638624",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "try to brake in a straight line before turning so you can have more control",
+     "quote": "try to brake in a straight line before turning so you can have more control",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a26c2f8cae5fb630",
+      "q": "38c03062a37c",
+      "fetched": "2026-12-27T20:24:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-drive-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "If you’re trying to make a tight turn, slow down before steering.",
+     "quote": "If you’re trying to make a tight turn, slow down before steering.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "93e19ab9eb580b37",
+      "q": "8c0830e1c10e",
+      "fetched": "2026-12-25T17:19:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On the default controls the handbrake is X (Cross) on PS5 and A on Xbox, for sharp corners",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "handbrake is X",
+    "A on Xbox"
+   ],
+   "keywords_es": [
+    "freno de mano es X",
+    "A en Xbox"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-drift-gta-6/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "Remember that the handbrake is Cross on PS5 and A on Xbox , not R1 or RB.",
+     "quote": "Remember that the handbrake is Cross on PS5 and A on Xbox , not R1 or RB.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "43481cb9f520ab81",
+      "q": "13f1faf8e1fd",
+      "fetched": "2026-12-27T20:23:52Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Hold X / A while turning at speed to pull a handbrake turn and drift around sharp corners.",
+     "quote": "Hold X / A while turning at speed to pull a handbrake turn and drift around sharp corners.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "937e6396762bfaa1",
+      "q": "7718dd97cfd9",
+      "fetched": "2026-12-25T05:22:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "R1 (PS5) and RB (Xbox) shoot from the car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Not R1",
+    "shoots"
+   ],
+   "keywords_es": [
+    "No es R1",
+    "dispara"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-drive-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Press R1 on PS5 or RB on Xbox to shoot from your vehicle.",
+     "quote": "Press R1 on PS5 or RB on Xbox to shoot from your vehicle.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "93e19ab9eb580b37",
+      "q": "e98c674dcad8",
+      "fetched": "2026-12-25T17:19:41Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Press L1 / LB to draw your sidearm, then press R1 / RB to fire.",
+     "quote": "Press L1 / LB to draw your sidearm, then press R1 / RB to fire.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "937e6396762bfaa1",
+      "q": "0a9de2e6c97e",
+      "fetched": "2026-12-25T05:22:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "XboxPlay: the default height is Medium and the car fills most of the screen (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-camera-77763",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the default Height (All Vehicles) is Medium and thus the majority of the screen is taken up by your car’s roof and rear section",
+     "quote": "the default Height (All Vehicles) is Medium and thus the majority of the screen is taken up by your car’s roof and rear section",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "7d940803fd1f533d",
+      "q": "a8b8df359e71",
+      "fetched": "2026-12-27T20:22:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Game8: braking while turning pushes the car wide (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638624",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "braking while turning causes the front tires to lose grip and push wide",
+     "quote": "braking while turning causes the front tires to lose grip and push wide",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a26c2f8cae5fb630",
+      "q": "e5e5478df3ec",
+      "fetched": "2026-12-27T20:24:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Gamertweak: tap or briefly hold the handbrake, too long can spin the car; check the layout under Settings > Control Scheme (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-drive-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Tap or briefly hold the handbrake.",
+     "quote": "Tap or briefly hold the handbrake.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "93e19ab9eb580b37",
+      "q": "f1b195c73714",
+      "fetched": "2026-12-25T17:19:41Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-drive-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Doing so can make your car lose too much speed or spin out.",
+     "quote": "Doing so can make your car lose too much speed or spin out.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "93e19ab9eb580b37",
+      "q": "b6a8ff758453",
+      "fetched": "2026-12-25T17:19:41Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-drift-gta-6/",
+     "type": "guide",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "You can check your current layout under Settings > Control Scheme if these buttons don’t match your game.",
+     "quote": "You can check your current layout under Settings > Control Scheme if these buttons don’t match your game.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "43481cb9f520ab81",
+      "q": "acea9bbf09ff",
+      "fetched": "2026-12-27T20:23:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Game8: clicking both sticks uses Focus and briefly slows time while driving (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638624",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "clicking both analog sticks (L3 + R3) while driving to briefly slow down time",
+     "quote": "clicking both analog sticks (L3 + R3) while driving to briefly slow down time",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "a26c2f8cae5fb630",
+      "q": "50520c173877",
+      "fetched": "2026-12-27T20:24:48Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "SEE MORE ROAD",
+   "text": "See more road in GTA 6: raise the car camera.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEE MORE ROAD",
+     "RAISE THE CAMERA"
+    ],
+    "pink": [
+     "RAISE THE CAMERA"
+    ],
+    "seed": 9322,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "VES MÁS CAMINO",
+   "text_es": "En GTA 6 ves más camino si subes la cámara del carro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "VES MÁS CAMINO",
+     "SUBE LA CÁMARA"
+    ],
+    "pink": [
+     "SUBE LA CÁMARA"
+    ],
+    "seed": 9322,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "In Settings, open Camera, then Land and Water Vehicles.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Settings > Camera",
+    "sub": "Land & Water Vehicles",
+    "seed": 9323,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "src": "Gamertweak · XboxPlay"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "En los ajustes de cámara, busca la parte de vehículos.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 2,
+    "label": "Ajustes de cámara",
+    "sub": "la parte de vehículos",
+    "seed": 9323,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es",
+    "src": "Gamertweak · XboxPlay"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Set Height, All Vehicles, to High.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Height: High",
+    "sub": "All Vehicles",
+    "seed": 9324,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Pon la altura de la cámara en el nivel alto.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 2,
+    "label": "Altura: alta",
+    "sub": "para todos los vehículos",
+    "seed": 9324,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "BRAKE FIRST THEN TURN",
+   "text": "Next, brake in a straight line, then turn.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BRAKE FIRST",
+     "THEN TURN"
+    ],
+    "pink": [
+     "THEN TURN"
+    ],
+    "seed": 9325,
+    "bg": "photo:media/official/mount-kalaga-04.jpg"
+   },
+   "headline_es": "PRIMERO FRENA LUEGO GIRA",
+   "text_es": "Luego, frena en línea recta y después gira.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRIMERO FRENA",
+     "LUEGO GIRA"
+    ],
+    "pink": [
+     "LUEGO GIRA"
+    ],
+    "seed": 9325,
+    "bg": "photo:media/official/mount-kalaga-04.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HANDBRAKE",
+   "text": "The handbrake is X on PS5, A on Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HANDBRAKE",
+     "PS5: X · XBOX: A"
+    ],
+    "pink": [
+     "PS5: X · XBOX: A"
+    ],
+    "seed": 9326,
+    "sub": "for sharp corners"
+   },
+   "headline_es": "FRENO DE MANO",
+   "text_es": "El freno de mano es X en PS5 y A en Xbox.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FRENO DE MANO",
+     "PS5: X · XBOX: A"
+    ],
+    "pink": [
+     "PS5: X · XBOX: A"
+    ],
+    "seed": 9326,
+    "sub": "para curvas cerradas",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT R1 R1 SHOOTS",
+   "text": "Not R1. That one shoots.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT R1",
+     "R1 SHOOTS"
+    ],
+    "pink": [
+     "R1 SHOOTS"
+    ],
+    "seed": 9327,
+    "sub": "Xbox: RB · default controls"
+   },
+   "headline_es": "NO ES R1 R1 DISPARA",
+   "text_es": "No es R1. Ese botón dispara.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO ES R1",
+     "R1 DISPARA"
+    ],
+    "pink": [
+     "R1 DISPARA"
+    ],
+    "seed": 9327,
+    "sub": "Xbox: RB · controles normales",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR CAMERA?",
+   "text": "Your camera: High or Medium?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR CAMERA?",
+     "HIGH OR MEDIUM"
+    ],
+    "pink": [
+     "HIGH OR MEDIUM"
+    ],
+    "seed": 9328,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "¿TU CÁMARA? ALTA O MEDIA",
+   "text_es": "¿Cámara alta o media? Comenta cuál usas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU CÁMARA?",
+     "ALTA O MEDIA"
+    ],
+    "pink": [
+     "ALTA O MEDIA"
+    ],
+    "seed": 9328,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

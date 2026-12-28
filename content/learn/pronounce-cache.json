@@ -7872,5 +7872,58 @@
   "heard": "Termina mid de headers. Raúl te escribe más o menos un día después.",
   "match": 0.85,
   "terms": {}
+ },
+ "1408c5f10c70cf52": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El hotel i griega de GTA 6 está en Washington Beach.",
+  "heard": "El hotel iridera de GTA 6 está en Washington, B .A .H.",
+  "match": 0.73,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "5221bc7158ef9fd3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Queda del lado de Váis Bich.",
+  "heard": "Queda del lado de Vice Beach.",
+  "match": 1.0,
+  "terms": {
+   "Vice Beach": true
+  }
+ },
+ "a826507b7e209ff6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y sí puedes entrar, por la puerta principal.",
+  "heard": "y si puedes entrar por la puerta principal.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b24af002d8d03aa2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el capítulo cuatro, la habitación siete cero uno es tu base.",
+  "heard": "En el capítulo 4, la habitación 701 es tu base.",
+  "match": 0.73,
+  "terms": {}
+ },
+ "921ded70fed0ed16": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Piso siete, a la izquierda, al fondo del pasillo.",
+  "heard": "Piso 7, a la izquierda, al fondo del pasillo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "5ce566bbf09dbff8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No lo busques en Ocean Beach: así se llama la misión.",
+  "heard": "No lo busque, se enocean BH, así se llama la misión.",
+  "match": 0.64,
+  "terms": {}
+ },
+ "95811781fd6b2a77": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya entraste? Sí o no.",
+  "heard": "Ya entraste, sí o no.",
+  "match": 1.0,
+  "terms": {}
  }
 }

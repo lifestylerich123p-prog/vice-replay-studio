@@ -1,0 +1,832 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-push-a-car-how",
+ "title": "How to push a car in GTA 6 when you're out of gas",
+ "first_frame": "Our lettering 'OUT OF GAS? / PUSH THE CAR' on GTA 6's gas station picture",
+ "short_title": "How to push a car in GTA 6 when you're out of gas ⛽ #GTA6 #Shorts",
+ "short_title_options": [
+  "How to push a car in GTA 6 when you're out of gas ⛽ #GTA6 #Shorts",
+  "GTA 6 out of gas? Push the car ⛽ #GTA6 #Shorts",
+  "How to push a stuck car in GTA 6: PS5 and Xbox #GTA6 #Shorts"
+ ],
+ "short_description": "How to push a car in GTA 6: get out, stand at the front or back and push the left stick into it until your character starts pushing. It works when the car is out of gas or stuck somewhere.\n\n1. Get out of the car: Triangle on PS5, Y on Xbox.\n2. Stand at the front or the back, not at the side.\n3. Push the left stick toward the car and keep holding it. If the push doesn't start, Gamertweak says to click the left stick.\n4. For a harder shove, hold Square (PS5) or X (Xbox). On the Classic layout it's Circle or B. After a shove, get into the pushing position again.\n5. Pushing uses stamina. If you run low, wait a few seconds.\n\nSome vehicles won't move: GTABase couldn't push an MB-210 truck or a Partytime Caddy golf cart, and Game8 lists large trucks and motorcycles.\n\nCar on its roof? That is a different push, from the side.\n\nSources: Gamertweak, PC Gamer, GTABase, Game8, Shacknews (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Have you run out of gas yet? Yes or no 👇",
+ "short_pinned_comment_es": "¿Ya te quedaste sin gasolina? Comenta sí o no 👇",
+ "tags": [
+  "how to push a car GTA 6",
+  "GTA 6 out of gas",
+  "GTA 6 push car",
+  "GTA 6 car stuck",
+  "GTA 6 controls",
+  "GTA 6 gas station",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo empujar un carro en GTA 6 sin gasolina ⛽ #GTA6",
+  "title_options": [
+   "Cómo empujar un carro en GTA 6 sin gasolina ⛽ #GTA6",
+   "GTA 6: ¿sin gasolina? Empuja el carro ⛽",
+   "Cómo empujar un carro atorado en GTA 6"
+  ],
+  "description": "Cómo empujar un carro en GTA 6: bájate, párate adelante o atrás y mueve el stick izquierdo hacia el carro hasta que tu personaje empiece a empujar. Sirve cuando te quedas sin gasolina o el carro está atorado.\n\n1. Bájate del carro: triángulo en PS5, Y en Xbox.\n2. Párate adelante o atrás, no al costado.\n3. Mueve el stick izquierdo hacia el carro y no lo sueltes. Si no empieza a empujar, Gamertweak dice que presiones el stick izquierdo hacia adentro.\n4. Para empujar más fuerte, mantén cuadrado (PS5) o X (Xbox). Con los controles clásicos es círculo o B. Después de ese empujón, vuelve a ponerte en posición.\n5. Empujar gasta resistencia. Si te queda poca, espera unos segundos.\n\nAlgunos vehículos no se mueven: GTABase no pudo empujar un camión MB-210 ni un carrito de golf Partytime Caddy, y Game8 menciona camiones grandes y motos.\n\n¿El carro quedó volcado? Eso se hace distinto, empujando desde un costado.\n\nFuentes: Gamertweak, PC Gamer, GTABase, Game8, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "empujar carro GTA 6",
+   "sin gasolina GTA 6",
+   "cómo empujar un carro en GTA 6",
+   "carro atorado GTA 6",
+   "controles GTA 6",
+   "gasolinera GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+  "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+  "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+  "https://game8.co/games/GTA-6/archives/645716",
+  "https://www.shacknews.com/article/151660/grand-theft-auto-6-push-cars"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Different from gta6-flip-car-how (roof, from the side) and gta6-car-stuck-reset-how (RESET prompt). Left out: PC Gamer's L3 shove (other guides say Square / X), 'any vehicle', how far a shove goes.",
+ "proposal_id": "dec27-slots:gta6-push-a-car-how",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "You can push a car that has run out of fuel",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "runs out of gas, push it"
+   ],
+   "keywords_es": [
+    "sin gasolina",
+    "empuja el carro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "You can also push a car along the road if it runs out of fuel.",
+     "quote": "You can also push a car along the road if it runs out of fuel.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "1d2a09b4fc74",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/15-hidden-gta-6-controls-and-features-you-should-know-about/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "dislodge your car from a weird spot, or push your parched whip to a gas station",
+     "quote": "dislodge your car from a weird spot, or push your parched whip to a gas station",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "f01eecf9ced57bfc",
+      "q": "ac81c1c26c7e",
+      "fetched": "2026-12-25T17:10:11Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Useful when it's out of fuel or otherwise immobilized.",
+     "quote": "Useful when it's out of fuel or otherwise immobilized.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "937e6396762bfaa1",
+      "q": "1a86b46162e2",
+      "fetched": "2026-12-25T05:22:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You push from the front or the back, not from the side",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "front or back"
+   ],
+   "keywords_es": [
+    "adelante o atrás"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "You need to be in its front or backside if you're trying to move a car this way.",
+     "quote": "You need to be in its front or backside if you're trying to move a car this way.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "496aad5af9c5",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/645716",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "To push a car, stand in front of or behind it and hold the forward movement button.",
+     "quote": "To push a car, stand in front of or behind it and hold the forward movement button.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1d173e4469fba068",
+      "q": "565868d813fe",
+      "fetched": "2026-12-23T21:58:49Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151660/grand-theft-auto-6-push-cars",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "get out of your vehicle and move to the end of it you want to push, front or back",
+     "quote": "get out of your vehicle and move to the end of it you want to push, front or back",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0e4a798a3a0f6342",
+      "q": "15544ad74a73",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Move into the car with the left stick until the character starts pushing",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Walk into it",
+    "starts pushing"
+   ],
+   "keywords_es": [
+    "Camina contra el carro",
+    "tu personaje lo empuje"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Hold down the left control stick to push a vehicle.",
+     "quote": "Hold down the left control stick to push a vehicle.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "da0bc5eff871",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/645716",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Your character will start pushing the vehicle in the direction they're facing",
+     "quote": "Your character will start pushing the vehicle in the direction they're facing",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1d173e4469fba068",
+      "q": "8894b90fa0d7",
+      "fetched": "2026-12-23T21:58:49Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151660/grand-theft-auto-6-push-cars",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "they will eventually stance themselves up against it",
+     "quote": "they will eventually stance themselves up against it",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0e4a798a3a0f6342",
+      "q": "144eea1ca0ad",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Hold Square on PS5 or X on Xbox for a stronger shove; Circle or B on the Classic layout",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Hold Square",
+    "X on Xbox",
+    "shove harder"
+   ],
+   "keywords_es": [
+    "Mantén cuadrado",
+    "X en Xbox"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "On PS5, this would be Square (Default) or Circle (Classic). On Xbox Series X|S, this would be X (Default) or B (Classic).",
+     "quote": "On PS5, this would be Square (Default) or Circle (Classic). On Xbox Series X|S, this would be X (Default) or B (Classic).",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "2bc7651adc27",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Shove vehicle Hold Square Hold X",
+     "quote": "Shove vehicle Hold Square Hold X",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "eebe61270af8",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pushing uses stamina; if you are low, wait a few seconds for it to refill",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Low on stamina",
+    "few seconds"
+   ],
+   "keywords_es": [
+    "resistencia",
+    "unos segundos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Pushing a car requires Stamina , so if you're low on Stamina, just wait a few seconds for it to refill.",
+     "quote": "Pushing a car requires Stamina , so if you're low on Stamina, just wait a few seconds for it to refill.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "ec8fbfb97526",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Pushing the car uses stamina. If your character runs out, the attempt may fail.",
+     "quote": "Pushing the car uses stamina. If your character runs out, the attempt may fail.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "9e1acdfa0534",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/645716",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "consuming Stamina as you do so",
+     "quote": "consuming Stamina as you do so",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1d173e4469fba068",
+      "q": "0c1be5ef5f96",
+      "fetched": "2026-12-23T21:58:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some big trucks can't be pushed",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "big trucks won't move"
+   ],
+   "keywords_es": [
+    "camiones grandes no se mueven"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "a big truck like the MB-210 and a small golf cart like the Partytime Caddy couldn't be pushed",
+     "quote": "a big truck like the MB-210 and a small golf cart like the Partytime Caddy couldn't be pushed",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "7cb40b88a188",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/645716",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "This works on most vehicles , but you cannot push large trucks or motorcycles .",
+     "quote": "This works on most vehicles , but you cannot push large trucks or motorcycles .",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "1d173e4469fba068",
+      "q": "7fae3eb986be",
+      "fetched": "2026-12-23T21:58:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Triangle or Y gets you out of the car (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Exit vehicle Triangle Y",
+     "quote": "Exit vehicle Triangle Y",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "da01db66047b",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-driving-tips",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Exit vehicle TRIANGLE / Y",
+     "quote": "Exit vehicle TRIANGLE / Y",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "937e6396762bfaa1",
+      "q": "333d56dd1c4f",
+      "fetched": "2026-12-25T05:22:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Gamertweak: click the left stick if the push doesn't start (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Click the left stick if needed to help your character brace against the vehicle.",
+     "quote": "Click the left stick if needed to help your character brace against the vehicle.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "e38398c2d1f4",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "After a shove you get into the pushing position again (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151660/grand-theft-auto-6-push-cars",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "but then you’ll have to reset your pushing stance",
+     "quote": "but then you’ll have to reset your pushing stance",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "0e4a798a3a0f6342",
+      "q": "b1c8acf3f199",
+      "fetched": "2026-12-25T17:18:18Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A car on its roof is pushed from the side instead (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-push-a-car-and-flip-it-over-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "Flipping a car over is done almost identically to how you push a car, except you do it on the side.",
+     "quote": "Flipping a car over is done almost identically to how you push a car, except you do it on the side.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-23",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "4ae9b9715f9b7601",
+      "q": "09ee80c003ee",
+      "fetched": "2026-12-23T21:58:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-push-flip-car-gta-6/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Walk up to the side of the vehicle.",
+     "quote": "Walk up to the side of the vehicle.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "477fb75500145e93",
+      "q": "4150b0cd005f",
+      "fetched": "2026-12-25T14:27:59Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "OUT OF GAS? PUSH THE CAR",
+   "text": "When your GTA 6 car runs out of gas, push it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OUT OF GAS?",
+     "PUSH THE CAR"
+    ],
+    "pink": [
+     "PUSH THE CAR"
+    ],
+    "seed": 9301,
+    "bg": "photo:media/official/vice-city-22.jpg"
+   },
+   "headline_es": "¿SIN GASOLINA?",
+   "text_es": "Si te quedas sin gasolina en GTA 6, empuja el carro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIN GASOLINA?",
+     "EMPUJA EL CARRO"
+    ],
+    "pink": [
+     "EMPUJA EL CARRO"
+    ],
+    "seed": 9301,
+    "bg": "photo:media/official/vice-city-22.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "Get out. Stand at the front or back.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Stand at the front or back",
+    "sub": "not at the side",
+    "seed": 9302,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "src": "GTABase · Gamertweak · Game8"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "Bájate y párate adelante o atrás.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Párate adelante o atrás",
+    "sub": "no al costado",
+    "seed": 9302,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es",
+    "src": "GTABase · Gamertweak · Game8"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Walk into it until your character starts pushing.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Walk into the car",
+    "sub": "left stick, keep holding",
+    "seed": 9303,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "Camina contra el carro hasta que tu personaje lo empuje.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Camina contra el carro",
+    "sub": "stick izquierdo, sin soltar",
+    "seed": 9303,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "Hold Square, or X on Xbox, to shove harder.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Hold it to shove harder",
+    "sub": "PS5: Square · Xbox: X",
+    "seed": 9304,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "Mantén cuadrado, o X en Xbox, para empujar más fuerte.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Mantén: empuja más fuerte",
+    "sub": "PS5: cuadrado · Xbox: X",
+    "seed": 9304,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "LOW ON STAMINA?",
+   "text": "Low on stamina? Wait a few seconds.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LOW ON STAMINA?",
+     "WAIT, PUSH AGAIN"
+    ],
+    "pink": [
+     "WAIT, PUSH AGAIN"
+    ],
+    "seed": 9305
+   },
+   "headline_es": "¿SIN RESISTENCIA?",
+   "text_es": "¿Sin resistencia? Espera unos segundos y sigue.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIN RESISTENCIA?",
+     "ESPERA Y SIGUE"
+    ],
+    "pink": [
+     "ESPERA Y SIGUE"
+    ],
+    "seed": 9305,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SOME BIG TRUCKS",
+   "text": "Some big trucks won't move.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOME BIG TRUCKS",
+     "WON'T MOVE"
+    ],
+    "pink": [
+     "WON'T MOVE"
+    ],
+    "seed": 9306
+   },
+   "headline_es": "ALGUNOS CAMIONES",
+   "text_es": "Algunos camiones grandes no se mueven.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ALGUNOS CAMIONES",
+     "NO SE MUEVEN"
+    ],
+    "pink": [
+     "NO SE MUEVEN"
+    ],
+    "seed": 9306,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EVER RUN OUT? YES OR NO",
+   "text": "Ever run out of gas? Yes or no?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "EVER RUN OUT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 9307,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "¿TE HA PASADO? SÍ O NO",
+   "text_es": "¿Te quedaste sin gasolina? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TE HA PASADO?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 9307,
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

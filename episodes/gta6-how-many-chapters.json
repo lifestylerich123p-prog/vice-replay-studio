@@ -1,0 +1,676 @@
+{
+ "format": "search-answer",
+ "category": "experiment",
+ "series": "Explained",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-how-many-chapters",
+ "title": "How many chapters in GTA 6? No spoilers",
+ "first_frame": "Our lettering '5 CHAPTERS / NO SPOILERS' on the Vice City sign picture",
+ "short_title": "How many chapters in GTA 6? No spoilers 📖 #GTA6 #Shorts",
+ "short_title_options": [
+  "How many chapters in GTA 6? No spoilers 📖 #GTA6 #Shorts",
+  "GTA 6 chapters: how many are there? 📖 #GTA6 #Shorts",
+  "How many missions are in GTA 6? No spoilers #GTA6 #Shorts"
+ ],
+ "short_description": "How many chapters are in GTA 6? Five. No chapter names and no story details here.\n\nMissions: PC Gamer, Dexerto and XboxPlay count 91 main story missions. GTABase counts 109, because it also lists some shorter story tasks separately. These are the guides' own counts, not a number from Rockstar.\n\nTwo things to know while you play:\n- Some optional missions can be missed if you move on in the story. PowerPyx says they show an hourglass icon on the map. It adds that missing them doesn't affect trophies or 100%.\n- There's no mission replay.\n\nCareful with full mission lists: they show mission names and can spoil the story.\n\nSources: PC Gamer, PowerPyx, Dexerto, GTABase, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which chapter are you on? Comment 1 to 5, no spoilers 👇",
+ "short_pinned_comment_es": "¿En qué capítulo vas? Comenta del 1 al 5, sin spoilers 👇",
+ "tags": [
+  "how many chapters in GTA 6",
+  "GTA 6 chapters",
+  "how many missions in GTA 6",
+  "GTA 6 mission count",
+  "GTA 6 story length",
+  "GTA 6 no spoilers",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cuántos capítulos tiene GTA 6, sin spoilers 📖 #GTA6",
+  "title_options": [
+   "Cuántos capítulos tiene GTA 6, sin spoilers 📖 #GTA6",
+   "GTA 6: cuántos capítulos y misiones tiene 📖",
+   "Cuántas misiones tiene GTA 6, sin spoilers"
+  ],
+  "description": "Cuántos capítulos tiene GTA 6: cinco. Aquí no hay nombres de capítulos ni detalles de la historia.\n\nMisiones: PC Gamer, Dexerto y XboxPlay cuentan 91 misiones principales. GTABase cuenta 109, porque también suma por separado algunas tareas cortas de la historia. Son conteos de las propias páginas, no un número de Rockstar.\n\nDos cosas que conviene saber mientras juegas:\n- Algunas misiones opcionales desaparecen si avanzas en la historia. Según PowerPyx, salen con un reloj de arena en el mapa, y saltártelas no afecta los trofeos ni el 100%.\n- No hay opción para repetir misiones.\n\nCuidado con las listas completas de misiones: muestran los nombres y te pueden adelantar la historia.\n\nFuentes: PC Gamer, PowerPyx, Dexerto, GTABase, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cuántos capítulos tiene GTA 6",
+   "capítulos GTA 6",
+   "cuántas misiones tiene GTA 6",
+   "misiones GTA 6",
+   "historia GTA 6 sin spoilers",
+   "cuánto dura GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+  "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+  "https://www.dexerto.com/wikis/gta-6/mission-list/",
+  "https://www.gtabase.com/gta-6/missions/",
+  "https://xboxplay.games/gta-6/gta-6-missions-list-all-story-chapters-amp-walkthrough-77412"
+ ],
+ "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Marked experiment (short direct answer to the top search 'gta 6 how many chapters'). Left out on purpose: every chapter name, missions per chapter, endings, hours. The source pages show mission names, so they aren't linked in the pinned comment.",
+ "proposal_id": "dec27-slots:gta6-how-many-chapters",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "The GTA 6 story has five chapters",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "five chapters"
+   ],
+   "keywords_es": [
+    "cinco capítulos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "GTA 6 has five chapters and 91 story missions.",
+     "quote": "GTA 6 has five chapters and 91 story missions.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "51480bdecc9fbe4a",
+      "q": "22b3cd9781f9",
+      "fetched": "2026-12-27T20:24:28Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "The story consists of 5 chapters",
+     "quote": "The story consists of 5 chapters",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "ececd8663a71",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mission-list/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are 91 missions in GTA 6 , spread across five different chapters",
+     "quote": "There are 91 missions in GTA 6 , spread across five different chapters",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2ed5871cabf0e19",
+      "q": "d567730dac18",
+      "fetched": "2026-12-27T20:23:26Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "The GTA 6 story is divided into 5 Chapters",
+     "quote": "The GTA 6 story is divided into 5 Chapters",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ee96cdec5f8f26c2",
+      "q": "b11b8e699e9d",
+      "fetched": "2026-12-27T20:23:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Most guides count about 91 main story missions",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "about ninety-one main missions"
+   ],
+   "keywords_es": [
+    "noventa y una misiones principales"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "GTA 6 has five chapters and 91 story missions.",
+     "quote": "GTA 6 has five chapters and 91 story missions.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "51480bdecc9fbe4a",
+      "q": "22b3cd9781f9",
+      "fetched": "2026-12-27T20:24:28Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/mission-list/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "There are 91 missions in GTA 6 , spread across five different chapters",
+     "quote": "There are 91 missions in GTA 6 , spread across five different chapters",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "e2ed5871cabf0e19",
+      "q": "d567730dac18",
+      "fetched": "2026-12-27T20:23:26Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-missions-list-all-story-chapters-amp-walkthrough-77412",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "There are 91 main story missions spread across 5 chapters in GTA 6",
+     "quote": "There are 91 main story missions spread across 5 chapters in GTA 6",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "f45bf8eb1d4ecba2",
+      "q": "004402d9cf13",
+      "fetched": "2026-12-27T20:24:29Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "Most outlets count around 91–93 main story missions",
+     "quote": "Most outlets count around 91–93 main story missions",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ee96cdec5f8f26c2",
+      "q": "8a05d419d700",
+      "fetched": "2026-12-27T20:23:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Totals differ because some lists include the shorter story tasks (GTABase counts 109, others 91)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Totals differ",
+    "shorter story tasks"
+   ],
+   "keywords_es": [
+    "El total cambia",
+    "tareas cortas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "Our list includes 109 main story missions plus 27 optional missions",
+     "quote": "Our list includes 109 main story missions plus 27 optional missions",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ee96cdec5f8f26c2",
+      "q": "6b4bb98ec97c",
+      "fetched": "2026-12-27T20:23:34Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "because they don’t list some of the shorter story tasks separately",
+     "quote": "because they don’t list some of the shorter story tasks separately",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ee96cdec5f8f26c2",
+      "q": "9a67406cc97d",
+      "fetched": "2026-12-27T20:23:34Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-mission-list/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "GTA 6 has five chapters and 91 story missions.",
+     "quote": "GTA 6 has five chapters and 91 story missions.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "51480bdecc9fbe4a",
+      "q": "22b3cd9781f9",
+      "fetched": "2026-12-27T20:24:28Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some optional missions can be missed as you move on",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "optional missions can be missed"
+   ],
+   "keywords_es": [
+    "misiones opcionales"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Do them as soon as they appear or they will be missed.",
+     "quote": "Do them as soon as they appear or they will be missed.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "2dd6e202814b",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "the 6 missable ones also carry a MISSABLE badge, so you know to do them before moving on",
+     "quote": "the 6 missable ones also carry a MISSABLE badge, so you know to do them before moving on",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ee96cdec5f8f26c2",
+      "q": "4cd717b9cfd8",
+      "fetched": "2026-12-27T20:23:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There is no mission replay",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "no mission replay"
+   ],
+   "keywords_es": [
+    "repetir misiones"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "GTA VI doesn’t feature mission gold medals and there’s no mission replay.",
+     "quote": "GTA VI doesn’t feature mission gold medals and there’s no mission replay.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "c36bdb3644a0",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "there's no mission replay",
+     "quote": "there's no mission replay",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "ee96cdec5f8f26c2",
+      "q": "c4990761301f",
+      "fetched": "2026-12-27T20:23:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PowerPyx: time-sensitive optional missions show an hourglass icon, and missing them doesn't affect trophies or 100% (description, attributed)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Some optional missions are time-sensitive, they will show an hourglass icon on the map.",
+     "quote": "Some optional missions are time-sensitive, they will show an hourglass icon on the map.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "60cb795ec334",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This doesn’t affect trophies or 100% Completion however.",
+     "quote": "This doesn’t affect trophies or 100% Completion however.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "0347a3e11da0",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "5 CHAPTERS NO SPOILERS",
+   "text": "GTA 6 has five chapters.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "5 CHAPTERS",
+     "NO SPOILERS"
+    ],
+    "pink": [
+     "NO SPOILERS"
+    ],
+    "seed": 9329,
+    "bg": "photo:media/official/vice-city-01.jpg"
+   },
+   "headline_es": "5 CAPÍTULOS SIN SPOILERS",
+   "text_es": "GTA 6 tiene cinco capítulos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "5 CAPÍTULOS",
+     "SIN SPOILERS"
+    ],
+    "pink": [
+     "SIN SPOILERS"
+    ],
+    "seed": 9329,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ABOUT 91 MAIN MISSIONS",
+   "text": "Most guides count about ninety-one main missions.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ABOUT 91",
+     "MAIN MISSIONS"
+    ],
+    "pink": [
+     "MAIN MISSIONS"
+    ],
+    "seed": 9330,
+    "sub": "depends on the guide",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "src": "PC Gamer · Dexerto · XboxPlay"
+   },
+   "headline_es": "UNAS 91 MISIONES",
+   "text_es": "La mayoría de los sitios cuenta unas noventa y una misiones principales.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNAS 91 MISIONES",
+     "PRINCIPALES"
+    ],
+    "pink": [
+     "PRINCIPALES"
+    ],
+    "seed": 9330,
+    "sub": "según quién las cuente",
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es",
+    "src": "PC Gamer · Dexerto · XboxPlay"
+   }
+  },
+  {
+   "headline": "SOME LISTS",
+   "text": "Totals differ, because some lists add the shorter story tasks.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOME LISTS",
+     "ADD SHORT TASKS"
+    ],
+    "pink": [
+     "ADD SHORT TASKS"
+    ],
+    "seed": 9331,
+    "sub": "so totals differ"
+   },
+   "headline_es": "ALGUNAS LISTAS",
+   "text_es": "El total cambia, porque algunas listas suman tareas cortas de la historia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ALGUNAS LISTAS",
+     "SUMAN TAREAS CORTAS"
+    ],
+    "pink": [
+     "SUMAN TAREAS CORTAS"
+    ],
+    "seed": 9331,
+    "sub": "por eso cambia el total",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OPTIONAL MISSIONS",
+   "text": "Some optional missions can be missed, so do them early.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OPTIONAL MISSIONS",
+     "SOME CAN BE MISSED"
+    ],
+    "pink": [
+     "SOME CAN BE MISSED"
+    ],
+    "seed": 9332
+   },
+   "headline_es": "MISIONES OPCIONALES",
+   "text_es": "Algunas misiones opcionales desaparecen si avanzas, así que hazlas pronto.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MISIONES OPCIONALES",
+     "ALGUNAS DESAPARECEN"
+    ],
+    "pink": [
+     "ALGUNAS DESAPARECEN"
+    ],
+    "seed": 9332,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO MISSION REPLAY",
+   "text": "And there's no mission replay.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO MISSION",
+     "REPLAY"
+    ],
+    "pink": [
+     "REPLAY"
+    ],
+    "seed": 9333,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "NO HAY OPCIÓN PARA",
+   "text_es": "Y no hay opción para repetir misiones.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO HAY OPCIÓN PARA",
+     "REPETIR MISIONES"
+    ],
+    "pink": [
+     "REPETIR MISIONES"
+    ],
+    "seed": 9333,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR CHAPTER?",
+   "text": "Which chapter are you on? Comment one to five.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR CHAPTER?",
+     "COMMENT 1 TO 5"
+    ],
+    "pink": [
+     "COMMENT 1 TO 5"
+    ],
+    "seed": 9334,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "¿TU CAPÍTULO?",
+   "text_es": "¿En qué capítulo vas? Comenta del uno al cinco.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU CAPÍTULO?",
+     "COMENTA DEL 1 AL 5"
+    ],
+    "pink": [
+     "COMENTA DEL 1 AL 5"
+    ],
+    "seed": 9334,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2,
+ "experiment": {
+  "name": "direct-answer-facts",
+  "note": "one-line answer to a top search (how many chapters); marked experiment, never a How-To slot"
+ }
+}
