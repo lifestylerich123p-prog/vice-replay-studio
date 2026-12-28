@@ -1779,7 +1779,7 @@ ES_GEAR_ITEMS = [("Más espacio para PS5, 1 TB: Samsung 990 PRO con disipador (c
 _es_items = "".join(f'<a class="item" href="{amz(q)}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a>' for label, q in ES_GEAR_ITEMS)
 page("es/equipo/", "Equipo para GTA 6 (Amazon) · Vice Replay", "Equipo para GTA 6: espacio para PS5 y Xbox, control, audífonos y el juego. Enlaces de Amazon.",
      banner('Equipo para <span>GTA&nbsp;6</span>', 'deals-gear')
-     + '<p class="lede">Lo que más nos preguntan: espacio para instalar GTA 6, control, audífonos y el juego. Los botones llevan a productos exactos que vende Amazon.com (revisados el 1 de diciembre); Amazon muestra el precio actual.</p>'
+     + '<p class="lede">Lo que más nos preguntan: espacio para instalar GTA 6, control, audífonos y el juego. Los botones llevan a productos exactos en Amazon.com. El vendedor y el precio pueden cambiar: Amazon muestra los de hoy.</p>'
      + f'<div class="box"><h3>Equipo para GTA 6 (enlaces de afiliado)</h3><div class="btns">{_es_items}</div>'
      + '<p class="sources" style="margin:10px 0 0">Enlaces de afiliado: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos (As an Amazon Associate I earn from qualifying purchases), sin costo extra para ti. '
        'No hemos probado estos productos: revisa reseñas y compatibilidad antes de comprar. Los enlaces llevan a Amazon.com (Estados Unidos); '

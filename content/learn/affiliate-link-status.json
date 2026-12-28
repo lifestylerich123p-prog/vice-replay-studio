@@ -61,7 +61,7 @@
    {
     "link": "/dp/B0BHJGV9WR",
     "what": "Samsung 990 PRO with Heatsink 1 TB (MZ-V9P1T0CW), PS5 storage (1 TB option)",
-    "note": "added Nov 30 (23:58 UTC): exact title 'Samsung SSD 990 PRO with Heatsink 1TB, NVMe M.2, Up to 7,450MB/s', in stock (low-stock text), shipper/seller Amazon.com; samsung.com product page (read directly) says 'PS5 Compatible'; PCIe 4.0 NVMe M.2 2280 + heatsink match Sony's M.2 rules. Pages: best-ssd, mejor-ssd, ps5-pro-worth-it, ps5-pro (ES), gift guide, /es/equipo/"
+    "note": "added Nov 30 (23:58 UTC): exact title 'Samsung SSD 990 PRO with Heatsink 1TB, NVMe M.2, Up to 7,450MB/s', in stock (low-stock text), shipper/seller Amazon.com; samsung.com product page (read directly) says 'PS5 Compatible'; PCIe 4.0 NVMe M.2 2280 + heatsink match Sony's M.2 rules. Pages: best-ssd, mejor-ssd, ps5-pro-worth-it, ps5-pro (ES), gift guide, /es/equipo/ | Dec 6: the main offer moved to a third-party seller at a price far above Nov 30 (left DEALS); Dec 27: pages say so and tell readers to check the seller"
    },
    {
     "link": "/dp/B0FY6Y9WZT",
@@ -185,5 +185,16 @@
   ]
  },
  "performance": "clicks, ordered items, shipped items, returns and commissions: unavailable until an Associates report is imported (docs/AMAZON-REPORT-IMPORT.md); never estimated from clicks",
- "rechecked": "2026-11-30 23:51-23:59 UTC"
+ "rechecked": "2026-11-30 23:51-23:59 UTC",
+ "live_click_check": {
+  "at": "2026-12-28T02:30Z",
+  "tool": "node tools/affiliate_click_check.js",
+  "pages": 24,
+  "clicked": 177,
+  "hidden_until_a_choice": 8,
+  "wrong_target": 0,
+  "disclosure_missing_before_first_link": 0,
+  "shops_contacted": false,
+  "note": "proves our links, tags, disclosure and click counter; stock and seller on Amazon were NOT read (last read: DualSense, PULSE and GTA 6 PS5 Dec 20; the rest Nov 30 to Dec 6)"
+ }
 }
