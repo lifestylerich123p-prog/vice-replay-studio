@@ -228,6 +228,7 @@ const COPY = how => `Object.defineProperty(navigator,'clipboard',{configurable:t
     ok(await p.evaluate(() => window.find('Hellscape')), 'find in page');
     await p.click('[data-show=player]'); ok(!await p.locator('#cheat-ddurrullll').isVisible(), 'hidden by the filter');
     await p.evaluate(() => { location.hash = ''; location.hash = '#cheat-ddurrullll'; }); await there();
+    await p.evaluate(() => document.querySelectorAll('.toc details').forEach(d => { d.open = true; }));   // the contents are closed on phones
     await p.click('[data-show=player]'); await p.locator('.toc a').filter({hasText: 'Screen filter cheats'}).click();
     await p.waitForFunction(() => { const h = [...document.querySelectorAll('main h2')].find(x => x.textContent === 'Screen filter cheats').getBoundingClientRect(); return h.height > 0 && h.top >= 0 && h.top < 300; });
     await p.click('[data-show=player]'); await p.locator('.toc a').filter({hasText: 'Screen filter cheats'}).click();   // the same link again: no hashchange

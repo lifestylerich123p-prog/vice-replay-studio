@@ -1,0 +1,48 @@
+/* guide cards: rows with a small picture on phones, a grid from 720 px */
+.card.c{display:flex;gap:14px;align-items:center;padding:9px 0;margin:0;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;outline-offset:3px;color:var(--fg);text-decoration:none}
+.cards.g{display:block}.g>.c:last-child{border-bottom:0}
+.cp{position:relative;display:block;flex:none;width:88px;height:88px;overflow:hidden;border-radius:10px;background:var(--s1)}
+.cp picture{display:contents}.cp img{display:block;width:100%;height:100%;object-fit:cover;transition:filter .2s}
+/* span: the cheat finder is a <section class=ct> with a box and padding of its own */
+span.ct{display:block;min-width:0;margin:0;padding:0;border:0;background:none}.card.c b{display:block;font:700 var(--f2)/1.35 var(--body);text-wrap:pretty}
+.g6{font-weight:500;color:var(--mut)}.em{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.card.c .fact{display:block;margin-top:3px;font:700 var(--f1)/1.4 var(--body);color:var(--cyan)}
+.card.c small{display:none;margin-top:4px;font:500 var(--f1)/1.45 var(--body);color:var(--mut)}
+.one>.c small{display:block}
+.c:hover b{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px}.c:hover img{filter:brightness(1.15)}
+/* the letterboard: guides that have no honest picture */
+.tile{display:grid;place-items:center;width:100%;height:100%;background:repeating-linear-gradient(#0000 0 17px,#0d071773 17px 19px),linear-gradient(#2a1058,#4a1470);color:var(--cyan);font:400 34px/1 var(--display);letter-spacing:.02em}
+.tile.long{font-size:19px}.tile .i{width:38px;height:38px}
+@media(max-width:719px){
+.sk-list .banner{aspect-ratio:auto;min-height:170px;margin:-16px calc(var(--pad)*-1) 14px;border-radius:0}
+.top1.first{display:block;padding:8px 0 14px}.first .cp{width:auto;height:auto;aspect-ratio:1.905/1}.first .ct{margin-top:10px}.first.c b{font-size:var(--f4)}.first.c small{display:block;font-size:var(--f2)}.first.c .fact{font-size:var(--f2)}
+}
+/* topic links */
+.sk-list main>.chips{margin-bottom:18px}
+.sk .chips{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 calc(var(--pad)*-1) 8px;padding:3px var(--pad)}.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #6d579f;background:#160c2bcc;color:var(--fg);font:700 var(--f2) var(--body);text-decoration:none}.chips a:hover{border-color:var(--cyan)}.chips span{color:var(--mut);font-weight:500}
+.sk h2.cat{display:flex;align-items:center;gap:10px;margin:36px 0 8px;font-size:var(--f5);line-height:1.2;scroll-margin-top:16px}.sk h2.cat::before{display:none}h2.cat .i{width:26px;height:26px;color:var(--cyan)}
+@media(min-width:720px){
+.cards.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:30px 24px;margin-bottom:24px}
+.card.c{display:block;padding:0;border:0}.cp{width:auto;height:auto;aspect-ratio:1.905/1}span.ct{margin-top:10px}.card.c b{font-size:var(--f3)}
+.card.c small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tile{font-size:62px}.tile.long{font-size:42px}.tile .i{width:64px;height:64px;stroke-width:1.6}
+.sk h2.cat{margin:56px 0 18px}
+.g>.top1{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.55fr) 1fr;gap:28px;align-items:center}.top1 .ct{margin-top:0}.top1.c b{font:400 var(--f5)/1.2 var(--display)}.top1 .g6{font-weight:400}.top1.c small{-webkit-line-clamp:4;font-size:var(--f2);margin-top:8px}.top1.c .fact{font-size:var(--f2);margin-top:8px}
+.cards.g.one{max-width:640px;grid-template-columns:1fr}.one>.c{display:grid;grid-template-columns:240px 1fr;gap:18px;align-items:center}.one .ct{margin:0}
+/* pages that use the whole frame: the guides lists, and any page whose part adds the class sk-wide to <body> */
+.sk .chips{flex-wrap:wrap;overflow:visible;margin:8px 0 0;padding-inline:0}
+:is(.sk-list,.sk-wide) .wrap{max-width:1240px;padding-inline:max(var(--pad),env(safe-area-inset-left,0px)) max(var(--pad),env(safe-area-inset-right,0px))}.sk-list .lede,.sk-list .nightlink,.sk-list .search{max-width:44rem}
+:is(.sk-list,.sk-wide) .g{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(min-width:960px){.sk-list nav .vrj{position:relative;left:auto;top:auto;order:3;margin:0}.sk-list nav .menu{margin-left:auto}}
+@media(min-width:900px){
+.sk-list main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 40px;align-items:start}.sk-list main>*{grid-column:1/-1}
+.sk-list main>.banner{grid-column:1;grid-row:1/span 7;align-self:stretch;aspect-ratio:auto;min-height:326px;margin:0}.sk-list main>:is(.lede,.nightlink,.search,.vs-out,.chips,.banner~.meta){grid-column:2}.sk-list .search{margin-bottom:8px}.sk-list main>.chips{margin:0 0 18px}
+}
+@media(min-width:1180px){
+:is(.sk-list,.sk-wide) .g{grid-template-columns:repeat(4,minmax(0,1fr))}:is(.sk-list,.sk-wide) .g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+:is(.sk-list,.sk-wide) .g>.top1{grid-column:span 2;grid-row:span 2;display:block}:is(.sk-list,.sk-wide) .top1 .ct{margin-top:14px}
+:is(.sk-list,.sk-wide) .w2{grid-column:span 2}:is(.sk-list,.sk-wide) .w4{grid-column:1/-1}:is(.sk-list,.sk-wide) .w2,:is(.sk-list,.sk-wide) .w4{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}:is(.sk-list,.sk-wide) .w4{grid-template-columns:1fr 3fr}:is(.sk-list,.sk-wide) :is(.w2,.w4) .ct{margin:0}:is(.sk-list,.sk-wide) :is(.w2,.w4) small{-webkit-line-clamp:4}
+}
+@media(min-width:720px) and (max-width:999px){.sk-wide .wrap{max-width:calc(720px + 2*var(--pad))}.sk-wide .g{grid-template-columns:1fr 1fr}}

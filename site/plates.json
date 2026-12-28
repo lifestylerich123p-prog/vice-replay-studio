@@ -1,0 +1,279 @@
+{
+ "_note": "Dec 28 (docs/SKIN.md, studio/skin/guidetop.py). The answer plates at the top of a guide, by address, English and Spanish, written by hand. label; value: found word for word in the section it links to (to = the heading's id); lede_only: the value stands in the first paragraph and its section says it in other words; why: only for a value that isn't in the guide's first paragraph, with the reason it doesn't contradict it. The build stops when a value has left its guide: then correct the plate, or take the guide's line out. Never a number that isn't in the guide.",
+ "plates": {
+  "gta-6-garage-codes": [
+   {"label": "Red Apple Orchard", "value": "360782", "to": "red-apple-orchard-garage-360782"},
+   {"label": "Pink car garage", "value": "92665", "to": "laptop-password-and-the-pink-car-garage-92665"},
+   {"label": "Key Lento party house", "value": "092319", "to": "key-lento-party-house-garage-092319"},
+   {"label": "West of Ambrosia", "value": "120113", "to": "garage-west-of-ambrosia-120113"}],
+  "gta-6-safe-codes": [
+   {"label": "Cottonmouth Lake trailer", "value": "44017", "to": "safe-codes-that-never-change"},
+   {"label": "Belville laundromat", "value": "62412", "to": "safe-codes-that-never-change"},
+   {"label": "Marbelle Hotel", "value": "955214", "to": "safe-codes-that-never-change", "why": "from the table, not named in the first paragraph"},
+   {"label": "Home near Emerald Springs", "value": "23554", "to": "safe-codes-that-never-change", "why": "from the table, not named in the first paragraph"}],
+  "gta-6-gyms": [
+   {"label": "Free gym", "value": "Muscle Sands", "to": "every-gym-its-area-and-price"},
+   {"label": "Cheapest one you pay for", "value": "$250", "to": "every-gym-its-area-and-price"}],
+  "gta-6-golf-courses": [
+   {"label": "Golf in Vice Beach", "value": "Leaf Links", "to": "all-five-courses"},
+   {"label": "Golf in Waning Sands", "value": "Mount Hailes", "to": "all-five-courses"},
+   {"label": "Mini-golf for 100%", "value": "two of the three", "to": "what-golf-gives-you", "lede_only": true}],
+  "gta-6-ghost-ship": [
+   {"label": "Where", "value": "St. Lucia Lighthouse", "to": "the-checklist-with-game-times", "lede_only": true},
+   {"label": "Start around", "value": "midnight", "to": "the-checklist-with-game-times"},
+   {"label": "The night ends", "value": "4 AM", "to": "where-the-guides-disagree"}],
+  "gta-6-ufo-vice-beach": [
+   {"label": "Game time", "value": "midnight", "to": "the-checklist-with-game-times"},
+   {"label": "Where", "value": "Washington Beach", "to": "where-the-guides-disagree"}],
+  "gta-6-ghost-lady": [
+   {"label": "Where", "value": "Lummox County", "to": "the-checklist-with-game-times"},
+   {"label": "Hours that fit every guide", "value": "1 to 4 AM", "to": "where-the-guides-disagree", "why": "the first paragraph only says at night"}],
+  "gta-6-storage": [
+   {"label": "PS5, free space", "value": "212 GB", "to": "faq"},
+   {"label": "Xbox, about", "value": "210 GB", "to": "faq"}],
+  "gta-6-xbox-storage-size": [
+   {"label": "Install size, about", "value": "210 GB", "to": "how-big-is-gta-6-on-xbox", "why": "the first paragraph gives no size"},
+   {"label": "Series S (512 GB), usable", "value": "364 GB", "to": "series-s-vs-series-x-the-storage-math", "why": "the first paragraph gives no size"},
+   {"label": "Series X (1 TB), usable", "value": "802 GB", "to": "series-s-vs-series-x-the-storage-math", "why": "the first paragraph gives no size"}],
+  "gta-6-best-ssd": [
+   {"label": "Free space for GTA 6", "value": "212 GB", "to": "faq"},
+   {"label": "Speed Sony recommends", "value": "5,500 MB/s", "to": "what-your-ps5-needs-sony-s-requirements", "why": "Sony's requirements, which the first paragraph announces"}],
+  "gta-6-masks": [
+   {"label": "First face covering", "value": "Chuck's Tackle & Shot", "to": "your-first-mask"},
+   {"label": "Price", "value": "$35", "to": "your-first-mask"}],
+  "gta-6-how-long-to-beat": [
+   {"label": "Story, normal pace", "value": "60 to 80 hours", "to": "faq"},
+   {"label": "GTA 5's story, hours", "value": "32", "to": "every-finish-time-in-one-table"}],
+  "gta-6-cheats": [
+   {"label": "Cheats", "value": "61", "to": "how-we-checked-this-list"},
+   {"label": "They work", "value": "after you finish the story", "to": "what-cheats-turn-off", "lede_only": true}],
+  "gta-6-christmas-house": [
+   {"label": "Where", "value": "Key Lento", "to": "how-to-get-there"},
+   {"label": "Street", "value": "Sunset Drive", "to": "how-to-get-there"},
+   {"label": "To scan", "value": "Rudolph Tao", "to": "the-three-finds"},
+   {"label": "To study", "value": "Festive Poodle", "to": "the-three-finds"}],
+  "gta-6-shoe-stores": [
+   {"label": "First shoe store", "value": "Flip Flop House", "to": "faq"},
+   {"label": "Shoe stores in all", "value": "17", "to": "how-many-shoe-stores-are-there", "why": "the first paragraph names only the first store"}],
+  "gta-6-clothing-stores": [
+   {"label": "First shops are in", "value": "Key Lento", "to": "the-first-clothing-stores"},
+   {"label": "Clothing stores in all", "value": "67", "to": "how-many-clothing-stores-are-there"}],
+  "gta-6-tattoo-shops": [
+   {"label": "First tattoo shop", "value": "The Inked Mermaid", "to": "where-they-are"},
+   {"label": "Tattoo parlors in all", "value": "11", "to": "faq"}],
+  "gta-6-shopping-guide": [
+   {"label": "Clothing stores", "value": "67", "to": "what-each-store-sells"},
+   {"label": "Shoe stores", "value": "17", "to": "what-each-store-sells"},
+   {"label": "Hair and beauty salons", "value": "18", "to": "what-each-store-sells"},
+   {"label": "Tattoo parlors", "value": "11", "to": "what-each-store-sells"}],
+  "gta-6-trophies": [
+   {"label": "Trophies", "value": "55", "to": "faq"},
+   {"label": "Platinum, in hours", "value": "160 to 200", "to": "how-long-does-the-platinum-take"}],
+  "gta-6-game-awards": [
+   {"label": "GTA 6 won", "value": "Game of the Year", "to": "the-results-7-of-8"},
+   {"label": "The only loss", "value": "Best Art Direction", "to": "the-results-7-of-8"}],
+  "gta-6-launch-week-numbers": [
+   {"label": "Preorders + first day", "value": "$3.79 billion", "to": "every-launch-week-number-in-one-table"},
+   {"label": "GTA 5's first day", "value": "$800 million", "to": "every-launch-week-number-in-one-table"}],
+  "gta-6-streaming-records": [
+   {"label": "Most people at once", "value": "7.91 million", "to": "round-1-the-reveal-vs-launch-day"},
+   {"label": "Hours watched, day one", "value": "125.47 million", "to": "round-2-125-47-million-hours-in-a-day"},
+   {"label": "Hours watched, week one", "value": "420 million", "to": "round-2-125-47-million-hours-in-a-day"}],
+  "gta-6-patch-notes": [
+   {"label": "Update", "value": "1.003.001", "to": "faq"},
+   {"label": "Date", "value": "December 8, 2026", "to": "faq"},
+   {"label": "Size on PS5, about", "value": "600 MB", "to": "faq"},
+   {"label": "Size on Xbox, about", "value": "1.7 GB", "to": "faq"}],
+  "gta-6-ultimate-edition": [
+   {"label": "Ultimate Edition", "value": "$99.99", "to": "prices"},
+   {"label": "Standard Edition", "value": "$79.99", "to": "prices"}],
+  "gta-6-reviews": [
+   {"label": "On Metacritic", "value": "99", "to": "where-it-ranks"},
+   {"label": "For comparison, GTA 5", "value": "97", "to": "where-it-ranks", "why": "a comparison the first paragraph doesn't make"}],
+  "gta-6-map-size": [
+   {"label": "Next to GTA 5", "value": "twice the size", "to": "faq"},
+   {"label": "Next to Red Dead Redemption 2", "value": "three times as big", "to": "compared-to-red-dead-redemption-2", "why": "the first paragraph only compares it with GTA 5"}],
+  "gta-6-criminal-profile": [
+   {"label": "Best level", "value": "Professional", "to": "all-criminal-profile-levels"},
+   {"label": "Last level, permanent", "value": "Irredeemable", "to": "all-criminal-profile-levels"}],
+  "gta-6-secret-missions": [
+   {"label": "Alien base, south of", "value": "Hamlet", "to": "quick-table"},
+   {"label": "Satan fight, around", "value": "midnight", "to": "quick-table"},
+   {"label": "1010 garage code", "value": "1010", "to": "the-1010-murals-how-to-trigger-them-all-five-places-and-the-"}],
+  "gta-6-hidden-cars": [
+   {"label": "Skyline lookalike", "value": "Gellhorn Raceway", "to": "quick-table-hidden-cars-and-how-to-keep-them"},
+   {"label": "Dom's Charger lookalike", "value": "Grayson", "to": "quick-table-hidden-cars-and-how-to-keep-them"},
+   {"label": "Bulletproof car", "value": "Ambrosia", "to": "quick-table-hidden-cars-and-how-to-keep-them"}],
+  "gta-6-rare-car-locations": [
+   {"label": "Pegassi Toros", "value": "Starfish Island", "to": "pegassi-toros-and-the-gold-lustrous-toros"},
+   {"label": "Gold Lustrous Toros", "value": "Casanova Island", "to": "pegassi-toros-and-the-gold-lustrous-toros"},
+   {"label": "A Thrax to keep", "value": "Starfish Island", "to": "truffade-thrax-two-ways-to-get-one"},
+   {"label": "Ocelot Jugular", "value": "Belville", "to": "ocelot-jugular"}],
+  "gta-6-where-is": [
+   {"label": "Hyde Island (by boat), off", "value": "Lummox County", "to": "where-is-hyde-island-in-gta-6"},
+   {"label": "Casino 1 (locked), east of", "value": "Belville", "to": "where-is-the-casino-in-gta-6"},
+   {"label": "Casino 2 (locked)", "value": "Balsero", "to": "where-is-the-casino-in-gta-6"}],
+  "gta-6-workout-weight": [
+   {"label": "Lift on PS5", "value": "L2 + R2", "to": "how-to-do-squats-and-bench-press"},
+   {"label": "Lift on Xbox", "value": "LT + RT", "to": "how-to-do-squats-and-bench-press"}],
+  "gta-6-controls-moves": [
+   {"label": "Handbrake on PS5", "value": "X", "to": "handbrake-drift-and-nitrous"},
+   {"label": "Handbrake on Xbox", "value": "A", "to": "handbrake-drift-and-nitrous"},
+   {"label": "Stuck car on PS5, hold", "value": "touchpad", "to": "car-stuck-or-upside-down"},
+   {"label": "Stuck car on Xbox, hold", "value": "View", "to": "car-stuck-or-upside-down"}],
+  "gta-6-questions-answered": [
+   {"label": "Chapters", "value": "five", "to": "how-many-chapters-are-in-gta-6"},
+   {"label": "Voices", "value": "English only", "to": "does-gta-6-have-spanish-voices-languages-explained"},
+   {"label": "Co-op or split screen", "value": "no", "to": "is-gta-6-co-op-split-screen-or-crossplay"}],
+  "gta-6-buy-houses": [
+   {"label": "Houses in story mode", "value": "no", "to": "faq"},
+   {"label": "What you can buy", "value": "garages", "to": "how-to-buy-a-garage"},
+   {"label": "Cheapest garage", "value": "$5,000", "to": "how-to-buy-a-garage", "why": "from the table, not named in the first paragraph"}],
+  "gta-6-darts": [
+   {"label": "Darts", "value": "no", "to": "faq"},
+   {"label": "Bowling", "value": "no", "to": "faq"}],
+  "gta-6-pc-release-date": [
+   {"label": "On PC", "value": "no", "to": "faq"},
+   {"label": "Out on", "value": "PS5 and Xbox Series X|S", "to": "faq"}],
+  "where-can-you-play-gta-6": [
+   {"label": "Out on", "value": "PS5 and Xbox Series X|S", "to": "platform-by-platform", "lede_only": true},
+   {"label": "Xbox One, only", "value": "through the cloud", "to": "platform-by-platform"},
+   {"label": "PS4", "value": "no", "to": "platform-by-platform"},
+   {"label": "PC, only from your own console", "value": "Remote Play", "to": "platform-by-platform"}],
+  "gta-6-make-money": [
+   {"label": "Early on", "value": "steal and sell cars", "to": "early-game-steal-and-sell-cars"},
+   {"label": "Then", "value": "jewelry jobs", "to": "faq"},
+   {"label": "They pay the most", "value": "bank vaults", "to": "late-game-bank-vaults-pay-the-most"}],
+  "gta-6-jewelry": [
+   {"label": "Best fence for stolen jewelry", "value": "Yasmani", "to": "selling-stolen-jewelry"},
+   {"label": "Where", "value": "Little Cuba", "to": "selling-stolen-jewelry"},
+   {"label": "From", "value": "Chapter 3", "to": "selling-stolen-jewelry"}],
+  "gta-6-radio-stations": [
+   {"label": "Radio stations", "value": "20+", "to": "stations-and-hosts", "lede_only": true},
+   {"label": "Secret stations", "value": "two", "to": "secret-radio-stations-all-5-poster-locations"}],
+  "codigos-de-garajes-gta-6": [
+   {"label": "Red Apple Orchard", "value": "360782", "to": "garaje-de-red-apple-orchard-360782"},
+   {"label": "Garaje del carro rosa", "value": "92665", "to": "contraseña-de-la-laptop-y-garaje-del-carro-rosa-92665"},
+   {"label": "Casa de fiestas, Key Lento", "value": "092319", "to": "garaje-de-la-casa-de-fiestas-en-key-lento-092319"},
+   {"label": "Al oeste de Ambrosia", "value": "120113", "to": "garaje-al-oeste-de-ambrosia-120113"}],
+  "codigos-cajas-fuertes-gta-6": [
+   {"label": "Remolque, Cottonmouth Lake", "value": "44017", "to": "códigos-que-nunca-cambian"},
+   {"label": "Lavandería de Belville", "value": "62412", "to": "códigos-que-nunca-cambian"},
+   {"label": "Marbelle Hotel", "value": "955214", "to": "códigos-que-nunca-cambian", "why": "de la tabla; el primer párrafo no lo nombra"},
+   {"label": "Casa cerca de Emerald Springs", "value": "23554", "to": "códigos-que-nunca-cambian", "why": "de la tabla; el primer párrafo no lo nombra"}],
+  "gimnasios-gta-6": [
+   {"label": "Gimnasio gratis", "value": "Muscle Sands", "to": "todos-los-gimnasios-con-zona-y-precio"},
+   {"label": "El más barato de paga", "value": "$250", "to": "todos-los-gimnasios-con-zona-y-precio"}],
+  "golf-gta-6": [
+   {"label": "Golf en Vice Beach", "value": "Leaf Links", "to": "los-cinco-campos"},
+   {"label": "Golf en Waning Sands", "value": "Mount Hailes", "to": "los-cinco-campos"},
+   {"label": "Minigolf para el 100%", "value": "dos de los tres", "to": "para-qué-sirve-el-golf", "lede_only": true}],
+  "barco-fantasma-gta-6": [
+   {"label": "Dónde", "value": "faro de St. Lucia", "to": "la-lista-con-las-horas-del-juego", "lede_only": true},
+   {"label": "Hora de empezar, aprox.", "value": "medianoche", "to": "la-lista-con-las-horas-del-juego"},
+   {"label": "La noche termina", "value": "4 AM", "to": "en-qué-no-coinciden-las-guías"}],
+  "ovni-gta-6-vice-beach": [
+   {"label": "Hora del juego", "value": "medianoche", "to": "la-lista-con-las-horas-del-juego"},
+   {"label": "Dónde", "value": "Washington Beach", "to": "en-qué-no-coinciden-las-guías"}],
+  "mujer-fantasma-gta-6": [
+   {"label": "Dónde", "value": "Lummox County", "to": "la-lista-con-las-horas-del-juego"},
+   {"label": "Horas en que coinciden las guías", "value": "1 a 4 AM", "to": "en-qué-no-coinciden-las-guías", "why": "el primer párrafo solo dice de noche"}],
+  "espacio-gta-6": [
+   {"label": "PS5, espacio libre", "value": "212 GB", "to": "faq"},
+   {"label": "Xbox, aprox.", "value": "210 GB", "to": "faq"}],
+  "gta-6-xbox-almacenamiento": [
+   {"label": "Tamaño, aprox.", "value": "210 GB", "to": "cuánto-ocupa-gta-6-en-xbox", "why": "el primer párrafo no da tamaños"},
+   {"label": "Series S (512 GB), utilizables", "value": "364 GB", "to": "series-s-vs-series-x-las-cuentas", "why": "el primer párrafo no da tamaños"},
+   {"label": "Series X (1 TB), utilizables", "value": "802 GB", "to": "series-s-vs-series-x-las-cuentas", "why": "el primer párrafo no da tamaños"}],
+  "mejor-ssd-gta-6": [
+   {"label": "Espacio libre para GTA 6", "value": "212 GB", "to": "faq"},
+   {"label": "Velocidad que recomienda Sony", "value": "5,500 MB/s", "to": "lo-que-pide-tu-ps5-requisitos-de-sony", "why": "los requisitos de Sony, que el primer párrafo anuncia"}],
+  "cuanto-dura-gta-6": [
+   {"label": "Historia a ritmo normal", "value": "60 a 80 horas", "to": "faq"},
+   {"label": "Historia de GTA 5, horas", "value": "32", "to": "todos-los-tiempos-en-una-tabla"}],
+  "trucos-gta-6": [
+   {"label": "Trucos", "value": "61", "to": "faq"},
+   {"label": "Funcionan", "value": "después de terminar la historia", "to": "cómo-activar-los-trucos", "lede_only": true}],
+  "casa-de-navidad-gta-6": [
+   {"label": "Dónde", "value": "Key Lento", "to": "cómo-llegar"},
+   {"label": "Calle", "value": "Sunset Drive", "to": "cómo-llegar"},
+   {"label": "Para escanear", "value": "Rudolph Tao", "to": "los-tres-hallazgos"},
+   {"label": "Para estudiar", "value": "Festive Poodle", "to": "los-tres-hallazgos"}],
+  "tienda-de-zapatos-gta-6": [
+   {"label": "Primera tienda", "value": "Flip Flop House", "to": "faq"},
+   {"label": "Tiendas de zapatos en total", "value": "17", "to": "cuántas-hay", "why": "el primer párrafo solo nombra la primera"}],
+  "tiendas-de-ropa-gta-6": [
+   {"label": "Las primeras están en", "value": "Key Lento", "to": "las-primeras-tiendas"},
+   {"label": "Tiendas de ropa en total", "value": "67", "to": "cuántas-tiendas-de-ropa-hay"}],
+  "gta-6-premios-game-awards": [
+   {"label": "GTA 6 ganó", "value": "Juego del Año", "to": "los-resultados-7-de-8"},
+   {"label": "Su única derrota", "value": "Mejor Dirección de Arte", "to": "los-resultados-7-de-8"}],
+  "gta-6-cifras-semana-lanzamiento": [
+   {"label": "Preventas y primer día, en dólares", "value": "3.790 millones", "to": "todas-las-cifras-en-una-tabla"},
+   {"label": "Primer día de GTA 5, en dólares", "value": "800 millones", "to": "todas-las-cifras-en-una-tabla"}],
+  "gta-6-records-streaming": [
+   {"label": "Más personas a la vez", "value": "7,91 millones", "to": "ronda-1-el-avance-contra-el-lanzamiento"},
+   {"label": "Horas vistas, primer día", "value": "125,47 millones", "to": "ronda-2-125-47-millones-de-horas-en-un-día"},
+   {"label": "Horas vistas, primera semana", "value": "420 millones", "to": "ronda-2-125-47-millones-de-horas-en-un-día"}],
+  "gta-6-notas-del-parche": [
+   {"label": "Actualización", "value": "1.003.001", "to": "faq"},
+   {"label": "Fecha", "value": "8 de diciembre de 2026", "to": "faq"},
+   {"label": "Tamaño en PS5, aprox.", "value": "600 MB", "to": "faq"},
+   {"label": "Tamaño en Xbox, aprox.", "value": "1,7 GB", "to": "faq"}],
+  "perfil-criminal-gta-6": [
+   {"label": "Mejor nivel", "value": "Professional", "to": "todos-los-niveles"},
+   {"label": "Último nivel, para siempre", "value": "Irredeemable", "to": "todos-los-niveles"}],
+  "misiones-secretas-gta-6": [
+   {"label": "Base del alien, al sur de", "value": "Hamlet", "to": "tabla-rápida"},
+   {"label": "Pelea con Satanás, aprox.", "value": "medianoche", "to": "la-pelea-con-satanás-cómo-empezarla-y-cómo-ganar", "lede_only": true},
+   {"label": "Código del garaje 1010", "value": "1010", "to": "los-murales-1010-cómo-activarlos-los-cinco-lugares-y-el-códi"}],
+  "carros-escondidos-gta-6": [
+   {"label": "Parece un Skyline", "value": "Gellhorn Raceway", "to": "tabla-rápida-carros-escondidos-y-cómo-quedártelos"},
+   {"label": "Parece el Charger de Toretto", "value": "Grayson", "to": "tabla-rápida-carros-escondidos-y-cómo-quedártelos"},
+   {"label": "Carro antibalas", "value": "Ambrosia", "to": "tabla-rápida-carros-escondidos-y-cómo-quedártelos"}],
+  "carros-raros-gta-6": [
+   {"label": "Pegassi Toros", "value": "Starfish Island", "to": "pegassi-toros-y-el-lustrous-toros-dorado"},
+   {"label": "Lustrous Toros dorado", "value": "Casanova Island", "to": "pegassi-toros-y-el-lustrous-toros-dorado"},
+   {"label": "El Thrax que te quedas", "value": "Starfish Island", "to": "truffade-thrax-dos-formas-de-conseguirlo"},
+   {"label": "Ocelot Jugular", "value": "Belville", "to": "ocelot-jugular"}],
+  "donde-esta-gta-6": [
+   {"label": "Casino 1 (cerrado), al este de", "value": "Belville", "to": "dónde-está-el-casino-en-gta-6"},
+   {"label": "Casino 2 (cerrado)", "value": "Balsero", "to": "dónde-está-el-casino-en-gta-6"},
+   {"label": "Hyde Island (en lancha), frente a", "value": "Lummox County", "to": "dónde-está-hyde-island-y-cómo-se-llega"}],
+  "ejercicio-y-peso-gta-6": [
+   {"label": "Levantar en PS5", "value": "L2 + R2", "to": "botones-para-sentadillas-y-press-de-banca"},
+   {"label": "Levantar en Xbox", "value": "LT + RT", "to": "botones-para-sentadillas-y-press-de-banca"}],
+  "controles-y-trucos-gta-6": [
+   {"label": "Freno de mano en PS5", "value": "X", "to": "freno-de-mano-derrape-y-nitro"},
+   {"label": "Freno de mano en Xbox", "value": "A", "to": "freno-de-mano-derrape-y-nitro"},
+   {"label": "Carro atorado, mantén en PS5", "value": "panel táctil", "to": "carro-atorado-o-volcado"},
+   {"label": "Carro atorado, mantén en Xbox", "value": "Vista", "to": "carro-atorado-o-volcado"}],
+  "preguntas-gta-6": [
+   {"label": "Voces en español", "value": "no", "to": "gta-6-tiene-voces-en-español-idiomas-y-cómo-cambiarlos"},
+   {"label": "Menús y subtítulos", "value": "español de México y de España", "to": "gta-6-tiene-voces-en-español-idiomas-y-cómo-cambiarlos", "lede_only": true},
+   {"label": "Capítulos", "value": "cinco", "to": "cuántos-capítulos-tiene-gta-6", "why": "el primer párrafo dice que el número está en la página"}],
+  "comprar-casas-gta-6": [
+   {"label": "Casas en el modo historia", "value": "no", "to": "faq"},
+   {"label": "Lo que sí compras", "value": "garajes", "to": "cómo-comprar-un-garaje"},
+   {"label": "El garaje más barato", "value": "$5,000", "to": "cómo-comprar-un-garaje", "why": "de la tabla; el primer párrafo no lo nombra"}],
+  "dardos-gta-6": [
+   {"label": "Dardos", "value": "no", "to": "faq"},
+   {"label": "Billar", "value": "sí", "to": "faq"}],
+  "gta-6-pc": [
+   {"label": "En PC", "value": "no", "to": "faq"},
+   {"label": "Salió en", "value": "PS5 y Xbox Series X|S", "to": "faq"}],
+  "donde-se-puede-jugar-gta-6": [
+   {"label": "Salió en", "value": "PS5 y Xbox Series X|S", "to": "consola-por-consola", "lede_only": true},
+   {"label": "Xbox One, solo", "value": "por la nube", "to": "consola-por-consola"},
+   {"label": "PS4", "value": "no", "to": "consola-por-consola"},
+   {"label": "PC, solo desde tu consola", "value": "Remote Play", "to": "consola-por-consola"}],
+  "como-ganar-dinero-gta-6": [
+   {"label": "Al principio", "value": "roba y vende carros", "to": "al-principio-roba-y-vende-carros"},
+   {"label": "Después", "value": "golpes de joyería", "to": "faq"},
+   {"label": "Lo que más paga", "value": "bóvedas de los bancos", "to": "faq"}],
+  "peinados-gta-6": [
+   {"label": "Trenzas", "value": "Salon Belle", "to": "dónde-hacerse-trenzas"},
+   {"label": "Más trenzas", "value": "Fabiola's Unisex Salon", "to": "dónde-hacerse-trenzas"},
+   {"label": "Dónde", "value": "Rockridge", "to": "dónde-hacerse-trenzas"}]
+ }
+}

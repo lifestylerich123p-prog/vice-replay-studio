@@ -530,6 +530,7 @@ async function boxes(page, sel) {
         await page.waitForTimeout(150);
       }
       await page.goto(OLD + PROGRESS.en, { waitUntil: 'load' });
+      await page.evaluate(() => { const d = document.querySelector('#vrme-export').closest('details'); if (d) d.open = true; });   // the new look keeps Backup closed
       const [dl] = await Promise.all([page.waitForEvent('download'), page.click('#vrme-export')]);
       const file = path.join(OUT, 'backup-today.json');
       await dl.saveAs(file);

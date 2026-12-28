@@ -224,7 +224,7 @@ class BuiltSite(unittest.TestCase):
     def test_nothing_else_of_rockstars_on_the_page(self):
         for path in [*PATHS, *PATHS.values()]:
             imgs = re.findall(r'<img[^>]+src="([^"]+)"', self.read(path))
-            self.assertTrue(imgs and all(re.match(r"/(og/help-|img/help/)", i) for i in imgs), f"{path}: {imgs}")
+            self.assertTrue(imgs and all(re.match(r"/(og/help-|img/help/|img/g/)", i) for i in imgs), f"{path}: {imgs}")  # /img/g/ = studio/siteart, drawn in code
 
     def test_visitors_can_find_it(self):
         self.assertIn('href="/help/"', self.read("guides"))

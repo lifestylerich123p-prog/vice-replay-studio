@@ -95,6 +95,7 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
       await soon(async () => [k, await shown(p), await p.inputValue('.vrj-d input')], [k, true, ''], 'opened');
       await p.keyboard.press('Escape');
       await soon(async () => [k, await shown(p), await at(p)], [k, false, 'vrj'], 'closed, focus on the button');
+      await soon(() => p.evaluate(() => !(history.state && history.state.vrj)), true, 'the box has left the history');   // closing goes one step back; a busy machine takes a moment
     }
     ok(await p.getAttribute('.vrj', 'aria-keyshortcuts') && /\//.test(await p.getAttribute('.vrj', 'title')), 'shortcut on the button');
     await p.keyboard.press(' ');
@@ -102,7 +103,7 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
   });
   await check('keys: the home page has them too', {}, async c => {
     const p = await go(c, '/');
-    eq(await p.locator('.vrj').count(), 0, 'no second button beside the search box');
+    eq(await p.locator('main .vrj').count(), 0, 'no second button beside the search box');   // the header has one (studio/skin/menu.py)
     await p.keyboard.press('/'); ok(await shown(p), 'open');
     await p.keyboard.press('Escape'); await p.waitForTimeout(80); await p.focus('#vs'); await p.keyboard.type('a/b');
     eq([await shown(p), await p.inputValue('#vs')], [false, 'a/b'], 'typing in the home search');

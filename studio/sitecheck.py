@@ -336,7 +336,8 @@ def content_problems(url, doc, today=None):
         out.append(f"English page logo points to /es/ on {url}")
     wrong = EN_CHROME if es else ES_CHROME
     seen = set()
-    for m in re.finditer(r"(?s)<(a|h2|h3|summary|button|label)\b[^>]*>(.*?)</\1>", doc):
+    own = re.sub(rf'(?s)<header class="top [a-z]+" lang="{"en" if es else "es"}">.*?</header>', "", doc)   # /404.html carries both menus
+    for m in re.finditer(r"(?s)<(a|h2|h3|summary|button|label)\b[^>]*>(.*?)</\1>", own):
         t = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", m[2]))).strip()
         if t in wrong and t not in seen:
             seen.add(t)

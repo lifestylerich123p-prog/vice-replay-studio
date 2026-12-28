@@ -82,14 +82,17 @@ a.href=p;a.textContent=x.t.trim()||p;li.appendChild(a);ul.appendChild(li)})})["c
 # - pages, scripts, styles and data are NETWORK-FIRST: online visitors always get the live page; a copy is kept only
 #   for when the network fails (offline), then /offline/ if the page was never opened
 # - Dec 27: the same copy also answers a 5xx or a connection that stays silent for WAIT ms, and only when it exists
-# - fonts and icons are cache-first (they never change under the same name)
+# - fonts, icons and the look's scripts in /skin/ are cache-first (they never change under the same name). Dec 28: /skin/ has a
+#   store of its own: a page and its script are two files, so an old one goes only when no saved page names it any more (the
+#   look's styles stand in the page itself, studio/skin/__init__.py)
 # - bounded caches (pages 40, files 150, map tiles 250), only complete same-origin 200 responses, never redirected ones.
 #   Dec 27: tiles have their own cache (25 spots pushed the map's own scripts out: a blank map offline), and trimming the
-#   pages never drops home, map and progress (HOMES), which the app's bar opens
+#   pages never drops home, map and progress (HOMES), which the app's bar opens. Dec 28: of the files, pictures go first,
+#   scripts, styles, data and fonts stay
 # - a new version waits until the visitor taps "Update" (no surprise reloads), old shell caches are deleted
 SW_JS = """/* Vice Replay service worker __V__ (studio/siteapp.py) */
 var V="__V__",SHELL="vr-shell-"+V,PAGES="vr-pages-v1",FILES="vr-files-v1",MAXP=40,MAXF=150;
-var TILES="vr-tiles-v1",MAXT=250,WAIT=8000;
+var TILES="vr-tiles-v1",MAXT=250,SKIN="vr-skin-v1",MAXS=6,WAIT=8000;
 var HOMES=/^\\/(?:es\\/)?(?:progress\\/|progreso\\/|guides\\/gta-6-map-leonida-places\\/|guias\\/mapa-gta-6\\/)?$/;
 var PRE=["/offline/","/icons/icon-192.png","/favicon.png"];
 self.addEventListener("install",function(e){e.waitUntil(caches.open(SHELL).then(function(c){return c.addAll(PRE)}))});
@@ -97,8 +100,11 @@ self.addEventListener("message",function(e){if(e.data==="vr-update")self.skipWai
 self.addEventListener("activate",function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){
 return k.indexOf("vr-shell-")===0&&k!==SHELL}).map(function(k){return caches["delete"](k)}))}).then(function(){return self.clients.claim()}))});
 function key(u){return u.origin+u.pathname}
-function trim(name,max){return caches.open(name).then(function(c){return c.keys().then(function(ks){var x=ks.length-max;
-if(name===PAGES)ks=ks.filter(function(k){return!HOMES.test(new URL(k.url).pathname)});return Promise.all(ks.slice(0,x>0?x:0).map(function(k){return c["delete"](k)}))})})}
+function path(k){return new URL(k.url).pathname}
+function savedText(){return caches.open(PAGES).then(function(c){return c.keys().then(function(ks){return Promise.all(ks.map(function(k){return c.match(k).then(function(r){return r?r.text():""})}))})}).then(function(l){return l.join(" ")})}
+function trim(name,max){return caches.open(name).then(function(c){return c.keys().then(function(ks){var x=ks.length-max;if(x<=0)return;
+if(name===PAGES)ks=ks.filter(function(k){return!HOMES.test(path(k))});if(name===FILES)ks=ks.filter(function(k){return!/\\.(?:js|css|json|woff2)$/.test(path(k))});ks=ks.slice(0,x);
+return(name===SKIN?savedText():Promise.resolve("")).then(function(t){return Promise.all(ks.filter(function(k){return t.indexOf(path(k))<0}).map(function(k){return c["delete"](k)}))})})})}
 function keep(name,max,k,res){if(!res||!res.ok||res.type!=="basic"||res.redirected||res.status!==200)return;
 var cc=res.headers.get("Cache-Control")||"";if(/no-store/.test(cc))return;var copy=res.clone();
 caches.open(name).then(function(c){return c.put(k,copy)}).then(function(){return trim(name,max)})["catch"](function(){})}
@@ -115,13 +121,13 @@ return res.status<500?res:oldFile(u).then(function(hit){return hit||res})})["cat
 return oldFile(u).then(function(hit){if(hit)return hit;throw err})})}
 function unlessSilent(net,old,u){return new Promise(function(ok,no){var t=setTimeout(function(){old(u).then(function(hit){if(hit)ok(hit)})["catch"](function(){})},WAIT);
 net.then(function(r){clearTimeout(t);ok(r)},function(x){clearTimeout(t);no(x)})})}
-function cacheFirst(req,u){return caches.match(key(u),{cacheName:FILES}).then(function(hit){return hit||fetch(req).then(function(res){
-keep(FILES,MAXF,key(u),res);return res})})}
+function cacheFirst(req,u){var s=/^\\/skin\\//.test(u.pathname),n=s?SKIN:FILES;return caches.match(key(u),{cacheName:n}).then(function(hit){return hit||fetch(req).then(function(res){
+keep(n,s?MAXS:MAXF,key(u),res);return res})})}
 self.addEventListener("fetch",function(e){var r=e.request;if(r.method!=="GET")return;var u=new URL(r.url);
 if(u.origin!==self.location.origin)return;if(/^\\/(?:e|v)\\//.test(u.pathname)||u.pathname==="/sw.js")return;
 if(r.headers.get("range")||/\\.(?:mp4|webm|mov|m4v|mp3)$/i.test(u.pathname))return;
 if(r.mode==="navigate"){e.respondWith(unlessSilent(page(r,u),oldPage,u));return}
-if(/^\\/(?:fonts|icons)\\//.test(u.pathname)){e.respondWith(cacheFirst(r,u));return}
+if(/^\\/(?:fonts|icons|skin)\\//.test(u.pathname)){e.respondWith(cacheFirst(r,u));return}
 if(/\\.(?:js|css|json|png|jpe?g|webp|avif|svg|ico|woff2?)$/i.test(u.pathname))e.respondWith(unlessSilent(netFirst(r,u),oldFile,u))});
 """
 
@@ -144,6 +150,8 @@ if(window.caches)window.addEventListener("load",function(){caches.keys().then(fu
 # "Later" lasts until the tab closes, another tab's update clears this tab's notice, the bar and notices sit above the map
 # (its layers go up to 1000; full screen is 9999), Search in the bar, and on both home pages the progress link becomes
 # "Continue: 12 found · 3 saved" for visitors who saved something (same box and height, so nothing jumps; nothing sent).
+# Dec 28: the menu (studio/skin/menu.py) closes when a page is left, so Back never shows it open, and when the keyboard moves
+# on past its last link; Escape always ends on the Menu button.
 APP_JS = """/* Vice Replay app layer (studio/siteapp.py): service worker, update prompt, install, offline notice, app bar. */
 (function(){var d=document,es=(d.documentElement.lang||"").indexOf("es")===0,N=navigator,W=window;
 var T=es?{upd:"Hay una versión nueva de Vice Replay.",go:"Actualizar",later:"Después",close:"Cerrar",off:"Sin conexión: estás viendo una copia guardada.",
@@ -159,7 +167,7 @@ var css=".vr-bar{position:fixed;left:0;right:0;bottom:0;z-index:1100;display:fle
 +".vr-bar [aria-current]{color:#00e5d2}body.vr-app{padding-bottom:calc(64px + env(safe-area-inset-bottom))}"
 +".vr-toast{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:1200;max-width:520px;margin:0 auto;background:#1c1030;color:#f4ecff;border:2px solid #ff1f8e;border-radius:14px;padding:12px 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 6px 24px rgba(0,0,0,.5)}"
 +"body.vr-app .vr-toast{bottom:calc(76px + env(safe-area-inset-bottom))}.vr-toast span{flex:1 1 200px}.vr-toast button,.vr-inst button{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid #00e5d2;background:transparent;color:#00e5d2;font-family:inherit;font-weight:700;font-size:15px;line-height:1;cursor:pointer}"
-+".vr-toast button.go{background:#d6006f;border-color:#d6006f;color:#fff}.vr-inst{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 16px}.vr-inst small{color:#c9b8e6}.vr-cont,.hbtn small.vr-cont{color:#00e5d2;font-weight:700}li .vr-cont{padding:12px 0}";
++"@media(forced-colors:active){.vr-bar [aria-current]{border-top:3px solid Highlight}}.vr-toast button.go{background:#d6006f;border-color:#d6006f;color:#fff}.vr-inst{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 16px}.vr-inst small{color:#c9b8e6}.vr-cont,.hbtn small.vr-cont{color:#00e5d2;font-weight:700}li .vr-cont{padding:12px 0}";
 function style(){if(d.getElementById("vr-app-css"))return;var s=d.createElement("style");s.id="vr-app-css";s.textContent=css;d.head.appendChild(s)}
 function ev(n){try{if(localStorage.getItem("vr-no-count")||sessionStorage.getItem("vr-ev-"+n))return;sessionStorage.setItem("vr-ev-"+n,"1")}catch(e){return}
 var f=d.createElement("iframe");f.src="/e/"+n+"/";f.hidden=true;f.tabIndex=-1;f.title="";f.setAttribute("aria-hidden","true");d.body.appendChild(f);
@@ -176,6 +184,11 @@ function held(k){try{var v=JSON.parse(localStorage.getItem(k));return v&&typeof 
 function cont(){var a=location.pathname===T.H&&d.querySelector('.hact a[href="'+T.P+'"] small,main li a[href="'+T.P+'"]');if(!a)return;var f=held("vr-map-found"),s=held("vr-map-saved"),on=a.className==="vr-cont";
 if(!f&&!s&&!on)return;style();var box=a.parentNode,l=[];if(!on){box.style.boxSizing="border-box";box.style.minHeight=box.getBoundingClientRect().height+"px";a._was=box.innerHTML}
 if(!f&&!s){box.innerHTML=a._was;return}if(f)l.push(f+" "+(f===1?T.f1:T.f));if(s)l.push(s+" "+(s===1?T.s1:T.s));a.className="vr-cont";a.textContent=T.cont+": "+l.join(" · ");var x=a.nextSibling;if(x&&T.contt)x.nodeValue=T.contt}
+function menu(){try{return d.querySelector(".sheet:popover-open")}catch(e){return null}}
+function shut(){var m=menu();if(m)m.hidePopover()}
+W.addEventListener("pagehide",shut);W.addEventListener("pageshow",function(e){if(e.persisted)shut()});
+d.addEventListener("focusin",function(e){var m=menu();if(m&&!m.contains(e.target)&&e.target.matches(":focus-visible"))shut()});
+d.addEventListener("keydown",function(e){var m=e.key==="Escape"&&menu();if(m)setTimeout(function(){var b=d.querySelector('[popovertarget="'+m.id+'"]');if(!menu()&&d.activeElement===d.body&&b)b.focus()},0)});
 var here=[T.H,T.P].indexOf(location.pathname)>-1,prompt=null;
 function spot(){var m=d.querySelector("main .lede")||d.querySelector(".hrow")||d.querySelector("main h1");return m}
 function offer(node){if(app||!here||d.querySelector(".vr-inst"))return;var at=spot();if(!at)return;style();var w=d.createElement("div");w.className="vr-inst";w.appendChild(node);

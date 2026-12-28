@@ -77,6 +77,8 @@ jobs:
           echo "NODE_PATH=$PWD/node_modules" >> "$GITHUB_ENV"
       - name: Build the website from this commit (throwaway checkout, never pushed)
         run: python tools/site_guides.py
+      - name: Build the link pages too (the look checks open /links/)
+        run: python -m studio.sitelinks build
       - name: Website build + browser tests (the ones that skip in the pytest job)
         shell: bash
         # Dec 23 (review): these tests skip cleanly when the site checkout, the build, the seed or Playwright is missing,
@@ -86,7 +88,9 @@ jobs:
           python -m pytest -q -rs tests/test_map_v2_build.py tests/test_map_v2_browser.py tests/test_affcount.py \
             tests/test_owner_art.py tests/test_perf_budgets.py tests/test_promo.py tests/test_public_counts.py \
             tests/test_search_index.py tests/test_siteapp.py tests/test_sitelinks.py tests/test_walkthrough.py \
-            tests/test_look.py tests/test_look_browser.py tests/test_speed_budget.py tests/test_quick_jump.py tests/test_passport_browser.py | tee pytest.out
+            tests/test_look.py tests/test_look_browser.py tests/test_speed_budget.py tests/test_quick_jump.py tests/test_passport_browser.py \
+            tests/test_skin.py tests/test_skin_cards.py tests/test_skin_tables.py tests/test_skin_guidetop.py tests/test_skin_home.py \
+            tests/test_skin_progress.py tests/test_skin_menu.py tests/test_skin_rest.py tests/test_skin_joined.py tests/test_skin_off.py tests/test_skin_visible.py | tee pytest.out
           if grep -Eiq 'SKIPPED.*(site checkout|built site|seed the builds|playwright|chromium|node not installed|VR_SITE_SEED)' pytest.out; then
             echo "::error::website tests skipped because the CI setup is missing a piece (see SKIPPED lines above)"; exit 1
           fi

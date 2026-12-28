@@ -1,0 +1,85 @@
+/* The progress pages. What vr-progress.js needs to hide until it runs comes first */
+#vr-me:not(.vrme-on) :is(.vrme-js,.keys .vrme-mark){display:none}
+#vr-me.vrme-pre:not(.vrme-on)::before{content:"";display:block;height:100vh}
+@media(scripting:enabled){.sk-progress:not(:has(.vrme-on)) #vrme-awake[hidden]{display:inline-flex;visibility:hidden}}
+.sk-progress{background:linear-gradient(#0d0717 8%,#241046 38%,#4d1669 74%,#0d0717) 0 0/100% 800px no-repeat var(--night)}
+.sk-progress nav .menu a{color:#d9cdee}.sk-progress .wrap>nav{margin-bottom:14px}
+.sk-progress h1{margin:0 0 12px;font-size:var(--f6);line-height:1.27}
+.sk-progress :is(h2,h3):not(.keys *){margin:0 0 10px;font:400 var(--f5)/1.2 var(--display)}
+.sk-progress .lede{margin:16px 0 0;font-size:var(--f2);line-height:1.6;color:#d3c7ea}.sk-progress .fine{font-size:var(--f1);line-height:1.5;color:var(--mut);margin:0 0 12px}
+[data-c=wild]{--c:var(--wild)}[data-c=eggs]{--c:var(--eggs)}[data-c=cars]{--c:var(--cars)}[data-c=mods]{--c:var(--mods)}[data-c=shops]{--c:var(--shops)}
+/* the score plate */
+.score{display:flex;align-items:center;gap:16px}.score>div{flex:1;min-width:0}
+.sk-progress .big{flex:none;min-width:150px;margin:0;padding:10px 18px 13px;border-radius:9px;text-align:center;color:var(--ink);
+background:radial-gradient(circle at 11px 11px,#1a0b3673 2.5px,#0000 3.2px),radial-gradient(circle at calc(100% - 11px) 11px,#1a0b3673 2.5px,#0000 3.2px),linear-gradient(#0000 calc(100% - 5px),var(--pink) 0),linear-gradient(#fbf6ff,#e6d8ff) #e6d8ff;box-shadow:inset 0 0 0 1px #fff}
+#vrme-count{display:block;font:400 42px/1.35 var(--display);letter-spacing:.03em;white-space:nowrap;color:var(--ink)}
+.sk-progress .of{min-height:24px;margin:0 0 8px;font-weight:700;font-size:var(--f2);line-height:24px}
+.sk-progress progress{-webkit-appearance:none;appearance:none;display:block;width:100%;height:10px;border:0;border-radius:5px;overflow:hidden;background:#0d0717;accent-color:var(--cyan)}
+.sk-progress progress::-webkit-progress-bar{background:#0d0717;border-radius:5px}.sk-progress progress::-webkit-progress-value{background:var(--cyan);border-radius:5px}.sk-progress progress::-moz-progress-bar{background:var(--cyan);border-radius:5px}
+#vrme-locked{margin:10px 0 0}#vrme-locked:empty{display:none}
+.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px}.acts p{margin:0}.vrme-start .i{stroke-width:2.2}
+/* the skyline: one building per category, one window per spot */
+.sky{margin:18px 0 0}.city{display:block;width:100%;height:auto}.bd,.roof{fill:#150a30;stroke:var(--c);stroke-width:1.5;stroke-opacity:.6}.roof{stroke-width:2.5;stroke-opacity:1}.roof .on{fill:var(--c)}
+.wn rect{fill:#2f2154;transition:fill .4s}.wn .lit{fill:var(--c)}.wt{stroke:#ff9ac0;stroke-width:2.5;stroke-linecap:round;opacity:.4}.whole .bd{stroke-width:3;stroke-opacity:1}
+.sky figcaption{margin-top:8px;font-size:var(--f1);line-height:1.5;color:#d3c7ea}.lg{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:2px 16px}.lg li{display:flex;align-items:center;gap:7px;color:var(--fg)}.lg li::before{content:"";width:10px;height:12px;border-radius:2px;background:var(--c)}
+/* spots to mark */
+.pg{margin-top:44px}.pg>div+div{margin-top:40px}.pg>div>h2:not(:first-child){margin-top:36px}
+.chap{display:grid;grid-template-columns:1fr auto;gap:4px 14px;align-items:center;padding:4px 0 2px}.chap label{font-size:var(--f2)}.chap .fine{grid-column:1/-1;margin:0 0 8px}
+.sk-progress select{min-height:44px;max-width:100%;padding:0 12px;border:1px solid #6d579f;border-radius:10px;background:#160c2b;color:var(--fg);font:700 16px var(--body)}
+.sk-progress .vrme-list{list-style:none;margin:0;padding:0}
+.vrme-item{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:0 12px;align-items:center;padding:9px 0;border-top:1px solid var(--line);line-height:1.4}.sk-progress .vrme-list li{margin:0}.vrme-item:last-child{border-bottom:1px solid var(--line)}
+.pin{grid-row:1/3;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--c,var(--mut));color:var(--ink);font:800 var(--f1)/1 var(--body)}
+.vrme-item>a{grid-column:2;align-self:end;padding:3px 0;color:var(--fg);font-size:var(--f2);font-weight:700;text-decoration-color:#8a74bd}.vrme-item>small{grid-column:2;align-self:start;color:var(--mut);font-size:var(--f1)}.vrme-item>:is(button,.vrme-ok){grid-column:3;grid-row:1/3}
+.vrme-ok{color:var(--shops);font-weight:700;font-size:var(--f2)}
+:is(.vrme-mark,.vrme-own,#vrme-more,#vrme-share,#vrme-awake,.vrme-file,.vrme-primary,.vpp button){display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border:0;border-radius:10px;background:none;box-shadow:inset 0 0 0 2px var(--cyan);color:var(--cyan);font:700 var(--f2)/1.25 var(--body);cursor:pointer}
+:is(.vrme-mark,.vrme-own,#vrme-more,#vrme-share,#vrme-awake,.vrme-file,.vpp button):hover{background:#00e5d21f}#vr-me :is(.vrme-mark,.vrme-own)[aria-pressed=true]{background:var(--cyan);color:var(--ink)}
+.sk-progress :is(#vrme-awake,#vrme-more)[hidden]{display:none}#vrme-awake{padding:6px 11px;box-shadow:inset 0 0 0 1px #8a74bd;color:var(--fg)}#vrme-more{margin-top:14px}
+#vrme-today p{margin:0}
+/* by category */
+.sk-progress #vrme-cats{list-style:none;margin:0;padding:0}
+#vrme-cats>li{display:grid;grid-template-columns:1fr auto;gap:0 14px;align-items:center;margin:0;padding:4px 0 0;border-top:1px solid var(--line)}
+#vrme-cats>li>a{display:flex;align-items:center;min-height:44px;color:var(--fg);font-weight:700;font-size:var(--f2);text-decoration-color:#8a74bd}
+.num{font-weight:700;font-size:var(--f2);white-space:nowrap}.bar{grid-column:1/-1;height:8px;border-radius:4px;background:#2f2154;overflow:hidden}.bar i{display:block;height:100%;border-radius:4px;background:var(--c)}
+#vrme-cats details{grid-column:1/-1;font-size:var(--f2)}#vrme-cats summary{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--mut);font-size:var(--f1);cursor:pointer;list-style:none}
+#vrme-cats summary::-webkit-details-marker,.sec summary::-webkit-details-marker{display:none}
+:is(#vrme-cats details,.sec) summary::after{content:"";flex:none;width:9px;height:9px;margin:-4px 6px 0 auto;border:solid var(--cyan);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}#vrme-cats [open]>summary::after,#vr-me .sec[open]>summary::after{transform:rotate(-135deg);margin-top:4px}
+#vrme-cats details ul{list-style:none;margin:0 0 10px;padding:0}#vrme-cats details li{margin:0}#vrme-cats details a{display:inline-flex;align-items:center;min-height:44px;color:var(--fg);line-height:1.35}
+/* the Passport, as rubber stamps */
+.sk .vpp{margin:52px 0 0;padding:0;border:0;border-radius:0;background:none}.sk .vpp-lvname{font-size:var(--f5)}.sk .vpp-count{margin:0}.sk .vpp-bar{max-width:480px}
+.sk .vpp-grid{margin-top:20px;gap:20px 8px}.sk .vpp-st{gap:4px;padding:0;border:0;background:none}
+.sk .vpp-ic{width:84px;height:84px;padding:21px;margin-bottom:6px;border:2px dashed #7a64ad;stroke:var(--mut)}.sk .vpp-num{line-height:1.4}
+.sk .vpp-on .vpp-ic{border:4px solid var(--plate);padding:19px;background:var(--plate);stroke:var(--btn);box-shadow:inset 0 0 0 2px var(--btn);rotate:-8deg}.sk .vpp-on:nth-child(3n) .vpp-ic{rotate:6deg}
+.sk .vpp-acts{gap:10px;margin-top:20px}.sk .vpp button{padding:6px 14px;border:0;background:none;color:var(--cyan);font:700 var(--f2)/1.25 var(--body)}
+/* completion table and vehicles */
+.trk{margin:52px 0 0}.sk .vrme-table{table-layout:auto;margin:0 0 40px;font-size:var(--f2);line-height:1.45}.sk .vrme-table :is(th,td){padding:12px 14px 12px 0;border:0;border-top:1px solid var(--line);background:none;overflow-wrap:normal;vertical-align:baseline}
+.sk .vrme-table tr:last-child>*{border-bottom:1px solid var(--line)}.sk .vrme-table th{font:700 var(--f2)/1.4 var(--body);letter-spacing:0;text-transform:none;color:var(--fg)}.sk .vrme-table b{font-size:var(--f3);white-space:nowrap}.sk .vrme-table small{font-size:var(--f1);color:var(--mut)}
+#vrme-veh .vrme-item{grid-template-columns:minmax(0,1fr) auto;align-items:start;padding:14px 0}#vrme-veh .vrme-item>button{grid-column:2;grid-row:1}#vrme-veh br{display:none}#vrme-veh span{color:var(--fg);font-size:var(--f2)}#vrme-veh small{display:block;color:var(--mut);font-size:var(--f1);line-height:1.5}#vrme-veh small+br+small{margin-top:4px;color:#ddd2f0}
+#vrme-veh+.fine{margin:14px 0}
+.sk-progress .cards.g.one{margin:44px 0 0}
+/* the answer to a backup or a share: fixed, so it is seen wherever the button stands */
+.say{position:fixed;z-index:1250;top:calc(12px + env(safe-area-inset-top));left:50%;translate:-50%;width:max-content;max-width:min(520px,100vw - 24px)}#vrme-msg{margin:0;font-weight:700;font-size:var(--f2);line-height:1.45;overflow-wrap:anywhere}#vrme-msg:not(:empty){padding:12px 50px 12px 16px;border:1px solid #0000;border-radius:10px;background:var(--plate);color:var(--ink);box-shadow:0 10px 30px #000a}
+.say button{position:absolute;top:2px;right:2px;width:44px;height:44px;padding:0;border:0;background:none;color:var(--ink);font:700 24px/1 var(--body);cursor:pointer}.say button:focus-visible{outline-color:var(--ink)}#vrme-msg:empty+button{display:none}
+/* settings and the full list, closed */
+.set{margin:44px 0 28px}.sec{border-top:1px solid var(--line)}.sec:last-child{border-bottom:1px solid var(--line)}.sec[open]{padding-bottom:14px}.sec summary{display:flex;align-items:center;gap:12px;min-height:58px;cursor:pointer;list-style:none}.sk-progress .sec summary h2{margin:0;font-size:var(--f4)}
+.sec>:is(p,ol){max-width:44rem;font-size:var(--f2);line-height:1.6}.sec ol{margin:0 0 12px;padding-left:22px}.sec li{margin:4px 0}#vr-saved-n:not(:empty){min-width:26px;padding:0 7px;border-radius:13px;background:var(--plate);color:var(--ink);font:800 var(--f1)/26px var(--body);text-align:center}
+.vrme-primary{background:var(--btn)!important;box-shadow:none!important;color:#fff!important}.vrme-file{position:relative}.vrme-file input{position:absolute;opacity:0;width:1px;height:1px}.vrme-file:focus-within{outline:3px solid var(--cyan);outline-offset:2px}#vrme-export{margin:0 8px 10px 0}
+.sk-progress .every h3{margin:18px 0 6px;font-size:var(--f4)}.keys{list-style:none;margin:0;padding:0}.keys li{display:flex;align-items:center;gap:12px;margin:0;padding:5px 0;border-top:1px solid var(--line)}.keys a{flex:1;display:flex;align-items:center;gap:12px;min-height:44px;color:var(--fg);font-size:var(--f2);font-weight:700;line-height:1.35;text-decoration:none}.keys a:hover{text-decoration:underline;text-decoration-color:var(--pink)}
+/* a key tag: the number of the pin; it fills when the spot is found */
+.key{flex:none;position:relative;display:grid;place-items:center;width:34px;height:40px;padding-top:9px;border-radius:7px 7px 11px 11px;box-shadow:inset 0 0 0 2px var(--c);font:400 16px/1 var(--display);color:var(--fg)}.key::before{content:"";position:absolute;top:5px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--c)}
+.keys .on .key{background:var(--c);color:var(--ink)}.keys .on .key::before{background:var(--ink)}
+.sk-progress .item{display:inline-flex;min-height:48px;padding:6px 16px;border-radius:10px;background:none;box-shadow:inset 0 0 0 2px var(--cyan);color:var(--cyan);font-size:var(--f2)}
+.sk-progress .pt>.note{margin:0 0 16px;font-size:var(--f2)}
+.pt noscript .note{margin:14px 0 0}
+.nx{white-space:pre}#vrme-veh .nx{color:inherit}
+@media(max-width:479px){.nx{position:absolute;clip-path:inset(50%)}}
+@media(max-width:719px){#vrme-cats>li:last-child{border-bottom:1px solid var(--line)}}
+@media(min-width:720px){.keys,#vrme-veh{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}#vrme-veh .vrme-item{border-bottom:0}.sk .vpp-grid{grid-template-columns:repeat(6,1fr)}}
+@media(min-width:900px){
+.ph{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,570px);gap:0 36px;align-items:start;padding-top:22px}.ph h1{font-size:var(--f7);grid-column:1;align-self:end}.pt{grid-column:1}.sky{grid-column:2;grid-row:1/3;margin:0}
+.score{gap:24px;margin-top:8px}.sk-progress .big{min-width:220px;padding:14px 22px 19px}#vrme-count{font-size:64px;line-height:1.3}.sk-progress .lede{font-size:var(--f3)}.acts{margin-top:20px}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;margin-top:56px}.pg>div+div{margin-top:0}
+.sk-progress{background-size:100% 760px}
+}
+@media(min-width:1180px){.keys,#vrme-veh{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:960px){.sk-progress nav .vrj{position:relative;left:auto;top:auto;order:3;margin:0}.sk-progress nav .menu{margin-left:auto}}
+@media(max-width:359px){:is(.vrme-mark,.vrme-own){padding-inline:8px}.chap{grid-template-columns:1fr}.sk-progress .big{min-width:128px;padding-inline:12px}#vrme-count{font-size:36px}}

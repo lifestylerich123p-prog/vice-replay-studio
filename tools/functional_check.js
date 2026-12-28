@@ -146,6 +146,7 @@ async function progressCheck(page, lang) {
   await page.waitForSelector('#vrme-count');
   const c2 = await read();
   if (c2 !== c1) throw new Error(`progress changed after reload: "${c1}" -> "${c2}"`);
+  await page.evaluate(() => { const d = document.querySelector('#vrme-export').closest('details'); if (d) d.open = true; });   // the new look keeps Backup closed
   const [dl] = await Promise.all([page.waitForEvent('download', { timeout: 8000 }), page.click('#vrme-export')]);
   const file = path.join(OUT, `export-${lang}.json`);
   await dl.saveAs(file);

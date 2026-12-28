@@ -169,13 +169,15 @@ def block(lang, ids, known):
 
 
 class _Children(HTMLParser):
-    """Start offsets of the direct children of <main>, so the block can only go between them, never inside a box."""
+    """Start offsets of the direct children of <main>, so the block can only go between them, never inside a box. On a page that
+    already wears the look (studio/skin/guidetop.py) the guide's text sits in its own <article>."""
     VOID = {"area", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
 
     def __init__(self, doc):
         super().__init__(convert_charrefs=False)
         self.lines = [0] + [m.end() for m in re.finditer("\n", doc)]
         self.stack, self.kids, self.end = [], [], None
+        self.box = "article" if '<article class="ga">' in doc else "main"
         self.feed(doc)
 
     def _at(self):
@@ -183,9 +185,9 @@ class _Children(HTMLParser):
         return self.lines[line - 1] + col
 
     def handle_starttag(self, tag, attrs):
-        if self.stack == ["main"]:
+        if self.stack == [self.box]:
             self.kids.append((self._at(), tag))
-        if tag not in self.VOID and (self.stack or tag == "main"):
+        if tag not in self.VOID and (self.stack or tag == self.box):
             self.stack.append(tag)
 
     def handle_endtag(self, tag):

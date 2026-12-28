@@ -16,6 +16,8 @@ TAG = "vicereplay-20"
 YT = "https://www.youtube.com/@vicereplaytv-q8s"
 YT_ES = "https://www.youtube.com/@vicereplayes"  # Vice Replay en Español (UCWPnqYqYu9_CLsJ8Bk1MPgQ)
 import re as _re
+from studio import skin as _skin  # Dec 28: the look (docs/SKIN.md). The two hand-made pages go back to their version without it first
+_skin.begin(SITE)
 # Deals shown as direct Amazon buttons on the links page (bio link) and the homepage. Update prices here when they
 # change. Nov 26 (Amazon Associates program policy): NO product prices next to Amazon links unless served by Amazon
 # (PA-API, < 24 h); say "on sale" / "see today's price" instead.
@@ -3313,11 +3315,11 @@ def fix_lastmod():
                 changed += new != d
                 return f"{m.group(1)}{u}{m.group(3)}{new}{m.group(5)}"
             try:
-                now = page_words(open(os.path.join(SITE, rel)).read())
+                now = open(os.path.join(SITE, rel)).read()
             except OSError:
                 return m.group(0)
             before = git("show", f"HEAD:{rel}")
-            if before is None or page_words(before) != now:
+            if before is None or not _skin.same_words(before, now, page_words):
                 new = today
             else:
                 new = max(d, published.get(u, d))
@@ -3363,6 +3365,7 @@ from studio import quickjump as _jump  # Dec 28: search from any page, in the sh
 print("quick jump on", _jump.install(SITE, VS_JS), "pages")
 from studio import look as _look  # Dec 28: press and focus look (and a cross-fade between pages, switched off)
 print("press and focus look on", _look.install(SITE), "pages")
+print("new look on", _skin.install(SITE, page_words), "pages")  # Dec 28 (docs/SKIN.md): after every date and fingerprint
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")

@@ -15,12 +15,13 @@ const TYPES = { html: 'text/html; charset=utf-8', js: 'text/javascript', css: 't
   avif: 'image/avif', png: 'image/png', jpg: 'image/jpeg', svg: 'image/svg+xml', woff2: 'font/woff2', webmanifest: 'application/manifest+json' };
 const EN = { map: '/guides/gta-6-map-leonida-places/', me: '/progress/', home: '/' };
 const ES = { map: '/es/guias/mapa-gta-6/', me: '/es/progreso/', home: '/es/' };
-const srv = { fail: null, silent: null, sw: '' };   // regexes over the path; sw = text added to sw.js (a "new version")
+const srv = { fail: null, silent: null, sw: '', look: '' };   // regexes over the path; sw = text added to sw.js (a "new version"); look = 8 characters that rename every /skin/ file, like a release with a new look does
 const server = http.createServer((q, r) => {
   const p = decodeURIComponent(new URL(q.url, 'http://x').pathname);
   if (srv.silent && srv.silent.test(p)) return;   // accepts the connection, never answers
   if (srv.fail && srv.fail.test(p)) { r.writeHead(503, { 'Content-Type': 'text/html' }); return r.end('<title>503</title>503'); }
-  let f = path.join(SITE, p);
+  let f = path.join(SITE, p), was = p.match(/^\/skin\/([a-z]+)-[0-9a-f]{8}(\.\w+)$/);
+  if (was && !fs.existsSync(f)) f = path.join(SITE, 'skin', fs.readdirSync(path.join(SITE, 'skin')).find(n => n.startsWith(was[1] + '-') && n.endsWith(was[2])) || '');
   if (!f.startsWith(SITE)) { r.writeHead(403); return r.end(); }
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) {
     if (!p.endsWith('/')) { r.writeHead(301, { Location: p + '/' }); return r.end(); }
@@ -28,6 +29,7 @@ const server = http.createServer((q, r) => {
   }
   if (!fs.existsSync(f)) { r.writeHead(404, { 'Content-Type': 'text/html' }); return r.end('404'); }
   r.writeHead(200, { 'Content-Type': TYPES[f.split('.').pop()] || 'application/octet-stream', 'Cache-Control': 'max-age=0' });
+  if (srv.look && f.endsWith('.html')) return r.end(fs.readFileSync(f, 'utf8').replace(/(\/skin\/[a-z]+-)[0-9a-f]{8}/g, '$1' + srv.look));
   r.end(p === '/sw.js' ? fs.readFileSync(f, 'utf8') + srv.sw : fs.readFileSync(f));
 });
 let BASE = '';
@@ -282,6 +284,38 @@ check('home-map-progress-stay-saved', { sw: true }, async p => {
   must(pages.length <= 40 && six.every(u => pages.includes(u)) && pages.includes(g[44]), { n: pages.length, gone: six.filter(u => !pages.includes(u)) });
   return { opened: g.length, kept: pages.length };
 });
+check('saved-pages-keep-their-look', { sw: true }, async (p, c) => {   // ten releases later and 70 pages on, a page saved in the first week still has its styles (they stand in the page) and scripts
+  const six = [EN.home, EN.map, EN.me, ES.home, ES.map, ES.me], names = {}, look = i => (0xabc00000 + i).toString(16);
+  const parts = () => p.evaluate(() => ({ files: [...document.querySelectorAll('link[href^="/skin/"],script[src^="/skin/"]')].map(x => x.getAttribute('href') || x.getAttribute('src')), styles: ((document.getElementById('vr-skin') || {}).textContent || '').length > 9000 }));
+  await p.goto(BASE + '/about/'); await ready(p);
+  for (const [i, u] of six.entries()) { srv.look = look(i); await p.goto(BASE + u, { waitUntil: 'load' }); const r = await parts(); names[u] = r.files; must(r.styles && r.files.every(n => n.includes(srv.look)), { u, r }); await wait(150); }
+  must(names[EN.me].length && names[ES.me].length, 'the progress pages load no script of the look: nothing is tested');
+  const dirs = d => fs.readdirSync(path.join(SITE, d), { withFileTypes: true }).filter(e => e.isDirectory()).map(e => `/${d}/${e.name}/`);
+  const many = dirs('guides').concat(dirs('es/guias'), dirs('map'), dirs('help')).filter(u => !six.includes(u) && fs.readFileSync(path.join(SITE, u, 'index.html'), 'utf8').includes('<!--SKIN-->')).slice(0, 70);
+  await p.goto(BASE + '/about/');
+  for (let i = 0; i < many.length; i += 10) { srv.look = look(20 + i); await p.evaluate(async us => { for (const u of us) await new Promise(r => { const f = document.createElement('iframe'); f.style.cssText = 'width:390px;height:4000px'; f.onload = () => setTimeout(() => { f.remove(); r(); }, 60); f.src = u; document.body.appendChild(f); }); }, many.slice(i, i + 10)); }
+  const art = fs.readdirSync(path.join(SITE, 'img/g')).slice(0, 170).map(n => '/img/g/' + n); await p.evaluate(us => Promise.all(us.map(u => fetch(u).then(r => r.blob()))), art);   // more pictures than the store holds
+  for (let i = 0; i < 12; i++) { await p.evaluate(u => fetch(u).then(r => r.blob()), '/skin/progress-' + look(200 + i) + '.js'); await wait(60); }   // and twelve later scripts
+  await wait(1200);
+  const has = [...await cached(p, 'vr-skin-v1'), ...await cached(p, 'vr-files-v1')], files = await cached(p, 'vr-files-v1');
+  must(many.length >= 60 && files.length <= 150, { opened: many.length, files: files.length });
+  must(six.every(u => names[u].every(n => has.includes(n))), { gone: six.flatMap(u => names[u].filter(n => !has.includes(n)).map(n => u + ' ' + n)) });
+  await c.setOffline(true);
+  for (const u of six) { await p.goto(BASE + u); const l = await p.evaluate(() => [getComputedStyle(document.querySelector('.tabs a')).textDecorationLine, document.querySelector('.top').getBoundingClientRect().height, document.documentElement.scrollWidth - innerWidth]); must(l[0] === 'none' && l[1] < 160 && l[2] <= 0, { u, l }); }
+  await p.waitForSelector('.vrme-on', { timeout: 5000 }); await p.goto(BASE + EN.map); await p.waitForSelector('#vrmap .leaflet-marker-icon', { timeout: 6000 });
+  return { opened: many.length, scripts: has.filter(n => /\/skin\//.test(n)).length, files: files.length };
+});
+check('back-closes-the-menu', {}, async p => {   // the browser keeps the page as it was left, with the menu open
+  for (const [from, link] of [['/about/', '/progress/'], [ES.home, '/es/guias/'], ['/gear/', '/guides/gta-6-gift-guide/']]) {
+    await p.goto(BASE + from); await p.evaluate(() => { window.__same = 1; });
+    await p.click('.top .tools .po'); await p.waitForSelector('.sheet', { state: 'visible' });
+    await Promise.all([p.waitForURL(BASE + link), p.click(`.sheet a[href="${link}"]`)]); await wait(300);
+    await back(p);
+    const r = await p.evaluate(() => ({ same: window.__same === 1, open: !!document.querySelector('.sheet:popover-open'), at: location.pathname }));
+    must(r.same, 'the browser reloaded the page: its back/forward cache is off, nothing was tested'); must(!r.open && r.at === from, r);
+    await p.click('.top .tools .po'); must(await p.isVisible('.sheet'), 'the menu does not open any more');
+  }
+});
 check('offline-page', { sw: true }, async (p, c) => {
   await p.goto(BASE + EN.home); await ready(p); await p.goto(BASE + EN.me); await p.goto(BASE + ES.map);
   await c.setOffline(true);
@@ -357,7 +391,7 @@ check('continue-only-when-something-is-saved', { seed: { 'vr-map-found': '{}' } 
   if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true });
   let failed = 0;
   for (const k of checks.filter((k, i) => k.name.includes(ONLY) && i % OF === PART)) {
-    Object.assign(srv, { fail: null, silent: null, sw: '' });
+    Object.assign(srv, { fail: null, silent: null, sw: '', look: '' });
     const c = await browser.newContext(Object.assign({ serviceWorkers: k.o.sw ? 'allow' : 'block' }, phone(), k.o.ctx || {}));
     await c.route(u => u.hostname !== '127.0.0.1', r => r.abort());   // nothing outside is contacted
     await c.route(/cloudflareinsights|\/e\/[a-z-]+\//, r => r.abort());   // never count our own test runs

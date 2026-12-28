@@ -6,7 +6,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from studio import csp, look
+from studio import csp, look, skin
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
@@ -91,7 +91,8 @@ class BuiltSite(unittest.TestCase):
         for rel, doc in pages(SITE):
             n += 1
             self.assertEqual(len(look.STYLE.findall(doc)), 1, rel)
-            self.assertLessEqual(len(re.findall(r'<a class="brand"', doc)), 1, rel + ": the fade needs one logo link a page")
+            logos = 2 if rel == "404.html" else 1   # 404 carries a header per language and shows one
+            self.assertLessEqual(len(re.findall(r'<a class="brand"', doc)), logos, rel + ": the fade needs one logo link a page")
             self.assertEqual(csp.problems("/" + rel, doc), [])
         self.assertGreater(n, 100)
 
@@ -101,7 +102,10 @@ class BuiltSite(unittest.TestCase):
         self.assertTrue((SITE / now[1:]).exists())
         self.assertTrue((SITE / "fonts/fonts.css").exists(), "saved pages still ask for the old name")
         for rel, doc in pages(SITE):
-            self.assertIn(f'<link rel="stylesheet" href="{now}">', doc, rel)
+            if "<!--SKIN-->" in doc:   # the look carries these styles in the page (studio/skin/__init__.py)
+                self.assertIn(re.search(r"@font-face\{font-family:'Montserrat Fallback'[^}]*\}", skin.font_faces())[0], doc, rel)
+            else:
+                self.assertIn(f'<link rel="stylesheet" href="{now}">', doc, rel)
             self.assertIn('"Anton","Anton Fallback"', doc, rel)
             self.assertIn('"Montserrat","Montserrat Fallback"', doc, rel)
             self.assertEqual(doc.count('rel="preload" href="/fonts/'), 2, rel)

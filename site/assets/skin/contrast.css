@@ -1,0 +1,18 @@
+/* Windows contrast themes (forced colours), for every part and joined last: they take away shadows, gradients and background
+   colours, and with them our outlines, plates, pressed states and bars. Here each of those gets a real line or a system colour. */
+@media(forced-colors:active){
+.sk :is(.b1,.b2,.pl,.plate,.score .big,.tile,.pin,.mpin,.bar,progress,.vrme-file,.skip,.key,.hst,.chips a,.hrs a .pl,#vr-saved-n:not(:empty),#vrme-msg:not(:empty)),.sk:is(:not(.sk-home,.sk-r),.r-cat) .item,.sk:not(.sk-map) main button,.tools>button,.mh button{border:1px solid ButtonBorder!important}
+.sheet{border:2px solid CanvasText}.sk #nc .nc-name{padding-inline:10px}
+/* words on a plate: without the white bar behind every line, which cut the label above the number */
+.sk :is(.plate,.pl,.score .big){forced-color-adjust:none;border:2px solid CanvasText!important;background:Canvas;color:CanvasText;box-shadow:none}.sk .plate{border-color:LinkText!important}.sk .plate *{color:LinkText}.score .big *{color:CanvasText!important}
+/* what is on, pressed or current */
+.sk:not(.sk-map) main [aria-pressed=true],.keys .on .key{forced-color-adjust:none;background:Highlight!important;color:HighlightText!important}.keys .on .key::before{background:HighlightText}.key::before{background:CanvasText}
+.tabs :is([aria-current],.in){border-bottom:4px solid Highlight}.ml a[aria-current]{text-decoration:underline;text-decoration-thickness:3px}
+.sk .nc-card.nc-on,.vra:target{outline:3px solid Highlight;outline-offset:2px}.sk .vpp-on{border:3px solid Highlight;padding:6px 4px}
+.bar i,.lg li::before{forced-color-adjust:none}.bar i{background:Highlight}.lg li::before{border:1px solid CanvasText}
+.sk-progress progress{forced-color-adjust:none;background:Canvas}.sk-progress progress::-webkit-progress-bar{background:Canvas}.sk-progress progress::-webkit-progress-value{background:Highlight}.sk-progress progress::-moz-progress-bar{background:Highlight}
+/* icons take the colour of the words beside them; the drawing behind the home page's words goes, its label too */
+.sk :is(.i,.vrj svg,.vpp-ic){color:inherit!important;stroke:currentColor!important}.sk .vpp-ic{background:none!important;box-shadow:none!important;border-color:currentColor!important}
+.coast,.gap,.sk-home .hst{display:none!important}.hnight,.sk-home .hact{border-image:none!important}
+}
+@media(forced-colors:active) and (min-width:1100px){.tabs .in{border-bottom:0}}

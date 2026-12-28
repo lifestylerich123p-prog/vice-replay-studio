@@ -82,6 +82,8 @@ class WorkerRulesTest(unittest.TestCase):
     def test_only_complete_own_responses_are_kept_and_caches_are_bounded(self):
         self.assertIn('res.type!=="basic"||res.redirected||res.status!==200', self.sw)
         self.assertIn("MAXP=40,MAXF=150", self.sw)
+        self.assertIn('SKIN="vr-skin-v1",MAXS=6', self.sw)   # Dec 28: the look's scripts have their own store
+        self.assertIn(r"/^\/(?:fonts|icons|skin)\//", self.sw)   # Dec 28: the look's scripts are cache-first too
         self.assertIn("no-store", self.sw)
         self.assertIn('TILES="vr-tiles-v1",MAXT=250', self.sw)   # Dec 27: map tiles can't push the scripts out
         self.assertIn("keep(tile(u)?TILES:FILES,tile(u)?MAXT:MAXF", self.sw)
@@ -158,8 +160,8 @@ class AppScriptTest(unittest.TestCase):
         site = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
         if not (site / "index.html").exists():
             self.skipTest("no site checkout")
-        self.assertRegex((site / "index.html").read_text(), r'class="hact".*?<a class="hbtn" href="/progress/">[^<]*<small>')
-        self.assertRegex((site / "es/index.html").read_text(), r'<li><a href="/es/progreso/">[^<]*</a>[^<]+</li>')
+        self.assertRegex((site / "index.html").read_text(), r'(?s)class="hact".*?<a class="hbtn(?: ht)?" href="/progress/">(?:(?!</a>).)*?<small>')
+        self.assertRegex((site / "es/index.html").read_text(), r'(?s)<li><a href="/es/progreso/">[^<]*</a>[^<]+</li>|class="hact".*?<a class="hbtn ht" href="/es/progreso/">(?:(?!</a>).)*?<small>')
         for page in ("index.html", "es/index.html"):
             self.assertIn('<input type="search" id="vs"', (site / page).read_text())   # the bar's Search opens it
 

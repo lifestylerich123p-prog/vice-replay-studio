@@ -2632,6 +2632,29 @@
    "measurement": "Back-button and two-tab browser checks keep every mark",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-ci-older-browser",
+   "date": "2026-12-28",
+   "areas": [
+    "website"
+   ],
+   "title": "Run new browser checks in GitHub's pinned older browser before a release",
+   "what_happened": "New website browser checks passed here and failed on GitHub twice on Dec 27 (page eval blocked by our security policy, offline not cutting the app worker, a 9 px offset).",
+   "expected": "A check that passes before the release also passes in the GitHub run of the same commit.",
+   "evidence": "GitHub runs of eafa8b5c and 1cd0ca5a failed in the site job; 7345cf0d changed only the checks and passed.",
+   "root_cause": {
+    "status": "suspected",
+    "text": "This machine has a newer Chromium than the version pinned in .github/workflows/tests.yml, and the new checks were never run in the pinned one."
+   },
+   "correction": "Checks poll from outside the page, refuse connections for real offline and compare positions with a small margin.",
+   "prevention": {
+    "kind": "process",
+    "ref": "docs/SKIN.md"
+   },
+   "measurement": "GitHub site job green on the first run after each website release",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

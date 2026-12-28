@@ -1,0 +1,60 @@
+/* map categories, answers, help, night clock, about and legal, links, wrong address; news and cheats take surfaces only (studio/skin/rest.py) */
+.sk-r{line-height:1.6}.sk-r main{max-width:none}.sk-r main>:where(p,ul,div.btns,div.box),.sk-r .hc,.sk-r .hs>p,.sk-r .hs>:is(.note,.box,.sources),.sk-r #vr-ask>:where(p,form){max-width:44rem}
+.sk-r h1{font-size:var(--f6);line-height:1.27;margin:0 0 12px}
+.sk-r .lede{max-width:44rem}.sk-r .meta a{color:var(--mut)}.sk-r small{color:var(--mut)}
+/* rows of links: a line between them, not a box around each */
+.sk-r .btns{gap:0}.sk-r .item{position:relative;align-content:center;align-items:center;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;min-height:52px;padding:12px 0;background:none;border:0;border-top:1px solid var(--line);border-radius:0;font-size:var(--f2);line-height:1.4}
+.sk-r .btns>.item:last-child{border-bottom:1px solid var(--line)}.sk-r .item small{margin:0;font-size:var(--f1);line-height:1.5}.sk-r .item>span[aria-hidden]:last-child{color:var(--cyan)}
+.sk-r .item:hover{text-decoration:underline;text-decoration-color:var(--pink);text-decoration-thickness:2px;text-underline-offset:3px;outline:0}.sk-r .item:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.sk-r .item small{text-decoration:none;display:block}
+.item:has(>.i){grid-template-columns:22px minmax(0,1fr) auto!important;column-gap:14px!important}.item>.i{color:var(--cyan);grid-row:1/3;align-self:center}.item>.i~.it{grid-column:2;color:inherit;font-size:inherit;grid-row:auto}.item>.i~small{grid-column:2}.item>.i~span[aria-hidden]:last-child{grid-column:3}
+/* the drawn header: a small picture beside the heading on phones, a column of its own on computers */
+.hh{margin-bottom:24px}.hh::after{content:"";display:block;clear:both}.hh .hp{float:right;margin:4px 0 6px 14px}.hp figcaption{margin-top:3px;font:500 11px/1.3 var(--body);color:var(--mut);text-align:right}.hh .hp img{display:block;width:112px;height:59px;object-fit:cover;border-radius:10px;background:var(--s1)}
+.sk .dib{display:block;width:max-content;margin:0 0 0 auto;color:var(--mut);font-size:12px;line-height:1.4}html[lang=es] .dib.en,html:not([lang=es]) .dib.es{display:none}.hh h1{text-wrap:wrap}.hh p:last-child{margin-bottom:0}
+.hh.big .hp{float:none;display:block;margin:-16px calc(var(--pad)*-1) 6px}.hh.big .hp img{width:100%;height:auto;aspect-ratio:2.3/1;border-radius:0}.hh.big h1{text-wrap:balance}
+/* contents list of a help page */
+.toc2{margin:0 0 8px;border:solid var(--line);border-width:1px 0;font-size:var(--f2)}.toc2 summary{display:flex;align-items:center;gap:10px;min-height:52px;font:700 var(--f3)/1.3 var(--body);cursor:pointer;list-style:none}.toc2 summary::-webkit-details-marker{display:none}.toc2 summary span{color:var(--mut);font-weight:500;font-size:var(--f2)}
+.toc2 summary::after{content:"";width:9px;height:9px;margin:-5px 6px 0 auto;border:solid var(--cyan);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}.toc2[open] summary::after{transform:rotate(225deg);margin-top:5px}
+.sk .toc2 nav{display:block;margin:0}.toc2 ul{margin:0 0 10px;padding:0;list-style:none}.toc2 a{display:flex;align-items:center;min-height:44px;padding:6px 0;color:var(--fg);line-height:1.4;font-weight:500;text-decoration:none}.toc2 a:hover{color:var(--cyan)}
+.r-help .ans{font-size:var(--f3)!important}.r-help figure.artfig{margin:16px 0}
+/* map categories: every number is a pin in the colour the map uses */
+.cat-places{--c:var(--pink)}.cat-wild{--c:var(--wild)}.cat-eggs{--c:var(--eggs)}.cat-cars{--c:var(--cars)}.cat-mods{--c:var(--mods)}
+.r-cat .hh.big .hp img{border-bottom:4px solid var(--c)}
+.r-cat .btns{margin-top:18px}.r-cat .btns .item{min-height:56px;padding:10px 18px;border:0;border-radius:10px;background:var(--btn);color:#fff}.r-cat .btns .item:hover{background:#ec0a7f;text-decoration:none}.r-cat .btns .item :is(small,span){color:#fff!important}
+.sk .vrcat-list{margin:0;padding:0;list-style:none}.sk .vrcat-list li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;margin:0;padding:16px 0;border-top:1px solid var(--line);font-size:var(--f2);scroll-margin-top:16px}.vrcat-list b{font-size:var(--f3);line-height:1.35}
+.mpin{display:grid;place-items:center;width:36px;height:36px;border-radius:50% 50% 50% 6px;background:var(--c);color:var(--ink);font:800 var(--f1) var(--body)}.cat-places .mpin{background:var(--btn);color:#fff}
+.vrcat-list small{font-size:var(--f1);line-height:1.5}.act{display:flex;flex-wrap:wrap;gap:0 20px}.act a{display:inline-flex;align-items:center;gap:7px;min-height:44px;font-weight:700}.act .i,.r-cat .list li>a .i{width:18px;height:18px}.r-cat .list:not(.vrcat-list) li>a{display:inline-flex;align-items:center;gap:7px;min-height:44px}.sk .vrcat-src{display:block}
+/* answers */
+#vr-ask-q:focus-visible{outline:3px solid var(--cyan);outline-offset:0}
+.r-ask label{display:block;margin-bottom:6px;font-size:var(--f2)}.r-ask #vr-ask-count{margin:8px 0 12px;color:var(--mut);font-size:var(--f2)}
+.r-ask #vr-ask .vra{margin:0;padding:18px 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;break-inside:avoid;scroll-margin-top:12px}.r-ask .vra h3{font:700 var(--f4)/1.35 var(--body)}
+.r-ask #vr-ask .vrameta{margin:8px 0 0;color:var(--mut);opacity:1;font-size:var(--f1);line-height:1.9}.r-ask .vrameta a{color:var(--mut)}.r-ask .vrameta br+a{min-height:44px!important;padding-top:10px;color:var(--cyan);font-weight:700;font-size:var(--f2)}.r-ask section h2{scroll-margin-top:16px}.vra:target{box-shadow:-16px 0 var(--night),-20px 0 var(--cyan)}
+/* night clock, news, cheats: the shared surfaces and buttons */
+#nc button,#nb button,.nb-bar button,.nb-end button{border-radius:10px;border-color:#6d579f;background:var(--s1)}#nc .nc-mark,#nb .nb-go~button{background:none;border:0;box-shadow:inset 0 0 0 2px var(--cyan);color:var(--cyan)}#nc .nc-mark[aria-pressed=true]{background:var(--cyan);color:var(--ink)}
+#nc .nc-look button{background:#0d0717db}.sk .nc-card,.sk #nb{border:0}.sk .nc-card.nc-on{box-shadow:inset 0 0 0 2px var(--cyan)}.sk .nc-found{box-shadow:inset 0 0 0 1px var(--line)}#nc .nc-name{font-size:var(--f3);background:none}
+.r-nc main p{max-width:44rem}.r-nc table{font-size:var(--f2)}
+.r-news .note{margin:0;padding:18px 0;background:none;border:0;border-top:1px solid var(--line);border-radius:0}.r-news .note>b:first-child{display:inline-block;margin-bottom:4px;color:var(--cyan);font-size:var(--f1)}
+.r-codes .ct button,.r-codes .ct-star{border-radius:10px;border-color:#6d579f}.r-codes .ct .ct-chips button:not([aria-pressed=true]){background:#160c2b}.r-codes .ct-star{color:var(--cyan)}.r-codes .ct-star[aria-pressed=true]{color:var(--ink)}
+/* wrong address: the motel, then the way back */
+.motel{display:block;margin:-16px calc(var(--pad)*-1) 6px}.motel img{display:block;width:100%;height:210px;object-fit:cover;object-position:60% 50%}
+.pic1{grid-template-columns:64px minmax(0,1fr) auto!important;align-items:center}.pic1 picture{grid-row:1/3}.pic1 img{display:block;width:64px;height:64px;border-radius:10px;object-fit:cover}.pic1 .it{grid-column:2}.pic1 .it~span{grid-column:3}
+@media(min-width:900px){
+.hh{display:grid;grid-template-columns:minmax(0,44rem) 440px;justify-content:space-between;align-content:start;column-gap:56px}.hh>*{grid-column:1}.hh .hp{grid-column:2;grid-row:1/span 9;float:none;margin:6px 0 0}.hh .hp img{width:440px;height:231px}.hh h1{text-wrap:balance}.hh::after{display:none}
+.hh.big{grid-template-columns:minmax(0,1fr) 520px;align-items:start}.hh.big .hp{margin:0;grid-row:1/span 8}.hh.big .dib{grid-column:2;grid-row:1/span 8;align-self:start;margin-top:283px}.hh.big .hp img{width:520px;aspect-ratio:1.905/1;border-radius:14px}
+.r-cat .btns{max-width:520px}.sk #nc #nc-go{max-width:520px}
+.sk .vrcat-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;max-width:none}
+.r-ask section{columns:2;column-gap:56px}.r-ask section h2{column-span:all}
+.hb{display:grid;grid-template-columns:minmax(0,44rem) 320px;justify-content:space-between;gap:0 56px;margin-top:36px}.hc{grid-column:1;grid-row:1}.hc>h2:first-child{margin-top:0}
+.toc2{grid-column:2;grid-row:1;align-self:start;position:sticky;top:20px;max-height:calc(100vh - 40px);overflow:auto;border:0;scrollbar-width:thin}.toc2 a{border-top:1px solid #3d2c6680}
+@supports selector(::details-content){.toc2 summary{pointer-events:none;min-height:36px}.toc2 summary::after{display:none}.toc2::details-content{content-visibility:visible;block-size:auto}}
+.hgs{columns:2;column-gap:56px}.hg{break-inside:avoid;padding-bottom:36px}.hg h2{margin-top:0}
+.tx{display:grid;grid-template-columns:300px minmax(0,44rem);gap:0 56px;padding:28px 0;border-top:1px solid var(--line)}.sk-r .tx h2{margin:0;font-size:26px}.tx>div>:first-child{margin-top:0;padding-top:0}.tx>div>:last-child{margin-bottom:0}.r-text main>.box{margin:0 0 32px}.r-text .lede{margin-bottom:28px}
+.r-links main>.btns{max-width:none;display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
+.motel{margin:-14px calc(50% - 50vw) 8px}.motel img{height:clamp(240px,24vw,400px)}
+.hh.big>:not(.hp,.dib){grid-row:auto}
+.r-lost main .btns{display:grid;grid-template-columns:1fr 1fr;max-width:none;column-gap:56px}
+}
+@media(pointer:fine) and (min-width:900px){.toc2 a{min-height:38px}}
+.sk-r .item:not(:has(small))>*{grid-row:1!important}.sk-r .item:not(:has(small))>.em{grid-row:auto!important}
+/* only used when the part "menu" is off: the old menu keeps its search button inside the wider page */
+@media(min-width:960px){.sk-wide nav .vrj{position:relative;left:auto;top:auto;order:3;margin:0}.sk-wide nav .menu{margin-left:auto}}
