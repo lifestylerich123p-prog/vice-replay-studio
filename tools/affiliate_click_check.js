@@ -6,7 +6,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path');con
 let P=[];(function w(d){for(const e of fs.readdirSync(d,{withFileTypes:true})){if(['.git','v','e','r'].includes(e.name)&&d==R)continue;const p=path.join(d,e.name);if(e.isDirectory())w(p);else if(e.name.endsWith('.html')&&/rel="sponsored/.test(fs.readFileSync(p,'utf8')))P.push('/'+path.relative(R,p).replace(/index\.html$/,''))}})(R);
 P=P.sort().filter((_,i)=>i%of==part);(async()=>{const b=await chromium.launch();let n=0,bad=[],cnt=0,hid=0;
 for(const u of P){const c=await b.newContext({viewport:{width:390,height:844},serviceWorkers:'block'});let ext=[],ev=[];
-await c.route('**/*',r=>{const x=r.request().url();if(/amazon\.com|a9yw\.net/.test(x)){ext.push(x);return r.abort()}if(/vicereplay\.com\/e\//.test(x)){ev.push(x);return r.abort()}if(/youtube/.test(x))return r.abort();return r.continue()});
+await c.route('**/*',r=>{const x=r.request().url();if(/amazon\.com|a9yw\.net/.test(x)){ext.push(x);return r.abort()}if(/vicereplay\.com\/e\/[a-z-]+/.test(x)){ev.push(x);return r.abort()}if(/youtube/.test(x))return r.abort();return r.continue()});
 await c.route(/cloudflareinsights/,r=>r.abort());const p=await c.newPage();const res=await p.goto('https://vicereplay.com'+u,{waitUntil:'load'});if(res.status()!=200)bad.push([u,res.status()]);
 const L=p.locator('a[rel~="sponsored"]');const k=await L.count();
 for(let i=0;i<k;i++){const a=L.nth(i);const want=await a.getAttribute('href');const vis=await a.isVisible();if(!vis){hid++;continue}ext=[];
