@@ -226,12 +226,12 @@ Maintenance department's cloud experiments or its heavy-run window; where our do
 
 ## 6. Security and credential separation
 - **Three scan points** (`studio/guard.py`): pre-commit (staged names and added lines, plus unresolved conflict
-  markers), pre-push (every commit in the range, author emails included) and the release gate (every tracked file plus
-  unpushed commits). Patterns cover common credential formats, personal email domains, labelled account numbers,
-  financial numbers, correspondence and sensitive file names. Findings print masked; a reviewed example line can carry
-  `guard:allow`. Exact private values live in a denylist outside git (a file under the user's config dir or an
-  environment variable). A fresh clone does not carry hook config, so `tools/install_hooks.sh` sets `core.hooksPath`
-  at each session start.
+  markers) with commit-msg (the message, Dec 27), pre-push (every commit in the range, message and author emails
+  included) and the release gate (every tracked file plus unpushed commits). Patterns cover common credential formats,
+  personal email domains, labelled account numbers, financial numbers, correspondence and sensitive file names.
+  Findings print masked; a reviewed example line can carry `guard:allow`. Exact private values live in a denylist
+  outside git (a file under the user's config dir or an environment variable). A fresh clone does not carry hook
+  config, so `tools/install_hooks.sh` sets `core.hooksPath` at each session start.
 - **Secrets** are environment secrets of the cloud environment, never files; if lost, the owner re-issues them
   (`docs/BACKUPS.md`). The second-language uploader refuses a token whose channel is not the registered one
   (`studio/youtube_es.py`).

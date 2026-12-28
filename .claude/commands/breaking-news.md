@@ -1,9 +1,9 @@
 ---
-description: Check for big GTA 6 news and auto-post a Short when it's big and confirmed (owner's standing approval)
+description: Check for big GTA 6 news and report it; a Short may be prepared, never posted from this run (report-only since Nov 26)
 ---
-Breaking-news run for Vice Replay. Nobody is watching live. The owner gave STANDING APPROVAL (see
-`content/owner.md`) to publish breaking-news Shorts without asking, ONLY under the rules below. Anything that
-doesn't pass every rule is NOT auto-posted.
+Breaking-news run for Vice Replay. Nobody is watching live. REPORT-ONLY since Nov 26 (owner; CLAUDE.md
+"Standing approvals"): this run posts nothing. It may prepare a Short that passes every rule below and hands it to the
+main chat, which decides on a free slot.
 
 0. **Free radar first (saves usage)**: before reading anything else, run `python -m studio.radar`.
    - Exit code 1 (QUIET): reply only "Nothing big right now (radar: quiet)." and stop. Don't read other files,
@@ -22,10 +22,10 @@ doesn't pass every rule is NOT auto-posted.
    - +2 huge reach (affects every player, or a top streamer, or a record number)
    - +2 people are searching it now (it, or its topic, shows in today's `market-*.md`, or many outlets cover it)
    - +1 it has a clear number, quote or verdict we can put on a lettering card (or a gameplay highlight)
-4. **Auto-post ONLY if all are true**: score >= 8; confirmed by 2+ reputable sources; no story spoilers; not a
+4. **Prepare a Short ONLY if all are true**: score >= 8; confirmed by 2+ reputable sources; no story spoilers; not a
    topic we already posted (check the CHANNEL's last 72 h of uploads, not only the registry: a run that can't push
    leaves uploads.json stale, and on Nov 23 two runs posted "39 million PS5 players" twice in 3 hours; the uploader
-   now blocks the same story automatically, never pass `--force` to get around it); fewer than 2 breaking auto-posts
+   now blocks the same story automatically, never pass `--force` to get around it); fewer than 2 breaking Shorts posted
    in the last 24 hours; and it isn't about a real person's private life, a tragedy, or anything legal/medical.
    Otherwise: if score >= 6, make the Short anyway and deliver it for approval like daily-video.md step 3
    (no upload); if lower, send a 2-line "nothing big" note and stop.
@@ -33,15 +33,12 @@ doesn't pass every rule is NOT auto-posted.
    `#GTA6 #Shorts`), `short_description` (facts + sources, end with `#ViceReplayBreaking`), `pinned_comment`,
    `sources`, `short_es` {title, description} and `text_es` on each segment (Spanish), `short` (3-4 segments, 20-40 s, hook in the first 2 seconds, only confirmed facts, say "reportedly"
    for anything not official). Render with `python -m studio.ship episodes/<slug>.json` and read `output/<slug>/check.jpg` once.
-6. **Publish**: between 6 AM and 6 PM ET, publish now: `python -m studio.youtube_upload episodes/<slug>.json --approve
-   short --now` (public immediately, not made for kids, comment posted). **After 6 PM ET** (Nov 24 data: Shorts posted
-   6 PM-6 AM get ~1.9 views/h vs 16 for 6-11 AM), schedule it for **9:30 AM ET the next morning** instead (same
-   command without `--now`, plus `--date <tomorrow> --at "9:30 AM"`), unless it's a 10/10 story everyone will cover
-   tonight. Either way, add it to `content/learn/uploads.json` in your final message (the main chat registers it if
-   you can't push).
-7. **Tell the owner** (PushNotification if available, and a short final message): "Auto-posted breaking Short:
-   <title> <link>. Score <n>/10 because <one line>. Sources: <links>. Pin the comment; delete it in YouTube
-   Studio if you don't want it." Also send the video with SendUserFile so they can repost it on TikTok/Instagram.
+6. **Publish**: this run uploads nothing itself. Breaking-news runs are report-only (owner Nov 26), and a direct uploader
+   call skips the publishing lock (two chats could post the same Short twice). Hand the episode to the main chat: it
+   books a free plan slot in `content/learn/approved_queue.json`, and `python -m studio.spend upload` there runs the
+   gate and uploads it under the lock.
+7. **Tell the owner** (PushNotification if available, and a short final message): "Breaking Short ready, not posted:
+   <title>. Score <n>/10 because <one line>. Sources: <links>." Also send the video with SendUserFile so they can repost it on TikTok/Instagram.
 8. If anything fails (render, upload), don't retry endlessly: report what happened.
 
 **QC gate (Nov 20):** after rendering and before uploading, run `python -m studio.vice publish episodes/<slug>.json`;

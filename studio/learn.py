@@ -255,7 +255,8 @@ def comments(channel_id, own_title):
         top = th["snippet"]["topLevelComment"]["snippet"]
         if top.get("authorChannelId", {}).get("value") == channel_id:
             continue  # our own comments
-        out.append({"video": th["snippet"].get("videoId"), "author": top.get("authorDisplayName"),
+        # Dec 27: no author name: this file is committed to a public repository; the url leads to the comment
+        out.append({"video": th["snippet"].get("videoId"),
                     "text": top.get("textOriginal"), "published": top.get("publishedAt"),
                     "likes": top.get("likeCount", 0), "replies": th["snippet"].get("totalReplyCount", 0),
                     "url": f"https://www.youtube.com/watch?v={th['snippet'].get('videoId')}&lc={th['id']}"})

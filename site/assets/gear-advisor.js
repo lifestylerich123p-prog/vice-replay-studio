@@ -29,7 +29,8 @@
     var v = parseFloat((root.querySelector("#" + id) || {}).value);
     return isFinite(v) && v >= 0 ? Math.min(v, 100000) : null;
   }
-  var out = root.querySelector("#vr-calc-out");
+  var out = root.querySelector("#vr-calc-out"), form = root.querySelector("#vr-calc");
+  if (form) form.addEventListener("submit", function (e) { e.preventDefault(); });
   function fmt(n) { return Math.round(n).toLocaleString(D.lang === "es" ? "es" : "en"); }
   function calc() {
     if (!out) return;

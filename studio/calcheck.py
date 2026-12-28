@@ -71,7 +71,7 @@ def _is_howto(slug):
 def check(queue=None, store=None, now=None, year=None):
     from . import approvals, lanes
     q = queue if queue is not None else json.loads(QUEUE.read_text())
-    store = store if store is not None else approvals._load()
+    store = store if store is not None else approvals._load_store()   # Dec 27: damaged records stop here
     now = now or dt.datetime.now(ET)
     problems, rows = [], []
     cfgs = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
@@ -140,7 +140,7 @@ def check(queue=None, store=None, now=None, year=None):
 def live(store=None):
     """YouTube's real publishAt for SCHEDULED videos vs the approved slot."""
     from . import approvals
-    store = store if store is not None else approvals._load()
+    store = store if store is not None else approvals._load_store()   # Dec 27: damaged records stop here
     out = []
     for k, r in store.items():
         if r.get("state") not in ("SCHEDULED",) or not r.get("video_id") or r.get("publish") in (None, "now"):

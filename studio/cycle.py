@@ -48,7 +48,7 @@ def check(day, offline=False, now=None):
     rows = []
     add = lambda name, status, ev: rows.append((name, status, ev))
     items = due_items(day)
-    store = approvals._load()
+    store = approvals._load_store()   # Dec 27: damaged records stop here, never "empty"
     reg = {"en": _j(LEARN / "uploads.json", {}), "es": _j(LEARN / "uploads-es.json", {})}
     pre = {}  # (slug, lang) -> video id uploaded before/outside the gate (YouTube already holds the slot)
     for l in ("en", "es"):

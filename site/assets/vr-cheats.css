@@ -1,0 +1,70 @@
+/* Dec 27: the cheat finder and the Big view (studio/cheatfinder.py). The page keeps the finder's room free while the
+   script loads (nothing moves), and without scripts there is no finder, only the list. */
+.ct{display:none}.ct [hidden],.cheats[hidden],.cheat[hidden]{display:none!important}
+@media (scripting:enabled){.ct{display:grid}.ct-in{visibility:hidden}.cheat-n{min-height:44px;padding-right:116px}}
+.ct-live{display:grid}.ct-live .ct-in{visibility:visible}
+.ct{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:32px 0}
+.ct>*{grid-area:1/1;min-width:0}.ct p,.ctb p{margin:0}.ct h2{margin:0 0 6px}
+@media (scripting:none){.toc a[href='#cheat-finder']{display:none}}
+/* only if the script never arrives */
+.ct-late{opacity:0;animation:ct-late 0s 8s forwards}.ct-live .ct-late{display:none}@keyframes ct-late{to{opacity:1}}
+.ct button,.ct input{font:600 15px/1.2 var(--body);min-height:44px;border-radius:10px;touch-action:manipulation}
+.ct button{min-width:44px;cursor:pointer;color:var(--fg);background:var(--panel-2);border:1px solid transparent;padding:10px 14px}
+.ct :focus-visible,.cheat :focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.ct-intro{max-width:52ch}.ct-lab{display:block;margin:16px 0 6px;font-weight:700;font-size:15px}
+.ct input{width:100%;font-size:16px;font-weight:500;padding:10px 14px;border:1px solid var(--muted);background:var(--bg);color:var(--fg)}
+.ct input::placeholder{color:var(--muted);opacity:1}
+.ct-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 20px}
+.ct .ct-chips button{padding:10px 11px;font-size:14px}.ct .ct-keys button{padding:10px 11px}.ct button[aria-pressed=true]{background:var(--cyan);color:var(--bg)}
+/* one solid cross, like the thing under your thumb */
+.ct-pad{--k:54px;display:grid;grid-template:repeat(3,var(--k))/repeat(3,var(--k));flex:none}
+.ct .ct-pad button{padding:0;font:400 24px/1 system-ui,-apple-system,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;border:0;border-radius:0;background:#33205a}
+.ct-pad .ct-mid{background:#33205a;grid-area:2/2}.ct-pad button:focus-visible{z-index:1}
+.ct .ct-pad .ct-u{grid-area:1/2;border-radius:12px 12px 0 0}.ct .ct-pad .ct-l{grid-area:2/1;border-radius:12px 0 0 12px}
+.ct .ct-pad .ct-r{grid-area:2/3;border-radius:0 12px 12px 0}.ct .ct-pad .ct-d{grid-area:3/2;border-radius:0 0 12px 12px}
+.ct .ct-pad .ct-hit,.ct .ct-pad button:active{background:var(--cyan);color:var(--bg)}
+.ct-find{display:flex;align-items:center;gap:18px}.ct-side{flex:1;min-width:0}
+.ct-word .ct-find{display:none}
+.ct-seq{min-height:84px;display:grid;align-items:center;margin-bottom:10px}.ct-seq>*{grid-area:1/1;min-width:0}.ct-off{visibility:hidden}.ct-know{color:var(--muted);font-size:15px;line-height:1.4}
+.ct-typed,.cheat-c{font-family:system-ui,-apple-system,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif}
+.ct-typed{font-size:24px;letter-spacing:4px;line-height:1.5;color:var(--cyan);overflow-wrap:anywhere}
+.ct-keys{display:flex;flex-wrap:wrap;gap:8px}
+.ct .ct-kb{display:none}@media (hover:hover) and (pointer:fine){.ct .ct-kb{display:inline-block}}
+.ct-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;margin-top:14px}
+.ct-say{font-weight:700;line-height:1.35}.ct .ct-reset{flex:none}.ct-note{color:var(--muted);font-size:14px}.ct .ct-bad{color:#ff8ac4}
+/* the list */
+.cheat{position:relative;scroll-margin-top:16px}.cheat-n{overflow-wrap:anywhere}.cheat:target{box-shadow:-16px 0 var(--panel),-20px 0 var(--cyan)}
+.ct-star{position:absolute;right:0;top:8px;min-height:44px;width:104px;font:600 14px/1.2 var(--body);color:var(--fg);background:transparent;
+border:1px solid var(--line);border-radius:10px;cursor:pointer;touch-action:manipulation}
+.ct-star[aria-pressed=true]{background:var(--cyan);border-color:var(--cyan);color:var(--bg)}
+.cheat-c[role=button]{cursor:pointer}
+@media (scripting:enabled){.cheats .cheat-c{padding:8px 52px 8px 12px;margin:6px 0 8px!important;border-radius:10px;min-height:44px;background:var(--panel-2)
+url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23b7a9cf' stroke-width='2'%3E%3Cpath d='M12 3h5v5M17 3l-6 6M8 17H3v-5M3 17l6-6'/%3E%3C/svg%3E") right 14px center/20px no-repeat}}
+.ct-lit{color:var(--fg)}.ct-trouble{margin:4px 0;font-size:14px;color:#ff8ac4}
+/* the Big view: one code, the whole screen. Up and down are cyan, left and right are pink: easy to tell apart from the couch */
+.ctb{position:fixed;inset:0;box-sizing:border-box;width:100%;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;border:0;background:var(--bg);color:var(--fg);
+padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));overflow:auto}
+.ctb[open]{display:flex;flex-direction:column;gap:10px}.ctb::backdrop{background:var(--bg)}html:has(.ctb[open]){overflow:hidden}
+.ctb-top{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.ct .ctb h2{margin:0;font-size:clamp(26px,7vw,52px);line-height:1.15;overflow-wrap:anywhere;min-width:0}.ctb h2::before{display:none}
+.ct .ctb-close{flex:none;min-height:52px;padding:10px 20px;font-size:16px;background:var(--fg);color:var(--bg)}
+.ctb-how{color:var(--muted);font-size:15px;line-height:1.45;max-width:70ch;text-wrap:pretty}
+/* the script picks the columns and the size (fit); 3 columns until then */
+.ctb-code{--c:3;--cell:80px;flex:1 1 0;min-height:140px;min-width:0;display:grid;grid-template-columns:repeat(var(--c),var(--cell));grid-auto-rows:var(--cell);
+justify-content:center;align-content:center;overflow:hidden}
+.ctb-code svg{width:100%;height:100%;padding:5%;box-sizing:border-box;fill:var(--cyan);display:block}
+.ctb-code .ctb-l,.ctb-code .ctb-r{fill:var(--pink)}
+.ctb-code .ctb-past{fill:#4a3370}
+.ctb .ctb-say{min-height:24px;line-height:1.4;font-weight:700;text-align:center}.ctb-pad{align-self:center}.ctb-pad .ct-pad{--k:64px}
+.ctb-act{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.ctb-act button{flex:1 1 auto;max-width:240px}
+.ctb-awake{color:var(--muted);font-size:14px;text-align:center}
+@media (orientation:landscape) and (max-height:520px){.ctb[open]{display:grid;gap:6px 20px;
+grid-template:"top top" auto "how how" auto "code act" 1fr "code pad" auto "code awake" auto "say say" auto/minmax(0,1fr) auto}
+.ctb-top{grid-area:top}.ctb-how{grid-area:how;font-size:14px;max-width:none}.ctb-code{grid-area:code}.ctb-pad{grid-area:pad}.ctb-act{grid-area:act;flex-direction:column;align-self:center}
+.ctb-act button{flex:none}.ctb .ctb-say{grid-area:say}.ctb .ctb-say:empty{min-height:0}.ctb-awake{grid-area:awake;max-width:200px;font-size:13px}.ct .ctb h2{font-size:28px}.ct .ctb-close{min-height:44px}
+.ctb-pad .ct-pad{--k:56px}.ctb-on .ctb-awake{display:none}}
+@media (max-width:359px){.ct-pad{--k:48px}.ct-find{gap:12px}.ct-star{width:96px}}
+@media (orientation:landscape) and (max-height:380px){.ctb-awake{display:none}}
+@media (max-height:640px) and (orientation:portrait){.ctb-pad .ct-pad{--k:52px}.ctb-on .ctb-awake{display:none}}
+@media (prefers-reduced-motion:no-preference){.ctb-no{animation:ctb-no .3s}@keyframes ctb-no{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}}
+@media print{.ct,.ct-star{display:none!important}}

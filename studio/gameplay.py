@@ -79,6 +79,9 @@ def download(link):
         for fid, rel in list_folder(folder):
             if Path(rel).suffix.lower() in VIDEO_EXT | {".png", ".jpg"}:
                 try:
+                    # Dec 27 (security review F10): a Drive title such as "../../official/x.jpg" must not leave the raw folder
+                    if not (RAW / rel).resolve().is_relative_to(RAW.resolve()):
+                        raise ValueError("its name points outside the gameplay folder")
                     fetch(fid, RAW / rel)
                 except Exception as e:  # one bad file shouldn't stop the rest
                     print(f"  skipped {rel}: {e}")

@@ -25,7 +25,7 @@ import statistics
 from pathlib import Path
 
 from . import lanes
-from .youtube_upload import req, token
+from .youtube_upload import req, stop_check, token
 
 ROOT = Path(__file__).resolve().parent.parent
 MIN_COMPARE_N = 5          # same-kind uploads in the last 7 days needed for a median worth comparing against
@@ -89,6 +89,7 @@ def retitle(tok, vid, new, expect, why, channel_id, lang="en", dry_run=False, hi
         parts += ",localizations"
     if dry_run:
         return True, f"WOULD RETITLE {vid}: '{old}' -> '{new}'" + (f" (+ its '{dl}' localization title)" if synced else "")
+    stop_check("title change")
     req("PUT", YT + f"videos?part={parts}", tok, body)
     back, _ = req("GET", YT + f"videos?part=snippet,localizations&id={vid}", tok)
     b = (back.get("items") or [{}])[0]
@@ -140,6 +141,8 @@ def main():
     a = ap.parse_args()
     if a.video and not (a.expect and a.to and a.why):
         ap.error("--video needs --expect, --to and --why")
+    if not a.dry_run:
+        stop_check("title change")  # Dec 27: studio.spend runs this after the uploads, also when the stop held them all
     tok = token()
     if a.video:
         from .youtube_upload import channel_ids

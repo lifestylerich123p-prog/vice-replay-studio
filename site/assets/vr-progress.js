@@ -8,7 +8,20 @@
   var D = JSON.parse(dataEl.textContent), T = D.t;
   var KEY = "vr-map-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter", VEH = "vr-track-vehicles";
   var $ = function (id) { return document.getElementById(id); };
-  function load(k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+  // Dec 27: the map's own reader (vr-map-v2.js): a list of ids is read as ids, any other wrong shape is ignored and
+  // kept once under <key>-unreadable. Before, marks on this page didn't stick on such data and broken text was lost.
+  function load(k, d) {
+    var raw, v;
+    try { raw = localStorage.getItem(k); } catch (e) { return d; }
+    if (!raw) return d;
+    try { v = JSON.parse(raw); } catch (e) { v = undefined; }
+    if (typeof d === "object") {
+      if (Array.isArray(v)) { var o = {}; v.forEach(function (x) { if (typeof x === "string") o[x] = 1; }); v = o; }
+      if (v && typeof v === "object") return v;
+    } else if (typeof v === typeof d) return v;
+    if (v !== null && k.indexOf("-unreadable") < 0 && !load(k + "-unreadable", "")) save(k + "-unreadable", raw);
+    return d;
+  }
   // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
   // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
   // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
@@ -27,15 +40,43 @@
     setTimeout(function () { if (f.parentNode) f.parentNode.removeChild(f); }, 8000);
   }
 
-  function save(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  // Dec 27: when this browser refuses to save, this page keeps working from memory until it is closed (a mark used to
+  // disappear at once), so "download a backup before you close it" is true; the note also shows at the top.
+  var mem = false;
+  var held = {};   // what this browser refused to save: for a list {id: 1 or 0} (marked or unmarked), else the value
+  function save(k, v) {
+    try { localStorage.setItem(k, JSON.stringify(v)); delete held[k]; return true; } catch (e) {
+      hold(k, v); if (!mem) { mem = true; topNote(); } return false;
+    }
+  }
+  function hold(k, v) {   // keep only the difference: it is put back on top of what is saved, never instead of it
+    held[k] = v;
+    if (!v || typeof v !== "object") return;
+    var old = load(k, {}), h = held[k] = {}, i;
+    for (i in v) if (!old[i]) h[i] = 1;
+    for (i in old) if (!v[i]) h[i] = 0;
+  }
+  function now(k, d) {
+    var v = load(k, d), h = held[k], i;
+    if (h === undefined) return v;
+    if (typeof d !== "object") return h;
+    for (i in h) if (h[i]) v[i] = 1; else delete v[i];
+    return v;
+  }
+  function topNote() {
+    var p = document.createElement("p");
+    p.id = "vrme-nosave"; p.className = "note"; p.setAttribute("role", "alert"); p.textContent = T.noStorage;
+    root.insertBefore(p, root.firstChild);
+  }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;"}[c]; }); }
 
-  var byId = {}, alias = {}, NOTRACK = {};
+  var byId = Object.create(null), alias = Object.create(null), NOTRACK = {};   // no inherited names: ids come from files
   (D.notrack || []).forEach(function (c) { NOTRACK[c] = 1; });
   D.pins.forEach(function (p) { byId[p.id] = p; (p.old || []).forEach(function (o) { alias[o] = p.id; }); });
   var tracked = D.pins.filter(function (p) { return !NOTRACK[p.cat]; });
   var found, fav, chap, owned, showAll = false;
-  var vehIds = {};
+  var vehIds = Object.create(null);
+  var LAST = 5;   // the story's chapters, as on the map (vr-map-v2.js): a saved 6 or 7 counts as the last one
   (D.vehicles || []).forEach(function (v) { vehIds[v.id] = 1; });
 
   // Spots marked under an old id (before a title change) count under the current id; unknown ids are kept, not deleted.
@@ -46,10 +87,10 @@
     return obj;
   }
   function read() {
-    found = migrate(load(KEY, {}) || {}, KEY);
-    fav = migrate(load(FAV, {}) || {}, FAV);
-    chap = +load(CHAP, 0) || 0;
-    owned = load(VEH, {}) || {};
+    found = migrate(now(KEY, {}), KEY);
+    fav = migrate(now(FAV, {}), FAV);
+    chap = Math.min(+now(CHAP, 0) || 0, LAST);
+    owned = now(VEH, {});
   }
   function open(p) { return !(chap && p.ch && p.ch > chap); }
   function todaySpot() {  // the same pick as the map's "Today's spot"
@@ -131,8 +172,8 @@
     var vb = e.target.closest && e.target.closest(".vrme-own");
     if (vb) {
       read();
-      var vid = vb.getAttribute("data-veh");
-      if (owned[vid]) delete owned[vid]; else owned[vid] = 1;
+      var vid = vb.getAttribute("data-veh");   // do what the button says, also when another tab changed it meanwhile
+      if (vb.getAttribute("aria-pressed") === "true") delete owned[vid]; else owned[vid] = 1;
       if (!save(VEH, owned)) $("vrme-msg").textContent = T.noStorage;
       if (owned[vid]) vrEvent("vehicle");
       render();
@@ -144,7 +185,7 @@
     if (b) {
       read();
       var id = b.getAttribute("data-id");
-      if (found[id]) delete found[id]; else found[id] = 1;
+      if (b.getAttribute("aria-pressed") === "true") delete found[id]; else found[id] = 1;
       if (!save(KEY, found)) $("vrme-msg").textContent = T.noStorage;
       if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
@@ -219,9 +260,9 @@
       (Array.isArray(d.vehicles) ? d.vehicles : []).forEach(function (k) {  // v2 backups; v1 files have none
         if (typeof k === "string" && vehIds[k]) owned[k] = 1; else skipped++;
       });
-      var ok = save(KEY, found) && save(FAV, fav) && save(VEH, owned);
+      var ok = [save(KEY, found), save(FAV, fav), save(VEH, owned)].indexOf(false) < 0;   // all three, also when one is refused
       var c = +d.chapter;
-      if (!chap && c >= 1 && c <= 7) save(CHAP, c);
+      if (!chap && c >= 1 && c <= 7) { chap = Math.min(c, LAST); save(CHAP, chap); }   // older backups can say 6 or 7
       e.target.value = "";
       render();
       $("vrme-msg").textContent = ok ? T.imported.replace("{n}", added).replace("{x}", skipped) : T.noStorage;
@@ -246,7 +287,8 @@
     });
     document.addEventListener("visibilitychange", function () { if (want && !lock && document.visibilityState === "visible") grab(); });
   }
-  window.addEventListener("storage", function (e) { if ([KEY, FAV, CHAP, VEH].indexOf(e.key) >= 0) render(); });  // map open in another tab
+  window.addEventListener("storage", function (e) { if (e.key === null || [KEY, FAV, CHAP, VEH].indexOf(e.key) >= 0) render(); });  // map open in another tab
+  window.addEventListener("pageshow", function (e) { if (e.persisted) render(); });   // Back from the map: show its new marks
   if (!save("vr-me-test", 1)) $("vrme-msg").textContent = T.noStorage;
   try { localStorage.removeItem("vr-me-test"); } catch (x) { /* private mode */ }
   root.classList.add("vrme-on");

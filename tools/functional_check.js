@@ -89,7 +89,7 @@ async function mapCheck(page, lang) {
   await page.waitForSelector('#vrmap .leaflet-marker-icon', { timeout: 20000 });
   const n = await markers(page);
   if (n < 30) throw new Error(`only ${n} markers drawn`);
-  const count = (await page.locator('.vrcount').first().textContent() || '').trim();
+  const count = (await page.locator('.vrlegend .vrcount').first().textContent() || '').trim();
   if (!/\d+\s*\/\s*\d+/.test(count)) throw new Error(`progress counter unreadable: "${count}"`);
   // Dec 8: since the Dec 7 usability release a map narrower than 760 px (this page column too) starts with the
   // "Layers & search" panel closed, as on phones; open it the way a visitor does (it must open) before typing.

@@ -98,7 +98,7 @@ def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None
     now = now or dt.datetime.now(approvals.ET)
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     uploaded = uploaded if uploaded is not None else _registry(lang)
-    store = store if store is not None else approvals._load()
+    store = store if store is not None else approvals._load_store()   # Dec 27: damaged records stop here
     cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
     if kind in ("howto", "lane"):
         return place_howto(slug, lang, within, now, q, uploaded, store, cfg, write, kind)
@@ -254,7 +254,7 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
     raw = QUEUE.read_text() if queue is None else None
     q = queue if queue is not None else json.loads(raw)
     uploaded = uploaded if uploaded is not None else _registry(lang)
-    store = store if store is not None else approvals._load()
+    store = store if store is not None else approvals._load_store()   # Dec 27: damaged records stop here
     items = {it["slug"]: it for it in q["items"] if isinstance(it.get(lang), list)}
     now = now or dt.datetime.now()
     for slug in (slug_a, slug_b):

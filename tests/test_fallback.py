@@ -1083,6 +1083,36 @@ class FallbackWorkflowTest(unittest.TestCase):
                 self.assertTrue(allowed or not has, (name, job_id))
             self.assertNotIn("secrets.", str({k: v for k, v in wf.items() if k != "jobs"}), name)
 
+    def test_actions_beside_the_keys_are_pinned_by_commit(self):
+        """Dec 27 (security review GH-7): a tag can be moved, a commit can't. Every action in the three backup-publisher
+        workflows (the two with keys + the rehearsal that repeats them) is pinned by full commit with its version next
+        to it, the same commit everywhere; any other job that gets a secret must be pinned too. The key check never
+        pushes, so its checkouts keep no token; the publish job's release step pushes with its own."""
+        import glob
+        pins = {}
+        for name in ("publish-fallback.yml", "backup-keycheck.yml", "fallback-rehearsal.yml"):
+            text, _ = self.load(name)
+            lines = [ln.strip() for ln in text.splitlines() if re.match(r"\s*(- )?uses:", ln)]
+            self.assertGreaterEqual(len(lines), 3, name)
+            for ln in lines:
+                m = re.fullmatch(r"(?:- )?uses: (actions/[a-z-]+)(?:/[a-z]+)?@([0-9a-f]{40})  # (v\d+\.\d+\.\d+)", ln)
+                self.assertTrue(m, (name, ln))
+                pins.setdefault(m[1], set()).add((m[2], m[3]))
+        self.assertEqual(set(pins), {"actions/checkout", "actions/setup-python", "actions/cache"})
+        for action, seen in pins.items():
+            self.assertEqual(len(seen), 1, action)
+        for path in glob.glob(str(ROOT / ".github" / "workflows" / "*.yml")):
+            for job_id, job in self.load(Path(path).name)[1]["jobs"].items():
+                for st in job["steps"] if "secrets." in str(job) else []:
+                    self.assertRegex(st.get("uses", "@" + "0" * 40), r"@[0-9a-f]{40}$", (Path(path).name, job_id))
+        _, wf = self.load("backup-keycheck.yml")
+        for job in wf["jobs"].values():
+            (co,) = [st for st in job["steps"] if str(st.get("uses", "")).startswith("actions/checkout@")]
+            self.assertIs(co["with"].get("persist-credentials"), False)
+        _, wf = self.load("publish-fallback.yml")
+        co = next(st for st in wf["jobs"]["publish"]["steps"] if str(st.get("uses", "")).startswith("actions/checkout@"))
+        self.assertNotIn("persist-credentials", co["with"])
+
     def test_installs_are_hash_locked_and_the_lock_covers_requirements(self):
         """Dec 23 (upgrade scan GHA-3): the job holding the YouTube keys, its rehearsal and CI install exactly the
         pinned, hashed set; requirements-lock.txt pins every requirement (regenerate it when requirements.txt

@@ -26,3 +26,22 @@ def test_list_folder_walks_subfolders_and_skips_docs(monkeypatch):
     assert ("V1", "1 - Wildest moments/jet ski fail.mp4") in got
     assert ("P1", "00 - READ ME.png") in got
     assert all(fid != "D1" for fid, _ in got)
+
+
+def test_a_title_never_writes_outside_the_gameplay_folder(monkeypatch, tmp_path):
+    """Dec 27 (security review F10): '../../official/x.jpg' or an absolute title landed among the trusted pictures."""
+    raw = tmp_path / "media" / "gameplay" / "raw"
+    listed = [("A", "../../official/x.jpg"), ("B", str(tmp_path / "abs.jpg")), ("C", "sub/../../../up.mp4"),
+              ("D", "1 - Wildest moments/jet ski fail.mp4")]
+    got = []
+
+    def fetch(fid, dest):
+        got.append(fid)
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(fid)
+    monkeypatch.setattr(gameplay, "RAW", raw)
+    monkeypatch.setattr(gameplay, "list_folder", lambda folder: listed)
+    monkeypatch.setattr(gameplay, "fetch", fetch)
+    gameplay.download("https://drive.google.com/drive/folders/ROOT")
+    assert got == ["D"]
+    assert [p.relative_to(raw).as_posix() for p in tmp_path.rglob("*") if p.is_file()] == ["1 - Wildest moments/jet ski fail.mp4"]

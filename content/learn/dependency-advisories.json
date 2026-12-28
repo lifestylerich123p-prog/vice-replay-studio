@@ -1,15 +1,15 @@
 {
  "_note": "Advisory check of the hash-locked dependency sets (python -m studio.audiosec audit-lock): every name==version pin looked up at pypi.org/pypi/<name>/<version>/json 'vulnerabilities' (the OSV/PyPA advisory data pip-audit also uses). Withdrawn advisories are ignored; accepted risks come from config/dependency-risks.json (past recheck_by = unaccepted); a package PyPI did not answer for is 'unavailable', never clean. Report-only: nothing is upgraded or edited.",
- "checked_at": "2026-12-23T15:22:06-05:00",
+ "checked_at": "2026-12-27T17:48:43-05:00",
  "source": "PyPI JSON API (pypi.org/pypi/<name>/<version>/json)",
  "ok": true,
  "summary": {
   "packages": 136,
   "checked": 136,
   "unavailable": 0,
-  "advisories": 8,
+  "advisories": 4,
   "withdrawn_ignored": 0,
-  "accepted": 8,
+  "accepted": 4,
   "expired_acceptances": 0,
   "unaccepted": 0,
   "severity": "not provided by the PyPI JSON API (see each advisory's link)"
@@ -20,7 +20,7 @@
    "unpinned": [],
    "checked": 66,
    "unavailable": 0,
-   "advisories": 5
+   "advisories": 1
   },
   "config/audio-venv.lock": {
    "packages": 84,
@@ -940,89 +940,12 @@
    "status": "clean",
    "advisories": []
   },
-  "soupsieve==2.9.2": {
+  "soupsieve==4.1.6": {
    "locks": [
     "requirements-lock.txt"
    ],
-   "status": "accepted-risk",
-   "advisories": [
-    {
-     "id": "GHSA-4j63-6c4x-wfg4",
-     "aliases": [
-      "CVE-2026-126192"
-     ],
-     "fixed_in": [
-      "2.10.0"
-     ],
-     "withdrawn": null,
-     "summary": "Matching a selector that puts a general-sibling combinator inside `:has()`, such as `div:has(a ~ b)`, against untrusted HTML runs in O(n²) time in the number of sibling elements. A single small docume",
-     "link": "https://osv.dev/vulnerability/GHSA-4j63-6c4x-wfg4",
-     "source": "osv",
-     "status": "accepted",
-     "acceptance": {
-      "key": "soupsieve==2.9.2:GHSA-4j63-6c4x-wfg4",
-      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
-      "recheck_by": "2027-01-23"
-     }
-    },
-    {
-     "id": "GHSA-mmhr-3c5m-f64f",
-     "aliases": [
-      "CVE-2026-126190"
-     ],
-     "fixed_in": [
-      "4.0.0"
-     ],
-     "withdrawn": null,
-     "summary": "Matching a selector that uses the descendant combinator (`a b`) takes time that grows polynomially with how deeply the document is nested, and each extra descendant combinator in the selector raises t",
-     "link": "https://osv.dev/vulnerability/GHSA-mmhr-3c5m-f64f",
-     "source": "osv",
-     "status": "accepted",
-     "acceptance": {
-      "key": "soupsieve==2.9.2:GHSA-mmhr-3c5m-f64f",
-      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
-      "recheck_by": "2027-01-23"
-     }
-    },
-    {
-     "id": "GHSA-7g44-g9rc-x53w",
-     "aliases": [
-      "CVE-2026-126193"
-     ],
-     "fixed_in": [
-      "3.0.2"
-     ],
-     "withdrawn": null,
-     "summary": "The Soup Sieve CSS selector parser recurses once per level of nested pseudo-class selector (`:is()`, `:not()`, `:where()`, `:has()`) without any limit on nesting depth. An unauthenticated attacker who",
-     "link": "https://osv.dev/vulnerability/GHSA-7g44-g9rc-x53w",
-     "source": "osv",
-     "status": "accepted",
-     "acceptance": {
-      "key": "soupsieve==2.9.2:GHSA-7g44-g9rc-x53w",
-      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
-      "recheck_by": "2027-01-23"
-     }
-    },
-    {
-     "id": "GHSA-6655-6qjp-jx7x",
-     "aliases": [
-      "CVE-2026-126191"
-     ],
-     "fixed_in": [
-      "3.0.2"
-     ],
-     "withdrawn": null,
-     "summary": "The IDENTIFIER/CSS_ESCAPES regex (css_parser.py:119-124) exhibits exponential backtracking on a run of ambiguous digit-escapes (`\\9`) in an attribute-name or tag position of an otherwise well-formed s",
-     "link": "https://osv.dev/vulnerability/GHSA-6655-6qjp-jx7x",
-     "source": "osv",
-     "status": "accepted",
-     "acceptance": {
-      "key": "soupsieve==2.9.2:GHSA-6655-6qjp-jx7x",
-      "reason": "Not reachable here (checked Dec 23, 2026): every soupsieve 2.9.2 advisory needs CSS-selector matching (BeautifulSoup .select()/.select_one()/.css); no file in studio/ or tools/ calls a selector (grep: 0), BeautifulSoup is used with find/find_all only. Fix = soupsieve 4.1.6+ at the next lock regeneration (pip-compile --upgrade-package soupsieve), not a hand-edited lock two days before the holiday publishing run.",
-      "recheck_by": "2027-01-23"
-     }
-    }
-   ]
+   "status": "clean",
+   "advisories": []
   },
   "soxr==1.2.0": {
    "locks": [

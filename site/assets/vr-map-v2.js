@@ -30,8 +30,8 @@
                 nearest: "📍 El más cercano sin encontrar", route: "🧭 Ruta: 5 cercanos", readGuide: "📖 Leer la guía",
                 routeNote: "Orden en línea recta entre pines, no por carreteras del juego.",
                 fullExit: "Salir de pantalla completa", copyManual: "Copia este enlace:", approx: "zona aproximada",
-                noSave: "Este navegador no está guardando tu progreso (ventana privada o almacenamiento lleno). Guarda una copia en",
-                progress: "Progreso", progressUrl: "/es/progreso/",
+                noSave: "Este navegador no está guardando tu progreso: tus marcas duran solo hasta que cierres esta página. Para " +
+                  "conservarlas, sal de la ventana privada, permite los datos del sitio o libera espacio.",
                 here: "pines aquí: elige uno", pickAll: "pines en este lugar"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
@@ -43,8 +43,8 @@
                 nearest: "📍 Nearest unfound", route: "🧭 Route: 5 nearby", readGuide: "📖 Read the guide",
                 routeNote: "Straight-line order between pins, not in-game roads.",
                 fullExit: "Exit full screen", copyManual: "Copy this link:", approx: "approximate area",
-                noSave: "This browser isn't saving your progress (private window or full storage). Back it up on",
-                progress: "Progress", progressUrl: "/progress/",
+                noSave: "This browser isn't saving your progress: your marks last only until you close this page. To keep them, " +
+                  "leave the private window, allow site data or free up storage.",
                 here: "pins here: choose one", pickAll: "pins at this spot"};
   var ST = D.st || {}, PR = D.pr || {};  // status label HTML + precision notes, built from the location registry
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
@@ -64,29 +64,49 @@
     return d;
   }
   // Dec 7 live audit: in a private window or with full storage, "Mark as found" looked saved but wasn't. Progress
-  // still works for this visit (kept in memory); the first failed save says so once, with the way to a backup.
+  // still works for this visit (kept in memory); the first failed save says so once. Dec 27: without the old link to a
+  // backup: the Progress page can't see marks this browser refuses to save, so that backup was empty.
   var warned = false;
+  var held = {};   // what this browser refused to save: for a list {id: 1 or 0} (marked or unmarked), else the value
   function save(k, v) {
-    try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { if (!warned) { warned = true; noSave(); } return false; }
+    try { localStorage.setItem(k, JSON.stringify(v)); delete held[k]; return true; } catch (e) {
+      hold(k, v); if (!warned) { warned = true; noSave(); } return false;
+    }
+  }
+  function hold(k, v) {   // keep only the difference: it is put back on top of what is saved, never instead of it
+    held[k] = v;
+    if (!v || typeof v !== "object") return;
+    var old = load(k, {}), h = held[k] = {}, i;
+    for (i in v) if (!old[i]) h[i] = 1;
+    for (i in old) if (!v[i]) h[i] = 0;
+  }
+  function now(k, d) {
+    var v = load(k, d), h = held[k], i;
+    if (h === undefined) return v;
+    if (typeof d !== "object") return h;
+    for (i in h) if (h[i]) v[i] = 1; else delete v[i];
+    return v;
   }
   function noSave() {
-    var w = L.DomUtil.create("div", "vrwarn", el), a = document.createElement("a");
+    var w = L.DomUtil.create("div", "vrwarn", el);
     w.setAttribute("role", "alert");
     w.style.cssText = "position:absolute;left:8px;right:8px;bottom:26px;z-index:850;background:#2a0a1c;color:#fff;" +
       "border:2px solid #ff1f8e;border-radius:10px;padding:8px 10px;font:600 13px/1.4 var(--body,sans-serif)";
-    w.textContent = T.noSave + " ";
-    a.href = T.progressUrl; a.textContent = T.progress; a.style.color = "#00e5d2";
-    w.appendChild(a);
+    w.textContent = T.noSave;
     L.DomEvent.disableClickPropagation(w);
   }
   var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false, myChap = load(CHAP, 0);
+  // Dec 27: the story has five chapters (content/research/2026-12-27/checked-answers.json); the menu offered seven. A
+  // saved 6 or 7 counts as the last one: nothing is hidden, and the saved value stays until the player picks another.
+  var LAST = 5;
+  myChap = Math.min(myChap, LAST);
   // Nov 29 (owner: measure real feature use, privacy-preserving): count THAT a feature was used, never what, where
   // or by whom: at most once per page view for each kind, by loading a blank counted page /e/<kind>/ (fixed names
   // only: no spot, no progress, no id travels; nothing extra is stored on the device). Off when this browser chose
   // "don't count me" on /privacy/. Cloudflare's cookieless counter does the counting.
   // Nov 30 privacy gate: "first" and "catdone" were RETIRED because they were derived from the progress saved in
   // the browser (no tracker progress may leave the device without consent). Only the action itself is counted.
-  var EVENTS = {mark: 1, uncompleted: 1, filter: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = {};
+  var EVENTS = {mark: 1, uncompleted: 1, filter: 1, reset: 1, vehicle: 1, guide: 1, export: 1, import: 1, route: 1}, SENT = window.vrSent = window.vrSent || {};   // shared with the "Found it?" block when both are on one page
   function vrEvent(name) {
     if (!EVENTS[name] || SENT[name]) return;
     SENT[name] = 1;
@@ -99,7 +119,9 @@
   }
 
 
-  var map = L.map(el, {crs: L.CRS.Simple, minZoom: 0, maxZoom: 6, zoomSnap: 0.25, zoomDelta: 0.5,
+  // Dec 27: a visitor who asked their device for less motion gets no camera flights, smooth scrolling or zoom animation
+  var calm = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  var map = L.map(el, {zoomAnimation: !calm, fadeAnimation: !calm, inertia: !calm, crs: L.CRS.Simple, minZoom: 0, maxZoom: 6, zoomSnap: 0.25, zoomDelta: 0.5,
                        wheelPxPerZoomLevel: 90, attributionControl: true});
   var bounds = L.latLngBounds(map.unproject([0, H], Z), map.unproject([W, 0], Z));
   L.tileLayer("/img/map/{z}/{x}/{y}.webp", {bounds: bounds, noWrap: true, maxNativeZoom: Z, maxZoom: 6, tileSize: 256,
@@ -195,10 +217,10 @@
   function popupHtml(p) {
     var f = !!found[p.id], t = todaySpot();
     return (t.p.id === p.id ? '<span class="vrcount">' + T.today + "</span>" : "") +
-      "<b>" + p.n + ". " + p.t + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + p.d +
-      (p.when ? "<br><i>" + p.when + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
+      "<b>" + p.n + ". " + esc(p.t) + "</b>" + (f ? ' <span class="vrok">✓ ' + T.found + "</span>" : "") + "<br>" + esc(p.d) +
+      (p.when ? "<br><i>" + esc(p.when) + "</i>" : "") + (p.ch ? '<br><span class="vrok">🔒 ' + T.needs + " " + p.ch + "</span>" : "") + watchHtml(p) +
       (p.st && ST[p.st] ? "<br>" + ST[p.st] : "") + (p.pr && PR[p.pr] ? '<br><small class="vrprec">' + PR[p.pr] + "</small>" : "") +
-      (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + p.s + "</small>" : "") +
+      (p.s ? '<br><small style="color:#6b5d80">' + T.src + ": " + esc(p.s) + "</small>" : "") +
       // Dec 7 growth phase (G1): the actions are one row; when a long popup scrolls on a phone, that row stays in view
       // at its bottom (map CSS: .leaflet-popup-scrolled .vract), so Mark as found / Copy link / Save never need a scroll.
       '<div class="vract">' + (NOTRACK[p.cat] ? "" : '<button type="button" class="vrbtn" data-found="' + p.id + '">' + (f ? T.unmark : "✓ " + T.mark) + "</button> ") +
@@ -280,7 +302,23 @@
     }
   }
 
-  var counter, toggle;
+  var counter, toggle, forced = 0;   // forced: the pin a link or "Next" opened; it shows even when a filter hides it
+  // Dec 27 (saved progress was lost): this page read the saved lists once, at load, and wrote the whole list back on the
+  // next tap. Marks or an imported backup added meanwhile on the Progress page (then Back) or in a second tab were
+  // erased. Now every tap starts from what is saved at that moment, and the map redraws when that changed.
+  function fresh() {
+    found = now(KEY, {}); fav = now(FAV, {}); hideFound = now(HIDE, false); myChap = Math.min(now(CHAP, 0), LAST);
+  }
+  function resync() {
+    fresh();
+    var hide = el.querySelector("[data-hide]"), chap = el.querySelector("[data-chap]"), src = popOpen && popOpen._source;
+    if (hide) hide.checked = !!hideFound;
+    if (chap) chap.value = String(myChap);
+    if (src && src._vr) popOpen.update();   // its "Mark as found" may have to say "Unmark" now
+    refresh();
+  }
+  window.addEventListener("storage", function (e) { if (e.key === null || [KEY, HIDE, FAV, CHAP].indexOf(e.key) >= 0) resync(); });
+  window.addEventListener("pageshow", function (e) { if (e.persisted) resync(); });   // Back: the browser kept the old page
   // Dec 7 audit follow-up: the "Layers" button counts the pins on the map now (search, layers, "hide found", favourites
   // and chapter filters included): "(52)" when every pin shows, "(3/52)" while a filter hides some.
   function layersLabel(shown) {
@@ -291,8 +329,8 @@
     D.pins.forEach(function (p) {
       var m = markers[p.n], f = !!found[p.id];
       if (f && !NOTRACK[p.cat]) n++;
-      var show = catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) && !(myChap && p.ch && p.ch > myChap) &&
-        (!query || F.match(p._h, query));
+      var show = p.n === forced || (catOn[p.cat] && !(hideFound && f) && (!onlyFav || fav[p.id]) &&
+        !(myChap && p.ch && p.ch > myChap) && (!query || F.match(p._h, query)));
       if (show) shown++;
       if (show && !layers[p.cat].hasLayer(m)) m.addTo(layers[p.cat]);
       if (!show && layers[p.cat].hasLayer(m)) layers[p.cat].removeLayer(m);
@@ -307,7 +345,7 @@
     if (tb && tracked.length) {
       var t = todaySpot();
       tb.setAttribute("data-today", t.p.n);
-      tb.innerHTML = T.today + ": " + t.p.n + ". " + t.p.t + "<small>" + (t.done || found[t.p.id] ? T.todayDone : T.tomorrow) + "</small>";
+      tb.innerHTML = T.today + ": " + t.p.n + ". " + esc(t.p.t) + "<small>" + (t.done || found[t.p.id] ? T.todayDone : T.tomorrow) + "</small>";
     }
     D.cats.forEach(function (c) {
       if (NOTRACK[c.id]) return;
@@ -366,23 +404,25 @@
       if (history.replaceState) history.replaceState(null, "", "#" + t.getAttribute("data-copy"));
       copyLink(url, t);
     } else if (t.hasAttribute("data-fav")) {
-      var fid = t.getAttribute("data-fav");
-      if (fav[fid]) delete fav[fid]; else fav[fid] = 1;
+      var fid = t.getAttribute("data-fav"), keep = !fav[fid];   // what the button says, before reading what is saved
+      fresh();
+      if (keep) fav[fid] = 1; else delete fav[fid];
       save(FAV, fav);
       t.textContent = fav[fid] ? "★ " + T.faved : "☆ " + T.fav;
       refresh();
     } else {
-      var id = t.getAttribute("data-found");
-      if (found[id]) delete found[id]; else found[id] = 1;
+      var id = t.getAttribute("data-found"), got = !found[id];
+      fresh();
+      if (got) found[id] = 1; else delete found[id];
       save(KEY, found);
-      var pin = D.pins.filter(function (x) { return x.id === id; })[0];
       if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
         vrEvent("mark");
       }
-      if (pin && markers[pin.n]) markers[pin.n].getPopup().setContent(popupHtml(pin));
-      map.closePopup();
+      forced = 0;           // "Hide found" may hide the spot just marked
+      map.closePopup();     // its text is built again each time it opens
       refresh();
+      window.dispatchEvent(new StorageEvent("storage", {key: KEY}));   // a "Found it?" block on this page hears it here
     }
   }, true);
 
@@ -443,7 +483,7 @@
       T.route + '</button><ol class="vrroute" hidden></ol><small class="vrroute-note" hidden>' + T.routeNote + '</small><label><input type="checkbox" data-hide>' + T.hide + '</label><label><input type="checkbox" data-onlyfav>★ ' +
       T.favs + '<small data-favcnt></small></label>' + (D.pins.some(function (p) { return p.ch; }) ?
       '<label>' + T.chap + ' <select data-chap aria-label="' + T.chap + '"><option value="0">' + T.chapAll + "</option>" +
-      [1, 2, 3, 4, 5, 6, 7].map(function (n) { return '<option value="' + n + '"' + (myChap === n ? " selected" : "") + ">" + n + "</option>"; }).join("") +
+      [1, 2, 3, 4, 5].map(function (n) { return '<option value="' + n + '"' + (myChap === n ? " selected" : "") + ">" + n + "</option>"; }).join("") +
       "</select></label>" : "") + '<button type="button" class="vrlink" data-reset>' +
       T.reset + "</button></div></div>";
     L.DomEvent.disableClickPropagation(box);
@@ -463,17 +503,19 @@
       else if (e.target.hasAttribute("data-chap")) { myChap = +e.target.value; save(CHAP, myChap); }
       else { catOn[e.target.getAttribute("data-cat")] = e.target.checked; }
       vrEvent("filter");
+      forced = 0;
       refresh();
     });
     box.querySelector(".vrsearch").addEventListener("input", function (e) {
       query = F.words(e.target.value).length ? e.target.value : "";  // only filler words ("gta 6") = no filter
-      refresh();
       var hits = D.pins.filter(function (p) { return query && F.match(p._h, query) && catOn[p.cat]; });
+      forced = hits.length === 1 ? hits[0].n : 0;   // the only match opens even if the chapter or "Hide found" hides it
+      refresh();
       if (hits.length === 1) go(hits[0].n, true);
     });
     var last = 0;
     box.querySelector("[data-next]").addEventListener("click", function () {
-      var todo = D.pins.filter(function (p) { return !found[p.id] && catOn[p.cat] && !NOTRACK[p.cat]; });
+      var todo = D.pins.filter(function (p) { return !found[p.id] && catOn[p.cat] && !NOTRACK[p.cat] && !(myChap && p.ch && p.ch > myChap); });
       if (!todo.length) { window.alert(T.none); return; }
       var nxt = todo.filter(function (p) { return p.n > last; })[0] || todo[0];
       last = nxt.n;
@@ -502,7 +544,7 @@
         used[t.p.id] = 1; out.push(t.p); at = [t.p.x * W, t.p.y * H];
       }
       var ol = box.querySelector(".vrroute");
-      ol.innerHTML = out.map(function (p) { return '<li><a href="#' + p.id + '" data-go="' + p.n + '">' + p.n + ". " + p.t + "</a></li>"; }).join("");
+      ol.innerHTML = out.map(function (p) { return '<li><a href="#' + p.id + '" data-go="' + p.n + '">' + p.n + ". " + esc(p.t) + "</a></li>"; }).join("");
       ol.hidden = !out.length; box.querySelector(".vrroute-note").hidden = !out.length;
       if (!out.length) window.alert(T.none); else vrEvent("route");
     });
@@ -513,7 +555,7 @@
     var tb = box.querySelector("[data-today]");
     if (tb) tb.addEventListener("click", function () { go(+tb.getAttribute("data-today"), true); });
     box.querySelector("[data-reset]").addEventListener("click", function () {
-      if (window.confirm(T.sure)) { found = {}; save(KEY, found); vrEvent("reset"); refresh(); }
+      if (window.confirm(T.sure)) { found = {}; save(KEY, found); vrEvent("reset"); refresh(); window.dispatchEvent(new StorageEvent("storage", {key: KEY})); }
     });
     return box;
   };
@@ -526,6 +568,8 @@
   function go(n, smooth) {
     var m = markers[n];
     if (!m) return false;
+    if (calm) smooth = false;
+    forced = +n;
     if (!layers[m._vr.cat].hasLayer(m)) m.addTo(layers[m._vr.cat]);  // a hidden/found pin still opens from a link
     el.scrollIntoView({behavior: smooth ? "smooth" : "auto", block: "center"});
     var lg = el.querySelector(".vrlegend");
@@ -550,6 +594,10 @@
       go(n, true);
     });
   });
-  var h = decodeURIComponent((location.hash || "").slice(1));  // /guides/gta-6-map-leonida-places/#ufo-abduction
-  if (h && bySlug[h]) go(bySlug[h], false);
+  function fromLink() {  // /guides/gta-6-map-leonida-places/#ufo-abduction; a broken address (#%E0%A4%A) opens nothing
+    try { var h = decodeURIComponent((location.hash || "").slice(1)); } catch (e) { return; }
+    if (h && bySlug[h]) go(bySlug[h], false);
+  }
+  fromLink();
+  window.addEventListener("hashchange", fromLink);   // Dec 27: a spot's link opened in the tab that already shows the map
 })();

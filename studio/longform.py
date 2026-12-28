@@ -168,7 +168,7 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
         review.append(f"{publish[1]} {lanes.LANE_ONLY} (Shorts): long videos never take it (long-form slot: "
                       f"{' / '.join(c['slots'])})")
     if when is not None:
-        d = store if store is not None else ap._load()
+        d = store if store is not None else ap._load_store()
         lo, hi = week_of(when.date())
         same_week = [k for k, r in d.items() if r.get("item") == "main" and r.get("platform") == platform
                      and r.get("state") in LIVE and k != ap.key_of(slug, "main", platform)
@@ -188,6 +188,9 @@ def checks(ep_path, publish=None, now=None, run_gate=True, store=None, platform=
     target = (when or now).date()
     if not fc:
         review.append("facts not re-checked before posting (python -m studio.approvals factcheck ...)")
+    elif dt.date.fromisoformat(fc) > now.astimezone(ET).date():  # Dec 27 (F13): as in approvals.checks
+        review.append(f"facts last re-checked {fc}, a date in the future: re-check (python -m studio.approvals "
+                      f"factcheck ...)")
     elif (target - dt.date.fromisoformat(fc)).days > 2:
         review.append(f"facts last re-checked {fc}: re-check within 2 days of the slot")
     # format
@@ -338,6 +341,13 @@ def record_review(ep_path, verdict, reviewer, findings=None, must_fix=None, scor
 
 
 def main():
+    try:
+        _main()
+    except ap.Blocked as e:  # Dec 27 (F4): approvals.json is damaged
+        sys.exit(f"BLOCKED: {e}")
+
+
+def _main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("cmd", choices=["check", "review", "status"])
     p.add_argument("episode", nargs="?")
@@ -351,7 +361,7 @@ def main():
         c = cfg()
         print(f"long-form auto-publishing: {'ON' if c['on'] else 'OFF'}; slots {' / '.join(c['slots'])}; "
               f"max {c['max_per_week']}/week; {c['min_seconds']}-{c['max_seconds']} s")
-        for k, r in sorted(ap._load().items()):
+        for k, r in sorted(ap._load_store().items()):
             if r.get("item") == "main":
                 print(f"  {r.get('state', '?'):14} {k:48} {r.get('publish')}  {(r.get('title') or '')[:50]}")
         for slug, r in sorted(ap._load(reviews_path()).items()):

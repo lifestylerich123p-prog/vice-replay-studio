@@ -1,0 +1,4 @@
+{
+ "enabled": true,
+ "note": "Dec 27: the 'Found it? Next one' block on guides that send the reader to a spot (studio/guidenext.py). false + rebuild = the block and its /js/ files are gone, nothing else changes; saved progress is never touched."
+}

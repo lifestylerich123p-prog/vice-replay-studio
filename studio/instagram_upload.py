@@ -7,6 +7,10 @@
     python -m studio.instagram_upload --queue --drain 4   # post due items one by one, IG_MIN_GAP_MIN apart (run it in
                                                           # the background: it waits between posts; cap still applies)
 
+Posting by hand (a file, --episode, --carousel) asks the same questions as the queue first: the 4-a-day cap, the spacing,
+the same caption already posted, the Short public on YouTube. --force skips those four (only when the owner asked for
+exactly that post), never the emergency stop.
+
 Setup (once, owner): see content/archive/instagram-setup-2026-11-19.md. Needs:
 - env var IG_USER_ID (the Instagram account's numeric id; not secret),
 - a System User access token (Meta app > Instagram > API setup with unified login) saved as a network secret for
@@ -17,19 +21,22 @@ Instagram fetches the video from a public URL, so the main chat puts the file on
 the owner approved (an approved Short may go to Reels too once the owner switched Reels posting on).
 """
 import argparse
+import contextlib
+import fcntl
+import hashlib
 import json
 import os
 import secrets
-import shutil
 import subprocess
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from . import lanes
+from . import lanes, safety
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT.parent / "vicereplay-site"
@@ -50,62 +57,140 @@ def call(method, path, params=None):
         sys.exit(f"Instagram API {e.code}: {e.read().decode(errors='ignore')[:400]}")
 
 
-def host_publicly(video):
-    """Copy the video to vicereplay.com/r/<random>.mp4 via the site repo; returns (url, path to remove later)."""
-    name = secrets.token_hex(8) + ".mp4"
-    dest = SITE / "r" / name
-    dest.parent.mkdir(exist_ok=True)
-    shutil.copy(video, dest)
-    git = ["git", "-C", str(SITE), "-c", "user.name=Vice Replay", "-c", "user.email=noreply@anthropic.com"]
-    subprocess.run(["git", "-C", str(SITE), "pull", "-q", "--rebase", "origin", "main"])
-    subprocess.run(git + ["add", str(dest)], check=True)
-    subprocess.run(git + ["commit", "-qm", "Temporary Reel upload"], check=True)
-    subprocess.run(["git", "-C", str(SITE), "push", "-q", "origin", "HEAD"], check=True)
-    url = f"https://vicereplay.com/r/{name}"
-    for _ in range(60):
+class SiteGitError(RuntimeError):
+    pushed = False  # True once a push was tried: the file may be public even though the command failed
+
+
+SITE_TIP = "refs/vice-replay/instagram-tip"  # our own ref: another session's fetch can overwrite FETCH_HEAD in between
+STILL_PUBLIC = []  # r/ files this run could not take down again
+
+
+def _site_commit(msg, add=None, remove=(), tries=3):
+    """Add ({"r/x.mp4": file}) or remove (["r/x.mp4"]) temporary files on the website's main branch. Dec 27 (security
+    review F3): the commit is built on the REMOTE tip with a throwaway index, so the site checkout's branch, index and
+    files are never touched; before, a commit + push of HEAD there put another session's unreleased build and staged
+    files live. Never forced: when a release pushed in between, fetch and build again. Raises SiteGitError."""
+    def git(*args, index=None):
+        env = {**os.environ, "GIT_INDEX_FILE": index} if index else None
+        r = subprocess.run(["git", "-C", str(SITE), "-c", "user.name=Vice Replay", "-c",
+                            "user.email=noreply@anthropic.com", *args], capture_output=True, text=True, errors="replace",
+                           timeout=900, env=env)
+        if r.returncode:
+            raise SiteGitError(f"git {args[0]} failed: {(r.stderr or r.stdout).strip()[-300:]}")
+        return r.stdout.strip()
+    blobs = {p: git("hash-object", "-w", "--no-filters", str(Path(f).resolve())) for p, f in (add or {}).items()}
+    pushed = False
+    for n in range(tries):
+        if n:
+            time.sleep(5 * n)
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=15) as r:
-                if r.status == 200:
-                    return url, dest
-        except urllib.error.URLError:
-            pass
-        time.sleep(5)
-    sys.exit("The temporary video URL never went live on vicereplay.com.")
+            git("fetch", "-q", "origin", f"+refs/heads/main:{SITE_TIP}")
+            tip = git("rev-parse", "--verify", f"{SITE_TIP}^{{commit}}")
+            there = set(git("ls-tree", "-r", "--name-only", tip, "--", "r/").splitlines())
+            new, gone = [p for p in blobs if p not in there], [p for p in remove if p in there]
+            if not new and not gone:  # also a push that went through although its answer was lost
+                return
+            with tempfile.TemporaryDirectory() as t:
+                ix = str(Path(t) / "index")
+                git("read-tree", tip, index=ix)
+                for p in new:
+                    git("update-index", "--add", "--cacheinfo", f"100644,{blobs[p]},{p}", index=ix)
+                for p in gone:
+                    git("update-index", "--force-remove", "--", p, index=ix)
+                tree = git("write-tree", index=ix)
+            sha = git("commit-tree", tree, "-p", tip, "-m", msg)
+            pushed = True
+            git("push", "-q", "origin", f"{sha}:refs/heads/main")
+            return
+        except (SiteGitError, subprocess.TimeoutExpired) as e:
+            err = str(e)
+    e = SiteGitError(f"{msg}: gave up after {tries} tries: {err}")
+    e.pushed = pushed
+    raise e
+
+
+def host_publicly(video):
+    """Put the video on vicereplay.com/r/<random>.mp4 via the site repo; returns (url, path to remove later)."""
+    dest = SITE / "r" / (secrets.token_hex(8) + ".mp4")
+    url = f"https://vicereplay.com/r/{dest.name}"
+    try:
+        _site_commit("Temporary Reel upload", add={f"r/{dest.name}": video})
+        for _ in range(60):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, method="HEAD"), timeout=15) as r:
+                    if r.status == 200:
+                        return url, dest
+            except OSError:  # URLError, and the plain TimeoutError a slow answer raises (Dec 27)
+                pass
+            time.sleep(5)
+        sys.exit("The temporary video URL never went live on vicereplay.com.")
+    except BaseException as e:  # Dec 27: the caller's cleanup starts only after we return, so take it down here
+        if getattr(e, "pushed", True):
+            unhost(dest)
+        raise
 
 
 def host_many(files):
-    """Copy several files to vicereplay.com/r/ in one commit; returns ([urls], [paths to remove later])."""
-    dests = []
-    for f in files:
-        d = SITE / "r" / (secrets.token_hex(8) + Path(f).suffix.lower())
-        d.parent.mkdir(exist_ok=True)
-        shutil.copy(f, d)
-        dests.append(d)
-    git = ["git", "-C", str(SITE), "-c", "user.name=Vice Replay", "-c", "user.email=noreply@anthropic.com"]
-    subprocess.run(["git", "-C", str(SITE), "pull", "-q", "--rebase", "origin", "main"])
-    subprocess.run(git + ["add"] + [str(d) for d in dests], check=True)
-    subprocess.run(git + ["commit", "-qm", "Temporary Instagram upload"], check=True)
-    subprocess.run(["git", "-C", str(SITE), "push", "-q", "origin", "HEAD"], check=True)
+    """Put several files on vicereplay.com/r/ in one commit; returns ([urls], [paths to remove later])."""
+    dests = [SITE / "r" / (secrets.token_hex(8) + Path(f).suffix.lower()) for f in files]
     urls = [f"https://vicereplay.com/r/{d.name}" for d in dests]
-    for _ in range(60):
-        try:
-            if all(urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=15).status == 200
-                   for u in urls):
-                return urls, dests
-        except urllib.error.URLError:
-            pass
-        time.sleep(5)
-    sys.exit("The temporary files never went live on vicereplay.com.")
+    try:
+        _site_commit("Temporary Instagram upload", add={f"r/{d.name}": f for d, f in zip(dests, files)})
+        for _ in range(60):
+            try:
+                if all(urllib.request.urlopen(urllib.request.Request(u, method="HEAD"), timeout=15).status == 200
+                       for u in urls):
+                    return urls, dests
+            except OSError:
+                pass
+            time.sleep(5)
+        sys.exit("The temporary files never went live on vicereplay.com.")
+    except BaseException as e:  # as in host_publicly
+        if getattr(e, "pushed", True):
+            unhost_many(dests)
+        raise
+
+
+def _take_down(dests, msg):
+    """Never raises: it runs in a finally, and an error here would lose the link of a post that did go up."""
+    names = [f"r/{d.name}" for d in dests]
+    try:
+        _site_commit(msg, remove=names, tries=6)
+    except Exception as e:  # noqa: BLE001
+        STILL_PUBLIC.extend(names)
+        print(f"WARNING: {', '.join(names)} may STILL BE PUBLIC on vicereplay.com: the removal failed ({e}). "
+              "Delete it from the site repo's main branch by hand.", flush=True)
+
+
+def _left_note():
+    """Added to the "Posted" line, the one studio.wakeup reports."""
+    return f" | WARNING: STILL PUBLIC on vicereplay.com, remove by hand: {', '.join(STILL_PUBLIC)}" if STILL_PUBLIC else ""
 
 
 def unhost_many(dests):
-    git = ["git", "-C", str(SITE), "-c", "user.name=Vice Replay", "-c", "user.email=noreply@anthropic.com"]
-    subprocess.run(git + ["rm", "-q"] + [str(d) for d in dests])
-    subprocess.run(git + ["commit", "-qm", "Remove temporary Instagram upload"])
-    subprocess.run(["git", "-C", str(SITE), "push", "-q", "origin", "HEAD"])
+    _take_down(dests, "Remove temporary Instagram upload")
 
 
-def post_carousel(uid, images, caption, first_comment=""):
+class NotNow(SystemExit):
+    """The last look right before publishing said no. Uncaught it ends the run like sys.exit(message)."""
+    def __init__(self, status, msg, link=None, wait=0):
+        super().__init__(msg)
+        self.status, self.link, self.wait = status, link, wait
+
+
+def _publish(uid, creation_id, last_look=None):
+    """The one call that makes a post public. Dec 27 (security review F2, F7): hosting and processing take up to 15
+    minutes, so the account (last_look) and the emergency stop are asked again right here, the stop last."""
+    if last_look:
+        last_look()
+    try:
+        safety.check("Instagram post")
+    except safety.Stopped as e:
+        raise NotNow("stopped", str(e)) from None
+    return call("POST", f"{uid}/media_publish", {"creation_id": creation_id})
+
+
+def post_carousel(uid, images, caption, first_comment="", last_look=None):
     """Post 2-10 JPEG cards as one carousel post; returns the permalink."""
     urls, dests = host_many(images)
     try:
@@ -116,7 +201,7 @@ def post_carousel(uid, images, caption, first_comment=""):
             if call("GET", c["id"], {"fields": "status_code"}).get("status_code") == "FINISHED":
                 break
             time.sleep(5)
-        pub = call("POST", f"{uid}/media_publish", {"creation_id": c["id"]})
+        pub = _publish(uid, c["id"], last_look)
         info = call("GET", pub["id"], {"fields": "permalink"})
         if first_comment:
             try:
@@ -128,7 +213,7 @@ def post_carousel(uid, images, caption, first_comment=""):
         unhost_many(dests)
 
 
-def post_image(uid, image, caption, first_comment=""):
+def post_image(uid, image, caption, first_comment="", last_look=None):
     """Post one JPEG as a single-image post; returns the permalink."""
     urls, dests = host_many([image])
     try:
@@ -137,7 +222,7 @@ def post_image(uid, image, caption, first_comment=""):
             if call("GET", c["id"], {"fields": "status_code"}).get("status_code") == "FINISHED":
                 break
             time.sleep(5)
-        pub = call("POST", f"{uid}/media_publish", {"creation_id": c["id"]})
+        pub = _publish(uid, c["id"], last_look)
         info = call("GET", pub["id"], {"fields": "permalink"})
         if first_comment:
             try:
@@ -150,15 +235,45 @@ def post_image(uid, image, caption, first_comment=""):
 
 
 def unhost(dest):
-    git = ["git", "-C", str(SITE), "-c", "user.name=Vice Replay", "-c", "user.email=noreply@anthropic.com"]
-    subprocess.run(git + ["rm", "-q", str(dest)])
-    subprocess.run(git + ["commit", "-qm", "Remove temporary Reel upload"])
-    subprocess.run(["git", "-C", str(SITE), "push", "-q", "origin", "HEAD"])
+    _take_down([dest], "Remove temporary Reel upload")
 
 
-def _save_queue(q):
-    from .safety import write_json  # Dec 1: atomic
-    write_json(QUEUE, q, trailing_newline=False)
+def _load_queue():
+    return json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+
+
+def _save_item(it):
+    """Write one item's result into the queue file as it is NOW. Dec 27 (security review F7): the list read at the start
+    was written back whole after minutes of posting, so a Reel queued meanwhile vanished."""
+    q = _load_queue()
+    same = [i for i in q if all(i.get(k) == it.get(k) for k in ("episode", "item", "carousel", "image", "video"))]
+    at = [i for i in same if i.get("at") == it.get("at")]
+    hit = next((i for i in at if not i.get("posted")), None) or (at[0] if at else None) \
+        or next((i for i in same if not i.get("posted")), None)  # its time was changed meanwhile
+    if hit is None:
+        if not str(it.get("posted", "")).startswith("http"):
+            return  # taken out of the queue meanwhile: stays out
+        q.append(it)  # but a post that went up is always on record
+    else:
+        hit.update({k: it[k] for k in ("posted", "posted_at", "found_on_instagram", "waiting") if k in it})
+    safety.write_json(QUEUE, q, trailing_newline=False)  # Dec 1: atomic
+
+
+@contextlib.contextmanager
+def _one_run():
+    """True when this is the only run posting from this checkout, False when another one is (as quota._one_writer: the
+    lock file lives in the temp folder and is released when the process ends, also after a crash)."""
+    name = hashlib.sha256(str(QUEUE.resolve()).encode()).hexdigest()[:12]
+    with open(Path(tempfile.gettempdir()) / f"vice-replay-instagram-{name}.lock", "a") as f:
+        try:
+            fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            yield False
+            return
+        try:
+            yield True
+        finally:
+            fcntl.flock(f, fcntl.LOCK_UN)
 
 
 def main():
@@ -172,9 +287,12 @@ def main():
     ap.add_argument("--drain", type=int, default=0, metavar="N",
                     help="with --queue: post up to N due items, IG_MIN_GAP_MIN apart (waits between posts)")
     ap.add_argument("--carousel", help="post content/carousels/<slug>.json as a carousel (cards built by studio.ig_cards)")
+    ap.add_argument("--force", action="store_true",
+                    help="posting by hand: skip the cap, spacing, duplicate and public-on-YouTube checks (owner request only)")
     a = ap.parse_args()
-    if not a.check:
-        from . import safety  # Dec 1: the emergency stop covers Instagram too
+    if a.force and a.queue:
+        ap.error("--force is for posting by hand, the queue always keeps its checks")
+    if not a.check:  # Dec 1: the emergency stop covers Instagram too
         try:
             safety.check("Instagram post")
         except safety.Stopped as e:
@@ -200,18 +318,53 @@ def main():
         else:
             run_queue(uid)
         return
-    if a.carousel:
-        from .ig_cards import build
-        spec = json.loads(Path(a.carousel).read_text())
-        cards = [str(f) for f in build(a.carousel)]
-        print(f"Posted carousel: {post_carousel(uid, cards, spec['caption'], spec.get('first_comment', ''))}")
-        return
-    if a.episode:
+    with _one_run() as mine:
+        if not mine:
+            sys.exit("Another Instagram run is posting right now: nothing posted. Try again when it has finished.")
+        post_by_hand(uid, a)
+
+
+def post_by_hand(uid, a):
+    """Dec 27 (security review): a file, --episode or --carousel posted straight away, without the queue's checks."""
+    spec = json.loads(Path(a.carousel).read_text()) if a.carousel else None
+    if a.episode and not spec:
         a.video, a.caption = episode_reel(a.episode, a.item)
-    if not a.video:
+    if not a.video and not spec:
         sys.exit("Give the video file.")
+    caption = spec["caption"] if spec else a.caption
+    if not a.force:
+        why = _by_hand_problem(uid, caption, None if spec else a.video, a.episode, a.item)
+        if why:
+            sys.exit(f"Not posted: {why} (--force posts it anyway: only when the owner asked for exactly this post)")
+    look = None if a.force else lambda: _last_look(uid, caption)
+    if spec:
+        from .ig_cards import build
+        cards = [str(f) for f in build(a.carousel)]
+        print(f"Posted carousel: {post_carousel(uid, cards, caption, spec.get('first_comment', ''), look)}{_left_note()}")
+        return
     comment = episode_comment(a.episode, a.item) if a.episode else ""
-    print(f"Posted Reel: {post_reel(uid, a.video, a.caption, comment)}")
+    print(f"Posted Reel: {post_reel(uid, a.video, caption, comment, look)}{_left_note()}")
+
+
+def _by_hand_problem(uid, caption, video=None, episode=None, item=None):
+    """Why this post may not go up now (the same four questions run_queue asks), or None."""
+    import datetime as dt
+    from . import postguard
+    if video and not episode:  # output/<slug>/<slug>-short[-item].mp4 is that episode's Short, also when given as a file
+        slug, stem = Path(video).resolve().parent.name, Path(video).stem
+        if stem.startswith(f"{slug}-short") and (ROOT / "episodes" / f"{slug}.json").exists():
+            episode, item = ROOT / "episodes" / f"{slug}.json", stem[len(f"{slug}-short"):].lstrip("-")
+    if episode:
+        ok, why = youtube_public(str(Path(episode).resolve()), item)
+        if not ok:
+            return why
+    try:
+        recent = _last_look(uid, caption)
+    except NotNow as e:
+        return str(e)
+    lasts = [t for t in (postguard.instagram_last_post(recent), _queue_last(_load_queue())) if t]
+    wait = spacing_wait(max(lasts) if lasts else None, dt.datetime.now(dt.timezone.utc))
+    return f"our last post was under {MIN_GAP_MIN} min ago; the next may go up in {wait // 60 + 1} min" if wait else None
 
 
 def ig_user_id():
@@ -224,7 +377,7 @@ def ig_user_id():
     return uid
 
 
-def post_reel(uid, video, caption, first_comment=""):
+def post_reel(uid, video, caption, first_comment="", last_look=None):
     url, dest = host_publicly(video)
     try:
         c = call("POST", f"{uid}/media", {"media_type": "REELS", "video_url": url, "caption": caption[:2200],
@@ -237,7 +390,7 @@ def post_reel(uid, video, caption, first_comment=""):
             if st.get("status_code") == "ERROR":
                 sys.exit(f"Instagram couldn't process the video: {st.get('status')}")
             time.sleep(10)
-        pub = call("POST", f"{uid}/media_publish", {"creation_id": cid})
+        pub = _publish(uid, cid, last_look)
         info = call("GET", pub["id"], {"fields": "permalink"})
         if first_comment:  # same question we pin on YouTube, to start the comments
             try:
@@ -342,6 +495,38 @@ def spacing_wait(last, now, gap_min=None):
     return max(0, int((last - now).total_seconds() + gap_min * 60))
 
 
+def _posted_today(q, recent):
+    """Today's posts (ET): the queue's record or the real account's count, whichever is higher (another chat may have
+    posted from its own copy of the queue)."""
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    from . import postguard
+    today = dt.datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d")
+    mine = sum(1 for i in q if str(i.get("posted_at", "")).startswith(today) and str(i.get("posted", "")).startswith("http"))
+    return max(mine, postguard.instagram_posted_today(recent))
+
+
+def _last_look(uid, caption, own=()):
+    """Read the account again; NotNow when this caption is already there or the daily cap is reached. Asked right before
+    publishing: the lock covers this checkout, this covers other machines. own: links this run posted itself (two campaign
+    clips going out together may open with the same words). Returns the account's recent posts."""
+    import datetime as dt
+    from . import postguard
+    try:
+        recent = postguard.instagram_recent(call, uid)
+    except (OSError, ValueError, SystemExit):  # one failed read must not end an afternoon's drain (as youtube_public)
+        time.sleep(ASK_AGAIN_S)
+        recent = postguard.instagram_recent(call, uid)
+    dup = postguard.instagram_duplicate(caption, [r for r in recent if r[1] not in own])
+    if dup:
+        raise NotNow("duplicate", f"Already on Instagram (same caption, posted by another chat or run): {dup}. Not re-posted.",
+                     dup, spacing_wait(postguard.instagram_last_post(recent), dt.datetime.now(dt.timezone.utc)))
+    n = _posted_today(_load_queue(), recent)
+    if n >= MAX_PER_DAY:
+        raise NotNow("cap", f"Daily limit reached ({n}/{MAX_PER_DAY} posts today).")
+    return recent
+
+
 def _queue_last(q):
     """Latest posted_at in the queue (ET wall time) as an aware datetime, or None."""
     import datetime as dt
@@ -376,9 +561,9 @@ def drain(uid, max_posts, sleep=time.sleep):
             posted += 1
             if posted >= max_posts:
                 break
-        elif st == "gap":
+        elif st in ("gap", "busy"):  # busy (Dec 27): another run is posting, ask again in a few minutes
             pass
-        else:  # nothing due, cap reached, or a skip that posted nothing
+        else:  # nothing due, cap reached, emergency stop, or a skip that posted nothing
             break
         q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
         now = dt.datetime.now(ZoneInfo("America/New_York"))
@@ -389,7 +574,7 @@ def drain(uid, max_posts, sleep=time.sleep):
         # when 3 minutes were left (the 2nd Reel then fell past the run's timeout).
         gap = LAST_GAP_WAIT[0] if st == "gap" else 0
         LAST_GAP_WAIT[0] = 0
-        wait = max(gap, spacing_wait(_queue_last(q), now)) or (5 * 60 if st == "gap" else MIN_GAP_MIN * 60)
+        wait = max(gap, spacing_wait(_queue_last(q), now)) or (5 * 60 if st in ("gap", "busy") else MIN_GAP_MIN * 60)
         print(f"waiting {wait // 60} min for the spacing rule before the next post ({posted} posted so far)", flush=True)
         sleep(wait + 30)
     print(f"drain finished: {posted} posted")
@@ -399,16 +584,29 @@ def drain(uid, max_posts, sleep=time.sleep):
 def run_queue(uid):
     """Post the first due, unposted item of content/learn/reels_queue.json (one per run keeps Reels spaced out).
     Items: {"at": "2026-11-19 11:30" (ET), "video": path | "episode": path + "item", "caption": ..., "campaign": ...},
-    {"at", "carousel": spec path} or {"at", "image": jpg path, "caption", "comment"}."""
+    {"at", "carousel": spec path} or {"at", "image": jpg path, "caption", "comment"}.
+    Returns posted, gap, cap, none, stopped or busy. Dec 27 (security review F2): a drain runs for hours, so the
+    emergency stop is asked at every run, not only when the program starts."""
+    try:
+        safety.check("Instagram post")
+    except safety.Stopped as e:
+        print(e)
+        return "stopped"
+    with _one_run() as mine:
+        if not mine:
+            print("Another Instagram run is posting right now: nothing posted by this one.")
+            return "busy"
+        return _run_queue(uid)
+
+
+def _run_queue(uid):
     import datetime as dt
     from zoneinfo import ZoneInfo
     from . import postguard
-    q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+    q = _load_queue()
     now = dt.datetime.now(ZoneInfo("America/New_York")).strftime("%Y-%m-%d %H:%M")
-    posted_today = sum(1 for i in q if str(i.get("posted_at", "")).startswith(now[:10]) and str(i.get("posted", "")).startswith("http"))
-    # another chat may have posted from its own copy of the queue: count and compare against the real account
     recent = postguard.instagram_recent(call, uid)
-    posted_today = max(posted_today, postguard.instagram_posted_today(recent))
+    posted_today = _posted_today(q, recent)
     if posted_today >= MAX_PER_DAY:  # Nov 19: Meta restricted ads after 11 API posts on day one; new accounts go slow
         print(f"Daily limit reached ({posted_today}/{MAX_PER_DAY} posts today): due items wait for the next run tomorrow.")
         return "cap"
@@ -419,6 +617,7 @@ def run_queue(uid):
         print(f"Spacing: our last post was under {MIN_GAP_MIN} min ago; the next may go up in {wait // 60 + 1} min.")
         LAST_GAP_WAIT[0] = wait
         return "gap"
+    late = None  # the last look before publishing said no
     done_at = None  # campaign clips sharing one time slot go out together (owner: "two at the time")
     for it in q:
         if it.get("posted") or it["at"] > now:
@@ -435,7 +634,7 @@ def run_queue(uid):
                 (x.get("segments") for x in ep.get("shorts", []) if x.get("id") == item), [])
             if viewcheck.footage_segments(ep, segs) or ep.get("paused"):
                 it["posted"] = "skipped: the Short shows trailer images (owner Nov 23: lettering/modern cards only)"
-                _save_queue(q)
+                _save_item(it)
                 print(f"skip {it['episode']}: trailer images (owner Nov 23 rule)")
                 continue
             cap = episode_reel(it["episode"], it.get("item"))[1]
@@ -445,29 +644,39 @@ def run_queue(uid):
             ok, why = youtube_public(it["episode"], it.get("item"))
             if not ok:  # keep it queued (not "posted"): it goes out once YouTube shows the Short public
                 it["waiting"] = f"{now}: {why}"
-                _save_queue(q)
+                _save_item(it)
                 print(f"wait {it['episode']}: {why} (never cross-posted before YouTube shows it public)")
                 continue
         dup = postguard.instagram_duplicate(cap, recent)
         if dup:  # the same caption is already on the account: another chat/run posted it from its own queue copy
             it["posted"], it["found_on_instagram"] = dup, now
-            _save_queue(q)
+            _save_item(it)
             print(f"Already on Instagram (same caption, posted by another chat or run): {dup}. Not re-posted.")
             continue  # nothing was posted by this run, so the next due item may still go
+        own = [i["posted"] for i in q if i.get("posted_at") == now]
+        look = lambda cap=cap, own=own: _last_look(uid, cap, own)  # noqa: E731
         if it.get("carousel"):
             from .ig_cards import build
             spec = json.loads((ROOT / it["carousel"]).read_text())
             cards = [str(f) for f in build(ROOT / it["carousel"])]
-            it["posted"] = post_carousel(uid, cards, spec["caption"], spec.get("first_comment", ""))
+            try:
+                it["posted"] = post_carousel(uid, cards, spec["caption"], spec.get("first_comment", ""), look)
+            except NotNow as e:
+                late = e
+                break
             it["posted_at"] = now
-            _save_queue(q)
-            print(f"Posted carousel: {it['posted']}")
+            _save_item(it)
+            print(f"Posted carousel: {it['posted']}{_left_note()}")
             break
         if it.get("image"):  # single-image post: {"image": path, "caption": ..., "comment": ...}
-            it["posted"] = post_image(uid, str(ROOT / it["image"]), it["caption"], it.get("comment", ""))
+            try:
+                it["posted"] = post_image(uid, str(ROOT / it["image"]), it["caption"], it.get("comment", ""), look)
+            except NotNow as e:
+                late = e
+                break
             it["posted_at"] = now
-            _save_queue(q)
-            print(f"Posted image: {it['posted']}")
+            _save_item(it)
+            print(f"Posted image: {it['posted']}{_left_note()}")
             break
         video, caption = (episode_reel(it["episode"], it.get("item")) if it.get("episode")
                           else (str(ROOT / it["video"]), it["caption"]))
@@ -479,23 +688,37 @@ def run_queue(uid):
                            cwd=ROOT, timeout=2400)
         if not Path(video).exists():
             it["posted"] = "skipped: file missing"
+            _save_item(it)
             continue
         comment = episode_comment(it["episode"], it.get("item")) if it.get("episode") else it.get("comment", "")
-        it["posted"] = post_reel(uid, video, caption, comment)
+        try:
+            it["posted"] = post_reel(uid, video, caption, comment, look)
+        except NotNow as e:
+            late = e
+            break
         it["posted_at"] = now
-        _save_queue(q)
-        print(f"Posted Reel ({it.get('campaign') or 'Vice Replay'}): {it['posted']}")
+        _save_item(it)
+        print(f"Posted Reel ({it.get('campaign') or 'Vice Replay'}): {it['posted']}{_left_note()}")
         if it.get("campaign"):
             print(f"CAMPAIGN: submit this Reel on the {it['campaign']} page within 30 minutes.")
             done_at = done_at or it["at"]
             continue
         break
     did = any(i.get("posted_at") == now and str(i.get("posted", "")).startswith("http") for i in q)
-    if not did:
+    if late:
+        if late.link:  # another machine posted it while this run was preparing it
+            it["posted"], it["found_on_instagram"] = late.link, now
+            _save_item(it)
+        print(f"{late}{_left_note()}")
+    elif not did:
         print("No Reel due right now.")
-    left = [i for i in q if not i.get("posted")]
+    left = [i for i in _load_queue() if not i.get("posted")]
     print(f"{len(left)} Reel(s) still queued" + (f"; next at {min(i['at'] for i in left)} ET" if left else ""))
-    _save_queue(q)
+    if late and not did:
+        if late.link:  # that post counts for the spacing too: a drain waits for it, then takes the next item
+            LAST_GAP_WAIT[0] = late.wait
+            return "gap"
+        return late.status
     return "posted" if did else "none"
 
 
