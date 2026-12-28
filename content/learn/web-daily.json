@@ -12356,47 +12356,143 @@
   "2026-12-28": {
    "window_et": [
     "2026-12-28T00:00-05:00",
-    "2026-12-28T13:07-05:00"
+    "2026-12-28T14:37-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-28T13:07-05:00",
+   "read_at_et": "2026-12-28T14:37-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 46,
-   "visits": 39,
+   "page_views": 49,
+   "visits": 42,
    "bot_page_views": 4,
    "pages": {
-    "/links/": [
-     20,
-     10
+    "/guides/gta-6-map-leonida-places/": [
+     7,
+     4
     ],
     "/guides/gta-6-deals/": [
-     10,
-     10
+     4,
+     4
     ],
-    "/v/gta6-app-how-it-works/": [
-     10,
-     10
+    "/guides/gta-6-easter-eggs/": [
+     3,
+     1
     ],
     "/night/": [
-     10,
-     10
-    ],
-    "/contact/": [
-     10,
-     10
+     3,
+     2
     ],
     "/es/guias/regalos-gta-6/": [
-     10,
-     10
+     2,
+     2
+    ],
+    "/links/": [
+     2,
+     1
+    ],
+    "/guides/gta-6-controls-moves/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-character-customization/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-best-ssd/": [
+     1,
+     1
+    ],
+    "/v/gta6-tree-effigies-where/": [
+     1,
+     1
+    ],
+    "/contact/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-cheats/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-black-friday/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-clothing-stores/": [
+     1,
+     1
+    ],
+    "/v/gta6-app-how-it-works/": [
+     1,
+     1
+    ],
+    "/es/ayuda/": [
+     1,
+     1
+    ],
+    "/help/ps5-settings/": [
+     1,
+     1
+    ],
+    "/progress/": [
+     1,
+     1
+    ],
+    "/help/pc-gaming/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-hidden-cars/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-patch-notes/": [
+     1,
+     1
     ],
     "/help/": [
-     10,
-     10
+     1,
+     1
+    ],
+    "/es/guias/ofertas-gta-6/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-how-long-to-beat/": [
+     1,
+     1
+    ],
+    "/help/ps5-fixes/": [
+     1,
+     1
+    ],
+    "/help/ps5-controller/": [
+     1,
+     1
+    ],
+    "/": [
+     1,
+     1
+    ],
+    "/es/guias/mapa-gta-6/": [
+     1,
+     1
+    ],
+    "/help/pc-games/": [
+     1,
+     1
+    ],
+    "/es/guias/tienda-de-zapatos-gta-6/": [
+     1,
+     1
+    ],
+    "/help/mods-safety/": [
+     1,
+     1
     ],
     "/guides/gta-6-garage-codes/": [
-     10,
-     10
+     1,
+     1
     ]
    },
    "pages_truncated": false,
@@ -12422,8 +12518,8 @@
    ],
    "refs": {
     "": [
-     37,
-     37
+     40,
+     40
     ],
     "vicereplay.com": [
      7,
@@ -12440,7 +12536,7 @@
    },
    "devices": {
     "desktop": 36,
-    "mobile": 10
+    "mobile": 13
    },
    "countries": {
     "CN": [
@@ -12463,11 +12559,11 @@
      3,
      3
     ],
-    "GB": [
+    "FR": [
      1,
      1
     ],
-    "PL": [
+    "AE": [
      1,
      1
     ],
@@ -12475,17 +12571,27 @@
      1,
      1
     ],
-    "FR": [
+    "CZ": [
+     1,
+     1
+    ],
+    "GR": [
      1,
      1
     ]
    },
    "clicks": [
     [
+     "2026-12-28T13:00:00Z",
+     "/v/gta6-tree-effigies-where/",
+     "",
+     1
+    ],
+    [
      "2026-12-28T15:00:00Z",
      "/v/gta6-app-how-it-works/",
      "",
-     10
+     1
     ]
    ],
    "funnel": [
@@ -12576,6 +12682,14 @@
      "",
      1,
      1
+    ],
+    [
+     "2026-12-28T18:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     2,
+     2
     ]
    ],
    "minutes": [

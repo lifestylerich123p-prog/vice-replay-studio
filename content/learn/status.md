@@ -1,4 +1,4 @@
-# Vice Replay status (Mon Dec 28, 1:07 PM ET, `python -m studio.status`)
+# Vice Replay status (Mon Dec 28, 2:37 PM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
@@ -7,8 +7,6 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - 🟡 Website: deal prices last checked Dec 20 (8 days ago): re-check DEALS in tools/site_guides.py
 
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
-- Sun 11:30 AM es-director [worker]: ES calendar OK and booked ahead; ES reserves 8 eligible (above the minimum of 7, under the stretch aim of 10), ES How-To reserves 7 (at minimum); no unreplied E
-- Sun 12:12 PM wakeup 0ZY26nA439I gta6-ps5-transfer-new-ps5 [worker]: 12:00 PM EN How-To Short (Dec 27) verified public on YouTube; first comment posted; snapshot 204 videos; no --ig
 - Sun 12:43 PM wakeup -R2NAebuYKw gta6-early-helicopter es [worker]: 12:30 PM ES Short (Dec 27) verified public; snapshot 205; no --ig. Comment step failed inside studio.wakeup (video id starting with a dash is read as an option,
 - Sun 1:15 PM instagram-queue [main]: 1 Reel posted (https://www.instagram.com/reel/DhdiPGaKIEF/, PS5 transfer EN); 4 queued, next after the 6 PM Short
 - Sun 1:15 PM daily-report [main]: 1:05 PM report: all published videos public on YouTube (only the ES tattoo Short held on purpose), site live 14/14 OK, affiliate scan 0/0, Search Console pull O
@@ -25,6 +23,8 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - Mon 11:26 AM es-director [worker]: ES calendar OK and booked ahead; ES reserves 8 eligible (minimum 7), ES How-To reserves 7 (minimum 7); no unreplied ES comments. Nothing produced (no filler).
 - Mon 12:12 PM wakeup OLq1jiuI8Ss gta6-whistle-how [worker]: 12:00 PM EN How-To Short (Dec 28) verified public on YouTube; first comment posted; snapshot 213 videos; no --ig
 - Mon 12:42 PM wakeup BPbcgptYLNQ gta6-black-bear-where es [worker]: 12:30 PM ES Short (Dec 28) verified public on YouTube; first comment posted; snapshot 214 videos; no --ig
+- Mon 1:14 PM instagram-queue [main]: nothing due at 1:05 PM (3 posted earlier today: tree effigies, app how-to, whistle); 4 queued, next 6:05 PM after the 6 PM Short (the 4th and last allowed today
+- Mon 1:14 PM daily-report [main]: 1:05 PM report: all published videos public on YouTube (only the ES tattoo Short held on purpose), 0 open GitHub alerts, site live 0 problems, affiliate scan 0/
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
 - Map v2: live since 2026-12-07T07:38-05:00
 
@@ -37,17 +37,18 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - ⏰ Tue 6:00 PM: How to back up your PS5 to USB for GTA 6 💾
 - ⏰ Tue 9:00 PM: How to connect a PS5 controller to your PC 🎮
 - 964 views: How to set your monitor to 144Hz in Windows 🖥️
-- 872 views: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #Shorts
-- 860 views: How to redeem your GTA 6 code on PS5 🎁
-- 363 views: GTA 6 interactive map: how our free app works
-- 9 views: GTA 6 how to whistle at guards 😗 #GTA6 #Shorts
-- 🔥 TAKING OFF: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #S (872 views, 170/h vs 8/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to set your monitor to 144Hz in Windows 🖥️ (964 views, 60/h vs 8/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to redeem your GTA 6 code on PS5 🎁 (860 views, 45/h vs 8/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: GTA 6 Christmas house location 🎄 (3 finds) (1,115 views, 38/h vs 8/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to transfer GTA 6 to a new PS5 (save included) 🎮 (692 views, 28/h vs 8/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: What is the tiny hole on your PS5 controller? 🎮 (970 views, 24/h vs 8/h median): make a follow-up (.claude/commands/momentum.md)
-- Quota: ~7,611 units usable today (~50 uploads), resets 3 AM ET
+- 861 views: How to redeem your GTA 6 code on PS5 🎁
+- 760 views: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #Shorts
+- 464 views: GTA 6 interactive map: how our free app works
+- 7 views: GTA 6 how to whistle at guards 😗 #GTA6 #Shorts
+- 🔥 TAKING OFF: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #S (760 views, 115/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to set your monitor to 144Hz in Windows 🖥️ (964 views, 55/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to redeem your GTA 6 code on PS5 🎁 (861 views, 42/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: GTA 6 Christmas house location 🎄 (3 finds) (1,115 views, 36/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to transfer GTA 6 to a new PS5 (save included) 🎮 (677 views, 25/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: What is the tiny hole on your PS5 controller? 🎮 (968 views, 23/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
+- 🧊 NOT TAKING OFF: GTA 6 how to whistle at guards 😗 #GTA6 #Shorts (7 views after 3 h): swiped past; check its first 2 seconds
+- Quota: ~7,585 units usable today (~50 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
 - 3 subscribers, 3489 views, 81 videos
@@ -96,8 +97,8 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - Website, last 7 complete days ET (Dec 21-Dec 27): 362 page views, 272 visits (arrivals from outside, not people)
 - Previous 7 days (Dec 14-Dec 20): 324 page views, 249 visits; change +12% page views, +9% visits
 - Without verified automated sweeps (Dec 19 21 (unidentified automated loader); Dec 20 95 (unidentified automated loader); Dec 21 73 (unidentified automated loader)): 289 vs 208 page views (+39%), 199 vs 133 visits (+50%); sweep sizes are estimates, small numbers
-- Counter health: OK, 579 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 1:07 PM ET): 46 page views, 39 visits
+- Counter health: OK, 581 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 2:37 PM ET): 49 page views, 42 visits
 - Visits by source: Direct / none 237, Other 17, Google 6, DuckDuckGo 4, Facebook 3, Bing 2, Instagram 2, YouTube 1 (sum 272)
 - Top landing pages (visits): /guides/gta-6-launch-live/ 32, /guides/ 20, /gear/ 20, /guides/gta-6-gift-guide/ 20, /guides/gta-6-map-leonida-places/ 20, / 16
 - Spanish pages: 46 page views; redirect clicks (/v/ + typed short paths): 6
