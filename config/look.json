@@ -1,0 +1,5 @@
+{
+ "enabled": true,
+ "page_fade": false,
+ "note": "Dec 28 (studio/look.py). enabled: the shared press and focus look; false + rebuild = one style block is gone from every page, nothing else changes. page_fade: a 0.2 s cross-fade between pages, built and checked but off: with it the next page starts to show 15-30 ms later and a tap in its first 0.2 s is lost (numbers in studio/look.py). The font stand-ins and the speed budget don't depend on this file."
+}

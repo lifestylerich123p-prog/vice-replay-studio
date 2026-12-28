@@ -60,7 +60,7 @@ def amz(q):
 # highlight is now a 1.21em band placed from Anton's own metrics (1.02em above the baseline, 0.19em below), which clears
 # the descenders (0.13em) of the line above at line-height 1.2. The homepage has its own CSS: refresh_home adds the same.
 CSS = """:root{--bg:#0d0717;--panel:#170d26;--panel-2:#21123a;--line:#3a2357;--fg:#f4eefc;--muted:#b7a9cf;--pink:#ff1f8e;--cyan:#00e5d2;
---display:"Anton","Impact","Arial Narrow",sans-serif;--body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+--display:"Anton","Anton Fallback","Impact","Arial Narrow",sans-serif;--body:"Montserrat","Montserrat Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.65}
 .wrap{max-width:720px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
 nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px;flex-wrap:wrap}
@@ -2720,6 +2720,12 @@ def self_host_fonts():
     os.makedirs(dst, exist_ok=True)
     for f in os.listdir(src):
         shutil.copy(os.path.join(src, f), os.path.join(dst, f))
+    # Dec 28: the app layer keeps /fonts/ files for good (they never change under one name), so pages load fonts.css under a
+    # name made from its content. Older names stay: saved pages still ask for them.
+    import hashlib
+    css = open(os.path.join(src, "fonts.css"), "rb").read()
+    now = f"/fonts/fonts-{hashlib.sha256(css).hexdigest()[:8]}.css"
+    open(SITE + now, "wb").write(css)
     n = 0
     for root, _dirs, files in os.walk(SITE):
         if ".git" in root:
@@ -2728,8 +2734,12 @@ def self_host_fonts():
             if f.endswith(".html"):
                 fp = os.path.join(root, f)
                 doc = open(fp, encoding="utf-8").read()
-                if GFONTS in doc:
-                    open(fp, "w", encoding="utf-8").write(doc.replace(GFONTS, SELF_FONTS))
+                new = _re.sub(r'(<link rel="stylesheet" href=")/fonts/fonts(?:-[0-9a-f]{8})?\.css"', lambda m: m.group(1) + now + '"',
+                              doc.replace(GFONTS, SELF_FONTS))
+                # Dec 28: the width-matched stand-ins come second, on the hand-made pages too
+                new = new.replace('"Anton","Impact"', '"Anton","Anton Fallback","Impact"').replace('"Montserrat",system-ui', '"Montserrat","Montserrat Fallback",system-ui')
+                if new != doc:
+                    open(fp, "w", encoding="utf-8").write(new)
                     n += 1
     return n
 
@@ -3352,6 +3362,8 @@ print("cheat finder on", _cheats.install(SITE), "pages")
 print("passport on", _passport.install(SITE, pin_meta), "pages")
 from studio import quickjump as _jump  # Dec 28: search from any page, in the shared menu; it runs the home search's own matcher
 print("quick jump on", _jump.install(SITE, VS_JS), "pages")
+from studio import look as _look  # Dec 28: press and focus look (and a cross-fade between pages, switched off)
+print("press and focus look on", _look.install(SITE), "pages")
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")
