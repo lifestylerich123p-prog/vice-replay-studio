@@ -7,6 +7,12 @@ Change a step here, never in the task; tests/test_daily_report_doc.py keeps the 
 It runs without the owner: no question at the end for routine work (decision full-autonomy-dec27).
 
 DAILY 1:05 PM VICE REPLAY REPORT, CONSERVATION MODE (owner Dec 2 directives; decision resource-conservation-dec2; owner Dec 6 decision ops-focus-dec6: operations only, no discretionary development or new research, escalate only genuine blockers, release failures, compliance risks or owner decisions; owner Dec 6 END-OF-DAY DIRECTIVE, decision eod-directive-dec6: growth, website traffic and monetization first; this is the ONE consolidated daily report and its message covers the 7 directive items below). Short run: deterministic tools first, no analytics deep-dives (the Saturday report covers them), no new research. cd /home/user/vice-replay-studio && git pull -q --rebase origin main. If the STATE BRIEF isn't in context (after a compaction), run python -m studio.decisions --brief && python -m studio.brief first (decision context-compaction-dec5): permissions, limits and gates come from files and code gates only.
+START HERE (Dec 28, owner: fewer credits, better work): `python -m studio.dailyrun` runs every read-only command named in steps 0-7
+   below (about 3 minutes, run it in the background) and prints only problems and key lines; `python -m studio.dailyrun --show <step>` opens one
+   full output. Don't run those commands again one by one. A step shown as FAILED is run once by hand, then "unavailable".
+   Then work through the steps: act on what the digest shows, and do the parts it can't (open alerts, the Monday
+   tools/affiliate_click_check.js, the Monday + Thursday studio.comment_insights, fixes, Instagram, mail,
+   TikTok files, website upkeep, records, release, owner message).
 0) Health first (Dec 27, decision full-autonomy-dec27: a scheduled job finds and fixes a red check, not the owner):
    python -m studio.learn --mine (fresh numbers for everything below; if it fails, say "unavailable" and go on), then
    python -m studio.doctor; python -m studio.openslots (use ";", doctor exits 1 on a red line; no --fix). Act on every red

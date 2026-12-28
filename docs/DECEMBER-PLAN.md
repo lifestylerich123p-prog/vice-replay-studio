@@ -334,17 +334,20 @@ official plan pages.
 
 **1. Claude usage** (`python -m studio.usage --days 30 --save`; content/learn/ai-usage.json; this container only, main chat
 plus its subagents; Monday weeks; tokens, never dollars)
+**Corrected Dec 28, evening: the first version of this table was too high.** The meter counted one answer several times (the
+log repeats it on every line). Days whose logs still exist were recounted: the real figures are 1.9 to 3.4 times lower. Older
+days can't be recounted, so they stand as "at most" and must not be compared with the recounted week.
 | Week | Days measured | Calls | Output tokens | Context read | Verified posts | Calls per post |
 |---|---|---|---|---|---|---|
-| Nov 30 - Dec 6 | 7 | 14,491 | 15.5M | 5,110M | 27 | 537 |
-| Dec 7 - 13 | 7 | 12,410 | 11.2M | 3,025M | 29 | 428 |
-| Dec 14 - 20 | 3 (Dec 15, 17, 18, 19 unavailable) | 3,587 | 2.8M | 874M | 25 | unavailable |
-| Dec 21 - 27 | 7 | 58,985 | 76.8M | 12,436M | 42 | 1,404 |
-- By model, Dec 1-28: Opus 85,989 calls, Sonnet 893, Haiku 48. Subagents made 52,061 of the 86,930 calls.
+| Nov 30 - Dec 6 | 7 (old count) | at most 14,491 | at most 15.5M | at most 5,110M | 27 | unavailable |
+| Dec 7 - 13 | 7 (old count) | at most 12,410 | at most 11.2M | at most 3,025M | 29 | unavailable |
+| Dec 14 - 20 | 3 (Dec 15, 17, 18, 19 unavailable) | unavailable as a week | unavailable | unavailable | 25 | unavailable |
+| Dec 21 - 27 | 7 (recounted) | 25,146 | 29.4M | 5,363M | 42 | 599 |
+- Dec 21-27: subagents made 19,596 of the 25,146 calls (78%). A day averaged 3,592 calls, 766M context, 4.2M output.
 - The posts are the ones YouTube reported public (publish-verify.jsonl). Calls per post is not a cost per post: the week of
   Dec 21 also made the videos now booked through late January and rebuilt much of the website.
-- Quiet days Dec 9-11 (daily report, Instagram, merges; no building): 155 calls, 37M context, 0.10M output a day in this
-  container, with 13 of 13 due videos public. The week of Dec 21 averaged 8,426 calls, 1,777M context, 10.97M output a day.
+- Quiet days Dec 9-11 (daily report, Instagram, merges; no building): at most 155 calls, 37M context, 0.10M output a day in
+  this container (old count), with 13 of 13 due videos public.
 - Ops worker (Sonnet) and 5:13 AM helper (Opus) run elsewhere. Their own session records show 779M and 344M context read,
   0.79M and 0.53M output; the period those records cover isn't stated. What If Arena and ClipCircuit: unavailable here.
 - Share of the account's weekly allowance: unavailable (last owner readings: 67% on Dec 1, 79% on Dec 2).
@@ -368,9 +371,8 @@ reviews, comment replies and fixing faults.
 **8. Expected on Pro**: unavailable as a measurement, and nothing here shows that Pro is enough.
 - The shared allowance ran out twice in December: Dec 12 about 8 AM ET (about 22 hours, right after the quiet days; no slot
   missed, the videos were already uploaded) and Dec 16 to 20 (4 slots missed).
-- Calls in this container don't predict it: Dec 6-12 had 14,312 calls and ran out on day 7; Dec 13-16 had 1,540 recorded
-  (Dec 15 missing) and ran out on day 4; Dec 20-26 had 54,766 and no outage is logged. All projects share one allowance and
-  only this container is measured.
+- Calls in this container don't predict it: Dec 13-16 had at most 1,540 recorded (Dec 15 missing) and ran out on day 4;
+  Dec 20-26 had 24,246 and no outage is logged. All projects share one allowance and only this container is measured.
 - The quiet days had 4 to 5 videos; today's schedule is 8 Shorts a day, and the worker and helper did most of that work.
 - Videos are booked to late January, but only the next 1 to 2 days are on YouTube at any time: if Claude stops, slots go
   empty after about 2 days.
@@ -383,6 +385,20 @@ used clearly less than Pro's share: 20% of Max, or 10% of Ultra; the five-hour l
 first, moving to Pro is a reversible test with a real chance of missed videos: check the usage page Tuesday and Thursday,
 and go back the same day if the limit is reached or a daily job didn't run. Paid usage credits stay off. The owner decides;
 nothing was changed.
+**Owner's answer (Dec 28, 5:52 PM ET):** "for now we continue to greate the system on pro until it can run on leess credits
+but but work even better than now". Reading: keep building, with lower Claude use as the goal; no plan or billing change by
+Claude (decision fewer-credits-dec28).
+
+### Fewer credits, better work (started Dec 28; measured, not promised)
+Where the use goes (Dec 21-28, corrected meter and the sessions' own records):
+| What | Measured before | Change |
+|---|---|---|
+| Subagents | about three quarters of all calls; a default agent starts with 86k tokens before its first word (tool, plugin and skill lists), Explore 65k, an agent limited to Read/Grep/Glob 20k | agents with a short tool list (`.claude/agents/vr-checker.md`, `vr-researcher.md`), fewer of them, a stated limit of calls |
+| Check after each slot | 8 one-shots a day, about 5 calls each, in a session holding about 451k tokens | `studio.slotcheck`: 6 fixed runs, one command each, in a small session |
+| 1:05 PM report | about 25 commands one by one in the main chat | `studio.dailyrun`: one command, about 9 KB of result; full outputs on disk |
+| The meter | counted answers several times | one answer = one call (tests/test_usage.py) |
+Same checks, same gates, same slots. Read the effect with `python -m studio.usage --days 7` each Sunday against Dec 21-27
+(recounted), next to posts confirmed public and faults; other work in the week changes the total too.
 
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger

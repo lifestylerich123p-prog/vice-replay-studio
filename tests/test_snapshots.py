@@ -54,3 +54,9 @@ def test_wakeup_command_takes_the_snapshot(monkeypatch):
     monkeypatch.setattr(wakeup, "run", lambda *a, **k: (seen.update(k), ("ok", False))[1])
     wakeup.main(["V1", "--slug", "s"])
     assert seen.get("snapshot") is True
+
+
+def test_a_video_made_public_by_the_fix_counts_as_public(tmp_path):
+    """Dec 28 (review of studio.slotcheck): approvals.verify(fix=True) logs 'PUBLIC after fix'; the first comment waited hours."""
+    (tmp_path / "publish-verify.jsonl").write_text('{"video": "V1", "result": "PUBLIC after fix"}\n{"video": "V2", "result": "NOT PUBLIC"}\n')
+    assert wakeup.verified_public("V1", tmp_path) and not wakeup.verified_public("V2", tmp_path)

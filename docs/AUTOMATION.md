@@ -31,7 +31,7 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | nightly-prep (docs/NIGHTLY-PREP.md; + PC status/leads via patchwatch since Dec 23) | daily 2:04 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_01GQ4pqMSkMCZcU4dYicyuF1 |
 | publish-run (docs/PUBLISH-RUN.md) | daily 3:45 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_019EgXm4Lqc6kaafDFWDdcax |
 | map-v2-activate | Mon Dec 7 7:37 AM | MAIN chat (pushes the site repo): trig_013c169M5tkQBbdK6HqpEx3y |
-| wake-ups Dec 2 (12:40, 7:10 PM; the 6:10 PM one has a Reel, so MAIN chat) | one-shots | trig_011nqowqUyGnxojd3Rqk5LsT, trig_012otqCXxYtqum9jCqgPQaSV; main trig_0164gvPpGtYfFWMo25Cj7LA1 |
+| slot-check (docs/OPS-JOBS.md; since Dec 28; replaces the one-shot wake-ups booked every night and the separate 12:41 PM footage intake) | daily 8:10 AM, 12:40 (+ footage), 4:10, 6:10, 7:10, 9:10 PM ET | on the small ops session |
 | tracker-promo checkpoints | exact 72 h / 7 d times (Dec 2, 3, 6, 7) | one-shots (fix for the 13.8 h-late 24 h checkpoint) |
 
 ## Recurring

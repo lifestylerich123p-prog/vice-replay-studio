@@ -1,5 +1,5 @@
 {
- "_note": "Built by python -m studio.usage from local transcripts (usage blocks only, no text). Vice Replay only; What If Arena is measured on its own machine.",
+ "_note": "Built by python -m studio.usage from local transcripts (usage blocks only, no text). Vice Replay only; What If Arena is measured on its own machine. Days without method 2 were counted per transcript line: too high (1.9 to 3.4 times on the days that could be recounted); never compare them with method 2 days.",
  "days": {
   "2026-11-16": {
    "total": {
@@ -757,270 +757,319 @@
   },
   "2026-12-16": {
    "total": {
-    "calls": 92,
-    "input_tokens": 184,
-    "cache_creation_input_tokens": 602258,
-    "cache_read_input_tokens": 19225728,
-    "output_tokens": 65664,
-    "context_per_call": 215524
+    "calls": 43,
+    "lines": 92,
+    "input_tokens": 86,
+    "cache_creation_input_tokens": 320225,
+    "cache_read_input_tokens": 8789708,
+    "output_tokens": 26498,
+    "context_per_call": 211861
    },
    "by": {
     "main:claude-opus-5-5": {
-     "calls": 92,
-     "input_tokens": 184,
-     "cache_creation_input_tokens": 602258,
-     "cache_read_input_tokens": 19225728,
-     "output_tokens": 65664
+     "calls": 43,
+     "lines": 92,
+     "input_tokens": 86,
+     "cache_creation_input_tokens": 320225,
+     "cache_read_input_tokens": 8789708,
+     "output_tokens": 26498
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-20": {
    "total": {
-    "calls": 2909,
-    "input_tokens": 5914,
-    "cache_creation_input_tokens": 11211497,
-    "cache_read_input_tokens": 707187662,
-    "output_tokens": 2396321,
-    "context_per_call": 246959
+    "calls": 1445,
+    "lines": 2909,
+    "input_tokens": 2934,
+    "cache_creation_input_tokens": 5311766,
+    "cache_read_input_tokens": 346364430,
+    "output_tokens": 1045819,
+    "context_per_call": 243377
    },
    "by": {
     "subagent:claude-opus-5-5": {
-     "calls": 650,
-     "input_tokens": 1326,
-     "cache_creation_input_tokens": 4870420,
-     "cache_read_input_tokens": 125229631,
-     "output_tokens": 745107
+     "calls": 350,
+     "lines": 650,
+     "input_tokens": 714,
+     "cache_creation_input_tokens": 2203809,
+     "cache_read_input_tokens": 68564098,
+     "output_tokens": 357660
     },
     "main:claude-opus-5-5": {
-     "calls": 2259,
-     "input_tokens": 4588,
-     "cache_creation_input_tokens": 6341077,
-     "cache_read_input_tokens": 581958031,
-     "output_tokens": 1651214
+     "calls": 1095,
+     "lines": 2259,
+     "input_tokens": 2220,
+     "cache_creation_input_tokens": 3107957,
+     "cache_read_input_tokens": 277800332,
+     "output_tokens": 688159
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-21": {
    "total": {
-    "calls": 5694,
-    "input_tokens": 11690,
-    "cache_creation_input_tokens": 24047639,
-    "cache_read_input_tokens": 1180972997,
-    "output_tokens": 4593863,
-    "context_per_call": 211632
+    "calls": 2944,
+    "lines": 5694,
+    "input_tokens": 6026,
+    "cache_creation_input_tokens": 11213192,
+    "cache_read_input_tokens": 606567945,
+    "output_tokens": 2157300,
+    "context_per_call": 209846
    },
    "by": {
     "subagent:claude-opus-5-5": {
-     "calls": 4356,
-     "input_tokens": 8942,
-     "cache_creation_input_tokens": 18835653,
-     "cache_read_input_tokens": 823678873,
-     "output_tokens": 3550134
+     "calls": 2296,
+     "lines": 4356,
+     "input_tokens": 4698,
+     "cache_creation_input_tokens": 8898104,
+     "cache_read_input_tokens": 433882644,
+     "output_tokens": 1728849
     },
     "main:claude-opus-5-5": {
-     "calls": 1338,
-     "input_tokens": 2748,
-     "cache_creation_input_tokens": 5211986,
-     "cache_read_input_tokens": 357294124,
-     "output_tokens": 1043729
+     "calls": 648,
+     "lines": 1338,
+     "input_tokens": 1328,
+     "cache_creation_input_tokens": 2315088,
+     "cache_read_input_tokens": 172685301,
+     "output_tokens": 428451
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-22": {
    "total": {
-    "calls": 7121,
-    "input_tokens": 14348,
-    "cache_creation_input_tokens": 27499928,
-    "cache_read_input_tokens": 1581346105,
-    "output_tokens": 7066352,
-    "context_per_call": 225932
+    "calls": 3713,
+    "lines": 7121,
+    "input_tokens": 7482,
+    "cache_creation_input_tokens": 13310009,
+    "cache_read_input_tokens": 816787846,
+    "output_tokens": 3371913,
+    "context_per_call": 223567
    },
    "by": {
     "subagent:claude-opus-5-5": {
-     "calls": 5297,
-     "input_tokens": 10638,
-     "cache_creation_input_tokens": 19479041,
-     "cache_read_input_tokens": 1085245488,
-     "output_tokens": 5366959
+     "calls": 2856,
+     "lines": 5297,
+     "input_tokens": 5736,
+     "cache_creation_input_tokens": 9710088,
+     "cache_read_input_tokens": 583800726,
+     "output_tokens": 2683717
     },
     "main:claude-opus-5-5": {
-     "calls": 1824,
-     "input_tokens": 3710,
-     "cache_creation_input_tokens": 8020887,
-     "cache_read_input_tokens": 496100617,
-     "output_tokens": 1699393
+     "calls": 857,
+     "lines": 1824,
+     "input_tokens": 1746,
+     "cache_creation_input_tokens": 3599921,
+     "cache_read_input_tokens": 232987120,
+     "output_tokens": 688196
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-23": {
    "total": {
-    "calls": 18267,
-    "input_tokens": 37068,
-    "cache_creation_input_tokens": 79376337,
-    "cache_read_input_tokens": 3751266245,
-    "output_tokens": 17763249,
-    "context_per_call": 209705
+    "calls": 9561,
+    "lines": 18267,
+    "input_tokens": 19380,
+    "cache_creation_input_tokens": 37539693,
+    "cache_read_input_tokens": 1956511507,
+    "output_tokens": 8433817,
+    "context_per_call": 208563
    },
    "by": {
     "subagent:claude-opus-5-5": {
-     "calls": 16014,
-     "input_tokens": 32412,
-     "cache_creation_input_tokens": 68173747,
-     "cache_read_input_tokens": 3144341459,
-     "output_tokens": 15687523
+     "calls": 8486,
+     "lines": 16014,
+     "input_tokens": 17162,
+     "cache_creation_input_tokens": 32899280,
+     "cache_read_input_tokens": 1668277073,
+     "output_tokens": 7589903
     },
     "main:claude-opus-5-5": {
-     "calls": 2238,
-     "input_tokens": 4626,
-     "cache_creation_input_tokens": 10389925,
-     "cache_read_input_tokens": 603929478,
-     "output_tokens": 2062207
+     "calls": 1069,
+     "lines": 2238,
+     "input_tokens": 2206,
+     "cache_creation_input_tokens": 4430537,
+     "cache_read_input_tokens": 286911694,
+     "output_tokens": 838930
     },
     "main:claude-opus-5-6": {
-     "calls": 15,
-     "input_tokens": 30,
-     "cache_creation_input_tokens": 812665,
-     "cache_read_input_tokens": 2995308,
-     "output_tokens": 13519
+     "calls": 6,
+     "lines": 15,
+     "input_tokens": 12,
+     "cache_creation_input_tokens": 209876,
+     "cache_read_input_tokens": 1322740,
+     "output_tokens": 4984
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-24": {
    "total": {
-    "calls": 15396,
-    "input_tokens": 31910,
-    "cache_creation_input_tokens": 214979438,
-    "cache_read_input_tokens": 3303217676,
-    "output_tokens": 24592640,
-    "context_per_call": 228516
+    "calls": 4832,
+    "lines": 15396,
+    "input_tokens": 9986,
+    "cache_creation_input_tokens": 60311576,
+    "cache_read_input_tokens": 1080591607,
+    "output_tokens": 7908397,
+    "context_per_call": 236116
    },
    "by": {
     "subagent:claude-opus-5-6": {
-     "calls": 10875,
-     "input_tokens": 22560,
-     "cache_creation_input_tokens": 168134295,
-     "cache_read_input_tokens": 2076651772,
-     "output_tokens": 18119511
+     "calls": 3200,
+     "lines": 10875,
+     "input_tokens": 6624,
+     "cache_creation_input_tokens": 45847724,
+     "cache_read_input_tokens": 633645965,
+     "output_tokens": 5728220
     },
     "subagent:claude-haiku-5-5": {
-     "calls": 8,
-     "input_tokens": 16,
-     "cache_creation_input_tokens": 46272,
-     "cache_read_input_tokens": 9624,
-     "output_tokens": 7622
+     "calls": 2,
+     "lines": 8,
+     "input_tokens": 4,
+     "cache_creation_input_tokens": 13512,
+     "cache_read_input_tokens": 4812,
+     "output_tokens": 1941
     },
     "main:claude-opus-5-6": {
-     "calls": 4513,
-     "input_tokens": 9334,
-     "cache_creation_input_tokens": 46798871,
-     "cache_read_input_tokens": 1226556280,
-     "output_tokens": 6465507
+     "calls": 1630,
+     "lines": 4513,
+     "input_tokens": 3358,
+     "cache_creation_input_tokens": 14450340,
+     "cache_read_input_tokens": 446940830,
+     "output_tokens": 2178236
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-25": {
    "total": {
-    "calls": 4330,
-    "input_tokens": 8898,
-    "cache_creation_input_tokens": 61796640,
-    "cache_read_input_tokens": 933296805,
-    "output_tokens": 7827843,
-    "context_per_call": 229816
+    "calls": 1395,
+    "lines": 4330,
+    "input_tokens": 2866,
+    "cache_creation_input_tokens": 18128079,
+    "cache_read_input_tokens": 311817556,
+    "output_tokens": 2563587,
+    "context_per_call": 236522
    },
    "by": {
     "subagent:claude-opus-5-6": {
-     "calls": 2606,
-     "input_tokens": 5288,
-     "cache_creation_input_tokens": 41438031,
-     "cache_read_input_tokens": 462696196,
-     "output_tokens": 5446744
+     "calls": 759,
+     "lines": 2606,
+     "input_tokens": 1540,
+     "cache_creation_input_tokens": 11720194,
+     "cache_read_input_tokens": 137004730,
+     "output_tokens": 1717617
     },
     "main:claude-opus-5-6": {
-     "calls": 1724,
-     "input_tokens": 3610,
-     "cache_creation_input_tokens": 20358609,
-     "cache_read_input_tokens": 470600609,
-     "output_tokens": 2381099
+     "calls": 636,
+     "lines": 1724,
+     "input_tokens": 1326,
+     "cache_creation_input_tokens": 6407885,
+     "cache_read_input_tokens": 174812826,
+     "output_tokens": 845970
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-26": {
    "total": {
-    "calls": 1049,
-    "input_tokens": 2176,
-    "cache_creation_input_tokens": 18238612,
-    "cache_read_input_tokens": 240729735,
-    "output_tokens": 1705127,
-    "context_per_call": 246874
+    "calls": 356,
+    "lines": 1049,
+    "input_tokens": 730,
+    "cache_creation_input_tokens": 5842457,
+    "cache_read_input_tokens": 85565800,
+    "output_tokens": 549981,
+    "context_per_call": 256767
    },
    "by": {
     "subagent:claude-opus-5-6": {
-     "calls": 518,
-     "input_tokens": 1088,
-     "cache_creation_input_tokens": 9553995,
-     "cache_read_input_tokens": 95737843,
-     "output_tokens": 1073326
+     "calls": 152,
+     "lines": 518,
+     "input_tokens": 314,
+     "cache_creation_input_tokens": 2531987,
+     "cache_read_input_tokens": 29364908,
+     "output_tokens": 324298
     },
     "main:claude-opus-5-6": {
-     "calls": 531,
-     "input_tokens": 1088,
-     "cache_creation_input_tokens": 8684617,
-     "cache_read_input_tokens": 144991892,
-     "output_tokens": 631801
+     "calls": 204,
+     "lines": 531,
+     "input_tokens": 416,
+     "cache_creation_input_tokens": 3310470,
+     "cache_read_input_tokens": 56200892,
+     "output_tokens": 225683
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-27": {
    "total": {
-    "calls": 7128,
-    "input_tokens": 14898,
-    "cache_creation_input_tokens": 115237272,
-    "cache_read_input_tokens": 1445542310,
-    "output_tokens": 13207702,
-    "context_per_call": 218967
+    "calls": 2345,
+    "lines": 7128,
+    "input_tokens": 4904,
+    "cache_creation_input_tokens": 32136231,
+    "cache_read_input_tokens": 504951806,
+    "output_tokens": 4457366,
+    "context_per_call": 229038
    },
    "by": {
     "subagent:claude-opus-5-6": {
-     "calls": 5776,
-     "input_tokens": 11922,
-     "cache_creation_input_tokens": 98903375,
-     "cache_read_input_tokens": 1076484473,
-     "output_tokens": 11698832
+     "calls": 1845,
+     "lines": 5776,
+     "input_tokens": 3806,
+     "cache_creation_input_tokens": 27286100,
+     "cache_read_input_tokens": 366528611,
+     "output_tokens": 3973649
     },
     "main:claude-opus-5-6": {
-     "calls": 1352,
-     "input_tokens": 2976,
-     "cache_creation_input_tokens": 16333897,
-     "cache_read_input_tokens": 369057837,
-     "output_tokens": 1508870
+     "calls": 500,
+     "lines": 1352,
+     "input_tokens": 1098,
+     "cache_creation_input_tokens": 4850131,
+     "cache_read_input_tokens": 138423195,
+     "output_tokens": 483717
     }
-   }
+   },
+   "method": 2
   },
   "2026-12-28": {
    "total": {
-    "calls": 2955,
-    "input_tokens": 6172,
-    "cache_creation_input_tokens": 42065876,
-    "cache_read_input_tokens": 598511926,
-    "output_tokens": 4275650,
-    "context_per_call": 216780
+    "calls": 1068,
+    "lines": 3084,
+    "input_tokens": 2234,
+    "cache_creation_input_tokens": 14034468,
+    "cache_read_input_tokens": 224392670,
+    "output_tokens": 1527697,
+    "context_per_call": 223248
    },
    "by": {
+    "subagent:claude-haiku-5-5": {
+     "calls": 3,
+     "lines": 11,
+     "input_tokens": 6,
+     "cache_creation_input_tokens": 69931,
+     "cache_read_input_tokens": 4782,
+     "output_tokens": 7065
+    },
     "subagent:claude-opus-5-6": {
-     "calls": 2014,
-     "input_tokens": 4160,
-     "cache_creation_input_tokens": 30171543,
-     "cache_read_input_tokens": 364528569,
-     "output_tokens": 3174749
+     "calls": 699,
+     "lines": 2062,
+     "input_tokens": 1436,
+     "cache_creation_input_tokens": 9997152,
+     "cache_read_input_tokens": 132429771,
+     "output_tokens": 1126667
     },
     "main:claude-opus-5-6": {
-     "calls": 941,
-     "input_tokens": 2012,
-     "cache_creation_input_tokens": 11894333,
-     "cache_read_input_tokens": 233983357,
-     "output_tokens": 1100901
+     "calls": 366,
+     "lines": 1011,
+     "input_tokens": 792,
+     "cache_creation_input_tokens": 3967385,
+     "cache_read_input_tokens": 91958117,
+     "output_tokens": 393965
     }
-   }
+   },
+   "method": 2
   }
  }
 }

@@ -36,7 +36,7 @@ def _jsonl(p):
 
 
 def verified_public(vid, learn=LEARN):
-    return any(r.get("video") == vid and str(r.get("result", "")).upper() in ("PUBLIC", "PUBLISHED")
+    return any(r.get("video") == vid and str(r.get("result", "")).upper() in ("PUBLIC", "PUBLISHED", "PUBLIC AFTER FIX")
                for r in _jsonl(learn / "publish-verify.jsonl"))
 
 

@@ -986,18 +986,18 @@
    },
    "result": {
     "yt_en_views": {
-     "value": 5799,
+     "value": 9036,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
      "target": 8553,
      "status": "PENDING"
     },
     "yt_en_search_views": {
-     "value": 1526,
+     "value": 2178,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
      "target": 1884,
      "status": "PENDING"
     },
@@ -1005,23 +1005,23 @@
      "value": 2,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
      "target": 3,
      "status": "PENDING"
     },
     "yt_es_views": {
-     "value": 690,
+     "value": 867,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
      "target": 935,
      "status": "PENDING"
     },
     "yt_es_search_views": {
-     "value": 567,
+     "value": 722,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
      "target": 772,
      "status": "PENDING"
     },
@@ -1029,7 +1029,7 @@
      "value": 0,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
      "target": 3,
      "status": "PENDING"
     },
@@ -1138,7 +1138,7 @@
      "status": "HIT"
     }
    },
-   "reviewed_at": "2026-12-28T18:08+00:00",
+   "reviewed_at": "2026-12-28T22:59+00:00",
    "by_area": {
     "acquisition": {
      "HIT": 0,
@@ -1174,7 +1174,7 @@
    "allocation_suggestion": "no change: no area clearly behind while another is fully on target"
   },
   "2026-12-28": {
-   "set_at": "2026-12-28T18:08+00:00",
+   "set_at": "2026-12-28T22:59+00:00",
    "week": "2026-12-28..2027-01-03",
    "targets": {
     "yt_en_views": {
@@ -1182,20 +1182,20 @@
      "kind": "flow",
      "label": "English YouTube views",
      "source": "YouTube Analytics",
-     "baseline": 7920,
-     "baseline_from": "2026-12-19..2026-12-25",
+     "baseline": 10832,
+     "baseline_from": "2026-12-20..2026-12-26",
      "rate": 0.05,
-     "target": 8316
+     "target": 11374
     },
     "yt_en_search_views": {
      "area": "acquisition",
      "kind": "flow",
      "label": "English views from YouTube search",
      "source": "YouTube Analytics (YT_SEARCH)",
-     "baseline": 2010,
-     "baseline_from": "2026-12-19..2026-12-25",
+     "baseline": 2447,
+     "baseline_from": "2026-12-20..2026-12-26",
      "rate": 0.1,
-     "target": 2211
+     "target": 2692
     },
     "yt_en_subs_net": {
      "area": "acquisition",
@@ -1203,7 +1203,7 @@
      "label": "English net subscribers",
      "source": "YouTube Analytics",
      "baseline": 3,
-     "baseline_from": "2026-12-19..2026-12-25",
+     "baseline_from": "2026-12-20..2026-12-26",
      "rate": 0,
      "target": 5
     },
@@ -1212,20 +1212,20 @@
      "kind": "flow",
      "label": "Spanish YouTube views",
      "source": "YouTube Analytics",
-     "baseline": 873,
-     "baseline_from": "2026-12-19..2026-12-25",
+     "baseline": 986,
+     "baseline_from": "2026-12-20..2026-12-26",
      "rate": 0.15,
-     "target": 1004
+     "target": 1134
     },
     "yt_es_search_views": {
      "area": "acquisition",
      "kind": "flow",
      "label": "Spanish views from YouTube search",
      "source": "YouTube Analytics (YT_SEARCH)",
-     "baseline": 724,
-     "baseline_from": "2026-12-19..2026-12-25",
+     "baseline": 822,
+     "baseline_from": "2026-12-20..2026-12-26",
      "rate": 0.15,
-     "target": 833
+     "target": 946
     },
     "yt_es_subs_net": {
      "area": "acquisition",
@@ -1233,7 +1233,7 @@
      "label": "Spanish net subscribers",
      "source": "YouTube Analytics",
      "baseline": 0,
-     "baseline_from": "2026-12-19..2026-12-25",
+     "baseline_from": "2026-12-20..2026-12-26",
      "rate": 0,
      "target": 1
     },
@@ -1242,10 +1242,10 @@
      "kind": "level",
      "label": "Instagram followers (end of week)",
      "source": "Instagram Graph API followers_count",
-     "baseline": 42,
-     "baseline_from": "reading 2026-12-28T13:08",
+     "baseline": 43,
+     "baseline_from": "reading 2026-12-28T17:58",
      "rate": 0.05,
-     "target": 45
+     "target": 46
     },
     "yt_en_cohort_72h": {
      "area": "quality",
@@ -1253,7 +1253,7 @@
      "label": "Median views at 72 h, the week's English Shorts",
      "source": "growth audit snapshots",
      "baseline": 277,
-     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 29 h old)",
      "rate": null,
      "target": 277
     },
@@ -1263,7 +1263,7 @@
      "label": "Median % viewed, the week's English Shorts",
      "source": "YouTube Analytics per video",
      "baseline": 70.7,
-     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 29 h old)",
      "rate": null,
      "target": 70.7
     },
@@ -1273,7 +1273,7 @@
      "label": "Median views at 72 h, the week's Spanish Shorts",
      "source": "growth audit snapshots",
      "baseline": 16.0,
-     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 29 h old)",
      "rate": null,
      "target": 16.0
     },
@@ -1283,7 +1283,7 @@
      "label": "Median % viewed, the week's Spanish Shorts",
      "source": "YouTube Analytics per video",
      "baseline": 57.8,
-     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 29 h old)",
      "rate": null,
      "target": 57.8
     },
@@ -1609,10 +1609,15 @@
      "views": 1651,
      "search": 453,
      "subs_net": 1
+    },
+    "2026-12-26": {
+     "views": 3237,
+     "search": 652,
+     "subs_net": 0
     }
    },
-   "through": "2026-12-25",
-   "fetched_at": "2026-12-28T18:08+00:00"
+   "through": "2026-12-26",
+   "fetched_at": "2026-12-28T22:58+00:00"
   },
   "es": {
    "days": {
@@ -1845,10 +1850,15 @@
      "views": 200,
      "search": 169,
      "subs_net": 0
+    },
+    "2026-12-26": {
+     "views": 177,
+     "search": 155,
+     "subs_net": 0
     }
    },
-   "through": "2026-12-25",
-   "fetched_at": "2026-12-28T18:08+00:00"
+   "through": "2026-12-26",
+   "fetched_at": "2026-12-28T22:58+00:00"
   }
  },
  "ig_followers": [
@@ -1935,10 +1945,14 @@
   [
    "2026-12-28T13:08-05:00",
    42
+  ],
+  [
+   "2026-12-28T17:58-05:00",
+   43
   ]
  ],
  "site_health": {
-  "at": "2026-12-28T18:08+00:00",
+  "at": "2026-12-28T22:58+00:00",
   "issues": [
    {
     "label": "site-functional",

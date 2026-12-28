@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 77,
+ "version": 78,
  "updated": "2026-12-28",
- "sha": "f01ce94b26b7",
+ "sha": "9e6fb7748db2",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1237,6 +1237,20 @@
     "studio/approvals.py",
     "tests/test_owner_extra.py"
    ]
+  },
+  {
+   "id": "fewer-credits-dec28",
+   "project": "vice-replay-en",
+   "since": "2026-12-28",
+   "source": "owner Dec 28 ~5:52 PM ET (main chat): 'for now we continue to greate the system on pro until it can run on leess credits but but work even better than now'",
+   "scope": "How Claude work is done for Vice Replay (main chat, ops worker, helper, subagents). No plan, billing or spending change; which plan the account is on is the owner's to say. No change to slots, caps, gates or checks.",
+   "rule": "Keep building the system, with lower Claude use and better results as the goal: scripts and one-command jobs before calls, small sessions for routine jobs, the smallest fitting agent with a stated limit, no check dropped. Effects are measured with the corrected meter (python -m studio.usage) next to posts confirmed public and faults, never promised. Claude never changes the plan or billing.",
+   "enforced_by": [
+    "studio/slotcheck.py",
+    "studio/dailyrun.py",
+    "studio/usage.py",
+    "docs/DECEMBER-PLAN.md"
+   ]
   }
  ],
  "changelog": [
@@ -1624,6 +1638,11 @@
    "version": 77,
    "date": "2026-12-28",
    "why": "Owner asks for one extra Short today: how the app works (YouTube English + Instagram, Dec 28 only)"
+  },
+  {
+   "version": 78,
+   "date": "2026-12-28",
+   "why": "fewer-credits-dec28: keep building with lower Claude use as the goal; no plan or billing change"
   }
  ],
  "events": []

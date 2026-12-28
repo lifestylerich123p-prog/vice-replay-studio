@@ -1,5 +1,5 @@
 {
- "at": "2026-12-28T13:09-05:00",
+ "at": "2026-12-28T17:59-05:00",
  "rule": "matched ages 24 h / 72 h / 7 d (views: our snapshots only); retention only for Shorts 7 d+ old when the retention data was read; each language alone; n < 5 preliminary; missing = null (n/a), never 0; a difference is a reading, never a cause; STRADDLE = renders on both sides of the Dec 23 renderer change (sound/look keys or renderer code hash)",
  "change_day": "2026-12-23",
  "langs": {
@@ -6124,11 +6124,11 @@
     "as_of": "2026-12-29T00:00-08:00",
     "length_fit": {
      "n": 35,
-     "slope_pts_per_s": -1.962,
-     "intercept": 110.16
+     "slope_pts_per_s": -2.03,
+     "intercept": 111.88
     }
    },
-   "published_measured": 80,
+   "published_measured": 81,
    "skipped": [
     {
      "video": "tAFvDxAzXIo",
@@ -6154,11 +6154,6 @@
      "video": "Q5mOKpMIgVY",
      "slug": "gta6-lucia-outfits",
      "why": "publish time unknown"
-    },
-    {
-     "video": "wyCahWRRKsA",
-     "slug": "gta6-ps5-redeem-code",
-     "why": "scheduled for 2026-12-28 04:00 PM ET"
     },
     {
      "video": "MJzcaiTy1sU",
@@ -6194,7 +6189,7 @@
    "spanish_note": "Spanish: average % viewed only (analytics-es.json window averages); no per-second curve, so still watching at 7 s, the 4-7 s drop and end kept are n/a",
    "sound": {
     "silent": {
-     "n": 13,
+     "n": 14,
      "n_matched": 4,
      "views": {
       "24h": {
@@ -6202,8 +6197,8 @@
        "n": 10
       },
       "72h": {
-       "median": 29,
-       "n": 7
+       "median": 32.0,
+       "n": 8
       },
       "7d": {
        "median": 49.0,
@@ -6216,7 +6211,7 @@
        "n": 7
       },
       "resid": {
-       "median": -2.3,
+       "median": -2.8,
        "n": 7
       },
       "at_7s": {
@@ -6258,11 +6253,11 @@
      },
      "retention": {
       "pct_viewed": {
-       "median": 67.0,
+       "median": 66.2,
        "n": 28
       },
       "resid": {
-       "median": -4.9,
+       "median": -5.1,
        "n": 28
       },
       "at_7s": {
@@ -6290,8 +6285,8 @@
      "n_matched": 0,
      "views": {
       "24h": {
-       "median": 19.0,
-       "n": 2
+       "median": 30,
+       "n": 3
       },
       "72h": {
        "median": null,
@@ -6334,7 +6329,7 @@
    },
    "look": {
     "look-1": {
-     "n": 75,
+     "n": 76,
      "n_matched": 26,
      "views": {
       "24h": {
@@ -6342,8 +6337,8 @@
        "n": 43
       },
       "72h": {
-       "median": 12.5,
-       "n": 40
+       "median": 14,
+       "n": 41
       },
       "7d": {
        "median": 16.5,
@@ -6356,7 +6351,7 @@
        "n": 35
       },
       "resid": {
-       "median": -2.3,
+       "median": -2.8,
        "n": 35
       },
       "at_7s": {
@@ -6384,8 +6379,8 @@
      "n_matched": 0,
      "views": {
       "24h": {
-       "median": 19.0,
-       "n": 2
+       "median": 30,
+       "n": 3
       },
       "72h": {
        "median": null,
@@ -6432,12 +6427,12 @@
      "n_matched": 1,
      "views": {
       "24h": {
-       "median": 7,
-       "n": 5
+       "median": 18.5,
+       "n": 6
       },
       "72h": {
-       "median": 14,
-       "n": 3
+       "median": 19.0,
+       "n": 4
       },
       "7d": {
        "median": 2,
@@ -6475,7 +6470,7 @@
      "reading": "views (72 h + 7 d): preliminary (n=1 < 5); % viewed: preliminary (n=0 < 5)"
     },
     "30 s+": {
-     "n": 5,
+     "n": 6,
      "n_matched": 2,
      "views": {
       "24h": {
@@ -6493,11 +6488,11 @@
      },
      "retention": {
       "pct_viewed": {
-       "median": 40.5,
+       "median": 39.6,
        "n": 3
       },
       "resid": {
-       "median": -1.6,
+       "median": -0.7,
        "n": 3
       },
       "at_7s": {
@@ -6523,7 +6518,7 @@
    },
    "howto_sound": {
     "silent": {
-     "n": 9,
+     "n": 10,
      "n_matched": 3,
      "views": {
       "24h": {
@@ -6531,8 +6526,8 @@
        "n": 9
       },
       "72h": {
-       "median": 29.5,
-       "n": 6
+       "median": 35,
+       "n": 7
       },
       "7d": {
        "median": 53.5,
@@ -6541,11 +6536,11 @@
      },
      "retention": {
       "pct_viewed": {
-       "median": 40.5,
+       "median": 39.6,
        "n": 3
       },
       "resid": {
-       "median": -1.6,
+       "median": -0.7,
        "n": 3
       },
       "at_7s": {
@@ -6577,8 +6572,8 @@
      "n_matched": 0,
      "views": {
       "24h": {
-       "median": 30,
-       "n": 1
+       "median": 107.5,
+       "n": 2
       },
       "72h": {
        "median": null,
@@ -6623,13 +6618,13 @@
     {
      "a": "silent",
      "b": "bed-on",
-     "n_a": 13,
+     "n_a": 14,
      "n_b": 62,
      "views_ratio_24h": 4.1,
-     "views_ratio_72h": 4.14,
+     "views_ratio_72h": 4.57,
      "views_ratio_7d": 3.77,
-     "pct_viewed_diff": -22.3,
-     "resid_diff": 2.6,
+     "pct_viewed_diff": -21.5,
+     "resid_diff": 2.3,
      "at_7s_diff": null,
      "drop_4_7_diff": null,
      "end_kept_diff": null,
@@ -6641,7 +6636,7 @@
      "b": "bed-on",
      "n_a": 5,
      "n_b": 62,
-     "views_ratio_24h": 3.8,
+     "views_ratio_24h": 6.0,
      "views_ratio_72h": null,
      "views_ratio_7d": null,
      "pct_viewed_diff": null,
@@ -6656,8 +6651,8 @@
      "a": "sound-2",
      "b": "silent",
      "n_a": 5,
-     "n_b": 13,
-     "views_ratio_24h": 0.93,
+     "n_b": 14,
+     "views_ratio_24h": 1.46,
      "views_ratio_72h": null,
      "views_ratio_7d": null,
      "pct_viewed_diff": null,
@@ -6672,8 +6667,8 @@
      "a": "look-2",
      "b": "look-1",
      "n_a": 5,
-     "n_b": 75,
-     "views_ratio_24h": 2.11,
+     "n_b": 76,
+     "views_ratio_24h": 3.33,
      "views_ratio_72h": null,
      "views_ratio_7d": null,
      "pct_viewed_diff": null,
@@ -6716,7 +6711,7 @@
        "n": 0
       },
       "resid_diff": {
-       "median": -33.1,
+       "median": -33.5,
        "n": 3
       },
       "reading": "preliminary (n=1 < 5 pairs with both views and % viewed)"
@@ -6738,10 +6733,10 @@
         42
        ],
        "views_ratio_7d": 1.24,
-       "pct_viewed_diff": -54.6,
+       "pct_viewed_diff": -50.9,
        "at_7s_diff": null,
        "end_kept_diff": null,
-       "resid_diff": -58.9,
+       "resid_diff": -55.3,
        "straddle": null
       },
       {
@@ -6785,7 +6780,7 @@
        "pct_viewed_diff": -24.5,
        "at_7s_diff": null,
        "end_kept_diff": null,
-       "resid_diff": -26.0,
+       "resid_diff": -26.1,
        "straddle": null
       },
       {
@@ -6807,7 +6802,7 @@
        "pct_viewed_diff": -21.8,
        "at_7s_diff": null,
        "end_kept_diff": null,
-       "resid_diff": -33.1,
+       "resid_diff": -33.5,
        "straddle": null
       },
       {
@@ -7569,7 +7564,7 @@
      },
      "retention": {
       "pct_viewed": 47.68,
-      "resid": -30.3,
+      "resid": -30.9,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -7663,8 +7658,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 56.64,
-      "resid": -16.0,
+      "pct_viewed": 56.95,
+      "resid": -16.2,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -7710,7 +7705,7 @@
      },
      "retention": {
       "pct_viewed": 54.28999999999999,
-      "resid": -9.2,
+      "resid": -9.3,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -7757,7 +7752,7 @@
      },
      "retention": {
       "pct_viewed": 71.93,
-      "resid": -10.0,
+      "resid": -10.7,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -7803,7 +7798,7 @@
      },
      "retention": {
       "pct_viewed": 90.89,
-      "resid": 31.7,
+      "resid": 31.8,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -7897,7 +7892,7 @@
      },
      "retention": {
       "pct_viewed": 67.27,
-      "resid": -12.3,
+      "resid": -12.9,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8219,8 +8214,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 142.52,
-      "resid": 55.1,
+      "pct_viewed": 148.69,
+      "resid": 60.4,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8265,7 +8260,7 @@
      },
      "retention": {
       "pct_viewed": 69.18,
-      "resid": 12.2,
+      "resid": 12.3,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8354,7 +8349,7 @@
      },
      "retention": {
       "pct_viewed": 69.13,
-      "resid": -1.4,
+      "resid": -1.7,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8397,8 +8392,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 68.56,
-      "resid": 2.9,
+      "pct_viewed": 67.92,
+      "resid": 2.1,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8441,8 +8436,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 110.08,
-      "resid": 29.7,
+      "pct_viewed": 110.01,
+      "resid": 29.0,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8486,7 +8481,7 @@
      },
      "retention": {
       "pct_viewed": 69.22,
-      "resid": 0.3,
+      "resid": -0.0,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8530,7 +8525,7 @@
      },
      "retention": {
       "pct_viewed": 48.02,
-      "resid": -31.7,
+      "resid": -32.4,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8619,7 +8614,7 @@
      },
      "retention": {
       "pct_viewed": 111.26,
-      "resid": 43.1,
+      "resid": 42.8,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8754,7 +8749,7 @@
      },
      "retention": {
       "pct_viewed": 150.73,
-      "resid": 78.4,
+      "resid": 78.0,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8799,7 +8794,7 @@
      },
      "retention": {
       "pct_viewed": 59.870000000000005,
-      "resid": -21.3,
+      "resid": -22.0,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8843,7 +8838,7 @@
       }
      },
      "retention": {
-      "pct_viewed": 94.34,
+      "pct_viewed": 94.68,
       "resid": 23.4,
       "at_7s": null,
       "drop_4_7": null,
@@ -8889,7 +8884,7 @@
      },
      "retention": {
       "pct_viewed": 66.68,
-      "resid": -12.7,
+      "resid": -13.3,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8933,8 +8928,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 67.36,
-      "resid": 1.3,
+      "pct_viewed": 65.77,
+      "resid": -0.4,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -8978,7 +8973,7 @@
      },
      "retention": {
       "pct_viewed": 52.54,
-      "resid": -20.9,
+      "resid": -21.4,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9023,7 +9018,7 @@
      },
      "retention": {
       "pct_viewed": 50.84000000000001,
-      "resid": -18.9,
+      "resid": -19.2,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9068,7 +9063,7 @@
      },
      "retention": {
       "pct_viewed": 53.37,
-      "resid": 4.2,
+      "resid": 4.6,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9113,7 +9108,7 @@
      },
      "retention": {
       "pct_viewed": 39.25,
-      "resid": -32.8,
+      "resid": -33.2,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9205,7 +9200,7 @@
      },
      "retention": {
       "pct_viewed": 35.96,
-      "resid": -26.7,
+      "resid": -26.8,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9251,7 +9246,7 @@
      },
      "retention": {
       "pct_viewed": 54.72,
-      "resid": 4.2,
+      "resid": 4.6,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9296,8 +9291,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 49.75,
-      "resid": -14.5,
+      "pct_viewed": 53.43,
+      "resid": -10.9,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9437,8 +9432,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": 10.6,
-      "status": "under 10 views: retention is noise, not 0"
+      "age_d": null,
+      "status": "no retention row"
      }
     },
     {
@@ -9523,7 +9518,7 @@
      },
      "retention": {
       "pct_viewed": 63.31,
-      "resid": -0.7,
+      "resid": -0.9,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9568,7 +9563,7 @@
      },
      "retention": {
       "pct_viewed": 70.2,
-      "resid": 5.2,
+      "resid": 5.0,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9611,8 +9606,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 40.45,
-      "resid": -1.6,
+      "pct_viewed": 38.59,
+      "resid": -2.8,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9655,8 +9650,8 @@
       }
      },
      "retention": {
-      "pct_viewed": 38.6,
-      "resid": -2.3,
+      "pct_viewed": 39.57,
+      "resid": -0.7,
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
@@ -9751,8 +9746,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": 6.3,
-      "status": "younger than 7 d when the retention data was read"
+      "age_d": null,
+      "status": "no retention row"
      }
     },
     {
@@ -9797,8 +9792,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": 5.3,
-      "status": "younger than 7 d when the retention data was read"
+      "age_d": null,
+      "status": "no retention row"
      }
     },
     {
@@ -10014,8 +10009,7 @@
        "views": 39
       },
       "72h": {
-       "views": null,
-       "status": "not reached"
+       "views": 68
       },
       "7d": {
        "views": null,
@@ -10168,8 +10162,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": null,
-      "status": "no retention row"
+      "age_d": 2.6,
+      "status": "younger than 7 d when the retention data was read"
      }
     },
     {
@@ -10215,8 +10209,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": null,
-      "status": "no retention row"
+      "age_d": 2.5,
+      "status": "younger than 7 d when the retention data was read"
      }
     },
     {
@@ -10262,8 +10256,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": null,
-      "status": "no retention row"
+      "age_d": 2.3,
+      "status": "younger than 7 d when the retention data was read"
      }
     },
     {
@@ -10309,8 +10303,8 @@
       "at_7s": null,
       "drop_4_7": null,
       "end_kept": null,
-      "age_d": null,
-      "status": "no retention row"
+      "age_d": 2.2,
+      "status": "younger than 7 d when the retention data was read"
      }
     },
     {
@@ -10339,8 +10333,7 @@
      "band": "21-29 s",
      "views": {
       "24h": {
-       "views": null,
-       "status": "not reached"
+       "views": 185
       },
       "72h": {
        "views": null,
@@ -10528,6 +10521,54 @@
      "length": 13.6,
      "length_from": "gate record duration",
      "band": "<15 s",
+     "views": {
+      "24h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "72h": {
+       "views": null,
+       "status": "not reached"
+      },
+      "7d": {
+       "views": null,
+       "status": "not reached"
+      }
+     },
+     "retention": {
+      "pct_viewed": null,
+      "resid": null,
+      "at_7s": null,
+      "drop_4_7": null,
+      "end_kept": null,
+      "age_d": null,
+      "status": "no retention row"
+     }
+    },
+    {
+     "video": "wyCahWRRKsA",
+     "slug": "gta6-ps5-redeem-code",
+     "item": "short",
+     "title": "Cómo canjear el código de GTA 6 en PS5 (Guía No. 3)",
+     "published": "2026-12-28T16:00-05:00",
+     "published_from": "gate record's publish slot",
+     "hidden": false,
+     "howto": true,
+     "category": "tutorial",
+     "sound": "silent",
+     "look": "look-1",
+     "keys": {
+      "music": "none",
+      "sfx": false,
+      "sound": null,
+      "look": null
+     },
+     "keys_from": "episode as committed before publishing (git e57bf66d, 2026-12-25)",
+     "side": "before",
+     "engine": "e40ce6d99a5b",
+     "length": 34.5,
+     "length_from": "gate record duration",
+     "band": "30 s+",
      "views": {
       "24h": {
        "views": null,

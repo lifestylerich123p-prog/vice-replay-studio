@@ -25,6 +25,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "content" / "learn" / "ai-usage.json"
 PROJECTS = Path.home() / ".claude" / "projects"
 ET = ZoneInfo("America/New_York")  # Dec 22 (audit OPS-8): was a fixed UTC-5, an hour wrong from Mar 8, 2027 (EDT)
+METHOD = 2  # 2 = one count per answer (since Dec 28, 2026); days without it were counted per transcript line (too high)
 FIELDS = ("input_tokens", "cache_creation_input_tokens", "cache_read_input_tokens", "output_tokens")
 
 
@@ -35,7 +36,7 @@ def _files(base=PROJECTS):
 def scan(base=PROJECTS):
     """{day: {(kind, model): {calls, input_tokens, ...}}} plus per-session totals."""
     days = defaultdict(lambda: defaultdict(lambda: defaultdict(int)))
-    seen = set()
+    seen, lines_seen = {}, set()
     for f in _files(base):
         kind = "subagent" if "subagents" in f.parts else "main"
         try:
@@ -53,21 +54,35 @@ def scan(base=PROJECTS):
             u = m.get("usage") if isinstance(m, dict) else None
             if not u or m.get("model") in (None, "<synthetic>"):
                 continue
-            key = d.get("uuid") or (str(f), d.get("timestamp"))
-            if key in seen:  # a message can be written twice (resume, compaction)
+            # Dec 28: one answer is written as several lines (one per text / tool block), each with its own uuid and the
+            # SAME usage block; counting lines gave 1.9 to 3.4 times the real use. One answer = one message id.
+            line_key = d.get("uuid") or (str(f), d.get("timestamp"))
+            if line_key in lines_seen:  # a line can be written twice (resume, compaction)
                 continue
-            seen.add(key)
+            lines_seen.add(line_key)
+            key = m.get("id") or line_key
             ts = d.get("timestamp")
             try:
                 day = dt.datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(ET).date().isoformat()
             except Exception:
                 day = "unknown"
-            row = days[day][(kind, m["model"])]
+            now = {k: u.get(k) for k in FIELDS if isinstance(u.get(k), int)}
+            if key in seen:  # later lines of an answer: keep the largest value of each field, add no call
+                where, had = seen[key]
+                row = days[where[0]][where[1]]
+                row["lines"] += 1
+                for k, v in now.items():
+                    if v > had.get(k, 0):
+                        row[k] += v - had.get(k, 0)
+                        had[k] = v
+                continue
+            where = (day, (kind, m["model"]))
+            seen[key] = (where, now)
+            row = days[day][where[1]]
             row["calls"] += 1
-            for k in FIELDS:
-                v = u.get(k)
-                if isinstance(v, int):
-                    row[k] += v
+            row["lines"] += 1
+            for k, v in now.items():
+                row[k] += v
     return days
 
 
@@ -83,7 +98,7 @@ def rollup(days):
         calls = tot["calls"] or 1
         tot["context_per_call"] = round((tot["cache_read_input_tokens"] + tot["cache_creation_input_tokens"]
                                          + tot["input_tokens"]) / calls)
-        out[day] = {"total": dict(tot), "by": by}
+        out[day] = {"total": dict(tot), "by": by, "method": METHOD}
     return out
 
 
@@ -97,11 +112,13 @@ def _stored():
 def merge(stored, fresh):
     """Dec 20: a new container only sees its own transcripts, so a save must never drop the days stored before
     (the Dec 20 save replaced 29 stored days with 2). Stored days are kept; a day seen in both keeps the fuller count
-    (a fresh container may hold only part of a day)."""
+    (a fresh container may hold only part of a day). Dec 28: a stored day without "method" was counted per line, so it is
+    compared with the fresh LINE count: same coverage = the corrected day replaces it; otherwise it stays, marked."""
     out = dict(stored or {})
     for day, v in fresh.items():
         old = out.get(day)
-        if not old or (v.get("total", {}).get("calls", 0) >= old.get("total", {}).get("calls", 0)):
+        same = "calls" if not old or old.get("method") == v.get("method") else "lines"
+        if not old or (v.get("total", {}).get(same, 0) >= old.get("total", {}).get("calls", 0)):
             out[day] = v
     return dict(sorted(out.items()))
 
@@ -120,7 +137,9 @@ def report(days=7, save=False):
             lines.append(f"      {k:36} {v.get('calls', 0):6} calls, out {v.get('output_tokens', 0):,}")
     if save:
         OUT.write_text(json.dumps({"_note": "Built by python -m studio.usage from local transcripts (usage blocks only, "
-                                            "no text). Vice Replay only; What If Arena is measured on its own machine.",
+                                            "no text). Vice Replay only; What If Arena is measured on its own machine. Days without "
+                                            "method 2 were counted per transcript line: too high (1.9 to 3.4 times on the "
+                                            "days that could be recounted); never compare them with method 2 days.",
                                    "days": merge(_stored(), r)}, indent=1) + "\n")
         lines.append(f"saved {OUT.relative_to(ROOT)}")
     return "\n".join(lines)

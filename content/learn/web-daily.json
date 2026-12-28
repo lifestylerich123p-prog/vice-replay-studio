@@ -12356,31 +12356,35 @@
   "2026-12-28": {
    "window_et": [
     "2026-12-28T00:00-05:00",
-    "2026-12-28T14:37-05:00"
+    "2026-12-28T17:58-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-28T14:37-05:00",
+   "read_at_et": "2026-12-28T17:58-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 49,
-   "visits": 42,
+   "page_views": 57,
+   "visits": 50,
    "bot_page_views": 4,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
-     7,
-     4
+     9,
+     6
     ],
     "/guides/gta-6-deals/": [
      4,
      4
     ],
     "/guides/gta-6-easter-eggs/": [
-     3,
-     1
+     4,
+     2
     ],
     "/night/": [
      3,
      2
+    ],
+    "/guides/gta-6-character-customization/": [
+     3,
+     3
     ],
     "/es/guias/regalos-gta-6/": [
      2,
@@ -12390,15 +12394,19 @@
      2,
      1
     ],
+    "/": [
+     2,
+     2
+    ],
     "/guides/gta-6-controls-moves/": [
      2,
      2
     ],
-    "/guides/gta-6-character-customization/": [
-     2,
-     2
+    "/es/guias/tienda-de-zapatos-gta-6/": [
+     1,
+     1
     ],
-    "/guides/gta-6-best-ssd/": [
+    "/guides/gta-6-garage-codes/": [
      1,
      1
     ],
@@ -12422,7 +12430,7 @@
      1,
      1
     ],
-    "/v/gta6-app-how-it-works/": [
+    "/guides/": [
      1,
      1
     ],
@@ -12442,19 +12450,19 @@
      1,
      1
     ],
-    "/guides/gta-6-hidden-cars/": [
-     1,
-     1
-    ],
     "/guides/gta-6-patch-notes/": [
      1,
      1
     ],
-    "/help/": [
+    "/es/guias/ofertas-gta-6/": [
      1,
      1
     ],
-    "/es/guias/ofertas-gta-6/": [
+    "/guides/gta-6-hidden-cars/": [
+     1,
+     1
+    ],
+    "/help/": [
      1,
      1
     ],
@@ -12470,7 +12478,7 @@
      1,
      1
     ],
-    "/": [
+    "/v/gta6-app-how-it-works/": [
      1,
      1
     ],
@@ -12482,7 +12490,11 @@
      1,
      1
     ],
-    "/es/guias/tienda-de-zapatos-gta-6/": [
+    "/es/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-best-ssd/": [
      1,
      1
     ],
@@ -12490,7 +12502,7 @@
      1,
      1
     ],
-    "/guides/gta-6-garage-codes/": [
+    "/guides/gta-6-shopping-guide/": [
      1,
      1
     ]
@@ -12518,8 +12530,8 @@
    ],
    "refs": {
     "": [
-     40,
-     40
+     48,
+     48
     ],
     "vicereplay.com": [
      7,
@@ -12535,8 +12547,8 @@
     ]
    },
    "devices": {
-    "desktop": 36,
-    "mobile": 13
+    "desktop": 41,
+    "mobile": 16
    },
    "countries": {
     "CN": [
@@ -12544,12 +12556,12 @@
      16
     ],
     "US": [
-     11,
-     9
+     13,
+     11
     ],
     "MX": [
-     8,
-     3
+     9,
+     4
     ],
     "ES": [
      4,
@@ -12559,23 +12571,23 @@
      3,
      3
     ],
-    "FR": [
-     1,
-     1
-    ],
-    "AE": [
-     1,
-     1
+    "RO": [
+     2,
+     2
     ],
     "SG": [
-     1,
-     1
+     2,
+     2
     ],
-    "CZ": [
-     1,
-     1
+    "GB": [
+     2,
+     2
     ],
     "GR": [
+     1,
+     1
+    ],
+    "IN": [
      1,
      1
     ]
@@ -12690,6 +12702,30 @@
      "",
      2,
      2
+    ],
+    [
+     "2026-12-28T20:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-28T20:00:00Z",
+     "/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2026-12-28T22:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
    "minutes": [

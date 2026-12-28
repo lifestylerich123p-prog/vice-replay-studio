@@ -3,6 +3,10 @@
 The owner is on Claude **Max** for GTA 6 launch month (Nov 2026) and, as a TEMPORARY decision (owner Dec 1), for December 2026 only, to finish the machines; the target is Pro from January 2027 subject to measured usage and business results (docs/DECEMBER-PLAN.md, decision `december-max-temporary`; end-of-month comparison before renewal). When they go back to a smaller plan, apply **Pro mode**
 in one go from the main chat (update the scheduled tasks below with update_trigger; the owner's message is the request).
 
+**Owner Dec 28:** "for now we continue to greate the system on pro until it can run on leess credits but but work even better
+than now" = keep building with lower Claude use as the goal (docs/DECEMBER-PLAN.md "Fewer credits, better work"). No table row
+below was switched; which plan the account is on is the owner's to say.
+
 | Setting | Max mode (now) | Pro mode (cheaper) |
 |---|---|---|
 | Publishing schedule | NOT part of plan mode (owner Phase 10, Nov 26): English 8:00 AM + 6:00 PM ET, Spanish 12:30 PM + 7:00 PM ET, max 2 routine Shorts per channel per day, only through the publishing gate (config/channel.json `auto_publish` / `auto_publish_es`) | same |

@@ -45,18 +45,12 @@ python -m studio.brief && python -m studio.approvals status` (a PAUSED channel o
    A command refused by a tool-permission check: don't retry it another way; record the exact command and refusal in
    content/learn/lessons.md ("cycle: permission refusal") and report it as a failed step.
 3. `python -m studio.mapseries sync`.
-4. **Conservation mode (owner Dec 2, decision resource-conservation-dec2): book EVERY wake-up on the ops worker WITHOUT --ig; never book main-chat wake-ups or Instagram-queue wake-ups. The main chat's 1:05 PM run drains the Instagram queue once a day (`--queue --drain 4`: up to 4 due items, 60+ minutes apart; Dec 7 fix for the one-per-day backlog, see docs/OPS-JOBS.md ig-queue).** Otherwise (after the owner ends conservation): For each new upload, ONE wake-up 10 minutes after its slot (`create_trigger`, run_once_at = slot + 10 min as local time plus the zone, e.g. 2027-03-10T08:10:00[America/New_York]: never converted to UTC by hand,
-   initiation human_schedule; never two for one video, list_triggers first):
-   - no Instagram Reel near the slot: on the ops worker (persistent_session_id session_01CJRsWQGJvJCLhcnwhfBZM3), name
-     "Ops · <weekday> <time> <slug> wake-up", prompt `Run job "wakeup <video id> <slug>[ es]" from docs/OPS-JOBS.md.`
-   - with a REELS QUEUED time within 10 minutes of the slot: on the MAIN chat (persistent_session_id
-     session_01CJRsWP9GjYTirqgQXefGyG; Instagram hosting pushes the website repo, which the worker can't), prompt: `cd
-     /home/user/vice-replay-studio && git pull -q --rebase origin main && IG_USER_ID=17841454790873754 python -m
-     studio.wakeup <video id> --slug <slug> [--lang es] --ig; if it prints NOT PUBLIC: python -m studio.approvals verify
-     --fix, investigate from YouTube's fields (never re-upload); commit/push only if git status shows changes (git add
-     content/learn && python -m studio.release studio); one line to content/learn/ops-alerts.jsonl (by main).`
-   - a REELS QUEUED time with no wake-up near it: the same on the MAIN chat with `IG_USER_ID=17841454790873754 python -m
-     studio.instagram_upload --queue` (max 4 posts/day).
+4. **Book no wake-ups** (since Dec 28): six fixed "slot-check" runs a day (docs/OPS-JOBS.md, 8:10 AM, 12:40, 4:10, 6:10, 7:10
+   and 9:10 PM ET) find every Short whose slot has passed by themselves, confirm it is public and post its first comment.
+   Only a slot outside those hours that needs a check sooner gets a one-shot: list_triggers first, never two for one video,
+   run_once_at = slot + 10 min as local time plus the zone (2027-03-10T08:10:00[America/New_York]), prompt `Run job
+   "slot-check" from docs/OPS-JOBS.md.` on the session that runs the slot checks. Instagram: the main chat's 1:05 PM run
+   drains the queue (`--queue --drain 4`, 60+ minutes apart).
 5. Read back each new upload's status via youtube.googleapis.com (channel, privacy private, publishAt = slot, uploadStatus
    processed). Commit content/learn/*.json (approvals, factchecks, uploads, uploads-es, quota, queue, spend-run,
    publish-verify.jsonl, task-ledger) and episodes/*.json; push with `python -m studio.release studio`.

@@ -1,6 +1,6 @@
 {
  "_note": "Advisory check of the hash-locked dependency sets (python -m studio.audiosec audit-lock): every name==version pin looked up at pypi.org/pypi/<name>/<version>/json 'vulnerabilities' (the OSV/PyPA advisory data pip-audit also uses). Withdrawn advisories are ignored; accepted risks come from config/dependency-risks.json (past recheck_by = unaccepted); a package PyPI did not answer for is 'unavailable', never clean. Report-only: nothing is upgraded or edited.",
- "checked_at": "2026-12-28T13:06:50-05:00",
+ "checked_at": "2026-12-28T17:58:29-05:00",
  "source": "PyPI JSON API (pypi.org/pypi/<name>/<version>/json)",
  "ok": true,
  "summary": {

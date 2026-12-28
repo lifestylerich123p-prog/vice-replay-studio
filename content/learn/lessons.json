@@ -2685,6 +2685,30 @@
    "measurement": "Next dashboard reading vs our count for the same days",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-usage-meter-lines-dec28",
+   "date": "2026-12-28",
+   "areas": [
+    "analytics",
+    "operations"
+   ],
+   "title": "The Claude usage meter counted one answer several times",
+   "what_happened": "The end-of-month report gave the owner calls and tokens 1.9 to 3.4 times too high (58,985 calls for Dec 21-27; recounted 25,146).",
+   "expected": "One answer counts once",
+   "evidence": "Session logs Dec 16-28: one message id on several lines with the same usage; content/learn/ai-usage.json recounted days (method 2)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.usage counted log lines by their own id instead of answers by message id; reviewers recomputed the totals from the same counted file, never from the raw logs"
+   },
+   "correction": "Count per message id, recount the days whose logs still exist, mark older days as at most, correct the report and tell the owner",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_usage.py::test_one_answer_written_as_several_lines_is_one_call"
+   },
+   "measurement": "Weekly: calls in ai-usage.json equal the distinct answers in the raw logs for one sampled day",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

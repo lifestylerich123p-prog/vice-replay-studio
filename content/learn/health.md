@@ -1,4 +1,4 @@
-# System health (2026-12-28 18:06 UTC, `python -m studio.doctor`)
+# System health (2026-12-28 22:58 UTC, `python -m studio.doctor`)
 
 - 🟡 Website (soon): guide gta-6-deals expires 2026-12-31 (in 3 days): re-check its deals before then, then move 'expires' (or retire the page)
 - 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-31 (in 3 days): re-check its deals before then, then move 'expires' (or retire the page)
@@ -9,19 +9,19 @@
 - 🟢 Every video booked in the next 48 h is rendered and passed its checks
 - 🟢 No gate record sits on a slot within 14 days that its Short doesn't hold
 - 🟢 Tomorrow's How-To slots hold a How-To (2026-12-29)
-- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 28 10:24 ET]
+- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 28 14:38 ET]
 - 🟢 Tomorrow's videos without GTA 6 are booked (2026-12-29)
 - 🟢 No empty publishing slot in the next 21 days
-- 🟢 Growth audit fresh: EN growth audit 2026-12-27 18:21 UTC, 24 h old; ES growth audit 2026-12-27 18:21 UTC, 24 h old
+- 🟢 Growth audit fresh: EN growth audit 2026-12-27 18:21 UTC, 29 h old; ES growth audit 2026-12-27 18:21 UTC, 29 h old
 - 🟢 Learner fresh (0 h old)
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
-- 🟢 Instagram @vice.replaytv works (125 posts, 42 followers; 5/100 posts used today)
+- 🟢 Instagram @vice.replaytv works (125 posts, 43 followers; 4/100 posts used today)
 - 🟢 Website is up
-- 🟢 Website check: 512 pages, links/canonical/hreflang/sitemap/affiliate OK
-- 🟢 GitHub tests green on 8cd00ece
+- 🟢 Website check: 517 pages, links/canonical/hreflang/sitemap/affiliate OK
+- 🟢 GitHub tests green on e25ef670
 - 🟢 Description links: all 20 vicereplay.com link(s) in the 22 description(s) booked in the next 72 h are pages on the site (3 booked item(s) NOT checked: gta6-ps5-usb-make-room EN short, ps5-never-unplug-light EN short, gta6-ufo-elevator-night EN main)
-- 🟢 Dependency advisories (2026-12-27): 136 pinned packages checked, 0 unaccepted (4 accepted risk(s))
+- 🟢 Dependency advisories (2026-12-28): 136 pinned packages checked, 0 unaccepted (4 accepted risk(s))
 - 🟢 Today's daily run is saved on GitHub and merged
-- 🟢 Disk: 10.4 GB free
+- 🟢 Disk: 10.3 GB free

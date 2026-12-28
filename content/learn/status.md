@@ -1,16 +1,12 @@
-# Vice Replay status (Mon Dec 28, 2:37 PM ET, `python -m studio.status`)
+# Vice Replay status (Mon Dec 28, 5:58 PM ET, `python -m studio.status`)
 
 ## Health
-Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
+Last check (2026-12-28 22:58 UTC, `python -m studio.doctor`)
 - 🟡 Website (soon): guide gta-6-deals expires 2026-12-31 (in 3 days): re-check its deals before then, then move 'expires' (or retire the page)
 - 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-31 (in 3 days): re-check its deals before then, then move 'expires' (or retire the page)
 - 🟡 Website: deal prices last checked Dec 20 (8 days ago): re-check DEALS in tools/site_guides.py
 
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
-- Sun 12:43 PM wakeup -R2NAebuYKw gta6-early-helicopter es [worker]: 12:30 PM ES Short (Dec 27) verified public; snapshot 205; no --ig. Comment step failed inside studio.wakeup (video id starting with a dash is read as an option,
-- Sun 1:15 PM instagram-queue [main]: 1 Reel posted (https://www.instagram.com/reel/DhdiPGaKIEF/, PS5 transfer EN); 4 queued, next after the 6 PM Short
-- Sun 1:15 PM daily-report [main]: 1:05 PM report: all published videos public on YouTube (only the ES tattoo Short held on purpose), site live 14/14 OK, affiliate scan 0/0, Search Console pull O
-- Sun 2:42 PM inventory [worker]: momentum: none built. Winners: Christmas house 16.3x (no ready follow-up), PC remote play 8.9x (its two READY hardware topics, PS5 transfer and crash first step
 - Sun 4:12 PM wakeup -e6qWUUSASM gta6-ps5-transfer-new-ps5 es [worker]: 4:00 PM ES How-To Short (Dec 27) verified public on YouTube; first comment posted by the wake-up (dash-id fix works); snapshot 206 videos; no --ig
 - Sun 6:12 PM wakeup JgXxmJOxfkg gta6-ps5-redeem-code [worker]: 6:00 PM EN Short (Dec 27) verified public on YouTube; first comment posted; snapshot 207 videos; no --ig
 - Sun 7:12 PM wakeup e_2XL4G07AU gta6-military-base-jets es [worker]: 7:00 PM ES Short (Dec 27) verified public on YouTube; first comment posted; snapshot 208 videos; no --ig
@@ -25,6 +21,8 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - Mon 12:42 PM wakeup BPbcgptYLNQ gta6-black-bear-where es [worker]: 12:30 PM ES Short (Dec 28) verified public on YouTube; first comment posted; snapshot 214 videos; no --ig
 - Mon 1:14 PM instagram-queue [main]: nothing due at 1:05 PM (3 posted earlier today: tree effigies, app how-to, whistle); 4 queued, next 6:05 PM after the 6 PM Short (the 4th and last allowed today
 - Mon 1:14 PM daily-report [main]: 1:05 PM report: all published videos public on YouTube (only the ES tattoo Short held on purpose), 0 open GitHub alerts, site live 0 problems, affiliate scan 0/
+- Mon 2:42 PM inventory [worker]: momentum: none built. Winners: interactive map 6.5x, tree effigies 3.6x, Christmas house 8.8x (no ready follow-up); redeem code 6.1x and PS5 transfer 5.1x (thei
+- Mon 4:12 PM wakeup wyCahWRRKsA gta6-ps5-redeem-code es [worker]: 4:00 PM ES How-To Short (Dec 28) verified public on YouTube; first comment posted; snapshot 215 videos; no --ig
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
 - Map v2: live since 2026-12-07T07:38-05:00
 
@@ -36,24 +34,24 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - ⏰ Tue 12:00 PM: How to move your M.2 SSD to a new PS5 (keep GTA 6) 🔧
 - ⏰ Tue 6:00 PM: How to back up your PS5 to USB for GTA 6 💾
 - ⏰ Tue 9:00 PM: How to connect a PS5 controller to your PC 🎮
-- 964 views: How to set your monitor to 144Hz in Windows 🖥️
-- 861 views: How to redeem your GTA 6 code on PS5 🎁
-- 760 views: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #Shorts
-- 464 views: GTA 6 interactive map: how our free app works
-- 7 views: GTA 6 how to whistle at guards 😗 #GTA6 #Shorts
-- 🔥 TAKING OFF: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #S (760 views, 115/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to set your monitor to 144Hz in Windows 🖥️ (964 views, 55/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to redeem your GTA 6 code on PS5 🎁 (861 views, 42/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: GTA 6 Christmas house location 🎄 (3 finds) (1,115 views, 36/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: How to transfer GTA 6 to a new PS5 (save included) 🎮 (677 views, 25/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
-- 🔥 TAKING OFF: What is the tiny hole on your PS5 controller? 🎮 (968 views, 23/h vs 5/h median): make a follow-up (.claude/commands/momentum.md)
-- 🧊 NOT TAKING OFF: GTA 6 how to whistle at guards 😗 #GTA6 #Shorts (7 views after 3 h): swiped past; check its first 2 seconds
-- Quota: ~7,585 units usable today (~50 uploads), resets 3 AM ET
+- 1,024 views: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #Shorts
+- 1,004 views: How to set your monitor to 144Hz in Windows 🖥️
+- 914 views: How to redeem your GTA 6 code on PS5 🎁
+- 601 views: GTA 6 interactive map: how our free app works
+- 41 views: GTA 6 how to whistle at guards 😗 #GTA6 #Shorts
+- 🔥 TAKING OFF: GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #S (1,024 views, 103/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: GTA 6 interactive map: how our free app works (601 views, 75/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to set your monitor to 144Hz in Windows 🖥️ (1,004 views, 48/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to redeem your GTA 6 code on PS5 🎁 (914 views, 38/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: GTA 6 Christmas house location 🎄 (3 finds) (1,116 views, 33/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: How to transfer GTA 6 to a new PS5 (save included) 🎮 (766 views, 26/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- 🔥 TAKING OFF: What is the tiny hole on your PS5 controller? 🎮 (969 views, 22/h vs 7/h median): make a follow-up (.claude/commands/momentum.md)
+- Quota: ~7,185 units usable today (~47 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
-- 3 subscribers, 3489 views, 81 videos
+- 3 subscribers, 3489 views, 82 videos
 - 48 views: Cómo instalar un SSD en PS5 para GTA 6 🔧
-- 267 views: Cómo mover juegos de PS5 a un USB para GTA 6 💾
+- 272 views: Cómo mover juegos de PS5 a un USB para GTA 6 💾
 - 42 views: Antes de regalar un PlayStation Portal: necesita una PS5 #GT
 - 59 views: Cómo regalar GTA 6 en digital en PlayStation #GTA6
 - 1 views: Cómo viajar rápido en GTA 6: taxi y RydeMe #GTA6
@@ -63,19 +61,19 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - 26 views: Cómo tomar capturas de pantalla de GTA 6 en PS5 📸
 - 81 views: Cómo robar una joyería en GTA 6 #GTA6
 - 12 views: Dónde encontrar el Ocelot Jugular en GTA 6 (Belville) #GTA6
-- 5 views: Dónde está la casa navideña en GTA 6 🎄
-- 68 views: Cómo desbloquear peinados en GTA 6 #GTA6
+- 6 views: Dónde está la casa navideña en GTA 6 🎄
+- 71 views: Cómo desbloquear peinados en GTA 6 #GTA6
 - 23 views: Dónde encontrar el Pegassi Toros en GTA 6 (hay uno dorado) #
 - 13 views: Cómo ver el barco fantasma en GTA 6 #GTA6
 - 15 views: Cómo pasar clips de GTA 6 de la PS5 al celular 📱
 - 6 views: Dónde tunear tu carro en GTA 6 #GTA6
 - 38 views: ¿Para qué sirve el agujerito de tu control de PS5? 🎮
-- 21 views: Dónde encontrar un helicóptero al principio de GTA 6 #GTA6
-- 163 views: Cómo pasar GTA 6 a otra PS5 con tu partida (Guía No. 2)
-- 2 views: Dónde encontrar un avión de combate en GTA 6 #GTA6
-- 44 views: Cómo poner tu monitor a 144 Hz en Windows 🖥️
-- 0 views: Dónde está el oso negro en GTA 6 #GTA6
-- ⏰ Mon 4:00 PM: Cómo canjear el código de GTA 6 en PS5 (Guía No. 3)
+- 23 views: Dónde encontrar un helicóptero al principio de GTA 6 #GTA6
+- 222 views: Cómo pasar GTA 6 a otra PS5 con tu partida (Guía No. 2)
+- 4 views: Dónde encontrar un avión de combate en GTA 6 #GTA6
+- 80 views: Cómo poner tu monitor a 144 Hz en Windows 🖥️
+- 1 views: Dónde está el oso negro en GTA 6 #GTA6
+- 1 views: Cómo canjear el código de GTA 6 en PS5 (Guía No. 3)
 - ⏰ Mon 7:00 PM: Dónde están los carros de la Ultimate Edition en GTA 6 #GTA6
 - ⏰ Mon 9:00 PM: No desconectes tu PS5 si ves esta luz ⚠️
 - ⏰ Tue 12:30 PM: Dónde está Moses en GTA 6 (Sultan gratis) 🚗 #GTA6
@@ -97,8 +95,8 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
 - Website, last 7 complete days ET (Dec 21-Dec 27): 362 page views, 272 visits (arrivals from outside, not people)
 - Previous 7 days (Dec 14-Dec 20): 324 page views, 249 visits; change +12% page views, +9% visits
 - Without verified automated sweeps (Dec 19 21 (unidentified automated loader); Dec 20 95 (unidentified automated loader); Dec 21 73 (unidentified automated loader)): 289 vs 208 page views (+39%), 199 vs 133 visits (+50%); sweep sizes are estimates, small numbers
-- Counter health: OK, 581 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 2:37 PM ET): 49 page views, 42 visits
+- Counter health: OK, 584 main-page views since Nov 29 5:55 PM ET
+- Today (PARTIAL, through 5:58 PM ET): 57 page views, 50 visits
 - Visits by source: Direct / none 237, Other 17, Google 6, DuckDuckGo 4, Facebook 3, Bing 2, Instagram 2, YouTube 1 (sum 272)
 - Top landing pages (visits): /guides/gta-6-launch-live/ 32, /guides/ 20, /gear/ 20, /guides/gta-6-gift-guide/ 20, /guides/gta-6-map-leonida-places/ 20, / 16
 - Spanish pages: 46 page views; redirect clicks (/v/ + typed short paths): 6
@@ -138,7 +136,7 @@ Last check (2026-12-28 18:06 UTC, `python -m studio.doctor`)
   - 8 views: LACY vs a GTA 6 shark 🦈😳 #LACY #GTA6 #shortsyoutube
   - 2 views: LACY got tackled mid-robbery in GTA 6 😳😭 #LACY #GTA6 #S
   - 7 views: Lacy can't steal cars in GTA 6 😭🔑 #LACY #GTA6 #Shorts
-## Owner actions (Studio-only, 135 pending: python -m studio.owner_actions)
+## Owner actions (Studio-only, 136 pending: python -m studio.owner_actions)
 - [P1] Vice Replay (@ViceReplayTV-q8s): Set the English tracker promo Short's Related video to the tracker tutorial -> https://studio.youtube.com/video/nfn91uxsX2k/edit (Details > Related video > pick 'How to Track Your GTA 6 Progress' (i8oDacRQUK8) > Save) [related:nfn91uxsX2k]
 - [P1] Vice Replay (@ViceReplayTV-q8s): Set the Related video on 6 shop Shorts to the new shops guide (after 7:00 AM ET Wed Dec 9) -> https://studio.youtube.com/video/CGAd-LB82d4/edit (Do this after 7:00 AM ET Wed Dec 9, when the guide is public (a scheduled video doesn't show in the picker). For each link: Details > Related video > pick 'GTA 6 Shoe Store, Clothes and Masks: Where to Buy Them' (bE_jtmXjhaY) > Save. 1) shoe store https://studio.youtube.com/video/CGAd-LB82d4/edit 2) clothing https://studio.youtube.com/video/kKtexV69F-Q/edit 3) mask https://studio.youtube.com/video/YlVyesTxTZg/edit 4) barber https://studio.youtube.com/video/WvHbn0jE1Ms/edit 5) tattoo https://studio.youtube.com/video/3BaP7cJUbNI/edit 6) sell jewelry https://studio.youtube.com/video/tvpqPOgIyJY/edit. Then reply 'related done' so the 24 h/72 h/7 d readout counts the guide's Shorts traffic from that time.) [related:shops-guide-6]
 - [P1] Vice Replay (@ViceReplayTV-q8s): Set the Related video on 6 car Shorts to the vehicles guide (after 7:00 AM ET Tue Dec 15) -> https://studio.youtube.com/video/ICl4UfUd3eg/edit (After the guide 'GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars' (8r0zwaZrGd4) is public (7:00 AM ET Dec 15), signed in as Vice Replay, open each Short: https://studio.youtube.com/video/ICl4UfUd3eg/edit , https://studio.youtube.com/video/3ZnShxwD4vQ/edit , https://studio.youtube.com/video/EhUFepOB3EA/edit , https://studio.youtube.com/video/ChmiOLulOvo/edit , https://studio.youtube.com/video/6j7fonCRcvc/edit , https://studio.youtube.com/video/8oPQBaq1BQQ/edit -> Details -> Related video -> pick the vehicles guide (8r0zwaZrGd4) -> Save. Reply 'done: 25'.) [related:vehicles-guide-6]

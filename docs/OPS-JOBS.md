@@ -26,7 +26,17 @@ content/learn/ops-alerts.jsonl `{"at", "job", "by", "what", "needs_owner"}` ("by
 shows who did each operation) (the 1:05 PM daily report reads it). Never message
 the owner directly except the urgent cases named below. A job that fails twice: log it to ops-alerts.jsonl and stop.
 
-## wakeup <video_id> <slug> [es|ig]
+## slot-check [footage]  (six fixed runs a day since Dec 28, owner: "run on leess credits but but work even better than now")
+One command, nothing else: `python -m studio.slotcheck --by worker` (12:40 PM run: add `--footage`, it does the daily intake
+too). It pulls, finds every Short whose slot passed 8 minutes to 30 hours ago and that isn't confirmed public or has no first
+comment yet, runs studio.wakeup for each, reads the views once, writes the ops-alerts line, commits and releases.
+- "nothing due", or exit 0: stop. Reply with the printed lines only.
+- "REFUSED" or "release stopped": run it once more; the same answer again = one ops-alerts line for the main chat, stop.
+- "NOT PUBLIC": `python -m studio.approvals verify --fix` once, read YouTube's fields (never re-upload, never delete), log it.
+- "footage: NEW": follow "footage-mail" part 1 below for the new recordings.
+Don't read other files first and don't analyse. Nothing is booked per video any more: a missed run is caught by the next one.
+
+## wakeup <video_id> <slug> [es|ig]  (by hand only, or a slot with a Reel in the main chat)
 `python -m studio.wakeup <video_id> --slug <slug>` + `--lang es` for Spanish, or with `IG_USER_ID=17841454790873754 ...
 --ig` when the slot also has a Reel. It skips work already done (task ledger) and does one post-publication check. If it
 prints NOT PUBLIC: `python -m studio.approvals verify --fix`, read YouTube's fields (never re-upload, never delete); log the
@@ -49,7 +59,7 @@ Re-read the oldest one or two a day against current sources (EN + its Spanish pa
 set `"rechecked": "YYYY-MM-DD"` even when nothing changed, log corrections in content/learn/corrections-log.jsonl. Why: on
 Dec 24 a first re-read of the launch-week guides found about 150 lines to correct (lesson L-launch-week-pages-not-reread).
 
-## footage-mail (daily 12:41 PM ET; the worker does part 1, the main chat's 1:05 PM report does the mail)
+## footage-mail (part 1 runs inside the 12:40 PM slot-check; the main chat's 1:05 PM report does the mail)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":
    stop this part silently. New recordings: follow rights/gameplay-test-session.md "Sending the recordings" (draft test
    records only from what frames/notes show; first-hand evidence only when studio.sources first_hand_problems is empty;

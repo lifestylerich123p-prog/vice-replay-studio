@@ -31,6 +31,27 @@ class Meter(unittest.TestCase):
         self.assertEqual(day["by"]["subagent:claude-haiku-5-5"]["output_tokens"], 20)
         self.assertEqual(day["total"]["context_per_call"], 1060)
 
+    def test_one_answer_written_as_several_lines_is_one_call(self):
+        # Dec 28: every text / tool block of an answer is its own line with its own uuid and the same usage.
+        base = Path(tempfile.mkdtemp())
+        rows = [json.loads(line(u, "2026-12-01T15:00:00Z", "m", out=o)) for u, o in (("a", 20), ("b", 20), ("c", 35))]
+        for x in rows:
+            x["message"]["id"] = "msg_1"
+        other = json.loads(line("d", "2026-12-01T15:01:00Z", "m"))
+        other["message"]["id"] = "msg_2"
+        (base / "s.jsonl").write_text("\n".join(json.dumps(x) for x in rows + [other]))
+        t = usage.rollup(usage.scan(base))["2026-12-01"]["total"]
+        self.assertEqual((t["calls"], t["lines"], t["cache_read_input_tokens"], t["output_tokens"]), (2, 4, 2000, 55))
+
+    def test_a_corrected_day_replaces_the_old_count_only_with_the_same_coverage(self):
+        stored = {"2026-12-13": {"total": {"calls": 900}}, "2026-12-21": {"total": {"calls": 100}}}
+        fresh = {"2026-12-13": {"method": 2, "total": {"calls": 40, "lines": 92}},
+                 "2026-12-21": {"method": 2, "total": {"calls": 48, "lines": 100}}}
+        m = usage.merge(stored, fresh)
+        self.assertEqual(m["2026-12-13"]["total"]["calls"], 900)
+        self.assertNotIn("method", m["2026-12-13"])
+        self.assertEqual(m["2026-12-21"]["total"]["calls"], 48)
+
     def test_report_never_prices_tokens(self):
         self.assertNotIn("$", usage.report.__doc__ or "")
         self.assertIn("not dollars", usage.report(days=1))

@@ -219,6 +219,10 @@ said where the store is).
   published Nov 22), missing pinned
   comments (`--fix` posts approved ones), the website and disk. After reconnecting YouTube, write today's date to
   `content/learn/youtube_connected.txt`.
+- **Fewer credits, better work** (owner Dec 28, decision fewer-credits-dec28; measured: docs/DECEMBER-PLAN.md): one command
+  over many (`studio.slotcheck` after slots, `studio.dailyrun` for the report); subagents only with a specific deliverable,
+  smallest fitting type (`vr-checker` read-only checks, `vr-researcher` web research; a default agent starts with 86k tokens),
+  few, told how many calls they may use; long outputs go to a file, only the needed lines into the chat. No check is dropped.
 - **Lean runs**: `python -m studio.radar` (free) first in breaking-news runs (QUIET = stop). Don't re-read big files
   or re-render without a reason. End every run that changed anything with `python -m studio.tidy`. New files go where
   the README's table says; finished one-off files go to `content/archive/`.
