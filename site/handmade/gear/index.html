@@ -27,6 +27,12 @@ ul { list-style:none; margin:0; padding:0; display:grid; gap:8px; }
 .item { display:flex; justify-content:space-between; align-items:center; gap:12px; padding:14px 16px; border-radius:10px;
   background:var(--panel-2); color:var(--fg); text-decoration:none; font-weight:700; }
 .item span { color:var(--pink); font-size:20px; }
+.quickpick { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px; }
+.quickpick h3 { margin:0 0 8px; } .quickpick p { margin:0 0 12px; } .quickpick .sources { color:var(--muted); font-size:14px; }
+.quickpick .btns { display:grid; gap:8px; }
+.quickpick .item { display:grid; grid-template-columns:1fr auto; gap:4px 12px; }
+.quickpick .item small { grid-column:1; grid-row:2; color:var(--muted); font-weight:500; font-size:13px; }
+.quickpick .item span { grid-column:2; grid-row:1; } .quickpick .item small ~ span { grid-row:1/3; }
 .item:hover, .item:focus-visible { outline:2px solid var(--pink); outline-offset:2px; }
 .fine { color:var(--muted); font-size:13px; margin:0; }
 .banner { position:relative; display:flex; align-items:flex-end; aspect-ratio:16/9; border-radius:16px; overflow:hidden;

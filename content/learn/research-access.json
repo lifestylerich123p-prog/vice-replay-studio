@@ -1640,6 +1640,30 @@
    "http": 0,
    "tested": "2026-12-26",
    "server": null
+  },
+  "www.engadget.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-28",
+   "server": null
+  },
+  "www.asurion.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-28",
+   "server": null
+  },
+  "www.slashgear.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-28",
+   "server": null
+  },
+  "gamingbible.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-28",
+   "server": null
   }
  },
  "owner_change": {

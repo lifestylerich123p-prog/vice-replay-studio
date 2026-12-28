@@ -51,9 +51,10 @@ EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export"
 AFF_COUNT_MARK = "vr-aff-count"
 AFF_COUNT_SINCE = "2026-12-09"   # first COMPLETE ET day with the count live (site release Dec 8 afternoon); earlier days: not measured, never 0
 AFF_EVENTS = {"/e/aff/": "amazon", "/e/affrz/": "razer"}
-# Dec 28: the stores' own dashboards showed clicks on days this count recorded none, so it misses clicks (cause not
-# confirmed; likely the counted page is still loading when the store opens over ours, e.g. on phones). Every report says so.
-AFF_COUNT_NOTE = "a minimum that misses clicks: 0 here is not 0 clicks, the store dashboards decide"
+# Dec 28: the stores' own dashboards showed clicks on days this count recorded none, cause not confirmed: our
+# count may be cut off when the store opens over our page, visitors may block counters, or robots may follow the links
+# without running our page (the stores count those requests too). Every report says so.
+AFF_COUNT_NOTE = "may miss clicks: 0 here is not proof of 0 clicks, the store dashboards decide"
 AFF_COUNT_JS = ('<script id="' + AFF_COUNT_MARK + '">(function(){var S={};function k(a){var h=(a.hostname||"").toLowerCase();'
                 'if(/(^|\\.)amazon\\.com$/.test(h))return"aff";if(a.getAttribute("data-merchant")==="razer"||/razer|a9yw\\.net$/.test(h))return"affrz";return""}'
                 'function c(e){var t=e.target,a=t&&t.closest?t.closest(\'a[rel~="sponsored"]\'):null;if(!a)return;var n=k(a);if(!n||S[n])return;S[n]=1;'

@@ -2,7 +2,7 @@
  "key": "ps5-controller",
  "order": 3,
  "lane": "console",
- "updated": "2026-12-24",
+ "published": "2026-12-24", "updated": "2026-12-28",
  "en": {
   "path": "help/ps5-controller/",
   "title": "PS5 Controller Not Working? Reset It, Connect It to PC",
@@ -41,7 +41,7 @@
       "p": "PlayStation says this doesn't reconfigure the controller or affect your pairing settings."
      },
      {
-      "p": "<b>Still failing?</b> Update the PS5's system software. After that, PlayStation sends you to its repairs page."
+      "p": "<b>Still failing?</b> Update the PS5's system software. After that, PlayStation sends you to its repairs page. <b>Repair not an option?</b> See <a href=\"/gear/#quick-answer\">which controllers fit your console</a> (that page has affiliate links)."
      }
     ],
     "src": [
@@ -274,7 +274,7 @@
       "p": "PlayStation dice que esto no cambia la configuración del control ni sus emparejamientos."
      },
      {
-      "p": "<b>¿Sigue fallando?</b> Actualiza el software del sistema de la PS5. Si tampoco así, PlayStation te manda a su página de reparaciones."
+      "p": "<b>¿Sigue fallando?</b> Actualiza el software del sistema de la PS5. Si tampoco así, PlayStation te manda a su página de reparaciones. <b>¿No se puede reparar?</b> Mira <a href=\"/es/equipo/#quick-answer\">qué control va con tu consola</a> (esa página tiene enlaces de afiliado)."
      }
     ],
     "src": [

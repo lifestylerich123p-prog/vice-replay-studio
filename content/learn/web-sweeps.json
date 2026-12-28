@@ -25,7 +25,14 @@
       "lower_bound": true,
       "what": "unidentified automated loader",
       "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown. Visits = page views: every sweep load had no referrer, so each one counts as an arrival (Cloudflare's visit).",
-      "visits": 21
+      "visits": 21,
+      "paths": {
+        "/guides/gta-6-launch-live/": 6,
+        "/gear/": 5,
+        "/guides/gta-6-gift-guide/": 5,
+        "/guides/": 5
+      },
+      "paths_note": "Dec 28: per-page split of the same estimate (fits the 3-day totals 48/48/48/45 and never exceeds that day's stored views of the page); an estimate, used only by studio.funnel's 'without automated visits' figure"
     },
     "2026-12-20": {
       "page_views": 95,
@@ -33,7 +40,14 @@
       "lower_bound": true,
       "what": "unidentified automated loader",
       "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown. Visits = page views: every sweep load had no referrer, so each one counts as an arrival (Cloudflare's visit).",
-      "visits": 95
+      "visits": 95,
+      "paths": {
+        "/guides/gta-6-launch-live/": 24,
+        "/gear/": 25,
+        "/guides/gta-6-gift-guide/": 25,
+        "/guides/": 21
+      },
+      "paths_note": "Dec 28: per-page split of the same estimate (fits the 3-day totals 48/48/48/45 and never exceeds that day's stored views of the page); an estimate, used only by studio.funnel's 'without automated visits' figure"
     },
     "2026-12-21": {
       "page_views": 73,
@@ -41,7 +55,14 @@
       "lower_bound": true,
       "what": "unidentified automated loader",
       "evidence": "Breakdown Dec 23 (niche/profit research, re-counted by the main chat from the raw Cloudflare rows): page loads from US desktop Chrome on Windows with no referrer on the 4 paths broken down (/guides/gta-6-launch-live/ 48, /gear/ 48, /guides/gta-6-gift-guide/ 48, /guides/ 45 over the 3 days), at most 6 an hour, 23:23Z Dec 19 to 23:09Z Dec 21; ordinary days have about 14 visits in total. Only 4 paths were broken down, so these are LOWER bounds. Not ours: no session activity at those times. Source unknown. Visits = page views: every sweep load had no referrer, so each one counts as an arrival (Cloudflare's visit).",
-      "visits": 73
+      "visits": 73,
+      "paths": {
+        "/guides/gta-6-launch-live/": 18,
+        "/gear/": 18,
+        "/guides/gta-6-gift-guide/": 18,
+        "/guides/": 19
+      },
+      "paths_note": "Dec 28: per-page split of the same estimate (fits the 3-day totals 48/48/48/45 and never exceeds that day's stored views of the page); an estimate, used only by studio.funnel's 'without automated visits' figure"
     }
   }
 }

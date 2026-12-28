@@ -533,6 +533,19 @@ GEAR = [("PS5 controller: DualSense wireless (Midnight Black)", "https://www.ama
 SOURCES_EN, SOURCES_ES = '<div class="sources"><h2>Sources</h2>', '<div class="sources"><h2>Fuentes</h2>'
 
 
+def prime_box(lang="en"):
+    """Dec 28: what stays at the bottom of the deals pages after the accessory picks moved up: the Prime link alone."""
+    if lang == "es":
+        t, d, i = ("¿Compras en Amazon? (enlace de afiliado)", "Enlace de afiliado: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos, sin costo extra para ti.",
+                   "Revisa las condiciones de hoy antes de activar una prueba de Prime: puede renovarse como plan de pago si no la cancelas.")
+    else:
+        t, d, i = ("Ordering from Amazon? (affiliate link)", "Affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you.",
+                   "Check today's terms before you start a Prime trial: it can renew as a paid plan unless you cancel.")
+    label = "Prueba de Amazon Prime: ver las condiciones de hoy en Amazon" if lang == "es" else PRIME_LABEL
+    return (f'<div class="box"><h3>{t}</h3><p class="sources" style="margin:0 0 8px">{d}</p><p>{i}</p><div class="btns">'
+            f'<a class="item" href="{amz("https://www.amazon.com/tryprimefree")}" target="_blank" rel="sponsored noopener">{html.escape(label)}<span aria-hidden="true">→</span></a></div></div>')
+
+
 def sources(lst, lang="en"):  # Amazon listings cited as a source are affiliate links: rel="sponsored" (Nov 24 review)
     return (SOURCES_ES if lang == "es" else SOURCES_EN) + '<ul class="list">' + "".join(
         f'<li><a href="{u}" target="_blank" rel="{"sponsored noopener" if "amazon." in u else "noopener"}">{html.escape(n)}</a></li>'
@@ -1629,6 +1642,7 @@ for g in _JSON:
                      for h, b in g.get("sections", []))
     body += f'<div class="note">{g["note"]}</div>' if g.get("note") else ""
     body += gearbox(items, "Enlaces (Amazon EE. UU.):" if es else "Getting GTA 6 or making room for it? Links go to current listings:") if items else ""
+    body += prime_box("es" if es else "en") if g.get("prime_only") else ""
     body += watchmore(g["video"], "es" if es else "en") if g.get("video") else ""
     body += sources([tuple(x) for x in g.get("sources", [])]) if g.get("sources") else ""
     guide(g["slug"], g["title"], g["desc"], g["date"], body, faq=[tuple(x) for x in g.get("faq", [])] or None, lang=g.get("lang", "en"),
@@ -3119,11 +3133,15 @@ def plain_thumbs_on_shop_pages():
 # stops otherwise), direct amazon.com links, no prices, no new imagery (these pages use our own graphics).
 QP_DISC = {"en": "Affiliate link: as an Amazon Associate I earn from qualifying purchases, at no extra cost to you. We haven't tested these products; check compatibility with your console before you buy.",
            "es": "Enlace de afiliado: como afiliado de Amazon, gano una comisión por las compras que cumplen los requisitos, sin costo extra para ti. No hemos probado estos productos; revisa la compatibilidad con tu consola antes de comprar."}
+# Dec 28 (owner "I need sells", checked plan): the first SSD button carried no seller warning (it sat ~7 phone screens lower).
+# Last read of that listing is still Dec 6; Dec 24 Amazon answered with its bot check, so today's offer is unknown.
+QP_SELLER = {"en": "Check who sells it: when we last looked (December 6), another seller had this offer at a much higher price.",
+             "es": "Revisa quién lo vende: la última vez que lo vimos (6 de diciembre), otro vendedor lo vendía a un precio mucho más alto."}
 QP_SSD = "B0BHJGV9WR"; QP_XBOX = "B0H8YDQQKW"; QP_DS = "B0FY6Y9WZT"; QP_XCTL = "B0F1J1JTKP"; QP_PULSE = "B0HNMCHPBB"; QP_XHS = "B0DH689JGY"
 QUICK_PICKS = {
     "guides/gta-6-best-ssd/": ("en", "lede", "Quick answer",
         "Any PS5 (original, Slim or Pro) takes an <b>M.2 NVMe SSD, PCIe Gen4, with a heatsink</b> (Sony allows 250 GB to 8 TB). 1 TB fits GTA 6 plus a few big games; 2 TB fits a full library.",
-        [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)")],
+        [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)", QP_SELLER["en"])],
         'Xbox Series X|S? Only an official Storage Expansion Card runs games: <a href="/guides/gta-6-xbox-storage-size/">Xbox storage guide</a>. Not sure? <a href="/gear/#ps5">Storage advisor</a>.'),
     "guides/gta-6-storage/": ("en", "lede", "Quick answer",
         "Try the free fixes below first (check what's using space, delete games you can download again, clear captures). Still full? <b>PS5:</b> an M.2 NVMe SSD (PCIe Gen4) with a heatsink. <b>Xbox Series X|S:</b> an official Storage Expansion Card (a USB drive stores games but can't play them).",
@@ -3140,9 +3158,9 @@ QUICK_PICKS = {
         '<a href="#keeping-your-ps5-what-s-worth-buying-and-what-isn-t">What else is (and isn\'t) worth buying ↓</a>'),  # Dec 23 (upgrade scan round 2 SEO-3): the h2's new id (was ...what-x27-s...isn-x27-t)
     "gear/": ("en", "disclosure", "Most asked: the short list",
         "What people ask us about most. Each pick is explained further down the page.",
-        [(QP_SSD, "PS5 full: Samsung 990 PRO with Heatsink 1 TB SSD"), (QP_XBOX, "Xbox full: SanDisk Optimus GX C50 2 TB expansion card"),
-         (QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"),
-         (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
+        [(QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"),
+         (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"), (QP_XHS, "Xbox headset: Xbox Wireless Headset"),
+         (QP_XBOX, "Xbox full: SanDisk Optimus GX C50 2 TB expansion card"), (QP_SSD, "PS5 full: Samsung 990 PRO with Heatsink 1 TB SSD", QP_SELLER["en"])],
         'Not sure what fits? <a href="#vr-advisor">Storage advisor ↓</a>'),
     # Dec 8 (Amazon zero-clicks audit): the most-visited buying page had its first link ~287 words / 2.8 phone screens down
     "guides/gta-6-gift-guide/": ("en", "lede", "Quick answer: match their console",
@@ -3152,7 +3170,7 @@ QUICK_PICKS = {
         'Other budgets and digital gifts: <a href="#vr-gifts">Gift finder ↓</a>'),
     "es/guias/mejor-ssd-gta-6/": ("es", "lede", "Respuesta rápida",
         "Cualquier PS5 (original, Slim o Pro) usa un <b>SSD M.2 NVMe, PCIe Gen4, con disipador</b> (Sony permite de 250 GB a 8 TB). 1 TB alcanza para GTA 6 y algunos juegos grandes; 2 TB, para toda tu biblioteca.",
-        [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)")],
+        [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)", QP_SELLER["es"])],
         '¿Xbox Series X|S? Solo una tarjeta de expansión oficial corre los juegos: <a href="/es/guias/gta-6-xbox-almacenamiento/">guía de Xbox</a>. ¿Dudas? <a href="/es/equipo/#ps5">Asistente de almacenamiento</a>.'),
     "es/guias/espacio-gta-6/": ("es", "lede", "Respuesta rápida",
         "Prueba primero los trucos gratis de abajo (mira qué ocupa espacio, borra juegos que puedes volver a descargar, limpia capturas). ¿Sigue lleno? <b>PS5:</b> un SSD M.2 NVMe (PCIe Gen4) con disipador. <b>Xbox Series X|S:</b> una tarjeta de expansión oficial (un disco USB guarda juegos pero no los corre).",
@@ -3169,17 +3187,31 @@ QUICK_PICKS = {
         '<a href="#te-quedas-con-tu-ps5-qué-vale-la-pena-comprar-y-qué-no">Qué más vale la pena (y qué no) ↓</a>'),
     "es/equipo/": ("es", "lede", "Lo más pedido: la lista corta",
         "Lo que más nos preguntan. Cada opción se explica más abajo en la página.",
-        [(QP_SSD, "PS5 lleno: SSD Samsung 990 PRO con disipador de 1 TB"), (QP_XBOX, "Xbox lleno: tarjeta SanDisk Optimus GX C50 de 2 TB"),
-         (QP_DS, "Control de PS5: DualSense (Midnight Black)"), (QP_XCTL, "Control de Xbox: Xbox Wireless Controller + cable USB-C"),
-         (QP_PULSE, "Audífonos para PS5: PlayStation PULSE inalámbricos"), (QP_XHS, "Audífonos para Xbox: Xbox Wireless Headset")],
+        [(QP_DS, "Control de PS5: DualSense (Midnight Black)"), (QP_XCTL, "Control de Xbox: Xbox Wireless Controller + cable USB-C"),
+         (QP_PULSE, "Audífonos para PS5: PlayStation PULSE inalámbricos"), (QP_XHS, "Audífonos para Xbox: Xbox Wireless Headset"),
+         (QP_XBOX, "Xbox lleno: tarjeta SanDisk Optimus GX C50 de 2 TB"), (QP_SSD, "PS5 lleno: SSD Samsung 990 PRO con disipador de 1 TB", QP_SELLER["es"])],
         '¿No sabes qué sirve? <a href="#vr-advisor">Asistente de almacenamiento ↓</a>'),
+    # Dec 28: the deals pages (the buying guide real visitors open most) had their first store link > 4 phone screens down.
+    # The four picks moved up from the bottom of the same page (MOVED_UP); regular listings, never called deals.
+    "guides/gta-6-deals/": ("en", "lede", "Need an accessory? Match your console",
+        "<b>PS5:</b> a DualSense controller or Sony's PULSE wireless headset. <b>Xbox Series X|S:</b> an Xbox Wireless Controller or the Xbox Wireless Headset. These are regular listings, not deals: Amazon shows today's price and who sells it.",
+        [(QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"),
+         (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
+        'Console full? <a href="/guides/gta-6-storage/">Free fixes first</a>. More picks: <a href="/gear/">gear page</a>.'),
+    "es/guias/ofertas-gta-6/": ("es", "lede", "¿Necesitas un accesorio? El que va con tu consola",
+        "<b>PS5:</b> un control DualSense o los audífonos inalámbricos PULSE de Sony. <b>Xbox Series X|S:</b> un Xbox Wireless Controller o los Xbox Wireless Headset. Son productos del catálogo normal, no ofertas: Amazon muestra el precio de hoy y quién lo vende.",
+        [(QP_DS, "Control de PS5: DualSense (Midnight Black)"), (QP_XCTL, "Control de Xbox: Xbox Wireless Controller + cable USB-C"),
+         (QP_PULSE, "Audífonos para PS5: PlayStation PULSE inalámbricos"), (QP_XHS, "Audífonos para Xbox: Xbox Wireless Headset")],
+        '¿Consola llena? <a href="/es/guias/espacio-gta-6/">Primero lo gratis</a>. Más opciones: <a href="/es/equipo/">página de equipo</a>.'),
 }
+MOVED_UP = {"guides/gta-6-deals/": GEAR, "es/guias/ofertas-gta-6/": GEAR}   # page -> its former bottom list: the only picks its box may carry
 
 
 def quick_pick_box(lang, title, answer, picks, foot):
     tail = " en Amazon EE. UU." if lang == "es" else " on Amazon"
     lis = "".join(f'<a class="item" href="https://www.amazon.com/dp/{a}?tag=vicereplay-20" target="_blank" rel="sponsored noopener">'
-                  f'{html.escape(label)}{tail}<span aria-hidden="true">→</span></a>' for a, label in picks)
+                  f'{html.escape(label)}{tail}' + (f'<small>{html.escape(note[0])}</small>' if note else "") + '<span aria-hidden="true">→</span></a>'
+                  for a, label, *note in picks)
     return (f'<!--QUICKPICK--><div class="box quickpick" id="quick-answer"><h3>{html.escape(title)}</h3>'
             f'<p class="sources" style="margin:0 0 8px">{QP_DISC[lang]}</p><p>{answer}</p><div class="btns">{lis}</div>'
             f'<p class="sources" style="margin:10px 0 0">{foot}</p></div><!--/QUICKPICK-->')
@@ -3194,8 +3226,8 @@ def install_quick_picks():
         f = os.path.join(SITE, path, "index.html")
         doc = open(f, encoding="utf-8").read()
         doc = _re.sub(r"(?s)<!--QUICKPICK-->.*?<!--/QUICKPICK-->", "", doc)
-        for a, _ in picks:
-            if f"/dp/{a}" not in doc:
+        for a, *_ in picks:
+            if f"/dp/{a}" not in doc and not any(u.endswith(f"/dp/{a}") for _l, u in MOVED_UP.get(path, [])):
                 raise SystemExit(f"quick pick on {path}: {a} isn't already recommended on the page (pick only what the page vets)")
         box = quick_pick_box(lang, title, answer, picks, foot)
         if where == "verdict":

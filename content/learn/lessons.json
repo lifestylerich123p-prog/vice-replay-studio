@@ -2675,9 +2675,9 @@
    "evidence": "Owner's store dashboard screenshots Dec 28 compared with content/learn/web-daily.json (no /e/aff/ or /e/affrz/ event since Dec 9, other feature counts do arrive; our own tools never open the links)",
    "root_cause": {
     "status": "suspected",
-    "text": "Suspected: the counted page loads in a hidden frame while the store opens over ours (new tab or app on phones), so it is cut off before it counts"
+    "text": "Suspected: the counted page loads in a hidden frame while the store opens over ours (new tab or app on phones), so it is cut off before it counts; or visitors block counters; or robots follow the links without running our page (stores count those requests)"
    },
-   "correction": "Reports call our count a minimum and show the dashboard readings of both stores first",
+   "correction": "Reports say our count may miss clicks and show the dashboard readings of both stores first",
    "prevention": {
     "kind": "test",
     "ref": "tests/test_revenue.py::test_zero_counted_never_reads_as_zero_clicks"

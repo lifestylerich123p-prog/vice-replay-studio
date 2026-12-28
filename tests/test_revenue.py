@@ -124,7 +124,7 @@ class SiteClickCount(unittest.TestCase):
         """Dec 28: the stores showed clicks on days our count had none (L-aff-count-misses-dec28)."""
         from studio.sitelinks import AFF_COUNT_NOTE
         st = self._store({"2026-12-22": []})
-        self.assertIn("0 here is not 0 clicks", AFF_COUNT_NOTE)
+        self.assertIn("0 here is not proof of 0 clicks", AFF_COUNT_NOTE)
         line = revenue.site_clicks_line(st, self.NOW)
         self.assertIn("Amazon 0, Razer 0", line)
         self.assertIn(AFF_COUNT_NOTE, line)

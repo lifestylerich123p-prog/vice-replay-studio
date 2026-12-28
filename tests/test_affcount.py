@@ -135,7 +135,7 @@ class QuickPicks(unittest.TestCase):
         base = set(json.loads((ROOT / "rights" / "licensing-requests.json").read_text())["commercial_baseline"]["affiliate_pages"])
         block = BUILD[BUILD.index("QUICK_PICKS = {"):BUILD.index("def quick_pick_box")]
         keys = re.findall(r'^    "([a-z0-9/-]+/)": \("(?:en|es)"', block, re.M)
-        self.assertEqual(len(keys), 11)  # Dec 8: + gift guide (on the baseline; match-their-console picks)
+        self.assertEqual(len(keys), 13)  # Dec 8: + gift guide; Dec 28: + the deals pages (EN + ES), all on the baseline
         for k in keys:
             self.assertIn("/" + k, base)
         self.assertNotRegex(block, r"[$€]\s?\d|\d+\.\d\d\b")            # no typed prices
@@ -145,6 +145,21 @@ class QuickPicks(unittest.TestCase):
         self.assertLess(box.index("QP_DISC[lang]"), box.index("{lis}"))      # disclosure before the links
         self.assertIn("https://www.amazon.com/dp/{a}?tag=vicereplay-20", box)
         self.assertIn('rel="sponsored noopener"', box)
+
+    def test_dec28_ssd_seller_note_and_controllers_first(self):
+        """Dec 28: the SSD whose last read offer was another seller's carries that note on its button, and the two gear
+        pages start with the controllers; the pages in the hardware-bridge test (storage, PS5 Pro) stay as they were."""
+        import re
+        block = BUILD[BUILD.index("QUICK_PICKS = {"):BUILD.index("MOVED_UP = {")]
+        parts = dict(re.findall(r'(?ms)^    "([a-z0-9/-]+/)": (.*?)(?=^    "|^}|^    #)', block))
+        noted = {k for k, v in parts.items() if "QP_SELLER" in v}
+        self.assertEqual(noted, {"guides/gta-6-best-ssd/", "es/guias/mejor-ssd-gta-6/", "gear/", "es/equipo/"})
+        for k in ("gear/", "es/equipo/"):
+            self.assertLess(parts[k].index("QP_DS"), parts[k].index("QP_SSD"))
+            self.assertLess(parts[k].index("QP_XCTL"), parts[k].index("QP_XBOX"))
+        for k in ("guides/gta-6-deals/", "es/guias/ofertas-gta-6/"):
+            self.assertRegex(parts[k], r"regular listings, not deals|no ofertas")
+            self.assertNotIn("QP_SSD", parts[k])
 
 
 if __name__ == "__main__":

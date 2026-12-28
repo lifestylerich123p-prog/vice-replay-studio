@@ -65,6 +65,19 @@ def site_affiliate_clicks(days, first, last):
     return out
 
 
+def without_sweeps(bg, first, last, sweeps=None):
+    """Buying-guide page views minus the verified automated loads recorded per page in web-sweeps.json (Dec 28: Dec 19-21
+    made two store pages look busy). None when no recorded sweep of the window says which pages it loaded."""
+    sweeps = webstats.load_sweeps() if sweeps is None else sweeps
+    cut = {}
+    for day, sw in sweeps.items():
+        if first <= day <= last:
+            for path, n in (sw.get("paths") or {}).items():
+                if path in bg:
+                    cut[path] = cut.get(path, 0) + n
+    return {k: max(0, v - cut.get(k, 0)) for k, v in bg.items()} if cut else None
+
+
 def funnel(store=None, now=None, site=SITE):
     store = store if store is not None else webstats.load()
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -94,6 +107,7 @@ def funnel(store=None, now=None, site=SITE):
                                 "arrivals_from_v_links": p.get("v_referred_page_views", 0)},
             "site_affiliate_clicks": site_affiliate_clicks(store.get("days") or {}, p["first"], p["last"]),
             "buying_guide_page_views": sum(bg.values()), "buying_guides": {k: v for k, v in bg.items() if v},
+            "buying_guides_without_sweeps": without_sweeps(bg, p["first"], p["last"]),
             "buying_guide_count": len(guides), "hub_page_views_with_picks": hub_pv, "amazon": amz, "period": p}
 
 
@@ -139,6 +153,10 @@ def lines(f=None):
         + (f"; {sa['partial']}" if sa.get("partial") else "") + "; by page: "
         + (", ".join(f"{pg} {v['amazon'] + v['razer']}" for pg, v in sorted(sa["by_page"].items(), key=lambda x: -(x[1]['amazon'] + x[1]['razer']))[:5]) or "none")
         + f"; our count, not Amazon's, never revenue; {AFF_COUNT_NOTE})")
+    clean = f.get("buying_guides_without_sweeps")
+    clean_txt = "" if clean is None else (
+        f"; without verified automated loads at most about {sum(clean.values())} ("
+        + (", ".join(f"{k} {v}" for k, v in sorted(clean.items(), key=lambda x: -x[1])[:4] if v) or "none") + "), an estimate")
     yt = f["from_youtube"]
     amazon_line = (f"Funnel, Amazon side ({a['source']}): affiliate clicks {show(a.get('clicks'))} -> ordered {show(a.get('ordered'))} -> "
                    f"shipped {show(a.get('shipped'))} -> earnings {show(a.get('earnings'), True)} (ordered items are not earnings)")
@@ -157,7 +175,7 @@ def lines(f=None):
          f"(larger of {f['video_link_taps']['redirect_loads']} redirect loads and {f['video_link_taps']['arrivals_from_v_links']} arrivals they sent; "
          "taps, not people)",
          f"Funnel, website side ({win}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
-         f"{f['buying_guide_page_views']} buying-guide page views ({f['buying_guide_count']} guides with affiliate links: {top}); "
+         f"{f['buying_guide_page_views']} buying-guide page views ({f['buying_guide_count']} guides with affiliate links: {top}{clean_txt}); "
          f"home + links pages, which also carry a few picks: {f['hub_page_views_with_picks']} page views",
          f"Funnel, on-site affiliate clicks: {sa_txt}",
          amazon_line,

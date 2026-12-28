@@ -2,7 +2,7 @@
  "key": "ps5-fixes",
  "order": 1,
  "lane": "console",
- "updated": "2026-12-24",
+ "published": "2026-12-24", "updated": "2026-12-28",
  "en": {
   "path": "help/ps5-fixes/",
   "title": "PS5 Has No Sound or Won't Start? Check This First",
@@ -336,7 +336,7 @@
       ]
      },
      {
-      "p": "To play a stored PS5 game again, copy it back: <b>Game Library &gt; Installed</b>, highlight it, press <b>options</b> and select <b>Copy</b>."
+      "p": "To play a stored PS5 game again, copy it back: <b>Game Library &gt; Installed</b>, highlight it, press <b>options</b> and select <b>Copy</b>. Want more room for PS5 games? To play, they need to be on the console's own storage or on an M.2 SSD installed inside it: <a href=\"/guides/gta-6-best-ssd/\">which SSD fits</a> (that page has affiliate links)."
      },
      {
       "p": "To take the drive out with the console on: <b>Settings &gt; Storage &gt; USB Extended Storage &gt; Safely Remove from PS5</b>."
@@ -344,7 +344,8 @@
     ],
     "src": [
      "usb-storage",
-     "ps5-guide"
+     "ps5-guide",
+     "m2-ssd"
     ]
    },
    {
@@ -735,7 +736,7 @@
       ]
      },
      {
-      "p": "Para volver a jugar uno de PS5 que guardaste ahí, cópialo de regreso: <b>Biblioteca de juegos &gt; Instalado</b>, elígelo, presiona <b>opciones</b> y selecciona <b>Copiar</b>."
+      "p": "Para volver a jugar uno de PS5 que guardaste ahí, cópialo de regreso: <b>Biblioteca de juegos &gt; Instalado</b>, elígelo, presiona <b>opciones</b> y selecciona <b>Copiar</b>. ¿Quieres más espacio para juegos de PS5? Para jugarlos, tienen que estar en el almacenamiento de la consola o en un SSD M.2 instalado adentro: <a href=\"/es/guias/mejor-ssd-gta-6/\">qué SSD le queda</a> (esa página tiene enlaces de afiliado)."
      },
      {
       "p": "Para sacar la unidad con la consola encendida: <b>Configuración &gt; Almacenamiento &gt; Almacenamiento ampliado USB &gt; Quitar de forma segura de la PS5</b>."
@@ -743,7 +744,8 @@
     ],
     "src": [
      "usb-storage",
-     "ps5-guide"
+     "ps5-guide",
+     "m2-ssd"
     ]
    },
    {

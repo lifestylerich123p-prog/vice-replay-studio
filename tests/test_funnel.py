@@ -58,6 +58,23 @@ class ClickCountIsAMinimum(unittest.TestCase):
         self.assertIn(AFF_COUNT_NOTE, line)
 
 
+class WithoutAutomatedLoads(unittest.TestCase):
+    def test_recorded_loads_leave_the_buying_guide_figure_raw_stays(self):
+        """Dec 28: an automated loader (Dec 19-21) made the store pages look busy."""
+        bg = {"/gear/": 20, "/guides/gta-6-deals/": 12}
+        sweeps = {"2026-12-20": {"page_views": 9, "paths": {"/gear/": 18, "/guides/": 5}}, "2026-12-01": {"page_views": 85}}
+        self.assertEqual(funnel.without_sweeps(bg, "2026-12-15", "2026-12-21", sweeps), {"/gear/": 2, "/guides/gta-6-deals/": 12})
+        self.assertEqual(funnel.without_sweeps({"/gear/": 3}, "2026-12-15", "2026-12-21", sweeps), {"/gear/": 0})   # never below 0
+        self.assertIsNone(funnel.without_sweeps(bg, "2026-12-22", "2026-12-28", sweeps))
+        self.assertIsNone(funnel.without_sweeps(bg, "2026-11-30", "2026-12-02", sweeps))   # no page split recorded: say nothing
+
+    def test_recorded_page_splits_add_up(self):
+        from studio import webstats
+        for day, sw in webstats.load_sweeps().items():
+            if "paths" in sw:
+                self.assertEqual(sum(sw["paths"].values()), sw["page_views"], day)
+
+
 class NoStoredDays(unittest.TestCase):
     def test_funnel_lines_say_unavailable_never_zero(self):
         f = run({"days": {}})
