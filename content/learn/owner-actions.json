@@ -1513,6 +1513,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-28"
+  },
+  "pin:wyCahWRRKsA": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on wyCahWRRKsA",
+   "link": "https://studio.youtube.com/video/wyCahWRRKsA/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Ya canjeaste tu código de GTA 6? Respon'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-28"
   }
  }
 }

@@ -23602,7 +23602,7 @@
   "slug": "gta6-ps5-redeem-code",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-23 13:04 ET",
@@ -23771,6 +23771,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-28 4:00 PM ET"
+   ],
+   [
+    "2026-12-28 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -23791,7 +23797,8 @@
   "video_sha256": "cdeb466801465841b19b30463539b7a4e5de520fc6952b1741817dc8c62852bf",
   "sent_description_sha256": "6d6251a6bfb515112908320d908a801f73211ae4e274cefe68c0e802a5f34cb7",
   "slot_kind": "howto",
-  "video_id": "wyCahWRRKsA"
+  "video_id": "wyCahWRRKsA",
+  "published_verified": "2026-12-28 16:10 ET"
  },
  "gta6-ps5-download-rest-mode:short:youtube-en": {
   "slug": "gta6-ps5-download-rest-mode",
