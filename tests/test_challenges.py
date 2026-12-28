@@ -91,7 +91,10 @@ class TheBoxes(unittest.TestCase):
 
     def test_the_backup_carries_the_ticks(self):
         dash = (ROOT / "site/assets/vr-progress.js").read_text()
-        self.assertIn("challenges: Object.keys(load(CHAL, {}))", dash)
+        self.assertIn("challenges: Object.keys(now(CHAL, {}))", dash)   # now(): also what this browser refused to save
+        self.assertIn("var ticks = now(CHAL, {})", dash)
+        self.assertIn('.replace("{c}", out.challenges.length)', dash)   # both messages count them
+        self.assertIn('.replace("{c}", fresh)', dash)
         self.assertIn("Array.isArray(d.challenges)", dash)
 
     def test_switch_off_takes_the_files_away(self):
