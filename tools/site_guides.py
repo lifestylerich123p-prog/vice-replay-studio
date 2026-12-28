@@ -1879,6 +1879,7 @@ page("es/contacto/", "Contacto: Vice Replay", "Prensa, correcciones, datos del m
 
 # Privacy policy + terms (Nov 22, 2026): Google needs both links on its Branding page before the YouTube upload app
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
+from studio import passport as _passport  # Dec 28: Leonida Passport (docs/PASSPORT-DESIGN.md); its privacy line goes with its switch
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
 <p class="lede">Last updated December 27, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
@@ -1887,7 +1888,7 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
 <li><b>Feature counts (map, progress tracker, searches, gift and cheat finders, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search, the gift finder or the cheat finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
-<li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
+{_passport.privacy('en')}<li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them. If you tap Later on the notice about a new version, a short note keeps it quiet until you close the tab.</li>
 <li><b>Cheat finder:</b> the cheats you save and your best practice times are saved only in this browser, on your device. They are never sent to us, and neither is which cheat you looked at. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
@@ -1920,7 +1921,7 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
 <li><b>Conteo de funciones (mapa, progreso, búsquedas, buscadores de regalos y de trucos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas, el buscador de regalos o el de trucos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
-<li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
+{_passport.privacy('es')}<li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan. Si tocas Después en el aviso de versión nueva, una nota corta evita que vuelva a salir hasta que cierres la pestaña.</li>
 <li><b>Buscador de trucos:</b> los trucos que guardas y tus mejores tiempos de práctica se guardan solo en este navegador, en tu dispositivo. Nunca se nos envían, ni tampoco qué truco viste. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
@@ -2115,7 +2116,7 @@ def progress_page(lang="en"):
              '#vr-me .vrme-primary{background:#d6006f;border-color:#d6006f;color:#fff}'
              '#vrme-awake{min-height:44px;padding:8px 14px;font:600 16px var(--body);border-radius:10px;border:1px solid #00e5d2;background:var(--panel-2);color:var(--fg);cursor:pointer}'
              '#vr-me .vrme-score{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel);margin:12px 0}'
-             '#vrme-count{font:400 44px/1 var(--head);color:#fff}#vr-me progress{width:100%;height:14px;accent-color:#ff1f8e}'
+             '#vrme-count{font:400 44px/1 var(--display);color:#fff}#vr-me progress{width:100%;height:14px;accent-color:#ff1f8e}'
              '.vrme-list{list-style:none;padding-left:0}.vrme-item{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;'
              'padding:8px 0;border-bottom:1px solid var(--line)}.vrme-item a{font-weight:700}.vrme-item small{color:var(--muted)}'
              '.vrme-item .vrme-mark{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
@@ -3239,7 +3240,9 @@ print("affiliate click count on", aff_count_everywhere(), "pages")
 
 
 def page_words(doc):
-    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup."""
+    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup. The Passport is
+    left out: it is added after the dates are set, so the published page has it and the page being built doesn't yet."""
+    doc = _passport.BLOCK.sub("", doc)
     m = _re.search(r"(?s)<main>(.*)</main>", doc) or _re.search(r"(?s)<body[^>]*>(.*)</body>", doc)
     t = _re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", m.group(1) if m else doc)
     return " ".join(html.unescape(_re.sub(r"<[^>]+>", " ", t)).split())
@@ -3335,6 +3338,7 @@ def security_txt(today=None):
 from studio import guidenext as _next  # Dec 27 (owner: interactive features): "Found it? Next one", after dates and fingerprints
 print("found it bar on", _next.install(SITE, pin_meta), "guides")
 print("cheat finder on", _cheats.install(SITE), "pages")
+print("passport on", _passport.install(SITE, pin_meta), "pages")
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")
