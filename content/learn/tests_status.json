@@ -1,6 +1,6 @@
 {
  "passed": false,
- "summary": "1 failed, 480 passed, 4 skipped, 48 subtests passed in 300s (16 of 33 parts, 251 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 8b0cab28; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe | FAIL: FAILED tests/test_challenges.py::TheBoxes::test_the_backup_carries_the_ticks: 1 failed, 69 passed in 5.29s",
+ "summary": "1 failed, 2558 passed, 6 skipped, 295 subtests passed in 589s (33 of 33 parts, 251 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 4cedcf63; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on; test_walkthrough.py:133: no render on this checkout | FAIL: FAILED tests/test_skin_visible.py::Visible::test_in_the_browser - AssertionEr...: 1 failed, 25 passed, 16 subtests passed in 236.72s (0:03:56)",
  "code": "45575d528bc850a022351b8ad1b158710da17b9441b27ee1ebd64180457a0947",
- "at": "2026-12-28T14:07:36-05:00"
+ "at": "2026-12-28T14:18:26-05:00"
 }
