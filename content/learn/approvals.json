@@ -34243,7 +34243,7 @@
   "slug": "gta6-app-how-it-works",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-28 08:41 ET",
@@ -34262,6 +34262,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 10:00 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 10:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 10:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 10:00 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 10:00 ET",
+    "UPLOADING",
+    "PUBLISHED",
+    "uploaded, public now"
    ]
   ],
   "publish": "now",
@@ -34269,8 +34299,8 @@
   "video": "output/gta6-app-how-it-works/gta6-app-how-it-works-short.mp4",
   "duration": 18.9,
   "spec_hash": "eeb7435d59b7a77b6cc7ab303e0cc7104794cd00b10a5ba906dedc490c5383af",
-  "evaluated_at": "2026-12-28 08:41 ET",
-  "evaluated_iso": "2026-12-28T08:41:11-05:00",
+  "evaluated_at": "2026-12-28 10:00 ET",
+  "evaluated_iso": "2026-12-28T10:00:07-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -34278,6 +34308,7 @@
    "titles/tags: Spanish versions have no tags (`short_es.tags` / each Short's `es.tags`): add the Spanish search phrases (\"GTA 6 español\", \"outfits de Lucia\"...)"
   ],
   "slot_kind": "routine",
-  "video_sha256": "ed2d98d3592d8293d35c0ba7a17ec96ab2174849c92bb37e9738a36f1adfcd7a"
+  "video_sha256": "ed2d98d3592d8293d35c0ba7a17ec96ab2174849c92bb37e9738a36f1adfcd7a",
+  "video_id": "sPwr3g9A060"
  }
 }
