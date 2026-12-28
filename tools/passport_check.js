@@ -42,7 +42,7 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
   async function check(name, o, fn) {
     if (arg('--only') && !RegExp(arg('--only')).test(name)) return;
     const c = await open(o);
-    try { await fn(c); eq(c.bad, [], 'page errors'); out[name] = true; } catch (e) { out[name] = e.message.slice(0, 400); }
+    try { await fn(c); eq(c.bad, [], 'page errors'); out[name] = true; } catch (e) { out[name] = e.message.slice(0, 1200); }
     await c.close();
   }
 

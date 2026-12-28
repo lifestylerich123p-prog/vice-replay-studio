@@ -2653,8 +2653,13 @@
     "ref": "docs/SKIN.md"
    },
    "measurement": "GitHub site job green on the first run after each website release",
-   "repeats": [],
-   "status": "monitoring"
+   "repeats": [
+    {
+     "date": "2026-12-28",
+     "evidence": "GitHub run of d7b0bc61 (new look, Dec 28): the page-return check failed at 867 instead of 900. Reproduced in the pinned Chromium 131: it goes back 33 px higher from the first frame, with and without the page fade, nothing on the page moves; today's Chromium is exact. The pre-release run in the older browser had shown only a crash in that test, which was put down to the local copy, so this failure stayed hidden. A second failure (Passport sizes) could not be reproduced; the test now prints its full finding."
+    }
+   ],
+   "status": "open"
   }
  ]
 }

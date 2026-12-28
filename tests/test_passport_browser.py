@@ -23,6 +23,8 @@ def built():
 @unittest.skipUnless(shutil.which("node"), "node not installed")
 @unittest.skipUnless(built(), "no built site with these stamps")
 class PassportInTheBrowser(unittest.TestCase):
+    maxDiff = None  # Dec 28: GitHub cut the message, so its run could not say what was wrong
+
     def run_part(self, only, at_least):
         r = subprocess.run(["node", str(ROOT / "tools/passport_check.js"), str(SITE), "--only", only],
                            capture_output=True, text=True, timeout=180, cwd=str(ROOT))
@@ -30,7 +32,8 @@ class PassportInTheBrowser(unittest.TestCase):
             self.skipTest("playwright/chromium not available: " + r.stderr[:200])
         res = json.loads(r.stdout.strip().splitlines()[-1])
         self.assertGreaterEqual(len(res), at_least)
-        self.assertEqual({k: v for k, v in res.items() if v is not True}, {})
+        bad = {k: v for k, v in res.items() if v is not True}
+        self.assertFalse(bad, "\n" + "\n".join(f"{k}: {v}" for k, v in bad.items()))
 
     def test_sizes(self):
         self.run_part("^sizes", 5)

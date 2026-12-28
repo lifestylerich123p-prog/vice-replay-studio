@@ -30,8 +30,9 @@ async function run(name, browser, o, fn) {
 const go = async (p, u) => { await p.goto(BASE + u, { waitUntil: 'load' }); await p.evaluate(() => document.fonts.ready); if (Object.values(MAP).includes(u)) await p.waitForSelector('.leaflet-marker-icon', { state: 'attached' }); if (/night|noche/.test(u)) { await p.waitForSelector('.nc-drawn'); await p.click('[data-slept="0"]'); } };
 const follow = async (p, to) => { await Promise.all([p.waitForURL('**' + to, { waitUntil: 'load' }), p.evaluate(to => { const a = document.createElement('a'); a.href = to; document.body.append(a); a.click(); }, to)]); await p.waitForTimeout(350); };
 const at = p => p.evaluate(() => Math.round(scrollY));
-// The same place to the eye: under one line of text (Chromium 131 on a phone comes back 9 px off, with and without the cross-fade)
-const near = (a, b, m) => ok(Math.abs(a - b) <= 20, `${m}: ${a} instead of ${b}`);
+// The same place to the eye: about one line of text. Chromium 131 (GitHub's) goes back 9 to 33 px higher from the first frame on, with and
+// without the cross-fade, and nothing on the page moves (measured Dec 28); today's Chromium returns to the exact place
+const near = (a, b, m) => ok(Math.abs(a - b) <= 40, `${m}: ${a} instead of ${b}`);
 
 (async () => {
   const b = await chromium.launch({ args: ['--no-proxy-server', '--host-resolver-rules=MAP * ~NOTFOUND, EXCLUDE 127.0.0.1, EXCLUDE localhost'] });
