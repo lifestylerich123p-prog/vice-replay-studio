@@ -53,6 +53,12 @@ which spot, no query string, nothing stored, off with "don't count my visits"; t
 every visitor gets the same. The block's button reuses `mark` and `uncompleted`, so those two now also come from guide pages (the
 blank page's referrer is the guide's path, as with every count). Both privacy pages say so.
 
+**Dec 27, 2026 (owner: interactive features):** 1 count added (`cheats`): the cheat finder was used on a cheats page
+(studio/cheatfinder.py, site/assets/vr-cheats.js): a search, an arrow, a group, a cheat saved or the Big view opened, whichever
+comes first. Assessed first: a fixed name, about the action itself, never which cheat or what was typed, no query string, nothing
+stored for counting, off with "don't count my visits". Saved cheats (`vr-cheat-fav`) and best practice times (`vr-cheat-best`)
+are kept in the browser because the visitor asked for it and are never sent or read for a count. Both privacy pages say so.
+
 ## Inventory (what each count sends)
 Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
 blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
@@ -67,6 +73,7 @@ Cloudflare counter every page has. Nothing else is sent.
 | vehicle | a vehicle marked owned (tracker) | vehicle checklist use | kept |
 | guide | a guide link opened from a map popup | map -> guide navigation | kept |
 | next | the next spot opened from a guide's "Found it?" block; once per page view | does the block lead people on? | added Dec 27 |
+| cheats | the cheat finder used (search, arrows, groups, a cheat saved or the Big view); once per page view | is the finder used? | added Dec 27 |
 | export | a progress backup downloaded | backup use | kept |
 | import | a progress backup restored | restore use | kept |
 | route | the approximate route shown | route feature use | kept |

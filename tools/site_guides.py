@@ -546,39 +546,8 @@ def watchmore(vid, lang="en"):
 # Dec 24, 2026: the full list is data (site/cheats.json). It was on hold Nov 30-Dec 24 because the codes had only been
 # cross-checked through search summaries; on Dec 24 every code was compared in GamesRadar, PowerPyx and Game8 read
 # directly (each is in at least two of the three). Guide-reported, not official, not tested by us: the page says so.
-CHEAT_GROUPS = [("player", "Player cheats", "Trucos de jugador"), ("combat", "Weapon and combat cheats", "Trucos de armas y combate"),
-                ("vehicles", "Vehicle cheats", "Trucos de vehículos"), ("world", "Time and weather cheats", "Trucos de hora y clima"),
-                ("filters", "Screen filter cheats", "Trucos de filtros de pantalla")]
-_ARROWS = {"en": {"↑": "Up", "↓": "Down", "←": "Left", "→": "Right"},
-           "es": {"↑": "Arriba", "↓": "Abajo", "←": "Izquierda", "→": "Derecha"}}
-
-
-def cheat_list():
-    return json.load(open(os.path.join(STUDIO, "site", "cheats.json")))["cheats"]
-
-
-def cheat_table(lang="en"):
-    """Every cheat, grouped: name, what it does, the D-pad code (arrows read out as words by screen readers), unlock."""
-    es = lang == "es"
-    L = "es" if es else "en"
-    unlock = "Se desbloquea" if es else "Unlock"
-    code = ("font-family:system-ui,-apple-system,'Segoe UI Symbol','Noto Sans Symbols 2',sans-serif;color:var(--cyan);"
-            "font-size:22px;letter-spacing:5px;line-height:1.3;margin:3px 0;word-break:break-word")
-    out = []
-    for key, en_h, es_h in CHEAT_GROUPS:
-        rows = [c for c in cheat_list() if c["group"] == key]
-        out.append(f'<h2>{es_h if es else en_h}</h2><div class="box cheats" style="padding:4px 16px">')
-        for i, c in enumerate(rows):
-            say = ", ".join(_ARROWS[L][x] for x in c["code"])
-            what = c[f"what_{L}"]
-            if es and c["es"] != c["en"]:   # the guides (and an English menu) use the English name
-                what = c["en"] + (": " + what if what else "")
-            out.append(f'<div style="padding:12px 0{";border-top:1px solid var(--line)" if i else ""}"><b>{html.escape(c[L])}</b>'
-                       + (f' <span style="color:var(--muted)">· {html.escape(what)}</span>' if what else "")
-                       + f'<div role="img" aria-label="{say}" style="{code}">{c["code"]}</div>'
-                       f'<div style="color:var(--muted);font-size:15px">{unlock}: {html.escape(c[f"unlock_{L}"])}</div></div>')
-        out.append("</div>")
-    return "".join(out)
+# Dec 27: the list and the finder above it live in studio/cheatfinder.py (installed near the end, like the "Found it?" block).
+from studio import cheatfinder as _cheats
 
 GUIDES = []
 ANSWERS = {"en": [], "es": []}  # Dec 6 companion #6: (slug, path, title, updated, faq) of every guide with quick answers
@@ -1166,16 +1135,16 @@ guide("gta-6-storage", "How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox",
 guide("gta-6-cheats", "GTA 6 Cheats: All 61 Codes for PS5 and Xbox",
  "All 61 GTA 6 cheat codes for PS5 and Xbox Series X|S: money, armor, ammo, cars, weather and filters, how to enter them, what unlocks each one, and what they turn off.",
  "2026-11-19", f"""<h1>GTA 6 cheats: <span>all 61 codes</span></h1>
-<p class="meta">Updated December 24, 2026 · Vice Replay · Every code compared in at least two guides</p>
+<p class="meta">Updated December 27, 2026 · Vice Replay · Every code compared in at least three guides</p>
 <p class="lede">GTA 6 has <b>61 cheats</b>, and the codes are the same on <b>PS5</b> and <b>Xbox Series X|S</b>. Three things to know first: they work <b>only after you finish the story</b>, most also need <b>their own challenge</b>, and using any of them <b>turns off saving and trophies</b> until you quit. Make a manual save before you try one.</p>
-<div class="box"><h3>How to enter a cheat</h3><ol class="list" style="margin:0"><li>Finish the story, then open <b>Progress &gt; Cheats</b> in the menu to see which cheats you've unlocked.</li><li>In free roam, press <b>Up</b> on the D-pad to take out your phone and stay on its home screen.</li><li>Hold <b>L1</b> and press <b>R1</b> (on Xbox, hold <b>LB</b> and press <b>RB</b>). Keep holding both.</li><li>Enter the arrows on the <b>D-pad</b>.</li></ol></div>
+<div class="box"><h3>How to enter a cheat</h3><ol class="list" style="margin:0"><li>Finish the story, then open <b>Progress &gt; Cheats</b> in the menu to see which cheats you've unlocked. What you already did during the story counts toward their challenges (VICE, PC Gamer), and entering a cheat you haven't unlocked does nothing (GTABase, Game8).</li><li>In free roam, press <b>Up</b> on the D-pad to take out your phone and stay on its home screen.</li><li>Hold <b>L1</b> and press <b>R1</b> (on Xbox, hold <b>LB</b> and press <b>RB</b>). Keep holding both.</li><li>Enter the arrows on the <b>D-pad</b>.</li></ol></div>
 <h2>What cheats turn off</h2>
 <ul class="list"><li><b>No saving and no trophies or achievements</b> until you quit the game, even if you switch the cheat off (xboxplay, GTABase).</li><li><b>To go back to normal:</b> close the game, start it again and load a save from before the cheat. Anything you did after the cheat is lost (VICE, GTABase).</li><li>Some cheats can't run together, like Attack force and Unlimited Focus (GTABase).</li></ul>
-{cheat_table("en")}
+{_cheats.table("en")}
 <h2>Is there a money cheat?</h2>
 <p>Yes, one: <b>$250,000</b>, once the story is done. You can't save after using it, so the cash doesn't stay in your save (VICE). Want money that stays? See <a href="/guides/gta-6-make-money/">how to make money in GTA 6</a>. Any site offering a "money generator", or asking for your PlayStation or Xbox login, is a scam.</p>
 <h2>How we checked this list</h2>
-<p>On December 24 we compared all 61 codes in the full lists at GamesRadar, PowerPyx and Game8. Each code is the same in at least two of the three. Dexerto prints different arrows for six of them (Raise wanted level, Unlimited Focus, Body armor, Exploding bottles, Cycle weather and Dark Mirror); ours match GamesRadar, Game8 and PC Gamer. Where guides disagree on how to unlock a cheat, the list says so. Rockstar hasn't published its own list, and we haven't tested the codes ourselves, so <b>Progress &gt; Cheats</b> in your game has the last word. Tell us if one doesn't match.</p>
+<p>On December 27 we compared all 61 codes again in the full lists at GamesRadar, Game8, GTABase and PowerPyx. All 61 are the same in the first three. PowerPyx matches on 58: it prints another cheat's arrows for the Rhino Tank and misspells an arrow in two codes. Dexerto prints different arrows for six of them (Raise wanted level, Unlimited Focus, Body armor, Exploding bottles, Cycle weather and Dark Mirror); ours match GamesRadar, Game8 and PC Gamer. Where guides disagree on how to unlock a cheat, the list says so. Rockstar hasn't published its own list, and we haven't tested the codes ourselves, so <b>Progress &gt; Cheats</b> in your game has the last word. Tell us if one doesn't match.</p>
 {gearbox(GAME + STORAGE, "Getting GTA 6 or making room for it? PlayStation says to clear at least 212 GB on a PS5. These links show current options and prices:")}
 {sources([("GamesRadar: GTA 6 cheats and how to unlock them","https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/"),("PowerPyx: GTA 6 all cheats","https://www.powerpyx.com/gta-6-all-cheats/"),("Game8: list of all cheats","https://game8.co/games/GTA-6/archives/638611"),("VICE: all GTA 6 cheat codes","https://www.vice.com/en/article/gta-6-cheat-codes-list/"),("PC Gamer: all GTA 6 cheats and how to unlock them","https://www.pcgamer.com/games/grand-theft-auto/gta-6-cheats-list/"),("GTABase: GTA 6 cheats for PS5","https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"),("xboxplay: do cheats block achievements?","https://xboxplay.games/gta-6/gta-6-cheats-do-they-disable-trophies-amp-achievements-77431"),("Dexerto: GTA 6 cheat codes (six codes differ)","https://www.dexerto.com/wikis/gta-6/cheat-codes/")])}""")
 
@@ -1654,7 +1623,7 @@ for g in _JSON:
     body += video(g["video"], g["title"]) if g.get("video") else ""
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
-                    .replace("<!--CHEATS-->", cheat_table(g.get("lang", "en")) if "<!--CHEATS-->" in b else "")
+                    .replace("<!--CHEATS-->", _cheats.table(g.get("lang", "en")) if "<!--CHEATS-->" in b else "")
                      for h, b in g.get("sections", []))
     body += f'<div class="note">{g["note"]}</div>' if g.get("note") else ""
     body += gearbox(items, "Enlaces (Amazon EE. UU.):" if es else "Getting GTA 6 or making room for it? Links go to current listings:") if items else ""
@@ -1758,6 +1727,7 @@ page("es/", "Vice Replay en español: mapa y guías de GTA 6", "GTA 6 en españo
      + '<div class="box"><h3>Empieza aquí</h3><ul class="list" style="margin:0"><li><a href="/es/guias/mapa-gta-6/">Mapa de GTA 6</a>: los lugares marcados en el mapa oficial de Rockstar, con filtros y búsqueda.</li>'
        '<li><a href="/es/progreso/">Tu progreso</a>: marca lo que ya encontraste; se guarda en tu navegador, sin cuenta, con copia de seguridad.</li>'
        '<li><a href="/es/guias/mapa-gta-6/?layer=shops">Tiendas en el mapa</a>: ropa, zapatos, máscaras, tatuajes y salón.</li>'
+       + ('<li><a href="/es/guias/trucos-gta-6/">Trucos de GTA 6</a>: toca un código para verlo en toda la pantalla y leerlo desde el sillón.</li>' if _cheats.enabled() else "") +
        '<li><a href="/es/respuestas/">Respuestas rápidas</a>: dónde está, cómo se hace y qué consola, con fuentes.</li></ul></div>'
      + f'<h2 class="cat">Lo más buscado</h2><div class="cards">{_es_pop}</div>'
      + f'<p><a href="/es/guias/">Ver todas las guías en español ({len(GUIDES_ES)}) →</a></p>' + VS_CSS + VS_JS, lang="es")
@@ -1868,7 +1838,7 @@ page("links/", "Vice Replay Links", "Every Vice Replay link: the free GTA 6 map 
 <a class="item" href="{YT}?sub_confirmation=1" target="_blank" rel="noopener">YouTube<small>Daily GTA 6 news and Shorts</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.tiktok.com/@vicereplay00" target="_blank" rel="noopener">TikTok<small>@vicereplay00</small><span aria-hidden="true">→</span></a>
 <a class="item" href="https://www.instagram.com/vice.replaytv/" target="_blank" rel="noopener">Instagram<small>@vice.replaytv</small><span aria-hidden="true">→</span></a>
-<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>All 61 codes: money, armor, ammo, cars and filters</small><span aria-hidden="true">→</span></a>
+<a class="item" href="/guides/gta-6-cheats/">GTA 6 cheat codes<small>{_cheats.LINKS_NOTE[_cheats.enabled()]}</small><span aria-hidden="true">→</span></a>
 <a class="item" href="/guides/">GTA 6 guides<small>Unlock times, storage, the map</small><span aria-hidden="true">→</span></a>
 {_help.link_item("en")}
 {_help.link_item("es")}
@@ -1914,9 +1884,10 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map, progress tracker, searches, gift finder, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search or the gift finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map, progress tracker, searches, gift and cheat finders, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search, the gift finder or the cheat finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
 <li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them. If you tap Later on the notice about a new version, a short note keeps it quiet until you close the tab.</li>
+<li><b>Cheat finder:</b> the cheats you save and your best practice times are saved only in this browser, on your device. They are never sent to us, and neither is which cheat you looked at. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
 <li><b>Night clock:</b> the time you set, the secrets you mark as found and the steps you tick on the night guides are saved only in this browser and never sent to us.</li>
 <li><b>Affiliate links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
@@ -1946,9 +1917,10 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscador de regalos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas o el buscador de regalos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscadores de regalos y de trucos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas, el buscador de regalos o el de trucos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 <li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan. Si tocas Después en el aviso de versión nueva, una nota corta evita que vuelva a salir hasta que cierres la pestaña.</li>
+<li><b>Buscador de trucos:</b> los trucos que guardas y tus mejores tiempos de práctica se guardan solo en este navegador, en tu dispositivo. Nunca se nos envían, ni tampoco qué truco viste. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
 <li><b>Reloj nocturno:</b> la hora que pones, los secretos que marcas como encontrados y los pasos que marcas en las guías nocturnas se guardan solo en este navegador y nunca se nos envían.</li>
 <li><b>Enlaces de afiliado:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión. Los enlaces de Razer, cuando aparecen, pasan por la red de afiliados Impact antes de abrir la tienda de Razer; Impact y Razer pueden usar cookies según sus propias políticas de privacidad, y podemos ganar una comisión.</li>
@@ -3360,6 +3332,7 @@ def security_txt(today=None):
 
 from studio import guidenext as _next  # Dec 27 (owner: interactive features): "Found it? Next one", after dates and fingerprints
 print("found it bar on", _next.install(SITE, pin_meta), "guides")
+print("cheat finder on", _cheats.install(SITE), "pages")
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")
