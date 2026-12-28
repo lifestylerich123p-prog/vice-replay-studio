@@ -327,6 +327,63 @@ days' transcripts are not here. Dec 20 (2,508 calls, 475 of them subagents) = th
 **Fix found by this check:** the save replaced the 29 stored days with the 2 days a fresh container can see;
 `studio.usage --save` now merges (stored days kept; a day seen in both keeps the fuller count; tests/test_usage.py).
 
+### End-of-month decision report (Dec 28, 4:17 PM ET check-in; evidence only, missing data = unavailable)
+**The seven-day Pro-mode trial (Week 4) never ran** (held by ops-focus-dec6), so how the system behaves on Claude Pro is
+**unavailable**. What follows is measured use, two natural tests (quiet days, and the days the allowance ran out) and the
+official plan pages.
+
+**1. Claude usage** (`python -m studio.usage --days 30 --save`; content/learn/ai-usage.json; this container only, main chat
+plus its subagents; Monday weeks; tokens, never dollars)
+| Week | Days measured | Calls | Output tokens | Context read | Verified posts | Calls per post |
+|---|---|---|---|---|---|---|
+| Nov 30 - Dec 6 | 7 | 14,491 | 15.5M | 5,110M | 27 | 537 |
+| Dec 7 - 13 | 7 | 12,410 | 11.2M | 3,025M | 29 | 428 |
+| Dec 14 - 20 | 3 (Dec 15, 17, 18, 19 unavailable) | 3,587 | 2.8M | 874M | 25 | unavailable |
+| Dec 21 - 27 | 7 | 58,985 | 76.8M | 12,436M | 42 | 1,404 |
+- By model, Dec 1-28: Opus 85,989 calls, Sonnet 893, Haiku 48. Subagents made 52,061 of the 86,930 calls.
+- The posts are the ones YouTube reported public (publish-verify.jsonl). Calls per post is not a cost per post: the week of
+  Dec 21 also made the videos now booked through late January and rebuilt much of the website.
+- Quiet days Dec 9-11 (daily report, Instagram, merges; no building): 155 calls, 37M context, 0.10M output a day in this
+  container, with 13 of 13 due videos public. The week of Dec 21 averaged 8,426 calls, 1,777M context, 10.97M output a day.
+- Ops worker (Sonnet) and 5:13 AM helper (Opus) run elsewhere. Their own session records show 779M and 344M context read,
+  0.79M and 0.53M output; the period those records cover isn't stated. What If Arena and ClipCircuit: unavailable here.
+- Share of the account's weekly allowance: unavailable (last owner readings: 67% on Dec 1, 79% on Dec 2).
+
+**2. Expenses**: additional spending decided for Vice Replay: $0. Everygen credits used by Vice Replay since Nov 30: 0
+(claim ledger). The shared Everygen account
+shows 409 more purchased credits than on Dec 8 (465 against 56), not bought by this chat; buyer and price unavailable. No
+bill is on record for the Claude subscription, Everygen, the domain or hosting: amounts unavailable.
+**3. Verified revenue**: kept in the private business record, not here.
+**4. Production**: Dec 1-28, 1 uploaded video kept private for content (Spanish tattoo Short) and 8 more language versions
+held before upload because a fact or place wasn't confirmed (approved_queue.json); 4 slots missed (Dec 19, allowance
+outage; the four videos went out Dec 21). Gate records today: 139 published, 14 scheduled, 2 blocked, 207 not yet approved
+(194 booked or spare, most waiting for later checks such as the 2-day fact re-check; 13 old records without a slot).
+**5. Manual interventions**: lessons recorded (= a fault someone had to fix), by Monday week from Nov 30: 22, 17, 7, 34, 5
+(one day). Owner decisions recorded: 41, 23, 4, 11, 1. Minutes of owner time: unavailable.
+**6. Runs without Claude**: rendering, both narrator voices, the publishing gate, uploads, comments and Instagram tools are
+plain scripts; GitHub Actions runs site checks, tests and the backup publisher. Ollama: not set up here, nothing uses it.
+**7. Still needs Claude**: starting the daily jobs, the 2-day fact re-check when a source blocks GitHub (the backup
+publisher could check only 5 of 15 English and 3 of 15 Spanish videos in the 7 days counted on Dec 28), new scripts,
+reviews, comment replies and fixing faults.
+**8. Expected on Pro**: unavailable as a measurement, and nothing here shows that Pro is enough.
+- The shared allowance ran out twice in December: Dec 12 about 8 AM ET (about 22 hours, right after the quiet days; no slot
+  missed, the videos were already uploaded) and Dec 16 to 20 (4 slots missed).
+- Calls in this container don't predict it: Dec 6-12 had 14,312 calls and ran out on day 7; Dec 13-16 had 1,540 recorded
+  (Dec 15 missing) and ran out on day 4; Dec 20-26 had 54,766 and no outage is logged. All projects share one allowance and
+  only this container is measured.
+- The quiet days had 4 to 5 videos; today's schedule is 8 Shorts a day, and the worker and helper did most of that work.
+- Videos are booked to late January, but only the next 1 to 2 days are on YouTube at any time: if Claude stops, slots go
+  empty after about 2 days.
+- Official pages (read Dec 28): Pro $20 a month, Max $100 (5x Pro, per five hours and per week), Ultra $200 (the former Max
+  20x; 10x Pro per week). Opus and scheduled tasks are included in Pro. No absolute limits are published.
+**9. Recommendation**: income doesn't justify Max yet, but don't switch blind. Run the missing test first, on the current
+plan, from one weekly reset to the next (Sunday): pause building, keep every daily job and all 8 Shorts a day. The owner
+reads the usage page at the start and the end (Claude can't see it), and the other projects count too. Pro only if the week
+used clearly less than Pro's share: 20% of Max, or 10% of Ultra; the five-hour limit stays untested. If the renewal comes
+first, moving to Pro is a reversible test with a real chance of missed videos: check the usage page Tuesday and Thursday,
+and go back the same day if the limit is reached or a daily job didn't run. Paid usage credits stay off. The owner decides;
+nothing was changed.
+
 ## Dec 1 (afternoon): Week 2 lever started early (owner master directive, conservation mode at owner-reported 67% weekly use)
 - Ops worker session `session_01CJRsWQGJvJCLhcnwhfBZM3` (Sonnet; baseline ~94k input tokens per request vs a much larger
   main-chat context) now runs: slot wake-ups (Dec 1 6:10 PM, Dec 2 12:40 / 6:10 / 7:10 PM), the Dec 1 3:10 PM Instagram
