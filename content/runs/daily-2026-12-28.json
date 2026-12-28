@@ -1,0 +1,31 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-28",
+ "checkpoints": [
+  {
+   "at": "2026-12-28T10:17:50.857470+00:00",
+   "step": "report",
+   "message": "Backlog check 3-6 days out (20 episodes: ledgers + preflight clean, no changes), backlog demand refresh, locintel daily (2 changed pages re-verified; 6 GTABase tattoo quotes no longer on the rewritten page, stamps removed), no new Short (no empty slot)",
+   "files": 17
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "64887959c0dc3a31e6986b065b9381e26c2ce8d4d34d2e7e8fa86826c4688bbf",
+  "content/learn/backlog-demand.json": "0c84f452f2a9a287db53943d6cb15259f1e5d1dea711e852be1ce91c69448c63",
+  "content/learn/location-registry.json": "5607709d595b4a92e0c7a6422d8e2f10572dd3edef1f1ad19cd4f0ca8ddfa36b",
+  "content/learn/locintel-changes.jsonl": "9bea1816bac739c473f23b87f7b97af0333feed1a3766d78aa95611e69f48320",
+  "content/learn/locintel-state.json": "99d62904bf4edaf5b9ad66000713787c888bad277ffe98f958b22801e1585067",
+  "content/learn/research-access.json": "2cb57618d6f84f0188a11d21d28c8f9282be26245b8586c54da99412ef55cb6c",
+  "content/learn/source-reads.jsonl": "6d5872e1b175bd6eff6f20f88d6b837b7f22c109f10f230d5fef13a04e1f288d",
+  "content/research/2026-12-01/locations/loc-a04.json": "64dece460119c5e8f5faaddecf8dd4e9a1091b2273f5575b4c3790a293534b13",
+  "content/research/2026-12-01/locations/loc-d01.json": "6d5b7cd743e36a99d66924b43f32be51b31339abf99a940e17973ec2965f3ded",
+  "content/research/2026-12-01/locations/loc-d03.json": "649723104fd20d87ebc0520de4f777afc7804bb2a2a94563d188c3461710b5b5",
+  "content/research/2026-12-01/locations/loc-d06.json": "238c644618c3c9644ee2b2cd9463b705f4b2841c86387367bc1488113162b51e",
+  "content/research/2026-12-01/locations/loc-d10.json": "86d93989b57a4a1bed0566dd23d143cf3e0ec9ba7b6e7dd17cb4c28563bf82f0",
+  "content/research/2026-12-01/locations/loc-d12.json": "76f0766c2c0a3eddf66fffd2cff358521b687382be00dab8afad13a71bc6a180",
+  "content/research/2026-12-01/locations/loc-d19.json": "b76a368b37d64c33af45b2351a144ed395d8b475e42b4758680ca300851d18f0",
+  "content/research/2026-12-01/locations/loc-d21.json": "58127a2bdad463b0eb571604231df09bc60d79f3533033d7cf8d1e43a853e33d",
+  "content/research/videos-registry.json": "03b2f2409225c4f6d972069913fc1d42f9fb34562d2279c60eae5fdfe4e795b3",
+  "content/runs/daily-2026-12-28-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ }
+}
