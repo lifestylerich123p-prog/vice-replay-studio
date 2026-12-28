@@ -36,13 +36,13 @@ MANIFEST = {
            "description": "Free GTA 6 companion: map spots, a progress tracker saved on your device and quick sourced "
                           "guides. Fan-made, not affiliated with Rockstar Games.",
            "shortcuts": [("GTA 6 map", "/guides/gta-6-map-leonida-places/"), ("My progress", "/progress/"),
-                         ("All guides", "/guides/")]},
+                         ("Night clock", "/night/"), ("All guides", "/guides/")]},
     "es": {"id": "/es/", "start_url": "/es/", "lang": "es",
            "name": "Vice Replay: mapa, progreso y guías de GTA 6", "short_name": "Vice Replay",
            "description": "Compañero gratis para GTA 6: lugares del mapa, tu progreso guardado en tu dispositivo y guías "
                           "con fuentes. Hecho por fans, sin relación con Rockstar Games.",
            "shortcuts": [("Mapa de GTA 6", "/es/guias/mapa-gta-6/"), ("Mi progreso", "/es/progreso/"),
-                         ("Todas las guías", "/es/")]},
+                         ("Reloj nocturno", "/es/noche/"), ("Todas las guías", "/es/")]},
 }
 
 OFFLINE_HTML = """<!doctype html><html lang="en"><head><meta charset="utf-8">
@@ -209,7 +209,14 @@ def manifest(lang):
             "icons": [{"src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
                       {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
                       {"src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}],
-            "shortcuts": [{"name": n, "url": u} for n, u in m["shortcuts"]]}
+            "shortcuts": [{"name": n, "url": u} for n, u in m["shortcuts"]
+                          if u not in ("/night/", "/es/noche/") or _night_on()]}
+
+
+def _night_on():
+    """The night clock's off switch (config/night-clock.json) also takes its shortcut out of the app menu."""
+    from studio import nightclock
+    return nightclock.enabled()
 
 
 def manifest_path(lang):
