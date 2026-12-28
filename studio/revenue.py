@@ -324,7 +324,7 @@ def site_clicks_line(store=None, now=None):
     head = "Clicks counted on vicereplay.com itself"
     try:
         from . import funnel, webstats
-        from .sitelinks import AFF_COUNT_SINCE
+        from .sitelinks import AFF_COUNT_NOTE, AFF_COUNT_SINCE
         store = store if store is not None else webstats.load()
         days = store.get("days") or {}
         end = webstats.last_complete(store, now)
@@ -337,7 +337,7 @@ def site_clicks_line(store=None, now=None):
         return f"{head} ({first}..{last}): {sa}"
     return (f"{head} ({sa['days']}; {n} of 7 complete days measured" + (f"; {sa['partial']}" if sa.get("partial") else "")
             + f"): Amazon {sa['amazon']}, Razer {sa['razer']}: our count of page views with an affiliate-link click "
-            "(not Amazon's clicks, never revenue; per page: python -m studio.funnel)")
+            f"(not Amazon's clicks, never revenue; {AFF_COUNT_NOTE}; per page: python -m studio.funnel)")
 
 
 def report(now=None):
@@ -352,6 +352,11 @@ def report(now=None):
         rz = {}
     i = impact_summary()
     lines.append(f"Razer (Impact; site links {'ON' if rz.get('enabled') else 'OFF: ' + rz.get('status', '?')})")
+    rs = latest_snapshot("razer")   # Dec 28: a Razer dashboard reading could be recorded but was never shown
+    if rs:
+        lines.append(f"  dashboard snapshot {rs['as_of']} ({rs['period']}; {rs['source']}): clicks {show(rs.get('clicks'))} · "
+                     f"conversions {show(rs.get('conversions'))} · pending {show(rs.get('pending'))} · approved "
+                     f"{show(rs.get('approved'))} · earnings {show(rs.get('earnings'), True)}")
     if not i:
         lines.append(f"  clicks {na} · conversions {na} · approved {na} · pending {na} · earnings {na} "
                      "(no Impact report imported: python -m studio.revenue import-impact <file.csv>)")

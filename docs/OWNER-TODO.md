@@ -180,6 +180,8 @@ Closed Dec 5: #21 helicopter. Owner reply "Do what you think best": booked Sun D
 - **Razer contract re-check (optional, 3 min, in Impact)**: the Razer links switch themselves off on Jan 4 because the contract was last
   checked on Nov 30. Open the Razer contract in Impact, check it is still active with the same terms and tell the main chat; the
   links come back with the next site build. Doing nothing is fine: the gear pages work without them.
+  Dec 28: the owner's Impact screenshot matches the private record (rate range and referral period); still to see: the
+  contract marked Active under "View All" (one screenshot is enough), then the date moves.
 
 ## Waiting, nothing to do
 

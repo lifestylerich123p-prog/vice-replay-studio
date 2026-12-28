@@ -120,6 +120,22 @@ class SiteClickCount(unittest.TestCase):
         self.assertIn("Amazon 3, Razer 0", out)
         self.assertNotIn("no click tracking", out)
 
+    def test_zero_counted_never_reads_as_zero_clicks(self):
+        """Dec 28: the stores showed clicks on days our count had none (L-aff-count-misses-dec28)."""
+        from studio.sitelinks import AFF_COUNT_NOTE
+        st = self._store({"2026-12-22": []})
+        self.assertIn("0 here is not 0 clicks", AFF_COUNT_NOTE)
+        line = revenue.site_clicks_line(st, self.NOW)
+        self.assertIn("Amazon 0, Razer 0", line)
+        self.assertIn(AFF_COUNT_NOTE, line)
+
+    def test_razer_dashboard_reading_is_shown(self):
+        from unittest import mock
+        rec = {"merchant": "razer", "period": "P", "as_of": "2026-01-02", "source": "synthetic", "clicks": 7, "conversions": 0}
+        with mock.patch.object(revenue, "latest_snapshot", side_effect=lambda m, *a: rec if m == "razer" else None):
+            out = revenue.report(now=self.NOW)
+        self.assertIn("dashboard snapshot 2026-01-02 (P; synthetic): clicks 7 · conversions 0 · pending Not available", out)
+
 
 if __name__ == "__main__":
     unittest.main()

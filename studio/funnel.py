@@ -128,6 +128,7 @@ def goals(f):
 
 
 def lines(f=None):
+    from .sitelinks import AFF_COUNT_NOTE
     f = f or funnel()
     a = f["amazon"]
     show = lambda v, money=False: NA if v is None else (f"${v:,.2f}" if money else f"{v:,}")  # noqa: E731
@@ -137,7 +138,7 @@ def lines(f=None):
         f"Amazon {sa['amazon']}, Razer {sa['razer']} page views with an affiliate-link click ({sa['days']}"
         + (f"; {sa['partial']}" if sa.get("partial") else "") + "; by page: "
         + (", ".join(f"{pg} {v['amazon'] + v['razer']}" for pg, v in sorted(sa["by_page"].items(), key=lambda x: -(x[1]['amazon'] + x[1]['razer']))[:5]) or "none")
-        + "; our count, not Amazon's, never revenue)")
+        + f"; our count, not Amazon's, never revenue; {AFF_COUNT_NOTE})")
     yt = f["from_youtube"]
     amazon_line = (f"Funnel, Amazon side ({a['source']}): affiliate clicks {show(a.get('clicks'))} -> ordered {show(a.get('ordered'))} -> "
                    f"shipped {show(a.get('shipped'))} -> earnings {show(a.get('earnings'), True)} (ordered items are not earnings)")

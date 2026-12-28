@@ -49,6 +49,15 @@ def run(st, now=DEC23):
 ZEROS = re.compile(r"\b0 visits|\b0 taps|\(0%\)|\b0 Spanish page views")
 
 
+class ClickCountIsAMinimum(unittest.TestCase):
+    def test_zero_counted_never_reads_as_zero_clicks(self):
+        """Dec 28 (L-aff-count-misses-dec28): the stores showed clicks on days our own count had none."""
+        from studio.sitelinks import AFF_COUNT_NOTE
+        line = next(x for x in funnel.lines(run(store())) if x.startswith("Funnel, on-site affiliate clicks"))
+        self.assertIn("Amazon 0, Razer 0", line)
+        self.assertIn(AFF_COUNT_NOTE, line)
+
+
 class NoStoredDays(unittest.TestCase):
     def test_funnel_lines_say_unavailable_never_zero(self):
         f = run({"days": {}})
