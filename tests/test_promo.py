@@ -123,6 +123,55 @@ class PromoEpisode(unittest.TestCase):
             self.assertIn(need, ids)
 
 
+class AppEpisode(unittest.TestCase):
+    """Dec 28 (owner: a Short that shows how the app works): several real pages, one spot, tools/app_render.js."""
+
+    def setUp(self):
+        self.ep = json.loads((ROOT / "episodes" / "gta6-app-how-it-works.json").read_text())
+        self.tpl = promo.TEMPLATES["app"]
+
+    def plan(self, lang, platform="youtube"):
+        import tempfile
+        d = Path(tempfile.mkdtemp())
+        return promo.build_plan(self.ep, lang, "http://127.0.0.1:1", [1.5] * (len(self.tpl["beats"]) + 1), d, d / "v.mp4", platform)
+
+    def test_words_cover_every_step_and_claim_nothing_more(self):
+        ids = [b["id"] for b in self.tpl["beats"]]
+        self.assertEqual([b.get("step") for b in self.tpl["beats"]], [None, 1, 2, 3, 4, 5])
+        for lang in ("en", "es"):
+            w = self.ep["promo"][lang]
+            self.assertEqual((len(w["lines"]), set(w["captions"])), (len(ids) + 1, set(ids)), lang)
+            shown = list(w["captions"].values()) + list(w["stamps"].values()) + [w["end"]["tagline"], w["end"]["free"]]
+            self.assertEqual(promo.language_problems(shown, lang), [], lang)
+            self.assertFalse([t for t in w["lines"] + shown if promo.FORBIDDEN.search(t)], lang)
+        self.assertEqual([s["text"] for s in self.ep["short"]], self.ep["promo"]["en"]["lines"])
+        self.assertEqual([s["text_es"] for s in self.ep["short"]], self.ep["promo"]["es"]["lines"])
+
+    def test_plan_is_filled_in_and_seeds_a_player_who_has_not_found_the_spot(self):
+        for lang, page in (("en", "/progress/"), ("es", "/es/progreso/")):
+            p = self.plan(lang)
+            self.assertNotRegex(json.dumps(p["beats"]), r"\{(query|chip|spot|progress)\}")
+            self.assertEqual((p["seed"]["skip"], p["seed"]["data_page"]), (self.tpl["spot"], page))
+            self.assertTrue(p["url"].endswith(self.tpl["page"][lang]))
+            self.assertIsNone(p["end"]["bio"])
+            self.assertTrue(self.plan(lang, "instagram")["end"]["bio"])
+
+    def test_the_filmed_pages_and_the_spot_exist(self):
+        if not (promo.SITE / "index.html").exists():
+            self.skipTest("no site checkout")
+        pins = json.loads((ROOT / "site" / "map-pins.json").read_text())
+        pins = pins if isinstance(pins, list) else pins["pins"]
+        self.assertIn(self.tpl["spot"], [x["id"] for x in pins])
+        for key in ("page", "map", "progress"):
+            for page in self.tpl[key].values():
+                self.assertTrue((promo.SITE / page.strip("/") / "index.html").exists(), page)
+
+    def test_renders_never_count_as_visits(self):
+        js = (ROOT / "tools" / "app_render.js").read_text()
+        self.assertIn("route(/cloudflareinsights", js)
+        self.assertIn(r"\/e\/[a-z-]+", js)
+
+
 class PlatformVariants(unittest.TestCase):
     """Owner Nov 29: openings, watermark, 'Link in bio' only where the profile link is active, GTA 6 never split."""
 

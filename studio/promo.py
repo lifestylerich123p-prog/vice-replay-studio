@@ -35,7 +35,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT.parent / "vicereplay-site"
 RENDERER = ROOT / "tools" / "promo_render.js"
-MUSIC = ROOT / "assets" / "music" / "vr-bright.m4a"
+APP_RENDERER = ROOT / "tools" / "app_render.js"   # templates with "engine": "app"
+MUSIC = next((p for p in (ROOT / "assets" / "music" / f"vr-bright.{e}" for e in ("m4a", "wav")) if p.exists()),
+             ROOT / "assets" / "music" / "vr-bright.m4a")          # our own theme; not in git, some machines hold the .wav
 FPS, VIEWPORT, DPR = 30, (360, 640), 3            # 360 x 640 CSS px at DPR 3 = native 1080 x 1920
 # Shorts safe zone in CSS px (x3 = pixels): the channel's rule y 288-1248 (studio/brand.py), side margins, and the
 # right-hand button rail (like/comment/share) from y 900 px down
@@ -79,6 +81,41 @@ TEMPLATES = {
         # page phrases located by text (the site's own wording, per language)
         "text_targets": {"privacy": {"en": "text:saved in this browser only", "es": "text:se guarda solo en este navegador"}},
     },
+    # Dec 28 (owner: "Let try to post a how the app works video"): one spot followed through the whole site, several
+    # pages, filmed by tools/app_render.js (real taps, typing and page loads in a phone-width frame).
+    "app": {
+        "about": "How the app works: search a spot, open it on the map, mark it found, see the city light up, hide later chapters.",
+        "engine": "app", "steps": 5, "frame_top": 206,
+        "page": {"en": "/", "es": "/es/"},
+        "map": {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-6/"},
+        "progress": {"en": "/progress/", "es": "/es/progreso/"},
+        "chip": {"en": "Map", "es": "Mapa"},
+        "spot": "flip-flop-house-shoe-store",
+        "query": {"en": "shoe store", "es": "zapatos"},
+        "seed": {"every": 2},
+        "min_actions": 6, "min_reads": 1,     # the tracker's count is read once and must be the seeded count + 1
+        "beats": [
+            {"id": "hook", "min": 2.1, "camera": [{"at": 0, "target": "main input[type=search]", "offset": 22}],
+             "actions": [{"at": 0.15, "type": "type", "selector": "main input[type=search]", "text": "{query}", "cps": 7}]},
+            {"id": "search", "step": 1, "min": 1.9, "camera": [],
+             "actions": [{"at": 0.35, "selector": "main button >> text={chip}", "expect": {"pressed": "main button >> text={chip}"}}],
+             "highlight": {"at": 0.8, "target": 'main a[href$="#{spot}"]'}},
+            {"id": "map", "step": 2, "min": 2.6, "camera": [{"at": 0.3, "after_nav": True, "target": "#vrmap", "offset": 8}],
+             "actions": [{"at": 0.3, "type": "nav", "selector": 'main a[href$="#{spot}"]', "wait": ".leaflet-popup-content [data-found]"}]},
+            {"id": "found", "step": 3, "min": 2.4, "zoom": [1.08, 1.085], "camera": [],
+             "actions": [{"at": 0.5, "selector": ".leaflet-popup-content [data-found]", "stamp": "found", "expect": {"saved": "{spot}"}}]},
+            {"id": "city", "step": 4, "min": 3.2, "zoom": [1.09, 1.02], "read": "#vrme-count",
+             "camera": [{"at": 0, "target": 'main p.meta a[href="{progress}"]', "offset": 200, "move": 0.32},
+                        {"at": 0.3, "after_nav": True, "target": "figure.sky", "offset": 34}],
+             "actions": [{"at": 0.36, "type": "nav", "selector": 'main p.meta a[href="{progress}"]', "wait": "#vrme-next .vrme-mark", "hold_back": "{spot}"}],
+             "reveal": {"at": 1.3, "group": "shops"},
+             "highlight": {"at": 1.31, "target": "window", "pad": 9}},
+            {"id": "chapter", "step": 5, "min": 3.4, "camera": [{"at": 0, "target": "#vrme-chap", "offset": 60, "move": 0.5},
+                                                          {"at": 1.45, "target": "#vrme-locked", "offset": 200, "move": 0.6}],
+             "actions": [{"at": 0.75, "type": "select", "selector": "#vrme-chap", "value": "1", "expect": {"selector": "#vrme-locked", "number": True}}],
+             "highlight": {"at": 1.8, "target": "#vrme-locked"}},
+        ],
+    },
 }
 
 # Reusable formats (owner: "Do not rely exclusively on one general website advertisement"). Each must stand alone as a
@@ -86,6 +123,8 @@ TEMPLATES = {
 FORMATS = [
     {"id": "tracker", "name": "Progress tracker tour", "template": "tracker", "status": "template + EN/ES rendered",
      "value": "shows how to keep track of found spots and vehicles without spoilers", "page": "/progress/"},
+    {"id": "app", "name": "How the app works: search, map, found, city, chapter", "template": "app", "status": "template + EN",
+     "value": "finds one place players ask for and shows every step", "page": "/"},
     {"id": "map-demo", "name": "Interactive map: find one spot", "template": "map (next)", "status": "backlog",
      "value": "answers one 'where is X' question on the map itself", "page": "/guides/gta-6-map-leonida-places/"},
     {"id": "location-tracking", "name": "Mark it found: one area, every spot", "template": "tracker (beats reordered)",
@@ -332,9 +371,46 @@ def variant_name(slug, lang, platform="youtube"):
     return f"{slug}-short" + ("-es" if lang == "es" else "") + PLATFORMS[platform]["suffix"]
 
 
+def _end_card(words, end_start, platform, app=False):
+    """The end card's words and line positions ('Link in bio' only where our profile link is active)."""
+    end = words["end"]
+    bio = end.get("bio") if PLATFORMS[platform]["bio"] else None
+    ys = ({"wm": 108, "tag": 162, "url": 202, "bio": 262, "free": 306, "legal": 352} if bio else
+          {"wm": 112, "tag": 170, "url": 214, "free": 290, "legal": 346})
+    if app and bio:                                    # its address box is taller: the badge stands clear below it
+        ys = {"wm": 108, "tag": 160, "url": 194, "bio": 268, "free": 314, "legal": 362}
+    return {"start": end_start, "url_text": end["url"], "tagline": end["tagline"], "free_text": end["free"],
+            "legal": end["legal"], "bio": bio, "y": ys}
+
+
+def build_app_plan(ep, lang, base_url, durations, work, out_video, platform="youtube"):
+    """Plan for tools/app_render.js: one spot followed across several pages of the site."""
+    pr, tpl = ep["promo"], TEMPLATES[ep["promo"]["template"]]
+    words = pr[lang]
+    raw = json.dumps(tpl["beats"])
+    for k, v in {"query": tpl["query"][lang], "chip": tpl["chip"][lang], "spot": tpl["spot"], "progress": tpl["progress"][lang]}.items():
+        raw = raw.replace("{" + k + "}", v)
+    beats, lines, end_start, total = plan_timeline(json.loads(raw), durations)
+    for b in beats:
+        b["caption"] = words["captions"][b["id"]].replace("GTA 6", "GTA\u00a06")
+        for a in b["actions"]:
+            if a.get("stamp"):
+                a["stamp"] = words["stamps"][a["stamp"]]
+    for ln, text in zip(lines, words["lines"]):
+        ln["text"] = text.replace("GTA 6", "GTA\u00a06")
+    return {"url": base_url + tpl["page"][lang], "lang": lang, "viewport": list(VIEWPORT), "dpr": DPR, "fps": FPS,
+            "duration": total, "safe": SAFE, "clock": "2026-12-28T12:00:00", "platform": platform, "watermark": DOMAIN,
+            "frame_top": tpl["frame_top"], "stamp_y": 330, "steps": tpl["steps"],
+            "seed": dict(tpl["seed"], skip=tpl["spot"], data_page=tpl["progress"][lang]),
+            "beats": beats, "lines": lines[:-1] + [dict(lines[-1], text="")], "end": _end_card(words, end_start, platform, app=True),
+            "out": str(out_video), "report": str(work / "render-report.json")}
+
+
 def build_plan(ep, lang, base_url, durations, work, out_video, platform="youtube"):
     pr = ep["promo"]
     tpl = TEMPLATES[pr["template"]]
+    if tpl.get("engine") == "app":
+        return build_app_plan(ep, lang, base_url, durations, work, out_video, platform)
     words = pr[lang]
     beats = []
     for b in tpl["beats"]:
@@ -353,18 +429,13 @@ def build_plan(ep, lang, base_url, durations, work, out_video, platform="youtube
     beats, lines, end_start, total = plan_timeline(beats, durations)
     for ln, text in zip(lines, words["lines"]):
         ln["text"] = text.replace("GTA 6", "GTA\u00a06")
-    end = words["end"]
-    bio = end.get("bio") if PLATFORMS[platform]["bio"] else None
-    ys = ({"wm": 108, "tag": 162, "url": 202, "bio": 262, "free": 306, "legal": 352} if bio else
-          {"wm": 112, "tag": 170, "url": 214, "free": 290, "legal": 346})
     return {
         "url": base_url + tpl["page"][lang], "lang": lang, "viewport": list(VIEWPORT), "dpr": DPR, "fps": FPS,
         "duration": total, "safe": SAFE, "clock": "2026-11-30T12:00:00", "seed": tpl["seed"], "platform": platform,
         "watermark": DOMAIN,
         "beats": beats, "lines": lines[:-1] + [dict(lines[-1], text="")],  # the end card carries its own words
         "counter": {"labels": words["counter"], "y": 351, "start_kind": "found", "start_selector": "#vrme-count"},
-        "end": {"start": end_start, "url_text": end["url"], "tagline": end["tagline"], "free_text": end["free"],
-                "legal": end["legal"], "bio": bio, "y": ys},
+        "end": _end_card(words, end_start, platform),
         "out": str(out_video), "report": str(work / "render-report.json"),
     }
 
@@ -383,7 +454,8 @@ def render(ep_path, lang, platform="youtube"):
     with serve_site() as base:
         plan = build_plan(ep, lang, base, [d for _, d in narr], work, work / "video.mp4", platform)
         (work / "plan.json").write_text(json.dumps(plan, indent=1, ensure_ascii=False))
-        r = subprocess.run(["node", str(RENDERER), str(work / "plan.json")], capture_output=True, text=True, timeout=1800)
+        js = APP_RENDERER if TEMPLATES[ep["promo"]["template"]].get("engine") == "app" else RENDERER
+        r = subprocess.run(["node", str(js), str(work / "plan.json")], capture_output=True, text=True, timeout=1800)
         if r.returncode:
             raise RuntimeError("renderer failed: " + (r.stderr or r.stdout)[-800:])
     taps = [a["t"] for b in plan["beats"] for a in b.get("actions", [])]
@@ -421,7 +493,7 @@ def write_package(ep, lang, video, platform="youtube"):
     else:
         title, desc = ep.get("short_title"), ep.get("short_description", "")
         tail = ["Vice Replay is a fan channel, not affiliated with Rockstar Games.",
-                "🇪🇸 Vice Replay en Español: https://www.youtube.com/channel/UCWPnqYqYu9_CLsJ8Bk1MPgQ"]
+                "🇪🇸 Vice Replay en Español: https://www.youtube.com/@vicereplayes"]   # the spelling final_description looks for
     tags = " ".join("#" + t for t in (ep.get("hashtags") or ["GTA6"]))
     from . import sitelinks  # the counted link to the page the video shows (/v/<slug>/, typed or copied)
     link = sitelinks.line(ep, lang)
@@ -489,8 +561,11 @@ def qa(ep_path, lang, plan=None, live=True, platform="youtube"):
     add("format", (v["width"], v["height"], v["codec_name"], v["pix_fmt"]) == (1080, 1920, "h264", "yuv420p") and abs(fps - 30) < 0.01,
         f"{v['width']}x{v['height']} {v['codec_name']} {v['pix_fmt']} {fps:.0f} fps (native: page filmed at {VIEWPORT[0]}x{VIEWPORT[1]} CSS px x DPR {DPR})")
     add("audio stream", any(s["codec_type"] == "audio" for s in j["streams"]), "AAC 48 kHz stereo")
+    tpl = TEMPLATES[ep["promo"]["template"]]
     lo, hi = (15.0, 21.0) if lang == "es" else (15.0, 20.0)
-    add("length", lo <= dur <= hi, f"{dur:.2f} s (target {lo:.0f}-{hi:.0f} s)", "fail" if not 12 <= dur <= 25 else "warn")
+    if tpl.get("engine") == "app":
+        hi = 25.0                                      # five steps, each shown working
+    add("length", lo <= dur <= hi, f"{dur:.2f} s (target {lo:.0f}-{hi:.0f} s)", "fail" if not 12 <= dur <= (27 if tpl.get("engine") == "app" else 25) else "warn")
     i, tp = loudness(video)
     add("loudness", i is not None and abs(i - LUFS) <= 1.0, f"{i} LUFS integrated (target {LUFS} ±1)")
     add("true peak", tp is not None and tp <= -1.0, f"{tp} dBTP (ceiling -1.0)")
@@ -510,11 +585,21 @@ def qa(ep_path, lang, plan=None, live=True, platform="youtube"):
         f"smallest overlay text {rep['min_overlay_px']:.0f} px, smallest framed website text {rep['min_site_px']:.0f} px "
         f"(camera zoom {rep['zoom'][0]:.2f}-{rep['zoom'][1]:.2f})")
     reads = [a for a in rep["actions"] if a.get("reads")]
-    add("real interactions", len(rep["actions"]) >= 5 and len(reads) >= 4,
-        f"{len(rep['actions'])} real taps/selections on the live page; counters read from the page: "
+    taps = [a for a in rep["actions"] if a.get("type") != "read"]
+    add("real interactions", len(taps) >= tpl.get("min_actions", 5) and len(reads) >= tpl.get("min_reads", 4),
+        f"{len(taps)} real taps/selections on the site build; counters read from the page: "
         + ", ".join(f"{a['reads'][0]}/{a['reads'][1]}" for a in reads))
+    if tpl.get("engine") == "app":                     # Dec 28 review: the stamp and the lit window must be the site's own
+        got, win = [a["reads"][0] for a in reads], rep.get("window") or {}
+        add("mark really counted", got == [rep["seeded"] + 1] and win.get("after") == win.get("before", 0) + 1,
+            f"{rep['seeded']} spots found before the tap, {got} after; windows lit in the city {win.get('before')} -> {win.get('after')}")
+        link = re.search(r"https://vicereplay\.com(/v/[\w-]+/)", ep.get("short_description" if lang == "en" else "") or
+                         (ep.get("short_es") or {}).get("description", ""))
+        there = bool(link) and (SITE / link.group(1).strip("/") / "index.html").exists()
+        add("description link", there, f"{link.group(1) if link else 'no counted link'}: " + ("in the site build" if there else
+            "missing (python -m studio.sitelinks build, then release the site before posting)"))
     shown = [b["caption"] for b in plan["beats"]] + [l["text"] for l in plan["lines"] if l.get("text")] + \
-        list(words["stamps"].values()) + list(words["counter"].values()) + \
+        list(words["stamps"].values()) + list((words.get("counter") or {}).values()) + \
         [plan["end"][k] for k in ("tagline", "free_text", "legal")] + ([plan["end"]["bio"]] if plan["end"].get("bio") else [])
     lp = language_problems(shown, lang)
     add("language (screen)", not lp, "every on-screen word is " + ("Spanish" if lang == "es" else "English") if not lp else "; ".join(lp[:3]))

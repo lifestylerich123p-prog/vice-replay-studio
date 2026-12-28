@@ -167,6 +167,25 @@ def auto_cfg(platform="youtube-en"):
             "lane_slots": ls, "lane_per_day": lanes.cfg(full)["max_per_day"] if ls else 0}
 
 
+def owner_extra(slug, item, platform, day, config=None, decisions_doc=None):
+    """Dec 28 (owner: "Let try to post a how the app works video today"): one named Short the owner asked for in the main
+    chat may be posted right away on that one day although the day's two routine places are taken. Returns the entry of
+    config/channel.json `owner_extras` or None. It lifts the daily cap and nothing else: every fact, rights, QA,
+    duplicate, test and title check still decides, and the slot rules are untouched ("now" only, see checks()). An entry
+    counts only with the exact slug, item, platform and date, the owner's words, and a decision that exists."""
+    config = _config_all() if config is None else config
+    for x in config.get("owner_extras") or []:
+        if (x.get("slug"), x.get("item"), x.get("platform"), x.get("date")) != (slug, item, platform, day):
+            continue
+        if not (x.get("owner_words") or "").strip():
+            continue
+        from . import decisions
+        d = decisions_doc if decisions_doc is not None else decisions.load()
+        if any(r.get("id") == x.get("decision") for r in d.get("decisions") or []):
+            return x
+    return None
+
+
 def slot_kind(time_s, cfg):
     """'howto' when `time_s` ("12:00 PM") is one of the channel's How-To slots in `cfg` (auto_cfg), 'lane' at the daily
     slot of the videos without GTA 6 (Dec 24), else 'routine'."""
@@ -634,7 +653,9 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         # reserves are evaluated at a far parking slot instead (python -m studio.reserve parking)
         same_day = [r for k, r in d.items() if r.get("platform") == platform and r.get("item") != "main" and r.get("state") in
                     ("AUTO_APPROVED", "UPLOADING", "SCHEDULED", "PUBLISHED") and _day_of(r, now) == day
-                    and k != key_of(slug, item, platform) and _rec_kind(r, cfg) == kind]
+                    and k != key_of(slug, item, platform) and _rec_kind(r, cfg) == kind
+                    # Dec 28: an extra the owner asked for stands beside the day's booked Shorts, never in place of one
+                    and not (r.get("publish") == "now" and owner_extra(r.get("slug"), r.get("item"), platform, day))]
         if kind == "howto":
             if len(same_day) >= cfg["howto_per_day"]:
                 review.append(f"already {len(same_day)} How-To Short(s) at the How-To slot on {day} "
@@ -642,7 +663,7 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         elif kind == "lane":  # its own cap: it never uses up a GTA 6 place
             if len(same_day) >= cfg["lane_per_day"]:
                 review.append(f"already {len(same_day)} video(s) without GTA 6 on {day} (max {cfg['lane_per_day']})")
-        elif len(same_day) >= cfg["max_per_day"]:
+        elif len(same_day) >= cfg["max_per_day"] and not (publish == "now" and owner_extra(slug, item, platform, day)):
             review.append(f"already {len(same_day)} auto-published Shorts on {day} (max {cfg['max_per_day']})")
         from . import lanes  # Dec 24 (decision brand-lanes-dec24): GTA 6 stays the core of both channels
         wp = item != "main" and lanes.week_problem(ep, "es" if platform == "youtube-es" else "en",
@@ -948,6 +969,8 @@ def require(slug, item, platform, title=None, publish=None, video=None, ep=None,
         if at is None or (now or dt.datetime.now(ET)) - at > NOW_WINDOW:
             raise Blocked(f"{slug} ({item}): the approval to post now ({rec.get('evaluated_at')}) is older than "
                           f"{int(NOW_WINDOW.total_seconds() // 60)} min: evaluate it again right before posting")
+        if at.astimezone(ET).date() != (now or dt.datetime.now(ET)).astimezone(ET).date():  # Dec 28 review
+            raise Blocked(f"{slug} ({item}): the approval to post now was given on another day: evaluate it again")
     when = _when(rec.get("publish"))
     if when is not None and when <= (now or dt.datetime.now(ET)):
         raise Blocked(f"the slot {rec['publish']} has passed: a missed slot is never posted automatically")

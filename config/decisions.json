@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 76,
+ "version": 77,
  "updated": "2026-12-28",
- "sha": "6b905b99ce60",
+ "sha": "f01ce94b26b7",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1224,6 +1224,19 @@
     "config/budgets.json",
     "tests/test_everygen_claim.py"
    ]
+  },
+  {
+   "id": "app-short-dec28",
+   "project": "vice-replay-en",
+   "since": "2026-12-28",
+   "source": "owner Dec 28 ~7:42 AM ET (main chat): 'Let try to post a how the app works video today and post on both insta and YouTube' + 'A short I mean'",
+   "scope": "One Short, gta6-app-how-it-works, on YouTube (English) and Instagram, on Dec 28, 2026 only. Not a new slot, not a higher cap, not the Spanish channel.",
+   "rule": "The Short that shows how vicereplay.com works may be posted on Dec 28 in addition to the day's booked Shorts. Only the two-a-day limit is lifted, for this one video on this one day; every fact, rights, quality, duplicate and test check still decides. Instagram keeps its limit of 4 posts a day.",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/approvals.py",
+    "tests/test_owner_extra.py"
+   ]
   }
  ],
  "changelog": [
@@ -1606,6 +1619,11 @@
    "version": 76,
    "date": "2026-12-28",
    "why": "Owner allows Everygen for the look of the website, only where our own drawings fall short (no purchases)"
+  },
+  {
+   "version": 77,
+   "date": "2026-12-28",
+   "why": "Owner asks for one extra Short today: how the app works (YouTube English + Instagram, Dec 28 only)"
   }
  ],
  "events": []

@@ -72,3 +72,12 @@ guide, feature update, tutorial (e.g. impound), weekly verified discoveries. Eac
   checkpoints with the actual age in content/learn/promo-tracking.json. A daily scheduled check (4:41 PM ET) runs it
   and messages the owner only when a checkpoint is reached; it switches itself off after the 7 d readings or Dec 10.
   Website visits stay "unavailable" until the Cloudflare read token exists.
+
+## The "app" template: how the whole site works (Dec 28)
+`"template": "app"` in an episode (first one: `episodes/gta6-app-how-it-works.json`) films several real pages in one take:
+search on the home page, the pin on the map, Mark as found, the tracker's city, the chapter filter. `tools/app_render.js`
+taps the site build itself and stops if a page does not answer a tap; the FOUND stamp is drawn only after the mark is saved.
+The new window in the city is shown going from dark to lit by giving the saved mark back while the tracker is open, the way
+the site hears a map open in another tab. QA also needs the tracker to count exactly one more spot, one more lit window and
+the description's `/v/` page in the site build. Build and release that page BEFORE posting.
+Render: `python -m studio.promo render episodes/<slug>.json --lang en --platform youtube|instagram` (about 90 s each).
