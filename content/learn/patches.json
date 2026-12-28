@@ -383,12 +383,22 @@
   "Take-Two Officially Confirms “SixM” Trademark Filing That Could Hint at GTA 6 Online",
   "Will GTA 6 Online be free for GTA 6 owners? What Rockstar has and hasn't confirmed so far",
   "GTA 6 Release Date: Out Since November 19, but Is It on PC?",
-  "GTA 6 Launched on Steam Deck and Reproduced on a Pregnancy Test"
+  "GTA 6 Launched on Steam Deck and Reproduced on a Pregnancy Test",
+  "GTA 6′s Second Patch Is A Colossal Collection Of Vital Fixes",
+  "GTA 6 patch adds a long-requested vignette option, but it’s hidden from players",
+  "GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims",
+  "GTA 6 Patch Adds Hidden 'Reduce Vignetting' Option, Datamine Finds",
+  "GTA 6 Fan Project Larp More Better Adds Path Tracing And Fixes UI Flicker",
+  "GTA 6 Hidden Reduce Vignetting Setting Found in Patch Files, But You Can’t Turn It On Yet",
+  "Rockstar Trying to Fix One of GTA VI’s Biggest Graphics Issues as Dataminers Find Hidden Setting in Files",
+  "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
+  "GTA 6 PC Modathon and Vortex Support Planned by Nexus Mods; Rockstar Has Not Announced a PC Release",
+  "Nexus Mods Teases a GTA 6 Modathon for a PC Version Rockstar Hasn't Announced"
  ],
- "checked": "2026-12-27T07:05",
+ "checked": "2026-12-28T07:05",
  "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
  "pc": {
-  "checked": "2026-12-27T02:04-05:00",
+  "checked": "2026-12-28T02:04-05:00",
   "rockstar_platforms": [
    "PlayStation 5",
    "Xbox Series X|S"
@@ -403,10 +413,10 @@
   "changes": [],
   "leads": [],
   "problems": [],
-  "rockstar_read": "2026-12-27",
-  "xbox_read": "2026-12-27",
+  "rockstar_read": "2026-12-28",
+  "xbox_read": "2026-12-28",
   "last_ok": {
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "status": "no change",
    "rockstar_platforms": [
     "PlayStation 5",
@@ -420,19 +430,24 @@
   },
   "headline_leads": [
    {
-    "title": "GTA 6 Release Date: Out Since November 19, but Is It on PC?",
-    "source": "Digital Boom",
-    "date": "2026-12-24"
+    "title": "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
+    "source": "Notebookcheck",
+    "date": "2026-12-28"
    },
    {
-    "title": "GTA 6 Launched on Steam Deck and Reproduced on a Pregnancy Test",
-    "source": "Mezha",
-    "date": "2026-12-23"
+    "title": "GTA 6 PC Modathon and Vortex Support Planned by Nexus Mods; Rockstar Has Not Announced a PC Release",
+    "source": "Windows Forum",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "Nexus Mods Teases a GTA 6 Modathon for a PC Version Rockstar Hasn't Announced",
+    "source": "GTA BOOM",
+    "date": "2026-12-28"
    }
   ]
  },
  "official": {
-  "checked": "2026-12-27T02:05-05:00",
+  "checked": "2026-12-28T02:04-05:00",
   "new": [],
   "problems": [],
   "alerts": [],
@@ -461,21 +476,21 @@
   "single_player": {
    "PlayStation": {
     "line": true,
-    "read": "2026-12-27"
+    "read": "2026-12-28"
    },
    "Xbox": {
     "line": true,
-    "read": "2026-12-27"
+    "read": "2026-12-28"
    }
   },
   "rules": {
    "mod guidelines": {
     "dated": "2026-09-10",
-    "read": "2026-12-27"
+    "read": "2026-12-28"
    },
    "terms of service": {
     "dated": "2025-02-28",
-    "read": "2026-12-27"
+    "read": "2026-12-28"
    }
   },
   "last_news": "2026-12-11"
