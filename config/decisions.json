@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 75,
- "updated": "2026-12-27",
- "sha": "1ef23059de91",
+ "version": 76,
+ "updated": "2026-12-28",
+ "sha": "6b905b99ce60",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1211,6 +1211,19 @@
     "config/operators.json",
     "tests/test_daily_report_doc.py"
    ]
+  },
+  {
+   "id": "everygen-site-look-dec27",
+   "project": "vice-replay",
+   "since": "2026-12-27",
+   "source": "owner Dec 27 ~8:35 PM ET (main chat): 'For the look of the website use Everygen if needed'",
+   "scope": "Only pictures for the look of vicereplay.com (the redesign asked for on Dec 27). Exception to vice-replay-zero-spend for that work only. Not videos, voices, thumbnails or social posts, and not a recurring budget. Buying credits, changing the plan or a subscription stays forbidden (no-billing-changes)",
+   "rule": "Our own code-drawn pictures come first. Everygen credits already on the account may be used for a website picture only where our own drawing isn't good enough, with the cheapest model that fits. Every job is estimated and claimed first (python -m studio.everygen_claim claim ... --project vice-replay --authorization with the owner's words), at most one redo per picture, balance reconciled afterwards, credits used told to the owner. The pictures follow the same rules as the rest: nothing copied from or imitating Rockstar art, logos, characters or the map, no real people, no guns, nothing sexualized, and an AI picture is labelled as an illustration.",
+   "enforced_by": [
+    "studio/everygen_claim.py",
+    "config/budgets.json",
+    "tests/test_everygen_claim.py"
+   ]
   }
  ],
  "changelog": [
@@ -1588,6 +1601,11 @@
    "version": 75,
    "date": "2026-12-27",
    "why": "dec20 end date replaced; full-autonomy-dec27 enforcement list"
+  },
+  {
+   "version": 76,
+   "date": "2026-12-28",
+   "why": "Owner allows Everygen for the look of the website, only where our own drawings fall short (no purchases)"
   }
  ],
  "events": []
