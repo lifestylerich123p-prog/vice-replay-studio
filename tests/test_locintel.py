@@ -3,6 +3,7 @@ copied from a helper; coordinates and mechanics are judged apart; lineage remove
 reliable; pins keep their stable ids."""
 import json
 import unittest
+from pathlib import Path
 from unittest import mock
 
 from studio import locintel, sources
@@ -130,6 +131,15 @@ class Registry(unittest.TestCase):
         for x in self.reg["locations"]:
             if x["kind"] == "pin" and x["category"] == "places":
                 self.assertEqual(x["status"], "OFFICIAL_CONFIRMED", x["id"])
+
+
+class TheDayIsMiamis(unittest.TestCase):
+    def test_an_evening_build_never_prints_tomorrow(self):
+        import datetime as dt
+        from studio import locintel
+        evening = dt.datetime(2026, 12, 28, 0, 30, tzinfo=dt.timezone.utc)   # 7:30 PM ET on Dec 27
+        self.assertEqual(locintel.today_et(evening).isoformat(), "2026-12-27")
+        self.assertNotIn("date.today()", (Path(locintel.__file__)).read_text())
 
 
 if __name__ == "__main__":
