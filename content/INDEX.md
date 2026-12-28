@@ -21,7 +21,6 @@ Read this first instead of searching the repo.
 - Fun to watch (Dec 23): new Shorts carry `"sound": 2` + `"look": 2` (not English map/location Shorts while en-route-card / en-named-next run; content/episode-format.md 'Fun to watch') · report-only render check `python -m studio.rendercheck <mp4>` (studio.ship runs it) · planned tests `docs/EXPERIMENT-BACKLOG.md`
 - Spanish channel (Vice Replay en Español): `content/spanish-channel.md`, registry `content/learn/uploads-es.json`, `studio/youtube_es.py` · both home pages: `python -m studio.channel_layout` · tags on old videos: `python -m studio.retag`
 - Night clock (Dec 27): `/night/` + `/es/noche/` and the play-along bar: data `site/night.json`, code `studio/nightclock.py`, off switch `config/night-clock.json`, pictures `node tools/night_poster.mjs`
-- Quick jump (Dec 28): the search in every page's menu + the keys / and Ctrl/Cmd + K: code `studio/quickjump.py` (words, button, size), `site/assets/vr-jump.js` + `.css`; the matching is the home search's own (the `/*find*/` lines of VS_JS in tools/site_guides.py), off switch `config/quick-jump.json`, check `node tools/quick_jump_check.js <site>`
 - Reference pack (playbooks, hooks, topic bank): `resources/README.md` (channel rules win over it)
 - Finished one-off files: `content/archive/`
 
@@ -96,7 +95,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-mic-start-muted | Short | Make your PS5 mic start muted | - |
 | 2026-12-25 | ps5-hear-footsteps-audio-focus | Short | PS5 headphone setting for footsteps | - |
 | 2026-12-25 | ps5-discord-voice-chat | Short | Discord on PS5: how to join, and the catch | - |
-| 2026-12-25 | ps5-controller-to-pc | Short | How to connect a PS5 controller to your PC | - |
+| 2026-12-25 | ps5-controller-to-pc | Short | How to connect a PS5 controller to your PC | short: KMfBsmD9R5E |
 | 2026-12-25 | ps5-controller-tiny-hole | Short | What is the tiny hole on your PS5 controller? | short: qrNRyig7sZg, es short: 1_QYL1boHH8 |
 | 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | - |
 | 2026-12-25 | ps5-controller-charge-rest-mode | Short | PS5 off? Your controller won't charge | - |
@@ -156,7 +155,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
 | 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | short: 0ZY26nA439I, es short: -e6qWUUSASM |
-| 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | - |
+| 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | short: FRxN6rBTp-0 |
 | 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | - |
 | 2026-12-24 | gta6-ghost-ship-night | video | GTA 6 Ghost Ship: Where to Be at 1:30 AM | main: 550vibFpKbA |
 | 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | - |
@@ -170,14 +169,14 @@ Read this first instead of searching the repo.
 | 2026-12-23 | gta6-jewelry-store-rob-how | Short | GTA 6 how to rob a jewelry store | short: vDO2HxGrJeQ, es short: TRVtuQwV4nw |
 | 2026-12-23 | gta6-huracanes-desbloquear-es | Short | GTA 6 how to unlock hurricanes (Spanish) | - |
 | 2026-12-23 | gta6-guardar-dinero-banco-es | Short | Cómo guardar dinero en el banco en GTA 6 | - |
-| 2026-12-23 | gta6-correr-controles-es | Short | GTA 6: how to run and switch to classic controls (Spanish) | - |
+| 2026-12-23 | gta6-correr-controles-es | Short | GTA 6: how to run and switch to classic controls (Spanish) | es short: NGWkWNdUGNk |
 | 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | short: tAlIpQe7bBM |
 | 2026-12-22 | gta6-scoop-containers | Short | GTA 6 how to open containers (SCOOP) + cars inside | - |
 | 2026-12-22 | gta6-red-hulk-where | Short | GTA 6 Red Hulk location: McKittrick Farm | - |
 | 2026-12-22 | gta6-criminal-profile-lower | Short | GTA 6 how to lower your criminal profile | - |
 | 2026-12-22 | gta6-contenedores-scoop-es | Short | GTA 6: where the SCOOP containers with cars are (Spanish) | - |
 | 2026-12-22 | gta6-cant-deposit-money | Short | Why can't I deposit money in GTA 6 | - |
-| 2026-12-22 | gta6-bravado-banshee-where | Short | GTA 6 Bravado Banshee location: Southside showroom | - |
+| 2026-12-22 | gta6-bravado-banshee-where | Short | GTA 6 Bravado Banshee location: Southside showroom | short: 0pE9C8lSnCg |
 | 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | short: OLq1jiuI8Ss |
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
@@ -188,7 +187,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-pegassi-toros-es | Short | GTA 6: where the Pegassi Toros is (Spanish) | es short: SVPp8FmF0Bg |
 | 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | short: Av7I7s4uOlk |
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | es short: 0xRtGN_YZik |
-| 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | short: UeajED2G6kU |
+| 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | short: UeajED2G6kU, es short: j-BR0-XG6Rw |
 | 2026-12-20 | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
 | 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | short: JLoGycc8gUY |
 | 2026-12-20 | gta6-golf-where | Short | GTA 6 golf courses: where to play | - |
@@ -202,7 +201,7 @@ Read this first instead of searching the repo.
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | short: 8S8uTKjHBv8, es short: 47b24g2QMa0 |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | short: S_R8CQMxDLw, es short: VxL5gzzwovA |
 | 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | es short: sxAWT2qs2CU |
-| 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | - |
+| 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | short: VFzpZZ3vu_4 |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
 | 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | main: 8r0zwaZrGd4 |
 | 2026-12-07 | gta6-ps5-ssd-install | Short | How to install an SSD in PS5 for GTA 6 | short: Vdiky02PsqY, es short: xI_hc5yorkc |
@@ -211,7 +210,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | gta6-xbox-almacenamiento-es | Short | ¿Vas a regalar almacenamiento para Xbox? Esto debes saber | es short: WlCkBs74y9g |
 | 2026-12-02 | gta6-thrax-location | Short | GTA 6 Thrax location: the 2 real ways to get it | short: 7XLSoKyp8vE |
 | 2026-12-02 | gta6-tattoo-shops-count-es | Short | Cuántas tiendas de tatuajes hay en GTA 6 (y dónde) | - |
-| 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | short: jFMmXKz9piE |
+| 2026-12-02 | gta6-scuba-gear-where | Short | GTA 6 scuba gear location after Chapter 1 (Key Lento) | short: jFMmXKz9piE, es short: yQelvepZ2Wc |
 | 2026-12-02 | gta6-relacion-jason-lucia-es | Short | Cómo subir la relación de Jason y Lucía en GTA 6 | es short: zapDsfFlt4s |
 | 2026-12-02 | gta6-regalar-digital-playstation-es | Short | Cómo regalar GTA 6 en digital en PlayStation | es short: EAfZC3IUkDY |
 | 2026-12-02 | gta6-ps5-ssd-wrong-buy | Short | Don't buy the wrong SSD for PS5 this Christmas | short: yqlYG-kIQgI |

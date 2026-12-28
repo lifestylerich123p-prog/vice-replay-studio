@@ -15101,26 +15101,8 @@
   "slug": "gta6-ps5-backup-usb",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-07 22:23 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-07 22:23 ET",
-    "RENDERED",
-    "BLOCKED",
-    "fewer than 2 sources in the episode"
-   ],
-   [
-    "2026-12-07 22:26 ET",
-    "BLOCKED",
-    "RENDERED",
-    "evaluating"
-   ],
    [
     "2026-12-07 22:26 ET",
     "RENDERED",
@@ -15270,6 +15252,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-28 04:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 04:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 04:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 04:03 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 04:03 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -15279,20 +15291,19 @@
   "title": "How to back up your PS5 to USB for GTA 6 💾",
   "video": "output/gta6-ps5-backup-usb/gta6-ps5-backup-usb-short.mp4",
   "duration": 27.2,
-  "spec_hash": "0c54af48ec7af40eae5783ed8b752ccd2fb2a5386ea6ed5cfe9a38ee58f2e9fa",
-  "evaluated_at": "2026-12-25 11:59 ET",
+  "spec_hash": "8df4e6c4e76940a677c51c03236302adeefa224d94a782c63fbcaf6921470cc9",
+  "evaluated_at": "2026-12-28 04:03 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "1146b59fd9c7feb7070f9cb40312ab6961848a4e01e92dce875ece65fdc1ff08",
-  "evaluated_iso": "2026-12-25T11:58:57-05:00",
-  "slot_kind": "routine"
+  "video_sha256": "1bede26c8c7c50d939b223a885b6c1c14a9b48905ef3feb4090c23396491f41c",
+  "evaluated_iso": "2026-12-28T04:02:51-05:00",
+  "slot_kind": "routine",
+  "video_id": "VFzpZZ3vu_4"
  },
  "gta6-ps5-usb-make-room:short:youtube-es": {
   "slug": "gta6-ps5-usb-make-room",
@@ -20483,7 +20494,7 @@
   "slug": "gta6-bravado-banshee-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-21 20:24 ET",
@@ -20628,6 +20639,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-28 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 03:53 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 03:54 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 03:54 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -20637,18 +20678,17 @@
   "title": "GTA 6 Bravado Banshee location + trophy 🏎️ #GTA6 #Shorts",
   "video": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short.mp4",
   "duration": 18.3,
-  "spec_hash": "7bd0f9643232e3acce160c5b5463452897a71615136ad894846c7209d21730e9",
-  "evaluated_at": "2026-12-25 11:58 ET",
+  "spec_hash": "292fff00d4f5567249bcab04ff72e737fbc1b0941c7e501325f5f79d0633c280",
+  "evaluated_at": "2026-12-28 03:53 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "1dd601d837c087416e43984caf2b00221f242a1b7441df73934f5bf0ab1c2a5f",
-  "evaluated_iso": "2026-12-25T11:58:01-05:00",
-  "slot_kind": "routine"
+  "video_sha256": "1c023133e9323030024d9b493479ef0b71347e39ab9ce3ae9aff68e5e2d757a5",
+  "evaluated_iso": "2026-12-28T03:53:46-05:00",
+  "slot_kind": "routine",
+  "video_id": "0pE9C8lSnCg"
  },
  "gta6-cant-deposit-money:short:youtube-en": {
   "slug": "gta6-cant-deposit-money",
@@ -21629,7 +21669,7 @@
   "slug": "gta6-scuba-gear-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-22 14:00 ET",
@@ -21756,6 +21796,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-28 04:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 04:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 04:04 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 04:04 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 04:04 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -21765,26 +21835,25 @@
   "title": "Dónde conseguir el equipo de buceo en GTA 6 🤿 #GTA6",
   "video": "output/gta6-scuba-gear-where/gta6-scuba-gear-where-short-es.mp4",
   "duration": 24.5,
-  "spec_hash": "9fb63b5693b28a7a618f6a6f0b787862ecda9cad282db289b79f267521c226af",
-  "evaluated_at": "2026-12-25 11:59 ET",
-  "evaluated_iso": "2026-12-25T11:59:00-05:00",
+  "spec_hash": "78c47e744bd854f0cabbe3aec14e71b34800772b47f50bb61a49b6ebdf264fda",
+  "evaluated_at": "2026-12-28 04:04 ET",
+  "evaluated_iso": "2026-12-28T04:04:34-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "163c8059d751aece6a61b1792a06c6fc382031850db6b11ceb74c731e7492870",
+  "video_sha256": "0db4875370d592a320d67467d4b4bc9a032e37510a82eb00fea4fd1458868881",
   "slot_kind": "routine",
-  "sent_description_sha256": "5204161d074b6b4d0bd7e5bb216dcd138c8132a2be9790e429e62191abf323ff"
+  "sent_description_sha256": "5204161d074b6b4d0bd7e5bb216dcd138c8132a2be9790e429e62191abf323ff",
+  "video_id": "yQelvepZ2Wc"
  },
  "gta6-moses-sultan-free:short:youtube-es": {
   "slug": "gta6-moses-sultan-free",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-22 14:01 ET",
@@ -21911,6 +21980,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-28 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 03:59 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 03:59 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 03:59 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -21920,20 +22019,19 @@
   "title": "Dónde está Moses en GTA 6 (Sultan gratis) 🚗 #GTA6",
   "video": "output/gta6-moses-sultan-free/gta6-moses-sultan-free-short-es.mp4",
   "duration": 27.2,
-  "spec_hash": "bdbca463e801164cfb810c6311114e1fd3bd1a4c414e25dbd96351562b3b4483",
-  "evaluated_at": "2026-12-25 11:58 ET",
-  "evaluated_iso": "2026-12-25T11:58:28-05:00",
+  "spec_hash": "dffe49b3fb2207697d92d250893af33cfb8c9e7353aac61455e9f76aa0a341a9",
+  "evaluated_at": "2026-12-28 03:59 ET",
+  "evaluated_iso": "2026-12-28T03:58:46-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 65 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "62f9a0772a5242b3b806d325a33efefd7c23d1abda4b3bd127cea1b3e13c751f",
+  "video_sha256": "de7919d9964771daffcb8dc823b8f118a6e1de592e70530918bb3346d5a1f3b3",
   "slot_kind": "routine",
-  "sent_description_sha256": "a328fa08e31350201edd65894549afaee6fb92cf863e0f22aacaa74101f597bd"
+  "sent_description_sha256": "a328fa08e31350201edd65894549afaee6fb92cf863e0f22aacaa74101f597bd",
+  "video_id": "j-BR0-XG6Rw"
  },
  "gta6-bravado-banshee-where:short:youtube-es": {
   "slug": "gta6-bravado-banshee-where",
@@ -24000,7 +24098,7 @@
   "slug": "gta6-correr-controles-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 18:45 ET",
@@ -24091,6 +24189,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-28 04:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 04:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 04:01 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 04:01 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 04:01 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -24100,17 +24228,16 @@
   "title": "Cómo correr en GTA 6 y poner los controles clásicos #GTA6",
   "video": "output/gta6-correr-controles-es/gta6-correr-controles-es-short-es.mp4",
   "duration": 25.9,
-  "spec_hash": "113cadb7c67523a7becdda4e1dd0188ba2df384923bace0bb8a1f916920364e8",
-  "evaluated_at": "2026-12-25 11:59 ET",
-  "evaluated_iso": "2026-12-25T11:58:35-05:00",
+  "spec_hash": "3f0f41a5b0217af522356086794ef4f8f6c6178dbb88bc7fd061535d58c6f8e9",
+  "evaluated_at": "2026-12-28 04:01 ET",
+  "evaluated_iso": "2026-12-28T04:00:58-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [],
   "slot_kind": "howto",
-  "video_sha256": "489500c42169ca4631bf77fbddfd06c089cb9dc549f8e4cb2d1839b24426d371",
-  "sent_description_sha256": "61067dd3826e538fa9e5a9ad0752f1100e321919fe95d115ea1043ef41b090ff"
+  "video_sha256": "68bf74a6690d98f37aa9c4d8d1b276fd7ffe8a5ea9cd7fbce4efd423f8bdd085",
+  "sent_description_sha256": "61067dd3826e538fa9e5a9ad0752f1100e321919fe95d115ea1043ef41b090ff",
+  "video_id": "NGWkWNdUGNk"
  },
  "gta6-guardar-dinero-banco-es:short:youtube-es": {
   "slug": "gta6-guardar-dinero-banco-es",
@@ -24760,7 +24887,7 @@
   "slug": "gta6-ps5-ssd-to-new-ps5",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-24 04:42 ET",
@@ -24851,6 +24978,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-28 03:56 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 03:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 03:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 03:56 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 03:57 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -24860,19 +25017,18 @@
   "title": "How to move your M.2 SSD to a new PS5 (keep GTA 6) 🔧",
   "video": "output/gta6-ps5-ssd-to-new-ps5/gta6-ps5-ssd-to-new-ps5-short.mp4",
   "duration": 19.6,
-  "spec_hash": "f3864f6813c3fe7aadf818602620ad4cc264dcbda32fa9224f706f57a08f2570",
-  "evaluated_at": "2026-12-25 11:58 ET",
-  "evaluated_iso": "2026-12-25T11:58:19-05:00",
+  "spec_hash": "fdc2536d94dcdef490da65be3ce50a2851d7ba5ba3c8ec7dbceb4f64957e575a",
+  "evaluated_at": "2026-12-28 03:56 ET",
+  "evaluated_iso": "2026-12-28T03:56:34-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'How to move your M.2 SSD to a new PS5 (keep GTA 6) 🔧' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "slot_kind": "howto",
-  "video_sha256": "bec31abadeed170890c5f66f94a0449f3a7d42c0af1152cf90d67ad2082c0a83"
+  "video_sha256": "c1c98f93efea51165a689759eeb0489b28f5f31334a76169cc9659bd42ac0c62",
+  "video_id": "FRxN6rBTp-0"
  },
  "gta6-ps5-ssd-to-new-ps5:short:youtube-es": {
   "slug": "gta6-ps5-ssd-to-new-ps5",
@@ -33962,5 +34118,124 @@
   "slot_kind": "lane",
   "video_sha256": "975233c9bbfcead734cd49fa8dbea0341bdadd2a65ab427cef5c7955495a735a",
   "sent_description_sha256": "d42721247a971ee8e4d0f1415100b6431a5319074364b51bb1f3203f1b976141"
+ },
+ "ps5-controller-to-pc:short:youtube-en": {
+  "slug": "ps5-controller-to-pc",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-28 04:08 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 9:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "9:00 PM"
+  ],
+  "title": "How to connect a PS5 controller to your PC 🎮",
+  "video": "output/ps5-controller-to-pc/ps5-controller-to-pc-short.mp4",
+  "duration": 22.1,
+  "spec_hash": "94f66af5e8929d21892337d817a55c675a4249a917c4c950e6f9373153c3f730",
+  "evaluated_at": "2026-12-28 04:08 ET",
+  "evaluated_iso": "2026-12-28T04:07:51-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 3 (Spanish) headline '2. MANTÉN CREAR + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'BACK TO PS5? CABLE + PS BUTTON' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 (Spanish) headline '¿DE VUELTA A PS5? CABLE + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "2fddee854ca407ec8d465b1a8f29adb6d6fbeb9223f487b39b28b68f1bd6e36a",
+  "video_id": "KMfBsmD9R5E"
+ },
+ "ps5-controller-to-pc:short:youtube-es": {
+  "slug": "ps5-controller-to-pc",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-28 04:08 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-28 04:08 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-29 9:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-29",
+   "9:00 PM"
+  ],
+  "title": "Cómo conectar el control de PS5 a tu PC 🎮",
+  "video": "output/ps5-controller-to-pc/ps5-controller-to-pc-short-es.mp4",
+  "duration": 27.8,
+  "spec_hash": "3be457940ec5052cea8b0627c851b2e3b3d97faa4918149be0615e761c2d8f14",
+  "evaluated_at": "2026-12-28 04:08 ET",
+  "evaluated_iso": "2026-12-28T04:08:02-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 3 (Spanish) headline '2. MANTÉN CREAR + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'BACK TO PS5? CABLE + PS BUTTON' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 (Spanish) headline '¿DE VUELTA A PS5? CABLE + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "a3aed0f5604b86f1adcb2b59bbae32e0d2575de2761a7e0b7db09fa9bf6e1268",
+  "sent_description_sha256": "d37d2f18dee619a5c93e2b9da0b5f0a5e91b48a2e3995c912b166faedd64caf7",
+  "video_id": "tUE366pqrYQ"
  }
 }
