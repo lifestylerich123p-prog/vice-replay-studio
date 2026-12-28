@@ -1,0 +1,27 @@
+/* Dec 28: the boxes on the challenge list (studio/challenges.py). The page keeps the panel's room free while the script
+   loads (nothing moves); without scripts there is no panel, only the list. */
+.ch{display:none}
+@media (scripting:enabled){.ch{display:grid}.ch-in{visibility:hidden}.ch-list>li{padding-left:44px}}
+.ch-live{display:grid}.ch-live .ch-in{visibility:visible}
+.ch{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:8px 0 24px}
+.ch>*{grid-area:1/1;min-width:0}.ch p{margin:0}.ch h3{margin:0 0 6px;font-size:20px}
+.ch-late{opacity:0;animation:ch-late 0s 8s forwards}.ch-live .ch-late{display:none}@keyframes ch-late{to{opacity:1}}
+.ch-n{font-size:20px;font-weight:800}.ch-next{min-height:1.65em;color:var(--muted)}
+.ch-bar{display:block;width:100%;height:14px;margin:8px 0;border:0;border-radius:7px;overflow:hidden;background:var(--panel-2);accent-color:var(--cyan)}
+.ch-bar::-webkit-progress-bar{background:var(--panel-2)}.ch-bar::-webkit-progress-value{background:var(--cyan)}.ch-bar::-moz-progress-bar{background:var(--cyan)}
+.ch-show{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ch-show button{font:600 15px/1.2 var(--body);min-height:44px;min-width:44px;padding:10px 14px;border-radius:10px;border:1px solid transparent;cursor:pointer;color:var(--fg);background:var(--panel-2);touch-action:manipulation}
+.ch-show button[aria-pressed=true]{background:var(--cyan);color:var(--bg)}
+.ch :focus-visible,.ch-list :focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.ch-intro{font-size:15px;color:var(--muted)}.ch-msg:not(:empty){margin-top:10px;font-weight:700}
+.ch-jump a{display:inline-block;padding:12px 0;min-width:44px;line-height:20px}.ch-cat{margin:28px 0 4px;scroll-margin-top:16px}.ch-of{font:600 15px var(--body);color:var(--cyan);white-space:nowrap}
+.ch-gets{color:var(--muted);font-size:15px;margin:0 0 6px}
+.ch-list{list-style:none;margin:0;padding:0}.ch-list>li{position:relative;padding-block:12px;border-bottom:1px solid var(--line)}
+.ch-list b,.ch-list span,.ch-list small{display:block}.ch-list small{color:var(--muted);font-size:14px;margin-top:2px}
+.ch-list label{display:block;cursor:pointer}
+.ch-list label::before{content:"";position:absolute;left:0;top:0;width:44px;height:48px}
+.ch-list input{position:absolute;left:4px;top:13px;width:24px;height:24px;margin:0;accent-color:var(--cyan);cursor:pointer}
+.ch-list li[hidden],.ch-none[hidden]{display:none}.ch-none{color:var(--muted);padding:12px 0}
+.ch-list>li:target{background:var(--panel-2)}
+@media print{.ch{display:none!important}}
+@media (forced-colors:active){.ch-show button{border-color:ButtonText}.ch-show button[aria-pressed=true]{background:Highlight;color:HighlightText;forced-color-adjust:none}}

@@ -1,0 +1,957 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-cant-register-car-fix",
+ "title": "Can't register a car in GTA 6? Check your slots",
+ "first_frame": "Our lettering 'WON'T REGISTER? / CHECK YOUR SLOTS' on GTA 6's garage picture",
+ "short_title": "Can't register a car in GTA 6? Check your slots 🚗 #GTA6 #Shorts",
+ "short_title_options": [
+  "Can't register a car in GTA 6? Check your slots 🚗 #GTA6 #Shorts",
+  "Can't register a car in GTA 6? Here's the fix 🚗 #GTA6 #Shorts",
+  "GTA 6 won't let you register a car? Check this first #GTA6 #Shorts"
+ ],
+ "short_description": "Can't register a car in GTA 6? Check your vehicle slots first: when they're all full, the game won't let you register another car, even if you have the money.\n\n1. Slots full: sell a registered car you don't use, or buy another garage in the Vice City Real Estate app. The app shows up on your phone in Chapter 2, after the Daily Driver mission.\n2. Slot free, still refused: scan the car with WAiNK to see its tracker type.\n3. No tracker: Moses' garage in Port Gellhorn, once you've done his Chapter 2 mission.\n4. Standard tracker: any Pay 'n' Spray, from Chapter 3.\n5. Advanced tracker: this one waits until Chapter 4. Guides say any Pay 'n' Spray can do it after you deliver the Mamba GT to Randy and he calls you back.\n6. First registration with Moses: guides say to pick Respray, change the color, and then pick Register.\n\nGood to know: a car with a tracker can't be modified at a mod shop until it's registered as yours.\n\nSources: VICE, Gamertweak, PowerPyx, The Click, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "What was it? Slot or tracker 👇",
+ "short_pinned_comment_es": "¿Qué era? ¿Garaje o localizador? 👇",
+ "tags": [
+  "can't register car GTA 6",
+  "GTA 6 register car not working",
+  "how to register a car GTA 6",
+  "GTA 6 garage full",
+  "GTA 6 vehicle slots",
+  "GTA 6 Standard Tracker",
+  "GTA 6 Moses garage",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 no me deja registrar un carro: qué hacer 🚗 #GTA6",
+  "title_options": [
+   "GTA 6 no me deja registrar un carro: qué hacer 🚗 #GTA6",
+   "¿No puedes registrar un carro en GTA 6? Revisa esto",
+   "Cómo registrar un carro en GTA 6 si no te deja"
+  ],
+  "description": "¿GTA 6 no te deja registrar un carro? Revisa primero tus garajes: si todos tus espacios para vehículos están llenos, el juego no te deja registrar otro, aunque tengas el dinero.\n\n1. Espacios llenos: vende un carro registrado que ya no uses o compra otro garaje en la app Vice City Real Estate. La app aparece en tu celular en el capítulo 2, después de la misión Daily Driver.\n2. Tienes espacio y todavía no te deja: escanea el carro con WAiNK para ver qué localizador tiene.\n3. Sin localizador: el taller de Moses en Port Gellhorn, después de su misión del capítulo 2.\n4. Localizador normal (Standard): cualquier Pay 'n' Spray, desde el capítulo 3.\n5. Localizador avanzado: hay que esperar al capítulo 4. Según las fuentes, cualquier Pay 'n' Spray lo registra después de que le entregas el Mamba GT a Randy y él te llama.\n6. Primer registro con Moses: según las fuentes, primero lo pintas de otro color y después eliges registrarlo.\n\nUn dato útil: un carro con localizador no se puede modificar en un taller de modificaciones hasta que lo registras a tu nombre.\n\nFuentes: VICE, Gamertweak, PowerPyx, The Click, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "registrar carro GTA 6",
+   "GTA 6 no me deja registrar un carro",
+   "cómo registrar un carro en GTA 6",
+   "garaje lleno GTA 6",
+   "localizador GTA 6",
+   "Moses GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+  "https://gamertweak.com/get-more-personal-vehicles-gta-6/",
+  "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+  "https://www.theclick.gg/gta-6-on-the-spot-trophy/",
+  "https://www.theclick.gg/gta-6-register-stolen-car/",
+  "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+  "https://gamertweak.com/register-cars-advanced-trackers-gta-6/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+  "https://gamertweak.com/vehicle-trackers-gta-6/"
+ ],
+ "facts_note": "Dec 28 research workflow (researcher + independent checker); quotes machine-checked with studio.sourcecheck. Different from gta6-keep-stolen-car (how keeping works) and gta6-advanced-tracker-remove: this is the refused-registration fix, slot first. Left out: how many slots you start with (sources differ), 'registration pending' (no page has it), fees, the location of cars Moses turns away.",
+ "proposal_id": "dec28-scout:gta6-cant-register-car-fix",
+ "recipe_version": 2,
+ "claims": [
+  {
+   "claim": "When every vehicle slot is occupied the game won't let you register another car; you need a free slot, and money alone doesn't create one",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "check your slots",
+    "slots first",
+    "All full",
+    "Slots full"
+   ],
+   "keywords_es": [
+    "revisa tus garajes",
+    "tus garajes",
+    "Están llenos",
+    "Lleno",
+    "espacios"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "If Register is grayed out, check the tracker type and make sure you have an open vehicle slot.",
+     "quote": "If Register is grayed out, check the tracker type and make sure you have an open vehicle slot.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4872c5d42d72a5af",
+      "q": "731527dd9093",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/get-more-personal-vehicles-gta-6/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "When every vehicle slot is occupied, the game won’t let you register another car.",
+     "quote": "When every vehicle slot is occupied, the game won’t let you register another car.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "7ae779806b8e1789",
+      "q": "f3d2d0916340",
+      "fetched": "2026-12-28T18:18:31Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "When your garage slots are full you must sell your vehicle to make room for another vehicle.",
+     "quote": "When your garage slots are full you must sell your vehicle to make room for another vehicle.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8fd7848fcfdcd67b",
+      "q": "0b837f6b43cc",
+      "fetched": "2026-12-28T18:17:31Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-on-the-spot-trophy/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "The menu will still reject your vehicle until there’s room.",
+     "quote": "The menu will still reject your vehicle until there’s room.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "93f050ec522ada39",
+      "q": "f4cc5141eec2",
+      "fetched": "2026-12-28T18:18:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "To free a slot, sell a vehicle you own or buy another garage in the Vice City Real Estate phone app",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Sell a car",
+    "buy another garage",
+    "Vice City Real Estate"
+   ],
+   "keywords_es": [
+    "Vende un carro",
+    "compra otro garaje",
+    "Vice City Real Estate"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "sell a vehicle you no longer use or open the Vice City Real Estate app on your phone to buy another garage",
+     "quote": "sell a vehicle you no longer use or open the Vice City Real Estate app on your phone to buy another garage",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4872c5d42d72a5af",
+      "q": "2f6d6771ff8f",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/get-more-personal-vehicles-gta-6/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "Purchase an available property through Vice City Real Estate or wait for a story garage reward.",
+     "quote": "Purchase an available property through Vice City Real Estate or wait for a story garage reward.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "7ae779806b8e1789",
+      "q": "911ff12529a8",
+      "fetched": "2026-12-28T18:18:31Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-register-stolen-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "sell the current personal car or buy garage space before registering another",
+     "quote": "sell the current personal car or buy garage space before registering another",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4f844d52b129c73d",
+      "q": "197d1fae489c",
+      "fetched": "2026-12-28T18:17:29Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Vice City Real Estate” that lets you buy more Garages",
+     "quote": "Vice City Real Estate” that lets you buy more Garages",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8fd7848fcfdcd67b",
+      "q": "7437978c203b",
+      "fetched": "2026-12-28T18:17:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Vice City Real Estate app arrives in Chapter 2, after Daily Driver (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "Daily Driver"
+   ],
+   "keywords_es": [
+    "Daily Driver"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-on-the-spot-trophy/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "use the Vice City Real Estate app, unlocked after the Chapter 2 mission Daily Driver",
+     "quote": "use the Vice City Real Estate app, unlocked after the Chapter 2 mission Daily Driver",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "93f050ec522ada39",
+      "q": "0c90ee530dd3",
+      "fetched": "2026-12-28T18:18:31Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/get-more-personal-vehicles-gta-6/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "Not long after completing the mission, you’ll receive a notification that the Vice City Real Estate app has been installed on your phone.",
+     "quote": "Not long after completing the mission, you’ll receive a notification that the Vice City Real Estate app has been installed on your phone.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "7ae779806b8e1789",
+      "q": "3c6c645d7b37",
+      "fetched": "2026-12-28T18:18:31Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Later in Chapter 2 you will get the phone app",
+     "quote": "Later in Chapter 2 you will get the phone app",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8fd7848fcfdcd67b",
+      "q": "aca957718e7f",
+      "fetched": "2026-12-28T18:17:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A WAiNK scan shows the car's tracker type",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Scan its tracker",
+    "scan the car with WAiNK",
+    "Scan the tracker"
+   ],
+   "keywords_es": [
+    "Escanéalo",
+    "mira el localizador",
+    "escanea el carro con WAiNK"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "The scan shows the tracker type and what it costs to register the vehicle.",
+     "quote": "The scan shows the tracker type and what it costs to register the vehicle.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4872c5d42d72a5af",
+      "q": "b92c0cabb3d6",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Scan the car with WAiNK to check its tracker and registration cost.",
+     "quote": "Scan the car with WAiNK to check its tracker and registration cost.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "1f7db24a121648b3",
+      "q": "5bf7a575858f",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can check if a car has a tracker by holding",
+     "quote": "You can check if a car has a tracker by holding",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8fd7848fcfdcd67b",
+      "q": "06cf80649864",
+      "fetched": "2026-12-28T18:17:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A car without a tracker is registered at Moses' garage in Port Gellhorn, from Chapter 2",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "No tracker",
+    "Moses' garage",
+    "Port Gellhorn"
+   ],
+   "keywords_es": [
+    "Sin localizador",
+    "llévalo a Moses",
+    "taller de Moses",
+    "Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "No tracker Moses’ garage in Port Gellhorn Chapter 2",
+     "quote": "No tracker Moses’ garage in Port Gellhorn Chapter 2",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4872c5d42d72a5af",
+      "q": "3b6b4d53a507",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can bring him any car that doesn’t have a tracker",
+     "quote": "you can bring him any car that doesn’t have a tracker",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8fd7848fcfdcd67b",
+      "q": "3e096f58ef49",
+      "fetched": "2026-12-28T18:17:31Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "This feature unlocks in Chapter 2 after you complete the story mission Moses and meet him at his garage in Port Gellhorn.",
+     "quote": "This feature unlocks in Chapter 2 after you complete the story mission Moses and meet him at his garage in Port Gellhorn.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "1f7db24a121648b3",
+      "q": "da18564ab857",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A car with a Standard Tracker is registered at any Pay 'n' Spray, from Chapter 3",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Standard tracker",
+    "Pay 'n' Spray",
+    "Chapter 3"
+   ],
+   "keywords_es": [
+    "Localizador normal",
+    "Pay 'n' Spray",
+    "capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Standard Tracker Pay ’n’ Spray Chapter 3",
+     "quote": "Standard Tracker Pay ’n’ Spray Chapter 3",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4872c5d42d72a5af",
+      "q": "1f8fc8e20778",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-get-new-personal-car/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Can register & sell cars with Standard Trackers at any Pay ‘n’ Spray",
+     "quote": "Can register & sell cars with Standard Trackers at any Pay ‘n’ Spray",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8fd7848fcfdcd67b",
+      "q": "a1704683fd38",
+      "fetched": "2026-12-28T18:17:31Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Pay ‘n’ Spray from Chapter 3",
+     "quote": "Pay ‘n’ Spray from Chapter 3",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "1f7db24a121648b3",
+      "q": "77e9192a3f2a",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "For the first registration with Moses, respray the car a new color and then select Register",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "First time with Moses",
+    "Repaint it first",
+    "change the color",
+    "new color"
+   ],
+   "keywords_es": [
+    "Primera vez con Moses",
+    "píntalo de otro color",
+    "otro color"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-register-stolen-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Give it a new colour, then select Register",
+     "quote": "Give it a new colour, then select Register",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4f844d52b129c73d",
+      "q": "f4b1285f8aa1",
+      "fetched": "2026-12-28T18:17:29Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/keep-register-stolen-cars-gta-6/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "For your first registration, bring Moses a car without a tracker, change its paint colour, and select Register.",
+     "quote": "For your first registration, bring Moses a car without a tracker, change its paint colour, and select Register.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "1f7db24a121648b3",
+      "q": "414a7faab269",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-register-stolen-car/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "make sure you actually changed the paint",
+     "quote": "make sure you actually changed the paint",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4f844d52b129c73d",
+      "q": "46a3e4db42b1",
+      "fetched": "2026-12-28T18:17:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Advanced tracker cars can be registered at any Pay 'n' Spray in Chapter 4, after the Mamba GT delivery and Randy's call (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "Advanced tracker",
+    "Mamba GT"
+   ],
+   "keywords_es": [
+    "Localizador avanzado",
+    "Mamba GT"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-how-to-register-a-car/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "Chapter 4, after the Mamba GT delivery and Randy’s follow-up call",
+     "quote": "Chapter 4, after the Mamba GT delivery and Randy’s follow-up call",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4872c5d42d72a5af",
+      "q": "68184bba7472",
+      "fetched": "2026-12-28T18:17:30Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/register-cars-advanced-trackers-gta-6/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "You can register cars with Advanced Trackers at any Pay ‘n’ Spray after completing Randy’s Mamba GT job and receiving his follow-up call.",
+     "quote": "You can register cars with Advanced Trackers at any Pay ‘n’ Spray after completing Randy’s Mamba GT job and receiving his follow-up call.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "9657c07484f3bbef",
+      "q": "12c3bf6fc7d6",
+      "fetched": "2026-12-28T18:23:45Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A car with a tracker can't be modified until it is registered as yours (description)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [
+    "can't be modified"
+   ],
+   "keywords_es": [
+    "no se puede modificar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-mod-shops-repairs-guide",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Vehicles with a tracker can't be modified until they're registered as yours.",
+     "quote": "Vehicles with a tracker can't be modified until they're registered as yours.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "c97e6eef0f10194b",
+      "q": "5aac373a8990",
+      "fetched": "2026-12-28T18:17:36Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/vehicle-trackers-gta-6/",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "Prevents you from modifying the vehicle until you register it as your own.",
+     "quote": "Prevents you from modifying the vehicle until you register it as your own.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "e78c84b180d8df83",
+      "q": "074e630b1c29",
+      "fetched": "2026-12-28T18:20:15Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "WON'T REGISTER?",
+   "text": "If GTA 6 won't register your car, check your slots.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WON'T REGISTER?",
+     "CHECK YOUR SLOTS"
+    ],
+    "pink": [
+     "CHECK YOUR SLOTS"
+    ],
+    "seed": 8101,
+    "bg": "photo:media/official/rideout-customs-03.jpg"
+   },
+   "headline_es": "¿NO SE REGISTRA?",
+   "text_es": "Si GTA 6 no te deja registrar un carro, revisa tus garajes.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO SE REGISTRA?",
+     "REVISA TUS GARAJES"
+    ],
+    "pink": [
+     "REVISA TUS GARAJES"
+    ],
+    "seed": 8101,
+    "bg": "photo:media/official/rideout-customs-03.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 1",
+   "text": "All full? Sell a car, or buy another garage.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "Slots full? Sell or buy",
+    "sub": "app: Vice City Real Estate",
+    "seed": 8102,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "src": "VICE · PowerPyx · Gamertweak"
+   },
+   "headline_es": "PASO 1",
+   "text_es": "¿Están llenos? Vende un carro o compra otro garaje.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 1,
+    "of": 3,
+    "label": "¿Lleno? Vende o compra",
+    "sub": "app: Vice City Real Estate",
+    "seed": 8102,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es",
+    "src": "VICE · PowerPyx · Gamertweak"
+   }
+  },
+  {
+   "headline": "STEP 2",
+   "text": "Still refused? Scan its tracker with WAiNK.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Scan the tracker",
+    "sub": "WAiNK app",
+    "seed": 8103,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg"
+   },
+   "headline_es": "PASO 2",
+   "text_es": "¿Todavía no? Escanéalo: mira el localizador.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 2,
+    "of": 3,
+    "label": "Mira el localizador",
+    "sub": "app WAiNK",
+    "seed": 8103,
+    "bg": "photo:media/official/site-vice-city-highway-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NO TRACKER MOSES' GARAGE",
+   "text": "No tracker: Moses' garage, from Chapter 2.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO TRACKER",
+     "MOSES' GARAGE"
+    ],
+    "pink": [
+     "MOSES' GARAGE"
+    ],
+    "seed": 8104,
+    "sub": "Port Gellhorn · Chapter 2",
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "SIN LOCALIZADOR",
+   "text_es": "Sin localizador: llévalo a Moses, desde el capítulo dos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN LOCALIZADOR",
+     "TALLER DE MOSES"
+    ],
+    "pink": [
+     "TALLER DE MOSES"
+    ],
+    "seed": 8104,
+    "sub": "Port Gellhorn · capítulo 2",
+    "bg": "photo:media/official/port-gellhorn-06.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STANDARD TRACKER",
+   "text": "Standard tracker: any Pay 'n' Spray, from Chapter 3.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STANDARD TRACKER",
+     "ANY PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "ANY PAY 'N' SPRAY"
+    ],
+    "seed": 8105,
+    "sub": "from Chapter 3",
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "LOCALIZADOR NORMAL",
+   "text_es": "Localizador normal: a cualquier Pay 'n' Spray, desde el capítulo tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LOCALIZADOR NORMAL",
+     "UN PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "UN PAY 'N' SPRAY"
+    ],
+    "seed": 8105,
+    "sub": "desde el capítulo 3",
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "STEP 3",
+   "text": "First time with Moses? Repaint it first.",
+   "keep_media": true,
+   "chart": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "With Moses: new color",
+    "sub": "first time: Respray, then Register",
+    "seed": 8106,
+    "bg": "photo:media/official/rideout-customs-03.jpg"
+   },
+   "headline_es": "PASO 3",
+   "text_es": "¿Primera vez con Moses? Antes, píntalo de otro color.",
+   "chart_es": {
+    "type": "countdown",
+    "n": 3,
+    "of": 3,
+    "label": "Con Moses: otro color",
+    "sub": "primera vez: píntalo y regístralo",
+    "seed": 8106,
+    "bg": "photo:media/official/rideout-customs-03.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "WHAT WAS IT?",
+   "text": "What was it: slot or tracker?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHAT WAS IT?",
+     "SLOT OR TRACKER"
+    ],
+    "pink": [
+     "SLOT OR TRACKER"
+    ],
+    "seed": 8107,
+    "bg": "vice"
+   },
+   "headline_es": "¿QUÉ ERA?",
+   "text_es": "¿Qué era: garaje o localizador?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ ERA?",
+     "GARAJE O LOCALIZADOR"
+    ],
+    "pink": [
+     "GARAJE O LOCALIZADOR"
+    ],
+    "seed": 8107,
+    "bg": "vice",
+    "locale": "es"
+   }
+  }
+ ],
+ "sound": 2,
+ "look": 2
+}

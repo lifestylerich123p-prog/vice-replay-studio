@@ -6,7 +6,7 @@
   var root = document.getElementById("vr-me"), dataEl = document.getElementById("vr-me-data");
   if (!root || !dataEl) return;
   var D = JSON.parse(dataEl.textContent), T = D.t;
-  var KEY = "vr-map-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter", VEH = "vr-track-vehicles";
+  var KEY = "vr-map-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter", VEH = "vr-track-vehicles", CHAL = "vr-challenges";
   var $ = function (id) { return document.getElementById(id); };
   // Dec 27: the map's own reader (vr-map-v2.js): a list of ids is read as ids, any other wrong shape is ignored and
   // kept once under <key>-unreadable. Before, marks on this page didn't stick on such data and broken text was lost.
@@ -229,14 +229,15 @@
     vrEvent("export");
     read();
     var out = {app: "vicereplay-progress", v: 2, exported: new Date().toISOString(),
-               found: Object.keys(found), saved: Object.keys(fav), chapter: chap, vehicles: Object.keys(owned)};
+               found: Object.keys(found), saved: Object.keys(fav), chapter: chap, vehicles: Object.keys(owned),
+               challenges: Object.keys(now(CHAL, {}))};   // Dec 28: the ticks from the challenge list (vr-challenges.js)
     var blob = new Blob([JSON.stringify(out, null, 1)], {type: "application/json"});
     var a = document.createElement("a");
     a.href = URL.createObjectURL(blob);
     a.download = "vicereplay-progress-" + new Date().toISOString().slice(0, 10) + ".json";
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
-    $("vrme-msg").textContent = T.exported.replace("{n}", out.found.length).replace("{s}", out.saved.length);
+    $("vrme-msg").textContent = T.exported.replace("{n}", out.found.length).replace("{s}", out.saved.length).replace("{c}", out.challenges.length);
   });
   $("vrme-import").addEventListener("change", function (e) {
     var f = e.target.files && e.target.files[0];
@@ -263,15 +264,32 @@
       (Array.isArray(d.vehicles) ? d.vehicles : []).forEach(function (k) {  // v2 backups; v1 files have none
         if (typeof k === "string" && vehIds[k]) owned[k] = 1; else skipped++;
       });
-      var ok = [save(KEY, found), save(FAV, fav), save(VEH, owned)].indexOf(false) < 0;   // all three, also when one is refused
+      var ticks = now(CHAL, {}), had = Object.keys(ticks).length;
+      (Array.isArray(d.challenges) ? d.challenges : []).slice(0, 200).forEach(function (k) {
+        if (typeof k === "string" && /^[a-z0-9-]{1,60}$/.test(k)) ticks[k] = 1; else skipped++;
+      });
+      var todo = [save(KEY, found), save(FAV, fav), save(VEH, owned)];   // all of them, also when one is refused
+      var fresh = Object.keys(ticks).length - had;
+      if (fresh) todo.push(save(CHAL, ticks));
+      var ok = todo.indexOf(false) < 0;
       var c = +d.chapter;
       if (!chap && c >= 1 && c <= 7) { chap = Math.min(c, LAST); save(CHAP, chap); }   // older backups can say 6 or 7
       e.target.value = "";
       render(true);
-      $("vrme-msg").textContent = ok ? T.imported.replace("{n}", added).replace("{x}", skipped) : T.noStorage;
+      $("vrme-msg").textContent = ok ? T.imported.replace("{n}", added).replace("{c}", fresh).replace("{x}", skipped) : T.noStorage;
     };
     r.readAsText(f);
   });
+
+  // Dec 28: the challenge list links straight to the backup button; its section starts closed
+  function toBackup() {
+    var b = $("vrme-export"), d = b.closest("details");
+    if (location.hash !== "#vrme-export") return;
+    if (d) d.open = true;
+    b.style.scrollMarginTop = "120px";
+    b.scrollIntoView();
+  }
+  window.addEventListener("hashchange", toBackup);
 
   // Nov 29 (owner: mobile companion mode): keep the phone's screen on while playing (Screen Wake Lock). Nothing is
   // stored or sent; the browser drops the lock when the tab is hidden, so it's asked again when the page comes back.
@@ -296,4 +314,5 @@
   try { localStorage.removeItem("vr-me-test"); } catch (x) { /* private mode */ }
   root.classList.add("vrme-on");
   render();
+  toBackup();   // last: the page has its full height now
 })();

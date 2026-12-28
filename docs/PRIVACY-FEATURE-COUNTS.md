@@ -59,6 +59,12 @@ comes first. Assessed first: a fixed name, about the action itself, never which 
 stored for counting, off with "don't count my visits". Saved cheats (`vr-cheat-fav`) and best practice times (`vr-cheat-best`)
 are kept in the browser because the visitor asked for it and are never sent or read for a count. Both privacy pages say so.
 
+**Dec 28, 2026 (challenge list):** 1 count added (`challenges`): a box was ticked or a view chosen on the challenge list
+(studio/challenges.py, site/assets/vr-challenges.js), whichever comes first. Assessed first: a fixed name, about the action itself,
+never which challenge or how many, no query string, nothing stored for counting, off with "don't count my visits". The ticks
+(`vr-challenges`) are kept in the browser because the visitor asked for it, and they travel only in the backup file the visitor
+downloads. Both privacy pages say so.
+
 ## Inventory (what each count sends)
 Every kept count does the same thing: at most once per page view per kind, the page adds a hidden frame that loads the
 blank page `GET https://vicereplay.com/e/<name>/` (noindex, disallowed in robots.txt). That blank page runs the same
@@ -74,6 +80,7 @@ Cloudflare counter every page has. Nothing else is sent.
 | guide | a guide link opened from a map popup | map -> guide navigation | kept |
 | next | the next spot opened from a guide's "Found it?" block; once per page view | does the block lead people on? | added Dec 27 |
 | cheats | the cheat finder used (search, arrows, groups, a cheat saved or the Big view); once per page view | is the finder used? | added Dec 27 |
+| challenges | the challenge list used (a box ticked or a view chosen); once per page view | is the list used? | added Dec 28 |
 | export | a progress backup downloaded | backup use | kept |
 | import | a progress backup restored | restore use | kept |
 | route | the approximate route shown | route feature use | kept |

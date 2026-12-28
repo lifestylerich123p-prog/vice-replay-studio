@@ -9,6 +9,8 @@
   "guides/gta-6-controls-moves": [{"layout": "pair"}],
   "guides/gta-6-game-awards": [{"layout": "row", "plates": ["GTA 6"], "all": true, "labels": ["Winner if not GTA 6"]}, {"layout": "lines", "labels": ["Up against", "Our odds"]}],
   "guides/gta-6-garage-codes": [{"layout": "row", "plates": ["Code"]}],
+  "guides/gta-6-challenges": [{"layout": "row", "plates": []}, {"layout": "lines", "labels": ["5 challenges", "All 10"]}],
+  "es/guias/desafios-gta-6": [{"layout": "row", "plates": []}, {"layout": "lines", "labels": ["Con 5 desafíos", "Con los 10"]}],
   "guides/gta-6-golf-courses": [{"layout": "row", "plates": ["For 100%?"], "all": true, "labels": ["For 100%?"]}],
   "guides/gta-6-gyms": [{"layout": "row", "plates": ["Price"], "all": true}],
   "guides/gta-6-hidden-cars": [{"layout": "lines"}],

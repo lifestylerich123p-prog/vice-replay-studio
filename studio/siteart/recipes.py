@@ -63,6 +63,7 @@ RECIPES = {
     "friday": ("night", 30, [["room", 480, 210, "#3a1a7a", "#120632", {"lamps": 26}], ["desk", 446], ["box", 340, 450, 1.0, "#8a4dff", AMBER], ["price_tag", 650, 96, 1.0, -7, PINK]]),
     "shopping": ("dusk", 31, [["land", None, 420, (-20, 980, .4, 150, 24, None, .45)], ["palms", (90, 476, 330, 26), (880, 476, 300, -26)], ["shopfront", 480, 452, 1.02]]),
     "checklist": ("room", 32, [["room", 480, 220, "#7a1f86", "#2f1260"], ["ringlight", 480, 240, 214, AMBER, 3], ["clipboard", 480, 432, 1.18, -6, 3]]),
+    "challenges": ("dusk", 41, [["room", 480, 220, "#8a3a5a", "#2a1058", {"lamps": 14}], ["tiles", 408, AMBER, PINK], ["board", 214, 214, 118], ["dart", 220, 206, .6, 38, AMBER], ["ringlight", 492, 244, 200, CYAN, 3], ["clipboard", 494, 448, 1.16, -5, 4], ["kettlebell", 792, 462, .9]]),
     "beginner": ("gold", 34, [["land", (700, 220, 116), 372, None, {"bands": 5}], ["road", 372], ["palms", (110, 470, 300, 26), (850, 470, 300, -26)], ["bulb", 480, 462, .98]]),
     "online": ("ghost", 36, [["room", 480, 220, "#1f4a8a", "#141a56", {"lamps": 8}], ["globe", 480, 250, 150, PINK], ["ring3", 480, 250]]),
     "settings":    ("room", 23, [["room", 480, 220, {"lamps": 8}], ["desk", 446], ["screen", 480, 452, 1.16, "bars3"]]),

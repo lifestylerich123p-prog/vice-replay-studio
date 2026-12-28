@@ -14,6 +14,14 @@
   "gta-6-gyms": [
    {"label": "Free gym", "value": "Muscle Sands", "to": "every-gym-its-area-and-price"},
    {"label": "Cheapest one you pay for", "value": "$250", "to": "every-gym-its-area-and-price"}],
+  "gta-6-challenges": [
+   {"label": "Trophy or achievement", "value": "50", "to": "what-you-get-at-50-70-and-80"},
+   {"label": "Count for 100%", "value": "70", "to": "what-you-get-at-50-70-and-80"},
+   {"label": "All 80 unlock", "value": "P-996 LAZER", "to": "what-you-get-at-50-70-and-80"}],
+  "desafios-gta-6": [
+   {"label": "Trofeo o logro", "value": "50", "to": "qué-ganas-con-50-70-y-80"},
+   {"label": "Para el 100%", "value": "70", "to": "qué-ganas-con-50-70-y-80"},
+   {"label": "Los 80 desbloquean", "value": "P-996 LAZER", "to": "qué-ganas-con-50-70-y-80"}],
   "gta-6-golf-courses": [
    {"label": "Golf in Vice Beach", "value": "Leaf Links", "to": "all-five-courses"},
    {"label": "Golf in Waning Sands", "value": "Mount Hailes", "to": "all-five-courses"},

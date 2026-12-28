@@ -40,6 +40,7 @@ EVENTS = ("mark", "uncompleted", "filter", "reset", "vehicle", "guide", "export"
           "install", "standalone", "answer", "ask",  # Dec 6 companion app: app installed (browser's appinstalled) / opened as the installed app / a search answer opened (each once a session); ask (Dec 21): the answers page search was used (once a page view)
           "next",  # Dec 27: the next spot was opened from a guide's "Found it?" block (studio/guidenext.py), once per page view
           "cheats",  # Dec 27: the cheat finder was used on a cheats page (studio/cheatfinder.py), once per page view, never which cheat
+          "challenges",  # Dec 28: the challenge list was used (studio/challenges.py), once per page view, never which challenge
           "aff", "affrz", "clock")  # clock (Dec 27): the night clock was started, once a page view, never the time or the secret; Dec 8 (owner, Amazon monetization recovery): an Amazon (aff) / Razer (affrz) affiliate link was clicked on our page, once per page view; the link itself stays a direct merchant link (AFF_COUNT_JS)
 # Dec 8 (owner, "AMAZON ASSOCIATES — MONETIZATION RECOVERY": measure the funnel up to the affiliate click): pages that
 # carry affiliate links count THAT an affiliate link was clicked, by merchant, at most once per page view per merchant,

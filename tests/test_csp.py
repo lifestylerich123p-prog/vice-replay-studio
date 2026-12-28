@@ -23,6 +23,7 @@ SAID = {"mark": ("a spot marked", "marcar o desmarcar un lugar"), "uncompleted":
         "answer": ("an answer opened", "abrir una respuesta"), "ask": ("the answers search", "la búsqueda de respuestas"),
         "next": ("the next spot opened from a guide", "abrir el siguiente lugar desde una guía"),
         "cheats": ("the cheat finder used", "el de trucos"),
+        "challenges": ("the challenge list used", "usar la lista de desafíos"),
         "aff": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer"),
         "affrz": ("Amazon or Razer link was clicked", "enlace de Amazon o Razer"),
         "clock": ("the night clock started", "iniciar el reloj nocturno")}

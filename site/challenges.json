@@ -1,0 +1,746 @@
+{
+ "_note": "The 80 GTA 6 challenges (8 categories of 10) for /guides/gta-6-challenges/ and /es/guias/desafios-gta-6/, which build their tables from this file (<!--CHALLENGES-->). Read directly on December 28, 2026: every rule is on PowerPyx (https://www.powerpyx.com/gta-6-all-challenges-guide/) and GamesRadar (https://www.gamesradar.com/games/grand-theft-auto/all-gta-6-challenges/); Dexerto's fishing and workout guides add a third for six of them. 'sources' = independent publishers that print the rule; The Click is never counted, because it looks derived from PowerPyx. Waning Sands Run: only the route and the 13 minutes are on both; 'without taking damage' is missing on GamesRadar (stated in the note). Strength Regime: GamesRadar prints 'Muscle'. A name in brackets after a note = the guide(s) it rests on; strategy tips of single guides were left out on purpose. Rules are our own wording; challenge names stay in English because we found no official Spanish names. Not tested by us in the game. 'id' is what the tick-off list saves: never change one.",
+ "checked": "2026-12-28",
+ "categories": [
+  {
+   "id": "combat",
+   "en": "Combat",
+   "es": "Combate"
+  },
+  {
+   "id": "criminal",
+   "en": "Criminal",
+   "es": "Criminales"
+  },
+  {
+   "id": "exploration",
+   "en": "Exploration",
+   "es": "Exploración"
+  },
+  {
+   "id": "fitness",
+   "en": "Fitness",
+   "es": "Ejercicio"
+  },
+  {
+   "id": "shopping",
+   "en": "Shopping",
+   "es": "Compras"
+  },
+  {
+   "id": "sports",
+   "en": "Sports",
+   "es": "Deportes"
+  },
+  {
+   "id": "survival",
+   "en": "Survival",
+   "es": "Supervivencia"
+  },
+  {
+   "id": "vehicle",
+   "en": "Vehicle",
+   "es": "Vehículos"
+  }
+ ],
+ "items": [
+  {
+   "id": "speed-kills",
+   "cat": "combat",
+   "name": "Speed Kills",
+   "en": "Take out 3 enemies in less than 30 seconds.",
+   "es": "Elimina a 3 enemigos en menos de 30 segundos.",
+   "sources": 2
+  },
+  {
+   "id": "melee-combat",
+   "cat": "combat",
+   "name": "Melee Combat",
+   "en": "Take down 5 enemies in a row with melee weapons without dying; knockouts count.",
+   "es": "Derriba a 5 enemigos seguidos con armas cuerpo a cuerpo sin morir; dejarlos inconscientes también cuenta.",
+   "sources": 2
+  },
+  {
+   "id": "explosive-combat",
+   "cat": "combat",
+   "name": "Explosive Combat",
+   "en": "Hit 3 enemies with one explosive; injuring them is enough.",
+   "es": "Alcanza a 3 enemigos con un solo explosivo; basta con herirlos.",
+   "sources": 2
+  },
+  {
+   "id": "headshots",
+   "cat": "combat",
+   "name": "Headshots",
+   "en": "Get 4 headshot kills during a single use of Combat Focus.",
+   "es": "Elimina a 4 enemigos con tiros a la cabeza en un solo uso de Combat Focus.",
+   "sources": 2
+  },
+  {
+   "id": "drive-bys",
+   "cat": "combat",
+   "name": "Drive-Bys",
+   "en": "Kill 5 enemies from your vehicle in under 1 minute without getting out.",
+   "es": "Elimina a 5 enemigos desde tu vehículo en menos de 1 minuto, sin bajarte.",
+   "sources": 2
+  },
+  {
+   "id": "stealth-sniping",
+   "cat": "combat",
+   "name": "Stealth Sniping",
+   "en": "With a scoped sniper rifle, kill 7 enemies who haven't noticed you, without dying or being arrested.",
+   "es": "Con un rifle de francotirador con mira, elimina a 7 enemigos que no te hayan descubierto, sin morir ni ser arrestado.",
+   "note_en": "They don't have to be 7 in a row (PowerPyx).",
+   "note_es": "No tienen que ser 7 seguidos (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "incendiary",
+   "cat": "combat",
+   "name": "Incendiary",
+   "en": "Damage 5 enemies with fire in under 15 seconds; injuring them counts.",
+   "es": "Daña con fuego a 5 enemigos en menos de 15 segundos; herirlos también cuenta.",
+   "sources": 2
+  },
+  {
+   "id": "revolver-headshots",
+   "cat": "combat",
+   "name": "Revolver Headshots",
+   "en": "Get 6 headshot kills with a revolver without reloading or switching weapons.",
+   "es": "Elimina a 6 enemigos con tiros a la cabeza de revólver, sin recargar ni cambiar de arma.",
+   "sources": 2
+  },
+  {
+   "id": "long-range-sniping",
+   "cat": "combat",
+   "name": "Long-Range Sniping",
+   "en": "With a scoped sniper rifle, from 300 feet (91.5 m) away, take out 3 enemies in less than 10 seconds.",
+   "es": "Elimina a 3 enemigos en menos de 10 segundos con un rifle de francotirador con mira, a 300 pies (91.5 m).",
+   "sources": 2
+  },
+  {
+   "id": "high-explosive",
+   "cat": "combat",
+   "name": "High Explosive",
+   "en": "Hit 8 enemies with explosives in under 20 seconds without taking damage; injuring them counts.",
+   "es": "Alcanza a 8 enemigos con explosivos en menos de 20 segundos, sin recibir daño; herirlos también cuenta.",
+   "sources": 2
+  },
+  {
+   "id": "mugging",
+   "cat": "criminal",
+   "name": "Mugging",
+   "en": "Rob 5 pedestrians.",
+   "es": "Asalta a 5 peatones.",
+   "sources": 2
+  },
+  {
+   "id": "stick-ups",
+   "cat": "criminal",
+   "name": "Stick Ups",
+   "en": "Rob 3 stores in one in-game day without dying or being arrested.",
+   "es": "Asalta 3 tiendas en un mismo día del juego sin morir ni ser arrestado.",
+   "sources": 2
+  },
+  {
+   "id": "carjacking",
+   "cat": "criminal",
+   "name": "Carjacking",
+   "en": "Take 3 carjacked vehicles to a Pay 'n' Spray in one in-game day without dying or being arrested.",
+   "es": "Roba 3 vehículos con conductor y llévalos a un Pay 'n' Spray en un mismo día del juego, sin morir ni ser arrestado.",
+   "note_en": "The car needs a driver; parked cars don't count for this one (PowerPyx).",
+   "note_es": "El carro debe llevar conductor; los estacionados no cuentan en este (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "mugging-spree",
+   "cat": "criminal",
+   "name": "Mugging Spree",
+   "en": "Steal $500 in cash from pedestrians in one in-game day without dying or being arrested.",
+   "es": "Róbales $500 en efectivo a peatones en un mismo día del juego, sin morir ni ser arrestado.",
+   "sources": 2
+  },
+  {
+   "id": "cop-car-theft",
+   "cat": "criminal",
+   "name": "Cop Car Theft",
+   "en": "Keep a wanted level for 5 minutes in a stolen law enforcement vehicle.",
+   "es": "Mantén un nivel de búsqueda durante 5 minutos en un vehículo policial robado.",
+   "sources": 2
+  },
+  {
+   "id": "cop-weapon-theft",
+   "cat": "criminal",
+   "name": "Cop Weapon Theft",
+   "en": "Take a weapon from the trunks of 5 different police vehicles without dying or being arrested.",
+   "es": "Llévate un arma de la cajuela de 5 vehículos policiales distintos sin morir ni ser arrestado.",
+   "sources": 2
+  },
+  {
+   "id": "stick-up-spree",
+   "cat": "criminal",
+   "name": "Stick Up Spree",
+   "en": "Rob 2 stores in each of the 5 counties in under 20 minutes without dying or being arrested.",
+   "es": "Asalta 2 tiendas en cada uno de los 5 condados en menos de 20 minutos, sin morir ni ser arrestado.",
+   "note_en": "That's 10 stores in total.",
+   "note_es": "Son 10 tiendas en total.",
+   "sources": 2
+  },
+  {
+   "id": "cop-tow",
+   "cat": "criminal",
+   "name": "Cop Tow",
+   "en": "Tow a police vehicle with someone inside for 1 mile (1.6 km) without stopping.",
+   "es": "Remolca un vehículo policial con alguien adentro durante 1 milla (1.6 km) sin detenerte.",
+   "note_en": "A tow truck or your own truck with a winch both work (PowerPyx). Mod shops sell the winch from Chapter 2 (VICE).",
+   "note_es": "Sirve una grúa o tu propia camioneta con cabrestante (PowerPyx). Los talleres de tuneo lo venden desde el capítulo 2 (VICE).",
+   "sources": 2
+  },
+  {
+   "id": "carjacking-spree",
+   "cat": "criminal",
+   "name": "Carjacking Spree",
+   "en": "Register or respray stolen vehicles from 10 different makers at Pay 'n' Spray in under 30 minutes, without dying or being arrested.",
+   "es": "Registra o repinta vehículos robados de 10 marcas distintas en Pay 'n' Spray en menos de 30 minutos, sin morir ni ser arrestado.",
+   "note_en": "Parked cars count here (PowerPyx).",
+   "note_es": "Aquí sí cuentan los carros estacionados (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "carjacking-pro",
+   "cat": "criminal",
+   "name": "Carjacking Pro",
+   "en": "Earn $100,000 selling stolen vehicles to any fence or Pay 'n' Spray in one in-game day, without dying or being arrested.",
+   "es": "Gana $100,000 vendiendo vehículos robados a cualquier comprador de cosas robadas o en Pay 'n' Spray en un mismo día del juego, sin morir ni ser arrestado.",
+   "note_en": "Selling at Pay 'n' Spray opens in Chapter 3 (PowerPyx, GTABase).",
+   "note_es": "Vender en Pay 'n' Spray se abre en el capítulo 3 (PowerPyx, GTABase).",
+   "sources": 2
+  },
+  {
+   "id": "waink-locations",
+   "cat": "exploration",
+   "name": "WAiNK Locations",
+   "en": "Scan any 4 landmarks, curiosities or sculptures with the WAiNK app.",
+   "es": "Escanea con la app WAiNK 4 lugares cualesquiera: monumentos, curiosidades o esculturas.",
+   "note_en": "The 100% list asks for 100 scans, so this one comes along the way.",
+   "note_es": "La lista del 100% pide 100 escaneos, así que este sale en el camino.",
+   "sources": 2
+  },
+  {
+   "id": "skyscrapers",
+   "cat": "exploration",
+   "name": "Skyscrapers",
+   "en": "Get to the top of each of Vice-Dale County's 5 tallest skyscrapers.",
+   "es": "Llega a lo más alto de los 5 rascacielos más altos del condado de Vice-Dale.",
+   "note_en": "GamesRadar+ says \"visit the top\", PowerPyx \"climb to the highest point\".",
+   "note_es": "GamesRadar+ dice \"visita la cima\" y PowerPyx \"sube al punto más alto\".",
+   "sources": 2
+  },
+  {
+   "id": "collectible-cards",
+   "cat": "exploration",
+   "name": "Collectible Cards",
+   "en": "Find 3 collectible cards in each of the 5 counties.",
+   "es": "Encuentra 3 cartas coleccionables en cada uno de los 5 condados.",
+   "note_en": "That's 15 cards in total. The 100% list asks for more: 15 full sets.",
+   "note_es": "Son 15 cartas en total. La lista del 100% pide más: 15 colecciones completas.",
+   "sources": 2
+  },
+  {
+   "id": "encyclopedia",
+   "cat": "exploration",
+   "name": "Encyclopedia",
+   "en": "Make 100 discoveries among animals, vehicles and weapons.",
+   "es": "Haz 100 descubrimientos entre animales, vehículos y armas.",
+   "note_en": "It's 100 across the three lists together, not 100 of each (PowerPyx).",
+   "note_es": "Son 100 entre las tres listas juntas, no 100 de cada una (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "underwater-discoveries",
+   "cat": "exploration",
+   "name": "Underwater Discoveries",
+   "en": "Track down and explore 25 of the strange sights on the sea floor; any 25 count.",
+   "es": "Encuentra y explora 25 de los lugares extraños del fondo del mar; valen 25 cualesquiera.",
+   "note_en": "There are 33 of them, and the 100% list asks for all 33.",
+   "note_es": "Hay 33 en total, y la lista del 100% los pide todos.",
+   "sources": 2
+  },
+  {
+   "id": "rail-tour",
+   "cat": "exploration",
+   "name": "Rail Tour",
+   "en": "Ride a train for 1 mile (1.6 km) in each of the 5 counties in one in-game day, without skipping the trip.",
+   "es": "Viaja en tren 1 milla (1.6 km) en cada uno de los 5 condados en un mismo día del juego, sin saltarte el viaje.",
+   "sources": 2
+  },
+  {
+   "id": "underwater-treasures",
+   "cat": "exploration",
+   "name": "Underwater Treasures",
+   "en": "Find 85 underwater treasures.",
+   "es": "Encuentra 85 tesoros submarinos.",
+   "sources": 2
+  },
+  {
+   "id": "black-hole-wrecks",
+   "cat": "exploration",
+   "name": "Black Hole Wrecks",
+   "en": "Find all 11 black hole wrecks in the ocean.",
+   "es": "Encuentra los 11 naufragios de los hoyos negros del océano.",
+   "sources": 2
+  },
+  {
+   "id": "road-trip",
+   "cat": "exploration",
+   "name": "Road Trip",
+   "en": "Drive to every city and town in Leonida in one in-game day, leaving the vehicle only to refuel.",
+   "es": "Maneja a todas las ciudades y pueblos de Leonida en un solo día del juego, sin bajarte más que para cargar gasolina.",
+   "sources": 2
+  },
+  {
+   "id": "helipad-flyovers",
+   "cat": "exploration",
+   "name": "Helipad Flyovers",
+   "en": "Fly 100 feet (30.5 m) or lower over all 41 helipads in Vice City and Vice Beach in under 10 minutes.",
+   "es": "Sobrevuela a 100 pies (30.5 m) o menos los 41 helipuertos de Vice City y Vice Beach en menos de 10 minutos.",
+   "note_en": "The rule says 41, but PowerPyx counts 43 helipads on the map and doesn't know which 2 are extra.",
+   "note_es": "La regla dice 41, pero PowerPyx cuenta 43 helipuertos en el mapa y no sabe cuáles 2 sobran.",
+   "sources": 2
+  },
+  {
+   "id": "gym-member",
+   "cat": "fitness",
+   "name": "Gym Member",
+   "en": "Become a member of any gym.",
+   "es": "Hazte miembro de cualquier gimnasio.",
+   "note_en": "The cheapest paid membership is $250, at the Grand Majestic Gym. We couldn't confirm whether the free gym counts.",
+   "note_es": "La membresía de pago más barata cuesta $250, en el Grand Majestic Gym. No pudimos confirmar si el gimnasio gratis cuenta.",
+   "sources": 2
+  },
+  {
+   "id": "foot-travel",
+   "cat": "fitness",
+   "name": "Foot Travel",
+   "en": "Travel 5 miles (8 km) on foot in one in-game day.",
+   "es": "Recorre 5 millas (8 km) a pie en un solo día del juego.",
+   "sources": 2
+  },
+  {
+   "id": "pro-cyclist",
+   "cat": "fitness",
+   "name": "Pro Cyclist",
+   "en": "Cycle 15 miles (24 km) in one in-game day.",
+   "es": "Pedalea 15 millas (24 km) en bicicleta en un solo día del juego.",
+   "sources": 2
+  },
+  {
+   "id": "pro-swimmer",
+   "cat": "fitness",
+   "name": "Pro Swimmer",
+   "en": "Swim 3 miles (4.9 km) in one in-game day.",
+   "es": "Nada 3 millas (4.9 km) en un solo día del juego.",
+   "sources": 2
+  },
+  {
+   "id": "balanced-workout",
+   "cat": "fitness",
+   "name": "Balanced Workout",
+   "en": "Complete a workout on each type of gym equipment in one in-game day.",
+   "es": "Entrena en cada tipo de equipo de gimnasio en un solo día del juego.",
+   "note_en": "Guides disagree on when one of the gym areas is open. See \"Balanced Workout explained\" below.",
+   "note_es": "Las guías no coinciden en cuándo está abierta una de las zonas de gimnasio. Mira \"Balanced Workout, explicado\" más abajo.",
+   "sources": 2
+  },
+  {
+   "id": "strength-regime",
+   "cat": "fitness",
+   "name": "Strength Regime",
+   "en": "Keep Jason and Lucia both at Strength Level 4 for 5 in-game days in a row.",
+   "es": "Mantén a Jason y a Lucia en el nivel 4 de Fuerza durante 5 días seguidos del juego.",
+   "note_en": "GamesRadar+ prints it as \"Muscle Regime\"; PowerPyx and Dexerto say Strength.",
+   "note_es": "GamesRadar+ lo escribe como \"Muscle Regime\"; PowerPyx y Dexerto dicen Strength (fuerza).",
+   "sources": 3
+  },
+  {
+   "id": "cardio-regime",
+   "cat": "fitness",
+   "name": "Cardio Regime",
+   "en": "Keep Jason and Lucia both at Cardio Level 4 for 5 in-game days in a row.",
+   "es": "Mantén a Jason y a Lucia en el nivel 4 de Cardio durante 5 días seguidos del juego.",
+   "sources": 3
+  },
+  {
+   "id": "waning-sands-run",
+   "cat": "fitness",
+   "name": "Waning Sands Run",
+   "en": "Go on foot from the gate of The Tip pier to Waning Sands in under 13 minutes, without taking damage.",
+   "es": "Ve a pie desde la entrada del muelle de The Tip hasta Waning Sands en menos de 13 minutos, sin recibir daño.",
+   "note_en": "Guides disagree: PowerPyx adds \"without taking damage\"; GamesRadar+ leaves that part out. To be safe, don't get hit.",
+   "note_es": "Las guías no coinciden: PowerPyx agrega \"sin recibir daño\" y GamesRadar+ no lo menciona. Por si acaso, evita los golpes.",
+   "sources": 2
+  },
+  {
+   "id": "tequesta-swim",
+   "cat": "fitness",
+   "name": "Tequesta Swim",
+   "en": "Start at Tequesta Retreat and swim to Starfish Island in less than 15 minutes.",
+   "es": "Nada de Tequesta Retreat a Starfish Island en menos de 15 minutos.",
+   "sources": 2
+  },
+  {
+   "id": "southwind-cycle",
+   "cat": "fitness",
+   "name": "Southwind Cycle",
+   "en": "Cycle from Williams Guest House (Grayson) to Chicky's Tiki Bar (Southwind) in under 22 minutes without falling.",
+   "es": "Ve en bicicleta de Williams Guest House (Grayson) a Chicky's Tiki Bar (Southwind) en menos de 22 minutos, sin caerte.",
+   "sources": 2
+  },
+  {
+   "id": "vehicle-modder",
+   "cat": "shopping",
+   "name": "Vehicle Modder",
+   "en": "Make 5 modifications to your vehicle at a mod shop.",
+   "es": "Hazle 5 modificaciones a tu vehículo en un taller de tuneo.",
+   "sources": 2
+  },
+  {
+   "id": "grocery-shopper",
+   "cat": "shopping",
+   "name": "Grocery Shopper",
+   "en": "Spend over $250 at convenience or liquor stores in one in-game day.",
+   "es": "Gasta más de $250 en tiendas de conveniencia o licorerías en un solo día del juego.",
+   "sources": 2
+  },
+  {
+   "id": "well-armed",
+   "cat": "shopping",
+   "name": "Well Armed",
+   "en": "Buy 3 sidearms and 3 longarms at Ammu-Nation.",
+   "es": "Compra 3 armas cortas y 3 armas largas en Ammu-Nation.",
+   "sources": 2
+  },
+  {
+   "id": "well-groomed",
+   "cat": "shopping",
+   "name": "Well Groomed",
+   "en": "Pay out more than $1,000 at barbershops, hairdressers or salons.",
+   "es": "Gasta más de $1,000 en barberías, peluquerías o salones.",
+   "sources": 2
+  },
+  {
+   "id": "stylishly-armed",
+   "cat": "shopping",
+   "name": "Stylishly Armed",
+   "en": "Buy cosmetic upgrades at Ammu-Nation for 10 guns: 5 sidearms and 5 longarms.",
+   "es": "Compra mejoras cosméticas para 5 armas cortas y 5 armas largas en Ammu-Nation.",
+   "sources": 2
+  },
+  {
+   "id": "well-dressed",
+   "cat": "shopping",
+   "name": "Well Dressed",
+   "en": "Spend over $5,000 on clothing.",
+   "es": "Gasta más de $5,000 en ropa.",
+   "sources": 2
+  },
+  {
+   "id": "custom-ride",
+   "cat": "shopping",
+   "name": "Custom Ride",
+   "en": "Spend over $20,000 in a single mod shop visit.",
+   "es": "Gasta más de $20,000 en una sola visita a un taller de tuneo.",
+   "sources": 2
+  },
+  {
+   "id": "heavily-armed",
+   "cat": "shopping",
+   "name": "Heavily Armed",
+   "en": "Spend over $50,000 at Ammu-Nation stores.",
+   "es": "Gasta más de $50,000 en las tiendas Ammu-Nation.",
+   "note_en": "GamesRadar+ adds \"on weapons and weapon accessories\".",
+   "note_es": "GamesRadar+ agrega \"en armas y accesorios para armas\".",
+   "sources": 2
+  },
+  {
+   "id": "serious-modder",
+   "cat": "shopping",
+   "name": "Serious Modder",
+   "en": "Pay mod shops more than $125,000.",
+   "es": "Gasta más de $125,000 en talleres de tuneo.",
+   "sources": 2
+  },
+  {
+   "id": "nest-egg",
+   "cat": "shopping",
+   "name": "Nest Egg",
+   "en": "Get the balance of your BuckMe checking account to $1,500,000.",
+   "es": "Junta $1,500,000 en tu cuenta corriente de BuckMe.",
+   "note_en": "Possible from Chapter 4, when the BuckMe limit goes up to $2 million (PowerPyx, VICE, GTABase).",
+   "note_es": "Se puede desde el capítulo 4, cuando el límite de BuckMe sube a $2 millones (PowerPyx, VICE, GTABase).",
+   "sources": 2
+  },
+  {
+   "id": "basketball-rookie",
+   "cat": "sports",
+   "name": "Basketball Rookie",
+   "en": "Score a basket at 3 different hoops in one in-game day.",
+   "es": "Encesta en 3 canastas diferentes en un solo día del juego.",
+   "sources": 2
+  },
+  {
+   "id": "golf-rookie",
+   "cat": "sports",
+   "name": "Golf Rookie",
+   "en": "Play 18 holes at King Gator or Frontier Adventure Golf in under 30 minutes and finish 3 under par or better.",
+   "es": "Juega 18 hoyos en King Gator o Frontier Adventure Golf en menos de 30 minutos y termina 3 bajo par o mejor.",
+   "note_en": "Both are mini-golf courses. Dino Golf doesn't count (PowerPyx).",
+   "note_es": "Los dos son de minigolf. Dino Golf no cuenta (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "basketball-streak",
+   "cat": "sports",
+   "name": "Basketball Streak",
+   "en": "Make 10 baskets in a row in less than 2 minutes.",
+   "es": "Encesta 10 tiros seguidos en menos de 2 minutos.",
+   "sources": 2
+  },
+  {
+   "id": "pool-streak",
+   "cat": "sports",
+   "name": "Pool Streak",
+   "en": "Win at pool in 3 different places in one in-game day without losing or quitting.",
+   "es": "Gana al billar en 3 lugares diferentes en un solo día del juego, sin perder ni abandonar.",
+   "sources": 2
+  },
+  {
+   "id": "basketball-tour",
+   "cat": "sports",
+   "name": "Basketball Tour",
+   "en": "Score a basket in every county.",
+   "es": "Encesta al menos una vez en cada condado.",
+   "note_en": "Leonida has 5 counties.",
+   "note_es": "Leonida tiene 5 condados.",
+   "sources": 2
+  },
+  {
+   "id": "golf-pro",
+   "cat": "sports",
+   "name": "Golf Pro",
+   "en": "Play 18 holes at both King Gator and Frontier Adventure Golf in one in-game day, finishing at par or better.",
+   "es": "Juega 18 hoyos en King Gator y otros 18 en Frontier Adventure Golf en un mismo día del juego, terminando en par o mejor.",
+   "sources": 2
+  },
+  {
+   "id": "triple-bank",
+   "cat": "sports",
+   "name": "Triple Bank",
+   "en": "In pool, bounce the cue ball off 3 rails, then pot a ball.",
+   "es": "En billar, haz rebotar la bola blanca en 3 bandas y luego mete una bola.",
+   "sources": 2
+  },
+  {
+   "id": "basketball-pro",
+   "cat": "sports",
+   "name": "Basketball Pro",
+   "en": "Score a basket at all 100 hoops in Leonida.",
+   "es": "Encesta en las 100 canastas de Leonida.",
+   "note_en": "The 100% list only asks for 90 of the 100 hoops; this challenge needs all of them.",
+   "note_es": "La lista del 100% solo pide 90 de las 100 canastas; este desafío las pide todas.",
+   "sources": 2
+  },
+  {
+   "id": "8-ball-break",
+   "cat": "sports",
+   "name": "8-Ball Break",
+   "en": "Win a game of pool by sinking the 8-ball on the break.",
+   "es": "Gana una partida de billar metiendo la bola 8 en el saque.",
+   "sources": 2
+  },
+  {
+   "id": "double-hole-in-one",
+   "cat": "sports",
+   "name": "Double Hole in One",
+   "en": "Get two holes in one in a row in one game at King Gator or Frontier Adventure Golf.",
+   "es": "Logra dos hoyos en uno seguidos en una misma partida en King Gator o Frontier Adventure Golf.",
+   "note_en": "Dino Golf doesn't count (PowerPyx).",
+   "note_es": "Dino Golf no cuenta (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "alligator-kills",
+   "cat": "survival",
+   "name": "Alligator Kills",
+   "en": "Hunt 3 wild alligators.",
+   "es": "Caza 3 aligátores salvajes.",
+   "sources": 2
+  },
+  {
+   "id": "big-fish",
+   "cat": "survival",
+   "name": "Big Fish",
+   "en": "Land a fish of at least 20 pounds (about 9 kg).",
+   "es": "Pesca un pez de 20 libras o más (unos 9 kg).",
+   "sources": 3
+  },
+  {
+   "id": "marksman",
+   "cat": "survival",
+   "name": "Marksman",
+   "en": "Earn a medal at both shooting ranges in one in-game day.",
+   "es": "Gana una medalla en los dos campos de tiro en un solo día del juego.",
+   "note_en": "The two ranges are Griffin Shooting Range and Rodgers Ranch. They open in Chapter 2 (Game8).",
+   "note_es": "Los dos campos son Griffin Shooting Range y Rodgers Ranch. Abren en el capítulo 2 (Game8).",
+   "sources": 2
+  },
+  {
+   "id": "catch-of-the-day",
+   "cat": "survival",
+   "name": "Catch of the Day",
+   "en": "Catch 3 fish with each type of lure in one in-game day.",
+   "es": "Pesca 3 peces con cada tipo de señuelo en un solo día del juego.",
+   "note_en": "Guides disagree on how many lure types there are.",
+   "note_es": "Las guías no coinciden en cuántos tipos de señuelo hay.",
+   "sources": 3
+  },
+  {
+   "id": "zoologist",
+   "cat": "survival",
+   "name": "Zoologist",
+   "en": "Study 20 different animal species.",
+   "es": "Estudia 20 especies de animales diferentes.",
+   "note_en": "The 100% list asks for more: 100 animals studied.",
+   "note_es": "La lista del 100% pide más: 100 animales estudiados.",
+   "sources": 2
+  },
+  {
+   "id": "angler",
+   "cat": "survival",
+   "name": "Angler",
+   "en": "Catch fish of 4 different species in less than 6 minutes.",
+   "es": "Pesca 4 especies de peces diferentes en menos de 6 minutos.",
+   "sources": 3
+  },
+  {
+   "id": "pro-marksman",
+   "cat": "survival",
+   "name": "Pro Marksman",
+   "en": "Win gold in the Master challenge of 3 different shooting range events in a row, without failing or quitting.",
+   "es": "Gana el oro en la dificultad Master de 3 pruebas distintas seguidas en el campo de tiro, sin fallar ni abandonar.",
+   "sources": 2
+  },
+  {
+   "id": "hunting-spree",
+   "cat": "survival",
+   "name": "Hunting Spree",
+   "en": "In less than 15 minutes, hunt a boar, a rattlesnake and a panther, with no damage taken from enemies or animals.",
+   "es": "Caza un jabalí, una serpiente de cascabel y una pantera en menos de 15 minutos, sin recibir daño de enemigos ni de animales.",
+   "sources": 2
+  },
+  {
+   "id": "pro-angler",
+   "cat": "survival",
+   "name": "Pro Angler",
+   "en": "Catch every species of fish.",
+   "es": "Pesca todas las especies de peces.",
+   "note_en": "There are 35 species (Dexerto).",
+   "note_es": "Hay 35 especies (Dexerto).",
+   "sources": 3
+  },
+  {
+   "id": "legendary-hunter",
+   "cat": "survival",
+   "name": "Legendary Hunter",
+   "en": "Hunt all 8 unique animals.",
+   "es": "Caza los 8 animales únicos.",
+   "note_en": "The rule says 8, but GTABase counts 9 unique animals.",
+   "note_es": "La regla dice 8, pero GTABase cuenta 9 animales únicos.",
+   "sources": 2
+  },
+  {
+   "id": "vehicle-discovery",
+   "cat": "vehicle",
+   "name": "Vehicle Discovery",
+   "en": "Discover or examine 6 vehicles, all different.",
+   "es": "Examina o descubre 6 vehículos diferentes.",
+   "sources": 2
+  },
+  {
+   "id": "wheelie",
+   "cat": "vehicle",
+   "name": "Wheelie",
+   "en": "Hold a wheelie for 0.25 miles (0.4 km).",
+   "es": "Haz un caballito de 0.25 millas (0.4 km).",
+   "sources": 2
+  },
+  {
+   "id": "winning-streak",
+   "cat": "vehicle",
+   "name": "Winning Streak",
+   "en": "Win 3 races of your choice: one in a muscle car, one in a sports car and one in a supercar.",
+   "es": "Gana 3 carreras cualesquiera: una con un muscle car, otra con un deportivo y otra con un superdeportivo.",
+   "note_en": "One win with each type of car; they don't have to be in a row (PowerPyx).",
+   "note_es": "Una victoria con cada tipo de carro; no tienen que ser seguidas (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "throttled",
+   "cat": "vehicle",
+   "name": "Throttled",
+   "en": "Stay above 100 mph (161 km/h) in a motor vehicle for 2 miles (3.2 km).",
+   "es": "Mantente a más de 100 mph (161 km/h) en un vehículo de motor durante 2 millas (3.2 km).",
+   "sources": 2
+  },
+  {
+   "id": "drawbridge-jump",
+   "cat": "vehicle",
+   "name": "Drawbridge Jump",
+   "en": "Jump more than 100 feet (31 m) over a drawbridge 3 times without getting out of the vehicle.",
+   "es": "Salta más de 100 pies (31 m) sobre un puente levadizo 3 veces, sin bajarte del vehículo.",
+   "sources": 2
+  },
+  {
+   "id": "top-speed",
+   "cat": "vehicle",
+   "name": "Top Speed",
+   "en": "Reach 175 mph (282 km/h) in a car, truck or motorcycle.",
+   "es": "Alcanza 175 mph (282 km/h) en un carro, una camioneta o una moto.",
+   "sources": 2
+  },
+  {
+   "id": "train-landing",
+   "cat": "vehicle",
+   "name": "Train Landing",
+   "en": "Land an airplane on a moving train without destroying the plane.",
+   "es": "Aterriza un avión sobre un tren en movimiento sin destruir el avión.",
+   "sources": 2
+  },
+  {
+   "id": "oceanarium-jump",
+   "cat": "vehicle",
+   "name": "Oceanarium Jump",
+   "en": "Jump from an aircraft at 0.5 miles (0.8 km) or higher and parachute into the Oceanarium's orca or dolphin tank without dying.",
+   "es": "Salta de una aeronave a 0.5 millas (0.8 km) de altura o más y cae en paracaídas en el tanque de orcas o de delfines del Oceanarium, sin morir.",
+   "sources": 2
+  },
+  {
+   "id": "rally-winner",
+   "cat": "vehicle",
+   "name": "Rally Winner",
+   "en": "Win 3 races in a row in one in-game day at Thrillbilly Mud Club, Gellhorn International Raceway and Boone Speedway, without quitting or restarting.",
+   "es": "Gana 3 carreras seguidas en un mismo día del juego en Thrillbilly Mud Club, Gellhorn International Raceway y Boone Speedway, sin abandonar ni reiniciar.",
+   "note_en": "One win at each track, 3 in total (PowerPyx).",
+   "note_es": "Una victoria en cada pista, 3 en total (PowerPyx).",
+   "sources": 2
+  },
+  {
+   "id": "train-jump",
+   "cat": "vehicle",
+   "name": "Train Jump",
+   "en": "Jump a motorcycle 75 feet (23 m) or more and land on a moving train, twice in 20 minutes.",
+   "es": "Salta en moto 75 pies (23 m) o más y cae sobre un tren en movimiento, dos veces en 20 minutos.",
+   "sources": 2
+  }
+ ]
+}

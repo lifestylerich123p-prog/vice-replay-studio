@@ -563,6 +563,7 @@ def watchmore(vid, lang="en"):
 # directly (each is in at least two of the three). Guide-reported, not official, not tested by us: the page says so.
 # Dec 27: the list and the finder above it live in studio/cheatfinder.py (installed near the end, like the "Found it?" block).
 from studio import cheatfinder as _cheats
+from studio import challenges as _challenges  # Dec 28: the 80 challenges with boxes to tick (site/challenges.json)
 
 GUIDES = []
 ANSWERS = {"en": [], "es": []}  # Dec 6 companion #6: (slug, path, title, updated, faq) of every guide with quick answers
@@ -1151,7 +1152,7 @@ guide("gta-6-cheats", "GTA 6 Cheats: All 61 Codes for PS5 and Xbox",
  "All 61 GTA 6 cheat codes for PS5 and Xbox Series X|S: money, armor, ammo, cars, weather and filters, how to enter them, what unlocks each one, and what they turn off.",
  "2026-11-19", f"""<h1>GTA 6 cheats: <span>all 61 codes</span></h1>
 <p class="meta">Updated December 27, 2026 · Vice Replay · Every code compared in at least three guides</p>
-<p class="lede">GTA 6 has <b>61 cheats</b>, and the codes are the same on <b>PS5</b> and <b>Xbox Series X|S</b>. Three things to know first: they work <b>only after you finish the story</b>, most also need <b>their own challenge</b>, and using any of them <b>turns off saving and trophies</b> until you quit. Make a manual save before you try one.</p>
+<p class="lede">GTA 6 has <b>61 cheats</b>, and the codes are the same on <b>PS5</b> and <b>Xbox Series X|S</b>. Three things to know first: they work <b>only after you finish the story</b>, most also need <b><a href="/guides/gta-6-challenges/">their own challenge</a></b>, and using any of them <b>turns off saving and trophies</b> until you quit. Make a manual save before you try one.</p>
 <div class="box"><h3>How to enter a cheat</h3><ol class="list" style="margin:0"><li>Finish the story, then open <b>Progress &gt; Cheats</b> in the menu to see which cheats you've unlocked. What you already did during the story counts toward their challenges (VICE, PC Gamer), and entering a cheat you haven't unlocked does nothing (GTABase, Game8).</li><li>In free roam, press <b>Up</b> on the D-pad to take out your phone and stay on its home screen.</li><li>Hold <b>L1</b> and press <b>R1</b> (on Xbox, hold <b>LB</b> and press <b>RB</b>). Keep holding both.</li><li>Enter the arrows on the <b>D-pad</b>.</li></ol></div>
 <h2>What cheats turn off</h2>
 <ul class="list"><li><b>No saving and no trophies or achievements</b> until you quit the game, even if you switch the cheat off (xboxplay, GTABase).</li><li><b>To go back to normal:</b> close the game, start it again and load a save from before the cheat. Anything you did after the cheat is lost (VICE, GTABase).</li><li>Some cheats can't run together, like Attack force and Unlimited Focus (GTABase).</li></ul>
@@ -1639,6 +1640,7 @@ for g in _JSON:
     body += "".join(_MAPTAG.sub(lambda m: interactive_map(g.get("lang", "en"), (m.group(1) or "").split(",") if m.group(1) else None),
                                 f"<h2>{html.escape(h)}</h2>{b}").replace("<!--VEHICLES-->", vehicle_table(g.get("lang", "en")))
                     .replace("<!--CHEATS-->", _cheats.table(g.get("lang", "en")) if "<!--CHEATS-->" in b else "")
+                    .replace(_challenges.TAG, _challenges.table(g.get("lang", "en")) if _challenges.TAG in b else "")
                      for h, b in g.get("sections", []))
     body += f'<div class="note">{g["note"]}</div>' if g.get("note") else ""
     body += gearbox(items, "Enlaces (Amazon EE. UU.):" if es else "Getting GTA 6 or making room for it? Links go to current listings:") if items else ""
@@ -1906,15 +1908,16 @@ page("es/contacto/", "Contacto: Vice Replay", "Prensa, correcciones, datos del m
 from studio import passport as _passport  # Dec 28: Leonida Passport (docs/PASSPORT-DESIGN.md); its privacy line goes with its switch
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated December 27, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
+<p class="lede">Last updated December 28, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
-<li><b>Feature counts (map, progress tracker, searches, gift and cheat finders, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search, the gift finder or the cheat finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
+<li><b>Feature counts (map, progress tracker, searches, gift and cheat finders, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search, the gift finder or the cheat finder used, the challenge list used (never which challenge), an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
 {_passport.privacy('en')}<li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them. If you tap Later on the notice about a new version, a short note keeps it quiet until you close the tab.</li>
 <li><b>Cheat finder:</b> the cheats you save and your best practice times are saved only in this browser, on your device. They are never sent to us, and neither is which cheat you looked at. Clearing this site's data in your browser settings removes them.</li>
+<li><b>Challenge list:</b> the challenges you tick are saved only in this browser, on your device, and never sent to us. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
 <li><b>Night clock:</b> the time you set, the secrets you mark as found and the steps you tick on the night guides are saved only in this browser and never sent to us.</li>
 <li><b>Affiliate links:</b> some links are Amazon affiliate links (tag vicereplay-20). If you click one, Amazon may use cookies under
@@ -1939,15 +1942,16 @@ It is used only by the channel owner. When the owner signs in with Google, the t
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
 
 page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
-<p class="lede">Actualizado el 27 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+<p class="lede">Actualizado el 28 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
 <h2>Este sitio</h2>
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
-<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscadores de regalos y de trucos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas, el buscador de regalos o el de trucos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
+<li><b>Conteo de funciones (mapa, progreso, búsquedas, buscadores de regalos y de trucos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas, el buscador de regalos o el de trucos, usar la lista de desafíos (nunca cuál), abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
 {_passport.privacy('es')}<li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan. Si tocas Después en el aviso de versión nueva, una nota corta evita que vuelva a salir hasta que cierres la pestaña.</li>
 <li><b>Buscador de trucos:</b> los trucos que guardas y tus mejores tiempos de práctica se guardan solo en este navegador, en tu dispositivo. Nunca se nos envían, ni tampoco qué truco viste. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
+<li><b>Lista de desafíos:</b> los desafíos que marcas se guardan solo en este navegador, en tu dispositivo, y nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
 <li><b>Reloj nocturno:</b> la hora que pones, los secretos que marcas como encontrados y los pasos que marcas en las guías nocturnas se guardan solo en este navegador y nunca se nos envían.</li>
 <li><b>Enlaces de afiliado:</b> algunos enlaces son de afiliado de Amazon. Si haces clic, Amazon puede usar cookies según su <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">aviso de privacidad</a>, y podemos ganar una comisión. Los enlaces de Razer, cuando aparecen, pasan por la red de afiliados Impact antes de abrir la tienda de Razer; Impact y Razer pueden usar cookies según sus propias políticas de privacidad, y podemos ganar una comisión.</li>
@@ -2088,7 +2092,7 @@ def progress_page(lang="en"):
           "shared": "¡Compartido!", "copied": "Texto copiado: pégalo donde quieras.",
           "locked": "{n} lugares necesitan un capítulo después del {ch}: ocultos aquí.", "allDone": "¡Encontraste todos los lugares disponibles!",
           "noneOpen": "No queda nada abierto para tu capítulo.", "more": "Ver los {n}", "less": "Ver menos",
-          "exported": "Copia descargada: {n} encontrados, {s} guardados.", "imported": "Copia importada: {n} lugares nuevos ({x} desconocidos ignorados).",
+          "exported": "Copia descargada: {n} encontrados, {s} guardados, desafíos: {c}.", "imported": "Copia importada: {n} lugares nuevos, desafíos nuevos: {c} ({x} desconocidos ignorados).",
           "badFile": "Ese archivo no es una copia de progreso de Vice Replay.",
           "noStorage": "Tu navegador no está guardando el progreso (¿modo privado?). Descarga una copia antes de cerrar."}
          if es else
@@ -2100,7 +2104,7 @@ def progress_page(lang="en"):
           "shared": "Shared!", "copied": "Copied: paste it anywhere.",
           "locked": "{n} spots need a chapter after {ch}: hidden here.", "allDone": "You've found every spot open to you!",
           "noneOpen": "Nothing left open for your chapter.", "more": "Show all {n}", "less": "Show fewer",
-          "exported": "Backup downloaded: {n} found, {s} saved.", "imported": "Backup imported: {n} new spots ({x} unknown ignored).",
+          "exported": "Backup downloaded: {n} found, {s} saved, challenges: {c}.", "imported": "Backup imported: {n} new spots, new challenges: {c} ({x} unknown ignored).",
           "badFile": "That file isn't a Vice Replay progress backup.",
           "noStorage": "Your browser isn't saving progress (private window?). Download a backup before you close it."})
     data = json.dumps({"lang": lang, "map": mapurl, "notrack": ["places"],
@@ -2113,7 +2117,7 @@ def progress_page(lang="en"):
           "Todo (sin filtro)", "Solo el número del capítulo, sin detalles de la historia: oculta los lugares que se abren más tarde.",
           "🎯 Lugar del día", "Siguientes para tu capítulo", "Por categoría", "Tus lugares guardados",
           "Todavía no guardaste lugares. En el mapa, toca un pin y luego ☆ Guardar.", "Copia de seguridad",
-          "Descargar copia (.json)", "Importar una copia", "Al importar se suman los lugares de la copia a los que ya tienes; no se borra nada.",
+          "Descargar copia (.json)", "Importar una copia", "El archivo también lleva tus marcas de la lista de desafíos. Al importar, lo de la copia se suma a lo que ya tienes; no se borra nada.",
           "Cómo se guarda tu progreso",
           "Se guarda en este navegador y en este dispositivo, no en una cuenta: otro teléfono u otro navegador no lo ven. "
           "Si borras los datos del sitio, usas una ventana privada o el navegador limpia datos de sitios que no visitas "
@@ -2126,7 +2130,7 @@ def progress_page(lang="en"):
           "Everything (no filter)", "The chapter number only, no story details: hides spots that open later.",
           "🎯 Today's spot", "Next for your chapter", "By category", "Your saved spots",
           "No saved spots yet. On the map, tap a pin, then ☆ Save.", "Backup",
-          "Download backup (.json)", "Import a backup", "Importing adds the backup's spots to the ones you have; nothing is deleted.",
+          "Download backup (.json)", "Import a backup", "The file also carries your ticks from the challenge list. Importing adds what's in the backup to what you have; nothing is deleted.",
           "How your progress is saved",
           "It's stored in this browser on this device, not in an account: another phone or browser won't see it. "
           "Clearing site data, a private window, or a browser that clears sites you haven't visited for a while "
@@ -3392,6 +3396,7 @@ def security_txt(today=None):
 from studio import guidenext as _next  # Dec 27 (owner: interactive features): "Found it? Next one", after dates and fingerprints
 print("found it bar on", _next.install(SITE, pin_meta), "guides")
 print("cheat finder on", _cheats.install(SITE), "pages")
+print("challenge boxes on:", _challenges.install(SITE))
 print("passport on", _passport.install(SITE, pin_meta), "pages")
 from studio import quickjump as _jump  # Dec 28: search from any page, in the shared menu; it runs the home search's own matcher
 print("quick jump on", _jump.install(SITE, VS_JS), "pages")
