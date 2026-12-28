@@ -1,29 +1,31 @@
 /* Dec 28: the Leonida Passport (studio/passport.py). Our own stamp drawings; motion only when the visitor allows it. */
 .vpp{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 16px;margin:20px 0 28px}
 .vpp[hidden],.vpp [hidden]{display:none!important}
-.vpp p{margin:0}.vpp-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
-.vpp h2{margin:0}
-.vpp .vpp-off{min-height:44px;padding:8px 14px;font:600 15px var(--body);border-radius:10px;border:1px solid var(--line);
+.vpp p{margin:0}.vpp h2{margin:0}
+.vpp-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.vpp button{min-height:44px;padding:8px 14px;font:600 15px var(--body);border-radius:10px;border:1px solid var(--line);
 background:var(--panel-2);color:var(--fg);cursor:pointer;touch-action:manipulation}
 .vpp button:focus-visible,.vpp a:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:10px}
-.vpp-intro,.vpp-fine,.vpp-hid,.vpp-unread{color:var(--muted);font-size:14px;line-height:1.5;margin-top:8px!important}
-.vpp-unread{color:#ffc531}
-.vpp-lv{margin-top:14px}.vpp-lvname{font:400 26px/1.1 var(--head);color:#fff;letter-spacing:.5px}
-.vpp-count{color:var(--muted);font-size:15px}
-.vpp-bar{width:100%;height:12px;margin-top:8px;accent-color:#00e5d2}
-.vpp-next{margin-top:12px!important;font-size:16px;line-height:1.4}
+.vpp .vpp-intro,.vpp .vpp-fine,.vpp .vpp-hid,.vpp .vpp-unread{color:var(--muted);font-size:14px;line-height:1.5;margin-top:8px}
+.vpp .vpp-unread{color:#ffc531}.vpp .vpp-fine{margin-top:12px}
+.vpp .vpp-lv{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 8px;margin-top:14px}
+.vpp-lvname{font:400 30px/1.15 var(--display);color:#fff;letter-spacing:.5px}
+.vpp-lvword,.vpp-count{color:var(--muted);font-size:15px}.vpp-count{margin-left:auto}
+.vpp-bar{display:block;width:100%;height:12px;margin-top:8px}
+.vpp .vpp-say:not(:empty){margin-top:12px;font-size:16px;font-weight:700;color:var(--cyan)}
+.vpp .vpp-next:not(:empty){margin-top:8px;font-size:16px;line-height:1.4}
 .vpp-next a{display:inline-flex;align-items:center;min-height:44px;color:var(--cyan)}
-.vpp-grid{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
-.vpp-st{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:10px 5px;border:1px dashed var(--line);
-border-radius:12px;min-width:0;opacity:.62}
-.vpp-ic{width:42px;height:42px;padding:8px;border:2px solid var(--muted);border-radius:50%;fill:none;stroke:var(--muted);
+.vpp-grid{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px}
+.vpp-st{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px;padding:10px 5px;border:1px dashed #5a4379;
+border-radius:12px;min-width:0}
+.vpp-ic{width:42px;height:42px;padding:8px;border:2px solid #7d6b9b;border-radius:50%;fill:none;stroke:#7d6b9b;
 stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;box-sizing:border-box}
-.vpp-name{font-weight:700;font-size:13px;line-height:1.3;overflow-wrap:anywhere}
-.vpp-num{font-size:12px;color:var(--muted)}
-.vpp-st.vpp-on{opacity:1;border-style:solid;border-color:#ff1f8e;background:linear-gradient(160deg,rgba(255,31,142,.14),rgba(0,229,210,.08))}
+.vpp-name{font-weight:700;font-size:13px;line-height:1.3;overflow-wrap:break-word;max-width:100%;color:var(--muted)}
+.vpp-num{font-size:13px;color:var(--muted)}
+.vpp-on{border-style:solid;border-color:#ff1f8e;background:linear-gradient(160deg,rgba(255,31,142,.14),rgba(0,229,210,.08))}
+.vpp-on .vpp-name{color:var(--fg)}
 .vpp-on .vpp-ic{border-color:#ff1f8e;stroke:#00e5d2;box-shadow:0 0 0 3px rgba(255,31,142,.18),0 0 14px rgba(255,31,142,.45)}
 .vpp-on .vpp-num{color:#00e5d2;font-weight:700}
-.vpp-st.vpp-pause{opacity:.45}
 @media (prefers-reduced-motion:no-preference){
 .vpp-new .vpp-ic{animation:vpp-stamp .7s cubic-bezier(.2,1.6,.4,1) both}
 @keyframes vpp-stamp{0%{transform:scale(1.9) rotate(-18deg);opacity:0}60%{transform:scale(.92) rotate(4deg);opacity:1}100%{transform:none}}}

@@ -1,5 +1,7 @@
 """Leonida Passport (studio/passport.py, docs/PASSPORT-DESIGN.md): counts from data, reachable stamps, no spoilers,
 bilingual parity, CSP-safe markup, read-only use of other tools' saved keys, off switch."""
+import ast
+import html
 import json
 import math
 import re
@@ -103,6 +105,44 @@ def test_script_only_writes_its_own_key():
     assert "removeItem" not in JS
 
 
-def test_privacy_pages_name_the_key():
+def test_privacy_line_names_the_key_and_leaves_with_the_switch():
     src = (ROOT / "tools" / "site_guides.py").read_text(encoding="utf-8")
-    assert src.count("<code>vr-passport</code>") == 2
+    for lang in ("en", "es"):
+        assert "<code>vr-passport</code>" in passport.privacy(lang, on=True) and passport.privacy(lang, on=False) == ""
+        assert src.count(f"{{_passport.privacy('{lang}')}}") == 1
+    assert "vr-passport</code>" not in src                     # no second copy that would stay behind
+    keys = set(re.findall(r'"(vr-[a-z-]+)"', JS)) - {"vr-passport", "vr-tracker"}
+    assert keys == {"vr-map-found", "vr-map-chapter", "vr-track-vehicles", "vr-cheat-fav", "vr-cheat-best", "vr-night-clock",
+                    "vr-night-seen", "vr-night-steps"}         # a new source must be added to the privacy line too
+
+
+def test_published_block_does_not_move_the_page_date():
+    """The sitemap date compares the published page (with the stamps) with the one being built (stamps come later)."""
+    src = (ROOT / "tools" / "site_guides.py").read_text(encoding="utf-8")
+    ns = {"_re": re, "html": html, "_passport": passport}
+    exec(next(ast.get_source_segment(src, n) for n in ast.parse(src).body
+              if isinstance(n, ast.FunctionDef) and n.name == "page_words"), ns)
+    page = f"<main><p>58 spots</p>{passport.ANCHOR}Completion</h2></main>"
+    assert ns["page_words"](passport.fit(page, "en", True)) == ns["page_words"](page) == "58 spots Completion"
+
+
+def test_tracker_tells_the_passport_about_changes_on_the_same_page():
+    tracker = (ROOT / "site" / "assets" / "vr-progress.js").read_text(encoding="utf-8")
+    assert 'new CustomEvent("vr-tracker"' in tracker and 'addEventListener("vr-tracker"' in JS   # the browser tells other tabs only
+
+
+def test_next_steps_lead_to_where_it_can_be_done():
+    for lang in ("en", "es"):
+        by = {s["id"]: s["link"] for s in passport.data(lang)["stamps"]}
+        assert by["veh-first"] == by["veh-all"] == "#vrme-veh"   # vehicles are marked on the progress page itself, not in the guide
+        assert by["cat-eggs-1"].endswith("/?layer=eggs")
+
+
+def test_words_agree_in_spanish_and_styles_use_real_fonts():
+    names = [s["name"] for s in passport.data("es")["stamps"]]
+    assert not any(n.endswith(": completa") for n in names)      # "Carros, barcos y aviones: completa" doesn't agree
+    css = (ROOT / "site" / "assets" / "vr-passport.css").read_text(encoding="utf-8")
+    src = (ROOT / "tools" / "site_guides.py").read_text(encoding="utf-8")
+    for name in set(re.findall(r"var\((--[a-z0-9-]+)\)", css)):
+        assert f"{name}:" in src, name                           # an unknown variable switches the whole font line off
+    assert "var(--head)" not in src

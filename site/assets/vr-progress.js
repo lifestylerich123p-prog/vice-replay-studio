@@ -110,7 +110,7 @@
         (f ? "✓ " + T.found : T.mark) + "</button>" : (f ? ' <span class="vrme-ok">✓ ' + T.found + "</span>" : "")) + "</li>";
   }
 
-  function render() {
+  function render(imported) {
     read();
     $("vrme-chap").value = String(chap);
     var got = tracked.filter(function (p) { return found[p.id]; }).length, total = tracked.length;
@@ -166,6 +166,9 @@
       .filter(function (p, i, a) { return p && a.indexOf(p) === i; }).sort(function (a, b) { return a.n - b.n; });
     $("vrme-saved").innerHTML = saved.map(function (p) { return item(p, false); }).join("");
     $("vrme-saved-empty").hidden = saved.length > 0;
+    // Dec 28: the browser tells other tabs only; the Passport on this page (vr-passport.js) hears it here
+    var mine = {}; mine[KEY] = found; mine[VEH] = owned; mine[CHAP] = chap;
+    window.dispatchEvent(new CustomEvent("vr-tracker", {detail: {held: mem ? mine : null, imported: imported === true}}));
   }
 
   root.addEventListener("click", function (e) {
@@ -264,7 +267,7 @@
       var c = +d.chapter;
       if (!chap && c >= 1 && c <= 7) { chap = Math.min(c, LAST); save(CHAP, chap); }   // older backups can say 6 or 7
       e.target.value = "";
-      render();
+      render(true);
       $("vrme-msg").textContent = ok ? T.imported.replace("{n}", added).replace("{x}", skipped) : T.noStorage;
     };
     r.readAsText(f);
