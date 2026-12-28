@@ -3258,11 +3258,10 @@ print("affiliate click count on", aff_count_everywhere(), "pages")
 
 
 def page_words(doc):
-    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup. The Passport is
-    left out: it is added after the dates are set, so the published page has it and the page being built doesn't yet."""
+    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup. Two blocks added after
+    the dates are set are left out, because the published page has them and the page being built doesn't yet: the Passport,
+    and the menu's search button (studio/quickjump.py), which sits inside <main> on the hand-written /gear/."""
     doc = _passport.BLOCK.sub("", doc)
-    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup. Dec 28: nor the menu's
-    search button (studio/quickjump.py), which sits inside <main> on the hand-written /gear/: it isn't a revision of the page."""
     doc = _re.sub(r"(?s)<!--JUMP-->.*?<!--/JUMP-->", "", doc)
     m = _re.search(r"(?s)<main>(.*)</main>", doc) or _re.search(r"(?s)<body[^>]*>(.*)</body>", doc)
     t = _re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", m.group(1) if m else doc)

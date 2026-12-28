@@ -95,7 +95,8 @@ class Pages(unittest.TestCase):
     def test_the_date_rule_does_not_see_the_button(self):
         words = next(x for x in ast.parse(BUILD).body if isinstance(x, ast.FunctionDef) and x.name == "page_words")
         import html
-        ns = {"_re": re, "html": html}
+        from studio import passport
+        ns = {"_re": re, "html": html, "_passport": passport}
         exec(ast.unparse(words), ns)
         gear = page(nav=False, main='<main class="wrap">\n  <a class="brand" href="/">VICE</a>\n  <nav>m</nav></main>')
         for doc in (page(), page("es"), gear):
