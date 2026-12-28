@@ -1,3 +1,10 @@
 # Append-only logs: two sessions (main chat + ops worker) may add lines at the same time;
 # union merge keeps both sides' lines instead of a conflict (owner Dec 1 worker authorization).
 content/learn/*.jsonl merge=union
+# State files both sessions write: joined by key (tools/json_merge.py; a real clash still stops git). The driver is switched
+# on by studio.release, studio.slotcheck and tools/install_hooks.sh; without it git merges by line as before.
+content/learn/quota.json merge=vrjson
+content/learn/approvals.json merge=vrjson
+content/learn/task-ledger.json merge=vrjson
+content/learn/our-comments.json merge=vrjson
+content/learn/tests_status.json merge=vrjson

@@ -52,14 +52,26 @@ def gate(steps, push):
     return ok
 
 
+def json_driver(repo):
+    """Dec 28: two sessions counting YouTube units in quota.json stopped the rebase each time; tools/json_merge.py joins
+    the shared state files by key. Harmless where the script or .gitattributes line is missing (the website repo)."""
+    if (Path(repo) / "tools" / "json_merge.py").exists():
+        _run(["git", "config", "merge.vrjson.driver", "python3 tools/json_merge.py %O %A %B %P"], repo)
+
+
 def sync(repo):
+    json_driver(repo)
     code, out = _run(["git", "fetch", "-q", "origin", "main"], repo)
     if code:
         return False, "fetch failed: " + out[-200:]
     if _run(["git", "merge-base", "--is-ancestor", "origin/main", "HEAD"], repo)[0] == 0:
         return True, "remote has nothing new (no rebase needed)"
     code, out = _run(["git", "pull", "--rebase", "--autostash", "origin", "main"], repo)
-    return code == 0, out.splitlines()[-1] if out else "rebased"
+    if code:  # never leave the checkout in the middle of a rebase: the next command would commit or test half a merge
+        clash = _run(["git", "diff", "--name-only", "--diff-filter=U"], repo)[1].split()
+        _run(["git", "rebase", "--abort"], repo)
+        return False, "rebase stopped" + (f" (changed on both sides: {', '.join(clash[:4])})" if clash else ": " + out[-160:]) + "; undone"
+    return True, out.splitlines()[-1] if out else "rebased"
 
 
 def site_current(repo=None):

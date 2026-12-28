@@ -22,7 +22,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from . import safety, wakeup
+from . import release, safety, wakeup
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
@@ -170,6 +170,7 @@ def main(argv=None):
         if why:
             print(why)
             return 2
+        release.json_driver(ROOT)
         code, out = _git("pull", "-q", "--rebase", "origin", "main")
         if code:
             _git("rebase", "--abort")
