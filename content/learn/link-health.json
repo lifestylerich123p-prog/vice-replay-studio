@@ -1,43 +1,24 @@
 {
- "checked_at": "2026-12-01T01:29:42Z",
+ "checked_at": "2026-12-28T18:07:43Z",
  "items": [
   {
    "merchant": "amazon",
    "url": "https://www.amazon.com/dp/B0BHJGV9WR",
    "pages": [
     "/es/equipo/",
-    "/es/guias/mejor-ssd-gta-6/",
-    "/es/guias/ps5-pro-gta-6-vale-la-pena/",
-    "/gear/",
-    "/guides/gta-6-best-ssd/",
-    "/guides/gta-6-gift-guide/",
-    "/guides/gta-6-ps5-pro-worth-it/"
-   ],
-   "http": 200,
-   "status": "unreadable"
-  },
-  {
-   "merchant": "amazon",
-   "url": "https://www.amazon.com/dp/B0C47ZX1WB",
-   "pages": [
-    "/",
-    "/es/equipo/",
     "/es/guias/espacio-gta-6/",
     "/es/guias/guia-lanzamiento-gta-6/",
     "/es/guias/mejor-ssd-gta-6/",
-    "/es/guias/ofertas-gta-6/",
     "/es/guias/ps5-pro-gta-6-vale-la-pena/",
     "/gear/",
     "/guides/gta-6-best-ssd/",
     "/guides/gta-6-black-friday/",
-    "/guides/gta-6-deals/",
     "/guides/gta-6-gift-guide/",
     "/guides/gta-6-launch-checklist/",
     "/guides/gta-6-launch-day-survival-guide/",
     "/guides/gta-6-physical-edition/",
     "/guides/gta-6-ps5-pro-worth-it/",
-    "/guides/gta-6-storage/",
-    "/links/"
+    "/guides/gta-6-storage/"
    ],
    "http": 200,
    "status": "unreadable"
@@ -47,13 +28,47 @@
    "url": "https://www.amazon.com/dp/B0DH689JGY",
    "pages": [
     "/es/equipo/",
+    "/es/guias/ofertas-gta-6/",
+    "/gear/",
     "/guides/gta-6-best-settings/",
     "/guides/gta-6-black-friday/",
     "/guides/gta-6-deals/",
     "/guides/gta-6-gift-guide/"
    ],
    "http": 200,
-   "status": "in_stock"
+   "status": "unreadable"
+  },
+  {
+   "merchant": "amazon",
+   "url": "https://www.amazon.com/dp/B0F1J1JTKP",
+   "pages": [
+    "/es/equipo/",
+    "/es/guias/ofertas-gta-6/",
+    "/gear/",
+    "/guides/gta-6-best-settings/",
+    "/guides/gta-6-black-friday/",
+    "/guides/gta-6-deals/",
+    "/guides/gta-6-gift-guide/"
+   ],
+   "http": 200,
+   "status": "unreadable"
+  },
+  {
+   "merchant": "amazon",
+   "url": "https://www.amazon.com/dp/B0FY6Y9WZT",
+   "pages": [
+    "/",
+    "/es/equipo/",
+    "/es/guias/ofertas-gta-6/",
+    "/gear/",
+    "/guides/gta-6-best-settings/",
+    "/guides/gta-6-black-friday/",
+    "/guides/gta-6-deals/",
+    "/guides/gta-6-gift-guide/",
+    "/links/"
+   ],
+   "http": 200,
+   "status": "unreadable"
   },
   {
    "merchant": "amazon",
@@ -100,12 +115,10 @@
     "/es/guias/gta-6-xbox-almacenamiento/",
     "/es/guias/guia-lanzamiento-gta-6/",
     "/es/guias/mejor-ssd-gta-6/",
-    "/es/guias/ofertas-gta-6/",
     "/es/guias/ps5-pro-gta-6-vale-la-pena/",
     "/gear/",
     "/guides/gta-6-best-ssd/",
     "/guides/gta-6-black-friday/",
-    "/guides/gta-6-deals/",
     "/guides/gta-6-gift-guide/",
     "/guides/gta-6-launch-checklist/",
     "/guides/gta-6-launch-day-survival-guide/",
@@ -115,7 +128,7 @@
     "/guides/gta-6-xbox-storage-size/"
    ],
    "http": 200,
-   "status": "unknown"
+   "status": "unreadable"
   },
   {
    "merchant": "amazon",
@@ -123,7 +136,9 @@
    "pages": [
     "/",
     "/es/equipo/",
+    "/es/guias/ofertas-gta-6/",
     "/es/guias/ps5-pro-gta-6-vale-la-pena/",
+    "/gear/",
     "/guides/gta-6-best-settings/",
     "/guides/gta-6-black-friday/",
     "/guides/gta-6-deals/",

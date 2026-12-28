@@ -983,6 +983,397 @@
     "website_traffic_monetization": 20,
     "long_form": 10,
     "infrastructure": 5
+   },
+   "result": {
+    "yt_en_views": {
+     "value": 5799,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "target": 8553,
+     "status": "PENDING"
+    },
+    "yt_en_search_views": {
+     "value": 1526,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "target": 1884,
+     "status": "PENDING"
+    },
+    "yt_en_subs_net": {
+     "value": 2,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "target": 3,
+     "status": "PENDING"
+    },
+    "yt_es_views": {
+     "value": 690,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "target": 935,
+     "status": "PENDING"
+    },
+    "yt_es_search_views": {
+     "value": 567,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "target": 772,
+     "status": "PENDING"
+    },
+    "yt_es_subs_net": {
+     "value": 0,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "Analytics has days through 2026-12-25 (lags 2-3 days)",
+     "target": 3,
+     "status": "PENDING"
+    },
+    "ig_followers": {
+     "value": 42,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "reading 2026-12-27T13:08",
+     "target": 44,
+     "status": "MISS"
+    },
+    "yt_en_cohort_72h": {
+     "value": 316.5,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "n=8 of 11 public Shorts in the audit; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "target": 272.0,
+     "status": "PENDING"
+    },
+    "yt_en_cohort_pct": {
+     "value": 65.7,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "n=9 of 11 public Shorts in the audit; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "target": 67.2,
+     "status": "PENDING"
+    },
+    "yt_es_cohort_72h": {
+     "value": 14,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "n=7 of 10 public Shorts in the audit; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "target": 29,
+     "status": "PENDING"
+    },
+    "yt_es_cohort_pct": {
+     "value": 63.3,
+     "complete": false,
+     "window": "2026-12-21..2026-12-27",
+     "note": "n=3 of 10 public Shorts in the audit; n<5: preliminary; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "target": 63.4,
+     "status": "PENDING"
+    },
+    "web_external": {
+     "value": 35,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people",
+     "target": 27,
+     "status": "HIT"
+    },
+    "web_search": {
+     "value": 21,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people",
+     "target": 17,
+     "status": "HIT"
+    },
+    "web_map": {
+     "value": 32,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people",
+     "target": 22,
+     "status": "HIT"
+    },
+    "web_es": {
+     "value": 46,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "estimates (Cloudflare samples); visits are arrivals, not people",
+     "target": 30,
+     "status": "HIT"
+    },
+    "amz_shipped": {
+     "value": null,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "no imported Associates report covers this week (clicks are never revenue)",
+     "target": null,
+     "status": "NO BASELINE"
+    },
+    "amz_earnings": {
+     "value": null,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "no imported Associates report covers this week (clicks are never revenue)",
+     "target": null,
+     "status": "NO BASELINE"
+    },
+    "longform": {
+     "value": 1,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "approvals: gta6-advanced-tracker-guide:main:youtube-en QA-passed, now PUBLISHED (8r0zwaZrGd4)",
+     "target": 1,
+     "status": "HIT"
+    },
+    "site_ok": {
+     "value": 1,
+     "complete": true,
+     "window": "2026-12-21..2026-12-27",
+     "note": "28 uptime runs, 0 failed; 0 site-down/functional issue(s)",
+     "target": 1,
+     "status": "HIT"
+    }
+   },
+   "reviewed_at": "2026-12-28T18:08+00:00",
+   "by_area": {
+    "acquisition": {
+     "HIT": 0,
+     "MISS": 1,
+     "other": 6
+    },
+    "quality": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 4
+    },
+    "website": {
+     "HIT": 4,
+     "MISS": 0,
+     "other": 0
+    },
+    "monetization": {
+     "HIT": 0,
+     "MISS": 0,
+     "other": 2
+    },
+    "long_form": {
+     "HIT": 1,
+     "MISS": 0,
+     "other": 0
+    },
+    "infrastructure": {
+     "HIT": 1,
+     "MISS": 0,
+     "other": 0
+    }
+   },
+   "allocation_suggestion": "no change: no area clearly behind while another is fully on target"
+  },
+  "2026-12-28": {
+   "set_at": "2026-12-28T18:08+00:00",
+   "week": "2026-12-28..2027-01-03",
+   "targets": {
+    "yt_en_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English YouTube views",
+     "source": "YouTube Analytics",
+     "baseline": 7920,
+     "baseline_from": "2026-12-19..2026-12-25",
+     "rate": 0.05,
+     "target": 8316
+    },
+    "yt_en_search_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English views from YouTube search",
+     "source": "YouTube Analytics (YT_SEARCH)",
+     "baseline": 2010,
+     "baseline_from": "2026-12-19..2026-12-25",
+     "rate": 0.1,
+     "target": 2211
+    },
+    "yt_en_subs_net": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "English net subscribers",
+     "source": "YouTube Analytics",
+     "baseline": 3,
+     "baseline_from": "2026-12-19..2026-12-25",
+     "rate": 0,
+     "target": 5
+    },
+    "yt_es_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish YouTube views",
+     "source": "YouTube Analytics",
+     "baseline": 873,
+     "baseline_from": "2026-12-19..2026-12-25",
+     "rate": 0.15,
+     "target": 1004
+    },
+    "yt_es_search_views": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish views from YouTube search",
+     "source": "YouTube Analytics (YT_SEARCH)",
+     "baseline": 724,
+     "baseline_from": "2026-12-19..2026-12-25",
+     "rate": 0.15,
+     "target": 833
+    },
+    "yt_es_subs_net": {
+     "area": "acquisition",
+     "kind": "flow",
+     "label": "Spanish net subscribers",
+     "source": "YouTube Analytics",
+     "baseline": 0,
+     "baseline_from": "2026-12-19..2026-12-25",
+     "rate": 0,
+     "target": 1
+    },
+    "ig_followers": {
+     "area": "acquisition",
+     "kind": "level",
+     "label": "Instagram followers (end of week)",
+     "source": "Instagram Graph API followers_count",
+     "baseline": 42,
+     "baseline_from": "reading 2026-12-28T13:08",
+     "rate": 0.05,
+     "target": 45
+    },
+    "yt_en_cohort_72h": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median views at 72 h, the week's English Shorts",
+     "source": "growth audit snapshots",
+     "baseline": 277,
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "rate": null,
+     "target": 277
+    },
+    "yt_en_cohort_pct": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median % viewed, the week's English Shorts",
+     "source": "YouTube Analytics per video",
+     "baseline": 70.7,
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "rate": null,
+     "target": 70.7
+    },
+    "yt_es_cohort_72h": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median views at 72 h, the week's Spanish Shorts",
+     "source": "growth audit snapshots",
+     "baseline": 16.0,
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "rate": null,
+     "target": 16.0
+    },
+    "yt_es_cohort_pct": {
+     "area": "quality",
+     "kind": "floor",
+     "label": "Median % viewed, the week's Spanish Shorts",
+     "source": "YouTube Analytics per video",
+     "baseline": 57.8,
+     "baseline_from": "channel median of public Shorts (growth audit 2026-12-27 18:21 UTC, 24 h old)",
+     "rate": null,
+     "target": 57.8
+    },
+    "web_external": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Website arrivals from outside sites (search, social, video, links)",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 35,
+     "baseline_from": "2026-12-21..2026-12-27",
+     "rate": 0.15,
+     "target": 41
+    },
+    "web_search": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Website arrivals from search engines",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 21,
+     "baseline_from": "2026-12-21..2026-12-27",
+     "rate": 0.2,
+     "target": 26
+    },
+    "web_map": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Arrivals that land on the map pages (EN + ES)",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 32,
+     "baseline_from": "2026-12-21..2026-12-27",
+     "rate": 0.2,
+     "target": 39
+    },
+    "web_es": {
+     "area": "website",
+     "kind": "flow",
+     "label": "Spanish page views",
+     "source": "Cloudflare Web Analytics",
+     "baseline": 46,
+     "baseline_from": "2026-12-21..2026-12-27",
+     "rate": 0.1,
+     "target": 51
+    },
+    "amz_shipped": {
+     "area": "monetization",
+     "kind": "flow",
+     "label": "Amazon items shipped",
+     "source": "imported Associates report (studio.revenue)",
+     "baseline": null,
+     "baseline_from": "no imported Associates report covers this week (clicks are never revenue)",
+     "rate": 0.1,
+     "target": null
+    },
+    "amz_earnings": {
+     "area": "monetization",
+     "kind": "flow",
+     "label": "Amazon earnings, USD",
+     "source": "imported Associates report (studio.revenue)",
+     "baseline": null,
+     "baseline_from": "no imported Associates report covers this week (clicks are never revenue)",
+     "rate": 0.1,
+     "target": null
+    },
+    "longform": {
+     "area": "long_form",
+     "kind": "milestone",
+     "label": "This week's long guide (config targets.longform_slug) rendered and QA-passed",
+     "source": "output/<slug>/ or the gate's QA record",
+     "baseline": 1,
+     "baseline_from": "must be done / true this week",
+     "rate": null,
+     "target": 1
+    },
+    "site_ok": {
+     "area": "infrastructure",
+     "kind": "guard",
+     "label": "Website stayed up (no failed uptime run, no site-down issue)",
+     "source": "GitHub Actions site monitor",
+     "baseline": 1,
+     "baseline_from": "must be done / true this week",
+     "rate": null,
+     "target": 1
+    }
+   },
+   "allocation": {
+    "audience_acquisition": 40,
+    "content_quality_retention": 25,
+    "website_traffic_monetization": 20,
+    "long_form": 10,
+    "infrastructure": 5
    }
   }
  },
@@ -1210,13 +1601,18 @@
      "subs_net": 1
     },
     "2026-12-24": {
-     "views": 802,
-     "search": 341,
+     "views": 797,
+     "search": 339,
      "subs_net": 0
+    },
+    "2026-12-25": {
+     "views": 1651,
+     "search": 453,
+     "subs_net": 1
     }
    },
-   "through": "2026-12-24",
-   "fetched_at": "2026-12-27T18:08+00:00"
+   "through": "2026-12-25",
+   "fetched_at": "2026-12-28T18:08+00:00"
   },
   "es": {
    "days": {
@@ -1442,12 +1838,17 @@
     },
     "2026-12-24": {
      "views": 97,
-     "search": 74,
+     "search": 75,
+     "subs_net": 0
+    },
+    "2026-12-25": {
+     "views": 200,
+     "search": 169,
      "subs_net": 0
     }
    },
-   "through": "2026-12-24",
-   "fetched_at": "2026-12-27T18:08+00:00"
+   "through": "2026-12-25",
+   "fetched_at": "2026-12-28T18:08+00:00"
   }
  },
  "ig_followers": [
@@ -1530,10 +1931,14 @@
   [
    "2026-12-27T13:08-05:00",
    42
+  ],
+  [
+   "2026-12-28T13:08-05:00",
+   42
   ]
  ],
  "site_health": {
-  "at": "2026-12-27T18:08+00:00",
+  "at": "2026-12-28T18:08+00:00",
   "issues": [
    {
     "label": "site-functional",
@@ -2771,6 +3176,22 @@
    ],
    [
     "2026-12-27T15:44:42Z",
+    "success"
+   ],
+   [
+    "2026-12-27T20:13:06Z",
+    "success"
+   ],
+   [
+    "2026-12-28T00:03:21Z",
+    "success"
+   ],
+   [
+    "2026-12-28T06:08:29Z",
+    "success"
+   ],
+   [
+    "2026-12-28T16:58:42Z",
     "success"
    ]
   ]
