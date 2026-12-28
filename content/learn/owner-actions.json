@@ -1458,6 +1458,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-28"
+  },
+  "pin:DmEhs4KStow": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on DmEhs4KStow",
+   "link": "https://studio.youtube.com/video/DmEhs4KStow/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('What number did yours show? 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-28"
   }
  }
 }

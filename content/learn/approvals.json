@@ -25904,7 +25904,7 @@
   "slug": "pc-monitor-144hz",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 04:55 ET",
@@ -25971,6 +25971,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-27 9:00 PM ET"
+   ],
+   [
+    "2026-12-27 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -26000,13 +26006,14 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "27f9125160cdb781d32c49c2b0689fe10f7fc605248dffa5c884673c762bbffe",
-  "video_id": "DmEhs4KStow"
+  "video_id": "DmEhs4KStow",
+  "published_verified": "2026-12-27 21:10 ET"
  },
  "pc-monitor-144hz:short:youtube-es": {
   "slug": "pc-monitor-144hz",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 04:55 ET",
@@ -26073,6 +26080,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-27 9:00 PM ET"
+   ],
+   [
+    "2026-12-27 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -26103,7 +26116,8 @@
   "slot_kind": "lane",
   "video_sha256": "2bef063b4d8d69659cbae03bd7c9f1f08724a358352ba5c10be3e8e6a5eff84f",
   "sent_description_sha256": "edf9fa5f8795d0a09340cca7cb4a5470c2d8ea00a00ee45215bf8d0185ef6c63",
-  "video_id": "-hE9rtA42Vw"
+  "video_id": "-hE9rtA42Vw",
+  "published_verified": "2026-12-27 21:10 ET"
  },
  "gta6-trunk-outfits-how:short:youtube-en": {
   "slug": "gta6-trunk-outfits-how",
