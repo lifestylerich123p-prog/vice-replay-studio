@@ -42,6 +42,8 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     await p.waitForTimeout(200);
     await p.waitForFunction(() => !/…$/.test(document.querySelector('.vrj-say').textContent));
   }
+  // Waits for the right end state (up to 5 s) instead of a fixed pause, which a busy machine outlasts; a wrong end state still fails
+  async function soon(read, want, what) { let v; for (let t = 0; t < 50; t++) { v = await read(); if (JSON.stringify(v) === JSON.stringify(want)) return; await new Promise(go => setTimeout(go, 100)); } eq(v, want, what); }
   const hits = p => p.locator('.vrj-list a').evaluateAll(as => as.map(a => a.getAttribute('href')));
   async function check(name, o, fn) {
     if (arg('--only') && !RegExp(arg('--only')).test(name)) return;
@@ -56,9 +58,9 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
       await p.waitForTimeout(300);
       eq(c.asked, [], 'before the tap');
       await p.click('.vrj');
-      eq([await shown(p), await at(p)], [true, 'INPUT'], 'open, typing goes in the box');
-      await p.waitForTimeout(200);
-      eq(c.asked, [`/js/search-${lang}.json`], 'after the tap');
+      await soon(async () => [await shown(p), await at(p)], [true, 'INPUT'], 'open, typing goes in the box');
+      await soon(() => c.asked, [`/js/search-${lang}.json`], 'after the tap'); await p.waitForTimeout(200);
+      eq(c.asked, [`/js/search-${lang}.json`], 'only that');
       const h = await hits(p);
       ok(h.length >= n - 1 && h.every(u => fs.existsSync(path.join(SITE, u, 'index.html'))), 'quick links ' + h);
       eq(h.every(u => u.startsWith('/es/') === (lang === 'es')), true, 'language');
@@ -70,13 +72,15 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
       await p.click('.vrj');
       for (const q of ASK[lang]) {
         await home.fill('#vs', ''); await home.waitForTimeout(150); await home.fill('#vs', q); await home.waitForTimeout(300);
-        const a = await home.locator('#vs-out a').evaluateAll(as => as.map(x => x.getAttribute('href') + ' ' + x.querySelector('b').textContent + ' ' + (x.querySelector('.vs-a') || {textContent: ''}).textContent));
+        const first = () => home.locator('#vs-out a').evaluateAll(as => as.map(x => x.getAttribute('href') + ' ' + x.querySelector('b').textContent + ' ' + (x.querySelector('.vs-a') || {textContent: ''}).textContent));
         await type(p, q);
-        const b = await p.locator('.vrj-list h2 ~ ul a').evaluateAll(as => as.map(x => x.getAttribute('href') + ' ' + x.querySelector('b').textContent + ' ' + (x.querySelector('span') || {textContent: ''}).textContent));
+        const second = () => p.locator('.vrj-list h2 ~ ul a').evaluateAll(as => as.map(x => x.getAttribute('href') + ' ' + x.querySelector('b').textContent + ' ' + (x.querySelector('span') || {textContent: ''}).textContent));
+        const none = q === 'zzzz' || q === 'gta 6'; let a, b;
+        for (let t = 0; t < 50; t++) { a = await first(); b = await second(); if ((a.length > 0) !== none && String(a.slice().sort()) === String(b.slice().sort())) break; await p.waitForTimeout(100); }
         eq(b.slice().sort(), a.slice().sort(), q);
         eq(b[0], a[0], 'first for ' + q);
         const n = a.length;
-        if (q === 'zzzz' || q === 'gta 6') eq(n, 0, q); else ok(n > 0, 'nothing for ' + q);
+        if (none) eq(n, 0, q); else ok(n > 0, 'nothing for ' + q);
         const s = await say(p);
         if (n) ok(n === 12 ? /12/.test(s) : s.startsWith(n + ' '), `${q}: "${s}" with ${n} results`);
       }
@@ -85,9 +89,9 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     const p = await go(c, EN);
     for (const k of ['/', 'Control+k', 'Meta+k']) {
       await p.keyboard.press(k);
-      eq([k, await shown(p), await p.inputValue('.vrj-d input')], [k, true, ''], 'opened');
-      await p.keyboard.press('Escape'); await p.waitForTimeout(80);
-      eq([k, await shown(p), await at(p)], [k, false, 'vrj'], 'closed, focus on the button');
+      await soon(async () => [k, await shown(p), await p.inputValue('.vrj-d input')], [k, true, ''], 'opened');
+      await p.keyboard.press('Escape');
+      await soon(async () => [k, await shown(p), await at(p)], [k, false, 'vrj'], 'closed, focus on the button');
     }
     ok(await p.getAttribute('.vrj', 'aria-keyshortcuts') && /\//.test(await p.getAttribute('.vrj', 'title')), 'shortcut on the button');
     await p.keyboard.press(' ');
@@ -117,8 +121,8 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
     await p.click('.vrj'); await type(p, 'ghost ship');
     eq(await p.locator('.vrj-say').getAttribute('role'), 'status', 'said out loud');
     const h = await hits(p); ok(h.length > 3, 'results');
-    await p.keyboard.press('ArrowDown'); eq(await row(), 0, 'down'); await p.keyboard.press('ArrowDown'); eq(await row(), 1, 'down again');
-    await p.keyboard.press('ArrowUp'); await p.keyboard.press('ArrowUp'); eq(await at(p), 'INPUT', 'up, back in the box');
+    await p.keyboard.press('ArrowDown'); await soon(row, 0, 'down'); await p.keyboard.press('ArrowDown'); await soon(row, 1, 'down again');
+    await p.keyboard.press('ArrowUp'); await p.keyboard.press('ArrowUp'); await soon(() => at(p), 'INPUT', 'up, back in the box');
     await p.keyboard.press('ArrowDown'); await p.keyboard.type('s'); eq(await p.inputValue('.vrj-d input'), 'ghost ships', 'typing on goes in the box');
     for (let i = 0; i < 30; i++) await p.keyboard.press('ArrowDown');
     ok(await row() === (await hits(p)).length - 1, 'stops at the last');
