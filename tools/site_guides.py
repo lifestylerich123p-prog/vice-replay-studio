@@ -60,7 +60,7 @@ def amz(q):
 # highlight is now a 1.21em band placed from Anton's own metrics (1.02em above the baseline, 0.19em below), which clears
 # the descenders (0.13em) of the line above at line-height 1.2. The homepage has its own CSS: refresh_home adds the same.
 CSS = """:root{--bg:#0d0717;--panel:#170d26;--panel-2:#21123a;--line:#3a2357;--fg:#f4eefc;--muted:#b7a9cf;--pink:#ff1f8e;--cyan:#00e5d2;
---display:"Anton","Impact","Arial Narrow",sans-serif;--body:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+--display:"Anton","Anton Fallback","Impact","Arial Narrow",sans-serif;--body:"Montserrat","Montserrat Fallback",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.65}
 .wrap{max-width:720px;margin:0 auto;padding:22px max(16px,env(safe-area-inset-right,0px)) 64px max(16px,env(safe-area-inset-left,0px))}
 nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px;flex-wrap:wrap}
@@ -1657,8 +1657,12 @@ VS_T = {"en": {"ph": "Ask or search: how much space, crab, garage, cheats...", "
                "all": "Todo", "guide": "Guías", "map": "Mapa", "vehicle": "Vehículos", "answer": "Respuestas", "upd": "actualizado",
                "none": "Sin resultados. Prueba con menos palabras o usa la búsqueda del mapa.", "err": "La búsqueda no está disponible ahora."}}
 # own(): the word as typed beats a synonym, so "cheats" finds the Cheats guide before Safe Codes (Dec 27 review)
+# Dec 28: everything between the /*find*/ marks (loading the list, matching, ranking, how an answer is cut) is also what
+# Quick jump runs: studio/quickjump.py copies those lines into /js/vr-jump.js at build time, so the two can't disagree.
+# They use L (language), K (kinds to keep), D and P (the loaded list) from the script around them, nothing else.
 VS_JS = r"""<script>(function(){var b=document.querySelector("[data-vs]");if(!b)return;var L=b.getAttribute("data-vs"),K=(b.getAttribute("data-kinds")||"guide,spot,place,vehicle").split(","),
 T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind="all",D=null,P=null,tm=0;
+/*find*/
 var SYN={coche:"carro",coches:"carro",auto:"carro",autos:"carro",carros:"carro",vehiculo:"carro",vehiculos:"carro",car:"carro",cars:"carro",vehicle:"carro",vehicles:"carro",
 garaje:"cochera",garajes:"cochera",cocheras:"cochera",garage:"cochera",garages:"cochera",truco:"cheat",trucos:"cheat",cheats:"cheat",codes:"cheat",dinero:"money",plata:"money"};
 var STOP={gta:1,"6":1,vi:1,the:1,a:1,de:1,la:1,el:1,en:1,los:1,las:1,in:1,of:1,to:1,how:1,where:1,donde:1,como:1,is:1,y:1,and:1,un:1,una:1};
@@ -1671,15 +1675,19 @@ if(a.length===c.length&&a[i]===c[j+1]&&a[i+1]===c[j]){i+=2;j+=2;continue}if(a.le
 function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],a:x[0]==="answer"?x[4]:"",d:x[5]||"",tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
 function sc(it,q){var s=0;for(var i=0;i<q.length;i++){var t=q[i],m=0,a,w;for(a=0;a<it.tw.length;a++){w=it.tw[a];if(w===t)m=Math.max(m,5);else if(w.indexOf(t)===0)m=Math.max(m,4);else if(t.length>3&&e1(w,t))m=Math.max(m,3)}
 if(m<3)for(a=0;a<it.w.length;a++){w=it.w[a];if(w===t||w.indexOf(t)===0)m=Math.max(m,2);else if(t.length>3&&e1(w,t))m=Math.max(m,1)}if(!m)return 0;s+=m}return s}
-function own(it){var t=" "+n(it.t),s=0;n(b.value).split(" ").forEach(function(w){if(w&&!STOP[w]&&t.indexOf(" "+w)>=0)s+=.5});return s}
-function ok(k){return kind==="all"||(kind==="map"?(k==="spot"||k==="place"):k===kind)}
-function run(){var q=W(b.value).filter(function(w){return !STOP[w]});if(!q.length){o.innerHTML="";o.hidden=true;return}
-load().then(function(d){var na=0,r=d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k)}).sort(function(x,y){return y.s+own(y.it)-x.s-own(x.it)})
-.filter(function(x){return x.it.k!=="answer"||kind==="answer"||++na<=4}).slice(0,12);o.hidden=false;
+function own(it,v){var t=" "+n(it.t),s=0;n(v).split(" ").forEach(function(w){if(w&&!STOP[w]&&t.indexOf(" "+w)>=0)s+=.5});return s}
+function ok(k,f){return f==="all"||(f==="map"?(k==="spot"||k==="place"):k===f)}
+function ask(v){return W(v).filter(function(w){return !STOP[w]})}
+function find(d,v,f){var q=ask(v),na=0;return d.map(function(it){return{it:it,s:sc(it,q)}}).filter(function(x){return x.s>0&&ok(x.it.k,f)}).sort(function(x,y){return y.s+own(y.it,v)-x.s-own(x.it,v)})
+.filter(function(x){return x.it.k!=="answer"||f==="answer"||++na<=4}).slice(0,12)}
+function cut(a){var c=a.lastIndexOf(" ",170);return a.length>180?a.slice(0,c>0?c:170)+"…":a}
+/*/find*/
+function run(){var v=b.value;if(!ask(v).length){o.innerHTML="";o.hidden=true;return}
+load().then(function(d){var r=find(d,v,kind);o.hidden=false;
 var qe=document.getElementById("qe");if(qe&&r.length)qe.hidden=true;if(qe&&!r.length){o.hidden=true;return}
 o.textContent="";if(!r.length){none(T.none);return}r.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a"),t=document.createElement("b"),m=document.createElement("small");
 a.setAttribute("href",x.it.u);t.textContent=x.it.t;m.textContent=T[x.it.k==="place"||x.it.k==="spot"?"map":x.it.k]+(x.it.c?" · "+x.it.c:"")+(x.it.d?" · "+T.upd+" "+x.it.d:"");a.appendChild(t);
-if(x.it.a){var s=document.createElement("span"),c=x.it.a.lastIndexOf(" ",170);s.className="vs-a";s.textContent=x.it.a.length>180?x.it.a.slice(0,c>0?c:170)+"…":x.it.a;a.appendChild(s);
+if(x.it.a){var s=document.createElement("span");s.className="vs-a";s.textContent=cut(x.it.a);a.appendChild(s);
 a.addEventListener("click",function(){try{sessionStorage.setItem("vr-ans","1")}catch(e){}})}a.appendChild(m);li.appendChild(a);o.appendChild(li)})})
 ["catch"](function(){o.hidden=false;o.textContent="";none(T.err)})}
 function none(msg){var li=document.createElement("li");li.className="vs-none";li.textContent=msg;o.appendChild(li)}
@@ -1879,6 +1887,7 @@ page("es/contacto/", "Contacto: Vice Replay", "Prensa, correcciones, datos del m
 
 # Privacy policy + terms (Nov 22, 2026): Google needs both links on its Branding page before the YouTube upload app
 # ("Creator HQ", shared by Vice Replay, What If Arena and ClipCircuit) can be published, and YouTube API Services require the privacy wording below.
+from studio import passport as _passport  # Dec 28: Leonida Passport (docs/PASSPORT-DESIGN.md); its privacy line goes with its switch
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
 <p class="lede">Last updated December 27, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
@@ -1887,7 +1896,7 @@ page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Cr
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
 <li><b>Analytics:</b> we use Cloudflare Web Analytics, which counts page views without cookies, without storing anything on your device and without tracking you across sites. It reports to us only totals (pages, referring sites, countries, device types, page speed). Cloudflare receives your IP address with the request and says it does not store it for Web Analytics. We never see IP addresses or any ID.</li>
 <li><b>Feature counts (map, progress tracker, searches, gift and cheat finders, affiliate links, app):</b> to learn which tools are useful, the site counts <i>that</i> you used a feature: a spot marked or unmarked, a filter or search, a vehicle marked, a progress reset, a guide opened from the map, the next spot opened from a guide, a backup exported or imported, a route shown, the answers search, the gift finder or the cheat finder used, an answer opened from the site search, the site installed as an app or opened from the home screen (these three at most once per visit; never what you searched for), the night clock started (never the time you set or the secret you looked at), and, on pages with affiliate links, <i>that</i> an Amazon or Razer link was clicked (once per page view per store; never which product, and the count does not change the link). Each kind is counted at most once per page view, by loading a blank counted page. Nothing about you or your progress is included: not which spot, not your totals, not whether you're new, no ID. The request for that blank page does show which of our pages it came from. For the three once-per-visit counts your browser keeps a short note until you close the tab; it is never sent. Your progress itself stays in your browser and is never sent to us.</li>
-<li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
+{_passport.privacy('en')}<li><b>Site search</b> runs in your browser: what you type is never sent to us, stored or counted.</li>
 <li><b>Offline copies:</b> so the site works as an app and opens without a connection, your browser keeps copies of pages you visited (at most 40) and of the site's own files, in its own storage on your device. They are never sent to us. Clearing this site's data in your browser settings removes them. If you tap Later on the notice about a new version, a short note keeps it quiet until you close the tab.</li>
 <li><b>Cheat finder:</b> the cheats you save and your best practice times are saved only in this browser, on your device. They are never sent to us, and neither is which cheat you looked at. Clearing this site's data in your browser settings removes them.</li>
 <li><b>Choices on the gear page:</b> the console you pick there is saved only in this browser.</li>
@@ -1920,7 +1929,7 @@ page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.c
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
 <li><b>Estadísticas:</b> usamos Cloudflare Web Analytics, que cuenta visitas sin cookies, sin guardar nada en tu dispositivo y sin seguirte entre sitios. Solo nos muestra totales (páginas, sitios de origen, países, tipo de dispositivo, velocidad). Cloudflare recibe tu IP con la solicitud y dice que no la guarda para Web Analytics. Nunca vemos direcciones IP ni identificadores.</li>
 <li><b>Conteo de funciones (mapa, progreso, búsquedas, buscadores de regalos y de trucos, enlaces de afiliado, app):</b> para saber qué herramientas sirven, el sitio cuenta <i>que</i> usaste una función: marcar o desmarcar un lugar, un filtro o búsqueda, marcar un vehículo, reiniciar el progreso, abrir una guía desde el mapa, abrir el siguiente lugar desde una guía, exportar o importar una copia, ver una ruta, usar la búsqueda de respuestas, el buscador de regalos o el de trucos, abrir una respuesta desde la búsqueda del sitio, instalar el sitio como app o abrirlo desde la pantalla de inicio (estos tres como máximo una vez por visita; nunca lo que buscaste), iniciar el reloj nocturno (nunca la hora que pusiste ni el secreto que miraste) y, en páginas con enlaces de afiliado, <i>que</i> se hizo clic en un enlace de Amazon o Razer (una vez por página vista y tienda; nunca qué producto, y el conteo no cambia el enlace). Cada tipo se cuenta como máximo una vez por página vista, cargando una página en blanco. No incluye nada sobre ti ni sobre tu progreso: ni qué lugar, ni tus totales, ni si eres nuevo, ni ningún identificador. La solicitud de esa página en blanco sí muestra desde qué página nuestra vino. Para los tres conteos de una vez por visita, tu navegador guarda una nota corta hasta que cierras la pestaña; nunca se envía. Tu progreso se queda en tu navegador y nunca se nos envía.</li>
-<li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
+{_passport.privacy('es')}<li><b>La búsqueda del sitio</b> funciona en tu navegador: lo que escribes nunca se nos envía, ni se guarda ni se cuenta.</li>
 <li><b>Copias sin conexión:</b> para que el sitio funcione como app y abra sin conexión, tu navegador guarda copias de las páginas que visitaste (como máximo 40) y de los archivos del sitio, en su propio almacenamiento en tu dispositivo. Nunca se nos envían. Al borrar los datos de este sitio en la configuración del navegador se eliminan. Si tocas Después en el aviso de versión nueva, una nota corta evita que vuelva a salir hasta que cierres la pestaña.</li>
 <li><b>Buscador de trucos:</b> los trucos que guardas y tus mejores tiempos de práctica se guardan solo en este navegador, en tu dispositivo. Nunca se nos envían, ni tampoco qué truco viste. Al borrar los datos de este sitio en la configuración del navegador se eliminan.</li>
 <li><b>Lo que eliges en la página de equipo:</b> la consola que marcas ahí se guarda solo en este navegador.</li>
@@ -2115,7 +2124,7 @@ def progress_page(lang="en"):
              '#vr-me .vrme-primary{background:#d6006f;border-color:#d6006f;color:#fff}'
              '#vrme-awake{min-height:44px;padding:8px 14px;font:600 16px var(--body);border-radius:10px;border:1px solid #00e5d2;background:var(--panel-2);color:var(--fg);cursor:pointer}'
              '#vr-me .vrme-score{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--panel);margin:12px 0}'
-             '#vrme-count{font:400 44px/1 var(--head);color:#fff}#vr-me progress{width:100%;height:14px;accent-color:#ff1f8e}'
+             '#vrme-count{font:400 44px/1 var(--display);color:#fff}#vr-me progress{width:100%;height:14px;accent-color:#ff1f8e}'
              '.vrme-list{list-style:none;padding-left:0}.vrme-item{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;'
              'padding:8px 0;border-bottom:1px solid var(--line)}.vrme-item a{font-weight:700}.vrme-item small{color:var(--muted)}'
              '.vrme-item .vrme-mark{margin-left:auto;min-height:40px;padding:6px 12px;font-size:14px}'
@@ -2711,6 +2720,12 @@ def self_host_fonts():
     os.makedirs(dst, exist_ok=True)
     for f in os.listdir(src):
         shutil.copy(os.path.join(src, f), os.path.join(dst, f))
+    # Dec 28: the app layer keeps /fonts/ files for good (they never change under one name), so pages load fonts.css under a
+    # name made from its content. Older names stay: saved pages still ask for them.
+    import hashlib
+    css = open(os.path.join(src, "fonts.css"), "rb").read()
+    now = f"/fonts/fonts-{hashlib.sha256(css).hexdigest()[:8]}.css"
+    open(SITE + now, "wb").write(css)
     n = 0
     for root, _dirs, files in os.walk(SITE):
         if ".git" in root:
@@ -2719,8 +2734,12 @@ def self_host_fonts():
             if f.endswith(".html"):
                 fp = os.path.join(root, f)
                 doc = open(fp, encoding="utf-8").read()
-                if GFONTS in doc:
-                    open(fp, "w", encoding="utf-8").write(doc.replace(GFONTS, SELF_FONTS))
+                new = _re.sub(r'(<link rel="stylesheet" href=")/fonts/fonts(?:-[0-9a-f]{8})?\.css"', lambda m: m.group(1) + now + '"',
+                              doc.replace(GFONTS, SELF_FONTS))
+                # Dec 28: the width-matched stand-ins come second, on the hand-made pages too
+                new = new.replace('"Anton","Impact"', '"Anton","Anton Fallback","Impact"').replace('"Montserrat",system-ui', '"Montserrat","Montserrat Fallback",system-ui')
+                if new != doc:
+                    open(fp, "w", encoding="utf-8").write(new)
                     n += 1
     return n
 
@@ -3239,7 +3258,11 @@ print("affiliate click count on", aff_count_everywhere(), "pages")
 
 
 def page_words(doc):
-    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup."""
+    """What a visitor reads on a page: the <main> (or <body>) text without scripts, styles and markup. Two blocks added after
+    the dates are set are left out, because the published page has them and the page being built doesn't yet: the Passport,
+    and the menu's search button (studio/quickjump.py), which sits inside <main> on the hand-written /gear/."""
+    doc = _passport.BLOCK.sub("", doc)
+    doc = _re.sub(r"(?s)<!--JUMP-->.*?<!--/JUMP-->", "", doc)
     m = _re.search(r"(?s)<main>(.*)</main>", doc) or _re.search(r"(?s)<body[^>]*>(.*)</body>", doc)
     t = _re.sub(r"(?s)<script.*?</script>|<style.*?</style>", " ", m.group(1) if m else doc)
     return " ".join(html.unescape(_re.sub(r"<[^>]+>", " ", t)).split())
@@ -3335,6 +3358,11 @@ def security_txt(today=None):
 from studio import guidenext as _next  # Dec 27 (owner: interactive features): "Found it? Next one", after dates and fingerprints
 print("found it bar on", _next.install(SITE, pin_meta), "guides")
 print("cheat finder on", _cheats.install(SITE), "pages")
+print("passport on", _passport.install(SITE, pin_meta), "pages")
+from studio import quickjump as _jump  # Dec 28: search from any page, in the shared menu; it runs the home search's own matcher
+print("quick jump on", _jump.install(SITE, VS_JS), "pages")
+from studio import look as _look  # Dec 28: press and focus look (and a cross-fade between pages, switched off)
+print("press and focus look on", _look.install(SITE), "pages")
 security_txt()
 from studio import csp as _csp  # Dec 27 security review: last, it hashes each page's final inline scripts
 print("security policy written on", _csp.apply(SITE), "pages")

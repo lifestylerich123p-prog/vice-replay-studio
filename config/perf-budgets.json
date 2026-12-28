@@ -19,5 +19,21 @@
  "files_kb_max": {"img/art/*.avif": 110, "img/art/*.webp": 180, "og/*.jpg": 200},
  "html_kb_max": 64,
  "html_pages": ["index.html", "es/index.html", "guides/index.html", "about/index.html", "es/acerca/index.html", "progress/index.html", "es/progreso/index.html"],
- "max_high_priority_images": 1
+ "max_high_priority_images": 1,
+ "per_page": {
+  "_note": "Dec 28: tests/test_speed_budget.py, over every built page. code_kb = the page + every style and script it loads by itself, gzipped; blocking = files the page waits for; eager_images_kb = pictures loaded at once, guides' lead picture included. Limits sit slightly above the heaviest page of each kind on Dec 28 (today_kb). Raise one only with the reason written here. Set again on Dec 28 after the search button (one deferred file, under 6 KB) and the Passport (progress page) were added: today_kb is with both; the progress page waits for one more file, the stamps' small stylesheet, so the page doesn't jump.",
+  "today_kb": {"home": 20.3, "guide": 32.3, "night guide": 34.3, "map": 110.1, "cheats": 32.8, "night": 46.1, "progress": 34.1, "other": 32.7},
+  "kinds": {
+   "home": {"code_kb": 23, "blocking": 1, "eager_images_kb": 90},
+   "guide": {"code_kb": 35, "blocking": 2, "eager_images_kb": 165},
+   "night guide": {"code_kb": 37, "blocking": 5, "eager_images_kb": 165},
+   "map": {"code_kb": 117, "blocking": 6, "eager_images_kb": 165},
+   "cheats": {"code_kb": 36, "blocking": 2, "eager_images_kb": 130},
+   "night": {"code_kb": 49, "blocking": 4, "eager_images_kb": 50},
+   "progress": {"code_kb": 37, "blocking": 2, "eager_images_kb": 30},
+   "other": {"code_kb": 36, "blocking": 1, "eager_images_kb": 95}
+  },
+  "image_kb": 370,
+  "on_demand_kb_max": {"js/search-*.json": 45}
+ }
 }
