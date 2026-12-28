@@ -34238,5 +34238,46 @@
   "video_sha256": "a3aed0f5604b86f1adcb2b59bbae32e0d2575de2761a7e0b7db09fa9bf6e1268",
   "sent_description_sha256": "d37d2f18dee619a5c93e2b9da0b5f0a5e91b48a2e3995c912b166faedd64caf7",
   "video_id": "tUE366pqrYQ"
+ },
+ "gta6-app-how-it-works:short:youtube-en": {
+  "slug": "gta6-app-how-it-works",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-28 08:41 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-28 08:41 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-28 08:41 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": "now",
+  "title": "GTA 6 interactive map: how our free app works",
+  "video": "output/gta6-app-how-it-works/gta6-app-how-it-works-short.mp4",
+  "duration": 18.9,
+  "spec_hash": "eeb7435d59b7a77b6cc7ab303e0cc7104794cd00b10a5ba906dedc490c5383af",
+  "evaluated_at": "2026-12-28 08:41 ET",
+  "evaluated_iso": "2026-12-28T08:41:11-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "hook: Short 'short' opens without a number on screen; our Shorts with a number in the first headline kept 65% of viewers vs 49% (put the number in the headline or open on a `chart`)",
+   "titles/tags: Spanish versions have no tags (`short_es.tags` / each Short's `es.tags`): add the Spanish search phrases (\"GTA 6 español\", \"outfits de Lucia\"...)"
+  ],
+  "slot_kind": "routine",
+  "video_sha256": "ed2d98d3592d8293d35c0ba7a17ec96ab2174849c92bb37e9738a36f1adfcd7a"
  }
 }
