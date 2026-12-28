@@ -1882,7 +1882,7 @@ page("es/contacto/", "Contacto: Vice Replay", "Prensa, correcciones, datos del m
 from studio import passport as _passport  # Dec 28: Leonida Passport (docs/PASSPORT-DESIGN.md); its privacy line goes with its switch
 ALT["privacy/"] = "es/privacidad/"; ALT["es/privacidad/"] = "privacy/"   # Nov 30: Spanish privacy page
 page("privacy/", "Privacy Policy · Vice Replay", "How vicereplay.com and the Creator HQ YouTube tool (Vice Replay, What If Arena, ClipCircuit) handle data.", f"""<h1>Privacy <span>policy</span></h1>
-<p class="lede">Last updated December 28, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
+<p class="lede">Last updated December 27, 2026. Vice Replay is a fan channel and website about GTA 6. We collect as little as possible. <a href="/es/privacidad/" hreflang="es" lang="es">En español</a></p>
 <h2>This website</h2>
 <ul class="list"><li><b>No accounts, no sign-ups.</b> We don't ask for your name, email or anything else to read the site.</li>
 <li><b>Hosting:</b> the site is hosted on GitHub Pages. As with any website, your browser's requests include your IP address and browser type; GitHub's privacy statement says it logs visitors' IP addresses for security. We have no access to those logs.</li>
@@ -1915,7 +1915,7 @@ It is used only by the channel owner. When the owner signs in with Google, the t
 <h2>Contact</h2><p>Questions about privacy: <a href="mailto:contact@vicereplay.com">contact@vicereplay.com</a>.</p>""")
 
 page("es/privacidad/", "Privacidad · Vice Replay", "Qué datos usa vicereplay.com: sin cuentas, conteo sin cookies, tu progreso se queda en tu navegador.", f"""<h1>Política de <span>privacidad</span></h1>
-<p class="lede">Actualizado el 28 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
+<p class="lede">Actualizado el 27 de diciembre de 2026. Vice Replay es un canal y sitio de fans sobre GTA 6. Recopilamos lo mínimo posible. <a href="/privacy/" hreflang="en" lang="en">English</a></p>
 <h2>Este sitio</h2>
 <ul class="list"><li><b>Sin cuentas ni registros.</b> No pedimos tu nombre, correo ni nada más para leer el sitio.</li>
 <li><b>Alojamiento:</b> el sitio está en GitHub Pages. Como en cualquier sitio web, las solicitudes de tu navegador incluyen tu dirección IP y el tipo de navegador; la declaración de privacidad de GitHub dice que registra las IP de los visitantes por seguridad. Nosotros no tenemos acceso a esos registros.</li>
