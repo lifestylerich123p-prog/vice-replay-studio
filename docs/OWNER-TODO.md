@@ -59,6 +59,11 @@ Open https://search.google.com/search-console and pick vicereplay.com, then:
 4. **URL inspection** (search bar at the top): paste each URL below, click "Test live URL", check that
    "User-declared canonical" equals "Google-selected canonical", then **Request indexing**. Google allows only a
    few a day: if it says the quota is used up, continue tomorrow in this order:
+   - **Start with these five (Dec 29):** Nov 29 - Dec 27, only 30 of our 159 pages appeared in Google at all, and 15 of the
+     24 pages with store links never did. The reason Google shows for the first one is what we need most.
+     https://vicereplay.com/guides/gta-6-best-ssd/ , https://vicereplay.com/guides/gta-6-xbox-storage-size/ ,
+     https://vicereplay.com/guides/gta-6-ultimate-edition/ , https://vicereplay.com/es/guias/mejor-ssd-gta-6/ ,
+     https://vicereplay.com/es/guias/precio-gta-6/
    1. https://vicereplay.com/guides/gta-6-map-leonida-places/ (our map: no Google views in 28 days to Dec 22; Dec 24 check: nothing on
       our side blocks it, 31 of our pages link to it, so the reason Google shows here is what we need)
    2. https://vicereplay.com/guides/gta-6-character-customization/ (160 views, 1 click; rewritten Dec 24)

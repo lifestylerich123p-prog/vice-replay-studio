@@ -1,27 +1,27 @@
-# System health (2026-12-28 22:58 UTC, `python -m studio.doctor`)
+# System health (2026-12-29 18:07 UTC, `python -m studio.doctor`)
 
-- 🟡 Website (soon): guide gta-6-deals expires 2026-12-31 (in 3 days): re-check its deals before then, then move 'expires' (or retire the page)
-- 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-31 (in 3 days): re-check its deals before then, then move 'expires' (or retire the page)
-- 🟡 Website: deal prices last checked Dec 20 (8 days ago): re-check DEALS in tools/site_guides.py
+- 🟡 1 gate record(s) on a slot within 14 days that the Short doesn't hold in approved_queue.json (0 AUTO_APPROVED): gta6-fix-railing-how:es NEEDS_REVIEW 01-10 4:00 PM; park each: python -m studio.reserve parking <slug> --lang en|es (prints the evaluate command), or book it
+- 🟡 Website (soon): guide gta-6-deals expires 2026-12-31 (in 2 days): re-check its deals before then, then move 'expires' (or retire the page)
+- 🟡 Website (soon): guide ofertas-gta-6 expires 2026-12-31 (in 2 days): re-check its deals before then, then move 'expires' (or retire the page)
+- 🟡 Website: deal prices last checked Dec 20 (9 days ago): re-check DEALS in tools/site_guides.py
 - 🟢 YouTube connection works
 - 🟢 A map Short is booked every day for the next 7 days
 - 🟢 Map series numbers match the schedule
 - 🟢 Every video booked in the next 48 h is rendered and passed its checks
-- 🟢 No gate record sits on a slot within 14 days that its Short doesn't hold
-- 🟢 Tomorrow's How-To slots hold a How-To (2026-12-29)
-- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 28 14:38 ET]
-- 🟢 Tomorrow's videos without GTA 6 are booked (2026-12-29)
+- 🟢 Tomorrow's How-To slots hold a How-To (2026-12-30)
+- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 29 10:23 ET]
+- 🟢 Tomorrow's videos without GTA 6 are booked (2026-12-30)
 - 🟢 No empty publishing slot in the next 21 days
-- 🟢 Growth audit fresh: EN growth audit 2026-12-27 18:21 UTC, 29 h old; ES growth audit 2026-12-27 18:21 UTC, 29 h old
+- 🟢 Growth audit fresh: EN growth audit 2026-12-29 03:51 UTC, 14 h old; ES growth audit 2026-12-29 03:52 UTC, 14 h old
 - 🟢 Learner fresh (0 h old)
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
-- 🟢 Instagram @vice.replaytv works (125 posts, 43 followers; 4/100 posts used today)
+- 🟢 Instagram @vice.replaytv works (126 posts, 43 followers; 1/100 posts used today)
 - 🟢 Website is up
 - 🟢 Website check: 517 pages, links/canonical/hreflang/sitemap/affiliate OK
-- 🟢 GitHub tests green on e25ef670
-- 🟢 Description links: all 20 vicereplay.com link(s) in the 22 description(s) booked in the next 72 h are pages on the site (3 booked item(s) NOT checked: gta6-ps5-usb-make-room EN short, ps5-never-unplug-light EN short, gta6-ufo-elevator-night EN main)
+- 🟢 GitHub tests green on 81a0408e
+- 🟢 Description links: all 20 vicereplay.com link(s) in the 24 description(s) booked in the next 72 h are pages on the site (1 booked item(s) NOT checked: gta6-ghost-lady-night EN main)
 - 🟢 Dependency advisories (2026-12-28): 136 pinned packages checked, 0 unaccepted (4 accepted risk(s))
 - 🟢 Today's daily run is saved on GitHub and merged
-- 🟢 Disk: 10.3 GB free
+- 🟢 Disk: 10.2 GB free

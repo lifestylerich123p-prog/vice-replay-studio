@@ -133,10 +133,14 @@
    "read_out": [
     "24 h",
     "72 h",
-    "7 d"
+    "7 d",
+    "28 d"
    ],
    "read_out_note": "24 h + 72 h were read out by hand (Dec 1-3 runs, commit 0bf37aa 'Dec 3 readout') before studio.guidelaunch --due existed; 7 d and 28 d come through the 1:05 PM report (6b)",
-   "readout_note": "Dec 23 correction (lesson L-search-store-gaps; corrections, nothing deleted): search lines read out before Dec 23 counted days with no stored row as 0 impressions (the 1:05 PM pull was filtered to the buying pages). Corrected: clothing-stores search 24 h / 72 h / 7 d = 2 / 8 / 11 impressions (reported 0 / 0 / 0)."
+   "readout_note": "Dec 23 correction (lesson L-search-store-gaps; corrections, nothing deleted): search lines read out before Dec 23 counted days with no stored row as 0 impressions (the 1:05 PM pull was filtered to the buying pages). Corrected: clothing-stores search 24 h / 72 h / 7 d = 2 / 8 / 11 impressions (reported 0 / 0 / 0).",
+   "search_pending": [
+    "28 d"
+   ]
   },
   {
    "id": "buying-pages-2026-12",
@@ -3163,7 +3167,13 @@
       }
      }
     }
-   }
+   },
+   "read_out": [
+    "24 h"
+   ],
+   "search_pending": [
+    "24 h"
+   ]
   }
  ]
 }

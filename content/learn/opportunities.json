@@ -1,22 +1,22 @@
 {
- "at": "2026-12-29T03:52:29.929105+00:00",
+ "at": "2026-12-29T18:09:59.863540+00:00",
  "ratio_rule": 3.0,
  "winners": [
   {
    "platform": "youtube-en",
    "id": "sPwr3g9A060",
    "title": "GTA 6 interactive map: how our free app works",
-   "age_h": 12.9,
-   "views": 601,
+   "age_h": 27.2,
+   "views": 759,
    "format": "other",
    "slug": "gta6-app-how-it-works",
    "sufficient": true,
-   "at_h": 12.9,
-   "views_at": 601,
-   "baseline": 136.0,
+   "at_h": 24.0,
+   "views_at": 738,
+   "baseline": 148.0,
    "baseline_n": 16,
    "baseline_group": "same format",
-   "ratio": 4.4,
+   "ratio": 5.0,
    "family": "map",
    "ready": [],
    "scores": {},
@@ -28,7 +28,7 @@
      "key": "miami-la-perle",
      "eligibility": "RESEARCH_REQUIRED",
      "why": "status research",
-     "potential_score": 0.713
+     "potential_score": 0.723
     }
    ],
    "related_existing": [
@@ -59,25 +59,25 @@
    "platform": "youtube-en",
    "id": "JgXxmJOxfkg",
    "title": "How to redeem your GTA 6 code on PS5 🎁",
-   "age_h": 28.9,
-   "views": 914,
+   "age_h": 43.2,
+   "views": 1033,
    "format": "other",
    "slug": "gta6-ps5-redeem-code",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 914,
-   "baseline": 134,
-   "baseline_n": 15,
+   "baseline": 148.0,
+   "baseline_n": 16,
    "baseline_group": "same format",
-   "ratio": 6.8,
+   "ratio": 6.2,
    "family": "hardware",
    "ready": [
     "ps5-transfer-gta6-new-ps5",
     "ps5-gta6-crash-first-steps"
    ],
    "scores": {
-    "ps5-transfer-gta6-new-ps5": 0.653,
-    "ps5-gta6-crash-first-steps": 0.653
+    "ps5-transfer-gta6-new-ps5": 0.642,
+    "ps5-gta6-crash-first-steps": 0.642
    },
    "research_next": [],
    "research_required": [],
@@ -96,12 +96,12 @@
     "gta6-ps5-console-sharing",
     "gta6-ps5-crash-first-steps",
     "gta6-ps5-download-rest-mode",
+    "gta6-ps5-offline-es",
     "gta6-ps5-pro-worth-it-buy",
     "gta6-ps5-save-clip",
     "gta6-ps5-screenshot",
     "gta6-ps5-ssd-equivocado-es",
-    "gta6-ps5-ssd-install",
-    "gta6-ps5-ssd-to-new-ps5"
+    "gta6-ps5-ssd-install"
    ],
    "note": ""
   },
@@ -109,17 +109,17 @@
    "platform": "youtube-en",
    "id": "7QHToyG-LBI",
    "title": "GTA 6 Christmas house location 🎄 (3 finds)",
-   "age_h": 38.9,
-   "views": 1116,
+   "age_h": 53.2,
+   "views": 1128,
    "format": "other",
    "slug": "gta6-christmas-house-where",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 1110,
-   "baseline": 134,
-   "baseline_n": 15,
+   "baseline": 148.0,
+   "baseline_n": 16,
    "baseline_group": "same format",
-   "ratio": 8.3,
+   "ratio": 7.5,
    "family": "map",
    "ready": [],
    "scores": {},
@@ -131,7 +131,7 @@
      "key": "miami-la-perle",
      "eligibility": "RESEARCH_REQUIRED",
      "why": "status research",
-     "potential_score": 0.779
+     "potential_score": 0.734
     }
    ],
    "related_existing": [
@@ -162,25 +162,25 @@
    "platform": "youtube-en",
    "id": "0ZY26nA439I",
    "title": "How to transfer GTA 6 to a new PS5 (save included) 🎮",
-   "age_h": 34.9,
-   "views": 766,
+   "age_h": 49.2,
+   "views": 991,
    "format": "other",
    "slug": "gta6-ps5-transfer-new-ps5",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 639,
-   "baseline": 134,
-   "baseline_n": 15,
+   "baseline": 148.0,
+   "baseline_n": 16,
    "baseline_group": "same format",
-   "ratio": 4.8,
+   "ratio": 4.3,
    "family": "hardware",
    "ready": [
     "ps5-transfer-gta6-new-ps5",
     "ps5-gta6-crash-first-steps"
    ],
    "scores": {
-    "ps5-transfer-gta6-new-ps5": 0.619,
-    "ps5-gta6-crash-first-steps": 0.619
+    "ps5-transfer-gta6-new-ps5": 0.578,
+    "ps5-gta6-crash-first-steps": 0.578
    },
    "research_next": [],
    "research_required": [],
@@ -199,12 +199,12 @@
     "gta6-ps5-console-sharing",
     "gta6-ps5-crash-first-steps",
     "gta6-ps5-download-rest-mode",
+    "gta6-ps5-offline-es",
     "gta6-ps5-pro-worth-it-buy",
     "gta6-ps5-redeem-code",
     "gta6-ps5-save-clip",
     "gta6-ps5-screenshot",
-    "gta6-ps5-ssd-equivocado-es",
-    "gta6-ps5-ssd-install"
+    "gta6-ps5-ssd-equivocado-es"
    ],
    "note": ""
   },
@@ -212,25 +212,25 @@
    "platform": "youtube-en",
    "id": "Eb1Lf1h6ml8",
    "title": "How to play GTA 6 on PC with your PS5 or Xbox 💻 #GTA6",
-   "age_h": 58.9,
-   "views": 1260,
+   "age_h": 73.2,
+   "views": 1265,
    "format": "other",
    "slug": "gta6-pc-remote-play",
    "sufficient": true,
    "at_h": 24.0,
    "views_at": 1015,
-   "baseline": 134,
-   "baseline_n": 15,
+   "baseline": 148.0,
+   "baseline_n": 16,
    "baseline_group": "same format",
-   "ratio": 7.6,
+   "ratio": 6.9,
    "family": "hardware",
    "ready": [
     "ps5-transfer-gta6-new-ps5",
     "ps5-gta6-crash-first-steps"
    ],
    "scores": {
-    "ps5-transfer-gta6-new-ps5": 0.634,
-    "ps5-gta6-crash-first-steps": 0.634
+    "ps5-transfer-gta6-new-ps5": 0.622,
+    "ps5-gta6-crash-first-steps": 0.622
    },
    "research_next": [],
    "research_required": [],
@@ -248,87 +248,13 @@
     "gta6-ps5-console-sharing",
     "gta6-ps5-crash-first-steps",
     "gta6-ps5-download-rest-mode",
+    "gta6-ps5-offline-es",
     "gta6-ps5-pro-worth-it-buy",
     "gta6-ps5-redeem-code",
     "gta6-ps5-save-clip",
     "gta6-ps5-screenshot",
     "gta6-ps5-ssd-equivocado-es",
-    "gta6-ps5-ssd-install",
-    "gta6-ps5-ssd-to-new-ps5"
-   ],
-   "note": ""
-  },
-  {
-   "platform": "youtube-en",
-   "id": "HWi6oB8luSw",
-   "title": "How to unlock new hairstyles in GTA 6 💇 #GTA6",
-   "age_h": 82.9,
-   "views": 1106,
-   "format": "other",
-   "slug": "gta6-style-magazines-how",
-   "sufficient": true,
-   "at_h": 24.0,
-   "views_at": 1088,
-   "baseline": 134,
-   "baseline_n": 15,
-   "baseline_group": "same format",
-   "ratio": 8.1,
-   "family": "shopping",
-   "ready": [],
-   "scores": {},
-   "research_next": [
-    "rare-outfits",
-    "ghost-cat-tattoo",
-    "lucia-shoes",
-    "mask-shops"
-   ],
-   "research_required": [
-    {
-     "key": "rare-outfits",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.784
-    },
-    {
-     "key": "ghost-cat-tattoo",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.784
-    },
-    {
-     "key": "lucia-shoes",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.784
-    },
-    {
-     "key": "mask-shops",
-     "eligibility": "RESEARCH_REQUIRED",
-     "why": "status researching",
-     "potential_score": 0.784
-    }
-   ],
-   "related_existing": [
-    "gta6-barber-shop-where",
-    "gta6-braids-where",
-    "gta6-clothing-stores-where",
-    "gta6-cops-remember",
-    "gta6-full-beard-where",
-    "gta6-jewelry-store-rob-how",
-    "gta6-luchador-mask-where",
-    "gta6-lucia-nails-where",
-    "gta6-lucia-outfits",
-    "gta6-mask-where",
-    "gta6-mod-shops",
-    "gta6-pawn-shop-safe-code-how",
-    "gta6-safe-codes-how",
-    "gta6-sell-jewelry-where",
-    "gta6-shoe-store-where",
-    "gta6-shops-guide",
-    "gta6-tattoo-shops-count-es",
-    "gta6-tattoo-shops-where",
-    "gta6-trunk-outfits-how",
-    "gta6-ultimate-edition-shops"
+    "gta6-ps5-ssd-install"
    ],
    "note": ""
   }

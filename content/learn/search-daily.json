@@ -56,9 +56,10 @@
   "2026-12-23": "all",
   "2026-12-24": "all",
   "2026-12-25": "all",
-  "2026-12-26": "all"
+  "2026-12-26": "all",
+  "2026-12-27": "all"
  },
- "covered_to": "2026-12-26",
+ "covered_to": "2026-12-27",
  "note": "page-level Search Console rows per day (studio.guidelaunch --search-rows). coverage = which pages each day's pull covered ('all' or the page filter); Nov 20-24 come from the 6b pull filtered to the buying pages, so other pages are unavailable on those days (Windsor keeps 30 days, Dec 23 refill covered Nov 25-Dec 21)",
  "pages": {
   "/": {
@@ -315,6 +316,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 4.0
+   },
+   "2026-12-27": {
+    "clicks": 1,
+    "impressions": 3,
+    "position": 6.0
    }
   },
   "/es/": {
@@ -397,6 +403,11 @@
     "clicks": 0,
     "impressions": 2,
     "position": 5.5
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 5,
+    "position": 6.2
    }
   },
   "/es/guias/consejos-gta-6-principiantes/": {
@@ -625,6 +636,11 @@
     "clicks": 0,
     "impressions": 2,
     "position": 32.0
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 5,
+    "position": 16.0
    }
   },
   "/guides/gta-6-characters/": {
@@ -677,6 +693,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 9.0
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 22.0
    }
   },
   "/guides/gta-6-cheats/": {
@@ -1076,6 +1097,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 11.0
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 2,
+    "position": 8.5
    }
   },
   "/guides/gta-6-launch-checklist/": {
@@ -1174,6 +1200,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 5.0
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 6.0
    }
   },
   "/guides/gta-6-pc-release-date/": {
@@ -1415,6 +1446,11 @@
     "clicks": 0,
     "impressions": 7,
     "position": 19.7143
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 4,
+    "position": 25.0
    }
   },
   "/guides/gta-6-radio-stations/": {
@@ -1434,6 +1470,11 @@
     "clicks": 0,
     "impressions": 1,
     "position": 111.0
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 1,
+    "position": 11.0
    }
   },
   "/guides/gta-6-shopping-guide/": {
@@ -1516,6 +1557,11 @@
     "clicks": 0,
     "impressions": 6,
     "position": 15.6667
+   },
+   "2026-12-27": {
+    "clicks": 0,
+    "impressions": 9,
+    "position": 4.8889
    }
   },
   "/guides/gta-6-storage/": {

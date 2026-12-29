@@ -21,6 +21,50 @@ BATCH = {"id": "b", "published_at": "2026-11-30T13:47:00-05:00",
          "pages": [{"path": "/guides/x/", "lang": "en", "kind": "new", "baseline": None}]}
 
 
+class SearchHalfStaysOpen(unittest.TestCase):
+    """Dec 29: a checkpoint opens the day its window ends, Search Console lags two days, and --save closed the search
+    half unread every time."""
+    B = {**BATCH, "search_pending": ["24 h"]}
+
+    def test_waits_for_the_lag_then_asks_for_the_pull_then_reads_once(self):
+        old = {"covered_to": "2026-11-30", "pages": {}}
+        self.assertEqual(gl.search_due(self.B, old, dt.date(2026, 12, 2)), ([], []))     # lag not over: silent
+        lines, finished = gl.search_due(self.B, old, dt.date(2026, 12, 3))
+        self.assertIn("Search Console pull", lines[0])
+        self.assertEqual(finished, [])                                                   # still open
+        new = {"covered_to": "2026-12-01", "pages": {"/guides/x/": {"2026-12-01": {"clicks": 1, "impressions": 4, "position": 8.0}}}}
+        lines, finished = gl.search_due(self.B, new, dt.date(2026, 12, 3))
+        self.assertIn('"impressions": 4', lines[0])
+        self.assertEqual(finished, ["24 h"])
+
+    def test_save_keeps_the_search_half_open_until_it_was_read(self):
+        class Day(dt.date):
+            now = dt.date(2026, 12, 2)
+
+            @classmethod
+            def today(cls):
+                return cls.now
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "l.json"
+            f.write_text(json.dumps({"batches": [BATCH]}))
+            store = {"covered_to": "2026-11-30", "pages": {}}
+            old = gl.LAUNCHES, gl.load, gl.load_search, gl.dt.date
+            try:
+                gl.LAUNCHES, gl.load = f, lambda: (json.loads(f.read_text()), WEB, None)
+                gl.load_search, gl.dt.date = lambda: store, Day
+                with contextlib.redirect_stdout(io.StringIO()):
+                    gl.main(["--due", "--save"])
+                b = json.loads(f.read_text())["batches"][0]
+                self.assertEqual((b["read_out"], b["search_pending"]), (["24 h"], ["24 h"]))
+                store["covered_to"], Day.now = "2026-12-01", Day(2026, 12, 3)
+                with contextlib.redirect_stdout(io.StringIO()) as out:
+                    gl.main(["--due", "--save"])
+                self.assertIn("search half", out.getvalue())
+                self.assertEqual(json.loads(f.read_text())["batches"][0]["search_pending"], [])
+            finally:
+                gl.LAUNCHES, gl.load, gl.load_search, gl.dt.date = old
+
+
 class GuideLaunchTest(unittest.TestCase):
     def test_checkpoint_not_reached_is_not_zero(self):
         r = gl.evaluate(BATCH, WEB, None, dt.date(2026, 12, 1))[0]

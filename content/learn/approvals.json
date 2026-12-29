@@ -28322,30 +28322,47 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   ],
+   [
+    "2026-12-29 13:10 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 13:10 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-29 13:10 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
    ]
   ],
   "publish": [
-   "2027-01-10",
-   "4:00 PM"
+   "2027-02-12",
+   "12:30 PM"
   ],
   "title": "GTA 6: cómo arreglar el barandal de la casa de Jason 🔨 #GTA6",
   "video": "output/gta6-fix-railing-how/gta6-fix-railing-how-short-es.mp4",
-  "duration": 25.4,
-  "spec_hash": "faf491ae9d31d88dd6a8d69ee0f0c8328f46250eca467032b979cab8cf80788b",
-  "evaluated_at": "2026-12-25 15:01 ET",
-  "evaluated_iso": "2026-12-25T15:00:22-05:00",
+  "duration": 26.9,
+  "spec_hash": "ec332efc488d6458995f4ededdef2662b5418a3a6c4d7863ca9cf2a6152de5fd",
+  "evaluated_at": "2026-12-29 13:10 ET",
+  "evaluated_iso": "2026-12-29T13:10:19-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)",
-   "the test suite hasn't passed on the current code (python -m studio.approvals tests)"
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
   ],
   "advice": [
    "title: 'GTA 6: how to fix the railing at Jason's house 🔨' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "slot_kind": "howto",
-  "video_sha256": "369c0c3f2cfb4a7233bade2b8d90b3421e9cc2af09ffea66600ae81c571814aa",
+  "slot_kind": "routine",
+  "video_sha256": "9d8734963af291db355eebfdef35b236aec017f1870d4c9d23eed604cd29f5c9",
   "sent_description_sha256": "312de20eaaa392a3ab6b1203f7845793147ebdc8f98c849d4cf6e8b4568a5e15"
  },
  "gta6-leave-engine-running-how:short:youtube-en": {

@@ -214,6 +214,34 @@ def search_reading(before, after):
            f"{before['clicks']} -> {after['clicks']}; {demand}{prelim}"
 
 
+def search_due(batch, sd, today):
+    """The search half of checkpoints that were read out before Search Console had their last days (it lags about two
+    days, so that is every checkpoint on its first day). Returns (lines, names finished). Dec 29: --save closed the whole
+    checkpoint, and the search half was never read again."""
+    lines, finished = [], []
+    if not batch.get("published_at"):
+        return lines, finished
+    pub, days = dt.date.fromisoformat(batch["published_at"][:10]), dict(checkpoints(batch))
+    for name in batch.get("search_pending") or []:
+        if name not in days:
+            continue
+        end = pub + dt.timedelta(days=days[name])
+        if today < end + dt.timedelta(days=SC_LAG_DAYS):
+            continue
+        got = {p["path"]: search_window(sd, p["path"], (pub + dt.timedelta(days=1)).isoformat(), end.isoformat())
+               for p in batch["pages"]}
+        if any(isinstance(w, str) and w.startswith("not yet") for w in got.values()):
+            lines.append(f"{batch['id']} {name}: search half due: do the one Search Console pull (step 6b), then --due again")
+            continue
+        for p in batch["pages"]:
+            base = (((batch.get("baseline_windows") or {}).get("pages") or {}).get(p["path"]) or {}).get(name)
+            before = base.get("search") if isinstance(base, dict) else None
+            lines.append(f"{batch['id']} {name} [{p['lang']}] {p['path']}: search half: "
+                         f"{json.dumps(got[p['path']], ensure_ascii=False)} | {search_reading(before, got[p['path']])}")
+        finished.append(name)
+    return lines, finished
+
+
 LAYERS_NOTE = ("affiliate clicks: per page from Dec 9 as page views with an affiliate-link click (our on-page count, not Amazon's); "
                "Amazon's own clicks only site-wide (dashboard snapshot or imported report); "
                "earnings: only from imported reports (python -m studio.revenue report), never from traffic or clicks")
@@ -331,6 +359,10 @@ def main(argv=None):
         lines = []
         for b in launches["batches"]:
             done = set(b.get("read_out") or [])
+            slines, finished = search_due(b, sd, today)
+            lines += slines
+            if a.save and finished:
+                b["search_pending"] = [x for x in b["search_pending"] if x not in finished]
             for name, n in checkpoints(b):
                 if name in done or not b.get("published_at"):
                     continue
@@ -352,6 +384,9 @@ def main(argv=None):
                     lines.append(f"    note: {b['readout_note']}")
                 if a.save:
                     b.setdefault("read_out", []).append(name)
+                    if any(str((r["checkpoints"][name] or {}).get("search", "")).startswith("not yet")
+                           for r in rows if isinstance(r["checkpoints"][name], dict)):
+                        b.setdefault("search_pending", []).append(name)
         if any(b.get("videos") for b in launches["batches"]):   # Dec 7 (OWNER-TODO #22): the route's video side
             from . import videoroute
             vlines = videoroute.due_lines(launches, None, save=a.save)

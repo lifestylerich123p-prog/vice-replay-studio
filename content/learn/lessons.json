@@ -2757,6 +2757,30 @@
    "measurement": "No long video swapped with fewer than 5 long uploads in 7 days",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-search-half-closed-unread",
+   "date": "2026-12-29",
+   "areas": [
+    "analytics",
+    "website"
+   ],
+   "title": "Guide checkpoints were closed before Google's numbers existed",
+   "what_happened": "studio.guidelaunch --due --save closed each checkpoint on its first day; Search Console lags about two days, so the search half read 'not yet' and was never read again",
+   "expected": "Both halves of every checkpoint are read",
+   "evidence": "Dec 29: all 7 batches with a closed 7-day checkpoint had a search window that became readable only later",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "One closed flag for two sources with different delays"
+   },
+   "correction": "search_pending keeps the search half open; --due asks for the pull after the lag and closes it only after reading it",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_guidelaunch.py"
+   },
+   "measurement": "No checkpoint in guide-launches.json with an unread search half older than 5 days",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
