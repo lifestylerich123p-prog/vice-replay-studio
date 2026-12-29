@@ -438,7 +438,7 @@
   },
   {
    "headline": "NORTH OF PORT GELLHORN",
-   "text": "It's at the Red Apple Orchard, just north of Port Gellhorn.",
+   "text": "It's the Red Apple Orchard, just north of Port Gellhorn.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -465,7 +465,7 @@
   },
   {
    "headline": "STEP 1",
-   "text": "The code: three six zero seven eight two.",
+   "text": "The garage code: three six zero seven eight two.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -477,7 +477,7 @@
     "bg": "photo:media/official/mount-kalaga-02.jpg"
    },
    "headline_es": "PASO 1",
-   "text_es": "El código: tres, seis, cero, siete, ocho, dos.",
+   "text_es": "El código del garaje: tres, seis, cero, siete, ocho, dos.",
    "chart_es": {
     "type": "countdown",
     "n": 1,

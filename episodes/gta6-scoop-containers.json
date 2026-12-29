@@ -72,7 +72,7 @@
   },
   {
    "headline": "CUT-OFF TOOL",
-   "text": "A Chapter 3 story mission gives you the Cut-Off Tool. You keep it.",
+   "text": "The mission Meet the Heders gives you the Cut-Off Tool. You keep it.",
    "chart": {
     "type": "list",
     "title": "HOW TO OPEN",
@@ -101,10 +101,10 @@
   },
   {
    "headline": "OPEN IT",
-   "text": "At the doors: Triangle or Y, then hold R2 or RT in the pink.",
+   "text": "At the doors: Triangle or Y, then hold R2 or RT and keep the gauge in the pink.",
    "chart": {
     "type": "text",
-    "text": "Doors → Triangle / Y → hold R2 / RT in the pink",
+    "text": "Doors → Triangle / Y → hold R2 / RT, gauge in the pink",
     "pink": [
      "in the pink"
     ],
@@ -131,7 +131,7 @@
   },
   {
    "headline": "CARS INSIDE",
-   "text": "Cars inside: players report a Gauntlet in Millport, more in Port Gellhorn.",
+   "text": "Cars inside: players report a Gauntlet in Millport and a Monster Futo in Port Gellhorn.",
    "chart": {
     "type": "map",
     "style": "steps",

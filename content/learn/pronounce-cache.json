@@ -7939,5 +7939,42 @@
   "heard": "Tómal a alguien y corre. El gast te quita vida.",
   "match": 0.6,
   "terms": {}
+ },
+ "5ab843f075728702": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los huracanes de GTA seis se desbloquean aquí, al norte del lago Leonida.",
+  "heard": "Los huracanes de GTA 6 se desbloquean aquí al norte del lago Leonida.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "5c4fc17562ed0aff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, aparecen con esta misión de Freddie.",
+  "heard": "Según las fuentes, aparecen con esta misión de Freddy.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "e71b30bf21ec1877": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: entra una vez al búnker. Mueve el contenedor con la cargadora.",
+  "heard": "Paso 1. Entra una vez al búnker, mueve el contenedor con la cargadora.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "86f83784c4905e9f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: tu entrada ya está cerrada. Vuelve por la torre de agua, al noreste.",
+  "heard": "Paso 3. Tu entrada ya está cerrada. Vuelve por la torre de agua, al noreste.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "0ece86fe622240d9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: en el capítulo tres, abre en Snapmatic el post de 1010 con Grotti, en la pestaña del ojo.",
+  "heard": "Paso 1. En el capítulo 3, abren Snapmatik, el post de 1010 con Crotty, en la pestaña del ojo.",
+  "match": 0.72,
+  "terms": {}
  }
 }

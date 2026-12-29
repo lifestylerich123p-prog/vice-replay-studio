@@ -265,14 +265,14 @@
    ]
   },
   {
-   "claim": "Turn all four lights inside green",
+   "claim": "Turn all four lights inside the same color (guides name different colors)",
    "material": true,
    "kind": "instruction",
    "keywords": [
-    "lights green"
+    "lights the same color"
    ],
    "keywords_es": [
-    "luces en verde"
+    "luces del mismo color"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -637,25 +637,25 @@
   },
   {
    "headline": "STEP 3",
-   "text": "Inside, turn all four lights green.",
+   "text": "Inside, turn all four lights the same color.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 3,
     "of": 4,
-    "label": "Turn the lights green",
-    "sub": "all four, then the lever",
+    "label": "All 4 lights, same color",
+    "sub": "then push the lever",
     "seed": 4010,
     "bg": "photo:media/official/mount-kalaga-04.jpg"
    },
    "headline_es": "PASO 3",
-   "text_es": "Adentro, pon las cuatro luces en verde.",
+   "text_es": "Adentro, pon las cuatro luces del mismo color.",
    "chart_es": {
     "type": "countdown",
     "n": 3,
     "of": 4,
-    "label": "Luces en verde",
-    "sub": "las cuatro, luego la palanca",
+    "label": "4 luces, mismo color",
+    "sub": "luego empuja la palanca",
     "seed": 4010,
     "bg": "photo:media/official/mount-kalaga-04.jpg",
     "locale": "es"
