@@ -1590,6 +1590,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-29"
+  },
+  "pin:FRxN6rBTp-0": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on FRxN6rBTp-0",
+   "link": "https://studio.youtube.com/video/FRxN6rBTp-0/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did GTA 6 open straight from the moved S'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-29"
+  },
+  "pin:j-BR0-XG6Rw": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on j-BR0-XG6Rw",
+   "link": "https://studio.youtube.com/video/j-BR0-XG6Rw/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Ya tienes el Sultan? Comenta ✅ — o 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-29"
   }
  }
 }
