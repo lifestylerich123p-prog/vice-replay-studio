@@ -7976,5 +7976,381 @@
   "heard": "Paso 1. En el capítulo 3, abren Snapmatik, el post de 1010 con Crotty, en la pestaña del ojo.",
   "match": 0.72,
   "terms": {}
+ },
+ "a6bfc733b5ad2988": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la cuenta dueña del juego: Configuración, Usuarios y cuentas, Otros, Uso compartido. Elige Activar.",
+  "heard": "En la cuenta dueña del juego, configuración, usuarios y cuentas, otros, uso compartido, elige activar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a68d7a2374ebcae8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 puedes recuperar tu Fénix.",
+  "heard": "En GTA 6 puedes recuperar tu phoenix.",
+  "match": 0.86,
+  "terms": {
+   "Key Lento": false,
+   "GTA": true
+  }
+ },
+ "2c095b5dd5176a1e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuando Cal te llame, habla con Joey en Coastal Auto Care.",
+  "heard": "Cuando Cal te llame, habla con Juey en Coastal, auto -care.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "b9a56c0aea6a9909": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu Fénix te espera atrás.",
+  "heard": "Tu fénix te espera atrás.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5395e1ec5e4138a4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y puedes jugarlo otra vez.",
+  "heard": "y puedes jugarlo otra vez.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "13678135be8128a4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El carro que pide Moses está en Draper Island.",
+  "heard": "El carro que pide Moses está en Draper Island.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7e3dc4c0bc316866": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: llévale a Moses la Yosemite. Después te pide el Futo.",
+  "heard": "Paso 1. Llevale a Moses la yosemite. Después te pide el fútbol.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "211c5340c112074c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: entra por atrás. El carro está en el lado oeste. El botón junto a la puerta abre el garaje.",
+  "heard": "Paso 3. Entra por atrás. El carro está en el lado oeste. El botón junto a la puerta abre el garaje.",
+  "match": 0.95,
+  "terms": {}
+ },
+ "db8e126581cf1bc6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Registrar uno para ti cuesta cuatro mil setecientos cincuenta dólares.",
+  "heard": "Registrar uno para ti cuesta 4 .750 dólares.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "a1713687c192adc2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 no puedes escapar de seis estrellas de forma normal.",
+  "heard": "En GTA 6 no puedes escapar de seis estrellas de forma normal.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ee6ff34b46b7929e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Esconderte y cambiar de carro ya no sirve.",
+  "heard": "esconderte y cambiar de carro ya no sirve.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c297fb2fcafb75b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, la persecución termina cuando mueres.",
+  "heard": "Según las fuentes, la persecución termina cuando mueres.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "eea050de81829ff3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Por eso escapa antes de la sexta estrella. Primero, que no te vean.",
+  "heard": "Por eso escapa antes de la sexta estrella, primero, que no te vean.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "00d209f68443ce7c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Segundo, sal de la zona de búsqueda.",
+  "heard": "Segundo, sal de la zona de búsqueda.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "86e5e1063da3b7b8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tercero, cambia de ropa y de carro.",
+  "heard": "Tercero, cambia de ropa y de caro.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "b54c239cf823ab9d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿De cuántas estrellas escapaste?",
+  "heard": "¿De cuántas estrellas es capaz de?",
+  "match": 0.6,
+  "terms": {}
+ },
+ "f67bc279be2fbad7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, el empleado de la casa de empeño te puede dar el código de la caja fuerte.",
+  "heard": "En GTA VI, el empleado de la Casa de Empeño, te puede dar el código de la caja fuerte.",
+  "match": 0.95,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "4aa5db3815befe3a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Esta es Avery Pawn, en Port Guéljorn.",
+  "heard": "Esta es Avery Pown en Port Calhorn.",
+  "match": 0.71,
+  "terms": {
+   "Port Gellhorn": true
+  }
+ },
+ "0f875667dff27c5b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: apúntale y amenázalo hasta que el botón cambie a código.",
+  "heard": "Paso 1. Apúntale y amenazalo hasta que el botón cambia código.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "6345632588aa93c3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: ¿nada? Prueba con otro empleado. No los mates.",
+  "heard": "Paso 2. Nada. Prueba con otro empleado. No los mates.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "900b5fcfeb98dbc1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: la caja fuerte está atrás. Romper un vidrio o una puerta llama a la policía.",
+  "heard": "Paso 3. La caja fuerte está atrás, romper un vídeo o una puerta llama a la policía.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "b5d1a7b89b53228e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No copies un código de internet: cambia en cada partida.",
+  "heard": "No copiesto un código de internet, cambia en cada partida.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "3da525a5c7540ce5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te lo dieron? Comenta que sí.",
+  "heard": "Te lo dieron, comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6532a29c16323e89": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Talla este árbol de GTA 6 para mejorar la relación de Yéison y Lucía.",
+  "heard": "Talla, este árbol de GTA 6 para mejorar la relación de Jason y Lucía.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true,
+   "Lucia": true,
+   "GTA": true
+  }
+ },
+ "1f6e2d2d8bb4d708": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es Old Goliath, en el noroeste de Ambrosia, cerca de la armería Biff's.",
+  "heard": "Esol -Koliath, en el noroeste de Ambrosia, seca de la armerida Bifs.",
+  "match": 0.54,
+  "terms": {}
+ },
+ "3cd987893097eb03": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el capítulo dos, ve con Yéison y Lucía, y lleva un cuchillo.",
+  "heard": "Desde el capítulo 2, ve con Dyson dilucida y lleva un cuchillo.",
+  "match": 0.72,
+  "terms": {
+   "Jason": false,
+   "Lucia": false
+  }
+ },
+ "411fcb3c321932be": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén L2, o LT, para ver lo que ya está tallado.",
+  "heard": "Manten L2 o LT para ver lo que ya está tallado.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d1cb22e7cbcfbe1b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego ve al otro lado y presiona triángulo, o i griega.",
+  "heard": "Luego ve el al otro lado y presiona trinángulo o hibidera.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "0d8826ddedd0a8e4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La relación mejora mucho, pero solo sirve una vez.",
+  "heard": "La relación mejora mucho pero solo sirve una vez.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3ef29400612a025a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Equipo Yéison o equipo Lucía? Comenta.",
+  "heard": "Equipo Jason o Equipo Lucida. Comenta.",
+  "match": 0.83,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "51ffd244f94fe9b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA 6 tiene un carro que se parece al Charger de Toretto.",
+  "heard": "GT -A6 tiene un carro que se parece al charger de Torreto.",
+  "match": 0.75,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "4f765617597d5257": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en una cochera, justo al noreste de donde dice Grayson en el mapa.",
+  "heard": "Está en una cochera, justo al noreste de donde dice Grayson en el mapa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "bda551cda2cde72e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el DriveShaft Gauntlet, y no necesitas el clonador de llaves.",
+  "heard": "Es el drive shaft outlet y no necesitas el clonador de llaves.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "2df3bb05c6d2d643": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y tu primer registro es gratis.",
+  "heard": "y tu primer registro es gratis.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2950a45d57e9eac5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te apareció a la primera? Sí o no.",
+  "heard": "te apareció a la primera, si o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8ece3a101c9651d0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después del capítulo dos, fotografía el correo electrónico en Poppers Convenience, Uátson Bei.",
+  "heard": "Después del capítulo 2, fotografía el correo electrónico en Poppers Convenience, Watson Bay.",
+  "match": 0.92,
+  "terms": {
+   "Watson Bay": true
+  }
+ },
+ "148e534e163b565b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el capítulo dos, lleva a Yéison y a Lucía, y también un cuchillo.",
+  "heard": "Desde el capítulo 2, lleva Jason y Dalucida, y también un cuchillo.",
+  "match": 0.77,
+  "terms": {
+   "Jason": true,
+   "Lucia": false
+  }
+ },
+ "a57539c6229ea5a4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 puedes recuperar tu Fénix, en Ki Lento.",
+  "heard": "En GTA 6 puedes recuperar tu phoenix, en key lento.",
+  "match": 1.0,
+  "terms": {
+   "Key Lento": true,
+   "GTA": true
+  }
+ },
+ "8e3eeac4b5f0e429": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el capítulo dos, ve con Yéison y Lucía y lleva un cuchillo.",
+  "heard": "Desde el capítulo 2, ve con Jason y Lucida y lleva un cuchillo.",
+  "match": 0.85,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "5688fe557f889edc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ahora, en tu celular o tu PC, abre Blútuz y elige el control.",
+  "heard": "Ahora, en tu celular o tu PC, abre Bluetooth y elige el control.",
+  "match": 1.0,
+  "terms": {
+   "Bluetooth": true
+  }
+ },
+ "191dbc96e535a314": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego otro correo, en el laboratorio submarino: bucea bajo una boya amarilla cerca de Mail Zíro.",
+  "heard": "Luego otro correo, en el laboratorio submarino, bucea bajo una boya amarilla, cerca de Miles Zero.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "3afdfb70f8ee5066": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El garaje está junto a Áunties Pléis, con un moño rosa.",
+  "heard": "El daraje está junto a un T -Splace con un moño rosa.",
+  "match": 0.7,
+  "terms": {}
+ },
+ "3ee804fbf2ecedf4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, la barba completa de Yéison está en Ki Lento.",
+  "heard": "En GTA VI, la barba completa de Jason está en Quilento.",
+  "match": 0.78,
+  "terms": {
+   "Jason": true,
+   "Key Lento": false,
+   "GTA": true
+  }
+ },
+ "c6206113715f39bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve al salón Barnacol Biutis.",
+  "heard": "de Al Salón Barnacol Beauties.",
+  "match": 0.6,
+  "terms": {
+   "Barnacle Beauties": true
+  }
+ },
+ "fecbe5ad14690785": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En inglés, el estilo se llama Ful Bird and Chin Paf.",
+  "heard": "En inglés, el estilo se llama full beard and chimpaf.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "82089cd2142cf0a7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cápten Stárlins, en Ambrosia, también lo vende.",
+  "heard": "Captain Starlings en Ambrosia también lo vende.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5bbfc15726428561": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres otra? El salón Bellissima, en Balsero, tiene una barba completa distinta.",
+  "heard": "Quieres otra, es alón bellísima, en balcero, tiene una barba completa distinta.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "78b39288d2ff4f7a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Con barba o sin barba? Comenta.",
+  "heard": "con barba o sin barba. Comenta.",
+  "match": 1.0,
+  "terms": {}
  }
 }

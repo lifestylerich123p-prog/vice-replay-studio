@@ -414,6 +414,8 @@ very work with 3 small agents (253k tokens; our big review runs of Dec 21-24 rea
 **Script review** (Dec 28 night): `studio.scriptsheet` + saved run `vr-review`. 64 booked scripts read by 3 small agents (268k
 tokens): 24 unclear lines, 9 serious, among them a door code no viewer could work out and a way in that is closed on the second
 visit. 14 Shorts corrected from evidence already in their ledgers, before upload. This improves clarity; more views are not proven.
+Second set the same night (Dec 30 - Jan 1 and Jan 10-14): 64 more scripts, 3 agents, 356k tokens, 22 findings held, 2 disproved, 17 more
+Shorts corrected. Five of the 31 kept an old voice-only line (`say_es`); `studio.preflight` now names those before a render.
 
 Same checks, same gates, same slots. Read the effect with `python -m studio.usage --days 7` each Sunday against Dec 21-27
 (recounted), next to posts confirmed public and faults; other work in the week changes the total too.

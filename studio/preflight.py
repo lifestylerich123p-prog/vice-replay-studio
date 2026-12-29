@@ -28,6 +28,7 @@ import datetime as dt
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -60,6 +61,29 @@ def total_claims(ep):
     return list(dict.fromkeys(m.group(0).strip() for t in texts if t for m in TOTAL.finditer(t)))
 
 
+def _plain(text):
+    return unicodedata.normalize("NFKD", (text or "").lower()).encode("ascii", "ignore").decode()
+
+
+def old_spoken_lines(ep):
+    """Lines whose voice-only version ("say" / "say_es") leaves out ordinary words of the written line.
+
+    Dec 28: 5 of 31 reworded Shorts kept the old "say_es", so the voice would have read the old sentence under the new
+    captions. Names and numbers are spelled differently on purpose there, so only lowercase words of 4+ letters count."""
+    out = []
+    for key, segs, _, _ in _shorts(ep):
+        for i, seg in enumerate(segs):
+            for written, spoken in (("text", "say"), ("text_es", "say_es")):
+                if not (seg.get(written) and seg.get(spoken)):
+                    continue
+                said = re.sub(r"[^a-z]", "", _plain(seg[spoken]))
+                gone = [w for w in re.findall(r"[^\W\d_]+", seg[written])
+                        if len(w) >= 4 and w.islower() and _plain(w) not in said]
+                if gone:
+                    out.append(f"{key}[{i}].{spoken}: the voice never says {', '.join(gone[:4])}")
+    return out
+
+
 def wants_spanish(ep):
     """The Spanish render is made unless the episode is English-only (studio.ship --no-es is a run option, not data)."""
     return bool(ep.get("es_only") or ep.get("short_es") or any((s.get("es") or {}) for s in ep.get("shorts") or [])
@@ -80,6 +104,7 @@ def check(ep, langs=("en", "es"), today=None):
         advice.append("total: " + " | ".join(found[:4]) + ": true only if you searched for the others. Reword (\"two ways, "
                       "according to guides\") or record the search in \"total_search\"")
     from . import countcheck  # Dec 25 (L-absence-claims, repeat 1): "two guides say" against the sites in the ledger
+    advice += [f"voice: {x} (written line changed? update the spoken one too)" for x in old_spoken_lines(ep)[:3]]
     advice += [f"count: {x}" for x in countcheck.problems(ep)[0]]
     # 1: facts (gate condition 1): 2+ sources, and the claim ledger BEFORE the render (owner Dec 8)
     if len(ep.get("sources") or []) < 2:

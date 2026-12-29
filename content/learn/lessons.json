@@ -2709,6 +2709,30 @@
    "measurement": "Weekly: calls in ai-usage.json equal the distinct answers in the raw logs for one sampled day",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-spoken-line-left-behind",
+   "date": "2026-12-29",
+   "areas": [
+    "scripting",
+    "editing"
+   ],
+   "title": "A reworded line kept its old spoken version",
+   "what_happened": "On Dec 28, 5 of 31 reworded Shorts still had the old voice-only Spanish line (say_es), so the voice would have read the old sentence under the new captions.",
+   "expected": "Voice and captions say the same thing after a script change.",
+   "evidence": "studio.pronounce_check on gta6-phoenix-where printed the old sentence; comparing say_es with text_es found four more before release.",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The rewording changed text_es only; nothing compared it with say_es."
+   },
+   "correction": "The five spoken lines were updated and the Shorts rendered again before upload.",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_preflight.py::test_a_spoken_line_left_over_from_the_old_text_is_named"
+   },
+   "measurement": "studio.preflight voice: hints on changed Shorts; 0 renders with voice and captions that disagree",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

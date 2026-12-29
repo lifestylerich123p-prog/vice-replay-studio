@@ -149,3 +149,21 @@ def test_the_qa_fact_flags_stop_the_script_before_the_render():
     assert any("no official source" in b for b in block)
     assert any("without a claim status" in b for b in preflight.check(_ep(short=on_pc, sources=urls), ("en",), today=OLD)[0])
     assert preflight.check(_ep(short=on_pc, sources=urls, claim_status="community-found"), ("en",), today=OLD)[0] == []
+
+
+def test_a_spoken_line_left_over_from_the_old_text_is_named():
+    """Dec 28: 5 of 31 reworded Shorts kept the old voice-only line; the captions and the voice would have disagreed."""
+    def lines(written, spoken, a="text_es", b="say_es"):
+        return preflight.old_spoken_lines(_ep(short=[{a: written, b: spoken}]))
+    old = lines("Ahora, en tu celular o tu PC, abre Bluetooth y elige el control.",
+                "Elígelo en la lista de Blútuz de ese dispositivo.")
+    assert len(old) == 1 and "celular" in old[0] and "say_es" in old[0]
+    assert "laboratorio" in lines("Luego otro correo, en el laboratorio submarino.", "Luego otro correo.")[0]
+    # spelled for the voice on purpose: names, numbers, accents, split words
+    assert lines("En Capri, el salón es Hair By Clair.", "En Capri, el salón es Jer Bai Cler.") == []
+    assert lines("Con los cinco, el código es 1010.", "Con los cinco, el código es diez diez.") == []
+    assert lines("One database copied it.", "One data base copied it.", "text", "say") == []
+    ep = _ep()
+    ep["short"][0].update(text_es="Ahora abre la lista.", say_es="Elígelo.")
+    block, advice = preflight.check(ep, ("es",), today=OLD)
+    assert [a for a in advice if a.startswith("voice:")] and not [b for b in block if "voice" in b]
