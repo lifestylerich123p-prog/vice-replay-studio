@@ -30,8 +30,10 @@ the owner directly except the urgent cases named below. A job that fails twice: 
 One command, nothing else: `python -m studio.slotcheck --by worker` (12:40 PM run: add `--footage`, it does the daily intake
 too), one foreground call with timeout 600000 (normally under 2 minutes). Cut off by that limit = the tests had to run again: run the
 same command once more in the background (timeout 3600000); it finishes and pushes what is left. It pulls, finds every Short whose slot passed 8 minutes to 30 hours ago and that isn't confirmed public or has no first
-comment yet, runs studio.wakeup for each, reads the views once, writes the ops-alerts line, commits and releases.
-- "nothing due", or exit 0: stop. Reply with the printed lines only.
+comment yet, runs studio.wakeup for each, reads the views once, checks that the website's key pages answer (Dec 29:
+GitHub's 15-minute check really starts 3-4 times a day), writes the ops-alerts line, commits and releases.
+- "SITE DOWN" or "site: check failed": run it once more; the same answer again = one ops-alerts line, needs_owner true, stop.
+- Exit 0 (also "nothing due; site: … pages up"): stop. Reply with the printed lines only.
 - "REFUSED" or "release stopped": run it once more; the same answer again = one ops-alerts line for the main chat, stop.
 - "NOT PUBLIC": `python -m studio.approvals verify --fix` once, read YouTube's fields (never re-upload, never delete), log it.
 - "footage: NEW": follow "footage-mail" part 1 below for the new recordings.

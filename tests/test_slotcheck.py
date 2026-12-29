@@ -98,6 +98,19 @@ class Check(unittest.TestCase):
         self.assertIn("approved_queue", s.tidy_tree(git(" M content/learn/quota.json\n M content/learn/approved_queue.json")))
         self.assertFalse(any(a[0] == "commit" for a in did[n:]))
 
+    def test_the_website_is_down_only_when_a_critical_page_fails(self):
+        def res(*levels):
+            return lambda mode: {"pages": [1, 2], "problems": [{"level": x, "what": f"/{x} returned 503"} for x in levels]}
+        self.assertEqual(s.website(res()), ("site: 2 pages up", False))
+        self.assertFalse(s.website(res("warn"))[1])
+        line, down = s.website(res("critical", "warn"))
+        self.assertTrue(down)
+        self.assertEqual(line, "SITE DOWN: /critical returned 503")
+
+        def boom(mode):
+            raise OSError("no network")
+        self.assertTrue(s.website(boom)[1])  # a check that couldn't run is never called fine
+
     def test_log_line_has_the_fields_the_daily_report_reads(self):
         d = Path(tempfile.mkdtemp())
         s.log("x", "worker", True, d)

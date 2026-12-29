@@ -52,6 +52,7 @@ LAST = [("guidelaunch", ["studio.guidelaunch", "--due"], r".", None)]  # reads t
 WEB = [  # website and money: no YouTube, own files
     ("sitecheck", ["studio.sitecheck", "--live"], r"problem", None),
     ("site-stale", ["studio.site_stale"], r"stale", None),
+    ("pageweight", ["studio.pageweight"], r"LIMIT", None),
     ("webstats", ["studio.webstats"], r"^Website|^Previous|^Without|yesterday|today", None),
     ("funnel", ["studio.funnel"], r"^Funnel", None),
     ("revenue", ["studio.revenue", "report"], r"only:snapshot|imported|unavailable \(", None),

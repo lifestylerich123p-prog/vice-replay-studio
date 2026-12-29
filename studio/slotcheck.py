@@ -1,6 +1,6 @@
 """One command for the check after each publishing slot (owner Dec 28: run on fewer credits, work better).
 
-    python -m studio.slotcheck                     # pull, check every Short whose slot just passed, log, commit, release
+    python -m studio.slotcheck                     # pull, check every Short whose slot just passed + the website, log, release
     python -m studio.slotcheck --footage           # the same + the daily footage intake (12:40 PM run)
     python -m studio.slotcheck --plan              # only list what is due (no API call, nothing written)
 
@@ -118,6 +118,21 @@ def footage():
     return ("footage: NEW, review it: " + "; ".join(fresh[:3])[:200], True) if fresh else ("footage: nothing new", False)
 
 
+def website(run=None):
+    """(line, down): are the key pages up? Dec 29: GitHub starts its 15-minute check only 3-4 times a day, so an outage
+    could last most of a day unseen; these fixed runs look too. Only a page counted as critical is "down"."""
+    try:
+        if run is None:
+            from .monitor import run
+        res = run("quick")
+    except Exception as e:  # noqa: BLE001 - a check that can't run never hides the Shorts
+        return f"site: check failed ({type(e).__name__}: {str(e)[:80]})", True
+    bad = [p["what"] for p in res["problems"] if p["level"] == "critical"]
+    if bad:
+        return "SITE DOWN: " + "; ".join(bad[:3]) + (f" and {len(bad) - 3} more" if len(bad) > 3 else ""), True
+    return f"site: {len(res['pages'])} pages up", False
+
+
 def log(what, by, needs_look, learn=LEARN):
     row = {"at": dt.datetime.now(ET).isoformat(timespec="seconds"), "job": "slot-check",
            "by": by, "what": what, "needs_owner": False}
@@ -190,10 +205,13 @@ def main(argv=None):
         line, new = footage()
         lines += [line] if new is not False else []
         bad = bad or new is None
-    if not lines:
+    site, down = website()
+    bad = bad or down
+    if not lines and not down:
         ok, msg = save(a.trailer)  # an earlier run's commit may still wait for its push
-        print("nothing due" + ("" if msg == "nothing to save" else "; " + msg))
+        print(f"nothing due; {site}" + ("" if msg == "nothing to save" else "; " + msg))
         return 0 if ok else 1
+    lines.append(site)
     log("; ".join(lines), a.by, bad)
     ok, msg = save(a.trailer)
     print("\n".join(lines + [msg]))
