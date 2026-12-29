@@ -74,6 +74,12 @@ def _vkey(v):
     return tuple(parts + [0] * (3 - len(parts)))
 
 
+# Dec 29: "GTA 6 Update 1.004 Not Confirmed: December 8 Patch Remains Latest" set off SITE BEHIND. A headline that says the
+# version is NOT out is no sign of a new patch; questions and every other headline still count.
+NOT_OUT = re.compile(r"\b(?:not confirmed|not real|not out|not released|unconfirmed|fake|isn['’]?t (?:out|real|confirmed)|hasn['’]?t (?:been )?released|"
+                     r"no confirmad[oa]|no ha salido|no existe|fals[oa])\b", re.I)
+
+
 def patch_version_warnings(root):
     root = Path(root)
     guide_v = {}
@@ -95,7 +101,8 @@ def patch_version_warnings(root):
             out.append(f"tools/site_guides.py still calls {v} the latest update; the patch-notes guide says {site_v}")
     store = root / "content" / "learn" / "patches.json"
     if store.exists():
-        seen = [v for h in json.loads(store.read_text()).get("headlines", []) if GTA6.search(h) for v in HEADLINE_VER.findall(h)]
+        seen = [v for h in json.loads(store.read_text()).get("headlines", []) if GTA6.search(h) and not NOT_OUT.search(h)
+                for v in HEADLINE_VER.findall(h)]
         newest = max(seen, key=_vkey) if seen else None
         if newest and _vkey(newest) > _vkey(site_v):
             out.append(f"patch headlines mention GTA 6 update {newest} but the patch-notes guides say {site_v}: verify the "

@@ -144,7 +144,9 @@ def quote_ok(e, text_cache):
 
 def verify(paths, apply=False):
     """Check every recorded quote against the page itself (fetched once, cached) and, with apply, stamp the evidence
-    with quote_verified {at, sha} or remove a stale stamp. Returns [(file, url, found)]."""
+    with quote_verified {at, sha} or remove a stale stamp. A page we can't read right now (bot-protected, refused, empty)
+    proves nothing about the quote: its old stamp stays, with its old date (Dec 29: six VGC stamps were wrongly removed).
+    Returns [(file, url, found)]."""
     from . import sourcecheck
     rows = []
     for f in paths:
@@ -160,7 +162,7 @@ def verify(paths, apply=False):
                 rows.append((str(f), e["url"], ok))
                 if ok:
                     e["quote_verified"] = {"at": today_et().isoformat(), "sha": rec.get("sha")}
-                else:
+                elif txt.strip():  # the page was read and the quote is gone
                     e.pop("quote_verified", None)
         if apply:
             Path(f).write_text(json.dumps(r, indent=1, ensure_ascii=False) + "\n")

@@ -76,6 +76,12 @@ def test_patch_pages_behind_or_inconsistent(tmp_path):
     assert patch_version_warnings(tmp_path) == []  # older GTA 6 version + another game's newer version: fine
     store.write_text(json.dumps({"headlines": ["GTA 6 Update 1.004 Patch Notes"]}))
     assert any("1.004" in w for w in patch_version_warnings(tmp_path))
+    # Dec 29: a headline saying the version is NOT out is no warning by itself, and never hides a real one next to it
+    no = "GTA 6 Update 1.004 Not Confirmed: December 8 Patch Remains Latest for PS5 and Xbox Series X|S"
+    store.write_text(json.dumps({"headlines": [no]}))
+    assert patch_version_warnings(tmp_path) == []
+    store.write_text(json.dumps({"headlines": [no, "GTA 6 Update 1.004 Is Out Now"]}))
+    assert any("1.004" in w for w in patch_version_warnings(tmp_path))
     store.write_text(json.dumps({"headlines": []}))
     (tmp_path / "tools" / "site_guides.py").write_text('x = "El último es el 1.003 (30 nov)."\n')
     assert any("still calls 1.003 the latest" in w for w in patch_version_warnings(tmp_path))

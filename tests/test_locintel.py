@@ -19,6 +19,27 @@ def fact(text, *urls, verdict="verified", axis=None):
     return f
 
 
+class Verify(unittest.TestCase):
+    def test_only_a_page_we_read_can_remove_a_stamp(self):
+        import tempfile
+        from studio import sourcecheck
+        stamp = {"at": "2026-12-01", "sha": "abc"}
+        pages = {"https://a.com/x": ({"status": "bot-protected"}, ""), "https://b.com/x": ({"status": "readable", "sha": "n"}, "other words on the page"),
+                 "https://c.com/x": ({"status": "readable", "sha": "n"}, "here is a quote that is long enough, yes")}
+        f = fact("x", *pages)
+        for e in f["evidence"]:
+            e["quote_verified"] = dict(stamp)
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(sourcecheck, "page_text", side_effect=lambda u, **k: pages[u]):
+            p = Path(d) / "loc.json"
+            p.write_text(json.dumps({"facts": [f]}))
+            rows = locintel.verify([p], apply=True)
+            a, b, c = json.loads(p.read_text())["facts"][0]["evidence"]
+        self.assertEqual([r[2] for r in rows], [False, False, True])
+        self.assertEqual(a["quote_verified"], stamp)       # unreadable: kept, old date
+        self.assertNotIn("quote_verified", b)              # read, quote gone: removed
+        self.assertEqual(c["quote_verified"]["sha"], "n")  # found: re-stamped
+
+
 class Judge(unittest.TestCase):
     def judge(self, f, found=True):
         with mock.patch.object(locintel, "quote_ok", return_value=found):
