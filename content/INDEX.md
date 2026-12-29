@@ -27,10 +27,10 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-save-game-how | Short | How to save your game in GTA 6 | - |
-| ? | gta6-ps5-offline-es | Short | GTA 6 without internet on PS5 (Spanish) | - |
-| ? | gta6-open-bank-account-how | Short | How to open a bank account in GTA 6 | - |
-| ? | gta6-guardar-armas-es | Short | GTA 6: how to keep your weapons (Spanish) | - |
+| 2026-12-29 | gta6-save-game-how | Short | How to save your game in GTA 6 | - |
+| 2026-12-29 | gta6-ps5-offline-es | Short | GTA 6 without internet on PS5 (Spanish) | - |
+| 2026-12-29 | gta6-open-bank-account-how | Short | How to open a bank account in GTA 6 | - |
+| 2026-12-29 | gta6-guardar-armas-es | Short | GTA 6: how to keep your weapons (Spanish) | - |
 | 2026-12-28 | gta6-y-hotel-where | Short | GTA 6 Y Hotel location: yes, you can walk in | - |
 | 2026-12-28 | gta6-tow-truck-where | Short | GTA 6 tow truck location: two towns to check | - |
 | 2026-12-28 | gta6-skyline-gtr-where | Short | GTA 6 GT-R location: locked in a Capri container | - |
@@ -93,7 +93,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-stop-reading-aloud | Short | How to turn off the PS5 voice | - |
 | 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | - |
 | 2026-12-25 | ps5-ps4-games-usb | Short | Move these games off your PS5 first | - |
-| 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | - |
+| 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | short: 3ALuk59Q8DU |
 | 2026-12-25 | ps5-password-before-buying | Short | Make your PS5 ask before it buys | - |
 | 2026-12-25 | ps5-parental-code-0000 | Short | Parents: change this PS5 code today | - |
 | 2026-12-25 | ps5-on-no-picture | Short | PS5 on but no picture? Try this first | - |
@@ -164,7 +164,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
 | 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | short: 0ZY26nA439I, es short: -e6qWUUSASM |
-| 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | short: FRxN6rBTp-0 |
+| 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | short: FRxN6rBTp-0, es short: 32YWr883Nag |
 | 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | - |
 | 2026-12-24 | gta6-ghost-ship-night | video | GTA 6 Ghost Ship: Where to Be at 1:30 AM | main: 550vibFpKbA |
 | 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | - |
@@ -179,13 +179,13 @@ Read this first instead of searching the repo.
 | 2026-12-23 | gta6-huracanes-desbloquear-es | Short | GTA 6 how to unlock hurricanes (Spanish) | - |
 | 2026-12-23 | gta6-guardar-dinero-banco-es | Short | Cómo guardar dinero en el banco en GTA 6 | - |
 | 2026-12-23 | gta6-correr-controles-es | Short | GTA 6: how to run and switch to classic controls (Spanish) | es short: NGWkWNdUGNk |
-| 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | short: tAlIpQe7bBM |
+| 2026-12-22 | gta6-tree-effigies-where | Short | GTA 6 tree effigies location: Pelican Valley | short: tAlIpQe7bBM, es short: LEqGDSV2rAw |
 | 2026-12-22 | gta6-scoop-containers | Short | GTA 6 how to open containers (SCOOP) + cars inside | - |
-| 2026-12-22 | gta6-red-hulk-where | Short | GTA 6 Red Hulk location: McKittrick Farm | - |
+| 2026-12-22 | gta6-red-hulk-where | Short | GTA 6 Red Hulk location: McKittrick Farm | short: 0UYk7ixcHVw |
 | 2026-12-22 | gta6-criminal-profile-lower | Short | GTA 6 how to lower your criminal profile | - |
 | 2026-12-22 | gta6-contenedores-scoop-es | Short | GTA 6: where the SCOOP containers with cars are (Spanish) | - |
 | 2026-12-22 | gta6-cant-deposit-money | Short | Why can't I deposit money in GTA 6 | - |
-| 2026-12-22 | gta6-bravado-banshee-where | Short | GTA 6 Bravado Banshee location: Southside showroom | short: 0pE9C8lSnCg |
+| 2026-12-22 | gta6-bravado-banshee-where | Short | GTA 6 Bravado Banshee location: Southside showroom | short: 0pE9C8lSnCg, es short: Iwyd6Dnjn-w |
 | 2026-12-20 | gta6-whistle-how | Short | GTA 6 how to whistle at guards | short: OLq1jiuI8Ss |
 | 2026-12-20 | gta6-swap-plates-how | Short | GTA 6 how to swap plates (first one free) | - |
 | 2026-12-20 | gta6-sell-watches | Short | GTA 6 how to sell watches (you can't) | - |
@@ -197,7 +197,7 @@ Read this first instead of searching the repo.
 | 2026-12-20 | gta6-ocelot-jugular-where | Short | GTA 6 Ocelot Jugular location: the Belville garage | short: Av7I7s4uOlk |
 | 2026-12-20 | gta6-ocelot-jugular-es | Short | GTA 6: where the Ocelot Jugular is (Spanish) | es short: 0xRtGN_YZik |
 | 2026-12-20 | gta6-moses-sultan-free | Short | GTA 6 Moses' Sultan: how to get it free | short: UeajED2G6kU, es short: j-BR0-XG6Rw |
-| 2026-12-20 | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | - |
+| 2026-12-20 | gta6-hurricane-unlock | Short | GTA 6 how to unlock hurricanes | short: QhyNCfIb63M |
 | 2026-12-20 | gta6-gyms-free-cheapest | Short | GTA 6 gyms: one is free, the cheapest is $250 | short: JLoGycc8gUY |
 | 2026-12-20 | gta6-golf-where | Short | GTA 6 golf courses: where to play | - |
 | 2026-12-20 | gta6-busted-what-you-lose | Short | GTA 6 busted: what you lose | - |
@@ -209,7 +209,7 @@ Read this first instead of searching the repo.
 | 2026-12-08 | gta6-ps5-usb-make-room | Short | How to move PS5 games to USB to make room for GTA 6 | short: 3FQaYxlmSqI, es short: W-UrZVaDJeg |
 | 2026-12-08 | gta6-ps5-screenshot | Short | How to take GTA 6 screenshots on PS5 | short: 8S8uTKjHBv8, es short: 47b24g2QMa0 |
 | 2026-12-08 | gta6-ps5-save-clip | Short | How to save a GTA 6 clip on PS5 after it happened | short: S_R8CQMxDLw, es short: VxL5gzzwovA |
-| 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | es short: sxAWT2qs2CU |
+| 2026-12-08 | gta6-ps5-clips-to-phone | Short | How to get GTA 6 clips from PS5 to your phone | short: qJEme9W6Wcw, es short: sxAWT2qs2CU |
 | 2026-12-08 | gta6-ps5-backup-usb | Short | How to back up your PS5 to USB for GTA 6 | short: VFzpZZ3vu_4 |
 | 2026-12-08 | gta6-buy-houses | Short | Can You Buy Houses in GTA 6? What You Can Own | short: 8oPQBaq1BQQ |
 | 2026-12-08 | gta6-advanced-tracker-guide | video | GTA 6 Advanced Tracker: How to Keep, Register and Sell Cars | main: 8r0zwaZrGd4 |

@@ -15601,7 +15601,7 @@
   "slug": "gta6-ps5-clips-to-phone",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-07 22:38 ET",
@@ -15746,6 +15746,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 03:57 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 03:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 03:57 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 03:57 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 03:57 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -15754,23 +15784,22 @@
   ],
   "title": "How to get GTA 6 clips from PS5 to your phone 📱",
   "video": "output/gta6-ps5-clips-to-phone/gta6-ps5-clips-to-phone-short.mp4",
-  "duration": 24.4,
-  "spec_hash": "8e938cf87b08ba6b2faa57dcfb3b7c65592fc0a1b0b24c2e83d429545dc10efa",
-  "evaluated_at": "2026-12-25 12:00 ET",
+  "duration": 25.0,
+  "spec_hash": "0e8633889590c28d4817aeec96eb4633424b102f772c6ccd659ccde2200bce52",
+  "evaluated_at": "2026-12-29 03:57 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "originality: Short 'short' shows no source on screen; add \"src\": \"VGC · Metacritic\" to the card with the main fact (and say your verdict in the script)",
    "title: 'How to get GTA 6 clips from PS5 to your phone 📱' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "hook: Short 'short' first sentence is 21 words; the best openers say the result in 3-10 words",
-   "views: Short 'short' is 67 words (~25 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "2d59950a35e303e8c662c70b3dd8947515ed6e1285c000f427a9049d0b7cd6c2",
-  "evaluated_iso": "2026-12-25T11:59:56-05:00",
-  "slot_kind": "routine"
+  "video_sha256": "1ac31f52db2c92ab7e7f1c1d17040d7b8ed4e23a9cffd12c8d4fbd8e7d213f47",
+  "evaluated_iso": "2026-12-29T03:56:49-05:00",
+  "slot_kind": "routine",
+  "video_id": "qJEme9W6Wcw"
  },
  "gta6-ps5-screenshot:short:youtube-en": {
   "slug": "gta6-ps5-screenshot",
@@ -18312,7 +18341,7 @@
   "slug": "gta6-hurricane-unlock",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-20 12:11 ET",
@@ -18421,6 +18450,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 03:51 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 03:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 03:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 03:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -18429,21 +18488,20 @@
   ],
   "title": "GTA 6 how to unlock hurricanes 🌀 #GTA6 #Shorts",
   "video": "output/gta6-hurricane-unlock/gta6-hurricane-unlock-short.mp4",
-  "duration": 24.3,
-  "spec_hash": "10ee421e25cfbdbc52392216db0cba20707ac80be08515a8b83eadb83bee08b8",
-  "evaluated_at": "2026-12-25 11:59 ET",
+  "duration": 24.8,
+  "spec_hash": "81315c3f5f51b5d544b909d5f1c142fa0ea5c592e7d641a77ddc3e5a462bcc19",
+  "evaluated_at": "2026-12-29 03:51 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words",
-   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
    "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "d89180dd3c903e2be3bfe66642fd60fd5941fae3dd375febb5e91e6ebfca0fd7",
-  "evaluated_iso": "2026-12-25T11:59:29-05:00",
-  "slot_kind": "howto"
+  "video_sha256": "9bf5a05063be9e5a446211d72c8235dedcf827f12ff9de11f6a2617c537694ed",
+  "evaluated_iso": "2026-12-29T03:50:49-05:00",
+  "slot_kind": "howto",
+  "video_id": "QhyNCfIb63M"
  },
  "gta6-golf-where:short:youtube-en": {
   "slug": "gta6-golf-where",
@@ -20857,7 +20915,7 @@
   "slug": "gta6-red-hulk-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-21 21:19 ET",
@@ -20984,6 +21042,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 03:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 03:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 03:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -20992,17 +21080,18 @@
   ],
   "title": "GTA 6 Red Hulk location: McKittrick Farm 💪 #GTA6 #Shorts",
   "video": "output/gta6-red-hulk-where/gta6-red-hulk-where-short.mp4",
-  "duration": 18.4,
-  "spec_hash": "c099758c42d3cab38c0a6282708a8418c9f2ac1dfeef76c7e9ef4b4f24c5a8a5",
-  "evaluated_at": "2026-12-25 11:59 ET",
+  "duration": 18.7,
+  "spec_hash": "cd7ad00d8a9d575bcd513509a62bdf674237a2e8747e4ba8cda46e17f70c85a8",
+  "evaluated_at": "2026-12-29 03:48 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+  "reviews": [],
+  "advice": [
+   "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "advice": [],
-  "video_sha256": "335e528f951cbe31716a0fd246aed0d0cdc0e28e5c71851624a8498b4a711a26",
-  "evaluated_iso": "2026-12-25T11:59:16-05:00",
-  "slot_kind": "routine"
+  "video_sha256": "b120c9e98c9774c00806532b96790a2e0bbf3a916a109c02459598e219b4d696",
+  "evaluated_iso": "2026-12-29T03:48:26-05:00",
+  "slot_kind": "routine",
+  "video_id": "0UYk7ixcHVw"
  },
  "gta6-scoop-containers:short:youtube-en": {
   "slug": "gta6-scoop-containers",
@@ -22042,7 +22131,7 @@
   "slug": "gta6-bravado-banshee-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-22 14:20 ET",
@@ -22151,6 +22240,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 03:53 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 03:53 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 03:53 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 03:53 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 03:53 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -22159,26 +22278,25 @@
   ],
   "title": "Dónde encontrar el Bravado Banshee en GTA 6 🏎️ #GTA6",
   "video": "output/gta6-bravado-banshee-where/gta6-bravado-banshee-where-short-es.mp4",
-  "duration": 22.4,
-  "spec_hash": "765255a935e86e3168c13ffc0ad12813455884af7e88d335e4829d1d18792752",
-  "evaluated_at": "2026-12-25 11:59 ET",
-  "evaluated_iso": "2026-12-25T11:59:30-05:00",
+  "duration": 22.7,
+  "spec_hash": "8d31cee0496a232ceafea6044bf9e653cb18bca2c226488acc99763e47c6bdc8",
+  "evaluated_at": "2026-12-29 03:53 ET",
+  "evaluated_iso": "2026-12-29T03:52:39-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-22: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
-  "video_sha256": "37df5dd5ec94ee403998fc7149fd1534d29eab66dd9e50dcb7134b60aa5d92ba",
+  "video_sha256": "1af45024fa834db1dbf8967d65cbec665651bea039ba2a4538931490bc9eae25",
   "slot_kind": "routine",
-  "sent_description_sha256": "0c8b2944f0acfe7d5532667ab9cc698617a0ae7d6193e67e38d4e9dc5c8c7ff8"
+  "sent_description_sha256": "0c8b2944f0acfe7d5532667ab9cc698617a0ae7d6193e67e38d4e9dc5c8c7ff8",
+  "video_id": "Iwyd6Dnjn-w"
  },
  "gta6-tree-effigies-where:short:youtube-es": {
   "slug": "gta6-tree-effigies-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-22 14:21 ET",
@@ -22323,6 +22441,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 03:59 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 03:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 03:59 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 03:59 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 03:59 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -22331,20 +22479,19 @@
   ],
   "title": "Dónde están las efigies de árbol en GTA 6 🌳 #GTA6",
   "video": "output/gta6-tree-effigies-where/gta6-tree-effigies-where-short-es.mp4",
-  "duration": 24.0,
-  "spec_hash": "8584a5e08c3d9f55bad955c948849077e3bf161d4987acc2be03fca3d8ec07a9",
-  "evaluated_at": "2026-12-25 12:00 ET",
-  "evaluated_iso": "2026-12-25T12:00:11-05:00",
+  "duration": 26.3,
+  "spec_hash": "538868b80565a39c82d090f5186c483bea4485d456fcb84056493f1148ff5861",
+  "evaluated_at": "2026-12-29 03:59 ET",
+  "evaluated_iso": "2026-12-29T03:59:03-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 tree effigies location: Pelican Valley 🌳' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
-  "video_sha256": "5a0c11a17b13a67bbc579f8813fa968449ac8c6e34a01d12c75ec44574490c1f",
+  "video_sha256": "f13e04da6aa67d0f256fe101d0ccd3d2782b3041d66c6ff710a0b077dbfd918b",
   "slot_kind": "routine",
-  "sent_description_sha256": "525c215626a868b784266a4addd8b51de0cceaed784b37380a03f6d2c50cf411"
+  "sent_description_sha256": "525c215626a868b784266a4addd8b51de0cceaed784b37380a03f6d2c50cf411",
+  "video_id": "LEqGDSV2rAw"
  },
  "gta6-thrax-location:short:youtube-es": {
   "slug": "gta6-thrax-location",
@@ -25046,7 +25193,7 @@
   "slug": "gta6-ps5-ssd-to-new-ps5",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-24 04:43 ET",
@@ -25137,6 +25284,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 03:55 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 03:55 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 03:55 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 03:55 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 03:55 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -25145,21 +25322,20 @@
   ],
   "title": "Cómo pasar tu SSD M.2 a otra PS5 sin borrar GTA 6 🔧",
   "video": "output/gta6-ps5-ssd-to-new-ps5/gta6-ps5-ssd-to-new-ps5-short-es.mp4",
-  "duration": 25.7,
-  "spec_hash": "4f26dc94d76a46bec74eda8fad79772413bc545f2845c6621cab5605555440eb",
-  "evaluated_at": "2026-12-25 12:00 ET",
-  "evaluated_iso": "2026-12-25T11:59:48-05:00",
+  "duration": 28.5,
+  "spec_hash": "59159daf758ba17c9a57070f1f72891f9c12bacbe0e235703ada876c1ef6e5b4",
+  "evaluated_at": "2026-12-29 03:55 ET",
+  "evaluated_iso": "2026-12-29T03:54:52-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'How to move your M.2 SSD to a new PS5 (keep GTA 6) 🔧' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
   ],
   "slot_kind": "howto",
-  "video_sha256": "c6dee614fa0ef5a26d0fa75db8c54579dcc70c8db5a94ea36b9f1bd2f3a2fc89",
-  "sent_description_sha256": "a9a72103ba994fa48b255d9c67ecbfe14c77332ade9ea29d00388220cccd469f"
+  "video_sha256": "0338329b511047e9afd63a17e80e6333531df913ab5729a9dcaa07034d6dff71",
+  "sent_description_sha256": "a9a72103ba994fa48b255d9c67ecbfe14c77332ade9ea29d00388220cccd469f",
+  "video_id": "32YWr883Nag"
  },
  "gta6-ps5-crash-first-steps:short:youtube-en": {
   "slug": "gta6-ps5-crash-first-steps",
@@ -34335,5 +34511,136 @@
   "slot_kind": "routine",
   "video_sha256": "ed2d98d3592d8293d35c0ba7a17ec96ab2174849c92bb37e9738a36f1adfcd7a",
   "video_id": "sPwr3g9A060"
+ },
+ "ps5-performance-mode-default:short:youtube-en": {
+  "slug": "ps5-performance-mode-default",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 04:02 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 9:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "9:00 PM"
+  ],
+  "title": "PS5 performance mode: set it once like this 🎮",
+  "video": "output/ps5-performance-mode-default/ps5-performance-mode-default-short.mp4",
+  "duration": 19.2,
+  "spec_hash": "1bc0944e093e1029bfbf46cd5d1b1fd23b5a76f023578730e972513dfec535c6",
+  "evaluated_at": "2026-12-29 04:02 ET",
+  "evaluated_iso": "2026-12-29T04:02:04-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 headline 'PERFORMANCE MODE SET IT ONCE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 1 (Spanish) headline 'MODO RENDIMIENTO UNA SOLA VEZ' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 (Spanish) headline '1. CONFIGURACIÓN DATOS GUARDADOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 (Spanish) headline '2. CONFIGURACIÓN PREDETERMINADA' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 headline 'RESOLUTION BETTER GRAPHICS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 (Spanish) headline 'RESOLUCIÓN MEJORES GRÁFICOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'ONLY IN GAMES WITH BOTH MODES' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 (Spanish) headline 'SOLO EN JUEGOS CON LOS DOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 7 headline 'SMOOTHER OR PRETTIER? PICK ONE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 7 (Spanish) headline '¿FLUIDO O BONITO? ELIGE UNO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "1da0f121e6fab02f15fa667d55b134e3ef34ad4d820d704eefdb77ade019047b",
+  "video_id": "3ALuk59Q8DU"
+ },
+ "ps5-performance-mode-default:short:youtube-es": {
+  "slug": "ps5-performance-mode-default",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 04:02 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 04:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 9:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "9:00 PM"
+  ],
+  "title": "Modo rendimiento en PS5: actívalo una sola vez 🎮",
+  "video": "output/ps5-performance-mode-default/ps5-performance-mode-default-short-es.mp4",
+  "duration": 25.8,
+  "spec_hash": "7fd7512486deec87e12c24e3e607b2b2d80729c8947b8d3fcd6a49c1ca9e7559",
+  "evaluated_at": "2026-12-29 04:02 ET",
+  "evaluated_iso": "2026-12-29T04:02:13-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 headline 'PERFORMANCE MODE SET IT ONCE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 1 (Spanish) headline 'MODO RENDIMIENTO UNA SOLA VEZ' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 (Spanish) headline '1. CONFIGURACIÓN DATOS GUARDADOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 (Spanish) headline '2. CONFIGURACIÓN PREDETERMINADA' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 headline 'RESOLUTION BETTER GRAPHICS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 (Spanish) headline 'RESOLUCIÓN MEJORES GRÁFICOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'ONLY IN GAMES WITH BOTH MODES' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 (Spanish) headline 'SOLO EN JUEGOS CON LOS DOS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 7 headline 'SMOOTHER OR PRETTIER? PICK ONE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 7 (Spanish) headline '¿FLUIDO O BONITO? ELIGE UNO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "566637015027a8390b22c4558118850be404814fa3960cf387e1dbf5e6fadbce",
+  "sent_description_sha256": "a5fcceadd0ad2a2838fd29852ea583aaf6d22a6c2fc1d649c22ad3e0f70aac58",
+  "video_id": "vuQtyNFJN3U"
  }
 }
