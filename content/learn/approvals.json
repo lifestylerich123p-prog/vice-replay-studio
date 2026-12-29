@@ -15102,14 +15102,8 @@
   "slug": "gta6-ps5-backup-usb",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
-   [
-    "2026-12-07 22:26 ET",
-    "RENDERED",
-    "BLOCKED",
-    "gta6-ps5-backup-usb-short.mp4: what it's made of changed since it was rendered: re-render (python -m studio.make_video episodes/gta6-ps5-backup-usb.json --short)"
-   ],
    [
     "2026-12-07 22:38 ET",
     "BLOCKED",
@@ -15283,6 +15277,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-29 6:00 PM ET"
+   ],
+   [
+    "2026-12-29 18:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -15304,7 +15304,8 @@
   "video_sha256": "1bede26c8c7c50d939b223a885b6c1c14a9b48905ef3feb4090c23396491f41c",
   "evaluated_iso": "2026-12-28T04:02:51-05:00",
   "slot_kind": "routine",
-  "video_id": "VFzpZZ3vu_4"
+  "video_id": "VFzpZZ3vu_4",
+  "published_verified": "2026-12-29 18:10 ET"
  },
  "gta6-ps5-usb-make-room:short:youtube-es": {
   "slug": "gta6-ps5-usb-make-room",
