@@ -93,7 +93,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-stop-reading-aloud | Short | How to turn off the PS5 voice | - |
 | 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | - |
 | 2026-12-25 | ps5-ps4-games-usb | Short | Move these games off your PS5 first | - |
-| 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | short: 3ALuk59Q8DU |
+| 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | short: 3ALuk59Q8DU, es short: vuQtyNFJN3U |
 | 2026-12-25 | ps5-password-before-buying | Short | Make your PS5 ask before it buys | - |
 | 2026-12-25 | ps5-parental-code-0000 | Short | Parents: change this PS5 code today | - |
 | 2026-12-25 | ps5-on-no-picture | Short | PS5 on but no picture? Try this first | - |
@@ -167,7 +167,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | short: FRxN6rBTp-0, es short: 32YWr883Nag |
 | 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | - |
 | 2026-12-24 | gta6-ghost-ship-night | video | GTA 6 Ghost Ship: Where to Be at 1:30 AM | main: 550vibFpKbA |
-| 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | - |
+| 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | main: qzYsgCJiZbw |
 | 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | short: 7QHToyG-LBI, es short: vVk0KNayao8 |
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | short: HWi6oB8luSw, es short: eX17Isbu4jg |
 | 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | short: JgXxmJOxfkg, es short: wyCahWRRKsA |

@@ -21,6 +21,7 @@ Rules (stateless, so it's safe to run from any session):
 import argparse
 import datetime as dt
 import json
+import re
 import statistics
 from pathlib import Path
 
@@ -31,6 +32,18 @@ ROOT = Path(__file__).resolve().parent.parent
 MIN_COMPARE_N = 5          # same-kind uploads in the last 7 days needed for a median worth comparing against
 MIN_EXPECTED_VIEWS = 30    # median pace x this video's age must reach this, or the "shortfall" is noise
 HISTORY = ROOT / "content" / "learn" / "title-changes.jsonl"
+
+
+def video_kind(video_id, duration, reg):
+    """"long" or "short" from our upload record, else from the length (YouTube Shorts: up to 3 minutes); never from the
+    title. Dec 29: "#Shorts" in the title decided it, but our Shorts often carry only #GTA6, so they counted as long
+    videos and One Night in Leonida, night 1, was judged against the Shorts' pace (47 views vs "~590 expected")."""
+    item = (reg.get(video_id) or {}).get("item")
+    if item:
+        return "long" if item == "main" else "short"
+    m = re.fullmatch(r"P(?:(\d+)D)?T?(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", duration or "")
+    d, h, mi, s = (int(g or 0) for g in m.groups()) if m else (0, 0, 0, 0)
+    return "long" if d * 86400 + h * 3600 + mi * 60 + s > 180 else "short"
 
 
 def should_swap(views, hours, vph, med, n):
@@ -155,6 +168,8 @@ def main():
     ids = [i["contentDetails"]["videoId"] for i in r.get("items", [])]
     v, _ = req("GET", YT + "videos?part=snippet,statistics,status,contentDetails&id=" + ",".join(ids), tok)
     now = dt.datetime.now(dt.timezone.utc)
+    f = ROOT / "content/learn/uploads.json"
+    reg = json.loads(f.read_text()) if f.exists() else {}
     rows = []
     for x in v.get("items", []):
         if x["status"]["privacyStatus"] != "public":
@@ -162,11 +177,9 @@ def main():
         pub = dt.datetime.fromisoformat(x["snippet"]["publishedAt"].replace("Z", "+00:00"))
         hours = max(1.0, (now - pub).total_seconds() / 3600)
         views = int(x["statistics"].get("viewCount", 0))
-        kind = "short" if "#shorts" in x["snippet"]["title"].lower() else "long"
+        kind = video_kind(x["id"], x.get("contentDetails", {}).get("duration"), reg)
         rows.append({"x": x, "hours": hours, "views": views, "vph": views / hours, "kind": kind})
     cands = candidates()
-    f = ROOT / "content/learn/uploads.json"
-    reg = json.loads(f.read_text()) if f.exists() else {}
     rows = [r for r in rows if not lanes.is_lane_slug((reg.get(r["x"]["id"]) or {}).get("slug"))]
     changed = 0
     for kind in ("short", "long"):

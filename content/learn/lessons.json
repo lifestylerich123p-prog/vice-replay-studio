@@ -2733,6 +2733,30 @@
    "measurement": "studio.preflight voice: hints on changed Shorts; 0 renders with voice and captions that disagree",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-title-swap-kind",
+   "date": "2026-12-29",
+   "areas": [
+    "publishing",
+    "analytics"
+   ],
+   "title": "The title tool judged long videos against Shorts",
+   "what_happened": "studio.title_swap called every upload without #Shorts in its title a long video. Our Shorts often carry only #GTA6, so they set the long videos' median, and four videos were judged against the wrong group: xHZ5LRaZkkw (Dec 28) and 550vibFpKbA (Dec 29) (long) and _t_fxQHTfE8 and vDO2HxGrJeQ (Shorts), all four swapped.",
+   "expected": "Long videos are compared with long videos only; with fewer than 5 of them in 7 days nothing is swapped",
+   "evidence": "content/learn/title-changes.jsonl: 47 views vs ~590 expected (n=12) for a 12-minute video, while we had 3 long videos public that week",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The kind was read from the title text instead of our upload record or the video's length"
+   },
+   "correction": "video_kind(): upload record first, then length (over 3 minutes = long). The swapped titles stay: both are our own approved options, and a second change would only blur the readouts",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_title_swap_guard.py"
+   },
+   "measurement": "No long video swapped with fewer than 5 long uploads in 7 days",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

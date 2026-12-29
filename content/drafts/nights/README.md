@@ -19,6 +19,17 @@ Steps, same morning, only after YouTube reports the video public:
 3. Put the video on its page (`video` in site/guides/<page>.json, English page only), rebuild, `studio.release site`.
 4. Readouts at 24 h, 72 h and 7 days: views, average watch time, where people leave (matched ages only).
 
+### Readouts (views; YouTube's public counter)
+
+| Night | 24-25 h | 49 h | 72 h | 7 days | Notes |
+|---|---|---|---|---|---|
+| 1 (550vibFpKbA) | 45 | 47 | Dec 30, 7 AM | Jan 3 | Title swapped automatically at 45 h (lesson L-title-swap-kind): later numbers carry that change. |
+| 2 (XPy2A-3mPZg) | Dec 30, 7 AM | Dec 31 | Jan 1 | Jan 5 | |
+| 3 (qzYsgCJiZbw) | Jan 1, 7 AM | Jan 2 | Jan 3 | Jan 7 | |
+
+For comparison, the other long video of that week (xHZ5LRaZkkw, rare cars, Dec 26): 12 at 25 h, 12 at 73 h (title swapped
+at the same run on Dec 28). Two videos: preliminary, no conclusion about the format.
+
 ## Before a night is rendered: the count audit (since Dec 24)
 
 Three nights had 11 wrong counts of guides before this check existed (lesson L-absence-claims). For every line, small

@@ -34656,5 +34656,60 @@
   "video_sha256": "566637015027a8390b22c4558118850be404814fa3960cf387e1dbf5e6fadbce",
   "sent_description_sha256": "a5fcceadd0ad2a2838fd29852ea583aaf6d22a6c2fc1d649c22ad3e0f70aac58",
   "video_id": "vuQtyNFJN3U"
+ },
+ "gta6-ghost-lady-night:main:youtube-en": {
+  "slug": "gta6-ghost-lady-night",
+  "item": "main",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 09:17 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 09:17 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 09:17 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all long-form release checks passed"
+   ],
+   [
+    "2026-12-29 09:18 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 09:18 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 7:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "7:00 AM"
+  ],
+  "title": "GTA 6 Ghost Lady: Drive Here Alone at 1 AM",
+  "video": "output/gta6-ghost-lady-night/gta6-ghost-lady-night.mp4",
+  "duration": 543.0,
+  "spec_hash": "facaf60d208648a7657a4c478b6e6ea9b4e3ed934c81e43196acdd0422e52e5d",
+  "evaluated_at": "2026-12-29 09:17 ET",
+  "evaluated_iso": "2026-12-29T09:14:07-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "main: facts: sources: Xbox & Play - Rita (spoils how her story goes, so no link here; it's on the checklist page) (each source needs its URL)"
+  ],
+  "video_sha256": "153c1b37d1526534f12f39856c9e86fe555d22e4e15711d7267a9ef2dc8ac274",
+  "video_id": "qzYsgCJiZbw"
  }
 }
