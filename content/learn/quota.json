@@ -203,17 +203,17 @@
   "registry_est": 750
  },
  "2026-12-29": {
-  "used": 2311,
+  "used": 2376,
   "calls": {
-   "GET channels": 109,
-   "GET videos": 62,
+   "GET channels": 113,
+   "GET videos": 70,
    "GET playlistItems": 102,
    "GET playlists": 10,
    "POST playlistItems": 9,
    "PUT videos": 2,
    "PUT playlistItems": 11,
-   "GET commentThreads": 278,
-   "POST commentThreads": 4,
+   "GET commentThreads": 281,
+   "POST commentThreads": 5,
    "POST thumbnails/set": 1,
    "POST captions": 1
   },
