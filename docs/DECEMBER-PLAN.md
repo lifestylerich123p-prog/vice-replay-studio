@@ -421,7 +421,7 @@ Shorts corrected. Five of the 31 kept an old voice-only line (`say_es`); `studio
 condenses itself at about 366k tokens and starts again at about 197k, 16 times on Dec 28, so more than half of every window is start-up
 material (tool list about 62k, instructions, plugin lists, skills loaded earlier, summary). Done:
 - `skillListingBudgetFraction` 0.003 and `workflowSizeGuideline` small in the parent folder's settings (tools/install_session_hooks.py;
-  the repo's own settings file is not read there). Measure: the skill list was 28,592 characters; agents per workflow, median start size.
+  the repo's own settings file is not read there). Measure: the skill list was 28,592 characters and is 19,841 since the setting (-31%, read Dec 28 11 PM); agents per workflow, median start size.
 - finished tasks are deleted from the chat's task list: 81 entries came back every few steps, now only the open ones.
 - optional for the owner: unused plugins and connectors off (docs/OWNER-TODO.md).
 Rejected on our own numbers: condensing earlier (the restart alone is 195k), shorter command output (a second call to read the rest costs

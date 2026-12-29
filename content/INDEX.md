@@ -27,6 +27,10 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| ? | gta6-save-game-how | Short | How to save your game in GTA 6 | - |
+| ? | gta6-ps5-offline-es | Short | GTA 6 without internet on PS5 (Spanish) | - |
+| ? | gta6-open-bank-account-how | Short | How to open a bank account in GTA 6 | - |
+| ? | gta6-guardar-armas-es | Short | GTA 6: how to keep your weapons (Spanish) | - |
 | 2026-12-28 | gta6-y-hotel-where | Short | GTA 6 Y Hotel location: yes, you can walk in | - |
 | 2026-12-28 | gta6-tow-truck-where | Short | GTA 6 tow truck location: two towns to check | - |
 | 2026-12-28 | gta6-skyline-gtr-where | Short | GTA 6 GT-R location: locked in a Capri container | - |

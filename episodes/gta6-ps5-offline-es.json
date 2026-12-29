@@ -1,0 +1,587 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "confirmed",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-ps5-offline-es",
+ "title": "GTA 6 without internet on PS5 (Spanish)",
+ "first_frame": "Rótulo 'GTA 6 SIN INTERNET / EN PS5: SÍ' sobre una imagen de Vice City",
+ "languages": [
+  "es"
+ ],
+ "short_title": "GTA 6 without internet on PS5 (Spanish) #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 without internet on PS5 (Spanish) #GTA6 #Shorts"
+ ],
+ "short_description": "¿Se puede jugar GTA 6 sin internet en PS5? Sí: PlayStation lo lista con juego sin conexión activado. Primero hay que descargarlo, porque la versión en caja trae un código y no un disco.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+ "pinned_comment": "Do you play offline? 👇",
+ "short_pinned_comment_es": "¿Juegas sin internet? Responde sí o no 👇",
+ "tags": [
+  "GTA 6 offline PS5",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "short_es": {
+  "title": "¿Se puede jugar GTA 6 sin internet en PS5? 📶 #GTA6",
+  "title_options": [
+   "¿Se puede jugar GTA 6 sin internet en PS5? 📶 #GTA6",
+   "Cómo jugar GTA 6 sin internet en PS5 📶 #GTA6",
+   "GTA 6 sin conexión en PS5: activa esto"
+  ],
+  "description": "¿Se puede jugar GTA 6 sin internet en PS5? Sí: PlayStation lo lista con juego sin conexión activado. Primero hay que descargarlo, porque la versión en caja trae un código y no un disco.\n\nCómo prepararlo:\n1. Ve a Configuración > Usuarios y cuentas > Otros.\n2. Entra en Uso compartido de consola y juego offline y elige Activar.\n3. Solo puede estar activo en una PS5 a la vez. En la primera PS5 donde iniciaste sesión ya viene permitido.\n\nPlayStation avisa que algunas funciones pueden necesitar internet. Por si acaso, ábrelo una vez con internet antes de desconectarte: es el consejo de eGamers, porque los juegos digitales nuevos necesitan una revisión de licencia en línea. Haz la prueba en casa antes de quedarte sin conexión.\n\nFuentes: PlayStation, PlayStation Support, eGamers, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "se puede jugar GTA 6 sin internet",
+   "GTA 6 sin internet",
+   "GTA 6 sin conexión",
+   "GTA 6 offline PS5",
+   "juego offline PS5",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+  "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+  "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+  "https://egamers.io/gta-6-offline-play-what-the-store-says-about-internet-and-account-requirements/",
+  "https://www.shacknews.com/article/148923/sony-ps5-drm-statement-one-time-check"
+ ],
+ "facts_note": "Dec 28 research run (vr-facts, 2 researchers; every quote re-read by studio.sourcecheck). PS5 only: the Xbox half has one readable source, so it isn't in the video.",
+ "proposal_id": "dec28-search:gta6-ps5-offline-es",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "GTA 6 OFFLINE",
+   "text": "GTA 6 can be played without internet on PS5.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 OFFLINE",
+     "ON PS5: YES"
+    ],
+    "pink": [
+     "ON PS5: YES"
+    ],
+    "seed": 9431,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "src": "PlayStation"
+   },
+   "headline_es": "GTA 6 SIN INTERNET",
+   "text_es": "GTA seis sí se puede jugar sin internet en PS5.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 SIN INTERNET",
+     "EN PS5: SÍ"
+    ],
+    "pink": [
+     "EN PS5: SÍ"
+    ],
+    "seed": 9431,
+    "bg": "photo:media/official/vice-city-01.jpg",
+    "src": "PlayStation",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THE BOX HAS",
+   "text": "First download it online: the box has a code, not a disc.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE BOX HAS",
+     "A CODE, NO DISC"
+    ],
+    "pink": [
+     "A CODE, NO DISC"
+    ],
+    "seed": 9432
+   },
+   "headline_es": "LA CAJA TRAE",
+   "text_es": "Primero descárgalo con internet: la caja trae un código, no un disco.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA CAJA TRAE",
+     "UN CÓDIGO, NO DISCO"
+    ],
+    "pink": [
+     "UN CÓDIGO, NO DISCO"
+    ],
+    "seed": 9432,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS",
+   "text": "Then go to Settings, Users and Accounts, Other.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "USERS AND ACCOUNTS"
+    ],
+    "pink": [
+     "USERS AND ACCOUNTS"
+    ],
+    "seed": 9433
+   },
+   "headline_es": "CONFIGURACIÓN",
+   "text_es": "Luego ve a Configuración, Usuarios y cuentas, Otros.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CONFIGURACIÓN",
+     "USUARIOS Y CUENTAS"
+    ],
+    "pink": [
+     "USUARIOS Y CUENTAS"
+    ],
+    "seed": 9433,
+    "sub": "luego: Otros",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OFFLINE PLAY",
+   "text": "Open Console Sharing and Offline Play. Select Enable.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OFFLINE PLAY",
+     "SELECT ENABLE"
+    ],
+    "pink": [
+     "SELECT ENABLE"
+    ],
+    "seed": 9434
+   },
+   "headline_es": "JUEGO OFFLINE",
+   "text_es": "Entra en Uso compartido de consola y juego offline. Elige Activar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGO OFFLINE",
+     "ELIGE ACTIVAR"
+    ],
+    "pink": [
+     "ELIGE ACTIVAR"
+    ],
+    "seed": 9434,
+    "sub": "Uso compartido de consola y juego offline",
+    "locale": "es"
+   },
+   "say_es": "Entra en Uso compartido de consola y juego of láin. Elige Activar.",
+   "result": true
+  },
+  {
+   "headline": "JUST IN CASE",
+   "text": "Just in case, open it once while online.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JUST IN CASE",
+     "OPEN IT ONCE ONLINE"
+    ],
+    "pink": [
+     "OPEN IT ONCE ONLINE"
+    ],
+    "seed": 9435
+   },
+   "headline_es": "POR SI ACASO",
+   "text_es": "Por si acaso, ábrelo una vez con internet.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "POR SI ACASO",
+     "ÁBRELO CON INTERNET"
+    ],
+    "pink": [
+     "ÁBRELO CON INTERNET"
+    ],
+    "seed": 9435,
+    "locale": "es",
+    "sub": "una vez, antes de desconectarte"
+   }
+  },
+  {
+   "headline": "SOME FEATURES",
+   "text": "Careful: some game features may need internet.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOME FEATURES",
+     "MAY NEED INTERNET"
+    ],
+    "pink": [
+     "MAY NEED INTERNET"
+    ],
+    "seed": 9436,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "ALGUNAS FUNCIONES",
+   "text_es": "Ojo: algunas funciones del juego pueden pedir internet.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ALGUNAS FUNCIONES",
+     "PUEDEN PEDIR INTERNET"
+    ],
+    "pink": [
+     "PUEDEN PEDIR INTERNET"
+    ],
+    "seed": 9436,
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OFFLINE?",
+   "text": "Do you play offline? Comment yes or no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OFFLINE?",
+     "COMMENT YES OR NO"
+    ],
+    "pink": [
+     "COMMENT YES OR NO"
+    ],
+    "seed": 9437,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿SIN INTERNET?",
+   "text_es": "¿Juegas sin internet? Comenta sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIN INTERNET?",
+     "COMENTA SÍ O NO"
+    ],
+    "pink": [
+     "COMENTA SÍ O NO"
+    ],
+    "seed": 9437,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "PlayStation lists GTA VI with offline play enabled; some features may require internet",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "played without internet",
+    "some game features may need"
+   ],
+   "keywords_es": [
+    "jugar sin internet",
+    "algunas funciones"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own pages (source-policy: official confirms alone); menus can change with an update",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Offline play enabled",
+     "quote": "Offline play enabled",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "a4c4f0334a574cb9",
+      "q": "323e94dfe2f0",
+      "fetched": "2026-12-29T04:01:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Certain game features, content, services, or functions may require internet connection",
+     "quote": "Certain game features, content, services, or functions may require internet connection",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "a4c4f0334a574cb9",
+      "q": "78c42a74f0ff",
+      "fetched": "2026-12-29T04:01:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The boxed version holds a download code, no disc",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "a code, not a disc"
+   ],
+   "keywords_es": [
+    "un código, no un disco"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own pages (source-policy: official confirms alone); menus can change with an update",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "A disc will not be included in the box",
+     "quote": "A disc will not be included in the box",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "2bf694a84742a1e5",
+      "q": "8e9cd35fc776",
+      "fetched": "2026-12-29T04:01:54Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Physical (Code-In-Box) versions will only contain a game download code inside the box",
+     "quote": "Physical (Code-In-Box) versions will only contain a game download code inside the box",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "2bf694a84742a1e5",
+      "q": "b9fdcf23e938",
+      "fetched": "2026-12-29T04:01:54Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PS5: Settings > Users and Accounts > Other > Console Sharing and Offline Play > Enable",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Users and Accounts",
+    "Console Sharing and Offline Play"
+   ],
+   "keywords_es": [
+    "Usuarios y cuentas",
+    "juego offline"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own pages (source-policy: official confirms alone); menus can change with an update",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Usuarios y cuentas > Otros > Uso compartido de consola y juego offline",
+     "quote": "Usuarios y cuentas > Otros > Uso compartido de consola y juego offline",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "86114604b158b289",
+      "q": "182c9c0ba6e8",
+      "fetched": "2026-12-29T04:01:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Settings > Users and Accounts > Other > Console Sharing and Offline Play",
+     "quote": "Settings > Users and Accounts > Other > Console Sharing and Offline Play",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "d5a6b36173d21237",
+      "q": "d2c2d41d6c26",
+      "fetched": "2026-12-29T04:01:55Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Selecciona Activar o Desactivar",
+     "quote": "Selecciona Activar o Desactivar",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "86114604b158b289",
+      "q": "222c0e8fae90",
+      "fetched": "2026-12-29T04:01:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It can be on for one PS5 at a time (description)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [
+    "una PS5 a la vez"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own pages (source-policy: official confirms alone); menus can change with an update",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "You can turn on Console Sharing and Offline Play on one PS5 console at a time",
+     "quote": "You can turn on Console Sharing and Offline Play on one PS5 console at a time",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "d5a6b36173d21237",
+      "q": "ac2cd6f991c2",
+      "fetched": "2026-12-29T04:01:55Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "New digital PlayStation games need one online license check, so open the game once while online (precaution, eGamers' advice)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "open it once while online"
+   ],
+   "keywords_es": [
+    "ábrelo una vez con internet"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://egamers.io/gta-6-offline-play-what-the-store-says-about-internet-and-account-requirements/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Launch the game once while online",
+     "quote": "Launch the game once while online",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "6568587b0ab8150d",
+      "q": "e86135809f8a",
+      "fetched": "2026-12-27T20:23:42Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/148923/sony-ps5-drm-statement-one-time-check",
+     "type": "guide",
+     "published": "2026-04-29",
+     "checked": "direct",
+     "supports": "A one-time online check is required to confirm the game's license",
+     "quote": "A one-time online check is required to confirm the game's license",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "28e7b41844fa4ff6",
+      "q": "492c41fab104",
+      "fetched": "2026-12-27T20:25:24Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It is allowed automatically on the first PS5 you signed in on (description)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [
+    "ya viene permitido"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own pages (source-policy: official confirms alone); menus can change with an update",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/es-mx/support/account/ps5-console-sharing-offline-play/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "permitido automáticamente en la primera consola PS5",
+     "quote": "permitido automáticamente en la primera consola PS5",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "86114604b158b289",
+      "q": "085fc651b8ac",
+      "fetched": "2026-12-29T04:01:55Z"
+     }
+    }
+   ]
+  }
+ ]
+}

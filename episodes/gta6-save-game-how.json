@@ -1,0 +1,555 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-save-game-how",
+ "title": "How to save your game in GTA 6",
+ "first_frame": "Our lettering 'YOUR BED MAY NOT SAVE' on a safehouse picture",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_title": "How to save your game in GTA 6 (PS5 + Xbox) 💾 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to save your game in GTA 6 (PS5 + Xbox) 💾 #GTA6 #Shorts",
+  "GTA 6: how to save manually 💾 #GTA6 #Shorts",
+  "GTA 6 Save Game grayed out? Check this #GTA6 #Shorts"
+ ],
+ "short_description": "How to save your game in GTA 6: pause with Options on PS5 or Menu on Xbox, open Game, then choose Save Game.\n\nSave Game grayed out? You may be in a mission, wanted by the police or in a fight. Guides also say saving is off during the prologue, and after you turn on cheats in that session.\n\nDoes sleeping save? Game8 and Gamer Tweak say no, so make a manual save.\n\nSources: Dexerto, PowerPyx, GTABase, Game8, Gamer Tweak, The Click, GamesRadar+, PC Gamer (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Saved today? Reply ✅ 👇",
+ "short_pinned_comment_es": "¿Ya guardaste hoy? Responde ✅ 👇",
+ "tags": [
+  "how to save GTA 6",
+  "GTA 6 save game",
+  "GTA 6 manual save",
+  "GTA 6 can't save",
+  "GTA 6 autosave",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "short_es": {
+  "title": "Cómo guardar partida en GTA 6 (PS5 y Xbox) 💾 #GTA6",
+  "title_options": [
+   "Cómo guardar partida en GTA 6 (PS5 y Xbox) 💾 #GTA6",
+   "GTA 6: cómo guardar partida a mano 💾 #GTA6",
+   "¿No puedes guardar en GTA 6? Revisa esto"
+  ],
+  "description": "Cómo guardar partida en GTA 6: pausa con Options en PS5 o Menú en Xbox, abre la pestaña Juego (en inglés, Game) y elige guardar (Save Game).\n\n¿La opción sale en gris? Quizá estás en una misión, te busca la policía o hay una pelea. Según las guías, tampoco se puede guardar en el prólogo ni después de activar trucos en esa sesión.\n\n¿Dormir guarda la partida? Game8 y Gamer Tweak dicen que no: guarda a mano.\n\nFuentes: Dexerto, PowerPyx, GTABase, Game8, Gamer Tweak, The Click, GamesRadar+, PC Gamer (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cómo guardar partida GTA 6",
+   "guardar partida GTA 6",
+   "GTA 6 guardar a mano",
+   "GTA 6 no puedo guardar",
+   "trucos GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638600",
+  "https://gamertweak.com/how-to-sleep-and-rest-gta-6/",
+  "https://www.dexerto.com/wikis/gta-6/how-to-save/",
+  "https://www.powerpyx.com/gta-6-how-to-save/",
+  "https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6",
+  "https://www.theclick.gg/how-to-save-in-gta-6/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/"
+ ],
+ "facts_note": "Dec 28 research run (vr-facts, 2 researchers; every quote re-read by studio.sourcecheck). Sleeping and saving: Game8 + Gamer Tweak say no, a second-hand report says yes, so 'may not' / 'podría no'. Left out: number of slots, autosave icon, whether autosave can be switched off (one source). The exact Spanish menu label wasn't readable on an allowed site, so the Spanish says 'guardar' and shows the English names.",
+ "proposal_id": "dec28-search:gta6-save-game-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "YOUR BED MAY NOT SAVE",
+   "text": "Going to bed may not save your GTA 6 game.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR BED",
+     "MAY NOT SAVE"
+    ],
+    "pink": [
+     "MAY NOT SAVE"
+    ],
+    "seed": 9401,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg"
+   },
+   "headline_es": "PODRÍA NO GUARDAR",
+   "text_es": "En GTA seis, dormir podría no guardar tu partida.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DORMIR",
+     "PODRÍA NO GUARDAR"
+    ],
+    "pink": [
+     "PODRÍA NO GUARDAR"
+    ],
+    "seed": 9401,
+    "bg": "photo:media/official/safehouse-vehicles-01.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PS5: OPTIONS XBOX: MENU",
+   "text": "Save it yourself: press Options on PS5, or Menu on Xbox.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS5: OPTIONS",
+     "XBOX: MENU"
+    ],
+    "pink": [
+     "XBOX: MENU"
+    ],
+    "seed": 9402
+   },
+   "headline_es": "PS5: OPTIONS XBOX: MENÚ",
+   "text_es": "Guarda a mano: Options en PS5, o Menú en Xbox.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS5: OPTIONS",
+     "XBOX: MENÚ"
+    ],
+    "pink": [
+     "XBOX: MENÚ"
+    ],
+    "seed": 9402,
+    "locale": "es"
+   },
+   "say_es": "Guarda a mano: Ópshons en Pe Ese Cinco, o Menú en Xbox."
+  },
+  {
+   "headline": "GAME SAVE GAME",
+   "text": "Open Game, then Save Game.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GAME",
+     "SAVE GAME"
+    ],
+    "pink": [
+     "SAVE GAME"
+    ],
+    "seed": 9403,
+    "sub": "in the pause menu",
+    "src": "PowerPyx · Dexerto"
+   },
+   "headline_es": "JUEGO (GAME)",
+   "text_es": "Abre la pestaña Juego y elige guardar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUEGO (GAME)",
+     "GUARDAR (SAVE GAME)"
+    ],
+    "pink": [
+     "GUARDAR (SAVE GAME)"
+    ],
+    "seed": 9403,
+    "sub": "en el menú de pausa",
+    "src": "PowerPyx · Dexerto",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "YOU MAY BE BUSY",
+   "text": "Grayed out? You may be in a mission, wanted or in a fight.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GRAYED OUT?",
+     "YOU MAY BE BUSY"
+    ],
+    "pink": [
+     "YOU MAY BE BUSY"
+    ],
+    "seed": 9404,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "sub": "a mission, wanted or a fight"
+   },
+   "headline_es": "PODRÍA SER UNA MISIÓN",
+   "text_es": "¿Sale en gris? Podría ser una misión, la policía o una pelea.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SALE EN GRIS?",
+     "PODRÍA SER UNA MISIÓN"
+    ],
+    "pink": [
+     "PODRÍA SER UNA MISIÓN"
+    ],
+    "seed": 9404,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es",
+    "sub": "o la policía, o una pelea"
+   }
+  },
+  {
+   "headline": "CHEATS ON SAVING OFF",
+   "text": "Guides say cheats turn saving off too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHEATS ON",
+     "SAVING OFF"
+    ],
+    "pink": [
+     "SAVING OFF"
+    ],
+    "seed": 9405,
+    "sub": "guides say"
+   },
+   "headline_es": "CON TRUCOS NO SE GUARDA",
+   "text_es": "Según las fuentes, los trucos también bloquean el guardado.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CON TRUCOS",
+     "NO SE GUARDA"
+    ],
+    "pink": [
+     "NO SE GUARDA"
+    ],
+    "seed": 9405,
+    "locale": "es",
+    "sub": "según las fuentes"
+   }
+  },
+  {
+   "headline": "SAVED TODAY?",
+   "text": "Saved today? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SAVED TODAY?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 9406,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿YA GUARDASTE?",
+   "text_es": "¿Ya guardaste hoy? Comenta sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿YA GUARDASTE?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 9406,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Sleeping may not save the game (two guides say it doesn't; one second-hand report says it did)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "may not save"
+   ],
+   "keywords_es": [
+    "podría no guardar"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638600",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "resting in bed does not save your game",
+     "quote": "resting in bed does not save your game",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "d7bb4f1800b84fe3",
+      "q": "63efe0054581",
+      "fetched": "2026-12-29T04:01:46Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-sleep-and-rest-gta-6/",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "Sleeping does not automatically save your progress in GTA 6",
+     "quote": "Sleeping does not automatically save your progress in GTA 6",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "1d79dfab980228f3",
+      "q": "5e84bc40884a",
+      "fetched": "2026-12-29T04:01:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Pause with Options on PS5 or Menu on Xbox",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "press Options on PS5"
+   ],
+   "keywords_es": [
+    "Options en PS5"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-save/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Press Options on PS5 or Menu on Xbox Series X|S to pause the game",
+     "quote": "Press Options on PS5 or Menu on Xbox Series X|S to pause the game",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8d16fc7bcda4a793",
+      "q": "32c78d37b4d5",
+      "fetched": "2026-12-29T04:01:47Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-save/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "press Options-Button on PS5 / Menu Button on Xbox",
+     "quote": "press Options-Button on PS5 / Menu Button on Xbox",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "2edcbc3b1a5b2a0b",
+      "q": "e0d05d46f80b",
+      "fetched": "2026-12-29T04:01:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Manual save is under Game > Save Game",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "then Save Game"
+   ],
+   "keywords_es": [
+    "pestaña Juego",
+    "elige guardar"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/how-to-save/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Open the Game tab and select Save Game",
+     "quote": "Open the Game tab and select Save Game",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "8d16fc7bcda4a793",
+      "q": "27962dd43096",
+      "fetched": "2026-12-29T04:01:47Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-save/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "click Game > Save Game",
+     "quote": "click Game > Save Game",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "2edcbc3b1a5b2a0b",
+      "q": "b7e8ccd354f4",
+      "fetched": "2026-12-29T04:01:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Save Game can be grayed out during missions, while wanted or in combat",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Grayed out"
+   ],
+   "keywords_es": [
+    "Sale en gris"
+   ],
+   "wording": "hedged",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the game can't be saved during story missions",
+     "quote": "the game can't be saved during story missions",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "563619c69982fac0",
+      "q": "9a36bd2ba152",
+      "fetched": "2026-12-29T04:01:48Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Saving is also disabled when players are Wanted or engaged in a combat sequence",
+     "quote": "Saving is also disabled when players are Wanted or engaged in a combat sequence",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "563619c69982fac0",
+      "q": "c711d5d66564",
+      "fetched": "2026-12-29T04:01:48Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/how-to-save-in-gta-6/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "During the prologue, active missions, combat or a police pursuit, Save Game may be greyed out",
+     "quote": "During the prologue, active missions, combat or a police pursuit, Save Game may be greyed out",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "173a9f4f60c7b8ce",
+      "q": "9c32e5175dbd",
+      "fetched": "2026-12-29T04:01:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turning on cheats disables saving",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "cheats turn saving off"
+   ],
+   "keywords_es": [
+    "los trucos también bloquean"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "The save system will also disable if you activate any GTA 6 cheats",
+     "quote": "The save system will also disable if you activate any GTA 6 cheats",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "55ef6150b91eb852",
+      "q": "69074b8c0a93",
+      "fetched": "2026-12-29T04:01:48Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-save-game/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "disable saving entirely, such as if you start using cheats",
+     "quote": "disable saving entirely, such as if you start using cheats",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "281381329e27676c",
+      "q": "2150b5ccc3f7",
+      "fetched": "2026-12-29T04:01:48Z"
+     }
+    }
+   ]
+  }
+ ]
+}

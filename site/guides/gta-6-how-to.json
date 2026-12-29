@@ -38,6 +38,14 @@
    "<p>No guide we read describes jail time after a normal arrest. You see the blue <b>Busted</b> screen and wake up nearby (Game8, EGamers). What it costs you (Game8, GTABase):</p><ul class=\"list\"><li><b>The cash you're carrying,</b> plus a small BuckMe fee. The rest of your bank money isn't taken, so deposit your cash before a job.</li><li><b>Weapons you don't own.</b> Get your own back from your car's trunk or an Ammu-Nation locker.</li><li><b>Your car, for now.</b> Game8 says the one you were driving goes to the impound: <a href=\"#how-to-get-your-car-out-of-the-impound\">how to get it back</a>.</li></ul><p><b>One exception:</b> giving yourself up in <b>Capri</b> can start a hidden side mission instead (Game8, Dexerto).</p>"
   ],
   [
+   "How to save your game",
+   "<p>Outside a mission, press <b>Options</b> (PS5) or <b>Menu</b> (Xbox), open <b>Game</b> and choose <b>Save Game</b> (PowerPyx, Dexerto). If it's grayed out:</p><ul class=\"list\"><li><b>You're in a mission or the prologue.</b> Finish it first (GTABase, The Click).</li><li><b>You're wanted or in a fight.</b> Get clear, then try again (GTABase, The Click).</li><li><b>You used cheats.</b> Saving stays off until you quit and load an older save (GamesRadar).</li></ul><p><b>Does sleeping save?</b> Game8 and Gamer Tweak say no, eGamers mentions a report that it did. Make a manual save and you don't have to find out.</p>"
+  ],
+  [
+   "How to open a bank account",
+   "<p>You can't open one yourself. It comes with <b>Buck Me</b>, a story mission in <b>Chapter 1</b>, and not before it (Game8, GamesRadar).</p><ul class=\"list\"><li><b>Finish Coming Home.</b> About half a day later Lucia calls (GTABase).</li><li><b>Meet her at the bank</b> and play the mission (PowerPyx).</li><li><b>Then use an ATM:</b> press <b>Triangle</b> (PS5) or <b>Y</b> (Xbox) to deposit or withdraw (GamesRadar).</li></ul><p>The account can only hold so much at first: <a href=\"/guides/gta-6-make-money/\">how the limit goes up</a>.</p>"
+  ],
+  [
    "How to fast travel",
    "<p>There's no fast travel menu. Call a <b>Paradise Taxi</b> (open right after the first mission) or, later, book a ride on the <b>RydeMe</b> phone app, then pay to skip the trip: guides agree the skip costs <b>$100</b> on top of the fare, and RydeMe takes it from your BuckMe bank account (GTABase, Dotesports, BGR). RydeMe comes with the Chapter 1 mission <b>Buck Me</b> (VICE, Game8, GTABase; PowerPyx says Chapter 2).</p>"
   ],
@@ -66,7 +74,7 @@
    "<p><a href=\"/guides/gta-6-controls-moves/\">More buttons: controls people miss</a> · <a href=\"/guides/gta-6-questions-answered/\">Quick answers about GTA 6</a></p>"
   ]
  ],
- "note": "Patches can change details. Checked December 24, 2026. Flipping a car and fishing added December 25, 2026.",
+ "note": "Patches can change details. Checked December 24, 2026. Flipping a car and fishing added December 25, 2026. Saving and the bank account added December 28, 2026.",
  "faq": [
   [
    "How do you switch characters in GTA 6?",
@@ -99,6 +107,14 @@
   [
    "Do you go to jail in GTA 6?",
    "No guide we read describes jail time after a normal arrest. You wake up nearby, without the cash you were carrying and any weapon you don't own. Your car can end up in the impound."
+  ],
+  [
+   "How do you save manually in GTA 6?",
+   "Pause with Options (PS5) or Menu (Xbox), open Game and choose Save Game. You can't save during story missions, and the option can be grayed out while you're wanted or in a fight."
+  ],
+  [
+   "How do you open a bank account in GTA 6?",
+   "Play the Chapter 1 mission Buck Me. You can't have an account before it; afterwards you can deposit at ATMs."
   ]
  ],
  "sources": [
@@ -321,9 +337,57 @@
   [
    "Dexerto: By Invitation Only (Capri)",
    "https://www.dexerto.com/wikis/gta-6/npc-encounters/crimes-and-cops/by-invitation-only/"
+  ],
+  [
+   "PowerPyx: how to save",
+   "https://www.powerpyx.com/gta-6-how-to-save/"
+  ],
+  [
+   "Dexerto: how to save",
+   "https://www.dexerto.com/wikis/gta-6/how-to-save/"
+  ],
+  [
+   "GTABase: how to save your game",
+   "https://www.gtabase.com/gta-6/articles/how-to-save-your-game-in-gta-6"
+  ],
+  [
+   "GamesRadar: how saving works",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-how-to-save/"
+  ],
+  [
+   "Game8: how to get a bank account",
+   "https://game8.co/games/GTA-6/archives/638572"
+  ],
+  [
+   "GamesRadar: ATMs and BuckMe",
+   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/"
+  ],
+  [
+   "GTABase: Buck Me",
+   "https://www.gtabase.com/gta-6/missions/buck-me"
+  ],
+  [
+   "PowerPyx: Buck Me",
+   "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/"
+  ],
+  [
+   "eGamers: how saving works",
+   "https://egamers.io/how-to-save-in-gta-6-15-manual-slots-and-an-autosave-you-shouldnt-trust/"
+  ],
+  [
+   "The Click: how to save",
+   "https://www.theclick.gg/how-to-save-in-gta-6/"
+  ],
+  [
+   "Game8: sleeping and resting",
+   "https://game8.co/games/GTA-6/archives/638600"
+  ],
+  [
+   "Gamer Tweak: how to sleep",
+   "https://gamertweak.com/how-to-sleep-and-rest-gta-6/"
   ]
  ],
  "pair": "como-hacer-gta-6",
- "modified": "2026-12-27",
+ "modified": "2026-12-28",
  "rechecked": "2026-12-24"
 }

@@ -437,3 +437,9 @@ short, specific and backed by a number. Remove lessons that later data proves wr
   Website referrals: unavailable (no counted /v/ link points to either video). Production spend: $0 verified (free
   local voice; no Everygen claim for either). Shops guide: rendered, independently reviewed (pass Dec 8), SCHEDULED
   for Dec 9 7:00 AM ET through the long-form gate; nothing left to produce.
+- 2026-12-28 (preliminary; views at 24 h, Shorts since Dec 8, medians): English console/PC help 639 (n=11), locations 404
+  (n=12), in-game how-tos 115 (n=6, split between 32-140 and about 1,080). Spanish console/PC help 23 (n=11, best 185),
+  in-game how-tos 8 (n=9), locations 7 (n=13). Slots and dates are mixed, so this is a hint, not proof: new Spanish Shorts for
+  open slots lean toward console help and questions people type in Spanish; locations stay in the mix.
+- 2026-12-28: Six questions had been searched on 10-14 different days without their own Short (bank account, saving by hand,
+  keeping weapons, playing offline, Halifax Storage, auto aim). Four are now booked. Halifax waits: only the town is sourced.

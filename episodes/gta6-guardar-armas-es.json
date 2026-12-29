@@ -1,0 +1,470 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-guardar-armas-es",
+ "title": "GTA 6: how to keep your weapons (Spanish)",
+ "first_frame": "Rótulo 'TUS ARMAS COMPRADAS / NO SE PIERDEN' sobre una imagen de un auto",
+ "languages": [
+  "es"
+ ],
+ "short_title": "GTA 6: how to keep your weapons (Spanish) #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6: how to keep your weapons (Spanish) #GTA6 #Shorts"
+ ],
+ "short_description": "Cómo guardar tus armas en GTA 6: las que compras quedan en el maletero de tu vehículo personal o en el casillero de la mayoría de las tiendas Ammu-Nation.\n\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+ "pinned_comment": "Bought or picked up? 👇",
+ "short_pinned_comment_es": "¿Compradas o recogidas? Responde una palabra 👇",
+ "tags": [
+  "GTA 6 keep weapons",
+  "GTA 6 weapon locker",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "short_es": {
+  "title": "Cómo guardar tus armas en GTA 6 🎒 #GTA6",
+  "title_options": [
+   "Cómo guardar tus armas en GTA 6 🎒 #GTA6",
+   "GTA 6: dónde se guardan tus armas 🎒 #GTA6",
+   "GTA 6: así no pierdes tus armas #GTA6"
+  ],
+  "description": "Cómo guardar tus armas en GTA 6: las que compras quedan en el maletero de tu vehículo personal o en el casillero de la mayoría de las tiendas Ammu-Nation.\n\n- Puedes llevar encima hasta dos armas cortas y dos largas, según Game8 y GTABase.\n- Las armas recogidas que no son tuyas se pierden si te matan o te arrestan con ellas.\n- ¿Una recogida en el maletero? No la des por segura: según Game8, la policía puede quitártela si te atrapa en el auto.\n\nFuentes: GamesRadar+, Game8, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cómo guardar armas GTA 6",
+   "cómo guardar tus armas GTA 6",
+   "GTA 6 maletero",
+   "Ammu-Nation GTA 6",
+   "GTA 6 no perder armas",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+  "https://game8.co/games/GTA-6/archives/638690",
+  "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+  "https://game8.co/games/GTA-6/archives/638530",
+  "https://game8.co/games/GTA-6/archives/637308"
+ ],
+ "facts_note": "Dec 28 research run (vr-facts, 2 researchers; every quote re-read by studio.sourcecheck). English is covered by gta6-busted-what-you-lose. Whether unowned guns are safe in the trunk is disputed: not said in the voice, attributed in the description.",
+ "proposal_id": "dec28-search:gta6-guardar-armas-es",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "BOUGHT GUNS",
+   "text": "In GTA 6, the guns you buy aren't lost.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BOUGHT GUNS",
+     "AREN'T LOST"
+    ],
+    "pink": [
+     "AREN'T LOST"
+    ],
+    "seed": 9421,
+    "bg": "photo:media/official/wyman-car-collection-02.jpg"
+   },
+   "headline_es": "ARMAS COMPRADAS",
+   "text_es": "En GTA seis, las armas que compras no se pierden.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ARMAS COMPRADAS",
+     "NO SE PIERDEN"
+    ],
+    "pink": [
+     "NO SE PIERDEN"
+    ],
+    "seed": 9421,
+    "bg": "photo:media/official/wyman-car-collection-02.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IN THE TRUNK",
+   "text": "Look in the trunk of your personal car.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IN THE TRUNK",
+     "OF YOUR CAR"
+    ],
+    "pink": [
+     "OF YOUR CAR"
+    ],
+    "seed": 9422,
+    "src": "GamesRadar+ · Game8"
+   },
+   "headline_es": "EN EL MALETERO",
+   "text_es": "Búscalas en el maletero de tu auto personal.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN EL MALETERO",
+     "DE TU AUTO"
+    ],
+    "pink": [
+     "DE TU AUTO"
+    ],
+    "seed": 9422,
+    "src": "GamesRadar+ · Game8",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OR AT AMMU-NATION",
+   "text": "Or in the locker at most Ammu-Nation stores.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OR AT AMMU-NATION",
+     "IN THE LOCKER"
+    ],
+    "pink": [
+     "IN THE LOCKER"
+    ],
+    "seed": 9423
+   },
+   "headline_es": "O EN AMMU-NATION",
+   "text_es": "O en el casillero de la mayoría de las tiendas Ammu-Nation.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "O EN AMMU-NATION",
+     "EN EL CASILLERO"
+    ],
+    "pink": [
+     "EN EL CASILLERO"
+    ],
+    "seed": 9423,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOU CARRY UP TO",
+   "text": "You can carry up to two sidearms and two longarms.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOU CARRY UP TO",
+     "2 SHORT + 2 LONG"
+    ],
+    "pink": [
+     "2 SHORT + 2 LONG"
+    ],
+    "seed": 9424
+   },
+   "headline_es": "LLEVAS HASTA",
+   "text_es": "Puedes llevar hasta dos armas cortas y dos largas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LLEVAS HASTA",
+     "2 CORTAS + 2 LARGAS"
+    ],
+    "pink": [
+     "2 CORTAS + 2 LARGAS"
+    ],
+    "seed": 9424,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PICKED-UP GUNS",
+   "text": "Careful with guns you pick up: die or get busted with them and they're gone.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PICKED-UP GUNS",
+     "THOSE ARE LOST"
+    ],
+    "pink": [
+     "THOSE ARE LOST"
+    ],
+    "seed": 9425,
+    "bg": "photo:media/official/vice-city-08.jpg"
+   },
+   "headline_es": "ARMAS RECOGIDAS",
+   "text_es": "Ojo con las que recoges: si te matan o te arrestan con ellas, se pierden.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ARMAS RECOGIDAS",
+     "ESAS SÍ SE PIERDEN"
+    ],
+    "pink": [
+     "ESAS SÍ SE PIERDEN"
+    ],
+    "seed": 9425,
+    "sub": "si te matan o te arrestan con ellas",
+    "bg": "photo:media/official/vice-city-08.jpg",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "BOUGHT OR PICKED UP?",
+   "text": "Bought or picked up? Comment one word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BOUGHT OR PICKED UP?",
+     "COMMENT ONE WORD"
+    ],
+    "pink": [
+     "COMMENT ONE WORD"
+    ],
+    "seed": 9426,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿COMPRADAS O RECOGIDAS?",
+   "text_es": "¿Compradas o recogidas? Comenta una palabra.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿COMPRADAS O RECOGIDAS?",
+     "COMENTA UNA PALABRA"
+    ],
+    "pink": [
+     "COMENTA UNA PALABRA"
+    ],
+    "seed": 9426,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Bought weapons can be recovered from your personal vehicle's trunk or the locker at most Ammu-Nation stores",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "guns you buy",
+    "trunk of your personal car",
+    "most Ammu-Nation"
+   ],
+   "keywords_es": [
+    "armas que compras no se pierden",
+    "maletero de tu auto",
+    "casillero de la mayoría"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "they can always be recovered from the trunk of your personal vehicle or from a weapons locker located at most Ammu-Nation stores",
+     "quote": "they can always be recovered from the trunk of your personal vehicle or from a weapons locker located at most Ammu-Nation stores",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "52982f9252811518",
+      "q": "31d5008f0222",
+      "fetched": "2026-12-29T04:01:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638690",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Weapons you bought or Unique Weapons are kept in your vehicle trunk or the weapon locker in Ammu Nations",
+     "quote": "Weapons you bought or Unique Weapons are kept in your vehicle trunk or the weapon locker in Ammu Nations",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "ea87f9683abc03bb",
+      "q": "684e38b1b107",
+      "fetched": "2026-12-29T04:01:51Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "the rest stays in your personal vehicle's trunk or an Ammu-Nation weapon locker",
+     "quote": "the rest stays in your personal vehicle's trunk or an Ammu-Nation weapon locker",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "589eeb9e9194408a",
+      "q": "3d13ef771102",
+      "fetched": "2026-12-29T04:01:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You can carry two sidearms and two longarms",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "two sidearms and two longarms"
+   ],
+   "keywords_es": [
+    "dos armas cortas y dos largas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638530",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "equip up to two sidearms and two longarms in your loadout",
+     "quote": "equip up to two sidearms and two longarms in your loadout",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "a6cf514bafa38bc9",
+      "q": "4e9af18a4ff8",
+      "fetched": "2026-12-29T04:01:52Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-weapons-loadout-guide",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Two sidearms and two longarms",
+     "quote": "Two sidearms and two longarms",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "589eeb9e9194408a",
+      "q": "196e45ddf9a0",
+      "fetched": "2026-12-29T04:01:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Unowned weapons you carry are lost if you are wasted or busted",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "guns you pick up"
+   ],
+   "keywords_es": [
+    "las que recoges"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-weapon-ownership-explained/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If you find yourself Wasted or Busted, they will also be lost forever",
+     "quote": "If you find yourself Wasted or Busted, they will also be lost forever",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "52982f9252811518",
+      "q": "0d09542d0705",
+      "fetched": "2026-12-29T04:01:51Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637308",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If you lose an unowned weapon via accidentally dropping them, dying, or getting busted, these weapons cannot be recovered",
+     "quote": "If you lose an unowned weapon via accidentally dropping them, dying, or getting busted, these weapons cannot be recovered",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4dc0c7a49e8d6b58",
+      "q": "4fe92f6b6760",
+      "fetched": "2026-12-29T04:01:52Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Police can seize unowned weapons from the trunk (description, attributed to Game8)",
+   "material": false,
+   "kind": "instruction",
+   "keywords": [],
+   "keywords_es": [
+    "según Game8, la policía"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637308",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "if you get caught while driving your car, police can seize all your unowned weapons from the trunk",
+     "quote": "if you get caught while driving your car, police can seize all your unowned weapons from the trunk",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "4dc0c7a49e8d6b58",
+      "q": "bbf559028534",
+      "fetched": "2026-12-29T04:01:52Z"
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,433 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "short_playlist": "GTA 6 Shorts",
+ "mood": "bright",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-open-bank-account-how",
+ "title": "How to open a bank account in GTA 6",
+ "first_frame": "Our lettering 'BANK ACCOUNT / CHAPTER 1' on a Vice City picture",
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_title": "How to open a bank account in GTA 6 🏦 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to open a bank account in GTA 6 🏦 #GTA6 #Shorts",
+  "GTA 6 bank account: when you get it 🏦 #GTA6 #Shorts",
+  "GTA 6 ATMs not working? Do this mission #GTA6 #Shorts"
+ ],
+ "short_description": "How to open a bank account in GTA 6: play the Chapter 1 mission Buck Me. You can't open the account before it.\n\n1. Finish Coming Home. GTABase says Lucia calls about half a day later.\n2. Meet her at the bank.\n3. After the mission, use an ATM: press Triangle on PS5 or Y on Xbox, then choose Deposit.\n\nSources: Game8, GamesRadar+, GTABase, PowerPyx, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Cash or bank? Reply one word 👇",
+ "short_pinned_comment_es": "¿Efectivo o banco? Responde una palabra 👇",
+ "tags": [
+  "how to open bank account GTA 6",
+  "GTA 6 bank account",
+  "GTA 6 Buck Me",
+  "GTA 6 ATM",
+  "GTA 6 deposit money",
+  "GTA 6 tips",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "short_es": {
+  "title": "Cómo abrir una cuenta de banco en GTA 6 🏦 #GTA6",
+  "title_options": [
+   "Cómo abrir una cuenta de banco en GTA 6 🏦 #GTA6",
+   "GTA 6: cuándo te dan la cuenta de banco 🏦 #GTA6",
+   "GTA 6: ¿no sirve el cajero? Haz esta misión"
+  ],
+  "description": "Cómo abrir una cuenta de banco en GTA 6: juega la misión Buck Me, del Capítulo 1. Antes de esa misión no se puede.\n\n1. Termina Coming Home. Según GTABase, Lucia llama más o menos medio día después.\n2. Reúnete con ella en el banco.\n3. Después de la misión, usa un cajero: Triángulo en PS5 o Y en Xbox, y elige depositar.\n\nFuentes: Game8, GamesRadar+, GTABase, PowerPyx, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "cómo abrir cuenta de banco GTA 6",
+   "cuenta de banco GTA 6",
+   "GTA 6 Buck Me",
+   "cajeros GTA 6",
+   "guardar dinero GTA 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://game8.co/games/GTA-6/archives/638572",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+  "https://www.gtabase.com/gta-6/missions/buck-me",
+  "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-get-a-bank-account-manage-cash-guide-77451"
+ ],
+ "facts_note": "Dec 28 research run (vr-facts, 2 researchers; every quote re-read by studio.sourcecheck). Mission number left out (guides count differently); no amounts, no story details.",
+ "proposal_id": "dec28-search:gta6-open-bank-account-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "BANK ACCOUNT CHAPTER 1",
+   "text": "Your GTA 6 bank account opens in Chapter 1.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BANK ACCOUNT",
+     "CHAPTER 1"
+    ],
+    "pink": [
+     "CHAPTER 1"
+    ],
+    "seed": 9411,
+    "bg": "photo:media/official/vice-city-10.jpg"
+   },
+   "headline_es": "CUENTA DE BANCO",
+   "text_es": "En GTA seis, tu cuenta de banco se abre en el Capítulo 1.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CUENTA DE BANCO",
+     "CAPÍTULO 1"
+    ],
+    "pink": [
+     "CAPÍTULO 1"
+    ],
+    "seed": 9411,
+    "bg": "photo:media/official/vice-city-10.jpg",
+    "locale": "es"
+   },
+   "say_es": "En GTA seis, tu cuenta de banco se abre en el capítulo uno."
+  },
+  {
+   "headline": "THE MISSION: BUCK ME",
+   "text": "You can't open it early. It comes with the Buck Me mission.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE MISSION:",
+     "BUCK ME"
+    ],
+    "pink": [
+     "BUCK ME"
+    ],
+    "seed": 9412,
+    "src": "Game8 · GamesRadar+"
+   },
+   "headline_es": "LA MISIÓN: BUCK ME",
+   "text_es": "No se puede antes: llega con la misión Buck Me.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA MISIÓN:",
+     "BUCK ME"
+    ],
+    "pink": [
+     "BUCK ME"
+    ],
+    "seed": 9412,
+    "src": "Game8 · GamesRadar+",
+    "locale": "es"
+   },
+   "say_es": "No se puede antes: llega con la misión Boc Mi."
+  },
+  {
+   "headline": "AFTER COMING HOME",
+   "text": "After Coming Home, wait for Lucia's call.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AFTER COMING HOME",
+     "WAIT FOR HER CALL"
+    ],
+    "pink": [
+     "WAIT FOR HER CALL"
+    ],
+    "seed": 9413
+   },
+   "headline_es": "TRAS COMING HOME",
+   "text_es": "Después de Coming Home, espera la llamada de Lucia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TRAS COMING HOME",
+     "ESPERA LA LLAMADA"
+    ],
+    "pink": [
+     "ESPERA LA LLAMADA"
+    ],
+    "seed": 9413,
+    "locale": "es"
+   },
+   "say_es": "Después de Cáming Jom, espera la llamada de Lucía."
+  },
+  {
+   "headline": "MEET HER AT THE BANK",
+   "text": "Then meet her at the bank.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MEET HER",
+     "AT THE BANK"
+    ],
+    "pink": [
+     "AT THE BANK"
+    ],
+    "seed": 9414,
+    "bg": "photo:media/official/vice-city-27.jpg"
+   },
+   "headline_es": "REÚNETE CON ELLA",
+   "text_es": "Luego, reúnete con ella en el banco.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "REÚNETE CON ELLA",
+     "EN EL BANCO"
+    ],
+    "pink": [
+     "EN EL BANCO"
+    ],
+    "seed": 9414,
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "AT AN ATM TRIANGLE OR Y",
+   "text": "Now ATMs work: press Triangle, or Y on Xbox, to deposit.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AT AN ATM",
+     "TRIANGLE OR Y"
+    ],
+    "pink": [
+     "TRIANGLE OR Y"
+    ],
+    "seed": 9415,
+    "sub": "then choose Deposit"
+   },
+   "headline_es": "EN EL CAJERO",
+   "text_es": "Ya sirven los cajeros: pulsa Triángulo, o Y en Xbox, para depositar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN EL CAJERO",
+     "TRIÁNGULO O Y"
+    ],
+    "pink": [
+     "TRIÁNGULO O Y"
+    ],
+    "seed": 9415,
+    "sub": "y elige depositar",
+    "locale": "es"
+   },
+   "say_es": "Ya sirven los cajeros: pulsa Triángulo, o i griega en Xbox, para depositar.",
+   "result": true
+  },
+  {
+   "headline": "CASH OR BANK?",
+   "text": "Cash or bank? Comment one word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CASH OR BANK?",
+     "COMMENT ONE WORD"
+    ],
+    "pink": [
+     "COMMENT ONE WORD"
+    ],
+    "seed": 9416,
+    "bg": "photo:media/official/vice-city-11.jpg"
+   },
+   "headline_es": "¿EFECTIVO O BANCO?",
+   "text_es": "¿Efectivo o banco? Comenta una palabra.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EFECTIVO O BANCO?",
+     "COMENTA UNA PALABRA"
+    ],
+    "pink": [
+     "COMENTA UNA PALABRA"
+    ],
+    "seed": 9416,
+    "bg": "photo:media/official/vice-city-11.jpg",
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The bank account comes in Chapter 1 with the mission Buck Me, not before",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "bank account opens in Chapter 1",
+    "Buck Me mission"
+   ],
+   "keywords_es": [
+    "cuenta de banco se abre",
+    "misión Buck Me"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638572",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "A bank account is automatically created during the Buck Me mission in Chapter 1 of the story. You cannot open one prior to the mission.",
+     "quote": "A bank account is automatically created during the Buck Me mission in Chapter 1 of the story. You cannot open one prior to the mission.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "b9673467899a2650",
+      "q": "504b54177fe9",
+      "fetched": "2026-12-29T04:01:49Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You'll unlock your BuckMe account by completing the 'Buck Me' GTA 6 Mission in Chapter 1",
+     "quote": "You'll unlock your BuckMe account by completing the 'Buck Me' GTA 6 Mission in Chapter 1",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "9b5dde62a1d913bd",
+      "q": "b431ffd5e9f4",
+      "fetched": "2026-12-29T04:01:49Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "After Coming Home, Lucia calls and you meet her at the bank",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "wait for Lucia's call",
+    "meet her at the bank"
+   ],
+   "keywords_es": [
+    "espera la llamada",
+    "reúnete con ella"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/missions/buck-me",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "About half a day after Coming Home",
+     "quote": "About half a day after Coming Home",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "c018eedd94045a37",
+      "q": "404f46fd98f1",
+      "fetched": "2026-12-29T04:01:50Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Lucia will call you to meet her at the bank",
+     "quote": "Lucia will call you to meet her at the bank",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "6d3b8547ae511fa0",
+      "q": "817b1fae13a5",
+      "fetched": "2026-12-29T04:01:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "After that you can deposit cash at ATMs with Triangle or Y",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ATMs work",
+    "Triangle, or Y"
+   ],
+   "keywords_es": [
+    "Ya sirven los cajeros"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Walk up to the ATM and press Triangle / Y",
+     "quote": "Walk up to the ATM and press Triangle / Y",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "9b5dde62a1d913bd",
+      "q": "2d215f38035a",
+      "fetched": "2026-12-29T04:01:49Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-get-a-bank-account-manage-cash-guide-77451",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You can deposit money you have in hand in an ATM",
+     "quote": "You can deposit money you have in hand in an ATM",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-28",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-28",
+      "sha": "ae11a7133ef8be67",
+      "q": "b964b7d74ca9",
+      "fetched": "2026-12-29T04:01:50Z"
+     }
+    }
+   ]
+  }
+ ]
+}
