@@ -6,6 +6,7 @@
   "1.003",
   "1.003.000",
   "1.003.001",
+  "1.004",
   "1.007",
   "1.007.002",
   "1.011",
@@ -393,12 +394,28 @@
   "Rockstar Trying to Fix One of GTA VI’s Biggest Graphics Issues as Dataminers Find Hidden Setting in Files",
   "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
   "GTA 6 PC Modathon and Vortex Support Planned by Nexus Mods; Rockstar Has Not Announced a PC Release",
-  "Nexus Mods Teases a GTA 6 Modathon for a PC Version Rockstar Hasn't Announced"
+  "Nexus Mods Teases a GTA 6 Modathon for a PC Version Rockstar Hasn't Announced",
+  "GTA 6 Update Tracker: Latest Patch Notes And When Is The Next Update?",
+  "GTA 6 Update 1.004 Not Confirmed: December 8 Patch Remains Latest for PS5 and Xbox Series X|S",
+  "When is the next GTA 6 update? No date yet, and the vignette fix may not need a download",
+  "GTA 6 Patch Watch: A Setting to Reduce Vignetting Is Hidden in the Game",
+  "Can you turn off the vignette in GTA 6? Not yet, but a hidden setting points to a patch",
+  "GTA 6 Online: Release Date, What We Know and What Is Just Rumor",
+  "GTA 6 set to patch a widely requested player complaint soon",
+  "‘GTA 6’ Is About To Patch A Widespread Player Complaint",
+  "GTA VI Patch Hides New Option to Reduce Screen Vignetting Effects",
+  "GTA 6 en PC: fecha de salida, precio, tiendas y todo lo que se sabe",
+  "GTA 6 llegaría a PC en 2027, esto es lo que se sabe sobre su lanzamiento",
+  "GTA VI para PC: ¿Cuándo es su fecha de lanzamiento y qué se sabe del videojuego?",
+  "GTA VI PC carece de fecha oficial y mantiene precios estimados",
+  "GTA 6 en PC: Rockstar sigue sin anunciar versión y esto es lo que se sabe",
+  "Nexus Mods prepara GTA 6 para PC sin fecha oficial de Rockstar",
+  "GTA 6 en PC sigue sin fecha oficial ni detalles de juego cruzado"
  ],
- "checked": "2026-12-28T09:36",
+ "checked": "2026-12-29T07:04",
  "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
  "pc": {
-  "checked": "2026-12-28T04:36-05:00",
+  "checked": "2026-12-29T02:04-05:00",
   "rockstar_platforms": [
    "PlayStation 5",
    "Xbox Series X|S"
@@ -413,10 +430,10 @@
   "changes": [],
   "leads": [],
   "problems": [],
-  "rockstar_read": "2026-12-28",
-  "xbox_read": "2026-12-28",
+  "rockstar_read": "2026-12-29",
+  "xbox_read": "2026-12-29",
   "last_ok": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "status": "no change",
    "rockstar_platforms": [
     "PlayStation 5",
@@ -428,10 +445,46 @@
     "XboxSeriesX"
    ]
   },
-  "headline_leads": []
+  "headline_leads": [
+   {
+    "title": "GTA 6 en PC: fecha de salida, precio, tiendas y todo lo que se sabe",
+    "source": "Profesional Review",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "GTA 6 llegaría a PC en 2027, esto es lo que se sabe sobre su lanzamiento",
+    "source": "El Informador",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "GTA VI para PC: ¿Cuándo es su fecha de lanzamiento y qué se sabe del videojuego?",
+    "source": "Eje Central",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "GTA VI PC carece de fecha oficial y mantiene precios estimados",
+    "source": "Ruptura360",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "GTA 6 en PC: Rockstar sigue sin anunciar versión y esto es lo que se sabe",
+    "source": "FayerWayer",
+    "date": "2026-12-29"
+   },
+   {
+    "title": "Nexus Mods prepara GTA 6 para PC sin fecha oficial de Rockstar",
+    "source": "BeritaJejaring.co.id",
+    "date": "2026-12-28"
+   },
+   {
+    "title": "GTA 6 en PC sigue sin fecha oficial ni detalles de juego cruzado",
+    "source": "Dosya Haber",
+    "date": "2026-12-28"
+   }
+  ]
  },
  "official": {
-  "checked": "2026-12-28T04:36-05:00",
+  "checked": "2026-12-29T02:04-05:00",
   "new": [],
   "problems": [],
   "alerts": [],
@@ -460,21 +513,21 @@
   "single_player": {
    "PlayStation": {
     "line": true,
-    "read": "2026-12-28"
+    "read": "2026-12-29"
    },
    "Xbox": {
     "line": true,
-    "read": "2026-12-28"
+    "read": "2026-12-29"
    }
   },
   "rules": {
    "mod guidelines": {
     "dated": "2026-09-10",
-    "read": "2026-12-28"
+    "read": "2026-12-29"
    },
    "terms of service": {
     "dated": "2025-02-28",
-    "read": "2026-12-28"
+    "read": "2026-12-29"
    }
   },
   "last_news": "2026-12-11"
