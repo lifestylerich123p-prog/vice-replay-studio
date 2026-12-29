@@ -39,8 +39,8 @@
      "published": "2026-11-18",
      "quote": "#11 – Crosstown Cutz (Barber)",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "198ce74f49a2cfbd"
+      "at": "2026-12-29",
+      "sha": "bb33a14acfd578d9"
      },
      "support": "explicit",
      "support_why": "Crosstown Cutz (Barber)",
@@ -69,8 +69,8 @@
      "published": "2026-11-18",
      "quote": "#11 – Crosstown Cutz (Barber)",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "198ce74f49a2cfbd"
+      "at": "2026-12-29",
+      "sha": "bb33a14acfd578d9"
      },
      "support": "context",
      "support_why": "no location in quote",
@@ -89,8 +89,8 @@
      "published": "2026-11-18",
      "quote": "Hair & Beauty Salons are shops where you can change your hairstyle",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "198ce74f49a2cfbd"
+      "at": "2026-12-29",
+      "sha": "bb33a14acfd578d9"
      },
      "support": "partial",
      "support_why": "salons change hairstyle; barbers only implied",
@@ -102,13 +102,13 @@
      "origin": "VGC guide by Jordan Middler",
      "published": "2026-11-18",
      "quote": "you have to head to one of the barber shops or stylists that are around Leonida",
+     "support": "partial",
+     "support_why": "barber shops/stylists to change hair; loosely worded",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)",
      "quote_verified": {
       "at": "2026-12-09",
       "sha": "6df1ad69f93d7e8d"
-     },
-     "support": "partial",
-     "support_why": "barber shops/stylists to change hair; loosely worded",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+     }
     }
    ]
   },
@@ -149,8 +149,8 @@
      "published": "2026-11-18",
      "quote": "Hair & Beauty Salons are shops where you can change your hairstyle",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "198ce74f49a2cfbd"
+      "at": "2026-12-29",
+      "sha": "bb33a14acfd578d9"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -163,8 +163,8 @@
      "published": "2026-11-18",
      "quote": "Hair & Beauty Salons are shops where you can change your hairstyle",
      "quote_verified": {
-      "at": "2026-12-09",
-      "sha": "198ce74f49a2cfbd"
+      "at": "2026-12-29",
+      "sha": "bb33a14acfd578d9"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -184,13 +184,13 @@
      "origin": "VGC guide by Jordan Middler",
      "published": "2026-11-18",
      "quote": "you have to head to one of the barber shops or stylists that are around Leonida",
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)",
      "quote_verified": {
       "at": "2026-12-09",
       "sha": "6df1ad69f93d7e8d"
-     },
-     "support": "explicit",
-     "support_why": "atomic restatement (semantic-atomic.json)",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+     }
     },
     {
      "url": "https://www.videogameschronicle.com/guide/how-to-change-hair-in-gta-6",
@@ -198,13 +198,13 @@
      "origin": "VGC guide by Jordan Middler",
      "published": "2026-11-18",
      "quote": "you have to head to one of the barber shops or stylists that are around Leonida",
+     "support": "explicit",
+     "support_why": "atomic restatement (semantic-atomic.json)",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)",
      "quote_verified": {
       "at": "2026-12-09",
       "sha": "6df1ad69f93d7e8d"
-     },
-     "support": "explicit",
-     "support_why": "atomic restatement (semantic-atomic.json)",
-     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
+     }
     }
    ],
    "derived_from": "loc-a09#2"
