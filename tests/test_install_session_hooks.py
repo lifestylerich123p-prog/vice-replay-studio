@@ -81,6 +81,14 @@ class ParentHooks(unittest.TestCase):
         self.assertEqual(r.returncode, 2, r.stderr)
         self.assertIn("BLOCKED", r.stderr)
 
+    def test_lean_settings_are_added_but_never_overwrite_a_choice(self):
+        ish.install(self.tmp)
+        cfg = json.loads(self.path.read_text())
+        self.assertEqual({k: cfg[k] for k in ish.LEAN}, ish.LEAN)
+        self.path.write_text(json.dumps(dict(cfg, workflowSizeGuideline="large")))
+        ish.install(self.tmp)
+        self.assertEqual(json.loads(self.path.read_text())["workflowSizeGuideline"], "large")
+
     def test_fallback_matcher_equals_the_module(self):
         self.assertEqual(ish.CLAIM_MATCHER, everygen_claim.HOOK_MATCHER)
         self.assertEqual(ish.claim_matcher(), everygen_claim.HOOK_MATCHER)

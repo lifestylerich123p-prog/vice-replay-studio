@@ -183,6 +183,11 @@ Closed Dec 5: #21 helicopter. Owner reply "Do what you think best": booked Sun D
   Dec 28: the owner's Impact screenshot matches the private record (rate range and referral period); still to see: the
   contract marked Active under "View All" (one screenshot is enough), then the date moves.
 
+- **Switch off tools no project uses (optional, 5 min, saves a few percent of every call)**: on claude.ai, Customize. Their lists load in
+  every chat and every helper, and this chat never used them: plugins geoai, docker-skills, megapowers, superpowers, ruflo-ai-team,
+  watchgoose, cellcog, audiopod, virlo, tubealfred, Abracadabrax and AI avatar; connectors Ample, Gumroad, and the second copies of
+  Gmail and Google Drive. Keep anything another of your projects uses. Nothing here breaks if you skip it.
+
 ## Waiting, nothing to do
 
 Take-Two licensing reply (sent Nov 29; a follow-up draft around Dec 17, never sent for you) · Newegg eligibility (on hold) ·

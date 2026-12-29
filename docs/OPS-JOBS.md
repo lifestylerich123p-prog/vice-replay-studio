@@ -78,6 +78,8 @@ Dec 24 a first re-read of the launch-week guides found about 150 lines to correc
 - **Website**: `python -m studio.sitegate` (`--all` for every tool) = one pass/fail line per browser check on the local copy, full
   output in files; run it after a template, script, CSS, map or tracker change, fix, repeat until green, then release.
 - Cost per type and start size: `python -m studio.usage --agents`.
+- Main chat: delete finished tasks from the task list, and don't load a large skill there for one job (it is loaded again after every
+  condensing); give it to a small agent or read the one part needed.
 
 ## footage-mail (part 1 runs inside the 12:40 PM slot-check; the main chat's 1:05 PM report does the mail)
 1. `python -m studio.gameplay` then `python -m studio.footage_intake`. "no recordings" / all "skip ... already taken in":

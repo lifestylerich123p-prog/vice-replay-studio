@@ -12,6 +12,9 @@ that holds the Everygen tools is rooted in the parent folder, so no paid call wa
 also gets that hook, with the module's own matcher and an absolute path to this checkout ($CLAUDE_PROJECT_DIR is the
 parent folder there). Other hooks and settings are kept; only this installer's own earlier entries are replaced.
 
+Dec 28 (fewer-credits-dec28): two settings that keep every call smaller. A session rooted in the parent folder reads
+them only from this file, not from the repo's own settings. A value someone already chose is never changed.
+
     python3 tools/install_session_hooks.py [parent_dir]
 """
 import json
@@ -21,6 +24,8 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 MARK = "studio.brief"
 CLAIM_MARK = "everygen_claim"
+LEAN = {"skillListingBudgetFraction": 0.003,  # every skill keeps its name; the least-used lose their description
+        "workflowSizeGuideline": "small"}     # advice for workflows written on the fly: fewer than 5 agents
 
 
 def hook_command(repo=REPO):
@@ -71,6 +76,8 @@ def install(parent=None, repo=REPO):
         cfg = json.loads(path.read_text()) if path.exists() else {}
     except ValueError:
         cfg = {}
+    for key, value in LEAN.items():
+        cfg.setdefault(key, value)
     hooks = cfg.setdefault("hooks", {})
     entry = {"hooks": [{"type": "command", "command": hook_command(repo), "timeout": 40}]}
     hooks["SessionStart"] = _without(hooks.get("SessionStart", []), MARK) + [entry]

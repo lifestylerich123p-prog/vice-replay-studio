@@ -8352,5 +8352,191 @@
   "heard": "con barba o sin barba. Comenta.",
   "match": 1.0,
   "terms": {}
+ },
+ "e662c90e1edc7b69": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Clona la llave con el clonador y sácalo directo a través del vidrio.",
+  "heard": "Clona la llave con el clonador y saca lo directo a través del vidrio.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "ead88c04062bfc19": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con las dos apagadas y sin cables, deja que se enfríen. Toca metal, quita la cubierta y sácalo.",
+  "heard": "Con las dos apagadas y sin cables, deja que se enfríen, toca metal, quita la cubierta y sácalo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "bcbfc3e63a01f433": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mételo hasta el fondo en la nueva, pon el tornillo y la cubierta, y enciéndela.",
+  "heard": "Mételo hasta el fondo en la nueva, pon el tornillo y la cubierta y enciéndela.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7d06b12a1e0d9ce5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para las otras dos, toma un bote y revísalas de cerca. La tercera termina la misión.",
+  "heard": "Para las otras dos, toma un bote y revisa las de cerca. La tercera termina la misión.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "b1227de35ab80614": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Équisbox Series, activa las funciones remotas y abre la app de Équisbox en la PC.",
+  "heard": "En Xbox Series, activa las funciones remotas y abre el app de Xbox en la PC.",
+  "match": 0.94,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "cdc40d3788070870": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: en el capítulo tres, consigue la pista de Randy.",
+  "heard": "Paso 1, en el capítulo 3, concede la pista de Randy.",
+  "match": 0.73,
+  "terms": {}
+ },
+ "b213d3ec4109487e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis puedes dormir y saltar directo a la noche.",
+  "heard": "En GTA 6 puedes dormir y saltar directo a la noche.",
+  "match": 0.91,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "04bc2ab7b5889065": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro, pon las cuatro luces del mismo color.",
+  "heard": "Adentro pon las cuatro luces del mismo color.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6d07afb0aee0cea0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El barandal de Yéison en GTA 6 se arregla desde abajo.",
+  "heard": "El barandal de Jason en GTA 6 se arregla desde abajo.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true,
+   "GTA": true
+  }
+ },
+ "9e8b828731978b2f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sal por la puerta corrediza y baja las escaleras hasta las pesas.",
+  "heard": "Sal por la puerta corrediza y baja las escaleras hasta las pesas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ecd614bcd60d4269": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca el hueco del barandal, entre las pesas y la escalera de mano.",
+  "heard": "busca el hueco del barandal entre las pesas y la escalera de mano.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0b8a48646baa6e23": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mantén triángulo, o i griega en Équisbox. Luego presiona R2, o RT, para clavar.",
+  "heard": "mantén tridángulo o Y -dega en Xbox, luego presiona R2 o RT para clavar.",
+  "match": 0.89,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "7f7f0856e5184dc6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mejora la relación de Yéison y Lucía.",
+  "heard": "Mejora la relación de Jason y Lucida.",
+  "match": 0.86,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "8181d4f65074b736": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hazlo en el capítulo uno, antes de Káming Jom: después ya no se puede.",
+  "heard": "Hazlo en el capítulo 1, antes de coming home, después ya no se puede.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "a228843df593d01a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El código del garaje: tres, seis, cero, siete, ocho, dos.",
+  "heard": "El Código del Varaje, 3 -6 -07 -8 -2.",
+  "match": 0.32,
+  "terms": {}
+ },
+ "05719029fe0f4d34": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Adentro está la Ápel sos Bóbcat.",
+  "heard": "Adentro está la Applesos Bobcat.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "eee5ed4df48e38b7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda ahí y revisa el remolque junto al contenedor amarillo.",
+  "heard": "Guarda ahí y revisa el remolque junto al contenedor amarillo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e3cd6255c0fb7240": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu pe ese cinco está encendida, pero la tele sigue en negro.",
+  "heard": "Tu PS5 está encendida, pero la tele sigue en negro.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "dbc7cbdaabe08d28": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Revisa los dos extremos del cable HDMI y la entrada elegida en la tele.",
+  "heard": "Previsa los dos extremos del cable HDMI y la entrada elegida en la tele.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "7a2ca0e8fd82721a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Conecta la pe ese cinco directo a la tele, sin barra de sonido.",
+  "heard": "Conecta la PS5 directo a la tele sin barra de sonido.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "0c0629f2d78be891": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Sigue en negro? Apaga la tele y mantén pulsado el botón de encendido de la pe ese cinco hasta que pite.",
+  "heard": "Side en negro, apada, la tele y mantén pulsado el botón de encendido de la P, S5 hasta que pite.",
+  "match": 0.82,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "a5a347c7a64a8ed3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con la luz apagada, desenchufa las dos y espera 20 minutos.",
+  "heard": "con la luz apagada, desenchufa las dos y espera 20 minutos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a33e3039bc4c3bf0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego enchúfalas y enciéndelas.",
+  "heard": "Luego enchúfalas y enciéndelas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3fc1cfd5b10a0f39": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Volvió la imagen, sí o no?",
+  "heard": "Volvió la imagen, sí o no.",
+  "match": 1.0,
+  "terms": {}
  }
 }

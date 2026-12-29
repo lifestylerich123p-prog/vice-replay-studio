@@ -417,6 +417,17 @@ visit. 14 Shorts corrected from evidence already in their ledgers, before upload
 Second set the same night (Dec 30 - Jan 1 and Jan 10-14): 64 more scripts, 3 agents, 356k tokens, 22 findings held, 2 disproved, 17 more
 Shorts corrected. Five of the 31 kept an old voice-only line (`say_es`); `studio.preflight` now names those before a render.
 
+**Second search** (Dec 28 night; 6 small agents, 518k tokens; 19 ideas, each source re-opened, 4 kept). Measured first: the main chat
+condenses itself at about 366k tokens and starts again at about 197k, 16 times on Dec 28, so more than half of every window is start-up
+material (tool list about 62k, instructions, plugin lists, skills loaded earlier, summary). Done:
+- `skillListingBudgetFraction` 0.003 and `workflowSizeGuideline` small in the parent folder's settings (tools/install_session_hooks.py;
+  the repo's own settings file is not read there). Measure: the skill list was 28,592 characters; agents per workflow, median start size.
+- finished tasks are deleted from the chat's task list: 81 entries came back every few steps, now only the open ones.
+- optional for the owner: unused plugins and connectors off (docs/OWNER-TODO.md).
+Rejected on our own numbers: condensing earlier (the restart alone is 195k), shorter command output (a second call to read the rest costs
+more), medium effort for status commands (they publish), a smaller window for the two directors (they start at 89k). Waiting: the
+"small tool output" text for researchers, only after the fixed exam (its own source reports slightly lower research scores).
+
 Same checks, same gates, same slots. Read the effect with `python -m studio.usage --days 7` each Sunday against Dec 21-27
 (recounted), next to posts confirmed public and faults; other work in the week changes the total too.
 
