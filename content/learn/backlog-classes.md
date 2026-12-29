@@ -1,16 +1,9 @@
-# Booked backlog by kind (2026-12-28; `python -m studio.backlog`, read-only)
+# Booked backlog by kind (2026-12-29; `python -m studio.backlog`, read-only)
 
-153 booked Shorts not yet past their slots. connected tutorial: 1, evergreen: 148, experimental: 57, gameplay verification: 1, search-driven: 133, time-sensitive: 5
+155 booked Shorts not yet past their slots. connected tutorial: 1, evergreen: 150, experimental: 54, gameplay verification: 1, search-driven: 137, time-sensitive: 5
 
 | First slot | Short | EN | ES | Kinds | Demand | Evidence | Risk |
 |---|---|---|---|---|---|---|---|
-| 2026-12-28 | gta6-ultimate-cars-where | - | 2026-12-28 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'access ultimate edition content'; autocomplete en: 'gta 6 ultimate edition' |  |
-| 2026-12-28 | gta6-black-bear-where | - | 2026-12-28 12:30 PM | evergreen, search-driven | observed: our search traffic | search-driven: searched: 'black bear gta 6'; autocomplete en: 'gta 6 legendary animals' |  |
-| 2026-12-28 | gta6-ps5-usb-make-room | 2026-12-28 6:00 PM | - | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 fighting moves ps5' |  |
-| 2026-12-28 | gta6-tree-effigies-where | 2026-12-28 8:00 AM | 2026-12-30 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'pelican valley'; autocomplete en: 'gta 6 tree effigies' |  |
-| 2026-12-28 | gta6-ps5-redeem-code | - | 2026-12-28 4:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 redeem code' |  |
-| 2026-12-28 | gta6-whistle-how | 2026-12-28 12:00 PM | - | evergreen | none observed |  |  |
-| 2026-12-28 | ps5-never-unplug-light | 2026-12-28 9:00 PM | 2026-12-28 9:00 PM | evergreen, experimental | none observed | experimental: experiment flag or ranking/quiz format |  |
 | 2026-12-29 | gta6-scuba-gear-where | - | 2026-12-29 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'scuba gear'; autocomplete en/es: 'gta 6 scuba gear'; 'gta 6 conseguir equipo de buceo' |  |
 | 2026-12-29 | gta6-moses-sultan-free | - | 2026-12-29 12:30 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en/es: 'gta 6 moses sultan upgrade'; 'gta 6 moses' |  |
 | 2026-12-29 | gta6-bravado-banshee-where | 2026-12-29 8:00 AM | 2026-12-30 12:30 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'bravado banshee'; autocomplete en/es: 'gta 6 bravado banshee'; 'gta 6 bravado banshee' |  |
@@ -19,6 +12,7 @@
 | 2026-12-29 | gta6-correr-controles-es | - | 2026-12-29 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en: 'gta 6 run and gun' |  |
 | 2026-12-29 | ps5-controller-to-pc | 2026-12-29 9:00 PM | 2026-12-29 9:00 PM | evergreen, experimental | none observed | experimental: experiment flag or ranking/quiz format |  |
 | 2026-12-29 | gta6-ufo-elevator-night | 2026-12-29 7:00 AM | - | evergreen | none observed |  |  |
+| 2026-12-30 | gta6-tree-effigies-where | - | 2026-12-30 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'pelican valley'; autocomplete en: 'gta 6 tree effigies' |  |
 | 2026-12-30 | gta6-red-hulk-where | 2026-12-30 8:00 AM | - | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'red hulk'; autocomplete en/es: 'gta 6 red hulk'; 'gta 6 red hulk' |  |
 | 2026-12-30 | gta6-ps5-clips-to-phone | 2026-12-30 6:00 PM | - | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 clips from new zealand' |  |
 | 2026-12-30 | gta6-hurricane-unlock | 2026-12-30 12:00 PM | - | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'unlock hurricane'; autocomplete en/es: 'gta 6 unlock hurricanes'; 'gta 6 hurricane unlock' |  |
@@ -74,7 +68,8 @@
 | 2027-01-09 | gta6-tallaloko-cabin-code | 2027-01-11 6:00 PM | 2027-01-09 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en: 'gta 6 locked cabin' |  |
 | 2027-01-10 | ps5-mute-beep | 2027-01-10 9:00 PM | 2027-01-10 9:00 PM | evergreen, search-driven, experimental | observed: YouTube autocomplete | search-driven: recurring question: 'turn off alarms'; autocomplete en: 'gta 6 turn off alarm'; experimental: experiment flag or ranking/quiz format |  |
 | 2027-01-10 | gta6-dino-golf-where | 2027-01-10 6:00 PM | 2027-01-11 7:00 PM | evergreen, search-driven | none observed | search-driven: recurring question: 'mini golf' |  |
-| 2027-01-10 | gta6-fix-railing-how | 2027-01-10 12:00 PM | 2027-01-10 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'fix railing'; autocomplete en/es: 'gta 6 fix railing'; 'arreglar barandal gta 6' |  |
+| 2027-01-10 | gta6-fix-railing-how | 2027-01-10 12:00 PM | 2027-01-28 12:30 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'fix railing'; autocomplete en/es: 'gta 6 fix railing'; 'arreglar barandal gta 6' |  |
+| 2027-01-10 | gta6-save-game-how | 2027-01-26 6:00 PM | 2027-01-10 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'mod your save'; autocomplete en/es: 'gta 6 save game'; 'gta 6 guardar partida' |  |
 | 2027-01-11 | ps5-discord-voice-chat | 2027-01-11 9:00 PM | 2027-01-11 9:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en/es: 'how to stream gta 6 on discord ps5'; 'how to stream gta 6 on discord ps5' |  |
 | 2027-01-11 | gta6-spiderweb-coquette-where | 2027-01-11 8:00 AM | 2027-01-12 12:30 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en/es: 'gta 6 spiderweb coquette'; 'gta 6 coquette convertible' |  |
 | 2027-01-11 | gta6-applesauce-bobcat-where | 2027-01-12 8:00 AM | 2027-01-11 12:30 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en: 'gta 6 applesauce bobcat' |  |
@@ -141,9 +136,16 @@
 | 2027-01-25 | gta6-push-a-car-how | 2027-01-28 12:00 PM | 2027-01-25 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'push car'; autocomplete en/es: 'gta 6 push car'; 'gta 6 empujar carros' |  |
 | 2027-01-26 | pc-paste-older-copies | 2027-01-26 9:00 PM | 2027-01-26 9:00 PM | evergreen, experimental | none observed | experimental: experiment flag or ranking/quiz format |  |
 | 2027-01-26 | gta6-bank-limit-how | 2027-01-26 12:00 PM | - | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'increase bank limit'; autocomplete en/es: 'gta 6 bank limit'; 'gta 6 bank limit' |  |
+| 2027-01-26 | gta6-tow-truck-where | 2027-01-26 8:00 AM | 2027-01-27 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en: 'gta 6 tow truck' |  |
+| 2027-01-26 | gta6-cant-register-car-fix | 2027-01-29 12:00 PM | 2027-01-26 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'call your car'; autocomplete en/es: 'gta 6 register car'; 'gta 6 deja registrarme' |  |
 | 2027-01-27 | ps5-password-before-buying | 2027-01-27 9:00 PM | 2027-01-27 9:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'make gta 6 look better ps5' |  |
+| 2027-01-27 | gta6-80-challenges-unlock | 2027-01-30 12:00 PM | 2027-01-27 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en/es: 'gta 6 challenges'; 'gta 6 desafíos' |  |
+| 2027-01-27 | gta6-open-bank-account-how | 2027-01-27 8:00 AM | 2027-01-30 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'open bank vault'; autocomplete en/es: 'gta 6 open bank vault'; 'gta 6 abrir cuenta de banco' |  |
 | 2027-01-28 | pc-record-screen-shortcut | 2027-01-28 9:00 PM | 2027-01-28 9:00 PM | time-sensitive, experimental, search-driven | observed: YouTube autocomplete | time-sensitive: event/deal/patch/launch topic; experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 screen record' | time-sensitive and booked 14+ days out |
+| 2027-01-28 | gta6-black-suit-jason-how | 2027-01-31 12:00 PM | 2027-01-28 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: autocomplete en/es: 'gta 6 suit for jason'; 'comprar traje gta 6' |  |
+| 2027-01-28 | gta6-guardar-armas-es | - | 2027-01-28 7:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'keep weapons'; autocomplete en/es: 'gta 6 keep weapons'; 'gta 6 como guardar tus armas' |  |
 | 2027-01-29 | ps5-mic-start-muted | 2027-01-29 9:00 PM | 2027-01-29 9:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'make gta 6 look better ps5' |  |
+| 2027-01-29 | gta6-ps5-offline-es | - | 2027-01-29 4:00 PM | evergreen, search-driven | observed: YouTube autocomplete | search-driven: recurring question: 'jugar sin internet'; autocomplete en/es: 'gta 6 without internet'; 'gta 6 se puede jugar en play 4' |  |
 | 2027-01-30 | pc-steam-one-copy-two-players | 2027-01-30 9:00 PM | 2027-01-30 9:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 game two' |  |
 | 2027-01-31 | ps5-parental-code-0000 | 2027-01-31 9:00 PM | 2027-01-31 9:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 parents guide' |  |
 | 2027-02-01 | ps5-controller-white-lights | 2027-02-01 9:00 PM | 2027-02-01 9:00 PM | evergreen, experimental, search-driven | observed: YouTube autocomplete | experimental: experiment flag or ranking/quiz format; search-driven: autocomplete en: 'gta 6 ps5 controller' |  |
