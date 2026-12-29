@@ -2286,6 +2286,11 @@ def answers_html(entries, lang):
             + "".join(secs) + f'<p class="fine">{T["note"]}</p></div><script src="/js/answers.js" defer></script>')
 
 
+# Dec 29: the structured data repeated every answer (7.5 of the page's 33 KB, growing with each Short), and Google stopped
+# showing FAQ boxes for ordinary sites in 2023. The newest ones stay; every answer is still in the page itself.
+ASK_FAQ_MAX = 10
+
+
 def answers_pages():
     """Both answer pages; returns the newest check date (sitemap lastmod) or None when nothing qualifies."""
     import shutil
@@ -2305,7 +2310,7 @@ def answers_pages():
         T, mine = ANSWERS_T[lang], [e for e in entries if e["lang"] == lang]
         faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": e["q"], "acceptedAnswer": {"@type": "Answer", "text": " ".join(e["lines"])}}
-            for e in mine]}
+            for e in sorted(mine, key=lambda e: e["checked"], reverse=True)[:ASK_FAQ_MAX]]}
         page(path, T["title"], T["desc"], answers_html(entries, lang), jsonld=[faq], lang=lang)
     return max(e["checked"] for e in entries)
 

@@ -1,5 +1,6 @@
 """Owner Nov 30 (universal search): one index per language, built only from existing structured data; an English page
 never appears in the Spanish index; every map pin, every indexable guide and every vehicle is findable."""
+import html
 import json
 import os
 import re
@@ -79,6 +80,10 @@ class SearchIndex(unittest.TestCase):
                     for d in json.loads(block) if block.strip().startswith("[") else [json.loads(block)]:
                         if d.get("@type") == "FAQPage":
                             faq.update({e["name"]: e["acceptedAnswer"]["text"] for e in d["mainEntity"]})
+                if ask:  # Dec 29: read from the visible card; the structured data only repeats the newest few
+                    card = re.search(rf'(?s)<article class="vra" id="{re.escape(url.split("#")[1])}"[^>]*><h3>(.*?)</h3><p>(.*?)</p>', doc)
+                    self.assertTrue(card, url)
+                    faq = {html.unescape(card.group(1)): html.unescape(card.group(2))}
                 full = faq.get(q)
                 self.assertTrue(full, f"{url}: {q}")
                 self.assertFalse([c for c in cut if c in full.lower()], url)
