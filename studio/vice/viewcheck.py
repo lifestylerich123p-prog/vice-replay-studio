@@ -7,6 +7,8 @@ Data (public Shorts posted after launch, Nov 19-21, views by Nov 21 evening):
   money catch 559); plain tips died (settings 5, money cheat list 8, won't connect 27, lifeguard dog 32);
 - the dead ones ran 79-117 words; the winners 63-96 with a number or a name up front.
 Small samples, so most rules are warnings; only a still first frame with no motion at all blocks.
+Dec 29: the "plain tip" warning is gone: how-tos have their own daily slot and the last nine had a median of 894 views
+in 24 h (channel: 220), while the warning still quoted the 5-27 views of launch week.
 """
 import datetime as dt
 import json
@@ -15,7 +17,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 STILL = (".jpg", ".jpeg", ".png", ".webp")
-TIPS = re.compile(r"\b(settings?|tips?|how to|won'?t connect|cheat codes?|codes|do this first|beginner)\b", re.I)
 
 
 # "Nothing yet" claims age fastest (Nov 23): zero/no X yet, still no, hasn't (said|released|confirmed)...
@@ -114,17 +115,6 @@ def _fits_one_line(headline):
     """Does brand.headline_card fit this on one line of a Short (its smallest one-line size)?"""
     from .. import brand
     return brand.font(brand.HEADLINE_FONT, int(1920 * 0.043)).getlength(headline.upper()) <= int(1080 * 0.82)
-
-def _tips_winning():
-    """True while the live scorecard says DO MORE tips/discovery (Nov 24: tips became our best format at 6.1 v/h, so the
-    old 'tips Shorts got 5-27 views' warning was steering runs away from what works). Data-driven, not hard-coded."""
-    from pathlib import Path as _P
-    f = _P(__file__).resolve().parents[2] / "content" / "learn" / "scorecard.md"
-    try:
-        return "DO MORE: format = tips" in f.read_text()
-    except OSError:
-        return False
-
 
 def _kinetic_sizes(chart, band=False, w=1080, h=1920):
     """[(line, px)]: the font size each `kinetic` line ends up at once vicecards.lettering shrinks it to fit (the hook
@@ -376,11 +366,6 @@ def check_short(ep, key, title, segs, gameplay_available=False):
                 if px < 80:
                     warnings.append(f"readability: Short '{key}' segment {k + 1} line {line!r} renders at ~{px} px "
                                     f"(under 80 px on a 1920-tall Short); shorten it to ~14 characters or split the line")
-        text = f"{title} {first.get('headline', '')} {ep.get('format', '')}"
-        if TIPS.search(text) and not re.search(r"\d", first.get("headline", "")) and not _tips_winning():
-            warnings.append(f"views: Short '{key}' reads like a plain tip ({TIPS.search(text).group(0)!r}). Tips Shorts got "
-                            f"5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the "
-                            f"website guide")
     return blockers, warnings
 
 

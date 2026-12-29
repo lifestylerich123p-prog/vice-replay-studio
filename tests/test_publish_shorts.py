@@ -65,9 +65,7 @@ def qc_checks(root, name):
     return json.loads((root / "output" / SLUG / f"{name}.qc.json").read_text())["checks"]
 
 
-def test_two_shorts_rendered_give_one_combined_result(studio, monkeypatch):
-    from studio.vice import viewcheck  # the "plain tip" advice follows the live scorecard; pin it for this test
-    monkeypatch.setattr(viewcheck, "_tips_winning", lambda: False)
+def test_two_shorts_rendered_give_one_combined_result(studio):
     root, heard = studio
     news, tips = short("news"), short("tips", first_media=STILL, title="GTA 6 tips nobody tells you #Shorts")
     episode = write_episode(root, shorts=[news, tips])
@@ -81,8 +79,7 @@ def test_two_shorts_rendered_give_one_combined_result(studio, monkeypatch):
     assert draft["blockers"] and all(b.startswith("tips: ") for b in draft["blockers"])
     still = [b for b in draft["blockers"] if "still picture" in b]
     assert len(still) == 1 and "Short 'tips'" in still[0]  # views check reported once, for its own Short
-    assert any(a.startswith("tips: ") and "plain tip" in a for a in draft["advice"])
-    assert not any(a.startswith("news: ") and "plain tip" in a for a in draft["advice"])
+    assert any(a.startswith("tips: ") for a in draft["advice"])
     assert json.loads((root / "output" / SLUG / "draft.json").read_text()) == draft
 
     # each Short gated with its own text and its own render

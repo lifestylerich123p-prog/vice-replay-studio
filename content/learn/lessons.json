@@ -2781,6 +2781,54 @@
    "measurement": "No checkpoint in guide-launches.json with an unread search half older than 5 days",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-stale-launch-advice",
+   "date": "2026-12-29",
+   "areas": [
+    "scripting",
+    "analytics"
+   ],
+   "title": "Launch-week numbers kept steering scripts away from how-tos",
+   "what_happened": "The pre-render check still said tips Shorts get 5-27 views, five weeks after launch and after how-tos got their own daily slot",
+   "expected": "Advice in a check follows current matched-age results",
+   "evidence": "Dec 29: the last nine English how-tos and console tips had a median of 894 views in 24 h; the channel's median is 220",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The number was written into the code; its off switch read an old line in scorecard.md that is no longer written"
+   },
+   "correction": "The warning is removed",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_viewcheck.py"
+   },
+   "measurement": "No advice in studio/vice/viewcheck.py contradicts the category table of studio.growth",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-quote-list-number",
+   "date": "2026-12-29",
+   "areas": [
+    "research",
+    "publishing"
+   ],
+   "title": "Quotes with a site's list number broke when the list was renumbered",
+   "what_happened": "Three booked Shorts would have been held by the machine fact check",
+   "expected": "A quote stays findable while its fact is unchanged",
+   "evidence": "Dec 29: GTABase's SCOOP list went from #330 to #303 and #368 to #383 with the same text",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The quote included the position in a growing list; the third Short leaned on a site that refuses scripts"
+   },
+   "correction": "Quotes without the number; the refused source dropped where 2+ readable ones remain",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_preflight.py"
+   },
+   "measurement": "studio.fallback dryrun --recheck: no 'not found' caused by a list number",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

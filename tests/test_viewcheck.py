@@ -21,16 +21,13 @@ def test_owner_gameplay_counts_as_motion_unless_kept_picture():
     assert viewcheck.check(ep({"media": "a.jpg"}, use_gameplay=False), gameplay_available=True)[0]
 
 
-def test_long_scripts_and_plain_tips_warn(monkeypatch):
-    monkeypatch.setattr(viewcheck, "_tips_winning", lambda: False)  # the tip warning only fires while tips aren't winning
+def test_long_scripts_warn_and_plain_tips_do_not():
     b, _ = viewcheck.check(ep({"media": "a.mp4"}, words=100))
     assert any("words" in x for x in b)  # over ~30 s blocks
     _, w = viewcheck.check(ep({"media": "a.mp4"}, words=60))
     assert any("words" in x for x in w)  # 20-30 s warns
     _, w = viewcheck.check(ep({"media": "a.mp4"}, title="Change these GTA 6 settings NOW", headline="SETTINGS"))
-    assert any("plain tip" in x for x in w)
-    _, w = viewcheck.check(ep({"media": "a.mp4"}, title="GTA 6 settings: 3 that cost you 20 FPS", headline="20 FPS"))
-    assert not any("plain tip" in x for x in w)  # a number up front turns a tip into a verdict
+    assert not any("tip" in x.lower() for x in w)  # Dec 29: how-tos are among our best Shorts
 
 
 def test_missing_tags_warn_once_per_episode_not_per_short():
@@ -69,12 +66,6 @@ def test_hash_number_in_title_blocks():
     assert any(x.startswith("title") for x in viewcheck.check(ep)[0])
     ep["short_title"] = "GTA 6 Lucia: 8 outfits #GTA6 #Shorts"
     assert not any(x.startswith("title") for x in viewcheck.check(ep)[0])
-
-
-def test_no_plain_tip_warning_while_the_scorecard_says_tips_win(monkeypatch):
-    monkeypatch.setattr(viewcheck, "_tips_winning", lambda: True)
-    _, w = viewcheck.check(ep({"media": "a.mp4"}, title="Change these GTA 6 settings NOW", headline="SETTINGS"))
-    assert not any("plain tip" in x for x in w)
 
 
 def test_map_cards_warn_on_a_wrapping_headline_and_a_pin_in_the_caption_band():

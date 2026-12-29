@@ -61,6 +61,14 @@ def total_claims(ep):
     return list(dict.fromkeys(m.group(0).strip() for t in texts if t for m in TOTAL.finditer(t)))
 
 
+def numbered_quotes(ep):
+    """Quotes from GTABase's map lists that start with the list number: the site renumbers them (Dec 29: #330 became #303)
+    and the quote is then "not found" although nothing about the spot changed."""
+    return list(dict.fromkeys(
+        e["quote"][:60] for c in ep.get("claims") or [] for e in c.get("evidence") or []
+        if "gtabase.com/gta-6/map/" in (e.get("url") or "") and re.match(r"\s*#\d+\s", e.get("quote") or "")))
+
+
 def _plain(text):
     return unicodedata.normalize("NFKD", (text or "").lower()).encode("ascii", "ignore").decode()
 
@@ -106,6 +114,8 @@ def check(ep, langs=("en", "es"), today=None):
     from . import countcheck  # Dec 25 (L-absence-claims, repeat 1): "two guides say" against the sites in the ledger
     advice += [f"voice: {x} (written line changed? update the spoken one too)" for x in old_spoken_lines(ep)[:3]]
     advice += [f"count: {x}" for x in countcheck.problems(ep)[0]]
+    advice += [f"quote: «{x}» starts with the map list's number, which changes: quote it without the number"
+               for x in numbered_quotes(ep)[:3]]
     # 1: facts (gate condition 1): 2+ sources, and the claim ledger BEFORE the render (owner Dec 8)
     if len(ep.get("sources") or []) < 2:
         block.append("fewer than 2 sources in the episode")

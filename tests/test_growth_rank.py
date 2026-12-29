@@ -1,5 +1,7 @@
 """studio.growth ranking (Dec 25: the audit crashed on a 3-day-old Short whose view count was still missing)."""
-from studio.growth import rank
+import datetime as dt
+
+from studio.growth import rank, slots
 
 
 def _v(vid, age, at72, views):
@@ -14,3 +16,24 @@ def test_a_short_without_a_view_count_is_left_out_not_a_crash_and_not_a_zero():
 def test_the_72_hour_number_wins_over_the_estimate_and_a_real_zero_stays():
     got = rank([_v("zero", 100, 0, 5), _v("known", 100, 50, 9000), _v("estimate", 144, None, 200)])
     assert [v["id"] for v in got] == ["estimate", "known", "zero"]
+
+
+def test_posting_hours_are_compared_on_map_shorts_only_and_only_with_five_of_each():
+    """Dec 29: 6 PM looked far weaker than 8 AM, but console tutorials filled 6 PM: the kind of Short must match."""
+    now = dt.datetime(2026, 12, 29, tzinfo=dt.timezone.utc)
+
+    def at(hour_utc, views, kind, day=20):
+        return {"published": f"2026-12-{day}T{hour_utc}:00:00+00:00", "at_24h": views, "category": kind}
+    mornings = [at(13, 700, "location") for _ in range(5)]
+    evenings = [at(23, 100, "tutorial") for _ in range(9)]
+    got = slots(mornings + evenings, lambda v: v["category"], now)
+    assert got["hours"]["08 AM"]["at_24h"] == 700 and got["hours"]["06 PM"] == {"n": 9, "at_24h": 100, "maps_n": 0, "maps_24h": None}
+    assert "5 of each needed" in got["reading"]
+    evenings += [at(23, 200, "secrets") for _ in range(5)]
+    assert "06 PM gets less than half" in slots(mornings + evenings, lambda v: v["category"], now)["reading"]
+    same = [at(23, 600, "secrets") for _ in range(5)]
+    assert "no big difference" in slots(mornings + same, lambda v: v["category"], now)["reading"]
+    tiny = [dict(v, at_24h=v["at_24h"] // 80) for v in mornings + evenings]
+    assert "too few views" in slots(tiny, lambda v: v["category"], now)["reading"]
+    old = [dict(v, published="2026-11-20T13:00:00+00:00") for v in mornings]  # outside the window; a missing count is no zero
+    assert slots(old + [at(13, None, "location")], lambda v: v["category"], now)["hours"] == {}

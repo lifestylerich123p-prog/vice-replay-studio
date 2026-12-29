@@ -163,7 +163,7 @@ original; our own data (content/learn/hooks-2026-11-22.md) showed which hooks, l
 - **Views check** (`studio/vice/viewcheck.py`, part of `publish`). Blocks: a Short that is narration over trailer
   footage only (no chart, no owner gameplay, no owner-approved `originality` note); a question as the first sentence;
   76+ words; a still first picture with no motion; "#" + a number in any title (YouTube makes it a hashtag). Warns: no
-  number in the first headline, a title core over 45 characters, an opener over 14 words, 56-75 words, a plain tip, no
+  number in the first headline, a title core over 45 characters, an opener over 14 words, 56-75 words, no
   tags (EN/ES), English chart words in the Spanish version, the same picture order as one of the last 4 uploads, and a
   chart note dated 3+ days ago.
 - **Repost check and our charts**: frames from our own chart segments count as "never a match", so a graph Short is

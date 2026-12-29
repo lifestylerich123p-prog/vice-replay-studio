@@ -253,7 +253,7 @@ streamer stories (IShowSpeed family name: 1,179 views, posted 9:28 AM), number/c
   "approve" posts English and Spanish (`studio.ship --upload` also runs `studio.youtube_es`). Mention the Spanish
   titles in the delivery so the owner approves both at once.
 - **Views check** (`studio.vice publish`, Nov 21): BLOCKS a Short whose first segment is a still with no zoom/magnify
-  (moving first frame: median 92 views vs 18 since launch) and warns on plain tips and scripts over 85 words. Fix the
+  (moving first frame: median 92 views vs 18 since launch) and warns on scripts over 55 words. Fix the
   Short instead of overriding: segment 1 = a media/trailer clip or `shots`, payoff in line two, 75 words or fewer.
 - **Footage**: QC warns when 50%+ of shots repeat recent Shorts. Rotate: least-used clips first (launch-trailer-*
   calm shots, out-now-*, extended-look-convertible-overpass/van-residential/sunset-skyline), and the map poster.

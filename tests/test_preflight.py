@@ -167,3 +167,13 @@ def test_a_spoken_line_left_over_from_the_old_text_is_named():
     ep["short"][0].update(text_es="Ahora abre la lista.", say_es="Elígelo.")
     block, advice = preflight.check(ep, ("es",), today=OLD)
     assert [a for a in advice if a.startswith("voice:")] and not [b for b in block if "voice" in b]
+
+
+def test_a_quote_that_starts_with_the_map_lists_number_is_named():
+    """Dec 29: GTABase renumbered its map list and two booked Shorts would have been held for a fact that never changed."""
+    def ep(url, quote):
+        return _ep(claims=[{"claim": "x", "evidence": [{"url": url, "quote": quote}]}])
+    spots = "https://www.gtabase.com/gta-6/map/?feature=scoop-container"
+    assert preflight.numbered_quotes(ep(spots, "#330 SCOOP Container: Port Gellhorn #2 C3 Port Gellhorn"))
+    assert not preflight.numbered_quotes(ep(spots, "SCOOP Container: Port Gellhorn #2 C3 Port Gellhorn"))
+    assert not preflight.numbered_quotes(ep("https://www.powerpyx.com/gta-6-all-golf-course-locations/", "#4 – Leaf Links"))

@@ -23,9 +23,11 @@ import statistics
 import sys
 import urllib.error
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 LEARN = ROOT / "content" / "learn"
+ET = ZoneInfo("America/New_York")
 API = "https://youtube.googleapis.com/youtube/v3"
 UNAVAILABLE = ["Shorts feed impressions (shown in feed)", "Studio's exact viewed-vs-swiped-away %", "returning viewers",
                "copyright claims (Studio only)"]
@@ -266,6 +268,7 @@ def patterns(r):
             cat = mix.category(ep) if slug else "unknown"
         except (OSError, ValueError):
             ep, cat = {}, "unknown"
+        v["category"] = "not GTA 6" if ep.get("lane") else cat  # read by slots()
         if ep.get("lane"):  # Dec 25: a row of its own, so these numbers never rank GTA 6 topics
             out["category"].setdefault(f"not GTA 6 ({ep['lane']})", []).append(v)
             continue
@@ -284,6 +287,38 @@ def patterns(r):
                                                     / x["views"], 1) for x in vs if x.get("views") and x.get("likes") is not None])}
                  for k, vs in groups.items()}
     return table
+
+
+MAPS = ("location", "secrets", "map_tutorial", "map_scale")
+
+
+def slots(shorts, kind, now=None, days=28, at=("08 AM", "06 PM")):
+    """First-day views per posting hour (ET) of the last `days` days. Dec 29: since Dec 20 the 6 PM Shorts had a median of
+    148 against 681 at 8 AM, but most of them were console tutorials. So the reading compares map Shorts only, needs 5 in
+    both slots, and is a reading, never a cause. kind(short) = its category."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    rows, maps = {}, {}
+    for v in shorts:
+        born = dt.datetime.fromisoformat(v["published"])
+        if v.get("at_24h") is None or now - born > dt.timedelta(days=days):
+            continue
+        hour = born.astimezone(ET).strftime("%I %p")
+        rows.setdefault(hour, []).append(v["at_24h"])
+        if kind(v) in MAPS:
+            maps.setdefault(hour, []).append(v["at_24h"])
+    out = {"hours": {h: {"n": len(x), "at_24h": _med(x), "maps_n": len(maps.get(h, [])), "maps_24h": _med(maps.get(h, []))}
+                     for h, x in rows.items()}}
+    a, b = (maps.get(h, []) for h in at)
+    if min(len(a), len(b)) < 5:
+        out["reading"] = f"map Shorts at {at[0]} n={len(a)}, at {at[1]} n={len(b)}: 5 of each needed before comparing the hours"
+    elif max(_med(a), _med(b)) < 50:
+        out["reading"] = f"map Shorts: {_med(a)} at {at[0]} vs {_med(b)} at {at[1]}: too few views to compare the hours"
+    else:
+        low, high = sorted((_med(a), _med(b)))
+        out["reading"] = (f"map Shorts: {_med(a)} at {at[0]} (n={len(a)}) vs {_med(b)} at {at[1]} (n={len(b)}): " + (
+            f"{at[1] if _med(b) == low else at[0]} gets less than half with the same kind of Short: propose another hour to "
+            "the owner" if low < 0.5 * high else "no big difference, the hour isn't the problem"))
+    return out
 
 
 def md(r):
@@ -317,6 +352,11 @@ def md(r):
         for k, m in sorted(rows.items(), key=lambda kv: -(kv[1]["views"] or 0)):
             lines.append(f"| {k}{' (prelim.)' if m['n'] < 5 else ''} | {m['n']} | {m['views']} | {m['views_72h']} | "
                          f"{m['stayed_pct']} | {m['avg_pct']} | {m['subs_per_1k']} | {m.get('eng_per_1k')} |")
+    if r.get("slots"):
+        lines += ["", "| Posted at (ET, last 28 days) | n | median at 24 h | map Shorts n | map Shorts at 24 h |", "|---|---|---|---|---|"]
+        lines += [f"| {h} | {x['n']} | {x['at_24h']} | {x['maps_n']} | {x['maps_24h']} |" for h, x in
+                  sorted(r["slots"]["hours"].items(), key=lambda kv: -kv[1]["n"])]
+        lines += ["", "Posting time: " + r["slots"]["reading"]]
     lines += ["", "Unavailable through the API: " + "; ".join(r["unavailable"]) + "."]
     return "\n".join(lines) + "\n"
 
@@ -351,6 +391,7 @@ def main(argv=None):
     for r in out.values():
         if not r.get("error"):
             r["patterns"] = patterns(r)
+            r["slots"] = slots(r["shorts"], lambda v: v.get("category"), at=("12 PM", "07 PM") if r["lang"] == "es" else ("08 AM", "06 PM"))
     old = json.loads((LEARN / "growth-audit.json").read_text()) if (LEARN / "growth-audit.json").exists() else {}
     old.update(out)
     (LEARN / "growth-audit.json").write_text(json.dumps(old, indent=1, ensure_ascii=False, default=str))
