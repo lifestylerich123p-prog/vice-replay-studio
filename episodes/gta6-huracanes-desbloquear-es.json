@@ -68,8 +68,8 @@
   {
    "headline": "HURRICANES",
    "headline_es": "HURACANES",
-   "text": "GTA 6 hurricanes unlock here. North of Lake Leonida.",
-   "text_es": "Los huracanes de GTA seis se desbloquean aquí. Al norte del lago Leonida.",
+   "text": "GTA 6 hurricanes unlock here, north of Lake Leonida.",
+   "text_es": "Los huracanes de GTA seis se desbloquean aquí, al norte del lago Leonida.",
    "keep_media": true,
    "answer": true,
    "chart": {
@@ -92,7 +92,7 @@
    "headline": "THE MISSION",
    "headline_es": "LA MISIÓN",
    "text": "According to sources, with this Freddie side mission.",
-   "text_es": "Según las fuentes, con esta misión de Freddie.",
+   "text_es": "Según las fuentes, aparecen con esta misión de Freddie.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -127,8 +127,8 @@
   {
    "headline": "STEP 1",
    "headline_es": "PASO 1",
-   "text": "Step one: break in once. Move the container with the loader.",
-   "text_es": "Paso uno: entra una vez. Mueve el contenedor con la cargadora.",
+   "text": "Step one: break into the bunker once. Move the container with the loader.",
+   "text_es": "Paso uno: entra una vez al búnker. Mueve el contenedor con la cargadora.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -199,17 +199,17 @@
   {
    "headline": "STEP 3",
    "headline_es": "PASO 3",
-   "text": "Step three: go back into the bunker.",
-   "text_es": "Paso tres: vuelve al búnker.",
+   "text": "Step three: go back in by the water tower.",
+   "text_es": "Paso tres: tu entrada ya está cerrada. Vuelve por la torre de agua, al noreste.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
      "STEP 3",
-     "GET INTO THE BUNKER"
+     "BY THE WATER TOWER"
     ],
     "pink": [
-     "GET INTO THE BUNKER"
+     "BY THE WATER TOWER"
     ],
     "seed": 961,
     "src": "GTA Base · Dexerto",
@@ -219,10 +219,10 @@
     "type": "kinetic",
     "lines": [
      "PASO 3",
-     "ENTRA AL BÚNKER"
+     "POR LA TORRE DE AGUA"
     ],
     "pink": [
-     "ENTRA AL BÚNKER"
+     "POR LA TORRE DE AGUA"
     ],
     "seed": 961,
     "src": "GTA Base · Dexerto",

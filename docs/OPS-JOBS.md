@@ -71,6 +71,9 @@ Dec 24 a first re-read of the launch-week guides found about 150 lines to correc
   a guide on an existing template, a re-render with unchanged text: the tests and gates are the check.
 - At most 2 rounds. A serious fault left after round 2 = hold the work and say so. Every review a gate or an owner decision
   requires stays, including the independent check of a long video's exact file.
+- **Scripts, before they render** (main chat, once per new batch of 8 or more, not daily): `python -m studio.scriptsheet --from <day>
+  --to <day>`, then `vr-review` with one item per language file and the checks it prints; fix only with words already in that episode's
+  ledger, re-render, then the same command with `--mark` (a script comes back only when its words change).
 - 4 or more renders in one go: one `vr-checker` reads all the check sheets and names the faulty tiles; the chat opens only those.
 - **Website**: `python -m studio.sitegate` (`--all` for every tool) = one pass/fail line per browser check on the local copy, full
   output in files; run it after a template, script, CSS, map or tracker change, fix, repeat until green, then release.

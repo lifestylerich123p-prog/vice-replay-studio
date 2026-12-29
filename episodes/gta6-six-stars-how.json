@@ -442,25 +442,25 @@
   },
   {
    "headline": "STEP 1",
-   "text": "So get away before that. First, get out of their sight.",
+   "text": "So lose them before the sixth star. First, get out of their sight.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 1,
     "of": 3,
     "label": "Break the line of sight",
-    "sub": "alleys and side streets",
+    "sub": "before the sixth star",
     "seed": 4040,
     "bg": "photo:media/official/vice-city-22.jpg"
    },
    "headline_es": "PASO 1",
-   "text_es": "Por eso escapa antes. Primero, que no te vean.",
+   "text_es": "Por eso escapa antes de la sexta estrella. Primero, que no te vean.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
     "of": 3,
     "label": "Que no te vean",
-    "sub": "callejones y calles pequeñas",
+    "sub": "antes de la sexta estrella",
     "seed": 4040,
     "bg": "photo:media/official/vice-city-22.jpg",
     "locale": "es"

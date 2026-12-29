@@ -415,7 +415,7 @@
     "seed": 4025
    },
    "headline_es": "PIDE EL CÓDIGO",
-   "text_es": "En GTA 6, en la casa de empeño te pueden dar el código de la caja fuerte.",
+   "text_es": "En GTA 6, el empleado de la casa de empeño te puede dar el código de la caja fuerte.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -465,7 +465,7 @@
     "bg": "photo:media/official/postcard-port-gellhorn-01.jpg"
    },
    "headline_es": "PASO 1",
-   "text_es": "Paso uno: apunta y amenaza hasta que el botón cambie a código.",
+   "text_es": "Paso uno: apúntale y amenázalo hasta que el botón cambie a código.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
@@ -479,7 +479,7 @@
   },
   {
    "headline": "STEP 2",
-   "text": "Step two: nothing? Try another clerk. Don't kill them.",
+   "text": "Step two: nothing? Try another clerk in the shop. Don't kill them.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
@@ -491,7 +491,7 @@
     "bg": "photo:media/official/port-gellhorn-06.jpg"
    },
    "headline_es": "PASO 2",
-   "text_es": "Paso dos: ¿nada? Prueba con otro. No los mates.",
+   "text_es": "Paso dos: ¿nada? Prueba con otro empleado. No los mates.",
    "chart_es": {
     "type": "countdown",
     "n": 2,

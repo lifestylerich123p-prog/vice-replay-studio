@@ -394,7 +394,7 @@ Where the use goes (Dec 21-28, corrected meter and the sessions' own records):
 | What | Measured before | Change |
 |---|---|---|
 | Subagents | about three quarters of all calls; a default agent starts with 86k tokens before its first word (tool, plugin and skill lists), Explore 65k, an agent limited to Read/Grep/Glob 20k | agents with a short tool list (`.claude/agents/vr-checker.md`, `vr-researcher.md`), fewer of them, a stated limit of calls |
-| Check after each slot | 8 one-shots a day, about 5 calls each, in a session holding about 451k tokens | `studio.slotcheck`: 6 fixed runs, one command each, in a small session |
+| Check after each slot | 8 one-shots a day, about 5 calls each, in a session holding about 451k tokens | `studio.slotcheck`: 6 fixed runs, one command each, in a small session (first real run Dec 28 7:10 PM: public, commented, recorded and pushed in one turn; that session holds about 130k tokens); the old one-shots and the separate footage check are switched off |
 | 1:05 PM report | about 25 commands one by one in the main chat | `studio.dailyrun`: one command, about 9 KB of result; full outputs on disk |
 | Big default agents | 539 of our runs used the default type (start 87k); small types start at 20-25k (`studio.usage --agents`) | saved runs `vr-review` and `vr-facts` that only start small types; `omitClaudeMd`, `maxTurns` and evidence rules in both agents |
 | Render check picture | 4 frames, 152 px wide, small lettering unreadable | one 378 px tile per card plus the first frame: costs more to read (about 2,700 against 240 tokens), finds faults before upload |
@@ -408,8 +408,12 @@ check sheets, one website command, when a reviewer is worth it. First real use: 
 very work with 3 small agents (253k tokens; our big review runs of Dec 21-24 read 100M+ of context). Parked, with the condition:
 - medium effort for researchers: only after a fixed exam (known true and cut claims) shows no cut claim comes back confirmed;
 - routine jobs out of the big main chat: after the small slot-check session has a proven full day;
-- script and first-frame critique before rendering: next search, tested with fair pairs in content/learn/experiments.json;
+- first-frame critique before rendering: next search, tested with fair pairs in content/learn/experiments.json;
 - path-scoped rule files, 1 h agent cache, agent memory: no proven gain here.
+
+**Script review** (Dec 28 night): `studio.scriptsheet` + saved run `vr-review`. 64 booked scripts read by 3 small agents (268k
+tokens): 24 unclear lines, 9 serious, among them a door code no viewer could work out and a way in that is closed on the second
+visit. 14 Shorts corrected from evidence already in their ledgers, before upload. This improves clarity; more views are not proven.
 
 Same checks, same gates, same slots. Read the effect with `python -m studio.usage --days 7` each Sunday against Dec 21-27
 (recounted), next to posts confirmed public and faults; other work in the week changes the total too.

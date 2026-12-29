@@ -7925,5 +7925,19 @@
   "heard": "Ya entraste, sí o no.",
   "match": 1.0,
   "terms": {}
+ },
+ "b298232c0fb73036": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego duerme hasta soñar. Cuenta las líneas de cada símbolo: son los cuatro números de tu código.",
+  "heard": "Luego duerme hasta soñar, cuenta las líneas de cada símbolo, son los cuatro números de tu código.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b9cfaeafc3f7b1ce": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toma al alien y corre: el gas te quita vida.",
+  "heard": "Tómal a alguien y corre. El gast te quita vida.",
+  "match": 0.6,
+  "terms": {}
  }
 }

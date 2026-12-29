@@ -611,25 +611,25 @@
   },
   {
    "headline": "STEP 2",
-   "text": "Sleep until you dream. Count the lines: that's your door code.",
+   "text": "Sleep until you dream. Count the lines in each symbol: that's your four-digit code.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 2,
     "of": 4,
     "label": "Sleep and dream",
-    "sub": "same character, count the lines",
+    "sub": "same character · lines per symbol = 1 digit",
     "seed": 4009,
     "bg": "photo:media/official/grassrivers-05.jpg"
    },
    "headline_es": "PASO 2",
-   "text_es": "Luego duerme hasta soñar. Cuenta las líneas: ese es tu código.",
+   "text_es": "Luego duerme hasta soñar. Cuenta las líneas de cada símbolo: son los cuatro números de tu código.",
    "chart_es": {
     "type": "countdown",
     "n": 2,
     "of": 4,
     "label": "Duerme y sueña",
-    "sub": "mismo personaje, cuenta las líneas",
+    "sub": "mismo personaje · líneas por símbolo = 1 número",
     "seed": 4009,
     "bg": "photo:media/official/grassrivers-05.jpg",
     "locale": "es"
@@ -704,7 +704,7 @@
     "sub": "heal first: gas drains health"
    },
    "headline_es": "TOMA AL ALIEN Y CORRE",
-   "text_es": "Toma al alien y corre, porque el gas te quita vida.",
+   "text_es": "Toma al alien y corre: el gas te quita vida.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
