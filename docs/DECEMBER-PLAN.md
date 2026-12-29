@@ -446,3 +446,9 @@ Same checks, same gates, same slots. Read the effect with `python -m studio.usag
 - **Paused the same afternoon (3:20 PM):** CLAUDE.md lets only the main chat post or push main, and widening that is the
   owner's decision. All jobs are back in the main chat; the owner is asked once in the daily report. The Week 2 plan
   (helpers on their own branches, main merges) remains the compliant way to cut usage without new permissions.
+
+## Dec 29: is 6:00 PM the wrong hour for English? (asked the owner; nothing changed until they answer)
+`studio.growth` now compares posting hours on map Shorts only: last 28 days, median views at 24 h: 870 at 8:00 AM (n=11) vs
+235 at 6:00 PM (n=13); luck alone about 2%. Two weeks' test if the owner says yes: the second routine Short at 10:00 AM instead
+of 6:00 PM (config/channel.json `auto_publish.slots` + the unpublished 6:00 PM bookings of those days, same order so map numbers
+stay right). 10:00 AM is untested; why morning: Nov 22-24 and this table. Read with the same table after 14 days.
