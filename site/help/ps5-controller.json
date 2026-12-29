@@ -50,6 +50,37 @@
     ]
    },
    {
+    "id": "stick-drift",
+    "h2": "PS5 controller stick drift: what to try first",
+    "q": "The stick moves on its own (stick drift)",
+    "a": "Reset the controller, then update its software. If the stick still moves on its own, go to PlayStation Repairs.",
+    "blocks": [
+     {
+      "ol": [
+       "<b>Reset it</b> with <a href=\"#reset\">the tiny hole on the back</a>.",
+       "<b>Update the PS5's system software.</b> PlayStation adds the controller's updates with it.",
+       "With the controller paired, open <b>Settings &gt; Accessories &gt; Controller (General) &gt; DualSense Wireless Controller Device Software</b>.",
+       "<b>Still moving?</b> On PlayStation's troubleshooting page (first source below), choose <b>Button or analog stick issue</b>. It takes you to PlayStation Repairs."
+      ]
+     },
+     {
+      "p": "These are PlayStation's steps for controller problems in general, not a promised cure for drift."
+     },
+     {
+      "p": "<b>Check the warranty before you pay for anything.</b> In the US and Canada, PlayStation's accessory warranty covers defects in material and workmanship for <b>one year</b> from the day you bought it. Other countries have their own terms, and PlayStation decides whether your stick counts."
+     },
+     {
+      "p": "<b>Xbox controller?</b> The Xbox Accessories app can recalibrate the sticks of an Xbox Wireless Controller. Xbox says it's for minor problems and can't fix drift from normal wear."
+     }
+    ],
+    "src": [
+     "reset-controller",
+     "dualsense",
+     "warranty",
+     "xbox-sticks"
+    ]
+   },
+   {
     "id": "bluetooth-pc",
     "h2": "Connect a PS5 controller to a PC by Bluetooth",
     "q": "Connect a PS5 controller to a PC",
@@ -280,6 +311,37 @@
     "src": [
      "reset-controller",
      "accessories"
+    ]
+   },
+   {
+    "id": "palanca-se-mueve",
+    "h2": "La palanca del control de PS5 se mueve sola: qué hacer primero",
+    "q": "La palanca se mueve sola (stick drift)",
+    "a": "Reinicia el control y luego actualiza su software. Si la palanca se sigue moviendo sola, ve a Reparaciones de PlayStation.",
+    "blocks": [
+     {
+      "ol": [
+       "<b>Reinícialo</b> con <a href=\"#reiniciar\">el agujerito de atrás</a>.",
+       "<b>Actualiza el software del sistema de la PS5.</b> Con él llegan las actualizaciones del control.",
+       "Con el control emparejado, abre <b>Configuración &gt; Accesorios &gt; Control (General) &gt; Software del dispositivo del control inalámbrico DualSense</b>.",
+       "<b>¿Se sigue moviendo?</b> En la página de problemas de PlayStation (la primera fuente de abajo), elige <b>Problema con el botón o el joystick analógico</b>. Te lleva a Reparaciones de PlayStation."
+      ]
+     },
+     {
+      "p": "Son los pasos de PlayStation para problemas del control en general, no una cura prometida para este."
+     },
+     {
+      "p": "<b>Revisa la garantía antes de pagar.</b> En México y otros países de Latinoamérica, la garantía de PlayStation cubre defectos de fabricación durante <b>un año</b> desde la entrega. Guarda la factura o boleta. En otros países cambian las condiciones, y PlayStation decide si tu palanca entra."
+     },
+     {
+      "p": "<b>¿Control de Xbox?</b> La app Accesorios de Xbox puede recalibrar las palancas del control inalámbrico de Xbox. Xbox dice que es para problemas menores y que no arregla el desgaste normal."
+     }
+    ],
+    "src": [
+     "reset-controller",
+     "dualsense",
+     "warranty",
+     "xbox-sticks"
     ]
    },
    {

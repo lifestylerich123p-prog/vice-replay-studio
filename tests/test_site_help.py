@@ -19,7 +19,7 @@ PATHS = {"help/": "es/ayuda/", "help/ps5-fixes/": "es/ayuda/arreglos-ps5/", "hel
          "help/pc-gaming/": "es/ayuda/pc-gaming/", "help/pc-games/": "es/ayuda/juegos-pc/",
          "help/mods-safety/": "es/ayuda/mods-seguros/"}
 OFFICIAL_OR_OURS = re.compile(r"(^|\.)(vicereplay\.com|rockstargames\.com|playstation\.com|samsung\.com|asus\.com"
-                              r"|help\.steampowered\.com|support\.microsoft\.com)$")
+                              r"|help\.steampowered\.com|support\.microsoft\.com|news\.xbox\.com)$")
 
 
 def text(doc):
@@ -164,6 +164,16 @@ class HelpBuild(unittest.TestCase):
                     self.assertRegex(sec, r'<p class="sources">(Source|Fuente): \S', path)
             self.assertIn(sitehelp.nice_date(sitehelp.load()["checked"], "es" if es else "en"), body.split('<div class="sources">')[1])
             self.assertRegex(text(body), "canal independiente, no afiliado con" if es else "independent channel, not affiliated with")
+
+    def test_a_source_read_on_another_day_says_so(self):
+        data = sitehelp.load()
+        late = {i for i, s in data["sources"].items() if s.get("read")}
+        self.assertTrue(late)
+        for lang, word in (("en", "read on December 28, 2026"), ("es", "leída el 28 de diciembre de 2026")):
+            box = sitehelp.sources_box(["warranty", "pair"], data, lang)
+            self.assertEqual(box.count(word), 1)
+            self.assertIn(sitehelp.T[lang]["other"].split("{date}")[1], box)
+            self.assertNotIn(sitehelp.T[lang]["other"].split("{date}")[1], sitehelp.sources_box(["pair"], data, lang))
 
     def test_front_page_links_to_the_exact_section(self):
         for hub in ("help/", "es/ayuda/"):

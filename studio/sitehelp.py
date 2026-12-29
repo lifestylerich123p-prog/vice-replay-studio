@@ -27,14 +27,14 @@ CHANNEL = "https://www.youtube.com/@ViceReplayTV-q8s"
 LANGS = ("en", "es")
 T = {
     "en": {"section": "Console and PC help", "toc": "On this page", "faq": "Quick answers", "sources": "Sources",
-           "source": "Source", "own": "Our drawing", "more": "More console and PC help", "checked": "Each source was read on {date}.",
+           "source": "Source", "own": "Our drawing", "more": "More console and PC help", "checked": "Each source was read on {date}.", "other": "Each source was read on {date}, or on the day next to its name.", "read": "read on",
            "nolink": "The news articles are named without a link because they lead to mods.",
            "team": '<a href="/about/#how-we-check">By the Vice Replay team</a>', "updated": "Updated {date}", "how": "Where the steps come from",
            "home": ("Vice Replay", "/"),
            "hub": 'Console or PC acting up? <a href="/help/">Console and PC help</a>: no sound, Safe Mode, controllers and monitors.',
            "link": ("🛠️ Console and PC help", "PS5 has no sound, Safe Mode, controllers, 144 Hz")},
     "es": {"section": "Ayuda de consola y PC", "toc": "En esta página", "faq": "Respuestas rápidas", "sources": "Fuentes",
-           "source": "Fuente", "own": "Dibujo propio", "more": "Más ayuda de consola y PC", "checked": "Leímos cada fuente el {date}.",
+           "source": "Fuente", "own": "Dibujo propio", "more": "Más ayuda de consola y PC", "checked": "Leímos cada fuente el {date}.", "other": "Leímos cada fuente el {date} o el día que aparece junto a su nombre.", "read": "leída el",
            "nolink": "Los artículos de prensa van sin enlace porque llevan a mods.",
            "team": '<a href="/es/acerca/#como-revisamos">Por el equipo de Vice Replay</a>', "updated": "Actualizado el {date}",
            "how": "De dónde salen los pasos", "home": ("Vice Replay en español", "/es/"),
@@ -186,9 +186,11 @@ def sources_box(ids, data, lang):
     """The page's source list, in the same box every guide uses, with the day each one was read."""
     t = T[lang]
     news = any(not data["sources"][i].get("link", True) and not data["sources"][i].get("own") for i in ids)
-    items = "".join(f"<li>{_source(i, data, lang)}</li>" for i in ids)
+    day = {i: data["sources"][i].get("read") for i in ids}  # read on another day than the rest (Dec 28)
+    items = "".join(f"<li>{_source(i, data, lang)}" + (f" ({t['read']} {nice_date(day[i], lang)})" if day[i] else "") + "</li>"
+                    for i in ids)
     return (f'<div class="sources"><h2>{t["sources"]}</h2><ul class="list">{items}</ul>'
-            f'<p>{t["checked"].format(date=nice_date(data["checked"], lang))}{" " + t["nolink"] if news else ""}</p></div>')
+            f'<p>{t["other" if any(day.values()) else "checked"].format(date=nice_date(data["checked"], lang))}{" " + t["nolink"] if news else ""}</p></div>')
 
 
 def _uniq(xs):

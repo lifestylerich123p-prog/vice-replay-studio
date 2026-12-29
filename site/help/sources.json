@@ -471,6 +471,28 @@
     "name": "Soporte de Microsoft: horas activas",
     "url": "https://support.microsoft.com/es-es/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours"
    }
+  },
+  "warranty": {
+   "en": {
+    "name": "PlayStation: accessory warranty (US and Canada)",
+    "url": "https://www.playstation.com/en-us/legal/warranties/accessories/"
+   },
+   "es": {
+    "name": "PlayStation: póliza de garantía (Latinoamérica)",
+    "url": "https://www.playstation.com/es-mx/legal/warranties/accessories/"
+   },
+   "read": "2026-12-28"
+  },
+  "xbox-sticks": {
+   "en": {
+    "name": "Xbox Wire: thumbstick recalibration tool (February 2024)",
+    "url": "https://news.xbox.com/en-us/2024/02/14/xbox-february-update-rolls-out-2024/"
+   },
+   "es": {
+    "name": "Xbox Wire: herramienta para recalibrar palancas (febrero de 2024, en inglés)",
+    "url": "https://news.xbox.com/en-us/2024/02/14/xbox-february-update-rolls-out-2024/"
+   },
+   "read": "2026-12-28"
   }
  }
 }
