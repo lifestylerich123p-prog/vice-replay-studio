@@ -31144,7 +31144,7 @@
   "slug": "ps5-never-unplug-light",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-26 22:58 ET",
@@ -31193,6 +31193,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-28 9:00 PM ET"
+   ],
+   [
+    "2026-12-28 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -31216,13 +31222,14 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "a6cd759c48c24a9e82de9416f837b5a76733e6ee28f599d05ca653a73ccdeef4",
-  "video_id": "Bs1dTYeUpfY"
+  "video_id": "Bs1dTYeUpfY",
+  "published_verified": "2026-12-28 21:10 ET"
  },
  "ps5-never-unplug-light:short:youtube-es": {
   "slug": "ps5-never-unplug-light",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-26 22:58 ET",
@@ -31271,6 +31278,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-28 9:00 PM ET"
+   ],
+   [
+    "2026-12-28 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -31295,7 +31308,8 @@
   "slot_kind": "lane",
   "video_sha256": "e3bcecd9d17168da048391335f67d16a58ca278c09babf37768ece426a8c8398",
   "sent_description_sha256": "77d09890537c43a16283b6ebffd27726d6af943c9ca159775d7f9f05001d3429",
-  "video_id": "wdY10WkQ-xY"
+  "video_id": "wdY10WkQ-xY",
+  "published_verified": "2026-12-28 21:10 ET"
  },
  "gta6-ufo-elevator-night:main:youtube-en": {
   "slug": "gta6-ufo-elevator-night",

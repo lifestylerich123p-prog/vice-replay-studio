@@ -1546,6 +1546,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-29"
+  },
+  "pin:Bs1dTYeUpfY": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on Bs1dTYeUpfY",
+   "link": "https://studio.youtube.com/video/Bs1dTYeUpfY/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Do you use rest mode or turn it off all '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-29"
+  },
+  "pin:wdY10WkQ-xY": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on wdY10WkQ-xY",
+   "link": "https://studio.youtube.com/video/wdY10WkQ-xY/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Usas el modo de reposo o la apagas comp'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-29"
   }
  }
 }
