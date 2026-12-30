@@ -18790,7 +18790,7 @@
   "slug": "gta6-sell-watches",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-20 17:05 ET",
@@ -18917,27 +18917,60 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 22:04 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 22:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-29 22:04 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-29 without reading the pages again: 6 claim(s) (claim 1: 0 of 3 quoted pages read again within 2 days of the slot (needs 2)); python -m studio.sourcecheck episode gta6-se"
+   ],
+   [
+    "2026-12-29 22:05 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 22:05 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 22:05 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
    "2026-12-31",
-   "6:00 PM"
+   "10:00 AM"
   ],
   "title": "GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts",
   "video": "output/gta6-sell-watches/gta6-sell-watches-short.mp4",
   "duration": 22.8,
-  "spec_hash": "fa37a9e681b736e8f99ff25971b851a993743ebbb46f5e8a8b8a297562ef0c51",
-  "evaluated_at": "2026-12-25 12:01 ET",
+  "spec_hash": "4673e22fb1534f69d44a1f16340687f368dc55c02c1e92bee2ad33ab5d2f1671",
+  "evaluated_at": "2026-12-29 22:05 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
-   "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+   "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "73c92adcef27c0cbfa706aab2712a3c1568d87197319494523cfae361e74542b",
-  "evaluated_iso": "2026-12-25T12:01:07-05:00",
+  "evaluated_iso": "2026-12-29T22:04:52-05:00",
   "slot_kind": "routine"
  },
  "gta6-black-bear-where:short:youtube-es": {
