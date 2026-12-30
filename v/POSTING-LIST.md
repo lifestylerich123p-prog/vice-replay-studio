@@ -1,18 +1,12 @@
-# TikTok posting list, Mon Dec 28 - Wed Dec 30 (owner posts by hand)
+# TikTok posting list, Tue Dec 29 - Thu Dec 31 (owner posts by hand)
 
-Updated by the main chat on Tue Dec 29 (1:05 PM report). Post each file only AFTER its YouTube Short is public at the
+Updated by the main chat on Wed Dec 30 (1:05 PM report). Post each file only AFTER its YouTube Short is public at the
 time below (ET). If that Short was held or replaced (not public on YouTube), skip the file. Files are prepared, not posted.
 
-Dec 27 files were removed (older than a day). The six Dec 30 files are byte-identical to the YouTube uploads.
+Dec 28 files were removed (older than a day). The six Dec 31 files are byte-identical to the YouTube uploads.
 
 | Day | Time (ET) | Lang | File (v/) | Caption |
 |---|---|---|---|---|
-| Mon Dec 28 | 8:00 AM | EN | gta6-tree-effigies-where-short.mp4 | GTA 6 tree effigies location: Pelican Valley 🌳 #GTA6 #gtavi #gta6tips |
-| Mon Dec 28 | 12:00 PM | EN | gta6-whistle-how-short.mp4 | GTA 6 how to whistle at guards 😗 #GTA6 #gtavi #gta6tips |
-| Mon Dec 28 | 12:30 PM | ES | gta6-black-bear-where-short-es.mp4 | Dónde está el oso negro en GTA 6 #GTA6 #GTAEnEspañol #gtavi |
-| Mon Dec 28 | 4:00 PM | ES | gta6-ps5-redeem-code-short-es.mp4 | Cómo canjear el código de GTA 6 en PS5 🎁 #GTA6 #GTAEnEspañol #gtavi |
-| Mon Dec 28 | 6:00 PM | EN | gta6-ps5-usb-make-room-short.mp4 | How to move PS5 games to USB to make room for GTA 6 💾 #GTA6 #gtavi #gta6tips |
-| Mon Dec 28 | 7:00 PM | ES | gta6-ultimate-cars-where-short-es.mp4 | Dónde están los carros de la Ultimate Edition en GTA 6 #GTA6 #GTAEnEspañol #gtavi |
 | Tue Dec 29 | 8:00 AM | EN | gta6-bravado-banshee-where-short.mp4 | GTA 6 Bravado Banshee location + trophy 🏎️ #GTA6 #gtavi #gta6tips |
 | Tue Dec 29 | 12:00 PM | EN | gta6-ps5-ssd-to-new-ps5-short.mp4 | How to move your M.2 SSD to a new PS5 (keep GTA 6) 🔧 #GTA6 #ps5 #gta6tips |
 | Tue Dec 29 | 12:30 PM | ES | gta6-moses-sultan-free-short-es.mp4 | Dónde está Moses en GTA 6 (Sultan gratis) 🚗 #GTA6 #GTAEnEspañol #gtavi |
@@ -25,3 +19,9 @@ Dec 27 files were removed (older than a day). The six Dec 30 files are byte-iden
 | Wed Dec 30 | 4:00 PM | ES | gta6-ps5-ssd-to-new-ps5-short-es.mp4 | Cómo pasar tu SSD M.2 a otra PS5 sin borrar GTA 6 🔧 #GTA6 #GTAEnEspañol #ps5 |
 | Wed Dec 30 | 6:00 PM | EN | gta6-ps5-clips-to-phone-short.mp4 | How to get GTA 6 clips from PS5 to your phone 📱 #GTA6 #ps5 #gta6tips |
 | Wed Dec 30 | 7:00 PM | ES | gta6-tree-effigies-where-short-es.mp4 | Dónde están las efigies de árbol en GTA 6 🌳 #GTA6 #GTAEnEspañol #gtavi |
+| Thu Dec 31 | 8:00 AM | EN | gta6-laptop-password-garage-short.mp4 | GTA 6 laptop password + pink car garage 💻 #GTA6 #gtavi #gta6tips |
+| Thu Dec 31 | 10:00 AM | EN | gta6-sell-watches-short.mp4 | GTA 6 how to sell watches (you can't) ⌚ #GTA6 #gtavi #gta6tips |
+| Thu Dec 31 | 12:00 PM | EN | gta6-ps5-crash-first-steps-short.mp4 | GTA 6 keeps crashing on PS5? Do this first 🛠️ #GTA6 #ps5 #gta6tips |
+| Thu Dec 31 | 12:30 PM | ES | gta6-pc-remote-play-short-es.mp4 | Cómo jugar GTA 6 en PC con Xbox o PS5 💻 #GTA6 #GTAEnEspañol #gtavi |
+| Thu Dec 31 | 4:00 PM | ES | gta6-guardar-dinero-banco-es-short-es.mp4 | Cómo guardar dinero en el banco en GTA 6 🏦 #GTA6 #GTAEnEspañol #gtavi |
+| Thu Dec 31 | 7:00 PM | ES | gta6-laptop-password-garage-short-es.mp4 | Contraseña de la computadora en GTA 6: carro rosa gratis 💻 #GTA6 #GTAEnEspañol #gtavi |
