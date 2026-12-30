@@ -166,7 +166,17 @@ def test_a_spoken_line_left_over_from_the_old_text_is_named():
     ep = _ep()
     ep["short"][0].update(text_es="Ahora abre la lista.", say_es="Elígelo.")
     block, advice = preflight.check(ep, ("es",), today=OLD)
+    assert [b for b in block if b.startswith("voice:")] and not [a for a in advice if a.startswith("voice:")]
+    ep["short"][0].update(text_es="Ahora abre la lista.", say_es="Ahora abre el menú.")   # one word: could be on purpose
+    block, advice = preflight.check(ep, ("es",), today=OLD)
     assert [a for a in advice if a.startswith("voice:")] and not [b for b in block if "voice" in b]
+
+
+def test_a_spanish_line_the_voice_garbles_is_a_blocker_before_the_render():
+    ep = _ep(short_es={"title": "x"})
+    ep["short"][0].update(text_es="GTA 6 tiene cinco capítulos.")
+    assert [b for b in preflight.check(ep, ("es",), today=OLD)[0] if "starts with 'GTA'" in b]
+    assert not [b for b in preflight.check(ep, ("en",), today=OLD)[0] if "starts with 'GTA'" in b]
 
 
 def test_a_quote_that_starts_with_the_map_lists_number_is_named():

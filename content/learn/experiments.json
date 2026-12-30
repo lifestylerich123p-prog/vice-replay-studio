@@ -2571,7 +2571,7 @@
    "id": "site-ps5pro-title",
    "lang": "en",
    "variable": "search title + meta description",
-   "status": "running from 2026-12-02 (owner Dec 2 review: improve search visibility of existing guides)",
+   "status": "closed 2026-12-30: INCONCLUSIVE (the page's search position moved, so the title can't be judged)",
    "variant": "title 'Is PS5 Pro Worth It for GTA 6? FPS, PSSR and Who Should Buy'; description says what the page adds beyond the 30 FPS answer",
    "control": "before Dec 2: 'Is PS5 Pro Worth It for GTA 6? Still 30 FPS: Our Verdict' (answer given away in the result)",
    "applies_to": "/guides/gta-6-ps5-pro-worth-it/ only",
@@ -2584,7 +2584,17 @@
    },
    "measure": "Search Console clicks and CTR for the same page at 7 and 28 days after the change, against the same query set; position must stay comparable (a position change invalidates the read)",
    "rules": "one page, one change; small numbers (n < 50 clicks) = preliminary; revert if impressions drop by half at a similar position",
-   "after_readout": "Owner Dec 24 (guide fixes approved): link this page from the storage, SSD and gear guides. Waits for the 28-day readout (Dec 30): new links can move its search position, which would invalidate the test. SEO check Dec 24: 68 impressions, 0 clicks, position 16.7 (28 days to Dec 22)."
+   "after_readout": "Owner Dec 24 (guide fixes approved): link this page from the storage, SSD and gear guides. Waits for the 28-day readout (Dec 30): new links can move its search position, which would invalidate the test. SEO check Dec 24: 68 impressions, 0 clicks, position 16.7 (28 days to Dec 22).",
+   "result": {
+    "read_at": "2026-12-30",
+    "window": "2026-12-03 to 2026-12-28, 26 days with rows (Search Console via Windsor)",
+    "impressions": 58,
+    "clicks": 0,
+    "avg_position": 19.3,
+    "main_query": "'is ps5 pro worth it for gta 6': 3 impressions, position 12 (baseline 31 at 8.5)",
+    "verdict": "inconclusive: 0 clicks before and after, and the average position went from about 8-11 to 19, which the rule names as invalidating the read. Impressions 58 vs 112 (-48%), not at a similar position, so the revert rule doesn't apply either.",
+    "decision": "the new title stays (it tells more and nothing shows it did harm); no second title test on this page while it has under 100 impressions a month. The page now gets our normal look and a link from the storage guide (the SSD guide and /gear/ already link it). hardware-bridge-2026-12 arm EN-1 keeps its own 30-day reading on Jan 6: links and look changed on Dec 30, noted here."
+   }
   },
   {
    "id": "hardware-bridge-2026-12",

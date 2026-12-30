@@ -58,7 +58,7 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | When (ET) | What |
 |---|---|
 | Tue Dec 29 9:12 AM | night 3 upload through the long-form gate (night 2: Sun Dec 27 9:12 AM) |
-| Wed Dec 30 10:20 AM | re-read the official store pages once for the two deals pages, the two PC pages and the two where-to-play pages; ps5pro title readout |
+| Wed Dec 30 10:20 AM | DONE: store pages re-read (deals, PC, where-to-play; EN + ES); ps5pro title test read: inconclusive, title stays, the page got the normal look and a link from the storage guide |
 | Mon Jan 4 7:15 PM | one website build after the holiday season: no gift menu link left; the Razer links STAY (contract re-checked Dec 30, gate open until Feb 3) |
 | Fri Jan 8 10:20 AM | the three nights at 7 days; decide about one ordinary guide under longform-autonomy-dec8 (more nights need the owner) |
 | Mon Jan 11 3:20 PM | beyond-gta6-2026-12: fix the English target once |

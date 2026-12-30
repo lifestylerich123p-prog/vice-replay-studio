@@ -9,6 +9,6 @@
   "rest": true,
   "menu": true
  },
- "skip": ["guides/gta-6-ps5-pro-worth-it/index.html"],
- "note": "Dec 28 (docs/SKIN.md, studio/skin/). The new look of vicereplay.com, put on the finished pages at the end of a build. enabled false + rebuild = the site exactly as before. parts: one switch each. skip: pages that stay byte for byte as they are; the PS5 Pro page is an experiment until its result of Dec 30 is written down."
+ "skip": [],
+ "note": "Dec 28 (docs/SKIN.md, studio/skin/). The new look of vicereplay.com, put on the finished pages at the end of a build. enabled false + rebuild = the site exactly as before. parts: one switch each. skip: pages that stay byte for byte as they are; the PS5 Pro page was one until the result of its title test was written down (Dec 30, content/learn/experiments.json)."
 }

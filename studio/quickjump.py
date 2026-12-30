@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "config" / "quick-jump.json"
 ASSETS = ROOT / "site" / "assets"
 JS = {"en": "vr-jump-en.js", "es": "vr-jump-es.js"}   # one file per language: half the words on every page
-EXCLUDED = {"guides/gta-6-ps5-pro-worth-it/index.html": "running experiment (until Dec 30): the page stays as it is"}
+EXCLUDED = {}   # page: why it stays as it is (the PS5 Pro guide until its title test was read, Dec 30)
 SKIP = re.compile(r"(?:e|v|r|offline)/")   # counter pages, campaign redirects, the offline page (it has no menu)
 BLOCK = re.compile(r"<!--JUMP-->.*?<!--/JUMP-->", re.S)
 MENU = re.compile(r'(<nav><a class="brand" href="/(?:es/)?">.*?</a>)', re.S)       # the shared menu, page() in site_guides

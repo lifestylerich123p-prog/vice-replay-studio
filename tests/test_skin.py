@@ -57,6 +57,7 @@ class Guard(unittest.TestCase):
     def switch(self, on=True, **parts):
         cfg = json.loads(skin.CONFIG.read_text())
         cfg["enabled"] = on
+        cfg["skip"] = [SKIPPED]
         cfg["parts"] = {p: p == "cards" for p in skin.PARTS} | parts
         self.cfg.write_text(json.dumps(cfg))
 
@@ -179,7 +180,7 @@ class Setup(unittest.TestCase):
         self.assertEqual(set(cfg["parts"]), set(skin.PARTS))
         for p in skin.PARTS:
             self.assertTrue((ROOT / f"studio/skin/{p}.py").exists(), p)
-        self.assertIn(SKIPPED, cfg["skip"])   # until the experiment's result (Dec 30) is written down
+        self.assertEqual(cfg["skip"], [])   # Dec 30: the title test on the PS5 Pro guide is read; a page goes back in only for a running test
 
     def test_the_place_in_the_build(self):
         at = [BUILD.index(x) for x in ("_skin.begin(SITE)", "def refresh_home", 'fix_lastmod(), "updated"', "_look.install(SITE)", "_skin.install(SITE, page_words)", "_csp.apply(SITE)")]

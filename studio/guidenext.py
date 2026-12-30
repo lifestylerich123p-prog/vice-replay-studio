@@ -25,7 +25,7 @@ TRACKER = {"en": "/progress/", "es": "/es/progreso/"}
 SUGGEST = {"OFFICIAL_CONFIRMED", "GAMEPLAY_CONFIRMED", "INDEPENDENTLY_CORROBORATED", "COMMUNITY_REPORTED"}
 NOT_ON_PAGE = {"UNVERIFIED", "CONFLICTING", "OUTDATED"}   # an APPROXIMATE spot may be ticked on the page that is about it
 EXCLUDED = {
-    "gta-6-ps5-pro-worth-it": "running experiment (Dec 27): the page stays as it is",
+    "gta-6-ps5-pro-worth-it": "a buying guide: no spot to find on it",
     "gta-6-map-leonida-places": "the map itself already marks spots", "mapa-gta-6": "the map itself already marks spots",
     "gta-6-where-is": "its only spot was not verified when this list was agreed (Dec 27)", "donde-esta-gta-6": "its only spot was not verified when this list was agreed (Dec 27)",
     "gta-6-radio-stations": "links a place name, not a spot to find",

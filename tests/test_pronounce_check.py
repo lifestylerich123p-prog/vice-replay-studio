@@ -50,6 +50,14 @@ class Static(unittest.TestCase):
         self.assertIn("autopista Sunbelt", pc.static(ep("Sigue por Sunbelt Highway al norte."))[0]["block"][0])
         self.assertIn("no necesitas cuenta", pc.static(ep("Es gratis y sin cuenta, así que"))[0]["block"][0])
 
+    def test_a_line_never_starts_with_the_games_name(self):
+        """Dec 30: "GTA seis tiene..." was heard as "que te hace..." in 19 of 19 checks; later in the line it is fine."""
+        for line in ("GTA seis tiene cinco capítulos.", "¡GTA 6 ya salió!"):
+            self.assertIn("starts with 'GTA'", pc.static(ep(line))[0]["block"][0])
+        for line in ("En GTA 6 hay un tanque gratis.", "Sí, puedes jugar GTA seis sin internet."):
+            self.assertEqual(pc.static(ep(line))[0]["block"], [])
+        self.assertEqual(pc.static(ep("GTA seis ya salió.", audio="media/voice/x/es/seg1.wav"))[0]["block"], [])
+
     def test_clean_line_and_respelled_name(self):
         r = pc.static(ep("Vice City es Miami de verdad."))[0]
         self.assertEqual(r["block"], [])

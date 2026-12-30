@@ -16,7 +16,7 @@ page's words, links, addresses or dates.
 
 Switches: `config/skin.json`. `enabled: false` gives the site as it was before the look, byte for byte
 (only the app's own scripts, `sw.js` and `js/vr-app.js`, keep their lines about `/skin/` and the menu, `studio/siteapp.py`). `skip` lists pages
-the look never touches (the PS5 Pro guide until its experiment is read on Dec 30: then take the line out).
+the look never touches (empty since Dec 30: the PS5 Pro guide's title test is read).
 
 ## Order in the build (tools/site_guides.py)
 1. `_skin.begin(SITE)`, first of all: the two hand-made pages (`index.html`, `gear/index.html`) go back to their version

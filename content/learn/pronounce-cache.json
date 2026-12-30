@@ -8608,5 +8608,1077 @@
   "heard": "las misiones no se pueden repetir. Pausa, abre juego y guarda en un espacio aparte.",
   "match": 0.97,
   "terms": {}
+ },
+ "98c2bf80359bc248": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA seis, tu cuenta de banco se abre en el capítulo uno.",
+  "heard": "En GTA VI, tu cuenta de banco se abre en el capítulo 1.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "951e182916637414": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No se puede antes: llega con la misión Boc Mi.",
+  "heard": "No se puede antes. Llega con la misión Bok Mi.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "0ae6a5aff295cb1a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después de Cáming Jom, espera la llamada de Lucía.",
+  "heard": "Después de coming home, espera la llamada de Lucida.",
+  "match": 0.89,
+  "terms": {
+   "Lucia": true
+  }
+ },
+ "54ed69c731a3d035": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego, reúnete con ella en el banco.",
+  "heard": "Luego, pléunete con ella en el banco.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "aceca4ca6b529b0b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ya sirven los cajeros: pulsa Triángulo, o i griega en Équisbox, para depositar.",
+  "heard": "Ya sirven los cajeros, pulsa Tridángulo o ID -DEDA en Xbox para depositar.",
+  "match": 0.8,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "b9b96b6afff7460e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ojo: cuando termina el capítulo uno, pierdes ese saldo.",
+  "heard": "Ojo, cuando termina el capítulo 1, pierdes ese saldo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "67634b1018d6529f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Efectivo o banco? Comenta una palabra.",
+  "heard": "Efectivo Banco, comenta una palabra.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "7d408c5b73fef91a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Thrax, un carro de GTA seis, puede aparecer en este remolque.",
+  "heard": "El Trax, un carro de GTA 6, puede aparecer en este remolque.",
+  "match": 0.83,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "3ecb24aa471dc954": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para quedártelo, termina antes el encargo del Mamba GT de Randy y paga cien mil dólares.",
+  "heard": "para que Dátelo termina antes el encargo del Mamba GT de Randy y paga 100 mil dólares.",
+  "match": 0.85,
+  "terms": {}
+ },
+ "1b4df66349263d58": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: el sombrero de Arthur Morgan, en una venta de garaje de Port Guéljorn. Ve en el capítulo dos, ya con Lucía, según las fuentes.",
+  "heard": "3. El sombrero de Arthur Morgan, en una venta de garaje de Port Kellhorn, ven en el capítulo 2, ya con Lucilla, según las fuentes.",
+  "match": 0.8,
+  "terms": {
+   "Lucia": true,
+   "Port Gellhorn": true
+  }
+ },
+ "46d0f4ae8cefe25a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En sentadillas y banca de GTA 6, baja la barra despacio.",
+  "heard": "Encentadillas y banca de GTA 6. Baja la vara de espacio.",
+  "match": 0.64,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "4d00e6479efa1da4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En sentadillas o press de banca, mantén presionados los dos gatillos para levantar.",
+  "heard": "En sentadillas o preste banca, mantén presionados los dos catillos para levantar.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "fbe1b32c685ee701": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego suelta los dos despacio, para bajar la pesa.",
+  "heard": "Luego suelta los dos despacio para bajar la pesa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "478fc91974161ebd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Vuelve a presionar los dos para la siguiente repetición.",
+  "heard": "Vuelve a presionar los dos para la siguiente repetición.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d3383fa889b1bd2d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te cuestan las últimas repeticiones? En la pe ese cinco toca también X, y en Équisbox, el botón A.",
+  "heard": "te cuestan las últimas repeticiones. En la PS5 toca también X, y en Xbox, el botón A.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "Xbox": true
+  }
+ },
+ "9709328d839f8c77": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te sirvió? Comenta que sí.",
+  "heard": "Es sirvió. Comenta que sí.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "0959eb588061e175": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, las uñas de Lucía se cambian en salones de belleza.",
+  "heard": "En GTA VI, las uñas de Lucida se cambian en salones de belleza.",
+  "match": 0.85,
+  "terms": {
+   "Lucia": true,
+   "GTA": true
+  }
+ },
+ "fe4285ccb138d853": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Váis Síti, ve a Salón Bel, en Rockridge.",
+  "heard": "En Vice City, vea Salón Bell, en Coprige.",
+  "match": 0.59,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "8694e7a67a8f070d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Capri, el salón es Jer Bai Cler.",
+  "heard": "En Capri, el salón es Herr Weichler.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "eb4256bb1b17b16b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Belville, busca el salón A Béter Yu.",
+  "heard": "En Belville busca el salón a better you.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "cd61abbc6e2d6826": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los tres también le cambian el maquillaje.",
+  "heard": "Los tres también le cambian el maquillaje.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c2acf97738ace2a0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Barnacol Biutis, en Ki Lento, corta el pelo, pero no hace uñas.",
+  "heard": "Barnacol Beautis, en Quilento, corte el pelo, pero no hace unias.",
+  "match": 0.61,
+  "terms": {
+   "Barnacle Beauties": true,
+   "Key Lento": false
+  }
+ },
+ "ebfc24a581d9c167": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Qué color le pones primero? Comenta.",
+  "heard": "¿Qué color le pones primero? Comenta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "525105999714b129": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay un carro antibalas, y te lo puedes quedar.",
+  "heard": "En GTA 6 hay un carro, antivalas, y te lo puedes quedar.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "1e0a09b6378b629c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en Ambrosia, dentro del Jog Stars Garásh.",
+  "heard": "Está en Ambrosia, dentro del Hawk Stars Garas.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "386d98bb0c4a552d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el Dévils Roup Góntlet, y no necesitas el clonador de llaves.",
+  "heard": "Es el débil's rope gauntlet y no necesitas el clonador de llaves.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "7c63b220a21c42c1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El lugar está vigilado. Sube por la escalera de atrás.",
+  "heard": "El lugar está vigilado, sube por la escalera de atrás.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a91ffdfcd9ae50b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Baja por el tragaluz abierto y sal manejando.",
+  "heard": "Baja por el trara luz abierto y sal manejando.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "2e5207c1d12733c2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para quedártelo, paga ocho mil quinientos dólares en un Pei an Sprei, desde el capítulo tres.",
+  "heard": "para quedártelo para 8500 dólares en un pay and spray desde el capítulo 3.",
+  "match": 0.67,
+  "terms": {
+   "Pay 'n' Spray": true
+  }
+ },
+ "8f0c2c217cff4bc7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te lo quedas o lo vendes?",
+  "heard": "Te lo quedas o lo vendes.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "38aeba4edd93941a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los dos casinos principales de GTA 6 están cerrados, según las fuentes.",
+  "heard": "Los dos casinos principales de GTA 6 están cerrados, según las fuentes.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a59cc2378313a025": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mérlins Pálas está en el sur de Balsero.",
+  "heard": "Merlin's Palace está en el sur de Valcero.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "88dc7ba70ab8a290": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Su letrero dice: cerrado temporalmente por restauración.",
+  "heard": "Su letrero dice, cerrado temporalmente por restauración.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "4c00049305f17f6c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El Váis Síti Casino está justo al este de Bélvil.",
+  "heard": "El váis cítica sino está justo al este de Belville.",
+  "match": 0.7,
+  "terms": {
+   "Vice City": false
+  }
+ },
+ "71ac4c1e38334945": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Terminar la historia no los abre.",
+  "heard": "Terminar la historia no los cabre.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "87d4a0fa6bd4b0e6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Así que no hay ruleta ni tragamonedas.",
+  "heard": "Así que no hay ruleta ni tragamoneras.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "5cf61463de8b8880": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quieres que Rocstar los abra? ¿Sí o no?",
+  "heard": "Quieres que rockstar los Abra, si o no.",
+  "match": 1.0,
+  "terms": {
+   "Rockstar": true
+  }
+ },
+ "213404839235404a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 puedes esconderte de la policía dentro del carro.",
+  "heard": "En GTA 6 puedes esconderte de la policía dentro del carro.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "43c01b6a85a66fee": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, métete por callejones para que no te vean.",
+  "heard": "Primero, métete por callejones para que no te vean.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "54537b016138fae8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Icono rojo de un carro bajo las estrellas? Ya lo reconocen: usa otro.",
+  "heard": "icono rojo de un carro bajo las estrellas. Ya lo reconocen, usa potro.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "90a006654d897e71": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego detén el carro y mantén círculo, o B en Équisbox, para agacharte.",
+  "heard": "Luego detén el carro y mantén círculo o BNX Box para agacharte.",
+  "match": 0.8,
+  "terms": {
+   "Xbox": true
+  }
+ },
+ "3966372459ccef3f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si le das solo un toque, cambias las luces.",
+  "heard": "Si le das solo un toque, cambias las luces.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ac13ab587ad4bea3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La zona sigue caliente, así que vete de ahí.",
+  "heard": "La zona sigue caliente, así que vete de ahí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "021ac8665641fa3e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te funcionó? Comenta sí o no.",
+  "heard": "¿Qué funcionó? Comenta sí o no.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "873ad0314a42d830": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 puedes ganarte una máscara de luchador.",
+  "heard": "En GTA 6 puedes ganarte una máscara de luchador.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "f1fabb7721c96156": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca el ring en un patio de Jámlet, al este de Bun Spídwei.",
+  "heard": "busca el riñe en un patio de Hamlet, al este de Boon Speedway.",
+  "match": 0.85,
+  "terms": {
+   "Hamlet": true
+  }
+ },
+ "89bfa2b4e3183613": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toca la puerta del remolque, espera unos segundos y vuelve a tocar.",
+  "heard": "Toca la puerta del remolque, espera unos segundos y vuelve a tocar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "4d64537e7e78d7d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sale un luchador: esquiva su salto, súbete a la esquina y tírale el codazo.",
+  "heard": "Saler un luchador, esquiva su salto, subete a la esquina y tírale del codazo.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "aa6364a6394919e8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después entra a su remolque y toma la máscara de la mesa.",
+  "heard": "Después entra a su remolque y toma la máscara de la mesa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "749e4c38f54157d4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya tienes la máscara? Comenta que sí.",
+  "heard": "Ya tienes la máscara. Comenta que sí.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "def8874bf0755c24": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, el código de Mol Rats es cuatro, dos, cero, siete, según las fuentes.",
+  "heard": "en GTA6, el código de MOLRAT -C4 -207, según las fuentes.",
+  "match": 0.58,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ff5381db5994fd44": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Termina los trabajos anteriores de Bili. En el capítulo tres te contacta.",
+  "heard": "termina los trabajos anteriores de Billy, en el capítulo 3 de Contacta.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "328bf643411fb929": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve al marcador de Bili en Óushen Bich, sin tu pareja.",
+  "heard": "Ve al marcador de Billy y en Ocean Beach sin tu pareja.",
+  "match": 0.96,
+  "terms": {}
+ },
+ "c8e0970c6b0cd904": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la caja de la joyería, espera a que Bili saque el código. Puede variar.",
+  "heard": "En la caja de la joyerida, espera que Billy saque el código, puede variar.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "14b4c41a7ca998ea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El trabajo paga doce mil dólares.",
+  "heard": "el trabajo paga $12 .000 dólares.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "35208f5eb8877c8f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te sirvió ese código? ¿Sí o no?",
+  "heard": "¿Te sirvió ese código? ¿Sí o no?",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7332129c8b3d0617": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Jáid Áiland, en lo alto del mapa de GTA 6: ahí te duermen.",
+  "heard": "Kaid Island, en lo alto del mapa de GTA 6, ahí te duermen.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a93fba20b56bbdf1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve en lancha desde los muelles al sur de la isla.",
+  "heard": "Ver en lancha desde los muelles al sur de la isla.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "f37b95d28426a51f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda tu partida antes: en la orilla, un dardo te duerme.",
+  "heard": "Guarda tu partida antes, en la orilla, un dardo te duerme.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a05cf05b72c690d1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Despiertas en una cacería secreta, sin tus cosas.",
+  "heard": "despiertas en una cacería secreta, sin tus cosas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "bc6bbd8392109e59": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La primera pistola trae solo dos balas.",
+  "heard": "La primera pistola trae solo dos balas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a73951ad72749cee": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si ganas, toma el rifle del cazador.",
+  "heard": "Sicanas toma el rifle del cazador.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "68c5736c9e2cf621": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te animas a ir? Sí o no.",
+  "heard": "e animas a ir, si o no.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "14dfee5307ba5f8f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6, un carro de los Játagüey Apártments paga más de treinta mil dólares.",
+  "heard": "EGTA -6, un carro de los Jataway Apartments para más de 30 .000 dólares.",
+  "match": 0.62,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "1f70818ac01a9f94": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Están en Óushen Bich, detrás de un muro: trépalo.",
+  "heard": "Están en Osen Beach, detrás de un muro, trépalo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "51144bcf7de2da5e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el capítulo tres, el Zorrusso de Randy está en la planta baja, del lado este.",
+  "heard": "En el capítulo 3, el sorruzo de Randy le está en la planta baja, del lado, este.",
+  "match": 0.85,
+  "terms": {}
+ },
+ "64e679a75e4e2bbd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Instala la clonadora en tu celular y clona la llave.",
+  "heard": "Instala la clonadora en tu celular y clona la llave.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "42416f20eb26a8fc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Maneja rápido: si vas lento, el rastreador avisa a la policía.",
+  "heard": "Maneja rápido, si vas lento, el rastreador avisa a la policía.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ec1e8fc5f391fc5e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Llévaselo a Randy en buen estado y te dan diez mil dólares extra.",
+  "heard": "Llevaselo a Randy en buen estado y te dan 10 .000 dólares extra.",
+  "match": 0.85,
+  "terms": {}
+ },
+ "92f0797cada56c9c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te dieron el extra? ¿Sí o no?",
+  "heard": "Te dieron el extra, sí o no.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "75eabb2860a7456e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Randy recibe tus carros robados en GTA 6. Está en Balsero.",
+  "heard": "Dandy recibe tus carros robados en GTA VI, está en Balcero.",
+  "match": 0.73,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "998347c9dbe3d931": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con Lucía, consigue el carro y llévaselo a Randy.",
+  "heard": "Con lucida, concede el carro y llévaselo a Randy.",
+  "match": 0.78,
+  "terms": {
+   "Lucia": true
+  }
+ },
+ "4e80163d48749d66": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después, Randy acepta carros con rastreador normal.",
+  "heard": "Después, Randy acepta carros con rastrador normal.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "f3d8e232baa5e97d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA 6 tiene una mejora de Focus que puedes perder en el capítulo uno.",
+  "heard": "¿Qué TH6 tiene? Una mejora de focus que puedes perder en el capítulo 1.",
+  "match": 0.79,
+  "terms": {
+   "GTA": false
+  }
+ },
+ "5d933849264a889f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el ron de Shirli: sube el Focus de Yéison y desaparece cuando empiezas Túrist Trap.",
+  "heard": "es el ron de Shirley, sube el focus de Jason y desaparece cuando empiezas Touristrap.",
+  "match": 0.9,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "9d061fdde460fd0c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Al final, en la planta de tratamiento, entra tú mismo a la cámara.",
+  "heard": "Al final, en la planta de tratamiento, entra tú mismo a la cámara.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "5b85c6cb4106e356": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 ves más camino si subes la cámara del carro.",
+  "heard": "En GTA 6 ves más camino, si subes, la cámara del carro.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "f8e2faba64a7a988": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En los ajustes de cámara, busca la parte de vehículos.",
+  "heard": "En los ajustes de cámara busca la parte de vehículos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f1467e2bc4a2e373": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pon la altura de la cámara en el nivel alto.",
+  "heard": "Pon la altura de la cámara en el nivel alto.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "52a09395323b6435": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego, frena en línea recta y después gira.",
+  "heard": "Luego, frena en línea recta y después gira.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c2ca39aac8767b8c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El freno de mano es X en pe ese cinco y A en Équisbox.",
+  "heard": "el freno de mano SXMP, S5 y ANX Box.",
+  "match": 0.48,
+  "terms": {
+   "PS5": true,
+   "Xbox": true
+  }
+ },
+ "1a38e3d06b444710": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No es R1. Ese botón dispara.",
+  "heard": "No es SR -1, ese botón dispara.",
+  "match": 0.77,
+  "terms": {}
+ },
+ "92aa876f45b07547": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cámara alta o media? Comenta cuál usas.",
+  "heard": "Cámara alta o media, comenta cuál usas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e2a6aec8147a4e86": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "GTA seis sí se puede jugar sin internet en pe ese cinco.",
+  "heard": "que te hace y si se puede jugar sin internet en P -S5.",
+  "match": 0.61,
+  "terms": {
+   "PS5": true,
+   "GTA": false
+  }
+ },
+ "00cf3878d59f002e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero descárgalo con internet: la caja trae un código, no un disco.",
+  "heard": "Primero descárgalo con internet. La caja trae un código, no un disco.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ee59f5faafcdfb3e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego ve a Configuración, Usuarios y cuentas, Otros.",
+  "heard": "Luego vea configuración, usuarios y cuentas, otros.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "f4d0e5a73583f611": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entra en Uso compartido de consola y juego of láin. Elige Activar.",
+  "heard": "entra en uso compartido de consola y juego offline, elige activar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ab09fc4d12935189": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Antes de desconectarte, ábrelo una vez con internet: Pléisteishon revisa la licencia.",
+  "heard": "Antes de desconectarte, ábrelo una vez con internet, playstation, revisa la licencia.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "59e1875dd1c8db5c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ojo: algunas funciones del juego pueden pedir internet.",
+  "heard": "Ojo, algunas funciones del juego pueden pedir internet.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "10b68ca9bbc9161e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Juegas sin internet? Comenta sí o no.",
+  "heard": "Jueras sin internet. Comenta sí o no.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "1496287531c4317b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay un clon del ge te erre en un contenedor de Capri.",
+  "heard": "En GTA 6 hay un clon del GT -R en un contenedor de Capri.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "41c9926e1206cc55": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca la obra en construcción, en el sur de Capri.",
+  "heard": "busca la obra en construcción en el sur de Capric.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "d016fbeeec851d82": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el Píxel Élegui, dentro de un contenedor amarillo.",
+  "heard": "es el píxel ledig dentro de un contenedor amarillo.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "1fa6b0001e81613e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Despeja las puertas con el bulldozer de la obra.",
+  "heard": "Despeja las puertas con el bulldozer de la obra.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "df288f775db5653b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Corta el candado con la herramienta del capítulo tres.",
+  "heard": "Corta el candado con la herramienta del capítulo 3.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "b8b03631793ff929": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "También hay uno morado en Óushan Bich, pero no siempre aparece.",
+  "heard": "También hay uno morado en Osam Beach, pero no siempre aparece.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "6a920ff3bc62238c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál buscas primero: el de Capri o el de Óushan Bich?",
+  "heard": "¿Cuál buscas primero? El de Capric o el de Osam Beach.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "83577764058accf6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cincuenta desafíos de GTA 6 te dan un trofeo.",
+  "heard": "50 desafíos de GTA 6 te dan un trofeo.",
+  "match": 0.89,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "edf8148a33efa4f1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La lista del cien por ciento pide setenta: puedes saltarte diez.",
+  "heard": "La lista del 100 % pide 70, puedes saltarte 10.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "ba9a7abb21250c17": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Con los ochenta desbloqueas el truco del Léiser.",
+  "heard": "con los 80 desbloqueas el truco del laser.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "0f7a7a63c4e236f7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los trucos solo funcionan cuando terminas la historia.",
+  "heard": "Los trucos solo funcionan cuando terminas la historia.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "9d7ce8c3156933ca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cinco desafíos de Fítnes también dan el truco de la be eme equis.",
+  "heard": "5 desafíos de fitness también dan el truco de la B -MX.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "f331f40e3eda2ca8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Revisa los tuyos en el menú de progreso.",
+  "heard": "Revisa los tuyos en el menú de progreso.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "be0f992f355b3701": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuántos llevas? Comenta el número.",
+  "heard": "¿Cuántos llevas? Comenta el número.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "c906430d6a62c414": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un amigo puede entrar a tu juego cooperativo local sin comprarlo.",
+  "heard": "Un amigo puede entrar a tu juego copelativo local sin comprarlo.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "6a5d7481c87ef9fc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si tu cuenta ya tiene una clave de acceso, no podrás activar esta opción.",
+  "heard": "Si tu cuenta ya tiene una clave de acceso, no podrás activar esta opción.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "279cd0778457c965": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Papás, el código parental de su pe ese cinco podría seguir siendo cuatro ceros.",
+  "heard": "Papás, el código parental de su PS5 podrína seguir siendo 4 -0.",
+  "match": 0.75,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "3a6f4f5338d9d62b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una actualización puede reiniciar tu PC. Dile a Windows cuándo juegas, para que trate de esperar.",
+  "heard": "Una actualización puede reiniciar tu PC, dile a Windows cuándo juegas para que trate de esperar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d7f52983ca0b86c9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En Windows 11, abre Configuración, Windows Update y Opciones avanzadas.",
+  "heard": "En Windows 11, abre configuración, Windows UPDATE y opciones avanzadas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "522884eea2b238db": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Elige horas activas, luego Manual, y pon las horas en que sueles jugar.",
+  "heard": "Elige horas activas, luego manual, y pon las horas en que sueles jugar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1942cc2bfe4b719b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las actualizaciones se siguen instalando solas, así que reinicia la PC cuando termines.",
+  "heard": "Las actualizaciones se siguen instalando solas, así que reinicia la PC cuando termines.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e89c7eec609806fc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te ha pasado?",
+  "heard": "Te ha pasado.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "bfc12482b351c3ce": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si es una red anterior, abre Administrar redes conocidas, elígela y presiona Mostrar.",
+  "heard": "Si des una red anterior, abre administrar redes conocidas, elige la impresión a mostrar.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "b123dcb8f5435970": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Steam puede revisar los archivos de un juego que se cierra solo.",
+  "heard": "Stehan puede revisar los archivos de un juego que se encierra solo.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "8be56809774b10e6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Reinicia la PC. En tu biblioteca de Steam, haz clic derecho en el juego y elige Propiedades.",
+  "heard": "Emicia la PC en tu biblioteca de Steam, haz clic derecho en el juego y elige propiedades.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "ab3f7982161ac14d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre Archivos instalados y haz clic en Verificar integridad.",
+  "heard": "Abre archivos instalados y haz clic en verificar integridad.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "eb48455f9ced6008": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Puede que algún archivo falle. Steam dice que es normal en la mayoría de los juegos.",
+  "heard": "Puede que algún archivo falle. Stan dice que es normal en la mayoría de los juegos.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "eb1e5cd402d9fb84": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y revisa un juego a la vez.",
+  "heard": "y revisa un juego a la vez.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "63b0759615fe8764": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te funcionó?",
+  "heard": "te funcionó.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1ba6016ce092541f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Stim puede devolverte el dinero si cumples dos reglas.",
+  "heard": "Steam puede devolverte el dinero si cumples dos reglas.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "585e8be19e3f143e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Una vez aprobado, el dinero puede tardar hasta siete días, a veces más.",
+  "heard": "Una vez aprobado, el dinero puede tardar hasta siete días, a veces más.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "075c54421813d6ae": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde ese momento guarda hasta veinticinco textos o imágenes que copies.",
+  "heard": "Desde ese momento guarda hasta 25 textos o imágenes que copies.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "1d2a899a338db3ca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pon Suministrar energía a los puertos USB en Siempre. Con tres horas puede no llenarse.",
+  "heard": "Pon suministrar energía a los puertos USB, en siempre, con tres horas puede no llenarse.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "11c98525c7962ec8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay un tanque gratis escondido en un búnker.",
+  "heard": "En GTA 6 hay un tanque gratis escondido de Numbunker.",
+  "match": 0.76,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "eefef7126a016b70": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en este bosque, entre Big Pine y Tola Bay.",
+  "heard": "está en este bosque, entre Bikpine y Tolabay.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "50438bf686eaa5ff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Desde el capítulo tres, habla con José Bermúdez y revisa su apartamento.",
+  "heard": "Desde el capítulo 3, habla con José Bermudez y revisa su apartamento.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "03ddd949ff348769": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abre el búnker de Sharktooth Island y su caja fuerte.",
+  "heard": "Abre el búnker de Sartot, Islán y su caja fuerte.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "b7f306e897366f5e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El teclado del bosque está en un árbol: cero, ocho, cinco, tres, cinco, cinco.",
+  "heard": "El teclado del bosque está en un árbol 085355.",
+  "match": 0.7,
+  "terms": {}
+ },
+ "06dd10512fcd8a19": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Activa la electricidad y presiona el botón de la sala de control.",
+  "heard": "activa la electricidad y presiona el botón de la sala de control.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ce1773925a547053": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda antes: según PowerPyx, el tanque puede desaparecer.",
+  "heard": "Guarda antes, según PowerPix, el tanque puede desaparecer.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "687ccbd681607e52": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay un carro que se parece al Charger de Toretto.",
+  "heard": "En GTA 6 hay un carro que se parece al charger de Toretto.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "42869ee4f55571d7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La historia de GTA 6 tiene cinco capítulos.",
+  "heard": "La historia de GTA VI tiene cinco capítulos.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "67aa20cbfed2a353": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La mayoría de los sitios cuenta unas noventa y una misiones principales.",
+  "heard": "La mayoría de los sitios cuenta unas 90 iduna misiones principales.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "759baf2d7810ad38": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El total cambia, porque algunas listas suman tareas cortas de la historia.",
+  "heard": "El total cambia, porque algunas listas suman tareas cortas de la historia.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "540d56430390f2c3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Algunas misiones opcionales desaparecen si avanzas, así que hazlas pronto.",
+  "heard": "Algunas misiones opcionales desaparecen si avanzas, así que hazlas pronto.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b856a0ff31f2f0ff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y no hay opción para repetir misiones.",
+  "heard": "y no baile opción para repetir misiones.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "b74f92f9aed8c8fd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿En qué capítulo vas? Comenta del uno al cinco.",
+  "heard": "¿En qué capítulo vas? Comenta del 1 -5.",
+  "match": 0.71,
+  "terms": {}
+ },
+ "be113888394b7a68": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay una mejora de Focus que puedes perder en el capítulo uno.",
+  "heard": "en GTA VI hay una mejora de focus que puedes perder en el capítulo 1.",
+  "match": 0.87,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "95cfa60229db793d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sí, puedes jugar GTA seis sin internet en pe ese cinco.",
+  "heard": "Si, puedes jugar GTA 6 y sin internet en P -S5.",
+  "match": 0.7,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "c26c7f143ae97681": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si es una red anterior, abre Administrar redes conocidas, elígela y haz clic en Mostrar.",
+  "heard": "Si des una red anterior, abre Administrar redes conocidas, elígela y haz clic en mostrar.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "693d810b60e1eaa1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay un tanque gratis, y está en un búnker.",
+  "heard": "En GTA 6 hay un tanque gratis y le está en un bunker.",
+  "match": 0.96,
+  "terms": {
+   "GTA": true
+  }
  }
 }

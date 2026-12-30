@@ -22,6 +22,11 @@
    "date": "2026-11-30",
    "method": "switching to an English voice for the name only",
    "result": "not tested: Piper and Kokoro voices are one language each, so the speaker's voice would change mid-sentence; not worth a test while respelling works."
+  },
+  {
+   "date": "2026-12-30",
+   "method": "a line that starts with the game's name ('GTA seis tiene...')",
+   "result": "rejected: heard as 'que te hace...' in 19 of 19 cached Whisper checks, against 5 of 116 when the name comes later. Say 'En GTA seis...' (studio.pronounce_check blocks the other form; studio.preflight stops it before a render)."
   }
  ],
  "assessments": [

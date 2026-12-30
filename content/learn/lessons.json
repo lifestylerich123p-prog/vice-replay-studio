@@ -2725,13 +2725,18 @@
     "status": "confirmed",
     "text": "The rewording changed text_es only; nothing compared it with say_es."
    },
-   "correction": "The five spoken lines were updated and the Shorts rendered again before upload.",
+   "correction": "The five spoken lines were updated and the Shorts rendered again before upload. Dec 30: the pre-render check now BLOCKS when two or more written words are missing from the spoken line (it only advised before).",
    "prevention": {
-    "kind": "test",
+    "kind": "code",
     "ref": "tests/test_preflight.py::test_a_spoken_line_left_over_from_the_old_text_is_named"
    },
    "measurement": "studio.preflight voice: hints on changed Shorts; 0 renders with voice and captions that disagree",
-   "repeats": [],
+   "repeats": [
+    {
+     "date": "2026-12-30",
+     "evidence": "Dec 30: several of the 31 corrected Shorts kept the old say_es again; found by the pre-render advice, none public"
+    }
+   ],
    "status": "fixed"
   },
   {
@@ -2850,6 +2855,30 @@
     "ref": "tests/test_spend_help.py"
    },
    "measurement": "no upload run started by a help flag",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-gta-first-word",
+   "date": "2026-12-30",
+   "areas": [
+    "scripting",
+    "editing"
+   ],
+   "title": "Spanish lines that start with the game's name are misheard",
+   "what_happened": "First lines like 'GTA seis tiene...' were read by the free voice so that they sound like 'que te hace...'",
+   "expected": "the game's name is clear in the first second",
+   "evidence": "content/learn/pronounce-cache.json: 19 of 19 lines misheard, 5 of 116 when the name comes later (Whisper small; not a listener test)",
+   "root_cause": {
+    "status": "suspected",
+    "text": "the voice runs the letters together at the start of a line"
+   },
+   "correction": "7 booked Spanish Shorts reworded and rendered again",
+   "prevention": {
+    "kind": "code",
+    "ref": "tests/test_pronounce_check.py::Static::test_a_line_never_starts_with_the_games_name"
+   },
+   "measurement": "0 new Spanish lines that start with GTA; views of the reworded Shorts at 72 h next to the Spanish median",
    "repeats": [],
    "status": "fixed"
   }

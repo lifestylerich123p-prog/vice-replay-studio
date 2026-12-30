@@ -112,7 +112,13 @@ def check(ep, langs=("en", "es"), today=None):
         advice.append("total: " + " | ".join(found[:4]) + ": true only if you searched for the others. Reword (\"two ways, "
                       "according to guides\") or record the search in \"total_search\"")
     from . import countcheck  # Dec 25 (L-absence-claims, repeat 1): "two guides say" against the sites in the ledger
-    advice += [f"voice: {x} (written line changed? update the spoken one too)" for x in old_spoken_lines(ep)[:3]]
+    # Dec 30: two or more missing words = the voice reads another sentence than the captions show (several of 31 corrected Shorts
+    # would have aired that way): a blocker. One word can be spelled for the voice on purpose: advice.
+    for x in old_spoken_lines(ep):
+        (block if "," in x else advice).append(f"voice: {x} (written line changed? update the spoken one too)")
+    if "es" in langs and wants_spanish(ep):   # Dec 30: words the free voice can't say clearly, before the render
+        from . import pronounce_check
+        block += [f"voice: {r['where']}: {b}" for r in pronounce_check.static(ep) for b in r["block"]]
     advice += [f"count: {x}" for x in countcheck.problems(ep)[0]]
     advice += [f"quote: «{x}» starts with the map list's number, which changes: quote it without the number"
                for x in numbered_quotes(ep)[:3]]

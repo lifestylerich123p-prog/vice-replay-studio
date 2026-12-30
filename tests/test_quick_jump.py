@@ -12,6 +12,7 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 from studio import csp, mapv2, quickjump as Q
 
@@ -36,6 +37,9 @@ class Pages(unittest.TestCase):
         d = tempfile.TemporaryDirectory()
         self.addCleanup(d.cleanup)
         self.site = Path(d.name)
+        out = mock.patch.object(Q, "EXCLUDED", {"guides/gta-6-ps5-pro-worth-it/index.html": "a page in a running test"})
+        out.start()
+        self.addCleanup(out.stop)
         self.docs = {
             "guides/a/index.html": page(), "es/guias/a/index.html": page("es"), "404.html": page(),
             "index.html": page(nav=False, main='<main class="wrap"><input data-vs="en"></main>'),

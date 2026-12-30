@@ -83,6 +83,11 @@ def _has(word, text):
     return re.search(r"(?<![\w'])" + re.escape(w) + r"(?![\w'])", _fold(text)) is not None
 
 
+# Dec 30: the free Spanish voice's first word runs together: lines that start with "GTA seis" were heard as "que te hace"
+# in 19 of 19 cached checks (Whisper small), against 5 of 116 when the name comes later in the line.
+OPENS_WITH_GTA = re.compile(r"[\W_]*GTA\b", re.I)
+
+
 def static(ep, d=None):
     if d is None:
         d, _ = load()
@@ -91,6 +96,8 @@ def static(ep, d=None):
     for where, text, paid in lines_of(ep):
         text = said[where]
         r = {"where": where, "text": text, "block": [], "untested": [], "respelled": [], "paid_voice": paid}
+        if not paid and OPENS_WITH_GTA.match(text):
+            r["block"].append("the line starts with 'GTA': say 'En GTA seis...' or put the name later")
         for e in d["entries"]:
             if not _has(e["word"], text):
                 continue

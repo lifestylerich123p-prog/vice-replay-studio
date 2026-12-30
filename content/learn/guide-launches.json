@@ -138,9 +138,7 @@
    ],
    "read_out_note": "24 h + 72 h were read out by hand (Dec 1-3 runs, commit 0bf37aa 'Dec 3 readout') before studio.guidelaunch --due existed; 7 d and 28 d come through the 1:05 PM report (6b)",
    "readout_note": "Dec 23 correction (lesson L-search-store-gaps; corrections, nothing deleted): search lines read out before Dec 23 counted days with no stored row as 0 impressions (the 1:05 PM pull was filtered to the buying pages). Corrected: clothing-stores search 24 h / 72 h / 7 d = 2 / 8 / 11 impressions (reported 0 / 0 / 0).",
-   "search_pending": [
-    "28 d"
-   ]
+   "search_pending": []
   },
   {
    "id": "buying-pages-2026-12",
@@ -2407,8 +2405,59 @@
     }
    },
    "read_out": [
+    "24 h",
+    "72 h"
+   ],
+   "search_pending": [
+    "72 h"
+   ],
+   "video_read_out": [
     "24 h"
-   ]
+   ],
+   "video_readouts": {
+    "24 h": {
+     "window": "2026-12-26..2026-12-27 PT",
+     "long": {
+      "views": 12,
+      "estimatedMinutesWatched": 4,
+      "averageViewDuration": 32,
+      "averageViewPercentage": 20.06,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "RELATED_VIDEO": 5,
+      "YT_SEARCH": 4,
+      "SHORTS_CONTENT_LINKS": 2,
+      "NO_LINK_OTHER": 1
+     },
+     "related_from": {
+      "5SW7ysau9BU": 1,
+      "FIUHNQK7EH8": 1,
+      "ic8vsxENI0s": 1,
+      "sF7mwXbYVn8": 1,
+      "z2HpJHU8-Vw": 1
+     },
+     "shorts": {
+      "Av7I7s4uOlk": {
+       "placement": "related video pending (owner action related:rare-cars-3)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "awOx3dEkSpQ": {
+       "placement": "related video pending (owner action related:rare-cars-3)",
+       "short_views": 15,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "7XLSoKyp8vE": {
+       "placement": "related video pending (owner action related:rare-cars-3)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    }
+   }
   },
   {
    "id": "search-gaps-2026-12-27",
@@ -3171,9 +3220,7 @@
    "read_out": [
     "24 h"
    ],
-   "search_pending": [
-    "24 h"
-   ]
+   "search_pending": []
   }
  ]
 }
