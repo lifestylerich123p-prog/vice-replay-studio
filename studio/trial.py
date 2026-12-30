@@ -22,6 +22,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 ET = ZoneInfo("America/New_York")
 TRIAL_ONLY = "is a test-week slot"  # the gate's wording
+FEW = 50  # views: the same floor as studio.growth's hours comparison
 
 
 def _config(config=None):
@@ -139,13 +140,15 @@ def published(lang):
 
 def by_type(rows):
     """{type: {n, read, times, verdict}}: the median of `times` over the Shorts read at 24 h or later. Under 2 read = "too
-    early"; the words are a hint, never a verdict (2-3 videos per type)."""
+    early"; both sides under FEW views = no comparison (25 against 12 is not a success); the words are a hint, never a
+    verdict (2-3 videos per type)."""
     out = {}
     for k in dict.fromkeys(r["type"] for r in rows):
         mine = [r for r in rows if r["type"] == k]
         x = [r["times"] for r in mine if r["times"] is not None and r["age"] >= 24]
         m = round(statistics.median(x), 1) if x else None
-        word = "too early" if len(x) < 2 else "promising: worth more" if m >= 2 else "about normal" if m >= 0.7 else "weak so far"
+        few = max([r["at_age"] for r in mine if r["age"]] + [r["normal"] for r in mine if r["age"]] or [0]) < FEW
+        word = "too early" if len(x) < 2 else "too few views to compare" if few else "promising: worth more" if m >= 2 else "about normal" if m >= 0.7 else "weak so far"
         out[k] = {"n": len(mine), "read": len(x), "times": m, "verdict": word}
     return out
 

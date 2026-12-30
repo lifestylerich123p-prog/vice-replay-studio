@@ -95,6 +95,9 @@ def place(slug, lang="en", priority="evergreen", within=14, now=None, queue=None
     if (kind == "lane") != is_lane(slug):
         raise ValueError(f"{slug} is about GTA 6: it can't take the slot of the videos without GTA 6" if kind == "lane" else
                          f"{slug} is a video without GTA 6: book it with --kind lane")
+    from . import trial
+    if trial.is_trial_slug(slug):  # Dec 29: the gate would refuse it in any slot this command knows
+        raise ValueError(f"{slug} is a test-week Short: book it by hand at a `trial_week` time (config/channel.json)")
     now = now or dt.datetime.now(approvals.ET)
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     uploaded = uploaded if uploaded is not None else _registry(lang)

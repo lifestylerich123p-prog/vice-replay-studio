@@ -239,5 +239,15 @@
  {"name": "mobo-where", "scene": "mobo", "opts": {"m": "where"}},
  {"name": "mobo-stay", "scene": "mobo", "opts": {"m": "stay"}},
  {"name": "mobo-parts", "scene": "mobo", "opts": {"m": "parts"}},
- {"name": "mobo-note", "scene": "mobo", "opts": {"m": "note"}}
+ {"name": "mobo-note", "scene": "mobo", "opts": {"m": "note"}},
+{"name": "rita-house", "scene": "night", "opts": {"of": "psychic", "s": 1.3, "x": 1060, "y": 560, "at": 860, "top": "#0a0519", "floor": "#07040e", "o": {"man": 0, "car": 1}}},
+{"name": "rita-sign", "scene": "night", "opts": {"of": "psychic", "s": 1.7, "x": 1095, "y": 545, "at": 900, "top": "#0a0519", "floor": "#07040e", "o": {"man": 1, "car": 0}}},
+{"name": "rita-asleep", "scene": "night", "opts": {"of": "reading", "s": 1.78, "x": 960, "y": 650, "at": 900, "top": "#1a0c33", "floor": "#0a0516", "o": {"awake": 0}}},
+{"name": "rita-awake", "scene": "night", "opts": {"of": "reading", "s": 1.78, "x": 960, "y": 650, "at": 900, "top": "#1a0c33", "floor": "#0a0516", "o": {"awake": 1, "awakeAt": -9}}},
+{"name": "lift-sign", "scene": "night", "opts": {"of": "lobby", "s": 0.98, "x": 905, "y": 530, "at": 890, "top": "#1a1038", "floor": "#0a0618"}},
+{"name": "lift-tower", "scene": "night", "opts": {"of": "haymarket", "s": 1.1, "x": 965, "y": 560, "at": 880, "top": "#0a0519", "floor": "#05030b"}},
+{"name": "lift-open", "scene": "night", "opts": {"of": "lobby", "s": 0.98, "x": 905, "y": 530, "at": 890, "top": "#1a1038", "floor": "#0a0618", "o": {"openAt": -5}}},
+{"name": "lift-full", "scene": "night", "opts": {"of": "lift", "s": 1.3, "x": 960, "y": 520, "at": 880, "top": "#54407c", "floor": "#1a1030"}},
+{"name": "lift-dark", "scene": "night", "opts": {"of": "lift", "s": 1.3, "x": 960, "y": 520, "at": 880, "top": "#090611", "floor": "#05030b", "k": 9, "o": {"darkAt": 1, "popAt": -20}}},
+{"name": "lift-normal", "scene": "night", "opts": {"of": "lobby", "s": 0.98, "x": 905, "y": 530, "at": 890, "top": "#1a1038", "floor": "#0a0618", "o": {"on": 0}}}
 ]

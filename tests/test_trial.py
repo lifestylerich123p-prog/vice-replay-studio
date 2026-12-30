@@ -96,3 +96,45 @@ def test_the_views_checker_compares_at_the_same_age_and_never_invents_a_zero(tmp
     assert "2,160 this video" in html and "No test video is public yet" in html and "@@" not in html
     empty = trial.board("en", now, CFG, [], reg, pub, tmp_path)   # no readings: unknown, never 0
     assert empty[0]["views"] is None and empty[0]["times"] is None and "views not read yet" in trial.page({"en": empty}, now)
+
+
+def test_tiny_numbers_are_no_success():
+    row = lambda v, n: {"type": "size", "age": 24, "at_age": v, "normal": n, "times": round(v / n, 1)}
+    assert trial.by_type([row(25, 12), row(26, 12)])["size"]["verdict"] == "too few views to compare"
+    assert trial.by_type([row(900, 400), row(1000, 400)])["size"]["verdict"].startswith("promising")
+    assert trial.by_type([row(90, 12), row(80, 12)])["size"]["verdict"].startswith("promising")   # a real jump from a small base
+
+
+def test_a_test_short_never_shares_a_minute_with_a_booked_one(tmp_path, monkeypatch):
+    monkeypatch.setattr(approvals, "_config_all", lambda: CFG)
+    real = trial.slots
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, IN))
+    p = tmp_path / "t-new.json"
+    p.write_text(json.dumps({"slug": "t-new", "trial": "size", "short_title": "GTA 6 test", "short": [{"text": "x"}]}))
+    store = {"r9:short:youtube-en": {"slug": "r9", "item": "short", "platform": "youtube-en", "state": "SCHEDULED",
+                                     "publish": ["2027-02-03", "6:00 PM"], "slot_kind": "routine"}}
+    at = lambda t: " | ".join(approvals.checks(p, "short", "youtube-en", ["2027-02-03", t], dt.datetime(2027, 2, 2, 9, 0,
+                              tzinfo=approvals.ET), run_gate=False, store=store)[1])
+    assert "r9 already goes out at this time" in at("6:00 PM") and "already goes out" not in at("3:00 PM")
+
+
+def test_other_tools_leave_test_shorts_alone(tmp_path, monkeypatch):
+    """Second opinion Dec 29: the title swap, the slot booker and the backup publisher."""
+    from studio import fallback, schedule, title_swap
+    (tmp_path / "episodes").mkdir()
+    (tmp_path / "content/learn").mkdir(parents=True)
+    ep = {"slug": "t1", "short_title": "A", "short_title_options": ["A", "B"]}
+    (tmp_path / "content/learn/uploads.json").write_text(json.dumps({"v1": {"slug": "t1", "item": "short"}}))
+    monkeypatch.setattr(title_swap, "ROOT", tmp_path)
+    (tmp_path / "episodes/t1.json").write_text(json.dumps(ep))
+    assert title_swap.candidates()["v1"]["options"] == ["A", "B"]
+    (tmp_path / "episodes/t1.json").write_text(json.dumps({**ep, "trial": "size"}))
+    assert title_swap.candidates() == {}
+    monkeypatch.setattr(trial, "is_trial_slug", lambda slug, episodes=None: True)
+    with pytest.raises(ValueError, match="test-week Short"):
+        schedule.place("t1", "en", write=False)
+    real = trial.slots
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, IN))
+    assert fallback.lane_times(CFG)["en"] == ["9:00 PM", "3:00 PM", "6:00 PM"]
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, AFTER))
+    assert fallback.lane_times(CFG)["en"] == ["9:00 PM"]

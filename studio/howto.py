@@ -936,6 +936,9 @@ def learn(now=None, analytics_for=None, offline=False, snaps=None, registries=No
             if ep.get("lane"):  # Dec 24: a video that isn't about GTA 6 is its own test (studio/lanes.py), in neither group
                 skipped.append({"video": vid, "slug": slug, "why": "not about GTA 6 (read in its own test)"})
                 continue
+            if ep.get("trial"):  # Dec 29 (test-week-dec29): a new kind of video at an extra time, in neither group
+                skipped.append({"video": vid, "slug": slug, "why": "test-week Short (read by studio.trial)"})
+                continue
             published, src = _published_at(vid, slug, lang, audit_by_id, approvals, queue)
             if published is None:
                 skipped.append({"video": vid, "slug": slug, "why": src})

@@ -671,6 +671,10 @@ def checks(ep_path, item="short", platform="youtube-en", publish=None, now=None,
         elif kind == "trial":  # Dec 29 (test-week-dec29): beside the day's Shorts, with a cap of its own
             if len(same_day) >= cfg["trial_per_day"]:
                 review.append(f"already {len(same_day)} test Short(s) on {day} (max {cfg['trial_per_day']})")
+            held = [r["slug"] for k, r in d.items() if r.get("platform") == platform and k != key_of(slug, item, platform)
+                    and r.get("state") in ("UPLOADING", "SCHEDULED", "PUBLISHED") and r.get("publish") == list(publish)]
+            if held:  # Dec 30: 6:00 PM still belonged to a routine Short uploaded before the week began
+                review.append(f"{held[0]} already goes out at this time")
         elif len(same_day) >= cfg["max_per_day"] and not (publish == "now" and owner_extra(slug, item, platform, day)):
             review.append(f"already {len(same_day)} auto-published Shorts on {day} (max {cfg['max_per_day']})")
         from . import lanes, trial  # Dec 24 (decision brand-lanes-dec24): GTA 6 stays the core of both channels

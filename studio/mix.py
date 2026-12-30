@@ -83,7 +83,7 @@ def booked(days=14, now=None, slots="routine"):
                 p = ROOT / "episodes" / f"{it['slug']}.json"
                 if p.exists():
                     ep = json.loads(p.read_text())
-                    if lanes.lane(ep) and slots != "all":
+                    if (lanes.lane(ep) or ep.get("trial")) and slots != "all":  # Dec 29: + test-week Shorts
                         continue
                     out[lang][category(ep)] += 1
     return out

@@ -25,7 +25,7 @@ import re
 import statistics
 from pathlib import Path
 
-from . import lanes
+from . import lanes, trial
 from .youtube_upload import req, stop_check, token
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -126,7 +126,9 @@ def candidates():
             ep = json.loads(f.read_text())
         except ValueError:
             continue
-        if ep.get("lane"):  # Dec 25: judged at 7 days in its own test, never against the GTA 6 pace
+        # Dec 25: judged at 7 days in its own test, never against the GTA 6 pace; Dec 29: nor a test-week Short, whose
+        # test needs one title from start to end
+        if ep.get("lane") or trial.kind_of(ep):
             continue
         reg = json.loads((ROOT / "content/learn/uploads.json").read_text()) if (ROOT / "content/learn/uploads.json").exists() else {}
         mine = {vid: r["item"] for vid, r in reg.items() if r.get("slug") == ep.get("slug")}
@@ -180,7 +182,8 @@ def main():
         kind = video_kind(x["id"], x.get("contentDetails", {}).get("duration"), reg)
         rows.append({"x": x, "hours": hours, "views": views, "vph": views / hours, "kind": kind})
     cands = candidates()
-    rows = [r for r in rows if not lanes.is_lane_slug((reg.get(r["x"]["id"]) or {}).get("slug"))]
+    slug = lambda r: (reg.get(r["x"]["id"]) or {}).get("slug")
+    rows = [r for r in rows if not lanes.is_lane_slug(slug(r)) and not trial.is_trial_slug(slug(r))]
     changed = 0
     for kind in ("short", "long"):
         recent = [r["vph"] for r in rows if r["kind"] == kind and r["hours"] <= 24 * 7]

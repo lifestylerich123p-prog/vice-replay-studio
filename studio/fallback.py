@@ -104,10 +104,13 @@ def slot_times(channel):
 
 def lane_times(channel):
     """{lang: [daily slot of the videos without GTA 6]} (owner Dec 24, decision brand-lanes-dec24): from the config's
-    `lane_slots`. Kept apart from slot_times(): an empty one is never a GTA 6 gap and is never filled from the reserves."""
-    from . import lanes
+    `lane_slots`. Kept apart from slot_times(): an empty one is never a GTA 6 gap and is never filled from the reserves.
+    Dec 29 (decision test-week-dec29): + the test week's times while it lasts, so a booked test Short gets its fact
+    re-check here too."""
+    from . import lanes, trial
     st = slot_times(channel)
-    return {lang: [t for t in lanes.lane_slots(lang, channel) if t not in st[lang]] for lang in ("en", "es")}
+    return {lang: [t for t in dict.fromkeys([*lanes.lane_slots(lang, channel), *trial.slots(lang, channel)])
+                   if t not in st[lang]] for lang in ("en", "es")}
 
 
 def howto_pred(channel, root=None):
@@ -343,7 +346,7 @@ def report(res):
             if r.get("howto"):  # Dec 23 (howto-daily-dec23): the How-To slot takes How-To Shorts only
                 what = "How-To " + ("slot: GAP: no eligible How-To reserve" if r["kind"] == "gap" else what)
             if r.get("lane"):
-                what = "without GTA 6: " + ("nothing booked (stays empty)" if r["kind"] == "gap" else what)
+                what = "extra slot (without GTA 6 / test week): " + ("nothing booked (stays empty)" if r["kind"] == "gap" else what)
             line = f"  {r['slot'][0]} {r['slot'][1]:>8}  {what}" + (f"  {r['slug']}" if r["slug"] else "")
             if r.get("holds"):
                 line += "\n      HOLD: " + "\n      HOLD: ".join(h[:150] for h in r["holds"])
