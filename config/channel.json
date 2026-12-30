@@ -150,6 +150,38 @@
       "9:00 PM"
     ]
   },
+  "trial_week": {
+    "on": true,
+    "from": "2026-12-30",
+    "to": "2027-01-03",
+    "slots": {
+      "en": [
+        "3:00 PM",
+        "6:00 PM"
+      ],
+      "es": [
+        "10:00 AM",
+        "2:00 PM"
+      ]
+    },
+    "per_day": 2,
+    "types": [
+      "true-or-false",
+      "size",
+      "price",
+      "viewer-question",
+      "drawn-scene",
+      "every-gta",
+      "what-if",
+      "pick-one",
+      "silent-loop",
+      "before-you",
+      "then-and-now",
+      "app"
+    ],
+    "decision": "test-week-dec29",
+    "_note": "Owner Dec 29: 'This week we can post more [types] of videos and more video to test them out as we have double weekly usage and next week we go back to normal'. Up to 2 extra Shorts a day per channel, each marked \"trial\": \"<type>\"; the slots disappear after the last day (studio/trial.py). Same gate."
+  },
   "auto_publish_longform": {
     "on": true,
     "slots": [

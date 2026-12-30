@@ -269,6 +269,10 @@ def patterns(r):
         except (OSError, ValueError):
             ep, cat = {}, "unknown"
         v["category"] = "not GTA 6" if ep.get("lane") else cat  # read by slots()
+        if ep.get("trial"):  # Dec 29 (test-week-dec29): each kind on test in a row of its own, never in the topic ranking
+            v["category"] = "test"
+            out["category"].setdefault(f"test: {ep['trial']}", []).append(v)
+            continue
         if ep.get("lane"):  # Dec 25: a row of its own, so these numbers never rank GTA 6 topics
             out["category"].setdefault(f"not GTA 6 ({ep['lane']})", []).append(v)
             continue

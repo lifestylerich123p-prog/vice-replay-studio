@@ -667,7 +667,7 @@ def main():
         print(f"uploading {key}: {title}  ->  {'now' if not publish_at else when + ' ET'}")
         approvals.set_state(slug, key, "youtube-en", "UPLOADING", "upload started")
         try:
-            v = upload(tok, path, title, desc, tg, publish_at, es=es, notify=not ep.get("lane"))
+            v = upload(tok, path, title, desc, tg, publish_at, es=es, notify=not (ep.get("lane") or ep.get("trial")))
         except BaseException as e:  # timeouts included: the next run asks YouTube before trying again
             approvals.set_state(slug, key, "youtube-en", "FAILED", f"upload error: {str(e)[:160]}")
             approvals.upload_result(False, f"{slug} {key}: {str(e)[:100]}")

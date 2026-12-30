@@ -1,0 +1,98 @@
+"""The owner's test week (Dec 29, decision test-week-dec29): extra Shorts at times and with a cap of their own, only marked
+episodes, only inside the dates; every other slot and cap stays as it was, and after the last day the slots are gone."""
+import copy
+import datetime as dt
+import json
+from pathlib import Path
+
+import pytest
+
+from studio import approvals, trial
+
+ROOT = Path(__file__).resolve().parent.parent
+CFG = json.loads((ROOT / "config" / "channel.json").read_text())
+CFG = copy.deepcopy(CFG)
+CFG["trial_week"] = {"on": True, "from": "2027-02-01", "to": "2027-02-05", "per_day": 2, "types": ["size", "price"],
+                     "slots": {"en": ["3:00 PM", "6:00 PM", "8:00 AM"], "es": ["2:00 PM"]}}
+CFG["auto_publish"].update(slots=["8:00 AM", "10:00 AM"], howto_slots=["12:00 PM"], lane_slots=["9:00 PM"], on=True)
+IN, AFTER = dt.date(2027, 2, 3), dt.date(2027, 2, 6)
+
+
+def test_the_slots_exist_only_until_the_last_day():
+    assert trial.slots("en", CFG, IN)[:2] == ["3:00 PM", "6:00 PM"] and trial.slots("youtube-es", CFG, IN) == ["2:00 PM"]
+    assert trial.slots("en", CFG, AFTER) == [] and trial.slots("es", CFG, AFTER) == []
+    assert trial.slots("en", {"trial_week": {**CFG["trial_week"], "on": False}}, IN) == [] and trial.slots("en", {}, IN) == []
+
+
+def test_the_other_slots_and_caps_stay_and_a_shared_time_stays_routine(monkeypatch):
+    monkeypatch.setattr(approvals, "_config_all", lambda: CFG)
+    real = trial.slots
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, IN))
+    c = approvals.auto_cfg("youtube-en")
+    assert c["routine_slots"] == ["8:00 AM", "10:00 AM"] and c["max_per_day"] == 2 and c["howto_slots"] == ["12:00 PM"]
+    assert c["trial_slots"] == ["3:00 PM", "6:00 PM"] and c["trial_per_day"] == 2
+    kinds = [approvals.slot_kind(t, c) for t in ("8:00 AM", "12:00 PM", "3:00 PM", "9:00 PM")]
+    assert kinds == ["routine", "howto", "trial", "lane"]
+    assert approvals._rec_kind({"slot_kind": "trial", "publish": ["2027-02-03", "3:00 PM"]}, c) == "trial"
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, AFTER))
+    c = approvals.auto_cfg("youtube-en")
+    assert c["trial_slots"] == [] and c["trial_per_day"] == 0 and "3:00 PM" not in c["slots"]
+
+
+@pytest.mark.parametrize("ep,day,at,ok", [
+    ({"trial": "size"}, "2027-02-03", True, True), ({}, "2027-02-03", False, True),
+    ({}, "2027-02-03", True, False),                  # an ordinary Short never takes a test slot
+    ({"trial": "size"}, "2027-02-03", False, False),  # and a test Short never takes an ordinary one
+    ({"trial": "size"}, "2027-02-06", True, False), ({"trial": "size"}, "2027-01-31", True, False),
+    ({"trial": "dance"}, "2027-02-03", True, False)])
+def test_marked_episodes_and_test_slots_belong_together(ep, day, at, ok):
+    assert (trial.problem(ep, day, at, CFG) == "") is ok
+
+
+def test_the_gate_holds_a_third_test_short_and_a_test_short_elsewhere(tmp_path, monkeypatch):
+    monkeypatch.setattr(approvals, "_config_all", lambda: CFG)
+    real = trial.slots
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, IN))
+    p = tmp_path / "t-new.json"
+    p.write_text(json.dumps({"slug": "t-new", "trial": "size", "short_title": "GTA 6 test", "short": [{"text": "x"}]}))
+    now = dt.datetime(2027, 2, 2, 9, 0, tzinfo=approvals.ET)
+    rec = lambda s, t, k: {"slug": s, "item": "short", "platform": "youtube-en", "state": "SCHEDULED",
+                           "publish": ["2027-02-03", t], "slot_kind": k}
+    store = {f"{s}:short:youtube-en": rec(s, t, k) for s, t, k in (
+        ("r1", "8:00 AM", "routine"), ("r2", "10:00 AM", "routine"), ("t1", "3:00 PM", "trial"))}
+
+    def reviews(slot, st):
+        return " | ".join(approvals.checks(p, "short", "youtube-en", ["2027-02-03", slot], now, run_gate=False, store=st)[1])
+    one = reviews("6:00 PM", store)
+    assert "already" not in one and "test-week slot" not in one       # the day's two routine Shorts don't count
+    store["t2:short:youtube-en"] = rec("t2", "3:00 PM", "trial")
+    assert "already 2 test Short(s)" in reviews("6:00 PM", store)
+    assert "goes only in a test-week slot" in reviews("8:00 AM", {})
+
+
+def test_the_views_checker_compares_at_the_same_age_and_never_invents_a_zero(tmp_path):
+    ET, H = approvals.ET, dt.timedelta(hours=1)
+    for slug, ep in (("t1", {"trial": "size"}), ("t2", {"trial": "size"}), ("late", {"trial": "price"}), ("pc", {"lane": "console"}),
+                     *((f"n{i}", {}) for i in range(5))):
+        (tmp_path / f"{slug}.json").write_text(json.dumps({"slug": slug, "title": slug, **ep}))
+    day = lambda d, m=2: dt.datetime(2027, m, d, 15, 0, tzinfo=ET)
+    pub = {"t1": day(1), "t2": day(2), "late": day(5), "pc": day(20, 1), **{f"n{i}": day(20 + i, 1) for i in range(5)}}
+    now = day(4) + 6 * H
+    snaps, t = [], day(19, 1)
+    while t <= now:  # our normal Short makes 10 views an hour, t1 30, t2 5; t2 is missing from every reading before 40 h
+        v = {s: int((t - p) / H) * (30 if s == "t1" else 5 if s == "t2" else 10) for s, p in pub.items() if p <= t}
+        if v.get("t2") is not None and t < pub["t2"] + 47 * H:
+            v.pop("t2")
+        snaps.append((t, v))
+        t += 6 * H
+    reg = {s: {"slug": s, "title": s} for s in pub}
+    rows = trial.board("en", now, CFG, snaps, reg, pub, tmp_path)
+    assert [r["slug"] for r in rows] == ["t1", "t2"]              # the one still private isn't listed
+    a, b = rows
+    assert (a["age"], a["at_age"], a["normal"], a["times"]) == (72, 2160, 720, 3.0)
+    assert b["views"] == 270 and b["age"] == 48 and b["times"] == 0.5
+    assert trial.by_type(rows) == {"size": {"n": 2, "read": 2, "times": 1.8, "verdict": "about normal"}}
+    html = trial.page({"en": rows, "es": []}, now)
+    assert "2,160 this video" in html and "No test video is public yet" in html and "@@" not in html
+    empty = trial.board("en", now, CFG, [], reg, pub, tmp_path)   # no readings: unknown, never 0
+    assert empty[0]["views"] is None and empty[0]["times"] is None and "views not read yet" in trial.page({"en": empty}, now)

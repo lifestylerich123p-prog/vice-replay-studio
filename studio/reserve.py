@@ -697,9 +697,10 @@ def eligible_slugs(rows=None, store=None, fast=False, queue=None):
 def in_lane(slug):
     """A video that isn't about GTA 6 (studio/lanes.py). Never counted as a reserve and never picked by studio.howto
     fill (Dec 24, decision brand-lanes-dec24): it has its own weekly limit and is booked by hand on a fixed date."""
-    from . import lanes
+    from . import lanes, trial
     try:
-        return bool(lanes.lane(json.loads((ROOT / "episodes" / f"{slug}.json").read_text())))
+        ep = json.loads((ROOT / "episodes" / f"{slug}.json").read_text())
+        return bool(lanes.lane(ep) or trial.kind_of(ep))  # Dec 29: a test Short is booked by hand for its week, too
     except (OSError, ValueError):
         return False
 

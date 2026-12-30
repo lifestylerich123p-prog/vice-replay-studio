@@ -46,6 +46,7 @@ LOCAL = [  # after the YouTube steps, so they read today's numbers
     ("targets-review", ["studio.targets", "review"], r"only:by area|MISS", (0, 2)),
     ("targets-set", ["studio.targets", "set"], r"set", (0,)),
     ("expreadout", ["studio.expreadout", "--save"], r"only:verdict|EVIDENCE|NON-PRELIMINARY|Analytics unavailable", (0, 3)),
+    ("trial", ["studio.trial"], r"only:TYPE|vs our normal", None),
     ("quota", ["studio.quota"], r"^YouTube quota", None),
 ]
 LAST = [("guidelaunch", ["studio.guidelaunch", "--due"], r".", None)]  # reads the days webstats just stored

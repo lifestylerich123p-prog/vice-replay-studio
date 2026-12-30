@@ -18,6 +18,8 @@ def _usual_hours(monkeypatch):
         if platform == "youtube-en":
             swap = {"10:00 AM": "6:00 PM"}
             c["slots"], c["routine_slots"] = ([swap.get(t, t) for t in c[x]] for x in ("slots", "routine_slots"))
+        c["slots"] = [t for t in c["slots"] if t not in (c.get("trial_slots") or []) or t in c["routine_slots"]]
+        c["trial_slots"] = []
         return c
     monkeypatch.setattr(approvals, "auto_cfg", cfg)
 

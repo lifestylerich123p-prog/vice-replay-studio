@@ -69,7 +69,7 @@ def _is_howto(slug):
 
 
 def check(queue=None, store=None, now=None, year=None):
-    from . import approvals, lanes
+    from . import approvals, lanes, trial
     q = queue if queue is not None else json.loads(QUEUE.read_text())
     store = store if store is not None else approvals._load_store()   # Dec 27: damaged records stop here
     now = now or dt.datetime.now(ET)
@@ -116,6 +116,15 @@ def check(queue=None, store=None, now=None, year=None):
                     f"{lanes.LANE_ONLY}, but {it['slug']} is about GTA 6" if s[1] in lslots[lang] else
                     f"belongs to GTA 6, but {it['slug']} is a video without GTA 6 (its slot: "
                     f"{' / '.join(lslots[lang]) or 'none configured'})") + "; the gate will hold it")
+            at_trial = s[1] in (cfgs[lang].get("trial_slots") or [])
+            if future and key == "short" and not already and (at_trial or trial.is_trial_slug(it["slug"])) and not (
+                    rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")):  # Dec 29 (test-week-dec29)
+                try:
+                    tp = trial.problem(json.loads((ROOT / "episodes" / f"{it['slug']}.json").read_text()), s[0], at_trial)
+                except (OSError, ValueError):
+                    tp = "its episode file can't be read"
+                if tp:
+                    problems.append(f"{where}: {label(s[0])} {s[1]}: {tp}; the gate will hold it")
             if rec and rec.get("publish") and rec["publish"] != "now" and list(rec["publish"]) != list(s) and \
                     rec.get("state") in ("AUTO_APPROVED", "UPLOADING", "SCHEDULED"):
                 problems.append(f"{where}: queue says {label(s[0])} {s[1]} but the gate approved {rec['publish']} "
@@ -185,7 +194,7 @@ def main(argv=None):
     end = dt.datetime.now(ET) + dt.timedelta(days=a.days)
     from . import approvals
     cf = {"en": approvals.auto_cfg("youtube-en"), "es": approvals.auto_cfg("youtube-es")}
-    tag = {"howto": "  [How-To slot]", "lane": "  [without GTA 6]"}
+    tag = {"howto": "  [How-To slot]", "lane": "  [without GTA 6]", "trial": "  [test week]"}
     print(f"Next {a.days} days (ET, with UTC):")
     for when, lang, slug, lab, t, utc in rows:
         if when <= end:

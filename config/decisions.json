@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 79,
+ "version": 80,
  "updated": "2026-12-30",
- "sha": "c121b051ec9c",
+ "sha": "9fa26c95a795",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1264,6 +1264,20 @@
     "studio/growth.py",
     "tests/test_growth_rank.py"
    ]
+  },
+  {
+   "id": "test-week-dec29",
+   "project": "vice-replay",
+   "since": "2026-12-29",
+   "source": "owner Dec 29 ~10:19 PM ET (main chat): 'This week we can post more tiles of videos and more video to test them out as we have double weevle usage and next week we go back to normal'; then: 'Check online for thinks we can try as well'",
+   "scope": "English and Spanish YouTube channels, Dec 30, 2026 to Jan 3, 2027. Dates, times, cap and types: config/channel.json trial_week.",
+   "rule": "Up to 2 extra Shorts a day per channel at the test-week times, only new kinds of video marked \"trial\", through the unchanged publishing gate; an empty slot rather than weak content. Routine, How-To and 9:00 PM Shorts, their caps, the 10:00 AM test, Instagram's cap and $0 spending stay as they are. No subscriber alert for a test Short. After Jan 3 posting is back to normal by itself; results are read at 24 h and 7 days (python -m studio.trial), 2-3 videos per kind = a hint, not a verdict; a kind that does well is proposed to the owner before it becomes routine.",
+   "enforced_by": [
+    "studio/trial.py",
+    "studio/approvals.py",
+    "config/channel.json",
+    "tests/test_trial.py"
+   ]
   }
  ],
  "changelog": [
@@ -1661,6 +1675,11 @@
    "version": 79,
    "date": "2026-12-30",
    "why": "owner Dec 29 'Test 10 AM': second English routine Short at 10:00 AM instead of 6:00 PM, Dec 31 - Jan 13"
+  },
+  {
+   "version": 80,
+   "date": "2026-12-30",
+   "why": "owner Dec 29: test week Dec 30 - Jan 3, up to 2 extra Shorts a day per channel, new kinds of video"
   }
  ],
  "events": []

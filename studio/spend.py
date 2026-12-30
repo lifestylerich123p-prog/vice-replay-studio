@@ -113,7 +113,7 @@ def slot_label(slot, lang):
     (display only)."""
     from . import approvals
     cfg = approvals.auto_cfg("youtube-es" if lang == "es" else "youtube-en")
-    return " ".join(slot) + {"howto": " (How-To)", "lane": " (without GTA 6)"}.get(approvals.slot_kind(slot[1], cfg), "")
+    return " ".join(slot) + {"howto": " (How-To)", "lane": " (without GTA 6)", "trial": " (test week)"}.get(approvals.slot_kind(slot[1], cfg), "")
 
 
 def next_es_slot(after, taken):

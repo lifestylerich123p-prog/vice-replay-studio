@@ -203,8 +203,8 @@ def queue_reels(ep_path, upload_txt, date=None, uploaded=None):
     qf = ROOT / "content" / "learn" / "reels_queue.json"
     q = json.loads(qf.read_text()) if qf.exists() else []
     added = []
-    from . import lanes
-    if lanes.is_lane_slug(Path(ep_path).stem, Path(ep_path).parent):
+    from . import lanes, trial  # Dec 29 (test-week-dec29): a test Short stays on YouTube too, for the same reason
+    if lanes.is_lane_slug(Path(ep_path).stem, Path(ep_path).parent) or trial.is_trial_slug(Path(ep_path).stem, Path(ep_path).parent):
         return
     for m in re.finditer(r"uploading (\S+): .*?->\s+(now|\d{1,2}:\d{2} [AP]M)", upload_txt):
         key, when = m.group(1), m.group(2)

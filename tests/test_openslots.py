@@ -24,4 +24,4 @@ def test_real_config_keeps_the_kinds_apart():
     for p in ("youtube-en", "youtube-es"):
         c = approvals.auto_cfg(p)
         kinds = [t for _, key in openslots.KINDS for t in c[key]]
-        assert len(kinds) == len(set(kinds)) and sorted(kinds) == sorted(c["slots"])
+        assert len(kinds) == len(set(kinds)) and sorted(kinds + c["trial_slots"]) == sorted(c["slots"])

@@ -16,6 +16,7 @@ REAL = json.loads((ROOT / "config" / "channel.json").read_text())
 CFG = copy.deepcopy(REAL)   # fixed times, so a later time change in the config never breaks these
 CFG["auto_publish"].update(slots=["8:00 AM", "6:00 PM"], howto_slots=["12:00 PM"], lane_slots=["9:00 PM"], on=True)
 CFG["auto_publish_es"].update(slots=["12:30 PM", "7:00 PM"], howto_slots=["4:00 PM"], lane_slots=["9:15 pm"], on=True)
+CFG.pop("trial_week", None)  # its own tests: tests/test_trial.py
 CFG["lanes"].update(on=True, max_per_day=1, max_per_week=7)
 NOW = dt.datetime(2027, 1, 3, 9, 0, tzinfo=approvals.ET)
 DAY = "2027-01-04"
@@ -214,7 +215,7 @@ def test_no_subscriber_alert_and_no_instagram_place(tmp_path):
             youtube_upload.upload("t", f, "T", "D", [], "2027-01-05T02:00:00Z", notify=notify)
         assert ("notifySubscribers=false" in urls[0]) is not notify
     for name in ("youtube_upload.py", "youtube_es.py"):   # both channels pass it on
-        assert 'notify=not ep.get("lane")' in (ROOT / "studio" / name).read_text()
+        assert 'notify=not (ep.get("lane") or ep.get("trial"))' in (ROOT / "studio" / name).read_text()
     (tmp_path / "episodes").mkdir()
     (tmp_path / "content" / "learn").mkdir(parents=True)
     for s, x in (("pc-a", {"lane": "computer"}), ("map-a", {})):
