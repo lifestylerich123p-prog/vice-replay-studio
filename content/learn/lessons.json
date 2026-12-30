@@ -2876,7 +2876,7 @@
    "correction": "7 booked Spanish Shorts reworded and rendered again",
    "prevention": {
     "kind": "code",
-    "ref": "tests/test_pronounce_check.py::Static::test_a_line_never_starts_with_the_games_name"
+    "ref": "tests/test_pronounce_check.py::test_a_line_never_starts_with_the_games_name"
    },
    "measurement": "0 new Spanish lines that start with GTA; views of the reworded Shorts at 72 h next to the Spanish median",
    "repeats": [],
