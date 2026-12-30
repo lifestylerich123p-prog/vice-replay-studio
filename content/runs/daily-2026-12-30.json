@@ -1,0 +1,39 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-30",
+ "checkpoints": [
+  {
+   "at": "2026-12-30T10:16:08.052221+00:00",
+   "step": "topic",
+   "message": "Backlog: Jan 5 bookings + 7 Jan 2-4 episodes edited since Dec 29 (12): ledgers + preflight clean. locintel daily: 3 changed pages (Whisler Motorsport), verify 114/123, no stamps lost",
+   "files": 17
+  },
+  {
+   "at": "2026-12-30T10:16:47.394713+00:00",
+   "step": "report",
+   "message": "Empty EN slot Jan 27 10:00 AM: researched buy-jewelry (best unproduced EN gap) -> NOT READY (single source, mission-only, spoiler); recorded in map-candidates.json; no new Short (empty slot rather than weak content)",
+   "files": 2
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "08dc7816f0b2d9ef8309382f54c551501be26b60afb47394256d0879819237bd",
+  "content/learn/backlog-demand.json": "586890cea802367ca8c41307040264263d7842e4eacea6c822deb7215eb5f9fe",
+  "content/learn/evidence-reuse.jsonl": "6f370cfafe94008374b3e138e3300aa154d4e205996764f66bcbbcd43b2567ba",
+  "content/learn/location-registry.json": "223bb0aafe978e3ee52a0738cce826d7420bf80e4880ac3d6928865828f526e3",
+  "content/learn/locintel-changes.jsonl": "bc6d61326b2fcb80c70457c917b279276b56e22797f4e6c2f5f0c495211370b7",
+  "content/learn/locintel-state.json": "1c7f90de0e81964a10a394b6075facbc5706db38b209cdbc2c20caccabac4637",
+  "content/learn/opportunity-scores.json": "2ec11fdd49330b7d1ba7c7ea3557936ce7686cf9c7bdd63fe9b53286025cf105",
+  "content/learn/research-access.json": "5ecb438164162867c4c727390fe88f15e99d68587a3623287a772f6e2c50f241",
+  "content/learn/source-reads.jsonl": "b40fe405e052d30b72756a14920439209742663b8ae77e44348e44e51d1f6636",
+  "content/research/2026-12-01/locations/loc-a11.json": "fbbc98cfdb8514c2f3709d48b3767c1d6aebf866567040eabdc29200669f4d63",
+  "content/research/2026-12-01/locations/loc-a12.json": "6c3e9292a447faffae885934fab0d33695660a487b25333d12a4188132bc7132",
+  "content/research/2026-12-01/locations/loc-a13.json": "c4112e08fc03ff9e6143afa4285d715b7e2798353742a7f9ee184d3adcae93ef",
+  "content/research/2026-12-01/locations/loc-a14.json": "a67c2c01bc9534bc093996028332ec2bf7c57cd84636778a221bb12a0fc0d88b",
+  "content/research/2026-12-01/locations/loc-a19.json": "d8c4f2243ba24759c67cc409fa536bb2b4f26ce57afb97cd25304289354c7315",
+  "content/research/2026-12-01/locations/loc-a20.json": "13b417058769d7f2384106973a58dc4d1e3fd69a13112000a8dc50e35b38ea8e",
+  "content/research/2026-12-01/locations/loc-c13.json": "b02491833db57b2b58e91fcb039843b638a342da1926c8272b66085148d818c8",
+  "content/research/2026-12-01/locations/loc-c14.json": "2b2d6016a1184fa4b3fd96300a1ba5551f54125f6c65b3feb38b332eb97d82ff",
+  "content/learn/map-candidates.json": "f62cf60f6be4b4d51fc814726c0895d3d5936859c7d4b7c174c6573beebf9ba4",
+  "content/runs/daily-2026-12-30-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ }
+}
