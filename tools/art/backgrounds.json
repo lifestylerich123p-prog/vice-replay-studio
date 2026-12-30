@@ -273,5 +273,9 @@
 {"name": "mini-gym", "scene": "art3d", "opts": {"of": "gym"}},
 {"name": "mini-free-tag", "scene": "art3d", "opts": {"of": "free-tag"}},
 {"name": "mini-gift", "scene": "art3d", "opts": {"of": "gift"}},
-{"name": "mini-zero", "scene": "art3d", "opts": {"of": "zero"}}
+{"name": "mini-zero", "scene": "art3d", "opts": {"of": "zero"}},
+{"name": "mini-hourglass", "scene": "art3d", "opts": {"of": "hourglass"}},
+{"name": "mini-race", "scene": "art3d", "opts": {"of": "race"}},
+{"name": "mini-message", "scene": "art3d", "opts": {"of": "message"}},
+{"name": "mini-crash", "scene": "art3d", "opts": {"of": "crash"}}
 ]

@@ -1,7 +1,7 @@
 """Small things to put in a scene: each builds itself around 0,0,0, about 2 units wide. All our own shapes, no real makes."""
 import math
 
-from mini import CYAN, GOLD, PINK, VIOLET, ball, base, box, cyl, lamp, mat, mesh, palm, ring, text, balloon  # noqa: F401
+from mini import MOVES, moves, wave, glows, CYAN, GOLD, PINK, VIOLET, ball, base, box, cyl, lamp, mat, mesh, palm, ring, text, balloon  # noqa: F401
 import bpy
 
 SKIN = "#c98b62"
@@ -63,8 +63,10 @@ def bigfoot():
         ball(s * .3, -.05, .42, .25, fur, scale=(1, 1, 1.75))
         ball(s * .32, -.24, .1, .24, fur, scale=(1, 1.7, .5))
     ball(-.68, -.02, 1.05, .2, fur, scale=(1, 1, 2.9), rot=(0, 14, 0))
-    ball(.78, -.02, 1.82, .2, fur, scale=(1, 1, 2.7), rot=(0, 32, 0))                    # waving
-    ball(1.08, -.05, 2.32, .2, face)
+    def arm():
+        ball(.78, -.02, 1.82, .2, fur, scale=(1, 1, 2.7), rot=(0, 32, 0))
+        ball(1.08, -.05, 2.32, .2, face)
+    moves(arm, (.52, -.02, 1.45), lambda t: {"rot": (0, 17 * wave(t, 3), 0)})             # waving
     box(0, -.445, 1.93, .16, .03, .03, mat("#5a2a22", .6), .01)
     for x, y, h in ((-1.05, .55, 1.9), (1.15, .75, 1.6)):
         cyl(x, y, 0, .09, .5, mat("#6a4632", .9), seg=12)
@@ -82,33 +84,38 @@ def crab():
         ball(s * .27, -.52, 1.75, .085, eye)
         for k in range(3):
             ball(s * (.95 + .1 * k), .25 - k * .28, .42, .1, red, scale=(3.1, 1, 1), rot=(0, s * 38, s * (k - 1) * 22))
-        ball(s * 1.15, -.5, 1.05, .15, red, scale=(2, 1, 1), rot=(0, -s * 40, 0))
-        ball(s * 1.45, -.62, 1.55, .36, red, scale=(.85, .6, 1.15), rot=(0, s * 12, 0))
-        cyl(s * 1.36, -.62, 1.78, .16, .5, red, r2=.02, rot=(0, -s * 10, 0), seg=20)
-        cyl(s * 1.66, -.62, 1.74, .12, .44, red, r2=.02, rot=(0, s * 14, 0), seg=20)
+        def claw():
+            ball(s * 1.15, -.5, 1.05, .15, red, scale=(2, 1, 1), rot=(0, -s * 40, 0))
+            ball(s * 1.45, -.62, 1.55, .36, red, scale=(.85, .6, 1.15), rot=(0, s * 12, 0))
+            cyl(s * 1.36, -.62, 1.78, .16, .5, red, r2=.02, rot=(0, -s * 10, 0), seg=20)
+            moves(lambda: cyl(s * 1.66, -.62, 1.74, .12, .44, red, r2=.02, rot=(0, s * 14, 0), seg=20), (s * 1.6, -.62, 1.74),
+                  lambda t, s=s: {"rot": (0, -s * (12 + 12 * wave(t, 3)), 0)})
+        moves(claw, (s * .95, -.45, .9), lambda t, s=s: {"rot": (0, s * 9 * wave(t, 1, .25 * s), 0)})
 
 
 def jetski_dog():
     hull, white = mat(CYAN, .25, coat=1), mat("#f6f0ff", .3, coat=.6)
     box(0, 0, -.02, 3.4, 2.3, .16, mat("#1f6fd8", .08, coat=1), .08)
-    v = [(-1.55, 0, .62), (-1.0, -.42, .2), (1.25, -.45, .2), (1.35, -.45, .62), (-.9, -.45, .68), (-1.0, .42, .2), (1.25, .45, .2), (1.35, .45, .62), (-.9, .45, .68)]
-    mesh(v, [(0, 1, 4), (1, 2, 3, 4), (0, 8, 5), (5, 8, 7, 6), (0, 4, 8), (4, 3, 7, 8), (2, 6, 7, 3), (1, 5, 6, 2), (0, 5, 1)], hull, .06)
-    box(.55, 0, .62, 1.35, .5, .3, mat("#2a1650", .5), .1)
-    box(-.5, 0, .62, .5, .56, .38, white, .12)
-    cyl(-.42, 0, .9, .045, .4, mat("#17131f", .5), seg=12, rot=(0, 18, 0))
-    cyl(-.36, 0, 1.0, .04, 1.0, mat("#17131f", .5), seg=12, rot=(90, 0, 0)).location = (-.34, 0, 1.3)
-    tan, brown, eye = mat("#e8a552", .8), mat("#8a5426", .8), mat("#120a18", .2, coat=1)
-    ball(.42, 0, 1.28, .34, tan, scale=(1, .9, 1.3), rot=(0, -10, 0))                     # the dog, sitting
-    ball(.24, 0, 1.92, .33, tan)
-    ball(-.06, 0, 1.82, .17, mat("#fff0dc", .8), scale=(1.25, .9, .8))
-    ball(-.27, 0, 1.88, .065, eye)
-    for s in (-1, 1):
-        ball(-.02, s * .15, 2.02, .048, eye)
-        ball(.32, s * .3, 1.95, .13, brown, scale=(.75, .45, 1.6), rot=(-s * 16, 0, 0))
-        ball(.02, s * .2, 1.2, .09, tan, scale=(3.2, .9, .9), rot=(0, 24, 0))
-        ball(.62, s * .24, .98, .2, tan, scale=(1.5, .7, .8))
-    ball(.85, 0, 1.12, .075, brown, scale=(3, 1, 1), rot=(0, -45, 0))
-    ring(.3, 0, 1.62, .23, .04, mat(PINK, .4), rot=(0, -10, 0))
+    def ride():
+        v = [(-1.55, 0, .62), (-1.0, -.42, .2), (1.25, -.45, .2), (1.35, -.45, .62), (-.9, -.45, .68), (-1.0, .42, .2), (1.25, .45, .2), (1.35, .45, .62), (-.9, .45, .68)]
+        mesh(v, [(0, 1, 4), (1, 2, 3, 4), (0, 8, 5), (5, 8, 7, 6), (0, 4, 8), (4, 3, 7, 8), (2, 6, 7, 3), (1, 5, 6, 2), (0, 5, 1)], hull, .06)
+        box(.55, 0, .62, 1.35, .5, .3, mat("#2a1650", .5), .1)
+        box(-.5, 0, .62, .5, .56, .38, white, .12)
+        cyl(-.42, 0, .9, .045, .4, mat("#17131f", .5), seg=12, rot=(0, 18, 0))
+        cyl(-.36, 0, 1.0, .04, 1.0, mat("#17131f", .5), seg=12, rot=(90, 0, 0)).location = (-.34, 0, 1.3)
+        tan, brown, eye = mat("#e8a552", .8), mat("#8a5426", .8), mat("#120a18", .2, coat=1)
+        ball(.42, 0, 1.28, .34, tan, scale=(1, .9, 1.3), rot=(0, -10, 0))                     # the dog, sitting
+        ball(.24, 0, 1.92, .33, tan)
+        ball(-.06, 0, 1.82, .17, mat("#fff0dc", .8), scale=(1.25, .9, .8))
+        ball(-.27, 0, 1.88, .065, eye)
+        for s in (-1, 1):
+            ball(-.02, s * .15, 2.02, .048, eye)
+            ball(.32, s * .3, 1.95, .13, brown, scale=(.75, .45, 1.6), rot=(-s * 16, 0, 0))
+            ball(.02, s * .2, 1.2, .09, tan, scale=(3.2, .9, .9), rot=(0, 24, 0))
+            ball(.62, s * .24, .98, .2, tan, scale=(1.5, .7, .8))
+        ball(.85, 0, 1.12, .075, brown, scale=(3, 1, 1), rot=(0, -45, 0))
+        ring(.3, 0, 1.62, .23, .04, mat(PINK, .4), rot=(0, -10, 0))
+    moves(ride, (0, 0, .2), lambda t: {"loc": (0, 0, .05 + .06 * wave(t, 2)), "rot": (0, 3.5 * wave(t, 2, .2), 0)})
     for i in range(7):
         ball(1.45 + .1 * (i % 3), -.42 + i * .14, .18 + .06 * (i % 2), .12, mat("#eef8ff", .5))
 
@@ -124,9 +131,12 @@ def slots():
         if i:
             box(-.54 + i * .36, -.34, 1.08, .025, .03, .72, gold, 0)
     cyl(0, .1, 2.05, .62, .18, gold, rot=(90, 0, 0), seg=48).location = (0, .1, 2.15)
-    ball(0, -.02, 2.18, .3, mat("#ffd23f", .4, glow=2), scale=(1, .5, 1))
-    cyl(.8, -.05, 1.1, .05, .75, mat("#e6e2f5", .25, metal=.9), seg=14)
-    ball(.8, -.05, 1.95, .13, mat("#ff2030", .25, coat=1))
+    ball(0, -.02, 2.18, .3, glows(mat("#ffd23f", .4, glow=2), lambda t: 1 + .8 * wave(t, 3)), scale=(1, .5, 1))
+
+    def lever():
+        cyl(.8, -.05, 1.1, .05, .75, mat("#e6e2f5", .25, metal=.9), seg=14)
+        ball(.8, -.05, 1.95, .13, mat("#ff2030", .25, coat=1))
+    moves(lever, (.8, -.05, 1.1), lambda t: {"rot": (38 * max(0, wave(t)), 0, 0)})
     box(0, -.54, .16, .9, .1, .3, mat("#2a1030", .5), .03)
     for i in range(6):
         cyl(-.35 + i * .13, -.72 - .05 * (i % 2), .0 + .05 * (i % 3), .1, .035, gold, seg=20)
@@ -256,6 +266,94 @@ def coins(label="$0"):
 GRID = {"pick-fake": (bigfoot, slots, crab, jetski_dog), "pick-true": (house, dealer, watch, atm)}
 
 
+def hourglass():
+    """Sand runs down, then it turns over: a loop."""
+    gold, sand = mat(GOLD, .28, metal=1), mat("#ff4fa3", .7, glow=.55)
+
+    def body():
+        for z in (0, 2.5):
+            cyl(0, 0, z, .95, .16, gold, bevel=.05, seg=96)
+        for k in range(3):
+            a = math.radians(90 + 120 * k)
+            cyl(.8 * math.cos(a), .8 * math.sin(a), .1, .06, 2.45, gold, seg=20)
+        glass = mat("#e9f6ff", .03, glass=.95)
+        cyl(0, 0, .18, .66, 1.12, glass, r2=.09, seg=64)
+        cyl(0, 0, 1.36, .09, 1.12, glass, r2=.66, seg=64)
+
+    def full(t):                       # share of the sand that is still on top
+        return max(.05, 1 - t / .78)
+    turn = lambda t: 180 * (0 if t < .82 else (1 - math.cos(math.pi * (t - .82) / .18)) / 2)
+    e = bpy.data.objects.new("turn", None)                       # frame and sand turn together
+    bpy.context.collection.objects.link(e)
+    old = set(bpy.data.objects)
+    moves(body, (0, 0, 1.33), lambda t: {})
+    moves(lambda: cyl(0, 0, 1.4, .07, .85, sand, r2=.5, seg=64), (0, 0, 1.4), lambda t: {"size": full(t) ** .5})
+    moves(lambda: cyl(0, 0, .2, .56, .8, sand, r2=.06, seg=64), (0, 0, .2), lambda t: {"size": max(.05, 1 - full(t)) ** .5})
+    moves(lambda: cyl(0, 0, .3, .022, 1.1, sand, seg=12), (0, 0, .3), lambda t: {"size": 1 if t < .78 else .01})
+    mine = {o for o in set(bpy.data.objects) - old if o.parent is None}
+    for i, (o, at, how) in enumerate(MOVES):
+        if o in mine:                                             # measured from the middle, where it turns
+            MOVES[i] = (o, (at[0], at[1], at[2] - 1.33), how)
+            o.parent, o.location = e, MOVES[i][1]
+    hop = lambda t: .42 * math.sin(math.pi * (t - .82) / .18) if t > .82 else 0
+    MOVES.append((e, (0, 0, 1.33), lambda t: {"rot": (0, turn(t), 0), "loc": (0, 0, hop(t))}))
+    e.location = (0, 0, 1.33)
+
+
+def flag(x, y, z, size=1.0):
+    cyl(x, y, 0, .035, z + .7 * size, mat("#d8d0ee", .4, metal=.6), seg=16)
+
+    def cloth():
+        for i in range(6):
+            for k in range(4):
+                box(x + .1 * size + i * .19 * size, y, z + k * .17 * size - .02, .19 * size, .02, .17 * size, mat("#ffffff" if (i + k) % 2 else "#140a28", .7), 0)
+    moves(cloth, (x, y, z + .3), lambda t: {"rot": (4 * wave(t, 2), 0, 20 * wave(t, 2, .1))})
+
+
+def race():
+    box(0, 0, 0, 4.9, 2.7, .02, mat("#33304a", .9), 0)
+    for i in range(5):
+        box(-2.0 + i, 0, .02, .5, .06, .012, mat("#ffe9a8", .6), 0)
+    for i in range(10):
+        box(-2.2 + .2 * (i % 2), -1.25 + (i // 2) * .5, .02, .2, .5, .012, mat("#ffffff", .6), 0)
+    for y, c, k in ((-.68, CYAN, 0), (.72, PINK, .5)):
+        moves(lambda: group(car, x=.35, y=y, z=.02, s=.62, color=c), (0, 0, 0), lambda t, k=k: {"loc": (.42 * wave(t, 1, k), 0, .012 * wave(t, 8))})
+    flag(-2.2, 1.25, 1.5)
+
+
+def message():
+    """A phone that gets a message."""
+    dark = mat("#140a28", .35, coat=.6)
+
+    def phone():
+        box(0, 0, .1, 1.25, .16, 2.35, dark, .09)
+        box(0, -.085, .22, 1.1, .02, 2.1, mat("#2b5fd8", .4, glow=.7), .03)
+        for i, (w, c) in enumerate(((.8, "#ffffff"), (.6, "#ff8ac4"), (.72, "#ffffff"))):
+            box(-.12 + .2 * (i % 2), -.11, 1.75 - i * .42, w, .02, .28, mat(c, .5, glow=.4), .03)
+    moves(phone, (0, 0, .1), lambda t: {"rot": (0, 3.5 * wave(t, 10) * (1 if t < .3 else 0), 0)})
+    moves(lambda: (ball(.72, -.12, 2.45, .27, mat(PINK, .3, glow=.5, coat=.6)), text("1", .72, -.4, 2.44, .36, mat("#ffffff", .4, glow=1.5), .01)),
+          (.72, -.12, 2.45), lambda t: {"size": 1 + .16 * wave(t, 2)})
+
+
+def crash():
+    """A bad driver: a car against a lamp post, cones all over the place."""
+    box(0, 0, 0, 4.4, 2.5, .02, mat("#33304a", .9), 0)
+    moves(lambda: group(car, x=.25, y=0, z=.1, s=.78, color=GOLD), (1.4, 0, 0), lambda t: {"rot": (0, 1.4 * wave(t, 6), 0)})
+
+    def post():
+        cyl(-1.75, 0, 0, .07, 2.5, mat("#d8d0ee", .4, metal=.6), seg=20)
+        box(-1.45, 0, 2.42, .75, .16, .1, mat("#d8d0ee", .4, metal=.6), .03)
+        box(-1.25, 0, 2.36, .3, .13, .06, glows(mat("#fff0c0", .5, glow=7), lambda t: .2 if .3 < t < .36 or .42 < t < .5 or .8 < t < .84 else 1), .02)
+    moves(post, (-1.75, 0, 0), lambda t: {"rot": (0, -13 + 1.6 * wave(t, 3), 0)})
+    for x, y, r in ((-1.1, -1.0, 80), (.9, -1.05, 0), (1.7, .95, 0), (-.2, 1.05, -75)):
+        def cone():
+            cyl(x, y, .03, .2, .5, mat("#ff6a1f", .6), r2=.04, seg=32)
+            cyl(x, y, .2, .15, .1, mat("#ffffff", .6), r2=.115, seg=32)
+            box(x, y, 0, .48, .48, .04, mat("#ff6a1f", .6), .01)
+        moves(cone, (x, y, .02), lambda t, r=r: {"rot": (0, r, 0), "loc": (0, 0, .14 if r else 0)})
+        MOVES[-1][0].rotation_euler = (0, math.radians(r), 0)
+
+
 def grid(name):
     """Four numbered miniatures, two by two, for "pick one" videos."""
     spots = ((-1.75, 1.65), (1.75, 1.65), (-1.75, -1.65), (1.75, -1.65))
@@ -291,4 +389,6 @@ SCENES = {
     "garage-code": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12, code=True),
     "gym": lambda: single(gym, "#2c6b4f", z=.3, az=-26, el=20), "free-tag": lambda: single(car, "#33304a", size=5.2, dist=12, z=.25, turn=22, color="#3f7bff", tag="$0"),
     "gift-car": lambda: single(car, size=5.2, dist=12, z=.1, turn=24, color="#c9203f", bow=True), "gift": lambda: single(gift, z=.45), "zero": lambda: single(coins, z=.4),
+    "hourglass": lambda: single(hourglass, z=.75, s=1.05), "race": lambda: single(race, "#2c6b4f", size=5.4, dist=12.6, z=.35, az=-20, el=22),
+    "message": lambda: single(message, z=.65, s=1.05), "crash": lambda: single(crash, "#2c6b4f", size=5.0, dist=12, z=.5, az=-16, el=18),
 }

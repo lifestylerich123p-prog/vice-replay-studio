@@ -4,6 +4,7 @@ Free and offline: Blender as a Python module (pip install bpy, in its OWN virtua
 Everything is modelled here from simple shapes: no downloaded models, no game assets, no logos.
 
     <venv>/bin/python tools/art3d/mini.py rita-house out.jpg [--samples 96] [--scale 50]
+    <venv>/bin/python tools/art3d/mini.py rita-house media/art/mini-rita-house.mp4 --samples 14 --scale 67   # moving, a 3 s loop
 
 Layout for our cards (1080x1920): headline above 26 % of the height, captions around 67 %, so the subject sits at 28-62 %.
 """
@@ -18,6 +19,9 @@ import bpy
 FONT = Path(__file__).resolve().parents[2] / "assets" / "fonts" / "Anton.ttf"
 PINK, CYAN, GOLD, VIOLET = "#ff1f8e", "#00e5d2", "#ffb347", "#8a4be0"
 _mats = {}
+MOVES = []  # (empty, fn(turn 0..1) -> {"loc": (x, y, z), "rot": (deg, deg, deg), "size": s}); every fn is a seamless loop
+GLOWS = []  # (material, fn(turn) -> factor)
+LOOP_S, LOOP_FPS = 3.0, 15
 
 
 def rgb(h, a=1.0):
@@ -41,6 +45,40 @@ def mat(color, rough=0.55, glow=0.0, metal=0.0, glass=0.0, coat=0.0):
             b.inputs["Emission Strength"].default_value = glow
         _mats[key] = m
     return _mats[key]
+
+
+def wave(turn, times=1, shift=0.0):
+    """-1..1, back at the start when the loop ends."""
+    return math.sin(2 * math.pi * (times * turn + shift))
+
+
+def moves(build, pivot, how):
+    """Everything build() makes hangs on one point and moves together; `how` is only used for a moving picture."""
+    old = set(bpy.data.objects)
+    build()
+    e = bpy.data.objects.new("mv", None)
+    bpy.context.collection.objects.link(e)
+    e.location = pivot
+    for o in set(bpy.data.objects) - old - {e}:
+        if o.parent is None:
+            o.parent = e
+            o.location = [a - b for a, b in zip(o.location, pivot)]
+    MOVES.append((e, tuple(pivot), how))
+
+
+def glows(m, how):
+    GLOWS.append((m, m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value, how))
+    return m
+
+
+def pose(turn):
+    for e, at, how in MOVES:
+        k = how(turn)
+        e.location = [a + b for a, b in zip(at, k.get("loc", (0, 0, 0)))]
+        e.rotation_euler = [math.radians(x) for x in k.get("rot", (0, 0, 0))]
+        e.scale = (k.get("size", 1),) * 3
+    for m, was, how in GLOWS:
+        m.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = was * how(turn)
 
 
 def put(o, m, bevel=0.0, smooth=False, rot=None):
@@ -183,14 +221,14 @@ def rita_house():
     for px in (-.95, .95):
         cyl(px, .1, 1.7, .045, .75, mat("#d8d0ee", .4, metal=.6), seg=16)
     box(0, 0, 2.3, 3.1, .12, 1.25, mat("#140a28", .6), .06)
-    text("PSYCHIC", 0, -.09, 3.08, .82, mat("#ff2f97", .4, glow=1.5), .012)
+    text("PSYCHIC", 0, -.09, 3.08, .82, glows(mat("#ff2f97", .4, glow=1.5), lambda t: .25 if .52 < t < .58 or .64 < t < .68 else 1.15), .012)
     ring(0, -.09, 2.53, .17, .02, mat(CYAN, .4, glow=1.2), rot=(90, 0, 0), scale=(1.7, 1, 1))
     ball(0, -.09, 2.53, .06, mat(CYAN, .4, glow=1.2))
     lamp(0, -1.2, 2.9, 26, PINK, .9, (0, -1.6, 0))
     for i in range(4):
         box(0, -.95 - i * .22, 0, .7, .17, .025, mat("#9a93b8", .9), .02)              # path
-    palm(-2.25, -.75, 2.9, .5, 3)
-    palm(2.35, 1.6, 2.5, .4, 8)
+    moves(lambda: palm(-2.25, -.75, 2.9, .5, 3), (-2.25, -.75, 0), lambda t: {"rot": (0, 2.2 * wave(t), 0)})
+    moves(lambda: palm(2.35, 1.6, 2.5, .4, 8), (2.35, 1.6, 0), lambda t: {"rot": (0, 2.4 * wave(t, 1, .2), 0)})
     for i, (bx, by, r) in enumerate([(-1.75, -1.2, .27), (-1.3, -1.3, .2), (-2.45, 1.5, .34), (2.4, .4, .3)]):
         ball(bx, by, r * .6, r, mat("#2f8a5c", .9), scale=(1, 1, .85))
     box(-.75, -1.62, 0, .05, .05, .55, mat("#d8d0ee", .6), 0)                           # mailbox
@@ -211,7 +249,7 @@ def rita_room(awake=False):
     ring(0, .1, .97, 1.33, .03, mat(GOLD, .35, metal=1))
     cyl(0, -.35, 1.0, .3, .13, mat(GOLD, .3, metal=1), r2=.2)
     ball(0, -.35, 1.45, .42, mat("#d9c8ff", .04, glass=.92, coat=.5))
-    ball(0, -.35, 1.43, .2, mat("#b04bff", .5, glow=3.2), scale=(1, 1, .8))
+    ball(0, -.35, 1.43, .2, glows(mat("#b04bff", .5, glow=3.2), lambda t: 1 + .75 * wave(t)), scale=(1, 1, .8))
     # Rita: a peg doll, not a person
     lean = 0 if awake else 14
     cyl(0, 1.35, .3, .74, 1.35, mat("#1f9f98", .6), r2=.34, rot=(0, lean * .3, 0), seg=64)
@@ -232,13 +270,15 @@ def rita_room(awake=False):
     for i, (cx, cy) in enumerate([(-.95, -.25), (-1.05, .3), (1.05, .25)]):              # candles
         h = .3 + .12 * i
         cyl(cx, cy, 1.0, .085, h, mat("#fff0d8", .6), bevel=.01, seg=24)
-        ball(cx, cy, 1.0 + h + .08, .05, mat("#ffb347", .5, glow=26), scale=(.7, .7, 1.6))
+        moves(lambda: ball(cx, cy, 1.0 + h + .08, .05, mat("#ffb347", .5, glow=26), scale=(.7, .7, 1.6)), (cx, cy, 1.0 + h),
+              lambda t, i=i: {"size": 1 + .16 * wave(t, 3, i / 3), "rot": (0, 9 * wave(t, 2, i / 3), 0)})
     for i in range(3):                                                                   # cards
         box(.55 + i * .22, -.62 + i * .09, 1.005 + i * .006, .24, .36, .008, mat("#f7efff", .5), .0, rot=(0, 0, -14 - i * 12))
         box(.55 + i * .22, -.62 + i * .09, 1.014 + i * .006, .1, .1, .004, mat(PINK, .5), .0, rot=(0, 0, 31 - i * 12))
     if not awake:
         for i in range(3):
-            text("Z", .78 + i * .3, 1.0, 2.3 + i * .3, .26 + i * .1, mat(CYAN, .4, glow=4), rot=(90, 12, 0))
+            moves(lambda: text("Z", .78 + i * .3, 1.0, 2.3 + i * .3, .26 + i * .1, mat(CYAN, .4, glow=4), rot=(90, 12, 0)),
+                  (.78 + i * .3, 1.0, 2.3 + i * .3), lambda t, i=i: {"loc": (.05 * wave(t, 1, .1 * i), 0, .1 * wave(t, 1, -.15 * i)), "size": 1 + .14 * wave(t, 1, -.15 * i)})
     lamp(-4, -5, 6, 900, "#ffd9bd", 3, (0, .5, 1.3))
     lamp(5, -3, 4, 500, PINK, 3, (0, .5, 1.3))
     lamp(-4, 1, 5, 380, CYAN, 3, (0, .5, 1.3))
@@ -367,7 +407,8 @@ SCENES = {"lift-sign": lambda: lift("shut"), "lift-open": lambda: lift("open"), 
 
 def render(name, out, samples=96, scale=100):
     bpy.ops.wm.read_factory_settings(use_empty=True)
-    _mats.clear()
+    for x in (_mats, MOVES, GLOWS):
+        x.clear()
     c = SCENES[name]()
     s = bpy.context.scene
     w = bpy.data.worlds.new("w")
@@ -379,8 +420,11 @@ def render(name, out, samples=96, scale=100):
     s.collection.objects.link(cam)
     az, el, d = math.radians(c["az"]), math.radians(c["el"]), c["dist"]
     ax, ay, az0 = c["at"]
-    cam.location = (ax + d * math.sin(az) * math.cos(el), ay - d * math.cos(az) * math.cos(el), az0 + d * math.sin(el))
-    aim(cam, c["at"])
+    def look(turn=0.0):  # a moving picture swings a few degrees around the scene and comes back
+        a = az + math.radians(c.get("swing", 5)) * wave(turn)
+        cam.location = (ax + d * math.sin(a) * math.cos(el), ay - d * math.cos(a) * math.cos(el), az0 + d * math.sin(el))
+        aim(cam, c["at"])
+    look()
     cam.data.lens, cam.data.sensor_fit, cam.data.sensor_width = c["lens"], "HORIZONTAL", 36
     cam.data.shift_y = -c["shift"]
     cam.data.dof.use_dof, cam.data.dof.focus_distance, cam.data.dof.aperture_fstop = True, d * .97, .35
@@ -392,8 +436,24 @@ def render(name, out, samples=96, scale=100):
     s.view_settings.view_transform = "AgX"
     s.view_settings.look = "AgX - Medium High Contrast"
     s.render.image_settings.file_format, s.render.image_settings.quality = "JPEG", 92
-    s.render.filepath = str(Path(out).resolve())
-    bpy.ops.render.render(write_still=True)
+    if not str(out).endswith(".mp4"):
+        pose(.3)
+        s.render.filepath = str(Path(out).resolve())
+        bpy.ops.render.render(write_still=True)
+        return
+    import subprocess
+    import tempfile
+    s.render.use_persistent_data = True
+    n = int(LOOP_S * LOOP_FPS)
+    with tempfile.TemporaryDirectory() as tmp:
+        for f in range(n):
+            pose(f / n)
+            look(f / n)
+            s.render.filepath = f"{tmp}/{f:03d}.jpg"
+            bpy.ops.render.render(write_still=True)
+        subprocess.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-framerate", str(LOOP_FPS), "-i", f"{tmp}/%03d.jpg", "-vf",
+                        "scale=trunc(iw/2)*2:trunc(ih/2)*2", "-c:v", "libx264", "-crf", "17",
+                        "-preset", "slow", "-pix_fmt", "yuv420p", str(Path(out).resolve())], check=True)
 
 
 if __name__ == "__main__":

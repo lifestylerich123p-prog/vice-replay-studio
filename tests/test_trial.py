@@ -106,6 +106,20 @@ def test_the_views_checker_compares_at_the_same_age_and_never_invents_a_zero(tmp
     assert empty[0]["views"] is None and empty[0]["times"] is None and "views not read yet" in trial.page({"en": empty}, now)
 
 
+def test_likes_are_per_1000_views_and_unknown_is_not_zero(tmp_path):
+    f = tmp_path / "history.jsonl"
+    f.write_text(json.dumps({"t": "a", "views": {"a": 500, "b": 500, "c": 90, "d": 4000}, "likes": {"a": 9, "b": 1, "c": 5, "d": 8}}) + "\n"
+                 + json.dumps({"t": "b", "views": {"a": 600}}) + "\n")
+    likes = trial.latest_likes(tmp_path)                                         # the newest reading that has likes
+    assert likes["a"] == (9, 500) and trial.latest_likes(tmp_path / "none") == {}
+    row = lambda v, k: {"video": v, "type": k, "slug": v, "title": v, "hours": 30, "views": 500, "age": None, "times": None, "normal": None, "at_age": None}
+    rows = [row("a", "size"), row("b", "size"), row("c", "price"), row("x", "what-if")]
+    assert trial.likes_by_type(rows, likes) == {"size": 10.0, "price": None, "what-if": None}   # 90 views say nothing
+    html = trial.page({"en": rows}, likes={"en": likes})
+    assert "<td>10</td>" in html and "9 likes" in html and "1 like ·" in html and "our other Shorts</td><td></td><td>1×</td><td>2</td>" in html
+    assert "0 like" not in html
+
+
 def test_tiny_numbers_are_no_success():
     row = lambda v, n: {"type": "size", "age": 24, "at_age": v, "normal": n, "times": round(v / n, 1)}
     assert trial.by_type([row(25, 12), row(26, 12)])["size"]["verdict"] == "too few views to compare"

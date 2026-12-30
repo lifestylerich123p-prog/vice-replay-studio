@@ -3154,7 +3154,7 @@
   {
    "id": "test-week-2026-12",
    "lang": "en+es (evaluated separately)",
-   "variable": "the KIND of video: every-gta (a number across the GTA games), what-if (real life or no money), true-or-false, price (a price ladder), drawn-scene (one secret told with our own night drawings)",
+   "variable": "the KIND of video: every-gta (a number across the GTA games), what-if (real life or no money), true-or-false, price (a price ladder), drawn-scene (one secret told with our own night drawings), before-you (something you can miss; added Dec 30 before the first test video was public, from the owner's words 'different types of videos' and a private study of other creators)",
    "status": "registered 2026-12-29 before the first one is public (owner Dec 29, decision test-week-dec29: \"This week we can post more [types] of videos and more video to test them out\"); Dec 30 - Jan 3, extra times of their own",
    "why": "kinds that beat 3x their own channel's median in the last 14 days on other GTA 6 channels (263 videos looked at) and that we had not tried in this form; a critic checked every topic and three reviewers every script",
    "control": "the median of our own normal GTA 6 Shorts of the 28 days before, at the same age, each language on its own (python -m studio.trial)",
@@ -3184,8 +3184,7 @@
      "es": "2027-01-01 2:00 PM"
     },
     "gta6-true-false-can-you": {
-     "en": "2027-01-03 6:00 PM",
-     "es": "2027-01-02 10:00 AM"
+     "es": "2027-01-03 10:00 AM"
     },
     "gta6-rita-psychic-where": {
      "en": "2027-01-02 3:00 PM",
@@ -3194,6 +3193,10 @@
     "gta6-zero-dollars": {
      "en": "2027-01-02 6:00 PM",
      "es": "2027-01-03 2:00 PM"
+    },
+    "gta6-hourglass-missions": {
+     "en": "2027-01-03 6:00 PM",
+     "es": "2027-01-02 10:00 AM"
     }
    },
    "design": "two Shorts per kind (price: one), one at the early and one at the late test time, so the hour doesn't decide for a kind",
@@ -3206,7 +3209,8 @@
     "normal": "0.7x to 2x: keep as an occasional change of pace, no new slot",
     "weak": "under 0.7x: no more of that kind for now",
     "limits": "one or two videos per kind = a hint, never proof; a kind that looks good gets three more inside the normal slots before anything becomes routine, and the owner decides about more videos a day"
-   }
+   },
+   "secondary": "the picture: our 3D scenes MOVE in gta6-which-one-is-fake, gta6-rita-psychic-where and gta6-hourglass-missions; they stand still in gta6-red-balloon-elevator, gta6-zero-dollars and gta6-true-false-can-you. Read next to the kind, as a hint only: the topics differ. Likes per 1,000 views per kind are read too (under 300 views = no figure)."
   }
  ],
  "results": [

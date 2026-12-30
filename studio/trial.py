@@ -138,6 +138,34 @@ def published(lang):
     return out
 
 
+LIKES_FLOOR = 300  # views behind a likes figure: under this, one like changes everything
+
+
+def latest_likes(learn=None):
+    """{video: (likes, views)} from the newest snapshot that has likes (studio.growth.snapshot); {} without one."""
+    f = Path(learn or ROOT / "content" / "learn") / "history.jsonl"
+    for line in reversed(f.read_text().splitlines() if f.exists() else []):
+        try:
+            r = json.loads(line)
+        except ValueError:
+            continue
+        if r.get("likes"):
+            return {k: (v, r["views"][k]) for k, v in r["likes"].items() if k in r["views"]}
+    return {}
+
+
+def per_1000(videos, likes):
+    """Likes per 1,000 views over these videos together; None under LIKES_FLOOR views or without a reading."""
+    got = [likes[v] for v in videos if v in likes]
+    seen = sum(b for _, b in got)
+    return round(1000 * sum(a for a, _ in got) / seen, 1) if seen >= LIKES_FLOOR else None
+
+
+def likes_by_type(rows, likes):
+    """{type: likes per 1,000 views, or None}."""
+    return {k: per_1000([r["video"] for r in rows if r["type"] == k], likes) for k in dict.fromkeys(r["type"] for r in rows)}
+
+
 def by_type(rows):
     """{type: {n, read, times, verdict}}: the median of `times` over the Shorts read at 24 h or later. Under 2 read = "too
     early"; both sides under FEW views = no comparison (25 against 12 is not a success); the words are a hint, never a
@@ -185,13 +213,13 @@ def headline(data, soon):
             f"{sum(len(r) for r in soon.values())} test videos on the way, none public yet")
 
 
-def page(data, now=None, soon=None):
+def page(data, now=None, soon=None, likes=None):
     """The owner's page: the answer first, one card per test Short with a bar for its views against our normal Short at the
     same age, then what is still coming."""
     from html import escape as e
     now = now or dt.datetime.now(ET)
     names = {"en": "English channel", "es": "Spanish channel"}
-    soon = soon or {}
+    soon, likes = soon or {}, likes or {}
     out = [f"<p class=lead>{e(headline(data, soon))}</p>"]
     for lang, rows in data.items():
         out.append(f"<h2>{names[lang]}</h2>")
@@ -199,9 +227,13 @@ def page(data, now=None, soon=None):
             out.append("<p class=dim>No test video is public yet.</p>")
         kinds = by_type(rows)
         if kinds:
-            out.append("<table><tr><th>Kind of video</th><th>Videos</th><th>Against our normal</th><th>So far</th></tr>" + "".join(
-                f"<tr><td>{e(k.replace('-', ' '))}</td><td>{x['n']}</td><td>{str(x['times']) + '×' if x['times'] is not None else '–'}</td>"
-                f"<td>{x['verdict']}</td></tr>" for k, x in kinds.items()) + "</table>")
+            liked = likes_by_type(rows, likes.get(lang) or {})
+            usual = per_1000([v for v in likes.get(lang) or {} if v not in {r["video"] for r in rows}], likes.get(lang) or {})
+            show = lambda x: "–" if x is None else f"{x:g}"
+            out.append("<table><tr><th>Kind of video</th><th>Videos</th><th>Views against our normal</th><th>Likes per 1,000 views</th><th>So far</th></tr>"
+                       + "".join(f"<tr><td>{e(k.replace('-', ' '))}</td><td>{x['n']}</td><td>{str(x['times']) + '×' if x['times'] is not None else '–'}</td>"
+                                 f"<td>{show(liked[k])}</td><td>{x['verdict']}</td></tr>" for k, x in kinds.items())
+                       + f"<tr><td class=dim>our other Shorts</td><td></td><td>1×</td><td>{show(usual)}</td><td></td></tr></table>")
         for r in reversed(rows):
             top = max(r["at_age"] or 0, r["normal"] or 0) or 1
             bars = "" if r["age"] is None else (
@@ -209,6 +241,9 @@ def page(data, now=None, soon=None):
                 f"<div class='bar n'><i style='width:{100 * r['normal'] / top:.0f}%'></i><b>{r['normal']:,} our normal</b></div>"
                 f"<p class=dim>Both {r['age']} hours after posting" + (f": {r['times']}× our normal" if r["times"] is not None else "") + "</p>")
             views = "views not read yet" if r["views"] is None else f"{r['views']:,} views"
+            if r["video"] in (likes.get(lang) or {}):
+                n = likes[lang][r["video"]][0]
+                views += f" · {n} like{'s' * (n != 1)}"
             out.append(f"<article><span>{e(r['type'].replace('-', ' '))}</span><h3><a href='https://www.youtube.com/shorts/{e(r['video'])}'>"
                        f"{e(r['title'] or r['slug'])}</a></h3><p>{views} · posted {r['hours']:.0f} hours ago</p>{bars}</article>")
         nxt = soon.get(lang) or []
@@ -249,6 +284,9 @@ def main(argv=None):
     print(f"Test week {c['from']} to {c['to']} ({'on' if c['on'] else 'off'}), max {c['per_day']} extra a day per channel")
     q = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())["items"]
     data = {lang: board(lang) for lang in ("en", "es")}
+    seen = latest_likes()
+    regs = {lang: json.loads((ROOT / "content" / "learn" / f).read_text()) for lang, f in (("en", "uploads.json"), ("es", "uploads-es.json"))}
+    likes = {lang: {v: x for v, x in seen.items() if v in regs[lang]} for lang in regs}  # each channel on its own
     for lang, rows in data.items():
         out = {r["slug"] for r in rows}
         for it in sorted((i for i in q if i.get(lang) and i["slug"] not in out and is_trial_slug(i["slug"])),
@@ -257,10 +295,14 @@ def main(argv=None):
         for r in rows:
             cmp_ = "too early to compare" if r["age"] is None else f"at {r['age']} h: {r['at_age']} vs our normal {r['normal']} = {r['times']}x"
             print(f"  {lang.upper()} {r['type']}: {r['slug']} {r['views']} views after {r['hours']} h; {cmp_}")
+        liked = likes_by_type(rows, likes[lang])
         for k, x in by_type(rows).items():
-            print(f"  {lang.upper()} TYPE {k}: {x['n']} videos, {x['read']} read at 24 h+, {x['times']}x our normal: {x['verdict']}")
+            print(f"  {lang.upper()} TYPE {k}: {x['n']} videos, {x['read']} read at 24 h+, {x['times']}x our normal: {x['verdict']}; "
+                  f"likes per 1,000 views {liked[k]}")
+        print(f"  {lang.upper()} our other Shorts, likes per 1,000 views: "
+              f"{per_1000([v for v in likes[lang] if v not in {r['video'] for r in rows}], likes[lang])}")
     if "--page" in argv:
-        Path(argv[argv.index("--page") + 1]).write_text(page(data, soon={lang: coming(lang) for lang in data}))
+        Path(argv[argv.index("--page") + 1]).write_text(page(data, soon={lang: coming(lang) for lang in data}, likes=likes))
         print(f"page: {argv[argv.index('--page') + 1]}")
 
 

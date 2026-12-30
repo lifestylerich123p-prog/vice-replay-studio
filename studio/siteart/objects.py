@@ -310,6 +310,18 @@ def shopfront(p, x, y, s=1):
             a = -342 + i * 76; c = (PINK, "#fff0fa")[i % 2]; p.path(f"M{a + 14},-330H{a + 62 + 14}L{a + 76},-226A38,30 0 0 1 {a},-226Z", p.lin(hexmix(c, "#ffffff", .1), hexmix(c, "#3a1060", .25)))
         p.path(rect(-330, -344, 660, 18, 6), "#e8d8ff"); p.neon("M-310,-352H310", CYAN, 4); p.path("M-342,-200H342", "none", .25, stroke="#05010f", w=14, blur=8)
     put(p, x, y, s, f)
+def hourglass(p, x, y, s=1, c=PINK):
+    """An hourglass with the sand half run down."""
+    def f(p):
+        p.path(circ(0, 4, 150, 12), "#05010f", .8, blur=7); p.glow(0, -190, 260, c, .55)
+        d = "M-92,-356H92C92,-262 14,-226 14,-190C14,-154 92,-118 92,-24H-92C-92,-118 -14,-154 -14,-190C-14,-226 -92,-262 -92,-356Z"
+        p.path(d, p.lin(("#bfe9ff", .34), ("#ffffff", .12), ("#bfe9ff", .3)))
+        p.path("M-68,-290Q0,-304 68,-290C54,-250 11,-226 9,-190H-9C-11,-226 -54,-250 -68,-290Z", p.lin(hexmix(c, "#ffffff", .45), c)); p.path(rect(-3, -194, 6, 130, 3), hexmix(c, "#ffffff", .4))
+        p.path("M-88,-28C-80,-62 -36,-84 0,-104C36,-84 80,-62 88,-28Z", p.lin(hexmix(c, "#ffffff", .5), c, hexmix(c, "#12052e", .3)))
+        p.path(d, "none", .9, stroke="#e8f6ff", w=4); p.path("M-70,-336C-68,-276 -30,-244 -20,-214M-70,-52C-68,-92 -42,-120 -26,-140", "none", .75, stroke="#ffffff", w=7)
+        for q in (-124, 112): p.path(rect(q, -362, 12, 344, 5), p.lin("#7a3f12", "#ffe0a0", "#a85a1c", a=(0, 0, 1, 0)))
+        for v in (-386, -26): p.solid(rect(-146, v, 292, 30, 9), p.lin("#fff0c0", "#ffc05a", "#a85a1c"), [("#ffffff", 0, 2, .8, .8), (PINK, 5, 0, 4, .7)])
+    put(p, x, y, s, f)
 def parcel(p, x, y, s=1, c="#c98a5a"):
     """An open box with only a card in it: no disc."""
     def f(p):

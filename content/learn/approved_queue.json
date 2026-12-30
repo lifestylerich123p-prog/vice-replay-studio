@@ -3625,12 +3625,8 @@
   {
    "slug": "gta6-true-false-can-you",
    "item": "short",
-   "en": [
-    "2027-01-03",
-    "6:00 PM"
-   ],
    "es": [
-    "2027-01-02",
+    "2027-01-03",
     "10:00 AM"
    ],
    "why": "test week (owner Dec 29, decision test-week-dec29)"
@@ -3660,6 +3656,32 @@
     "2:00 PM"
    ],
    "why": "test week (owner Dec 29, decision test-week-dec29)"
+  },
+  {
+   "slug": "gta6-hourglass-missions",
+   "item": "short",
+   "why": "test week (owner Dec 29, decision test-week-dec29)",
+   "en": [
+    "2027-01-03",
+    "6:00 PM"
+   ],
+   "es": [
+    "2027-01-02",
+    "10:00 AM"
+   ]
+  },
+  {
+   "slug": "gta6-point-of-no-return-save",
+   "item": "short",
+   "en": [
+    "2027-02-01",
+    "12:00 PM"
+   ],
+   "es": [
+    "2027-01-31",
+    "4:00 PM"
+   ],
+   "why": "How-To: search demand by chapter for 'points of no return' / 'misiones perdibles' (Dec 30 Google suggestions EN + ES); goes with the new missable-missions guide"
   }
  ],
  "paused": [

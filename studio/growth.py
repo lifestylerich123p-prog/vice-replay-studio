@@ -57,25 +57,32 @@ def snapshot(fetch=None, learn=LEARN, now=None):
     Dec 7 (lesson L-snapshot-gap): snapshots were only written when a report ran (about once a day, English only), so
     views_at() found gaps over 36 h and every 24 h/72 h experiment cell was empty. studio.wakeup now calls this after
     each slot (4 a day, both channels). videos.list costs 1 unit per 50 ids."""
-    ids = []
+    ids, reg = [], {}
     for name in ("uploads.json", "uploads-es.json"):
         f = learn / name
         if f.exists():
             try:
-                ids += list(json.loads(f.read_text()))
+                reg.update(json.loads(f.read_text()))
             except ValueError:
                 continue
+    ids = list(reg)
     if not ids:
         return 0
     if fetch is None:
         from .status import yt_videos as fetch
-    views = {vid: int(x.get("statistics", {}).get("viewCount", 0)) for vid, x in fetch(ids).items()
-             if x.get("status", {}).get("privacyStatus") == "public"}
+    got = {vid: x for vid, x in fetch(ids).items() if x.get("status", {}).get("privacyStatus") == "public"}
+    views = {vid: int(x.get("statistics", {}).get("viewCount", 0)) for vid, x in got.items()}
     if not views:
         return 0
-    t = (now or dt.datetime.now(dt.timezone.utc)).isoformat(timespec="minutes")
+    now = now or dt.datetime.now(dt.timezone.utc)
+    t = now.isoformat(timespec="minutes")
+    # Dec 30 (owner: "improve ... views and likes"): the likes of the last 45 days' uploads, in the same call; a count
+    # YouTube doesn't give is left out, never 0
+    since = (now - dt.timedelta(days=45)).date().isoformat()
+    likes = {vid: int(x["statistics"]["likeCount"]) for vid, x in got.items() if "likeCount" in x.get("statistics", {})
+             and str((reg.get(vid) or {}).get("uploaded") or "") >= since}
     with (learn / "history.jsonl").open("a") as fh:
-        fh.write(json.dumps({"t": t, "views": views}, separators=(",", ":")) + "\n")
+        fh.write(json.dumps({"t": t, "views": views, **({"likes": likes} if likes else {})}, separators=(",", ":")) + "\n")
     return len(views)
 
 

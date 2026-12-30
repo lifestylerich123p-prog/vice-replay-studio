@@ -8538,5 +8538,45 @@
   "heard": "Volvió la imagen, sí o no.",
   "match": 1.0,
   "terms": {}
+ },
+ "73f1cd417061785b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Un reloj de arena en tu mapa de GTA 6 significa: apúrate. Esa misión puede desaparecer.",
+  "heard": "Un reloj de arena en tu mapa de GTA 6 significa, apúrate, esa misión puede desaparecer.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "506cbe1f8c772159": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Capítulo tres: la carrera contra Yago. Hazla apenas aparezca.",
+  "heard": "Capítulo 3 La carrera contra llavo, hazla apenas aparezca.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "7ed6628d46cc9dba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Capítulo cuatro: juega como Lucía y maneja cerca de Jámlet. Puede salir una misión con tiempo límite.",
+  "heard": "Capítulo 4, juega, como Lucía y maneja, seca de Hamlet, puede salir una misión con tiempo límite.",
+  "match": 0.88,
+  "terms": {
+   "Hamlet": true,
+   "Lucia": true
+  }
+ },
+ "3d596e370c5dd7ca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Esta es distinta: termina Bad Dráiver antes de empezar Páuer Pléi. Después ya no se puede.",
+  "heard": "Esta es distinta. Termina Bad Driver antes de empezar Power Play, después ya no se puede.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1a641c36baa939e3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Las del reloj de arena no hacen falta para el cien por ciento. ¿Se te fue alguna?",
+  "heard": "Las del reloj de arena no hacen falta para el 100%, se te fue alguna.",
+  "match": 0.88,
+  "terms": {}
  }
 }

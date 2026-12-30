@@ -68,7 +68,10 @@ def lexicon_hash(lang):
 def art_files(obj):
     """{our own drawing: SHA-256} for every "photo:media/art/..." a card uses. Dec 25 (review V1): eight finished Shorts kept
     an old drawing after it was corrected under the same file name, because only the name was compared."""
-    found = re.findall(r"media/art/[A-Za-z0-9_-]+\.jpg", json.dumps(obj, ensure_ascii=False))
+    text = json.dumps(obj, ensure_ascii=False)
+    found = re.findall(r"media/art/[A-Za-z0-9_-]+\.jpg", text)
+    if '"moving": true' in text:  # Dec 30: a moving card plays the loop beside the picture; a changed loop = render again
+        found += [f[:-4] + ".mp4" for f in found if (ROOT / (f[:-4] + ".mp4")).exists()]
     return {f: _sha(f) for f in sorted(set(found))}
 
 

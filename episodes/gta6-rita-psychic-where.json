@@ -77,7 +77,8 @@
     "bg": "photo:media/art/mini-rita-house.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 577
+    "seed": 577,
+    "moving": true
    },
    "headline_es": "SOLO ATIENDE DE NOCHE",
    "text_es": "Esta vidente de GTA 6 solo atiende de noche.",
@@ -94,7 +95,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 578,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   },
@@ -114,7 +116,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 579,
-    "src": "VICE · GTABase"
+    "src": "VICE · GTABase",
+    "moving": true
    },
    "headline_es": "GRAYSON LUMMOX COUNTY",
    "text_es": "Está en Grayson, en Lummox County. Busca el letrero de neón de la vidente.",
@@ -132,7 +135,8 @@
     "band_y1": 0.3,
     "seed": 580,
     "locale": "es",
-    "src": "VICE · GTABase"
+    "src": "VICE · GTABase",
+    "moving": true
    },
    "keep_media": true,
    "say_es": "Está en Gréison, en Lómox Cáunti. Busca el letrero de neón de la vidente."
@@ -152,7 +156,8 @@
     "bg": "photo:media/art/mini-rita-asleep.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 581
+    "seed": 581,
+    "moving": true
    },
    "headline_es": "ESTÁ DORMIDA DESPIÉRTALA",
    "text_es": "Rita está dormida. Despiértala. Te pide cincuenta dólares.",
@@ -169,7 +174,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 582,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   },
@@ -188,7 +194,8 @@
     "bg": "photo:media/art/mini-rita-awake.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 583
+    "seed": 583,
+    "moving": true
    },
    "headline_es": "Y TE HABLA DE TI",
    "text_es": "Y luego te habla de ti, y de cuánto has avanzado en la historia.",
@@ -205,7 +212,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 584,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true,
    "answer": true
@@ -225,7 +233,8 @@
     "bg": "photo:media/art/mini-rita-awake.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 585
+    "seed": 585,
+    "moving": true
    },
    "headline_es": "¿A TI QUÉ TE DIJO?",
    "text_es": "¿A ti qué te dijo?",
@@ -242,7 +251,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 586,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   }

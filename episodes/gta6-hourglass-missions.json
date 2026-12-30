@@ -1,0 +1,549 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "before-you",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "A 3D hourglass with pink sand running, lettering HOURGLASS ICON? DO IT FIRST",
+ "slug": "gta6-hourglass-missions",
+ "title": "GTA 6 hourglass icon: do these missions first ⏳",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "GTA 6 hourglass icon: do these missions first ⏳ #GTA6",
+ "short_title_options": [
+  "GTA 6 hourglass icon: do these missions first ⏳ #GTA6",
+  "GTA 6 hourglass missions: do them or lose them ⏳ #GTA6"
+ ],
+ "short_description": "An hourglass on your GTA 6 map marks an optional mission with a time limit. Wait too long and it can disappear. Three side missions to watch: Race Against Yago (chapter 3), This Is a Free Call From... (chapter 4: play as Lucia around Hamlet) and Bad Driver! (chapter 4; this one closes when you start Power Play). According to PowerPyx and VICE you don't need the timed ones for trophies or 100%. Our own 3D drawings, not game footage.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Did you miss one? Yes or no 👇",
+ "short_pinned_comment_es": "¿Se te fue alguna? Sí o no 👇",
+ "tags": [
+  "gta 6 hourglass",
+  "gta 6 hourglass missions",
+  "gta 6 missable missions",
+  "gta 6 race against yago",
+  "gta 6 bad driver"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Reloj de arena en el mapa de GTA 6: haz esas misiones ya ⏳ #GTA6",
+  "title_options": [
+   "Reloj de arena en el mapa de GTA 6: haz esas misiones ya ⏳ #GTA6",
+   "Misiones de GTA 6 que se pierden: el reloj de arena ⏳ #GTA6"
+  ],
+  "description": "Un reloj de arena en tu mapa de GTA 6 marca una misión opcional con tiempo límite. Si esperas mucho, puede desaparecer. Tres misiones para no dejar pasar: Race Against Yago (capítulo 3), This Is a Free Call From... (capítulo 4: juega como Lucía cerca de Hamlet) y Bad Driver! (capítulo 4; esta se cierra al empezar Power Play). Según PowerPyx y VICE, las del reloj de arena no hacen falta para los trofeos ni para el 100%. Dibujos 3D nuestros, no son imágenes del juego.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "misiones que se pierden gta 6",
+   "reloj de arena gta 6",
+   "misiones secundarias gta 6",
+   "yago gta 6",
+   "gta 6 capitulo 4"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: before-you"
+ },
+ "facts_note": "Dec 30 main chat (test week, kind before-you): found by two researchers, refuted by a second reader; wording limited to what two independent guides say. Bad Driver isn't said to carry the hourglass. No reward, no unlock condition (chapter 3 finale), nobody's fate.",
+ "sources": [
+  "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+  "https://www.theclick.gg/gta-6-map-icons-explained/",
+  "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
+  "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
+  "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/"
+ ],
+ "short": [
+  {
+   "headline": "HOURGLASS: DO IT FIRST",
+   "text": "An hourglass on your GTA 6 map means hurry. That mission can disappear.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOURGLASS ICON?",
+     "DO IT FIRST"
+    ],
+    "pink": [
+     "DO IT FIRST"
+    ],
+    "bg": "photo:media/art/mini-hourglass.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 901,
+    "moving": true,
+    "src": "PowerPyx · The Click · VICE"
+   },
+   "headline_es": "RELOJ: HAZLA YA",
+   "text_es": "Un reloj de arena en tu mapa de GTA 6 significa: apúrate. Esa misión puede desaparecer.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿RELOJ DE ARENA?",
+     "HAZLA YA"
+    ],
+    "pink": [
+     "HAZLA YA"
+    ],
+    "bg": "photo:media/art/mini-hourglass.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 902,
+    "moving": true,
+    "locale": "es",
+    "src": "PowerPyx · The Click · VICE"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHAPTER 3: YAGO",
+   "text": "Chapter three: Race Against Yago. Do it as soon as it shows up.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 3",
+     "RACE AGAINST YAGO"
+    ],
+    "pink": [
+     "RACE AGAINST YAGO"
+    ],
+    "bg": "photo:media/art/mini-race.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 903,
+    "moving": true
+   },
+   "headline_es": "CAPÍTULO 3: YAGO",
+   "text_es": "Capítulo tres: la carrera contra Yago. Hazla apenas aparezca.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAPÍTULO 3",
+     "RACE AGAINST YAGO"
+    ],
+    "pink": [
+     "RACE AGAINST YAGO"
+    ],
+    "bg": "photo:media/art/mini-race.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 904,
+    "moving": true,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHAPTER 4: HAMLET",
+   "text": "Chapter four: play as Lucia and drive around Hamlet. A timed job can pop up.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 4: LUCIA",
+     "DRIVE NEAR HAMLET"
+    ],
+    "pink": [
+     "DRIVE NEAR HAMLET"
+    ],
+    "bg": "photo:media/art/mini-message.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 905,
+    "moving": true
+   },
+   "headline_es": "CAPÍTULO 4: HAMLET",
+   "text_es": "Capítulo cuatro: juega como Lucía y maneja cerca de Hamlet. Puede salir una misión con tiempo límite.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAPÍTULO 4: LUCÍA",
+     "CERCA DE HAMLET"
+    ],
+    "pink": [
+     "CERCA DE HAMLET"
+    ],
+    "bg": "photo:media/art/mini-message.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 906,
+    "moving": true,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "BAD DRIVER FIRST",
+   "text": "This one's different: finish Bad Driver before you start Power Play. After that, it's gone.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BAD DRIVER",
+     "BEFORE POWER PLAY"
+    ],
+    "pink": [
+     "BEFORE POWER PLAY"
+    ],
+    "bg": "photo:media/art/mini-crash.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 907,
+    "moving": true,
+    "src": "VICE · XboxPlay"
+   },
+   "headline_es": "PRIMERO BAD DRIVER",
+   "text_es": "Esta es distinta: termina Bad Driver antes de empezar Power Play. Después ya no se puede.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BAD DRIVER",
+     "ANTES DE POWER PLAY"
+    ],
+    "pink": [
+     "ANTES DE POWER PLAY"
+    ],
+    "bg": "photo:media/art/mini-crash.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 908,
+    "moving": true,
+    "locale": "es",
+    "src": "VICE · XboxPlay"
+   },
+   "keep_media": true,
+   "answer": true,
+   "say_es": "Esta es distinta: termina Bad Dráiver antes de empezar Páuer Pléi. Después ya no se puede."
+  },
+  {
+   "headline": "DID YOU MISS ONE?",
+   "text": "You don't need the timed ones for a hundred percent. Did you miss one?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU",
+     "MISS ONE?"
+    ],
+    "pink": [
+     "MISS ONE?"
+    ],
+    "bg": "photo:media/art/mini-hourglass.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 909,
+    "moving": true
+   },
+   "headline_es": "¿SE TE FUE ALGUNA?",
+   "text_es": "Las del reloj de arena no hacen falta para el cien por ciento. ¿Se te fue alguna?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE TE FUE",
+     "ALGUNA?"
+    ],
+    "pink": [
+     "ALGUNA?"
+    ],
+    "bg": "photo:media/art/mini-hourglass.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 910,
+    "moving": true,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "An hourglass icon on the GTA 6 map marks an optional mission with a time limit; it can be missed",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "hourglass",
+    "reloj de arena",
+    "can disappear",
+    "puede desaparecer"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Some optional missions are time-sensitive, they will show an hourglass icon on the map.",
+     "quote": "Some optional missions are time-sensitive, they will show an hourglass icon on the map.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "60cb795ec334",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-map-icons-explained/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "An hourglass indicates a time-limited task",
+     "quote": "An hourglass indicates a time-limited task",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "ad0b36b13f251919",
+      "q": "293bdcb877a5",
+      "fetched": "2026-12-30T05:41:31Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This is a time-sensitive mission that can disappear if you wait too long. Look for the hourglass icon on your map",
+     "quote": "This is a time-sensitive mission that can disappear if you wait too long. Look for the hourglass icon on your map",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95e7b935169c49dd",
+      "q": "7e366a9c47ad",
+      "fetched": "2026-12-24T19:20:41Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Race Against Yago (chapter 3) is time-sensitive and can be missed",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Yago"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "This is a time-sensitive mission that can disappear if you wait too long.",
+     "quote": "This is a time-sensitive mission that can disappear if you wait too long.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95e7b935169c49dd",
+      "q": "fa137e918958",
+      "fetched": "2026-12-24T19:20:41Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "the time sensitive Race Against Yago side mission is activated",
+     "quote": "the time sensitive Race Against Yago side mission is activated",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "70533f7aaf3f2e0c",
+      "q": "b5e7fc7f0b95",
+      "fetched": "2026-12-30T05:41:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "This Is a Free Call From... is a timed job for Lucia near Hamlet in chapter 4",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Hamlet"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "drive through or near Hamlet as Lucia to get a message",
+     "quote": "drive through or near Hamlet as Lucia to get a message",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "e1a1dc10a7ca1515",
+      "q": "cf002c9ea3de",
+      "fetched": "2026-12-30T05:41:33Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Whilst driving around the Hamlet region as Lucia in Chapters 3 and 4",
+     "quote": "Whilst driving around the Hamlet region as Lucia in Chapters 3 and 4",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "70533f7aaf3f2e0c",
+      "q": "47cd96ab81da",
+      "fetched": "2026-12-30T05:41:32Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This is a Free Call From… (Pick up Shayna) ( *LUCIA ONLY* , Time-Sensitive, Missable )",
+     "quote": "This is a Free Call From… (Pick up Shayna) ( *LUCIA ONLY* , Time-Sensitive, Missable )",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "6d6b738cbbb1",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Bad Driver! has to be finished before Power Play starts",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Bad Driver"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-4-length-missions-missables/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "you need to finish it before starting Power Play",
+     "quote": "you need to finish it before starting Power Play",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "e1a1dc10a7ca1515",
+      "q": "b74fbe0b46a5",
+      "fetched": "2026-12-30T05:41:33Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-all-missables-points-of-no-return-full-guide-77710",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "As Power Play prevents access to this side mission, timely completion is essential.",
+     "quote": "As Power Play prevents access to this side mission, timely completion is essential.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "70533f7aaf3f2e0c",
+      "q": "beaff94b3cdc",
+      "fetched": "2026-12-30T05:41:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Missing the timed optional missions doesn't block 100% completion",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "hundred percent",
+    "cien por ciento"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "This doesn’t affect trophies or 100% Completion however.",
+     "quote": "This doesn’t affect trophies or 100% Completion however.",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "0347a3e11da0",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-3-length-missions-missables/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Thankfully, you don’t need it for 100% completion or trophies.",
+     "quote": "Thankfully, you don’t need it for 100% completion or trophies.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "95e7b935169c49dd",
+      "q": "59c361142c42",
+      "fetched": "2026-12-24T19:20:41Z"
+     }
+    }
+   ]
+  }
+ ],
+ "card_photos": false,
+ "site_target": "/guides/gta-6-missable-missions/",
+ "site_target_es": "/es/guias/misiones-perdibles-gta-6/"
+}

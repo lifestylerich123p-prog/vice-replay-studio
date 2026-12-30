@@ -23,6 +23,15 @@ def test_snapshot_records_public_english_and_spanish_uploads(tmp_path):
     assert line["t"].startswith("2026-12-07T13:20")
 
 
+def test_likes_of_recent_uploads_are_saved_and_a_hidden_count_is_left_out(tmp_path):
+    rows = {"NEW": {"viewCount": "10", "likeCount": "0"}, "HID": {"viewCount": "5"}, "OLD": {"viewCount": "9", "likeCount": "4"}}
+    (tmp_path / "uploads.json").write_text(json.dumps({"NEW": {"uploaded": "2026-12-20T01:00"}, "HID": {"uploaded": "2026-12-20"}, "OLD": {"uploaded": "2026-09-01"}}))
+    growth.snapshot(fetch=lambda ids: {i: {"status": {"privacyStatus": "public"}, "statistics": rows[i]} for i in ids}, learn=tmp_path,
+                    now=dt.datetime(2026, 12, 30, tzinfo=UTC))
+    line = json.loads((tmp_path / "history.jsonl").read_text())
+    assert line["likes"] == {"NEW": 0} and line["views"] == {"NEW": 10, "HID": 5, "OLD": 9}
+
+
 def test_slot_wakeups_bracket_every_matched_age():
     pub = dt.datetime(2026, 12, 7, 13, 0, tzinfo=UTC)  # 8:00 AM ET
     wake_et = [8.3, 12.8, 18.3, 19.3]  # wake-ups after the four slots, ET hours

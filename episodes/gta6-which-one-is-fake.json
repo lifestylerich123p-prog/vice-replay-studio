@@ -85,7 +85,8 @@
     "bg": "photo:media/art/mini-pick-fake.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 555
+    "seed": 555,
+    "moving": true
    },
    "headline_es": "¿CUÁL ES FALSA?",
    "text_es": "Una de estas cosas no se puede hacer en GTA 6. Elige una.",
@@ -102,7 +103,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 556,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   },
@@ -121,7 +123,8 @@
     "bg": "photo:media/art/mini-bigfoot.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 557
+    "seed": 557,
+    "moving": true
    },
    "headline_es": "1. ¿PIE GRANDE? SÍ",
    "text_es": "¿Ver a Pie Grande? Sí se puede.",
@@ -138,7 +141,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 558,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   },
@@ -157,7 +161,8 @@
     "bg": "photo:media/art/mini-crab.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 559
+    "seed": 559,
+    "moving": true
    },
    "headline_es": "3. ¿CANGREJO? SÍ",
    "text_es": "¿Que te ataque un cangrejo gigante? También.",
@@ -174,7 +179,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 560,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   },
@@ -193,7 +199,8 @@
     "bg": "photo:media/art/mini-jetski-dog.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 561
+    "seed": 561,
+    "moving": true
    },
    "headline_es": "4. ¿PERRO EN MOTO? SÍ",
    "text_es": "¿Pasear con un perro en moto acuática? Sí. Te lleva a una playa con más perros.",
@@ -210,7 +217,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 562,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   },
@@ -230,7 +238,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 563,
-    "src": "VICE · Game8"
+    "src": "VICE · Game8",
+    "moving": true
    },
    "headline_es": "2. ¿TRAGAMONEDAS? NO",
    "text_es": "Entonces son las tragamonedas. En el modo historia no hay juegos de casino.",
@@ -248,7 +257,8 @@
     "band_y1": 0.3,
     "seed": 564,
     "locale": "es",
-    "src": "VICE · Game8"
+    "src": "VICE · Game8",
+    "moving": true
    },
    "keep_media": true,
    "answer": true
@@ -268,7 +278,8 @@
     "bg": "photo:media/art/mini-pick-fake.jpg",
     "band": "top",
     "band_y1": 0.3,
-    "seed": 565
+    "seed": 565,
+    "moving": true
    },
    "headline_es": "¿CUÁL ELEGISTE?",
    "text_es": "¿Cuál habías elegido tú?",
@@ -285,7 +296,8 @@
     "band": "top",
     "band_y1": 0.3,
     "seed": 566,
-    "locale": "es"
+    "locale": "es",
+    "moving": true
    },
    "keep_media": true
   }

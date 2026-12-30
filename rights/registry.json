@@ -563,7 +563,7 @@
   "match": [
    "media/art/*"
   ],
-  "owner": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art; 3D miniatures mini-*.jpg: tools/art3d/mini.py, every shape modelled by us, no downloaded models)",
+  "owner": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art; 3D miniatures mini-*.jpg and their moving loops mini-*.mp4: tools/art3d/mini.py, every shape modelled by us, no downloaded models)",
   "permission": "our own work",
   "license_url": null,
   "commercial_use": "yes (our own work)",

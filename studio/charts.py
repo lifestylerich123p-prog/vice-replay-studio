@@ -931,6 +931,37 @@ def _card_photo(bgname, w, h, tint=None):
     return photo
 
 
+def moving_file(spec):
+    """Dec 30: a card with "moving": true plays the short loop next to its own drawing (media/art/<name>.mp4, made by
+    tools/art3d/mini.py) instead of the still picture. None for every other card. Only our own drawings can move:
+    no footage of any kind gets in this way."""
+    from . import cardphotos
+    bg = str((spec or {}).get("bg", ""))
+    if not (spec or {}).get("moving"):
+        return None
+    if not cardphotos.own_art(bg):
+        raise ValueError(f"moving: only our own drawings can move, not {bg or 'a card without a picture'}")
+    f = Path(__file__).resolve().parent.parent / bg[6:].replace(".jpg", ".mp4")
+    if not f.exists():
+        raise FileNotFoundError(f"moving picture missing: {f.name} (tools/art3d/mini.py <scene> media/art/{f.name})")
+    return f
+
+
+def _moving(f, w, h):
+    """(pictures of the loop at the card's zoom size, pictures per second)."""
+    W, H = int(w * ZOOM), int(h * ZOOM)
+    rate = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of",
+                           "csv=p=0", str(f)], capture_output=True, text=True, check=True).stdout.strip()
+    num, den = (rate.split("/") + ["1"])[:2]
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase:"
+                          f"flags=lanczos,crop={W}:{H}", "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True, check=True).stdout
+    size = W * H * 3
+    pics = [Image.frombuffer("RGB", (W, H), raw[i:i + size], "raw", "RGB", 0, 1) for i in range(0, len(raw) - size + 1, size)]
+    if not pics:
+        raise ValueError(f"moving picture has no frames: {f}")
+    return pics, float(num) / float(den or 1)
+
+
 def _photo_frame(base, p, w, h, t=None, hook=False, beat=None):
     """Slow push-in over the card. On a Short's hook card (hook=True) the camera first punches in fast during the first
     0.45 s, so the opening frame moves (Nov 22 data: Shorts that open on motion got ~5x the views)."""
@@ -992,6 +1023,8 @@ def render(spec, dur, w, h, out, seed=0):
     draw = vicecards.DRAW.get(kind) or DRAW.get(kind, bars_frame)
     bgname = str(spec.get("bg", "vice" if kind in vicecards.DRAW else "gradient"))
     photo = _card_photo(bgname, w, h, spec.get("_tint"))
+    loop = moving_file(spec)
+    loop, loop_fps = _moving(loop, w, h) if loop else (None, 0)
     shade = None
     still_img = None
     if bgname.startswith("still:") and Path(bgname[6:]).exists():  # payoff hook: the next card's finished picture
@@ -1020,7 +1053,8 @@ def render(spec, dur, w, h, out, seed=0):
             bx, by = (big.width - w) // 2, (big.height - h) // 2
             bg = Image.composite(shade[1], big.crop((bx, by, bx + w, by + h)), shade[0])
         elif photo is not None:  # Nov 24 photo cards: a real GTA 6 screenshot behind the lettering, slow zoom in
-            bg = _photo_frame(photo, t / max(dur, 0.1), w, h, t=t, hook=bool(spec.get("cover")), beat=beat)
+            pic = loop[int(t * loop_fps) % len(loop)] if loop else photo
+            bg = _photo_frame(pic, t / max(dur, 0.1), w, h, t=t, hook=bool(spec.get("cover")), beat=beat)
         else:
             bg = vicecards.frame_bg(still, horizon, t, w, h) if vice else base
         frame = draw(bg, spec, t + shift, w, h)
