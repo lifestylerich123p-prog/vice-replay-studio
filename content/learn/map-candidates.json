@@ -1252,7 +1252,18 @@
     "es"
    ],
    "credits": 0,
-   "checked": "2026-11-30"
+   "checked": "2026-11-30",
+   "research_dec30": {
+    "by": "daily run 2026-12-30 (helper, vr-researcher, direct reads via studio.sourcecheck)",
+    "result": "NOT READY: single source. PowerPyx 'Buy Lucia a Necklace' (direct): Jason buys one necklace at The Siren's Chest, south Key Lento next to the barbershop, Chapter 1 side mission, $475 -- a one-off mission gift, not a shop for wearable jewelry; the page also carries Chapter 2 story detail (keep out). PowerPyx luxury watches (same site): 34 watches are found, not bought (Discoverable Styles, wardrobe > Accessories). Dexerto Key Lento Kahuna page: clothing store, 7 items, no jewelry; Dexerto lists chains/pendants as items but no page read says which store sells them.",
+    "open": [
+     "second independent direct source for The Siren's Chest purchase",
+     "which store (if any) sells Cuban/rope chains and pendants (Dexerto item pages = next lead)",
+     "search summary claims 'as Jason you can't buy anything' there -- unverified, conflicts with PowerPyx"
+    ],
+    "blocked": "game8 403 to WebFetch; sportskeeda/nerdschalk/allthings.how refused by proxy"
+   },
+   "updated": "2026-12-30"
   },
   {
    "key": "dec1-en-1",

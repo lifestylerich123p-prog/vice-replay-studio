@@ -7,6 +7,12 @@
    "step": "topic",
    "message": "Backlog: Jan 5 bookings + 7 Jan 2-4 episodes edited since Dec 29 (12): ledgers + preflight clean. locintel daily: 3 changed pages (Whisler Motorsport), verify 114/123, no stamps lost",
    "files": 17
+  },
+  {
+   "at": "2026-12-30T10:16:47.394713+00:00",
+   "step": "report",
+   "message": "Empty EN slot Jan 27 10:00 AM: researched buy-jewelry (best unproduced EN gap) -> NOT READY (single source, mission-only, spoiler); recorded in map-candidates.json; no new Short (empty slot rather than weak content)",
+   "files": 2
   }
  ],
  "files": {
@@ -26,6 +32,8 @@
   "content/research/2026-12-01/locations/loc-a19.json": "d8c4f2243ba24759c67cc409fa536bb2b4f26ce57afb97cd25304289354c7315",
   "content/research/2026-12-01/locations/loc-a20.json": "13b417058769d7f2384106973a58dc4d1e3fd69a13112000a8dc50e35b38ea8e",
   "content/research/2026-12-01/locations/loc-c13.json": "b02491833db57b2b58e91fcb039843b638a342da1926c8272b66085148d818c8",
-  "content/research/2026-12-01/locations/loc-c14.json": "2b2d6016a1184fa4b3fd96300a1ba5551f54125f6c65b3feb38b332eb97d82ff"
+  "content/research/2026-12-01/locations/loc-c14.json": "2b2d6016a1184fa4b3fd96300a1ba5551f54125f6c65b3feb38b332eb97d82ff",
+  "content/learn/map-candidates.json": "f62cf60f6be4b4d51fc814726c0895d3d5936859c7d4b7c174c6573beebf9ba4",
+  "content/runs/daily-2026-12-30-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
  }
 }
