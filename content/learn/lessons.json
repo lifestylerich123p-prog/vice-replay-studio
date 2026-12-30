@@ -2885,6 +2885,29 @@
    "measurement": "0 new Spanish lines that start with GTA; views of the reworded Shorts at 72 h next to the Spanish median",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-first-frame-mislabelled",
+   "date": "2026-12-30",
+   "areas": [
+    "analytics"
+   ],
+   "title": "The first frame was labelled by card type, not by what the renderer draws",
+   "what_happened": "A look at 56 English Shorts seemed to show that a drawing or a map in the first frame keeps 6.6 points more viewers (p 0.002)",
+   "expected": "The label says what a viewer sees at 0.0 s",
+   "evidence": "An independent check relabelled 20 lettering cards that play over the next card's map (make_video payoff): the gap became 2.4 points, p 0.23; maps alone 0.0",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The label used the first card's own chart type and ignored the payoff picture under it"
+   },
+   "correction": "No redesign on that number; a registered test with 11 matched pairs instead",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_openread.py::test_lettering_over_the_next_cards_map_is_a_map"
+   },
+   "measurement": "repeats of this lesson; new format claims pass an independent check before anything is redone",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

@@ -79,3 +79,10 @@ en-route-card-2026-12 and en-named-next (`straddle_notes` in experiments.json).
 - Opt-in, piloted first and gated on a new episode key in renderdeps.SHARED_KEYS. The picture changes only when
   neither card 2 nor the hook has an exact-name match. Spanish location Shorts keep their opener until es-native-hook
   is read.
+
+## B5. Answer drawing in the first frame (registered Dec 30, English how-to Shorts; runs Jan 12 - Jan 30)
+- 11 matched pairs in experiments.json `en-answer-drawing-2026-12`: our own drawing that shows the answer
+  (`media/art/how-*.jpg`, `tools/art/room5.js`) against today's dimmed photo. Read with `python -m studio.openread` on Feb 5.
+- Don't move a paired Short (its pair is dropped). Nothing changes in Spanish.
+- Label a first frame with `studio.openread.first_frame`, never by the first card's own type: lettering over the next
+  card's map is a map (lesson L-first-frame-mislabelled).

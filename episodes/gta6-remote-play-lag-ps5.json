@@ -96,13 +96,13 @@
      "quote": "Remote Play supported",
      "publisher": "PlayStation",
      "copies": null,
-     "accessed": "2026-12-26",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-26",
+      "at": "2026-12-29",
       "sha": "a4c4f0334a574cb9",
       "q": "ae72fc83f715",
-      "fetched": "2026-12-26T10:31:04Z"
+      "fetched": "2026-12-30T04:48:16Z"
      }
     },
     {
@@ -114,13 +114,13 @@
      "quote": "Compatible con el Uso a distancia",
      "publisher": "PlayStation",
      "copies": null,
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-25",
+      "at": "2026-12-29",
       "sha": "e0e135202bafbf2e",
       "q": "485cbc03e7bd",
-      "fetched": "2026-12-25T16:40:23Z"
+      "fetched": "2026-12-30T04:48:17Z"
      }
     }
    ]
@@ -416,6 +416,24 @@
       "q": "bf493f4cad67",
       "fetched": "2026-12-26T18:31:45Z"
      }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/games/ps4-remote-play-connection-troubleshooting/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Go to Settings > Network > Connection Status.",
+     "quote": "Go to Settings > Network > Connection Status.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "9ff4f9fe4e6a9a59",
+      "q": "545d0d419c83",
+      "fetched": "2026-12-26T18:34:55Z"
+     }
     }
    ]
   },
@@ -438,13 +456,13 @@
      "quote": "you can configure video quality settings for Remote Play such as resolution",
      "publisher": "PlayStation",
      "copies": null,
-     "accessed": "2026-12-24",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-24",
+      "at": "2026-12-29",
       "sha": "6158b3d07956bb42",
       "q": "13535fe01173",
-      "fetched": "2026-12-24T09:39:52Z"
+      "fetched": "2026-12-30T04:48:17Z"
      }
     },
     {
@@ -456,13 +474,13 @@
      "quote": "puedes ajustar la configuración de calidad de video para el Uso a distancia",
      "publisher": "PlayStation",
      "copies": null,
-     "accessed": "2026-12-24",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-24",
+      "at": "2026-12-29",
       "sha": "f43908072ea094f5",
       "q": "f5d6f98a8616",
-      "fetched": "2026-12-24T09:39:53Z"
+      "fetched": "2026-12-30T04:48:18Z"
      }
     }
    ]

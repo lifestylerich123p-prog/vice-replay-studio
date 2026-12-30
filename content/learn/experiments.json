@@ -2671,7 +2671,7 @@
    "id": "en-named-next",
    "lang": "en",
    "variable": "end-card follow pill (series continuity + reason to follow)",
-   "status": "running from 2026-12-11 (owner Dec 8 growth-monetization-dec8: 'Test stronger opening hooks, series continuity and relevant subscription CTAs'); the only English variable running; opening-hook test (en-benefit-headline) waits until this one is read",
+   "status": "closed 2026-12-30: INCONCLUSIVE (2 fair pairs of the 10 needed; last variant Dec 13, 7-day readings complete)",
    "variant": "the last card's pill names the next booked answer: 'NEXT: SKUNK APE · FOLLOW'",
    "control": "bare number: 'SPOT #N NEXT: FOLLOW'",
    "applies_to": "numbered English map-series Shorts not rendered yet on Dec 8 (no re-render of a finished Short)",
@@ -3023,7 +3023,8 @@
      "avg_s": 11,
      "read_at": "2026-12-28T13:10-05:00"
     }
-   ]
+   ],
+   "result": "Variant (names the next answer) 3 Shorts: 1 subscriber (vercetti-portal). Control 2 paired Shorts: 1 subscriber (skunk-ape). No difference can be read from one subscriber each; neither end card is proven better. No more variants were booked after Dec 13, so waiting longer would add nothing. The end card stays 'SPOT #N NEXT: FOLLOW'. The English map/location hold (no sound/look keys) continues through en-route-card-2026-12."
   },
   {
    "id": "en-route-card-2026-12",
@@ -3222,6 +3223,105 @@
    },
    "secondary": "the picture: our 3D scenes MOVE in gta6-which-one-is-fake, gta6-rita-psychic-where and gta6-hourglass-missions; they stand still in gta6-red-balloon-elevator, gta6-zero-dollars and gta6-true-false-can-you. Read next to the kind, as a hint only: the topics differ. Likes per 1,000 views per kind are read too (under 300 views = no figure).",
    "second_reading": "Added Dec 30, 8:00 AM ET, before the first test Short was public (10:00 AM). The posting hour matters in our own data (normal English Shorts since Dec 1, median views at 72 h: 8 AM 544, n 18; 6 PM 241, n 16), so each test Short is ALSO compared with our normal Shorts posted within 90 minutes of its time of day (at least 5 of them, else unavailable: nothing of ours is near 3 PM in English or 10 AM in Spanish). The decision rule above does not change and is still the verdict. If a kind reads weak or normal by the rule but 2x or more against its own hour, it gets one more Short at a normal slot instead of being dropped. The share of views that stayed past the opening is logged beside each Short (YouTube Analytics, 2-3 days late)."
+  },
+  {
+   "id": "en-answer-drawing-2026-12",
+   "lang": "en",
+   "variable": "first card of English how-to Shorts: our own bright drawing that SHOWS the answer (lettering on top) instead of a dimmed official photo that isn't about the topic (lettering in the middle)",
+   "status": "registered 2026-12-30, before any of its Shorts is public; first Short 2027-01-12 (the last 7-day reading of en-route-card-2026-12 is Jan 13 8:00 AM, and its test Shorts are map Shorts: none is in a pair here)",
+   "why": "About 20 booked how-to Shorts open on the same five photos, most of them unrelated to the topic. A first look at our numbers seemed to show +6.6 points for a drawing or map in the first frame; a reviewer refuted it (20 Shorts that open on a map had been counted as 'no map'): correctly labelled it is +2.4 points, p 0.23; maps alone 0.0; drawings +7.2 on only 5 Shorts, all PS5/PC topics. So it is an open question, not a finding.",
+   "variant": "media/art/how-*.jpg (tools/art/room5.js), band on top; same words, voice, title, length, later cards, end card and slot as before",
+   "control": "the card as it was already made (official photo, lettering in the middle)",
+   "pairs": [
+    {
+     "variant": "gta6-suplex-how",
+     "variant_slot": "2027-01-13 12:00 PM",
+     "control": "gta6-radio-on-foot-how",
+     "control_slot": "2027-01-12 12:00 PM",
+     "why_matched": "loose match: one character action each"
+    },
+    {
+     "variant": "gta6-workout-together-how",
+     "variant_slot": "2027-01-13 8:00 AM",
+     "control": "gta6-lose-weight-how",
+     "control_slot": "2027-01-14 8:00 AM",
+     "why_matched": "body stats"
+    },
+    {
+     "variant": "gta6-xbox-remote-play-test",
+     "variant_slot": "2027-01-17 12:00 PM",
+     "control": "gta6-play-away-from-home-ps5",
+     "control_slot": "2027-01-15 12:00 PM",
+     "why_matched": "Remote Play set-up"
+    },
+    {
+     "variant": "gta6-radio-turn-off-change",
+     "variant_slot": "2027-01-16 12:00 PM",
+     "control": "gta6-aim-better-lock-on",
+     "control_slot": "2027-01-18 12:00 PM",
+     "why_matched": "one control or setting"
+    },
+    {
+     "variant": "gta6-lose-muscle-how",
+     "variant_slot": "2027-01-19 8:00 AM",
+     "control": "gta6-workout-buttons-how",
+     "control_slot": "2027-01-17 8:00 AM",
+     "why_matched": "workouts and muscle"
+    },
+    {
+     "variant": "gta6-ps4-stream-from-ps5",
+     "variant_slot": "2027-01-19 12:00 PM",
+     "control": "gta6-remote-play-lag-ps5",
+     "control_slot": "2027-01-21 12:00 PM",
+     "why_matched": "streaming from a PS5"
+    },
+    {
+     "variant": "gta6-push-a-car-how",
+     "variant_slot": "2027-01-28 12:00 PM",
+     "control": "gta6-nitrous-honks-fix",
+     "control_slot": "2027-01-20 12:00 PM",
+     "why_matched": "a car problem"
+    },
+    {
+     "variant": "gta6-shirleys-rum-missable-focus",
+     "variant_slot": "2027-01-22 12:00 PM",
+     "control": "gta6-mall-rats-code",
+     "control_slot": "2027-01-23 12:00 PM",
+     "why_matched": "one thing to get"
+    },
+    {
+     "variant": "gta6-escape-cops-hide-how",
+     "variant_slot": "2027-01-25 12:00 PM",
+     "control": "gta6-relationship-level-check-in",
+     "control_slot": "2027-01-24 12:00 PM",
+     "why_matched": "loose match"
+    },
+    {
+     "variant": "gta6-how-many-chapters",
+     "variant_slot": "2027-01-25 8:00 AM",
+     "control": "gta6-open-bank-account-how",
+     "control_slot": "2027-01-27 8:00 AM",
+     "why_matched": "loose match"
+    },
+    {
+     "variant": "gta6-80-challenges-unlock",
+     "variant_slot": "2027-01-30 12:00 PM",
+     "control": "gta6-bank-limit-how",
+     "control_slot": "2027-01-26 12:00 PM",
+     "why_matched": "a number is the answer"
+    }
+   ],
+   "assignment": "set before any result by alternating earlier/later inside the pairs, not by which drawing looks best; never swapped afterwards. If a Short moves to another slot, is held or fails a check, its whole pair is dropped.",
+   "measure": "stay = engaged views / views from the Shorts feed (YouTube Analytics, insightTrafficSourceType SHORTS) over the first 4 calendar days (Analytics gives whole days only; both Shorts of a pair have the same slot time, so the same age). Not the same number as Studio's 'stayed to watch'. Feed views are secondary. Tool: python -m studio.openread",
+   "decision_rule": {
+    "stage 1": "average of (variant minus control) over the pairs, every pair counts once. WIN: above 0 with paired t-test p < 0.01. STOP: 0 or less. Anything else: NOT PROVEN, add pairs under the same rules up to 30.",
+    "final (30 pairs)": "WIN: at least +3 points and p < 0.04; otherwise no proven effect",
+    "feed views": "report the median variant/control ratio; if stay wins but the ratio is under 0.7, hold the rollout",
+    "missing data": "unavailable, never 0; a pair is dropped only when one side has no figure or didn't publish as planned"
+   },
+   "limits": "11 pairs can only show a big effect (about 10 points); the most likely stage 1 result is NOT PROVEN. The picture and the lettering position change together, so a win supports the whole card, not the drawing alone. Three pairs are loose matches.",
+   "read_on": "2027-02-05 (last slot Jan 30 12:00 PM + 4 calendar days, Analytics 2 days late): python -m studio.openread",
+   "spanish": "unchanged: the Spanish cards keep their photo"
   }
  ],
  "results": [

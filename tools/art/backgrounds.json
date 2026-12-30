@@ -277,5 +277,16 @@
 {"name": "mini-hourglass", "scene": "art3d", "opts": {"of": "hourglass"}},
 {"name": "mini-race", "scene": "art3d", "opts": {"of": "race"}},
 {"name": "mini-message", "scene": "art3d", "opts": {"of": "message"}},
-{"name": "mini-crash", "scene": "art3d", "opts": {"of": "crash"}}
+{"name": "mini-crash", "scene": "art3d", "opts": {"of": "crash"}},
+{"name": "how-suplex", "scene": "how", "opts": {"m": "suplex"}},
+{"name": "how-together", "scene": "how", "opts": {"m": "together"}},
+{"name": "how-xbox", "scene": "how", "opts": {"m": "xbox"}},
+{"name": "how-radio", "scene": "how", "opts": {"m": "radio"}},
+{"name": "how-muscle", "scene": "how", "opts": {"m": "muscle"}},
+{"name": "how-ps4", "scene": "how", "opts": {"m": "ps4"}},
+{"name": "how-push", "scene": "how", "opts": {"m": "push"}},
+{"name": "how-rum", "scene": "how", "opts": {"m": "rum"}},
+{"name": "how-hide", "scene": "how", "opts": {"m": "hide"}},
+{"name": "how-chapters", "scene": "how", "opts": {"m": "chapters"}},
+{"name": "how-fifty", "scene": "how", "opts": {"m": "fifty"}}
 ]

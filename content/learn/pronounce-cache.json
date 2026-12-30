@@ -9680,5 +9680,49 @@
   "terms": {
    "GTA": true
   }
+ },
+ "5d183b209106a547": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En GTA 6 hay un carro que parece un Skáilain, listo para derrapar.",
+  "heard": "En GTA 6 hay un carro que parece un Skyline listo para derrapar.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "9de772a2419f053b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en Guéljorn Réisuei, en el condado de Kelly.",
+  "heard": "Está en Kellhorn Raceway, en el condado de K -Jig.",
+  "match": 0.74,
+  "terms": {}
+ },
+ "4625ac65685fadb2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el Drífter Élegui, en un garaje que quizá esté cerrado.",
+  "heard": "es el drifter elegígue en un garaje que quizá esté cerrado.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "c56e20f0de3f2b3c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tiene un solo asiento, así que ve solo.",
+  "heard": "Tiene un solo asiento, así que ves solo.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "228676a7efa927c1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Regístralo por catorce mil doscientos cincuenta dólares, desde el capítulo tres.",
+  "heard": "Regístralo por 14 .250 dólares, desde el capítulo 3.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "ea36d496ef13e3b8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Lo usarías para derrapar? Sí o no.",
+  "heard": "lo usarías para devapar, si o no.",
+  "match": 0.86,
+  "terms": {}
  }
 }

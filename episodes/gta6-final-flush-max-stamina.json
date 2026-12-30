@@ -697,6 +697,77 @@
      }
     }
    ]
+  },
+  {
+   "claim": "The chamber is in a sewage treatment plant",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "treatment plant",
+    "the chamber"
+   ],
+   "keywords_es": [
+    "planta de tratamiento"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-final-flush-increase-maximum-stamina/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Should you enter the sewage treatment plant chamber",
+     "quote": "Should you enter the sewage treatment plant chamber",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "6f0b0c1c385db18e",
+      "q": "f14dd93fea9a",
+      "fetched": "2026-12-26T18:19:34Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-permanent-stat-boosts/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "Follow his quest to the sewage treatment plant.",
+     "quote": "Follow his quest to the sewage treatment plant.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4b06f3c60a078a9b",
+      "q": "d53c1fe91d77",
+      "fetched": "2026-12-25T14:36:20Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "You will eventually end up at the sewage treatment plant in Gloriana Key",
+     "quote": "You will eventually end up at the sewage treatment plant in Gloriana Key",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "f883a42110196159",
+      "q": "126aa127ca35",
+      "fetched": "2026-12-26T18:17:09Z"
+     }
+    }
+   ]
   }
  ],
  "short": [

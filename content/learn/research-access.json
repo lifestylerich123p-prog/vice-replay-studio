@@ -172,7 +172,7 @@
   "www.redbull.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-01",
+   "tested": "2026-12-30",
    "server": null
   },
   "gta6map.io": {
@@ -400,13 +400,13 @@
   "developers.google.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-13",
+   "tested": "2026-12-30",
    "server": null
   },
   "support.google.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-02",
+   "tested": "2026-12-30",
    "server": null
   },
   "direct.playstation.com": {
@@ -973,7 +973,7 @@
   "nerdschalk.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.magicgameworld.com": {
@@ -1789,6 +1789,12 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-29",
+   "server": null
+  },
+  "blog.youtube": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
    "server": null
   }
  },

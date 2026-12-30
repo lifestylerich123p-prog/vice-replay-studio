@@ -63,6 +63,7 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | Fri Jan 8 10:20 AM | the three nights at 7 days; decide about one ordinary guide under longform-autonomy-dec8 (more nights need the owner) |
 | Mon Jan 11 3:20 PM | beyond-gta6-2026-12: fix the English target once |
 | Sat Jan 16 10:20 AM | beyond-gta6-2026-12: first verdict (14 Shorts per language at 7 days) + harm check |
+| Fri Feb 5 10:25 AM | en-answer-drawing-2026-12: read the 11 pairs (`python -m studio.openread`) |
 
 The 5:13 AM helper and the 12:41 PM footage intake run every day of the year since Dec 27; the Feb 1 switch-off task is disabled.
 After night 3 (Thu Dec 31) the 7:00 AM long-video slot stays empty on purpose until the Jan 8 readout.
