@@ -25433,7 +25433,7 @@
   "slug": "gta6-ps5-ssd-to-new-ps5",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-24 04:43 ET",
@@ -25554,6 +25554,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-30 4:00 PM ET"
+   ],
+   [
+    "2026-12-30 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -25575,7 +25581,8 @@
   "slot_kind": "howto",
   "video_sha256": "0338329b511047e9afd63a17e80e6333531df913ab5729a9dcaa07034d6dff71",
   "sent_description_sha256": "a9a72103ba994fa48b255d9c67ecbfe14c77332ade9ea29d00388220cccd469f",
-  "video_id": "32YWr883Nag"
+  "video_id": "32YWr883Nag",
+  "published_verified": "2026-12-30 16:10 ET"
  },
  "gta6-ps5-crash-first-steps:short:youtube-en": {
   "slug": "gta6-ps5-crash-first-steps",
@@ -35054,7 +35061,7 @@
   "slug": "gta6-day-length-real-life",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 22:58 ET",
@@ -35103,6 +35110,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-30 3:00 PM ET"
+   ],
+   [
+    "2026-12-30 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -35120,7 +35133,8 @@
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "05e1fced553adc1bb5d36306577ada435294bf5573f12efcb8f541aa94ec2067",
-  "video_id": "NtYAYgaEJQE"
+  "video_id": "NtYAYgaEJQE",
+  "published_verified": "2026-12-30 16:10 ET"
  },
  "gta6-day-length-real-life:short:youtube-es": {
   "slug": "gta6-day-length-real-life",
@@ -35279,7 +35293,7 @@
   "slug": "gta6-stolen-car-price-ladder",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 23:40 ET",
@@ -35328,6 +35342,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-30 2:00 PM ET"
+   ],
+   [
+    "2026-12-30 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -35346,7 +35366,8 @@
   "slot_kind": "trial",
   "video_sha256": "eb62c16209d26b6d5838a642a7f014d4c7ea6a62936c92157a20269aa0f75ab4",
   "sent_description_sha256": "f98224af08484029edb27a87e88c3ed77d08b0d67576630ff95a5cceb69ab4b6",
-  "video_id": "muJ8rxeMRzY"
+  "video_id": "muJ8rxeMRzY",
+  "published_verified": "2026-12-30 16:10 ET"
  },
  "gta6-stolen-car-price-ladder:short:youtube-en": {
   "slug": "gta6-stolen-car-price-ladder",
