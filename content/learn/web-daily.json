@@ -13423,14 +13423,14 @@
   "2026-12-30": {
    "window_et": [
     "2026-12-30T00:00-05:00",
-    "2026-12-30T13:12-05:00"
+    "2026-12-30T13:29-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-30T13:12-05:00",
+   "read_at_et": "2026-12-30T13:29-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 40,
-   "visits": 36,
+   "page_views": 41,
+   "visits": 37,
    "bot_page_views": 1,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
@@ -13442,8 +13442,8 @@
      7
     ],
     "/guides/": [
-     3,
-     3
+     4,
+     4
     ],
     "/guides/gta-6-shoe-stores/": [
      2,
@@ -13541,8 +13541,8 @@
    ],
    "refs": {
     "": [
-     36,
-     36
+     37,
+     37
     ],
     "vicereplay.com": [
      4,
@@ -13550,13 +13550,13 @@
     ]
    },
    "devices": {
-    "desktop": 23,
+    "desktop": 24,
     "mobile": 17
    },
    "countries": {
     "US": [
-     21,
-     21
+     22,
+     22
     ],
     "CN": [
      5,
