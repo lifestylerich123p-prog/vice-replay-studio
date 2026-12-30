@@ -202,9 +202,9 @@ const ASK = {en: ['crab', 'cheats', 'cheat codes', 'garage', 'cars', 'where is t
       eq(await here(p), home + '#vs', 'goes to'); ok(await p.locator('#vs').count() === 1, 'the box is there');
     }
   });
-  await check('the page in the experiment is untouched', {}, async c => {
+  await check('the page has it too now that its test is over', {}, async c => {
     const p = await go(c, '/guides/gta-6-ps5-pro-worth-it/'); await p.keyboard.press('/');
-    eq([await p.locator('.vrj').count(), await shown(p), (await p.content()).includes('vr-jump')], [0, false, false], 'button, box, file');
+    eq([await p.locator('.vrj').count(), await shown(p)], [1, true], 'button, box');
   });
   for (const [lang, urls] of [['en', [EN, '/links/', '/gear/']], ['es', [ES, '/es/', '/es/equipo/']]])
     await check('sizes: the menu never grows ' + lang, {}, async c => {

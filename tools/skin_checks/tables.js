@@ -22,7 +22,7 @@ const look = () => {
   return [...new Set(bad)];
 };
 module.exports = async t => {
-  const all = pages(process.argv[2]).filter(u => u !== '/guides/gta-6-ps5-pro-worth-it/');
+  const all = pages(process.argv[2]);
   await t.check('tables are there', async () => t.ok(all.length >= 55, all.length + ' pages with a table'));
   for (const w of [320, 360, 390, 768, 1280]) await t.check(`whole words at ${w}`, async () => {
     const p = await t.open(all[0], w), base = p.url().replace(all[0], ''), wrong = [];
