@@ -1667,6 +1667,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-30"
+  },
+  "pin:0UYk7ixcHVw": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 0UYk7ixcHVw",
+   "link": "https://studio.youtube.com/video/0UYk7ixcHVw/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Found Red Hulk? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-30"
   }
  }
 }
