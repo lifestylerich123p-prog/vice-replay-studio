@@ -149,17 +149,17 @@
    }
   },
   {
-   "headline": "HDR ON: HDR HDR OFF: BRI",
+   "headline": "HDR CALIBRATION HDR OFF?",
    "text": "HDR on? Open HDR Calibration. HDR off? Brightness Calibration.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "HDR ON: HDR",
-     "HDR OFF: BRIGHTNESS"
+     "HDR CALIBRATION",
+     "HDR OFF? BRIGHTNESS"
     ],
     "pink": [
-     "HDR OFF: BRIGHTNESS"
+     "HDR OFF? BRIGHTNESS"
     ],
     "seed": 9703,
     "bg": "photo:media/art/menu-row-2.jpg",
@@ -168,16 +168,16 @@
     "sub": "step 2 of 2",
     "src": "The Click · PowerPyx"
    },
-   "headline_es": "CON HDR: HDR SIN HDR: BR",
+   "headline_es": "CALIBRACIÓN HDR ¿SIN HDR",
    "text_es": "¿HDR activado? Abre la calibración de HDR. ¿Apagado? La de brillo.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "CON HDR: HDR",
-     "SIN HDR: BRILLO"
+     "CALIBRACIÓN HDR",
+     "¿SIN HDR? BRILLO"
     ],
     "pink": [
-     "SIN HDR: BRILLO"
+     "¿SIN HDR? BRILLO"
     ],
     "seed": 9703,
     "bg": "photo:media/art/menu-row-2.jpg",
@@ -265,7 +265,7 @@
     "seed": 9706
    },
    "headline_es": "¿TELE O MONITOR? UNA PAL",
-   "text_es": "¿Tele o monitor? Comenta una palabra.",
+   "text_es": "¿Tele, o monitor? Comenta cuál.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

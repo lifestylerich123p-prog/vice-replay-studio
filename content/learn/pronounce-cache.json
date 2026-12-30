@@ -9724,5 +9724,103 @@
   "heard": "lo usarías para devapar, si o no.",
   "match": 0.86,
   "terms": {}
+ },
+ "7149dd323bdc68ea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Si GTA 6 se ve oscuro, calibra la imagen.",
+  "heard": "Si GTA 6 se ve oscuro, calibra la imagen.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "4964d903e27289d1": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pausa, abre los ajustes y entra a la parte de pantalla.",
+  "heard": "Pausa, abre los ajustes y entra a la parte de pantalla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b5243a2559005849": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿HDR activado? Abre la calibración de HDR. ¿Apagado? La de brillo.",
+  "heard": "HDR activado, abre la calibración de HDR, apagado, la de brillo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3bdca51b544796ad": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sigue las imágenes de prueba en tu propia pantalla.",
+  "heard": "Sigue las imágenes de prueba en tu propia pantalla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6291184e47d19d0c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No copies los números de otra persona: cada pantalla es distinta.",
+  "heard": "No copies los números de otra persona. Cada pantalla es distinta.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d85b96f3b410666d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tele o monitor? Comenta una palabra.",
+  "heard": "TeleoMonitor, comenta una palabra.",
+  "match": 0.6,
+  "terms": {}
+ },
+ "e860b6baef911fd9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para subir de peso en GTA 6, come más de lo que quemas.",
+  "heard": "Para subir de peso en GTA 6, come más de lo que quemas.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ad106274c3f66b64": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La app Fitness de tu celular muestra el balance de calorías.",
+  "heard": "La app fitness de tu celular muestra el balance de calorías.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "7afb1d7a84a199ed": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca un superávit: así el peso sube.",
+  "heard": "busca un super hábit, así el peso sube.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "60dae1e34579ce05": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego duerme un día completo para que se note.",
+  "heard": "Luego duerme un día completo para que se note.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "4f481ee495b3b5eb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Evita el cardio, porque quema calorías.",
+  "heard": "Evita el cardio, porque quema caloridas.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "d6d0f3a513c07e5a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El precio: sin entrenar, pierdes definición muscular.",
+  "heard": "El precio, sin entrenar, pierdes definición muscular.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "1c06b0c8d04c482f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Quién come primero, Yéison o Lucía?",
+  "heard": "¿Quién come primero? Jason o Lucía.",
+  "match": 1.0,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
  }
 }
