@@ -29,8 +29,8 @@ Read this first instead of searching the repo.
 |---|---|---|---|---|
 | 2026-12-30 | ps5-spotify-while-playing | Short | How to play Spotify on PS5 while gaming | - |
 | 2026-12-30 | gta6-zero-dollars | Short | GTA 6 free car, garage and gym gear 💸 | - |
-| 2026-12-30 | gta6-years-until-gta7 | Short | If GTA 7 takes as long as GTA 6 did 😭 | es short: PXASbW8Ex04 |
-| 2026-12-30 | gta6-which-one-is-fake | Short | Bigfoot, giant crab or slots in GTA 6? 🤔 | short: T_JSwfqiBJ8 |
+| 2026-12-30 | gta6-years-until-gta7 | Short | If GTA 7 takes as long as GTA 6 did 😭 | short: 9HRDtftfNNE, es short: PXASbW8Ex04 |
+| 2026-12-30 | gta6-which-one-is-fake | Short | Bigfoot, giant crab or slots in GTA 6? 🤔 | short: T_JSwfqiBJ8, es short: yczNJGicEqo |
 | 2026-12-30 | gta6-true-false-can-you | Short | Can you buy a house in GTA 6? True or false 🤔 | - |
 | 2026-12-30 | gta6-too-dark-fix-how | Short | GTA 6 too dark? Fix it in the display settings | - |
 | 2026-12-30 | gta6-stolen-car-price-ladder | Short | GTA 6 car registration: $0 to $100,000 💸 | short: mK-TslTeANg, es short: muJ8rxeMRzY |
@@ -181,7 +181,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
 | 2026-12-24 | gta6-ps5-transfer-new-ps5 | Short | How to transfer GTA 6 to a new PS5 (save included) | short: 0ZY26nA439I, es short: -e6qWUUSASM |
 | 2026-12-24 | gta6-ps5-ssd-to-new-ps5 | Short | How to move your M.2 SSD to a new PS5 (keep GTA 6) | short: FRxN6rBTp-0, es short: 32YWr883Nag |
-| 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | short: hhYi6G3Tp1U |
+| 2026-12-24 | gta6-ps5-crash-first-steps | Short | GTA 6 keeps crashing on PS5? Do this first | short: hhYi6G3Tp1U, es short: fHMgJTg3xdE |
 | 2026-12-24 | gta6-ghost-ship-night | video | GTA 6 Ghost Ship: Where to Be at 1:30 AM | main: 550vibFpKbA |
 | 2026-12-24 | gta6-ghost-lady-night | video | GTA 6 Ghost Lady: Drive Here Alone at 1 AM | main: qzYsgCJiZbw |
 | 2026-12-24 | gta6-christmas-house-where | Short | GTA 6 Christmas house location (3 finds) | short: 7QHToyG-LBI, es short: vVk0KNayao8 |

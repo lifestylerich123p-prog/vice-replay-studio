@@ -35855,7 +35855,7 @@
   "slug": "gta6-years-until-gta7",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-30 02:24 ET",
@@ -35892,6 +35892,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 18:22 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 18:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 18:22 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 18:22 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 18:22 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -35902,13 +35932,14 @@
   "video": "output/gta6-years-until-gta7/gta6-years-until-gta7-short.mp4",
   "duration": 15.6,
   "spec_hash": "014b938dc0c867d4e0cff6ed7e8ab118c02d7ca51b1ba5d677ae402e6d48ab6f",
-  "evaluated_at": "2026-12-30 02:26 ET",
-  "evaluated_iso": "2026-12-30T02:26:08-05:00",
+  "evaluated_at": "2026-12-30 18:22 ET",
+  "evaluated_iso": "2026-12-30T18:22:01-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
-  "video_sha256": "38e907bca241dec559e0009415c875d2ed87fd6504a6d8d1a158317e0306a565"
+  "video_sha256": "38e907bca241dec559e0009415c875d2ed87fd6504a6d8d1a158317e0306a565",
+  "video_id": "9HRDtftfNNE"
  },
  "gta6-which-one-is-fake:short:youtube-es": {
   "slug": "gta6-which-one-is-fake",
