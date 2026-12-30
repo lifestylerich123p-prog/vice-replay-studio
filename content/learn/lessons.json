@@ -2829,6 +2829,29 @@
    "measurement": "studio.fallback dryrun --recheck: no 'not found' caused by a list number",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-help-flag-uploads-dec29",
+   "date": "2026-12-30",
+   "areas": [
+    "publishing"
+   ],
+   "title": "Asking the upload command for help started the upload",
+   "what_happened": "studio.spend upload --help ignored the flag and ran a real upload run (13 gate-approved videos, all correct and due within 48 h)",
+   "expected": "a help text and nothing else",
+   "evidence": "content/learn/uploads.json 2026-12-30T04:43 to 04:52",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio.spend reads its words by hand and skipped flags it did not know"
+   },
+   "correction": "The help flags print the text and stop before the lock",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_spend_help.py"
+   },
+   "measurement": "no upload run started by a help flag",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

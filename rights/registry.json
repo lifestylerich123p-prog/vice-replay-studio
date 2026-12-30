@@ -559,15 +559,15 @@
  },
  {
   "id": "vice-replay-art",
-  "asset_class": "background pictures drawn by our own code (tools/art/room.js + tools/night/)",
+  "asset_class": "background pictures drawn or modelled in 3D by our own code (tools/art/, tools/night/, tools/art3d/)",
   "match": [
    "media/art/*"
   ],
-  "owner": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art)",
+  "owner": "Vice Replay (drawn by our own code: node tools/art/draw.js tools/art/backgrounds.json media/art; 3D miniatures mini-*.jpg: tools/art3d/mini.py, every shape modelled by us, no downloaded models)",
   "permission": "our own work",
   "license_url": null,
   "commercial_use": "yes (our own work)",
-  "creator_restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; not for GTA 6 claims",
+  "creator_restrictions": "generic shapes only: no brand, logo or real product design, no game image, no real place; a drawing illustrates a line, it is never evidence for a GTA 6 fact and never presented as the game (description says: our own drawings, not game footage)",
   "music_rights": "n/a (stills)",
   "campaign": null,
   "attribution": "none needed (our own drawings)",

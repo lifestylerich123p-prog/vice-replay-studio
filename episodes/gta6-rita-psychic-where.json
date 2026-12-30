@@ -1,0 +1,477 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "drawn-scene",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "tense",
+ "claim_status": "community-found",
+ "hook_type": "visual-reveal",
+ "hook_type_es": "visual-reveal",
+ "first_frame": "Our drawing: a small house at night with a neon PSYCHIC sign, lettering OPEN ONLY / AT NIGHT",
+ "slug": "gta6-rita-psychic-where",
+ "title": "GTA 6 psychic location: only at night 🔮",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "GTA 6 psychic location: only at night 🔮 #GTA6",
+ "short_title_options": [
+  "GTA 6 psychic location: only at night 🔮 #GTA6",
+  "Where to find Rita the psychic in GTA 6 🔮 #GTA6"
+ ],
+ "short_description": "Rita the psychic lives in Grayson, in Lummox County, in the house with the neon Psychic sign. VICE and Xbox & Play Games say after 9 PM. VICE also says to go alone and not to fast travel there, or the door is locked. She's asleep: wake her up. She asks $50 (some guides call it optional) and then comments on how far you are in the story. Our own drawings, not game footage.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "What did Rita tell you? 👇",
+ "short_pinned_comment_es": "¿A ti qué te dijo Rita? 👇",
+ "tags": [
+  "gta 6 psychic location",
+  "gta 6 rita",
+  "gta 6 fortune teller",
+  "gta 6 grayson",
+  "gta 6 secrets"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Dónde está la vidente Rita en GTA 6 (solo atiende de noche) 🔮 #GTA6",
+  "title_options": [
+   "Dónde está la vidente Rita en GTA 6 (solo atiende de noche) 🔮 #GTA6",
+   "La vidente de GTA 6: dónde está Rita 🔮 #GTA6"
+  ],
+  "description": "La vidente Rita vive en Grayson, en Lummox County, en la casa con el letrero de neón que dice Psychic. Según VICE y Xbox & Play Games, después de las 9 PM. VICE también dice que vayas sin tu pareja y sin viaje rápido, o la puerta estará cerrada. Está dormida: despiértala. Pide $50 (algunos dicen que es opcional) y luego comenta cuánto has avanzado en la historia. Dibujos nuestros, no son imágenes del juego.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "vidente gta 6",
+   "rita gta 6",
+   "donde esta la vidente en gta 6",
+   "grayson gta 6",
+   "secretos gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: drawn-scene"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. Teaser after the long video gta6-ghost-lady-night (Dec 31). Rita, not Scarlet Sun (rainbow umbrella). Our own drawings.",
+ "sources": [
+  "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+  "https://www.gtabase.com/gta-6/characters/rita",
+  "https://game8.co/games/GTA-6/archives/642151"
+ ],
+ "short": [
+  {
+   "headline": "OPEN ONLY AT NIGHT",
+   "text": "This GTA 6 psychic only works at night.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OPEN ONLY",
+     "AT NIGHT"
+    ],
+    "pink": [
+     "AT NIGHT"
+    ],
+    "bg": "photo:media/art/mini-rita-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 577
+   },
+   "headline_es": "SOLO ATIENDE DE NOCHE",
+   "text_es": "Esta vidente de GTA 6 solo atiende de noche.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SOLO ATIENDE",
+     "DE NOCHE"
+    ],
+    "pink": [
+     "DE NOCHE"
+    ],
+    "bg": "photo:media/art/mini-rita-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 578,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "GRAYSON LUMMOX COUNTY",
+   "text": "It's in Grayson, in Lummox County. Look for the neon Psychic sign.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GRAYSON",
+     "LUMMOX COUNTY"
+    ],
+    "pink": [
+     "GRAYSON"
+    ],
+    "bg": "photo:media/art/mini-rita-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 579,
+    "src": "VICE · GTABase"
+   },
+   "headline_es": "GRAYSON LUMMOX COUNTY",
+   "text_es": "Está en Grayson, en Lummox County. Busca el letrero de neón de la vidente.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GRAYSON",
+     "LUMMOX COUNTY"
+    ],
+    "pink": [
+     "GRAYSON"
+    ],
+    "bg": "photo:media/art/mini-rita-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 580,
+    "locale": "es",
+    "src": "VICE · GTABase"
+   },
+   "keep_media": true,
+   "say_es": "Está en Gréison, en Lómox Cáunti. Busca el letrero de neón de la vidente."
+  },
+  {
+   "headline": "SHE'S ASLEEP WAKE HER UP",
+   "text": "Rita's asleep. Wake her up. She asks fifty dollars.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SHE'S ASLEEP",
+     "WAKE HER UP"
+    ],
+    "pink": [
+     "WAKE HER UP"
+    ],
+    "bg": "photo:media/art/mini-rita-asleep.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 581
+   },
+   "headline_es": "ESTÁ DORMIDA DESPIÉRTALA",
+   "text_es": "Rita está dormida. Despiértala. Te pide cincuenta dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESTÁ DORMIDA",
+     "DESPIÉRTALA"
+    ],
+    "pink": [
+     "DESPIÉRTALA"
+    ],
+    "bg": "photo:media/art/mini-rita-asleep.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 582,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "THEN SHE TALKS ABOUT YOU",
+   "text": "Then she talks about you, and how far you are in the story.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THEN SHE TALKS",
+     "ABOUT YOU"
+    ],
+    "pink": [
+     "ABOUT YOU"
+    ],
+    "bg": "photo:media/art/mini-rita-awake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 583
+   },
+   "headline_es": "Y TE HABLA DE TI",
+   "text_es": "Y luego te habla de ti, y de cuánto has avanzado en la historia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "Y TE HABLA",
+     "DE TI"
+    ],
+    "pink": [
+     "DE TI"
+    ],
+    "bg": "photo:media/art/mini-rita-awake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 584,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "WHAT DID SHE TELL YOU?",
+   "text": "What did she tell you?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHAT DID SHE",
+     "TELL YOU?"
+    ],
+    "pink": [
+     "TELL YOU?"
+    ],
+    "bg": "photo:media/art/mini-rita-awake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 585
+   },
+   "headline_es": "¿A TI QUÉ TE DIJO?",
+   "text_es": "¿A ti qué te dijo?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿A TI QUÉ",
+     "TE DIJO?"
+    ],
+    "pink": [
+     "TE DIJO?"
+    ],
+    "bg": "photo:media/art/mini-rita-awake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 586,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Rita the psychic lives in Grayson, a small town in Lummox County",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "Grayson"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "Rita, Grayson",
+     "quote": "Players can locate a fortune teller named Rita in a small town called Grayson",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "715d0870d160d22c",
+      "q": "6812a4f1ef65",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/characters/rita",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Grayson, South West Lummox",
+     "quote": "Rita works from her house in Grayson , South West Lummox County",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0207628aa4d204a3",
+      "q": "e8ae487aef18",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/642151",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "Grayson",
+     "quote": "drive the possessed vehicle to Psychic Rita's house (the neon purple PSYCHIC sign) in Grayson , Southwest Lummox County at night.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0168fd65eeb7878d",
+      "q": "5f1b7af46983",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Rita only sees people at night",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "only works at night",
+    "de noche"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "after 9 PM",
+     "quote": "players can only approach Rita’s house for a reading after 9 p.m.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "715d0870d160d22c",
+      "q": "82641f56d398",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/characters/rita",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "at night",
+     "quote": "She only shows up at night , so if you come by during the day, wait until evening.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0207628aa4d204a3",
+      "q": "d68415dbbfb9",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "She is asleep; you wake her, and a reading costs $50",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "asleep",
+    "dormida",
+    "fifty dollars",
+    "cincuenta dólares"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "wake her, $50",
+     "quote": "Jason or Lucia will wake her up, and she will give them a reading for the low, low price of $50",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "715d0870d160d22c",
+      "q": "b88fbc4f367e",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/642151",
+     "type": "guide",
+     "published": "2026-12-03",
+     "checked": "direct",
+     "supports": "wake her, $50",
+     "quote": "Wake Rita and pay $50 for a palm reading",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0168fd65eeb7878d",
+      "q": "5a35ad43c2a5",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "She comments on your own progress",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "talks about you",
+    "habla de ti"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/how-to-find-rita-the-psychic-in-gta-6-and-get-your-fortune-told/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "your campaign",
+     "quote": "She will comment on where the player is in their campaign",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "715d0870d160d22c",
+      "q": "f79c03c22070",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/characters/rita",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "your story, side missions",
+     "quote": "she will comment on where they are in the story, side missions and encounters completed",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0207628aa4d204a3",
+      "q": "50a83ce8fda7",
+      "fetched": "2026-12-30T03:50:53Z"
+     }
+    }
+   ]
+  }
+ ],
+ "card_photos": false
+}

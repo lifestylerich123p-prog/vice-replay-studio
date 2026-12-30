@@ -1,0 +1,294 @@
+"""Small things to put in a scene: each builds itself around 0,0,0, about 2 units wide. All our own shapes, no real makes."""
+import math
+
+from mini import CYAN, GOLD, PINK, VIOLET, ball, base, box, cyl, lamp, mat, mesh, palm, ring, text, balloon  # noqa: F401
+import bpy
+
+SKIN = "#c98b62"
+
+
+def group(fn, x=0, y=0, z=0, s=1.0, turn=0, **k):
+    """Build fn() and move, size and turn all of it together."""
+    old = set(bpy.data.objects)
+    fn(**k)
+    e = bpy.data.objects.new("g", None)
+    bpy.context.collection.objects.link(e)
+    for o in set(bpy.data.objects) - old - {e}:
+        if o.parent is None:
+            o.parent = e
+    e.location, e.scale, e.rotation_euler = (x, y, z), (s, s, s), (0, 0, math.radians(turn))
+    return e
+
+
+def car(color=PINK, bow=False, tag=None):
+    """A low toy sports car, nose to the left (-x). No real model."""
+    paint, dark = mat(color, .22, coat=1), mat("#120c22", .15, coat=.6)
+    side = [(-1.95, .3), (-1.9, .5), (-1.0, .68), (.95, .74), (1.85, .74), (1.95, .42), (1.85, .24), (-1.8, .24)]
+    top = [(-.75, .68), (-.12, 1.1), (.62, 1.12), (1.35, .74)]
+    for pts, w, m, b in ((side, .92, paint, .09), (top, .72, dark, .05)):
+        n = len(pts)
+        v = [(x, -w, z) for x, z in pts] + [(x, w, z) for x, z in pts]
+        mesh(v, [tuple(range(n)), tuple(range(2 * n - 1, n - 1, -1))] + [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n)], m, b)
+    box(.25, 0, 1.09, .72, 1.3, .06, paint, .03)
+    for x in (-1.2, 1.2):
+        for y in (-.86, .86):
+            cyl(x, y, .14, .33, .22, mat("#17131f", .7), bevel=.04, rot=(90, 0, 0)).location = (x, y, .33)
+            cyl(x, y * 1.12, .2, .19, .06, mat("#e6e2f5", .25, metal=.9), bevel=.01, rot=(90, 0, 0), seg=24).location = (x, y * 1.12, .33)
+    for y in (-.58, .58):
+        box(-1.93, y, .44, .08, .36, .08, mat("#fff3c8", .3, glow=4), .02)
+        box(1.93, y, .52, .06, .5, .1, mat("#ff2030", .3, glow=3), .02)
+    for y in (-.6, .6):
+        box(1.62, y, .74, .1, .08, .22, paint, .02)
+    box(1.66, 0, .95, .34, 1.5, .05, paint, .02)
+    if bow:
+        red = mat("#ffd23f", .35, coat=.6)
+        box(.2, 0, 1.13, .2, 1.36, .04, red, .01)
+        box(-1.2, -.94, .3, .0001, .0001, .0001, red, 0)
+        for s in (-1, 1):
+            ring(.2, s * .34, 1.38, .26, .075, red, rot=(0, 90, 0), scale=(.8, 1.35, 1))
+        ball(.2, 0, 1.3, .14, red)
+    if tag:
+        cyl(-.2, -1.35, 0, .035, 1.55, mat("#d8d0ee", .4, metal=.6), seg=12)
+        box(-.2, -1.35, 1.45, 1.35, .08, .75, mat("#140a28", .5), .05)
+        text(tag, -.2, -1.41, 1.83, .58, mat("#3dffb0", .4, glow=1.3), .008)
+
+
+def bigfoot():
+    fur, face = mat("#7a4a2c", 1), mat("#c79a74", .8)
+    ball(0, 0, 1.25, .62, fur, scale=(1, .75, 1.15))
+    ball(0, -.02, 2.12, .42, fur, scale=(1, .9, 1.08))
+    ball(0, -.3, 2.07, .27, face, scale=(1, .5, 1.05))
+    for s in (-1, 1):
+        ball(s * .1, -.43, 2.14, .042, mat("#120a18", .2, coat=1))
+        ball(s * .3, -.05, .42, .25, fur, scale=(1, 1, 1.75))
+        ball(s * .32, -.24, .1, .24, fur, scale=(1, 1.7, .5))
+    ball(-.68, -.02, 1.05, .2, fur, scale=(1, 1, 2.9), rot=(0, 14, 0))
+    ball(.78, -.02, 1.82, .2, fur, scale=(1, 1, 2.7), rot=(0, 32, 0))                    # waving
+    ball(1.08, -.05, 2.32, .2, face)
+    box(0, -.445, 1.93, .16, .03, .03, mat("#5a2a22", .6), .01)
+    for x, y, h in ((-1.05, .55, 1.9), (1.15, .75, 1.6)):
+        cyl(x, y, 0, .09, .5, mat("#6a4632", .9), seg=12)
+        for k in range(3):
+            cyl(x, y, .4 + k * h * .24, .5 - k * .12, h * .42, mat("#1f7a55", .9), r2=0, seg=20)
+
+
+def crab():
+    red, eye = mat("#ff4a2e", .35, coat=.6), mat("#120a18", .2, coat=1)
+    ball(0, 0, .85, .8, red, scale=(1.25, .9, .72))
+    ball(0, -.42, .72, .5, mat("#ffb48a", .5), scale=(1.4, .7, .55))
+    for s in (-1, 1):
+        cyl(s * .28, -.35, 1.25, .05, .42, red, seg=16)
+        ball(s * .28, -.38, 1.74, .17, mat("#ffffff", .3, coat=1))
+        ball(s * .27, -.52, 1.75, .085, eye)
+        for k in range(3):
+            ball(s * (.95 + .1 * k), .25 - k * .28, .42, .1, red, scale=(3.1, 1, 1), rot=(0, s * 38, s * (k - 1) * 22))
+        ball(s * 1.15, -.5, 1.05, .15, red, scale=(2, 1, 1), rot=(0, -s * 40, 0))
+        ball(s * 1.45, -.62, 1.55, .36, red, scale=(.85, .6, 1.15), rot=(0, s * 12, 0))
+        cyl(s * 1.36, -.62, 1.78, .16, .5, red, r2=.02, rot=(0, -s * 10, 0), seg=20)
+        cyl(s * 1.66, -.62, 1.74, .12, .44, red, r2=.02, rot=(0, s * 14, 0), seg=20)
+
+
+def jetski_dog():
+    hull, white = mat(CYAN, .25, coat=1), mat("#f6f0ff", .3, coat=.6)
+    box(0, 0, -.02, 3.4, 2.3, .16, mat("#1f6fd8", .08, coat=1), .08)
+    v = [(-1.55, 0, .62), (-1.0, -.42, .2), (1.25, -.45, .2), (1.35, -.45, .62), (-.9, -.45, .68), (-1.0, .42, .2), (1.25, .45, .2), (1.35, .45, .62), (-.9, .45, .68)]
+    mesh(v, [(0, 1, 4), (1, 2, 3, 4), (0, 8, 5), (5, 8, 7, 6), (0, 4, 8), (4, 3, 7, 8), (2, 6, 7, 3), (1, 5, 6, 2), (0, 5, 1)], hull, .06)
+    box(.55, 0, .62, 1.35, .5, .3, mat("#2a1650", .5), .1)
+    box(-.5, 0, .62, .5, .56, .38, white, .12)
+    cyl(-.42, 0, .9, .045, .4, mat("#17131f", .5), seg=12, rot=(0, 18, 0))
+    cyl(-.36, 0, 1.0, .04, 1.0, mat("#17131f", .5), seg=12, rot=(90, 0, 0)).location = (-.34, 0, 1.3)
+    tan, brown, eye = mat("#e8a552", .8), mat("#8a5426", .8), mat("#120a18", .2, coat=1)
+    ball(.42, 0, 1.28, .34, tan, scale=(1, .9, 1.3), rot=(0, -10, 0))                     # the dog, sitting
+    ball(.24, 0, 1.92, .33, tan)
+    ball(-.06, 0, 1.82, .17, mat("#fff0dc", .8), scale=(1.25, .9, .8))
+    ball(-.27, 0, 1.88, .065, eye)
+    for s in (-1, 1):
+        ball(-.02, s * .15, 2.02, .048, eye)
+        ball(.32, s * .3, 1.95, .13, brown, scale=(.75, .45, 1.6), rot=(-s * 16, 0, 0))
+        ball(.02, s * .2, 1.2, .09, tan, scale=(3.2, .9, .9), rot=(0, 24, 0))
+        ball(.62, s * .24, .98, .2, tan, scale=(1.5, .7, .8))
+    ball(.85, 0, 1.12, .075, brown, scale=(3, 1, 1), rot=(0, -45, 0))
+    ring(.3, 0, 1.62, .23, .04, mat(PINK, .4), rot=(0, -10, 0))
+    for i in range(7):
+        ball(1.45 + .1 * (i % 3), -.42 + i * .14, .18 + .06 * (i % 2), .12, mat("#eef8ff", .5))
+
+
+def slots():
+    body, gold = mat("#d81e5b", .3, coat=.8), mat(GOLD, .28, metal=1)
+    box(0, 0, 0, 1.4, 1.0, .85, body, .06)
+    box(0, .1, .85, 1.4, .8, 1.2, body, .06)
+    box(0, -.32, .8, 1.3, .5, .1, gold, .03)
+    box(0, -.31, 1.08, 1.12, .04, .72, mat("#fff6e6", .4), .02)
+    for i, (s, c) in enumerate((("7", "#d81e3a"), ("$", "#1f9f5a"), ("7", "#d81e3a"))):
+        text(s, -.36 + i * .36, -.35, 1.44, .5, mat(c, .4), .01)
+        if i:
+            box(-.54 + i * .36, -.34, 1.08, .025, .03, .72, gold, 0)
+    cyl(0, .1, 2.05, .62, .18, gold, rot=(90, 0, 0), seg=48).location = (0, .1, 2.15)
+    ball(0, -.02, 2.18, .3, mat("#ffd23f", .4, glow=2), scale=(1, .5, 1))
+    cyl(.8, -.05, 1.1, .05, .75, mat("#e6e2f5", .25, metal=.9), seg=14)
+    ball(.8, -.05, 1.95, .13, mat("#ff2030", .25, coat=1))
+    box(0, -.54, .16, .9, .1, .3, mat("#2a1030", .5), .03)
+    for i in range(6):
+        cyl(-.35 + i * .13, -.72 - .05 * (i % 2), .0 + .05 * (i % 3), .1, .035, gold, seg=20)
+
+
+def house():
+    box(0, 0, 0, 1.9, 1.4, 1.15, mat("#ffd9a8", .7), .03)
+    mesh([(-1.15, -.95, 1.1), (1.15, -.95, 1.1), (1.15, .95, 1.1), (-1.15, .95, 1.1), (-1.15, 0, 1.95), (1.15, 0, 1.95)],
+         [(0, 1, 5, 4), (2, 3, 4, 5), (0, 4, 3), (1, 2, 5), (3, 2, 1, 0)], mat("#d8465e", .6), .03)
+    box(0, -.72, 0, .42, .05, .8, mat("#3b1f63", .5), .02)
+    for s in (-1, 1):
+        box(s * .62, -.72, .42, .4, .05, .42, mat("#ffb14d", .5, glow=3), .02)
+    cyl(1.25, -1.0, 0, .035, .85, mat("#f6f0ff", .5), seg=12)
+    box(1.0, -1.0, .72, .72, .06, .42, mat("#f6f0ff", .5), .03)
+    text("SALE", 1.0, -1.05, .93, .27, mat("#d31f35", .5), .004)
+
+
+def dealer():
+    group(car, s=.62, z=.12, color=CYAN)
+    cyl(0, 0, 0, 1.35, .12, mat("#e6e2f5", .3, metal=.5), bevel=.03, seg=64)
+    box(0, .95, 0, 2.6, .1, 1.9, mat("#2a1650", .5), .04)
+    text("CARS", 0, .87, 1.45, .62, mat("#ff2f97", .4, glow=1.4), .01)
+
+
+def watch():
+    gold, face = mat(GOLD, .22, metal=1), mat("#160d30", .25, coat=.8)
+    box(0, .1, 0, 1.5, 1.1, .3, mat("#2a1650", .6), .08)
+    ball(0, .25, .8, .5, mat("#4a2a7c", .8), scale=(1.5, 1, .9))
+    for k in range(9):
+        for s in (-1, 1):
+            a = .55 + k * .2
+            box(0, .25 - math.cos(a) * .72 + (0 if s == 1 else 0), 1.1 + s * (.42 + math.sin(a) * .32) - .08, .5 - .02 * k, .1, .13, gold, .03)
+    cyl(0, -.42, 1.1, .56, .16, gold, bevel=.03, rot=(90, 0, 0), seg=64).location = (0, -.5, 1.1)
+    cyl(0, -.6, 1.1, .46, .03, face, rot=(90, 0, 0), seg=64).location = (0, -.6, 1.1)
+    for h in range(12):
+        a = math.radians(30 * h)
+        box(.38 * math.sin(a), -.62, 1.1 + .38 * math.cos(a) - .03, .035, .02, .06, mat("#fff6e6", .4, glow=.6), 0)
+    box(-.07, -.635, 1.1, .035, .015, .27, mat("#fff6e6", .4, glow=.6), 0, rot=(0, -28, 0))
+    box(.13, -.635, 1.1, .03, .015, .3, mat("#fff6e6", .4, glow=.6), 0, rot=(0, 50, 0))
+    cyl(.6, -.5, 1.07, .07, .09, gold, rot=(0, 90, 0), seg=16)
+
+
+def atm():
+    body, dark = mat("#3f7bff", .35, coat=.5), mat("#140a28", .4)
+    box(0, 0, 0, 1.25, .95, 2.2, body, .07, rot=(0, 0, 0))
+    box(0, -.45, 1.74, 1.25, .12, .4, dark, .03)
+    text("ATM", 0, -.53, 1.94, .36, mat("#3dffb0", .4, glow=1.4), .006)
+    box(0, -.47, 1.08, .85, .06, .5, mat("#7fd4ff", .3, glow=1.6), .03)
+    box(0, -.62, .78, .95, .38, .1, mat("#d8d0ee", .4), .03)
+    for i in range(9):
+        box(-.2 + (i % 3) * .14, -.7 + (i // 3) * .11, .88, .09, .07, .03, dark, .005)
+    box(0, -.48, .42, .7, .05, .12, dark, .01)
+    box(.05, -.62, .45, .5, .3, .03, mat("#3fbf7f", .6), 0, rot=(12, 0, 6))
+    hook = mat("#e6e2f5", .25, metal=.9)                                                 # winch cable round it
+    for z in (1.45, 1.52):
+        box(0, -.02, z, 1.32, 1.03, .045, hook, .01)
+    for i in range(7):
+        ring(.72 + i * .15, -.1, 1.5 + i * .045, .085, .026, hook, rot=(90 if i % 2 else 0, 0, 0), scale=(1.25, 1, 1))
+
+
+def gym():
+    steel, pad = mat("#d8d6ee", .25, metal=.9), mat(PINK, .5)
+    box(0, 0, .55, .62, 2.0, .16, pad, .06)
+    for y in (-.8, .8):
+        box(0, y, 0, .5, .1, .56, steel, .02)
+    for s in (-1, 1):
+        cyl(s * .55, .75, 0, .05, 1.35, steel, seg=16)
+        for k, r in enumerate((.44, .36, .26)):
+            cyl(0, 0, 0, r, .11, mat(("#1c1430", CYAN, "#ffb01f")[k], .45), bevel=.02, rot=(0, 90, 0)).location = (s * (.95 + k * .13), .7, 1.4)
+    cyl(0, 0, 0, .035, 2.8, steel, rot=(0, 90, 0), seg=16).location = (0, .7, 1.4)
+    for i, x in enumerate((-1.2, 1.25)):
+        for s in (-1, 1):
+            ball(x + s * .26, -.9, .2, .19, mat("#1c1430", .5))
+        cyl(0, 0, 0, .05, .5, steel, rot=(0, 90, 0), seg=14).location = (x, -.9, .2)
+
+
+def garage(code=False):
+    """A one-car garage: open with the pink car inside, or shut with a keypad that keeps its code to itself."""
+    wall, trim = mat("#5a3d9c", .8), mat("#f2e7ff", .5)
+    for s in (-1, 1):
+        box(s * 2.45, .05, 0, .3, 3.1, 2.6, wall, .02)
+    box(0, 1.55, 0, 5.2, .15, 2.6, wall, .02)
+    box(0, -1.45, 2.0, 5.2, .3, .85, wall, .03)
+    if not code:
+        for i in range(3):
+            box(-1.5 + i * 1.5, 1.4, 1.5 - .2 * (i == 1), .9, .1, .06, trim, .01)
+            for k in range(3):
+                box(-1.8 + i * 1.5 + k * .28, 1.38, 1.56 - .2 * (i == 1), .18, .12, .22 + .06 * (k % 2), mat((CYAN, "#ffb01f", PINK)[(i + k) % 3], .5), .01)
+        group(car, x=0, y=-.1, s=.98, turn=26, color=PINK)
+        box(0, 0, 2.62, 1.8, .16, .05, mat("#fff0cf", .5, glow=6), 0)
+        lamp(0, -.4, 2.5, 120, "#ffe2c4", 1.4, (0, 0, 0))
+    else:
+        for i in range(9):
+            box(0, -1.4, .02 + i * .225, 4.55, .08, .2, mat("#c9c3e6", .35, metal=.5), .02)
+        group(keypad, x=2.45, y=-1.72, z=.85, s=.62)
+    text("GARAGE", 0, -1.62, 2.43, .58, mat("#ff2f97", .4, glow=1.4), .008)
+
+
+def keypad():
+    box(0, 0, 0, 1.0, .16, 1.5, mat("#140a28", .4), .06)
+    box(0, -.09, 1.08, .8, .04, .3, mat("#0d3b30", .3), .02)
+    text("? ? ?", 0, -.12, 1.23, .24, mat("#3dffb0", .4, glow=1.8), .004)
+    for i in range(9):
+        box(-.26 + (i % 3) * .26, -.09, .74 - (i // 3) * .27, .2, .06, .2, mat("#ffd23f", .4, glow=.5), .03)
+
+
+def gift():
+    box(0, 0, 0, 1.9, 1.7, 1.35, mat(PINK, .4, coat=.5), .06)
+    box(0, 0, 1.3, 2.1, 1.9, .32, mat("#ff5cb0", .4, coat=.5), .06)
+    gold = mat("#ffd23f", .35, coat=.6)
+    box(0, 0, 0, .34, 1.93, 1.64, gold, .01)
+    box(0, 0, 0, 2.13, .34, 1.64, gold, .01)
+    for s in (-1, 1):
+        ring(s * .42, 0, 1.92, .34, .1, gold, rot=(90, 0, 0), scale=(1.25, .85, 1))
+    ball(0, 0, 1.78, .18, gold)
+
+
+def coins(label="$0"):
+    gold = mat(GOLD, .25, metal=1)
+    for i, (x, y, n) in enumerate(((-1.0, .25, 3), (1.0, .3, 5), (0, .5, 7))):
+        for k in range(n):
+            cyl(x + .03 * ((k * 7) % 3 - 1), y, k * .13, .42, .11, gold, bevel=.02, seg=48)
+    cyl(0, 0, 0, .95, .2, gold, bevel=.04, rot=(90, 0, 0), seg=96).location = (0, -.5, 1.0)
+    text(label, 0, -.62, 1.0, .85, mat("#fff3c8", .4, glow=.9), .02)
+
+
+GRID = {"pick-fake": (bigfoot, slots, crab, jetski_dog), "pick-true": (house, dealer, watch, atm)}
+
+
+def grid(name):
+    """Four numbered miniatures, two by two, for "pick one" videos."""
+    spots = ((-1.75, 1.65), (1.75, 1.65), (-1.75, -1.65), (1.75, -1.65))
+    for i, ((x, z), fn) in enumerate(zip(spots, GRID[name])):
+        cyl(x, 0, z - .3, 1.45, .3, mat(("#ff1f8e", "#00b8a8", "#ff9f1a", "#8a4be0")[i], .4, coat=.5), bevel=.06, seg=96)
+        group(fn, x=x, y=0, z=z, s=.83 if fn is not dealer else .8, turn=0)
+        cyl(0, 0, 0, .33, .1, mat("#140a28", .4), bevel=.02, rot=(90, 0, 0), seg=48).location = (x - 1.15, -1.25, z + .0)
+        text(str(i + 1), x - 1.15, -1.33, z, .46, mat("#ffffff", .4, glow=1.2), .01)
+    lamp(-5, -7, 8, 1700, "#fff0e0", 3, (0, 0, 1.5))
+    lamp(6, -5, 3, 650, PINK, 3, (0, 0, 1.5))
+    lamp(-6, -1, 2, 500, CYAN, 3, (0, 0, 1.5))
+    lamp(0, 5, 7, 700, VIOLET, 3, (0, 0, 1.5))
+    return dict(at=(0, 0, .95), dist=17.4, az=0, el=8, lens=62, shift=0)
+
+
+def single(fn, floor="#4a2a7c", dist=10.2, z=1.15, az=-14, el=14, turn=0, size=4.2, s=1.0, **k):
+    base(size, top=floor)
+    group(fn, s=s, turn=turn, **k)
+    lamp(-5, -6, 7, 1300, "#fff0e0", 3, (0, 0, 1))
+    lamp(6, -4, 4, 600, PINK, 3, (0, 0, 1))
+    lamp(-5, 2, 4, 420, CYAN, 3, (0, 0, 1))
+    lamp(2, 5, 6, 600, VIOLET, 3, (0, 0, 1))
+    return dict(at=(0, 0, z), dist=dist, az=az, el=el, lens=62, shift=0)
+
+
+SCENES = {
+    "pick-fake": lambda: grid("pick-fake"), "pick-true": lambda: grid("pick-true"),
+    "bigfoot": lambda: single(bigfoot, "#2c6b4f", turn=-8, z=.75), "crab": lambda: single(lambda: group(crab, z=-.27), "#e0b878", z=.2),
+    "jetski-dog": lambda: single(jetski_dog, "#1f4fa8", turn=22, z=.4, dist=10.6), "slots": lambda: single(slots, "#7a1f4f", z=.7),
+    "house": lambda: single(house, "#2c6b4f", z=.45), "dealer": lambda: single(dealer, z=.4, s=1.1), "watch": lambda: single(watch, z=.45, s=1.1),
+    "atm": lambda: single(atm, "#33304a", z=.6),
+    "garage-car": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12),
+    "garage-code": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12, code=True),
+    "gym": lambda: single(gym, "#2c6b4f", z=.3, az=-26, el=20), "free-tag": lambda: single(car, "#33304a", size=5.2, dist=12, z=.25, turn=22, color="#3f7bff", tag="$0"),
+    "gift-car": lambda: single(car, size=5.2, dist=12, z=.1, turn=24, color="#c9203f", bow=True), "gift": lambda: single(gift, z=.45), "zero": lambda: single(coins, z=.4),
+}

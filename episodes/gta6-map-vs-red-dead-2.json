@@ -1,0 +1,363 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "every-gta",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "3 RED DEAD 2 MAPS / IN GTA 6 in big letters",
+ "slug": "gta6-map-vs-red-dead-2",
+ "title": "GTA 6 map size vs GTA 5 and Red Dead 2 🗺️",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "GTA 6 map size vs GTA 5 and Red Dead 2 🗺️ #GTA6",
+ "short_title_options": [
+  "GTA 6 map size vs GTA 5 and Red Dead 2 🗺️ #GTA6",
+  "GTA 6 map vs Red Dead 2: about three times as big #GTA6"
+ ],
+ "short_description": "How big is the GTA 6 map? About twice GTA 5's, according to Rockstar, and reportedly about three times Red Dead Redemption 2's (figures Rockstar gave the New York Times and a YouTuber, reported by GamesRadar+ and PC Gamer). Put together, GTA 5's map would be about one and a half times Red Dead 2's: that last number is our own math. The figures include water.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Which map do you like more: 5, 6 or Red Dead? 👇",
+ "short_pinned_comment_es": "¿Con qué mapa te quedas: 5, 6 o Red Dead? 👇",
+ "tags": [
+  "gta 6 map size",
+  "gta 6 map vs gta 5",
+  "gta 6 map vs rdr2",
+  "how big is the gta 6 map",
+  "gta 6 map"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Qué tan grande es el mapa de GTA 6 vs Red Dead 2 y GTA 5 🗺️ #GTA6",
+  "title_options": [
+   "Qué tan grande es el mapa de GTA 6 vs Red Dead 2 y GTA 5 🗺️ #GTA6",
+   "En el mapa de GTA 6 caben tres de Red Dead 2 #GTA6"
+  ],
+  "description": "¿Qué tan grande es el mapa de GTA 6? Más o menos el doble del de GTA 5, según Rockstar, y unas tres veces el de Red Dead Redemption 2, según lo que Rockstar habría dicho al New York Times y a un youtuber (lo cuentan GamesRadar+ y PC Gamer). Con esas cifras, el mapa de GTA 5 sería una vez y media el de Red Dead 2: ese último número es una cuenta nuestra. Las cifras incluyen el agua.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "tamaño mapa gta 6",
+   "mapa gta 6 vs gta 5",
+   "mapa gta 6 vs red dead 2",
+   "que tan grande es el mapa de gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: every-gta"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. 1.5x is our own division (3 / 2), labelled on the card. Never add 'Vice City is twice Los Santos' (cut claim).",
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/the-gta-6-map-is-3-times-bigger-than-red-dead-redemption-2s/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/",
+  "https://www.videogameschronicle.com/news/gta-6-map-is-officially-twice-as-large-as-gta-5-features-hurricanes-and-tropical-storms/",
+  "https://www.gtabase.com/articles/gta-6/gta-6-game-informer-previews-new-details-on-leonida-weather-more"
+ ],
+ "short": [
+  {
+   "headline": "3 RED DEAD 2 MAPS",
+   "text": "GTA 6's map is reportedly as big as three Red Dead 2 maps.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3 RED DEAD 2 MAPS",
+     "IN GTA 6"
+    ],
+    "pink": [
+     "3 RED DEAD 2 MAPS"
+    ],
+    "seed": 509,
+    "src": "GamesRadar · PC Gamer, Aug 27"
+   },
+   "headline_es": "3 MAPAS DE RED DEAD 2",
+   "text_es": "En el mapa de GTA 6 caben tres mapas de Red Dead 2, según Rockstar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3 MAPAS DE RED DEAD 2",
+     "EN GTA 6"
+    ],
+    "pink": [
+     "3 MAPAS DE RED DEAD 2"
+    ],
+    "seed": 510,
+    "locale": "es",
+    "src": "GamesRadar · PC Gamer, Aug 27"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "HOW MANY GTA 5 MAPS?",
+   "text": "So how many GTA 5 maps is that? Guess.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW MANY",
+     "GTA 5 MAPS?"
+    ],
+    "pink": [
+     "GTA 5 MAPS?"
+    ],
+    "seed": 511
+   },
+   "headline_es": "¿CUÁNTOS MAPAS DE GTA 5?",
+   "text_es": "¿Y cuántos mapas de GTA 5? Adivina.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁNTOS MAPAS",
+     "DE GTA 5?"
+    ],
+    "pink": [
+     "DE GTA 5?"
+    ],
+    "seed": 512,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "ABOUT TWO GTA 5 MAPS",
+   "text": "About two. That's Rockstar's number.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ABOUT TWO",
+     "GTA 5 MAPS"
+    ],
+    "pink": [
+     "ABOUT TWO"
+    ],
+    "seed": 513
+   },
+   "headline_es": "UNOS DOS MAPAS DE GTA 5",
+   "text_es": "Unos dos. El número es de Rockstar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UNOS DOS",
+     "MAPAS DE GTA 5"
+    ],
+    "pink": [
+     "UNOS DOS"
+    ],
+    "seed": 514,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "GTA 5 BEATS RED DEAD 2",
+   "text": "So by those numbers, GTA 5 beats Red Dead 2.",
+   "chart": {
+    "type": "bars",
+    "items": [
+     [
+      "Red Dead 2",
+      1
+     ],
+     [
+      "GTA 5",
+      1.5
+     ],
+     [
+      "GTA 6",
+      3
+     ]
+    ],
+    "highlight": 1,
+    "unit": "x",
+    "prefix": "",
+    "note": "GTA 6: Rockstar, as reported. GTA 5: our math.",
+    "seed": 515
+   },
+   "headline_es": "GTA 5 LE GANA A RDR2",
+   "text_es": "O sea que, con esos números, GTA 5 le gana a Red Dead 2.",
+   "chart_es": {
+    "type": "bars",
+    "items": [
+     [
+      "Red Dead 2",
+      1
+     ],
+     [
+      "GTA 5",
+      1.5
+     ],
+     [
+      "GTA 6",
+      3
+     ]
+    ],
+    "highlight": 1,
+    "unit": "x",
+    "prefix": "",
+    "note": "GTA 6: Rockstar, según la prensa. GTA 5: cuenta nuestra.",
+    "seed": 516,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "5, 6 OR RED DEAD?",
+   "text": "Which map do you like more? Comment 5, 6 or Red Dead.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "5, 6 OR",
+     "RED DEAD?"
+    ],
+    "pink": [
+     "RED DEAD?"
+    ],
+    "seed": 517
+   },
+   "headline_es": "¿5, 6 O RED DEAD?",
+   "text_es": "¿Con qué mapa te quedas? Comenta 5, 6 o Red Dead.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿5, 6 O",
+     "RED DEAD?"
+    ],
+    "pink": [
+     "RED DEAD?"
+    ],
+    "seed": 518,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Rockstar reportedly said GTA 6's map is about three times the size of Red Dead Redemption 2's",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "three Red Dead",
+    "tres mapas"
+   ],
+   "wording": "attributed",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/the-gta-6-map-is-3-times-bigger-than-red-dead-redemption-2s/",
+     "type": "news",
+     "published": "2026-08-27",
+     "checked": "direct",
+     "supports": "it's three times bigger than the one in Red Dead Redemption 2",
+     "quote": "it's three times bigger than the one in Red Dead Redemption 2",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "110e161786328c35",
+      "q": "0ea3dae204eb",
+      "fetched": "2026-12-30T03:50:39Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/",
+     "type": "news",
+     "published": "2026-08-27",
+     "checked": "direct",
+     "supports": "GTA 6 map is apparently 3 times larger than Red Dead Redemption 2's, twice as large as GTA 5's",
+     "quote": "GTA 6 map is apparently 3 times larger than Red Dead Redemption 2's, twice as large as GTA 5's",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "a617bbfdf37d4b2b",
+      "q": "72d9ec13f8a5",
+      "fetched": "2026-12-30T03:50:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Rockstar says GTA 6's map is about twice the size of GTA 5's",
+   "material": true,
+   "kind": "reporting",
+   "keywords": [
+    "About two",
+    "Unos dos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.videogameschronicle.com/news/gta-6-map-is-officially-twice-as-large-as-gta-5-features-hurricanes-and-tropical-storms/",
+     "type": "news",
+     "published": "2026-09-29",
+     "checked": "search-summary",
+     "supports": "describing it as twice as large as GTA 5",
+     "quote": "describing it as twice as large as GTA 5",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "same_reporting": "garbut-game-informer",
+     "accessed": "2026-12-12",
+     "quote_verified": false
+    },
+    {
+     "url": "https://www.gtabase.com/articles/gta-6/gta-6-game-informer-previews-new-details-on-leonida-weather-more",
+     "type": "news",
+     "published": "2026-09-29",
+     "checked": "direct",
+     "supports": "GTA 6's Map Is About Twice the Size of GTA 5's",
+     "quote": "GTA 6's Map Is About Twice the Size of GTA 5's",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "same_reporting": "garbut-game-informer",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "77f626903b72c762",
+      "q": "ea12244cc397",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-map-is-apparently-3-times-larger-than-red-dead-redemption-2-twice-as-large-as-gta-5/",
+     "type": "news",
+     "published": "2026-08-27",
+     "checked": "direct",
+     "supports": "The map is twice the size of GTA 5 's map.",
+     "quote": "The map is twice the size of GTA 5 's map.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 6 (direct read, studio.sourcecheck)",
+     "same_reporting": "nelson-tgg",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "a617bbfdf37d4b2b",
+      "q": "de24f32bd8e7",
+      "fetched": "2026-12-30T03:50:39Z"
+     }
+    }
+   ]
+  }
+ ]
+}

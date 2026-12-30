@@ -1,0 +1,753 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "what-if",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "Our 3D miniature of an open garage with a pink sports car, lettering $0 IN GTA 6",
+ "slug": "gta6-zero-dollars",
+ "title": "GTA 6 free car, garage and gym gear 💸",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "GTA 6 free car, garage and gym gear 💸 #GTA6",
+ "short_title_options": [
+  "GTA 6 free car, garage and gym gear 💸 #GTA6",
+  "GTA 6 free cars: what $0 gets you 💸 #GTA6"
+ ],
+ "short_description": "Free things in GTA 6 story mode, according to player guides: the garage with the pink Growler (you need its door code, and it's only there in Chapter 3), the workout gear at Jason's house in Key Lento, your first vehicle registration, and Moses' Sultan once you've delivered every car he asks for. Not a full list. Our own 3D drawings, not game footage.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "What else is free in GTA 6? 👇",
+ "short_pinned_comment_es": "¿Qué más es gratis en GTA 6? 👇",
+ "tags": [
+  "gta 6 free cars",
+  "gta 6 free garage",
+  "gta 6 free gym",
+  "gta 6 moses sultan",
+  "gta 6 money"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Qué puedes tener gratis en GTA 6: carros, garaje y más 💸 #GTA6",
+  "title_options": [
+   "Qué puedes tener gratis en GTA 6: carros, garaje y más 💸 #GTA6",
+   "GTA 6 gratis: qué consigues con $0 💸 #GTA6"
+  ],
+  "description": "Cosas gratis en el modo historia de GTA 6, según las fuentes: el garaje con el Growler rosa (necesitas el código de la puerta y solo está en el capítulo 3), el equipo de ejercicio en la casa de Jason en Key Lento, tu primer registro de vehículo y el Sultan de Moses cuando le entregas todos los carros que pide. No es una lista completa. Dibujos 3D nuestros, no son imágenes del juego.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "carros gratis gta 6",
+   "garaje gratis gta 6",
+   "gta 6 gratis",
+   "sultan de moses gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: what-if"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. Never say the pink car registers free (guides disagree) and never call Jason's gear 'the free gym' (that is Muscle Sands).",
+ "sources": [
+  "https://www.gtabase.com/gta-6/properties/del-rio-boulevard-garage",
+  "https://www.theclick.gg/gta-6-vanessa-laptop-password/",
+  "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/",
+  "https://www.dexerto.com/wikis/gta-6/where-to-find-aunties-place/",
+  "https://game8.co/games/GTA-6/archives/638887",
+  "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+  "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+  "https://www.shacknews.com/article/151398/working-out-gta6",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+  "https://game8.co/games/GTA-6/archives/639273",
+  "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+  "https://game8.co/games/GTA-6/archives/638109",
+  "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+  "https://game8.co/games/GTA-6/archives/641840",
+  "https://www.gtabase.com/gta-6/vehicles/moses-sultan"
+ ],
+ "short": [
+  {
+   "headline": "$0 IN GTA 6 GARAGE + CAR",
+   "text": "Zero dollars in GTA 6 still gets you a garage and a pink sports car.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "$0 IN GTA 6",
+     "GARAGE + CAR"
+    ],
+    "pink": [
+     "GARAGE + CAR"
+    ],
+    "bg": "photo:media/art/mini-garage-car.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 531
+   },
+   "headline_es": "$0 EN GTA 6 GARAJE + CARRO",
+   "text_es": "Con cero dólares en GTA 6 puedes tener un garaje con un deportivo rosa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "$0 EN GTA 6",
+     "GARAJE + CARRO"
+    ],
+    "pink": [
+     "GARAJE + CARRO"
+    ],
+    "bg": "photo:media/art/mini-garage-car.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 532,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHAPTER 3 ONLY WITH THE CODE",
+   "text": "In Chapter 3 only, with its door code.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 3 ONLY",
+     "WITH THE CODE"
+    ],
+    "pink": [
+     "WITH THE CODE"
+    ],
+    "bg": "photo:media/art/mini-garage-code.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 533,
+    "src": "VICE · PowerPyx · GTABase"
+   },
+   "headline_es": "SOLO CAPÍTULO 3 CON EL CÓDIGO",
+   "text_es": "Eso sí, solo en el capítulo tres y con su código.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SOLO CAPÍTULO 3",
+     "CON EL CÓDIGO"
+    ],
+    "pink": [
+     "CON EL CÓDIGO"
+    ],
+    "bg": "photo:media/art/mini-garage-code.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 534,
+    "locale": "es",
+    "src": "VICE · PowerPyx · GTABase"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "JASON'S HOUSE FREE WEIGHTS",
+   "text": "Jason's house has free workout gear.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JASON'S HOUSE",
+     "FREE WEIGHTS"
+    ],
+    "pink": [
+     "FREE WEIGHTS"
+    ],
+    "bg": "photo:media/art/mini-gym.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 535
+   },
+   "headline_es": "CASA DE JASON PESAS GRATIS",
+   "text_es": "En la casa de Jason puedes entrenar gratis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CASA DE JASON",
+     "PESAS GRATIS"
+    ],
+    "pink": [
+     "PESAS GRATIS"
+    ],
+    "bg": "photo:media/art/mini-gym.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 536,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "FIRST CAR REGISTERED: $0",
+   "text": "Your first car registration is free too.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST CAR",
+     "REGISTERED: $0"
+    ],
+    "pink": [
+     "REGISTERED: $0"
+    ],
+    "bg": "photo:media/art/mini-free-tag.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 537
+   },
+   "headline_es": "PRIMER REGISTRO $0",
+   "text_es": "Registrar tu primer carro te sale gratis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRIMER REGISTRO",
+     "$0"
+    ],
+    "pink": [
+     "$0"
+    ],
+    "bg": "photo:media/art/mini-free-tag.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 538,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "ALL HIS CARS? FREE SULTAN",
+   "text": "And if you bring Moses every car he asks for, he gives you a Sultan.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ALL HIS CARS?",
+     "FREE SULTAN"
+    ],
+    "pink": [
+     "FREE SULTAN"
+    ],
+    "bg": "photo:media/art/mini-gift.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 539
+   },
+   "headline_es": "¿TODOS SUS CARROS? SULTAN GRATIS",
+   "text_es": "Y si le llevas a Moses todos los carros que te pida, te regala un Sultan.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TODOS SUS CARROS?",
+     "SULTAN GRATIS"
+    ],
+    "pink": [
+     "SULTAN GRATIS"
+    ],
+    "bg": "photo:media/art/mini-gift.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 540,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "say_es": "Y si le llevas a Móses todos los carros que te pida, te regala un Sultán."
+  },
+  {
+   "headline": "WHAT ELSE IS FREE?",
+   "text": "What else is free?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHAT ELSE",
+     "IS FREE?"
+    ],
+    "pink": [
+     "IS FREE?"
+    ],
+    "bg": "photo:media/art/mini-zero.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 541
+   },
+   "headline_es": "¿QUÉ MÁS ES GRATIS?",
+   "text_es": "¿Qué más es gratis? Ponlo en los comentarios.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ MÁS",
+     "ES GRATIS?"
+    ],
+    "pink": [
+     "ES GRATIS?"
+    ],
+    "bg": "photo:media/art/mini-zero.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 542,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Inside the garage is a pink Pfister Growler",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pink sports car",
+    "deportivo rosa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/del-rio-boulevard-garage",
+     "type": "database",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "inside is a pink Pfister Growler",
+     "quote": "Inside the garage you find Vanessa's pink Pfister Growler, and the garage is yours for free.",
+     "publisher": "GTA Base (author Andy)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "9fa849e630b87f25",
+      "q": "187facd02187",
+      "fetched": "2026-12-30T03:50:54Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-vanessa-laptop-password/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "the garage has a pink Pfister Growler inside",
+     "quote": "Unlock it, read the message from Unknown, and you’ll find a separate five-digit code, 92665, that opens a La Perle garage with Vanessa’s pink Pfister Growler inside.",
+     "publisher": "The Click (updated Dec 8)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "135c32804b34c69a",
+      "q": "ef2e1a85e89a",
+      "fetched": "2026-12-30T03:50:54Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "the pink Growler is inside",
+     "quote": "Enter 92665 on the keypad and drive the pink Growler out.",
+     "publisher": "VICE (author Brent Koepp)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "46780064ae250b9f",
+      "q": "13612390759d",
+      "fetched": "2026-12-30T03:50:55Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/where-to-find-aunties-place/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "the reward is a pink Pfister Growler",
+     "quote": "Vanessa's Pink Pfister Growler : A free pink sports car that you can keep or sell.",
+     "publisher": "Dexerto (GTA 6 wiki)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "1937fb576ee3ae46",
+      "q": "01901e8d5c0d",
+      "fetched": "2026-12-30T03:50:56Z"
+     }
+    }
+   ],
+   "keywords_es": [
+    "Growler",
+    "carro rosa"
+   ]
+  },
+  {
+   "claim": "The garage becomes yours for free",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "gets you a garage",
+    "un garaje"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/del-rio-boulevard-garage",
+     "type": "database",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "the garage is yours for free",
+     "quote": "Inside the garage you find Vanessa's pink Pfister Growler, and the garage is yours for free.",
+     "publisher": "GTA Base (author Andy)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "9fa849e630b87f25",
+      "q": "187facd02187",
+      "fetched": "2026-12-30T03:50:54Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/where-to-find-aunties-place/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "the Del Rio Boulevard Garage is a free garage",
+     "quote": "Del Rio Boulevard Garage: A free garage that you can use to store another vehicle",
+     "publisher": "Dexerto (GTA 6 wiki)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "1937fb576ee3ae46",
+      "q": "9b194b56d652",
+      "fetched": "2026-12-30T03:50:56Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638887",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "the garage becomes your property",
+     "quote": "Once you successfully unlock the garage, it becomes your property.",
+     "publisher": "Game8 (GTA 6 Walkthrough Team; updated Nov 24)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "93b01533577cbded",
+      "q": "25f2195be6c0",
+      "fetched": "2026-12-30T03:50:56Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "you also unlock the garage",
+     "quote": "You also unlock the Del Rio Boulevard Garage itself",
+     "publisher": "VICE (author Brent Koepp)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "46780064ae250b9f",
+      "q": "a8f29cea7b9d",
+      "fetched": "2026-12-30T03:50:55Z"
+     }
+    }
+   ],
+   "keywords_es": [
+    "queda para ti",
+    "gratis"
+   ]
+  },
+  {
+   "claim": "It's missable: get it during Chapter 3 (guides say you can't open it after)",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 3 only",
+    "capítulo tres"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pink-porsche-location-garage-code/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "missable if you leave Chapter 3 without it",
+     "quote": "Vanessa’s Growler is permanently missable if you leave Chapter 3 without claiming the pink porsche.",
+     "publisher": "VICE (author Brent Koepp)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "46780064ae250b9f",
+      "q": "d469e0797185",
+      "fetched": "2026-12-30T03:50:55Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "after Chapter 3 the keypad can't be used",
+     "quote": "If you try going there after Chapter 3, the keypad can no longer be interacted with",
+     "publisher": "PowerPyx (updated Dec 20)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "860317f348ce1780",
+      "q": "f0c044cd3567",
+      "fetched": "2026-12-30T03:50:56Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-girlypop-standout-vehicle-locations/",
+     "type": "guide",
+     "published": "2026-12-12",
+     "checked": "direct",
+     "supports": "fully missable, only during Chapter 3",
+     "quote": "so this is fully missable and only available during Chapter 3",
+     "publisher": "PowerPyx (updated Dec 20)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "860317f348ce1780",
+      "q": "54eab57ff7d5",
+      "fetched": "2026-12-30T03:50:56Z"
+     }
+    }
+   ],
+   "keywords_es": [
+    "capítulo 3",
+    "se pierde"
+   ]
+  },
+  {
+   "claim": "Jason's house in Key Lento has free workout gear from the start",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "workout gear",
+    "entrenar gratis"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag",
+     "quote": "the Leonida Keys Safehouse in Key Lento), you will find a squat rack, a bench press, kettlebells, as well as a boxing bag",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "00212bee0efd9259",
+      "q": "37f3f6fb09e6",
+      "fetched": "2026-12-30T03:50:57Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151398/working-out-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Early on you can find a great gym setup at Jason's safehouse in Key Lento",
+     "quote": "Early on you can find a great gym setup at Jason's safehouse in Key Lento",
+     "publisher": "Shacknews (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "5d6b226d3b629e51",
+      "q": "7e5c1229d80e",
+      "fetched": "2026-12-30T03:50:57Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "quote": "Jason has everything needed to get a sweat on right outside his house from the beginning of the story",
+     "publisher": "GamesRadar+ (Future)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "9bb0bd4b2bd1e208",
+      "q": "757097ee0598",
+      "fetched": "2026-12-30T03:50:57Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639273",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Jason's House Area : Key Lento Membership : Free",
+     "quote": "Jason's House Area : Key Lento Membership : Free",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "fb1924f4155346f3",
+      "q": "07e0d207218b",
+      "fetched": "2026-12-30T03:50:57Z"
+     }
+    }
+   ],
+   "audit_ref": "content/research/2026-12-01/audit/opp-en-6.json: Jason's house in Key Lento has free workout gear from the start."
+  },
+  {
+   "claim": "Your first vehicle registration is free; later ones cost money",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "first car registration",
+    "primer carro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "your first registration is completely free, while subsequent registrations cost money",
+     "quote": "your first registration is completely free, while subsequent registrations cost money",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "f21f8427945eaaee",
+      "q": "f7639e5f2494",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Your first vehicle registration is completely free, while any subsequent registrations will require a fee.",
+     "quote": "Your first vehicle registration is completely free, while any subsequent registrations will require a fee.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "849462e24a395c14",
+      "q": "27ba78d64a3e",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you burn this free registration, you have to pay for every subsequent vehicle.",
+     "quote": "Once you burn this free registration, you have to pay for every subsequent vehicle.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "37983238827ae53d",
+      "q": "a4d53ff25324",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Moses' Sultan is Moses' gift after you deliver every car on his list",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Sultan"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/641840",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Moses' Sultan is gifted to the player after you succesfully delivered all the cars that Moses will text you to find around the map",
+     "quote": "Moses' Sultan is gifted to the player after you succesfully delivered all the cars that Moses will text you to find around the map",
+     "publisher": "Game8 (Game8 Inc.)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "7737b4b65f8a3993",
+      "q": "7e838e36f596",
+      "fetched": "2026-12-30T03:50:59Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/moses-sultan",
+     "type": "guide",
+     "published": "re-read 2026-12-20",
+     "checked": "direct",
+     "supports": "Deliver every vehicle on his list, then pick the Sultan up at his shop in Port Gellhorn in Collect Moses' Gift",
+     "quote": "Deliver every vehicle on his list, then pick the Sultan up at his shop in Port Gellhorn in Collect Moses' Gift",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "c9ea295ff35ed1e1",
+      "q": "324a97fd99f5",
+      "fetched": "2026-12-30T03:50:59Z"
+     }
+    }
+   ],
+   "keywords_es": [
+    "Sultan",
+    "entrega los seis"
+   ]
+  }
+ ],
+ "card_photos": false
+}

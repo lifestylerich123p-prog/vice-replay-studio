@@ -94,6 +94,14 @@ def test_the_views_checker_compares_at_the_same_age_and_never_invents_a_zero(tmp
     assert trial.by_type(rows) == {"size": {"n": 2, "read": 2, "times": 1.8, "verdict": "about normal"}}
     html = trial.page({"en": rows, "es": []}, now)
     assert "2,160 this video" in html and "No test video is public yet" in html and "@@" not in html
+    assert "2 test videos public" in html or "Best so far" in html               # Dec 29: the answer first
+    (tmp_path / "n1.json").write_text(json.dumps({"slug": "n1", "trial": "size", "short_title": "GTA 6 <b>next</b>"}))
+    q = {"items": [{"slug": "n1", "en": ["2027-01-02", "3:00 PM"]}, {"slug": "gone", "en": ["2027-01-02", "6:00 PM"]}]}
+    soon = {"en": trial.coming("en", dt.datetime(2026, 12, 31, 12, tzinfo=trial.ET), q, tmp_path)}
+    assert [r["slug"] for r in soon["en"]] == ["n1"]                             # a booked slug without its file is skipped
+    html = trial.page({"en": [], "es": []}, now, soon)
+    assert "1 test videos on the way" in html and "Sat Jan 2, 3:00 PM" in html and "&lt;b&gt;next" in html
+    assert trial.coming("en", dt.datetime(2027, 1, 3, tzinfo=trial.ET), q, tmp_path) == []
     empty = trial.board("en", now, CFG, [], reg, pub, tmp_path)   # no readings: unknown, never 0
     assert empty[0]["views"] is None and empty[0]["times"] is None and "views not read yet" in trial.page({"en": empty}, now)
 

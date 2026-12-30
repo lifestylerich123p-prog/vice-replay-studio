@@ -1,0 +1,561 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "true-or-false",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "question",
+ "hook_type_es": "question",
+ "first_frame": "Four numbered 3D miniatures (Bigfoot, slots, giant crab, dog on a jet ski), lettering WHICH ONE IS FAKE?",
+ "slug": "gta6-which-one-is-fake",
+ "title": "Bigfoot, giant crab or slots in GTA 6? 🤔",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "Bigfoot, giant crab or slots in GTA 6? 🤔 #GTA6",
+ "short_title_options": [
+  "Bigfoot, giant crab or slots in GTA 6? 🤔 #GTA6",
+  "Meet Bigfoot or play slots: which can't you do in GTA 6? #GTA6"
+ ],
+ "short_description": "Three of these are easter eggs you can find in GTA 6: Bigfoot, a giant crab that attacks you, and a dog on a jet ski who takes you to a beach with other dogs. The fourth isn't possible: there are no playable casino games in story mode, slots included. Our own 3D drawings, not game footage.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Which one did you pick? 👇",
+ "short_pinned_comment_es": "¿Cuál habías elegido tú? 👇",
+ "tags": [
+  "gta 6 easter eggs",
+  "gta 6 bigfoot",
+  "gta 6 giant crab",
+  "gta 6 casino",
+  "gta 6 jet ski dog"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Pie Grande, cangrejo gigante o tragamonedas: ¿cuál no está en GTA 6? #GTA6",
+  "title_options": [
+   "Pie Grande, cangrejo gigante o tragamonedas: ¿cuál no está en GTA 6? #GTA6",
+   "Pie Grande o tragamonedas: qué NO puedes hacer en GTA 6 #GTA6"
+  ],
+  "description": "Tres de estas cosas son secretos que puedes encontrar en GTA 6: Pie Grande, un cangrejo gigante que te ataca y un perro en moto acuática que te lleva a una playa con más perros. La cuarta no se puede: en el modo historia no hay juegos de casino, tampoco tragamonedas. Dibujos 3D nuestros, no son imágenes del juego.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "secretos gta 6",
+   "pie grande gta 6",
+   "cangrejo gigante gta 6",
+   "casino gta 6",
+   "easter eggs gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: true-or-false"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. The evidence is about PLAYABLE slots, so the question is what you can't DO, never 'not in the game'.",
+ "sources": [
+  "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+  "https://game8.co/games/GTA-6/archives/638054",
+  "https://game8.co/games/GTA-6/archives/638651",
+  "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+  "https://www.gtabase.com/gta-6/articles/how-to-find-the-gta-6-jet-ski-dog",
+  "https://xboxplay.games/gta-6/gta-6-how-to-find-the-cool-jet-ski-dog-easter-egg-77454",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/",
+  "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+  "https://egamers.io/gta-6-casino-is-there-one/",
+  "https://game8.co/games/GTA-6/archives/638718"
+ ],
+ "short": [
+  {
+   "headline": "WHICH ONE IS FAKE?",
+   "text": "One of these you can't do in GTA 6. Pick now.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH ONE",
+     "IS FAKE?"
+    ],
+    "pink": [
+     "IS FAKE?"
+    ],
+    "bg": "photo:media/art/mini-pick-fake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 555
+   },
+   "headline_es": "¿CUÁL ES FALSA?",
+   "text_es": "Una de estas cosas no se puede hacer en GTA 6. Elige una.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL",
+     "ES FALSA?"
+    ],
+    "pink": [
+     "ES FALSA?"
+    ],
+    "bg": "photo:media/art/mini-pick-fake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 556,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "1. BIGFOOT? YES",
+   "text": "See Bigfoot? You can.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. BIGFOOT?",
+     "YES"
+    ],
+    "pink": [
+     "YES"
+    ],
+    "bg": "photo:media/art/mini-bigfoot.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 557
+   },
+   "headline_es": "1. ¿PIE GRANDE? SÍ",
+   "text_es": "¿Ver a Pie Grande? Sí se puede.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. ¿PIE GRANDE?",
+     "SÍ"
+    ],
+    "pink": [
+     "SÍ"
+    ],
+    "bg": "photo:media/art/mini-bigfoot.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 558,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "3. GIANT CRAB? YES",
+   "text": "Get attacked by a giant crab? Also yes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. GIANT CRAB?",
+     "YES"
+    ],
+    "pink": [
+     "YES"
+    ],
+    "bg": "photo:media/art/mini-crab.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 559
+   },
+   "headline_es": "3. ¿CANGREJO? SÍ",
+   "text_es": "¿Que te ataque un cangrejo gigante? También.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. ¿CANGREJO?",
+     "SÍ"
+    ],
+    "pink": [
+     "SÍ"
+    ],
+    "bg": "photo:media/art/mini-crab.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 560,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "4. JET SKI DOG? YES",
+   "text": "Ride with a dog on a jet ski? Yes. He takes you to a beach with other dogs.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "4. JET SKI DOG?",
+     "YES"
+    ],
+    "pink": [
+     "YES"
+    ],
+    "bg": "photo:media/art/mini-jetski-dog.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 561
+   },
+   "headline_es": "4. ¿PERRO EN MOTO? SÍ",
+   "text_es": "¿Pasear con un perro en moto acuática? Sí. Te lleva a una playa con más perros.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "4. ¿PERRO EN MOTO?",
+     "SÍ"
+    ],
+    "pink": [
+     "SÍ"
+    ],
+    "bg": "photo:media/art/mini-jetski-dog.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 562,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "2. SLOTS? NO",
+   "text": "So it's the slots. No casino games in story mode.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. SLOTS?",
+     "NO"
+    ],
+    "pink": [
+     "NO"
+    ],
+    "bg": "photo:media/art/mini-slots.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 563,
+    "src": "VICE · Game8"
+   },
+   "headline_es": "2. ¿TRAGAMONEDAS? NO",
+   "text_es": "Entonces son las tragamonedas. En el modo historia no hay juegos de casino.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. ¿TRAGAMONEDAS?",
+     "NO"
+    ],
+    "pink": [
+     "NO"
+    ],
+    "bg": "photo:media/art/mini-slots.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 564,
+    "locale": "es",
+    "src": "VICE · Game8"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "WHICH ONE DID YOU PICK?",
+   "text": "Which one did you pick?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH ONE",
+     "DID YOU PICK?"
+    ],
+    "pink": [
+     "DID YOU PICK?"
+    ],
+    "bg": "photo:media/art/mini-pick-fake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 565
+   },
+   "headline_es": "¿CUÁL ELEGISTE?",
+   "text_es": "¿Cuál habías elegido tú?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL",
+     "ELEGISTE?"
+    ],
+    "pink": [
+     "ELEGISTE?"
+    ],
+    "bg": "photo:media/art/mini-pick-fake.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 566,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6 has a Bigfoot / Skunk Ape encounter",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "Bigfoot",
+    "Pie Grande"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-bigfoot-sasquatch-easter-egg-location/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can find Bigfoot feeding on the carcass of a deer on the road",
+     "quote": "you can find Bigfoot feeding on the carcass of a deer on the road",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "91f3c2bfa27bf608",
+      "q": "bb506e9a1643",
+      "fetched": "2026-12-30T03:50:44Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638054",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Bigfoot can be seen as a zombie eating a deer in GTA 6",
+     "quote": "Bigfoot can be seen as a zombie eating a deer in GTA 6",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "3db4a9a1c25698a4",
+      "q": "9d019c40da8b",
+      "fetched": "2026-12-30T03:50:44Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "After the computer, the giant crab attacks",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "giant crab",
+    "cangrejo gigante"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638651",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Exiting the computer triggers a cutscene where a giant mutated crab attacks Jason or Lucia.",
+     "quote": "Exiting the computer triggers a cutscene where a giant mutated crab attacks Jason or Lucia.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 7 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "9cdc0300d4ed538a",
+      "q": "e5f63114b2d0",
+      "fetched": "2026-12-30T03:50:44Z"
+     }
+    },
+    {
+     "url": "https://www.videogameschronicle.com/guide/gta-6-giant-karkinos-crab-walkthrough-secret-unique-animal/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "search-summary",
+     "supports": "Exiting the PC will cause Karkinos to attack you in a scripted battle.",
+     "quote": "Exiting the PC will cause Karkinos to attack you in a scripted battle.",
+     "publisher": "VGC",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-10",
+     "quote_verified": false
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/giant-crab-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "this triggers a scripted ambush in which a massive mutant crab drops from above and pins you to the floor",
+     "quote": "this triggers a scripted ambush in which a massive mutant crab drops from above and pins you to the floor",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "exiting the computer triggers the crab's ambush",
+     "support_by": "ledger helper Dec 7 ET (semantic audit; quote machine-checked by studio.sourcecheck)",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "1b265e76c5dbd61c",
+      "q": "09a02c3f6215",
+      "fetched": "2026-12-30T03:50:45Z"
+     }
+    }
+   ],
+   "audit_dec7": "was material false / hedged with Game8 only; VGC + Dexerto (read directly Dec 7 ET) state the attack too -> corroborated, recorded as material fact"
+  },
+  {
+   "claim": "A dog on a jet ski, Cool Dog, takes you to a beach with other dogs that players call Dog Island",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "jet ski",
+    "moto acuática",
+    "other dogs"
+   ],
+   "keywords_es": [
+    "perro te lleva",
+    "isla de los perros"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-find-the-gta-6-jet-ski-dog",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "let him take you all the way to his hidden beach, which is home to several other dogs",
+     "quote": "let him take you all the way to his hidden beach, which is home to several other dogs",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "33a64eff2ffb1b65",
+      "q": "3c813a7313c8",
+      "fetched": "2026-12-30T03:50:46Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-find-the-cool-jet-ski-dog-easter-egg-77454",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "This leads to you being brought to a Secret Dog Island with some friendly dogs",
+     "quote": "This leads to you being brought to a Secret Dog Island with some friendly dogs",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "d4d6ae8de666a2c7",
+      "q": "e3776813feeb",
+      "fetched": "2026-12-30T03:50:46Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/jet-ski-dog/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Hop on the back of the jet ski and let Cool Dog drive you to a beach",
+     "quote": "Hop on the back of the jet ski and let Cool Dog drive you to a beach",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "6b3171aa97c73573",
+      "q": "0e82d9c906da",
+      "fetched": "2026-12-30T03:50:46Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There are no casino games in Story Mode",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "casino games",
+    "juegos de casino"
+   ],
+   "keywords_es": [
+    "no hay ruleta",
+    "no hay juegos de casino"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-casino-locations-gambling-explained/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "there are no playable casino games such as poker, blackjack, roulette, or slot machines",
+     "quote": "there are no playable casino games such as poker, blackjack, roulette, or slot machines",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "d4f051f5300598ec",
+      "q": "f99987ca4bcf",
+      "fetched": "2026-12-30T03:50:47Z"
+     }
+    },
+    {
+     "url": "https://egamers.io/gta-6-casino-is-there-one/",
+     "type": "guide",
+     "published": "2026-11-28",
+     "checked": "direct",
+     "supports": "No poker, blackjack, roulette or slots showed up at launch",
+     "quote": "No poker, blackjack, roulette or slots showed up at launch",
+     "publisher": "eGamers",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0e27b508b238d463",
+      "q": "e846d37bad31",
+      "fetched": "2026-12-30T03:50:48Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638718",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You cannot play casino games in GTA 6 with its release",
+     "quote": "You cannot play casino games in GTA 6 with its release",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "06cff0717609d72f",
+      "q": "0267c7d184ad",
+      "fetched": "2026-12-30T03:50:48Z"
+     }
+    }
+   ]
+  }
+ ],
+ "card_photos": false
+}

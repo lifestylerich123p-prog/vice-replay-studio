@@ -153,12 +153,46 @@ def by_type(rows):
     return out
 
 
-def page(data, now=None):
-    """The owner's page: one card per test Short, a bar for its views against our normal Short at the same age."""
+def coming(lang, now=None, queue=None, episodes=None):
+    """[{slug, type, title, at}]: the test Shorts booked and not public yet, soonest first."""
+    now = now or dt.datetime.now(ET)
+    if queue is None:
+        queue = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())
+    out = []
+    for it in queue.get("items") or []:
+        if not it.get(lang):
+            continue
+        try:
+            ep = json.loads((Path(episodes or ROOT / "episodes") / f"{it['slug']}.json").read_text())
+            at = dt.datetime.strptime(" ".join(it[lang]), "%Y-%m-%d %I:%M %p").replace(tzinfo=ET)
+        except (OSError, ValueError, TypeError):
+            continue
+        if kind_of(ep) and at > now:
+            title = ((ep.get("short_es") or {}).get("title") if lang == "es" else None) or ep.get("short_title") or it["slug"]
+            out.append({"slug": it["slug"], "type": kind_of(ep), "title": title, "at": at})
+    return sorted(out, key=lambda r: r["at"])
+
+
+def headline(data, soon):
+    """One plain sentence for the top of the page: the best kind so far, or what we are waiting for."""
+    best = [(x["times"], k, lang) for lang, rows in data.items() for k, x in by_type(rows).items()
+            if x["times"] is not None and x["verdict"] not in ("too early", "too few views to compare")]
+    if best:
+        m, k, lang = max(best)
+        return f"Best so far: {k.replace('-', ' ')}, {m}× our normal ({'Spanish' if lang == 'es' else 'English'} channel)"
+    n = sum(len(r) for r in data.values())
+    return (f"{n} test video{'s' * (n != 1)} public, too early to compare" if n else
+            f"{sum(len(r) for r in soon.values())} test videos on the way, none public yet")
+
+
+def page(data, now=None, soon=None):
+    """The owner's page: the answer first, one card per test Short with a bar for its views against our normal Short at the
+    same age, then what is still coming."""
     from html import escape as e
     now = now or dt.datetime.now(ET)
     names = {"en": "English channel", "es": "Spanish channel"}
-    out = []
+    soon = soon or {}
+    out = [f"<p class=lead>{e(headline(data, soon))}</p>"]
     for lang, rows in data.items():
         out.append(f"<h2>{names[lang]}</h2>")
         if not rows:
@@ -177,18 +211,27 @@ def page(data, now=None):
             views = "views not read yet" if r["views"] is None else f"{r['views']:,} views"
             out.append(f"<article><span>{e(r['type'].replace('-', ' '))}</span><h3><a href='https://www.youtube.com/shorts/{e(r['video'])}'>"
                        f"{e(r['title'] or r['slug'])}</a></h3><p>{views} · posted {r['hours']:.0f} hours ago</p>{bars}</article>")
+        nxt = soon.get(lang) or []
+        if nxt:
+            out.append("<h3 class=next>Coming up (New York time)</h3><ul>" + "".join(
+                f"<li><time>{r['at']:%a %b %-d, %-I:%M %p}</time><span>{e(r['type'].replace('-', ' '))}</span>{e(r['title'])}</li>"
+                for r in nxt) + "</ul>")
     return PAGE.replace("@@BODY@@", "\n".join(out)).replace("@@AT@@", now.strftime("%a %b %-d, %-I:%M %p ET"))
 
 
 PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vice Replay test week</title><style>
+<title>Vice Replay test week</title>
+<meta name="claude:search" content="Views checker for a week of test videos on two YouTube channels. Each test Short is shown with a bar for its views next to the channel's normal Short at the same age, a table per kind of video, and the list of videos still coming. Dark page with pink and teal bars.">
+<style>
 :root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0d0716;color:#f4eefc;font:16px/1.5 system-ui,sans-serif}
 main{max-width:760px;margin:auto;padding:28px 18px 60px}h1{font-size:30px;line-height:1.15;margin:0 0 6px}h2{margin:36px 0 12px;font-size:21px}
 h3{margin:4px 0;font-size:18px;overflow-wrap:anywhere}a{color:#00e5d2}.dim{color:#b9aecb;font-size:14px;margin:6px 0}
 table{width:100%;border-collapse:collapse;margin:0 0 16px;font-size:15px}th,td{text-align:left;padding:8px 6px;border-bottom:1px solid #33254a;vertical-align:top}
 article{background:#190f29;border:1px solid #33254a;border-radius:12px;padding:14px 16px;margin:0 0 12px}article p{margin:4px 0 10px}
-article span{color:#ff7dbf;font-size:14px}.bar{position:relative;height:28px;background:#251739;border-radius:6px;margin:6px 0;overflow:hidden}
+article span{color:#ff7dbf;font-size:14px}.lead{font-size:20px;line-height:1.35;color:#fff;margin:14px 0 0}.next{margin-top:20px}ul{list-style:none;margin:0;padding:0}
+li{padding:10px 0;border-bottom:1px solid #33254a;overflow-wrap:anywhere}li time,li span{display:inline-block;margin-right:10px;font-size:14px;color:#b9aecb}
+li span{color:#ff7dbf}.bar{position:relative;height:28px;background:#251739;border-radius:6px;margin:6px 0;overflow:hidden}
 .bar i{position:absolute;inset:0 auto 0 0;background:#b3126a}.bar.n i{background:#0b6b66}.bar b{position:relative;padding:0 10px;line-height:28px;font-size:14px}
 </style></head><body><main><h1>Test week: how the new kinds of video are doing</h1>
 <p class="dim">Updated @@AT@@. Each video is compared with our own usual Shorts at the same age. 2 or 3 videos per kind give a hint, not a final answer.</p>
@@ -217,7 +260,7 @@ def main(argv=None):
         for k, x in by_type(rows).items():
             print(f"  {lang.upper()} TYPE {k}: {x['n']} videos, {x['read']} read at 24 h+, {x['times']}x our normal: {x['verdict']}")
     if "--page" in argv:
-        Path(argv[argv.index("--page") + 1]).write_text(page(data))
+        Path(argv[argv.index("--page") + 1]).write_text(page(data, soon={lang: coming(lang) for lang in data}))
         print(f"page: {argv[argv.index('--page') + 1]}")
 
 

@@ -620,6 +620,9 @@ def _until(argv):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if {"-h", "--help"} & set(a):  # Dec 29: `upload --help` started a real upload run; asking for help never does anything
+        print(__doc__)
+        raise SystemExit(0)
     if a[:1] == ["upload"]:
         # owner Dec 20 (lesson L-worker-stale-queue-dec20): never from a checkout behind GitHub main, never two upload
         # runs at once across containers, and a slot re-booked elsewhere during the run is held (studio/publock.py)

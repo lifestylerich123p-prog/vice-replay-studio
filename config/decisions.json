@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 80,
+ "version": 81,
  "updated": "2026-12-30",
- "sha": "9fa26c95a795",
+ "sha": "fc6d5a59c78b",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1278,6 +1278,20 @@
     "config/channel.json",
     "tests/test_trial.py"
    ]
+  },
+  {
+   "id": "own-3d-images-dec29",
+   "project": "vice-replay",
+   "since": "2026-12-29",
+   "source": "owner Dec 29 ~11:10 PM ET (main chat): 'also try researching new types of images we can use or own greations using avalable resurses'",
+   "scope": "Pictures in videos and on the website.",
+   "rule": "New kinds of pictures may be researched and made with free resources. First choice when no safe official picture shows what a line says: our own 3D miniatures (tools/art3d/, content/episode-format.md 'Our own 3D miniatures'), modelled by us, $0, described as our own drawings and never as the game. Real photos or downloaded models only after the licence page itself was read and quoted, commercial use allowed and the credit given. The licensing hold on Rockstar material, the footage rules and the spending rules are unchanged.",
+   "enforced_by": [
+    "tools/art3d/mini.py",
+    "tools/art/backgrounds.json",
+    "rights/registry.json",
+    "tests/test_owner_art.py"
+   ]
   }
  ],
  "changelog": [
@@ -1680,6 +1694,11 @@
    "version": 80,
    "date": "2026-12-30",
    "why": "owner Dec 29: test week Dec 30 - Jan 3, up to 2 extra Shorts a day per channel, new kinds of video"
+  },
+  {
+   "version": 81,
+   "date": "2026-12-30",
+   "why": "own 3D pictures (owner Dec 29)"
   }
  ],
  "events": []

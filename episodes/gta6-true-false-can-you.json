@@ -1,0 +1,540 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "true-or-false",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "question",
+ "hook_type_es": "question",
+ "first_frame": "Four numbered 3D miniatures (house, car dealer, watch, ATM), lettering ONLY ONE IS TRUE",
+ "slug": "gta6-true-false-can-you",
+ "title": "Can you buy a house in GTA 6? True or false 🤔",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "Can you buy a house in GTA 6? True or false 🤔 #GTA6",
+ "short_title_options": [
+  "Can you buy a house in GTA 6? True or false 🤔 #GTA6",
+  "GTA 6 true or false: house, car dealer, watches, ATM #GTA6"
+ ],
+ "short_description": "Four things people ask about GTA 6 story mode, checked against player guides: you can't buy a house, you can't shop for cars at a dealership (you steal one and register it), you can't sell your watches, and yes, you can pull a whole ATM off the wall with a winch. Our own 3D drawings, not game footage.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Did you pick number 4? 👇",
+ "short_pinned_comment_es": "¿Elegiste el número 4? 👇",
+ "tags": [
+  "can you buy a house in gta 6",
+  "can you buy cars in gta 6",
+  "gta 6 sell watches",
+  "gta 6 atm robbery",
+  "gta 6 true or false"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "¿Puedes comprar una casa en GTA 6? Verdadero o falso 🤔 #GTA6",
+  "title_options": [
+   "¿Puedes comprar una casa en GTA 6? Verdadero o falso 🤔 #GTA6",
+   "GTA 6: ¿verdadero o falso? Casas, carros, relojes y cajeros #GTA6"
+  ],
+  "description": "Cuatro preguntas sobre el modo historia de GTA 6, revisadas con varias fuentes: no puedes comprar una casa, no puedes comprar carros en un concesionario (robas uno y lo registras), no puedes vender tus relojes y sí, puedes arrancar un cajero entero de la pared con un cabrestante. Dibujos 3D nuestros, no son imágenes del juego.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "comprar casa gta 6",
+   "comprar carros gta 6",
+   "vender relojes gta 6",
+   "robar cajero gta 6",
+   "gta 6 verdadero o falso"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: true-or-false"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. 'Dealership' on purpose: one guide says a Chapter 4 mission lets you buy a car. Nothing said about what happens to the ATM's cash.",
+ "sources": [
+  "https://www.theclick.gg/?p=126412",
+  "https://www.gtabase.com/gta-6/properties/",
+  "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+  "https://game8.co/games/GTA-6/archives/639287",
+  "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+  "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/"
+ ],
+ "short": [
+  {
+   "headline": "ONLY ONE IS TRUE",
+   "text": "Four things in GTA 6. Only one is true.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONLY ONE",
+     "IS TRUE"
+    ],
+    "pink": [
+     "IS TRUE"
+    ],
+    "bg": "photo:media/art/mini-pick-true.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 543
+   },
+   "headline_es": "SOLO UNA ES VERDAD",
+   "text_es": "Cuatro cosas de GTA 6. Solo una es verdad.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SOLO UNA",
+     "ES VERDAD"
+    ],
+    "pink": [
+     "ES VERDAD"
+    ],
+    "bg": "photo:media/art/mini-pick-true.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 544,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "1. BUY A HOUSE? FALSE",
+   "text": "Buy a house? False. Not in story mode.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. BUY A HOUSE?",
+     "FALSE"
+    ],
+    "pink": [
+     "FALSE"
+    ],
+    "bg": "photo:media/art/mini-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 545
+   },
+   "headline_es": "1. ¿COMPRAR CASA? FALSO",
+   "text_es": "¿Comprar una casa? Falso. En el modo historia no se puede.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. ¿COMPRAR CASA?",
+     "FALSO"
+    ],
+    "pink": [
+     "FALSO"
+    ],
+    "bg": "photo:media/art/mini-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 546,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "2. CAR DEALER? FALSE",
+   "text": "Shop at a car dealership? False. You steal a car, then register it.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. CAR DEALER?",
+     "FALSE"
+    ],
+    "pink": [
+     "FALSE"
+    ],
+    "bg": "photo:media/art/mini-dealer.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 547
+   },
+   "headline_es": "2. ¿CONCESIONARIO? FALSO",
+   "text_es": "¿Ir a un concesionario? Falso. Te robas un carro y lo registras.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. ¿CONCESIONARIO?",
+     "FALSO"
+    ],
+    "pink": [
+     "FALSO"
+    ],
+    "bg": "photo:media/art/mini-dealer.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 548,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "3. SELL WATCHES? FALSE",
+   "text": "Sell your watches? False. Nobody buys them.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. SELL WATCHES?",
+     "FALSE"
+    ],
+    "pink": [
+     "FALSE"
+    ],
+    "bg": "photo:media/art/mini-watch.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 549
+   },
+   "headline_es": "3. ¿VENDER RELOJES? FALSO",
+   "text_es": "¿Vender tus relojes? Falso. Nadie te los compra.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. ¿VENDER RELOJES?",
+     "FALSO"
+    ],
+    "pink": [
+     "FALSO"
+    ],
+    "bg": "photo:media/art/mini-watch.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 550,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "4. STEAL AN ATM? TRUE",
+   "text": "Rip a whole cash machine off the wall? True. With a winch.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "4. STEAL AN ATM?",
+     "TRUE"
+    ],
+    "pink": [
+     "TRUE"
+    ],
+    "bg": "photo:media/art/mini-atm.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 551,
+    "src": "PC Gamer · GamesRadar"
+   },
+   "headline_es": "4. ¿ROBAR UN CAJERO? VERDAD",
+   "text_es": "¿Arrancar un cajero entero de la pared? Verdadero. Con un cabrestante.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "4. ¿ROBAR UN CAJERO?",
+     "VERDAD"
+    ],
+    "pink": [
+     "VERDAD"
+    ],
+    "bg": "photo:media/art/mini-atm.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 552,
+    "locale": "es",
+    "src": "PC Gamer · GamesRadar"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "DID YOU PICK 4?",
+   "text": "Did you pick number four?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU",
+     "PICK 4?"
+    ],
+    "pink": [
+     "PICK 4?"
+    ],
+    "bg": "photo:media/art/mini-pick-true.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 553
+   },
+   "headline_es": "¿ELEGISTE EL 4?",
+   "text_es": "¿Elegiste el número cuatro?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ELEGISTE",
+     "EL 4?"
+    ],
+    "pink": [
+     "EL 4?"
+    ],
+    "bg": "photo:media/art/mini-pick-true.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 554,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "You can't buy houses or apartments in GTA 6 story mode",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "house",
+    "casa"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/?p=126412",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "No, you can’t buy a house or apartment in the story campaign.",
+     "quote": "No, you can’t buy a house or apartment in the story campaign.",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "0a4774faed9c8e92",
+      "q": "27c77a47f89e",
+      "fetched": "2026-12-30T03:52:06Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "Garages are the only properties you can buy in GTA 6.",
+     "quote": "Garages are the only properties you can buy in GTA 6.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "dd98d11352a468b2",
+      "q": "b54a8d99c096",
+      "fetched": "2026-12-30T03:51:21Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/properties/",
+     "type": "guide",
+     "published": null,
+     "checked": "direct",
+     "supports": "Safehouses can't be bought: they unlock as the story moves on.",
+     "quote": "Safehouses can't be bought: they unlock as the story moves on.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "dd98d11352a468b2",
+      "q": "50c7b911b29d",
+      "fetched": "2026-12-30T03:51:21Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In GTA 6 you can't shop for cars at a dealership: you steal a car and register it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "dealership",
+    "concesionario"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-buy-cars-in-gta-6-how-to-acquire-vehicles",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "no dealership; you acquire cars by stealing and registering them",
+     "copies": null,
+     "quote": "Unfortunately, you are currently unable to buy cars and other vehicles in GTA 6",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "c98589d58e1dd7cf",
+      "q": "c7e6b07e39dd",
+      "fetched": "2026-12-30T03:50:49Z"
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639287",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "there is no car dealership in GTA 6",
+     "copies": null,
+     "quote": "The only known way to obtain and own a car is by stealing one and pay a fee to have it registered.",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "26753c898816290d",
+      "q": "b47663a923c7",
+      "fetched": "2026-12-30T03:50:50Z"
+     },
+     "support": "explicit",
+     "support_why": "Quote states the claim directly.",
+     "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit-episodes.jsonl)"
+    }
+   ],
+   "audit": {
+    "verdict": "verified",
+    "checked": "2026-12-01",
+    "file": "content/research/2026-12-01/audit/gta6-car-dealership.json",
+    "conflicts": "'There's no car dealership' vs Game8: 'Jason and Lucia will be able to purchase a high-end car from the Status Auto Imports as part of the Company Cars mission in Chapter 4' and 'this will be the only time players can purchase a ride from the dealership'. Game8's own headline says 'You cannot buy cars from any car dealership or motorshops in GTA 6', so the clash is with the absolute wording, not with the steal-and-register method.",
+    "audit_verdict": "conflicting",
+    "rejudged": "Game8 'You cannot buy cars at dealerships'; the one scripted purchase in a later story mission is a spoiler and not mentioned"
+   }
+  },
+  {
+   "claim": "You can't sell watches in GTA 6.",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "watches",
+    "relojes"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/can-you-sell-watches-in-gta-6/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "No, you can’t sell watches in GTA 6 as they are only a cosmetic item.",
+     "quote": "No, you can’t sell watches in GTA 6 as they are only a cosmetic item.",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "dbec517e81a12687",
+      "q": "ffbe734c9e03",
+      "fetched": "2026-12-30T03:50:50Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+     "type": "guide",
+     "published": "2026-12-08",
+     "checked": "direct",
+     "supports": "they can't be sold for cash",
+     "quote": "they can't be sold for cash",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b3e39ba15e72ac19",
+      "q": "760b54a36669",
+      "fetched": "2026-12-30T03:50:51Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/can-you-sell-luxury-watches-in-gta-6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "You cannot sell Luxury Watches in GTA 6.",
+     "quote": "You cannot sell Luxury Watches in GTA 6.",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "15b9a662a56f6450",
+      "q": "c18a6bdaeb9a",
+      "fetched": "2026-12-30T03:50:51Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "In GTA 6 you can rip an ATM out of the wall with a winched vehicle and drive off with it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "whole cash machine",
+    "cajero entero"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-atm-winched-vehicle/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "a winched vehicle to haul it out of the wall and drive off",
+     "quote": "a winched vehicle to haul it out of the wall and drive off",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b60973722d22e6cb",
+      "q": "a8981ed29b0f",
+      "fetched": "2026-12-30T03:50:51Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-steal-atm-winch/",
+     "type": "guide",
+     "published": "2026-11",
+     "checked": "direct",
+     "supports": "Eventually, the ATM will rip straight from the wall and you'll be able to drive away",
+     "quote": "Eventually, the ATM will rip straight from the wall and you'll be able to drive away",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "5 AM helper Dec 2 (direct read, studio.sourcecheck)",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "2bc9dcfd450cf1aa",
+      "q": "a8cab7848003",
+      "fetched": "2026-12-30T03:50:52Z"
+     }
+    }
+   ]
+  }
+ ],
+ "card_photos": false
+}

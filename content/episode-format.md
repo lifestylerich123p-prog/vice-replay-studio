@@ -138,6 +138,22 @@ guidance plus report-only tools.
 - Unchanged: the 75-word cap, the claims ledger, payoff in the first frame, pin lines of 2.5 s or more, one-tap
   prompts, natural Spanish lines.
 
+## Our own 3D miniatures (Dec 29, owner: "new types of images ... own creations using available resources")
+Toy-like scenes modelled by our own code and lit like a photo set: `tools/art3d/mini.py` (scenes, camera, lights) and
+`tools/art3d/items.py` (car, garage, crab, slot machine, ATM, watch, house ...). Free, offline, no downloaded models.
+- Set up once per container, OUTSIDE the studio's Python: `python3 -m venv <scratch>/b3d && <scratch>/b3d/bin/pip install bpy`
+  (about 1.1 GB). Preview in seconds: `<scratch>/b3d/bin/python tools/art3d/mini.py <scene> out.jpg --samples 12 --scale 30`.
+  Final: `... mini.py <scene> media/art/mini-<scene>.jpg --samples 40 --scale 150` (about a minute; not while a video renders).
+- In a card: `"bg": "photo:media/art/mini-<scene>.jpg"`, `"band": "top"`, `"card_photos": false`. Subject between 29 % and
+  65 % of the height: the headline sits above, the captions below.
+- Use them when no safe official picture shows what the line says (never a different car, animal or shop behind a line that
+  names one). "Pick one" videos: `items.grid` = four numbered miniatures in the first frame.
+- They illustrate; they are never evidence and never look like the game: no brand, logo, game character likeness, gun or copied
+  game design. The description says "Our own 3D drawings, not game footage" / "Dibujos 3D nuestros, no son imágenes del juego".
+- Real photos: Library of Congress, National Park Service and Wikimedia were blocked by this machine's network on Dec 29; read
+  and quote each licence page before the first photo. Free model packs exist on npm (Kenney/Quaternius CC0, repacked by
+  others); ours are preferred.
+
 ## Videos that aren't about GTA 6 (Dec 24, decision brand-lanes-dec24)
 `"lane": "console"` or `"lane": "computer"` marks a short fix or how-to about the viewer's console or computer
 (`studio/lanes.py`; words, tags, playlist and badge per lane in config/channel.json `lanes`). Same gate, plus:

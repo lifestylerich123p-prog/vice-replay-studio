@@ -292,7 +292,7 @@
   "www.loc.gov": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-08",
+   "tested": "2026-12-29",
    "server": null
   },
   "history.state.gov": {
@@ -651,7 +651,7 @@
   "commons.wikimedia.org": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-07",
+   "tested": "2026-12-29",
    "server": null
   },
   "manuals.playstation.net": {
@@ -1747,6 +1747,48 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-28",
+   "server": null
+  },
+  "tile.loc.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
+   "server": null
+  },
+  "upload.wikimedia.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
+   "server": null
+  },
+  "api.openverse.org": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
+   "server": null
+  },
+  "www.pexels.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
+   "server": null
+  },
+  "polyhaven.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
+   "server": null
+  },
+  "www.nps.gov": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
+   "server": null
+  },
+  "www.floridamemory.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-29",
    "server": null
   }
  },

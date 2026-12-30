@@ -1,0 +1,742 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "price",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "$100,000 / WHICH CAR? in big letters",
+ "slug": "gta6-stolen-car-price-ladder",
+ "title": "GTA 6 car registration: $0 to $100,000 💸",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "GTA 6 car registration: $0 to $100,000 💸 #GTA6",
+ "short_title_options": [
+  "GTA 6 car registration: $0 to $100,000 💸 #GTA6",
+  "Keeping this stolen car in GTA 6 costs $100,000 💸 #GTA6"
+ ],
+ "short_description": "What it costs to register a stolen car in GTA 6, from player guides: the first one is free, a Futo $4,750, the Devil's Rope Gauntlet $8,500, a Drifter Elegy $14,250, a Toros about $29,900, an Itali RSX $40,650 and the Thrax at Boone Speedway $100,000. Cars with an advanced tracker, like the Toros, the RSX and the Thrax, can't be registered before Chapter 4.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Which car got your free one? 👇",
+ "short_pinned_comment_es": "¿Qué carro registraste gratis? 👇",
+ "tags": [
+  "gta 6 register car cost",
+  "gta 6 car registration",
+  "gta 6 thrax",
+  "gta 6 toros",
+  "gta 6 stolen car"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Cuánto cuesta registrar un carro robado en GTA 6: de $0 a $100,000 💸 #GTA6",
+  "title_options": [
+   "Cuánto cuesta registrar un carro robado en GTA 6: de $0 a $100,000 💸 #GTA6",
+   "Quedarte este carro robado en GTA 6 cuesta $100,000 💸 #GTA6"
+  ],
+  "description": "Cuánto cuesta registrar un carro robado en GTA 6, según las fuentes: el primero es gratis, un Futo $4,750, el Devil's Rope Gauntlet $8,500, un Drifter Elegy $14,250, un Toros unos $29,900, un Itali RSX $40,650 y el Thrax de Boone Speedway $100,000. Los carros con rastreador avanzado, como el Toros, el RSX y el Thrax, no se pueden registrar antes del capítulo 4.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "registrar carro gta 6",
+   "cuanto cuesta registrar un carro gta 6",
+   "thrax gta 6",
+   "toros gta 6",
+   "carro robado gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: price"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. Another Thrax (Andrew Node's) costs $70,000, so Boone Speedway stays on the card and $100,000 is never called the highest price.",
+ "sources": [
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+  "https://www.gtabase.com/vehicles/gta-6/thrax",
+  "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+  "https://game8.co/games/GTA-6/archives/638109",
+  "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+  "https://www.gtabase.com/gta-6/vehicles/futo",
+  "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+  "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+  "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+  "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+  "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+  "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+  "https://www.gtabase.com/gta-6/vehicles/toros",
+  "https://www.gtabase.com/vehicles/gta-6/itali-rsx",
+  "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/grotti-itali-rsx/",
+  "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6"
+ ],
+ "short": [
+  {
+   "headline": "$100,000 WHICH CAR?",
+   "text": "One stolen car in GTA 6 costs a hundred thousand dollars to keep.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "$100,000",
+     "WHICH CAR?"
+    ],
+    "pink": [
+     "$100,000"
+    ],
+    "seed": 567
+   },
+   "headline_es": "$100,000 ¿QUÉ CARRO?",
+   "text_es": "Quedarte con un carro robado en GTA 6 te puede costar cien mil dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "$100,000",
+     "¿QUÉ CARRO?"
+    ],
+    "pink": [
+     "$100,000"
+    ],
+    "seed": 568,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "FIRST ONE FREE",
+   "text": "Your first registration is free. After that, you pay.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST ONE FREE",
+     "THEN YOU PAY"
+    ],
+    "pink": [
+     "FIRST ONE FREE"
+    ],
+    "seed": 569,
+    "src": "GTABase · Game8 · GamesRadar"
+   },
+   "headline_es": "EL PRIMERO GRATIS",
+   "text_es": "El primero lo registras gratis. Los demás los pagas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL PRIMERO GRATIS",
+     "LUEGO PAGAS"
+    ],
+    "pink": [
+     "EL PRIMERO GRATIS"
+    ],
+    "seed": 570,
+    "locale": "es",
+    "src": "GTABase · Game8 · GamesRadar"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "UNDER $15,000",
+   "text": "A Futo is under five thousand. A Drifter Elegy, about fourteen.",
+   "chart": {
+    "type": "bars",
+    "items": [
+     [
+      "Futo",
+      4750
+     ],
+     [
+      "Devil's Rope Gauntlet",
+      8500
+     ],
+     [
+      "Drifter Elegy",
+      14250
+     ]
+    ],
+    "highlight": 2,
+    "unit": "",
+    "prefix": "$",
+    "note": "To register it. Prices from player guides.",
+    "seed": 571
+   },
+   "headline_es": "MENOS DE $15,000",
+   "text_es": "Un Futo, menos de cinco mil. Un Drifter Elegy, unos catorce mil.",
+   "chart_es": {
+    "type": "bars",
+    "items": [
+     [
+      "Futo",
+      4750
+     ],
+     [
+      "Devil's Rope Gauntlet",
+      8500
+     ],
+     [
+      "Drifter Elegy",
+      14250
+     ]
+    ],
+    "highlight": 2,
+    "unit": "",
+    "prefix": "$",
+    "note": "Por registrarlo. Precios según las fuentes.",
+    "seed": 572,
+    "locale": "en"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "THE THRAX",
+   "text": "A Toros, about thirty. And the Thrax at Boone Speedway: one hundred thousand.",
+   "chart": {
+    "type": "bars",
+    "items": [
+     [
+      "Futo",
+      4750
+     ],
+     [
+      "Drifter Elegy",
+      14250
+     ],
+     [
+      "Toros",
+      29900
+     ],
+     [
+      "Itali RSX",
+      40650
+     ],
+     [
+      "Thrax (Boone Speedway)",
+      100000
+     ]
+    ],
+    "highlight": 4,
+    "unit": "",
+    "prefix": "$",
+    "note": "Toros, RSX and Thrax: from Chapter 4.",
+    "seed": 573
+   },
+   "headline_es": "EL THRAX",
+   "text_es": "Un Toros, unos treinta mil. Y este último, cien mil.",
+   "chart_es": {
+    "type": "bars",
+    "items": [
+     [
+      "Futo",
+      4750
+     ],
+     [
+      "Drifter Elegy",
+      14250
+     ],
+     [
+      "Toros",
+      29900
+     ],
+     [
+      "Itali RSX",
+      40650
+     ],
+     [
+      "Thrax (Boone Speedway)",
+      100000
+     ]
+    ],
+    "highlight": 4,
+    "unit": "",
+    "prefix": "$",
+    "note": "Toros, RSX y Thrax: desde el capítulo 4.",
+    "seed": 574,
+    "locale": "en"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "YOUR FREE ONE? WHICH CAR",
+   "text": "Which car got your free one?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR FREE ONE?",
+     "WHICH CAR"
+    ],
+    "pink": [
+     "YOUR FREE ONE?"
+    ],
+    "seed": 575
+   },
+   "headline_es": "¿CUÁL FUE GRATIS?",
+   "text_es": "¿Qué carro registraste gratis?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL FUE EL TUYO",
+     "GRATIS?"
+    ],
+    "pink": [
+     "GRATIS?"
+    ],
+    "seed": 576,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Registering this Thrax costs $100,000",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "Thrax",
+    "hundred thousand",
+    "cien mil"
+   ],
+   "keywords_es": [
+    "$100,000",
+    "Registrarlo cuesta"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-truffade-thrax/",
+     "type": "guide",
+     "published": "2026-12-18",
+     "checked": "direct",
+     "supports": "Price",
+     "quote": "register it for an eye-watering $100,000",
+     "publisher": "GamesRadar+ (Future plc)",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_why": "Price",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "f90c438137b1a012",
+      "q": "d9b85e07adb2",
+      "fetched": "2026-12-30T03:50:29Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/thrax",
+     "type": "guide",
+     "published": "2026-08-23",
+     "checked": "direct",
+     "supports": "Price",
+     "quote": "It can be registered as your own for $100,000",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_why": "Price",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "bb8c513825619dad",
+      "q": "d241d0606cd9",
+      "fetched": "2026-12-30T03:50:30Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Your first vehicle registration is free; later ones cost money",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "first registration",
+    "gratis"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-register-a-car-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "your first registration is completely free, while subsequent registrations cost money",
+     "quote": "your first registration is completely free, while subsequent registrations cost money",
+     "publisher": "GTA Base",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "f21f8427945eaaee",
+      "q": "f7639e5f2494",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Your first vehicle registration is completely free, while any subsequent registrations will require a fee.",
+     "quote": "Your first vehicle registration is completely free, while any subsequent registrations will require a fee.",
+     "publisher": "Game8",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "849462e24a395c14",
+      "q": "27ba78d64a3e",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151420/register-vehicles-gta6",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Once you burn this free registration, you have to pay for every subsequent vehicle.",
+     "quote": "Once you burn this free registration, you have to pay for every subsequent vehicle.",
+     "publisher": "Shacknews",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "37983238827ae53d",
+      "q": "a4d53ff25324",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering a Futo of your own costs $4,750",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Futo"
+   ],
+   "keywords_es": [
+    "cuatro mil setecientos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/futo",
+     "type": "guide",
+     "published": "2023-12-05",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $4,750 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $4,750 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "db8bb9635f936df1",
+      "q": "ae32e5cb7b86",
+      "fetched": "2026-12-30T03:50:31Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/coupes/85-karin-futo/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Sell Value $1,175 Cost to Register $4,750",
+     "quote": "Sell Value $1,175 Cost to Register $4,750",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "6eeeb421b995ca8b",
+      "q": "c27364541181",
+      "fetched": "2026-12-30T03:50:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering it to keep it costs $8,500",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Gauntlet"
+   ],
+   "keywords_es": [
+    "ocho mil quinientos",
+    "$8,500"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-devils-rope-gauntlet/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "It's one of the best getaway cars in GTA 6, and you can register it for $8,500.",
+     "quote": "It's one of the best getaway cars in GTA 6, and you can register it for $8,500.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "60b1dc909e5caf32",
+      "q": "df7d8eb6c32d",
+      "fetched": "2026-12-30T03:50:32Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-bulletproof-car-location/",
+     "type": "guide",
+     "published": "2026-12-07",
+     "checked": "direct",
+     "supports": "It costs $8,500 to register the Devil’s Rope Gauntlet as your personal vehicle.",
+     "quote": "It costs $8,500 to register the Devil’s Rope Gauntlet as your personal vehicle.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "93e230992af9acbd",
+      "q": "593762f638cf",
+      "fetched": "2026-12-30T03:50:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/devils-rope-gauntlet",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $8,500 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $8,500 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "8a7f588d313d4771",
+      "q": "4c83b035067c",
+      "fetched": "2026-12-30T03:50:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering it costs $14,250",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Elegy"
+   ],
+   "keywords_es": [
+    "catorce mil doscientos cincuenta",
+    "$14,250"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/drifter-elegy",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $14,250 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $14,250 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "d7a45965dea684a9",
+      "q": "b768d1dccc01",
+      "fetched": "2026-12-30T03:50:34Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/standout/street-racer/drifter-elegy/",
+     "type": "guide",
+     "published": "2026-12-11",
+     "checked": "direct",
+     "supports": "Cost to Register $14,250",
+     "quote": "Cost to Register $14,250",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "e2624e9b78241227",
+      "q": "c6e217253a70",
+      "fetched": "2026-12-30T03:50:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering a Toros costs about $29,900",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Toros"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pegassi-toros-location/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "it will cost you around $29,900 to Register at any Pay N’ Spray",
+     "quote": "it will cost you around $29,900 to Register at any Pay N’ Spray",
+     "publisher": "VICE (Brent Koepp)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "38b10d49552af5fd",
+      "q": "ed16fbae4825",
+      "fetched": "2026-12-30T03:50:35Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/vehicles/toros",
+     "type": "guide",
+     "published": "accessed 2026-12-20",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $29,900",
+     "quote": "It can be registered as your own for $29,900",
+     "publisher": "GTABase (independent)",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "9ed4e8f9703c42d9",
+      "q": "a9a033103ceb",
+      "fetched": "2026-12-30T03:50:35Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Registering it costs $40,650",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "RSX"
+   ],
+   "keywords_es": [
+    "cuarenta mil"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/vehicles/gta-6/itali-rsx",
+     "type": "guide",
+     "published": "2026-09-03",
+     "checked": "direct",
+     "supports": "It can be registered as your own for $40,650 , which lets you keep and customize it.",
+     "quote": "It can be registered as your own for $40,650 , which lets you keep and customize it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "053a7feaa072640f",
+      "q": "a4edee17b0ee",
+      "fetched": "2026-12-30T03:50:36Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/vehicles/cars/supercars/grotti-itali-rsx/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Sell Value $16,600 Cost to Register $40,650",
+     "quote": "Sell Value $16,600 Cost to Register $40,650",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "fbb3de979339dbee",
+      "q": "005ca56d6ab5",
+      "fetched": "2026-12-30T03:50:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cars with an Advanced Tracker can't be registered before Chapter 4",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Chapter 4",
+    "capítulo 4"
+   ],
+   "keywords_es": [
+    "capítulo cuatro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638109",
+     "type": "guide",
+     "published": "2026-11-19",
+     "publisher": "Game8",
+     "copies": null,
+     "checked": "direct",
+     "supports": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4",
+     "quote": "You unlock the ability to register cars equipped with Advanced Trackers in Chapter 4",
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "849462e24a395c14",
+      "q": "181155bd07ef",
+      "fetched": "2026-12-30T03:50:58Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-remove-trackers-from-cars-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-30",
+     "publisher": "GTABase",
+     "copies": null,
+     "checked": "direct",
+     "supports": "reach Chapter 4 of the main story",
+     "quote": "reach Chapter 4 of the main story",
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "8abf1f80a1619016",
+      "q": "5a9b6beae68e",
+      "fetched": "2026-12-30T03:50:37Z"
+     }
+    }
+   ]
+  }
+ ]
+}

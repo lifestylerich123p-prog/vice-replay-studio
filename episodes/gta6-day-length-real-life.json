@@ -1,0 +1,300 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "what-if",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "1 GTA 6 DAY / 2 H 24 MIN in big letters",
+ "slug": "gta6-day-length-real-life",
+ "title": "How long is a day in GTA 6? ⏰",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "How long is a day in GTA 6? ⏰ #GTA6",
+ "short_title_options": [
+  "How long is a day in GTA 6? ⏰ #GTA6",
+  "What if real life ran on GTA 6 time? ⏰ #GTA6"
+ ],
+ "short_description": "One minute in GTA 6 is about six real seconds, so a full day in the game lasts about 2 hours and 24 minutes (guides: PowerPyx, GTABase). The rest is our own math for fun: ten game days fit in one real day, so an eight-hour shift would last 48 minutes and a year about 36 and a half days.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Your age times ten: what's your number? 👇",
+ "short_pinned_comment_es": "Tu edad por diez: ¿qué número te sale? 👇",
+ "tags": [
+  "how long is a day in gta 6",
+  "gta 6 day length",
+  "gta 6 time",
+  "gta 6 in game time",
+  "gta 6 facts"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "¿Cuánto dura un día en GTA 6? ⏰ #GTA6",
+  "title_options": [
+   "¿Cuánto dura un día en GTA 6? ⏰ #GTA6",
+   "¿Y si la vida real fuera al ritmo de GTA 6? ⏰ #GTA6"
+  ],
+  "description": "Un minuto en GTA 6 son unos seis segundos reales, así que un día completo del juego dura unas 2 horas y 24 minutos (según PowerPyx y GTABase). Lo demás es una cuenta nuestra, por diversión: en un día real caben diez días del juego, así que un turno de ocho horas duraría 48 minutos y un año, unos 36 días y medio.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "cuanto dura un dia en gta 6",
+   "tiempo en gta 6",
+   "gta 6 datos",
+   "dia y noche gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: what-if"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. 1,440 x 6 s = 2 h 24; 480 x 6 s = 48 min; 365 / 10 = 36.5 days. All sums ours.",
+ "sources": [
+  "https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+  "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game"
+ ],
+ "short": [
+  {
+   "headline": "1 GTA 6 DAY",
+   "text": "A day in GTA 6 lasts about two hours and twenty-four minutes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1 GTA 6 DAY",
+     "2 H 24 MIN"
+    ],
+    "pink": [
+     "2 H 24 MIN"
+    ],
+    "src": "PowerPyx · GTABase",
+    "seed": 519
+   },
+   "headline_es": "1 DÍA EN GTA 6",
+   "text_es": "Un día en GTA 6 dura unas dos horas y veinticuatro minutos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1 DÍA EN GTA 6",
+     "2 H 24 MIN"
+    ],
+    "pink": [
+     "2 H 24 MIN"
+    ],
+    "src": "PowerPyx · GTABase",
+    "seed": 520,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YOUR LIFE ON THAT CLOCK",
+   "text": "Now put your life on that clock.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR LIFE",
+     "ON THAT CLOCK"
+    ],
+    "pink": [
+     "ON THAT CLOCK"
+    ],
+    "seed": 521
+   },
+   "headline_es": "TU VIDA A ESE RITMO",
+   "text_es": "Ahora pon tu vida a ese ritmo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU VIDA",
+     "A ESE RITMO"
+    ],
+    "pink": [
+     "A ESE RITMO"
+    ],
+    "seed": 522,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "8-HOUR SHIFT 48 MINUTES",
+   "text": "Your eight-hour shift? Forty-eight minutes.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "8-HOUR SHIFT",
+     "48 MINUTES"
+    ],
+    "pink": [
+     "48 MINUTES"
+    ],
+    "seed": 523
+   },
+   "headline_es": "8 HORAS = 48 MIN",
+   "text_es": "¿Tu turno de ocho horas? Se acaba en cuarenta y ocho minutos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TURNO DE 8 HORAS",
+     "48 MINUTOS"
+    ],
+    "pink": [
+     "48 MINUTOS"
+    ],
+    "seed": 524,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "1 YEAR ABOUT 36 DAYS",
+   "text": "A whole year? About thirty-six days.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1 YEAR",
+     "ABOUT 36 DAYS"
+    ],
+    "pink": [
+     "ABOUT 36 DAYS"
+    ],
+    "seed": 525
+   },
+   "headline_es": "1 AÑO UNOS 36 DÍAS",
+   "text_es": "¿Un año entero? Unos treinta y seis días.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1 AÑO",
+     "UNOS 36 DÍAS"
+    ],
+    "pink": [
+     "UNOS 36 DÍAS"
+    ],
+    "seed": 526,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "10 BIRTHDAYS A YEAR",
+   "text": "So you'd get ten birthdays a year.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "10 BIRTHDAYS",
+     "A YEAR"
+    ],
+    "pink": [
+     "10 BIRTHDAYS"
+    ],
+    "seed": 527
+   },
+   "headline_es": "10 CUMPLEAÑOS AL AÑO",
+   "text_es": "Así que tendrías diez cumpleaños al año.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "10 CUMPLEAÑOS",
+     "AL AÑO"
+    ],
+    "pink": [
+     "10 CUMPLEAÑOS"
+    ],
+    "seed": 528,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "YOUR AGE x 10 = ?",
+   "text": "Your age, times ten. What's your number?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR AGE x 10",
+     "= ?"
+    ],
+    "pink": [
+     "YOUR AGE x 10"
+    ],
+    "seed": 529
+   },
+   "headline_es": "TU EDAD x 10 = ?",
+   "text_es": "Multiplica tu edad por diez. ¿Qué número te sale?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU EDAD x 10",
+     "= ?"
+    ],
+    "pink": [
+     "TU EDAD x 10"
+    ],
+    "seed": 530,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "One game minute is about six real seconds",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "twenty-four minutes",
+    "veinticuatro minutos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-long-is-1-day-in-game-time/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "6 seconds per game minute",
+     "quote": "1 minute in-game = 6 seconds real time",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "cc8477de8f7a0452",
+      "q": "515e6bbc5810",
+      "fetched": "2026-12-30T03:50:28Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/gta-6-time-guide-how-to-quickly-wait-several-hours-in-game",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "about 6 seconds per game minute",
+     "quote": "GTA 6 takes about 6 real-life seconds to pass 1 in-game minute.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "3cfb779da3323250",
+      "q": "9d1f48d82309",
+      "fetched": "2026-12-30T03:50:29Z"
+     }
+    }
+   ]
+  }
+ ]
+}

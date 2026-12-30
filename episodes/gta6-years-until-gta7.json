@@ -1,0 +1,557 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "every-gta",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "first_frame": "GTA 7 IN 2039? in big letters, small line JUST MATH, NOT A DATE",
+ "slug": "gta6-years-until-gta7",
+ "title": "If GTA 7 takes as long as GTA 6 did 😭",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "If GTA 7 takes as long as GTA 6 did 😭 #GTA6",
+ "short_title_options": [
+  "If GTA 7 takes as long as GTA 6 did 😭 #GTA6",
+  "GTA 6 took 13 years. The waits since GTA 3, compared #GTA6"
+ ],
+ "short_description": "The waits between the big GTA games, by release year: GTA 3 (2001) to Vice City (2002), San Andreas (2004), GTA 4 (2008), GTA 5 (2013) and GTA 6 (2026). The last wait was longer than those four put together. 2039 is only our own math (2026 plus 13 years): Rockstar has announced nothing about a GTA 7.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "How old will you be in 2039? 👇",
+ "short_pinned_comment_es": "¿Cuántos años vas a tener en 2039? 👇",
+ "tags": [
+  "gta 7 release date",
+  "gta 6",
+  "how long between gta games",
+  "gta 6 13 years",
+  "gta timeline"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Si GTA 7 tarda lo mismo que GTA 6 😭 #GTA6",
+  "title_options": [
+   "Si GTA 7 tarda lo mismo que GTA 6 😭 #GTA6",
+   "Cuántos años pasaron entre cada GTA, desde GTA 3 hasta GTA 6 #GTA6"
+  ],
+  "description": "Las esperas entre los GTA grandes, por año de salida: GTA 3 (2001), Vice City (2002), San Andreas (2004), GTA 4 (2008), GTA 5 (2013) y GTA 6 (2026). La última espera fue más larga que esas cuatro juntas. 2039 es solo nuestra cuenta (2026 más 13 años): Rockstar no ha anunciado nada de un GTA 7.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "gta 7",
+   "gta 6",
+   "cuanto falta para gta 7",
+   "años entre cada gta",
+   "gta 6 trece años"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: every-gta"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. Years only (Vice City's day differs between sources). GTA 1 and GTA 2 are left out on purpose and the chart says so: 'main games from GTA 3 on'. The paused gta6-13-years used the same waits; it stays paused.",
+ "sources": [
+  "https://www.gtabase.com/gta-3/",
+  "https://www.gamesradar.com/best-gta-games/",
+  "https://www.gtabase.com/gta-vice-city/",
+  "https://www.gtabase.com/gta-san-andreas/",
+  "https://www.gtabase.com/grand-theft-auto-iv/",
+  "https://www.gtabase.com/grand-theft-auto-v/",
+  "https://www.gtabase.com/gta-6/",
+  "https://www.xbox.com/en-US/games/grand-theft-auto-vi"
+ ],
+ "short": [
+  {
+   "headline": "GTA 7 IN 2039?",
+   "text": "If GTA 7 takes as long as GTA 6 did, it's 2039.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 7",
+     "IN 2039?"
+    ],
+    "pink": [
+     "IN 2039?"
+    ],
+    "sub": "JUST MATH, NOT A DATE",
+    "seed": 501
+   },
+   "headline_es": "¿GTA 7 EN 2039?",
+   "text_es": "Si GTA 7 tarda lo mismo que GTA 6, sale en 2039.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿GTA 7",
+     "EN 2039?"
+    ],
+    "pink": [
+     "EN 2039?"
+    ],
+    "sub": "SOLO UNA CUENTA, NO UNA FECHA",
+    "seed": 502,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "YEARS OF WAITING",
+   "text": "GTA 3 to Vice City: one year. Then two. Then four. Then five.",
+   "chart": {
+    "type": "bars",
+    "items": [
+     [
+      "GTA 3 > Vice City",
+      1
+     ],
+     [
+      "Vice City > San Andreas",
+      2
+     ],
+     [
+      "San Andreas > GTA 4",
+      4
+     ],
+     [
+      "GTA 4 > GTA 5",
+      5
+     ]
+    ],
+    "highlight": 3,
+    "unit": "",
+    "prefix": "",
+    "note": "Years between games, by release year",
+    "seed": 503,
+    "src": "GTABase · GamesRadar"
+   },
+   "headline_es": "AÑOS DE ESPERA",
+   "text_es": "De GTA 3 a Vice City: un año. Luego dos. Luego cuatro. Luego cinco.",
+   "chart_es": {
+    "type": "bars",
+    "items": [
+     [
+      "GTA 3 > Vice City",
+      1
+     ],
+     [
+      "Vice City > San Andreas",
+      2
+     ],
+     [
+      "San Andreas > GTA 4",
+      4
+     ],
+     [
+      "GTA 4 > GTA 5",
+      5
+     ]
+    ],
+    "highlight": 3,
+    "unit": "",
+    "prefix": "",
+    "note": "Años entre juegos, por año de salida",
+    "seed": 504,
+    "locale": "es",
+    "src": "GTABase · GamesRadar"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "THEN 13",
+   "text": "Then thirteen. More than those four put together.",
+   "chart": {
+    "type": "bars",
+    "items": [
+     [
+      "GTA 5 > GTA 6",
+      13
+     ],
+     [
+      "GTA 4 > GTA 5",
+      5
+     ],
+     [
+      "San Andreas > GTA 4",
+      4
+     ],
+     [
+      "Vice City > San Andreas",
+      2
+     ],
+     [
+      "GTA 3 > Vice City",
+      1
+     ]
+    ],
+    "highlight": 0,
+    "unit": "",
+    "prefix": "",
+    "note": "Main games from GTA 3 on, by release year",
+    "seed": 505
+   },
+   "headline_es": "Y LUEGO 13",
+   "text_es": "Y luego trece. Más que esas cuatro juntas.",
+   "chart_es": {
+    "type": "bars",
+    "items": [
+     [
+      "GTA 5 > GTA 6",
+      13
+     ],
+     [
+      "GTA 4 > GTA 5",
+      5
+     ],
+     [
+      "San Andreas > GTA 4",
+      4
+     ],
+     [
+      "Vice City > San Andreas",
+      2
+     ],
+     [
+      "GTA 3 > Vice City",
+      1
+     ]
+    ],
+    "highlight": 0,
+    "unit": "",
+    "prefix": "",
+    "note": "Juegos principales desde GTA 3, por año",
+    "seed": 506,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "HOW OLD WILL YOU BE?",
+   "text": "Just math, not a date. But how old will you be?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HOW OLD",
+     "WILL YOU BE?"
+    ],
+    "pink": [
+     "WILL YOU BE?"
+    ],
+    "seed": 507
+   },
+   "headline_es": "¿CUÁNTOS AÑOS?",
+   "text_es": "Es pura cuenta, no una fecha. Pero, ¿cuántos años vas a tener?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁNTOS AÑOS",
+     "VAS A TENER?"
+    ],
+    "pink": [
+     "VAS A TENER?"
+    ],
+    "seed": 508,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GTA 3 came out in 2001",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "GTA 3"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-3/",
+     "type": "database",
+     "published": "2017-11-03",
+     "checked": "direct",
+     "supports": "Release Date October 22, 2001",
+     "quote": "Release Date October 22, 2001",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "c1b7c718ff77158e",
+      "q": "1b7c1882b7ae",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/best-gta-games/",
+     "type": "guide",
+     "published": "2021-02-09",
+     "checked": "direct",
+     "supports": "October 22, 2001",
+     "quote": "October 22, 2001",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "02dad835b7b7984b",
+      "q": "ca63146078e6",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA Vice City came out in 2002",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-vice-city/",
+     "type": "database",
+     "published": "2017-11-03",
+     "checked": "direct",
+     "supports": "October 29, 2002",
+     "quote": "October 29, 2002",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "530d51e93570b01c",
+      "q": "2fffa22bd593",
+      "fetched": "2026-12-30T03:50:42Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/best-gta-games/",
+     "type": "guide",
+     "published": "2021-02-09",
+     "checked": "direct",
+     "supports": "October 27, 2002",
+     "quote": "October 27, 2002",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "02dad835b7b7984b",
+      "q": "5dc83fe6b9b7",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA San Andreas came out in 2004",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Then two",
+    "Luego dos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-san-andreas/",
+     "type": "database",
+     "published": "2017-11-03",
+     "checked": "direct",
+     "supports": "October 26, 2004",
+     "quote": "October 26, 2004",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "246bd8f785824602",
+      "q": "d4e473ab703b",
+      "fetched": "2026-12-30T03:50:42Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/best-gta-games/",
+     "type": "guide",
+     "published": "2021-02-09",
+     "checked": "direct",
+     "supports": "October 26, 2004",
+     "quote": "October 26, 2004",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "02dad835b7b7984b",
+      "q": "d4e473ab703b",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 4 came out in 2008",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Then four",
+    "Luego cuatro"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/grand-theft-auto-iv/",
+     "type": "database",
+     "published": "2017-11-03",
+     "checked": "direct",
+     "supports": "April 29, 2008",
+     "quote": "April 29, 2008",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "28eaa34cb8119fc8",
+      "q": "f38654000bb3",
+      "fetched": "2026-12-30T03:50:42Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/best-gta-games/",
+     "type": "guide",
+     "published": "2021-02-09",
+     "checked": "direct",
+     "supports": "April 29, 2008",
+     "quote": "April 29, 2008",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "02dad835b7b7984b",
+      "q": "f38654000bb3",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 5 came out in 2013",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Then five",
+    "Luego cinco"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/grand-theft-auto-v/",
+     "type": "database",
+     "published": "2013-09-17",
+     "checked": "direct",
+     "supports": "September 17, 2013",
+     "quote": "September 17, 2013",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "dc29927041579947",
+      "q": "1a06ac4fa19c",
+      "fetched": "2026-12-30T03:50:43Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/best-gta-games/",
+     "type": "guide",
+     "published": "2021-02-09",
+     "checked": "direct",
+     "supports": "September 17, 2013",
+     "quote": "September 17, 2013",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "02dad835b7b7984b",
+      "q": "1a06ac4fa19c",
+      "fetched": "2026-12-30T03:50:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTA 6 came out in 2026",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "GTA 6"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/",
+     "type": "database",
+     "published": "2019-09-16",
+     "checked": "direct",
+     "supports": "The game's release date is November 19, 2026",
+     "quote": "The game's release date is November 19, 2026",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "10f734b0938b3486",
+      "q": "7eff3cdda263",
+      "fetched": "2026-12-30T03:50:43Z"
+     }
+    },
+    {
+     "url": "https://www.xbox.com/en-US/games/grand-theft-auto-vi",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Release date November 19, 2026",
+     "quote": "Release date November 19, 2026",
+     "publisher": "Xbox",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "c84ea28ff70d5883",
+      "q": "c286167bb180",
+      "fetched": "2026-12-29T10:16:40Z"
+     }
+    }
+   ]
+  }
+ ]
+}

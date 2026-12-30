@@ -89,4 +89,8 @@ def test_every_drawn_scene_has_its_own_name():
     assert [n for n, k in collections.Counter(names).items() if k > 1] == []
     pictures = json.loads((art / "backgrounds.json").read_text())
     assert [n for n, k in collections.Counter(p["name"] for p in pictures).items() if k > 1] == []
-    assert sorted({p["scene"] for p in pictures} - set(names)) == []
+    assert sorted({p["scene"] for p in pictures} - set(names)) == ["art3d"]
+    code = "".join((art.parent / "art3d" / f).read_text() for f in ("mini.py", "items.py"))  # Dec 29: our 3D miniatures
+    minis = [p for p in pictures if p["scene"] == "art3d"]
+    assert minis and all(p["name"] == "mini-" + p["opts"]["of"] and f'"{p["opts"]["of"]}": ' in code for p in minis)
+    assert not re.search(r"import_scene|wm\.open|\.glb|\.obj\b|urllib|requests", code)  # every shape is ours: nothing loaded or downloaded

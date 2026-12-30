@@ -1,0 +1,543 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "trial": "drawn-scene",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "tense",
+ "claim_status": "community-found",
+ "hook_type": "visual-reveal",
+ "hook_type_es": "visual-reveal",
+ "first_frame": "Our drawing: two lift doors, the left with an OUT OF ORDER sign and a red balloon",
+ "slug": "gta6-red-balloon-elevator",
+ "title": "GTA 6 clown elevator: where it is 🎈",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "short_title": "GTA 6 clown elevator: where it is 🎈 #GTA6",
+ "short_title_options": [
+  "GTA 6 clown elevator: where it is 🎈 #GTA6",
+  "GTA 6 red balloon elevator location 🎈 #GTA6"
+ ],
+ "short_description": "The scary elevator is in the Haymarket building in Ocean Beach. If the left elevator has an out of order sign and a red balloon, it's on: call the right one, which arrives full of balloons, and ride it up. VICE says it happens between 10 PM and 2 AM. Our own drawings, not game footage.\n\nNot affiliated with Rockstar Games.",
+ "pinned_comment": "Would you ride it? YES or NO 👇",
+ "short_pinned_comment_es": "¿Tú te subirías? SÍ o NO 👇",
+ "tags": [
+  "gta 6 clown elevator",
+  "gta 6 pennywise",
+  "gta 6 haymarket building",
+  "gta 6 easter eggs",
+  "gta 6 red balloon"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "short_es": {
+  "title": "Dónde está el elevador del globo rojo en GTA 6 🎈 #GTA6",
+  "title_options": [
+   "Dónde está el elevador del globo rojo en GTA 6 🎈 #GTA6",
+   "El elevador del payaso en GTA 6: dónde está 🎈 #GTA6"
+  ],
+  "description": "El elevador que asusta está en el edificio Haymarket, en Ocean Beach. Si el de la izquierda tiene un letrero de fuera de servicio y un globo rojo, está activo: llama al de la derecha, que llega lleno de globos, y sube. Según VICE, pasa entre las 10 PM y las 2 AM. Dibujos nuestros, no son imágenes del juego.\n\nSin relación con Rockstar Games.",
+  "tags": [
+   "elevador payaso gta 6",
+   "globo rojo gta 6",
+   "haymarket gta 6",
+   "easter eggs gta 6",
+   "secretos gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29), kind of video: drawn-scene"
+ },
+ "facts_note": "Dec 29 main chat (test week): topic checked by a critic, script read by three independent reviewers (English viewer, Spanish viewer, fact skeptic); their corrections are in. The clown is never drawn or named in the voice. Our own drawings.",
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+  "https://www.rockstargames.com/VI/downloads",
+  "https://gta.wiki/w/Haymarket_at_Ocean_Beach"
+ ],
+ "short": [
+  {
+   "headline": "SEE THE RED BALLOON?",
+   "text": "If you see this red balloon in GTA 6, take the other elevator.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RED BALLOON?",
+     "TAKE THE OTHER ONE"
+    ],
+    "pink": [
+     "TAKE THE OTHER ONE"
+    ],
+    "bg": "photo:media/art/mini-lift-sign.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 587
+   },
+   "headline_es": "¿VES EL GLOBO ROJO?",
+   "text_es": "Si ves este globo rojo en GTA 6, toma el otro elevador.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿GLOBO ROJO?",
+     "TOMA EL OTRO"
+    ],
+    "pink": [
+     "TOMA EL OTRO"
+    ],
+    "bg": "photo:media/art/mini-lift-sign.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 588,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "HAYMARKET OCEAN BEACH",
+   "text": "It's in the Haymarket building, in Ocean Beach. Go at night.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HAYMARKET",
+     "OCEAN BEACH"
+    ],
+    "pink": [
+     "HAYMARKET"
+    ],
+    "bg": "photo:media/art/mini-lift-tower.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 589,
+    "src": "VICE · Dexerto"
+   },
+   "headline_es": "HAYMARKET OCEAN BEACH",
+   "text_es": "Está en este edificio de Ocean Beach. Ve de noche.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HAYMARKET",
+     "OCEAN BEACH"
+    ],
+    "pink": [
+     "HAYMARKET"
+    ],
+    "bg": "photo:media/art/mini-lift-tower.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 590,
+    "locale": "es",
+    "src": "VICE · Dexerto"
+   },
+   "keep_media": true,
+   "say_es": "Está en este edificio de Óushan Bich. Ve de noche."
+  },
+  {
+   "headline": "RIGHT ONE: BALLOONS",
+   "text": "The one on the right comes full of balloons.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RIGHT ONE:",
+     "BALLOONS"
+    ],
+    "pink": [
+     "BALLOONS"
+    ],
+    "bg": "photo:media/art/mini-lift-open.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 591
+   },
+   "headline_es": "EL DERECHO: GLOBOS",
+   "text_es": "El de la derecha llega lleno de globos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL DERECHO:",
+     "GLOBOS"
+    ],
+    "pink": [
+     "GLOBOS"
+    ],
+    "bg": "photo:media/art/mini-lift-open.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 592,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "THE LIGHTS GO OUT",
+   "text": "Ride it up. The lights go out, and you're not alone.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE LIGHTS",
+     "GO OUT"
+    ],
+    "pink": [
+     "GO OUT"
+    ],
+    "bg": "photo:media/art/mini-lift-dark.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 593
+   },
+   "headline_es": "SE APAGAN LAS LUCES",
+   "text_es": "Súbete. Se apagan las luces, y no estás solo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SE APAGAN",
+     "LAS LUCES"
+    ],
+    "pink": [
+     "LAS LUCES"
+    ],
+    "bg": "photo:media/art/mini-lift-dark.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 594,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "WOULD YOU RIDE IT?",
+   "text": "Would you ride it?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WOULD YOU",
+     "RIDE IT?"
+    ],
+    "pink": [
+     "RIDE IT?"
+    ],
+    "bg": "photo:media/art/mini-lift-full.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 595
+   },
+   "headline_es": "¿TÚ TE SUBIRÍAS?",
+   "text_es": "¿Tú te subirías? ¿Sí o no?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TÚ TE",
+     "SUBIRÍAS?"
+    ],
+    "pink": [
+     "SUBIRÍAS?"
+    ],
+    "bg": "photo:media/art/mini-lift-full.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 596,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The clown elevator is in the Haymarket building, west side of Ocean Beach",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Haymarket"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Haymarket, West Ocean Beach, 10 PM to 2 AM",
+     "quote": "The Pennywise Easter egg in GTA 6 is inside the Haymarket Building in West Ocean Beach between 10 PM and 2 AM in-game.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b556730c9c2f12d2",
+      "q": "10c51d4ef968",
+      "fetched": "2026-12-30T03:50:37Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Haymarket, Ocean Beach",
+     "quote": "The IT Easter egg can be found in the Haymarket building in Ocean Beach.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "33b3564d2f79d3fe",
+      "q": "96e2e8e342e6",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    },
+    {
+     "url": "https://www.rockstargames.com/VI/downloads",
+     "type": "official",
+     "published": null,
+     "checked": "visual",
+     "supports": "STARFISH ISLAND printed just west of OCEAN BEACH across the water on the official map; viewed Dec 24",
+     "publisher": "Rockstar Games",
+     "copies": null,
+     "accessed": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "claim": "The elevator scare only happens at night",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Go at night",
+    "Ve de noche"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Arrive at the Haymarket Building between 10 PM and 2 AM and walk into the lobby through the front entrance .",
+     "quote": "Arrive at the Haymarket Building between 10 PM and 2 AM and walk into the lobby through the front entrance .",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b556730c9c2f12d2",
+      "q": "0daea3409f46",
+      "fetched": "2026-12-30T03:50:37Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": null,
+     "checked": "direct",
+     "supports": "If the player enters the building at nighttime, one of the elevators will be closed and the other one will be filled with balloons.",
+     "quote": "If the player enters the building at nighttime, one of the elevators will be closed and the other one will be filled with balloons.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "811f84a1f17b1fc8",
+      "q": "690be85d1bdd",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The left elevator is out of order with a sign and a red balloon: the scare is on. The right one arrives full of balloons; ride it up",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "red balloon",
+    "globo rojo",
+    "full of balloons",
+    "lleno de globos"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "left elevator, sign",
+     "quote": "if the elevator on the left has a “Sorry Out of Order” sign on it.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b556730c9c2f12d2",
+      "q": "9d93e8196552",
+      "fetched": "2026-12-30T03:50:37Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "red balloon, left elevator",
+     "quote": "You'll see a red balloon on the left elevator; this is how you know you're in the right place.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "33b3564d2f79d3fe",
+      "q": "c923632766ca",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "right elevator full of balloons",
+     "quote": "Call the right elevator, which will arrive full of balloons.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "33b3564d2f79d3fe",
+      "q": "a6dd207abb1b",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "up to the roof",
+     "quote": "Step in and take the elevator up to the roof.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b556730c9c2f12d2",
+      "q": "8a12a315d6d0",
+      "fetched": "2026-12-30T03:50:37Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "one closed, one full of balloons",
+     "quote": "one of the elevators will be closed and the other one will be filled with balloons.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "811f84a1f17b1fc8",
+      "q": "99d71c36a88a",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The lights go out, a clown appears in front of you and then he is gone",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "lights go out",
+    "apagan las luces"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/pennywise-killer-clown-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "light out, clown, vanishes",
+     "quote": "Soon, the light will go out, and the clown will appear briefly before vanishing",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "33b3564d2f79d3fe",
+      "q": "4ce2a66dcf04",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    },
+    {
+     "url": "https://gta.wiki/w/Haymarket_at_Ocean_Beach",
+     "type": "wiki",
+     "published": "2026-12-15",
+     "checked": "direct",
+     "supports": "attacks, then disappears",
+     "quote": "a man in a clown mask will attack the player before disappearing as the lights flicker.",
+     "publisher": "GTA Wiki",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "811f84a1f17b1fc8",
+      "q": "c7aaaca2f164",
+      "fetched": "2026-12-30T03:50:38Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-pennywise-it-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "right in front of you, with a machete",
+     "quote": "Pennywise will then appear right in front of you and attack you with a machete.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-29",
+     "support": "explicit",
+     "support_by": "research agent + independent checker Dec 24 (direct read, studio.sourcecheck)",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "b556730c9c2f12d2",
+      "q": "4f397fe2fe9b",
+      "fetched": "2026-12-30T03:50:37Z"
+     }
+    }
+   ]
+  }
+ ],
+ "card_photos": false
+}

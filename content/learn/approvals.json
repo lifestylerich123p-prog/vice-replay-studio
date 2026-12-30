@@ -18790,20 +18790,8 @@
   "slug": "gta6-sell-watches",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-20 17:05 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-20 17:05 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
    [
     "2026-12-20 17:05 ET",
     "QA_PASSED",
@@ -18953,6 +18941,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 10:00 AM ET"
    ]
   ],
   "publish": [
@@ -18963,15 +18981,16 @@
   "video": "output/gta6-sell-watches/gta6-sell-watches-short.mp4",
   "duration": 22.8,
   "spec_hash": "4673e22fb1534f69d44a1f16340687f368dc55c02c1e92bee2ad33ab5d2f1671",
-  "evaluated_at": "2026-12-29 22:05 ET",
+  "evaluated_at": "2026-12-29 23:45 ET",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "73c92adcef27c0cbfa706aab2712a3c1568d87197319494523cfae361e74542b",
-  "evaluated_iso": "2026-12-29T22:04:52-05:00",
-  "slot_kind": "routine"
+  "evaluated_iso": "2026-12-29T23:45:09-05:00",
+  "slot_kind": "routine",
+  "video_id": "c3FR2I2akek"
  },
  "gta6-black-bear-where:short:youtube-es": {
   "slug": "gta6-black-bear-where",
@@ -22653,7 +22672,7 @@
   "slug": "gta6-pc-remote-play",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 11:39 ET",
@@ -22762,6 +22781,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 23:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -22770,22 +22819,20 @@
   ],
   "title": "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 4)",
   "video": "output/gta6-pc-remote-play/gta6-pc-remote-play-short-es.mp4",
-  "duration": 28.5,
-  "spec_hash": "213f68079fe8ec10c61be24bc4206d325678038c34dfd79d05c36becc171f814",
-  "evaluated_at": "2026-12-25 12:01 ET",
-  "evaluated_iso": "2026-12-25T12:00:37-05:00",
+  "duration": 29.1,
+  "spec_hash": "60e13f2420f28d59f0de7d2af45b8de2086d6835d73efc8c56b7e411e2152ea0",
+  "evaluated_at": "2026-12-29 23:48 ET",
+  "evaluated_iso": "2026-12-29T23:48:21-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'How to play GTA 6 on PC with your PS5 or Xbox 💻' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('How to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+   "views: Short 'short' is 74 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "9ddc038d79535d45da9b984de8cbfd80a1034d5fa8f1045822a8666cb7a0ad1e",
+  "video_sha256": "f67ba81109b18d171081fce525d402963960b7e05873933ec4a7c0cff51b7551",
   "sent_description_sha256": "91de9b16b753c5d5d7a31bb614654c2d73d95082b8706b3863548995e2574b64",
-  "slot_kind": "routine"
+  "slot_kind": "routine",
+  "video_id": "PnMvpb46dnc"
  },
  "gta6-pc-remote-play:short:youtube-en": {
   "slug": "gta6-pc-remote-play",
@@ -23073,6 +23120,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-29 23:45 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-29 without reading the pages again: 1 claim(s) (claim 7: 1 of 2 quoted pages read again within 2 days of the slot (needs 2)); python -m studio.sourcecheck episode gta6-la"
    ]
   ],
   "publish": [
@@ -23081,26 +23146,25 @@
   ],
   "title": "GTA 6 laptop password + pink car garage 💻 #GTA6 #Shorts",
   "video": "output/gta6-laptop-password-garage/gta6-laptop-password-garage-short.mp4",
-  "duration": 24.6,
-  "spec_hash": "ee3bd3942210fe8605897bc7455a136c35612404a88866099c5779e4d8518a2f",
-  "evaluated_at": "2026-12-25 12:00 ET",
-  "evaluated_iso": "2026-12-25T12:00:14-05:00",
+  "duration": 25.1,
+  "spec_hash": "075b30de114d2768de5bc29f6c9c5f0690b31a93838b2461ec14acd9cf1eb1c7",
+  "evaluated_at": "2026-12-29 23:45 ET",
+  "evaluated_iso": "2026-12-29T23:44:43-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-29 without reading the pages again: 1 claim(s) (claim 7: 1 of 2 quoted pages read again within 2 days of the slot (needs 2)); python -m studio.sourcecheck episode gta6-laptop-password-garage --refresh --apply"
   ],
   "advice": [
-   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "f44ea8d070ebbf81333b434eb90eb610855105c58cf1d2fd2525502f7170044d",
+  "video_sha256": "97cd87ee679559ca08254616d1c50a44a68d6395770b4b2fb8fe1bd59b21027f",
   "slot_kind": "routine"
  },
  "gta6-laptop-password-garage:short:youtube-es": {
   "slug": "gta6-laptop-password-garage",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -23173,6 +23237,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 7:00 PM ET"
    ]
   ],
   "publish": [
@@ -23181,21 +23275,19 @@
   ],
   "title": "Contraseña de la computadora en GTA 6: carro rosa gratis 💻 #GTA6",
   "video": "output/gta6-laptop-password-garage/gta6-laptop-password-garage-short-es.mp4",
-  "duration": 33.3,
-  "spec_hash": "fac81498cd9085f7feebf6da6495b9e5514700071b6355a54166b438870872cd",
-  "evaluated_at": "2026-12-25 12:01 ET",
-  "evaluated_iso": "2026-12-25T12:01:18-05:00",
+  "duration": 33.8,
+  "spec_hash": "92597d35bdf6cf14b61346c18b0331ee667997f4f8da4d1f8172c0758820b0ae",
+  "evaluated_at": "2026-12-29 23:51 ET",
+  "evaluated_iso": "2026-12-29T23:50:23-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
-   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('tips'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "f5868e58308d7b1bf3c97a0e10299f90d10974b31a9d6fc1224dc93c102fb398",
+  "video_sha256": "9d0dfd231350d692e53ed9d825fd7b255266d9c7127bb789bb20e51a386cf0a9",
   "sent_description_sha256": "459474b78d8592f3ab6562f21ec963589630f376ee1fb44cc2e6e15ac494ab7b",
-  "slot_kind": "routine"
+  "slot_kind": "routine",
+  "video_id": "mnHAtLdtc2Q"
  },
  "gta6-jewelry-store-rob-how:short:youtube-en": {
   "slug": "gta6-jewelry-store-rob-how",
@@ -24464,7 +24556,7 @@
   "slug": "gta6-guardar-dinero-banco-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 18:45 ET",
@@ -24555,6 +24647,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 23:50 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:50 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:50 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:50 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:50 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -24564,19 +24686,18 @@
   "title": "Cómo guardar dinero en el banco en GTA 6 #GTA6",
   "video": "output/gta6-guardar-dinero-banco-es/gta6-guardar-dinero-banco-es-short-es.mp4",
   "duration": 27.7,
-  "spec_hash": "1a07e2cc7db7b99e2a313ce19204dacc8527677d7b76a1283e34d6ff26508b8f",
-  "evaluated_at": "2026-12-25 12:01 ET",
-  "evaluated_iso": "2026-12-25T12:00:52-05:00",
+  "spec_hash": "700289920db9dc99bc740138c3dd5dc502da8828ad3e350bf3190e5e5ac1eed1",
+  "evaluated_at": "2026-12-29 23:50 ET",
+  "evaluated_iso": "2026-12-29T23:49:40-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 69 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "howto",
   "video_sha256": "ae2414fc06c002e3f5fa0cfee0c931f783f46273145565adc13cfa4060f4b062",
-  "sent_description_sha256": "2d4983388dced3e2e82f3e596832c24ad6f7f57a3257afa8449096d0d10cab2f"
+  "sent_description_sha256": "2d4983388dced3e2e82f3e596832c24ad6f7f57a3257afa8449096d0d10cab2f",
+  "video_id": "80a_93foJt0"
  },
  "gta6-huracanes-desbloquear-es:short:youtube-es": {
   "slug": "gta6-huracanes-desbloquear-es",
@@ -25410,7 +25531,7 @@
   "slug": "gta6-ps5-crash-first-steps",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-24 04:43 ET",
@@ -25501,6 +25622,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-29 23:47 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:47 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:47 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:48 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:48 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -25510,18 +25661,15 @@
   "title": "GTA 6 keeps crashing on PS5? Do this first 🛠️",
   "video": "output/gta6-ps5-crash-first-steps/gta6-ps5-crash-first-steps-short.mp4",
   "duration": 19.5,
-  "spec_hash": "7fb1009744d2e412aafa633d9309dddccd25442b8d2aba5138b50c23b66f2155",
-  "evaluated_at": "2026-12-25 12:00 ET",
-  "evaluated_iso": "2026-12-25T12:00:35-05:00",
+  "spec_hash": "d111e9daca5a7f7c17f60535cdf380fb474853e1be6507bd94dc3ee57a87c122",
+  "evaluated_at": "2026-12-29 23:47 ET",
+  "evaluated_iso": "2026-12-29T23:47:18-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
-  ],
-  "advice": [
-   "views: Short 'short' reads like a plain tip ('Do this first'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
-  ],
+  "reviews": [],
+  "advice": [],
   "slot_kind": "howto",
-  "video_sha256": "2af253d9701eff01d49ea828f997ed975be647f9f90f9949d6935464b7f6ec2b"
+  "video_sha256": "2af253d9701eff01d49ea828f997ed975be647f9f90f9949d6935464b7f6ec2b",
+  "video_id": "hhYi6G3Tp1U"
  },
  "gta6-ps5-crash-first-steps:short:youtube-es": {
   "slug": "gta6-ps5-crash-first-steps",
@@ -27037,7 +27185,7 @@
   "slug": "ps4-controller-on-ps5",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "AUTO_APPROVED",
   "history": [
    [
     "2026-12-25 05:53 ET",
@@ -27056,6 +27204,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-29 23:52 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:52 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:52 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
    ]
   ],
   "publish": [
@@ -27065,13 +27231,11 @@
   "title": "¿Sirve el control de PS4 en la PS5? 🎮",
   "video": "output/ps4-controller-on-ps5/ps4-controller-on-ps5-short-es.mp4",
   "duration": 22.8,
-  "spec_hash": "d58e87b9e60f11b1988509c813079193e17c6af6def05ff8c626ff0b41a16d9a",
-  "evaluated_at": "2026-12-25 05:53 ET",
-  "evaluated_iso": "2026-12-25T05:53:44-05:00",
+  "spec_hash": "49bd6dc9d5675f4ce985cd6bb9398ce084f49d1a853e99cf43c8f7559d586abe",
+  "evaluated_at": "2026-12-29 23:52 ET",
+  "evaluated_iso": "2026-12-29T23:51:36-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "headline: Short 'short' segment 1 (Spanish) headline 'CONTROL DE PS4 ¿EN LA PS5?' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
    "headline: Short 'short' segment 4 (Spanish) headline 'PARA CONECTARLO USB + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)"
@@ -34804,5 +34968,570 @@
   ],
   "video_sha256": "153c1b37d1526534f12f39856c9e86fe555d22e4e15711d7267a9ef2dc8ac274",
   "video_id": "qzYsgCJiZbw"
+ },
+ "gta6-day-length-real-life:short:youtube-en": {
+  "slug": "gta6-day-length-real-life",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 22:58 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 22:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 22:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:43 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 3:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "3:00 PM"
+  ],
+  "title": "How long is a day in GTA 6? ⏰ #GTA6",
+  "video": "output/gta6-day-length-real-life/gta6-day-length-real-life-short.mp4",
+  "duration": 14.7,
+  "spec_hash": "449a3eebfadac0428415a02da1e949898d612e7104a2f6215e645b55d3cb37e6",
+  "evaluated_at": "2026-12-29 23:42 ET",
+  "evaluated_iso": "2026-12-29T23:41:42-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "05e1fced553adc1bb5d36306577ada435294bf5573f12efcb8f541aa94ec2067",
+  "video_id": "NtYAYgaEJQE"
+ },
+ "gta6-day-length-real-life:short:youtube-es": {
+  "slug": "gta6-day-length-real-life",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 22:58 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 22:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 22:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:42 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:43 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:43 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 10:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "10:00 AM"
+  ],
+  "title": "¿Cuánto dura un día en GTA 6? ⏰ #GTA6",
+  "video": "output/gta6-day-length-real-life/gta6-day-length-real-life-short-es.mp4",
+  "duration": 20.1,
+  "spec_hash": "8fa772a85278ea7f682d5cbd305632ac37ccaef734d23d06e61837a17f43c0ac",
+  "evaluated_at": "2026-12-29 23:42 ET",
+  "evaluated_iso": "2026-12-29T23:42:00-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "4b122cc2a197ac6bcadffef3d6e077ec25bd53694a0f82a4ae05024bf4d2c5ee",
+  "sent_description_sha256": "551a5484912f49ce2ef937a3d2b2b6d5aaaea2f83f55e00c96408ef529862ac7",
+  "video_id": "9d_oyHxgkUg"
+ },
+ "gta6-map-vs-red-dead-2:short:youtube-es": {
+  "slug": "gta6-map-vs-red-dead-2",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 23:03 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 2:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "2:00 PM"
+  ],
+  "title": "Qué tan grande es el mapa de GTA 6 vs Red Dead 2 y GTA 5 🗺️ #GTA6",
+  "video": "output/gta6-map-vs-red-dead-2/gta6-map-vs-red-dead-2-short-es.mp4",
+  "duration": 19.1,
+  "spec_hash": "bac90ad3f080956157ae76fa1feb5065a5c65ce81d6e083be550f30e03da544c",
+  "evaluated_at": "2026-12-29 23:49 ET",
+  "evaluated_iso": "2026-12-29T23:49:02-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "05bb3a0c5289c8ad416e085dc70c76b291eb4e8f8f92e9193f97fff67c2b9823",
+  "sent_description_sha256": "45ca9db692bc2e194d76270f234ab5bbb174746cc4b7554ea583d14cd817f6c3",
+  "video_id": "Ns1weMaesxE"
+ },
+ "gta6-stolen-car-price-ladder:short:youtube-es": {
+  "slug": "gta6-stolen-car-price-ladder",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 23:40 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:40 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:40 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-30 2:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-30",
+   "2:00 PM"
+  ],
+  "title": "Cuánto cuesta registrar un carro robado en GTA 6: de $0 a $100,000 💸 #GTA6",
+  "video": "output/gta6-stolen-car-price-ladder/gta6-stolen-car-price-ladder-short-es.mp4",
+  "duration": 19.6,
+  "spec_hash": "cbdd638e5ba015015696435b64afb5a6745789ed8596d66b3b45c1679f7fa657",
+  "evaluated_at": "2026-12-29 23:44 ET",
+  "evaluated_iso": "2026-12-29T23:43:30-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "eb62c16209d26b6d5838a642a7f014d4c7ea6a62936c92157a20269aa0f75ab4",
+  "sent_description_sha256": "f98224af08484029edb27a87e88c3ed77d08b0d67576630ff95a5cceb69ab4b6",
+  "video_id": "muJ8rxeMRzY"
+ },
+ "gta6-stolen-car-price-ladder:short:youtube-en": {
+  "slug": "gta6-stolen-car-price-ladder",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 23:40 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:40 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:40 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:43 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:43 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:43 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:44 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 3:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "3:00 PM"
+  ],
+  "title": "GTA 6 car registration: $0 to $100,000 💸 #GTA6",
+  "video": "output/gta6-stolen-car-price-ladder/gta6-stolen-car-price-ladder-short.mp4",
+  "duration": 18.4,
+  "spec_hash": "2b1f6ff4a40e9c11a10a9d91ff0b836f57a14054e8382df42632a34cea22c78b",
+  "evaluated_at": "2026-12-29 23:43 ET",
+  "evaluated_iso": "2026-12-29T23:43:10-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "84f42e2d746f5354f51be320c423d838dc7726fc7af6a2ee622b11058474bb84",
+  "video_id": "mK-TslTeANg"
+ },
+ "gta6-red-balloon-elevator:short:youtube-es": {
+  "slug": "gta6-red-balloon-elevator",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 23:41 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:41 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:41 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:47 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:47 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 10:00 AM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "10:00 AM"
+  ],
+  "title": "Dónde está el elevador del globo rojo en GTA 6 🎈 #GTA6",
+  "video": "output/gta6-red-balloon-elevator/gta6-red-balloon-elevator-short-es.mp4",
+  "duration": 15.6,
+  "spec_hash": "a489706591346235db94a4680dacc34ef4b65fb27da66f6341e441cb0e94a4ee",
+  "evaluated_at": "2026-12-29 23:46 ET",
+  "evaluated_iso": "2026-12-29T23:46:10-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "f2d1a78c6bf63aa967800414208ac7a873ca3d56e081bd7fcec8d517ac3d3747",
+  "sent_description_sha256": "d6bc3de88f0300916a3bcf47d74b1ec8aa10dcaf0a41f90cd117938383bbad1a",
+  "video_id": "jEQ2CtZDgqw"
+ },
+ "gta6-red-balloon-elevator:short:youtube-en": {
+  "slug": "gta6-red-balloon-elevator",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 23:41 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:41 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:41 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:46 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 6:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 clown elevator: where it is 🎈 #GTA6",
+  "video": "output/gta6-red-balloon-elevator/gta6-red-balloon-elevator-short.mp4",
+  "duration": 13.8,
+  "spec_hash": "9627ce3e843dc2ad625a5a80195e82dc2ba1e2fc165daea20873bd01afbaab58",
+  "evaluated_at": "2026-12-29 23:46 ET",
+  "evaluated_iso": "2026-12-29T23:45:55-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "053bbb3f1368c7004a7a1be80c42acf3676ae665aeb484b45719eba33d2f2cec",
+  "video_id": "8KY1r84LaNs"
+ },
+ "ps4-controller-on-ps5:short:youtube-en": {
+  "slug": "ps4-controller-on-ps5",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2026-12-29 23:51 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-29 23:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-29 23:52 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-29 23:52 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 9:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2026-12-31",
+   "9:00 PM"
+  ],
+  "title": "Can you use a PS4 controller on PS5? 🎮",
+  "video": "output/ps4-controller-on-ps5/ps4-controller-on-ps5-short.mp4",
+  "duration": 19.9,
+  "spec_hash": "ae1db6df20a65d0adef874c6de454573f0576a2985c4eb41a854bb4a4bd90594",
+  "evaluated_at": "2026-12-29 23:51 ET",
+  "evaluated_iso": "2026-12-29T23:51:17-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 1 (Spanish) headline 'CONTROL DE PS4 ¿EN LA PS5?' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 4 (Spanish) headline 'PARA CONECTARLO USB + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "88ebba25e0c5d48085ca27383bf4e25aa1cebc732e612b281bfc7d8944f7aeae",
+  "video_id": "kfYIOVOZX1w"
  }
 }
