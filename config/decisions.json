@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 78,
- "updated": "2026-12-28",
- "sha": "9e6fb7748db2",
+ "version": 79,
+ "updated": "2026-12-30",
+ "sha": "c121b051ec9c",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -18,7 +18,7 @@
    "id": "en-slots",
    "project": "vice-replay-en",
    "since": "2026-11-26",
-   "rule": "English slots 8:00 AM and 6:00 PM ET, max 2 routine Shorts a day",
+   "rule": "English slots 8:00 AM and 6:00 PM ET, max 2 routine Shorts a day (Dec 31, 2026 - Jan 13, 2027: 10:00 AM instead of 6:00 PM, decision en-10am-test-dec29)",
    "source": "owner Phase 10, Nov 26",
    "enforced_by": [
     "config/channel.json",
@@ -1251,6 +1251,19 @@
     "studio/usage.py",
     "docs/DECEMBER-PLAN.md"
    ]
+  },
+  {
+   "id": "en-10am-test-dec29",
+   "project": "vice-replay-en",
+   "since": "2026-12-29",
+   "source": "owner Dec 29 ~9:40 PM ET (main chat): 'Test 10 AM', answering 'Move the English 6:00 PM Short to 10:00 AM for a two-week test?'",
+   "scope": "English channel, the second routine Short only. Spanish, the 12:00 PM How-To, the 9:00 PM slot, the caps, gates and checks are unchanged.",
+   "rule": "Dec 31 to Jan 13 the second English routine Short goes out at 10:00 AM ET instead of 6:00 PM. Reading Jan 14 (python -m studio.growth, 'Slot test'), map Shorts only, median views at 24 h, at least 10 of them at 10:00 AM. PASS = above the 6:00 PM median of the 28 days before AND at least half of the 8:00 AM Shorts of the same days. The result goes to the owner; without a pass or without their yes the slot returns to 6:00 PM. No other hour changes on the strength of this test.",
+   "enforced_by": [
+    "config/channel.json",
+    "studio/growth.py",
+    "tests/test_growth_rank.py"
+   ]
   }
  ],
  "changelog": [
@@ -1643,6 +1656,11 @@
    "version": 78,
    "date": "2026-12-28",
    "why": "fewer-credits-dec28: keep building with lower Claude use as the goal; no plan or billing change"
+  },
+  {
+   "version": 79,
+   "date": "2026-12-30",
+   "why": "owner Dec 29 'Test 10 AM': second English routine Short at 10:00 AM instead of 6:00 PM, Dec 31 - Jan 13"
   }
  ],
  "events": []

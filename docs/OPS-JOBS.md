@@ -147,7 +147,7 @@ Shorts at 24 h/72 h/7 d (`studio.growth --lang <l>`, `studio.xplat`) and hook/ti
 that audience + YouTube-to-site conversion (`studio.funnel`, `studio.sitelinks`); (6) original opportunities (`studio.oppscore`).
 The budget is a RESOURCE CONTROL, not a cap on output: keep going while budget remains and another high-priority item is ready;
 stop when the run's budget is reached, nothing useful is left, or a real dependency blocks. Deliverables first; documentation and
-status lines only when they change what another run does. Slots: EN 8:00 AM / 6:00 PM, ES 12:30 PM / 7:00 PM ET; $0 extra spend.
+status lines only when they change what another run does. Slots: EN 8:00 AM / 6:00 PM (Dec 31 - Jan 13: 8:00 / 10:00 AM), ES 12:30 PM / 7:00 PM ET; $0 extra spend.
 **Evidence library:** the claims ledgers in episodes/*.json ARE the shared library. Before researching a fact run
 `python -m studio.sources lookup <word> [word...]` (verified claims: URL, exact quote, verification date, scope, independent-source
 count). Reuse only when the claim's scope matches the new line; new evidence only through `studio.sourcecheck` (quotes

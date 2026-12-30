@@ -47,6 +47,9 @@ def test_the_real_config_adds_a_slot_and_changes_no_gta_6_slot():
     for key, routine, howto in (("auto_publish", ["8:00 AM", "6:00 PM"], ["12:00 PM"]),
                                 ("auto_publish_es", ["12:30 PM", "7:00 PM"], ["4:00 PM"])):
         lang = "es" if key.endswith("es") else "en"
+        test = REAL[key].get("slot_test")  # the owner's posting-hour test (Dec 29) swaps one hour, nothing else
+        if test:
+            routine = [test["new"] if t == test["old"] else t for t in routine]
         assert REAL[key]["slots"] == routine and REAL[key]["howto_slots"] == howto and REAL[key]["max_per_day"] == 2
         own = lanes.lane_slots(lang, REAL)
         t = [dt.datetime.strptime(x, "%I:%M %p") for x in own]

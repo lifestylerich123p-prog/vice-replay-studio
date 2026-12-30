@@ -6,7 +6,7 @@ session** (`list_triggers` → `update_trigger`), then update this file. Times a
 `CRON_TZ=America/New_York`, one-shots are stored in UTC (all dates below are EST, UTC-5; DST starts Mar 14, 2027).
 
 **Canonical sources (don't restate numbers elsewhere, point here):**
-- Publishing slots and caps: `config/channel.json` `auto_publish` (English 8:00 AM + 6:00 PM, max 2) and
+- Publishing slots and caps: `config/channel.json` `auto_publish` (English 8:00 AM + 6:00 PM, max 2; Dec 31 - Jan 13 10:00 AM instead of 6:00 PM) and
   `auto_publish_es` (Spanish 12:30 PM + 7:00 PM, max 2). Owner Phase 10: slots are opportunities, not quotas.
 - Long videos (owner Dec 8, decision longform-autonomy-dec8): `config/channel.json` `auto_publish_longform` (7:00 AM ET,
   max per week there); gate `studio/longform.py` (called by `studio.approvals evaluate --item main`); the long-form hold
@@ -31,7 +31,7 @@ website push access was refused, Dec 2), December-plan reviews, complex failures
 | nightly-prep (docs/NIGHTLY-PREP.md; + PC status/leads via patchwatch since Dec 23) | daily 2:04 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_01GQ4pqMSkMCZcU4dYicyuF1 |
 | publish-run (docs/PUBLISH-RUN.md) | daily 3:45 AM from Dec 3 (main chat Dec 2 only, then it disables itself) | trig_019EgXm4Lqc6kaafDFWDdcax |
 | map-v2-activate | Mon Dec 7 7:37 AM | MAIN chat (pushes the site repo): trig_013c169M5tkQBbdK6HqpEx3y |
-| slot-check (docs/OPS-JOBS.md; since Dec 28; replaces the one-shot wake-ups booked every night and the separate 12:41 PM footage intake) | daily 8:10 AM, 12:40 (+ footage), 4:10, 6:10, 7:10, 9:10 PM ET | on the small ops session |
+| slot-check (docs/OPS-JOBS.md; since Dec 28; replaces the one-shot wake-ups booked every night and the separate 12:41 PM footage intake) | daily 8:10 AM, 10:10 (Dec 30 - Jan 14, for the 10:00 AM test; 6:10 PM again after it), 12:40 (+ footage), 4:10, 7:10, 9:10 PM ET | on the small ops session |
 | tracker-promo checkpoints | exact 72 h / 7 d times (Dec 2, 3, 6, 7) | one-shots (fix for the 13.8 h-late 24 h checkpoint) |
 
 ## Recurring
@@ -96,7 +96,7 @@ breaking news) can never pause a channel or change frequency/slots.
 ## Aligned after the Nov 27 cycle was verified (8:35 AM ET)
 CLAUDE.md, README.md, studio/quota.py (free slots read the gate config), .claude/commands/daily-video.md,
 resources/shorts-tiktok-playbook.md, docs/vice-system.md and content/game-awards-2026.md now all point to the one
-schedule in config/channel.json (EN 8:00 AM + 6:00 PM, ES 12:30 PM + 7:00 PM, max 2 a day each). The scheduler
+schedule in config/channel.json (EN 8:00 AM + 6:00 PM, Dec 31 - Jan 13 8:00 + 10:00 AM; ES 12:30 PM + 7:00 PM, max 2 a day each). The scheduler
 (`studio.schedule place`) books new Shorts in free slots and never displaces a numbered map Short or a finished video.
 Recurring jobs were renamed "Vice Replay · <time ET> <what it does>" (names only).
 

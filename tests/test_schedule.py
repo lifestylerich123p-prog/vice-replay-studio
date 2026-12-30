@@ -3,7 +3,23 @@ gate-approved items never move (studio/schedule.py)."""
 import datetime as dt
 import unittest
 
-from studio import schedule
+import pytest
+
+from studio import approvals, schedule
+
+_AUTO_CFG = approvals.auto_cfg
+
+
+@pytest.fixture(autouse=True)
+def _usual_hours(monkeypatch):
+    """Dec 29: these tests are about moving Shorts, not about today's posting hours (the owner's 10 AM test changed them)."""
+    def cfg(platform, *a, **k):
+        c = dict(_AUTO_CFG(platform, *a, **k))
+        if platform == "youtube-en":
+            swap = {"10:00 AM": "6:00 PM"}
+            c["slots"], c["routine_slots"] = ([swap.get(t, t) for t in c[x]] for x in ("slots", "routine_slots"))
+        return c
+    monkeypatch.setattr(approvals, "auto_cfg", cfg)
 
 NOW = dt.datetime(2026, 11, 26, 15, 0)
 T = {"location": 45, "secrets": 25, "gameplay": 0, "map_tutorial": 20, "experimental": 10}

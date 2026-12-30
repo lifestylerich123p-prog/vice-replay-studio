@@ -321,6 +321,34 @@ def slots(shorts, kind, now=None, days=28, at=("08 AM", "06 PM")):
     return out
 
 
+def slot_test(shorts, kind, test):
+    """The owner's posting-hour test (config auto_publish.slot_test, decision en-10am-test-dec29). Map Shorts only, median
+    views at 24 h. PASS, fixed before the start = 10+ at the new hour, above the old hour's 28 days before, and at least
+    half of what the hour beside it gets on the same days (so a channel that grows as a whole doesn't pass the test)."""
+    start, end = dt.date.fromisoformat(test["from"]), dt.date.fromisoformat(test["to"])
+    got = {"new": [], "beside": [], "old": [], "beside_before": []}
+    for v in shorts:
+        if v.get("at_24h") is None or kind(v) not in MAPS:
+            continue
+        born = dt.datetime.fromisoformat(v["published"]).astimezone(ET)
+        hour, day = born.strftime("%-I:00 %p"), born.date()
+        if start <= day <= end:
+            key = {test["new"]: "new", test["beside"]: "beside"}.get(hour)
+        elif start - dt.timedelta(days=28) <= day < start:
+            key = {test["old"]: "old", test["beside"]: "beside_before"}.get(hour)
+        else:
+            key = None
+        if key:
+            got[key].append(v["at_24h"])
+    out = {k: {"n": len(x), "at_24h": _med(x)} for k, x in got.items()}
+    new, old, beside = out["new"], out["old"], out["beside"]
+    if new["n"] < 10 or not old["n"] or not beside["n"]:
+        out["result"] = f"NOT READY ({new['n']} of 10 at {test['new']})"
+    else:
+        out["result"] = "PASS" if new["at_24h"] > old["at_24h"] and new["at_24h"] >= 0.5 * beside["at_24h"] else "NO PASS"
+    return out
+
+
 def md(r):
     if r.get("error"):
         return f"## {r['lang'].upper()}: {r['error']}\n"
@@ -357,6 +385,12 @@ def md(r):
         lines += [f"| {h} | {x['n']} | {x['at_24h']} | {x['maps_n']} | {x['maps_24h']} |" for h, x in
                   sorted(r["slots"]["hours"].items(), key=lambda kv: -kv[1]["n"])]
         lines += ["", "Posting time: " + r["slots"]["reading"]]
+    if r.get("slot_test"):
+        t, c = r["slot_test"], r["slot_test"]["config"]
+        lines += ["", f"Slot test {c['from']} to {c['to']} (map Shorts, median at 24 h): {t['result']}. " + "; ".join(
+            f"{name} {t[k]['at_24h']} (n={t[k]['n']})" for k, name in (
+                ("new", c["new"]), ("beside", f"{c['beside']} same days"), ("old", f"{c['old']} 28 days before"),
+                ("beside_before", f"{c['beside']} 28 days before")))]
     lines += ["", "Unavailable through the API: " + "; ".join(r["unavailable"]) + "."]
     return "\n".join(lines) + "\n"
 
@@ -392,6 +426,10 @@ def main(argv=None):
         if not r.get("error"):
             r["patterns"] = patterns(r)
             r["slots"] = slots(r["shorts"], lambda v: v.get("category"), at=("12 PM", "07 PM") if r["lang"] == "es" else ("08 AM", "06 PM"))
+            test = (json.loads((ROOT / "config" / "channel.json").read_text()).get(
+                "auto_publish_es" if r["lang"] == "es" else "auto_publish") or {}).get("slot_test")
+            if test:
+                r["slot_test"] = {**slot_test(r["shorts"], lambda v: v.get("category"), test), "config": test}
     old = json.loads((LEARN / "growth-audit.json").read_text()) if (LEARN / "growth-audit.json").exists() else {}
     old.update(out)
     (LEARN / "growth-audit.json").write_text(json.dumps(old, indent=1, ensure_ascii=False, default=str))

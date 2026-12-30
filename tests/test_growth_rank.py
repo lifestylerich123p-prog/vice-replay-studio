@@ -1,7 +1,7 @@
 """studio.growth ranking (Dec 25: the audit crashed on a 3-day-old Short whose view count was still missing)."""
 import datetime as dt
 
-from studio.growth import rank, slots
+from studio.growth import rank, slot_test, slots
 
 
 def _v(vid, age, at72, views):
@@ -37,3 +37,20 @@ def test_posting_hours_are_compared_on_map_shorts_only_and_only_with_five_of_eac
     assert "too few views" in slots(tiny, lambda v: v["category"], now)["reading"]
     old = [dict(v, published="2026-11-20T13:00:00+00:00") for v in mornings]  # outside the window; a missing count is no zero
     assert slots(old + [at(13, None, "location")], lambda v: v["category"], now)["hours"] == {}
+
+
+def test_the_slot_test_is_read_with_the_rule_fixed_before_it_began():
+    """Owner Dec 29 'Test 10 AM'."""
+    test = {"from": "2026-12-31", "to": "2027-01-13", "new": "10:00 AM", "old": "6:00 PM", "beside": "8:00 AM"}
+
+    def s(day, hour_utc, views, kind="location"):
+        return {"published": f"{day}T{hour_utc}:00:00+00:00", "at_24h": views, "category": kind}
+
+    def run(new, beside=800, n=10):
+        before = [s(f"2026-12-{d}", 23, 235) for d in range(10, 20)] + [s(f"2026-12-{d}", 13, 870) for d in range(10, 20)]
+        during = [s(f"2027-01-{d:02d}", 15, new) for d in range(1, n + 1)] + [s(f"2027-01-{d:02d}", 13, beside) for d in range(1, 11)]
+        return slot_test(before + during + [s("2027-01-05", 15, 9000, "how-to"), s("2027-01-20", 15, 9000)], lambda v: v["category"], test)
+    assert run(500)["result"] == "PASS" and run(500)["new"] == {"n": 10, "at_24h": 500}   # how-tos and later days don't count
+    assert run(200)["result"] == "NO PASS"                     # not better than 6 PM was
+    assert run(300, beside=2000)["result"] == "NO PASS"        # everything grew, the hour is still the weak one
+    assert run(500, n=9)["result"].startswith("NOT READY")

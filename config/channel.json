@@ -113,8 +113,16 @@
     "max_per_day": 2,
     "slots": [
       "8:00 AM",
-      "6:00 PM"
+      "10:00 AM"
     ],
+    "slot_test": {
+      "from": "2026-12-31",
+      "to": "2027-01-13",
+      "new": "10:00 AM",
+      "old": "6:00 PM",
+      "beside": "8:00 AM",
+      "_note": "Owner Dec 29 ('Test 10 AM', decision en-10am-test-dec29): two weeks with the second routine Short at 10:00 AM instead of 6:00 PM. Read by studio.growth on Jan 14 with the rule fixed before the start; back to 6:00 PM unless it passes."
+    },
     "consecutive_failures": 0,
     "paused_reason": null,
     "_note": "Owner Nov 26 (Autonomous publishing authorization update): English YouTube Shorts publish automatically at their slot only when studio/approvals.py passes all 10 conditions. Pause: python -m studio.approvals pause \"why\"; two failed uploads in a row pause it automatically.",

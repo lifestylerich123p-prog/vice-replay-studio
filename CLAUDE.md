@@ -24,7 +24,7 @@ non-GTA campaign; What If Arena = AI videos.
 4. Report the output paths and 3 alternative titles (under 60 characters, natural, must mention "GTA 6"; owner Nov 28).
 
 ## Posting schedule (America/New_York; canonical numbers: config/channel.json)
-**Owner Phase 10 (Nov 26; applied after the Nov 27 cycle was verified):** English **8:00 AM + 6:00 PM ET**, Spanish
+**Owner Phase 10 (Nov 26; applied after the Nov 27 cycle was verified):** English **8:00 AM + 6:00 PM ET** (Dec 31 - Jan 13: 10:00 AM instead of 6:00 PM, owner test, decision en-10am-test-dec29), Spanish
 **12:30 PM + 7:00 PM ET**, **max 2 routine automatic Shorts per channel per day**, only through the publishing gate
 (`config/channel.json` `auto_publish` / `auto_publish_es`: change numbers there, don't restate them elsewhere). Slots are
 opportunities, not quotas: never publish weak content to fill one. **Daily How-To slot** (owner Dec 23, decision howto-daily-dec23,
@@ -147,7 +147,7 @@ questions. Topics flagged `explore` fill the ~10% experimental share.
 - **Not official**: no Rockstar logos; descriptions keep the "not affiliated" line. No story spoilers in titles or
   thumbnails. Every video needs a real angle; no near-identical/mass-produced videos (demonetization).
 - **Publishing = the automatic gate** (owner Nov 26, "Autonomous publishing authorization update", replacing per-video
-  approval for the ENGLISH channel): a Short publishes automatically at its slot (8:00 AM / 6:00 PM ET, max 2 a day)
+  approval for the ENGLISH channel): a Short publishes automatically at its slot (times: config/channel.json, max 2 a day)
   ONLY when `studio/approvals.py` passes all 10 conditions (facts in 2+ sources re-checked within 2 days:
   `python -m studio.approvals factcheck`; `studio.vice publish` QA; 1080x1920 + audio; final title/description; no
   duplicate; map/location/tutorial or marked experiment; test suite passed on the current code; switch on; slot in the
