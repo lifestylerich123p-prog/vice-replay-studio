@@ -288,5 +288,10 @@
 {"name": "how-rum", "scene": "how", "opts": {"m": "rum"}},
 {"name": "how-hide", "scene": "how", "opts": {"m": "hide"}},
 {"name": "how-chapters", "scene": "how", "opts": {"m": "chapters"}},
-{"name": "how-fifty", "scene": "how", "opts": {"m": "fifty"}}
+{"name": "how-fifty", "scene": "how", "opts": {"m": "fifty"}},
+{"name": "how-dark", "scene": "how", "opts": {"m": "dark"}},
+{"name": "how-blur", "scene": "how", "opts": {"m": "blur"}},
+{"name": "how-weight", "scene": "how", "opts": {"m": "weight"}},
+{"name": "how-health", "scene": "how", "opts": {"m": "health"}},
+{"name": "how-music", "scene": "how", "opts": {"m": "music"}}
 ]

@@ -1,0 +1,550 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-gain-weight-how",
+ "title": "How to gain weight in GTA 6",
+ "first_frame": "Our drawing of a burger, a scale and an arrow going up, lettering 'GAIN WEIGHT / EAT MORE'",
+ "short_title": "How to gain weight in GTA 6 🍔 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to gain weight in GTA 6 🍔 #GTA6 #Shorts",
+  "GTA 6: how to make Jason or Lucia gain weight #GTA6 #Shorts",
+  "GTA 6 weight gain: eat more, move less #GTA6 #Shorts"
+ ],
+ "short_description": "How to gain weight in GTA 6: eat more calories than you burn. The Fitness app on your phone shows your Calorie Balance, and a surplus means you'll gain weight.\n\nGame8's method: about four fast food items, sleep a full day, repeat, and no cardio in between. It can take a few days of sleep to show.\n\nThe catch: without workouts, muscle definition goes down.\n\nSources: Game8, GTABase, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Who eats first: Jason or Lucia? 👇",
+ "short_pinned_comment_es": "¿Quién come primero: Jason o Lucía? 👇",
+ "tags": [
+  "gta 6 how to gain weight",
+  "gta 6 how to gain weight fast",
+  "gta 6 how to gain weight lucia",
+  "gta 6 how to make jason gain weight",
+  "gta 6 how to make lucia gain weight",
+  "gta 6 weight gain",
+  "gta 6 calorie surplus"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo subir de peso en GTA 6 🍔 #GTA6",
+  "title_options": [
+   "Cómo subir de peso en GTA 6 🍔 #GTA6",
+   "Cómo engordar a Jason o a Lucía en GTA 6 #GTA6",
+   "GTA 6: así suben de peso Jason y Lucía #GTA6"
+  ],
+  "description": "Cómo subir de peso en GTA 6: come más calorías de las que quemas. La app Fitness de tu celular muestra tu balance de calorías, y con superávit subes de peso.\n\nEl método de Game8: unas cuatro comidas rápidas, dormir un día completo y repetir, sin cardio en medio. Puede tardar unos días de sueño en notarse.\n\nEl precio: sin entrenar, pierdes definición muscular.\n\nFuentes: Game8, GTABase, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "como subir de peso en gta 6",
+   "gta 6 engordar",
+   "gta 6 engordar a lucia",
+   "gta 6 pueden engordar",
+   "como engordar en gta 6",
+   "peso gta 6"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://game8.co/games/GTA-6/archives/638525",
+  "https://game8.co/games/GTA-6/archives/639191",
+  "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+  "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-focus-77428",
+  "https://game8.co/games/GTA-6/archives/638534"
+ ],
+ "facts_note": "Dec 30: question found in YouTube autocomplete (both languages), 3 researchers + 3 independent checkers, quotes re-read with studio.sourcecheck. Left out of the voice: four fast food items and the kilo figures (Game8 only); any effect on health or fights (nobody shows one).",
+ "proposal_id": "dec30-typed:gta6-gain-weight-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "GAIN WEIGHT EAT MORE",
+   "text": "To gain weight in GTA 6, eat more than you burn.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GAIN WEIGHT",
+     "EAT MORE"
+    ],
+    "pink": [
+     "EAT MORE"
+    ],
+    "seed": 9714,
+    "bg": "photo:media/art/how-weight.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "SUBIR DE PESO COME MÁS",
+   "text_es": "Para subir de peso en GTA 6, come más de lo que quemas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SUBIR DE PESO",
+     "COME MÁS"
+    ],
+    "pink": [
+     "COME MÁS"
+    ],
+    "seed": 9714,
+    "bg": "photo:media/art/how-weight.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FITNESS APP CALORIE BALA",
+   "text": "Your phone's Fitness app shows the Calorie Balance.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FITNESS APP",
+     "CALORIE BALANCE"
+    ],
+    "pink": [
+     "CALORIE BALANCE"
+    ],
+    "seed": 9715,
+    "sub": "on your phone",
+    "src": "Game8 · GTABase"
+   },
+   "headline_es": "APP FITNESS BALANCE DE C",
+   "text_es": "La app Fitness de tu celular muestra el balance de calorías.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "APP FITNESS",
+     "BALANCE DE CALORÍAS"
+    ],
+    "pink": [
+     "BALANCE DE CALORÍAS"
+    ],
+    "seed": 9715,
+    "sub": "en inglés: Fitness > Calorie Balance",
+    "src": "Game8 · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SURPLUS WEIGHT GOES UP",
+   "text": "Look for a surplus. That means weight goes up.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SURPLUS",
+     "WEIGHT GOES UP"
+    ],
+    "pink": [
+     "WEIGHT GOES UP"
+    ],
+    "seed": 9716
+   },
+   "headline_es": "SUPERÁVIT EL PESO SUBE",
+   "text_es": "Busca un superávit: así el peso sube.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SUPERÁVIT",
+     "EL PESO SUBE"
+    ],
+    "pink": [
+     "EL PESO SUBE"
+    ],
+    "seed": 9716,
+    "sub": "en inglés: Calorie Surplus",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "SLEEP A FULL DAY",
+   "text": "Then sleep a full day so it takes effect.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SLEEP",
+     "A FULL DAY"
+    ],
+    "pink": [
+     "A FULL DAY"
+    ],
+    "seed": 9717
+   },
+   "headline_es": "DUERME UN DÍA COMPLETO",
+   "text_es": "Luego duerme un día completo para que se note.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DUERME",
+     "UN DÍA COMPLETO"
+    ],
+    "pink": [
+     "UN DÍA COMPLETO"
+    ],
+    "seed": 9717,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SKIP CARDIO IT BURNS CAL",
+   "text": "Skip cardio. It burns calories.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SKIP CARDIO",
+     "IT BURNS CALORIES"
+    ],
+    "pink": [
+     "IT BURNS CALORIES"
+    ],
+    "seed": 9718
+   },
+   "headline_es": "EVITA EL CARDIO QUEMA CA",
+   "text_es": "Evita el cardio, porque quema calorías.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EVITA EL CARDIO",
+     "QUEMA CALORÍAS"
+    ],
+    "pink": [
+     "QUEMA CALORÍAS"
+    ],
+    "seed": 9718,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THE CATCH LESS MUSCLE",
+   "text": "The catch: without workouts, you lose muscle definition.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE CATCH",
+     "LESS MUSCLE"
+    ],
+    "pink": [
+     "LESS MUSCLE"
+    ],
+    "seed": 9719
+   },
+   "headline_es": "EL PRECIO MENOS MÚSCULO",
+   "text_es": "El precio: sin entrenar, pierdes definición muscular.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL PRECIO",
+     "MENOS MÚSCULO"
+    ],
+    "pink": [
+     "MENOS MÚSCULO"
+    ],
+    "seed": 9719,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHO EATS FIRST? JASON OR",
+   "text": "Who eats first, Jason or Lucia?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHO EATS FIRST?",
+     "JASON OR LUCIA"
+    ],
+    "pink": [
+     "JASON OR LUCIA"
+    ],
+    "seed": 9720
+   },
+   "headline_es": "¿QUIÉN COME PRIMERO? JAS",
+   "text_es": "¿Quién come primero, Jason o Lucía?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUIÉN COME PRIMERO?",
+     "JASON O LUCÍA"
+    ],
+    "pink": [
+     "JASON O LUCÍA"
+    ],
+    "seed": 9720,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Eating more calories than you burn makes the character gain weight and lose muscle definition",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "eat more than you burn",
+    "lose muscle definition"
+   ],
+   "keywords_es": [
+    "come más de lo que quemas",
+    "pierdes definición muscular"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Eating a surplus of calories without working out increases weight and reduces definition",
+     "quote": "Eating a surplus of calories without working out increases weight and reduces definition",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "eefc25580f58",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638525",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Overeating will result in weight gain and further muscle loss, especially when consuming fast food",
+     "quote": "Overeating will result in weight gain and further muscle loss, especially when consuming fast food",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c55f5f6a5756cae7",
+      "q": "dc35bf21e755",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The Fitness app on the phone shows your Calorie Balance",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Fitness app shows the Calorie Balance",
+    "surplus"
+   ],
+   "keywords_es": [
+    "balance de calorías",
+    "superávit"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639191",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "you can always check the Fitness app on your phone. Scroll down to Calorie Balance and see if it says",
+     "quote": "you can always check the Fitness app on your phone. Scroll down to Calorie Balance and see if it says",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "7c4b4bf4180fd419",
+      "q": "8c929a760468",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "opening the Fitness app on their in-game phone and going to the Body & Nutrition section",
+     "quote": "opening the Fitness app on their in-game phone and going to the Body & Nutrition section",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "2c88c082c1dfc8a7",
+      "q": "7a9f0c5be00b",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "Calorie Surplus - You will gain weight.",
+     "quote": "Calorie Surplus - You will gain weight.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "2c88c082c1dfc8a7",
+      "q": "65eaf65708f8",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Cardio burns calories and lowers your character's weight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Skip cardio",
+    "burns calories"
+   ],
+   "keywords_es": [
+    "Evita el cardio",
+    "quema calorías"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-focus-77428",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Doing cardio exercises will help you lose extra weight.",
+     "quote": "Doing cardio exercises will help you lose extra weight.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "656395ab629a5a0f",
+      "q": "25b784454bbc",
+      "fetched": "2026-12-25T05:23:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "Burns calories, helps weight loss",
+     "quote": "Burns calories, helps weight loss",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "df354fe0a9d1",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638534",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "while also burning calories to help with weight loss",
+     "quote": "while also burning calories to help with weight loss",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "6b41cbdc2b1aba82",
+      "q": "54e42a101751",
+      "fetched": "2026-12-26T18:23:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Sleeping a full day lets the weight gain take effect",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "sleep a full day"
+   ],
+   "keywords_es": [
+    "duerme un día completo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639191",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Sleep in your bed for an entire day to let the weight gain take effect.",
+     "quote": "Sleep in your bed for an entire day to let the weight gain take effect.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "7c4b4bf4180fd419",
+      "q": "c82adfe4839b",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-make-jason-lucia-thick-in-gta-6-max-fat-tips",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "Drive back to your safehouse and sleep to pass time so the weight gain takes place.",
+     "quote": "Drive back to your safehouse and sleep to pass time so the weight gain takes place.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "2c88c082c1dfc8a7",
+      "q": "355998c433bd",
+      "fetched": "2026-12-26T18:19:33Z"
+     }
+    }
+   ]
+  }
+ ]
+}

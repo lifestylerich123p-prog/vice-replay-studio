@@ -1,0 +1,639 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "confirmed",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "lane": "console",
+ "card_photos": false,
+ "experiment": {
+  "name": "beyond-gta6-2026-12"
+ },
+ "slug": "ps5-spotify-while-playing",
+ "title": "How to play Spotify on PS5 while gaming",
+ "first_frame": "Our drawing of headphones over a screen with a car, lettering 'YOUR MUSIC / WHILE YOU PLAY'",
+ "short_title": "How to play Spotify on PS5 while gaming 🎧",
+ "short_title_options": [
+  "How to play Spotify on PS5 while gaming 🎧",
+  "Spotify over your PS5 game: 3 steps",
+  "Spotify on PS5 without leaving your game"
+ ],
+ "short_description": "How to play Spotify on PS5 while gaming. First time: All Apps > Spotify > Download, log in and link your account. Then, during a game, press the PS button, select Music in the control center and choose a song or podcast. It starts by itself; press the PS button to go back. PlayStation says it works with compatible PS5 and PS4 games, and that Spotify is available only in certain countries.\n\nDrawings: our own illustrations, not the real menus. Source: PlayStation Support.",
+ "pinned_comment": "Your music or the game sound? 👇",
+ "short_pinned_comment_es": "¿Tu música o el sonido del juego? 👇",
+ "tags": [
+  "how to play spotify on ps5 while gaming",
+  "how to play spotify on ps5",
+  "spotify ps5",
+  "ps5 music while playing",
+  "ps5 control center music",
+  "background music ps5"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo poner Spotify en PS5 mientras juegas 🎧",
+  "title_options": [
+   "Cómo poner Spotify en PS5 mientras juegas 🎧",
+   "Tu música en PS5 sin salir del juego",
+   "Spotify en PS5: ponlo sin cerrar el juego"
+  ],
+  "description": "Cómo poner Spotify en PS5 mientras juegas. La primera vez: Todas las aplicaciones > Spotify > Descargar, inicia sesión y vincula tu cuenta. Después, durante el juego presiona el botón PS, elige Música en el centro de control y escoge una canción o un podcast. Empieza sola; presiona el botón PS para volver. PlayStation dice que funciona con juegos compatibles de PS5 y PS4, y que Spotify solo está en ciertos países.\n\nDibujos: ilustraciones propias, no los menús reales. Fuente: PlayStation Support.",
+  "tags": [
+   "como poner spotify mientras juegas ps5",
+   "como poner spotify en ps5",
+   "spotify ps5",
+   "como escuchar musica en ps5 mientras juegas",
+   "musica ps5",
+   "centro de control ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+  "https://www.playstation.com/es-mx/support/subscriptions/spotify-on-playstation/"
+ ],
+ "facts_note": "Dec 30: question found in YouTube autocomplete (both languages), 3 researchers + 3 independent checkers, quotes re-read with studio.sourcecheck. Not a GTA 6 Short: no source tests Spotify together with GTA 6.",
+ "proposal_id": "dec30-typed:ps5-spotify-while-playing",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "YOUR MUSIC WHILE YOU PLA",
+   "text": "Your PS5 can play Spotify while you play.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR MUSIC",
+     "WHILE YOU PLAY"
+    ],
+    "pink": [
+     "WHILE YOU PLAY"
+    ],
+    "seed": 9728,
+    "bg": "photo:media/art/how-music.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "TU MÚSICA MIENTRAS JUEGA",
+   "text_es": "Tu PS5 puede poner Spotify mientras juegas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU MÚSICA",
+     "MIENTRAS JUEGAS"
+    ],
+    "pink": [
+     "MIENTRAS JUEGAS"
+    ],
+    "seed": 9728,
+    "bg": "photo:media/art/how-music.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FIRST TIME? LINK YOUR AC",
+   "text": "First time? Download Spotify and link your account.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FIRST TIME?",
+     "LINK YOUR ACCOUNT"
+    ],
+    "pink": [
+     "LINK YOUR ACCOUNT"
+    ],
+    "seed": 9729,
+    "bg": "photo:media/art/menu-first.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿PRIMERA VEZ? VINCULA TU",
+   "text_es": "¿Primera vez? Descarga Spotify y vincula tu cuenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PRIMERA VEZ?",
+     "VINCULA TU CUENTA"
+    ],
+    "pink": [
+     "VINCULA TU CUENTA"
+    ],
+    "seed": 9729,
+    "bg": "photo:media/art/menu-first.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IN YOUR GAME PRESS PS",
+   "text": "In your game, press the PS button.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IN YOUR GAME",
+     "PRESS PS"
+    ],
+    "pink": [
+     "PRESS PS"
+    ],
+    "seed": 9730,
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 1 of 3"
+   },
+   "headline_es": "EN EL JUEGO PRESIONA PS",
+   "text_es": "Durante el juego, presiona el botón PS.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN EL JUEGO",
+     "PRESIONA PS"
+    ],
+    "pink": [
+     "PRESIONA PS"
+    ],
+    "seed": 9730,
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 1 de 3",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CONTROL CENTER SELECT MU",
+   "text": "In the control center, select Music.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CONTROL CENTER",
+     "SELECT MUSIC"
+    ],
+    "pink": [
+     "SELECT MUSIC"
+    ],
+    "seed": 9731,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 2 of 3"
+   },
+   "headline_es": "CENTRO DE CONTROL ELIGE",
+   "text_es": "En el centro de control, elige Música.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CENTRO DE CONTROL",
+     "ELIGE MÚSICA"
+    ],
+    "pink": [
+     "ELIGE MÚSICA"
+    ],
+    "seed": 9731,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 2 de 3",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHOOSE A SONG IT JUST ST",
+   "text": "Choose a song. It starts by itself.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHOOSE A SONG",
+     "IT JUST STARTS"
+    ],
+    "pink": [
+     "IT JUST STARTS"
+    ],
+    "seed": 9732,
+    "bg": "photo:media/art/how-music.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 3 of 3"
+   },
+   "headline_es": "ESCOGE CANCIÓN EMPIEZA S",
+   "text_es": "Escoge una canción. Empieza sola.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESCOGE CANCIÓN",
+     "EMPIEZA SOLA"
+    ],
+    "pink": [
+     "EMPIEZA SOLA"
+    ],
+    "seed": 9732,
+    "bg": "photo:media/art/how-music.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 3 de 3",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "BACK TO THE GAME PRESS P",
+   "text": "Press the PS button to go back to your game.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BACK TO THE GAME",
+     "PRESS PS AGAIN"
+    ],
+    "pink": [
+     "PRESS PS AGAIN"
+    ],
+    "seed": 9733,
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "DE VUELTA AL JUEGO OTRA",
+   "text_es": "Presiona el botón PS para volver al juego.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DE VUELTA AL JUEGO",
+     "OTRA VEZ PS"
+    ],
+    "pink": [
+     "OTRA VEZ PS"
+    ],
+    "seed": 9733,
+    "bg": "photo:media/art/pad-home.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HEADS UP COMPATIBLE GAME",
+   "text": "PlayStation says the game has to be compatible.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HEADS UP",
+     "COMPATIBLE GAMES"
+    ],
+    "pink": [
+     "COMPATIBLE GAMES"
+    ],
+    "seed": 9734,
+    "bg": "photo:media/art/menu-warn.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "OJO JUEGOS COMPATIBLES",
+   "text_es": "PlayStation dice que el juego tiene que ser compatible.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "OJO",
+     "JUEGOS COMPATIBLES"
+    ],
+    "pink": [
+     "JUEGOS COMPATIBLES"
+    ],
+    "seed": 9734,
+    "bg": "photo:media/art/menu-warn.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "YOUR MUSIC OR GAME SOUND",
+   "text": "Your music or the game sound? Pick one.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR MUSIC",
+     "OR GAME SOUND?"
+    ],
+    "pink": [
+     "OR GAME SOUND?"
+    ],
+    "seed": 9735,
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿TU MÚSICA O EL JUEGO?",
+   "text_es": "¿Tu música o el sonido del juego? Elige uno.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TU MÚSICA",
+     "O EL JUEGO?"
+    ],
+    "pink": [
+     "O EL JUEGO?"
+    ],
+    "seed": 9735,
+    "bg": "photo:media/art/tv-game.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "First time: download the Spotify app, log in and link the account",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Download Spotify and link your account"
+   ],
+   "keywords_es": [
+    "Descarga Spotify y vincula tu cuenta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Launch the Spotify app and log in to your Spotify account. Follow the prompts to link your accounts.",
+     "quote": "Launch the Spotify app and log in to your Spotify account. Follow the prompts to link your accounts.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "7b0def902e32",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Inicia la aplicación Spotify e inicia sesión en tu cuenta de Spotify. Sigue las indicaciones para vincular tus cuentas.",
+     "quote": "Inicia la aplicación Spotify e inicia sesión en tu cuenta de Spotify. Sigue las indicaciones para vincular tus cuentas.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7d928a2cd41a76a4",
+      "q": "93554a4f9991",
+      "fetched": "2026-12-30T20:23:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Choose a song or podcast; Spotify is available in listed countries only",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Choose a song"
+   ],
+   "keywords_es": [
+    "Escoge una canción"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "PlayStation's page only",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Choose a song or podcast you want to play.",
+     "quote": "Choose a song or podcast you want to play.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "987577bd459e",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Spotify on PlayStation is available in the countries/regions listed below.",
+     "quote": "Spotify on PlayStation is available in the countries/regions listed below.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "b4fe1d1b5334",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Elige una canción o podcast que desees reproducir.",
+     "quote": "Elige una canción o podcast que desees reproducir.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7d928a2cd41a76a4",
+      "q": "14cc733623cc",
+      "fetched": "2026-12-30T20:23:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "During a PS5 game: PS button > control center > Music > choose a song; it starts by itself",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "press the PS button",
+    "select Music",
+    "It starts by itself"
+   ],
+   "keywords_es": [
+    "presiona el botón PS",
+    "elige Música",
+    "Empieza sola"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "PlayStation's page only; not tested by us on a console",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "While in your game, press the PS button to go to the control center and select Music .",
+     "quote": "While in your game, press the PS button to go to the control center and select Music .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "f25ed7e47eba",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Your selection starts playing automatically.",
+     "quote": "Your selection starts playing automatically.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "c22c212d67f9",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Cuando estés en un juego, presiona el botón PS para ir al centro de control y selecciona Música .",
+     "quote": "Cuando estés en un juego, presiona el botón PS para ir al centro de control y selecciona Música .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7d928a2cd41a76a4",
+      "q": "4f4a9853261a",
+      "fetched": "2026-12-30T20:23:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It works with compatible PS5 and PS4 games; the PS button returns to the game",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "has to be compatible",
+    "go back to your game",
+    "Spotify while you play"
+   ],
+   "keywords_es": [
+    "ser compatible",
+    "volver al juego",
+    "Spotify mientras juegas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "PlayStation's page only; which games are not compatible is not listed there",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "You can listen to music while playing compatible PS5 and PS4 games.",
+     "quote": "You can listen to music while playing compatible PS5 and PS4 games.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "b7c30898f730",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Press the PS button to return to the game you were playing.",
+     "quote": "Press the PS button to return to the game you were playing.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "6740da05fb66a87d",
+      "q": "d67a07b0227c",
+      "fetched": "2026-12-30T20:23:27Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/subscriptions/spotify-on-playstation/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Puedes escuchar música mientras juegas títulos compatibles de PS5 y PS4.",
+     "quote": "Puedes escuchar música mientras juegas títulos compatibles de PS5 y PS4.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7d928a2cd41a76a4",
+      "q": "d9e445e2898f",
+      "fetched": "2026-12-30T20:23:29Z"
+     }
+    }
+   ]
+  }
+ ]
+}

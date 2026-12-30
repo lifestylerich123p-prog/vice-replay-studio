@@ -1,0 +1,487 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-too-dark-fix-how",
+ "title": "GTA 6 too dark? Fix it in the display settings",
+ "first_frame": "Our drawing of a dark screen next to a clear one, lettering 'TOO DARK? / CALIBRATE IT'",
+ "short_title": "GTA 6 too dark? Fix it in the display settings 🌙 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 too dark? Fix it in the display settings 🌙 #GTA6 #Shorts",
+  "GTA 6 too dark at night: the setting to fix #GTA6 #Shorts",
+  "GTA 6 HDR settings: calibrate your own screen #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 too dark? Pause the game, open Settings, then Display, and use the calibration screen: HDR Calibration, or Brightness Calibration, depending on your setup. Follow the test images instead of copying numbers from another player.\n\nWith HDR, The Click says that Black Levels set too low can hide detail in dark places, so check that one if alleys and interiors look black.\n\nThe game shows only one of the two: HDR Calibration with HDR on, Brightness Calibration with it off, according to The Click.\n\nWe haven't tested this ourselves: it comes from players' guides, and an update can move the menu.\n\nDrawings: our own illustrations, not the real menus. Sources: The Click, Gamertweak, PowerPyx (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "TV or monitor? One word 👇",
+ "short_pinned_comment_es": "¿Tele o monitor? Responde una palabra 👇",
+ "tags": [
+  "gta 6 too dark",
+  "gta 6 too dark at night",
+  "gta 6 too dark fix",
+  "gta 6 too dark ps5",
+  "gta 6 too dark xbox",
+  "gta 6 hdr settings",
+  "gta 6 brightness settings",
+  "gta 6 brightness calibration"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "GTA 6 se ve muy oscuro: cómo arreglarlo 🌙 #GTA6",
+  "title_options": [
+   "GTA 6 se ve muy oscuro: cómo arreglarlo 🌙 #GTA6",
+   "GTA 6 se ve oscuro de noche: cambia este ajuste #GTA6",
+   "Cómo calibrar el HDR en GTA 6 #GTA6"
+  ],
+  "description": "¿GTA 6 se ve oscuro? Pausa el juego, abre los ajustes, entra a la parte de pantalla y usa la calibración: la de HDR o la de brillo, según tu equipo (en inglés: HDR Calibration / Brightness Calibration). Sigue las imágenes de prueba y no copies los números de otra persona.\n\nCon HDR, The Click dice que un nivel de negros demasiado bajo puede esconder detalles en lugares oscuros: revísalo si los callejones y los interiores se ven negros.\n\nSegún The Click, el juego muestra solo una de las dos: la de HDR si está activado, la de brillo si está apagado.\n\nNo lo probamos nosotros: viene de sitios de jugadores, y una actualización puede mover el menú.\n\nDibujos: ilustraciones propias, no los menús reales. Fuentes: The Click, Gamertweak, PowerPyx (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "gta 6 se ve oscuro",
+   "gta 6 se ve muy oscuro",
+   "gta 6 se ve oscuro de noche",
+   "gta 6 se ve oscuro ps5",
+   "gta 6 se ve oscuro xbox",
+   "porque mi gta 6 se ve oscuro",
+   "calibrar hdr gta 6",
+   "brillo gta 6"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-tips-tricks/",
+  "https://www.theclick.gg/gta-6-brightness-settings/",
+  "https://gamertweak.com/best-gta-6-settings-ps5-xbox/"
+ ],
+ "facts_note": "Dec 30: question found in YouTube autocomplete (both languages), 3 researchers + 3 independent checkers, quotes re-read with studio.sourcecheck. Left out: whether the console HDR adjustment changes GTA 6 (sources disagree) and all default numbers (one source).",
+ "proposal_id": "dec30-typed:gta6-too-dark-fix-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "TOO DARK? CALIBRATE IT",
+   "text": "If GTA 6 looks too dark, calibrate the picture.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TOO DARK?",
+     "CALIBRATE IT"
+    ],
+    "pink": [
+     "CALIBRATE IT"
+    ],
+    "seed": 9701,
+    "bg": "photo:media/art/how-dark.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿SE VE OSCURO? CALIBRA L",
+   "text_es": "Si GTA 6 se ve oscuro, calibra la imagen.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE VE OSCURO?",
+     "CALIBRA LA IMAGEN"
+    ],
+    "pink": [
+     "CALIBRA LA IMAGEN"
+    ],
+    "seed": 9701,
+    "bg": "photo:media/art/how-dark.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS THEN DISPLAY",
+   "text": "Pause, open Settings, then Display.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "THEN DISPLAY"
+    ],
+    "pink": [
+     "THEN DISPLAY"
+    ],
+    "seed": 9702,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 1 of 2",
+    "src": "The Click · Gamertweak"
+   },
+   "headline_es": "AJUSTES PANTALLA",
+   "text_es": "Pausa, abre los ajustes y entra a la parte de pantalla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AJUSTES",
+     "PANTALLA"
+    ],
+    "pink": [
+     "PANTALLA"
+    ],
+    "seed": 9702,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 1 de 2 · en inglés: Display",
+    "src": "The Click · Gamertweak",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HDR ON: HDR HDR OFF: BRI",
+   "text": "HDR on? Open HDR Calibration. HDR off? Brightness Calibration.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HDR ON: HDR",
+     "HDR OFF: BRIGHTNESS"
+    ],
+    "pink": [
+     "HDR OFF: BRIGHTNESS"
+    ],
+    "seed": 9703,
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 2 of 2",
+    "src": "The Click · PowerPyx"
+   },
+   "headline_es": "CON HDR: HDR SIN HDR: BR",
+   "text_es": "¿HDR activado? Abre la calibración de HDR. ¿Apagado? La de brillo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CON HDR: HDR",
+     "SIN HDR: BRILLO"
+    ],
+    "pink": [
+     "SIN HDR: BRILLO"
+    ],
+    "seed": 9703,
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 2 de 2",
+    "src": "The Click · PowerPyx",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "FOLLOW THE TEST IMAGES",
+   "text": "Follow the test images on your own screen.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOLLOW THE",
+     "TEST IMAGES"
+    ],
+    "pink": [
+     "TEST IMAGES"
+    ],
+    "seed": 9704
+   },
+   "headline_es": "SIGUE LAS IMÁGENES DE PR",
+   "text_es": "Sigue las imágenes de prueba en tu propia pantalla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIGUE LAS",
+     "IMÁGENES DE PRUEBA"
+    ],
+    "pink": [
+     "IMÁGENES DE PRUEBA"
+    ],
+    "seed": 9704,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DON'T COPY NUMBERS EVERY",
+   "text": "Don't copy someone else's numbers. Every screen is different.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DON'T COPY NUMBERS",
+     "EVERY SCREEN DIFFERS"
+    ],
+    "pink": [
+     "EVERY SCREEN DIFFERS"
+    ],
+    "seed": 9705
+   },
+   "headline_es": "NO COPIES NÚMEROS CADA T",
+   "text_es": "No copies los números de otra persona: cada pantalla es distinta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO COPIES NÚMEROS",
+     "CADA TELE ES DISTINTA"
+    ],
+    "pink": [
+     "CADA TELE ES DISTINTA"
+    ],
+    "seed": 9705,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TV OR MONITOR? ONE WORD",
+   "text": "TV or monitor? Comment one word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TV OR MONITOR?",
+     "ONE WORD"
+    ],
+    "pink": [
+     "ONE WORD"
+    ],
+    "seed": 9706
+   },
+   "headline_es": "¿TELE O MONITOR? UNA PAL",
+   "text_es": "¿Tele o monitor? Comenta una palabra.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TELE O MONITOR?",
+     "UNA PALABRA"
+    ],
+    "pink": [
+     "UNA PALABRA"
+    ],
+    "seed": 9706,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "GTA 6 has a calibration screen under Settings > Display: HDR Calibration or Brightness Calibration",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "calibrate the picture",
+    "then Display",
+    "HDR Calibration",
+    "Brightness Calibration"
+   ],
+   "keywords_es": [
+    "calibra la imagen",
+    "parte de pantalla",
+    "calibración de HDR",
+    "La de brillo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-tips-tricks/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "increase the brightness in Settings > Display > Brightness Calibration",
+     "quote": "increase the brightness in Settings > Display > Brightness Calibration",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-27",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "c9726e27964837e0",
+      "q": "35d0669f4008",
+      "fetched": "2026-12-27T20:25:59Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-brightness-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "If the ordinary brightness slider is missing, HDR is enabled.",
+     "quote": "If the ordinary brightness slider is missing, HDR is enabled.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "bc9535042a3ceaf8",
+      "q": "52ef8cb64a71",
+      "fetched": "2026-12-24T08:27:39Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-brightness-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Choose HDR Calibration , or the brightness calibration screen shown for your current output mode.",
+     "quote": "Choose HDR Calibration , or the brightness calibration screen shown for your current output mode.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "bc9535042a3ceaf8",
+      "q": "a9accc49af1d",
+      "fetched": "2026-12-24T08:27:39Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "HDR Calibration: Match your TV or monitor",
+     "quote": "HDR Calibration: Match your TV or monitor",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "c26011b5ab55",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A badly calibrated HDR setting makes dark places hard to see; use the calibration screens on your own display",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "test images",
+    "own screen"
+   ],
+   "keywords_es": [
+    "imágenes de prueba",
+    "propia pantalla"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "A poorly calibrated HDR setting can make dark interiors difficult to see or make bright areas look washed out. Use the calibration screens to find a balance that works with your display.",
+     "quote": "A poorly calibrated HDR setting can make dark interiors difficult to see or make bright areas look washed out. Use the calibration screens to find a balance that works with your display.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "008ca85452a9",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-brightness-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Follow the test images until the symbols and highlights match",
+     "quote": "Follow the test images until the symbols and highlights match",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "bc9535042a3ceaf8",
+      "q": "366d1b517ad1",
+      "fetched": "2026-12-24T08:27:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Another player's brightness numbers don't fit your display",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "someone else's numbers",
+    "Every screen is different"
+   ],
+   "keywords_es": [
+    "números de otra persona",
+    "cada pantalla es distinta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "every display handles colours and brightness differently",
+     "quote": "every display handles colours and brightness differently",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "4b28ac4809de",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-brightness-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "not recommended values for every TV",
+     "quote": "not recommended values for every TV",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "bc9535042a3ceaf8",
+      "q": "1ebd0eaf8982",
+      "fetched": "2026-12-24T08:27:39Z"
+     }
+    }
+   ]
+  }
+ ]
+}

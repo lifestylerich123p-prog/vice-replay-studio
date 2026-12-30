@@ -1,0 +1,600 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-motion-blur-off-how",
+ "title": "How to turn off motion blur in GTA 6",
+ "first_frame": "Our drawing of a smeared car turning sharp and a slider at 0, lettering 'MOTION BLUR / TURN IT OFF'",
+ "short_title": "How to turn off motion blur in GTA 6 🌀 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to turn off motion blur in GTA 6 🌀 #GTA6 #Shorts",
+  "GTA 6 motion blur off: the exact setting #GTA6 #Shorts",
+  "GTA 6 looks blurry? Set this to 0 #GTA6 #Shorts"
+ ],
+ "short_description": "How to turn off motion blur in GTA 6: Settings > Display > Visual Effects > Motion Blur Strength, then drag it to 0. The Click says 0 is available on PS5, while reports differ about the lowest value on Xbox: use the lowest your slider offers.\n\nIt won't raise the frame rate: the game targets 30 FPS. Blur helps hide 30 FPS choppiness (GTABase), so if it feels choppy, try 1 or 2 if your slider allows it.\n\nCamera shake is a separate switch: Settings > Camera > Comfort.\n\nDrawings: our own illustrations, not the real menus. Sources: The Click, Gamertweak, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Blur on or blur off? 👇",
+ "short_pinned_comment_es": "¿Con desenfoque o sin desenfoque? 👇",
+ "tags": [
+  "gta 6 motion blur",
+  "gta 6 motion blur off",
+  "gta 6 motion blur settings",
+  "gta 6 motion blur on or off",
+  "gta 6 motion blur ps5",
+  "how to turn off motion blur in gta 6",
+  "gta 6 blurry"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo quitar el desenfoque de movimiento en GTA 6 🌀 #GTA6",
+  "title_options": [
+   "Cómo quitar el desenfoque de movimiento en GTA 6 🌀 #GTA6",
+   "GTA 6 se ve borroso: baja este ajuste #GTA6",
+   "Cómo quitar el desenfoque en GTA 6 #GTA6"
+  ],
+  "description": "Cómo quitar el desenfoque de movimiento en GTA 6: en los ajustes, entra a pantalla, busca los efectos visuales y baja la intensidad del desenfoque a 0 (en inglés: Display > Visual Effects > Motion Blur Strength). The Click dice que en PS5 llega a 0 y que en Xbox los reportes no coinciden: usa el valor más bajo que te deje.\n\nNo sube los FPS: el juego apunta a 30. El desenfoque disimula un poco lo cortado de los 30 FPS (GTABase): si lo notas, prueba con 1 o 2, si tu ajuste lo permite.\n\nEl temblor de la cámara es otro ajuste: Camera > Comfort.\n\nDibujos: ilustraciones propias, no los menús reales. Fuentes: The Click, Gamertweak, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "como quitar el desenfoque en gta 6",
+   "como quitar el desenfoque de movimiento en gta 6",
+   "gta 6 desenfoque de movimiento",
+   "gta 6 desenfoque",
+   "gta 6 se ve borroso",
+   "motion blur gta 6"
+  ]
+ },
+ "sources": [
+  "https://www.theclick.gg/gta-6-motion-blur/",
+  "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+  "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience"
+ ],
+ "facts_note": "Dec 30: question found in YouTube autocomplete (both languages), 3 researchers + 3 independent checkers, quotes re-read with studio.sourcecheck. Left out: the default value (3 or 10, guides disagree).",
+ "proposal_id": "dec30-typed:gta6-motion-blur-off-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "MOTION BLUR TURN IT OFF",
+   "text": "You can turn off motion blur in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MOTION BLUR",
+     "TURN IT OFF"
+    ],
+    "pink": [
+     "TURN IT OFF"
+    ],
+    "seed": 9707,
+    "bg": "photo:media/art/how-blur.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "DESENFOQUE QUÍTALO ASÍ",
+   "text_es": "En GTA 6 puedes quitar el desenfoque de movimiento.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DESENFOQUE",
+     "QUÍTALO ASÍ"
+    ],
+    "pink": [
+     "QUÍTALO ASÍ"
+    ],
+    "seed": 9707,
+    "bg": "photo:media/art/how-blur.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS THEN DISPLAY",
+   "text": "Pause, open Settings, then Display.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "THEN DISPLAY"
+    ],
+    "pink": [
+     "THEN DISPLAY"
+    ],
+    "seed": 9708,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 1 of 3",
+    "src": "The Click · GTABase"
+   },
+   "headline_es": "AJUSTES PANTALLA",
+   "text_es": "Pausa, abre los ajustes y entra a la parte de pantalla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AJUSTES",
+     "PANTALLA"
+    ],
+    "pink": [
+     "PANTALLA"
+    ],
+    "seed": 9708,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 1 de 3 · en inglés: Display",
+    "src": "The Click · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "VISUAL EFFECTS MOTION BL",
+   "text": "Under Visual Effects, find Motion Blur Strength.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "VISUAL EFFECTS",
+     "MOTION BLUR STRENGTH"
+    ],
+    "pink": [
+     "MOTION BLUR STRENGTH"
+    ],
+    "seed": 9709,
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 2 of 3",
+    "src": "The Click · Gamertweak"
+   },
+   "headline_es": "EFECTOS VISUALES INTENSI",
+   "text_es": "En los efectos visuales, busca la intensidad del desenfoque.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EFECTOS VISUALES",
+     "INTENSIDAD"
+    ],
+    "pink": [
+     "INTENSIDAD"
+    ],
+    "seed": 9709,
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 2 de 3 · en inglés: Motion Blur Strength",
+    "src": "The Click · Gamertweak",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DRAG IT DOWN TO 0",
+   "text": "Drag it to zero, or as low as it goes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRAG IT",
+     "DOWN TO 0"
+    ],
+    "pink": [
+     "DOWN TO 0"
+    ],
+    "seed": 9710,
+    "sub": "or as low as it goes"
+   },
+   "headline_es": "BÁJALA HASTA 0",
+   "text_es": "Bájala a cero, o a lo mínimo que te deje.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BÁJALA",
+     "HASTA 0"
+    ],
+    "pink": [
+     "HASTA 0"
+    ],
+    "seed": 9710,
+    "sub": "o a lo mínimo que te deje",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "IT WON'T RAISE THE FRAME",
+   "text": "That won't raise the frame rate.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT WON'T RAISE",
+     "THE FRAME RATE"
+    ],
+    "pink": [
+     "THE FRAME RATE"
+    ],
+    "seed": 9711
+   },
+   "headline_es": "NO SUBE LOS FPS",
+   "text_es": "Eso no sube los cuadros por segundo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO SUBE",
+     "LOS FPS"
+    ],
+    "pink": [
+     "LOS FPS"
+    ],
+    "seed": 9711,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "TOO CHOPPY? RAISE IT A L",
+   "text": "Too choppy? Raise it a little.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TOO CHOPPY?",
+     "RAISE IT A LITTLE"
+    ],
+    "pink": [
+     "RAISE IT A LITTLE"
+    ],
+    "seed": 9712
+   },
+   "headline_es": "¿SE VE CORTADO? SÚBELA U",
+   "text_es": "¿Se siente cortado? Súbela un poco.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SE VE CORTADO?",
+     "SÚBELA UN POCO"
+    ],
+    "pink": [
+     "SÚBELA UN POCO"
+    ],
+    "seed": 9712,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BLUR ON OR BLUR OFF?",
+   "text": "Blur on or off? Comment one word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BLUR ON",
+     "OR BLUR OFF?"
+    ],
+    "pink": [
+     "OR BLUR OFF?"
+    ],
+    "seed": 9713
+   },
+   "headline_es": "¿CON O SIN DESENFOQUE?",
+   "text_es": "¿Con o sin desenfoque? Comenta cuál prefieres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CON O SIN",
+     "DESENFOQUE?"
+    ],
+    "pink": [
+     "DESENFOQUE?"
+    ],
+    "seed": 9713,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Settings > Display > Visual Effects > Motion Blur Strength reduces or removes motion blur",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "turn off motion blur",
+    "then Display",
+    "Motion Blur Strength"
+   ],
+   "keywords_es": [
+    "quitar el desenfoque",
+    "parte de pantalla",
+    "intensidad del desenfoque"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-motion-blur/",
+     "type": "guide",
+     "published": "2026-12-28",
+     "checked": "direct",
+     "supports": "GTA 6 Motion Blur can be reduced or turned off by opening Settings from the pause menu, selecting Display and lowering Motion Blur Strength under Visual Effects.",
+     "quote": "GTA 6 Motion Blur can be reduced or turned off by opening Settings from the pause menu, selecting Display and lowering Motion Blur Strength under Visual Effects.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "27b8715e98f5a224",
+      "q": "4aca7309b44f",
+      "fetched": "2026-12-30T20:20:56Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "Motion Blur Strength 0 Display > Visual Effects",
+     "quote": "Motion Blur Strength 0 Display > Visual Effects",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "76873daddc71",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "navigate to the Display section in Settings and scroll down to Motion Blur Strength",
+     "quote": "navigate to the Display section in Settings and scroll down to Motion Blur Strength",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2c7aff250fa1d028",
+      "q": "523b266a27c8",
+      "fetched": "2026-12-25T17:09:21Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "0 removes the blur; the lowest value can differ on Xbox",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Drag it to zero",
+    "as low as it goes"
+   ],
+   "keywords_es": [
+    "Bájala a cero",
+    "lo mínimo que te deje"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "you can lower it down all the way to 0 to eliminate Motion Blur",
+     "quote": "you can lower it down all the way to 0 to eliminate Motion Blur",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2c7aff250fa1d028",
+      "q": "ca1f92ef506d",
+      "fetched": "2026-12-25T17:09:21Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-motion-blur/",
+     "type": "guide",
+     "published": "2026-12-28",
+     "checked": "direct",
+     "supports": "Although zero is available on PS5, reports differ about the lowest available setting on Xbox.",
+     "quote": "Although zero is available on PS5, reports differ about the lowest available setting on Xbox.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "27b8715e98f5a224",
+      "q": "9719beaf58fb",
+      "fetched": "2026-12-30T20:20:56Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "Setting Motion Blur Strength to 0 gives you a sharper image when moving the camera.",
+     "quote": "Setting Motion Blur Strength to 0 gives you a sharper image when moving the camera.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "79003487e8e3",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turning motion blur off does not raise the frame rate",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "won't raise the frame rate"
+   ],
+   "keywords_es": [
+    "no sube los cuadros por segundo"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-motion-blur/",
+     "type": "guide",
+     "published": "2026-12-28",
+     "checked": "direct",
+     "supports": "Turning motion blur off does not unlock a higher frame rate.",
+     "quote": "Turning motion blur off does not unlock a higher frame rate.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "27b8715e98f5a224",
+      "q": "2dc67b91e0e3",
+      "fetched": "2026-12-30T20:20:56Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "changing the visual effects settings won’t unlock a higher frame rate",
+     "quote": "changing the visual effects settings won’t unlock a higher frame rate",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "87aad7d8aa63",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A little blur hides some of the 30 FPS choppiness",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Raise it a little"
+   ],
+   "keywords_es": [
+    "Súbela un poco"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Motion Blur does play a role in masking the game's 30FPS choppiness",
+     "quote": "Motion Blur does play a role in masking the game's 30FPS choppiness",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "2c7aff250fa1d028",
+      "q": "eb3f1cc6be9a",
+      "fetched": "2026-12-25T17:09:21Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-motion-blur/",
+     "type": "guide",
+     "published": "2026-12-28",
+     "checked": "direct",
+     "supports": "It may also make individual camera movements look more abrupt, which is why some players prefer a small amount of blur rather than none.",
+     "quote": "It may also make individual camera movements look more abrupt, which is why some players prefer a small amount of blur rather than none.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "27b8715e98f5a224",
+      "q": "f058793f5446",
+      "fetched": "2026-12-30T20:20:56Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-motion-blur/",
+     "type": "guide",
+     "published": "2026-12-28",
+     "checked": "direct",
+     "supports": "You can try 1 or 2 if you prefer to retain a small amount of blur.",
+     "quote": "You can try 1 or 2 if you prefer to retain a small amount of blur.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "27b8715e98f5a224",
+      "q": "6f2b01c57113",
+      "fetched": "2026-12-30T20:20:56Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "try a value of 1 or 2 instead",
+     "quote": "try a value of 1 or 2 instead",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4e5c9971ee5cbb60",
+      "q": "8dd38afb696e",
+      "fetched": "2026-12-25T17:11:12Z"
+     }
+    }
+   ]
+  }
+ ]
+}

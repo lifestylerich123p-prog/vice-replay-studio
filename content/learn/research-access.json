@@ -16,7 +16,7 @@
   "egamers.io": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-25",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.theclick.gg": {
@@ -58,7 +58,7 @@
   "www.pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.tweaktown.com": {
@@ -70,7 +70,7 @@
   "kotaku.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-26",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.gamesradar.com": {
@@ -82,7 +82,7 @@
   "www.shacknews.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-25",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.destructoid.com": {
@@ -118,7 +118,7 @@
   "support.rockstargames.com": {
    "status": "error-92",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "beebom.com": {
@@ -166,7 +166,7 @@
   "insider-gaming.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-26",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.redbull.com": {
@@ -370,7 +370,7 @@
   "news.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-02",
+   "tested": "2026-12-30",
    "server": null
   },
   "support.xbox.com": {
@@ -382,7 +382,7 @@
   "www.playstation.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "affiliate-program.amazon.com": {
@@ -460,7 +460,7 @@
   "allthings.how": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "gtaintel.com": {
@@ -679,8 +679,8 @@
    "server": null
   },
   "gamertweak.com": {
-   "status": "readable",
-   "http": 200,
+   "status": "bot-protected",
+   "http": 429,
    "tested": "2026-12-30",
    "server": null
   },
@@ -801,7 +801,7 @@
   "www.vidaextra.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.c5n.com": {
@@ -1734,7 +1734,7 @@
   "thedroidguy.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.gamerfuzion.com": {
@@ -1792,6 +1792,24 @@
    "server": null
   },
   "blog.youtube": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "vulkk.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "www.igeeksblog.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "www.kitguru.net": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-30",

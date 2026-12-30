@@ -1,0 +1,806 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-max-health-permanent-how",
+ "title": "How to increase max health in GTA 6 permanently",
+ "first_frame": "Our drawing of a short health bar growing long over three icons, lettering 'MAX HEALTH / 3 WAYS UP'",
+ "short_title": "How to increase max health in GTA 6 permanently ❤️ #GTA6 #Shorts",
+ "short_title_options": [
+  "How to increase max health in GTA 6 permanently ❤️ #GTA6 #Shorts",
+  "GTA 6 max health: 3 ways to raise it #GTA6 #Shorts",
+  "GTA 6 health boost: 2 that never go away #GTA6 #Shorts"
+ ],
+ "short_description": "How to increase your max health in GTA 6:\n\n1. Strength training. It raises the health bar, but fitness can drop if you keep missing workout windows.\n2. The Circles of Hell encounter in northern Port Gellhorn, alone and at night. The reward is a permanent health boost.\n3. The alien rescue south of Hamlet: first get taken by the UFO, then sleep as the same character until the dream, which gives your door code. It permanently raises health, stamina and focus.\n\nBoth encounters have their own Short on this channel.\n\nSources: GTABase, PowerPyx, Dexerto, GamesRadar+ (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which one first: gym, fire or alien? 👇",
+ "short_pinned_comment_es": "¿Cuál harás primero: gimnasio, fuego o alien? 👇",
+ "tags": [
+  "gta 6 max health",
+  "gta 6 increase health permanently",
+  "gta 6 max health increase",
+  "gta 6 increase health bar",
+  "gta 6 health boost permanent",
+  "gta 6 max health stamina and focus",
+  "gta 6 max health alien"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo subir la vida permanente en GTA 6 ❤️ #GTA6",
+  "title_options": [
+   "Cómo subir la vida permanente en GTA 6 ❤️ #GTA6",
+   "Cómo subir la barra de vida en GTA 6: 3 formas #GTA6",
+   "GTA 6 vida máxima: 3 formas de subirla #GTA6"
+  ],
+  "description": "Cómo subir tu vida máxima en GTA 6:\n\n1. Entrenar fuerza. Sube la barra de vida, pero puede bajar si faltas mucho al gimnasio.\n2. El encuentro Circles of Hell, al norte de Port Gellhorn, sin compañía y de noche. El premio es una mejora de vida permanente.\n3. El rescate del alien, al sur de Hamlet: primero te lleva el OVNI y luego duermes con el mismo personaje hasta tener el sueño, que da tu código de la puerta. Sube para siempre la vida, la resistencia y la concentración.\n\nLos dos encuentros tienen su propio Short en este canal.\n\nFuentes: GTABase, PowerPyx, Dexerto, GamesRadar+ (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "como subir la vida permanente en gta 6",
+   "como subir la vida en gta 6",
+   "como subir la barra de vida en gta 6",
+   "gta 6 vida maxima",
+   "mas vida gta 6",
+   "mejorar vida gta 6"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+  "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+  "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+  "https://game8.co/games/GTA-6/archives/637047",
+  "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+  "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+  "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+  "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+  "https://www.vice.com/en/article/gta-6-alien-abduction-location/",
+  "https://game8.co/games/GTA-6/archives/639367",
+  "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/",
+  "https://www.gtabase.com/gta-6/strangers/ufo-abduction"
+ ],
+ "facts_note": "Dec 30: question found in YouTube autocomplete (both languages), 3 researchers + 3 independent checkers, quotes re-read with studio.sourcecheck. Left out: the Mill Station item (one source).",
+ "proposal_id": "dec30-typed:gta6-max-health-permanent-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "MAX HEALTH 3 WAYS UP",
+   "text": "Three ways to raise your max health in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "MAX HEALTH",
+     "3 WAYS UP"
+    ],
+    "pink": [
+     "3 WAYS UP"
+    ],
+    "seed": 9721,
+    "bg": "photo:media/art/how-health.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "VIDA MÁXIMA 3 FORMAS",
+   "text_es": "Tres formas de subir tu vida máxima en GTA 6.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "VIDA MÁXIMA",
+     "3 FORMAS"
+    ],
+    "pink": [
+     "3 FORMAS"
+    ],
+    "seed": 9721,
+    "bg": "photo:media/art/how-health.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "1. LIFT WEIGHTS SKIP IT",
+   "text": "One: strength training. But skip too many workouts and it drops.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. LIFT WEIGHTS",
+     "SKIP IT AND IT DROPS"
+    ],
+    "pink": [
+     "SKIP IT AND IT DROPS"
+    ],
+    "seed": 9722,
+    "src": "GTABase · Dexerto"
+   },
+   "headline_es": "1. ENTRENA FUERZA SI FAL",
+   "text_es": "Una: entrena fuerza. Pero si faltas mucho, baja.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. ENTRENA FUERZA",
+     "SI FALTAS, BAJA"
+    ],
+    "pink": [
+     "SI FALTAS, BAJA"
+    ],
+    "seed": 9722,
+    "src": "GTABase · Dexerto",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "2. BEAT SATAN PORT GELLH",
+   "text": "Two: beat Satan in northern Port Gellhorn. Go alone, at night.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. BEAT SATAN",
+     "PORT GELLHORN"
+    ],
+    "pink": [
+     "PORT GELLHORN"
+    ],
+    "seed": 9723,
+    "sub": "alone, at night"
+   },
+   "headline_es": "2. VENCE A SATÁN PORT GE",
+   "text_es": "Dos: vence a Satán al norte de Port Gellhorn, de noche y sin compañía.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. VENCE A SATÁN",
+     "PORT GELLHORN"
+    ],
+    "pink": [
+     "PORT GELLHORN"
+    ],
+    "seed": 9723,
+    "sub": "de noche y sin compañía",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "THAT BOOST IS PERMANENT",
+   "text": "That health boost is permanent.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THAT BOOST",
+     "IS PERMANENT"
+    ],
+    "pink": [
+     "IS PERMANENT"
+    ],
+    "seed": 9724
+   },
+   "headline_es": "ESA MEJORA NO SE PIERDE",
+   "text_es": "Esa mejora de vida es permanente.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESA MEJORA",
+     "NO SE PIERDE"
+    ],
+    "pink": [
+     "NO SE PIERDE"
+    ],
+    "seed": 9724,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "3. UFO, THEN DREAM RESCU",
+   "text": "Three: after the UFO takes you, sleep until the dream. Then rescue the alien south of Hamlet.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. UFO, THEN DREAM",
+     "RESCUE THE ALIEN"
+    ],
+    "pink": [
+     "RESCUE THE ALIEN"
+    ],
+    "seed": 9725,
+    "sub": "south of Hamlet"
+   },
+   "headline_es": "3. OVNI Y SUEÑO RESCATA",
+   "text_es": "Tres: cuando te lleve el OVNI, duerme hasta tener el sueño. Luego rescata al alien al sur de Hamlet.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. OVNI Y SUEÑO",
+     "RESCATA AL ALIEN"
+    ],
+    "pink": [
+     "RESCATA AL ALIEN"
+    ],
+    "seed": 9725,
+    "sub": "al sur de Hamlet",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HEALTH, STAMINA AND FOCU",
+   "text": "Health, stamina and focus go up for good.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HEALTH, STAMINA",
+     "AND FOCUS UP"
+    ],
+    "pink": [
+     "AND FOCUS UP"
+    ],
+    "seed": 9726
+   },
+   "headline_es": "SUBEN LAS TRES PARA SIEM",
+   "text_es": "Suben para siempre vida, resistencia y concentración.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SUBEN LAS TRES",
+     "PARA SIEMPRE"
+    ],
+    "pink": [
+     "PARA SIEMPRE"
+    ],
+    "seed": 9726,
+    "sub": "vida, resistencia y concentración",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "WHICH ONE FIRST? 1, 2 OR",
+   "text": "Which one first? Comment one, two or three.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH ONE FIRST?",
+     "1, 2 OR 3"
+    ],
+    "pink": [
+     "1, 2 OR 3"
+    ],
+    "seed": 9727
+   },
+   "headline_es": "¿CUÁL PRIMERO? 1, 2 O 3",
+   "text_es": "¿Cuál harás primero? Comenta uno, dos o tres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL PRIMERO?",
+     "1, 2 O 3"
+    ],
+    "pink": [
+     "1, 2 O 3"
+    ],
+    "seed": 9727,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Strength training raises maximum health",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "strength training",
+    "raise your max health"
+   ],
+   "keywords_es": [
+    "entrena fuerza",
+    "vida máxima"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-increase-jason-and-lucia-stats-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "you need strength training to increase your health bar permanently",
+     "quote": "you need strength training to increase your health bar permanently",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c2f4d22e42eee530",
+      "q": "a869f243ea98",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Strength affects your maximum health",
+     "quote": "Strength affects your maximum health",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "fe44148dcaeb",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Missing workout windows repeatedly can lower your fitness level",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "skip too many workouts and it drops"
+   ],
+   "keywords_es": [
+    "si faltas mucho, baja"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/workout-guide/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Regularly missing windows can also cause your fitness levels to drop",
+     "quote": "Regularly missing windows can also cause your fitness levels to drop",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "17ccf1b4378a39ee",
+      "q": "a6fffe2ba0cb",
+      "fetched": "2026-12-26T18:19:27Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/side-missions/gta-6/gym-working-out",
+     "type": "guide",
+     "published": "2025-05-29",
+     "checked": "direct",
+     "supports": "if you miss it enough times, you risk going down a level",
+     "quote": "if you miss it enough times, you risk going down a level",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "c49180b9cf515162",
+      "q": "e7d515026093",
+      "fetched": "2026-12-26T18:19:31Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/637047",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can actually lose Strength if you frequently miss workout windows",
+     "quote": "You can actually lose Strength if you frequently miss workout windows",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "68b46fe2d60247d9",
+      "q": "0727115dc52f",
+      "fetched": "2026-12-26T18:19:29Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It starts at a house in the north of Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "northern Port Gellhorn"
+   ],
+   "keywords_es": [
+    "norte de Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "You'll find the Satan Easter egg at a house in northern Port Gellhorn",
+     "quote": "You'll find the Satan Easter egg at a house in northern Port Gellhorn",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "788af1a59744",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151700/all-permanent-stat-upgrades-gta6",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Visit a garage in northern Port Gellhorn between midnight and 4:00 a.m",
+     "quote": "Visit a garage in northern Port Gellhorn between midnight and 4:00 a.m",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-26",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "df619c31053bc4b5",
+      "q": "0d1026085d45",
+      "fetched": "2026-12-26T18:19:34Z"
+     }
+    }
+   ],
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update"
+  },
+  {
+   "claim": "Go alone, around midnight",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Go alone, at night"
+   ],
+   "keywords_es": [
+    "de noche y sin compañía"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-satan-encounter-boss-fight/",
+     "type": "guide",
+     "published": "2026-12-22",
+     "checked": "direct",
+     "supports": "you must show up alone too – you can do this as Jason or Lucia but the encounter won't trigger if both are present",
+     "quote": "you must show up alone too – you can do this as Jason or Lucia but the encounter won't trigger if both are present",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "777ac90953eb7a9d",
+      "q": "7f80df7234ad",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "Turn up alone between midnight and 4AM , as either Jason or Lucia . If the garage door is shut, the party hasn't started yet",
+     "quote": "Turn up alone between midnight and 4AM , as either Jason or Lucia . If the garage door is shut, the party hasn't started yet",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "6904fb09be12",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-circles-of-hell-easter-egg-walkthrough/",
+     "type": "guide",
+     "published": "2026-12-24",
+     "checked": "direct",
+     "supports": "you need to go to a specific house in Port Gellhorn solo and at night (between around 8 pm – 5 am)",
+     "quote": "you need to go to a specific house in Port Gellhorn solo and at night (between around 8 pm – 5 am)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "4835156624745f1d",
+      "q": "4facd3b4b305",
+      "fetched": "2026-12-25T14:36:22Z"
+     }
+    }
+   ],
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update"
+  },
+  {
+   "claim": "Reward: a permanent health boost",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "health boost is permanent",
+    "beat Satan"
+   ],
+   "keywords_es": [
+    "mejora de vida es permanente",
+    "vence a Satán"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/defeat-satan",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "You also get a permanent boost to your maximum Health",
+     "quote": "You also get a permanent boost to your maximum Health",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "aec9401c1df8b42a",
+      "q": "08fe5e4953a7",
+      "fetched": "2026-12-25T14:36:19Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/satan-easter-egg/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "you walk away with a permanent Health boost, a cursed shotgun",
+     "quote": "you walk away with a permanent Health boost, a cursed shotgun",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "49593e7c9949dd04",
+      "q": "6522c1936735",
+      "fetched": "2026-12-25T14:36:18Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-increase-stats-missions/",
+     "type": "guide",
+     "published": "2026-11-27",
+     "checked": "direct",
+     "supports": "you'll get a permanent increase to your max Health, plus a shotgun and t-shirt",
+     "quote": "you'll get a permanent increase to your max Health, plus a shotgun and t-shirt",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "78c11ff54e0f6def",
+      "q": "50d3a866c4ad",
+      "fetched": "2026-12-25T14:36:22Z"
+     }
+    }
+   ],
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update"
+  },
+  {
+   "claim": "The alien is in a secret base with a tall radio tower south of Hamlet",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "alien south of Hamlet"
+   ],
+   "keywords_es": [
+    "alien al sur de Hamlet"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-alien-abduction-location/",
+     "type": "guide",
+     "published": "2026-11-29",
+     "checked": "direct",
+     "supports": "The radio tower from the alien dream in GTA 6 is south of Hamlet, just west of the river and north of Shoeless Keys",
+     "quote": "The radio tower from the alien dream in GTA 6 is south of Hamlet, just west of the river and north of Shoeless Keys",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "db68f2abcb36c89c",
+      "q": "a7a09bcc52dc",
+      "fetched": "2026-12-25T14:36:12Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639367",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "head to the secret base located just south of Hamlet. Look for the tall radio tower in the area and head towards it",
+     "quote": "head to the secret base located just south of Hamlet. Look for the tall radio tower in the area and head towards it",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "e94fb58a4fd7170b",
+      "q": "5cfd319bf776",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto-6/gta-6-alien-ufo-location/",
+     "type": "guide",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "you'll want to head south of Hamlet, at this abandoned building just west of the river",
+     "quote": "you'll want to head south of Hamlet, at this abandoned building just west of the river",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8e0e114c5e670fbc",
+      "q": "2d4df77ca8dc",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    }
+   ],
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update"
+  },
+  {
+   "claim": "Reward: a permanent boost to Health, Stamina and Focus",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Health, stamina and focus go up"
+   ],
+   "keywords_es": [
+    "vida, resistencia y concentración"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "When it's all over you'll have your health, stamina and focus all permanently increased",
+     "quote": "When it's all over you'll have your health, stamina and focus all permanently increased",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "98aa1ceacc969595",
+      "q": "2afcb2b96d37",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Permanent increase to maximum Health, Stamina and Focus",
+     "quote": "Permanent increase to maximum Health, Stamina and Focus",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "42a34ccf3cc6",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    }
+   ],
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update"
+  },
+  {
+   "claim": "First the UFO takes you, then you sleep until the dream",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "after the UFO takes you",
+    "sleep until the dream"
+   ],
+   "keywords_es": [
+    "te lleve el OVNI",
+    "hasta tener el sueño"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-alien-mission-abduction/",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "you'll need to go to sleep to trigger some dreams",
+     "quote": "you'll need to go to sleep to trigger some dreams",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "98aa1ceacc969595",
+      "q": "3522d218a950",
+      "fetched": "2026-12-25T14:36:13Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/ufo-abduction",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Keep playing for a while, then sleep as the protagonist who was taken.",
+     "quote": "Keep playing for a while, then sleep as the protagonist who was taken.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-25",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "d6eaf3d1dce4f2b3",
+      "q": "88fb6eab6b59",
+      "fetched": "2026-12-25T14:36:14Z"
+     }
+    }
+   ]
+  }
+ ]
+}
