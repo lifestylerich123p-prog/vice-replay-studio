@@ -51,6 +51,12 @@ Moved out of CLAUDE.md so runs that don't write episodes don't load it. Every ru
      style (one key word in CAPS + one emoji, e.g. "El PRIMERO en terminar GTA 6 NO fue IShowSpeed 😳 #GTA6 #Shorts"),
      plus `short_pinned_comment_es` (and `pinned_comment_es` inside `shorts` items): an easy Spanish question.
      For Spanish streamer stories (IlloJuan, Rubius, TheGrefg, Ibai...) see content/learn/market-es-*.md.
+   - **Use the words people type (Dec 30)**: search brings 24% of the English and 86% of the Spanish views, so before
+     writing a title or tags ask YouTube's autocomplete for the topic and put a phrase it returns near the start:
+     `python -c "from studio.topicscan import suggest; print(suggest('gta 6 carro blindado','es'))"`. It shows that a
+     phrase is typed, not how often; GTA 5 results don't count; the video must answer the phrase. Spelling variants go in
+     the tags ("athol street art"). A computer video names the PC, laptop or Windows (gate). Audit + the 44 titles
+     changed: content/learn/title-search-audit.json (read Feb 10).
    - Titles and tags (Nov 22, owner: "check titles and tags are perfect"): the title leads with the words people
      search ("GTA 6" + the subject: "GTA 6: Lucia's 8 outfits...", a streamer's name first for streamer stories),
      under 60 characters before "#GTA6 #Shorts". `tags`: 8-15 search phrases for THIS topic, most specific first

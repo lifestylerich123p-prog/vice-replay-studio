@@ -13,7 +13,7 @@
  "title": "PC restarts mid-game? Set these hours",
  "hook_type": "problem",
  "first_frame": "Our drawing of a game covered by a restart arrow, lettering PC RESTARTS / MID-GAME?",
- "short_title": "PC restarts mid-game? Set these hours ⏰",
+ "short_title": "Windows Update restarts your PC mid-game? Set these hours ⏰",
  "short_title_options": [
   "PC restarts mid-game? Set these hours ⏰",
   "Windows restarting your PC mid-game? Do this ⏰",
@@ -27,7 +27,8 @@
   "active hours windows 11",
   "stop windows update restart",
   "pc restarts while playing",
-  "windows update gaming"
+  "windows update gaming",
+  "windows update restart"
  ],
  "tiktok_hashtags": [
   "#pcgaming",
@@ -46,7 +47,9 @@
    "horas activas windows 11",
    "evitar reinicio windows update",
    "pc se reinicia jugando",
-   "actualización de windows"
+   "actualización de windows",
+   "mi pc se reinicia mientras juego",
+   "windows 11 se reinicia solo"
   ]
  },
  "sources": [

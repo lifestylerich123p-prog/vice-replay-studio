@@ -13,7 +13,7 @@
  "title": "PC game crashing? Check its files",
  "hook_type": "problem",
  "first_frame": "Our drawing of a game made of tiles with two missing, lettering GAME CRASHING? / CHECK ITS FILES",
- "short_title": "PC game crashing? Check its files 🧩",
+ "short_title": "Steam game keeps crashing on PC? Check its files 🧩",
  "short_title_options": [
   "PC game crashing? Check its files 🧩",
   "Steam game crashing? Do this check first 🧩",
@@ -27,7 +27,10 @@
   "verify integrity of game files",
   "pc game keeps crashing",
   "steam missing textures",
-  "fix steam game"
+  "fix steam game",
+  "steam game keeps crashing",
+  "verify integrity of game files steam",
+  "steam verify integrity of game files tutorial"
  ],
  "tiktok_hashtags": [
   "#pcgaming",
@@ -35,7 +38,7 @@
   "#gamingtips"
  ],
  "short_es": {
-  "title": "¿Se te cierra un juego de PC? Haz esto 🧩",
+  "title": "¿Tu juego de Steam se cierra solo en PC? Haz esto 🧩",
   "title_options": [
    "¿Se te cierra un juego de PC? Haz esto 🧩",
    "¿Tu juego de Steam se cierra solo? Haz esta revisión 🧩"
@@ -46,7 +49,10 @@
    "verificar integridad de los archivos",
    "juego de pc se cierra",
    "steam texturas",
-   "arreglar juego steam"
+   "arreglar juego steam",
+   "juego de steam se cierra solo al iniciar",
+   "verificar archivos steam",
+   "mi juego se cierra solo pc"
   ]
  },
  "sources": [

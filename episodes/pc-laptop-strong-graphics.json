@@ -13,7 +13,7 @@
  "title": "Laptop games slow? Check this setting",
  "hook_type": "problem",
  "first_frame": "Our drawing of a laptop with a small chip working and a big one off, lettering YOUR LAPTOP MAY / HAVE 2 CHIPS",
- "short_title": "Laptop games slow? Check this setting 💻",
+ "short_title": "Laptop not using GPU for games? Check this setting 💻",
  "short_title_options": [
   "Laptop games slow? Check this setting 💻",
   "Is your laptop using its strong graphics chip? 💻",
@@ -27,7 +27,11 @@
   "windows 11 high performance graphics",
   "gaming laptop slow",
   "graphics preference windows 11",
-  "laptop wrong graphics card"
+  "laptop wrong graphics card",
+  "laptop not using gpu",
+  "laptop not using gpu for games",
+  "laptop won't use dedicated gpu",
+  "laptop not using dedicated graphics card"
  ],
  "tiktok_hashtags": [
   "#pcgaming",
