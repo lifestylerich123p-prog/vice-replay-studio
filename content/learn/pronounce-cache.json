@@ -9822,5 +9822,72 @@
    "Jason": true,
    "Lucia": true
   }
+ },
+ "aa4cbfe085858a78": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca el aviso de que subirás de peso.",
+  "heard": "busca el aviso de que subirás de peso.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0f0016ad37a29b6a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tu pe ese cinco puede poner Spotify mientras juegas.",
+  "heard": "Tu P -S5 puede poner Spotify mientras juegas.",
+  "match": 0.8,
+  "terms": {
+   "PS5": true
+  }
+ },
+ "14e463939fc4acb3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Primera vez? Descarga Spotify y vincula tu cuenta.",
+  "heard": "Primera vez, descarras Spotify y vincula tu cuenta.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "4b57fa25b7adea88": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Durante el juego, presiona el botón PS.",
+  "heard": "Durante, el juego presiona el botón PS.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "16bd9b8830e20f07": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el centro de control, elige Música.",
+  "heard": "En el Centro de Control elige Música.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "16b554061063b2d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Escoge una canción. Empieza sola.",
+  "heard": "Escoge una canción que empieza sola.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "fc71c54710d350a3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Presiona el botón PS para volver al juego.",
+  "heard": "Presiona el botón PS para volver al juego.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "9b14b5b7037cc9ed": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pléisteishon dice que el juego tiene que ser compatible.",
+  "heard": "PlayStation dice que el juego tiene que ser compatible.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "9f67f53f82c124db": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tu música o el sonido del juego? Elige uno.",
+  "heard": "Tu música o el sonido del juego. Elige 1.",
+  "match": 0.89,
+  "terms": {}
  }
 }
