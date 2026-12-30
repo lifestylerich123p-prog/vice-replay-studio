@@ -61,7 +61,8 @@
  "sources": [
   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-workout/",
   "https://www.gtabase.com/gta-6/articles/how-to-work-out-in-gta-6",
-  "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-amp-focus-77428"
+  "https://xboxplay.games/gta-6/gta-6-stats-guide-how-to-max-health-stamina-amp-focus-77428",
+  "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/"
  ],
  "facts_note": "Dec 26 follow-ups of three winners (3 researchers + 3 independent checkers); quotes machine-checked with studio.sourcecheck. Not for kettlebells, the treadmill, the bike or the punching bag; releasing fast is never said to fail the set.",
  "proposal_id": "dec26-followups:gta6-workout-buttons-how",
@@ -94,13 +95,13 @@
      "quote": "hold both triggers to lift the weight (or yourself), then gradually release the triggers to lower back down in a controlled way",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-26",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-26",
-      "sha": "85bfb8a97d3545c2",
+      "at": "2026-12-29",
+      "sha": "9bb0bd4b2bd1e208",
       "q": "9291887bfd8a",
-      "fetched": "2026-12-26T18:19:32Z"
+      "fetched": "2026-12-30T03:50:57Z"
      }
     },
     {
@@ -112,13 +113,13 @@
      "quote": "Strength – Bench Press, Deadlifts, Pull-Ups, and Squats",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-26",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-26",
-      "sha": "85bfb8a97d3545c2",
+      "at": "2026-12-29",
+      "sha": "9bb0bd4b2bd1e208",
       "q": "e9e056ae2479",
-      "fetched": "2026-12-26T18:19:32Z"
+      "fetched": "2026-12-30T03:50:57Z"
      }
     },
     {
@@ -130,13 +131,13 @@
      "quote": "press L2 + R2 simultaneously on PlayStation or LT + RT on Xbox. Once the bar is lifted, slowly release the triggers",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-26",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-26",
-      "sha": "cd3f583c4422aae1",
+      "at": "2026-12-29",
+      "sha": "00212bee0efd9259",
       "q": "c2380b512433",
-      "fetched": "2026-12-26T18:19:32Z"
+      "fetched": "2026-12-30T03:50:57Z"
      }
     },
     {
@@ -182,13 +183,13 @@
      "quote": "You may also need to quickly press X/A to push out the last few difficult reps",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-26",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-26",
-      "sha": "85bfb8a97d3545c2",
+      "at": "2026-12-29",
+      "sha": "9bb0bd4b2bd1e208",
       "q": "79fe1683173c",
-      "fetched": "2026-12-26T18:19:32Z"
+      "fetched": "2026-12-30T03:50:57Z"
      }
     },
     {
@@ -200,14 +201,42 @@
      "quote": "you will also need to repeatedly press X or A to help Jason complete the repetition",
      "publisher": "GTABase",
      "copies": null,
-     "accessed": "2026-12-26",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-26",
-      "sha": "cd3f583c4422aae1",
+      "at": "2026-12-29",
+      "sha": "00212bee0efd9259",
       "q": "ff57303b0f3e",
-      "fetched": "2026-12-26T18:19:32Z"
+      "fetched": "2026-12-30T03:50:57Z"
      }
+    }
+   ]
+  },
+  {
+   "claim": "Finish the whole workout or you lose the gains",
+   "material": false,
+   "kind": "fact",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-how-to-increase-character-stats-health-cardio-focus/",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "Make sure you finish the workout to lock in your gains or they will be lost",
+     "quote": "Make sure you finish the workout to lock in your gains or they will be lost",
+     "publisher": "powerpyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-26",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "964023d1c38b2c20",
+      "q": "b23147b47486",
+      "fetched": "2026-12-26T18:19:12Z"
+     },
+     "published": "2026-11-18"
     }
    ]
   }
@@ -230,7 +259,7 @@
     "bg": "photo:media/official/vice-city-11.jpg"
    },
    "headline_es": "SENTADILLAS Y BANCA",
-   "text_es": "En GTA 6, baja la barra despacio.",
+   "text_es": "En sentadillas y banca de GTA 6, baja la barra despacio.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -374,7 +403,8 @@
      "COMMENT YES"
     ],
     "seed": 6442,
-    "bg": "photo:media/official/vice-city-27.jpg"
+    "bg": "photo:media/official/vice-city-27.jpg",
+    "sub": "finish the workout or lose the gains"
    },
    "headline_es": "¿TE SIRVIÓ?",
    "text_es": "¿Te sirvió? Comenta que sí.",
@@ -389,7 +419,8 @@
     ],
     "seed": 6442,
     "bg": "photo:media/official/vice-city-27.jpg",
-    "locale": "es"
+    "locale": "es",
+    "sub": "termina el entrenamiento o pierdes lo ganado"
    }
   }
  ],

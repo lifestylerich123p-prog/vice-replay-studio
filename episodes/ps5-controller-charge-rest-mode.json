@@ -90,13 +90,13 @@
      "quote": "While off, the console can't charge controllers",
      "publisher": "PlayStation Support",
      "copies": null,
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-25",
+      "at": "2026-12-29",
       "sha": "7f1aaff87474691b",
       "q": "5d3a40b1b0d5",
-      "fetched": "2026-12-25T09:27:53Z"
+      "fetched": "2026-12-29T18:11:05Z"
      }
     },
     {
@@ -108,13 +108,13 @@
      "quote": "Mientras está apagada, la consola no puede cargar los controles",
      "publisher": "PlayStation Support",
      "copies": null,
-     "accessed": "2026-12-25",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-25",
+      "at": "2026-12-29",
       "sha": "976d11ac8ead70e7",
       "q": "b7601dac9ec7",
-      "fetched": "2026-12-25T09:27:53Z"
+      "fetched": "2026-12-29T18:11:06Z"
      }
     }
    ]
@@ -421,38 +421,40 @@
    }
   },
   {
-   "headline": "ALWAYS OR 3 HOURS",
-   "text": "Set Supply Power to USB Ports to Always, or three hours.",
+   "headline": "ALWAYS",
+   "text": "Set Supply Power to USB Ports to Always. Three hours may not fill it.",
    "chart": {
     "type": "kinetic",
     "lines": [
      "USB PORTS",
-     "ALWAYS OR 3 HOURS"
+     "ALWAYS"
     ],
     "pink": [
-     "ALWAYS OR 3 HOURS"
-    ],
-    "bg": "photo:media/art/menu-row-2.jpg",
-    "band": "top",
-    "band_y1": 0.3,
-    "src": "PlayStation Support"
-   },
-   "headline_es": "SIEMPRE O 3 HORAS",
-   "text_es": "Pon Suministrar energía a los puertos USB en Siempre, o en tres horas.",
-   "chart_es": {
-    "type": "kinetic",
-    "lines": [
-     "PUERTOS USB",
-     "SIEMPRE O 3 HORAS"
-    ],
-    "pink": [
-     "SIEMPRE O 3 HORAS"
+     "ALWAYS"
     ],
     "bg": "photo:media/art/menu-row-2.jpg",
     "band": "top",
     "band_y1": 0.3,
     "src": "PlayStation Support",
-    "locale": "es"
+    "sub": "3 hours may not fill it"
+   },
+   "headline_es": "SIEMPRE",
+   "text_es": "Pon Suministrar energía a los puertos USB en Siempre. Con tres horas puede no llenarse.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PUERTOS USB",
+     "SIEMPRE"
+    ],
+    "pink": [
+     "SIEMPRE"
+    ],
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es",
+    "sub": "con 3 horas puede no llenarse"
    },
    "payoff": true
   },

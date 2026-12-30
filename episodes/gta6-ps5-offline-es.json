@@ -40,7 +40,7 @@
    "Cómo jugar GTA 6 sin internet en PS5 📶 #GTA6",
    "GTA 6 sin conexión en PS5: activa esto"
   ],
-  "description": "¿Se puede jugar GTA 6 sin internet en PS5? Sí: PlayStation lo lista con juego sin conexión activado. Primero hay que descargarlo, porque la versión en caja trae un código y no un disco.\n\nCómo prepararlo:\n1. Ve a Configuración > Usuarios y cuentas > Otros.\n2. Entra en Uso compartido de consola y juego offline y elige Activar.\n3. Solo puede estar activo en una PS5 a la vez. En la primera PS5 donde iniciaste sesión ya viene permitido.\n\nPlayStation avisa que algunas funciones pueden necesitar internet. Por si acaso, ábrelo una vez con internet antes de desconectarte: es el consejo de eGamers, porque los juegos digitales nuevos necesitan una revisión de licencia en línea. Haz la prueba en casa antes de quedarte sin conexión.\n\nFuentes: PlayStation, PlayStation Support, eGamers, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "¿Se puede jugar GTA 6 sin internet en PS5? Sí: PlayStation lo lista con juego sin conexión activado. Primero hay que descargarlo, porque la versión en caja trae un código y no un disco.\n\nCómo prepararlo:\n1. Ve a Configuración > Usuarios y cuentas > Otros.\n2. Entra en Uso compartido de consola y juego offline y elige Activar.\n3. Solo puede estar activo en una PS5 a la vez. En la primera PS5 donde iniciaste sesión ya viene permitido.\n\nPlayStation avisa que algunas funciones pueden necesitar internet. Ábrelo una vez con internet antes de desconectarte: según Shacknews y eGamers, los juegos digitales nuevos necesitan una revisión de licencia en línea. Haz la prueba en casa antes de quedarte sin conexión.\n\nFuentes: PlayStation, PlayStation Support, eGamers, Shacknews (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "se puede jugar GTA 6 sin internet",
    "GTA 6 sin internet",
@@ -193,34 +193,35 @@
    "result": true
   },
   {
-   "headline": "JUST IN CASE",
-   "text": "Just in case, open it once while online.",
+   "headline": "OPEN IT ONLINE ONCE",
+   "text": "Before you go offline, open it once online: PlayStation checks the license.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "JUST IN CASE",
-     "OPEN IT ONCE ONLINE"
+     "OPEN IT ONCE",
+     "WHILE ONLINE"
     ],
     "pink": [
-     "OPEN IT ONCE ONLINE"
+     "WHILE ONLINE"
     ],
-    "seed": 9435
+    "seed": 9435,
+    "sub": "it checks the license"
    },
-   "headline_es": "POR SI ACASO",
-   "text_es": "Por si acaso, ábrelo una vez con internet.",
+   "headline_es": "ÁBRELO CON INTERNET",
+   "text_es": "Antes de desconectarte, ábrelo una vez con internet: PlayStation revisa la licencia.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "POR SI ACASO",
-     "ÁBRELO CON INTERNET"
+     "ÁBRELO UNA VEZ",
+     "CON INTERNET"
     ],
     "pink": [
-     "ÁBRELO CON INTERNET"
+     "CON INTERNET"
     ],
     "seed": 9435,
     "locale": "es",
-    "sub": "una vez, antes de desconectarte"
+    "sub": "para que revise la licencia"
    }
   },
   {
@@ -314,13 +315,13 @@
      "quote": "Offline play enabled",
      "publisher": "PlayStation",
      "copies": null,
-     "accessed": "2026-12-28",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-28",
+      "at": "2026-12-29",
       "sha": "a4c4f0334a574cb9",
       "q": "323e94dfe2f0",
-      "fetched": "2026-12-29T04:01:54Z"
+      "fetched": "2026-12-30T04:48:16Z"
      }
     },
     {
@@ -332,13 +333,13 @@
      "quote": "Certain game features, content, services, or functions may require internet connection",
      "publisher": "PlayStation",
      "copies": null,
-     "accessed": "2026-12-28",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-28",
+      "at": "2026-12-29",
       "sha": "a4c4f0334a574cb9",
       "q": "78c42a74f0ff",
-      "fetched": "2026-12-29T04:01:54Z"
+      "fetched": "2026-12-30T04:48:16Z"
      }
     }
    ]

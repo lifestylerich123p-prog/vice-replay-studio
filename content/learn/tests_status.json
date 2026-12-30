@@ -1,6 +1,6 @@
 {
- "passed": true,
- "summary": "2774 passed, 6 skipped, 302 subtests passed in 709s (34 of 34 parts, 261 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 91e32186; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on; test_walkthrough.py:133: no render on this checkout",
- "code": "05f1e899411ae46fe6ecfea13c5dc515b30f7ef6bfc5e459048e80d9901496df",
- "at": "2026-12-30T02:23:03-05:00"
+ "passed": false,
+ "summary": "1 failed, 154 passed, 3 skipped in 249s (11 of 34 parts, 261 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 24f466d8 | FAIL: FAILED tests/test_map_v2_browser.py::MapV2InTheBrowser::test_a_backup_exported_today_imports_into_the_v2_site: 1 failed in 197.25s (0:03:17)",
+ "code": "4a3beb078a947c00c850c59e988975c3365045b51aaab4720c55d9e19e443005",
+ "at": "2026-12-30T08:03:02-05:00"
 }

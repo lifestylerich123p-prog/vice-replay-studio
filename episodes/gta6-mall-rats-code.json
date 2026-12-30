@@ -20,7 +20,7 @@
   "GTA 6 Mall Rats: safe code 4207 🛍️ #GTA6 #Shorts",
   "How to start Mall Rats in GTA 6 (safe code) 🛍️ #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 Mall Rats safe code: 4207 in the guides we read. GTABase says it may vary, so if yours is different, use the one Billy gets. This code is only for this mission: normal store safe codes are random and change every robbery.\n\nHow to start the job:\n1. Finish Billy's first two jobs, which begin with Thrillbillies. Then wait for him to contact you in Chapter 3. It can take a long time, so keep playing the story.\n2. Go to his marker in Ocean Beach without your partner: it can only be started solo.\n3. Follow Billy through the parking garage and into the mall, up to the jewelry store. At the safe in the back, wait for Billy to get the code.\n4. Stay close to him on the way out. The job pays $12,000.\n\nSources: PowerPyx, Game8, The Click, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "GTA 6 Mall Rats safe code: 4207 in the guides we read. GTABase says it may vary, so if yours is different, use the one Billy gets. This code is only for this mission: normal store safe codes are random and change every robbery.\n\nHow to start the job:\n1. Finish Billy's earlier jobs, which begin with Thrillbillies. Then wait for him to contact you in Chapter 3. It can take a long time, so keep playing the story.\n2. Go to his marker in Ocean Beach without your partner: it can only be started solo.\n3. Follow Billy through the parking garage and into the mall, up to the jewelry store. At the safe in the back, wait for Billy to get the code.\n4. Stay close to him on the way out. The job pays $12,000.\n\nSources: PowerPyx, Game8, The Click, GTABase (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did 4207 work for you? Yes or no 👇",
  "short_pinned_comment_es": "¿Te sirvió el 4207? Sí o no 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "Mall Rats en GTA 6: código y cómo empezarla",
    "Mall Rats en GTA 6: el código es 4207, según fuentes"
   ],
-  "description": "Código de la caja fuerte de Mall Rats en GTA 6: 4207 en las guías que leímos. GTABase dice que puede variar, así que si el tuyo es otro, usa el que consigue Billy. Es solo para esta misión: los códigos de las tiendas son al azar y cambian en cada robo.\n\nCómo empezar la misión:\n1. Termina los dos primeros trabajos de Billy, que empiezan con Thrillbillies. Luego espera a que te contacte en el capítulo 3. Puede tardar mucho, así que sigue con la historia.\n2. Ve a su marcador en Ocean Beach sin tu pareja: solo se puede empezar en solitario.\n3. Sigue a Billy por el estacionamiento y hasta la joyería del centro comercial. En la caja fuerte del fondo, espera a que Billy saque el código.\n4. A la salida, no te separes de él. El trabajo paga 12,000 dólares.\n\nFuentes: PowerPyx, Game8, The Click, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Código de la caja fuerte de Mall Rats en GTA 6: 4207 en las guías que leímos. GTABase dice que puede variar, así que si el tuyo es otro, usa el que consigue Billy. Es solo para esta misión: los códigos de las tiendas son al azar y cambian en cada robo.\n\nCómo empezar la misión:\n1. Termina los trabajos anteriores de Billy, que empiezan con Thrillbillies. Luego espera a que te contacte en el capítulo 3. Puede tardar mucho, así que sigue con la historia.\n2. Ve a su marcador en Ocean Beach sin tu pareja: solo se puede empezar en solitario.\n3. Sigue a Billy por el estacionamiento y hasta la joyería del centro comercial. En la caja fuerte del fondo, espera a que Billy saque el código.\n4. A la salida, no te separes de él. El trabajo paga 12,000 dólares.\n\nFuentes: PowerPyx, Game8, The Click, GTABase (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "Mall Rats GTA 6",
    "código Mall Rats GTA 6",
@@ -64,7 +64,8 @@
   "https://www.theclick.gg/gta-6-mall-rats/",
   "https://www.gtabase.com/gta-6/strangers/mall-rats",
   "https://www.dexerto.com/wikis/gta-6/safe-codes-and-locations/",
-  "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/"
+  "https://egamers.io/gta-6-store-safe-code-interrogate-clerk/",
+  "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/"
  ],
  "facts_note": "Dec 27 research workflow (4 researchers + 4 independent checkers); quotes machine-checked with studio.sourcecheck. Named after the mission, never 'where is the mall' (no address in two sources). Left out: the mall's name (Game8 only), the unique car in the getaway (GTABase only), the timer, the explosive option, the other steps already in gta6-jewelry-store-rob-how.",
  "proposal_id": "dec27-slots:gta6-mall-rats-code",
@@ -232,7 +233,7 @@
    ]
   },
   {
-   "claim": "It comes after Billy's first two jobs, when he contacts you in Chapter 3",
+   "claim": "It comes after Billy's earlier jobs, when he contacts you in Chapter 3",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -300,6 +301,24 @@
       "q": "e637c5e0f156",
       "fetched": "2026-12-27T12:36:06Z"
      }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "Billy – Thrillbillies",
+     "quote": "Billy – Thrillbillies",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "f4c2570722c8",
+      "fetched": "2026-12-27T12:37:09Z"
+     },
+     "published": "2026-11-18"
     }
    ]
   },
@@ -587,32 +606,32 @@
   },
   {
    "headline": "STEP 1",
-   "text": "Finish Billy's first two jobs. He contacts you in Chapter 3.",
+   "text": "Finish Billy's earlier jobs. He contacts you in Chapter 3.",
    "keep_media": true,
    "chart": {
     "type": "countdown",
     "n": 1,
     "of": 3,
     "label": "Wait for Billy",
-    "sub": "Chapter 3, after his first two jobs",
+    "sub": "Chapter 3, after his earlier jobs",
     "seed": 8129,
     "bg": "photo:media/official/vice-city-11.jpg",
     "src": "PowerPyx · Game8 · The Click"
    },
    "headline_es": "PASO 1",
-   "text_es": "Termina los dos primeros trabajos de Billy. En el capítulo tres te contacta.",
+   "text_es": "Termina los trabajos anteriores de Billy. En el capítulo tres te contacta.",
    "chart_es": {
     "type": "countdown",
     "n": 1,
     "of": 3,
     "label": "Espera a Billy",
-    "sub": "capítulo 3, tras sus dos primeros",
+    "sub": "capítulo 3, tras sus otros trabajos",
     "seed": 8129,
     "bg": "photo:media/official/vice-city-11.jpg",
     "locale": "es",
     "src": "PowerPyx · Game8 · The Click"
    },
-   "say_es": "Termina los dos primeros trabajos de Bili. En el capítulo tres te contacta."
+   "say_es": "Termina los trabajos anteriores de Bili. En el capítulo tres te contacta."
   },
   {
    "headline": "STEP 2",

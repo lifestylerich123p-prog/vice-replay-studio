@@ -327,7 +327,7 @@
   },
   {
    "headline": "INSTALLED FILES VERIFY",
-   "text": "Open Installed Files, and click Verify integrity. It can take several minutes.",
+   "text": "Open Installed Files, and click Verify integrity.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -343,7 +343,7 @@
     "src": "Steam Support"
    },
    "headline_es": "VERIFICAR",
-   "text_es": "Abre Archivos instalados y haz clic en Verificar integridad. Puede tardar unos minutos.",
+   "text_es": "Abre Archivos instalados y haz clic en Verificar integridad.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -363,7 +363,7 @@
   },
   {
    "headline": "THAT'S NORMAL",
-   "text": "Some files may fail. Steam says it's normal: just ignore it.",
+   "text": "Some files may fail. Steam says that's normal for most games.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -379,7 +379,7 @@
     "src": "Steam Support"
    },
    "headline_es": "¿ALGUNO FALLA? ES NORMAL",
-   "text_es": "Puede que algún archivo falle. Es normal, dice Steam: ignora el aviso.",
+   "text_es": "Puede que algún archivo falle. Steam dice que es normal en la mayoría de los juegos.",
    "chart_es": {
     "type": "kinetic",
     "lines": [

@@ -714,7 +714,7 @@
      "MORE STAMINA"
     ],
     "seed": 8501,
-    "sub": "max stamina, for good",
+    "sub": "for the character who plays it",
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
    },
    "headline_es": "MISIÓN OCULTA",
@@ -729,7 +729,7 @@
      "MÁS RESISTENCIA"
     ],
     "seed": 8501,
-    "sub": "permanente",
+    "sub": "para quien juega la misión",
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
     "locale": "es"
    }
@@ -790,10 +790,10 @@
     "type": "kinetic",
     "lines": [
      "ESCANEA EL PÓSTER",
-     "Y CONTESTA"
+     "CONTESTA: TRUTH"
     ],
     "pink": [
-     "Y CONTESTA"
+     "CONTESTA: TRUTH"
     ],
     "seed": 8502,
     "sub": "con la app WAiNK",
@@ -849,7 +849,7 @@
      "STEP INSIDE"
     ],
     "seed": 8504,
-    "sub": "leave first = no boost",
+    "sub": "leave first = no boost · you get 1 star",
     "bg": "photo:media/official/vice-city-15.jpg"
    },
    "headline_es": "LA ÚLTIMA SALA",
@@ -864,7 +864,7 @@
      "ENTRA TÚ MISMO"
     ],
     "seed": 8504,
-    "sub": "si te vas antes, no hay premio",
+    "sub": "si te vas, no hay premio · te dan 1 estrella",
     "locale": "es",
     "bg": "photo:media/official/vice-city-15.jpg"
    }

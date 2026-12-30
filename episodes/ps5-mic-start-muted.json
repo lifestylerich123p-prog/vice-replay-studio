@@ -19,7 +19,7 @@
   "Your PS5 mic can start muted: two settings 🎙️",
   "Nobody hears you on PS5 until you want 🎙️"
  ],
- "short_description": "Your PS5 mic can stay muted until you want to talk.\n\n1. Press the PS button and choose Mic in the control center.\n2. Microphone Status When Logged In: set it to Mute.\n3. Microphone Status When Starting Voice Chat or Broadcast: choose Switch to Mute.\n\nTo talk, press the controller's mute button once. Button lit = muted. Button off = your mic is on.\n\nDon't hold the button: PlayStation says holding it also turns off the sound from the controller and the TV. Press it again to undo that.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "short_description": "Your PS5 mic can stay muted until you want to talk.\n\n1. Press the PS button and choose Mic in the control center.\n2. Microphone Status When Logged In: set it to Mute.\n3. Microphone Status When Starting Voice Chat or Broadcast: choose Switch to Mute. In a chat, PlayStation says to turn your mic back on from the voice chat card.\n\nTo talk, press the controller's mute button once. Button lit = muted. Button off = your mic is on.\n\nDon't hold the button: PlayStation says holding it also turns off the sound from the controller and the TV. Press it again to undo that.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
  "pinned_comment": "Is your mic muted when you turn on the PS5? Yes or no 👇",
  "short_pinned_comment_es": "¿Tu micrófono está silenciado al encender la PS5? Sí o no 👇",
  "tags": [
@@ -40,7 +40,7 @@
    "Que tu micrófono de PS5 empiece silenciado 🎙️",
    "Tu PS5 puede silenciar el micrófono sola 🎙️"
   ],
-  "description": "El micrófono de tu PS5 puede quedarse silenciado hasta que quieras hablar.\n\n1. Presiona el botón PS y elige Micrófono en el centro de control.\n2. Estado del micrófono al iniciar sesión: ponlo en Silenciar.\n3. Estado del micrófono al iniciar el chat de voz o la transmisión: elige Cambiar a silenciado.\n\nPara hablar, presiona una vez el botón de silenciado del control. Botón encendido = silenciado. Botón apagado = micrófono activo.\n\nNo lo mantengas presionado: según PlayStation, eso también apaga el sonido del control y del televisor. Presiónalo otra vez para volver.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "description": "El micrófono de tu PS5 puede quedarse silenciado hasta que quieras hablar.\n\n1. Presiona el botón PS y elige Micrófono en el centro de control.\n2. Estado del micrófono al iniciar sesión: ponlo en Silenciar.\n3. Estado del micrófono al iniciar el chat de voz o la transmisión: elige Cambiar a silenciado. En un chat, PlayStation indica volver a activar el micrófono desde la tarjeta del chat de voz.\n\nPara hablar, presiona una vez el botón de silenciado del control. Botón encendido = silenciado. Botón apagado = micrófono activo.\n\nNo lo mantengas presionado: según PlayStation, eso también apaga el sonido del control y del televisor. Presiónalo otra vez para volver.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
   "tags": [
    "silenciar micrófono ps5",
    "micrófono ps5 silenciado",
@@ -168,7 +168,7 @@
    ]
   },
   {
-   "claim": "It can also mute when a voice chat starts",
+   "claim": "It can also mute when a voice chat starts (description); then you turn it on from the card",
    "material": true,
    "kind": "instruction",
    "keywords": [
@@ -215,6 +215,23 @@
       "sha": "9d3d538f7c5b76b9",
       "q": "94995895b538",
       "fetched": "2026-12-25T17:08:33Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-change-audio-output/",
+     "type": "official",
+     "checked": "direct",
+     "supports": "When you want to use your mic, turn it on from the respective cards",
+     "quote": "When you want to use your mic, turn it on from the respective cards",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-25",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "59ed58c37dc1f0f5",
+      "q": "20ebbf570d04",
+      "fetched": "2026-12-25T17:08:22Z"
      }
     }
    ]
@@ -396,41 +413,6 @@
     "locale": "es"
    },
    "payoff": true
-  },
-  {
-   "headline": "SWITCH TO MUTE",
-   "text": "Below it, for voice chats, choose Switch to Mute.",
-   "chart": {
-    "type": "kinetic",
-    "lines": [
-     "VOICE CHAT?",
-     "SWITCH TO MUTE"
-    ],
-    "pink": [
-     "SWITCH TO MUTE"
-    ],
-    "bg": "photo:media/art/mic-chat.jpg",
-    "band": "top",
-    "band_y1": 0.3,
-    "src": "PlayStation Support"
-   },
-   "headline_es": "CAMBIAR A SILENCIADO",
-   "text_es": "Más abajo, para el chat de voz, elige Cambiar a silenciado.",
-   "chart_es": {
-    "type": "kinetic",
-    "lines": [
-     "¿CHAT DE VOZ?",
-     "CAMBIAR A SILENCIADO"
-    ],
-    "pink": [
-     "CAMBIAR A SILENCIADO"
-    ],
-    "bg": "photo:media/art/mic-chat.jpg",
-    "band": "top",
-    "band_y1": 0.3,
-    "src": "PlayStation Support",
-    "locale": "es"
-   }
   },
   {
    "headline": "DON'T HOLD IT",

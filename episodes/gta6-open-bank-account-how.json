@@ -24,7 +24,7 @@
   "GTA 6 bank account: when you get it 🏦 #GTA6 #Shorts",
   "GTA 6 ATMs not working? Do this mission #GTA6 #Shorts"
  ],
- "short_description": "How to open a bank account in GTA 6: play the Chapter 1 mission Buck Me. You can't open the account before it.\n\n1. Finish Coming Home. GTABase says Lucia calls about half a day later.\n2. Meet her at the bank.\n3. After the mission, use an ATM: press Triangle on PS5 or Y on Xbox, then choose Deposit.\n\nSources: Game8, GamesRadar+, GTABase, PowerPyx, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "How to open a bank account in GTA 6: play the Chapter 1 mission Buck Me. You can't open the account before it.\n\n1. Finish Coming Home. GTABase says Lucia calls about half a day later.\n2. Meet her at the bank.\n3. After the mission, use an ATM: press Triangle on PS5 or Y on Xbox, then choose Deposit.\n\nCareful: your normal balance is lost at the end of Chapter 1. Before the mission Recalibration, move up to $5,000 to Family Savings in the BuckMe app: it stays, but you can't take it back out.\n\nSources: The Click, Game8, GamesRadar+, GTABase, PowerPyx, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Cash or bank? Reply one word 👇",
  "short_pinned_comment_es": "¿Efectivo o banco? Responde una palabra 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "GTA 6: cuándo te dan la cuenta de banco 🏦 #GTA6",
    "GTA 6: ¿no sirve el cajero? Haz esta misión"
   ],
-  "description": "Cómo abrir una cuenta de banco en GTA 6: juega la misión Buck Me, del Capítulo 1. Antes de esa misión no se puede.\n\n1. Termina Coming Home. Según GTABase, Lucia llama más o menos medio día después.\n2. Reúnete con ella en el banco.\n3. Después de la misión, usa un cajero: Triángulo en PS5 o Y en Xbox, y elige depositar.\n\nFuentes: Game8, GamesRadar+, GTABase, PowerPyx, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Cómo abrir una cuenta de banco en GTA 6: juega la misión Buck Me, del Capítulo 1. Antes de esa misión no se puede.\n\n1. Termina Coming Home. Según GTABase, Lucia llama más o menos medio día después.\n2. Reúnete con ella en el banco.\n3. Después de la misión, usa un cajero: Triángulo en PS5 o Y en Xbox, y elige depositar.\n\nOjo: el saldo normal se pierde al final del capítulo 1. Antes de la misión Recalibration, pasa hasta $5,000 al ahorro familiar (Family Savings) en la app BuckMe: ese dinero se queda, pero ya no lo puedes sacar.\n\nFuentes: The Click, Game8, GamesRadar+, GTABase, PowerPyx, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "cómo abrir cuenta de banco GTA 6",
    "cuenta de banco GTA 6",
@@ -63,7 +63,9 @@
   "https://www.gamesradar.com/games/grand-theft-auto/gta-6-atm/",
   "https://www.gtabase.com/gta-6/missions/buck-me",
   "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
-  "https://xboxplay.games/gta-6/gta-6-how-to-get-a-bank-account-manage-cash-guide-77451"
+  "https://xboxplay.games/gta-6/gta-6-how-to-get-a-bank-account-manage-cash-guide-77451",
+  "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+  "https://www.theclick.gg/gta-6-deposit-cash/"
  ],
  "facts_note": "Dec 28 research run (vr-facts, 2 researchers; every quote re-read by studio.sourcecheck). Mission number left out (guides count differently); no amounts, no story details.",
  "proposal_id": "dec28-search:gta6-open-bank-account-how",
@@ -235,6 +237,41 @@
    "result": true
   },
   {
+   "headline": "END OF CHAPTER 1",
+   "text": "Careful: when Chapter 1 ends, that balance is gone.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHAPTER 1 ENDS:",
+     "BALANCE GONE"
+    ],
+    "pink": [
+     "BALANCE GONE"
+    ],
+    "seed": 9417,
+    "sub": "only Family Savings stays",
+    "src": "GTABase · The Click"
+   },
+   "headline_es": "FIN DEL CAPÍTULO 1",
+   "text_es": "Ojo: cuando termina el capítulo uno, pierdes ese saldo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FIN DEL CAPÍTULO 1:",
+     "PIERDES EL SALDO"
+    ],
+    "pink": [
+     "PIERDES EL SALDO"
+    ],
+    "seed": 9417,
+    "sub": "solo queda el ahorro familiar",
+    "locale": "es",
+    "src": "GTABase · The Click"
+   },
+   "result": true
+  },
+  {
    "headline": "CASH OR BANK?",
    "text": "Cash or bank? Comment one word.",
    "keep_media": true,
@@ -311,13 +348,13 @@
      "quote": "You'll unlock your BuckMe account by completing the 'Buck Me' GTA 6 Mission in Chapter 1",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-28",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-28",
-      "sha": "9b5dde62a1d913bd",
+      "at": "2026-12-29",
+      "sha": "71ef3a0683424f12",
       "q": "b431ffd5e9f4",
-      "fetched": "2026-12-29T04:01:49Z"
+      "fetched": "2026-12-30T04:49:36Z"
      }
     }
    ]
@@ -400,13 +437,13 @@
      "quote": "Walk up to the ATM and press Triangle / Y",
      "publisher": "GamesRadar+",
      "copies": null,
-     "accessed": "2026-12-28",
+     "accessed": "2026-12-29",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-28",
-      "sha": "9b5dde62a1d913bd",
+      "at": "2026-12-29",
+      "sha": "71ef3a0683424f12",
       "q": "2d215f38035a",
-      "fetched": "2026-12-29T04:01:49Z"
+      "fetched": "2026-12-30T04:49:36Z"
      }
     },
     {
@@ -426,6 +463,70 @@
       "q": "b964b7d74ca9",
       "fetched": "2026-12-29T04:01:50Z"
      }
+    }
+   ]
+  },
+  {
+   "claim": "The normal balance is lost at the end of Chapter 1; up to $5,000 in Family Savings stays",
+   "material": true,
+   "kind": "fact",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "Cash in your pocket, in your checking account or under the floorboards won't make it to Chapter 2",
+     "quote": "Cash in your pocket, in your checking account or under the floorboards won't make it to Chapter 2",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "cc27ef8b2d5bbe5b",
+      "q": "261f8eb89abd",
+      "fetched": "2026-12-30T04:49:39Z"
+     },
+     "published": "2026-11-19"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-deposit-cash/",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "Checking does not survive the Chapter 1 finale",
+     "quote": "Checking does not survive the Chapter 1 finale",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d7e5803ac3b1ba14",
+      "q": "4557eec17b7e",
+      "fetched": "2026-12-23T23:04:05Z"
+     },
+     "published": "2026-11-19"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-deposit-cash/",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "move up to $5,000 into Family Savings",
+     "quote": "move up to $5,000 into Family Savings",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-23",
+     "quote_verified": {
+      "at": "2026-12-23",
+      "sha": "d7e5803ac3b1ba14",
+      "q": "360e8b4580cb",
+      "fetched": "2026-12-23T23:04:05Z"
+     },
+     "published": "2026-11-19"
     }
    ]
   }

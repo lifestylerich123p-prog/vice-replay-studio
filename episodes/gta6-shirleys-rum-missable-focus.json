@@ -578,7 +578,7 @@
  "short": [
   {
    "headline": "BEFORE TOURIST TRAP",
-   "text": "In GTA 6, get Shirley's rum before Tourist Trap.",
+   "text": "GTA 6 has a Focus boost you can miss in Chapter 1.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -594,7 +594,7 @@
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg"
    },
    "headline_es": "ANTES DE TOURIST TRAP",
-   "text_es": "En GTA 6, consigue el ron de Shirley antes de Tourist Trap.",
+   "text_es": "GTA 6 tiene una mejora de Focus que puedes perder en el capítulo uno.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -608,12 +608,11 @@
     "sub": "capítulo 1",
     "bg": "photo:media/official/postcard-leonida-keys-01.jpg",
     "locale": "es"
-   },
-   "say_es": "En GTA 6, consigue el ron de Shirli antes de Túrist Trap."
+   }
   },
   {
    "headline": "JASON'S FOCUS",
-   "text": "It raises Jason's Focus, and it's gone once you start that mission.",
+   "text": "It's Shirley's rum. It raises Jason's Focus, and it's gone once you start Tourist Trap.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -629,7 +628,7 @@
     "src": "PowerPyx · VICE · GTABase"
    },
    "headline_es": "SUBE EL FOCUS",
-   "text_es": "Es una misión que sube el Focus de Jason, y desaparece cuando empiezas Tourist Trap.",
+   "text_es": "Es el ron de Shirley: sube el Focus de Jason y desaparece cuando empiezas Tourist Trap.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -644,7 +643,7 @@
     "locale": "es",
     "src": "PowerPyx · VICE · GTABase"
    },
-   "say_es": "Es una misión que sube el Focus de Jason, y desaparece cuando empiezas Túrist Trap."
+   "say_es": "Es el ron de Shirli: sube el Focus de Jason y desaparece cuando empiezas Túrist Trap."
   },
   {
    "headline": "STEP 1",

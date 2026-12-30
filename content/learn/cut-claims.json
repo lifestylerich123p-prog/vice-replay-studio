@@ -792,6 +792,18 @@
    "why": "PowerPyx, GTABase and GamesRadar's fence lists have Brian and Donnie (Chapter 1) and Dunk (Chapter 2) buying them at very low prices; only GamesRadar's jammer guide says none will",
    "evidence": "PowerPyx + GamesRadar read Dec 24, 2026; the ATM guide states the disagreement",
    "checked": "2026-12-24"
+  },
+  {
+   "phrase": "move your money before tourist trap",
+   "variants": [
+    "mueve tu dinero antes de tourist trap"
+   ],
+   "status": "rejected",
+   "from": "site/guides/gta-6-missable-missions.json",
+   "claim": "Moving the money right before Tourist Trap is early enough",
+   "why": "GTABase and The Click: cash carried into Recalibration, the mission before it, is already lost",
+   "evidence": "GTABase + The Click read Dec 30, 2026",
+   "checked": "2026-12-30"
   }
  ]
 }

@@ -13,7 +13,7 @@
  ],
  "slug": "gta6-hathaway-zorrusso-where",
  "title": "GTA 6 Hathaway Apartments: how to get in",
- "first_frame": "Our lettering 'HATHAWAY APTS / CLIMB THE WALL' on the official map with Ocean Beach marked",
+ "first_frame": "Our lettering 'HATHAWAY APTS / UP TO $31,250' on the official map with Ocean Beach marked",
  "short_title": "GTA 6 Hathaway Apartments: how to get in 🏢 #GTA6 #Shorts",
  "short_title_options": [
   "GTA 6 Hathaway Apartments: how to get in 🏢 #GTA6 #Shorts",
@@ -532,38 +532,38 @@
  "short": [
   {
    "headline": "HATHAWAY APARTMENTS",
-   "text": "In GTA 6, Hathaway Apartments is in Ocean Beach.",
+   "text": "One car at GTA 6's Hathaway Apartments pays up to $31,250.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
      "HATHAWAY APTS",
-     "CLIMB THE WALL"
+     "UP TO $31,250"
     ],
     "pink": [
-     "CLIMB THE WALL"
+     "UP TO $31,250"
     ],
     "seed": 8134
    },
    "headline_es": "HATHAWAY APARTMENTS",
-   "text_es": "En GTA 6, los Hathaway Apartments están en Ocean Beach.",
+   "text_es": "En GTA 6, un carro de los Hathaway Apartments paga más de treinta mil dólares.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
      "HATHAWAY APTS",
-     "TREPA EL MURO"
+     "HASTA $31,250"
     ],
     "pink": [
-     "TREPA EL MURO"
+     "HASTA $31,250"
     ],
     "seed": 8134,
     "locale": "es"
    },
-   "say_es": "En GTA 6, los Játagüey Apártments están en Óushen Bich."
+   "say_es": "En GTA 6, un carro de los Játagüey Apártments paga más de treinta mil dólares."
   },
   {
    "headline": "OCEAN BEACH",
-   "text": "The garage is walled in, so climb over.",
+   "text": "It's in Ocean Beach, behind a wall: climb over.",
    "keep_media": true,
    "chart": {
     "type": "map",
@@ -578,7 +578,7 @@
     "to": 0.35
    },
    "headline_es": "OCEAN BEACH",
-   "text_es": "El estacionamiento tiene un muro: trépalo.",
+   "text_es": "Están en Ocean Beach, detrás de un muro: trépalo.",
    "chart_es": {
     "type": "map",
     "at": "Ocean Beach",
@@ -592,7 +592,8 @@
     "to": 0.35,
     "locale": "es"
    },
-   "answer": true
+   "answer": true,
+   "say_es": "Están en Óushen Bich, detrás de un muro: trépalo."
   },
   {
    "headline": "GROUND FLOOR EAST SIDE",
@@ -660,7 +661,7 @@
   },
   {
    "headline": "DRIVE FAST",
-   "text": "Then drive fast. Too slow, and the police get your position.",
+   "text": "Drive fast, or the police get your position.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",

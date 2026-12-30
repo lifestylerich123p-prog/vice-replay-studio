@@ -134,13 +134,13 @@
      "quote": "Any 50 completed challenges earn One Last Thing",
      "publisher": "The Click",
      "copies": null,
-     "accessed": "2026-12-28",
+     "accessed": "2026-12-30",
      "support": "explicit",
      "quote_verified": {
-      "at": "2026-12-28",
-      "sha": "774e0a00ee917be3",
+      "at": "2026-12-30",
+      "sha": "c572211492f18d19",
       "q": "296c02279c69",
-      "fetched": "2026-12-28T18:16:38Z"
+      "fetched": "2026-12-30T13:07:27Z"
      }
     }
    ]
@@ -796,7 +796,8 @@
     "pink": [
      "AFTER THE STORY"
     ],
-    "seed": 8211
+    "seed": 8211,
+    "sub": "no saving or trophies while on"
    },
    "headline_es": "LOS TRUCOS SIRVEN",
    "text_es": "Los trucos solo funcionan cuando terminas la historia.",
@@ -810,7 +811,8 @@
      "TRAS LA HISTORIA"
     ],
     "seed": 8211,
-    "locale": "es"
+    "locale": "es",
+    "sub": "sin guardado ni trofeos en esa sesión"
    }
   },
   {

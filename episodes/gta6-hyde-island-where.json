@@ -731,7 +731,7 @@
  "short": [
   {
    "headline": "HYDE ISLAND",
-   "text": "GTA 6's Hyde Island is at the top of the map.",
+   "text": "GTA 6's Hyde Island, top of the map: someone knocks you out.",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
@@ -743,10 +743,11 @@
      "TOP OF THE MAP"
     ],
     "seed": 9101,
-    "bg": "photo:media/official/mount-kalaga-06.jpg"
+    "bg": "photo:media/official/mount-kalaga-06.jpg",
+    "sub": "someone knocks you out"
    },
    "headline_es": "HYDE ISLAND",
-   "text_es": "Hyde Island está en lo más alto del mapa de GTA 6.",
+   "text_es": "Hyde Island, en lo alto del mapa de GTA 6: ahí te duermen.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -758,9 +759,10 @@
     ],
     "seed": 9101,
     "bg": "photo:media/official/mount-kalaga-06.jpg",
-    "locale": "es"
+    "locale": "es",
+    "sub": "ahí te duermen"
    },
-   "say_es": "Jáid Áiland está en lo más alto del mapa de GTA 6."
+   "say_es": "Jáid Áiland, en lo alto del mapa de GTA 6: ahí te duermen."
   },
   {
    "headline": "GO BY BOAT",

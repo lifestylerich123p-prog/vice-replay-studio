@@ -21,7 +21,7 @@
   "GTA 6 points of no return: save before these 5 💾 #GTA6",
   "Save before these 5 GTA 6 missions 💾 #GTA6"
  ],
- "short_description": "The point of no return in each GTA 6 chapter, with the name on your map: 1 Tourist Trap (Take Up Mattia's Offer), 2 Checking Out (Move to Vice City), 3 The Cartel Heist, 4 Sunset (Stop by the Front Desk), 5 Protective Custody (Meet Abe). There's no mission replay, so make a manual save in its own slot before each one: pause, Game, Save Game. Before Tourist Trap, move up to $5,000 to BuckMe Family Savings: your cash and normal balance don't come with you. You can't take Family Savings back out. We name the missions and what you lose, not what happens.\n\nNot affiliated with Rockstar Games.",
+ "short_description": "The point of no return in each GTA 6 chapter, with the name on your map: 1 Tourist Trap (Take Up Mattia's Offer), 2 Checking Out (Move to Vice City), 3 The Cartel Heist, 4 Sunset (Stop by the Front Desk), 5 Protective Custody (Meet Abe). There's no mission replay, so make a manual save in its own slot before each one: pause, Game, Save Game. Before Recalibration, the mission right before Tourist Trap, empty Jason's floorboard stash and move up to $5,000 to BuckMe Family Savings: your cash, the stash and your normal balance don't come with you. You can't take Family Savings back out. We name the missions and what you lose, not what happens.\n\nNot affiliated with Rockstar Games.",
  "pinned_comment": "Which chapter are you on? 1, 2, 3, 4 or 5 👇",
  "short_pinned_comment_es": "¿En qué capítulo vas? 1, 2, 3, 4 o 5 👇",
  "tags": [
@@ -41,7 +41,7 @@
    "Puntos de no retorno en GTA 6: guarda antes de estas 5 💾 #GTA6",
    "Guarda antes de estas 5 misiones de GTA 6 💾 #GTA6"
   ],
-  "description": "El punto de no retorno de cada capítulo de GTA 6, con el nombre que sale en el mapa: 1 Tourist Trap (Take Up Mattia's Offer), 2 Checking Out (Move to Vice City), 3 The Cartel Heist, 4 Sunset (Stop by the Front Desk), 5 Protective Custody (Meet Abe). Las misiones no se pueden repetir: guarda a mano en un espacio aparte antes de cada una (pausa, Juego, Save Game). Antes de Tourist Trap, pasa hasta $5,000 a los ahorros familiares de BuckMe: pierdes el efectivo y el saldo normal. Lo que pones en los ahorros familiares ya no se puede sacar. Decimos qué pierdes, no lo que pasa en la historia.\n\nSin relación con Rockstar Games.",
+  "description": "El punto de no retorno de cada capítulo de GTA 6, con el nombre que sale en el mapa: 1 Tourist Trap (Take Up Mattia's Offer), 2 Checking Out (Move to Vice City), 3 The Cartel Heist, 4 Sunset (Stop by the Front Desk), 5 Protective Custody (Meet Abe). Las misiones no se pueden repetir: guarda a mano en un espacio aparte antes de cada una (pausa, Juego, Save Game). Antes de Recalibration, la misión justo antes de Tourist Trap, saca lo que tengas bajo el piso de Jason y pasa hasta $5,000 a los ahorros familiares de BuckMe: pierdes el efectivo, lo escondido y el saldo normal. Lo que pones en los ahorros familiares ya no se puede sacar. Decimos qué pierdes, no lo que pasa en la historia.\n\nSin relación con Rockstar Games.",
   "tags": [
    "punto de no retorno gta 6",
    "misiones perdibles gta 6",
@@ -59,7 +59,9 @@
   "https://gamertweak.com/points-of-no-return-gta-6-missables/",
   "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
   "https://www.dexerto.com/wikis/gta-6/how-to-save/",
-  "https://www.powerpyx.com/gta-6-how-to-save/"
+  "https://www.powerpyx.com/gta-6-how-to-save/",
+  "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+  "https://www.theclick.gg/gta-6-family-savings/"
  ],
  "short": [
   {
@@ -182,7 +184,7 @@
      "TAKES HOUSE + CARS"
     ],
     "src": "VICE · Gamer Tweak",
-    "sub": "+ your cash and normal bank balance",
+    "sub": "money too: move it before Recalibration",
     "seed": 953
    },
    "headline_es": "CAPÍTULO 1: OJO",
@@ -197,7 +199,7 @@
      "TE QUITA CASA Y CARROS"
     ],
     "src": "VICE · Gamer Tweak",
-    "sub": "+ el efectivo y el saldo normal del banco",
+    "sub": "el dinero también: muévelo antes de Recalibration",
     "seed": 954,
     "locale": "es"
    },
@@ -888,6 +890,52 @@
       "q": "c154d690781b",
       "fetched": "2026-12-30T05:55:20Z"
      }
+    }
+   ]
+  },
+  {
+   "claim": "Move the money before Recalibration, the mission right before Tourist Trap",
+   "material": true,
+   "kind": "fact",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-keep-your-money-safe-in-gta-6",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "you'll also lose any pocket cash you bring into Recalibration",
+     "quote": "you'll also lose any pocket cash you bring into Recalibration",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-29",
+     "quote_verified": {
+      "at": "2026-12-29",
+      "sha": "cc27ef8b2d5bbe5b",
+      "q": "4d89d2dbbc65",
+      "fetched": "2026-12-30T04:49:39Z"
+     },
+     "published": "2026-11-19"
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-family-savings/",
+     "type": "guide",
+     "checked": "direct",
+     "supports": "Make the transfer and a manual save before Recalibration",
+     "quote": "Make the transfer and a manual save before Recalibration",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-24",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "837528d79d14e732",
+      "q": "a19cd55f739b",
+      "fetched": "2026-12-24T08:40:31Z"
+     },
+     "published": "2026-11-19"
     }
    ]
   }
