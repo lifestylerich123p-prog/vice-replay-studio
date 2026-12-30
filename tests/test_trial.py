@@ -167,3 +167,34 @@ def test_our_other_shorts_leave_out_long_lane_and_test_videos(tmp_path):
         (tmp_path / f"{slug}.json").write_text(json.dumps(ep))
     reg = {"1": {"slug": "a"}, "2": {"slug": "b"}, "3": {"slug": "c"}, "4": {"slug": "d", "item": "main"}, "5": {"slug": "gone"}}
     assert trial.other_shorts(reg, tmp_path) == {"1"}
+
+
+def test_the_same_hour_reading_uses_only_shorts_posted_near_that_time(tmp_path):
+    """Dec 30: our 8 AM Shorts get about twice the views of the 6 PM ones, so a 6 PM test is also read against 6 PM."""
+    ET, H = approvals.ET, dt.timedelta(hours=1)
+    at = lambda d, h, m=1: dt.datetime(2027, m, d, h, 0, tzinfo=ET)
+    pub = {"t": at(1, 18, 2), **{f"m{i}": at(20 + i, 8) for i in range(5)}, **{f"e{i}": at(20 + i, 17) for i in range(5)}}
+    for s in pub:
+        (tmp_path / f"{s}.json").write_text(json.dumps({"trial": "price"} if s == "t" else {}))
+    now, snaps, t = at(4, 0, 2), [], at(19, 0)
+    while t <= now:                                                    # mornings 20 views an hour, evenings 5, the test 10
+        snaps.append((t, {s: int((t - p) / H) * (20 if s[0] == "m" else 5 if s[0] == "e" else 10) for s, p in pub.items() if p <= t}))
+        t += H
+    reg = {s: {"slug": s, "title": s} for s in pub}
+    row = trial.board("en", now, CFG, snaps, reg, pub, tmp_path)[0]
+    assert (row["age"], row["normal"], row["times"]) == (48, 600, 0.8)              # the written rule: all of them
+    assert (row["hour_normal"], row["hour_n"], row["hour_times"]) == (240, 5, 2.0)  # the evening ones alone
+    assert "2.0× our normal at that time of day" in trial.page({"en": [row]}, now)
+    del pub["e4"], reg["e4"]
+    row = trial.board("en", now, CFG, snaps, reg, pub, tmp_path)[0]
+    assert row["times"] is not None and row["hour_times"] is None and row["hour_n"] == 4   # under 5 = unavailable, never 0
+    assert "at that time of day" not in trial.page({"en": [row]}, now)
+    assert trial.same_hour(at(1, 23), at(9, 0)) and not trial.same_hour(at(1, 15), at(9, 12))
+
+
+def test_stayed_share_comes_from_the_audit_and_is_left_out_when_unknown(tmp_path):
+    (tmp_path / "growth-audit.json").write_text(json.dumps({"en": {"shorts": [{"id": "a", "stayed_pct": 45}, {"id": "b", "stayed_pct": None}]}}))
+    assert trial.stayed("en", tmp_path) == {"a": 45} and trial.stayed("es", tmp_path) == {} and trial.stayed("en", tmp_path / "no") == {}
+    row = {"slug": "s", "type": "price", "title": "T", "video": "a", "hours": 80.0, "views": 9, "age": None, "at_age": None, "normal": None, "times": None}
+    assert "45% stayed past the opening" in trial.page({"en": [row]}, stay={"en": {"a": 45}})
+    assert "stayed past" not in trial.page({"en": [row]})

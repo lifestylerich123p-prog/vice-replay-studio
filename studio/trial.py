@@ -79,6 +79,26 @@ def problem(ep, day, at_trial_slot, config=None):
 AGES = (3, 6, 12, 24, 48, 72, 168)  # hours after posting
 
 
+NEAR_MIN = 90  # "the same hour" = posted at most this many minutes earlier or later in the day
+
+
+def same_hour(a, b):
+    """Both posted at about the same time of day (New York), whatever the date."""
+    x, y = (d.astimezone(ET) for d in (a, b))
+    gap = abs((x.hour * 60 + x.minute) - (y.hour * 60 + y.minute))
+    return min(gap, 1440 - gap) <= NEAR_MIN
+
+
+def stayed(lang, learn=None):
+    """{video: % of its views that stayed past the opening} from the last audit (studio.growth); YouTube is 2-3 days late,
+    so a new Short simply isn't in it yet."""
+    try:
+        d = json.loads((Path(learn or ROOT / "content" / "learn") / "growth-audit.json").read_text())
+        return {s["id"]: s["stayed_pct"] for s in d[lang]["shorts"] if s.get("stayed_pct") is not None}
+    except (OSError, ValueError, KeyError, TypeError):
+        return {}
+
+
 def _med(xs):
     xs = [x for x in xs if x is not None]
     return round(statistics.median(xs)) if xs else None
@@ -87,7 +107,8 @@ def _med(xs):
 def board(lang, now=None, config=None, snaps=None, registry=None, publish=None, episodes=None, base_days=28):
     """[{slug, type, title, video, hours, views, age, at_age, normal, times}] for one channel, oldest first. `normal` = the
     median of our own GTA 6 Shorts of the 28 days before the test week AT THE SAME AGE (at least 5 of them, else None);
-    `times` = this Short / normal. A number we don't have is None, never 0. publish: {video: aware datetime}."""
+    `times` = this Short / normal. `hour_times` = the same against only those of them posted at about the same time of day
+    (Dec 30, a second reading before the first test Short was public; the written rule still uses `times`). A number we don't have is None, never 0. publish: {video: aware datetime}."""
     from . import growth
     c, now = cfg(config), now or dt.datetime.now(ET)
     snaps = growth.snapshots() if snaps is None else snaps
@@ -115,12 +136,16 @@ def board(lang, now=None, config=None, snaps=None, registry=None, publish=None, 
         seen = [(t, v[vid]) for t, v in snaps if vid in v]
         row = {"slug": r.get("slug"), "type": kind, "title": r.get("title"), "video": vid, "posted": at.isoformat(),
                "hours": round((now - at).total_seconds() / 3600, 1), "views": seen[-1][1] if seen else None,
-               "read_at": seen[-1][0].isoformat() if seen else None, "age": None, "at_age": None, "normal": None, "times": None}
+               "read_at": seen[-1][0].isoformat() if seen else None, "age": None, "at_age": None, "normal": None, "times": None,
+               "hour_normal": None, "hour_n": 0, "hour_times": None}
         for h in AGES:
             v = growth.views_at(snaps, vid, at, h)
             n = [x for x in (growth.views_at(snaps, k, p, h) for k, p in normal) if x is not None]
+            near = [x for x in (growth.views_at(snaps, k, p, h) for k, p in normal if same_hour(at, p)) if x is not None]
             if v is not None and len(n) >= 5:
                 row.update(age=h, at_age=v, normal=_med(n), times=round(v / _med(n), 1) if _med(n) else None)
+                m = _med(near) if len(near) >= 5 else None
+                row.update(hour_normal=m, hour_n=len(near), hour_times=round(v / m, 1) if m else None)
         rows.append(row)
     return rows
 
@@ -226,13 +251,13 @@ def headline(data, soon):
             f"{sum(len(r) for r in soon.values())} test videos on the way, none public yet")
 
 
-def page(data, now=None, soon=None, likes=None):
+def page(data, now=None, soon=None, likes=None, stay=None):
     """The owner's page: the answer first, one card per test Short with a bar for its views against our normal Short at the
     same age, then what is still coming."""
     from html import escape as e
     now = now or dt.datetime.now(ET)
     names = {"en": "English channel", "es": "Spanish channel"}
-    soon, likes = soon or {}, likes or {}
+    soon, likes, stay = soon or {}, likes or {}, stay or {}
     out = [f"<p class=lead>{e(headline(data, soon))}</p>"]
     for lang, rows in data.items():
         out.append(f"<h2>{names[lang]}</h2>")
@@ -252,11 +277,14 @@ def page(data, now=None, soon=None, likes=None):
             bars = "" if r["age"] is None else (
                 f"<div class=bar><i style='width:{100 * r['at_age'] / top:.0f}%'></i><b>{r['at_age']:,} this video</b></div>"
                 f"<div class='bar n'><i style='width:{100 * r['normal'] / top:.0f}%'></i><b>{r['normal']:,} our normal</b></div>"
-                f"<p class=dim>Both {r['age']} hours after posting" + (f": {r['times']}× our normal" if r["times"] is not None else "") + "</p>")
+                f"<p class=dim>Both {r['age']} hours after posting" + (f": {r['times']}× our normal" if r["times"] is not None else "")
+                + (f"; {r['hour_times']}× our normal at that time of day" if r.get("hour_times") is not None else "") + "</p>")
             views = "views not read yet" if r["views"] is None else f"{r['views']:,} views"
             if r["video"] in (likes.get(lang) or {}):
                 n = likes[lang][r["video"]][0]
                 views += f" · {n} like{'s' * (n != 1)}"
+            if r["video"] in stay.get(lang, {}):
+                views += f" · {stay[lang][r['video']]}% stayed past the opening"
             out.append(f"<article><span>{e(r['type'].replace('-', ' '))}</span><h3><a href='https://www.youtube.com/shorts/{e(r['video'])}'>"
                        f"{e(r['title'] or r['slug'])}</a></h3><p>{views} · posted {r['hours']:.0f} hours ago</p>{bars}</article>")
         nxt = soon.get(lang) or []
@@ -301,6 +329,7 @@ def main(argv=None):
     regs = {lang: json.loads((ROOT / "content" / "learn" / f).read_text()) for lang, f in (("en", "uploads.json"), ("es", "uploads-es.json"))}
     keep = {lang: other_shorts(regs[lang]) | {r["video"] for r in data[lang]} for lang in regs}
     likes = {lang: {v: x for v, x in seen.items() if v in keep[lang]} for lang in regs}  # each channel on its own
+    stay = {lang: stayed(lang) for lang in data}
     for lang, rows in data.items():
         out = {r["slug"] for r in rows}
         for it in sorted((i for i in q if i.get(lang) and i["slug"] not in out and is_trial_slug(i["slug"])),
@@ -308,6 +337,10 @@ def main(argv=None):
             print(f"  {lang.upper()} booked {' '.join(it[lang])}: {it['slug']}")
         for r in rows:
             cmp_ = "too early to compare" if r["age"] is None else f"at {r['age']} h: {r['at_age']} vs our normal {r['normal']} = {r['times']}x"
+            cmp_ += (f"; same time of day: {r['hour_normal']} = {r['hour_times']}x ({r['hour_n']} Shorts)" if r["hour_times"] is not None
+                     else "" if r["age"] is None else f"; same time of day: unavailable ({r['hour_n']} of ours near it)")
+            if r["video"] in stay[lang]:
+                cmp_ += f"; {stay[lang][r['video']]}% stayed past the opening"
             print(f"  {lang.upper()} {r['type']}: {r['slug']} {r['views']} views after {r['hours']} h; {cmp_}")
         liked = likes_by_type(rows, likes[lang])
         for k, x in by_type(rows).items():
@@ -316,7 +349,7 @@ def main(argv=None):
         print(f"  {lang.upper()} our other GTA 6 Shorts, likes per 1,000 views: "
               f"{per_1000([v for v in likes[lang] if v not in {r['video'] for r in rows}], likes[lang])}")
     if "--page" in argv:
-        Path(argv[argv.index("--page") + 1]).write_text(page(data, soon={lang: coming(lang) for lang in data}, likes=likes))
+        Path(argv[argv.index("--page") + 1]).write_text(page(data, soon={lang: coming(lang) for lang in data}, likes=likes, stay=stay))
         print(f"page: {argv[argv.index('--page') + 1]}")
 
 
