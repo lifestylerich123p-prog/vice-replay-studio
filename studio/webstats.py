@@ -31,6 +31,7 @@ import argparse
 import datetime as dt
 import json
 import os
+import sys
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -220,6 +221,51 @@ def load():
     return json.loads(DAILY.read_text()) if DAILY.exists() else {"source": "studio.webstats (Cloudflare Web Analytics)", "days": {}}
 
 
+def gaps(rec):
+    """(core, side): parts of one stored answer that don't add up to its own page views.
+
+    Dec 30: Cloudflare answered parts of a query from a rough 1-in-100 sample: the total came back empty (stored as a day
+    with 0 page views), countries as 100 + 100 and link taps as 10 instead of 6, while pages and referrers were right.
+    Every page view has one page, referrer and device, so in an unsampled answer those sums are equal. core = the total,
+    pages, visits or referrers disagree (the answer is not used); side = devices, countries or taps (read again later)."""
+    total, near = rec["page_views"], lambda a, b: abs(a - b) <= max(2, 0.03 * max(a, b))
+    pages, visits = (sum(v[i] for v in rec["pages"].values()) for i in (0, 1))
+    refs = sum(v[0] for v in rec["refs"].values())
+    core, side = [], []
+    if not total and (pages or refs):
+        return ["total"], []
+    if not rec.get("exact"):          # a sampled answer: its parts are separate estimates and may differ
+        return [], []
+    if not rec.get("pages_truncated"):
+        core += [n for n, a, b in (("pages", pages, total), ("visits", visits, rec["visits"])) if not near(a, b)]
+        taps = sum(v[0] for k, v in rec["pages"].items() if k.startswith("/v/"))
+        if not near(taps, sum(c[3] for c in rec.get("clicks", []) if c[1].startswith("/v/"))):
+            side.append("taps")
+    if not near(refs, total):
+        core.append("referrers")
+    if not near(sum((rec.get("devices") or {}).values()), total):
+        side.append("devices")
+    if sum(v[0] for v in (rec.get("countries") or {}).values()) > total + max(2, 0.03 * total):
+        side.append("countries")
+    return core, side
+
+
+def unusable(store, day, new, now):
+    """Why this answer must not be stored, or "". A plain 0 is believed only when the day had nothing before and the week
+    before it was quiet too, or when the day has just begun (missing data is never a 0)."""
+    core, _ = gaps(new)
+    if core:
+        return "its " + ", ".join(core) + " and the rest don't add up"
+    if new["page_views"]:
+        return ""
+    if (store["days"].get(day.isoformat()) or {}).get("page_views"):
+        return "0 page views although some were stored before"
+    before = [store["days"].get((day - dt.timedelta(days=i)).isoformat()) for i in range(1, 8)]
+    if now - et_window(day)[0] >= dt.timedelta(hours=6) and any(d and d["page_views"] >= 10 for d in before):
+        return "0 page views after a week with visitors"
+    return ""
+
+
 def update(days_back=14, now=None, call=_call, store=None, save=True):
     """Refresh the per-day store: every day not yet stored as complete, from days_back ago through today."""
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -230,9 +276,20 @@ def update(days_back=14, now=None, call=_call, store=None, save=True):
     fetched = []
     while day <= today:
         old = store["days"].get(day.isoformat())
-        if not (old and old.get("complete") and "minutes" in old):  # days stored before the Nov 29 fields are read again
-            store["days"][day.isoformat()] = fetch_day(day, now, call, acct)
-            fetched.append(day.isoformat())
+        # read again: days stored before the Nov 29 fields, and (Dec 30) days whose answer had a part missing
+        if not (old and old.get("complete") and "minutes" in old and not any(gaps(old))):
+            new = fetch_day(day, now, call, acct)
+            if unusable(store, day, new, now) or any(gaps(new)):
+                again = fetch_day(day, now, call, acct)   # one second try; the better of the two counts
+                if unusable(store, day, new, now) or not any(gaps(again)):
+                    new = again
+            why = unusable(store, day, new, now)
+            if why:                             # keep what we have (still partial) or leave the day out: never a 0
+                print(f"{day}: Cloudflare's answer is not used ({why}); unavailable for now, read again next time",
+                      file=sys.stderr)
+            else:
+                store["days"][day.isoformat()] = new
+                fetched.append(day.isoformat())
         day += dt.timedelta(days=1)
     store["days"] = dict(sorted(store["days"].items()))
     if save:
@@ -254,6 +311,8 @@ def refetch_funnel(days_back, now=None, call=_call, store=None, save=True):
         if not rec.get("complete") or day < max(FIRST_DAY, today - dt.timedelta(days=days_back)):
             continue
         new = fetch_day(day, now, call, acct)
+        if gaps(new)[0] or (rec["page_views"] and not new["page_views"]):   # an answer without data: keep the old rows
+            continue
         rec["funnel"], rec["funnel_paths"] = new["funnel"], new["funnel_paths"]
         rec["funnel_reread"] = now.replace(microsecond=0).isoformat()
         done.append(k)
@@ -484,6 +543,8 @@ def report_lines(store, now=None):
     if today:
         L.append(f"Today (PARTIAL, through {dt.datetime.fromisoformat(today['window_et'][1]):%-I:%M %p} ET): "
                  f"{today['page_views']:,} page views, {today['visits']:,} visits")
+    else:
+        L.append("Today: unavailable (Cloudflare gave no data for it; never a 0)")
     if cur["days_stored"]:   # Dec 23 (DH-3): with no stored day these sums are not zeros, so they are not printed
         groups = sorted(((g, v) for g, (_, v) in cur["ref_groups"].items() if g != "Internal"), key=lambda x: -x[1])
         L.append("Visits by source: " + ", ".join(f"{g} {v}" for g, v in groups) + f" (sum {sum(v for _, v in groups)})")

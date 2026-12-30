@@ -1486,19 +1486,23 @@
     "status": "confirmed",
     "text": "organic_search() assumed one snapshot shape (pages_28d) and defaulted a missing list to an empty list, which counts as 0."
    },
-   "correction": "organic_search() reads 7d or totals, takes the window from the snapshot's source, uses pages_28d or pages_7d when present, else prints n/a (no page list in this snapshot), and adds the snapshot age; fresh snapshot content/learn/searchconsole-2026-12-08.json saved.",
+   "correction": "organic_search() reads 7d or totals, takes the window from the snapshot's source, uses pages_28d or pages_7d when present, else prints n/a (no page list in this snapshot), and adds the snapshot age; fresh snapshot content/learn/searchconsole-2026-12-08.json saved. Dec 30: studio.webstats checks that the parts of an answer add up, asks once more, and otherwise leaves the day unavailable and reads it again; Dec 29, 27 and 7 were read again.",
    "prevention": {
     "kind": "test",
-    "ref": "tests/test_outcomes.py::OrganicSearchSnapshotTest"
+    "ref": "tests/test_webstats.py::test_an_answer_without_data_never_becomes_a_zero_day"
    },
    "measurement": "Scorecard never shows a 0 for a field the snapshot doesn't contain (test); snapshot age printed in every run.",
    "repeats": [
     {
      "date": "2026-12-23",
      "evidence": "Dec 23 upgrade scan CAL-1: outcomes.visits_and_referrals printed '0 visits / 0 Spanish page views' for a 7-day window with no stored Cloudflare day (from Dec 30 if the 1:05 PM report stops); fixed to 'unavailable (no stored days ...)' with hermetic tests (L-test-live-data-now-window)"
+    },
+    {
+     "date": "2026-12-30",
+     "evidence": "Dec 30: studio.webstats stored Dec 29 as 0 page views (real: 116) after Cloudflare answered part of the query from a rough sample; the day was closed as complete"
     }
    ],
-   "status": "open"
+   "status": "fixed"
   },
   {
    "id": "L-checked-after-render",
@@ -2873,7 +2877,7 @@
     "status": "suspected",
     "text": "the voice runs the letters together at the start of a line"
    },
-   "correction": "7 booked Spanish Shorts reworded and rendered again",
+   "correction": "6 booked Spanish Shorts that opened that way reworded and rendered again",
    "prevention": {
     "kind": "code",
     "ref": "tests/test_pronounce_check.py::test_a_line_never_starts_with_the_games_name"

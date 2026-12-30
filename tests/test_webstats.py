@@ -18,13 +18,14 @@ def g(dim, value, count, visits=None):
     return r
 
 
-def day_resp(pv=30, visits=20, sample=1, clicks=()):
+def day_resp(pv=30, visits=20, sample=1, clicks=(("2026-11-28T15:00:00Z", "/v/ig/", "", 5),)):
     return {"data": {"viewer": {"accounts": [{
         "total": [{"count": pv, "sum": {"visits": visits}, "avg": {"sampleInterval": sample},
                    "confidence": {"count": {"lower": pv - 5, "upper": pv + 5, "sampleSize": pv // sample, "isValid": sample == 1}}}],
         "bots": [],
-        "pages": [g("requestPath", "/", 12, 10), g("requestPath", "/v/ig/", 5, 5), g("requestPath", "/es/progreso/", 4, 1)],
-        "refs": [g("refererHost", "", 9, 9), g("refererHost", "vicereplay.com", 10, 0), g("refererHost", "www.google.com", 6, 6),
+        "pages": [g("requestPath", "/", 12, 10), g("requestPath", "/v/ig/", 5, 5), g("requestPath", "/es/progreso/", 4, 1),
+                  g("requestPath", "/guides/other/", pv - 21, visits - 16)],
+        "refs": [g("refererHost", "", pv - 21, visits - 11), g("refererHost", "vicereplay.com", 10, 0), g("refererHost", "www.google.com", 6, 6),
                  g("refererHost", "com.google.android.googlequicksearchbox", 1, 1), g("refererHost", "m.facebook.com", 4, 4)],
         "devices": [g("deviceType", "mobile", pv)], "countries": [g("countryName", "US", pv, visits)],
         "clicks": [{"count": n, "dimensions": {"datetimeHour": h, "requestPath": p, "refererHost": r}} for h, p, r, n in clicks],
@@ -82,6 +83,47 @@ class Store(unittest.TestCase):
         call, calls = fake_call(lambda v: day_resp())
         webstats.update(14, now=self.NOW, call=call, store=st, save=False)
         self.assertEqual(len([c for c in calls if c[1] == "graphql"]), 1)   # only today again
+
+    def test_an_answer_without_data_never_becomes_a_zero_day(self):
+        """Dec 30: one empty Cloudflare answer replaced Dec 29 (86 page views stored) with 0 and closed the day."""
+        empty = {"data": {"viewer": {"accounts": [{"total": [], "pages": [], "refs": []}]}}}
+        run = lambda resp, st, now: webstats.update(14, now=now, call=fake_call(resp)[0], store=st, save=False)  # noqa: E731
+        st, _, _ = self.store()
+        next_day = self.NOW + dt.timedelta(days=1)
+        st, fetched = run(empty, st, next_day)
+        self.assertEqual(fetched, [])
+        self.assertEqual((st["days"]["2026-11-29"]["page_views"], st["days"]["2026-11-29"]["complete"]), (30, False))
+        self.assertNotIn("2026-11-30", st["days"])                   # today: left out, not 0
+        self.assertIn("Today: unavailable", "\n".join(webstats.report_lines(st, next_day)))
+        st, fetched = run(day_resp(41, 30), st, next_day)            # the next good answer fills both
+        self.assertEqual(fetched, ["2026-11-29", "2026-11-30"])
+        self.assertTrue(st["days"]["2026-11-29"]["complete"])
+        answers = iter([empty, day_resp(41, 30)])                    # one bad answer, then a good second try
+        st2, _, _ = self.store()
+        st2["days"]["2026-11-29"]["complete"] = True
+        st2, _ = run(lambda v: next(answers), st2, next_day)
+        self.assertEqual(st2["days"]["2026-11-30"]["page_views"], 41)
+        quiet, _ = run(empty, {"days": {}}, self.NOW)                # a site nobody visits yet: a real 0
+        self.assertEqual(quiet["days"]["2026-11-28"]["page_views"], 0)
+
+    def test_parts_of_an_answer_that_disagree_are_read_again(self):
+        """Dec 30: the total came back empty and countries as 100 + 100 while pages and referrers said 116."""
+        good, bad = day_resp(116, 59), day_resp(116, 59)
+        acct = bad["data"]["viewer"]["accounts"][0]
+        acct["total"] = []
+        rec = lambda resp: webstats.window_record(resp["data"]["viewer"]["accounts"][0], self.NOW, self.NOW, True, self.NOW)  # noqa: E731
+        self.assertEqual(webstats.gaps(rec(good)), ([], []))
+        self.assertEqual(webstats.gaps(rec(bad)), (["total"], []))
+        st, fetched = webstats.update(2, now=self.NOW, call=fake_call(bad)[0], store={"days": {}}, save=False)
+        self.assertEqual((fetched, st["days"]), ([], {}))
+        side = day_resp(116, 59, clicks=())                          # Dec 27: 5 taps on the pages, none in the tap list
+        side["data"]["viewer"]["accounts"][0]["countries"] = [g("countryName", "US", 100, 100), g("countryName", "BR", 100, 0)]
+        self.assertEqual(webstats.gaps(rec(side)), ([], ["taps", "countries"]))
+        st, _ = webstats.update(2, now=self.NOW, call=fake_call(side)[0], store={"days": {}}, save=False)
+        self.assertEqual(st["days"]["2026-11-28"]["page_views"], 116)   # the page views count, the rest is read again
+        _, fetched = webstats.update(2, now=self.NOW, call=fake_call(good)[0], store=st, save=False)
+        self.assertEqual(fetched, ["2026-11-27", "2026-11-28", "2026-11-29"])
+        self.assertEqual(webstats.gaps(st["days"]["2026-11-28"]), ([], []))
 
     def test_funnel_reread_changes_only_funnel_rows_of_complete_days(self):
         # Impl 002.2: a page that joins FUNNEL_PATHS gets a before-period of referring-page rows; nothing else changes

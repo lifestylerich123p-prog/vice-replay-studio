@@ -986,52 +986,52 @@
    },
    "result": {
     "yt_en_views": {
-     "value": 9034,
-     "complete": false,
+     "value": 13330,
+     "complete": true,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
+     "note": "",
      "target": 8553,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_en_search_views": {
-     "value": 2185,
-     "complete": false,
+     "value": 3110,
+     "complete": true,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
+     "note": "",
      "target": 1884,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_en_subs_net": {
      "value": 2,
-     "complete": false,
+     "complete": true,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
+     "note": "",
      "target": 3,
-     "status": "PENDING"
+     "status": "MISS"
     },
     "yt_es_views": {
-     "value": 866,
-     "complete": false,
+     "value": 1225,
+     "complete": true,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
+     "note": "",
      "target": 935,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_es_search_views": {
-     "value": 723,
-     "complete": false,
+     "value": 1044,
+     "complete": true,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
+     "note": "",
      "target": 772,
-     "status": "PENDING"
+     "status": "HIT"
     },
     "yt_es_subs_net": {
      "value": 0,
-     "complete": false,
+     "complete": true,
      "window": "2026-12-21..2026-12-27",
-     "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
+     "note": "",
      "target": 3,
-     "status": "PENDING"
+     "status": "MISS"
     },
     "ig_followers": {
      "value": 42,
@@ -1138,12 +1138,12 @@
      "status": "HIT"
     }
    },
-   "reviewed_at": "2026-12-30T15:19+00:00",
+   "reviewed_at": "2026-12-30T18:10+00:00",
    "by_area": {
     "acquisition": {
-     "HIT": 0,
-     "MISS": 1,
-     "other": 6
+     "HIT": 4,
+     "MISS": 3,
+     "other": 0
     },
     "quality": {
      "HIT": 0,
@@ -1611,13 +1611,18 @@
      "subs_net": 1
     },
     "2026-12-26": {
-     "views": 3237,
-     "search": 652,
+     "views": 3221,
+     "search": 661,
+     "subs_net": 0
+    },
+    "2026-12-27": {
+     "views": 4312,
+     "search": 916,
      "subs_net": 0
     }
    },
-   "through": "2026-12-26",
-   "fetched_at": "2026-12-29T18:08+00:00"
+   "through": "2026-12-27",
+   "fetched_at": "2026-12-30T18:08+00:00"
   },
   "es": {
    "days": {
@@ -1852,13 +1857,18 @@
      "subs_net": 0
     },
     "2026-12-26": {
-     "views": 177,
-     "search": 155,
+     "views": 176,
+     "search": 156,
+     "subs_net": 0
+    },
+    "2026-12-27": {
+     "views": 360,
+     "search": 320,
      "subs_net": 0
     }
    },
-   "through": "2026-12-26",
-   "fetched_at": "2026-12-29T18:08+00:00"
+   "through": "2026-12-27",
+   "fetched_at": "2026-12-30T18:08+00:00"
   }
  },
  "ig_followers": [
@@ -1953,10 +1963,14 @@
   [
    "2026-12-29T13:08-05:00",
    43
+  ],
+  [
+   "2026-12-30T13:08-05:00",
+   43
   ]
  ],
  "site_health": {
-  "at": "2026-12-29T18:08+00:00",
+  "at": "2026-12-30T18:08+00:00",
   "issues": [
    {
     "label": "site-functional",
@@ -3222,6 +3236,22 @@
    ],
    [
     "2026-12-29T16:38:14Z",
+    "success"
+   ],
+   [
+    "2026-12-29T22:28:56Z",
+    "success"
+   ],
+   [
+    "2026-12-30T02:58:23Z",
+    "success"
+   ],
+   [
+    "2026-12-30T10:35:21Z",
+    "success"
+   ],
+   [
+    "2026-12-30T18:01:13Z",
     "success"
    ]
   ]
