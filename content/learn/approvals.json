@@ -23047,7 +23047,7 @@
   "slug": "gta6-laptop-password-garage",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -23138,6 +23138,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-29 without reading the pages again: 1 claim(s) (claim 7: 1 of 2 quoted pages read again within 2 days of the slot (needs 2)); python -m studio.sourcecheck episode gta6-la"
+   ],
+   [
+    "2026-12-30 03:49 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 03:49 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 03:49 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -23147,18 +23177,17 @@
   "title": "GTA 6 laptop password + pink car garage 💻 #GTA6 #Shorts",
   "video": "output/gta6-laptop-password-garage/gta6-laptop-password-garage-short.mp4",
   "duration": 25.1,
-  "spec_hash": "075b30de114d2768de5bc29f6c9c5f0690b31a93838b2461ec14acd9cf1eb1c7",
-  "evaluated_at": "2026-12-29 23:45 ET",
-  "evaluated_iso": "2026-12-29T23:44:43-05:00",
+  "spec_hash": "6afda97e888da67818dfbe81eeff43228910f9d0453bc35195c3ae7b8ce87cb6",
+  "evaluated_at": "2026-12-30 03:49 ET",
+  "evaluated_iso": "2026-12-30T03:48:50-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-29 without reading the pages again: 1 claim(s) (claim 7: 1 of 2 quoted pages read again within 2 days of the slot (needs 2)); python -m studio.sourcecheck episode gta6-laptop-password-garage --refresh --apply"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "video_sha256": "97cd87ee679559ca08254616d1c50a44a68d6395770b4b2fb8fe1bd59b21027f",
-  "slot_kind": "routine"
+  "slot_kind": "routine",
+  "video_id": "uMX56lT5TKo"
  },
  "gta6-laptop-password-garage:short:youtube-es": {
   "slug": "gta6-laptop-password-garage",
@@ -27185,7 +27214,7 @@
   "slug": "ps4-controller-on-ps5",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 05:53 ET",
@@ -27222,6 +27251,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 03:51 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 03:51 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 03:51 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 03:51 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 03:51 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2026-12-31 9:00 PM ET"
    ]
   ],
   "publish": [
@@ -27232,8 +27291,8 @@
   "video": "output/ps4-controller-on-ps5/ps4-controller-on-ps5-short-es.mp4",
   "duration": 22.8,
   "spec_hash": "49bd6dc9d5675f4ce985cd6bb9398ce084f49d1a853e99cf43c8f7559d586abe",
-  "evaluated_at": "2026-12-29 23:52 ET",
-  "evaluated_iso": "2026-12-29T23:51:36-05:00",
+  "evaluated_at": "2026-12-30 03:51 ET",
+  "evaluated_iso": "2026-12-30T03:50:44-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -27241,8 +27300,9 @@
    "headline: Short 'short' segment 4 (Spanish) headline 'PARA CONECTARLO USB + BOTÓN PS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)"
   ],
   "slot_kind": "lane",
-  "video_sha256": "db805d0a4e6451f9c847d94fae48e5c546569aa5aaa9fad62616038294ca3ac2",
-  "sent_description_sha256": "799ffc8a14ee2dcd98c5d84a83e2068ab6d0b1b29b1e9cd9360aa3cf78778bb5"
+  "video_sha256": "c32324ec46fd5615b17de3cf3f50a7e66fa674147c4a95439eb9aed5c02b8b0b",
+  "sent_description_sha256": "799ffc8a14ee2dcd98c5d84a83e2068ab6d0b1b29b1e9cd9360aa3cf78778bb5",
+  "video_id": "YTUtUgJBzpc"
  },
  "gta6-pegassi-infernus-where:short:youtube-en": {
   "slug": "gta6-pegassi-infernus-where",

@@ -1,68 +1,19 @@
 {
- "day": "2026-12-29",
+ "day": "2026-12-30",
  "runs": [
   {
    "started": "03:46 ET",
    "uploaded": [
-    "gta6-red-hulk-where:youtube-en",
-    "gta6-hurricane-unlock:youtube-en",
-    "gta6-bravado-banshee-where:youtube-es",
-    "gta6-ps5-ssd-to-new-ps5:youtube-es",
-    "gta6-ps5-clips-to-phone:youtube-en",
-    "gta6-tree-effigies-where:youtube-es",
-    "ps5-performance-mode-default:youtube-en",
-    "ps5-performance-mode-default:youtube-es"
-   ],
-   "held": [],
-   "later": 32,
-   "stopped_before": null
-  },
-  {
-   "started": "23:41 ET",
-   "uploaded": [
-    "gta6-day-length-real-life:youtube-en",
-    "gta6-day-length-real-life:youtube-es",
-    "gta6-stolen-car-price-ladder:youtube-en",
-    "gta6-stolen-car-price-ladder:youtube-es",
-    "gta6-sell-watches:youtube-en",
-    "gta6-red-balloon-elevator:youtube-en",
-    "gta6-red-balloon-elevator:youtube-es",
-    "gta6-ps5-crash-first-steps:youtube-en",
-    "gta6-pc-remote-play:youtube-es",
-    "gta6-map-vs-red-dead-2:youtube-es",
-    "gta6-guardar-dinero-banco-es:youtube-es",
-    "gta6-laptop-password-garage:youtube-es",
-    "ps4-controller-on-ps5:youtube-en"
-   ],
-   "held": [
     "gta6-laptop-password-garage:youtube-en",
     "ps4-controller-on-ps5:youtube-es"
    ],
-   "later": 11,
+   "held": [],
+   "later": 34,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-red-hulk-where:youtube-en": "uploaded",
-  "gta6-hurricane-unlock:youtube-en": "uploaded",
-  "gta6-bravado-banshee-where:youtube-es": "uploaded",
-  "gta6-ps5-ssd-to-new-ps5:youtube-es": "uploaded",
-  "gta6-ps5-clips-to-phone:youtube-en": "uploaded",
-  "gta6-tree-effigies-where:youtube-es": "uploaded",
-  "ps5-performance-mode-default:youtube-en": "uploaded",
-  "ps5-performance-mode-default:youtube-es": "uploaded",
-  "gta6-day-length-real-life:youtube-en": "uploaded",
-  "gta6-day-length-real-life:youtube-es": "uploaded",
-  "gta6-stolen-car-price-ladder:youtube-en": "uploaded",
-  "gta6-stolen-car-price-ladder:youtube-es": "uploaded",
-  "gta6-sell-watches:youtube-en": "uploaded",
-  "gta6-red-balloon-elevator:youtube-en": "uploaded",
-  "gta6-red-balloon-elevator:youtube-es": "uploaded",
-  "gta6-ps5-crash-first-steps:youtube-en": "uploaded",
-  "gta6-pc-remote-play:youtube-es": "uploaded",
-  "gta6-map-vs-red-dead-2:youtube-es": "uploaded",
-  "gta6-guardar-dinero-banco-es:youtube-es": "uploaded",
-  "gta6-laptop-password-garage:youtube-es": "uploaded",
-  "ps4-controller-on-ps5:youtube-en": "uploaded"
+  "gta6-laptop-password-garage:youtube-en": "uploaded",
+  "ps4-controller-on-ps5:youtube-es": "uploaded"
  }
 }

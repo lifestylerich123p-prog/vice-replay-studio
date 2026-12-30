@@ -27,15 +27,17 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
-| ? | gta6-zero-dollars | Short | GTA 6 free car, garage and gym gear 💸 | - |
-| ? | gta6-years-until-gta7 | Short | If GTA 7 takes as long as GTA 6 did 😭 | - |
-| ? | gta6-which-one-is-fake | Short | Bigfoot, giant crab or slots in GTA 6? 🤔 | - |
-| ? | gta6-true-false-can-you | Short | Can you buy a house in GTA 6? True or false 🤔 | - |
-| ? | gta6-stolen-car-price-ladder | Short | GTA 6 car registration: $0 to $100,000 💸 | short: mK-TslTeANg, es short: muJ8rxeMRzY |
-| ? | gta6-rita-psychic-where | Short | GTA 6 psychic location: only at night 🔮 | - |
-| ? | gta6-red-balloon-elevator | Short | GTA 6 clown elevator: where it is 🎈 | short: 8KY1r84LaNs, es short: jEQ2CtZDgqw |
-| ? | gta6-map-vs-red-dead-2 | Short | GTA 6 map size vs GTA 5 and Red Dead 2 🗺️ | es short: Ns1weMaesxE |
-| ? | gta6-day-length-real-life | Short | How long is a day in GTA 6? ⏰ | short: NtYAYgaEJQE, es short: 9d_oyHxgkUg |
+| 2026-12-30 | gta6-zero-dollars | Short | GTA 6 free car, garage and gym gear 💸 | - |
+| 2026-12-30 | gta6-years-until-gta7 | Short | If GTA 7 takes as long as GTA 6 did 😭 | - |
+| 2026-12-30 | gta6-which-one-is-fake | Short | Bigfoot, giant crab or slots in GTA 6? 🤔 | - |
+| 2026-12-30 | gta6-true-false-can-you | Short | Can you buy a house in GTA 6? True or false 🤔 | - |
+| 2026-12-30 | gta6-stolen-car-price-ladder | Short | GTA 6 car registration: $0 to $100,000 💸 | short: mK-TslTeANg, es short: muJ8rxeMRzY |
+| 2026-12-30 | gta6-rita-psychic-where | Short | GTA 6 psychic location: only at night 🔮 | - |
+| 2026-12-30 | gta6-red-balloon-elevator | Short | GTA 6 clown elevator: where it is 🎈 | short: 8KY1r84LaNs, es short: jEQ2CtZDgqw |
+| 2026-12-30 | gta6-point-of-no-return-save | Short | GTA 6 points of no return: save before these 5 💾 | - |
+| 2026-12-30 | gta6-map-vs-red-dead-2 | Short | GTA 6 map size vs GTA 5 and Red Dead 2 🗺️ | es short: Ns1weMaesxE |
+| 2026-12-30 | gta6-hourglass-missions | Short | GTA 6 hourglass icon: do these missions first ⏳ | - |
+| 2026-12-30 | gta6-day-length-real-life | Short | How long is a day in GTA 6? ⏰ | short: NtYAYgaEJQE, es short: 9d_oyHxgkUg |
 | 2026-12-29 | gta6-save-game-how | Short | How to save your game in GTA 6 | - |
 | 2026-12-29 | gta6-ps5-offline-es | Short | GTA 6 without internet on PS5 (Spanish) | - |
 | 2026-12-29 | gta6-open-bank-account-how | Short | How to open a bank account in GTA 6 | - |
@@ -183,7 +185,7 @@ Read this first instead of searching the repo.
 | 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |
 | 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | - |
 | 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | short: Eb1Lf1h6ml8, es short: PnMvpb46dnc |
-| 2026-12-23 | gta6-laptop-password-garage | Short | GTA 6 laptop password: free pink car and garage | es short: mnHAtLdtc2Q |
+| 2026-12-23 | gta6-laptop-password-garage | Short | GTA 6 laptop password: free pink car and garage | short: uMX56lT5TKo, es short: mnHAtLdtc2Q |
 | 2026-12-23 | gta6-jewelry-store-rob-how | Short | GTA 6 how to rob a jewelry store | short: vDO2HxGrJeQ, es short: TRVtuQwV4nw |
 | 2026-12-23 | gta6-huracanes-desbloquear-es | Short | GTA 6 how to unlock hurricanes (Spanish) | - |
 | 2026-12-23 | gta6-guardar-dinero-banco-es | Short | Cómo guardar dinero en el banco en GTA 6 | es short: 80a_93foJt0 |
@@ -613,6 +615,7 @@ Read this first instead of searching the repo.
 | 2026-11-24 | /guides/gta-6-map-leonida-places/ | GTA 6 Map: Official HD Leonida Map, Interactive, With Secret Spots |
 | 2026-11-18 | /guides/gta-6-map-size/ | How Big Is the GTA 6 Map? Leonida vs GTA 5 and Red Dead 2 |
 | 2026-11-30 | /guides/gta-6-masks/ | GTA 6 Masks: Where to Buy Every Type and How They Work |
+| 2026-12-30 | /guides/gta-6-missable-missions/ | GTA 6 Missable Missions and Points of No Return by Chapter |
 | 2026-11-23 | /es/guias/gta-6-notas-del-parche/ | GTA 6 actualización 1.003.001: notas del parche (8 dic) |
 | 2026-11-24 | /es/guias/gta-6-online-cuando-sale/ | GTA 6 Online: ¿cuándo sale? Lo que está confirmado |
 | 2026-11-24 | /guides/gta-6-online/ | Does GTA 6 Have Online? GTA 6 Online Release Date: What's Confirmed |
@@ -641,6 +644,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | /guides/gta-6-xbox-storage-size/ | GTA 6 Xbox Storage Size: Will It Fit on Series S? (Series S vs X) |
 | 2026-11-24 | /es/guias/mapa-gta-6/ | Mapa de GTA 6: mapa oficial en HD e interactivo, con secretos |
 | 2026-11-19 | /es/guias/mejor-ssd-gta-6/ | Mejor SSD para GTA 6 en PS5 (212 GB): qué comprar y qué evitar |
+| 2026-12-30 | /es/guias/misiones-perdibles-gta-6/ | Misiones perdibles de GTA 6 y puntos de no retorno |
 | 2026-12-25 | /es/guias/misiones-secretas-gta-6/ | Misiones secretas de GTA 6: alien, Satanás y murales 1010 |
 | 2026-12-24 | /es/guias/mujer-fantasma-gta-6/ | Mujer fantasma en GTA 6: dónde, a qué hora y el carro embrujado |
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | Ofertas y códigos de GTA 6: lo que es real (revisado) |
