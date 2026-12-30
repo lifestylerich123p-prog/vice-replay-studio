@@ -986,7 +986,7 @@
    },
    "result": {
     "yt_en_views": {
-     "value": 9036,
+     "value": 9034,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
      "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
@@ -994,7 +994,7 @@
      "status": "PENDING"
     },
     "yt_en_search_views": {
-     "value": 2178,
+     "value": 2185,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
      "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
@@ -1010,7 +1010,7 @@
      "status": "PENDING"
     },
     "yt_es_views": {
-     "value": 867,
+     "value": 866,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
      "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
@@ -1018,7 +1018,7 @@
      "status": "PENDING"
     },
     "yt_es_search_views": {
-     "value": 722,
+     "value": 723,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
      "note": "Analytics has days through 2026-12-26 (lags 2-3 days)",
@@ -1042,34 +1042,34 @@
      "status": "MISS"
     },
     "yt_en_cohort_72h": {
-     "value": 316.5,
+     "value": 322.0,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "n=8 of 11 public Shorts in the audit; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "note": "n=16 of 20 public Shorts in the audit; audit at 2026-12-30T02:44Z is too early for every Short to reach its age",
      "target": 272.0,
      "status": "PENDING"
     },
     "yt_en_cohort_pct": {
-     "value": 65.7,
+     "value": 66.9,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "n=9 of 11 public Shorts in the audit; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "note": "n=20 of 20 public Shorts in the audit; audit at 2026-12-30T02:44Z is too early for every Short to reach its age",
      "target": 67.2,
      "status": "PENDING"
     },
     "yt_es_cohort_72h": {
-     "value": 14,
+     "value": 15.0,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "n=7 of 10 public Shorts in the audit; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "note": "n=16 of 20 public Shorts in the audit; audit at 2026-12-30T02:44Z is too early for every Short to reach its age",
      "target": 29,
      "status": "PENDING"
     },
     "yt_es_cohort_pct": {
-     "value": 63.3,
+     "value": 58.9,
      "complete": false,
      "window": "2026-12-21..2026-12-27",
-     "note": "n=3 of 10 public Shorts in the audit; n<5: preliminary; audit at 2026-12-27T18:21Z is too early for every Short to reach its age",
+     "note": "n=14 of 20 public Shorts in the audit; audit at 2026-12-30T02:44Z is too early for every Short to reach its age",
      "target": 63.4,
      "status": "PENDING"
     },
@@ -1138,7 +1138,7 @@
      "status": "HIT"
     }
    },
-   "reviewed_at": "2026-12-28T22:59+00:00",
+   "reviewed_at": "2026-12-30T12:47+00:00",
    "by_area": {
     "acquisition": {
      "HIT": 0,
