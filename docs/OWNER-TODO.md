@@ -182,11 +182,8 @@ Closed Dec 5: #21 helicopter. Owner reply "Do what you think best": booked Sun D
 - Cloudflare proxy in front of vicereplay.com for security headers (HSTS, CSP): a free DNS change, only if you want it (HTTPS is already enforced).
 - Bing Webmaster Tools (docs/BING-WEBMASTER-STEPS.md); Test & Compare on the English tutorial thumbnail; Miami landmark filming (docs/COMPETITOR-AUDIT.md section 5).
 
-- **Razer contract re-check (optional, 3 min, in Impact)**: the Razer links switch themselves off on Jan 4 because the contract was last
-  checked on Nov 30. Open the Razer contract in Impact, check it is still active with the same terms and tell the main chat; the
-  links come back with the next site build. Doing nothing is fine: the gear pages work without them.
-  Dec 28: the owner's Impact screenshot matches the private record (rate range and referral period); still to see: the
-  contract marked Active under "View All" (one screenshot is enough), then the date moves.
+- **Razer contract re-check: done Dec 30** (the owner: "Active, same terms"). The Razer links stay on. The next check is due by
+  Wed Feb 3, 7:00 PM ET; the daily report reminds a week before.
 
 - **Switch off tools no project uses (optional, 5 min, saves a few percent of every call)**: on claude.ai, Customize. Their lists load in
   every chat and every helper, and this chat never used them: plugins geoai, docker-skills, megapowers, superpowers, ruflo-ai-team,
