@@ -937,8 +937,11 @@ def moving_file(spec):
     no footage of any kind gets in this way."""
     from . import cardphotos
     bg = str((spec or {}).get("bg", ""))
-    if not (spec or {}).get("moving"):
-        return None
+    moving = (spec or {}).get("moving", False)
+    if moving is not True:
+        if moving in (False, None):
+            return None
+        raise ValueError(f'"moving" must be true or left out, not {moving!r}')  # renderdeps looks for exactly this word
     if not cardphotos.own_art(bg):
         raise ValueError(f"moving: only our own drawings can move, not {bg or 'a card without a picture'}")
     f = Path(__file__).resolve().parent.parent / bg[6:].replace(".jpg", ".mp4")

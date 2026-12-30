@@ -116,7 +116,7 @@ def test_likes_are_per_1000_views_and_unknown_is_not_zero(tmp_path):
     rows = [row("a", "size"), row("b", "size"), row("c", "price"), row("x", "what-if")]
     assert trial.likes_by_type(rows, likes) == {"size": 10.0, "price": None, "what-if": None}   # 90 views say nothing
     html = trial.page({"en": rows}, likes={"en": likes})
-    assert "<td>10</td>" in html and "9 likes" in html and "1 like ·" in html and "our other Shorts</td><td></td><td>1×</td><td>2</td>" in html
+    assert "<td>10</td>" in html and "9 likes" in html and "1 like ·" in html and "our other GTA 6 Shorts</td><td></td><td>1×</td><td>2</td>" in html
     assert "0 like" not in html
 
 
@@ -160,3 +160,10 @@ def test_other_tools_leave_test_shorts_alone(tmp_path, monkeypatch):
     assert fallback.lane_times(CFG)["en"] == ["9:00 PM", "3:00 PM", "6:00 PM"]
     monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, AFTER))
     assert fallback.lane_times(CFG)["en"] == ["9:00 PM"]
+
+
+def test_our_other_shorts_leave_out_long_lane_and_test_videos(tmp_path):
+    for slug, ep in {"a": {}, "b": {"lane": "console"}, "c": {"trial": "price"}, "d": {}}.items():
+        (tmp_path / f"{slug}.json").write_text(json.dumps(ep))
+    reg = {"1": {"slug": "a"}, "2": {"slug": "b"}, "3": {"slug": "c"}, "4": {"slug": "d", "item": "main"}, "5": {"slug": "gone"}}
+    assert trial.other_shorts(reg, tmp_path) == {"1"}

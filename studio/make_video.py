@@ -1227,7 +1227,7 @@ def render_segment(i, seg, audio, w, h, vertical, work, enc):
             if seg.get("_look") == 2:  # the hook shows card 1's picture with card 1's tint
                 pc = tinted(pc, 1)
             st = charts.still(pc, w, h, work / f"payoff_{i}.png", seed=i + 1)
-            chart = dict(chart, bg=f"still:{st}", band="top", band_y1=band_y1)
+            chart = dict(chart, bg=f"still:{st}", band="top", band_y1=band_y1, moving=False)  # the payoff picture stands still
         if "bg" not in chart and chart.get("type") != "map" and seg.get("_card_photos", True):  # photo cards (owner approved Nov 24)
             from . import cardphotos
             if cardphotos.enabled():

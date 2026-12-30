@@ -61,3 +61,17 @@ def test_a_changed_loop_means_render_again(tmp_path, monkeypatch):
     before = renderdeps.art_files(card)
     (art / "a.mp4").write_bytes(b"2")
     assert len(before) == 2 and renderdeps.art_files(card) != before
+
+
+@pytest.mark.parametrize("word", [1, "yes", "true"])
+def test_only_the_plain_true_moves(word):
+    with pytest.raises(ValueError, match="must be true or left out"):
+        charts.moving_file({"bg": "photo:media/art/mini-race.jpg", "moving": word})
+
+
+def test_a_moving_hook_before_a_payoff_picture_stands_still():
+    """Dec 30 review: the hook gets the next card's picture as its background, so it may not ask for a loop any more."""
+    from pathlib import Path
+    line = [x for x in (Path(charts.__file__).parent / "make_video.py").read_text().splitlines() if 'bg=f"still:{st}"' in x]
+    assert len(line) == 1 and "moving=False" in line[0]
+    assert charts.moving_file({"bg": "still:/tmp/x.png", "moving": False}) is None

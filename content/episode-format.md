@@ -150,6 +150,7 @@ Toy-like scenes modelled by our own code and lit like a photo set: `tools/art3d/
   Make it with the same command and an .mp4 name: `mini.py <scene> media/art/mini-<scene>.mp4 --samples 12 --scale 67` (3 s loop,
   45 frames, about 4 minutes on all cores, one at a time). What moves is written in the scene: `moves(build, pivot, how)`,
   `glows(material, how)`; the first and last frame must meet. No loop file = the render stops, it never falls back to a still.
+  Look at several frames of every finished loop before a video uses it (Dec 30: the crab's claw tips floated off in the first one).
 - Use them when no safe official picture shows what the line says (never a different car, animal or shop behind a line that
   names one). "Pick one" videos: `items.grid` = four numbered miniatures in the first frame.
 - They illustrate; they are never evidence and never look like the game: no brand, logo, game character likeness, gun or copied

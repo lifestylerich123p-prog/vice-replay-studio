@@ -21,7 +21,7 @@
   "GTA 6 points of no return: save before these 5 💾 #GTA6",
   "Save before these 5 GTA 6 missions 💾 #GTA6"
  ],
- "short_description": "The point of no return in each GTA 6 chapter: Tourist Trap (1), Checking Out (2), The Cartel Heist (3), Sunset (4) and Protective Custody (5). There's no mission replay, so make a manual save in its own slot before each one: pause, Game, Save Game. Before Tourist Trap, move up to $5,000 to BuckMe Family Savings: the cash you carry doesn't come with you. No plot spoilers.\n\nNot affiliated with Rockstar Games.",
+ "short_description": "The point of no return in each GTA 6 chapter, with the name on your map: 1 Tourist Trap (Take Up Mattia's Offer), 2 Checking Out (Move to Vice City), 3 The Cartel Heist, 4 Sunset (Stop by the Front Desk), 5 Protective Custody (Meet Abe). There's no mission replay, so make a manual save in its own slot before each one: pause, Game, Save Game. Before Tourist Trap, move up to $5,000 to BuckMe Family Savings: your cash and normal balance don't come with you. You can't take Family Savings back out. We name the missions and what you lose, not what happens.\n\nNot affiliated with Rockstar Games.",
  "pinned_comment": "Which chapter are you on? 1, 2, 3, 4 or 5 👇",
  "short_pinned_comment_es": "¿En qué capítulo vas? 1, 2, 3, 4 o 5 👇",
  "tags": [
@@ -41,7 +41,7 @@
    "Puntos de no retorno en GTA 6: guarda antes de estas 5 💾 #GTA6",
    "Guarda antes de estas 5 misiones de GTA 6 💾 #GTA6"
   ],
-  "description": "El punto de no retorno de cada capítulo de GTA 6: Tourist Trap (1), Checking Out (2), The Cartel Heist (3), Sunset (4) y Protective Custody (5). Las misiones no se pueden repetir: guarda a mano en un espacio aparte antes de cada una (pausa, Juego, Save Game). Antes de Tourist Trap, pasa hasta $5,000 a los ahorros familiares de BuckMe, porque pierdes el efectivo que llevas. No contamos la historia.\n\nSin relación con Rockstar Games.",
+  "description": "El punto de no retorno de cada capítulo de GTA 6, con el nombre que sale en el mapa: 1 Tourist Trap (Take Up Mattia's Offer), 2 Checking Out (Move to Vice City), 3 The Cartel Heist, 4 Sunset (Stop by the Front Desk), 5 Protective Custody (Meet Abe). Las misiones no se pueden repetir: guarda a mano en un espacio aparte antes de cada una (pausa, Juego, Save Game). Antes de Tourist Trap, pasa hasta $5,000 a los ahorros familiares de BuckMe: pierdes el efectivo y el saldo normal. Lo que pones en los ahorros familiares ya no se puede sacar. Decimos qué pierdes, no lo que pasa en la historia.\n\nSin relación con Rockstar Games.",
   "tags": [
    "punto de no retorno gta 6",
    "misiones perdibles gta 6",
@@ -130,7 +130,7 @@
     "seed": 960
    },
    "headline_es": "UNA POR CAPÍTULO",
-   "text_es": "Hay una en cada capítulo. Cuando la empiezas, ya no hay vuelta atrás.",
+   "text_es": "Son estas cinco, una en cada capítulo.",
    "chart_es": {
     "type": "list",
     "title": "PUNTOS DE NO RETORNO",
@@ -171,7 +171,7 @@
   },
   {
    "headline": "CHAPTER 1: MOVE IT",
-   "text": "The first one takes your house, your cars and the cash you carry.",
+   "text": "The first one takes your house, your cars, your cash and your normal bank balance.",
    "chart": {
     "type": "kinetic",
     "lines": [
@@ -182,11 +182,11 @@
      "TAKES HOUSE + CARS"
     ],
     "src": "VICE · Gamer Tweak",
-    "sub": "and the cash you carry",
+    "sub": "+ your cash and normal bank balance",
     "seed": 953
    },
    "headline_es": "CAPÍTULO 1: OJO",
-   "text_es": "La del capítulo uno te quita la casa, los carros y el efectivo que llevas.",
+   "text_es": "La del capítulo uno te quita la casa, los carros, el efectivo y el saldo normal del banco.",
    "chart_es": {
     "type": "kinetic",
     "lines": [
@@ -197,7 +197,7 @@
      "TE QUITA CASA Y CARROS"
     ],
     "src": "VICE · Gamer Tweak",
-    "sub": "y el efectivo que llevas",
+    "sub": "+ el efectivo y el saldo normal del banco",
     "seed": 954,
     "locale": "es"
    },
@@ -543,7 +543,7 @@
    ]
   },
   {
-   "claim": "Tourist Trap takes the chapter 1 house, the cars you own and the cash you carry",
+   "claim": "Tourist Trap takes the chapter 1 house, the cars you own, the cash you carry and the normal BuckMe balance",
    "material": true,
    "kind": "fact",
    "keywords": [
@@ -666,8 +666,7 @@
     "then Save Game"
    ],
    "keywords_es": [
-    "pestaña Juego",
-    "elige guardar"
+    "abre Juego"
    ],
    "wording": "fact",
    "confidence": "medium",
@@ -706,6 +705,188 @@
       "sha": "2edcbc3b1a5b2a0b",
       "q": "b7e8ccd354f4",
       "fetched": "2026-12-29T22:49:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Up to $5,000 in Family Savings carries over to chapter 2 and can't be taken back out",
+   "material": true,
+   "kind": "fact",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/points-of-no-return-gta-6-missables/",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "You can carry over up to $5,000",
+     "quote": "You can carry over up to $5,000",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "fe77b971526d8e56",
+      "q": "4c91c1935625",
+      "fetched": "2026-12-30T05:55:20Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-1-length-missions-missable-content/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Money in Family Savings is locked away",
+     "quote": "Money in Family Savings is locked away",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-25",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8d4ce1d5ee608795",
+      "q": "56f142b6b4a8",
+      "fetched": "2026-12-25T17:12:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On the map the missions start as Take Up Mattia's Offer, Move to Vice City, Stop by the Front Desk and Meet Abe",
+   "material": true,
+   "kind": "fact",
+   "keywords": [],
+   "wording": "fact",
+   "confidence": "high",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-1-length-missions-missable-content/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "look for Take Up Mattia’s Offer on your map",
+     "quote": "look for Take Up Mattia’s Offer on your map",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-25",
+     "quote_verified": {
+      "at": "2026-12-25",
+      "sha": "8d4ce1d5ee608795",
+      "q": "856af45e8860",
+      "fetched": "2026-12-25T17:12:36Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-chapter-2-length-missions-missables/",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "The mission appears on your map as Move to Vice City",
+     "quote": "The mission appears on your map as Move to Vice City",
+     "publisher": "VICE",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-26",
+     "quote_verified": {
+      "at": "2026-12-26",
+      "sha": "4bbfa20991f17f45",
+      "q": "1a344ee19119",
+      "fetched": "2026-12-26T18:19:12Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Checking Out (Move to Vice City)",
+     "quote": "Checking Out (Move to Vice City)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "74d3ed644da5",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Sunset (Stop by the Front Desk)",
+     "quote": "Sunset (Stop by the Front Desk)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "ea17e98b2f22",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/points-of-no-return-gta-6-missables/",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Stop by the Front Desk (Sunset)",
+     "quote": "Stop by the Front Desk (Sunset)",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "fe77b971526d8e56",
+      "q": "c00e368f78f5",
+      "fetched": "2026-12-30T05:55:20Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-full-walkthrough-all-missions/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Protective Custody (Meet with Abe)",
+     "quote": "Protective Custody (Meet with Abe)",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-27",
+     "quote_verified": {
+      "at": "2026-12-27",
+      "sha": "399bcaceb20b0d21",
+      "q": "ddddadf18c51",
+      "fetched": "2026-12-27T12:37:09Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/points-of-no-return-gta-6-missables/",
+     "type": "guide",
+     "published": "2026-12-09",
+     "checked": "direct",
+     "supports": "Meet Abe (Protective Custody)",
+     "quote": "Meet Abe (Protective Custody)",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "accessed": "2026-12-30",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "fe77b971526d8e56",
+      "q": "c154d690781b",
+      "fetched": "2026-12-30T05:55:20Z"
      }
     }
    ]

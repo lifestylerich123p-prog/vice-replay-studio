@@ -154,6 +154,19 @@ def latest_likes(learn=None):
     return {}
 
 
+def other_shorts(registry, episodes=None):
+    """The videos behind "our other GTA 6 Shorts": no test Short, no long video, no console/computer Short, as in board()."""
+    out = set()
+    for vid, r in registry.items():
+        try:
+            ep = json.loads((Path(episodes or ROOT / "episodes") / f"{r.get('slug')}.json").read_text())
+        except (OSError, ValueError):
+            continue
+        if r.get("item", "short") != "main" and not ep.get("lane") and not kind_of(ep):
+            out.add(vid)
+    return out
+
+
 def per_1000(videos, likes):
     """Likes per 1,000 views over these videos together; None under LIKES_FLOOR views or without a reading."""
     got = [likes[v] for v in videos if v in likes]
@@ -233,7 +246,7 @@ def page(data, now=None, soon=None, likes=None):
             out.append("<table><tr><th>Kind of video</th><th>Videos</th><th>Views against our normal</th><th>Likes per 1,000 views</th><th>So far</th></tr>"
                        + "".join(f"<tr><td>{e(k.replace('-', ' '))}</td><td>{x['n']}</td><td>{str(x['times']) + '×' if x['times'] is not None else '–'}</td>"
                                  f"<td>{show(liked[k])}</td><td>{x['verdict']}</td></tr>" for k, x in kinds.items())
-                       + f"<tr><td class=dim>our other Shorts</td><td></td><td>1×</td><td>{show(usual)}</td><td></td></tr></table>")
+                       + f"<tr><td class=dim>our other GTA 6 Shorts</td><td></td><td>1×</td><td>{show(usual)}</td><td></td></tr></table>")
         for r in reversed(rows):
             top = max(r["at_age"] or 0, r["normal"] or 0) or 1
             bars = "" if r["age"] is None else (
@@ -286,7 +299,8 @@ def main(argv=None):
     data = {lang: board(lang) for lang in ("en", "es")}
     seen = latest_likes()
     regs = {lang: json.loads((ROOT / "content" / "learn" / f).read_text()) for lang, f in (("en", "uploads.json"), ("es", "uploads-es.json"))}
-    likes = {lang: {v: x for v, x in seen.items() if v in regs[lang]} for lang in regs}  # each channel on its own
+    keep = {lang: other_shorts(regs[lang]) | {r["video"] for r in data[lang]} for lang in regs}
+    likes = {lang: {v: x for v, x in seen.items() if v in keep[lang]} for lang in regs}  # each channel on its own
     for lang, rows in data.items():
         out = {r["slug"] for r in rows}
         for it in sorted((i for i in q if i.get(lang) and i["slug"] not in out and is_trial_slug(i["slug"])),
@@ -299,7 +313,7 @@ def main(argv=None):
         for k, x in by_type(rows).items():
             print(f"  {lang.upper()} TYPE {k}: {x['n']} videos, {x['read']} read at 24 h+, {x['times']}x our normal: {x['verdict']}; "
                   f"likes per 1,000 views {liked[k]}")
-        print(f"  {lang.upper()} our other Shorts, likes per 1,000 views: "
+        print(f"  {lang.upper()} our other GTA 6 Shorts, likes per 1,000 views: "
               f"{per_1000([v for v in likes[lang] if v not in {r['video'] for r in rows}], likes[lang])}")
     if "--page" in argv:
         Path(argv[argv.index("--page") + 1]).write_text(page(data, soon={lang: coming(lang) for lang in data}, likes=likes))

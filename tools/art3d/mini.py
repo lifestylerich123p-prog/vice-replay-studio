@@ -63,6 +63,9 @@ def moves(build, pivot, how):
         if o.parent is None:
             o.parent = e
             o.location = [a - b for a, b in zip(o.location, pivot)]
+    for i, (o, at, inner) in enumerate(MOVES):        # a movement inside this one: its anchor is now measured from here
+        if o.parent is e:
+            MOVES[i] = (o, tuple(o.location), inner)
     MOVES.append((e, tuple(pivot), how))
 
 
