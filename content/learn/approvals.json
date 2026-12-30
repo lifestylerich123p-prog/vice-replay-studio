@@ -10647,7 +10647,7 @@
   "slug": "gta6-skip-time-sleep",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-11-29 04:08 ET",
@@ -10774,6 +10774,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -10782,20 +10812,17 @@
   ],
   "title": "Cómo pasar el tiempo en GTA 6: duerme en un refugio #GTA6",
   "video": "output/gta6-skip-time-sleep/gta6-skip-time-sleep-short-es.mp4",
-  "duration": 21.7,
-  "spec_hash": "f756a07c8bbf23bfa0a967b752de5965fea6d55f9ea3cc8550b786073a6dfddf",
-  "evaluated_at": "2026-12-25 12:02 ET",
+  "duration": 21.8,
+  "spec_hash": "d806a3092901a1ab1966e97a02e45228bf9395be5a53feb9bfdfe30d92477f26",
+  "evaluated_at": "2026-12-30 16:28 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
-  "advice": [
-   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
-  ],
-  "video_sha256": "c6f48b3921e8104d64cd6d899564a7d676fc587239f3cc7380be961619d3e4af",
-  "evaluated_iso": "2026-12-25T12:01:51-05:00",
+  "reviews": [],
+  "advice": [],
+  "video_sha256": "df43b7a70a68430932b76cd86ee36783463d65745137624de6867c8e7b830e42",
+  "evaluated_iso": "2026-12-30T16:28:29-05:00",
   "slot_kind": "routine",
-  "sent_description_sha256": "77bc50dd637f299039edec0060e89c1ea52e25b6416ff98a0e57ca1e71e1e9db"
+  "sent_description_sha256": "77bc50dd637f299039edec0060e89c1ea52e25b6416ff98a0e57ca1e71e1e9db",
+  "video_id": "54U44FwHb3Q"
  },
  "gta6-sell-cars-where:short:youtube-en": {
   "slug": "gta6-sell-cars-where",
@@ -18515,32 +18542,8 @@
   "slug": "gta6-golf-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
-   [
-    "2026-12-20 12:51 ET",
-    "PRODUCED",
-    "RENDERED",
-    "evaluating"
-   ],
-   [
-    "2026-12-20 12:51 ET",
-    "RENDERED",
-    "QA_PASSED",
-    "technical checks passed"
-   ],
-   [
-    "2026-12-20 12:51 ET",
-    "QA_PASSED",
-    "NEEDS_REVIEW",
-    "facts not re-checked before posting (python -m studio.approvals factcheck ...); the test suite hasn't passed on the current code (python -m studio.approvals tests)"
-   ],
-   [
-    "2026-12-20 13:02 ET",
-    "NEEDS_REVIEW",
-    "RENDERED",
-    "evaluating"
-   ],
    [
     "2026-12-20 13:02 ET",
     "RENDERED",
@@ -18690,6 +18693,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -18698,19 +18731,18 @@
   ],
   "title": "GTA 6 golf courses: where to play ⛳ #GTA6 #Shorts",
   "video": "output/gta6-golf-where/gta6-golf-where-short.mp4",
-  "duration": 14.2,
-  "spec_hash": "0c72bd95bdcb169111318081a6eadc8df5d546c7a5ae100c9f67f12b93c4d692",
-  "evaluated_at": "2026-12-25 12:01 ET",
+  "duration": 13.7,
+  "spec_hash": "0aa3f2ddf704e014bf34c08c1c762000f4f651c2038990d5e0d1eea08c54c94f",
+  "evaluated_at": "2026-12-30 16:25 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-20: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "map: Short 'short' segment 1 has a stop at 60% of the height, under the captions; reorder or split the stops so each pin stays readable"
   ],
-  "video_sha256": "3b4583703fe1b68f17a275899d80a47e42a4e10ffba4e9275bf0f4e382561255",
-  "evaluated_iso": "2026-12-25T12:01:23-05:00",
-  "slot_kind": "routine"
+  "video_sha256": "f7f7a00ea1930a62c8d0e80821cd8d0dc753003dcd1241dbffed3408f7e6af5d",
+  "evaluated_iso": "2026-12-30T16:25:09-05:00",
+  "slot_kind": "routine",
+  "video_id": "XLPvXajtCnI"
  },
  "gta6-busted-what-you-lose:short:youtube-en": {
   "slug": "gta6-busted-what-you-lose",
@@ -21171,7 +21203,7 @@
   "slug": "gta6-scoop-containers",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-21 21:19 ET",
@@ -21280,6 +21312,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:27 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:27 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -21288,21 +21350,19 @@
   ],
   "title": "GTA 6 how to open containers (SCOOP) + cars inside 🔓 #GTA6 #Shorts",
   "video": "output/gta6-scoop-containers/gta6-scoop-containers-short.mp4",
-  "duration": 21.7,
-  "spec_hash": "2a8ba14b6616f42495ab90a81ab94ed5726d0f75fc41158e60af9011a59eefa9",
-  "evaluated_at": "2026-12-25 12:01 ET",
+  "duration": 23.4,
+  "spec_hash": "df57af7385dd18a16b9a9b04ab0e4bf2e33c85f0c2cc44c15bae63c86d7c660c",
+  "evaluated_at": "2026-12-30 16:26 ET",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-24: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 how to open containers (SCOOP) + cars inside 🔓' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 64 words (~24 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+   "views: Short 'short' is 71 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
-  "video_sha256": "9e613b88bcb760d4764168feda175ff7069c9d7d1e30c6ebd344965483c9e867",
-  "evaluated_iso": "2026-12-25T12:01:37-05:00",
-  "slot_kind": "howto"
+  "video_sha256": "f13785b4ea6de16724cf37669911d6f84f831217817b75f088fd35762b39b37b",
+  "evaluated_iso": "2026-12-30T16:26:37-05:00",
+  "slot_kind": "howto",
+  "video_id": "viqq-LhiK7E"
  },
  "gta6-contenedores-scoop-es:short:youtube-es": {
   "slug": "gta6-contenedores-scoop-es",
@@ -25732,7 +25792,7 @@
   "slug": "gta6-ps5-crash-first-steps",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-24 04:43 ET",
@@ -25805,6 +25865,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-30 16:31 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:31 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:31 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:31 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -25814,19 +25904,16 @@
   "title": "¿GTA 6 se cierra solo en PS5? Haz esto primero 🛠️",
   "video": "output/gta6-ps5-crash-first-steps/gta6-ps5-crash-first-steps-short-es.mp4",
   "duration": 23.3,
-  "spec_hash": "219ab4870572821f1b1547d5b3ef3246616e7fbec808a69425e4f01db2f06d00",
-  "evaluated_at": "2026-12-25 12:02 ET",
-  "evaluated_iso": "2026-12-25T12:01:52-05:00",
+  "spec_hash": "35f3345fe992b3b24e08abbbb403dee70e09f57e0bd5afeaa2124488bbe829c7",
+  "evaluated_at": "2026-12-30 16:31 ET",
+  "evaluated_iso": "2026-12-30T16:31:26-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
-  ],
-  "advice": [
-   "views: Short 'short' reads like a plain tip ('Do this first'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
-  ],
+  "reviews": [],
+  "advice": [],
   "slot_kind": "howto",
-  "video_sha256": "de0171d50dfceac5c749cf296c895e59077074271979c2e27978cbca79ca0fe9",
-  "sent_description_sha256": "50c3fbee0c5e1d7dab7b68fb6114e35c6ddcdabc14687e719657bfcdd634d367"
+  "video_sha256": "5cdd477768a9a174d8a20486523fbdf4958ece27fafa26c6af301a6331098a45",
+  "sent_description_sha256": "50c3fbee0c5e1d7dab7b68fb6114e35c6ddcdabc14687e719657bfcdd634d367",
+  "video_id": "fHMgJTg3xdE"
  },
  "gta6-thrax-boone-speedway:short:youtube-en": {
   "slug": "gta6-thrax-boone-speedway",
@@ -27336,7 +27423,7 @@
   "slug": "gta6-pegassi-infernus-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 12:02 ET",
@@ -27355,28 +27442,58 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:25 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 10:00 AM ET"
    ]
   ],
   "publish": [
    "2027-01-01",
-   "6:00 PM"
+   "10:00 AM"
   ],
   "title": "GTA 6 Pegassi Infernus location + garage code 🏎️ #GTA6 #Shorts",
   "video": "output/gta6-pegassi-infernus-where/gta6-pegassi-infernus-where-short.mp4",
-  "duration": 19.1,
-  "spec_hash": "6ad7da0009ff38ff3f3921f353224974fb1ba3ebfdd2b5d312b79391e21920c8",
-  "evaluated_at": "2026-12-25 12:02 ET",
-  "evaluated_iso": "2026-12-25T12:02:13-05:00",
+  "duration": 20.1,
+  "spec_hash": "a11d3a3d6ff20c4e98b405c610135291c298dc2bb36b0e0d836690303e652f38",
+  "evaluated_at": "2026-12-30 16:25 ET",
+  "evaluated_iso": "2026-12-30T16:25:39-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "captions: Short 'short' segment 4 shows '5270.' on screen (spoken like a year); for a price say 'seventy nine dollars and ninety nine cents'",
-   "title: 'GTA 6 Pegassi Infernus location + garage code 🏎️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+   "title: 'GTA 6 Pegassi Infernus location + garage code 🏎️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "routine",
-  "video_sha256": "a394320aa65013bb00a1aea5da729416aef774dd65b66ed68d5dbbde541ab0d4"
+  "video_sha256": "ea0b951f35725fe979ecea59ca91a7e15c05ef01a3e3da2f78ac2340edb5f626",
+  "video_id": "JE2RlZJzAlA"
  },
  "gta6-alien-base-where:short:youtube-es": {
   "slug": "gta6-alien-base-where",
@@ -35647,7 +35764,7 @@
   "slug": "gta6-years-until-gta7",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-30 02:24 ET",
@@ -35684,6 +35801,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:26 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 10:00 AM ET"
    ]
   ],
   "publish": [
@@ -35694,14 +35841,15 @@
   "video": "output/gta6-years-until-gta7/gta6-years-until-gta7-short-es.mp4",
   "duration": 18.9,
   "spec_hash": "7052e01ded9f6130e5d89a921ef286dd65c77ce6bf6ea2934846ea1c1d7c4000",
-  "evaluated_at": "2026-12-30 02:26 ET",
-  "evaluated_iso": "2026-12-30T02:25:56-05:00",
+  "evaluated_at": "2026-12-30 16:26 ET",
+  "evaluated_iso": "2026-12-30T16:26:16-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "00d65808fc3d8aa18913135fd1971523e271483ec4ba7c4239e9f1bc37e34848",
-  "sent_description_sha256": "978841bab942f3f4360c78a8d999f5d88c6263189eaecb8fb2ace47658900bda"
+  "sent_description_sha256": "978841bab942f3f4360c78a8d999f5d88c6263189eaecb8fb2ace47658900bda",
+  "video_id": "PXASbW8Ex04"
  },
  "gta6-years-until-gta7:short:youtube-en": {
   "slug": "gta6-years-until-gta7",
@@ -35766,7 +35914,7 @@
   "slug": "gta6-which-one-is-fake",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-30 02:25 ET",
@@ -35803,6 +35951,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 2:00 PM ET"
    ]
   ],
   "publish": [
@@ -35813,8 +35991,8 @@
   "video": "output/gta6-which-one-is-fake/gta6-which-one-is-fake-short-es.mp4",
   "duration": 22.6,
   "spec_hash": "f79a3b4f42f9df1fe05d49b1009f8497ab3ac03133f25a8e39cb78a51fcae1dd",
-  "evaluated_at": "2026-12-30 02:26 ET",
-  "evaluated_iso": "2026-12-30T02:26:16-05:00",
+  "evaluated_at": "2026-12-30 16:29 ET",
+  "evaluated_iso": "2026-12-30T16:28:59-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -35822,13 +36000,14 @@
   ],
   "slot_kind": "trial",
   "video_sha256": "c8f94ed716fd5511d0e1cca9bf02d63ff22d9d8f80a235037828555e4bf07024",
-  "sent_description_sha256": "87bd409c415adfb8f20bea853947b682722fe2c4bd1e5bf7000fded934dc3c41"
+  "sent_description_sha256": "87bd409c415adfb8f20bea853947b682722fe2c4bd1e5bf7000fded934dc3c41",
+  "video_id": "yczNJGicEqo"
  },
  "gta6-which-one-is-fake:short:youtube-en": {
   "slug": "gta6-which-one-is-fake",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-30 02:25 ET",
@@ -35865,6 +36044,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-30 16:28 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-30 16:29 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-01 3:00 PM ET"
    ]
   ],
   "publish": [
@@ -35875,14 +36084,15 @@
   "video": "output/gta6-which-one-is-fake/gta6-which-one-is-fake-short.mp4",
   "duration": 16.7,
   "spec_hash": "fb088382867cffa4ef7b7c03d078151c3b007666bd6c0bae39dff06deb6b4900",
-  "evaluated_at": "2026-12-30 02:26 ET",
-  "evaluated_iso": "2026-12-30T02:26:29-05:00",
+  "evaluated_at": "2026-12-30 16:28 ET",
+  "evaluated_iso": "2026-12-30T16:28:50-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 56 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "trial",
-  "video_sha256": "ab652bf59e55b8d2762dfb3b95da674b99d5a64e9f240f07a0356973a81a81fa"
+  "video_sha256": "ab652bf59e55b8d2762dfb3b95da674b99d5a64e9f240f07a0356973a81a81fa",
+  "video_id": "T_JSwfqiBJ8"
  }
 }
