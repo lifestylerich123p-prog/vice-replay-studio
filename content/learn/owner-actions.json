@@ -1678,6 +1678,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-30"
+  },
+  "pin:9d_oyHxgkUg": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on 9d_oyHxgkUg",
+   "link": "https://studio.youtube.com/video/9d_oyHxgkUg/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Tu edad por diez: ¿qué número te sale? 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-30"
   }
  }
 }

@@ -35112,7 +35112,7 @@
   "slug": "gta6-day-length-real-life",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 22:58 ET",
@@ -35161,6 +35161,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-30 10:00 AM ET"
+   ],
+   [
+    "2026-12-30 10:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -35179,7 +35185,8 @@
   "slot_kind": "trial",
   "video_sha256": "4b122cc2a197ac6bcadffef3d6e077ec25bd53694a0f82a4ae05024bf4d2c5ee",
   "sent_description_sha256": "551a5484912f49ce2ef937a3d2b2b6d5aaaea2f83f55e00c96408ef529862ac7",
-  "video_id": "9d_oyHxgkUg"
+  "video_id": "9d_oyHxgkUg",
+  "published_verified": "2026-12-30 10:10 ET"
  },
  "gta6-map-vs-red-dead-2:short:youtube-es": {
   "slug": "gta6-map-vs-red-dead-2",
