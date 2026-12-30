@@ -8578,5 +8578,35 @@
   "heard": "Las del reloj de arena no hacen falta para el 100%, se te fue alguna.",
   "match": 0.88,
   "terms": {}
+ },
+ "eb73a635e4ceca08": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Guarda a mano antes de estas cinco misiones de GTA 6.",
+  "heard": "Guada Mano, antes de estas cinco misiones de GTA VI.",
+  "match": 0.76,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "a179992006f587fb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Son estas cinco, una en cada capítulo.",
+  "heard": "Son estas cinco, una en cada capítulo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "6f7db3f4cdd3fd37": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "La del capítulo uno te quita la casa, los carros, el efectivo y el saldo normal del banco.",
+  "heard": "La del capítulo 1 te quita, la casa, los carros, el efectivo y el saldo normal del banco.",
+  "match": 0.94,
+  "terms": {}
+ },
+ "9fc79aca2566cfb0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Y las misiones no se pueden repetir. Pausa, abre Juego y guarda en un espacio aparte.",
+  "heard": "las misiones no se pueden repetir. Pausa, abre juego y guarda en un espacio aparte.",
+  "match": 0.97,
+  "terms": {}
  }
 }
