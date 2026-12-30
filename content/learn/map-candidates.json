@@ -986,7 +986,11 @@
     "8r0zwaZrGd4 gta6-advanced-tracker-guide (long)"
    ],
    "website_guide": "site/guides/gta-6-stolen-cars-guide.json + site/guides/carros-robados-gta-6.json (Randy's Wish List section); Belville pin in site/map-pins.json",
-   "produced_en": "EN produced: episodes/gta6-ocelot-jugular-where.json (Dec 20, booked EN Dec 23 8:00 AM, map spot #26, route-card variant). ES version still open: READY for the Spanish director (own research of Spanish phrasing; same verified spots)."
+   "produced_en": "EN produced: episodes/gta6-ocelot-jugular-where.json (Dec 20, booked EN Dec 23 8:00 AM, map spot #26, route-card variant). ES version still open: READY for the Spanish director (own research of Spanish phrasing; same verified spots).",
+   "covered_by": {
+    "en": "gta6-ocelot-jugular-where",
+    "es": "gta6-ocelot-jugular-es"
+   }
   },
   {
    "key": "bank-vault-how",
@@ -1365,7 +1369,11 @@
     "map_note": "Starfish Island, Casanova Island and Dalton Island ARE printed on Rockstar's official map (media/official/leonida-map-poster.jpg, checked visually 2026-12-20) but are NOT in studio/mappins.py PLACES yet: add them with the HD-poster marker test before pinning (measured label centres in the 1400 px view, to confirm, not to hand-type: Starfish Island ~(804,719) G8, Casanova Island ~(814,663) G8, Dalton Island ~(885,832) H9). Do NOT pin them by grid square: the G8 centre falls in the water east of Starfish Island. studio.mappins.text_direction_problems cannot check any '<direction> of' line naming these three until they are in PLACES."
    },
    "recheck_2026_12_20": "Not re-researched, only re-read for anchors: PowerPyx's Mansion Thrax page (modified 2026-12-03) now says 'Chapter: Chapter 4'; GTABase still says 'Chapter 3' (both quotes FOUND today). 'Chapter 3' now has one source, so lines_en 'In Chapter 3, after his Wish List' must drop 'In Chapter 3' before reuse. The PUBLISHED Short 7XLSoKyp8vE (gta6-thrax-location) says 'Randy, in Chapter 3' on screen and 'Randy's Chapter 3 request' in its description: main chat to decide a correction (lesson L-site-fix-not-traced-to-videos). Our stolen-cars guide already says Randy's later request comes in Chapter 4.",
-   "updated": "2026-12-20"
+   "updated": "2026-12-20",
+   "covered_by": {
+    "en": "gta6-thrax-location",
+    "es": "gta6-thrax-boone-speedway"
+   }
   },
   {
    "key": "dec1-en-10",
@@ -1442,7 +1450,11 @@
     "The game takes the gear off you when you're back on land, so suit up on the boat.",
     "Found it? Reply ✅ — or 😭"
    ],
-   "family": "dec1-verified"
+   "family": "dec1-verified",
+   "covered_by": {
+    "en": "gta6-scuba-gear-where",
+    "es": "gta6-scuba-gear-where"
+   }
   },
   {
    "key": "dec1-en-2",
@@ -1524,7 +1536,10 @@
     "The fourth is upstairs in the Jack of Hearts club in Crosstown, and you can't reach it before Chapter 3.",
     "Find them under Radio and On Demand. Got both? Reply ✅ — or 😭"
    ],
-   "family": "dec1-verified"
+   "family": "dec1-verified",
+   "covered_by": {
+    "en": "gta6-secret-radio-posters"
+   }
   },
   {
    "key": "dec1-en-6",
@@ -3108,7 +3123,10 @@
     "https://www.gtabase.com/gta-6/weapons/island-poacher-ff-50"
    ],
    "status": "READY",
-   "covered_by": null,
+   "covered_by": {
+    "en": "gta6-hyde-island-where",
+    "es": "gta6-hyde-island-where"
+   },
    "why": "Calm wording, no violence in the first 7 seconds, no cash number (guides differ). Facts: content/research/2026-12-27/checked-answers.json (hyde-island).",
    "updated": "2026-12-27"
   },
@@ -3155,7 +3173,10 @@
     "https://www.theclick.gg/?p=119984"
    ],
    "status": "READY",
-   "covered_by": null,
+   "covered_by": {
+    "en": "gta6-y-hotel-where",
+    "es": "gta6-y-hotel-where"
+   },
    "why": "No Chapter 4 story detail. Facts: content/research/2026-12-27/checked-answers.json (y-hotel).",
    "updated": "2026-12-27"
   },
