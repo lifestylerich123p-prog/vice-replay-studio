@@ -1,6 +1,6 @@
 {
  "passed": true,
- "summary": "2738 passed, 6 skipped, 300 subtests passed in 789s (34 of 34 parts, 258 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline dab5cda7; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on; test_walkthrough.py:133: no render on this checkout",
- "code": "8d35eb7c9003f1e75f8c0e68510ce1e4a2a864e52260028c6a1604c68c423d8c",
- "at": "2026-12-29T18:06:39-05:00"
+ "summary": "2739 passed, 6 skipped, 300 subtests passed in 795s (34 of 34 parts, 258 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 400fb720; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on; test_walkthrough.py:133: no render on this checkout",
+ "code": "4cc26ba287e87578f5ccecb849324ddd3a2310caf6dca06b3a7851c5784fff44",
+ "at": "2026-12-29T22:03:47-05:00"
 }
