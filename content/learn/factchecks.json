@@ -332,8 +332,8 @@
   "note": "Dec 14 2:04 AM: sourcecheck all quotes re-read directly, studio.sources no blockers"
  },
  "gta6-skip-time-sleep": {
-  "date": "2026-12-24",
-  "note": "Dec 24 ops worker: PowerPyx reachable again, claims corroborated with direct reads (VGC bot-protected), no blockers"
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-map-quiz-places": {
   "date": "2026-12-16",
@@ -348,8 +348,8 @@
   "note": "Dec 20 post-reset re-check: sourcecheck --refresh 9/10 quotes found by direct read; claim 0 (Vespucci Island garage) supported by Dexerto + Game8 directly, VGC bot-protected (access only, not contradicted)"
  },
  "gta6-golf-where": {
-  "date": "2026-12-20",
-  "note": "reserve placement 2026-12-21: source quotes re-found, source policy passes"
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-sell-watches": {
   "date": "2026-12-29",
@@ -372,8 +372,8 @@
   "note": "Dec 28 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-scoop-containers": {
-  "date": "2026-12-24",
-  "note": "reserve placement 2026-12-24: source quotes re-found, source policy passes"
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-contenedores-scoop-es": {
   "date": "2026-12-25",
@@ -444,8 +444,8 @@
   "note": "Dec 28 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-ps5-crash-first-steps": {
-  "date": "2026-12-29",
-  "note": "Dec 29 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
  },
  "gta6-thrax-boone-speedway": {
   "date": "2026-12-27",
@@ -566,5 +566,25 @@
  "gta6-stolen-car-price-ladder": {
   "date": "2026-12-29",
   "note": "Dec 29 main chat: 18/18 quotes re-read tonight; prices as in the guides"
+ },
+ "pc-laptop-charger-games": {
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
+ },
+ "gta6-pegassi-infernus-where": {
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
+ },
+ "gta6-alien-base-where": {
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
+ },
+ "gta6-years-until-gta7": {
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: every ledger quote re-found on the source pages read directly (--refresh), studio.sources no blockers"
+ },
+ "gta6-which-one-is-fake": {
+  "date": "2026-12-30",
+  "note": "Dec 30 nightly prep: 10/11 quotes re-found directly; the VGC quote not re-read (bot-protected), the same claim still quoted directly from Game8 and Dexerto; studio.sources no blockers"
  }
 }
