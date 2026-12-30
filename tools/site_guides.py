@@ -1690,7 +1690,7 @@ function IW(s){var o=[];n(s).split(" ").filter(Boolean).forEach(function(w){o.pu
 var KW={answer:"answer answers respuesta respuestas faq",guide:"guide guides guia guias",spot:"map mapa spot spots lugar lugares",place:"map mapa place places zona zonas",vehicle:"vehicle vehiculo"};
 function e1(a,c){if(Math.abs(a.length-c.length)>1)return false;var i=0,j=0,d=0;while(i<a.length&&j<c.length){if(a[i]===c[j]){i++;j++;continue}if(++d>1)return false;
 if(a.length===c.length&&a[i]===c[j+1]&&a[i+1]===c[j]){i+=2;j+=2;continue}if(a.length>c.length)i++;else if(c.length>a.length)j++;else{i++;j++}}return d+(a.length-i)+(c.length-j)<=1}
-function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){return{k:x[0],c:x[1],t:x[2],u:x[3],a:x[0]==="answer"?x[4]:"",d:x[5]||"",tw:IW(x[2]),w:IW(x[1]+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
+function load(){if(D)return Promise.resolve(D);if(!P)P=fetch("/js/search-"+L+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var G={};j.items.forEach(function(x){if(x[0]==="guide")G[x[3]]=x[2]});D=j.items.filter(function(x){return K.indexOf(x[0])>-1}).map(function(x){var c=x[1]||G[x[3].split("#")[0]]||"";return{k:x[0],c:c,t:x[2],u:x[3],a:x[0]==="answer"?x[4]:"",d:x[5]||"",tw:IW(x[2]),w:IW(c+" "+x[4]+" "+(KW[x[0]]||""))}});return D});return P}
 function sc(it,q){var s=0;for(var i=0;i<q.length;i++){var t=q[i],m=0,a,w;for(a=0;a<it.tw.length;a++){w=it.tw[a];if(w===t)m=Math.max(m,5);else if(w.indexOf(t)===0)m=Math.max(m,4);else if(t.length>3&&e1(w,t))m=Math.max(m,3)}
 if(m<3)for(a=0;a<it.w.length;a++){w=it.w[a];if(w===t||w.indexOf(t)===0)m=Math.max(m,2);else if(t.length>3&&e1(w,t))m=Math.max(m,1)}if(!m)return 0;s+=m}return s}
 function own(it,v){var t=" "+n(it.t),s=0;n(v).split(" ").forEach(function(w){if(w&&!STOP[w]&&t.indexOf(" "+w)>=0)s+=.5});return s}
@@ -2695,12 +2695,16 @@ def write_search_index():
         prog = "/progress/" if lang == "en" else "/es/progreso/"
         for v in vdata.get("vehicles", []):
             items.append(["vehicle", (v.get("category") or {}).get(lang, ""), v["name"], prog + "#vrme-veh", ""])
+        # Dec 30: the guide's title stood in each of its answers again (2 KB of 40 as sent): left empty, load() takes it
+        # from the guide's own row
+        titles = {it[3]: it[2] for it in items if it[0] == "guide"}
+        short = lambda it: "" if titles.get(it[3].split("#")[0]) == it[1] else it[1]
         out = {"v": 1, "lang": lang, "kinds": {"guide": ("Guides" if lang == "en" else "Guías"),
                                                 "spot": ("Map spots" if lang == "en" else "Lugares del mapa"),
                                                 "place": ("Map places" if lang == "en" else "Zonas del mapa"),
                                                 "vehicle": ("Vehicles" if lang == "en" else "Vehículos"),
                                                 "answer": ("Answers" if lang == "en" else "Respuestas")},
-               "items": [[*it[:4], shown_answer(it[4]), *it[5:]] if it[0] == "answer" else it for it in one_answer_per_question(items)]}
+               "items": [["answer", short(it), it[2], it[3], shown_answer(it[4]), *it[5:]] if it[0] == "answer" else it for it in one_answer_per_question(items)]}
         os.makedirs(os.path.join(SITE, "js"), exist_ok=True)
         with open(os.path.join(SITE, "js", f"search-{lang}.json"), "w") as f:
             json.dump(out, f, ensure_ascii=False, separators=(",", ":"))

@@ -47,6 +47,15 @@ class SearchIndex(unittest.TestCase):
             self.assertLess(len(json.dumps(rest, ensure_ascii=False, separators=(",", ":")).encode()), 60 * 1024)
             self.assertLess(len(gzip.compress(raw)), 40 * 1024)
 
+    def test_an_answer_without_a_title_finds_it_in_its_guide(self):
+        """Dec 30: the title isn't repeated in every answer; the page's own row in the same file has it."""
+        for lang in ("en", "es"):
+            items = self.load(lang)["items"]
+            titles = {i[3]: i[2] for i in items if i[0] == "guide"}
+            self.assertEqual([i[3] for i in items if i[0] == "answer" and not (i[1] or titles.get(i[3].split("#")[0]))], [])
+        home = (SITE / "index.html").read_text()
+        self.assertIn('x[1]||G[x[3].split("#")[0]]', home)
+
     def test_a_question_is_answered_once_by_the_page_about_it(self):
         for lang in ("en", "es"):
             answers = [i for i in self.load(lang)["items"] if i[0] == "answer"]
