@@ -1810,6 +1810,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-31"
+  },
+  "pin:c3FR2I2akek": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on c3FR2I2akek",
+   "link": "https://studio.youtube.com/video/c3FR2I2akek/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('How many watches have you found? Reply w'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-31"
+  },
+  "pin:jEQ2CtZDgqw": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on jEQ2CtZDgqw",
+   "link": "https://studio.youtube.com/video/jEQ2CtZDgqw/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Tú te subirías? SÍ o NO 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-31"
   }
  }
 }
