@@ -38,6 +38,7 @@ Read this first instead of searching the repo.
 | 2026-12-31 | gta6-large-lure-how | Short | GTA 6 large lure: where to buy it and what for | - |
 | 2026-12-31 | gta6-grillz-where | Short | GTA 6 grillz location: which shops sell them | - |
 | 2026-12-31 | gta6-coyote-where | Short | GTA 6 coyote location: north of Belville | - |
+| 2026-12-31 | gta6-change-weather-how | Short | GTA 6: How to Change the Weather (Cycle Weather Cheat Code) | - |
 | 2026-12-31 | gta6-car-wash-where | Short | GTA 6 car wash location: the one in Balsero | - |
 | 2026-12-31 | gta6-aim-dot-how | Short | How to change the aim dot in GTA 6 | - |
 | 2026-12-30 | ps5-spotify-while-playing | Short | How to play Spotify on PS5 while gaming | - |
@@ -151,7 +152,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
 | 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | short: DmEhs4KStow, es short: -hE9rtA42Vw |
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
-| 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | short: q71cn9haeIs |
+| 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | short: q71cn9haeIs, es short: lzqc-YNV7B4 |
 | 2026-12-25 | pc-forgot-wifi-password | Short | Forgot your Wi-Fi password? Your PC knows | - |
 | 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
 | 2026-12-25 | gta6-tallaloko-cabin-code | Short | GTA 6 locked cabin code: Lake Tallaloko | - |

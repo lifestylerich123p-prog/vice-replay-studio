@@ -7,13 +7,30 @@
    "step": "episode",
    "message": "New how-to Short gta6-change-weather-how (EN + ES) for empty EN slot 2027-01-28 10:00 AM: 5 claims, 12/12 quotes direct (GamesRadar, PowerPyx, Game8, GTABase), unlock disagreement stated; proposal en-change-weather-cheat",
    "files": 5
+  },
+  {
+   "at": "2026-12-31T10:22:43.062769+00:00",
+   "step": "render",
+   "message": "Rendered gta6-change-weather-how EN 16s + ES 27s (check sheets read, vice publish no blockers); bookings: EN 2027-01-28 10:00 AM; backlog 17 episodes clean; locintel daily 3 changed (Starlet Motel) 13/17, no stamps lost",
+   "files": 12
   }
  ],
  "files": {
   "content/learn/evidence-reuse.jsonl": "b9c446f84a7c28a613291e491b6ca736610d44c58373179097ede949da341741",
   "content/learn/pronounce-cache.json": "fd41d98ff27f94cbd121bf411575bc90207e8009e0ef6c8e38817c8d4ca84fcd",
   "content/learn/proposals.json": "b6c93153a6032c64c3e0ba6763eaa7b7ffabbc2b9497b30a35e86f3fda9e8c85",
-  "content/learn/source-reads.jsonl": "e0d5c9b5b0fb694e0fe2732cbc24a0eed0132b81c161c7a6aa69e5f4850df034",
-  "episodes/gta6-change-weather-how.json": "9ac2e3eb18f74c4430743704f8a1bea55d59137da16a7dffb9bc46796fe0818f"
+  "content/learn/source-reads.jsonl": "11cc4feef02c01432c7cca5c69bfe8bcb7b351bf950e3139142220578860f513",
+  "episodes/gta6-change-weather-how.json": "9ac2e3eb18f74c4430743704f8a1bea55d59137da16a7dffb9bc46796fe0818f",
+  "content/INDEX.md": "0d40038385f10bc028cbf3b0b3bca0a4e126b602c73f42236b4ca2da37dab8df",
+  "content/learn/backlog-classes.md": "2e4b7b13920a9dd2b7ebdec80a78262febc85a1355eb1d87918fa88e9bcc7497",
+  "content/learn/backlog-demand.json": "4dfa1136eb8914243d3420f3c0e85e793522067461f6518be400f45522afaa05",
+  "content/learn/locintel-changes.jsonl": "8b9a7b777a9b96d79a6785c2f31693de5ccee23dba8b22aff6c9bcac9450a7f0",
+  "content/learn/locintel-state.json": "d478da99c3082c86618875472ca820ab7cd013b40e17b2135af0f8174ca775de",
+  "content/learn/preflight-log.jsonl": "da51baddb8627d13724416186beb3944eab2dffafecd99c0ff327f5692a3f985",
+  "content/learn/quota.json": "877774358a5cb99b3365e82cf84463adf030dd762e19bb38d38f218abfa60898",
+  "content/research/2026-12-01/locations/loc-a18.json": "9cd5cd6c1d02c61ba948158f193be265fe8c6d4396ed1f9306ce5904fd3ff167",
+  "content/research/videos-registry.json": "cf91e02cd20e3491fd3c9e62e8bc354f4852ff5c7db9109104a93e905d4b37ad",
+  "content/runs/daily-2026-12-31-bookings.json": "c6bc6abc870c3a4353936f6459a333659fb7fbc3b74f466cab95e21655d54e95",
+  "database/vice.db": "5b8b058404bfcd3ff3a2d3726bb4d20d0380ee3d50b0ea0123be1038b31e5abf"
  }
 }
