@@ -20,7 +20,7 @@
   ],
   [
    "GTA 6 se ve oscuro: calibra la imagen",
-   "<p><b>Primero en la consola.</b> En PS5: Configuración → Pantalla y video → Salida de video → Ajustar HDR. En Xbox, usa la app gratuita Xbox HDR Game Calibration.</p><p><b>Después en GTA 6:</b> pausa y abre los ajustes de pantalla. Con el HDR activado, usa <b>HDR Calibration</b>. Con el HDR apagado, sale <b>Brightness Calibration</b> en su lugar (The Click). Sigue las imágenes de prueba en tu propia pantalla y no copies los números de otra persona: cada pantalla es distinta (Gamer Tweak).</p><p>Las noches de GTA 6 son muy oscuras, así que PowerPyx recomienda subir el brillo ahí mismo.</p>"
+   "<p><b>Primero en la consola.</b> En PS5: Configuración → Pantalla y video → Salida de video → Ajustar HDR. En Xbox (en inglés): Settings → General → TV &amp; display options → Calibrate HDR for games.</p><p><b>Después en GTA 6:</b> pausa y abre los ajustes de pantalla. Con el HDR activado, usa <b>HDR Calibration</b>. Con el HDR apagado, sale <b>Brightness Calibration</b> en su lugar (The Click). Sigue las imágenes de prueba en tu propia pantalla y no copies los números de otra persona: cada pantalla es distinta (Gamer Tweak).</p><p>Las noches de GTA 6 son muy oscuras. Con el HDR apagado, PowerPyx recomienda subir Brightness Calibration. No te pases: The Click dice que la noche debe seguir pareciendo noche.</p>"
   ],
   [
    "Cómo quitar el desenfoque de movimiento",
@@ -28,11 +28,11 @@
   ],
   [
    "Ajustes para apuntar y disparar",
-   "<p>Para disparar más fácil, pon <b>Targeting</b> en <b>Lock-On</b> (XboxPlay, Game8) y activa <b>Lock-On Target Switch</b>, <b>Shooting Assist</b> y <b>Drive-By Assist</b>. ¿Se siente muy automático? Prueba <b>Partial</b>, que ayuda sin fijar el blanco: es el que recomienda Gamer Tweak.</p><p>Para la sensibilidad, empieza cerca de 8 para mirar y 5 para apuntar (Dexerto, Gamer Tweak). Cambia un punto a la vez y pruébalo en un campo de tiro.</p>"
+   "<p>Para disparar más fácil, pon <b>Targeting</b> en <b>Lock-On</b> (XboxPlay, Game8) y activa <b>Lock-On Target Switch</b>, <b>Shooting Assist</b> y <b>Drive-By Assist</b>. ¿Se siente muy automático? Prueba <b>Partial</b>, que ayuda sin fijar el blanco: es el que recomienda Gamer Tweak.</p><p>Para la sensibilidad, empieza cerca de 8 para mirar y 5 para apuntar (Dexerto, Gamer Tweak). Para manejar, XboxPlay baja mucho más: 3 para mirar a los lados. Cambia un punto a la vez y pruébalo en un campo de tiro.</p>"
   ],
   [
    "Ajustes para manejar mejor",
-   "<ul class=\"list\"><li><b>Sube la cámara:</b> pon <b>Height (All Vehicles)</b> en <b>High</b> para ver más carretera (Gamer Tweak, XboxPlay).</li><li><b>Frena primero y gira después.</b> Si frenas mientras giras, el carro se abre (Game8).</li><li><b>Freno de mano:</b> un toque corto en las curvas cerradas. Con los controles de fábrica es X en PS5 y A en Xbox (Gamer Tweak).</li></ul>"
+   "<ul class=\"list\"><li><b>Sube la cámara:</b> pon <b>Height (All Vehicles)</b> en <b>High</b> para ver más carretera (Gamer Tweak, XboxPlay).</li><li><b>Frena primero y gira después.</b> Si frenas mientras giras, el carro se abre (Game8).</li><li><b>Freno de mano:</b> un toque corto en las curvas cerradas. Con los controles de fábrica es X en PS5 y A en Xbox; R1 y RB disparan (Gamer Tweak).</li><li><b>¿Vas muy justo?</b> Game8 dice que puedes presionar los dos sticks para usar el Focus y frenar el tiempo un momento.</li></ul>"
   ],
   [
    "¿GTA 6 tiene 60 FPS?",
@@ -40,7 +40,7 @@
   ],
   [
    "Menos sangre, y música para tus clips",
-   "<p><b>Sangre:</b> baja <b>Blood &amp; Gore Intensity</b> al mínimo y apaga <b>Dismemberment</b> (Dexerto, eGamers). Los sitios que leímos no muestran una forma de quitarla del todo.</p><p><b>Clips:</b> si grabas para subir videos, activa <b>Mute Licensed Music</b> en Audio. Silencia las canciones con licencia y ayuda a evitar reclamos de derechos de autor (Shacknews, The Click).</p>"
+   "<p><b>Sangre:</b> baja <b>Blood &amp; Gore Intensity</b> al mínimo y apaga <b>Dismemberment</b>. eGamers dice que la sangre viene en High y que Dismemberment viene apagado. Los sitios que leímos no muestran una forma de quitarla del todo, y no pudimos confirmar si esto cambia las escenas de la historia.</p><p><b>Clips:</b> si grabas para subir videos, activa <b>Mute Licensed Music</b> en Audio. Silencia las canciones con licencia y ayuda a evitar reclamos de derechos de autor (Shacknews, The Click).</p>"
   ],
   [
    "Más guías",
@@ -68,68 +68,84 @@
  ],
  "sources": [
   [
-   "PC Gamer: Rockstar says a PS5 Pro is simply 'not powerful enough' for 60 fps GTA 6, as I crack a smile at my 5090",
+   "PC Gamer: por qué GTA 6 no corre a 60 FPS",
    "https://www.pcgamer.com/games/grand-theft-auto/rockstar-says-a-ps5-pro-is-simply-not-powerful-enough-for-60-fps-gta-6-as-i-crack-a-smile-at-my-5090/"
   ],
   [
-   "TheClick: GTA 6 Best PS5 Settings: Controls, HDR, Camera and Subtitles",
+   "The Click: mejores ajustes en PS5",
    "https://www.theclick.gg/gta-6-best-ps5-settings/"
   ],
   [
-   "TheClick: GTA 6 Brightness Settings: How to Fix a Dark or Washed-Out Picture",
+   "The Click: ajustes de brillo",
    "https://www.theclick.gg/gta-6-brightness-settings/"
   ],
   [
-   "Dexerto: Best GTA 6 console settings for PS5 & Xbox: Graphics, performance & more",
+   "Dexerto: mejores ajustes de consola",
    "https://www.dexerto.com/wikis/gta-6/best-console-settings/"
   ],
   [
-   "eGamers: GTA 6 Best Settings: What To Tweak Before Mission One",
+   "eGamers: qué ajustar antes de empezar",
    "https://egamers.io/gta-6-best-settings-to-change-first/"
   ],
   [
-   "Shacknews: How to mute licensed music in GTA 6",
+   "Shacknews: cómo silenciar la música con licencia",
    "https://www.shacknews.com/article/151392/how-to-mute-licensed-music-gta6"
   ],
   [
-   "Game8: best settings for PS5 and Xbox",
+   "Game8: mejores ajustes en PS5 y Xbox",
    "https://game8.co/games/GTA-6/archives/638129"
   ],
   [
-   "XboxPlay: best aim settings",
+   "XboxPlay: mejores ajustes de puntería",
    "https://xboxplay.games/gta-6/gta-6-best-aim-settings-for-casual-amp-realistic-gameplay-77405"
   ],
   [
-   "Gamer Tweak: best settings for PS5 and Xbox",
+   "Gamer Tweak: mejores ajustes en PS5 y Xbox",
    "https://gamertweak.com/best-gta-6-settings-ps5-xbox/"
   ],
   [
-   "Dexerto: best controller settings",
+   "Dexerto: mejores ajustes del control",
    "https://www.dexerto.com/wikis/gta-6/best-controller-settings/"
   ],
   [
-   "Game8: how to drive",
+   "Game8: cómo manejar",
    "https://game8.co/games/GTA-6/archives/638624"
   ],
   [
-   "Gamer Tweak: how to drive cars",
+   "Gamer Tweak: cómo manejar carros",
    "https://gamertweak.com/how-to-drive-cars-gta-6/"
   ],
   [
-   "XboxPlay: best driving settings",
+   "XboxPlay: mejores ajustes para manejar",
    "https://xboxplay.games/gta-6/gta-6-best-driving-settings-fix-oversteering-camera-77763"
   ],
   [
-   "PowerPyx: GTA 6 tips and tricks",
+   "PowerPyx: consejos y trucos",
    "https://www.powerpyx.com/gta-6-tips-tricks/"
   ],
   [
-   "TheClick: motion blur",
+   "The Click: desenfoque de movimiento",
    "https://www.theclick.gg/gta-6-motion-blur/"
   ],
   [
-   "GTABase: 5 essential settings",
+   "GTABase: 5 ajustes esenciales",
    "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience"
+  ],
+  [
+   "PlayStation: cómo ajustar el HDR en PS5",
+   "https://www.playstation.com/es-mx/support/hardware/ps5-enable-adjust-hdr/"
+  ],
+  [
+   "eGamers: lista de ajustes de accesibilidad",
+   "https://egamers.io/gta-6-accessibility-settings-subtitles-colorblind-modes-tap-and-hold-assists-and-more/"
+  ],
+  [
+   "Dexerto: GTA 6 en PS5 Pro",
+   "https://www.dexerto.com/gta/gta-6s-ps5-pro-upgrade-is-bigger-than-you-might-expect-3429387"
+  ],
+  [
+   "Xbox Wire: cómo calibrar el HDR para juegos",
+   "https://news.xbox.com/en-us/2020/11/06/is-your-tv-ready-to-power-your-dreams/"
   ]
  ]
 }

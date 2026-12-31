@@ -19,7 +19,7 @@
   ],
   [
    "2. Too dark? Calibrate the picture",
-   "<p><b>On the console first.</b> PS5: Settings → Screen and Video → Video Output → Adjust HDR. Xbox: run the free Xbox HDR Game Calibration app.</p><p><b>Then in GTA 6:</b> pause and open Settings → Display. With HDR on, use <b>HDR Calibration</b>. With HDR off, the game shows <b>Brightness Calibration</b> instead (The Click). Follow the test images on your own screen. Don't copy someone else's numbers: every display is different (Gamer Tweak).</p><p>Nights in GTA 6 are very dark, so PowerPyx suggests raising the brightness there.</p>"
+   "<p><b>On the console first.</b> PS5: Settings → Screen and Video → Video Output → Adjust HDR. Xbox: Settings → General → TV &amp; display options → Calibrate HDR for games.</p><p><b>Then in GTA 6:</b> pause and open Settings → Display. With HDR on, use <b>HDR Calibration</b>. With HDR off, the game shows <b>Brightness Calibration</b> instead (The Click). Follow the test images on your own screen. Don't copy someone else's numbers: every display is different (Gamer Tweak).</p><p>Nights in GTA 6 are very dark. With HDR off, PowerPyx suggests raising Brightness Calibration. Don't overdo it: The Click says night should still look like night.</p>"
   ],
   [
    "3. Blurry when you turn? Lower motion blur",
@@ -31,7 +31,7 @@
   ],
   [
    "Make aiming easier",
-   "<p>For the easiest shooting, go to Settings → Gameplay → Combat and set <b>Targeting</b> to <b>Lock-On</b> (XboxPlay, Game8). Turn on <b>Lock-On Target Switch</b>, <b>Shooting Assist</b> and <b>Drive-By Assist</b> too. Does it feel too automatic? Try <b>Partial</b>, which helps without locking on. That's the one Gamer Tweak recommends.</p><p>For sensitivity, start around 8 for looking and 5 for aiming (Dexerto, Gamer Tweak). Change one step at a time and test it at a shooting range.</p>"
+   "<p>For the easiest shooting, go to Settings → Gameplay → Combat and set <b>Targeting</b> to <b>Lock-On</b> (XboxPlay, Game8). Turn on <b>Lock-On Target Switch</b>, <b>Shooting Assist</b> and <b>Drive-By Assist</b> too. Does it feel too automatic? Try <b>Partial</b>, which helps without locking on. That's the one Gamer Tweak recommends.</p><p>For sensitivity, start around 8 for looking and 5 for aiming (Dexerto, Gamer Tweak). For driving, XboxPlay goes much lower: 3 for looking sideways. Change one step at a time and test it at a shooting range.</p>"
   ],
   [
    "Make driving easier",
@@ -39,7 +39,7 @@
   ],
   [
    "Turn down blood and gore",
-   "<p>You can lower it, but the guides we read don't list a way to turn blood off completely. Go to Settings → Display → Visual Effects. Set <b>Blood &amp; Gore Intensity</b> to its lowest level and turn <b>Dismemberment</b> off (Dexerto, eGamers; Game8 also lists Dismemberment). We couldn't confirm whether this changes story scenes.</p>"
+   "<p>You can lower it, but the guides we read don't list a way to turn blood off completely. Go to Settings → Display → Visual Effects. Set <b>Blood &amp; Gore Intensity</b> to its lowest level and turn <b>Dismemberment</b> off. eGamers says Blood &amp; Gore starts on High and Dismemberment starts off. We couldn't confirm whether this changes story scenes.</p>"
   ],
   [
    "5. Sound",
@@ -159,9 +159,18 @@
   [
    "GTABase: 5 essential settings",
    "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience"
+  ],
+  [
+   "PlayStation: how to adjust HDR on PS5",
+   "https://www.playstation.com/en-us/support/hardware/ps5-enable-adjust-hdr/"
+  ],
+  [
+   "Xbox Wire: how to calibrate HDR for games",
+   "https://news.xbox.com/en-us/2020/11/06/is-your-tv-ready-to-power-your-dreams/"
   ]
  ],
  "modified": "2026-12-30",
  "rechecked": "2026-12-24",
- "pair": "mejores-ajustes-gta-6"
+ "pair": "mejores-ajustes-gta-6",
+ "note": "From guides we read directly (listed below), checked December 30, 2026. We didn't try every setting on our own console, and an update can move the menu. Vice Replay is a fan site, not affiliated with Rockstar Games."
 }
