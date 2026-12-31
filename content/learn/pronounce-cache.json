@@ -10192,5 +10192,49 @@
   "heard": "Lo necesitas para el permit y la cobia en los retos de Cal.",
   "match": 1.0,
   "terms": {}
+ },
+ "11e7be3448c80cfa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cambia el clima en GTA seis con un solo truco.",
+  "heard": "Cambia el clima en GTA 6 con un solo truco.",
+  "match": 0.9,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "34bda94f7de56142": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Abajo, derecha, arriba, abajo, derecha, arriba, derecha.",
+  "heard": "abajo, derecha, arriba, abajo, derecha, arriba, derecha.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "819b540a64b1c9ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Pulsa arriba para sacar el teléfono, mantén ele uno y erre uno y mete el código.",
+  "heard": "pulsa arriba para sacar el teléfono, mantenele 1 y R1 y mete el código.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "35cf19db8242f3f9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Funciona después de la historia; algunas fuentes dicen que también pide todo el mapa. Se apagan el guardado y los trofeos.",
+  "heard": "funciona después de la historia. Algunas fuentes dicen que también pide todo el mapa. Se apagan el guardado y los trofeos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "bbd7d51035d6eaf7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te cambió el clima? ¿Sí o no?",
+  "heard": "te cambió el clima, Sironov.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "66b546ae60157e3f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Te cambió el clima? Dime que sí o que no.",
+  "heard": "te cambió el clima, dime que sí o que no.",
+  "match": 1.0,
+  "terms": {}
  }
 }
