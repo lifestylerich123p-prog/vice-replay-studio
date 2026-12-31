@@ -24,8 +24,8 @@ Steps, same morning, only after YouTube reports the video public:
 | Night | 24-25 h | 49 h | 72 h | 7 days | Notes |
 |---|---|---|---|---|---|
 | 1 (550vibFpKbA) | 45 | 47 | 49 | Jan 3 | Title swapped automatically at 45 h (lesson L-title-swap-kind): later numbers carry that change. |
-| 2 (XPy2A-3mPZg) | 20 | Dec 31 | Jan 1 | Jan 5 | |
-| 3 (qzYsgCJiZbw) | Jan 1, 7 AM | Jan 2 | Jan 3 | Jan 7 | |
+| 2 (XPy2A-3mPZg) | 20 | 49 | Jan 1 | Jan 5 | |
+| 3 (qzYsgCJiZbw) | Jan 1, 7 AM | Jan 2 | Jan 3 | Jan 7 | Public 7:00 AM Dec 31; our comment is up, the video is on its page. No Short that leads to it yet. |
 
 For comparison, the other long video of that week (xHZ5LRaZkkw, rare cars, Dec 26): 12 at 25 h, 12 at 73 h (title swapped
 at the same run on Dec 28). Two videos: preliminary, no conclusion about the format.
