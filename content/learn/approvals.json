@@ -23142,7 +23142,7 @@
   "slug": "gta6-laptop-password-garage",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -23263,6 +23263,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-31 8:00 AM ET"
+   ],
+   [
+    "2026-12-31 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -23282,7 +23288,8 @@
   ],
   "video_sha256": "97cd87ee679559ca08254616d1c50a44a68d6395770b4b2fb8fe1bd59b21027f",
   "slot_kind": "routine",
-  "video_id": "uMX56lT5TKo"
+  "video_id": "uMX56lT5TKo",
+  "published_verified": "2026-12-31 08:10 ET"
  },
  "gta6-laptop-password-garage:short:youtube-es": {
   "slug": "gta6-laptop-password-garage",
