@@ -1832,6 +1832,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2026-12-31"
+  },
+  "pin:hhYi6G3Tp1U": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on hhYi6G3Tp1U",
+   "link": "https://studio.youtube.com/video/hhYi6G3Tp1U/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did the update stop the crashes? Reply ✅'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-31"
+  },
+  "pin:PnMvpb46dnc": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on PnMvpb46dnc",
+   "link": "https://studio.youtube.com/video/PnMvpb46dnc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Ya lo tienes en tu PC? Responde ✅ — o 😭'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2026-12-31"
   }
  }
 }
