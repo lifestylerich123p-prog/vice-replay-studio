@@ -1,0 +1,588 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-white-fox-ponds-where",
+ "title": "GTA 6 white fox location: ponds by Howe Dairy",
+ "first_frame": "Lettering 'WHITE FOX / BY THE PONDS' over the official map with the area ringed (payoff hook); our drawing of a white fox under a moon is on card 3",
+ "short_title": "GTA 6 white fox location: ponds by Howe Dairy 🦊 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 white fox location: ponds by Howe Dairy 🦊 #GTA6 #Shorts",
+  "GTA 6 legendary white fox location 🦊 #GTA6 #Shorts",
+  "GTA 6 Snapmatic white fox: Emerald Springs #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 white fox location: the small ponds near Howe Dairy, in Emerald Springs, possibly right beside the highway. The Click's version: two ponds in the fields between the highway and the amusement park, so stay out of the park itself.\n\n📍 Map Spot #81 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIt's one of nine special animals in Bret's hunting jobs (the game calls them Unique or Snapmatic animals; many players say legendary). Without Bret's clue the animal isn't there: keep doing his hunting jobs. They also disappear in the rain.\n\nIt's the last animal in Bret's Target Decks: The Click says it comes after the coyote. The Click also says to carry it back to Bret's shop, no pickup. Payout: $10,500 to $18,250, depending on condition.\n\nAll nine, with every spot: https://vicereplay.com/guides/gta-6-legendary-animals/\n\nMap: Rockstar Games' official Leonida map. The circle marks the area, not an exact spot. Sources: PowerPyx, The Click (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did you find the fox? Yes or no 👇",
+ "short_pinned_comment_es": "¿Encontraste el zorro? Sí o no 👇",
+ "tags": [
+  "gta 6 white fox",
+  "gta 6 white fox location",
+  "gta 6 white fox snapmatic",
+  "gta 6 legendary white fox location",
+  "gta 6 emerald springs white fox",
+  "gta 6 legendary animals",
+  "gta 6 snapmatic animals",
+  "gta 6 unique animals",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en"
+ ],
+ "short_es": {
+  "title": "Dónde está el zorro blanco en GTA 6 🦊 #GTA6",
+  "title_options": [
+   "Dónde está el zorro blanco en GTA 6 🦊 #GTA6",
+   "Zorro blanco en GTA 6 #GTA6"
+  ],
+  "description": "(Solo en inglés: la versión en español ya está publicada.)\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "zorro blanco gta 6"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+  "https://www.theclick.gg/gta-6-snapmatic-white-fox-location/",
+  "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+  "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+  "https://game8.co/games/GTA-6/archives/651719"
+ ],
+ "facts_note": "Dec 31: relatives of our best search Short (black bear, 1,188 search views); typed in YouTube autocomplete. 3 researchers; every quote machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-search:gta6-white-fox-ponds-where",
+ "recipe_version": 2,
+ "short": [
+  {
+   "headline": "WHITE FOX BY THE PONDS",
+   "text": "GTA 6's white fox stays by the small ponds near Howe Dairy.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHITE FOX",
+     "BY THE PONDS"
+    ],
+    "pink": [
+     "BY THE PONDS"
+    ],
+    "seed": 9927,
+    "bg": "photo:media/art/wild-fox.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ZORRO BLANCO EN LOS ESTA",
+   "text_es": "El zorro blanco de GTA 6 está junto a los estanques, cerca de Howe Dairy.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ZORRO BLANCO",
+     "EN LOS ESTANQUES"
+    ],
+    "pink": [
+     "EN LOS ESTANQUES"
+    ],
+    "seed": 9927,
+    "bg": "photo:media/art/wild-fox.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "EMERALD SPRINGS",
+   "text": "That's in Emerald Springs, here.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Howe Dairy",
+    "label": "Howe Dairy",
+    "n": 1,
+    "src": "PowerPyx · The Click",
+    "dx": 0,
+    "dy": 0,
+    "style": "area",
+    "r": 0.04,
+    "to": 0.28
+   },
+   "headline_es": "EMERALD SPRINGS",
+   "text_es": "Eso es en Emerald Springs, aquí.",
+   "chart_es": {
+    "type": "map",
+    "at": "Howe Dairy",
+    "label": "Howe Dairy",
+    "n": 1,
+    "src": "PowerPyx · The Click",
+    "dx": 0,
+    "dy": 0,
+    "style": "area",
+    "r": 0.04,
+    "to": 0.28,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHECK EVERY POND NEAR TH",
+   "text": "Check the ponds near the highway. First one empty? Try the next.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHECK EVERY POND",
+     "NEAR THE HIGHWAY"
+    ],
+    "pink": [
+     "NEAR THE HIGHWAY"
+    ],
+    "seed": 9928,
+    "src": "PowerPyx · The Click",
+    "bg": "photo:media/art/wild-fox.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LOS ESTANQUES JUNTO A LA",
+   "text_es": "Revisa los estanques junto a la autopista.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LOS ESTANQUES",
+     "JUNTO A LA AUTOPISTA"
+    ],
+    "pink": [
+     "JUNTO A LA AUTOPISTA"
+    ],
+    "seed": 9928,
+    "src": "PowerPyx · The Click",
+    "locale": "es",
+    "bg": "photo:media/art/wild-fox.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "result": true
+  },
+  {
+   "headline": "BRET'S CLUE FIRST DRY WE",
+   "text": "You need Bret's clue first, and dry weather.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BRET'S CLUE FIRST",
+     "DRY WEATHER"
+    ],
+    "pink": [
+     "DRY WEATHER"
+    ],
+    "seed": 9929
+   },
+   "headline_es": "LA PISTA DE BRET Y SIN L",
+   "text_es": "Primero necesitas la pista de Bret, y que no llueva.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA PISTA DE BRET",
+     "Y SIN LLUVIA"
+    ],
+    "pink": [
+     "Y SIN LLUVIA"
+    ],
+    "seed": 9929,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT PAYS UP TO $18,250",
+   "text": "It can pay over eighteen thousand dollars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT PAYS",
+     "UP TO $18,250"
+    ],
+    "pink": [
+     "UP TO $18,250"
+    ],
+    "seed": 9930,
+    "src": "PowerPyx · The Click"
+   },
+   "headline_es": "PAGA HASTA $18,250",
+   "text_es": "Paga hasta dieciocho mil dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PAGA",
+     "HASTA $18,250"
+    ],
+    "pink": [
+     "HASTA $18,250"
+    ],
+    "seed": 9930,
+    "src": "PowerPyx · The Click",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FOUND IT? YES OR NO",
+   "text": "Did you find it? Yes or no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FOUND IT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 9931
+   },
+   "headline_es": "¿LO ENCONTRASTE? SÍ O NO",
+   "text_es": "¿Lo encontraste? Sí o no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LO ENCONTRASTE?",
+     "SÍ O NO"
+    ],
+    "pink": [
+     "SÍ O NO"
+    ],
+    "seed": 9931,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The unique white fox is near Howe Dairy in Emerald Springs",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "near Howe Dairy",
+    "Emerald Springs"
+   ],
+   "keywords_es": [
+    "Howe Dairy",
+    "Emerald Springs"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Bret said it has been seen near Howe Dairy in north Emerald Springs",
+     "quote": "Bret said it has been seen near Howe Dairy in north Emerald Springs",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "059f25d6d463",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-white-fox-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Head towards Howe Dairy and search the western edge of Emerald Springs north of the Emerald River",
+     "quote": "Head towards Howe Dairy and search the western edge of Emerald Springs north of the Emerald River",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e8c64af0b4e1d1bd",
+      "q": "2137eac59b0e",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Check the small ponds beside the highway",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "small ponds",
+    "near the highway"
+   ],
+   "keywords_es": [
+    "estanques"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "You are likely to find the fox near one of the small ponds in the area, potentially right beside the highway",
+     "quote": "You are likely to find the fox near one of the small ponds in the area, potentially right beside the highway",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "15f4a2f6a93f",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-white-fox-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Look around the ponds in the fields between the highway and the amusement park",
+     "quote": "Look around the ponds in the fields between the highway and the amusement park",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e8c64af0b4e1d1bd",
+      "q": "9678f251dd7a",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The animal only appears after Bret has texted its clue",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bret's clue first"
+   ],
+   "keywords_es": [
+    "la pista de Bret"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "if you don’t have one of the listed clues, the animal will not be there",
+     "quote": "if you don’t have one of the listed clues, the animal will not be there",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "130d3c8752de",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "The target will not appear until Bret has given you the relevant lead",
+     "quote": "The target will not appear until Bret has given you the relevant lead",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "ee07cd651bd7147b",
+      "q": "546ce93cfb01",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "an animal only spawns after Bret has texted you its clue",
+     "quote": "an animal only spawns after Bret has texted you its clue",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "483bb7334a2f",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651719",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn",
+     "quote": "wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "91df555cab83550a",
+      "q": "a17b9f1769d6",
+      "fetched": "2026-12-24T06:49:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Snapmatic animals are gone while it rains",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "dry weather"
+   ],
+   "keywords_es": [
+    "que no llueva"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "every Snapmatic Animal disappears during rainy weather",
+     "quote": "every Snapmatic Animal disappears during rainy weather",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "a2f8a605e927",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Snapmatic Animals disappear while it rains",
+     "quote": "Snapmatic Animals disappear while it rains",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "7a6fa72d5453",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "documented hunts report that the unique targets disappear during rain",
+     "quote": "documented hunts report that the unique targets disappear during rain",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "ee07cd651bd7147b",
+      "q": "9c4abfbaeb6d",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It pays $10,500 to $18,250",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "eighteen thousand"
+   ],
+   "keywords_es": [
+    "dieciocho mil"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250",
+     "quote": "Howe Dairy in north Emerald Springs. Reward: $10,500 – $18,250",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "3601ecae6a1f",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-white-fox-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Documented payouts for the fox range from $10,500 to $18,250",
+     "quote": "Documented payouts for the fox range from $10,500 to $18,250",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e8c64af0b4e1d1bd",
+      "q": "4d8f3dcfe43a",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    }
+   ]
+  }
+ ],
+ "spot": 81,
+ "cta": "SPOT #82 NEXT: FOLLOW"
+}

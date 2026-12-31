@@ -609,7 +609,7 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
     ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
              "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma", "ufo", "ovni", "ghost-lady", "mujer-fantasma",
-             "garage-codes", "codigos-de-garajes", "hidden-cars", "carros-escondidos", "donde-esta",
+             "garage-codes", "codigos-de-garajes", "hidden-cars", "carros-escondidos", "donde-esta", "legendary-animals", "animales-legendarios",
              # Dec 30: shops and player guides matched no rule and sat under "News & numbers" (test_no_player_guide_is_news)
              "clothing", "tiendas-de-ropa", "tattoo", "masks", "jewelry", "shopping-guide")),  # Dec 27: codes and hidden cars  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
     ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "regalo", "price", "precio", "physical", "ultimate-edition",

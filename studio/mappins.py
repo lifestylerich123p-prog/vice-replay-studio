@@ -75,7 +75,7 @@ PLACES = {
     "Frogswater": (443, 480), "Howe Dairy": (432, 527), "Tequesta Retreat": (742, 832), "Port Vice City": (808, 778),
     "Paradise RV Park": (481, 953), "Gullet Marsh": (511, 1000), "Gellhorn": (365, 625),
     # Nov 26 (Phase 5): read off the HD poster, marker test on the printed label
-    "Balsero": (599, 700), "Sahara Arena": (739, 721), "Tisha-Wocka Flea Market": (566, 702),
+    "Balsero": (599, 700), "Buckskin Swamp": (491, 662), "Sahara Arena": (739, 721), "Tisha-Wocka Flea Market": (566, 702),
     "Borrachero Sound": (231, 574), "Wild Hog Point": (252, 546), "Riquezas Keys": (224, 1161), "Abismo Key": (460, 1246),
     # Dec 20 (Toros / Thrax route cards): read off the HD poster, marker test on the printed label
     "Casanova Island": (814, 663), "Starfish Island": (804, 719), "Dalton Island": (885, 833),

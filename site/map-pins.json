@@ -1141,12 +1141,13 @@
    "at": "Belville",
    "dy": -0.012,
    "src": [
-    "Insider Gaming",
-    "Mobalytics"
+    "PowerPyx",
+    "The Click",
+    "GTABase"
    ],
    "en": {
     "t": "Coyote (legendary animal)",
-    "d": "Farmland north of Belville, around the water in the ditch east of the field. Only spawns after Bret's clue text. Guides list about $16,750."
+    "d": "Farmland north of Belville, around the water in the ditch east of the field. Only there after Bret's clue, and not in rain. Guides list about $16,750."
    },
    "es": {
     "t": "Coyote (animal legendario)",
@@ -1162,7 +1163,142 @@
      "why": "phase 2 re-verification (content/research/2026-12-01/pins/coyote-legendary-animal.json): unsupported-detail: \"$9,500 to $16,750\" - only the ~$16,750 top figure has 2 sources (GTABase, PowerPyx); the $9,500 low end is PowerPyx only. Farmland north of Belville and the Br",
      "from_en": "Farmland north of Belville. Only spawns after Bret's clue text. Guides list $9,500 to $16,750."
     }
+   ],
+   "videos": [
+    "gta6-coyote-where"
    ]
+  },
+  {
+   "id": "swamp-alligator-legendary-animal",
+   "cat": "wild",
+   "at": "Buckskin Swamp",
+   "src": [
+    "PowerPyx",
+    "The Click"
+   ],
+   "en": {
+    "t": "Swamp alligator (legendary animal)",
+    "d": "The middle of Buckskin Swamp: search the mudbanks around the sunken shack. Only there after Bret's clue, and not in rain. The pin marks the area."
+   },
+   "es": {
+    "t": "Caimán del pantano (animal legendario)",
+    "d": "En medio de Buckskin Swamp: busca en el lodo alrededor de la cabaña hundida. Solo aparece tras la pista de Bret, y no cuando llueve. El pin marca la zona."
+   },
+   "aliases": [
+    "swamp alligator",
+    "caimán",
+    "buckskin",
+    "snapmatic"
+   ],
+   "videos": [
+    "gta6-swamp-alligator-where"
+   ]
+  },
+  {
+   "id": "wild-boar-legendary-animal",
+   "cat": "wild",
+   "at": "Wild Hog Point",
+   "src": [
+    "PowerPyx",
+    "The Click",
+    "GTABase"
+   ],
+   "en": {
+    "t": "Wild boar (legendary animal)",
+    "d": "Wild Hog Point, west of Port Gellhorn: search the brush just south of the old radar dish. Only there after Bret's clue, and not in rain. It can charge."
+   },
+   "es": {
+    "t": "Jabalí (animal legendario)",
+    "d": "Wild Hog Point, al oeste de Port Gellhorn: busca en los arbustos justo al sur de la vieja antena de radar. Solo aparece tras la pista de Bret, y no cuando llueve. Puede embestirte."
+   },
+   "aliases": [
+    "wild boar",
+    "boar",
+    "jabalí",
+    "snapmatic"
+   ],
+   "videos": [
+    "gta6-wild-boar-where"
+   ]
+  },
+  {
+   "id": "buck-legendary-animal",
+   "cat": "wild",
+   "at": "Grayson",
+   "dx": 0.035,
+   "dy": -0.02,
+   "src": [
+    "PC Gamer",
+    "PowerPyx",
+    "GTABase",
+    "The Click"
+   ],
+   "en": {
+    "t": "Buck (legendary animal)",
+    "d": "The coast northeast of Grayson: start along the water, then check the clearings behind the cliffs. Only there after Bret's clue, and not in rain. The pin marks the area."
+   },
+   "es": {
+    "t": "Ciervo (animal legendario)",
+    "d": "La costa al noreste de Grayson: empieza por la orilla y luego revisa los claros detrás de los acantilados. Solo aparece tras la pista de Bret, y no cuando llueve. El pin marca la zona."
+   },
+   "aliases": [
+    "buck",
+    "deer",
+    "ciervo",
+    "venado",
+    "snapmatic"
+   ],
+   "videos": [
+    "gta6-unique-buck-where"
+   ]
+  },
+  {
+   "id": "golf-course-alligator-legendary-animal",
+   "cat": "wild",
+   "at": "Leaf Links",
+   "src": [
+    "PowerPyx",
+    "The Click"
+   ],
+   "en": {
+    "t": "Golf course alligator (legendary animal)",
+    "d": "Leaf Links golf course: the pond by the 4th hole. Only there after Bret's clue, and not in rain. The course has security, so leave quickly."
+   },
+   "es": {
+    "t": "Caimán del campo de golf (animal legendario)",
+    "d": "Campo de golf Leaf Links: el estanque junto al hoyo 4. Solo aparece tras la pista de Bret, y no cuando llueve. Hay seguridad, así que sal rápido."
+   },
+   "aliases": [
+    "golf alligator",
+    "caimán del golf",
+    "snapmatic"
+   ],
+   "videos": []
+  },
+  {
+   "id": "crocodile-legendary-animal",
+   "cat": "wild",
+   "at": "Cottonmouth Lake",
+   "dx": -0.035,
+   "dy": 0,
+   "src": [
+    "PowerPyx",
+    "The Click"
+   ],
+   "en": {
+    "t": "Crocodile (legendary animal)",
+    "d": "The swamp island west of Cottonmouth Lake, toward Wetman Bay: follow the shore by the mangroves. Only there after Bret's clue, and not in rain. The pin marks the area."
+   },
+   "es": {
+    "t": "Cocodrilo (animal legendario)",
+    "d": "La isla del pantano al oeste de Cottonmouth Lake, hacia Wetman Bay: sigue la orilla junto a los manglares. Solo aparece tras la pista de Bret, y no cuando llueve. El pin marca la zona."
+   },
+   "aliases": [
+    "crocodile",
+    "snapmatic alligator",
+    "cocodrilo"
+   ],
+   "videos": []
   },
   {
    "id": "chucks-tackle-shot-first-mask",

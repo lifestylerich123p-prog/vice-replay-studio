@@ -670,11 +670,28 @@ def cut_texts(text):
 
 
 def cut_entries(path=None):
-    """The registry entries of content/learn/cut-claims.json (claims a fact-check cut)."""
+    """The registry entries of content/learn/cut-claims.json (claims a fact-check cut) that are still cut: see reopened()."""
     try:
-        return json.loads(Path(path or CUT_FILE).read_text()).get("claims", []) or []
+        return [c for c in json.loads(Path(path or CUT_FILE).read_text()).get("claims", []) or [] if not reopened(c)]
     except (OSError, ValueError, AttributeError):
         return []
+
+
+def reopened(c):
+    """Owner Nov 28 (the registry's _note): a cut claim comes back ONLY with new evidence and an independent fact-check,
+    keeping its history. Dec 31: until then "confirmed" was written nowhere in code. True needs ALL of it on the entry:
+    status "confirmed"; "confirmed": {"on": date, after the cut's "checked"; "by": who checked it independently;
+    "sources": 2+ {"url", "quote"} from different sites}; the first reason ("why") still there. Anything missing = still cut."""
+    k = c.get("confirmed") if isinstance(c, dict) else None
+    if not isinstance(k, dict) or c.get("status") != "confirmed" or not str(c.get("why") or "").strip() or not str(k.get("by") or "").strip():
+        return False
+    day = r"20\d\d-\d\d-\d\d"
+    on, cut = str(k.get("on") or ""), str(c.get("checked") or "")
+    if not re.fullmatch(day, on) or not re.fullmatch(day, cut) or on <= cut:
+        return False
+    good = [q for q in k.get("sources") or [] if isinstance(q, dict) and str(q.get("quote") or "").strip()]
+    sites = {".".join((urlparse(str(q.get("url") or "")).hostname or "").split(".")[-2:]) for q in good} - {""}
+    return len(sites) >= 2
 
 
 def cut_phrases(path=None):

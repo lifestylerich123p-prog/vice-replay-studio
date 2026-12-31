@@ -1,0 +1,670 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-coyote-where",
+ "title": "GTA 6 coyote location: north of Belville",
+ "first_frame": "Lettering 'COYOTE / NORTH OF BELVILLE' over the official map with the area ringed (payoff hook); our drawing of a coyote at sunset is on card 3",
+ "short_title": "GTA 6 coyote location: north of Belville 🐺 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 coyote location: north of Belville 🐺 #GTA6 #Shorts",
+  "GTA 6 Snapmatic coyote location 🐺 #GTA6 #Shorts",
+  "GTA 6 legendary coyote: look by the ditch #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 coyote location: the farmland north of Belville, by the water-filled ditch on the east side of the field. The Click's landmark: drive north past the big houses to the airstrip, then look just north of it for the long strip of water.\n\n📍 Map Spot #83 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIt's one of nine special animals in Bret's hunting jobs (the game calls them Unique or Snapmatic animals; many players say legendary). Without Bret's clue the animal isn't there: keep doing his hunting jobs. They also disappear in the rain.\n\nThis one has no pickup: drive it to Bret's shop yourself (PowerPyx, GTABase, The Click). Payout: $9,500 to $16,750, depending on condition. The Click says it comes after the Belpoint Island panther.\n\nAll nine, with every spot: https://vicereplay.com/guides/gta-6-legendary-animals/\n\nMap: Rockstar Games' official Leonida map. The circle marks the area, not an exact spot. Sources: PowerPyx, The Click, GTABase (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Found it on the first try? Yes or no 👇",
+ "short_pinned_comment_es": "¿Lo encontraste a la primera? Sí o no 👇",
+ "tags": [
+  "gta 6 coyote",
+  "gta 6 coyote location",
+  "gta 6 coyote snapmatic",
+  "gta 6 legendary coyote",
+  "gta 6 coyote belville",
+  "gta 6 legendary animals",
+  "gta 6 snapmatic animals",
+  "gta 6 unique animals",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el coyote legendario en GTA 6 🐺 #GTA6",
+  "title_options": [
+   "Dónde está el coyote legendario en GTA 6 🐺 #GTA6",
+   "Coyote en GTA 6: al norte de Belville #GTA6",
+   "GTA 6: coyote de Bret, dónde buscarlo #GTA6"
+  ],
+  "description": "Dónde está el coyote legendario en GTA 6: en los campos al norte de Belville, junto a la zanja con agua del lado este del campo. La referencia de The Click: maneja al norte, pasa las casas grandes hasta la pista de aterrizaje y busca la franja larga de agua que está justo al norte.\n\n📍 Lugar #105 de nuestra serie del mapa de GTA 6.\n\nEs uno de los nueve animales especiales de los trabajos de caza de Bret (en el juego: Unique o Snapmatic; muchos los llaman legendarios). Sin la pista de Bret, el animal no está: sigue con sus trabajos de caza. Con lluvia tampoco aparecen.\n\nEste no lo recogen: llévalo tú a la tienda de Bret (PowerPyx, GTABase, The Click). Pago: de $9,500 a $16,750, según su estado. The Click dice que toca después de la pantera de Belpoint Island.\n\nLos nueve, con cada lugar: https://vicereplay.com/es/guias/animales-legendarios-gta-6/\n\nMapa: el mapa oficial de Leonida de Rockstar Games. El círculo marca la zona, no un punto exacto. Fuentes: PowerPyx, The Click, GTABase (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "coyote gta 6",
+   "coyote legendario gta 6",
+   "donde esta el coyote en gta 6",
+   "belville gta 6",
+   "animales legendarios gta 6",
+   "animales snapmatic gta 6",
+   "animales unicos gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+  "https://www.theclick.gg/gta-6-snapmatic-coyote-location/",
+  "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+  "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+  "https://game8.co/games/GTA-6/archives/651719"
+ ],
+ "facts_note": "Dec 31: relatives of our best search Short (black bear, 1,188 search views); typed in YouTube autocomplete. 3 researchers; every quote machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-search:gta6-coyote-where",
+ "recipe_version": 2,
+ "short": [
+  {
+   "headline": "THE COYOTE NORTH OF BELV",
+   "text": "GTA 6's special coyote is in the fields north of Belville.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE COYOTE",
+     "NORTH OF BELVILLE"
+    ],
+    "pink": [
+     "NORTH OF BELVILLE"
+    ],
+    "seed": 9906,
+    "bg": "photo:media/art/wild-coyote.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "EL COYOTE AL NORTE DE BE",
+   "text_es": "El coyote especial de GTA 6 está en los campos al norte de Belville.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL COYOTE",
+     "AL NORTE DE BELVILLE"
+    ],
+    "pink": [
+     "AL NORTE DE BELVILLE"
+    ],
+    "seed": 9906,
+    "bg": "photo:media/art/wild-coyote.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "FARMS NORTH OF TOWN",
+   "text": "Go to the farms just north of town.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Farms north of Belville",
+    "n": 1,
+    "src": "PowerPyx · The Click",
+    "dx": 0,
+    "dy": -0.03,
+    "style": "area",
+    "r": 0.04,
+    "to": 0.28
+   },
+   "headline_es": "GRANJAS AL NORTE",
+   "text_es": "Ve a las granjas, justo al norte del pueblo.",
+   "chart_es": {
+    "type": "map",
+    "at": "Belville",
+    "label": "Granjas al norte de Belville",
+    "n": 1,
+    "src": "PowerPyx · The Click",
+    "dx": 0,
+    "dy": -0.03,
+    "style": "area",
+    "r": 0.04,
+    "to": 0.28,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WATER DITCH EAST SIDE",
+   "text": "Find the ditch with water, on the east side of the field.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WATER DITCH",
+     "EAST SIDE"
+    ],
+    "pink": [
+     "EAST SIDE"
+    ],
+    "seed": 9907,
+    "src": "PowerPyx · The Click",
+    "bg": "photo:media/art/wild-coyote.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ZANJA CON AGUA LADO ESTE",
+   "text_es": "Busca la zanja con agua, del lado este del campo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ZANJA CON AGUA",
+     "LADO ESTE"
+    ],
+    "pink": [
+     "LADO ESTE"
+    ],
+    "seed": 9907,
+    "src": "PowerPyx · The Click",
+    "locale": "es",
+    "bg": "photo:media/art/wild-coyote.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "result": true
+  },
+  {
+   "headline": "NO PICKUP DRIVE IT TO BR",
+   "text": "Nobody picks this one up. Drive it to Bret's shop.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO PICKUP",
+     "DRIVE IT TO BRET"
+    ],
+    "pink": [
+     "DRIVE IT TO BRET"
+    ],
+    "seed": 9908
+   },
+   "headline_es": "NO LO RECOGEN LLÉVALO CO",
+   "text_es": "Este no lo recogen: llévalo tú a la tienda de Bret.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO LO RECOGEN",
+     "LLÉVALO CON BRET"
+    ],
+    "pink": [
+     "LLÉVALO CON BRET"
+    ],
+    "seed": 9908,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "BRET'S CLUE FIRST DRY WE",
+   "text": "You need Bret's clue first, and dry weather.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BRET'S CLUE FIRST",
+     "DRY WEATHER"
+    ],
+    "pink": [
+     "DRY WEATHER"
+    ],
+    "seed": 9909
+   },
+   "headline_es": "LA PISTA DE BRET Y SIN L",
+   "text_es": "Primero necesitas la pista de Bret, y que no llueva.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA PISTA DE BRET",
+     "Y SIN LLUVIA"
+    ],
+    "pink": [
+     "Y SIN LLUVIA"
+    ],
+    "seed": 9909,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "UP TO $16,750 FOUND IT F",
+   "text": "It can pay over sixteen thousand dollars. Found it first try?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "UP TO $16,750",
+     "FOUND IT FIRST TRY?"
+    ],
+    "pink": [
+     "FOUND IT FIRST TRY?"
+    ],
+    "seed": 9910
+   },
+   "headline_es": "HASTA $16,750 ¿A LA PRIM",
+   "text_es": "Puede pagar más de dieciséis mil dólares. ¿Lo encontraste a la primera?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HASTA $16,750",
+     "¿A LA PRIMERA?"
+    ],
+    "pink": [
+     "¿A LA PRIMERA?"
+    ],
+    "seed": 9910,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The unique coyote is on farmland north of Belville",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "north of Belville",
+    "farms just north"
+   ],
+   "keywords_es": [
+    "norte de Belville",
+    "granjas"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Bret said it might be prowling around some farms north of Belville",
+     "quote": "Bret said it might be prowling around some farms north of Belville",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "bf6f3acf54e8",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-coyote-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "in the farmland north of Belville, around a long drainage ditch close to the airstrip",
+     "quote": "in the farmland north of Belville, around a long drainage ditch close to the airstrip",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e5b863dcc0c1ddb8",
+      "q": "74a44af55581",
+      "fetched": "2026-12-31T05:13:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It stays by the water-filled ditch on the east side of the field",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "ditch with water",
+    "east side"
+   ],
+   "keywords_es": [
+    "zanja con agua",
+    "lado este"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "It seems to typically stay around the water in the ditch east of the field",
+     "quote": "It seems to typically stay around the water in the ditch east of the field",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "15e6e59fa832",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-coyote-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Work along the eastern edge of the field beside the water",
+     "quote": "Work along the eastern edge of the field beside the water",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e5b863dcc0c1ddb8",
+      "q": "bb8676f923bb",
+      "fetched": "2026-12-31T05:13:31Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You have to drive the coyote to Bret's shop yourself",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Drive it to Bret's shop",
+    "Nobody picks this one up"
+   ],
+   "keywords_es": [
+    "tienda de Bret",
+    "no lo recogen"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Once you find it you will need to take it to Bret’s shop yourself to turn it in",
+     "quote": "Once you find it you will need to take it to Bret’s shop yourself to turn it in",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "c80d42820800",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-coyote-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "the coyote needs to be transported back to Bret’s hunting shop",
+     "quote": "the coyote needs to be transported back to Bret’s hunting shop",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e5b863dcc0c1ddb8",
+      "q": "b286bde41dc3",
+      "fetched": "2026-12-31T05:13:31Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "take it to Bret's shop yourself",
+     "quote": "take it to Bret's shop yourself",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "dd30deaee1c7",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The animal only appears after Bret has texted its clue",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bret's clue first"
+   ],
+   "keywords_es": [
+    "la pista de Bret"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "if you don’t have one of the listed clues, the animal will not be there",
+     "quote": "if you don’t have one of the listed clues, the animal will not be there",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "130d3c8752de",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "The target will not appear until Bret has given you the relevant lead",
+     "quote": "The target will not appear until Bret has given you the relevant lead",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "ee07cd651bd7147b",
+      "q": "546ce93cfb01",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "an animal only spawns after Bret has texted you its clue",
+     "quote": "an animal only spawns after Bret has texted you its clue",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "483bb7334a2f",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651719",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn",
+     "quote": "wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "91df555cab83550a",
+      "q": "a17b9f1769d6",
+      "fetched": "2026-12-24T06:49:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Snapmatic animals are gone while it rains",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "dry weather"
+   ],
+   "keywords_es": [
+    "que no llueva"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "every Snapmatic Animal disappears during rainy weather",
+     "quote": "every Snapmatic Animal disappears during rainy weather",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "a2f8a605e927",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Snapmatic Animals disappear while it rains",
+     "quote": "Snapmatic Animals disappear while it rains",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "7a6fa72d5453",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "documented hunts report that the unique targets disappear during rain",
+     "quote": "documented hunts report that the unique targets disappear during rain",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "ee07cd651bd7147b",
+      "q": "9c4abfbaeb6d",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It pays $9,500 to $16,750",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "sixteen thousand"
+   ],
+   "keywords_es": [
+    "dieciséis mil"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Reward: $9,500 – $16,750 You can hunt the coyote with the Mediator",
+     "quote": "Reward: $9,500 – $16,750 You can hunt the coyote with the Mediator",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "7d2255570f73",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-coyote-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The documented reward for the coyote ranges from $9,500 to $16,750",
+     "quote": "The documented reward for the coyote ranges from $9,500 to $16,750",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "e5b863dcc0c1ddb8",
+      "q": "f891797a3e72",
+      "fetched": "2026-12-31T05:13:31Z"
+     }
+    }
+   ]
+  }
+ ],
+ "spot": 83,
+ "cta": "SPOT #84 NEXT: FOLLOW",
+ "spot_es": 105,
+ "cta_es": "LUGAR #106 PRONTO: SÍGUENOS"
+}

@@ -7,8 +7,10 @@ import json
 import unicodedata
 from pathlib import Path
 
+from studio import sources
+
 ROOT = Path(__file__).resolve().parent.parent
-CUT = json.loads((ROOT / "content" / "learn" / "cut-claims.json").read_text())["claims"]
+CUT = sources.cut_entries()  # still cut: an entry reopened by the Nov 28 rule is not in it
 PINS = {p["id"]: p for p in json.loads((ROOT / "site" / "map-pins.json").read_text())["pins"]}
 
 
@@ -72,3 +74,28 @@ def test_answers_pages_drop_the_short_whose_title_makes_the_claim():
     rows = up if isinstance(up, list) else list(up.values())
     title = next(r["title"] for r in rows if isinstance(r, dict) and r.get("slug") == "gta6-barber-shop-where")
     assert any(p in title.lower() for p in sources.cut_phrases()), title
+
+
+def test_a_cut_claim_comes_back_only_with_the_whole_proof():
+    """Dec 31: the registry's own rule (owner Nov 28) in code: 2+ sites with quotes, an independent check, dated after the cut."""
+    q = [{"url": "https://www.gtabase.com/a", "quote": "x"}, {"url": "https://game8.co/b", "quote": "y"}]
+    good = {"phrase": "p", "status": "confirmed", "checked": "2026-12-07", "why": "one source",
+            "confirmed": {"on": "2026-12-31", "by": "independent check", "sources": q}}
+    assert sources.reopened(good)
+    k = good["confirmed"]
+    for bad in ({**good, "status": "unverified"}, {**good, "why": ""}, {**good, "confirmed": None}, {**good, "checked": None},
+                {**good, "confirmed": {**k, "by": ""}}, {**good, "confirmed": {**k, "on": "2026-12-07"}},
+                {**good, "confirmed": {**k, "sources": q[:1]}}, {**good, "confirmed": {**k, "sources": [q[0], {**q[0], "url": "https://m.gtabase.com/c"}]}},
+                {**good, "confirmed": {**k, "sources": [q[0], {**q[1], "quote": " "}]}}):
+        assert not sources.reopened(bad), bad
+
+
+def test_an_incomplete_confirmation_is_still_cut(tmp_path):
+    f = tmp_path / "cut.json"
+    f.write_text(json.dumps({"claims": [{"phrase": "the moon is a garage", "status": "confirmed", "checked": "2026-12-07", "why": "w"}]}))
+    assert sources.cut_hits("Yes, the moon is a garage.", sources.cut_phrases(f), sources.cut_entries(f)) == ["the moon is a garage"]
+
+
+def test_every_reopened_entry_in_the_registry_is_complete():
+    raw = json.loads((ROOT / "content" / "learn" / "cut-claims.json").read_text())["claims"]
+    assert [c["phrase"] for c in raw if c.get("status") == "confirmed" and not sources.reopened(c)] == []

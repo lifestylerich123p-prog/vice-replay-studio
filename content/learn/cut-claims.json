@@ -1,5 +1,5 @@
 {
- "_note": "Rejected-claims registry (owner Nov 28): claims a fact-check cut from a video or the website. studio.sitecheck flags any 'phrase' on vicereplay.com as a PROBLEM, and video scripts must not reuse them. Each entry keeps the original rejection reason, the evidence checked and the verification date. Reconsider an entry ONLY when credible new evidence appears AND an independent fact-check passes (2+ independent sources, python -m studio.approvals factcheck); then set status 'confirmed', add the new sources and date, and keep the history (never delete an entry silently).",
+ "_note": "Rejected-claims registry (owner Nov 28): claims a fact-check cut from a video or the website. studio.sitecheck flags any 'phrase' on vicereplay.com as a PROBLEM, and video scripts must not reuse them. Each entry keeps the original rejection reason, the evidence checked and the verification date. Reconsider an entry ONLY when credible new evidence appears AND an independent fact-check passes (2+ independent sources, python -m studio.approvals factcheck); then set status 'confirmed', add the new sources and date, and keep the history (never delete an entry silently). In code since Dec 31, 2026: studio.sources.reopened (status, date after the cut, who checked, 2+ sites with quotes; anything missing = still cut).",
  "claims": [
   {
    "phrase": "Benny Moré",
@@ -473,11 +473,30 @@
     "$6,800-12,000",
     "6.800 a 12.000"
    ],
-   "status": "unverified",
+   "status": "confirmed",
    "checked": "2026-12-06",
    "claim": "The unique black bear pays $6,800-$12,000",
    "why": "Dec 6 5 AM direct read: only PC Gamer states it (VGC and GTABase don't; Insider Gaming, Mobalytics, Pro-Gamer unreachable); cut from gta6-black-bear-where until a 2nd independent direct source",
-   "from": "gta6-black-bear-where (video, before upload); site pin text 'Guides list $6,800 to $12,000'"
+   "from": "gta6-black-bear-where (video, before upload); site pin text 'Guides list $6,800 to $12,000'",
+   "confirmed": {
+    "on": "2026-12-31",
+    "by": "vr-facts independent researcher, Dec 31, 2026 (pages read directly)",
+    "sources": [
+     {
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+      "quote": "Reward: $6,800 - $12,000"
+     },
+     {
+      "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "quote": "Reward: $6,800 – $12,000"
+     },
+     {
+      "url": "https://game8.co/games/GTA-6/archives/651719",
+      "quote": "The Snapmatic Black Bear sells for $6,800-$12,000 when sold to Bret Vogel, depending on its condition."
+     }
+    ],
+    "limits": "Never 'always pays $12,000': the animal's condition decides."
+   }
   },
   {
    "phrase": "Turtle Head",
@@ -496,11 +515,30 @@
    "variants": [
     "veteran hunted"
    ],
-   "status": "unverified",
+   "status": "confirmed",
    "checked": "2026-12-07",
    "claim": "The first hunt is called Veteran Hunted",
    "why": "Dec 1 semantic audit: no source read directly states it; removed from the hunting Short, the hunting pin and both money guides (Dec 7)",
-   "from": "episodes/gta6-hunting-where.json"
+   "from": "episodes/gta6-hunting-where.json",
+   "confirmed": {
+    "on": "2026-12-31",
+    "by": "vr-facts independent researcher, Dec 31, 2026 (pages read directly)",
+    "sources": [
+     {
+      "url": "https://www.powerpyx.com/gta-6-all-brets-target-decks-locations-brets-hunts/",
+      "quote": "available as Jason during Chapter 2"
+     },
+     {
+      "url": "https://gta.wiki/w/Veteran_Hunted",
+      "quote": "It also unlocks subsequent hunting-related content, including Bret's Target Decks"
+     },
+     {
+      "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+      "quote": "Complete Veteran Hunted as Jason in Chapter 2 to unlock Bret’s hunting requests."
+     }
+    ],
+    "limits": "Don't say this mission alone makes the unique animals appear."
+   }
   },
   {
    "phrase": "Bret texts Jason",
@@ -508,11 +546,30 @@
     "le escribe a Jason",
     "Bret le escribe"
    ],
-   "status": "unverified",
+   "status": "confirmed",
    "checked": "2026-12-07",
    "claim": "Bret contacts Jason by text",
    "why": "Dec 1 semantic audit: one direct source (PowerPyx); removed Dec 7 from the Short, pin and money guides",
-   "from": "episodes/gta6-hunting-where.json"
+   "from": "episodes/gta6-hunting-where.json",
+   "confirmed": {
+    "on": "2026-12-31",
+    "by": "vr-facts independent researcher, Dec 31, 2026 (pages read directly)",
+    "sources": [
+     {
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-legendary-animals-unique-black-bear/",
+      "quote": "Killtelligence founder Bret Vogel will text you about this killer bear no hunter has been able to put down."
+     },
+     {
+      "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+      "quote": "Bret periodically texts you standalone tips"
+     },
+     {
+      "url": "https://game8.co/games/GTA-6/archives/651719",
+      "quote": "It is recommended to wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn."
+     }
+    ],
+    "limits": "Not for all nine: GTA Wiki says the panther, coyote and white fox are introduced by phone call. For those say 'Bret's clue'."
+   }
   },
   {
    "phrase": "first hunt starts in the far north",

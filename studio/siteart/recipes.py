@@ -65,6 +65,7 @@ RECIPES = {
     "checklist": ("room", 32, [["room", 480, 220, "#7a1f86", "#2f1260"], ["ringlight", 480, 240, 214, AMBER, 3], ["clipboard", 480, 432, 1.18, -6, 3]]),
     "challenges": ("dusk", 41, [["room", 480, 220, "#8a3a5a", "#2a1058", {"lamps": 14}], ["tiles", 408, AMBER, PINK], ["board", 214, 214, 118], ["dart", 220, 206, .6, 38, AMBER], ["ringlight", 492, 244, 200, CYAN, 3], ["clipboard", 494, 448, 1.16, -5, 4], ["kettlebell", 792, 462, .9]]),
     "stats": ("room", 47, [["room", 480, 220, "#4a1c86", "#1a1050", {"lamps": 12}], ["desk", 446, CYAN], ["ringlight", 480, 250, 214, VIOLET, 3], ["stat_jars", 480, 446, 1.0, {"floor": 448}]]),
+    "legendary": ("ghost", 58, [["coast", (480, 214, 150), 372, None, {"moon": True}], ["trees", 376, (60, 180, 3), (190, 120, 8), (790, 120, 21), (910, 170, 4)], ["fog", 372, {"k": 6}], ["foxhead", 480, 446, 1.02], ["reeds", 508, -10, 250, 120], ["reeds", 508, 700, 970, 130]]),
     "missions-missing": ("dusk", 52, [["room", 480, 220, "#5a1c86", "#1a1050", {"lamps": 12}], ["desk", 446, CYAN], ["ringlight", 480, 236, 206, CYAN, 3], ["book", 480, 318, .92], ["bubble", 566, 150, .78, PINK]]),
     "missable": ("night", 45, [["room", 480, 220, "#4a1c86", "#1a1050", {"lamps": 12}], ["desk", 446, CYAN], ["ringlight", 480, 236, 206, CYAN, 3], ["hourglass", 480, 446, 1.04, {"floor": 448}]]),
     "beginner": ("gold", 34, [["land", (700, 220, 116), 372, None, {"bands": 5}], ["road", 372], ["palms", (110, 470, 300, 26), (850, 470, 300, -26)], ["bulb", 480, 462, .98]]),

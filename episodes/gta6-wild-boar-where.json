@@ -1,0 +1,756 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-wild-boar-where",
+ "title": "GTA 6 wild boar location: Wild Hog Point",
+ "first_frame": "Lettering 'WILD BOAR / OLD RADAR STATION' over the official map with the area ringed (payoff hook); our drawing of a boar with tusks is on card 3",
+ "short_title": "GTA 6 wild boar location: Wild Hog Point 🐗 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 wild boar location: Wild Hog Point 🐗 #GTA6 #Shorts",
+  "GTA 6 legendary wild boar location 🐗 #GTA6 #Shorts",
+  "GTA 6 Snapmatic wild boar: old radar station #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 wild boar location: Wild Hog Point, west of Port Gellhorn, around the old radar station. PowerPyx and The Click both say to search the brush just south of the radar dish. The Click adds the wooded slope north of the airstrip. GTABase also names the north side near the beach, while The Click says not to bother with the sand, so start at the dish.\n\n📍 Map Spot #85 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\nIt's one of nine special animals in Bret's hunting jobs (the game calls them Unique or Snapmatic animals; many players say legendary). Without Bret's clue the animal isn't there: keep doing his hunting jobs. They also disappear in the rain.\n\nIt can charge, so keep your distance. After the hunt, send Bret a photo or drive it to his shop. Payout: $10,500 to $18,250, depending on condition.\n\nAll nine, with every spot: https://vicereplay.com/guides/gta-6-legendary-animals/\n\nMap: Rockstar Games' official Leonida map. Sources: PowerPyx, The Click, GTABase (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Photo or delivery? One word 👇",
+ "short_pinned_comment_es": "¿Foto o entrega? Una palabra 👇",
+ "tags": [
+  "gta 6 wild boar",
+  "gta 6 wild boar location",
+  "gta 6 wild boar snapmatic",
+  "gta 6 wild boar legendary",
+  "gta 6 wild hog point",
+  "gta 6 legendary animals",
+  "gta 6 snapmatic animals",
+  "gta 6 unique animals",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde está el jabalí legendario en GTA 6 🐗 #GTA6",
+  "title_options": [
+   "Dónde está el jabalí legendario en GTA 6 🐗 #GTA6",
+   "Jabalí en GTA 6: Wild Hog Point #GTA6",
+   "GTA 6: el jabalí de la vieja estación de radar #GTA6"
+  ],
+  "description": "Dónde está el jabalí legendario en GTA 6: en Wild Hog Point, al oeste de Port Gellhorn, alrededor de la vieja estación de radar. PowerPyx y The Click dicen que busques en los arbustos justo al sur de la antena. The Click agrega la ladera con árboles al norte de la pista de aterrizaje. GTABase también menciona el lado norte, cerca de la playa, y The Click dice que no pierdas tiempo en la arena: empieza por la antena.\n\n📍 Lugar #107 de nuestra serie del mapa de GTA 6.\n\nEs uno de los nueve animales especiales de los trabajos de caza de Bret (en el juego: Unique o Snapmatic; muchos los llaman legendarios). Sin la pista de Bret, el animal no está: sigue con sus trabajos de caza. Con lluvia tampoco aparecen.\n\nPuede embestirte, así que mantén la distancia. Después de cazarlo, mándale una foto a Bret o llévalo a su tienda. Pago: de $10,500 a $18,250, según su estado.\n\nLos nueve, con cada lugar: https://vicereplay.com/es/guias/animales-legendarios-gta-6/\n\nMapa: el mapa oficial de Leonida de Rockstar Games. Fuentes: PowerPyx, The Click, GTABase (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "jabali gta 6",
+   "jabali legendario gta 6",
+   "donde esta el jabali en gta 6",
+   "wild hog point gta 6",
+   "animales legendarios gta 6",
+   "animales snapmatic gta 6",
+   "animales unicos gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+  "https://www.theclick.gg/gta-6-snapmatic-wild-boar-location/",
+  "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+  "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+  "https://game8.co/games/GTA-6/archives/651719"
+ ],
+ "facts_note": "Dec 31: relatives of our best search Short (black bear, 1,188 search views); typed in YouTube autocomplete. 3 researchers; every quote machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-search:gta6-wild-boar-where",
+ "recipe_version": 2,
+ "short": [
+  {
+   "headline": "WILD BOAR OLD RADAR STAT",
+   "text": "GTA 6's special wild boar roams Wild Hog Point, by the old radar station.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WILD BOAR",
+     "OLD RADAR STATION"
+    ],
+    "pink": [
+     "OLD RADAR STATION"
+    ],
+    "seed": 9911,
+    "bg": "photo:media/art/wild-boar.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "EL JABALÍ ESTACIÓN DE RA",
+   "text_es": "El jabalí especial de GTA 6 anda por Wild Hog Point, cerca de la vieja estación de radar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL JABALÍ",
+     "ESTACIÓN DE RADAR"
+    ],
+    "pink": [
+     "ESTACIÓN DE RADAR"
+    ],
+    "seed": 9911,
+    "bg": "photo:media/art/wild-boar.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WILD HOG POINT",
+   "text": "That's west of Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Wild Hog Point",
+    "label": "Wild Hog Point",
+    "n": 1,
+    "src": "GTABase · The Click",
+    "dx": 0,
+    "dy": 0,
+    "style": "area",
+    "r": 0.04,
+    "to": 0.28
+   },
+   "headline_es": "WILD HOG POINT",
+   "text_es": "Eso queda al oeste de Port Gellhorn.",
+   "chart_es": {
+    "type": "map",
+    "at": "Wild Hog Point",
+    "label": "Wild Hog Point",
+    "n": 1,
+    "src": "GTABase · The Click",
+    "dx": 0,
+    "dy": 0,
+    "style": "area",
+    "r": 0.04,
+    "to": 0.28,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "RADAR DISH SEARCH JUST S",
+   "text": "Search the brush just south of the radar dish.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "RADAR DISH",
+     "SEARCH JUST SOUTH"
+    ],
+    "pink": [
+     "SEARCH JUST SOUTH"
+    ],
+    "seed": 9912,
+    "src": "PowerPyx · The Click",
+    "bg": "photo:media/art/wild-boar.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LA ANTENA BUSCA JUSTO AL",
+   "text_es": "Busca en los arbustos, justo al sur de la antena.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA ANTENA",
+     "BUSCA JUSTO AL SUR"
+    ],
+    "pink": [
+     "BUSCA JUSTO AL SUR"
+    ],
+    "seed": 9912,
+    "src": "PowerPyx · The Click",
+    "locale": "es",
+    "bg": "photo:media/art/wild-boar.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "result": true
+  },
+  {
+   "headline": "BRET'S CLUE FIRST DRY WE",
+   "text": "You need Bret's clue first, and dry weather.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BRET'S CLUE FIRST",
+     "DRY WEATHER"
+    ],
+    "pink": [
+     "DRY WEATHER"
+    ],
+    "seed": 9913
+   },
+   "headline_es": "LA PISTA DE BRET Y SIN L",
+   "text_es": "Primero necesitas la pista de Bret, y que no llueva.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA PISTA DE BRET",
+     "Y SIN LLUVIA"
+    ],
+    "pink": [
+     "Y SIN LLUVIA"
+    ],
+    "seed": 9913,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PHOTO OR DELIVERY",
+   "text": "After the hunt, send Bret a photo, or drive it to his shop.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PHOTO",
+     "OR DELIVERY"
+    ],
+    "pink": [
+     "OR DELIVERY"
+    ],
+    "seed": 9914,
+    "src": "PowerPyx · GTABase"
+   },
+   "headline_es": "FOTO O ENTREGA",
+   "text_es": "Después de cazarlo, mándale una foto a Bret, o llévalo a su tienda.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FOTO",
+     "O ENTREGA"
+    ],
+    "pink": [
+     "O ENTREGA"
+    ],
+    "seed": 9914,
+    "src": "PowerPyx · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "UP TO $18,250 PHOTO OR D",
+   "text": "It can pay over eighteen thousand dollars. Photo or delivery?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "UP TO $18,250",
+     "PHOTO OR DELIVERY?"
+    ],
+    "pink": [
+     "PHOTO OR DELIVERY?"
+    ],
+    "seed": 9915
+   },
+   "headline_es": "HASTA $18,250 ¿FOTO O EN",
+   "text_es": "Puede pagar más de dieciocho mil dólares. ¿Foto, o entrega?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "HASTA $18,250",
+     "¿FOTO O ENTREGA?"
+    ],
+    "pink": [
+     "¿FOTO O ENTREGA?"
+    ],
+    "seed": 9915,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The unique wild boar is around the old radar station on Wild Hog Point",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "old radar station",
+    "Wild Hog Point"
+   ],
+   "keywords_es": [
+    "estación de radar",
+    "Wild Hog Point"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Bret said it roams somewhere near the old radar station on Wild Hog Point",
+     "quote": "Bret said it roams somewhere near the old radar station on Wild Hog Point",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "4fe5f26ae752",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-wild-boar-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The one you need mentions the giant boar and the old radar station on Wild Hog Point",
+     "quote": "The one you need mentions the giant boar and the old radar station on Wild Hog Point",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "b781014fc4ef8c42",
+      "q": "6e5e94c81993",
+      "fetched": "2026-12-31T05:13:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Wild Hog Point is west of Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "west of Port Gellhorn"
+   ],
+   "keywords_es": [
+    "oeste de Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Wild Hog Point is the island west of Port Gellhorn",
+     "quote": "Wild Hog Point is the island west of Port Gellhorn",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "db30a3b55987",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-wild-boar-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "From Port Gellhorn, head west towards Wild Hog Point in Kelly County",
+     "quote": "From Port Gellhorn, head west towards Wild Hog Point in Kelly County",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "b781014fc4ef8c42",
+      "q": "440d0f944ba8",
+      "fetched": "2026-12-31T05:13:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Search the brush just south of the radar dish",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "south of the radar dish"
+   ],
+   "keywords_es": [
+    "sur de la antena"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "check the muddy brush just south of the old radar dish for scent trails",
+     "quote": "check the muddy brush just south of the old radar dish for scent trails",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "19859ba6461e",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-wild-boar-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Explore the brush south of the radar dish and the wooded slopes north of the airstrip",
+     "quote": "Explore the brush south of the radar dish and the wooded slopes north of the airstrip",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "b781014fc4ef8c42",
+      "q": "15d06c6d8297",
+      "fetched": "2026-12-31T05:13:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It can charge at you",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "It can charge"
+   ],
+   "keywords_es": [
+    "Puede embestirte"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "It will charge if you spook it",
+     "quote": "It will charge if you spook it",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "c117d961d3d9",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-wild-boar-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The boar is capable of charging Jason if disturbed",
+     "quote": "The boar is capable of charging Jason if disturbed",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "b781014fc4ef8c42",
+      "q": "360e8e4eb545",
+      "fetched": "2026-12-31T05:13:32Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The animal only appears after Bret has texted its clue",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Bret's clue first"
+   ],
+   "keywords_es": [
+    "la pista de Bret"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "if you don’t have one of the listed clues, the animal will not be there",
+     "quote": "if you don’t have one of the listed clues, the animal will not be there",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "130d3c8752de",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "The target will not appear until Bret has given you the relevant lead",
+     "quote": "The target will not appear until Bret has given you the relevant lead",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "ee07cd651bd7147b",
+      "q": "546ce93cfb01",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "an animal only spawns after Bret has texted you its clue",
+     "quote": "an animal only spawns after Bret has texted you its clue",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "483bb7334a2f",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/651719",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn",
+     "quote": "wait for Bret's text about the Snapmatic animals before visiting their locations to ensure they spawn",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "91df555cab83550a",
+      "q": "a17b9f1769d6",
+      "fetched": "2026-12-24T06:49:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Snapmatic animals are gone while it rains",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "dry weather"
+   ],
+   "keywords_es": [
+    "que no llueva"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "every Snapmatic Animal disappears during rainy weather",
+     "quote": "every Snapmatic Animal disappears during rainy weather",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "a2f8a605e927",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Snapmatic Animals disappear while it rains",
+     "quote": "Snapmatic Animals disappear while it rains",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "7a6fa72d5453",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-animal-locations/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "documented hunts report that the unique targets disappear during rain",
+     "quote": "documented hunts report that the unique targets disappear during rain",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "ee07cd651bd7147b",
+      "q": "9c4abfbaeb6d",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A photo for Bret works, or you can drive it to his shop",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Send Bret a photo",
+    "his shop"
+   ],
+   "keywords_es": [
+    "foto a Bret",
+    "a su tienda"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "either haul the body to Bret’s shop or take a photo if you don’t have a truck with you",
+     "quote": "either haul the body to Bret’s shop or take a photo if you don’t have a truck with you",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "12e347201dc9",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/strangers/snapmatic-animals",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can drive it to Bret's shop or just send a photo",
+     "quote": "You can drive it to Bret's shop or just send a photo",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "23dbafbefcb333ce",
+      "q": "246ae465857c",
+      "fetched": "2026-12-31T05:13:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It pays $10,500 to $18,250",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "eighteen thousand"
+   ],
+   "keywords_es": [
+    "dieciocho mil"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-unique-snapmatic-animal-locations-legendary-animals/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Reward: $10,500 – $18,250 Take the Mediator or a bow with heavy arrows",
+     "quote": "Reward: $10,500 – $18,250 Take the Mediator or a bow with heavy arrows",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "476fb2e661b9484d",
+      "q": "a27ca5ce871c",
+      "fetched": "2026-12-31T05:13:36Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-snapmatic-wild-boar-location/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "The reward range is $10,500 to $18,250, depending on condition",
+     "quote": "The reward range is $10,500 to $18,250, depending on condition",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "b781014fc4ef8c42",
+      "q": "fd63e2c25021",
+      "fetched": "2026-12-31T05:13:32Z"
+     }
+    }
+   ]
+  }
+ ],
+ "spot": 85,
+ "cta": "SPOT #86 NEXT: FOLLOW",
+ "spot_es": 107,
+ "cta_es": "LUGAR #108 PRONTO: SÍGUENOS"
+}

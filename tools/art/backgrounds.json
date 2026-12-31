@@ -296,5 +296,11 @@
 {"name": "how-nomission", "scene": "how", "opts": {"m": "nomission"}},
 {"name": "how-weight", "scene": "how", "opts": {"m": "weight"}},
 {"name": "how-health", "scene": "how", "opts": {"m": "health"}},
-{"name": "how-music", "scene": "how", "opts": {"m": "music"}}
+{"name": "how-music", "scene": "how", "opts": {"m": "music"}},
+{"name": "wild-fox", "scene": "wild", "opts": {"m": "fox"}},
+{"name": "wild-coyote", "scene": "wild", "opts": {"m": "coyote"}},
+{"name": "wild-boar", "scene": "wild", "opts": {"m": "boar"}},
+{"name": "wild-buck", "scene": "wild", "opts": {"m": "buck"}},
+{"name": "wild-panther", "scene": "wild", "opts": {"m": "panther"}},
+{"name": "wild-gator", "scene": "wild", "opts": {"m": "gator"}}
 ]

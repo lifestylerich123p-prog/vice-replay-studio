@@ -9889,5 +9889,144 @@
   "heard": "Tu música o el sonido del juego. Elige 1.",
   "match": 0.89,
   "terms": {}
+ },
+ "77da2992b171615c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El ciervo especial de GTA 6 está en la costa, al noreste de Grayson.",
+  "heard": "El siervo especial de GTA 6 está en la costa, al noreste de Grayson.",
+  "match": 0.93,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "60b358d2a4a37e30": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza aquí, en la costa, saliendo del pueblo.",
+  "heard": "Empieza aquí, en la costa, saliendo del pueblo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b82cc35894c06ced": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero camina por la orilla.",
+  "heard": "Primero camina por la orilla.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "19e8f66840fa7c10": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No está? Revisa los claros detrás de los acantilados.",
+  "heard": "No está, revisa los claros detrás de los acantilados.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8a6af071a3c3a5d6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Solo aparece después del mensaje de Bret, y nunca con lluvia.",
+  "heard": "Sólo aparece después del mensaje de Brett y nunca con Dubia.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "8105e0ab880b08fc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Agua, o acantilado? Comenta dónde estaba.",
+  "heard": "Agua, o acantilado, comenta dónde estaba.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "8855d52949305482": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El caimán especial de GTA 6 se esconde en medio del pantano Buckskin.",
+  "heard": "El Caimán Especial de GTA 6 se esconde en medio del pantano buxkin.",
+  "match": 0.92,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "5d536c74da16002d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Queda aquí, en el condado de Kelly.",
+  "heard": "Queda aquí, en el condado de Kejig.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "98283443701c8759": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca en el lodo, alrededor de la cabaña hundida.",
+  "heard": "busca en el lodo, alrededor de la cabaña hundida.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "876c76985162d8db": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, Bret te tiene que mandar la pista, y con lluvia no sale.",
+  "heard": "Primero, Brett te tiene que mandar la pista y con Divya no sale.",
+  "match": 0.85,
+  "terms": {}
+ },
+ "f53b477bfa593a27": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Después de cazarlo, una foto del cuerpo basta para cobrar.",
+  "heard": "Después de casarlo, una foto del cuerpo basta para cobrar.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "5da2fdd56d80deff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya te escribió Bret? Sí o no.",
+  "heard": "Ya te escribió Bled, si o no.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "799c32ea69835c49": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El coyote especial de GTA 6 está en los campos al norte de Belville.",
+  "heard": "El coyote especial de GTA 6 está en los campos al norte de Belville.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "77a53f9159f4b6fb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Ve a las granjas, justo al norte del pueblo.",
+  "heard": "Ve a las granjas, justo al norte del pueblo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a4b7b318d3b3fd39": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Busca la zanja con agua, del lado este del campo.",
+  "heard": "busca la sanja con agua del lado este del campo.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "22faf2a2f722bb70": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Este no lo recogen: llévalo tú a la tienda de Bret.",
+  "heard": "Este no lo recogen. Llévalo tú a la tienda de Brett.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "bbee76d9daece491": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero necesitas la pista de Bret, y que no llueva.",
+  "heard": "Primero necesitas la pista de bread y que no llueva.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "c025d4ef07653b02": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Puede pagar más de dieciséis mil dólares. ¿Lo encontraste a la primera?",
+  "heard": "Puede pagar más de 16 .000 dólares. Lo encontraste a la primera.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "1f871336dbe79b5a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Primero, Bret te tiene que mandar la pista, y si llueve no sale.",
+  "heard": "Primero, Brett te tiene que mandar la pista y si llueve no sale.",
+  "match": 0.92,
+  "terms": {}
  }
 }

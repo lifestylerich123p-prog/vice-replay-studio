@@ -271,6 +271,17 @@ def kettlebell(p, x, y, s=1, c=PINK):
         b = "M-62,-214C-150,-176 -164,-74 -98,-6Q-92,0 -80,0H80Q92,0 98,-6C164,-74 150,-176 62,-214Q0,-236 -62,-214Z"; p.solid(b, p.lin(hexmix(c, "#ffffff", .35), c, hexmix(c, "#12052e", .65)), [("#ffffff", 3, 5, 3, .7), (CYAN, -10, 0, 9, .8)])
         p.path(circ(0, -108, 56), "#12052e", .4); p.path(circ(0, -108, 46), p.lin("#fff0a0", "#ff8a5a", PINK)); [p.path(bar(0, -108, 46, -106 + i * 10, 2.4 + i), "#3a1040") for i in range(4)]
     put(p, x, y, s, f)
+def foxhead(p, x, y, s=1, c=CYAN):
+    """A legendary animal: a white fox looking at you (own shapes, not the game's art)."""
+    def f(p):
+        p.glow(0, -140, 330, c, .6)
+        for d in (-1, 1):
+            p.path(P([(d * 40, -236), (d * 168, -372), (d * 176, -170)]), p.lin("#ffffff", "#b9c8f0")); p.path(P([(d * 82, -236), (d * 150, -326), (d * 154, -196)]), "#ff8fc4")
+        h = "M0,-262C84,-262 176,-196 180,-138C184,-92 116,-78 84,-34C60,2 36,34 0,34C-36,34 -60,2 -84,-34C-116,-78 -184,-92 -180,-138C-176,-196 -84,-262 0,-262Z"
+        p.solid(h, p.lin("#ffffff", "#e6edff", "#a9b8e8"), [(c, 7, 4, 7, .9), (PINK, -7, -3, 8, .5)]); p.path("M0,-150C34,-132 92,-116 108,-92C92,-66 66,-34 44,-4C30,16 16,24 0,24C-16,24 -30,16 -44,-4C-66,-34 -92,-66 -108,-92C-92,-116 -34,-132 0,-150Z", "#ffffff", .85)
+        for d in (-1, 1): p.glow(d * 82, -142, 60, c, .9); p.path(P([(d * 48, -134), (d * 78, -158), (d * 118, -152), (d * 88, -130)]), c); p.path(circ(d * 84, -145, 4.5, 11), "#07040f")
+        p.path("M-30,-22Q0,-34 30,-22Q18,12 0,14Q-18,12 -30,-22Z", "#0d0620")
+    put(p, x, y, s, f)
 def bulb(p, x, y, s=1):
     """A tip: a glowing light bulb."""
     def f(p):

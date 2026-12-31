@@ -649,7 +649,7 @@ def check_site(site=SITE, today=None):
     cut = ROOT / "content" / "learn" / "cut-claims.json"  # claims a video fact-check had to drop
     # the phrase plus its recorded paraphrases/translations ("variants"): a page can carry the cut claim in other words
     # (Dec 7: the Moses line was live as "right next to his garage" / "junto a su taller", never as the key phrase)
-    entries = (json.loads(cut.read_text()).get("claims", []) if cut.exists() else [])
+    entries = _src.cut_entries(cut)  # a claim reopened by the Nov 28 rule (studio.sources.reopened) is no longer cut
     phrases = [p for c in entries for p in [c["phrase"], *(c.get("variants") or [])] if p]
     # Dec 22 (audits F1, F6): matched by studio.sources.cut_hits: page and phrase normalized the same way (bold numbers,
     # line breaks, nbsp, curly quotes, accents) and an entry's optional "keywords" catch other wordings (strict rule:
