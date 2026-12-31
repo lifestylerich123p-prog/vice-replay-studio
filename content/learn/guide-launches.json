@@ -2176,7 +2176,11 @@
    },
    "read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
+   ],
+   "search_pending": [
+    "7 d"
    ]
   },
   {
@@ -2309,7 +2313,11 @@
    },
    "read_out": [
     "24 h",
-    "72 h"
+    "72 h",
+    "7 d"
+   ],
+   "search_pending": [
+    "7 d"
    ]
   },
   {
@@ -2408,9 +2416,7 @@
     "24 h",
     "72 h"
    ],
-   "search_pending": [
-    "72 h"
-   ],
+   "search_pending": [],
    "video_read_out": [
     "24 h"
    ],
@@ -3218,9 +3224,12 @@
     }
    },
    "read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ],
-   "search_pending": []
+   "search_pending": [
+    "72 h"
+   ]
   }
  ]
 }

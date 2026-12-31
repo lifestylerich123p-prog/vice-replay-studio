@@ -100,7 +100,9 @@ def check(queue=None, store=None, now=None, year=None):
             future = when > now
             rec = store.get(approvals.key_of(it["slug"], key, "youtube-es" if lang == "es" else "youtube-en"))
             already = (it["slug"], key) in uploaded[lang]  # uploaded before the gate: YouTube holds its time
-            if future and key == "short" and not already and s[1] not in slots[lang] and not (
+            st = cfgs[lang].get("slot_test") or {}  # Dec 31: the old time is a plan slot again after a slot test's last day
+            back = bool(st) and s[1] == st.get("old") and str(s[0]) > str(st.get("to"))
+            if future and key == "short" and not already and s[1] not in slots[lang] and not back and not (
                     rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")):
                 problems.append(f"{where}: {label(s[0])} {s[1]} is not a plan slot ({' / '.join(slots[lang])}); "
                                 "the gate will hold it")
@@ -117,6 +119,10 @@ def check(queue=None, store=None, now=None, year=None):
                     f"belongs to GTA 6, but {it['slug']} is a video without GTA 6 (its slot: "
                     f"{' / '.join(lslots[lang]) or 'none configured'})") + "; the gate will hold it")
             at_trial = s[1] in (cfgs[lang].get("trial_slots") or [])
+            if at_trial and not trial.in_week(s[0]):  # Dec 31: a test-week time on a later day is not a test slot
+                at_trial = False
+                if future and key == "short" and not already and not back:
+                    problems.append(f"{where}: {label(s[0])} {s[1]} is a time of the test week only; the gate will hold it")
             if future and key == "short" and not already and (at_trial or trial.is_trial_slug(it["slug"])) and not (
                     rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")):  # Dec 29 (test-week-dec29)
                 try:

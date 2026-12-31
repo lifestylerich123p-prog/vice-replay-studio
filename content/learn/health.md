@@ -1,25 +1,28 @@
-# System health (2026-12-30 18:08 UTC, `python -m studio.doctor`)
+# System health (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 
-- 🟡 11 gate record(s) on a slot within 14 days that the Short doesn't hold in approved_queue.json (0 AUTO_APPROVED): gta6-pegassi-infernus-where:en NEEDS_REVIEW 01-01 6:00 PM, gta6-1010-murals-trigger:en NEEDS_REVIEW 01-02 6:00 PM, gta6-airport-jet-trophy:en NEEDS_REVIEW 01-03 6:00 PM, gta6-mandys-house-where:en NEEDS_REVIEW 01-05 6:00 PM (+7 more: python -m studio.approvals status); park each: python -m studio.reserve parking <slug> --lang en|es (prints the evaluate command), or book it
-- 🟡 Website: deal prices last checked Dec 20 (10 days ago): re-check DEALS in tools/site_guides.py
-- 🟡 GitHub tests FAILED on the newest 7 finished runs (since 2026-12-30 12:54 UTC, 1a1621cd): read it with `gh run list --workflow tests`; a date-shift failure stops our releases on that date
-- 🟡 Disk: 5.0 GB free
+- 🟡 13 gate record(s) on a slot within 14 days that the Short doesn't hold in approved_queue.json (0 AUTO_APPROVED): gta6-1010-murals-trigger:en NEEDS_REVIEW 01-02 6:00 PM, gta6-airport-jet-trophy:en NEEDS_REVIEW 01-03 6:00 PM, gta6-mandys-house-where:en NEEDS_REVIEW 01-05 6:00 PM, gta6-peewees-billboards-where:en NEEDS_REVIEW 01-07 6:00 PM (+9 more: python -m studio.approvals status); park each: python -m studio.reserve parking <slug> --lang en|es (prints the evaluate command), or book it
+- 🟡 3 Reels are overdue in reels_queue.json: run studio.instagram_upload --queue
+- 🟡 Website: deal prices last checked Dec 20 (11 days ago): re-check DEALS in tools/site_guides.py
+- 🟡 Website: patch headlines mention GTA 6 update 1.004 but the patch-notes guides say 1.003.001: verify the notes (2+ sources) and update both guides, the 'latest' lines in tools/site_guides.py and site/live.json
+- 🟡 Website: live updates page: newest line is from Dec 29, 5 AM ET (2 days ago): add today's news to site/live.json
 - 🟢 YouTube connection works
 - 🟢 A map Short is booked every day for the next 7 days
 - 🟢 Map series numbers match the schedule
 - 🟢 Every video booked in the next 48 h is rendered and passed its checks
-- 🟢 Tomorrow's How-To slots hold a How-To (2026-12-31)
-- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 30 10:23 ET]
-- 🟢 Tomorrow's videos without GTA 6 are booked (2026-12-31)
+- 🟢 Tomorrow's How-To slots hold a How-To (2027-01-01)
+- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 31 10:24 ET]
+- 🟢 Tomorrow's videos without GTA 6 are booked (2027-01-01)
 - 🟢 No empty publishing slot in the next 21 days
-- 🟢 Growth audit fresh: EN growth audit 2026-12-30 02:44 UTC, 15 h old; ES growth audit 2026-12-30 02:44 UTC, 15 h old
+- 🟢 Growth audit fresh: EN growth audit 2026-12-30 02:44 UTC, 39 h old; ES growth audit 2026-12-30 02:44 UTC, 39 h old
 - 🟢 Learner fresh (0 h old)
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
-- 🟢 Instagram @vice.replaytv works (129 posts, 43 followers; 3/100 posts used today)
+- 🟢 Instagram @vice.replaytv works (132 posts, 43 followers; 3/100 posts used today)
 - 🟢 Website is up
-- 🟢 Website check: 523 pages, links/canonical/hreflang/sitemap/affiliate OK
-- 🟢 Description links: all 28 vicereplay.com link(s) in the 33 description(s) booked in the next 72 h are pages on the site (4 booked item(s) NOT checked: gta6-sell-watches EN short, gta6-ps5-crash-first-steps EN short, ps4-controller-on-ps5 EN short ...)
+- 🟢 Website check: 546 pages, links/canonical/hreflang/sitemap/affiliate OK
+- 🟢 GitHub tests green on 6146c767
+- 🟢 Description links: all 31 vicereplay.com link(s) in the 35 description(s) booked in the next 72 h are pages on the site (1 booked item(s) NOT checked: ps4-controller-on-ps5 EN short)
 - 🟢 Dependency advisories (2026-12-28): 136 pinned packages checked, 0 unaccepted (4 accepted risk(s))
 - 🟢 Today's daily run is saved on GitHub and merged
+- 🟢 Disk: 5.1 GB free

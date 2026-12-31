@@ -1,5 +1,5 @@
 {
- "at": "2026-12-30T13:08-05:00",
+ "at": "2026-12-31T13:08-05:00",
  "rule": "matched ages 24 h / 72 h / 7 d; each language alone; n < 5 preliminary; studio.howto plan moves a family only from n >= 8 matched How-Tos with 72 h and 7 d agreeing; a comparison is a reading, never a cause (topic, slot, length and publish date all differ); missing data is null (n/a), never 0",
  "metrics": {
   "views": "views at that age (our snapshots, else YouTube Analytics daily totals; expreadout)",
@@ -11,7 +11,7 @@
   "en": {
    "analytics": "read",
    "analytics_read": true,
-   "howto_published": 15,
+   "howto_published": 18,
    "skipped": [
     {
      "video": "RAs1Sx_7Zh8",
@@ -184,11 +184,6 @@
      "why": "publish time unknown"
     },
     {
-     "video": "qJEme9W6Wcw",
-     "slug": "gta6-ps5-clips-to-phone",
-     "why": "scheduled for 2026-12-30 06:00 PM ET"
-    },
-    {
      "video": "3ALuk59Q8DU",
      "slug": "ps5-performance-mode-default",
      "why": "not about GTA 6 (read in its own test)"
@@ -204,19 +199,9 @@
      "why": "test-week Short (read by studio.trial)"
     },
     {
-     "video": "c3FR2I2akek",
-     "slug": "gta6-sell-watches",
-     "why": "scheduled for 2026-12-31 10:00 AM ET"
-    },
-    {
      "video": "8KY1r84LaNs",
      "slug": "gta6-red-balloon-elevator",
      "why": "test-week Short (read by studio.trial)"
-    },
-    {
-     "video": "hhYi6G3Tp1U",
-     "slug": "gta6-ps5-crash-first-steps",
-     "why": "scheduled for 2026-12-31 12:00 PM ET"
     },
     {
      "video": "kfYIOVOZX1w",
@@ -224,9 +209,34 @@
      "why": "not about GTA 6 (read in its own test)"
     },
     {
-     "video": "uMX56lT5TKo",
-     "slug": "gta6-laptop-password-garage",
-     "why": "scheduled for 2026-12-31 08:00 AM ET"
+     "video": "XLPvXajtCnI",
+     "slug": "gta6-golf-where",
+     "why": "scheduled for 2027-01-01 08:00 AM ET"
+    },
+    {
+     "video": "JE2RlZJzAlA",
+     "slug": "gta6-pegassi-infernus-where",
+     "why": "scheduled for 2027-01-01 10:00 AM ET"
+    },
+    {
+     "video": "viqq-LhiK7E",
+     "slug": "gta6-scoop-containers",
+     "why": "scheduled for 2027-01-01 12:00 PM ET"
+    },
+    {
+     "video": "T_JSwfqiBJ8",
+     "slug": "gta6-which-one-is-fake",
+     "why": "test-week Short (read by studio.trial)"
+    },
+    {
+     "video": "9HRDtftfNNE",
+     "slug": "gta6-years-until-gta7",
+     "why": "test-week Short (read by studio.trial)"
+    },
+    {
+     "video": "q71cn9haeIs",
+     "slug": "pc-laptop-charger-games",
+     "why": "not about GTA 6 (read in its own test)"
     }
    ],
    "routine_since_howto_slot": {
@@ -277,64 +287,64 @@
         "n": 17
        },
        "pct_viewed": {
-        "median": 79.9,
-        "n": 17
+        "median": 79.1,
+        "n": 18
        },
        "search_pct": {
-        "median": 9.5,
-        "n": 17
+        "median": 9.2,
+        "n": 18
        },
        "engagement_per_1k": {
-        "median": 10.9,
-        "n": 17
+        "median": 11.4,
+        "n": 18
        }
       }
      }
     },
     "after": {
-     "n": 7,
-     "n_matched": 0,
+     "n": 8,
+     "n_matched": 1,
      "summary": {
       "24h": {
        "views": {
-        "median": 407,
-        "n": 7
+        "median": 321.5,
+        "n": 8
        },
        "pct_viewed": {
-        "median": 65.9,
-        "n": 5
+        "median": 68.0,
+        "n": 6
        },
        "search_pct": {
-        "median": 19.3,
-        "n": 5
+        "median": 12.9,
+        "n": 6
        },
        "engagement_per_1k": {
-        "median": 10.8,
-        "n": 5
+        "median": 10.7,
+        "n": 6
        }
       },
       "72h": {
        "views": {
-        "median": 481,
-        "n": 5
+        "median": 749.0,
+        "n": 6
        },
        "pct_viewed": {
-        "median": 71.3,
-        "n": 4
+        "median": 70.5,
+        "n": 5
        },
        "search_pct": {
-        "median": 22.2,
-        "n": 4
+        "median": 20.0,
+        "n": 5
        },
        "engagement_per_1k": {
-        "median": 14.9,
-        "n": 4
+        "median": 11.5,
+        "n": 5
        }
       },
       "7d": {
        "views": {
-        "median": null,
-        "n": 0
+        "median": 496,
+        "n": 1
        },
        "pct_viewed": {
         "median": null,
@@ -353,25 +363,25 @@
     },
     "after_vs_before": {
      "24h": {
-      "views_ratio": 0.91,
-      "engagement_per_1k_ratio": 0.82,
-      "pct_viewed_diff_pts": -14.9,
-      "search_pct_diff_pts": 12.2
+      "views_ratio": 0.72,
+      "engagement_per_1k_ratio": 0.81,
+      "pct_viewed_diff_pts": -12.8,
+      "search_pct_diff_pts": 5.8
      },
      "72h": {
-      "views_ratio": 0.93,
-      "engagement_per_1k_ratio": 1.28,
-      "pct_viewed_diff_pts": -7.6,
-      "search_pct_diff_pts": 13.5
+      "views_ratio": 1.45,
+      "engagement_per_1k_ratio": 0.99,
+      "pct_viewed_diff_pts": -8.4,
+      "search_pct_diff_pts": 11.3
      },
      "7d": {
-      "views_ratio": null,
+      "views_ratio": 1.02,
       "engagement_per_1k_ratio": null,
       "pct_viewed_diff_pts": null,
       "search_pct_diff_pts": null
      }
     },
-    "reading": "preliminary (n=0 < 5)",
+    "reading": "preliminary (n=1 < 5)",
     "note": "different weeks: season, topics and launch age differ; a drop is a signal to review, not proof"
    },
    "non_howto": {
@@ -379,7 +389,7 @@
     "summary": {
      "24h": {
       "views": {
-       "median": 530.0,
+       "median": 449.0,
        "n": 20
       },
       "pct_viewed": {
@@ -387,11 +397,11 @@
        "n": 18
       },
       "search_pct": {
-       "median": 6.2,
+       "median": 6.5,
        "n": 18
       },
       "engagement_per_1k": {
-       "median": 12.4,
+       "median": 11.6,
        "n": 18
       }
      },
@@ -401,7 +411,7 @@
        "n": 18
       },
       "pct_viewed": {
-       "median": 78.5,
+       "median": 77.6,
        "n": 17
       },
       "search_pct": {
@@ -415,11 +425,11 @@
      },
      "7d": {
       "views": {
-       "median": 603.0,
-       "n": 12
+       "median": 555,
+       "n": 13
       },
       "pct_viewed": {
-       "median": 79.2,
+       "median": 77.9,
        "n": 12
       },
       "search_pct": {
@@ -435,172 +445,172 @@
     "chosen": "up to 20 newest non-How-To Shorts 24 h+ old, published from 14 days before the first How-To (same weeks; compared age by age)"
    },
    "all_howto": {
-    "n": 15,
-    "n_matched": 4,
+    "n": 18,
+    "n_matched": 6,
     "summary": {
      "24h": {
       "views": {
-       "median": 166,
-       "n": 13
+       "median": 239,
+       "n": 15
       },
       "pct_viewed": {
        "median": 51.8,
-       "n": 10
+       "n": 12
       },
       "search_pct": {
-       "median": 11.6,
-       "n": 10
+       "median": 14.2,
+       "n": 12
       },
       "engagement_per_1k": {
        "median": 12.1,
-       "n": 10
+       "n": 12
       }
      },
      "72h": {
       "views": {
        "median": 225,
-       "n": 9
+       "n": 11
       },
       "pct_viewed": {
        "median": 53.1,
-       "n": 8
+       "n": 10
       },
       "search_pct": {
-       "median": 10.6,
-       "n": 8
+       "median": 13.6,
+       "n": 10
       },
       "engagement_per_1k": {
-       "median": 10.4,
-       "n": 8
+       "median": 8.2,
+       "n": 10
       }
      },
      "7d": {
       "views": {
-       "median": 220.5,
-       "n": 4
+       "median": 181.0,
+       "n": 6
       },
       "pct_viewed": {
-       "median": 64.8,
-       "n": 4
+       "median": 57.6,
+       "n": 5
       },
       "search_pct": {
-       "median": 22.6,
-       "n": 4
+       "median": 15.2,
+       "n": 5
       },
       "engagement_per_1k": {
-       "median": 8.0,
-       "n": 4
+       "median": 8.5,
+       "n": 5
       }
      }
     },
     "vs_non_howto": {
      "24h": {
-      "views_ratio": 0.31,
-      "engagement_per_1k_ratio": 0.98,
+      "views_ratio": 0.53,
+      "engagement_per_1k_ratio": 1.04,
       "pct_viewed_diff_pts": -24.0,
-      "search_pct_diff_pts": 5.4
+      "search_pct_diff_pts": 7.7
      },
      "72h": {
       "views_ratio": 0.37,
-      "engagement_per_1k_ratio": 0.96,
-      "pct_viewed_diff_pts": -25.4,
-      "search_pct_diff_pts": 2.6
+      "engagement_per_1k_ratio": 0.76,
+      "pct_viewed_diff_pts": -24.5,
+      "search_pct_diff_pts": 5.6
      },
      "7d": {
-      "views_ratio": 0.37,
-      "engagement_per_1k_ratio": 0.75,
-      "pct_viewed_diff_pts": -14.4,
-      "search_pct_diff_pts": 14.8
+      "views_ratio": 0.33,
+      "engagement_per_1k_ratio": 0.79,
+      "pct_viewed_diff_pts": -20.3,
+      "search_pct_diff_pts": 7.4
      }
     },
-    "reading": "preliminary (n=4 < 5)"
+    "reading": "early reading (n=6 < 8): topic selection unchanged"
    },
    "families": {
     "hardware": {
-     "n": 8,
-     "n_matched": 2,
+     "n": 10,
+     "n_matched": 3,
      "summary": {
       "24h": {
        "views": {
-        "median": 275,
-        "n": 7
+        "median": 299.0,
+        "n": 8
        },
        "pct_viewed": {
-        "median": 50.8,
-        "n": 5
+        "median": 46.3,
+        "n": 6
        },
        "search_pct": {
-        "median": 5.3,
-        "n": 5
+        "median": 11.9,
+        "n": 6
        },
        "engagement_per_1k": {
-        "median": 7.1,
-        "n": 5
+        "median": 6.6,
+        "n": 6
        }
       },
       "72h": {
        "views": {
-        "median": 509.0,
-        "n": 4
+        "median": 793,
+        "n": 5
        },
        "pct_viewed": {
-        "median": 43.2,
-        "n": 3
+        "median": 49.0,
+        "n": 5
        },
        "search_pct": {
-        "median": 9.6,
-        "n": 3
+        "median": 15.5,
+        "n": 5
        },
        "engagement_per_1k": {
-        "median": 9.0,
-        "n": 3
+        "median": 6.4,
+        "n": 5
        }
       },
       "7d": {
        "views": {
-        "median": 520.0,
-        "n": 2
+        "median": 238,
+        "n": 3
        },
        "pct_viewed": {
-        "median": 60.8,
-        "n": 2
+        "median": 43.5,
+        "n": 3
        },
        "search_pct": {
-        "median": 22.6,
-        "n": 2
+        "median": 15.2,
+        "n": 3
        },
        "engagement_per_1k": {
-        "median": 7.3,
-        "n": 2
+        "median": 8.5,
+        "n": 3
        }
       }
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 0.52,
+       "views_ratio": 0.67,
        "engagement_per_1k_ratio": 0.57,
-       "pct_viewed_diff_pts": -25.0,
-       "search_pct_diff_pts": -0.9
+       "pct_viewed_diff_pts": -29.5,
+       "search_pct_diff_pts": 5.4
       },
       "72h": {
-       "views_ratio": 0.85,
-       "engagement_per_1k_ratio": 0.83,
-       "pct_viewed_diff_pts": -35.3,
-       "search_pct_diff_pts": 1.6
+       "views_ratio": 1.32,
+       "engagement_per_1k_ratio": 0.59,
+       "pct_viewed_diff_pts": -28.6,
+       "search_pct_diff_pts": 7.5
       },
       "7d": {
-       "views_ratio": 0.86,
-       "engagement_per_1k_ratio": 0.68,
-       "pct_viewed_diff_pts": -18.4,
-       "search_pct_diff_pts": 14.8
+       "views_ratio": 0.43,
+       "engagement_per_1k_ratio": 0.79,
+       "pct_viewed_diff_pts": -34.4,
+       "search_pct_diff_pts": 7.4
       }
      },
      "views_ratio": {
-      "24h": 0.52,
-      "72h": 0.85,
-      "7d": 0.86
+      "24h": 0.67,
+      "72h": 1.32,
+      "7d": 0.43
      },
-     "reading": "preliminary (n=2 < 5)",
+     "reading": "preliminary (n=3 < 5)",
      "slugs": [
       "gta6-ps5-ssd-install",
       "gta6-ps5-save-clip",
@@ -609,12 +619,14 @@
       "gta6-ps5-redeem-code",
       "gta6-ps5-usb-make-room",
       "gta6-ps5-ssd-to-new-ps5",
-      "gta6-ps5-backup-usb"
+      "gta6-ps5-backup-usb",
+      "gta6-ps5-clips-to-phone",
+      "gta6-ps5-crash-first-steps"
      ]
     },
     "howto": {
      "n": 2,
-     "n_matched": 1,
+     "n_matched": 2,
      "summary": {
       "24h": {
        "views": {
@@ -654,8 +666,8 @@
       },
       "7d": {
        "views": {
-        "median": 203,
-        "n": 1
+        "median": 140.5,
+        "n": 2
        },
        "pct_viewed": {
         "median": 57.6,
@@ -673,33 +685,122 @@
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 0.18,
-       "engagement_per_1k_ratio": 2.92,
+       "views_ratio": 0.22,
+       "engagement_per_1k_ratio": 3.12,
        "pct_viewed_diff_pts": -30.2,
-       "search_pct_diff_pts": 17.0
+       "search_pct_diff_pts": 16.7
       },
       "72h": {
        "views_ratio": 0.23,
        "engagement_per_1k_ratio": 3.57,
-       "pct_viewed_diff_pts": -32.7,
+       "pct_viewed_diff_pts": -31.8,
        "search_pct_diff_pts": 14.0
       },
       "7d": {
-       "views_ratio": 0.34,
+       "views_ratio": 0.25,
        "engagement_per_1k_ratio": 2.3,
-       "pct_viewed_diff_pts": -21.6,
+       "pct_viewed_diff_pts": -20.3,
        "search_pct_diff_pts": 31.1
       }
      },
      "views_ratio": {
-      "24h": 0.18,
+      "24h": 0.22,
       "72h": 0.23,
-      "7d": 0.34
+      "7d": 0.25
      },
-     "reading": "preliminary (n=1 < 5)",
+     "reading": "preliminary (n=2 < 5)",
      "slugs": [
       "gta6-bank-vault-how",
       "gta6-jewelry-store-rob-how"
+     ]
+    },
+    "money": {
+     "n": 1,
+     "n_matched": 0,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "72h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "7d": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      },
+      "72h": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      },
+      "7d": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      }
+     },
+     "views_ratio": {
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "reading": "preliminary (n=0 < 5)",
+     "slugs": [
+      "gta6-sell-watches"
      ]
     },
     "platform": {
@@ -720,7 +821,7 @@
         "n": 1
        },
        "engagement_per_1k": {
-        "median": 2.1,
+        "median": 3.1,
         "n": 1
        }
       },
@@ -730,15 +831,15 @@
         "n": 1
        },
        "pct_viewed": {
-        "median": 162.6,
+        "median": 160.9,
         "n": 1
        },
        "search_pct": {
-        "median": 27.8,
+        "median": 28.6,
         "n": 1
        },
        "engagement_per_1k": {
-        "median": 3.2,
+        "median": 4.0,
         "n": 1
        }
       },
@@ -763,16 +864,16 @@
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 1.92,
-       "engagement_per_1k_ratio": 0.17,
+       "views_ratio": 2.26,
+       "engagement_per_1k_ratio": 0.27,
        "pct_viewed_diff_pts": 122.6,
-       "search_pct_diff_pts": 17.2
+       "search_pct_diff_pts": 16.9
       },
       "72h": {
        "views_ratio": 2.1,
-       "engagement_per_1k_ratio": 0.3,
-       "pct_viewed_diff_pts": 84.1,
-       "search_pct_diff_pts": 19.8
+       "engagement_per_1k_ratio": 0.37,
+       "pct_viewed_diff_pts": 83.3,
+       "search_pct_diff_pts": 20.6
       },
       "7d": {
        "views_ratio": null,
@@ -782,7 +883,7 @@
       }
      },
      "views_ratio": {
-      "24h": 1.92,
+      "24h": 2.26,
       "72h": 2.1,
       "7d": null
      },
@@ -852,15 +953,15 @@
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 2.05,
-       "engagement_per_1k_ratio": 0.98,
+       "views_ratio": 2.42,
+       "engagement_per_1k_ratio": 1.04,
        "pct_viewed_diff_pts": -23.0,
-       "search_pct_diff_pts": 4.1
+       "search_pct_diff_pts": 3.8
       },
       "72h": {
        "views_ratio": 1.84,
        "engagement_per_1k_ratio": 1.09,
-       "pct_viewed_diff_pts": -25.7,
+       "pct_viewed_diff_pts": -24.8,
        "search_pct_diff_pts": 3.6
       },
       "7d": {
@@ -871,7 +972,7 @@
       }
      },
      "views_ratio": {
-      "24h": 2.05,
+      "24h": 2.42,
       "72h": 1.84,
       "7d": null
      },
@@ -886,26 +987,26 @@
      "summary": {
       "24h": {
        "views": {
-        "median": 114,
-        "n": 1
+        "median": 176.5,
+        "n": 2
        },
        "pct_viewed": {
-        "median": null,
-        "n": 0
+        "median": 83.7,
+        "n": 1
        },
        "search_pct": {
-        "median": null,
-        "n": 0
+        "median": 15.7,
+        "n": 1
        },
        "engagement_per_1k": {
-        "median": null,
-        "n": 0
+        "median": 33.7,
+        "n": 1
        }
       },
       "72h": {
        "views": {
-        "median": null,
-        "n": 0
+        "median": 189,
+        "n": 1
        },
        "pct_viewed": {
         "median": null,
@@ -941,13 +1042,13 @@
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 0.22,
-       "engagement_per_1k_ratio": null,
-       "pct_viewed_diff_pts": null,
-       "search_pct_diff_pts": null
+       "views_ratio": 0.39,
+       "engagement_per_1k_ratio": 2.91,
+       "pct_viewed_diff_pts": 7.9,
+       "search_pct_diff_pts": 9.2
       },
       "72h": {
-       "views_ratio": null,
+       "views_ratio": 0.31,
        "engagement_per_1k_ratio": null,
        "pct_viewed_diff_pts": null,
        "search_pct_diff_pts": null
@@ -960,8 +1061,8 @@
       }
      },
      "views_ratio": {
-      "24h": 0.22,
-      "72h": null,
+      "24h": 0.39,
+      "72h": 0.31,
       "7d": null
      },
      "reading": "preliminary (n=0 < 5)",
@@ -1031,28 +1132,28 @@
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 0.17,
-       "engagement_per_1k_ratio": 0.98,
+       "views_ratio": 0.2,
+       "engagement_per_1k_ratio": 1.05,
        "pct_viewed_diff_pts": -18.5,
-       "search_pct_diff_pts": -3.8
+       "search_pct_diff_pts": -4.1
       },
       "72h": {
        "views_ratio": 0.23,
        "engagement_per_1k_ratio": 0.69,
-       "pct_viewed_diff_pts": -6.5,
+       "pct_viewed_diff_pts": -5.6,
        "search_pct_diff_pts": -1.4
       },
       "7d": {
-       "views_ratio": 0.23,
+       "views_ratio": 0.25,
        "engagement_per_1k_ratio": 0.69,
-       "pct_viewed_diff_pts": -7.2,
+       "pct_viewed_diff_pts": -5.9,
        "search_pct_diff_pts": -1.2
       }
      },
      "views_ratio": {
-      "24h": 0.17,
+      "24h": 0.2,
       "72h": 0.23,
-      "7d": 0.23
+      "7d": 0.25
      },
      "reading": "preliminary (n=1 < 5)",
      "slugs": [
@@ -1213,7 +1314,11 @@
        "views_src": "our snapshots"
       },
       "7d": {
-       "status": "not reached"
+       "views": 159,
+       "pct_viewed": 42.21,
+       "search_pct": 15.2,
+       "engagement_per_1k": 20.7,
+       "views_src": "our snapshots"
       }
      }
     },
@@ -1241,7 +1346,12 @@
        "views_src": "our snapshots"
       },
       "7d": {
-       "status": "not reached"
+       "views": 78,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
       }
      }
     },
@@ -1286,14 +1396,14 @@
        "views": 1015,
        "pct_viewed": 198.4,
        "search_pct": 23.4,
-       "engagement_per_1k": 2.1,
+       "engagement_per_1k": 3.1,
        "views_src": "our snapshots"
       },
       "72h": {
        "views": 1265,
-       "pct_viewed": 162.55,
-       "search_pct": 27.8,
-       "engagement_per_1k": 3.2,
+       "pct_viewed": 160.9,
+       "search_pct": 28.6,
+       "engagement_per_1k": 4.0,
        "views_src": "our snapshots"
       },
       "7d": {
@@ -1319,11 +1429,10 @@
       },
       "72h": {
        "views": 1067,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed": 72.63,
+       "search_pct": 66.5,
+       "engagement_per_1k": 5.3,
+       "views_src": "our snapshots"
       },
       "7d": {
        "status": "not reached"
@@ -1342,12 +1451,16 @@
       "24h": {
        "views": 914,
        "pct_viewed": 50.81,
-       "search_pct": 5.0,
+       "search_pct": 5.5,
        "engagement_per_1k": 6.1,
        "views_src": "our snapshots"
       },
       "72h": {
-       "status": "not reached"
+       "views": 1038,
+       "pct_viewed": 49.05,
+       "search_pct": 15.5,
+       "engagement_per_1k": 4.9,
+       "views_src": "our snapshots"
       },
       "7d": {
        "status": "not reached"
@@ -1365,14 +1478,18 @@
      "ages": {
       "24h": {
        "views": 114,
+       "pct_viewed": 83.73,
+       "search_pct": 15.7,
+       "engagement_per_1k": 33.7,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 189,
        "pct_viewed": null,
        "search_pct": null,
        "engagement_per_1k": null,
        "views_src": "our snapshots",
-       "pct_viewed_status": "unavailable (<10 views)"
-      },
-      "72h": {
-       "status": "not reached"
+       "analytics": "pending (Analytics lag ~2 days)"
       },
       "7d": {
        "status": "not reached"
@@ -1390,11 +1507,10 @@
      "ages": {
       "24h": {
        "views": 275,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "pct_viewed_status": "unavailable (<10 views)"
+       "pct_viewed": 40.95,
+       "search_pct": 24.5,
+       "engagement_per_1k": 6.1,
+       "views_src": "our snapshots"
       },
       "72h": {
        "status": "not reached"
@@ -1419,7 +1535,7 @@
        "search_pct": null,
        "engagement_per_1k": null,
        "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed_status": "unavailable (<10 views)"
       },
       "72h": {
        "status": "not reached"
@@ -1439,7 +1555,12 @@
      "family": "hardware",
      "ages": {
       "24h": {
-       "status": "not reached"
+       "views": 323,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
       },
       "72h": {
        "status": "not reached"
@@ -1459,6 +1580,71 @@
      "family": "unassigned",
      "ages": {
       "24h": {
+       "views": 239,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "qJEme9W6Wcw",
+     "slug": "gta6-ps5-clips-to-phone",
+     "title": "How to get GTA 6 clips from PS5 to your phone 📱",
+     "published": "2026-12-30T18:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "status": "not reached"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "c3FR2I2akek",
+     "slug": "gta6-sell-watches",
+     "title": "GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts",
+     "published": "2026-12-31T10:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "money",
+     "ages": {
+      "24h": {
+       "status": "not reached"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "hhYi6G3Tp1U",
+     "slug": "gta6-ps5-crash-first-steps",
+     "title": "GTA 6 keeps crashing on PS5? Do this first 🛠️",
+     "published": "2026-12-31T12:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
        "status": "not reached"
       },
       "72h": {
@@ -1471,6 +1657,30 @@
     }
    ],
    "non_howto_rows": [
+    {
+     "video": "0UYk7ixcHVw",
+     "slug": "gta6-red-hulk-where",
+     "title": "GTA 6 Red Hulk location: McKittrick Farm 💪 #GTA6 #Shorts",
+     "published": "2026-12-30T08:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "ages": {
+      "24h": {
+       "views": 126,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
     {
      "video": "0pE9C8lSnCg",
      "slug": "gta6-bravado-banshee-where",
@@ -1485,7 +1695,7 @@
        "search_pct": null,
        "engagement_per_1k": null,
        "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed_status": "unavailable (<10 views)"
       },
       "72h": {
        "status": "not reached"
@@ -1505,14 +1715,18 @@
      "ages": {
       "24h": {
        "views": 1049,
+       "pct_viewed": 82.73,
+       "search_pct": 5.9,
+       "engagement_per_1k": 10.5,
+       "views_src": "our snapshots"
+      },
+      "72h": {
+       "views": 1080,
        "pct_viewed": null,
        "search_pct": null,
        "engagement_per_1k": null,
        "views_src": "our snapshots",
-       "pct_viewed_status": "unavailable (<10 views)"
-      },
-      "72h": {
-       "status": "not reached"
+       "analytics": "pending (Analytics lag ~2 days)"
       },
       "7d": {
        "status": "not reached"
@@ -1530,17 +1744,16 @@
       "24h": {
        "views": 1110,
        "pct_viewed": 70.03,
-       "search_pct": 5.6,
+       "search_pct": 6.4,
        "engagement_per_1k": 10.8,
        "views_src": "our snapshots"
       },
       "72h": {
        "views": 1130,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed": 70.47,
+       "search_pct": 7.3,
+       "engagement_per_1k": 11.5,
+       "views_src": "our snapshots"
       },
       "7d": {
        "status": "not reached"
@@ -1593,7 +1806,7 @@
        "views": 37,
        "pct_viewed": 89.32,
        "search_pct": 20.0,
-       "engagement_per_1k": 54.1,
+       "engagement_per_1k": 57.1,
        "views_src": "our snapshots"
       },
       "7d": {
@@ -1651,7 +1864,12 @@
        "views_src": "our snapshots"
       },
       "7d": {
-       "status": "not reached"
+       "views": 496,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
       }
      }
     },
@@ -1679,11 +1897,10 @@
       },
       "7d": {
        "views": 1032,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed": 69.51,
+       "search_pct": 2.8,
+       "engagement_per_1k": 12.6,
+       "views_src": "our snapshots"
       }
      }
     },
@@ -1711,8 +1928,8 @@
       },
       "7d": {
        "views": 421,
-       "pct_viewed": 80.24,
-       "search_pct": 14.8,
+       "pct_viewed": 79.75,
+       "search_pct": 15.0,
        "engagement_per_1k": 9.5,
        "views_src": "our snapshots"
       }
@@ -2027,44 +2244,13 @@
        "views_src": "our snapshots"
       }
      }
-    },
-    {
-     "video": "nNZJRpb-oes",
-     "slug": "gta6-silent-hill-hotel",
-     "title": "GTA 6 Silent Hill easter egg + safe code 🌫️ #GTA6 #Shorts",
-     "published": "2026-12-12T18:00-05:00",
-     "published_from": "growth-audit.json (YouTube publish time)",
-     "visibility": "public",
-     "ages": {
-      "24h": {
-       "views": 1108,
-       "pct_viewed": 125.57000000000001,
-       "search_pct": 3.0,
-       "engagement_per_1k": 24.8,
-       "views_src": "our snapshots"
-      },
-      "72h": {
-       "views": 1128,
-       "pct_viewed": 124.48000000000002,
-       "search_pct": 3.6,
-       "engagement_per_1k": 26.6,
-       "views_src": "our snapshots"
-      },
-      "7d": {
-       "views": null,
-       "pct_viewed": 124.48000000000002,
-       "search_pct": 3.8,
-       "engagement_per_1k": 26.3,
-       "views_status": "unavailable: Analytics daily total 1141 contradicts our snapshots (snapshots bound it to 1134-1140)"
-      }
-     }
     }
    ]
   },
   "es": {
    "analytics": "read",
    "analytics_read": true,
-   "howto_published": 12,
+   "howto_published": 14,
    "skipped": [
     {
      "video": "ORvxjqV1PdQ",
@@ -2167,16 +2353,6 @@
      "why": "not about GTA 6 (read in its own test)"
     },
     {
-     "video": "32YWr883Nag",
-     "slug": "gta6-ps5-ssd-to-new-ps5",
-     "why": "scheduled for 2026-12-30 04:00 PM ET"
-    },
-    {
-     "video": "LEqGDSV2rAw",
-     "slug": "gta6-tree-effigies-where",
-     "why": "scheduled for 2026-12-30 07:00 PM ET"
-    },
-    {
      "video": "vuQtyNFJN3U",
      "slug": "ps5-performance-mode-default",
      "why": "not about GTA 6 (read in its own test)"
@@ -2197,11 +2373,6 @@
      "why": "test-week Short (read by studio.trial)"
     },
     {
-     "video": "PnMvpb46dnc",
-     "slug": "gta6-pc-remote-play",
-     "why": "scheduled for 2026-12-31 12:30 PM ET"
-    },
-    {
      "video": "Ns1weMaesxE",
      "slug": "gta6-map-vs-red-dead-2",
      "why": "test-week Short (read by studio.trial)"
@@ -2219,6 +2390,36 @@
     {
      "video": "YTUtUgJBzpc",
      "slug": "ps4-controller-on-ps5",
+     "why": "not about GTA 6 (read in its own test)"
+    },
+    {
+     "video": "PXASbW8Ex04",
+     "slug": "gta6-years-until-gta7",
+     "why": "test-week Short (read by studio.trial)"
+    },
+    {
+     "video": "54U44FwHb3Q",
+     "slug": "gta6-skip-time-sleep",
+     "why": "scheduled for 2027-01-01 12:30 PM ET"
+    },
+    {
+     "video": "yczNJGicEqo",
+     "slug": "gta6-which-one-is-fake",
+     "why": "test-week Short (read by studio.trial)"
+    },
+    {
+     "video": "fHMgJTg3xdE",
+     "slug": "gta6-ps5-crash-first-steps",
+     "why": "scheduled for 2027-01-01 04:00 PM ET"
+    },
+    {
+     "video": "zh1x-g2fvnY",
+     "slug": "gta6-alien-base-where",
+     "why": "scheduled for 2027-01-01 07:00 PM ET"
+    },
+    {
+     "video": "lzqc-YNV7B4",
+     "slug": "pc-laptop-charger-games",
      "why": "not about GTA 6 (read in its own test)"
     }
    ],
@@ -2285,13 +2486,13 @@
      }
     },
     "after": {
-     "n": 9,
+     "n": 11,
      "n_matched": 0,
      "summary": {
       "24h": {
        "views": {
-        "median": 7,
-        "n": 9
+        "median": 8,
+        "n": 11
        },
        "pct_viewed": {
         "median": 68.7,
@@ -2299,29 +2500,29 @@
        },
        "search_pct": {
         "median": 100.0,
-        "n": 7
+        "n": 9
        },
        "engagement_per_1k": {
         "median": 250.0,
-        "n": 7
+        "n": 9
        }
       },
       "72h": {
        "views": {
         "median": 12.0,
-        "n": 6
+        "n": 8
        },
        "pct_viewed": {
-        "median": 56.2,
-        "n": 3
+        "median": 56.4,
+        "n": 4
        },
        "search_pct": {
-        "median": 84.6,
-        "n": 5
+        "median": 82.6,
+        "n": 7
        },
        "engagement_per_1k": {
         "median": 100.0,
-        "n": 5
+        "n": 7
        }
       },
       "7d": {
@@ -2346,7 +2547,7 @@
     },
     "after_vs_before": {
      "24h": {
-      "views_ratio": 0.54,
+      "views_ratio": 0.62,
       "engagement_per_1k_ratio": 4.75,
       "pct_viewed_diff_pts": 9.8,
       "search_pct_diff_pts": 5.9
@@ -2354,8 +2555,8 @@
      "72h": {
       "views_ratio": 0.73,
       "engagement_per_1k_ratio": 2.22,
-      "pct_viewed_diff_pts": 0.4,
-      "search_pct_diff_pts": -8.2
+      "pct_viewed_diff_pts": 0.6,
+      "search_pct_diff_pts": -10.2
      },
      "7d": {
       "views_ratio": null,
@@ -2376,15 +2577,15 @@
        "n": 20
       },
       "pct_viewed": {
-       "median": 51.4,
-       "n": 6
+       "median": 52.6,
+       "n": 5
       },
       "search_pct": {
-       "median": 94.5,
+       "median": 100.0,
        "n": 16
       },
       "engagement_per_1k": {
-       "median": 101.0,
+       "median": 127.0,
        "n": 16
       }
      },
@@ -2394,124 +2595,124 @@
        "n": 17
       },
       "pct_viewed": {
-       "median": 52.2,
-       "n": 10
+       "median": 52.4,
+       "n": 9
       },
       "search_pct": {
-       "median": 90.8,
+       "median": 87.3,
        "n": 16
       },
       "engagement_per_1k": {
-       "median": 72.2,
+       "median": 100.0,
        "n": 16
       }
      },
      "7d": {
       "views": {
-       "median": 19,
-       "n": 11
+       "median": 11,
+       "n": 9
       },
       "pct_viewed": {
-       "median": 52.2,
-       "n": 7
+       "median": 49.8,
+       "n": 5
       },
       "search_pct": {
        "median": 92.3,
-       "n": 11
+       "n": 9
       },
       "engagement_per_1k": {
-       "median": 55.6,
-       "n": 11
+       "median": 90.9,
+       "n": 9
       }
      }
     },
     "chosen": "up to 20 newest non-How-To Shorts 24 h+ old, published from 14 days before the first How-To (same weeks; compared age by age)"
    },
    "all_howto": {
-    "n": 12,
-    "n_matched": 5,
+    "n": 14,
+    "n_matched": 6,
     "summary": {
      "24h": {
       "views": {
-       "median": 17,
-       "n": 11
+       "median": 17.0,
+       "n": 12
       },
       "pct_viewed": {
-       "median": 49.6,
-       "n": 6
+       "median": 41.8,
+       "n": 7
+      },
+      "search_pct": {
+       "median": 89.0,
+       "n": 10
+      },
+      "engagement_per_1k": {
+       "median": 48.8,
+       "n": 10
+      }
+     },
+     "72h": {
+      "views": {
+       "median": 45.5,
+       "n": 10
+      },
+      "pct_viewed": {
+       "median": 43.5,
+       "n": 9
       },
       "search_pct": {
        "median": 85.7,
        "n": 9
       },
       "engagement_per_1k": {
-       "median": 50.0,
+       "median": 27.8,
        "n": 9
-      }
-     },
-     "72h": {
-      "views": {
-       "median": 35,
-       "n": 9
-      },
-      "pct_viewed": {
-       "median": 41.7,
-       "n": 8
-      },
-      "search_pct": {
-       "median": 84.3,
-       "n": 8
-      },
-      "engagement_per_1k": {
-       "median": 28.2,
-       "n": 8
       }
      },
      "7d": {
       "views": {
-       "median": 46,
-       "n": 5
+       "median": 38.5,
+       "n": 6
       },
       "pct_viewed": {
-       "median": 39.6,
-       "n": 3
+       "median": 39.7,
+       "n": 4
       },
       "search_pct": {
-       "median": 91.0,
-       "n": 4
+       "median": 88.2,
+       "n": 5
       },
       "engagement_per_1k": {
-       "median": 19.0,
-       "n": 4
+       "median": 21.7,
+       "n": 5
       }
      }
     },
     "vs_non_howto": {
      "24h": {
       "views_ratio": 2.27,
-      "engagement_per_1k_ratio": 0.5,
-      "pct_viewed_diff_pts": -1.8,
-      "search_pct_diff_pts": -8.8
+      "engagement_per_1k_ratio": 0.38,
+      "pct_viewed_diff_pts": -10.8,
+      "search_pct_diff_pts": -11.0
      },
      "72h": {
-      "views_ratio": 3.18,
-      "engagement_per_1k_ratio": 0.39,
-      "pct_viewed_diff_pts": -10.5,
-      "search_pct_diff_pts": -6.5
+      "views_ratio": 4.14,
+      "engagement_per_1k_ratio": 0.28,
+      "pct_viewed_diff_pts": -8.9,
+      "search_pct_diff_pts": -1.6
      },
      "7d": {
-      "views_ratio": 2.42,
-      "engagement_per_1k_ratio": 0.34,
-      "pct_viewed_diff_pts": -12.6,
-      "search_pct_diff_pts": -1.3
+      "views_ratio": 3.5,
+      "engagement_per_1k_ratio": 0.24,
+      "pct_viewed_diff_pts": -10.1,
+      "search_pct_diff_pts": -4.1
      }
     },
-    "reading": "early reading (n=5 < 8): topic selection unchanged"
+    "reading": "early reading (n=6 < 8): topic selection unchanged"
    },
    "families": {
     "hardware": {
-     "n": 7,
-     "n_matched": 3,
+     "n": 8,
+     "n_matched": 4,
      "summary": {
       "24h": {
        "views": {
@@ -2519,81 +2720,81 @@
         "n": 7
        },
        "pct_viewed": {
-        "median": 57.4,
-        "n": 3
+        "median": 42.7,
+        "n": 4
        },
        "search_pct": {
-        "median": 89.0,
-        "n": 6
+        "median": 92.2,
+        "n": 7
        },
        "engagement_per_1k": {
-        "median": 100.8,
-        "n": 6
+        "median": 58.8,
+        "n": 7
        }
       },
       "72h": {
        "views": {
-        "median": 24,
-        "n": 5
+        "median": 29.5,
+        "n": 6
        },
        "pct_viewed": {
-        "median": 39.9,
-        "n": 5
+        "median": 41.7,
+        "n": 6
        },
        "search_pct": {
-        "median": 85.7,
-        "n": 5
+        "median": 86.6,
+        "n": 6
        },
        "engagement_per_1k": {
-        "median": 41.7,
-        "n": 5
+        "median": 35.2,
+        "n": 6
        }
       },
       "7d": {
        "views": {
-        "median": 46,
-        "n": 3
+        "median": 38.5,
+        "n": 4
        },
        "pct_viewed": {
-        "median": 39.1,
-        "n": 2
+        "median": 39.6,
+        "n": 3
        },
        "search_pct": {
-        "median": 91.0,
-        "n": 2
+        "median": 88.2,
+        "n": 3
        },
        "engagement_per_1k": {
-        "median": 13.1,
-        "n": 2
+        "median": 21.7,
+        "n": 3
        }
       }
      },
      "vs_non_howto": {
       "24h": {
        "views_ratio": 2.0,
-       "engagement_per_1k_ratio": 1.0,
-       "pct_viewed_diff_pts": 6.0,
-       "search_pct_diff_pts": -5.5
+       "engagement_per_1k_ratio": 0.46,
+       "pct_viewed_diff_pts": -9.9,
+       "search_pct_diff_pts": -7.8
       },
       "72h": {
-       "views_ratio": 2.18,
-       "engagement_per_1k_ratio": 0.58,
-       "pct_viewed_diff_pts": -12.3,
-       "search_pct_diff_pts": -5.1
+       "views_ratio": 2.68,
+       "engagement_per_1k_ratio": 0.35,
+       "pct_viewed_diff_pts": -10.7,
+       "search_pct_diff_pts": -0.7
       },
       "7d": {
-       "views_ratio": 2.42,
+       "views_ratio": 3.5,
        "engagement_per_1k_ratio": 0.24,
-       "pct_viewed_diff_pts": -13.1,
-       "search_pct_diff_pts": -1.3
+       "pct_viewed_diff_pts": -10.2,
+       "search_pct_diff_pts": -4.1
       }
      },
      "views_ratio": {
       "24h": 2.0,
-      "72h": 2.18,
-      "7d": 2.42
+      "72h": 2.68,
+      "7d": 3.5
      },
-     "reading": "preliminary (n=3 < 5)",
+     "reading": "preliminary (n=4 < 5)",
      "slugs": [
       "gta6-ps5-ssd-install",
       "gta6-ps5-usb-make-room",
@@ -2601,7 +2802,8 @@
       "gta6-ps5-screenshot",
       "gta6-ps5-clips-to-phone",
       "gta6-ps5-transfer-new-ps5",
-      "gta6-ps5-redeem-code"
+      "gta6-ps5-redeem-code",
+      "gta6-ps5-ssd-to-new-ps5"
      ]
     },
     "howto": {
@@ -2610,8 +2812,8 @@
      "summary": {
       "24h": {
        "views": {
-        "median": 36.0,
-        "n": 2
+        "median": 32,
+        "n": 3
        },
        "pct_viewed": {
         "median": 50.0,
@@ -2665,34 +2867,123 @@
      },
      "vs_non_howto": {
       "24h": {
-       "views_ratio": 4.8,
-       "engagement_per_1k_ratio": 0.37,
-       "pct_viewed_diff_pts": -1.4,
-       "search_pct_diff_pts": -21.2
+       "views_ratio": 4.27,
+       "engagement_per_1k_ratio": 0.3,
+       "pct_viewed_diff_pts": -2.6,
+       "search_pct_diff_pts": -26.7
       },
       "72h": {
        "views_ratio": 6.0,
-       "engagement_per_1k_ratio": 0.32,
-       "pct_viewed_diff_pts": -6.5,
-       "search_pct_diff_pts": -14.1
+       "engagement_per_1k_ratio": 0.23,
+       "pct_viewed_diff_pts": -6.7,
+       "search_pct_diff_pts": -10.6
       },
       "7d": {
-       "views_ratio": 3.21,
-       "engagement_per_1k_ratio": 0.29,
-       "pct_viewed_diff_pts": 1.2,
+       "views_ratio": 5.55,
+       "engagement_per_1k_ratio": 0.18,
+       "pct_viewed_diff_pts": 3.6,
        "search_pct_diff_pts": -20.2
       }
      },
      "views_ratio": {
-      "24h": 4.8,
+      "24h": 4.27,
       "72h": 6.0,
-      "7d": 3.21
+      "7d": 5.55
      },
      "reading": "preliminary (n=1 < 5)",
      "slugs": [
       "gta6-bank-vault-how",
       "gta6-jewelry-store-rob-how",
       "gta6-correr-controles-es"
+     ]
+    },
+    "platform": {
+     "n": 1,
+     "n_matched": 0,
+     "summary": {
+      "24h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "72h": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      },
+      "7d": {
+       "views": {
+        "median": null,
+        "n": 0
+       },
+       "pct_viewed": {
+        "median": null,
+        "n": 0
+       },
+       "search_pct": {
+        "median": null,
+        "n": 0
+       },
+       "engagement_per_1k": {
+        "median": null,
+        "n": 0
+       }
+      }
+     },
+     "vs_non_howto": {
+      "24h": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      },
+      "72h": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      },
+      "7d": {
+       "views_ratio": null,
+       "engagement_per_1k_ratio": null,
+       "pct_viewed_diff_pts": null,
+       "search_pct_diff_pts": null
+      }
+     },
+     "views_ratio": {
+      "24h": null,
+      "72h": null,
+      "7d": null
+     },
+     "reading": "preliminary (n=0 < 5)",
+     "slugs": [
+      "gta6-pc-remote-play"
      ]
     },
     "shopping": {
@@ -2757,15 +3048,15 @@
      "vs_non_howto": {
       "24h": {
        "views_ratio": 5.2,
-       "engagement_per_1k_ratio": 0.47,
-       "pct_viewed_diff_pts": -11.3,
-       "search_pct_diff_pts": 0.7
+       "engagement_per_1k_ratio": 0.37,
+       "pct_viewed_diff_pts": -12.5,
+       "search_pct_diff_pts": -4.8
       },
       "72h": {
        "views_ratio": 6.18,
-       "engagement_per_1k_ratio": 0.2,
-       "pct_viewed_diff_pts": 12.3,
-       "search_pct_diff_pts": 6.3
+       "engagement_per_1k_ratio": 0.15,
+       "pct_viewed_diff_pts": 12.1,
+       "search_pct_diff_pts": 9.8
       },
       "7d": {
        "views_ratio": null,
@@ -2857,8 +3148,8 @@
        "search_pct_diff_pts": null
       },
       "7d": {
-       "views_ratio": 0.11,
-       "engagement_per_1k_ratio": 8.99,
+       "views_ratio": 0.18,
+       "engagement_per_1k_ratio": 5.5,
        "pct_viewed_diff_pts": null,
        "search_pct_diff_pts": 7.7
       }
@@ -2866,7 +3157,7 @@
      "views_ratio": {
       "24h": 0.0,
       "72h": 0.0,
-      "7d": 0.11
+      "7d": 0.18
      },
      "reading": "preliminary (n=1 < 5)",
      "slugs": [
@@ -3032,11 +3323,10 @@
       },
       "7d": {
        "views": 19,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed": 39.86,
+       "search_pct": 88.2,
+       "engagement_per_1k": 117.6,
+       "views_src": "our snapshots"
       }
      }
     },
@@ -3065,7 +3355,12 @@
        "views_src": "our snapshots"
       },
       "7d": {
-       "status": "not reached"
+       "views": 31,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
       }
      }
     },
@@ -3144,9 +3439,9 @@
       },
       "72h": {
        "views": 16,
-       "pct_viewed": 26.590000000000003,
-       "search_pct": 86.7,
-       "engagement_per_1k": 66.7,
+       "pct_viewed": 35.84,
+       "search_pct": 87.5,
+       "engagement_per_1k": 62.5,
        "views_src": "our snapshots"
       },
       "7d": {
@@ -3171,7 +3466,11 @@
        "views_src": "our snapshots"
       },
       "72h": {
-       "status": "not reached"
+       "views": 378,
+       "pct_viewed": 53.79999999999999,
+       "search_pct": 92.0,
+       "engagement_per_1k": 3.6,
+       "views_src": "our snapshots"
       },
       "7d": {
        "status": "not reached"
@@ -3189,11 +3488,10 @@
      "ages": {
       "24h": {
        "views": 15,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "pct_viewed_status": "unavailable (<10 views)"
+       "pct_viewed": 24.44,
+       "search_pct": 100.0,
+       "engagement_per_1k": 0.0,
+       "views_src": "our snapshots"
       },
       "72h": {
        "status": "not reached"
@@ -3213,6 +3511,51 @@
      "family": "howto",
      "ages": {
       "24h": {
+       "views": 17,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "32YWr883Nag",
+     "slug": "gta6-ps5-ssd-to-new-ps5",
+     "title": "Cómo pasar tu SSD M.2 a otra PS5 sin borrar GTA 6 🔧",
+     "published": "2026-12-30T16:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "hardware",
+     "ages": {
+      "24h": {
+       "status": "not reached"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "PnMvpb46dnc",
+     "slug": "gta6-pc-remote-play",
+     "title": "Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 4)",
+     "published": "2026-12-31T12:30-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "family": "platform",
+     "ages": {
+      "24h": {
        "status": "not reached"
       },
       "72h": {
@@ -3226,6 +3569,54 @@
    ],
    "non_howto_rows": [
     {
+     "video": "Iwyd6Dnjn-w",
+     "slug": "gta6-bravado-banshee-where",
+     "title": "Dónde encontrar el Bravado Banshee en GTA 6 🏎️ #GTA6",
+     "published": "2026-12-30T12:30-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "ages": {
+      "24h": {
+       "views": 29,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
+     "video": "yQelvepZ2Wc",
+     "slug": "gta6-scuba-gear-where",
+     "title": "Dónde conseguir el equipo de buceo en GTA 6 🤿 #GTA6",
+     "published": "2026-12-29T19:00-05:00",
+     "published_from": "gate record's publish slot",
+     "visibility": null,
+     "ages": {
+      "24h": {
+       "views": 23,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
+      },
+      "72h": {
+       "status": "not reached"
+      },
+      "7d": {
+       "status": "not reached"
+      }
+     }
+    },
+    {
      "video": "MJzcaiTy1sU",
      "slug": "gta6-ultimate-cars-where",
      "title": "Dónde están los carros de la Ultimate Edition en GTA 6 #GTA6",
@@ -3236,8 +3627,8 @@
       "24h": {
        "views": 4,
        "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 333.3,
        "views_src": "our snapshots",
        "pct_viewed_status": "unavailable (<10 views)"
       },
@@ -3260,13 +3651,18 @@
       "24h": {
        "views": 13,
        "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
+       "search_pct": 100.0,
+       "engagement_per_1k": 0.0,
        "views_src": "our snapshots",
        "pct_viewed_status": "unavailable (<10 views)"
       },
       "72h": {
-       "status": "not reached"
+       "views": 23,
+       "pct_viewed": null,
+       "search_pct": null,
+       "engagement_per_1k": null,
+       "views_src": "our snapshots",
+       "analytics": "pending (Analytics lag ~2 days)"
       },
       "7d": {
        "status": "not reached"
@@ -3290,7 +3686,12 @@
        "pct_viewed_status": "unavailable (<10 views)"
       },
       "72h": {
-       "status": "not reached"
+       "views": 6,
+       "pct_viewed": null,
+       "search_pct": 80.0,
+       "engagement_per_1k": 200.0,
+       "views_src": "our snapshots",
+       "pct_viewed_status": "unavailable (<10 views)"
       },
       "7d": {
        "status": "not reached"
@@ -3308,17 +3709,16 @@
       "24h": {
        "views": 21,
        "pct_viewed": 84.91,
-       "search_pct": 52.4,
+       "search_pct": 57.1,
        "engagement_per_1k": 47.6,
        "views_src": "our snapshots"
       },
       "72h": {
        "views": 23,
-       "pct_viewed": null,
-       "search_pct": null,
-       "engagement_per_1k": null,
-       "views_src": "our snapshots",
-       "analytics": "pending (Analytics lag ~2 days)"
+       "pct_viewed": 83.49,
+       "search_pct": 52.2,
+       "engagement_per_1k": 43.5,
+       "views_src": "our snapshots"
       },
       "7d": {
        "status": "not reached"
@@ -3366,7 +3766,7 @@
        "views": 8,
        "pct_viewed": null,
        "search_pct": 85.7,
-       "engagement_per_1k": 0.0,
+       "engagement_per_1k": 142.9,
        "views_src": "our snapshots",
        "pct_viewed_status": "unavailable (<10 views)"
       },
@@ -3374,7 +3774,7 @@
        "views": 13,
        "pct_viewed": 20.32,
        "search_pct": 84.6,
-       "engagement_per_1k": 0.0,
+       "engagement_per_1k": 76.9,
        "views_src": "our snapshots"
       },
       "7d": {
@@ -3756,69 +4156,6 @@
        "search_pct": 90.9,
        "engagement_per_1k": 90.9,
        "views_src": "our snapshots"
-      }
-     }
-    },
-    {
-     "video": "WbnvYPEgOyM",
-     "slug": "gta6-hunting-where",
-     "title": "Dónde empezar a cazar en GTA 6 🦌 #GTA6",
-     "published": "2026-12-13T19:00-05:00",
-     "published_from": "growth-audit.json (YouTube publish time)",
-     "visibility": "public",
-     "ages": {
-      "24h": {
-       "views": 17,
-       "pct_viewed": null,
-       "search_pct": 77.8,
-       "engagement_per_1k": 111.1,
-       "views_src": "our snapshots",
-       "pct_viewed_status": "unavailable (<10 views)"
-      },
-      "72h": {
-       "views": 23,
-       "pct_viewed": 46.16,
-       "search_pct": 87.0,
-       "engagement_per_1k": 43.5,
-       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
-      },
-      "7d": {
-       "views": 26,
-       "pct_viewed": 54.74,
-       "search_pct": 88.5,
-       "engagement_per_1k": 38.5,
-       "views_src": "our snapshots"
-      }
-     }
-    },
-    {
-     "video": "PqW97ApTpx0",
-     "slug": "gta6-vercetti-portal",
-     "title": "¿Cómo conseguir la camisa de Tommy Vercetti en GTA 6? Con un portal #GTA6",
-     "published": "2026-12-12T19:00-05:00",
-     "published_from": "growth-audit.json (YouTube publish time)",
-     "visibility": "public",
-     "ages": {
-      "24h": {
-       "views": 55,
-       "pct_viewed": 48.85,
-       "search_pct": 78.9,
-       "engagement_per_1k": 0.0,
-       "views_src": "our snapshots"
-      },
-      "72h": {
-       "views": 104,
-       "pct_viewed": 59.28,
-       "search_pct": 93.8,
-       "engagement_per_1k": 10.3,
-       "views_src": "our snapshots"
-      },
-      "7d": {
-       "views": 140,
-       "pct_viewed": 66.61,
-       "search_pct": 95.7,
-       "engagement_per_1k": 29.0,
-       "views_src": "YouTube Analytics daily totals (PT days), interpolated within the day"
       }
      }
     }

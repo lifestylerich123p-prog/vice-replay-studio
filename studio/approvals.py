@@ -167,7 +167,8 @@ def auto_cfg(platform="youtube-en"):
             "failures": int(c.get("consecutive_failures", 0)), "slots": routine + hs + ls + ts, "routine_slots": routine,
             "howto_slots": hs, "howto_per_day": howto.settings(full)["per_day"] if hs else 0,
             "lane_slots": ls, "lane_per_day": lanes.cfg(full)["max_per_day"] if ls else 0,
-            "trial_slots": ts, "trial_per_day": trial.cfg(full)["per_day"] if ts else 0}
+            "trial_slots": ts, "trial_per_day": trial.cfg(full)["per_day"] if ts else 0,
+            "slot_test": c.get("slot_test") or {}}
 
 
 def owner_extra(slug, item, platform, day, config=None, decisions_doc=None):

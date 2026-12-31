@@ -91,3 +91,24 @@ def test_explicit_year_override():
     assert calcheck.note_date(1, 4, dt.date(2026, 12, 1)) == dt.date(2027, 1, 4)    # nearest the anchor
     assert calcheck.note_date(1, 4, dt.date(2026, 12, 1), year=2026) == dt.date(2026, 1, 4)
     assert calcheck.note_date(11, 31, dt.date(2026, 12, 1)) is None
+
+
+# Dec 31: four January Shorts at 6:00 PM were reported as "outside the test week; the gate will hold it" because 6 PM was
+# a test-week time that week. It is a routine time again after the 10 AM test, so those bookings were right.
+@pytest.mark.parametrize("week_on", [True, False])
+def test_old_time_is_a_plan_slot_again_after_the_slot_test(monkeypatch, tmp_path, week_on):
+    from studio import approvals, trial
+    ts = ["6:00 PM"] if week_on else []
+    monkeypatch.setattr(approvals, "auto_cfg", lambda plat: {
+        "slots": ["8:00 AM", "10:00 AM"] + ts, "trial_slots": ts,
+        "slot_test": {"from": "2026-12-31", "to": "2027-01-13", "new": "10:00 AM", "old": "6:00 PM"}})
+    monkeypatch.setattr(trial, "cfg", lambda config=None: {
+        "on": True, "from": "2026-12-30", "to": "2027-01-03", "slots": {"en": ["6:00 PM"]}, "per_day": 2, "types": ["size"]})
+    monkeypatch.setattr(calcheck, "ROOT", tmp_path)
+    now = dt.datetime(2026, 12, 31, 9, 0, tzinfo=calcheck.ET)
+    def problems(day):
+        return calcheck.check(queue={"items": [{"slug": "x", "item": "short", "en": [day, "6:00 PM"]}]}, store={}, now=now)[0]
+    assert problems("2027-01-28") == []
+    assert any("the gate will hold it" in p for p in problems("2027-01-08"))   # inside the 10 AM test: really not a slot
+    if week_on:
+        assert any("the gate will hold it" in p for p in problems("2027-01-02"))   # still a test slot: no test episode here

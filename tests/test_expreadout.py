@@ -34,6 +34,15 @@ class Arms(unittest.TestCase):
         self.assertTrue(ex.pair_status(EXP, {"slug": "gta6-sell-jewelry-where", "applied": ""}, c).startswith("excluded"))
 
 
+class ByDay(unittest.TestCase):
+    def test_only_date_keyed_experiments_of_one_channel(self):
+        # Dec 31: the test week (slots per Short, both languages) stopped the whole readout with a KeyError
+        self.assertTrue(ex.by_day({"lang": "en", "experiment_slots": {"2026-12-01": "8:00 AM"}}))
+        self.assertFalse(ex.by_day({"lang": "en+es (evaluated separately)", "experiment_slots": {"gta6-x": {"en": "2026-12-30 3:00 PM"}}}))
+        self.assertFalse(ex.by_day({"lang": "en", "experiment_slots": {"gta6-x": {"en": "2026-12-30 3:00 PM"}}}))
+        self.assertFalse(ex.by_day({"lang": "en"}))
+
+
 class Measure(unittest.TestCase):
     PUB = dt.datetime(2026, 12, 1, 8, 0, tzinfo=ET)
 

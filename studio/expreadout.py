@@ -32,6 +32,7 @@ content/learn/pilot-baselines.json when any checkpoint's Analytics couldn't be r
 import argparse
 import datetime as dt
 import json
+import re
 import statistics
 import sys
 from pathlib import Path
@@ -55,6 +56,13 @@ PRELIM_N, DECIDE_N = 5, 10
 def _load(name):
     p = LEARN / name
     return json.loads(p.read_text()) if p.exists() else {}
+
+
+def by_day(exp):
+    """This tool reads a morning slot against an evening slot of one channel, keyed by date. Dec 31: the test week keeps its
+    slots per Short for both languages (lang "en+es ..."; read by studio.trial) and crashed the whole readout."""
+    slots = exp.get("experiment_slots") or {}
+    return bool(slots) and exp.get("lang", "en") in SLOTS and all(re.fullmatch(r"\d{4}-\d\d-\d\d", str(d)) for d in slots)
 
 
 def arms(exp, queue=None, uploads=None):
@@ -569,7 +577,7 @@ def main(argv=None):
         return 0
     path = LEARN / "experiments.json"
     reg = json.loads(path.read_text())
-    exps = [e for e in reg["experiments"] if e.get("experiment_slots") and (not a.exp or e["id"] == a.exp)]
+    exps = [e for e in reg["experiments"] if by_day(e) and (not a.exp or e["id"] == a.exp)]
     outs, fns = [], {}
     for e in exps:
         lang = e.get("lang", "en")

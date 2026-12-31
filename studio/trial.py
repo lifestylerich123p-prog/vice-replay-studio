@@ -62,6 +62,11 @@ def slots(lang="en", config=None, today=None):
     return list(dict.fromkeys(t for t in (howto.norm_time(x) for x in c["slots"].get(howto.lang_of(lang)) or []) if t))
 
 
+def in_week(day, config=None):
+    c = cfg(config)
+    return c["from"] <= str(day) <= c["to"]
+
+
 def problem(ep, day, at_trial_slot, config=None):
     """Why this Short may not take this slot, or "": test Shorts and test slots belong together, inside the dates."""
     c, kind = cfg(config), kind_of(ep)
