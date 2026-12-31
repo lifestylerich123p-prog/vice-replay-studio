@@ -429,12 +429,30 @@
   "GTA 6 PC Release Date: No Official Date Despite Early 2027 Report",
   "GTA 6 Accounted For One-Sixth Of Total Console And PC Premium Revenue In 2026",
   "GTA 6 sigue sin fecha oficial para PC pese a los rumores de 2027",
-  "GTA 6 Online: fecha de lanzamiento, qué se sabe y qué son rumores"
+  "GTA 6 Online: fecha de lanzamiento, qué se sabe y qué son rumores",
+  "A ‘GTA 6’ Patch Made Something Players Already Hate Even Worse",
+  "Sony Patches PS5 Again as GTA 6 Lockdown Intensifies",
+  "Is GTA 6 Patch 1.004 Out? What Rockstar Has Confirmed",
+  "GTA 6 Update Quietly Nerfs Jason and Lucia’s Relationship System, Dataminer Says",
+  "Does Jason and Lucia's relationship affect the GTA 6 ending? What the reported decay nerf puts at risk",
+  "GTA 6 Patch Makes Jason and Lucia’s Relationship Harder to Keep, Dataminer Says",
+  "GTA 6 dataminer claims romance got needier in a recent patch",
+  "GTA 6 Update Quietly Nerfs Jason & Lucia’s Relationship",
+  "GTA 6 Patch Seems To Have Made Relationship Stuff More Difficult",
+  "GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relationship Level in a Recent Patch",
+  "GTA VI Players Claim Rockstar Quietly Nerfed the Relationship System",
+  "Rockstar nerfs GTA VI relationship system in silent update",
+  "GTA 6 Leak Reveals Hundreds of Vehicle Entries That May Point to Online or DLC Plans",
+  "GTA 6 PC Release Confirmed in Take-Two Complaint",
+  "GTA 6 PC Release Date and Specs Unannounced; Take-Two Filing Hints at Future Launch",
+  "GTA 6 PC Requirements: What’s Official and What’s a Guess",
+  "Otro motivo para creer que GTA 6 llegará a PC antes de lo esperado",
+  "Solo GTA 6 ha vendido más que Mecca Chameleon en 2026, una de las grandes sorpresas y éxitos indie de Steam, que ha colocado 22 millones de copias"
  ],
- "checked": "2026-12-30T07:05",
+ "checked": "2026-12-31T07:05",
  "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
  "pc": {
-  "checked": "2026-12-30T02:05-05:00",
+  "checked": "2026-12-31T02:04-05:00",
   "rockstar_platforms": [
    "PlayStation 5",
    "Xbox Series X|S"
@@ -449,10 +467,10 @@
   "changes": [],
   "leads": [],
   "problems": [],
-  "rockstar_read": "2026-12-30",
-  "xbox_read": "2026-12-30",
+  "rockstar_read": "2026-12-31",
+  "xbox_read": "2026-12-31",
   "last_ok": {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "status": "no change",
    "rockstar_platforms": [
     "PlayStation 5",
@@ -466,29 +484,34 @@
   },
   "headline_leads": [
    {
-    "title": "GTA 6 PC Release Date: What’s Confirmed and What’s a Guess",
+    "title": "GTA 6 PC Release Confirmed in Take-Two Complaint",
+    "source": "shattered.io",
+    "date": "2026-12-27"
+   },
+   {
+    "title": "GTA 6 PC Release Date and Specs Unannounced; Take-Two Filing Hints at Future Launch",
+    "source": "Windows Forum",
+    "date": "2026-12-30"
+   },
+   {
+    "title": "GTA 6 PC Requirements: What’s Official and What’s a Guess",
     "source": "Digital Boom",
     "date": "2026-12-30"
    },
    {
-    "title": "GTA 6 PC Release Date: No Official Date Despite Early 2027 Report",
-    "source": "Windows Forum",
-    "date": "2026-12-29"
+    "title": "Otro motivo para creer que GTA 6 llegará a PC antes de lo esperado",
+    "source": "Generacion Xbox",
+    "date": "2026-12-30"
    },
    {
-    "title": "GTA 6 Accounted For One-Sixth Of Total Console And PC Premium Revenue In 2026",
-    "source": "Tech4Gamers",
-    "date": "2026-12-29"
-   },
-   {
-    "title": "GTA 6 sigue sin fecha oficial para PC pese a los rumores de 2027",
-    "source": "Dosya Haber",
-    "date": "2026-12-29"
+    "title": "Solo GTA 6 ha vendido más que Mecca Chameleon en 2026, una de las grandes sorpresas y éxitos indie de Steam, que ha colocado 22 millones de copias",
+    "source": "Hobbyconsolas",
+    "date": "2026-12-30"
    }
   ]
  },
  "official": {
-  "checked": "2026-12-30T02:05-05:00",
+  "checked": "2026-12-31T02:04-05:00",
   "new": [],
   "problems": [],
   "alerts": [],
@@ -517,21 +540,21 @@
   "single_player": {
    "PlayStation": {
     "line": true,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "Xbox": {
     "line": true,
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    }
   },
   "rules": {
    "mod guidelines": {
     "dated": "2026-09-10",
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    },
    "terms of service": {
     "dated": "2025-02-28",
-    "read": "2026-12-30"
+    "read": "2026-12-31"
    }
   },
   "last_news": "2026-12-11"
