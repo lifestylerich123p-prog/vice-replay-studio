@@ -526,7 +526,10 @@ async function boxes(page, sel) {
         await page.goto('about:blank');
         await page.goto(OLD + MAP.en + '#' + id, { waitUntil: 'load' });
         await page.waitForSelector(`.leaflet-popup-content [data-found="${id}"]`, { timeout: 8000 });
-        await page.click(`.leaflet-popup-content [data-found="${id}"]`);
+        // Dec 31: pressed in the page, not by position. This check is about the backup file. On the day the UFO was
+        // "Today's spot" its popup got one line taller and the retired map's credit line covered the button (the current
+        // map keeps it free: real taps on it are checked elsewhere in this file).
+        await page.evaluate(i => document.querySelector(`.leaflet-popup-content [data-found="${i}"]`).click(), id);
         await page.waitForTimeout(150);
       }
       await page.goto(OLD + PROGRESS.en, { waitUntil: 'load' });
