@@ -291,6 +291,9 @@
 {"name": "how-fifty", "scene": "how", "opts": {"m": "fifty"}},
 {"name": "how-dark", "scene": "how", "opts": {"m": "dark"}},
 {"name": "how-blur", "scene": "how", "opts": {"m": "blur"}},
+{"name": "how-reticle", "scene": "how", "opts": {"m": "reticle"}},
+{"name": "how-chute", "scene": "how", "opts": {"m": "chute"}},
+{"name": "how-nomission", "scene": "how", "opts": {"m": "nomission"}},
 {"name": "how-weight", "scene": "how", "opts": {"m": "weight"}},
 {"name": "how-health", "scene": "how", "opts": {"m": "health"}},
 {"name": "how-music", "scene": "how", "opts": {"m": "music"}}

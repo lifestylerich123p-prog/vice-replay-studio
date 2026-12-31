@@ -1625,3 +1625,14 @@
 {"at": "2026-12-30T21:26:50+00:00", "slug": "gta6-scoop-containers", "pass": true, "blockers": []}
 {"at": "2026-12-30T21:29:15+00:00", "slug": "gta6-which-one-is-fake", "pass": true, "blockers": []}
 {"at": "2026-12-30T23:22:21+00:00", "slug": "gta6-years-until-gta7", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:23:45+00:00", "slug": "gta6-no-missions-fix-how", "pass": false, "blockers": ["QA: hook: Short 'short' opens with a question ('No missions showing in GTA 6?'). Questions first kept 35% of viewers vs 60% for a statement: open with the resul"]}
+{"at": "2026-12-31T01:23:45+00:00", "slug": "gta6-aim-dot-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:23:45+00:00", "slug": "gta6-parachute-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:23:57+00:00", "slug": "gta6-aim-dot-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:23:57+00:00", "slug": "gta6-no-missions-fix-how", "pass": false, "blockers": ["QA: hook: Short 'short' opens with a question ('No missions showing in GTA 6?'). Questions first kept 35% of viewers vs 60% for a statement: open with the resul"]}
+{"at": "2026-12-31T01:24:01+00:00", "slug": "gta6-aim-dot-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:24:01+00:00", "slug": "gta6-no-missions-fix-how", "pass": false, "blockers": ["QA: hook: Short 'short' opens with a question ('No missions showing in GTA 6?'). Questions first kept 35% of viewers vs 60% for a statement: open with the resul"]}
+{"at": "2026-12-31T01:24:08+00:00", "slug": "gta6-no-missions-fix-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:30:07+00:00", "slug": "gta6-parachute-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:30:07+00:00", "slug": "gta6-no-missions-fix-how", "pass": true, "blockers": []}
+{"at": "2026-12-31T01:30:07+00:00", "slug": "gta6-aim-dot-how", "pass": true, "blockers": []}

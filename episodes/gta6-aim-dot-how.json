@@ -1,0 +1,527 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-aim-dot-how",
+ "title": "How to change the aim dot in GTA 6",
+ "first_frame": "Our drawing of four aim shapes with the dot lit up, lettering 'AIM DOT / CHANGE IT'",
+ "short_title": "How to change the aim dot in GTA 6 🎯 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to change the aim dot in GTA 6 🎯 #GTA6 #Shorts",
+  "GTA 6 reticle settings: get the small dot back #GTA6 #Shorts",
+  "GTA 6 crosshair: 4 shapes and where to find them #GTA6 #Shorts"
+ ],
+ "short_description": "How to change the aim dot in GTA 6: pause, open Settings, then UI, and scroll down to Reticle. Reticle Shape has four options: Complex, Simple, Dot and None.\n\nDot is the small one in the middle of the screen. In the same place you can change the size.\n\nLooking for a colour option? The Click didn't find one in that menu.\n\nWe haven't tested this ourselves: it comes from players' guides, and an update can move the menu.\n\nDrawings: our own illustrations, not the real menus. Sources: The Click, XboxPlay (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Dot or Simple? One word 👇",
+ "short_pinned_comment_es": "¿Punto o simple? Una palabra 👇",
+ "tags": [
+  "gta 6 how to change aim dot",
+  "gta 6 reticle",
+  "gta 6 reticle settings",
+  "gta 6 reticle change",
+  "gta 6 crosshair",
+  "gta 6 how to change reticle",
+  "gta 6 how to change crosshair"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo cambiar la mira en GTA 6 🎯 #GTA6",
+  "title_options": [
+   "Cómo cambiar la mira en GTA 6 🎯 #GTA6",
+   "GTA 6: cómo poner el punto como mira #GTA6",
+   "Cambiar la mira en GTA 6: 4 formas #GTA6"
+  ],
+  "description": "Cómo cambiar la mira en GTA 6: pausa, abre los ajustes, entra a la parte de interfaz y baja hasta la retícula (en inglés: Settings > UI > Reticle). La forma tiene cuatro opciones: Complex, Simple, Dot y None.\n\nDot es el punto pequeño del centro. Ahí mismo puedes cambiar el tamaño.\n\n¿Buscas cambiar el color? The Click no encontró esa opción en ese menú.\n\nUsamos los nombres en inglés porque no pudimos confirmar cómo aparecen en español dentro del juego. No lo probamos nosotros: viene de sitios de jugadores, y una actualización puede mover el menú.\n\nDibujos: ilustraciones propias, no los menús reales. Fuentes: The Click, XboxPlay (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "como cambiar la mira en gta 6",
+   "gta 6 cambiar la mira",
+   "gta 6 como cambiar la mira",
+   "gta 6 cambiar punto de mira",
+   "mira gta 6",
+   "gta 6 punto de mira"
+  ]
+ },
+ "sources": [
+  "https://www.theclick.gg/?p=126068",
+  "https://xboxplay.games/gta-6/gta-6-how-to-change-reticle-crosshair-settings-77393"
+ ],
+ "facts_note": "Left out of the voice: colour (one readable source), visibility sliders, Persistent Center Dot.",
+ "proposal_id": "dec30-typed2:gta6-aim-dot-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "AIM DOT CHANGE IT",
+   "text": "You can change the aim dot in GTA 6.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "AIM DOT",
+     "CHANGE IT"
+    ],
+    "pink": [
+     "CHANGE IT"
+    ],
+    "seed": 9768,
+    "bg": "photo:media/art/how-reticle.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "LA MIRA CÁMBIALA ASÍ",
+   "text_es": "En GTA 6 puedes cambiar la mira.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "LA MIRA",
+     "CÁMBIALA ASÍ"
+    ],
+    "pink": [
+     "CÁMBIALA ASÍ"
+    ],
+    "seed": 9768,
+    "bg": "photo:media/art/how-reticle.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SETTINGS THEN UI",
+   "text": "Pause, open Settings, then the U I page.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SETTINGS",
+     "THEN UI"
+    ],
+    "pink": [
+     "THEN UI"
+    ],
+    "seed": 9769,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 1 of 3",
+    "src": "The Click · XboxPlay"
+   },
+   "headline_es": "AJUSTES INTERFAZ",
+   "text_es": "Pausa, abre los ajustes y entra a la parte de interfaz.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AJUSTES",
+     "INTERFAZ"
+    ],
+    "pink": [
+     "INTERFAZ"
+    ],
+    "seed": 9769,
+    "bg": "photo:media/art/menu-row.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 1 de 3 · en inglés: UI",
+    "src": "The Click · XboxPlay",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SCROLL DOWN TO RETICLE",
+   "text": "Scroll down to Reticle.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SCROLL DOWN",
+     "TO RETICLE"
+    ],
+    "pink": [
+     "TO RETICLE"
+    ],
+    "seed": 9770,
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "step 2 of 3"
+   },
+   "headline_es": "BAJA HASTA LA RETÍCULA",
+   "text_es": "Baja hasta la retícula.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BAJA HASTA",
+     "LA RETÍCULA"
+    ],
+    "pink": [
+     "LA RETÍCULA"
+    ],
+    "seed": 9770,
+    "bg": "photo:media/art/menu-row-2.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "paso 2 de 3 · en inglés: Reticle",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "4 SHAPES COMPLEX TO NONE",
+   "text": "Reticle Shape has four options: Complex, Simple, Dot and None.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "4 SHAPES",
+     "COMPLEX TO NONE"
+    ],
+    "pink": [
+     "COMPLEX TO NONE"
+    ],
+    "seed": 9771,
+    "sub": "step 3 of 3"
+   },
+   "headline_es": "4 FORMAS DE COMPLEJA A N",
+   "text_es": "La forma tiene cuatro opciones: compleja, simple, punto o ninguna.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "4 FORMAS",
+     "DE COMPLEJA A NINGUNA"
+    ],
+    "pink": [
+     "DE COMPLEJA A NINGUNA"
+    ],
+    "seed": 9771,
+    "sub": "Complex · Simple · Dot · None",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "PICK DOT SMALL AND CLEAN",
+   "text": "Dot is the small one in the middle.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PICK DOT",
+     "SMALL AND CLEAN"
+    ],
+    "pink": [
+     "SMALL AND CLEAN"
+    ],
+    "seed": 9772
+   },
+   "headline_es": "ELIGE EL PUNTO PEQUEÑO Y",
+   "text_es": "El punto es pequeño y queda justo en el centro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ELIGE EL PUNTO",
+     "PEQUEÑO Y LIMPIO"
+    ],
+    "pink": [
+     "PEQUEÑO Y LIMPIO"
+    ],
+    "seed": 9772,
+    "sub": "en inglés: Dot",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "SIZE? SAME MENU",
+   "text": "You can change the size there too.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SIZE?",
+     "SAME MENU"
+    ],
+    "pink": [
+     "SAME MENU"
+    ],
+    "seed": 9773
+   },
+   "headline_es": "¿EL TAMAÑO? EN EL MISMO",
+   "text_es": "Ahí mismo puedes cambiar el tamaño.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿EL TAMAÑO?",
+     "EN EL MISMO MENÚ"
+    ],
+    "pink": [
+     "EN EL MISMO MENÚ"
+    ],
+    "seed": 9773,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DOT OR SIMPLE? ONE WORD",
+   "text": "Dot or Simple? Comment one word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DOT OR SIMPLE?",
+     "ONE WORD"
+    ],
+    "pink": [
+     "ONE WORD"
+    ],
+    "seed": 9774
+   },
+   "headline_es": "¿PUNTO O SIMPLE?",
+   "text_es": "¿Punto o simple? Comenta cuál prefieres.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PUNTO O SIMPLE?",
+     "UNA PALABRA"
+    ],
+    "pink": [
+     "UNA PALABRA"
+    ],
+    "seed": 9774,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The aim marker is changed under Settings > UI > Reticle",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "change the aim dot",
+    "Settings",
+    "Reticle"
+   ],
+   "keywords_es": [
+    "cambiar la mira",
+    "parte de interfaz",
+    "retícula",
+    "La forma"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/?p=126068",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "go to Pause > Settings > UI > Reticle",
+     "quote": "go to Pause > Settings > UI > Reticle",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1018c0b38b5e956",
+      "q": "5b61e9602266",
+      "fetched": "2026-12-31T01:21:18Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-change-reticle-crosshair-settings-77393",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "simply change the Reticle Shape to None",
+     "quote": "simply change the Reticle Shape to None",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1f607fab45133d0",
+      "q": "06bbfd38f391",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Reticle Shape has four options: Complex, Simple, Dot and None",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "four options",
+    "Complex, Simple, Dot and None"
+   ],
+   "keywords_es": [
+    "cuatro opciones",
+    "compleja, simple, punto o ninguna"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/?p=126068",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "There are four shape options: Complex, Simple, Dot and None",
+     "quote": "There are four shape options: Complex, Simple, Dot and None",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1018c0b38b5e956",
+      "q": "1cf22c4a4369",
+      "fetched": "2026-12-31T01:21:18Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-change-reticle-crosshair-settings-77393",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Selecting ‘None’ will mean that there is no crosshair.",
+     "quote": "Selecting ‘None’ will mean that there is no crosshair.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1f607fab45133d0",
+      "q": "0ad8edba6133",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Dot is a single small dot in the centre",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "small one in the middle"
+   ],
+   "keywords_es": [
+    "justo en el centro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/?p=126068",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Dot is the small central marker",
+     "quote": "Dot is the small central marker",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1018c0b38b5e956",
+      "q": "f515534ebcdf",
+      "fetched": "2026-12-31T01:21:18Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-change-reticle-crosshair-settings-77393",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "With ‘Dot’ , you get the single dot crosshair",
+     "quote": "With ‘Dot’ , you get the single dot crosshair",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1f607fab45133d0",
+      "q": "37c3290e9fa1",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The size can be changed in the same menu",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "change the size there"
+   ],
+   "keywords_es": [
+    "cambiar el tamaño"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/?p=126068",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "the menu lets you change its shape, size, visibility and hit-marker effects",
+     "quote": "the menu lets you change its shape, size, visibility and hit-marker effects",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1018c0b38b5e956",
+      "q": "771d41b3ca11",
+      "fetched": "2026-12-31T01:21:18Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-change-reticle-crosshair-settings-77393",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "you can change the size of the crosshair (2 options)",
+     "quote": "you can change the size of the crosshair (2 options)",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "d1f607fab45133d0",
+      "q": "2d17f0739b8e",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  }
+ ]
+}

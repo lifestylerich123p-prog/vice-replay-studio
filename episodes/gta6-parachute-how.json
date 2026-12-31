@@ -1,0 +1,629 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-parachute-how",
+ "title": "How to use a parachute in GTA 6",
+ "first_frame": "Our drawing of an open parachute beside the X and A buttons, lettering 'PARACHUTE / PRESS X OR A'",
+ "short_title": "How to use a parachute in GTA 6 🪂 #GTA6 #Shorts",
+ "short_title_options": [
+  "How to use a parachute in GTA 6 🪂 #GTA6 #Shorts",
+  "GTA 6 parachute: where to get one and how to open it #GTA6 #Shorts",
+  "GTA 6 parachute not opening? Check this slot #GTA6 #Shorts"
+ ],
+ "short_description": "How to use a parachute in GTA 6: press Cross on PS5 or A on Xbox while you're falling.\n\nWhere to get one: Ammu-Nation sells them. PC Gamer says to look for the branches with a shirt icon on the map, and Gamertweak says some may not have it until later in the story. Prices differ between guides, and some Vice City rooftops have free ones.\n\nTo equip it, open the weapon wheel (L1 or LB), go to Items and pick the slot at the bottom left. It shares that slot with body armor, so if armor is selected the parachute won't open: Gamertweak says to press R2 or RT to switch, Shacknews says X or A. Getting into an aircraft gives you one automatically, according to Shacknews and Gamertweak.\n\nLanding: guides disagree about which way to push the left stick to slow down, so try it from high up first.\n\nWe haven't tested this ourselves: it comes from players' guides.\n\nDrawings: our own illustrations. Sources: Gamertweak, Shacknews, XboxPlay, PC Gamer, Game8 (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Where would you jump first? One place 👇",
+ "short_pinned_comment_es": "¿Desde dónde saltarías primero? Un lugar 👇",
+ "tags": [
+  "gta 6 parachute",
+  "gta 6 how to use parachute",
+  "gta 6 how to open parachute",
+  "gta 6 how to deploy parachute",
+  "gta 6 parachute location",
+  "gta 6 parachute controls",
+  "gta 6 parachute xbox"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Cómo usar el paracaídas en GTA 6 🪂 #GTA6",
+  "title_options": [
+   "Cómo usar el paracaídas en GTA 6 🪂 #GTA6",
+   "GTA 6 paracaídas: dónde conseguirlo y cómo abrirlo #GTA6",
+   "¿No abre el paracaídas en GTA 6? Revisa esto #GTA6"
+  ],
+  "description": "Cómo usar el paracaídas en GTA 6: presiona X en PS5 o A en Xbox mientras caes.\n\nDónde conseguirlo: lo venden en Ammu-Nation. PC Gamer dice que busques las que tienen una camiseta en el mapa, y Gamertweak dice que algunas no lo tienen hasta más adelante en la historia. El precio cambia según la fuente. Además, en algunas azoteas de Vice City hay gratis.\n\nPara equiparlo, abre la rueda de armas (L1 o LB), pasa a los objetos (en inglés: Items) y elige el espacio de abajo a la izquierda. Comparte lugar con el chaleco antibalas: si tienes el chaleco seleccionado, no se abre. Para cambiar, Gamertweak dice R2 o RT y Shacknews dice X o A. Al subir a una aeronave te dan uno automáticamente, según Shacknews y Gamertweak.\n\nAl aterrizar: las fuentes no coinciden en hacia dónde mover la palanca izquierda para frenar, así que pruébalo primero desde muy alto.\n\nNo lo probamos nosotros: viene de sitios de jugadores.\n\nDibujos: ilustraciones propias. Fuentes: Gamertweak, Shacknews, XboxPlay, PC Gamer, Game8 (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "gta 6 paracaidas",
+   "como usar paracaidas gta 6",
+   "gta 6 como usar paracaidas",
+   "como abrir el paracaidas en gta 6",
+   "gta 6 donde conseguir paracaidas",
+   "gta 6 salto paracaidas"
+  ]
+ },
+ "sources": [
+  "https://gamertweak.com/how-to-use-parachute-gta-6/",
+  "https://game8.co/games/GTA-6/archives/639307",
+  "https://www.shacknews.com/article/151607/how-to-use-parachutes-gta6",
+  "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-get-a-parachute-amp-best-jump-locations-77423"
+ ],
+ "facts_note": "Left out: price (250, 300 or varies by guide) and which way to push the left stick when landing (Game8 and Gamertweak disagree).",
+ "proposal_id": "dec30-typed2:gta6-parachute-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "PARACHUTE PRESS X OR A",
+   "text": "To open a parachute in GTA 6, press X while falling. On Xbox, press A.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PARACHUTE",
+     "PRESS X OR A"
+    ],
+    "pink": [
+     "PRESS X OR A"
+    ],
+    "seed": 9761,
+    "bg": "photo:media/art/how-chute.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "while falling"
+   },
+   "headline_es": "PARACAÍDAS PRESIONA X O",
+   "text_es": "Para abrir el paracaídas en GTA 6, presiona equis mientras caes. En Xbox, el botón A.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PARACAÍDAS",
+     "PRESIONA X O A"
+    ],
+    "pink": [
+     "PRESIONA X O A"
+    ],
+    "seed": 9761,
+    "bg": "photo:media/art/how-chute.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "mientras caes",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GET ONE AT AMMU-NATION",
+   "text": "Get one at an Ammu-Nation. Look for the shirt icon.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GET ONE AT",
+     "AMMU-NATION"
+    ],
+    "pink": [
+     "AMMU-NATION"
+    ],
+    "seed": 9762,
+    "src": "PC Gamer · Gamertweak",
+    "sub": "with a shirt icon on the map"
+   },
+   "headline_es": "CÓMPRALO EN AMMU-NATION",
+   "text_es": "Cómpralo en Ammu-Nation. Busca la que tiene una camiseta en el mapa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CÓMPRALO EN",
+     "AMMU-NATION"
+    ],
+    "pink": [
+     "AMMU-NATION"
+    ],
+    "seed": 9762,
+    "src": "PC Gamer · Gamertweak",
+    "locale": "es",
+    "sub": "con una camiseta en el mapa"
+   }
+  },
+  {
+   "headline": "OR FREE ON SOME ROOFTOPS",
+   "text": "Or free, on some Vice City rooftops.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OR FREE ON",
+     "SOME ROOFTOPS"
+    ],
+    "pink": [
+     "SOME ROOFTOPS"
+    ],
+    "seed": 9763,
+    "src": "PC Gamer · Shacknews"
+   },
+   "headline_es": "O GRATIS EN ALGUNAS AZOT",
+   "text_es": "O búscalo gratis en algunas azoteas de Vice City.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "O GRATIS EN",
+     "ALGUNAS AZOTEAS"
+    ],
+    "pink": [
+     "ALGUNAS AZOTEAS"
+    ],
+    "seed": 9763,
+    "src": "PC Gamer · Shacknews",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WEAPON WHEEL THEN ITEMS",
+   "text": "Then open the weapon wheel, go to Items, and pick it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WEAPON WHEEL",
+     "THEN ITEMS"
+    ],
+    "pink": [
+     "THEN ITEMS"
+    ],
+    "seed": 9764,
+    "sub": "hold L1 or LB"
+   },
+   "headline_es": "RUEDA DE ARMAS LUEGO OBJ",
+   "text_es": "Luego abre la rueda de armas, pasa a los objetos y elígelo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "RUEDA DE ARMAS",
+     "LUEGO OBJETOS"
+    ],
+    "pink": [
+     "LUEGO OBJETOS"
+    ],
+    "seed": 9764,
+    "sub": "L1 o LB · en inglés: Items",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "SAME SLOT AS BODY ARMOR",
+   "text": "Careful. It shares a slot with body armor.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SAME SLOT AS",
+     "BODY ARMOR"
+    ],
+    "pink": [
+     "BODY ARMOR"
+    ],
+    "seed": 9765
+   },
+   "headline_es": "MISMO LUGAR QUE EL CHALE",
+   "text_es": "Ojo: comparte lugar con el chaleco antibalas.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MISMO LUGAR QUE",
+     "EL CHALECO"
+    ],
+    "pink": [
+     "EL CHALECO"
+    ],
+    "seed": 9765,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ARMOR SELECTED? IT WON'T",
+   "text": "If the armor is selected, the parachute won't open.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ARMOR SELECTED?",
+     "IT WON'T OPEN"
+    ],
+    "pink": [
+     "IT WON'T OPEN"
+    ],
+    "seed": 9766,
+    "sub": "R2 or RT switches it",
+    "src": "Gamertweak"
+   },
+   "headline_es": "¿CHALECO ELEGIDO?",
+   "text_es": "Si tienes el chaleco seleccionado, el paracaídas no se abre.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CHALECO ELEGIDO?",
+     "NO SE ABRE"
+    ],
+    "pink": [
+     "NO SE ABRE"
+    ],
+    "seed": 9766,
+    "locale": "es",
+    "sub": "R2 o RT para cambiar",
+    "src": "Gamertweak"
+   },
+   "result": true
+  },
+  {
+   "headline": "WHERE WOULD YOU JUMP FIR",
+   "text": "Where would you jump first? Comment one place.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHERE WOULD YOU",
+     "JUMP FIRST?"
+    ],
+    "pink": [
+     "JUMP FIRST?"
+    ],
+    "seed": 9767
+   },
+   "headline_es": "¿DESDE DÓNDE SALTARÍAS?",
+   "text_es": "¿Desde dónde saltarías primero? Comenta un lugar.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DESDE DÓNDE",
+     "SALTARÍAS?"
+    ],
+    "pink": [
+     "SALTARÍAS?"
+    ],
+    "seed": 9767,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Cross on PS5 or A on Xbox opens the parachute while falling",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "press X while falling",
+    "press A"
+   ],
+   "keywords_es": [
+    "presiona equis",
+    "mientras caes",
+    "el botón A"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-use-parachute-gta-6/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "Press Cross on PS5 or A on Xbox while falling to deploy the parachute.",
+     "quote": "Press Cross on PS5 or A on Xbox while falling to deploy the parachute.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "66b7b105e2798b46",
+      "q": "3e604267c28d",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639307",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "press X (A for Xbox) to deploy your equipped parachute",
+     "quote": "press X (A for Xbox) to deploy your equipped parachute",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7407e25997634cdc",
+      "q": "694885ccfabf",
+      "fetched": "2026-12-31T01:20:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Ammu-Nation sells parachutes",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "at an Ammu-Nation"
+   ],
+   "keywords_es": [
+    "en Ammu-Nation"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-use-parachute-gta-6/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "You can buy one from Ammu-Nation",
+     "quote": "You can buy one from Ammu-Nation",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "66b7b105e2798b46",
+      "q": "8bc132423f48",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151607/how-to-use-parachutes-gta6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "you can buy them from an Ammu-Nation",
+     "quote": "you can buy them from an Ammu-Nation",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "8d07e47f399d49d6",
+      "q": "fb5a646c1cfe",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "PC Gamer: the Ammu-Nations with a shirt icon on the map sell parachutes",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "shirt icon"
+   ],
+   "keywords_es": [
+    "camiseta en el mapa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "You can buy a parachute at Ammu-Nation locations that sell clothes, indicated by the shirt icon on the map",
+     "quote": "You can buy a parachute at Ammu-Nation locations that sell clothes, indicated by the shirt icon on the map",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "700375613ba23b30",
+      "q": "087c667470de",
+      "fetched": "2026-12-31T01:20:48Z"
+     }
+    },
+    {
+     "url": "https://gamertweak.com/how-to-use-parachute-gta-6/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "You can buy one from Ammu-Nation",
+     "quote": "You can buy one from Ammu-Nation",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "66b7b105e2798b46",
+      "q": "8bc132423f48",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some Vice City rooftops have free parachutes",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "Vice City rooftops",
+    "Or free"
+   ],
+   "keywords_es": [
+    "azoteas de Vice City",
+    "gratis"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-parachute-how-to-get/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Some skyscrapers have a box of parachutes waiting for you on the roof.",
+     "quote": "Some skyscrapers have a box of parachutes waiting for you on the roof.",
+     "publisher": "PC Gamer",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "700375613ba23b30",
+      "q": "f8d519baff76",
+      "fetched": "2026-12-31T01:20:48Z"
+     }
+    },
+    {
+     "url": "https://www.shacknews.com/article/151607/how-to-use-parachutes-gta6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "or find one on the rooftop of Vice City",
+     "quote": "or find one on the rooftop of Vice City",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "8d07e47f399d49d6",
+      "q": "f9a4fe21cdad",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Equip it from the Items part of the weapon wheel",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "weapon wheel",
+    "go to Items"
+   ],
+   "keywords_es": [
+    "rueda de armas",
+    "pasa a los objetos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.shacknews.com/article/151607/how-to-use-parachutes-gta6",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "open the weapon wheel (L1/LB) and go to the item tab",
+     "quote": "open the weapon wheel (L1/LB) and go to the item tab",
+     "publisher": "Shacknews",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "8d07e47f399d49d6",
+      "q": "1647c86b47a6",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/639307",
+     "type": "guide",
+     "published": "2026-11-21",
+     "checked": "direct",
+     "supports": "Parachutes can be equipped by opening the Weapon wheel then navigating to the Items wheel",
+     "quote": "Parachutes can be equipped by opening the Weapon wheel then navigating to the Items wheel",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7407e25997634cdc",
+      "q": "be2179d016db",
+      "fetched": "2026-12-31T01:20:48Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "It shares its slot with body armor; with armor selected the parachute does not open",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "shares a slot with body armor",
+    "the parachute won't open"
+   ],
+   "keywords_es": [
+    "comparte lugar con el chaleco",
+    "no se abre"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/how-to-use-parachute-gta-6/",
+     "type": "guide",
+     "published": "2026-12-16",
+     "checked": "direct",
+     "supports": "If body armor is selected in the shared slot, you won’t be able to deploy the parachute when you need it.",
+     "quote": "If body armor is selected in the shared slot, you won’t be able to deploy the parachute when you need it.",
+     "publisher": "Gamertweak",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "66b7b105e2798b46",
+      "q": "238de13d1d3e",
+      "fetched": "2026-12-31T01:20:47Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-get-a-parachute-amp-best-jump-locations-77423",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "parachutes take up the same item slot as Body Armour",
+     "quote": "parachutes take up the same item slot as Body Armour",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7cd4f6a2dd434de9",
+      "q": "bd8796d59ca6",
+      "fetched": "2026-12-31T01:20:48Z"
+     }
+    }
+   ]
+  }
+ ]
+}

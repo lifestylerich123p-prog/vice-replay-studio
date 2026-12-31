@@ -24,6 +24,8 @@ COUNTED = {"gta-6-garage-codes": (13, CODES), "codigos-de-garajes-gta-6": (13, C
            "gta-6-safe-codes": (5, SAFES), "codigos-cajas-fuertes-gta-6": (5, SAFES),
            "gta-6-missable-missions": (5, "tourist checking cartel sunset protective"),
            "misiones-perdibles-gta-6": (5, "tourist checking cartel sunset protective"),
+           "gta-6-missions-not-showing": (6, "story phone calls playing time update"),
+           "no-aparecen-misiones-gta-6": (6, "historia celular llamadas juegas tiempo actualización"),
            "gta-6-max-health-stamina-focus": (9, "alien satan flush obstacle strawberry rum iguana ranges meditation"),
            "subir-vida-maxima-gta-6": (9, "alien satán flush obstáculos fresa ron iguanas tiro meditación")}
 OWN_WORDS = {"\U0001f534 GTA 6 news: live updates": ("/guides/gta-6-launch-live/", "Every confirmed update since launch, newest first"),

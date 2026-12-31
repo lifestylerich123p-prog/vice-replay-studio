@@ -1,0 +1,535 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-no-missions-fix-how",
+ "title": "No missions showing in GTA 6? Do this",
+ "first_frame": "Our drawing of an empty map with a question mark and a phone with messages and a moon, lettering 'NO MISSIONS? / PHONE, THEN SLEEP'",
+ "short_title": "No missions showing in GTA 6? Do this 📱 #GTA6 #Shorts",
+ "short_title_options": [
+  "No missions showing in GTA 6? Do this 📱 #GTA6 #Shorts",
+  "GTA 6 missions not showing up: 4 things to check #GTA6 #Shorts",
+  "GTA 6 no missions on the map? Check your phone #GTA6 #Shorts"
+ ],
+ "short_description": "No missions showing in GTA 6? Check these in order.\n\n1. Open the map, then its index, and look at the pink Story list. Some objectives are listed there without a marker on the map, says The Click.\n2. Check your phone. The next job can come as a call or a message, and XboxPlay says some only start once you reply.\n3. Let time pass. Some story calls only come after time passes in the game (The Click mentions about a day for one of them), so sleep at your safehouse.\n4. Update the game. Rockstar's November 30 update fixed story missions that weren't available.\n\nKeep your current save while you try this.\n\nWe haven't tested this ourselves: it comes from players' guides and the patch notes.\n\nDrawings: our own illustrations. Sources: The Click, XboxPlay, Dexerto, VICE (read December 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which chapter are you in? One number 👇",
+ "short_pinned_comment_es": "¿En qué capítulo vas? Un número 👇",
+ "tags": [
+  "gta 6 no missions",
+  "gta 6 no missions showing",
+  "gta 6 no missions showing up",
+  "gta 6 missions not showing up",
+  "gta 6 no missions on map",
+  "gta 6 no missions popping up",
+  "gta 6 story missions not showing up"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "¿No te aparecen misiones en GTA 6? Haz esto 📱 #GTA6",
+  "title_options": [
+   "¿No te aparecen misiones en GTA 6? Haz esto 📱 #GTA6",
+   "GTA 6 no salen misiones: 4 cosas que revisar #GTA6",
+   "GTA 6 sin misiones en el mapa: revisa el celular #GTA6"
+  ],
+  "description": "¿No te aparecen misiones en GTA 6? Revisa esto en orden.\n\n1. Abre el mapa, luego su índice, y mira la lista rosa de la historia (en inglés: Story). Ahí salen objetivos que no tienen marcador en el mapa, según The Click.\n2. Revisa el celular. La siguiente misión puede llegar por llamada o mensaje, y XboxPlay dice que algunas solo empiezan cuando respondes.\n3. Deja pasar el tiempo. Algunas llamadas solo llegan cuando pasa tiempo en el juego (The Click habla de más o menos un día en una de ellas), así que duerme en tu refugio.\n4. Actualiza el juego. La actualización del 30 de noviembre corrigió misiones de la historia que no estaban disponibles.\n\nConserva tu partida actual mientras pruebas.\n\nNo lo probamos nosotros: viene de sitios de jugadores y de las notas de la actualización.\n\nDibujos: ilustraciones propias. Fuentes: The Click, XboxPlay, Dexerto, VICE (leídas en diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "gta 6 no me aparecen misiones",
+   "gta 6 no salen misiones",
+   "gta 6 porque no me aparecen misiones",
+   "gta 6 no me salen misiones",
+   "no me aparecen mas misiones en gta 6",
+   "gta 6 sin misiones"
+  ]
+ },
+ "sources": [
+  "https://www.theclick.gg/gta-6-next-mission-not-showing/",
+  "https://xboxplay.games/gta-6/gta-6-no-missions-showing-how-to-unlock-next-mission-77503",
+  "https://www.dexerto.com/wikis/gta-6/update-patch-notes/",
+  "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/"
+ ],
+ "facts_note": "Left out of the voice: calling every contact again (XboxPlay only). The VICE line is its summary of the patch notes.",
+ "proposal_id": "dec30-typed2:gta6-no-missions-fix-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "NO MISSIONS? PHONE, THEN",
+   "text": "If GTA 6 shows no missions, check your in-game phone, then sleep.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO MISSIONS?",
+     "PHONE, THEN SLEEP"
+    ],
+    "pink": [
+     "PHONE, THEN SLEEP"
+    ],
+    "seed": 9775,
+    "bg": "photo:media/art/how-nomission.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿SIN MISIONES? CELULAR Y",
+   "text_es": "Si no te aparecen misiones en GTA 6, revisa el celular del juego y luego duerme.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIN MISIONES?",
+     "CELULAR Y A DORMIR"
+    ],
+    "pink": [
+     "CELULAR Y A DORMIR"
+    ],
+    "seed": 9775,
+    "bg": "photo:media/art/how-nomission.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "OPEN THE MAP STORY LIST",
+   "text": "But first, open the map and look at the Story list.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OPEN THE MAP",
+     "STORY LIST"
+    ],
+    "pink": [
+     "STORY LIST"
+    ],
+    "seed": 9776,
+    "sub": "the pink one",
+    "src": "The Click · XboxPlay"
+   },
+   "headline_es": "ABRE EL MAPA LISTA DE HI",
+   "text_es": "Pero antes, abre el mapa y mira la lista de la historia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ABRE EL MAPA",
+     "LISTA DE HISTORIA"
+    ],
+    "pink": [
+     "LISTA DE HISTORIA"
+    ],
+    "seed": 9776,
+    "sub": "la rosa · en inglés: Story",
+    "src": "The Click · XboxPlay",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CHECK YOUR PHONE CALLS +",
+   "text": "Then your phone. The next job can come as a call or a message.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHECK YOUR PHONE",
+     "CALLS + MESSAGES"
+    ],
+    "pink": [
+     "CALLS + MESSAGES"
+    ],
+    "seed": 9777
+   },
+   "headline_es": "REVISA EL CELULAR LLAMAD",
+   "text_es": "Luego, el celular: la próxima misión puede llegar por llamada o mensaje.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "REVISA EL CELULAR",
+     "LLAMADAS Y MENSAJES"
+    ],
+    "pink": [
+     "LLAMADAS Y MENSAJES"
+    ],
+    "seed": 9777,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LET TIME PASS SLEEP",
+   "text": "Some calls only come after time passes. So sleep.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LET TIME PASS",
+     "SLEEP"
+    ],
+    "pink": [
+     "SLEEP"
+    ],
+    "seed": 9778,
+    "sub": "at your safehouse"
+   },
+   "headline_es": "DEJA PASAR TIEMPO DUERME",
+   "text_es": "Algunas llamadas llegan cuando pasa el tiempo. Así que duerme.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "DEJA PASAR TIEMPO",
+     "DUERME"
+    ],
+    "pink": [
+     "DUERME"
+    ],
+    "seed": 9778,
+    "sub": "en tu refugio",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "STILL NOTHING? UPDATE TH",
+   "text": "Still nothing? Update the game.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "STILL NOTHING?",
+     "UPDATE THE GAME"
+    ],
+    "pink": [
+     "UPDATE THE GAME"
+    ],
+    "seed": 9779
+   },
+   "headline_es": "¿SIGUE IGUAL? ACTUALIZA",
+   "text_es": "¿Sigue igual? Actualiza el juego.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿SIGUE IGUAL?",
+     "ACTUALIZA EL JUEGO"
+    ],
+    "pink": [
+     "ACTUALIZA EL JUEGO"
+    ],
+    "seed": 9779,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOVEMBER 30 PATCH FIXED",
+   "text": "The November thirtieth patch fixed missing story missions.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOVEMBER 30 PATCH",
+     "FIXED SOME"
+    ],
+    "pink": [
+     "FIXED SOME"
+    ],
+    "seed": 9780,
+    "src": "Dexerto · VICE"
+   },
+   "headline_es": "30 DE NOVIEMBRE CORRIGIÓ",
+   "text_es": "La actualización del treinta de noviembre corrigió misiones que no salían.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "30 DE NOVIEMBRE",
+     "CORRIGIÓ VARIAS"
+    ],
+    "pink": [
+     "CORRIGIÓ VARIAS"
+    ],
+    "seed": 9780,
+    "src": "Dexerto · VICE",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "WHICH CHAPTER?",
+   "text": "Which chapter are you in? Comment the number.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WHICH CHAPTER?",
+     "ONE NUMBER"
+    ],
+    "pink": [
+     "ONE NUMBER"
+    ],
+    "seed": 9781
+   },
+   "headline_es": "¿QUÉ CAPÍTULO? UN NÚMERO",
+   "text_es": "¿En qué capítulo vas? Comenta el número.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿QUÉ CAPÍTULO?",
+     "UN NÚMERO"
+    ],
+    "pink": [
+     "UN NÚMERO"
+    ],
+    "seed": 9781,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Available story objectives are listed under Story in the map index",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Story list",
+    "open the map"
+   ],
+   "keywords_es": [
+    "lista de la historia",
+    "abre el mapa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-next-mission-not-showing/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "You’ll find the available story objectives there, with optional missions listed separately.",
+     "quote": "You’ll find the available story objectives there, with optional missions listed separately.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "adf64349d230c63b",
+      "q": "c0008db3e668",
+      "fetched": "2026-12-31T01:21:01Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-no-missions-showing-how-to-unlock-next-mission-77503",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "you should usually be able to see all current Story missions by opening the ‘Story’ section on the map",
+     "quote": "you should usually be able to see all current Story missions by opening the ‘Story’ section on the map",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7539994ab7e5ac29",
+      "q": "98ad2a0349d1",
+      "fetched": "2026-12-31T01:21:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The next job can arrive as a phone call or a message",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "call or a message",
+    "in-game phone"
+   ],
+   "keywords_es": [
+    "por llamada o mensaje",
+    "el celular"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-next-mission-not-showing/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "can open up another through a phone call or message",
+     "quote": "can open up another through a phone call or message",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "adf64349d230c63b",
+      "q": "dc063df6412e",
+      "fetched": "2026-12-31T01:21:01Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-no-missions-showing-how-to-unlock-next-mission-77503",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "you will be called by contacts once a new mission has unlocked",
+     "quote": "you will be called by contacts once a new mission has unlocked",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7539994ab7e5ac29",
+      "q": "eedd333c4875",
+      "fetched": "2026-12-31T01:21:00Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Some story calls and missions need in-game time to pass; sleeping passes time",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "after time passes",
+    "then sleep"
+   ],
+   "keywords_es": [
+    "cuando pasa el tiempo",
+    "luego duerme"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-no-missions-showing-how-to-unlock-next-mission-77503",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Many story missions will not appear until a certain amount of in-game time has passed.",
+     "quote": "Many story missions will not appear until a certain amount of in-game time has passed.",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "7539994ab7e5ac29",
+      "q": "3f4bdc27015b",
+      "fetched": "2026-12-31T01:21:00Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-next-mission-not-showing/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Brian generally calls about an in-game day later",
+     "quote": "Brian generally calls about an in-game day later",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "adf64349d230c63b",
+      "q": "b2d16b1db373",
+      "fetched": "2026-12-31T01:21:01Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The November 30 update fixed story missions that were not available",
+   "material": true,
+   "kind": "date",
+   "keywords": [
+    "November thirtieth patch",
+    "Update the game"
+   ],
+   "keywords_es": [
+    "treinta de noviembre",
+    "Actualiza el juego"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/update-patch-notes/",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Fixed multiple issues that resulted in story missions not being available",
+     "quote": "Fixed multiple issues that resulted in story missions not being available",
+     "publisher": "Dexerto",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "720c86000668fc1b",
+      "q": "be68da55c8c4",
+      "fetched": "2026-12-31T01:22:45Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/gta-6-update-1-003-000-patch-notes/",
+     "type": "guide",
+     "published": "2026-11-30",
+     "checked": "direct",
+     "supports": "Fixed blocked story missions",
+     "quote": "Fixed blocked story missions",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2026-12-24",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-24",
+      "sha": "5590129b2690dcd2",
+      "q": "b516f047fab0",
+      "fetched": "2026-12-24T18:46:42Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-next-mission-not-showing/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Rockstar now confirms further progression fixes across all chapters",
+     "quote": "Rockstar now confirms further progression fixes across all chapters",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-30",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-30",
+      "sha": "adf64349d230c63b",
+      "q": "524e32ddf2ba",
+      "fetched": "2026-12-31T01:21:01Z"
+     }
+    }
+   ]
+  }
+ ]
+}

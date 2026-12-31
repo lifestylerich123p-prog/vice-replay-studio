@@ -618,7 +618,7 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
               "darts", "dardos", "online",
               "gyms", "gimnasios", "golf", "safe-codes", "cajas-fuertes", "workout", "ejercicio",
               "controls", "controles", "questions-answered", "preguntas-gta", "customization", "peinados",
-              "challenges", "desafios", "missable", "perdibles", "max-health", "vida-maxima", "como-hacer",
+              "challenges", "desafios", "missable", "perdibles", "missions-not-showing", "no-aparecen-misiones", "max-health", "vida-maxima", "como-hacer",
               "buy-houses", "comprar-casas", "launch-day-survival", "guia-lanzamiento", "code-not-working", "codigo-gta-6-no-funciona",
               "ajustes")),  # tech after Jan 6 (hardware-bridge reading: no new related cards on its pages before that)  # Dec 24: guides behind the gym, golf and safe Shorts
     ("tech", ("settings", "ssd", "storage", "espacio", "ps5-pro", "pc", "fps")),
