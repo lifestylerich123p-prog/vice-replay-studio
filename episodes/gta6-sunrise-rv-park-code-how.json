@@ -20,7 +20,7 @@
   "GTA 6 Sunrise RV Park password: the dock safe 🔐 #GTA6 #Shorts",
   "GTA 6 RV park safe code: where to use it #GTA6 #Shorts"
  ],
- "short_description": "GTA 6 Sunrise RV Park safe code: 6769. It opens the safe in the dock building, on the water, at the south end of the park.\n\nYou can type it in without finding the note first (VICE, The Click). If you want to see it, the note is by the front desk in the main office. The other safe, behind that desk, has no code: open it with a screwdriver.\n\nThe park is in the Grassrivers, on the north side of Cottonmouth Lake. It's guarded, so expect company.\n\nMap: Rockstar Games' official Leonida map; the pin marks the area, not the exact door. The safe is our own drawing. Sources: VICE, Game8, The Click, GTABase, XboxPlay (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "short_description": "GTA 6 Sunrise RV Park safe code: 6769. It opens the safe in the dock building, on the water, at the south end of the park.\n\nYou can type it in without finding the note first (VICE, The Click). If you want to see it, the note is by the front desk in the main office. The safe behind that desk has no code: open it with a screwdriver.\n\nThe park is in the Grassrivers, on the north side of Cottonmouth Lake. It's guarded, so expect company.\n\nMap: Rockstar Games' official Leonida map; the pin marks the area, not the exact door. The safe is our own drawing. Sources: VICE, Game8, The Click, GTABase, XboxPlay (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
  "pinned_comment": "Did it open? Reply ✅ — or 😭 👇",
  "short_pinned_comment_es": "¿Se abrió? Comenta ✅ — o 😭 👇",
  "tags": [
@@ -48,7 +48,7 @@
    "GTA 6 Sunrise RV Park: el código del muelle #GTA6",
    "Dónde está la caja fuerte de Sunrise RV Park en GTA 6 #GTA6"
   ],
-  "description": "Código de la caja fuerte de Sunrise RV Park en GTA 6: 6769. Abre la caja del edificio del muelle, junto al agua, al sur del parque.\n\nPuedes escribirlo sin buscar la nota (VICE, The Click). Si la quieres ver, está junto a la recepción, en la oficina principal. La otra caja, detrás de la recepción, no lleva código: se abre con un destornillador.\n\nEl parque está en Grassrivers, al norte del lago Cottonmouth. Está vigilado.\n\nMapa: el mapa oficial de Leonida de Rockstar Games; el pin marca la zona, no la puerta exacta. La caja fuerte es un dibujo nuestro. Fuentes: VICE, Game8, The Click, GTABase, XboxPlay (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "description": "Código de la caja fuerte de Sunrise RV Park en GTA 6: 6769. Abre la caja del edificio del muelle, junto al agua, al sur del parque.\n\nPuedes escribirlo sin buscar la nota (VICE, The Click). Si la quieres ver, está junto a la recepción, en la oficina principal. La caja que está detrás de la recepción no lleva código: se abre con un destornillador.\n\nEl parque está en Grassrivers, al norte del lago Cottonmouth. Está vigilado.\n\nMapa: el mapa oficial de Leonida de Rockstar Games; el pin marca la zona, no la puerta exacta. La caja fuerte es un dibujo nuestro. Fuentes: VICE, Game8, The Click, GTABase, XboxPlay (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
   "tags": [
    "sunrise rv park gta 6",
    "codigo caja fuerte gta 6",
@@ -64,7 +64,9 @@
   "https://xboxplay.games/gta-6/gta-6-all-safe-codes-keypads-amp-passwords-master-list-77552",
   "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
   "https://game8.co/games/GTA-6/archives/638784",
-  "https://www.gtabase.com/gta-6/map/?feature=safe"
+  "https://www.gtabase.com/gta-6/map/?feature=safe",
+  "https://game8.co/games/GTA-6/archives/638745",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/"
  ],
  "facts_note": "Dec 31: follow-up to the laptop password Short (13x baseline); typed in YouTube autocomplete; one researcher read the pages, quotes machine-checked with studio.sourcecheck.",
  "proposal_id": "dec31-followup:gta6-sunrise-rv-park-code-how",
@@ -556,6 +558,58 @@
       "sha": "4aead64b9dc6fbbe",
       "q": "5367adb94cda",
       "fetched": "2026-12-31T18:37:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Sunrise RV Park is guarded",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "guarded"
+   ],
+   "keywords_es": [
+    "vigilado"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638745",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "even if you pick off most of them from the sniper's nest",
+     "quote": "even if you pick off most of them from the sniper's nest",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "c00113079d5a964d",
+      "q": "1eb6c5ccee57",
+      "fetched": "2026-12-31T18:32:12Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Sunrise RV Park Security: High",
+     "quote": "Sunrise RV Park Security: High",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "4a2c7396888ad493",
+      "q": "5b537a31082a",
+      "fetched": "2026-12-31T18:32:40Z"
      }
     }
    ]
