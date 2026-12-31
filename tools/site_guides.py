@@ -562,6 +562,7 @@ def watchmore(vid, lang="en"):
 # cross-checked through search summaries; on Dec 24 every code was compared in GamesRadar, PowerPyx and Game8 read
 # directly (each is in at least two of the three). Guide-reported, not official, not tested by us: the page says so.
 # Dec 27: the list and the finder above it live in studio/cheatfinder.py (installed near the end, like the "Found it?" block).
+from studio.mappins import search_words as _pin_words  # Dec 31: hidden English search text of the Spanish map, without filler
 from studio import cheatfinder as _cheats
 from studio import challenges as _challenges  # Dec 28: the 80 challenges with boxes to tick (site/challenges.json)
 
@@ -1490,7 +1491,7 @@ def interactive_map(lang="en", only=None):
         slug = meta["id"]
         pins.append({"n": n, "id": slug, "cat": p["cat"], "x": x, "y": y,
                      "t": t["t"], "d": t["d"], "when": t.get("when", ""),
-                     "k": (p["en"]["t"] + " " + p["en"]["d"] + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
+                     "k": (p["en"]["t"] + " " + _pin_words(p["en"]["d"]) + " " + " ".join(p.get("aliases", []))) if lang == "es" else " ".join(p.get("aliases", []))})
         if p.get("src"):  # Nov 29: the evidence behind each spot, in the popup ("Sources: Game8, PC Gamer")
             pins[-1]["s"] = ", ".join(p["src"][:4])
         pins[-1]["vs"] = meta["vs"]

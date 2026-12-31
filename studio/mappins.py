@@ -27,6 +27,16 @@ HD_ZIP = "https://media-rockstargames-com.akamaized.net/VI/downloads/artwork_wal
 HD_MAP = ROOT / "media" / "official-hd" / "leonida-map-print.jpg"
 
 
+FILLER = frozenset("a an and are as at be but by for from has have in into is it its of on only or so than that the their then "
+                   "there these they this to too was where which while with you your not no after before".split())
+
+
+def search_words(text):
+    """English text without its filler words, for the hidden search field of the Spanish map: names and phrases
+    ("sunken shack") are still found, and the page stays under its weight limit (Dec 31: five pins pushed it over)."""
+    return " ".join(w for w in re.findall(r"[\w$'’&#+-]+(?:[.,]\d+)*", text) if w.lower() not in FILLER)
+
+
 def map_image():
     """The sharpest official map available: the printable HD poster (downloaded once), else the 2900 px poster."""
     if not HD_MAP.exists():

@@ -314,3 +314,30 @@ class FlagAndFork(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_search_words_keeps_names_and_phrases_and_drops_filler():
+    """The Spanish map's hidden English search text (Dec 31): what people type is still found, the filler is gone."""
+    from studio import mappins
+    got = mappins.search_words("The middle of Buckskin Swamp: search the mudbanks around the sunken shack. Pays $13,750; you're Bret's #1.")
+    assert "Buckskin Swamp" in got and "sunken shack" in got and "$13,750" in got and "Bret's" in got
+    assert not {"the", "of", ":"} & set(got.lower().split())
+
+
+def test_spanish_pins_are_found_by_their_english_name_and_listed_words():
+    import json
+    import re
+    from pathlib import Path
+
+    import pytest
+
+    page = Path("/home/user/vicereplay-site/es/guias/mapa-gta-6/index.html")
+    if not page.exists():
+        pytest.skip("no website checkout here")
+    root = Path(__file__).resolve().parent.parent
+    built = {p["id"]: p for p in json.loads(re.search(r'id="vrpins"[^>]*>(.*?)</script>', page.read_text(), re.S)[1])["pins"]}
+    for pin in json.loads((root / "site" / "map-pins.json").read_text())["pins"]:
+        got = built.get(pin.get("id"))
+        if got:
+            for want in [pin["en"]["t"], *pin.get("aliases", [])]:
+                assert want.lower() in " ".join([got["t"], got["d"], got["k"]]).lower(), (pin["id"], want)
