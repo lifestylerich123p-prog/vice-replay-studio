@@ -609,12 +609,18 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
     ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
              "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma", "ufo", "ovni", "ghost-lady", "mujer-fantasma",
-             "garage-codes", "codigos-de-garajes", "hidden-cars", "carros-escondidos", "donde-esta")),  # Dec 27: codes and hidden cars  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
-    ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "regalo", "price", "precio", "physical", "ultimate-edition")),
+             "garage-codes", "codigos-de-garajes", "hidden-cars", "carros-escondidos", "donde-esta",
+             # Dec 30: shops and player guides matched no rule and sat under "News & numbers" (test_no_player_guide_is_news)
+             "clothing", "tiendas-de-ropa", "tattoo", "masks", "jewelry", "shopping-guide")),  # Dec 27: codes and hidden cars  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
+    ("money", ("money", "dinero", "deals", "ofertas", "black-friday", "gift", "regalo", "price", "precio", "physical", "ultimate-edition",
+               "stolen-cars", "carros-robados", "atm-robbery", "robar-cajeros")),
     ("tips", ("tips", "consejos", "beginner", "principiantes", "criminal", "perfil", "cheats", "trucos", "how-to", "trophies",
               "darts", "dardos", "online",
               "gyms", "gimnasios", "golf", "safe-codes", "cajas-fuertes", "workout", "ejercicio",
-              "controls", "controles", "questions-answered", "preguntas-gta", "customization", "peinados")),  # Dec 24: guides behind the gym, golf and safe Shorts
+              "controls", "controles", "questions-answered", "preguntas-gta", "customization", "peinados",
+              "challenges", "desafios", "missable", "perdibles", "max-health", "vida-maxima", "como-hacer",
+              "buy-houses", "comprar-casas", "launch-day-survival", "guia-lanzamiento", "code-not-working", "codigo-gta-6-no-funciona",
+              "ajustes")),  # tech after Jan 6 (hardware-bridge reading: no new related cards on its pages before that)  # Dec 24: guides behind the gym, golf and safe Shorts
     ("tech", ("settings", "ssd", "storage", "espacio", "ps5-pro", "pc", "fps")),
     ("story", ("characters", "radio", "how-long", "cuanto-dura", "vs-gta-5", "map-size")),
 ]

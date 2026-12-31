@@ -14,6 +14,8 @@ span.ct{display:block;min-width:0;margin:0;padding:0;border:0;background:none}.c
 .tile{display:grid;place-items:center;width:100%;height:100%;background:repeating-linear-gradient(#0000 0 17px,#0d071773 17px 19px),linear-gradient(#2a1058,#4a1470);color:var(--cyan);font:400 34px/1 var(--display);letter-spacing:.02em}
 .tile.long{font-size:19px}.tile .i{width:38px;height:38px}
 @media(max-width:719px){
+/* Dec 30: 60+ rows, so the list page uses slightly smaller pictures (about one phone screen shorter) */
+.sk-list .c:not(.first) .cp{width:76px;height:76px}.sk-list .c:not(.first) .tile{font-size:30px}.sk-list .c:not(.first) .tile.long{font-size:16px}
 .sk-list .banner{aspect-ratio:auto;min-height:170px;margin:-16px calc(var(--pad)*-1) 14px;border-radius:0}
 .top1.first{display:block;padding:8px 0 14px}.first .cp{width:auto;height:auto;aspect-ratio:1.905/1}.first .ct{margin-top:10px}.first.c b{font-size:var(--f4)}.first.c small{display:block;font-size:var(--f2)}.first.c .fact{font-size:var(--f2)}
 }

@@ -5,6 +5,7 @@ VR_MAP_V2 build). add_related() and topic() run from the source of tools/site_gu
 on a temporary directory."""
 import ast
 import html
+import json
 import os
 import re
 import shutil
@@ -106,7 +107,20 @@ class TopicRules(unittest.TestCase):
         topic = self._topic()
         self.assertEqual(topic("gta-6-rare-car-locations"), "map")
         self.assertEqual(topic("carros-raros-gta-6"), "map")
-        self.assertEqual(topic("gta-6-stolen-cars-guide"), "news")  # unchanged: only the new pair moves
+        self.assertEqual(topic("gta-6-patch-notes"), "news")  # control
+
+    def test_no_player_guide_is_news(self):
+        """Dec 30: 24 guides on masks, tattoos, clothes, missable missions... sat under "News & numbers" because no rule
+        matched. A new guide that lands there must be real news: add it here, or give its slug a rule."""
+        news = {"gta-6-cifras-semana-lanzamiento", "gta-6-launch-week-numbers", "gta-6-game-awards", "gta-6-premios-game-awards",
+                "gta-6-hacker-sentence", "gta-6-notas-del-parche", "gta-6-patch-notes", "gta-6-records-streaming",
+                "gta-6-streaming-records", "gta-6-reviews", "gta-6-launch-live", "gta-6-lanzamiento-en-vivo",
+                # a tech page: moving it changes the related cards of a page in the hardware-bridge test (read Jan 6), then move it
+                "gta-6-xbox-almacenamiento"}
+        topic, folder = self._topic(), os.path.join(ROOT, "site", "guides")
+        slugs = [json.load(open(os.path.join(folder, f)))["slug"] for f in os.listdir(folder) if f.endswith(".json")]
+        self.assertGreater(len(slugs), 90)
+        self.assertEqual(sorted(s for s in slugs if topic(s) == "news" and s not in news), [])
 
 
 if __name__ == "__main__":

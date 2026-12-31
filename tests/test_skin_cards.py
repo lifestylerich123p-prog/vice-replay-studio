@@ -17,8 +17,15 @@ BUILD = (ROOT / "tools/site_guides.py").read_text()
 LISTS = ("guides/index.html", "es/guias/index.html", "index.html", "es/index.html", "links/index.html")
 built = unittest.skipUnless((SITE / "skin").is_dir(), "no built site with the look")
 CODES = "360782 120113 092319 92665 1010 6156 2727 8554013 5270 7304 010317 085355 0212"
+SAFES = "44017 62412 955214 23554 0072"
 COUNTED = {"gta-6-garage-codes": (13, CODES), "codigos-de-garajes-gta-6": (13, CODES),
-           "gta-6-christmas-house": (3, "house tao poodle"), "casa-de-navidad-gta-6": (3, "casa tao poodle")}
+           "gta-6-christmas-house": (3, "house tao poodle"), "casa-de-navidad-gta-6": (3, "casa tao poodle"),
+           # Dec 30: "5 fixed codes" passed only because a golf card next to it said "5 courses": count the codes themselves
+           "gta-6-safe-codes": (5, SAFES), "codigos-cajas-fuertes-gta-6": (5, SAFES),
+           "gta-6-missable-missions": (5, "tourist checking cartel sunset protective"),
+           "misiones-perdibles-gta-6": (5, "tourist checking cartel sunset protective"),
+           "gta-6-max-health-stamina-focus": (9, "alien satan flush obstacle strawberry rum iguana ranges meditation"),
+           "subir-vida-maxima-gta-6": (9, "alien satán flush obstáculos fresa ron iguanas tiro meditación")}
 OWN_WORDS = {"\U0001f534 GTA 6 news: live updates": ("/guides/gta-6-launch-live/", "Every confirmed update since launch, newest first"),
              "\U0001f5fa\ufe0f Interactive GTA 6 map (official HD)": ("/guides/gta-6-map-leonida-places/", "Zoom to street names: easter eggs, the UFO, Bigfoot, bonus cars and mod shops pinned"),
              **{nightclock.W[g]["links"]["card"][0]: (f"/{nightclock.PATHS[g]}", nightclock.W[g]["links"]["card"][1]) for g in ("en", "es")}}
