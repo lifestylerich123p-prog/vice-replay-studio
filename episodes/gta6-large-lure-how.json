@@ -1,0 +1,463 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-large-lure-how",
+ "title": "GTA 6 large lure: where to buy it and what for",
+ "first_frame": "Our drawing of a big fishing lure, lettering 'LARGE LURE / AT AMMU-NATION'",
+ "short_title": "GTA 6 large lure: where to buy it and what for 🎣 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 large lure: where to buy it and what for 🎣 #GTA6 #Shorts",
+  "How to get the large lure in GTA 6 🎣 #GTA6 #Shorts",
+  "GTA 6 Large Saltwater Lure: permit and cobia #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 large lure: it's the Large Saltwater Lure, $125, and you need it for permit and cobia in Cal's fishing challenges. Lures are sold at some Ammu-Nation stores with fishing gear: GTABase says to look for the fish icon under the store's features on the map. The stock may differ by store, so ask the clerk.\n\nXboxPlay says to buy this one at Prestige Firearms, in Vice Beach. That exact shop comes from one source.\n\nGTABase also lists it for mahi-mahi, yellowfin tuna and black drum.\n\nIt's a saltwater lure: use it off docks, along the coast and at sea, not in lakes or rivers (GTABase).\n\nOur drawing is an illustration, not the game's lure. Sources: GTABase, XboxPlay, Game8 (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Permit or cobia first? One word 👇",
+ "short_pinned_comment_es": "¿Primero el permit o la cobia? Una palabra 👇",
+ "tags": [
+  "gta 6 large lure",
+  "gta 6 large lure fishing",
+  "gta 6 how to unlock large fishing lures",
+  "gta 6 where to buy large fishing lures",
+  "gta 6 large saltwater lure",
+  "gta 6 permit fish",
+  "gta 6 cobia",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Señuelo grande en GTA 6: dónde comprarlo 🎣 #GTA6",
+  "title_options": [
+   "Señuelo grande en GTA 6: dónde comprarlo 🎣 #GTA6",
+   "GTA 6: el señuelo para el pez permit y la cobia #GTA6",
+   "Pesca en GTA 6: qué señuelo comprar #GTA6"
+  ],
+  "description": "Señuelo grande en GTA 6: es el Large Saltwater Lure, cuesta $125 y lo necesitas para el permit y la cobia en los retos de pesca de Cal. Los señuelos se venden en algunas tiendas Ammu-Nation con equipo de pesca: GTABase dice que busques el icono del pez en los datos de la tienda en el mapa. Lo que vende cada tienda puede variar, así que pregúntale al vendedor.\n\nXboxPlay dice que este se compra en Prestige Firearms, en Vice Beach. Esa tienda exacta viene de una sola fuente.\n\nGTABase también lo pone para mahi-mahi, atún de aleta amarilla y corvina negra.\n\nEs de agua salada: úsalo en muelles, en la costa y en el mar, no en lagos ni ríos (GTABase).\n\nNuestro dibujo es una ilustración, no el señuelo del juego. Fuentes: GTABase, XboxPlay, Game8 (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "señuelo gta 6",
+   "señuelo grande gta 6",
+   "pesca gta 6",
+   "donde comprar señuelos en gta 6",
+   "cobia gta 6",
+   "como pescar en gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+  "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+  "https://game8.co/games/GTA-6/archives/638719",
+  "https://www.gtabase.com/gta-6/animals/permit",
+  "https://www.gtabase.com/gta-6/animals/cobia"
+ ],
+ "facts_note": "Dec 31: typed in YouTube autocomplete; small researchers read the pages; quotes machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-search:gta6-large-lure-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "LARGE LURE AT AMMU-NATIO",
+   "text": "For the GTA 6 large lure, check gun stores with fishing gear.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "LARGE LURE",
+     "AT AMMU-NATION"
+    ],
+    "pink": [
+     "AT AMMU-NATION"
+    ],
+    "seed": 9991,
+    "bg": "photo:media/art/find-lure.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "Large Saltwater Lure",
+    "src": "GTABase · XboxPlay"
+   },
+   "headline_es": "SEÑUELO GRANDE EN AMMU-N",
+   "text_es": "El señuelo grande de GTA 6 se busca en las tiendas de armas con equipo de pesca.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SEÑUELO GRANDE",
+     "EN AMMU-NATION"
+    ],
+    "pink": [
+     "EN AMMU-NATION"
+    ],
+    "seed": 9991,
+    "bg": "photo:media/art/find-lure.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "sub": "Large Saltwater Lure",
+    "src": "GTABase · XboxPlay",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT COSTS $125",
+   "text": "It costs a hundred and twenty-five dollars.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT COSTS",
+     "$125"
+    ],
+    "pink": [
+     "$125"
+    ],
+    "seed": 9992,
+    "src": "GTABase · XboxPlay"
+   },
+   "headline_es": "CUESTA $125",
+   "text_es": "Cuesta ciento veinticinco dólares.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CUESTA",
+     "$125"
+    ],
+    "pink": [
+     "$125"
+    ],
+    "seed": 9992,
+    "src": "GTABase · XboxPlay",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ON THE MAP FISH ICON",
+   "text": "GTABase says to look for the fish icon on the map.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ON THE MAP",
+     "FISH ICON"
+    ],
+    "pink": [
+     "FISH ICON"
+    ],
+    "seed": 9993,
+    "sub": "according to GTABase"
+   },
+   "headline_es": "EN EL MAPA ICONO DEL PEZ",
+   "text_es": "Según una página de fans, busca el icono del pez en el mapa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EN EL MAPA",
+     "ICONO DEL PEZ"
+    ],
+    "pink": [
+     "ICONO DEL PEZ"
+    ],
+    "seed": 9993,
+    "sub": "según GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "IT'S FOR PERMIT AND COBI",
+   "text": "You need it for permit and cobia in Cal's challenges.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "IT'S FOR",
+     "PERMIT AND COBIA"
+    ],
+    "pink": [
+     "PERMIT AND COBIA"
+    ],
+    "seed": 9994,
+    "bg": "photo:media/art/find-lure.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "GTABase · XboxPlay"
+   },
+   "headline_es": "SIRVE PARA PERMIT Y COBI",
+   "text_es": "Lo necesitas para el permit y la cobia, en los retos de Cal.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIRVE PARA",
+     "PERMIT Y COBIA"
+    ],
+    "pink": [
+     "PERMIT Y COBIA"
+    ],
+    "seed": 9994,
+    "bg": "photo:media/art/find-lure.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "GTABase · XboxPlay",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "PERMIT OR COBIA? WHICH F",
+   "text": "Which one did you catch first?",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PERMIT OR COBIA?",
+     "WHICH FIRST?"
+    ],
+    "pink": [
+     "WHICH FIRST?"
+    ],
+    "seed": 9995
+   },
+   "headline_es": "¿PERMIT O COBIA? ¿CUÁL P",
+   "text_es": "¿Cuál pescaste primero?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PERMIT O COBIA?",
+     "¿CUÁL PRIMERO?"
+    ],
+    "pink": [
+     "¿CUÁL PRIMERO?"
+    ],
+    "seed": 9995,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "The Large Saltwater Lure costs $125",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "a hundred and twenty-five dollars"
+   ],
+   "keywords_es": [
+    "ciento veinticinco dólares"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Large Saltwater Lure: $125",
+     "quote": "Large Saltwater Lure: $125",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "cac5aa4cd72fa598",
+      "q": "ca02a8a9d954",
+      "fetched": "2026-12-31T05:39:40Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "to buy this Large Saltwater Lure (for $125 )",
+     "quote": "to buy this Large Saltwater Lure (for $125 )",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "5aa7308342b5fc57",
+      "q": "871262f98bf8",
+      "fetched": "2026-12-31T05:39:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Lures are sold at some Ammu-Nation stores that carry fishing gear",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "gun stores with fishing gear"
+   ],
+   "keywords_es": [
+    "tiendas de armas",
+    "equipo de pesca"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "You can buy lures at Ammu-Nation stores that sell fishing gear",
+     "quote": "You can buy lures at Ammu-Nation stores that sell fishing gear",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "cac5aa4cd72fa598",
+      "q": "8d59cca95f23",
+      "fetched": "2026-12-31T05:39:40Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638719",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Lures are purchased from select Ammu-Nation stores",
+     "quote": "Lures are purchased from select Ammu-Nation stores",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "6aa49ce82d5e6dba",
+      "q": "4a549ec79583",
+      "fetched": "2026-12-31T05:39:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTABase says a fish icon on the map marks the stores with fishing gear",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "GTABase says",
+    "fish icon"
+   ],
+   "keywords_es": [
+    "Según una página de fans",
+    "icono del pez"
+   ],
+   "wording": "attributed",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/articles/how-to-fish-in-gta-6",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "look for the fish icon under the store's features on the map",
+     "quote": "look for the fish icon under the store's features on the map",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "cac5aa4cd72fa598",
+      "q": "85f408e2bbc0",
+      "fetched": "2026-12-31T05:39:40Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The large saltwater lure is needed for permit and cobia in Cal's fishing challenges",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "permit and cobia"
+   ],
+   "keywords_es": [
+    "permit y la cobia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-cal-ampaposs-fishing-challenges-all-5-locations-amp-lures-78012",
+     "type": "guide",
+     "published": "2026-12-17",
+     "checked": "direct",
+     "supports": "This is the last lure that needs to be purchased (for both Permit and Cobia )",
+     "quote": "This is the last lure that needs to be purchased (for both Permit and Cobia )",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "5aa7308342b5fc57",
+      "q": "917d695daad1",
+      "fetched": "2026-12-31T05:39:40Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/permit",
+     "type": "guide",
+     "published": "2026-11-23",
+     "checked": "direct",
+     "supports": "Use a Large Saltwater Lure",
+     "quote": "Use a Large Saltwater Lure",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "17dc70db7d9132d8",
+      "q": "74ae05060518",
+      "fetched": "2026-12-31T05:39:41Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/animals/cobia",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "Use a Large Saltwater Lure",
+     "quote": "Use a Large Saltwater Lure",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "666085e4f7a522a9",
+      "q": "74ae05060518",
+      "fetched": "2026-12-31T05:39:41Z"
+     }
+    }
+   ]
+  }
+ ]
+}

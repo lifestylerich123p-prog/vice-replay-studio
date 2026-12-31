@@ -1,0 +1,523 @@
+{
+ "format": "tutorial",
+ "category": "location",
+ "series": "Map Spots",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Map: Where to Find It",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-car-wash-where",
+ "title": "GTA 6 car wash location: the one in Balsero",
+ "first_frame": "Lettering 'CAR WASH / IN BALSERO' over the official map with the area ringed (payoff hook); our drawing of a car in a wash tunnel is on card 3",
+ "short_title": "GTA 6 car wash location: the one in Balsero 🧼 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 car wash location: the one in Balsero 🧼 #GTA6 #Shorts",
+  "GTA 6 car wash: RON in Balsero 🧼 #GTA6 #Shorts",
+  "GTA 6 car wash: where to clean your car #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 car wash locations: there are six, all in Vice City.\n\n📍 Map Spot #88 of our GTA 6 map series: every spot is in the playlist \"GTA 6 Map: Where to Find It\".\n\n• RON Car Wash: Balsero (circled in the video)\n• RON Car Wash: Salton\n• RON Car Wash: Bayside\n• Xero Car Wash: Southside\n• Xero Car Wash: La Perle\n• Park N Glow: by Little Cuba\n\nThe areas follow the shop names and The Click; GTABase's map files the Bayside one under Decor District, the Salton one under Balsero and the La Perle one under Stockyard.\n\nDrive in and the car comes out clean. The Click says a wash doesn't repair damage. If the car is damaged too, a repair at a Pay 'n' Spray cleans it at the same time (GTABase, The Click).\n\nMap: Rockstar Games' official Leonida map. The circle marks the district, not the exact door. Our drawing is an illustration. Sources: PowerPyx, GTABase, The Click (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Clean car or dirty car? One word 👇",
+ "short_pinned_comment_es": "¿Carro limpio o sucio? Una palabra 👇",
+ "tags": [
+  "gta 6 car wash",
+  "gta 6 car wash locations",
+  "gta 6 car wash location",
+  "gta 6 where to clean your car",
+  "gta 6 ron car wash",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde lavar el carro en GTA 6: autolavados 🧼 #GTA6",
+  "title_options": [
+   "Dónde lavar el carro en GTA 6: autolavados 🧼 #GTA6",
+   "Autolavado en GTA 6: dónde está el de Balsero #GTA6",
+   "GTA 6: los seis autolavados de Vice City #GTA6"
+  ],
+  "description": "Dónde lavar el carro en GTA 6: hay seis autolavados, todos en Vice City.\n\n📍 Lugar #109 de nuestra serie del mapa de GTA 6.\n\n• RON Car Wash: Balsero (el del círculo)\n• RON Car Wash: Salton\n• RON Car Wash: Bayside\n• Xero Car Wash: Southside\n• Xero Car Wash: La Perle\n• Park N Glow: por Little Cuba\n\nLas zonas siguen el nombre de cada local y a The Click; el mapa de GTABase pone el de Bayside en Decor District, el de Salton en Balsero y el de La Perle en Stockyard.\n\nEntras y el carro sale limpio. The Click dice que el lavado no repara daños. Si además está dañado, repararlo en un Pay 'n' Spray también lo limpia (GTABase, The Click).\n\nMapa: el mapa oficial de Leonida de Rockstar Games. El círculo marca el barrio, no la puerta exacta. Nuestro dibujo es una ilustración. Fuentes: PowerPyx, GTABase, The Click (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "lavado de autos gta 6",
+   "autolavado gta 6",
+   "donde lavar el carro en gta 6",
+   "lavar carro gta 6",
+   "car wash gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.powerpyx.com/gta-6-all-car-washes-locations/",
+  "https://www.theclick.gg/gta-6-car-wash-locations/",
+  "https://www.gtabase.com/gta-6/map/?feature=car-wash"
+ ],
+ "facts_note": "Dec 31: typed in YouTube autocomplete; small researchers read the pages; every quote machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-search:gta6-car-wash-where",
+ "recipe_version": 2,
+ "short": [
+  {
+   "headline": "CAR WASH IN BALSERO",
+   "text": "There's a GTA 6 car wash in Balsero, the RON.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CAR WASH",
+     "IN BALSERO"
+    ],
+    "pink": [
+     "IN BALSERO"
+    ],
+    "seed": 9981,
+    "bg": "photo:media/art/find-wash.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "AUTOLAVADO EN BALSERO",
+   "text_es": "Hay un autolavado de GTA 6 en el barrio de Balsero.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "AUTOLAVADO",
+     "EN BALSERO"
+    ],
+    "pink": [
+     "EN BALSERO"
+    ],
+    "seed": 9981,
+    "bg": "photo:media/art/find-wash.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "RON CAR WASH",
+   "text": "That's here, in Vice City.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Balsero",
+    "n": 1,
+    "src": "PowerPyx · The Click",
+    "dx": 0,
+    "dy": 0,
+    "style": "area",
+    "r": 0.03,
+    "to": 0.28
+   },
+   "headline_es": "EN BALSERO",
+   "text_es": "Queda aquí, en Vice City.",
+   "chart_es": {
+    "type": "map",
+    "at": "Balsero",
+    "label": "Balsero",
+    "n": 1,
+    "src": "PowerPyx · The Click",
+    "dx": 0,
+    "dy": 0,
+    "style": "area",
+    "r": 0.03,
+    "to": 0.28,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DRIVE IN COME OUT CLEAN",
+   "text": "Drive in, and your car comes out clean.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DRIVE IN",
+     "COME OUT CLEAN"
+    ],
+    "pink": [
+     "COME OUT CLEAN"
+    ],
+    "seed": 9982,
+    "src": "GTABase · The Click",
+    "bg": "photo:media/art/find-wash.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ENTRAS Y SALE LIMPIO",
+   "text_es": "Entras, y el carro sale limpio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ENTRAS",
+     "Y SALE LIMPIO"
+    ],
+    "pink": [
+     "Y SALE LIMPIO"
+    ],
+    "seed": 9982,
+    "src": "GTABase · The Click",
+    "locale": "es",
+    "bg": "photo:media/art/find-wash.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "result": true
+  },
+  {
+   "headline": "SIX IN TOTAL ALL IN VICE",
+   "text": "There are six in total, and all of them are in Vice City.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SIX IN TOTAL",
+     "ALL IN VICE CITY"
+    ],
+    "pink": [
+     "ALL IN VICE CITY"
+    ],
+    "seed": 9983,
+    "src": "PowerPyx · GTABase"
+   },
+   "headline_es": "SON SEIS TODOS EN VICE C",
+   "text_es": "Son seis en total, y todos están en Vice City.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SON SEIS",
+     "TODOS EN VICE CITY"
+    ],
+    "pink": [
+     "TODOS EN VICE CITY"
+    ],
+    "seed": 9983,
+    "src": "PowerPyx · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DAMAGED TOO? PAY 'N' SPR",
+   "text": "Car damaged too? A Pay 'n' Spray repair also cleans it.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DAMAGED TOO?",
+     "PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "PAY 'N' SPRAY"
+    ],
+    "seed": 9984
+   },
+   "headline_es": "¿DAÑADO? PAY 'N' SPRAY",
+   "text_es": "¿También está dañado? Repararlo en un taller Pay and Spray también lo limpia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿DAÑADO?",
+     "PAY 'N' SPRAY"
+    ],
+    "pink": [
+     "PAY 'N' SPRAY"
+    ],
+    "seed": 9984,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "CLEAN OR DIRTY? ONE WORD",
+   "text": "Do you drive clean or dirty? One word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CLEAN OR DIRTY?",
+     "ONE WORD"
+    ],
+    "pink": [
+     "ONE WORD"
+    ],
+    "seed": 9985
+   },
+   "headline_es": "¿LIMPIO O SUCIO? UNA PAL",
+   "text_es": "¿Manejas con el carro limpio, o sucio?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿LIMPIO O SUCIO?",
+     "UNA PALABRA"
+    ],
+    "pink": [
+     "UNA PALABRA"
+    ],
+    "seed": 9985,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "There is a RON Car Wash in Balsero, in Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "car wash in Balsero",
+    "in Vice City"
+   ],
+   "keywords_es": [
+    "barrio de Balsero",
+    "en Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-car-washes-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "RON Car Wash – Balsero",
+     "quote": "RON Car Wash – Balsero",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "a9494c9b3147dc21",
+      "q": "7fd9b5191024",
+      "fetched": "2026-12-31T05:39:37Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-car-wash-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "RON Car Wash – Balsero Balsero, Vice City",
+     "quote": "RON Car Wash – Balsero Balsero, Vice City",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "1cbf9f1b44ca67f0",
+      "q": "52587cde78c5",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=car-wash",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "RON Car Wash - Balsero Balsero",
+     "quote": "RON Car Wash - Balsero Balsero",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "033ab040fd9499fa",
+      "q": "9e7f9443c94f",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A car wash cleans the car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "comes out clean"
+   ],
+   "keywords_es": [
+    "sale limpio"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=car-wash",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "drive in and your car comes out clean",
+     "quote": "drive in and your car comes out clean",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "033ab040fd9499fa",
+      "q": "63af60698750",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-car-washes-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "Car Washes let you clean your car",
+     "quote": "Car Washes let you clean your car",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "a9494c9b3147dc21",
+      "q": "c86779b813cf",
+      "fetched": "2026-12-31T05:39:37Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-car-wash-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "A wash removes dirt",
+     "quote": "A wash removes dirt",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "1cbf9f1b44ca67f0",
+      "q": "46da4f253281",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "There are six car washes, all in Vice City",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "six in total",
+    "all of them are in Vice City"
+   ],
+   "keywords_es": [
+    "seis en total",
+    "todos están en Vice City"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=car-wash",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "GTA 6 has 6 car washes , all in Vice City",
+     "quote": "GTA 6 has 6 car washes , all in Vice City",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "033ab040fd9499fa",
+      "q": "5982ad4730c2",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    },
+    {
+     "url": "https://www.powerpyx.com/gta-6-all-car-washes-locations/",
+     "type": "guide",
+     "published": "2026-11-18",
+     "checked": "direct",
+     "supports": "All of them are in Vice City, the main town in the east of the map",
+     "quote": "All of them are in Vice City, the main town in the east of the map",
+     "publisher": "PowerPyx",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "a9494c9b3147dc21",
+      "q": "12d544e9bd81",
+      "fetched": "2026-12-31T05:39:37Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A repair at a Pay 'n' Spray also cleans the car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Pay 'n' Spray repair also cleans"
+   ],
+   "keywords_es": [
+    "también lo limpia"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=car-wash",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Repairing a car at a Pay 'n' Spray also cleans it",
+     "quote": "Repairing a car at a Pay 'n' Spray also cleans it",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "033ab040fd9499fa",
+      "q": "6b202ea753e9",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-car-wash-locations/",
+     "type": "guide",
+     "published": "2026-11-24",
+     "checked": "direct",
+     "supports": "a repair at a Pay ‘n’ Spray or Mod Shop cleans the car as well as fixing the damage",
+     "quote": "a repair at a Pay ‘n’ Spray or Mod Shop cleans the car as well as fixing the damage",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "1cbf9f1b44ca67f0",
+      "q": "ba1afc941901",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    }
+   ]
+  }
+ ],
+ "spot": 88,
+ "cta": "SPOT #89 NEXT: FOLLOW",
+ "spot_es": 109,
+ "cta_es": "LUGAR #110 PRONTO: SÍGUENOS"
+}

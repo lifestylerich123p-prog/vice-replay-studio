@@ -1,0 +1,347 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-grillz-where",
+ "title": "GTA 6 grillz location: which shops sell them",
+ "first_frame": "Our drawing of a grin with gold teeth, lettering 'GRILLZ? / TATTOO PARLOR'",
+ "short_title": "GTA 6 grillz location: which shops sell them 🦷 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 grillz location: which shops sell them 🦷 #GTA6 #Shorts",
+  "GTA 6 grillz shop location: not where you think #GTA6 #Shorts",
+  "How to get grillz in GTA 6 🦷 #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 grillz location: tattoo parlors sell them, not jewelry stores. Both Jason and Lucia can wear them.\n\nOpen the map, choose the Style index and select Tattoos to see the parlors you've found (The Click). The Click suggests Dominion Ink, in Downtown Vice City, as a good place to see the designs.\n\nThe sources don't agree on the early parlors: XboxPlay says every tattoo parlor has grillz, including The Inked Mermaid in Key Lento. The Click says some visits there showed only tattoos and piercings. If yours doesn't have the option, try another parlor.\n\nTo change or take them off: go back to a parlor, or use the wardrobe at your safehouse (XboxPlay).\n\nCheck the price in the menu: it can change with an update. Our drawing is an illustration. Sources: The Click, XboxPlay (read December 31, 2026).\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Gold or diamonds? One word 👇",
+ "short_pinned_comment_es": "¿Oro o diamantes? Una palabra 👇",
+ "tags": [
+  "gta 6 grillz",
+  "gta 6 grillz location",
+  "gta 6 grillz shop",
+  "gta 6 grillz shop location",
+  "gta 6 how to get grillz",
+  "gta 6 gold teeth",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Dónde comprar grillz en GTA 6 🦷 #GTA6",
+  "title_options": [
+   "Dónde comprar grillz en GTA 6 🦷 #GTA6",
+   "Dientes de oro en GTA 6: dónde se compran #GTA6",
+   "Cómo ponerse grillz en GTA 6 #GTA6"
+  ],
+  "description": "Dónde comprar grillz en GTA 6 (dientes de oro): en los estudios de tatuajes, no en las joyerías. Los pueden usar Jason y Lucia.\n\nAbre el mapa, entra a la categoría de estilo y elige los tatuajes para ver los estudios que ya encontraste (The Click; en inglés: Style, Tattoos). The Click recomienda Dominion Ink, en Downtown Vice City, para ver los diseños.\n\nLas fuentes no coinciden en los primeros estudios: XboxPlay dice que todos venden grillz, también The Inked Mermaid, en Key Lento. The Click dice que en algunas visitas ahí solo salieron tatuajes y piercings. Si en el tuyo no aparece la opción, prueba en otro.\n\nPara cambiarlos o quitártelos: vuelve a un estudio o usa el armario de tu refugio (XboxPlay).\n\nMira el precio en el menú, porque puede cambiar con las actualizaciones. Nuestro dibujo es una ilustración. Fuentes: The Click, XboxPlay (leídas el 31 de diciembre de 2026).\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "grillz gta 6",
+   "dientes de oro gta 6",
+   "donde comprar grillz en gta 6",
+   "como ponerse grillz en gta 6",
+   "estudio de tatuajes gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.theclick.gg/gta-6-grillz-locations/",
+  "https://xboxplay.games/gta-6/gta-6-how-to-get-grillz-all-shops-styles-prices-77566"
+ ],
+ "facts_note": "Dec 31: typed in YouTube autocomplete; small researchers read the pages; quotes machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-search:gta6-grillz-where",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "GRILLZ? TATTOO PARLOR",
+   "text": "GTA 6 grillz are sold at tattoo parlors.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GRILLZ?",
+     "TATTOO PARLOR"
+    ],
+    "pink": [
+     "TATTOO PARLOR"
+    ],
+    "seed": 9986,
+    "bg": "photo:media/art/find-teeth.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "The Click · XboxPlay"
+   },
+   "headline_es": "¿GRILLZ? ESTUDIO DE TATU",
+   "text_es": "Los dientes de oro de GTA 6 se compran en los estudios de tatuajes.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿GRILLZ?",
+     "ESTUDIO DE TATUAJES"
+    ],
+    "pink": [
+     "ESTUDIO DE TATUAJES"
+    ],
+    "seed": 9986,
+    "bg": "photo:media/art/find-teeth.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "The Click · XboxPlay",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "NOT AT THE JEWELRY STORE",
+   "text": "Not at the jewelry store.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT AT THE",
+     "JEWELRY STORE"
+    ],
+    "pink": [
+     "JEWELRY STORE"
+    ],
+    "seed": 9987
+   },
+   "headline_es": "NO EN LA JOYERÍA",
+   "text_es": "No en la joyería.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "NO EN LA",
+     "JOYERÍA"
+    ],
+    "pink": [
+     "JOYERÍA"
+    ],
+    "seed": 9987,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "JASON AND LUCIA CAN WEAR",
+   "text": "Both Jason and Lucia can wear them.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JASON AND LUCIA",
+     "CAN WEAR THEM"
+    ],
+    "pink": [
+     "CAN WEAR THEM"
+    ],
+    "seed": 9988,
+    "bg": "photo:media/art/find-teeth.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "The Click · XboxPlay"
+   },
+   "headline_es": "JASON Y LUCIA LOS PUEDEN",
+   "text_es": "Los pueden usar Jason y Lucía.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JASON Y LUCIA",
+     "LOS PUEDEN USAR"
+    ],
+    "pink": [
+     "LOS PUEDEN USAR"
+    ],
+    "seed": 9988,
+    "bg": "photo:media/art/find-teeth.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "The Click · XboxPlay",
+    "locale": "es"
+   },
+   "result": true
+  },
+  {
+   "headline": "NOT ON THE MENU? TRY ANO",
+   "text": "No grillz on the menu? Try a different parlor.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT ON THE MENU?",
+     "TRY ANOTHER ONE"
+    ],
+    "pink": [
+     "TRY ANOTHER ONE"
+    ],
+    "seed": 9989
+   },
+   "headline_es": "¿NO APARECEN? PRUEBA EN",
+   "text_es": "¿No aparecen en el menú? Prueba en otro estudio.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO APARECEN?",
+     "PRUEBA EN OTRO"
+    ],
+    "pink": [
+     "PRUEBA EN OTRO"
+    ],
+    "seed": 9989,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "GOLD OR DIAMONDS? ONE WO",
+   "text": "Gold or diamonds? Comment one word.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOLD OR DIAMONDS?",
+     "ONE WORD"
+    ],
+    "pink": [
+     "ONE WORD"
+    ],
+    "seed": 9990
+   },
+   "headline_es": "¿ORO O DIAMANTES? UNA PA",
+   "text_es": "¿Oro, o diamantes? Comenta cuál.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ORO O DIAMANTES?",
+     "UNA PALABRA"
+    ],
+    "pink": [
+     "UNA PALABRA"
+    ],
+    "seed": 9990,
+    "locale": "es"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Grillz are sold at tattoo parlors, not jewelry stores",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "tattoo parlors",
+    "jewelry store"
+   ],
+   "keywords_es": [
+    "estudios de tatuajes",
+    "joyería"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-grillz-locations/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "skip the jewellery shops and head to a tattoo parlour",
+     "quote": "skip the jewellery shops and head to a tattoo parlour",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "12092df8df636677",
+      "q": "acf16a2a233a",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-get-grillz-all-shops-styles-prices-77566",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "Rather than being stocked in jewellery/ pawn shops, they are sold within tattoo parlours",
+     "quote": "Rather than being stocked in jewellery/ pawn shops, they are sold within tattoo parlours",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "f1069f7fda6ac9f0",
+      "q": "36d800d77b75",
+      "fetched": "2026-12-31T05:39:39Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Both Jason and Lucia can wear grillz",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Both Jason and Lucia"
+   ],
+   "keywords_es": [
+    "Jason y Lucía"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-grillz-locations/",
+     "type": "guide",
+     "published": "2026-12-01",
+     "checked": "direct",
+     "supports": "Both Jason and Lucia can wear gold teeth",
+     "quote": "Both Jason and Lucia can wear gold teeth",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "12092df8df636677",
+      "q": "9469190ba24a",
+      "fetched": "2026-12-31T05:39:38Z"
+     }
+    },
+    {
+     "url": "https://xboxplay.games/gta-6/gta-6-how-to-get-grillz-all-shops-styles-prices-77566",
+     "type": "guide",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "tooth jewellery which can be worn by both Jason and Lucia",
+     "quote": "tooth jewellery which can be worn by both Jason and Lucia",
+     "publisher": "XboxPlay",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "f1069f7fda6ac9f0",
+      "q": "7ef04b83a79d",
+      "fetched": "2026-12-31T05:39:39Z"
+     }
+    }
+   ]
+  }
+ ]
+}

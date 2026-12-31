@@ -302,5 +302,8 @@
 {"name": "wild-boar", "scene": "wild", "opts": {"m": "boar"}},
 {"name": "wild-buck", "scene": "wild", "opts": {"m": "buck"}},
 {"name": "wild-panther", "scene": "wild", "opts": {"m": "panther"}},
-{"name": "wild-gator", "scene": "wild", "opts": {"m": "gator"}}
+{"name": "wild-gator", "scene": "wild", "opts": {"m": "gator"}},
+{"name": "find-teeth", "scene": "find7", "opts": {"m": "teeth"}},
+{"name": "find-wash", "scene": "find7", "opts": {"m": "wash"}},
+{"name": "find-lure", "scene": "find7", "opts": {"m": "lure"}}
 ]

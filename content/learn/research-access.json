@@ -849,7 +849,7 @@
   "gamesradar.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null,
    "via": "www.gamesradar.com"
   },
@@ -1858,6 +1858,13 @@
    "http": 0,
    "tested": "2026-12-31",
    "server": null
+  },
+  "ign.com": {
+   "status": "bot-protected",
+   "http": 403,
+   "tested": "2026-12-31",
+   "server": null,
+   "via": "www.ign.com"
   }
  },
  "owner_change": {

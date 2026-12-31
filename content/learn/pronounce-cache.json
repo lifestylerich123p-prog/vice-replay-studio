@@ -10028,5 +10028,169 @@
   "heard": "Primero, Brett te tiene que mandar la pista y si llueve no sale.",
   "match": 0.92,
   "terms": {}
+ },
+ "da337e0d81f75460": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay un autolavado en Balsero, en GTA 6: el Ron.",
+  "heard": "Hay un autolabado en Valcero, en GTA VI, el RON.",
+  "match": 0.7,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "3d6db1fad5c9cddc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Queda aquí, en Váis Síti.",
+  "heard": "Quedar aquí en Vice City.",
+  "match": 0.8,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "658b1b1be8dc706b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Entras, y el carro sale limpio.",
+  "heard": "Entras y del caro sale limpio.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "523573834514e36e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Son seis en total, y todos están en Váis Síti.",
+  "heard": "son seis en total y todos están en Vice City.",
+  "match": 1.0,
+  "terms": {
+   "Vice City": true
+  }
+ },
+ "3187363c0d262a13": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿También está dañado? Repararlo en un taller Pay and Spray también lo limpia.",
+  "heard": "También está dañado, repararlo en un taller pie and spray también lo limpia.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "87943a7fc5caa2f3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Manejas con el carro limpio, o sucio?",
+  "heard": "Manejas con el carro limpio o sucio.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "af890509b77b2338": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los dientes de oro de GTA 6 se compran en los estudios de tatuajes.",
+  "heard": "Los dientes de oro de GTA 6 se compran en los estudios de tapuajes.",
+  "match": 0.93,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "3c91677420c9d92c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No en la joyería.",
+  "heard": "No en la joyerida.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "9a255c2e41b2694c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Los pueden usar Yéison y Lucía.",
+  "heard": "Los pueden usar Jason Bilucía.",
+  "match": 0.73,
+  "terms": {
+   "Jason": true,
+   "Lucia": true
+  }
+ },
+ "db73be0c7b5f4709": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No aparecen en el menú? Prueba en otro estudio.",
+  "heard": "No aparecen en el menú, prueba en otro estudio.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0a3a57eb2ce6391c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Oro, o diamantes? Comenta cuál.",
+  "heard": "Oro o diamantes, comenta cuál.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "0c6b8e4f384f9d68": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El señuelo grande de GTA 6 cuesta ciento veinticinco dólares.",
+  "heard": "El senuelo grande de GTA 6 cuesta 125 dólares.",
+  "match": 0.84,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "6305963f6928213f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cómpralo en una tienda de armas que venda equipo de pesca.",
+  "heard": "cómpralo en una tienda de armas que venda equipo de pesca.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "86d0427bf867c666": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En el mapa, busca el icono del pez.",
+  "heard": "En el mapa busca el icono del pez.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "14f031e40a3a0ef0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es el que sirve para el permit y la cobia.",
+  "heard": "es el que sirve para el permit y la cobia.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "72a03326fcec64ba": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál pescaste primero?",
+  "heard": "¿Cuál pescaste primero?",
+  "match": 1.0,
+  "terms": {}
+ },
+ "20a61a14694cddea": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay un autolavado de GTA 6 en el barrio de Balsero.",
+  "heard": "Aydoun, autolabado de GTA VI en el barrio de Balcero.",
+  "match": 0.57,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "40d738940e6d7ed2": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El señuelo grande de GTA 6 se busca en las tiendas de armas con equipo de pesca.",
+  "heard": "El senuelo grande de GTA 6 se busca en las tiendas de armas con equipo de pesca.",
+  "match": 1.0,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "e26e16b3f43e6eb8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuesta ciento veinticinco dólares.",
+  "heard": "cuesta 125 dólares.",
+  "match": 0.57,
+  "terms": {}
+ },
+ "4ea9f3ba00fa6f14": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según una página de fans, busca el icono del pez en el mapa.",
+  "heard": "Según una página de fans, busca el icono del pez en el mapa.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e3de416841b0010e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Lo necesitas para el permit y la cobia, en los retos de Cal.",
+  "heard": "Lo necesitas para el permit y la cobia en los retos de Cal.",
+  "match": 1.0,
+  "terms": {}
  }
 }
