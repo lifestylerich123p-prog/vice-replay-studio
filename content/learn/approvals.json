@@ -36153,5 +36153,181 @@
   "slot_kind": "trial",
   "video_sha256": "ab652bf59e55b8d2762dfb3b95da674b99d5a64e9f240f07a0356973a81a81fa",
   "video_id": "T_JSwfqiBJ8"
+ },
+ "gta6-hourglass-missions:short:youtube-es": {
+  "slug": "gta6-hourglass-missions",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-31 00:01 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 00:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 00:01 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "10:00 AM"
+  ],
+  "title": "Reloj de arena en el mapa de GTA 6: haz esas misiones ya ⏳ #GTA6",
+  "video": "output/gta6-hourglass-missions/gta6-hourglass-missions-short-es.mp4",
+  "duration": 29.8,
+  "spec_hash": "b190acaab0aeeb302a30684afa71397cbb4cad9dfa4f669dbc438bd3612e749a",
+  "evaluated_at": "2026-12-31 00:01 ET",
+  "evaluated_iso": "2026-12-31T00:00:51-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "title: 'GTA 6 hourglass icon: do these missions first ⏳' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "43ed1c39e76be067cbf0923790bfd7172c027a4592f9c10a0ba8fc180cc759c9",
+  "sent_description_sha256": "66b6596110ecd4d1d542b8bafe7a77c0e2cf5cecffe69211f94206cccec8940f"
+ },
+ "gta6-rita-psychic-where:short:youtube-es": {
+  "slug": "gta6-rita-psychic-where",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-31 00:01 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 00:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 00:01 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "2:00 PM"
+  ],
+  "title": "Dónde está la vidente Rita en GTA 6 (solo atiende de noche) 🔮 #GTA6",
+  "video": "output/gta6-rita-psychic-where/gta6-rita-psychic-where-short-es.mp4",
+  "duration": 17.4,
+  "spec_hash": "19a3b2208a93d22b48808739323dadb876fba84810530402029cea0930ca674d",
+  "evaluated_at": "2026-12-31 00:01 ET",
+  "evaluated_iso": "2026-12-31T00:01:35-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "e686efd8f7ac875c09b5df6fccb425f7e5bfa462d04b9c907b75dc1166235682",
+  "sent_description_sha256": "c6c82e09c0896731b4877c90ac8c1bca4d074d9bdc8f8981e7cd0d450306714e"
+ },
+ "gta6-rita-psychic-where:short:youtube-en": {
+  "slug": "gta6-rita-psychic-where",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-31 00:02 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 00:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 00:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "3:00 PM"
+  ],
+  "title": "GTA 6 psychic location: only at night 🔮 #GTA6",
+  "video": "output/gta6-rita-psychic-where/gta6-rita-psychic-where-short.mp4",
+  "duration": 14.9,
+  "spec_hash": "ac6db15d2f361414e42e68dc9696a3df2bb8113455bea40a99644eecb26df9a1",
+  "evaluated_at": "2026-12-31 00:02 ET",
+  "evaluated_iso": "2026-12-31T00:01:50-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "757be6d9183c81837c31a9acc6f30e16b49f27f0ec74c7ac1e9dc0b3ffcb101a"
+ },
+ "gta6-zero-dollars:short:youtube-en": {
+  "slug": "gta6-zero-dollars",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2026-12-31 00:02 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 00:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 00:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "6:00 PM"
+  ],
+  "title": "GTA 6 free car, garage and gym gear 💸 #GTA6",
+  "video": "output/gta6-zero-dollars/gta6-zero-dollars-short.mp4",
+  "duration": 17.5,
+  "spec_hash": "822c9e490327472a0283ab64b156a8292f656be1276f3c88cb1744690c0bc966",
+  "evaluated_at": "2026-12-31 00:02 ET",
+  "evaluated_iso": "2026-12-31T00:02:02-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 2 headline 'CHAPTER 3 ONLY WITH THE CODE' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 2 (Spanish) headline 'SOLO CAPÍTULO 3 CON EL CÓDIGO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 headline 'JASON'S HOUSE FREE WEIGHTS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 3 (Spanish) headline 'CASA DE JASON PESAS GRATIS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 (Spanish) headline '¿TODOS SUS CARROS? SULTAN GRATIS' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "8fee8b56bc59bc49886ee3c0a79836bc2934bb9d7c3a901c446d0848ebe65937"
  }
 }
