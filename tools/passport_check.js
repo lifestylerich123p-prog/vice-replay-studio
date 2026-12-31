@@ -1,6 +1,6 @@
 /* Dec 28: checks the Leonida Passport (studio/passport.py) on the BUILT site in Chromium, together with the tracker and
    the map it reads from.
-   node tools/passport_check.js <built site> [--shots dir] [--only regex]   -> last line = JSON {name: true | "what went wrong"}
+   node tools/passport_check.js <built site> [--shots dir] [--only regex] [--day 2027-01-02]   -> last line = JSON {name: true | "what went wrong"}
    Served locally with the pages' own security policy. Cloudflare and /e/ never leave this machine. */
 const {chromium} = require('playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const SITE = process.argv[2], arg = n => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : ''; };
@@ -31,12 +31,18 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
     await c.route(/\/e\/[a-z-]+\//, r => { c.events.push(new URL(r.request().url()).pathname); return r.fulfill({status: 200, contentType: 'text/html', body: '<!doctype html>'}); });
     if (o.before) { const p = await c.newPage(); await p.goto(BASE + '/favicon.png'); await p.evaluate(v => { for (const k in v) localStorage.setItem(k, v[k]); }, o.before); await p.close(); }
     if (o.init) await c.addInitScript(o.init);
+    if (arg('--day')) await c.clock.setFixedTime(new Date(arg('--day') + 'T17:00:00Z'));   // another "Today's spot"
     c.on('page', p => { p.on('pageerror', e => c.bad.push(e.message)); p.on('console', m => { if (/Content Security|Refused/.test(m.text())) c.bad.push(m.text()); }); });
     return c;
   }
   const go = async (c, url) => { const p = await c.newPage(); await p.goto(BASE + url); return p; };
   const on = p => p.$$eval('.vpp-st.vpp-on', e => e.map(x => x.dataset.id));
   const say = async p => { await p.waitForTimeout(150); return p.locator('.vpp-say').textContent(); };
+  // What marking today's spot must earn, from the page's lists (Dec 31: 58 spots and 2 stamps were typed here; five new
+  // pins and a day whose spot is also a night secret, the UFO, broke the check while the page was right).
+  const today = p => p.evaluate(() => {
+    const D = JSON.parse(document.querySelector('.vpp-data').textContent), id = document.querySelector('#vrme-today .vrme-mark').dataset.id;
+    return {count: '1 / ' + D.spots.length, stamps: 2 + (D.secrets.some(s => s[1] === id) ? 1 : 0)}; });   // first find, first of its kind, first night secret
   const get = (p, k) => p.evaluate(x => localStorage.getItem(x), k);
   const shot = async (p, n) => { if (SHOTS) await p.locator('#passport').screenshot({path: path.join(SHOTS, n + '.png')}); };
   async function check(name, o, fn) {
@@ -94,17 +100,17 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
   });
   await check('a mark on this page counts at once, once', {}, async c => {
     const p = await go(c, EN);
-    const id = await p.getAttribute('#vrme-today .vrme-mark', 'data-id');
+    const id = await p.getAttribute('#vrme-today .vrme-mark', 'data-id'), t = await today(p);
     await p.click('#vrme-today .vrme-mark');
-    eq([(await on(p)).length, await p.textContent('#vrme-count')], [2, '1 / 58'], 'stamps and tracker');
-    ok(/^2 stamps earned: .+: first find and 1 more$/.test(await say(p)), 'announced: ' + await say(p));
+    eq([(await on(p)).length, await p.textContent('#vrme-count')], [t.stamps, t.count], 'stamps and tracker');
+    ok(new RegExp(`^${t.stamps} stamps earned: .+ and ${t.stamps - 1} more$`).test(await say(p)), 'announced: ' + await say(p));
     await p.click('.vrme-own >> nth=0');
     eq([(await on(p)).includes('veh-first'), await say(p)], [true, 'Stamp earned: First ride logged'], 'vehicle');
     ok(await p.evaluate(() => document.activeElement.className === 'vrme-own'), 'focus stays on the button');
     await p.evaluate(i => { const b = document.createElement('button'); b.className = 'vrme-mark'; b.id = 'again'; b.dataset.id = i; b.setAttribute('aria-pressed', 'true'); document.getElementById('vr-me').appendChild(b); }, id);
-    await p.click('#again'); eq((await on(p)).length, 1, 'unmarked');
+    await p.click('#again'); eq((await on(p)).length, 1, 'unmarked'); const t2 = await today(p);
     await p.click(`#vrme-today .vrme-mark`);
-    eq([(await on(p)).length, await say(p)], [3, 'Stamp earned: First ride logged'], 'not announced twice');
+    eq([(await on(p)).length, await say(p)], [t2.stamps + 1, 'Stamp earned: First ride logged'], 'not announced twice');
     await p.reload(); eq([await say(p), await p.locator('.vpp-new').count()], ['', 0], 'nothing again on the next visit');
   });
   await check('backup: the stamps come back silently on another device', {}, async c => {
@@ -121,8 +127,8 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
     eq(await get(m, FOUND), '{}', 'map reset');
     await m.goto(BASE + EN);
     eq([await on(m), await say(m)], [['cheat-first'], ''], 'after the reset');
-    await m.click('#vrme-today .vrme-mark');
-    ok(/^2 stamps earned/.test(await say(m)), 'earned again');
+    const t = await today(m); await m.click('#vrme-today .vrme-mark');
+    ok((await say(m)).startsWith(`${t.stamps} stamps earned`), 'earned again');
     ok(JSON.parse(await get(m, OWN)).later === 7, 'unknown fields in our own note are kept');
   });
   await check('back from the map: its new marks count', {}, async c => {
@@ -132,7 +138,7 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
   });
   await check('two tabs agree and announce', {}, async c => {
     const a = await go(c, EN), b = await go(c, ES);
-    await a.click('#vrme-today .vrme-mark'); await b.waitForFunction(() => document.querySelectorAll('.vpp-on').length === 2);
+    const t = await today(a); await a.click('#vrme-today .vrme-mark'); await b.waitForFunction(n => document.querySelectorAll('.vpp-on').length === n, t.stamps);
     await b.click('.vpp-off'); await a.waitForFunction(() => document.querySelector('.vpp-body').hidden);
   });
   await check('old pin names count under the new ones', {before: {[FOUND]: '["egg-old","egg-tower"]'}}, async c => {
@@ -176,9 +182,9 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
   });
   for (const [what, init] of [['full', FULL], ['blocked', BLOCKED]])
     await check(`storage ${what}: agrees with the tracker, celebrates nothing, hide holds for the visit`, {init}, async c => {
-      const p = await go(c, EN);
+      const p = await go(c, EN), t = await today(p);
       await p.click('#vrme-today .vrme-mark');
-      eq([await p.textContent('#vrme-count'), (await on(p)).length], ['1 / 58', 2], 'tracker and stamps');
+      eq([await p.textContent('#vrme-count'), (await on(p)).length], [t.count, t.stamps], 'tracker and stamps');
       eq([await say(p), await p.locator('.vpp-new').count()], ['', 0], 'no fanfare');
       await p.click('.vpp-off'); await p.click('#vrme-today .vrme-mark'); ok(await p.isHidden('.vpp-body'), 'stays hidden');
       await p.click('.vpp-off'); ok(await p.isVisible('.vpp-body'), 'shown again');
@@ -191,8 +197,8 @@ const BLOCKED = () => { Object.defineProperty(window, 'localStorage', {get() { t
     await p.keyboard.press('Tab'); await p.keyboard.press('Space');
     eq([await p.isHidden('.vpp-body'), await p.isHidden('.vpp-all'), await p.isVisible('.vpp-hid'), await p.evaluate(() => document.activeElement.textContent)], [true, true, true, 'Show stamps'], 'hidden');
     await p.reload(); ok(await p.isHidden('.vpp-body'), 'remembered');
-    await p.click('#vrme-today .vrme-mark'); await p.click('.vpp-off');
-    eq([(await on(p)).length, await say(p)], [2, ''], 'shown quietly'); await p.reload(); eq(await say(p), '', 'and next time');
+    const t = await today(p); await p.click('#vrme-today .vrme-mark'); await p.click('.vpp-off');
+    eq([(await on(p)).length, await say(p)], [t.stamps, ''], 'shown quietly'); await p.reload(); eq(await say(p), '', 'and next time');
     eq(await p.locator('.vpp-off').getAttribute('aria-pressed'), null, 'one state only: the words change');
   });
   const NEW = {'vr-cheat-fav': '{"urdluldr":1}', [OWN]: '{"off":false,"seen":[]}'}, anim = p => p.$eval('.vpp-st[data-id="cheat-first"] .vpp-ic', e => getComputedStyle(e).animationName);
