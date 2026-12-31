@@ -1,6 +1,6 @@
 {
- "passed": false,
- "summary": "1 failed, 2023 passed, 5 skipped, 97 subtests passed in 354s (28 of 34 parts, 263 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 6b23606f; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on | FAIL: FAILED tests/test_audio_names.py::AudioNamesTests::test_saved_samples_match_manifest_and_cache: 1 failed, 105 passed, 48 subtests passed in 120.90s (0:02:00)",
- "code": "9abbcdd68e14057e9b118f780c003cd98b9cd628a67f35134cb0846f008f55a7",
- "at": "2026-12-31T01:40:05-05:00"
+ "passed": true,
+ "summary": "2794 passed, 6 skipped, 310 subtests passed in 727s (34 of 34 parts, 263 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline b1f05557; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on; test_walkthrough.py:133: no render on this checkout",
+ "code": "e6a80e4689f7e377102fc338f072638a00d5d9f1467569536f6473932c0a6989",
+ "at": "2026-12-31T02:05:22-05:00"
 }
