@@ -1,0 +1,19 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2026-12-31",
+ "checkpoints": [
+  {
+   "at": "2026-12-31T10:18:15.613950+00:00",
+   "step": "episode",
+   "message": "New how-to Short gta6-change-weather-how (EN + ES) for empty EN slot 2027-01-28 10:00 AM: 5 claims, 12/12 quotes direct (GamesRadar, PowerPyx, Game8, GTABase), unlock disagreement stated; proposal en-change-weather-cheat",
+   "files": 5
+  }
+ ],
+ "files": {
+  "content/learn/evidence-reuse.jsonl": "b9c446f84a7c28a613291e491b6ca736610d44c58373179097ede949da341741",
+  "content/learn/pronounce-cache.json": "fd41d98ff27f94cbd121bf411575bc90207e8009e0ef6c8e38817c8d4ca84fcd",
+  "content/learn/proposals.json": "b6c93153a6032c64c3e0ba6763eaa7b7ffabbc2b9497b30a35e86f3fda9e8c85",
+  "content/learn/source-reads.jsonl": "e0d5c9b5b0fb694e0fe2732cbc24a0eed0132b81c161c7a6aa69e5f4850df034",
+  "episodes/gta6-change-weather-how.json": "9ac2e3eb18f74c4430743704f8a1bea55d59137da16a7dffb9bc46796fe0818f"
+ }
+}

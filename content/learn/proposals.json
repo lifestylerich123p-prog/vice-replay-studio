@@ -876,6 +876,31 @@
    "educational_value": "answers 'does my PS5 have a slot?' in one card, but thin on its own",
    "guide_relevance": "/guides/gta-6-best-ssd/ + /guides/gta-6-ps5-pro-worth-it/",
    "verdict": "weakest alone: fold into the install Short as its first card ('check your model number: steps differ') unless Pedro's search data shows real demand for 'ps5 slim ssd slot'"
+  },
+  {
+   "id": "en-change-weather-cheat",
+   "lang": "en",
+   "by": "daily run 2026-12-31 (helper): empty EN routine slot 2027-01-28 10:00 AM (studio.openslots)",
+   "proposed": "2026-12-31",
+   "status": "produced (episodes/gta6-change-weather-how.json), not booked: wanted slot in content/runs/daily-2026-12-31-bookings.json",
+   "audience": "players who finished the story (or are close) and want a sunny drive / storm photo",
+   "question": "How do you change the weather in GTA 6?",
+   "search_phrase": "gta 6 how to change the weather",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "content/learn/topic-backlog.json 'fix weather': recurring, seen on 20 days in YouTube suggestions"
+   },
+   "competition": "cheat lists cover it inside 61 codes; no Short of ours answers the weather question (gta6-cheat-codes = fake lists, gta6-cheats-catch = unlock catch, gta6-cheat-codes-that-work = money/armor/ammo)",
+   "facts": "4 guides read directly Dec 31 (GamesRadar, PowerPyx, Game8, GTABase): code agreed by all 4; unlock disputed (map reveal vs story) and said as such; 12/12 quotes found",
+   "usefulness": "one code + how to enter it + the catch (saving/trophies off), in 50 words",
+   "related": "gta6-cheats-catch, gta6-cheat-codes-that-work, gta6-skip-time-sleep",
+   "website": "/guides/gta-6-cheats/ (cheat finder already lists Cycle Weather)",
+   "expected": "labelled guess: an average EN how-to (no evidence yet for cheat how-tos in particular)",
+   "production": "free: lettering cards, Kokoro EN + Piper ES, 0 credits",
+   "primary": "search-demand",
+   "category": "how-to",
+   "spanish": "Spanish render included (natural title 'Cómo cambiar el clima en GTA 6 (truco)'); booking an ES slot is the Spanish director's call",
+   "key": "en-change-weather-cheat"
   }
  ]
 }

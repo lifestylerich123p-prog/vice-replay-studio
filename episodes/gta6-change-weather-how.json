@@ -1,0 +1,543 @@
+{
+  "title": "GTA 6: How to Change the Weather (Cycle Weather Cheat Code)",
+  "slug": "gta6-change-weather-how",
+  "recipe": "step-tutorial",
+  "recipe_version": 2,
+  "format": "tutorial",
+  "category": "how-to",
+  "use_gameplay": false,
+  "mood": "bright",
+  "sound": 2,
+  "look": 2,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "first_frame": "kinetic card 'CHANGE THE WEATHER / ONE CHEAT' over card 2's finished code picture",
+  "short_title": "GTA 6 how to change the weather (cheat) 🌦️ #GTA6",
+  "short_title_options": [
+    "GTA 6 how to change the weather (cheat) 🌦️ #GTA6",
+    "GTA 6 weather cheat: the code + the catch #GTA6",
+    "Change the weather in GTA 6 with one code #GTA6"
+  ],
+  "short_description": "How to change the weather in GTA 6: press Up for your phone, hold L1 + R1 (LB + RB on Xbox) and enter Down, Right, Up, Down, Right, Up, Right (the Cycle Weather cheat). Cheats work only after the story; GamesRadar and Game8 also list revealing the whole map as this cheat's unlock, GTABase and PowerPyx list finishing the story. Using a cheat turns off saving and trophies for that session.\n\nSources: GamesRadar, PowerPyx, Game8, GTABase.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+  "short_es": {
+    "title": "Cómo cambiar el clima en GTA 6 (truco) #GTA6",
+    "description": "Cómo cambiar el clima en GTA 6: pulsa arriba para sacar el teléfono, mantén L1 + R1 (LB + RB en Xbox) y mete abajo, derecha, arriba, abajo, derecha, arriba, derecha (truco Cycle Weather). Los trucos funcionan después de la historia; GamesRadar y Game8 dicen que este además pide revelar todo el mapa. Al usar un truco se apagan el guardado y los trofeos en esa sesión. Fuentes: GamesRadar, PowerPyx, Game8, GTABase. Canal de fans, sin relación con Rockstar Games ni Take-Two.",
+    "tags": [
+      "GTA 6 clima",
+      "GTA 6 truco clima",
+      "GTA 6 trucos",
+      "GTA 6 cambiar clima",
+      "GTA 6 español"
+    ]
+  },
+  "short_playlist": "GTA 6 Shorts",
+  "pinned_comment": "Rain or sunshine? Reply 🌧️ or ☀️",
+  "short_pinned_comment_es": "¿Lluvia o sol? Responde 🌧️ o ☀️",
+  "sources": [
+    "GamesRadar - GTA 6 cheats: https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+    "PowerPyx - All cheats: https://www.powerpyx.com/gta-6-all-cheats/",
+    "Game8 - Cheats list: https://game8.co/games/GTA-6/archives/638611",
+    "GTABase - GTA 6 cheats PS5: https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes"
+  ],
+  "claims": [
+    {
+      "claim": "The Cycle Weather cheat code is Down, Right, Up, Down, Right, Up, Right",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "down, right, up, down, right, up, right",
+        "DOWN RIGHT UP"
+      ],
+      "keywords_es": [
+        "abajo, derecha, arriba, abajo, derecha, arriba, derecha",
+        "ABAJO DERECHA ARRIBA"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "guides' lists, not tested by us; site/cheats.json compared 4 guides Dec 27",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "the code",
+          "quote": "Cycle Weather Adjusts the weather conditions. To unlock : Reveal the entire map. To activate on D-pad: Down, Right, Up, Down, Right, Up, Right",
+          "publisher": "GamesRadar+",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "97d84aa75d439a53",
+            "q": "e1dd20ac1ecc",
+            "fetched": "2026-12-31T10:14:51Z"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "the code",
+          "quote": "Cycle Weather Cheat Code: DOWN > RIGHT > UP > DOWN > RIGHT > UP > RIGHT",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "b721386f4509d11f",
+            "q": "2f4a272ed46c",
+            "fetched": "2026-12-31T10:14:52Z"
+          }
+        },
+        {
+          "url": "https://game8.co/games/GTA-6/archives/638611",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "the code",
+          "quote": "Cycle Weather Adjusts the weather conditions. ↓→↑↓→↑→",
+          "publisher": "Game8",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "dccfb5f14f380782",
+            "q": "d0269b9360b1",
+            "fetched": "2026-12-31T10:14:53Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "To enter a cheat, press Up for the phone, hold L1 and R1 (LB and RB) and enter the code on the D-pad",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "L1 and R1",
+        "phone"
+      ],
+      "keywords_es": [
+        "L1 y R1",
+        "teléfono"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "PS5 button names; Xbox uses LB/RB; not tested by us",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "phone, hold L1+R1, code",
+          "quote": "all you have to do is press Up on the D-pad to pull out your phone. From that main phone screen, you then need to hold L1/LB and R1/RB together at the same time, before inputting the relevant GTA 6 cheat code with the D-pad to activate it",
+          "publisher": "GamesRadar+",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "97d84aa75d439a53",
+            "q": "6d5321238543",
+            "fetched": "2026-12-31T10:14:51Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "hold the bumpers, code on the D-pad",
+          "quote": "Enter the cheat's button combination using the D-Pad while holding the bumpers",
+          "publisher": "GTABase",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "be06cd2dcfbb2af0",
+            "q": "ea5ff0122040",
+            "fetched": "2026-12-31T10:14:52Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Cheats work only after you finish the story",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "after the story"
+      ],
+      "keywords_es": [
+        "después de la historia",
+        "terminar la historia"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "guides; not tested by us",
+      "evidence": [
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "story first, then each cheat's own unlock",
+          "quote": "finish the story, and each cheat then has its own unlock requirement",
+          "publisher": "GTABase",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "be06cd2dcfbb2af0",
+            "q": "61898b3f433c",
+            "fetched": "2026-12-31T10:14:52Z"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "after the story + own unlock",
+          "quote": "can only be used after beating the story and completing their unlock requirements",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "b721386f4509d11f",
+            "q": "e8732ee7e9eb",
+            "fetched": "2026-12-31T10:14:52Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Some guides say the weather cheat also needs the whole map revealed (others list finishing the story)",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "some guides say",
+        "full map"
+      ],
+      "keywords_es": [
+        "algunas fuentes",
+        "todo el mapa"
+      ],
+      "wording": "hedged",
+      "confidence": "medium",
+      "limitations": "guides disagree on this cheat's unlock: GamesRadar + Game8 = reveal the entire map; GTABase + PowerPyx = finish the story",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "map reveal unlock",
+          "quote": "Cycle Weather Adjusts the weather conditions. To unlock : Reveal the entire map.",
+          "publisher": "GamesRadar+",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "97d84aa75d439a53",
+            "q": "a7b07022747f",
+            "fetched": "2026-12-31T10:14:51Z"
+          }
+        },
+        {
+          "url": "https://game8.co/games/GTA-6/archives/638611",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "map reveal unlock",
+          "quote": "↓→↑↓→↑→ Reveal the entire map.",
+          "publisher": "Game8",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "dccfb5f14f380782",
+            "q": "0f26e8528420",
+            "fetched": "2026-12-31T10:14:53Z"
+          }
+        },
+        {
+          "url": "https://www.gtabase.com/gta-6/gta-6-cheats-ps5-cheat-codes",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "disagrees: finish the story",
+          "quote": "Cycle Weather Cheat Changes the weather, cycling through the different weather types. How to unlock: Finish the story.",
+          "publisher": "GTABase",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "be06cd2dcfbb2af0",
+            "q": "266cc334df92",
+            "fetched": "2026-12-31T10:14:52Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Using a cheat turns off saving and trophies for that session",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "Saving and trophies"
+      ],
+      "keywords_es": [
+        "guardado y los trofeos"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "guides; not tested by us",
+      "evidence": [
+        {
+          "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "trophies + saving off for the session",
+          "quote": "virtual awards are disabled for the duration of the play session – the ability to save the game will be disabled too",
+          "publisher": "GamesRadar+",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "97d84aa75d439a53",
+            "q": "6aae53b023cc",
+            "fetched": "2026-12-31T10:14:51Z"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-cheats/",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "trophies + saving off",
+          "quote": "Using cheats disables trophies/achievements and saving the game.",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2026-12-31 (direct read, studio.sourcecheck grep)",
+          "accessed": "2026-12-31",
+          "quote_verified": {
+            "at": "2026-12-31",
+            "sha": "b721386f4509d11f",
+            "q": "99793837d2bb",
+            "fetched": "2026-12-31T10:14:52Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "ONE CHEAT",
+      "headline_es": "UN TRUCO",
+      "text": "Change the weather in GTA 6 with one cheat.",
+      "text_es": "Cambia el clima en GTA seis con un solo truco.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "CHANGE THE",
+          "WEATHER"
+        ],
+        "pink": [
+          "WEATHER"
+        ]
+      },
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "CAMBIA EL",
+          "CLIMA"
+        ],
+        "pink": [
+          "CLIMA"
+        ],
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "THE CODE",
+      "headline_es": "EL CÓDIGO",
+      "text": "Down, right, up, down, right, up, right.",
+      "text_es": "Abajo, derecha, arriba, abajo, derecha, arriba, derecha.",
+      "chart": {
+        "type": "list",
+        "title": "CYCLE WEATHER",
+        "items": [
+          [
+            "DOWN RIGHT UP",
+            "1-3"
+          ],
+          [
+            "DOWN RIGHT UP",
+            "4-6"
+          ],
+          [
+            "RIGHT",
+            "7"
+          ]
+        ],
+        "src": "GamesRadar · Game8 · PowerPyx"
+      },
+      "chart_es": {
+        "type": "list",
+        "title": "CAMBIAR CLIMA",
+        "items": [
+          [
+            "ABAJO DERECHA ARRIBA",
+            "1-3"
+          ],
+          [
+            "ABAJO DERECHA ARRIBA",
+            "4-6"
+          ],
+          [
+            "DERECHA",
+            "7"
+          ]
+        ],
+        "locale": "es",
+        "src": "GamesRadar · Game8 · PowerPyx"
+      }
+    },
+    {
+      "headline": "STEP 1",
+      "headline_es": "PASO 1",
+      "text": "Press up for your phone, hold L1 and R1, then enter it.",
+      "text_es": "Pulsa arriba para sacar el teléfono, mantén L1 y R1 y mete el código.",
+      "say_es": "Pulsa arriba para sacar el teléfono, mantén ele uno y erre uno y mete el código.",
+      "chart": {
+        "type": "countdown",
+        "n": 1,
+        "of": 1,
+        "label": "PHONE UP + HOLD L1 R1",
+        "sub": "then the code"
+      },
+      "chart_es": {
+        "type": "countdown",
+        "n": 1,
+        "of": 1,
+        "label": "TELÉFONO + MANTÉN L1 R1",
+        "sub": "y luego el código",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "THE CATCH",
+      "headline_es": "OJO",
+      "text": "It works after the story; some guides say the full map too. Saving and trophies turn off.",
+      "text_es": "Funciona después de la historia; algunas fuentes dicen que también pide todo el mapa. Se apagan el guardado y los trofeos.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "AFTER THE STORY",
+          "NO SAVES · NO TROPHIES"
+        ],
+        "pink": [
+          "NO SAVES · NO TROPHIES"
+        ]
+      },
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "DESPUÉS DE LA HISTORIA",
+          "SIN GUARDAR · SIN TROFEOS"
+        ],
+        "pink": [
+          "SIN GUARDAR · SIN TROFEOS"
+        ],
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "YOUR TURN",
+      "headline_es": "TU TURNO",
+      "text": "Weather changed? Yes or no.",
+      "text_es": "¿Te cambió el clima? Dime que sí o que no.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "WEATHER CHANGED?",
+          "YES OR NO"
+        ],
+        "pink": [
+          "YES OR NO"
+        ]
+      },
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿CAMBIÓ EL CLIMA?",
+          "¿SÍ O NO?"
+        ],
+        "pink": [
+          "¿SÍ O NO?"
+        ],
+        "locale": "es"
+      }
+    }
+  ],
+  "series": "How To",
+  "hashtags": [
+    "GTA6",
+    "GTAVI",
+    "Shorts"
+  ],
+  "title_rule": "search phrase first ('gta 6 how to change the weather', topic-backlog 'fix weather' recurring 20 days)",
+  "tags": [
+    "GTA 6 how to change the weather",
+    "GTA 6 weather cheat",
+    "GTA 6 cheats",
+    "GTA 6 cycle weather",
+    "GTA 6 cheat codes",
+    "GTA 6 tips",
+    "GTA 6",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6tips"
+  ]
+}
