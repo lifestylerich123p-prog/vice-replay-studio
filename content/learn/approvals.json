@@ -35006,7 +35006,7 @@
   "slug": "ps5-performance-mode-default",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 04:02 ET",
@@ -35037,6 +35037,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-30 9:00 PM ET"
+   ],
+   [
+    "2026-12-30 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -35065,13 +35071,14 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "1da0f121e6fab02f15fa667d55b134e3ef34ad4d820d704eefdb77ade019047b",
-  "video_id": "3ALuk59Q8DU"
+  "video_id": "3ALuk59Q8DU",
+  "published_verified": "2026-12-30 21:10 ET"
  },
  "ps5-performance-mode-default:short:youtube-es": {
   "slug": "ps5-performance-mode-default",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 04:02 ET",
@@ -35102,6 +35109,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-30 9:00 PM ET"
+   ],
+   [
+    "2026-12-30 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -35131,7 +35144,8 @@
   "slot_kind": "lane",
   "video_sha256": "566637015027a8390b22c4558118850be404814fa3960cf387e1dbf5e6fadbce",
   "sent_description_sha256": "a5fcceadd0ad2a2838fd29852ea583aaf6d22a6c2fc1d649c22ad3e0f70aac58",
-  "video_id": "vuQtyNFJN3U"
+  "video_id": "vuQtyNFJN3U",
+  "published_verified": "2026-12-30 21:10 ET"
  },
  "gta6-ghost-lady-night:main:youtube-en": {
   "slug": "gta6-ghost-lady-night",
