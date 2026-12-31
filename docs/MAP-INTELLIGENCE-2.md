@@ -172,3 +172,12 @@ Hamlet Pawn itself rests on one explicit source, so the site text says "pawn sho
 **Holds (gate standard applied):** ES tattoo Short (was 7 PM today; private, publish time removed), EN early helicopter
 (Dec 6), EN Ninja Turtles (Dec 12); worklist with deadlines: content/learn/semantic-fixes.json.
 **Map series:** numbers were stale after the morning's slot moves; renumbered and 21 Shorts re-rendered.
+
+## After adding or renaming pins (Dec 31: five new pins stopped the release three times)
+
+Run these before `python -m studio.release`, on the rebuilt site; each one failed late in the 13-minute full run instead:
+
+1. `python -m studio.locintel build` (registry), then the site build and `python -m studio.sitelinks build`.
+2. `python -m studio.audio_names` (free): every printed place name in site/map-pins.json needs a saved voice sample per language.
+3. `python -m studio.pageweight`: the Spanish map pages are the tightest.
+4. `python -m pytest -q tests/test_audio_names.py tests/test_map_pins.py tests/test_pin_ids.py tests/test_locintel.py tests/test_passport_browser.py tests/test_map_v2_browser.py tests/test_speed_budget.py`

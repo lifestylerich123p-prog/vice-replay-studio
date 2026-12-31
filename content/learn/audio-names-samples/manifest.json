@@ -84,6 +84,16 @@
   {
    "lang": "en",
    "voice": "af_heart",
+   "name": "Buckskin Swamp",
+   "spoken": "Next stop: Buckskin Swamp.",
+   "heard": "Next stop, Buckskin Swamp.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/f0d032f65a2a4759.mp3",
+   "sha256": "534aae0fb4300d3448f62c25d439c7a88122bcebb40758a8413b3e5a196caa8f"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
    "name": "Capri",
    "spoken": "Next stop: Capri.",
    "heard": "Next stop, Capri.",
@@ -240,6 +250,16 @@
    "status": "listen",
    "sample": "audio-names-samples/en/1035309281fd36cc.mp3",
    "sha256": "e262f298fa90517b47e824aef5a9bd42caaf91f597637beb8e5f0a0193b931af"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Leaf Links",
+   "spoken": "Next stop: Leaf Links.",
+   "heard": "Next stop, leaf links.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/3fe30dd868b8a2d8.mp3",
+   "sha256": "72c37bcd15a38051091145c0471c0056697ce495c845b440109adbf130f61224"
   },
   {
    "lang": "en",
@@ -480,6 +500,16 @@
    "status": "ok",
    "sample": "audio-names-samples/en/9103f7a12f672498.mp3",
    "sha256": "19c0c6425931d8b9a787806f6ab7da0b1977f1fcd62ea736cd2a4e5951afca1b"
+  },
+  {
+   "lang": "en",
+   "voice": "af_heart",
+   "name": "Wild Hog Point",
+   "spoken": "Next stop: Wild Hog Point.",
+   "heard": "Next stop, Wild Hog Point.",
+   "status": "ok",
+   "sample": "audio-names-samples/en/5eda22c09e82e359.mp3",
+   "sha256": "ed40de62e4e99759cdda97fa8d0b07e128cb93119f9be4e0f660984621bf4daf"
   },
   {
    "lang": "en",
@@ -734,6 +764,16 @@
   {
    "lang": "es",
    "voice": "piper:es_MX-claude-high",
+   "name": "Buckskin Swamp",
+   "spoken": "Próxima parada: Buckskin Swamp.",
+   "heard": "Próxima parada, BookSkinSwamp.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/ca9f59e4e440fdc2.mp3",
+   "sha256": "8af23fa84dc3b3a03dd7a0d46b00399c03c8d610f97f34b41a13894cc783f777"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
    "name": "Capri",
    "spoken": "Próxima parada: Capri.",
    "heard": "Próxima parada. Capri.",
@@ -890,6 +930,16 @@
    "status": "listen",
    "sample": "audio-names-samples/es/35cd2df8d70e191b.mp3",
    "sha256": "b1fbff3d8ea2e8f748c7d13a9f4e5ee13261c84e797d78b37da78de3f5941fdc"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Leaf Links",
+   "spoken": "Próxima parada: Leaf Links.",
+   "heard": "Próxima parada, LeavLynx.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/a677ef028dc9e3d1.mp3",
+   "sha256": "095cfeda50ad4cedf4c34f28b34ed5464053f97a2cf55f81d9adf1da0283c05f"
   },
   {
    "lang": "es",
@@ -1130,6 +1180,16 @@
    "status": "ok",
    "sample": "audio-names-samples/es/0de4ab2b9c7bf425.mp3",
    "sha256": "86f50a75aed309e556be66c93f45a1d3cabb711b424b56fc2cb00aa17d1202ab"
+  },
+  {
+   "lang": "es",
+   "voice": "piper:es_MX-claude-high",
+   "name": "Wild Hog Point",
+   "spoken": "Próxima parada: Wild Hog Point.",
+   "heard": "Próxima parada, Will The Dog Point.",
+   "status": "listen",
+   "sample": "audio-names-samples/es/350c7804586fc6f5.mp3",
+   "sha256": "b46b17bfffa53f8447d69825aa035af46b5330e1de3d7137d3cbc6afa366694a"
   },
   {
    "lang": "es",

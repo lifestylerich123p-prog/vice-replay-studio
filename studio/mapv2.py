@@ -29,7 +29,7 @@ MAP_JS_V1 = ROOT / "site" / "assets" / "vr-map.js"
 MAP_JS_V2 = ROOT / "site" / "assets" / "vr-map-v2.js"
 # vr-map-v2.js is a fork of vr-map.js (the production file stays byte-identical during the freeze). If vr-map.js
 # changes before the release, port the change to vr-map-v2.js and update this hash (tests/test_map_v2_unit.py).
-FORKED_FROM_SHA256 = "19b972743ed9b5b1a7f1d6dbd6812ca412fe11c7b1a578d6426a289223f4f09b"
+FORKED_FROM_SHA256 = "fd0521b0ccf4629df53837f07ea80f8fd4e38cc0eebf727795ed085dbe2e782f"
 MIN_CATEGORY_RELIABLE = 5
 MAP_URL = {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-6/"}
 ABOUT = {"en": "/about/#how-we-check", "es": "/es/acerca/#como-revisamos"}

@@ -7,7 +7,7 @@ module.exports = async ({check, open, eq, ok, WIDTHS, wide, contrast}) => {
   async function visit(u, w, n, more = {}) {
     const p = await open(u, w);
     p.ids = await p.evaluate(() => { const D = JSON.parse(document.getElementById('vr-me-data').textContent); return D.pins.filter(x => D.notrack.indexOf(x.cat) < 0).map(x => x.id); });
-    const f = {}; for (let i = 0; i < n; i++) f[p.ids[i * 7 % p.ids.length]] = 1;
+    const f = {}; for (let i = 0; i < n; i++) f[p.ids[i * 101 % p.ids.length]] = 1;
     await p.evaluate(([f, more]) => { if (Object.keys(f).length) localStorage.setItem('vr-map-found', JSON.stringify(f)); for (const k in more) localStorage.setItem(k, more[k]); }, [f, more]);
     await p.reload({waitUntil: 'load'}); await p.waitForSelector('#vr-me.vrme-on'); await p.waitForTimeout(150);
     p.have = Object.keys(f).sort(); return p;

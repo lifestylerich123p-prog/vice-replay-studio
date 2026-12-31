@@ -207,7 +207,7 @@
   // one spot a day, the same for everyone that day: a tracked spot picked by the date, skipping ones you found
   function todaySpot() {
     var day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
-    var start = (day * 7) % tracked.length;
+    var start = (day * 101) % tracked.length;  // a prime above the number of spots, so every spot gets its day (7 with 63 spots showed only 9)
     for (var i = 0; i < tracked.length; i++) {
       var p = tracked[(start + i) % tracked.length];
       if (!found[p.id] && !(myChap && p.ch && p.ch > myChap)) return {p: p, done: false};

@@ -290,7 +290,7 @@ class FlagAndFork(unittest.TestCase):
         self.assertEqual(mapv2.sha256(mapv2.MAP_JS_V1), mapv2.FORKED_FROM_SHA256)
 
     def test_v2_keeps_the_v1_rules_players_rely_on(self):
-        for rule in ("NOTRACK = {places: 1}", "var start = (day * 7) % tracked.length;",
+        for rule in ("NOTRACK = {places: 1}", "var start = (day * 101) % tracked.length;",
                      "Straight-line order between pins, not in-game roads.", "!(myChap && p.ch && p.ch > myChap)",
                      "(p.old || []).forEach(function (o) { bySlug[o] = p.n; });",
                      'var h = decodeURIComponent((location.hash || "").slice(1));'):

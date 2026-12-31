@@ -82,4 +82,4 @@ background:radial-gradient(circle at 11px 11px,#1a0b3673 2.5px,#0000 3.2px),radi
 }
 @media(min-width:1180px){.keys,#vrme-veh{grid-template-columns:repeat(3,1fr)}}
 @media(min-width:960px){.sk-progress nav .vrj{position:relative;left:auto;top:auto;order:3;margin:0}.sk-progress nav .menu{margin-left:auto}}
-@media(max-width:359px){:is(.vrme-mark,.vrme-own){padding-inline:8px}.chap{grid-template-columns:1fr}.sk-progress .big{min-width:128px;padding-inline:12px}#vrme-count{font-size:36px}}
+@media(max-width:359px){:is(.vrme-mark,.vrme-own){padding-inline:8px}.keys :is(li,a){gap:8px}.keys .vrme-mark{white-space:nowrap}.chap{grid-template-columns:1fr}.sk-progress .big{min-width:128px;padding-inline:12px}#vrme-count{font-size:36px}}

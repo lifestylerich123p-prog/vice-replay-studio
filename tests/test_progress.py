@@ -30,9 +30,20 @@ class ProgressDashboard(unittest.TestCase):
             self.assertEqual(sorted(__import__("re").findall(r"\{(\w+)\}", tmpl)), ["got", "own", "total", "veh"])
 
     def test_today_spot_matches_the_map(self):
-        rule = "var start = (day * 7) % tracked.length;"
+        rule = "var start = (day * 101) % tracked.length;"
         self.assertIn(rule, MAP)
         self.assertIn(rule, DASH)
+
+    def test_every_spot_gets_its_day(self):
+        """Dec 31: 7 steps through 63 spots only ever landed on 9 of them. The step must share no divisor with the count."""
+        import json
+        import math
+        from pathlib import Path
+        pins = json.loads((Path(__file__).resolve().parent.parent / "site" / "map-pins.json").read_text())["pins"]
+        count = sum(1 for p in pins if p["cat"] != "places")
+        self.assertGreater(count, 40)
+        self.assertEqual(math.gcd(101, count), 1, f"{count} spots")
+        self.assertEqual(len({day * 101 % count for day in range(count)}), count)
 
     def test_import_validates_and_merges(self):
         self.assertIn('d.app !== "vicereplay-progress"', DASH)

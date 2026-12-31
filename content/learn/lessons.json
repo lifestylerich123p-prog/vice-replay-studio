@@ -2908,6 +2908,29 @@
    "measurement": "repeats of this lesson; new format claims pass an independent check before anything is redone",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-pins-late-failures",
+   "date": "2026-12-31",
+   "areas": [
+    "website"
+   ],
+   "title": "New map pins: run the pin checks before the full release",
+   "what_happened": "Five new pins stopped the release three times: typed counts in the stamp check, a popup one line taller on the day its spot was Today's spot, and three place names without voice samples",
+   "expected": "One full release run",
+   "evidence": "Dec 31 01:12, 01:29 and 01:40 AM ET release runs, content/learn/tests_status.json",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Browser checks held typed counts and depended on the day; the voice-sample step was only known to its test"
+   },
+   "correction": "Checks read the page's own lists and press the button in the page; samples made",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_passport_browser.py"
+   },
+   "measurement": "Next pin batch passes the full run the first time",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

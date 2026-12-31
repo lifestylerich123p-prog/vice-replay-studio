@@ -95,7 +95,7 @@
   function open(p) { return !(chap && p.ch && p.ch > chap); }
   function todaySpot() {  // the same pick as the map's "Today's spot"
     var day = Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000);
-    var start = (day * 7) % tracked.length;
+    var start = (day * 101) % tracked.length;  // a prime above the number of spots, so every spot gets its day (7 with 63 spots showed only 9)
     for (var i = 0; i < tracked.length; i++) {
       var p = tracked[(start + i) % tracked.length];
       if (!found[p.id] && open(p)) return {p: p, done: false};

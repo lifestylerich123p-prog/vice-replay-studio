@@ -1,6 +1,6 @@
 {
  "passed": false,
- "summary": "2 failed, 1498 passed, 5 skipped, 54 subtests passed in 299s (24 of 34 parts, 263 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 12804872; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on | FAIL: FAILED tests/test_passport_browser.py::PassportInTheBrowser::test_storage_keyboard_motion_and_offline: 1 failed, 49 passed in 10.55s",
+ "summary": "1 failed, 2023 passed, 5 skipped, 97 subtests passed in 354s (28 of 34 parts, 263 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 6b23606f; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on | FAIL: FAILED tests/test_audio_names.py::AudioNamesTests::test_saved_samples_match_manifest_and_cache: 1 failed, 105 passed, 48 subtests passed in 120.90s (0:02:00)",
  "code": "9abbcdd68e14057e9b118f780c003cd98b9cd628a67f35134cb0846f008f55a7",
- "at": "2026-12-31T01:29:54-05:00"
+ "at": "2026-12-31T01:40:05-05:00"
 }
