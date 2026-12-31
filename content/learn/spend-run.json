@@ -11,11 +11,36 @@
    "held": [],
    "later": 31,
    "stopped_before": null
+  },
+  {
+   "started": "18:22 ET",
+   "uploaded": [
+    "gta6-1010-murals-trigger:youtube-en",
+    "gta6-hourglass-missions:youtube-es",
+    "gta6-trunk-outfits-how:youtube-en",
+    "gta6-rita-psychic-where:youtube-en",
+    "gta6-rita-psychic-where:youtube-es",
+    "gta6-huracanes-desbloquear-es:youtube-es",
+    "gta6-zero-dollars:youtube-en"
+   ],
+   "held": [
+    "gta6-alien-base-where:youtube-en",
+    "gta6-pegassi-infernus-where:youtube-es"
+   ],
+   "later": 20,
+   "stopped_before": null
   }
  ],
  "done": {
   "gta6-alien-base-where:youtube-es": "uploaded",
   "pc-laptop-charger-games:youtube-en": "uploaded",
-  "pc-laptop-charger-games:youtube-es": "uploaded"
+  "pc-laptop-charger-games:youtube-es": "uploaded",
+  "gta6-1010-murals-trigger:youtube-en": "uploaded",
+  "gta6-hourglass-missions:youtube-es": "uploaded",
+  "gta6-trunk-outfits-how:youtube-en": "uploaded",
+  "gta6-rita-psychic-where:youtube-en": "uploaded",
+  "gta6-rita-psychic-where:youtube-es": "uploaded",
+  "gta6-huracanes-desbloquear-es:youtube-es": "uploaded",
+  "gta6-zero-dollars:youtube-en": "uploaded"
  }
 }

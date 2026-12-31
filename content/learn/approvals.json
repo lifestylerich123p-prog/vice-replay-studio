@@ -24849,7 +24849,7 @@
   "slug": "gta6-huracanes-desbloquear-es",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 18:46 ET",
@@ -24922,6 +24922,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -24930,21 +24960,19 @@
   ],
   "title": "Cómo desbloquear los huracanes en GTA 6 #GTA6",
   "video": "output/gta6-huracanes-desbloquear-es/gta6-huracanes-desbloquear-es-short-es.mp4",
-  "duration": 27.9,
-  "spec_hash": "472b5cf609f760b09918dd7e68fdfc7265f7d2a5dcda4878daeaa4b3b2a0c16a",
-  "evaluated_at": "2026-12-25 12:03 ET",
-  "evaluated_iso": "2026-12-25T12:02:59-05:00",
+  "duration": 32.2,
+  "spec_hash": "a5b21bf4d5998bbacf1d9e09633f857a1326beac64972414ca797281b078c15a",
+  "evaluated_at": "2026-12-31 18:27 ET",
+  "evaluated_iso": "2026-12-31T18:26:58-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
-   "views: Short 'short' is 71 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first",
-   "views: Short 'short' reads like a plain tip ('how to'). Tips Shorts got 5-27 views since launch; lead with a number, a streamer or a catch, or move the tip to the website guide"
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "howto",
-  "video_sha256": "cd1cce427281a1804b2d4afbf6a1e80c451ff7e4aa800cc22116317dac1272d4",
-  "sent_description_sha256": "a4d3c1d8abbe99ee309fd867202e3a04c7f74d8a11954adc0713a5a9b18fb3e4"
+  "video_sha256": "86ee405f788467824e2b63669773ab45d332e544833ce8959b490b1f449a6a2f",
+  "sent_description_sha256": "a4d3c1d8abbe99ee309fd867202e3a04c7f74d8a11954adc0713a5a9b18fb3e4",
+  "video_id": "QcZTcFKoMV8"
  },
  "gta6-christmas-house-where:short:youtube-es": {
   "slug": "gta6-christmas-house-where",
@@ -26871,7 +26899,7 @@
   "slug": "gta6-trunk-outfits-how",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 05:05 ET",
@@ -26944,6 +26972,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+   ],
+   [
+    "2026-12-31 18:24 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:24 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:24 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:24 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:24 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 12:00 PM ET"
    ]
   ],
   "publish": [
@@ -26953,18 +27011,17 @@
   "title": "GTA 6 how to store outfits in your car trunk 👕 #GTA6",
   "video": "output/gta6-trunk-outfits-how/gta6-trunk-outfits-how-short.mp4",
   "duration": 17.8,
-  "spec_hash": "646b4d5a988bfb865a3ca3ef2ce8c303df30dcb0504412fb26856379e9221a37",
-  "evaluated_at": "2026-12-25 12:02 ET",
-  "evaluated_iso": "2026-12-25T12:02:45-05:00",
+  "spec_hash": "9b63fddff00974fa5194bd6ba9cdf7d56fe5e1f109fdbd3c8dab6f62c8df2138",
+  "evaluated_at": "2026-12-31 18:24 ET",
+  "evaluated_iso": "2026-12-31T18:24:05-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 how to store outfits in your car trunk 👕' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
   ],
   "slot_kind": "howto",
-  "video_sha256": "ad90b033d7d2567a250c33e96ba3935ce330dc87e8193118a3a3858f7f68d82f"
+  "video_sha256": "ad90b033d7d2567a250c33e96ba3935ce330dc87e8193118a3a3858f7f68d82f",
+  "video_id": "4-upsiuYgaQ"
  },
  "gta6-trunk-outfits-how:short:youtube-es": {
   "slug": "gta6-trunk-outfits-how",
@@ -27637,6 +27694,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-31 18:22 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-31 18:22 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-30: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -27645,20 +27720,20 @@
   ],
   "title": "GTA 6 where is the alien? Secret base + door code 👽 #GTA6 #Shorts",
   "video": "output/gta6-alien-base-where/gta6-alien-base-where-short.mp4",
-  "duration": 22.5,
-  "spec_hash": "50d686516e447252138bf3259d806f94c4b05e61ad25d771015254489ebb016f",
-  "evaluated_at": "2026-12-25 12:02 ET",
-  "evaluated_iso": "2026-12-25T12:02:30-05:00",
+  "duration": 24.3,
+  "spec_hash": "918d2ae38aad86c6044d775767bf495aef8003af3662dfac24aa48ef0a393886",
+  "evaluated_at": "2026-12-31 18:22 ET",
+  "evaluated_iso": "2026-12-31T18:22:09-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-30: re-check within 2 days of the slot"
   ],
   "advice": [
    "title: 'GTA 6 where is the alien? Secret base + door code 👽' is 51 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "routine",
-  "video_sha256": "fd06c8931085b1ec3b3b5f3bf646d7c7182bee15e883507882032f63608128dc"
+  "video_sha256": "e03e4d93516973e3de88a84947f76e3b89ac777af0c1ab7483ee67b922aa0d1b"
  },
  "gta6-pegassi-infernus-where:short:youtube-es": {
   "slug": "gta6-pegassi-infernus-where",
@@ -27683,6 +27758,24 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts last re-checked 2026-12-30: re-check within 2 days of the slot"
    ]
   ],
   "publish": [
@@ -27691,27 +27784,28 @@
   ],
   "title": "Dónde está el Pegassi Infernus en GTA 6 + código 🏎️ #GTA6",
   "video": "output/gta6-pegassi-infernus-where/gta6-pegassi-infernus-where-short-es.mp4",
-  "duration": 25.2,
-  "spec_hash": "e40775491f7f2efe33560720d116cd614a91d6d1423de9a1f6fb27ba0960bf35",
-  "evaluated_at": "2026-12-25 12:03 ET",
-  "evaluated_iso": "2026-12-25T12:02:46-05:00",
+  "duration": 26.5,
+  "spec_hash": "a115b415d3a4fa85dd49dc5e74da5fdac178c8e8d096009e1d22762efd94a448",
+  "evaluated_at": "2026-12-31 18:26 ET",
+  "evaluated_iso": "2026-12-31T18:25:56-05:00",
   "blockers": [],
   "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   "facts last re-checked 2026-12-30: re-check within 2 days of the slot"
   ],
   "advice": [
    "captions: Short 'short' segment 4 shows '5270.' on screen (spoken like a year); for a price say 'seventy nine dollars and ninety nine cents'",
-   "title: 'GTA 6 Pegassi Infernus location + garage code 🏎️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones"
+   "title: 'GTA 6 Pegassi Infernus location + garage code 🏎️' is 48 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 58 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "routine",
-  "video_sha256": "2348db144dc387cdd237551ca630d7927f3d75d88de9c9235a854cd54b796559",
+  "video_sha256": "d2d02b75c4676a126276d92a6a74477f6e7045c6b66325835955cc10667e756f",
   "sent_description_sha256": "d2ef0e9aa1e28654f92ab1f5af0ca15ad504dad1167fa07268e9bdce53315d34"
  },
  "gta6-1010-murals-trigger:short:youtube-en": {
   "slug": "gta6-1010-murals-trigger",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 12:03 ET",
@@ -27730,28 +27824,57 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2026-12-31 18:22 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:22 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:22 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:23 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:23 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 10:00 AM ET"
    ]
   ],
   "publish": [
    "2027-01-02",
-   "6:00 PM"
+   "10:00 AM"
   ],
   "title": "GTA 6 1010 murals: how to trigger it + garage code 🎨 #GTA6 #Shorts",
   "video": "output/gta6-1010-murals-trigger/gta6-1010-murals-trigger-short.mp4",
-  "duration": 24.9,
-  "spec_hash": "4ffb2f2f9ce66eca0a92da354ab160e39eb14b1b0ebb4faf979214bd1fe5bbcd",
-  "evaluated_at": "2026-12-25 12:03 ET",
-  "evaluated_iso": "2026-12-25T12:03:14-05:00",
+  "duration": 26.1,
+  "spec_hash": "f3a33274d2f62bedd8f7ff425b76b265e4b1d57a9546a83ca5ab149eab3445f1",
+  "evaluated_at": "2026-12-31 18:22 ET",
+  "evaluated_iso": "2026-12-31T18:22:33-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 1010 murals: how to trigger it + garage code 🎨' is 52 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 73 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "routine",
-  "video_sha256": "63c1c0d532b416c5a98ebbe09ca3eb289754ce7d0456f4172bd42a057106c3f4"
+  "video_sha256": "eaee2b822213c441e85b1aa3743c62f8f49effb5361b9625a6c0aa49fd81e6c1",
+  "video_id": "A0PcdGETyMI"
  },
  "gta6-satan-fight-where:short:youtube-en": {
   "slug": "gta6-satan-fight-where",
@@ -36244,7 +36367,7 @@
   "slug": "gta6-hourglass-missions",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-31 00:01 ET",
@@ -36281,6 +36404,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:23 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:23 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:23 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:23 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:24 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 10:00 AM ET"
    ]
   ],
   "publish": [
@@ -36291,8 +36444,8 @@
   "video": "output/gta6-hourglass-missions/gta6-hourglass-missions-short-es.mp4",
   "duration": 29.8,
   "spec_hash": "b190acaab0aeeb302a30684afa71397cbb4cad9dfa4f669dbc438bd3612e749a",
-  "evaluated_at": "2026-12-31 14:19 ET",
-  "evaluated_iso": "2026-12-31T14:19:14-05:00",
+  "evaluated_at": "2026-12-31 18:23 ET",
+  "evaluated_iso": "2026-12-31T18:23:33-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -36301,13 +36454,14 @@
   ],
   "slot_kind": "trial",
   "video_sha256": "43ed1c39e76be067cbf0923790bfd7172c027a4592f9c10a0ba8fc180cc759c9",
-  "sent_description_sha256": "66b6596110ecd4d1d542b8bafe7a77c0e2cf5cecffe69211f94206cccec8940f"
+  "sent_description_sha256": "66b6596110ecd4d1d542b8bafe7a77c0e2cf5cecffe69211f94206cccec8940f",
+  "video_id": "tgE4foi4JhM"
  },
  "gta6-rita-psychic-where:short:youtube-es": {
   "slug": "gta6-rita-psychic-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-31 00:01 ET",
@@ -36344,6 +36498,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 2:00 PM ET"
    ]
   ],
   "publish": [
@@ -36354,20 +36538,21 @@
   "video": "output/gta6-rita-psychic-where/gta6-rita-psychic-where-short-es.mp4",
   "duration": 17.4,
   "spec_hash": "19a3b2208a93d22b48808739323dadb876fba84810530402029cea0930ca674d",
-  "evaluated_at": "2026-12-31 14:19 ET",
-  "evaluated_iso": "2026-12-31T14:19:01-05:00",
+  "evaluated_at": "2026-12-31 18:26 ET",
+  "evaluated_iso": "2026-12-31T18:26:22-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "e686efd8f7ac875c09b5df6fccb425f7e5bfa462d04b9c907b75dc1166235682",
-  "sent_description_sha256": "c6c82e09c0896731b4877c90ac8c1bca4d074d9bdc8f8981e7cd0d450306714e"
+  "sent_description_sha256": "c6c82e09c0896731b4877c90ac8c1bca4d074d9bdc8f8981e7cd0d450306714e",
+  "video_id": "TfPWnOQwT6M"
  },
  "gta6-rita-psychic-where:short:youtube-en": {
   "slug": "gta6-rita-psychic-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-31 00:02 ET",
@@ -36404,6 +36589,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:26 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 3:00 PM ET"
    ]
   ],
   "publish": [
@@ -36414,19 +36629,20 @@
   "video": "output/gta6-rita-psychic-where/gta6-rita-psychic-where-short.mp4",
   "duration": 14.9,
   "spec_hash": "ac6db15d2f361414e42e68dc9696a3df2bb8113455bea40a99644eecb26df9a1",
-  "evaluated_at": "2026-12-31 14:19 ET",
-  "evaluated_iso": "2026-12-31T14:18:52-05:00",
+  "evaluated_at": "2026-12-31 18:26 ET",
+  "evaluated_iso": "2026-12-31T18:26:13-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
-  "video_sha256": "757be6d9183c81837c31a9acc6f30e16b49f27f0ec74c7ac1e9dc0b3ffcb101a"
+  "video_sha256": "757be6d9183c81837c31a9acc6f30e16b49f27f0ec74c7ac1e9dc0b3ffcb101a",
+  "video_id": "Q4SxjcpQlBg"
  },
  "gta6-zero-dollars:short:youtube-en": {
   "slug": "gta6-zero-dollars",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-31 00:02 ET",
@@ -36463,6 +36679,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2026-12-31 18:27 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -36473,8 +36719,8 @@
   "video": "output/gta6-zero-dollars/gta6-zero-dollars-short.mp4",
   "duration": 17.5,
   "spec_hash": "822c9e490327472a0283ab64b156a8292f656be1276f3c88cb1744690c0bc966",
-  "evaluated_at": "2026-12-31 14:19 ET",
-  "evaluated_iso": "2026-12-31T14:19:32-05:00",
+  "evaluated_at": "2026-12-31 18:27 ET",
+  "evaluated_iso": "2026-12-31T18:27:24-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -36486,7 +36732,8 @@
    "hook: Short 'short' first sentence is 15 words; the best openers say the result in 3-10 words"
   ],
   "slot_kind": "trial",
-  "video_sha256": "8fee8b56bc59bc49886ee3c0a79836bc2934bb9d7c3a901c446d0848ebe65937"
+  "video_sha256": "8fee8b56bc59bc49886ee3c0a79836bc2934bb9d7c3a901c446d0848ebe65937",
+  "video_id": "uwMRm8ZceA0"
  },
  "pc-laptop-charger-games:short:youtube-en": {
   "slug": "pc-laptop-charger-games",
