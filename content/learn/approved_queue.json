@@ -2036,12 +2036,19 @@
    "slug": "ps5-controller-four-devices",
    "item": "short",
    "en": [
-    "2027-01-03",
+    "2027-02-01",
     "9:00 PM"
    ],
    "es": [
     "2027-01-03",
     "9:00 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-31T10:29",
+     "lang": "en",
+     "why": "Owner Dec 29: work for views. Follow-up to the PS5 light Short, one of our most viewed this week"
+    }
    ]
   },
   {
@@ -2662,12 +2669,19 @@
    "slug": "gta6-leave-engine-running-how",
    "item": "short",
    "en": [
-    "2027-01-11",
-    "12:00 PM"
+    "2027-01-28",
+    "8:00 AM"
    ],
    "es": [
     "2027-01-11",
     "4:00 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-31T10:29",
+     "lang": "en",
+     "why": "Players type this problem now; leaving the engine running is hardly typed"
+    }
    ]
   },
   {
@@ -2846,8 +2860,15 @@
     "8:00 AM"
    ],
    "es": [
-    "2027-01-13",
-    "12:30 PM"
+    "2027-01-28",
+    "7:00 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-31T10:29",
+     "lang": "es",
+     "why": "Typed question with no Short of ours answering it; training together brings up no suggestion in Spanish"
+    }
    ]
   },
   {
@@ -3207,12 +3228,19 @@
    "slug": "ps5-controller-white-lights",
    "item": "short",
    "en": [
-    "2027-02-01",
+    "2027-01-03",
     "9:00 PM"
    ],
    "es": [
     "2027-02-01",
     "9:00 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-31T10:29",
+     "lang": "en",
+     "why": "Owner Dec 29: work for views. Follow-up to the PS5 light Short, one of our most viewed this week"
+    }
    ]
   },
   {
@@ -3526,8 +3554,15 @@
    "slug": "gta6-guardar-armas-es",
    "item": "short",
    "es": [
-    "2027-01-28",
-    "7:00 PM"
+    "2027-01-13",
+    "12:30 PM"
+   ],
+   "moves": [
+    {
+     "at": "2026-12-31T10:29",
+     "lang": "es",
+     "why": "Typed question with no Short of ours answering it; training together brings up no suggestion in Spanish"
+    }
    ]
   },
   {
@@ -3702,14 +3737,21 @@
    "slug": "gta6-too-dark-fix-how",
    "item": "short",
    "en": [
-    "2027-01-28",
-    "8:00 AM"
+    "2027-01-11",
+    "12:00 PM"
    ],
    "es": [
     "2027-01-29",
     "12:30 PM"
    ],
-   "why": "typed question we had no Short for (Google/YouTube suggestions Dec 30, EN + ES; content/learn/title-search-audit.json); swap candidate for an earlier slot from Dec 31"
+   "why": "typed question we had no Short for (Google/YouTube suggestions Dec 30, EN + ES; content/learn/title-search-audit.json); swap candidate for an earlier slot from Dec 31",
+   "moves": [
+    {
+     "at": "2026-12-31T10:29",
+     "lang": "en",
+     "why": "Players type this problem now; leaving the engine running is hardly typed"
+    }
+   ]
   },
   {
    "slug": "gta6-max-health-permanent-how",

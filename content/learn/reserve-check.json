@@ -1,25 +1,27 @@
 {
- "at": "2026-12-30T19:37:58+00:00",
+ "at": "2026-12-31T10:31:06+00:00",
  "have": {
   "en": 7,
   "es": 8
  },
  "fix": [
-  "gta6-vintage-stanier:es"
+  "gta6-vintage-stanier:es",
+  "gta6-ps5-download-rest-mode:en",
+  "gta6-drift-how:es"
  ],
  "eligible": {
   "en": [
    "gta6-auto-drive-how",
    "gta6-busted-what-you-lose",
    "gta6-cant-deposit-money",
+   "gta6-change-weather-how",
    "gta6-criminal-profile-lower",
    "gta6-heal-how",
-   "gta6-ps5-download-rest-mode",
    "gta6-swap-plates-how"
   ],
   "es": [
    "gta6-auto-drive-how",
-   "gta6-drift-how",
+   "gta6-change-weather-how",
    "gta6-heal-how",
    "gta6-revelar-mapa-es",
    "gta6-robar-cajero-es",

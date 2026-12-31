@@ -36485,5 +36485,92 @@
   "video_sha256": "b7dd290311a4d7e7f7a5a7e13cb744f00b3d0d2f5b0a78662f0b73d1fc6546e6",
   "sent_description_sha256": "6234796df542abbfa4fb9aeb544623ec82561765d400979d914380056cddf04e",
   "video_id": "lzqc-YNV7B4"
+ },
+ "gta6-change-weather-how:short:youtube-es": {
+  "slug": "gta6-change-weather-how",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-31 05:30 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 05:30 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-31 05:30 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-14",
+   "12:30 PM"
+  ],
+  "title": "Cómo cambiar el clima en GTA 6 (truco) #GTA6",
+  "video": "output/gta6-change-weather-how/gta6-change-weather-how-short-es.mp4",
+  "duration": 26.6,
+  "spec_hash": "b29791ea99b5f5ce0963c8e1217995d2af4b5dd8972eb8accbb03765ec4eb53b",
+  "evaluated_at": "2026-12-31 05:30 ET",
+  "evaluated_iso": "2026-12-31T05:30:23-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "slot_kind": "routine",
+  "video_sha256": "57f410547dbc1b2e14cbb659385d7a0566f0b19308fc5a6c136dd0dce2c5cebf",
+  "sent_description_sha256": "74178374926de1119f2b64c92d255a7695fed3170d233c52678bf6946629f9ed"
+ },
+ "gta6-change-weather-how:short:youtube-en": {
+  "slug": "gta6-change-weather-how",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "NEEDS_REVIEW",
+  "history": [
+   [
+    "2026-12-31 05:31 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2026-12-31 05:31 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "technical checks passed"
+   ],
+   [
+    "2026-12-31 05:31 ET",
+    "QA_PASSED",
+    "NEEDS_REVIEW",
+    "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ]
+  ],
+  "publish": [
+   "2027-02-14",
+   "8:00 AM"
+  ],
+  "title": "GTA 6 how to change the weather (cheat) 🌦️ #GTA6",
+  "video": "output/gta6-change-weather-how/gta6-change-weather-how-short.mp4",
+  "duration": 15.9,
+  "spec_hash": "e814681a57360d6488b474ef5700a5bb4a1b8f98a9bc267400f755729b0ccd7f",
+  "evaluated_at": "2026-12-31 05:31 ET",
+  "evaluated_iso": "2026-12-31T05:30:57-05:00",
+  "blockers": [],
+  "reviews": [
+   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+  ],
+  "advice": [],
+  "slot_kind": "routine",
+  "video_sha256": "db73ca4d790bda0b5c7973de67a09e6bf899744d5cee426de2ddcebecabece61"
  }
 }
