@@ -27,6 +27,19 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2026-12-31 | gta6-wild-boar-where | Short | GTA 6 wild boar location: Wild Hog Point | - |
+| 2026-12-31 | gta6-white-fox-ponds-where | Short | GTA 6 white fox location: ponds by Howe Dairy | - |
+| 2026-12-31 | gta6-unique-buck-where | Short | GTA 6 buck location: the coast near Grayson | - |
+| 2026-12-31 | gta6-swamp-alligator-where | Short | GTA 6 swamp alligator location: Buckskin Swamp | - |
+| 2026-12-31 | gta6-purple-panther-where | Short | GTA 6 panther location: Belpoint Island | - |
+| 2026-12-31 | gta6-parachute-how | Short | How to use a parachute in GTA 6 | - |
+| 2026-12-31 | gta6-no-missions-fix-how | Short | No missions showing in GTA 6? Do this | - |
+| 2026-12-31 | gta6-meditation-spots-where | Short | GTA 6 meditation spots: where to find them | - |
+| 2026-12-31 | gta6-large-lure-how | Short | GTA 6 large lure: where to buy it and what for | - |
+| 2026-12-31 | gta6-grillz-where | Short | GTA 6 grillz location: which shops sell them | - |
+| 2026-12-31 | gta6-coyote-where | Short | GTA 6 coyote location: north of Belville | - |
+| 2026-12-31 | gta6-car-wash-where | Short | GTA 6 car wash location: the one in Balsero | - |
+| 2026-12-31 | gta6-aim-dot-how | Short | How to change the aim dot in GTA 6 | - |
 | 2026-12-30 | ps5-spotify-while-playing | Short | How to play Spotify on PS5 while gaming | - |
 | 2026-12-30 | gta6-zero-dollars | Short | GTA 6 free car, garage and gym gear 💸 | - |
 | 2026-12-30 | gta6-years-until-gta7 | Short | If GTA 7 takes as long as GTA 6 did 😭 | short: 9HRDtftfNNE, es short: PXASbW8Ex04 |
@@ -138,7 +151,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | pc-on-no-picture | Short | PC turns on but no picture? Check these 4 | - |
 | 2026-12-25 | pc-monitor-144hz | Short | How to set your monitor to 144Hz in Windows | short: DmEhs4KStow, es short: -hE9rtA42Vw |
 | 2026-12-25 | pc-laptop-strong-graphics | Short | Laptop games slow? Check this setting | - |
-| 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | - |
+| 2026-12-25 | pc-laptop-charger-games | Short | Laptop slow in games? Check the charger first | short: q71cn9haeIs |
 | 2026-12-25 | pc-forgot-wifi-password | Short | Forgot your Wi-Fi password? Your PC knows | - |
 | 2026-12-25 | gta6-trunk-outfits-how | Short | GTA 6 how to store outfits in your car trunk | - |
 | 2026-12-25 | gta6-tallaloko-cabin-code | Short | GTA 6 locked cabin code: Lake Tallaloko | - |
@@ -173,7 +186,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-burnished-alvino-where | Short | GTA 6 fastest motorcycle location (7.6 speed) | - |
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-25 | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
-| 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | - |
+| 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | es short: zh1x-g2fvnY |
 | 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
 | 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | - |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | main: XPy2A-3mPZg |
@@ -566,6 +579,7 @@ Read this first instead of searching the repo.
 ## Website guides
 | Date | Page | Title |
 |---|---|---|
+| 2026-12-31 | /es/guias/animales-legendarios-gta-6/ | Animales legendarios de GTA 6: los 9 lugares |
 | 2026-12-24 | /es/guias/barco-fantasma-gta-6/ | Barco fantasma en GTA 6: lista paso a paso y horas |
 | 2026-12-27 | /es/guias/carros-escondidos-gta-6/ | Carros escondidos en GTA 6: dónde están y cómo quedártelos |
 | 2026-12-23 | /es/guias/carros-raros-gta-6/ | Carros raros en GTA 6: dónde encontrar el Toros, el Thrax y el Jugular |
@@ -589,7 +603,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | /es/guias/golf-gta-6/ | Dónde jugar golf en GTA 6: los campos y el minigolf |
 | 2026-11-25 | /guides/gta-6-atm-robbery/ | GTA 6 ATM Robbery: How to Steal ATMs With a Winch (and the Catch) |
 | 2026-11-20 | /guides/gta-6-beginner-tips/ | GTA 6 Beginner Tips: 6 Things the Game Doesn't Tell You (No Spoilers) |
-| 2026-11-18 | /guides/gta-6-best-settings/ | Best TV and Console Settings for GTA 6 (PS5 and Xbox) |
+| 2026-11-18 | /guides/gta-6-best-settings/ | GTA 6 Best Settings for PS5 and Xbox: Picture, Aim, Driving |
 | 2026-11-19 | /guides/gta-6-best-ssd/ | Best SSD for GTA 6 on PS5 (212 GB): What to Buy and What to Skip |
 | 2026-11-19 | /guides/gta-6-black-friday/ | GTA 6 Black Friday 2026: What Was on Sale (Controllers, Storage) |
 | 2026-12-08 | /guides/gta-6-buy-houses/ | Can You Buy Houses in GTA 6? Garages and Safehouses Explained |
@@ -620,11 +634,14 @@ Read this first instead of searching the repo.
 | 2026-11-19 | /es/guias/guia-lanzamiento-gta-6/ | Empezar GTA 6: actualizaciones, 30 FPS y primeros ajustes |
 | 2026-11-19 | /guides/gta-6-launch-day-survival-guide/ | Starting GTA 6: Updates, 30 FPS and First Settings |
 | 2026-11-22 | /guides/gta-6-launch-week-numbers/ | GTA 6 Sales and Records: Every Launch Week Number vs GTA 5 (Checked) |
+| 2026-12-31 | /guides/gta-6-legendary-animals/ | GTA 6 Legendary Animals: All 9 Locations |
 | 2026-11-24 | /guides/gta-6-make-money/ | How to Make Money Fast in GTA 6: The Best Ways, Early to Late Game |
 | 2026-11-24 | /guides/gta-6-map-leonida-places/ | GTA 6 Map: Official HD Leonida Map, Interactive, With Secret Spots |
 | 2026-11-18 | /guides/gta-6-map-size/ | How Big Is the GTA 6 Map? Leonida vs GTA 5 and Red Dead 2 |
 | 2026-11-30 | /guides/gta-6-masks/ | GTA 6 Masks: Where to Buy Every Type and How They Work |
+| 2026-12-30 | /guides/gta-6-max-health-stamina-focus/ | GTA 6 Max Health, Stamina and Focus: Permanent Boosts |
 | 2026-12-30 | /guides/gta-6-missable-missions/ | GTA 6 Missable Missions and Points of No Return by Chapter |
+| 2026-12-30 | /guides/gta-6-missions-not-showing/ | GTA 6 Missions Not Showing Up? 6 Things to Check |
 | 2026-11-23 | /es/guias/gta-6-notas-del-parche/ | GTA 6 actualización 1.003.001: notas del parche (8 dic) |
 | 2026-11-24 | /es/guias/gta-6-online-cuando-sale/ | GTA 6 Online: ¿cuándo sale? Lo que está confirmado |
 | 2026-11-24 | /guides/gta-6-online/ | Does GTA 6 Have Online? GTA 6 Online Release Date: What's Confirmed |
@@ -653,9 +670,11 @@ Read this first instead of searching the repo.
 | 2026-11-26 | /guides/gta-6-xbox-storage-size/ | GTA 6 Xbox Storage Size: Will It Fit on Series S? (Series S vs X) |
 | 2026-11-24 | /es/guias/mapa-gta-6/ | Mapa de GTA 6: mapa oficial en HD e interactivo, con secretos |
 | 2026-11-19 | /es/guias/mejor-ssd-gta-6/ | Mejor SSD para GTA 6 en PS5 (212 GB): qué comprar y qué evitar |
+| 2026-12-30 | /es/guias/mejores-ajustes-gta-6/ | Mejores ajustes de GTA 6 en PS5 y Xbox: imagen y puntería |
 | 2026-12-30 | /es/guias/misiones-perdibles-gta-6/ | Misiones perdibles de GTA 6 y puntos de no retorno |
 | 2026-12-25 | /es/guias/misiones-secretas-gta-6/ | Misiones secretas de GTA 6: alien, Satanás y murales 1010 |
 | 2026-12-24 | /es/guias/mujer-fantasma-gta-6/ | Mujer fantasma en GTA 6: dónde, a qué hora y el carro embrujado |
+| 2026-12-30 | /es/guias/no-aparecen-misiones-gta-6/ | ¿No aparecen misiones en GTA 6? 6 cosas que revisar |
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | Ofertas y códigos de GTA 6: lo que es real (revisado) |
 | 2026-12-24 | /es/guias/ovni-gta-6-vice-beach/ | OVNI en GTA 6: el garaje, 3 azoteas y el elevador del payaso |
 | 2026-12-27 | /es/guias/peinados-gta-6/ | Peinados en GTA 6: trenzas, barba, uñas y cambio de look |
@@ -666,6 +685,7 @@ Read this first instead of searching the repo.
 | 2026-12-02 | /es/guias/regalos-gta-6/ | Regalos de GTA 6: qué sirve en su consola (PS5 o Xbox) |
 | 2026-11-25 | /es/guias/robar-cajeros-gta-6/ | Cómo robar cajeros en GTA 6: el método del cabrestante |
 | 2026-11-24 | /es/guias/secretos-gta-6/ | Easter eggs de GTA 6: todas las ubicaciones (mapa) |
+| 2026-12-30 | /es/guias/subir-vida-maxima-gta-6/ | Cómo subir la vida máxima en GTA 6: mejoras permanentes |
 | 2026-11-24 | /es/guias/tienda-de-zapatos-gta-6/ | Tienda de zapatos de GTA 6: dónde comprar tenis (mapa) |
 | 2026-11-26 | /es/guias/tiendas-de-ropa-gta-6/ | Dónde comprar ropa en GTA 6: tiendas, máscaras y más |
 | 2026-11-19 | /es/guias/trucos-gta-6/ | Trucos de GTA 6: los 61 códigos para PS5 y Xbox |
