@@ -256,7 +256,7 @@
   "www.rockstargames.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-28",
+   "tested": "2026-12-30",
    "server": null
   },
   "en.wikipedia.org": {
@@ -679,8 +679,8 @@
    "server": null
   },
   "gamertweak.com": {
-   "status": "bot-protected",
-   "http": 429,
+   "status": "readable",
+   "http": 200,
    "tested": "2026-12-30",
    "server": null
   },
@@ -795,7 +795,7 @@
   "vandal.elespanol.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-30",
    "server": null
   },
   "www.vidaextra.com": {
@@ -1810,6 +1810,30 @@
    "server": null
   },
   "www.kitguru.net": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "www.u7buy.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "www.u4n.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "www.avpasion.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-30",
+   "server": null
+  },
+  "www.muycomputer.com": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-30",

@@ -343,3 +343,17 @@ def land_slab(p, x, y, s=1, c=CYAN, seed=0):
         for a, b in ((.35, .2), (.6, .55), (.45, .8), (.2, .3)): p.path(P([up(a, b), up(a + .1, b), up(a + .1, b + .1), up(a, b + .1)]), "#23c98a", .85)
         r = smooth([up(.05, .2), up(.3, .42), up(.52, .4), up(.7, .7), up(1, .8)], False, .9); p.path(r, "none", 1, stroke="#ff9ac0", w=7); p.add("</g>"); p.neon(P(q), c, 4)
     put(p, x, y, s, f)
+def stat_jars(p, x, y, s=1):
+    """Three glowing jars filled to the brim: a heart (health), a bolt (stamina) and an eye (focus)."""
+    def f(p):
+        for i, (cx, c, k) in enumerate(((-250, CYAN, .86), (250, AMBER, .86), (0, PINK, 1.08))):
+            j = lambda v: v * k; p.path(circ(cx, 4, j(118), 11), "#05010f", .8, blur=7); p.glow(cx, j(-150), j(250), c, .6)
+            b = f"M{n(cx-j(62))},{n(j(-272))}V{n(j(-236))}Q{n(cx-j(108))},{n(j(-214))} {n(cx-j(108))},{n(j(-160))}V{n(j(-34))}Q{n(cx-j(108))},0 {n(cx-j(74))},0H{n(cx+j(74))}Q{n(cx+j(108))},0 {n(cx+j(108))},{n(j(-34))}V{n(j(-160))}Q{n(cx+j(108))},{n(j(-214))} {n(cx+j(62))},{n(j(-236))}V{n(j(-272))}Z"
+            p.solid(b, p.lin(hexmix(c, "#ffffff", .3), c, hexmix(c, "#12052e", .62)), [("#ffffff", 5, 5, 4, .8), (VIOLET, -9, 0, 8, .7)])
+            p.path(rect(cx - j(78), j(-304), j(156), j(40), 10), p.lin("#d8ccff", "#7a5fb8", "#2a1766")); p.path(rect(cx - j(84), j(-176), j(22), j(120), 11), "#ffffff", .5)
+            q = j(-116); w = "#fff"
+            if i == 2: p.path(f"M{cx},{n(q+j(56))}C{n(cx-j(104))},{n(q-j(6))} {n(cx-j(58))},{n(q-j(84))} {cx},{n(q-j(28))}C{n(cx+j(58))},{n(q-j(84))} {n(cx+j(104))},{n(q-j(6))} {cx},{n(q+j(56))}Z", w)
+            elif i == 0: p.path(P([(cx + j(a), q + j(v)) for a, v in ((16, -70), (-46, 12), (-6, 12), (-18, 66), (48, -18), (6, -18))]), w)
+            else:
+                p.path(f"M{n(cx-j(70))},{n(q)}Q{cx},{n(q-j(74))} {n(cx+j(70))},{n(q)}Q{cx},{n(q+j(74))} {n(cx-j(70))},{n(q)}Z", w); p.path(circ(cx, q, j(27)), hexmix(c, "#12052e", .75)); p.path(circ(cx - j(9), q - j(9), j(8)), w)
+    put(p, x, y, s, f)

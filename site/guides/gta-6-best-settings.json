@@ -1,9 +1,9 @@
 {
  "slug": "gta-6-best-settings",
  "lang": "en",
- "title": "Best TV and Console Settings for GTA 6 (PS5 and Xbox)",
- "h1": "Best settings for GTA 6: <span>TV and console</span>",
- "desc": "Get GTA 6 looking and sounding right: TV Game Mode, HDR calibration, motion smoothing off, and console audio settings for PS5 and Xbox Series X|S.",
+ "title": "GTA 6 Best Settings for PS5 and Xbox: Picture, Aim, Driving",
+ "h1": "GTA 6 best settings: <span>picture, aim and driving</span>",
+ "desc": "Best GTA 6 settings for PS5 and Xbox: fix a dark picture, turn off motion blur, make aiming and driving easier, and lower the gore.",
  "date": "2026-11-18",
  "video": "YqnShunG7WY",
  "card": [
@@ -11,19 +11,19 @@
   "FOR GTA 6",
   "vice-city-19.jpg"
  ],
- "lede": "Five minutes of setup makes GTA 6 look and feel better. These are free changes on your TV and console; no new gear needed.",
+ "lede": "Too dark? Use <b>HDR Calibration</b> or <b>Brightness Calibration</b> under Settings → Display. Blurry? Lower <b>Motion Blur Strength</b>. Hard to aim? Set <b>Targeting</b> to <b>Lock-On</b>. All of it is free and takes about five minutes.",
  "sections": [
   [
    "1. Turn on your TV's Game Mode",
    "<p>It cuts input lag so driving and aiming feel responsive. Many TVs call it Game Mode, Game, or ALLM (switches on automatically).</p>"
   ],
   [
-   "2. Calibrate HDR",
-   "<p><b>PS5:</b> Settings → Screen and Video → Video Output → Adjust HDR. <b>Xbox:</b> run the free Xbox HDR Game Calibration app. Then in GTA 6, pause and go to Settings → Display → HDR Calibration (TheClick, Dexerto).</p>"
+   "2. Too dark? Calibrate the picture",
+   "<p><b>On the console first.</b> PS5: Settings → Screen and Video → Video Output → Adjust HDR. Xbox: run the free Xbox HDR Game Calibration app.</p><p><b>Then in GTA 6:</b> pause and open Settings → Display. With HDR on, use <b>HDR Calibration</b>. With HDR off, the game shows <b>Brightness Calibration</b> instead (The Click). Follow the test images on your own screen. Don't copy someone else's numbers: every display is different (Gamer Tweak).</p><p>Nights in GTA 6 are very dark, so PowerPyx suggests raising the brightness there.</p>"
   ],
   [
-   "3. Turn off motion smoothing",
-   "<p>TV features like motion smoothing (TruMotion, MotionFlow, Auto Motion Plus) add lag and look odd in games. Game Mode usually turns them off; check anyway. GTA 6 has its own blur slider too: Settings → Display → Motion Blur Strength. Lower it if the picture smears when you turn the camera (TheClick); Dexerto suggests 0 to 2.</p>"
+   "3. Blurry when you turn? Lower motion blur",
+   "<p><b>In the game:</b> Settings → Display → Visual Effects → <b>Motion Blur Strength</b>. Set it to 0 to turn it off. On Xbox, reports differ about the lowest value, so use the lowest your slider offers (The Click). It won't raise the frame rate. Blur helps hide 30 fps choppiness, so if movement feels rough, try 1 or 2 (GTABase, Gamer Tweak).</p><p><b>On the TV:</b> turn off motion smoothing (TruMotion, MotionFlow, Auto Motion Plus). It adds lag and looks odd in games. Game Mode usually turns it off; check anyway.</p>"
   ],
   [
    "4. Don't expect 60 fps",
@@ -47,6 +47,14 @@
   ]
  ],
  "faq": [
+  [
+   "Why is GTA 6 so dark?",
+   "Nights in the game are very dark, and a badly set HDR hides more detail. Pause, go to Settings, Display, and use HDR Calibration, or Brightness Calibration if HDR is off."
+  ],
+  [
+   "How do you turn off motion blur in GTA 6?",
+   "Settings, Display, Visual Effects, Motion Blur Strength: set it to 0, or the lowest your console allows."
+  ],
   [
    "Does GTA 6 run at 60fps?",
    "No. It targets 30 fps on every console, including PS5 Pro, and there's no 60 fps option in the settings."
@@ -139,8 +147,21 @@
   [
    "eGamers: accessibility settings list",
    "https://egamers.io/gta-6-accessibility-settings-subtitles-colorblind-modes-tap-and-hold-assists-and-more/"
+  ],
+  [
+   "PowerPyx: GTA 6 tips and tricks",
+   "https://www.powerpyx.com/gta-6-tips-tricks/"
+  ],
+  [
+   "TheClick: motion blur",
+   "https://www.theclick.gg/gta-6-motion-blur/"
+  ],
+  [
+   "GTABase: 5 essential settings",
+   "https://www.gtabase.com/gta-6/articles/5-essential-settings-to-improve-your-gta-6-experience"
   ]
  ],
- "modified": "2026-12-27",
- "rechecked": "2026-12-24"
+ "modified": "2026-12-30",
+ "rechecked": "2026-12-24",
+ "pair": "mejores-ajustes-gta-6"
 }
