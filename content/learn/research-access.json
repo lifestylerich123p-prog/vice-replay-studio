@@ -22,13 +22,13 @@
   "www.theclick.gg": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "game8.co": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.gamespot.com": {
@@ -46,19 +46,19 @@
   "www.dexerto.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.videogameschronicle.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.tweaktown.com": {
@@ -142,7 +142,7 @@
   "mobalytics.gg": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-26",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.gfinityesports.com": {
@@ -460,7 +460,7 @@
   "allthings.how": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "gtaintel.com": {
@@ -484,7 +484,7 @@
   "fandomwire.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null
   },
   "gtaboom.com": {
@@ -874,7 +874,7 @@
   "keengamer.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-11",
+   "tested": "2026-12-31",
    "server": null
   },
   "gfinityesports.com": {
@@ -886,14 +886,14 @@
   "powerpyx.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null,
    "via": "www.powerpyx.com"
   },
   "pcgamer.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null,
    "via": "www.pcgamer.com"
   },
@@ -1057,7 +1057,7 @@
   "itemlevel.net": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-25",
+   "tested": "2026-12-31",
    "server": null
   },
   "gameboost.com": {
@@ -1069,7 +1069,7 @@
   "videogameschronicle.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-22",
+   "tested": "2026-12-31",
    "server": null,
    "via": "www.videogameschronicle.com"
   },
@@ -1348,7 +1348,7 @@
   "gtabase.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null,
    "via": "www.gtabase.com"
   },
@@ -1469,7 +1469,7 @@
   "raiderking.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.fifplay.com": {
@@ -1837,6 +1837,26 @@
    "status": "proxy-refused",
    "http": 0,
    "tested": "2026-12-30",
+   "server": null
+  },
+  "theclick.gg": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-31",
+   "server": null,
+   "via": "www.theclick.gg"
+  },
+  "dexerto.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-31",
+   "server": null,
+   "via": "www.dexerto.com"
+  },
+  "giga.de": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2026-12-31",
    "server": null
   }
  },

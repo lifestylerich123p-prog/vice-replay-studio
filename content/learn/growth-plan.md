@@ -5,6 +5,17 @@ small samples marked. Not available via the API: Shorts-feed impressions, Studio
 viewers, copyright claims (check in Studio when needed). No restrictions found on either channel (all public videos
 public, none made-for-kids, region-blocked or rejected): low views are a content/distribution problem, not a ban.
 
+## Dec 31 update: pick topics people type (`python -m studio.searchwins`, 111 EN + 85 ES videos since Nov 24)
+- **English feed stops near 1,000 views**: 13 Shorts reached 900+ there and one passed 1,100 (1,297), whatever the topic or
+  length. The Shorts that went well past it did it on YouTube **search**: barber shop 1,661 search views, black bear
+  1,188, shoe store 1,130. Length looked like the reason (the three run 11-13 s) but other 12-14 s Shorts got 130-480.
+- **Spanish is a search channel**: 3,202 search views against 352 from the feed; best single Short in the feed: 47.
+  A Spanish topic nobody types has no other way to be seen.
+- **What gets typed**: a named everyday shop (barber, shoes, clothes, mod shop), a named animal or car, moving the game
+  between consoles, places to meditate (Spanish). So: before booking, check the phrase in YouTube suggestions, put it at the
+  start of the title, and make the relatives of a search winner first (other animals of the same quest, other shops).
+- Correlation on our own videos, not proof of cause; read again on Mondays and Thursdays.
+
 ## What the numbers say
 **English (15 subs, 41.7k views; last 24 h 1,556 / 7 d 6,912 views; 75% of views from the Shorts feed, 23% search)**
 - Launch week carried us: news/fact Shorts had a median of 788 views before Nov 24 and **47 after** (n 11, stayed
