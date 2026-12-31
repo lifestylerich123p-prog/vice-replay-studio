@@ -17,11 +17,11 @@ BUILD = (ROOT / "tools/site_guides.py").read_text()
 LISTS = ("guides/index.html", "es/guias/index.html", "index.html", "es/index.html", "links/index.html")
 built = unittest.skipUnless((SITE / "skin").is_dir(), "no built site with the look")
 CODES = "360782 120113 092319 92665 1010 6156 2727 8554013 5270 7304 010317 085355 0212"
-SAFES = "44017 62412 955214 23554 0072"
+SAFES = "44017 62412 955214 23554 0072 6769 0300 6823 6969 7777 4444 1982 2121 4124 1965 1122 8046 9256 5800 1819"
 COUNTED = {"gta-6-garage-codes": (13, CODES), "codigos-de-garajes-gta-6": (13, CODES),
            "gta-6-christmas-house": (3, "house tao poodle"), "casa-de-navidad-gta-6": (3, "casa tao poodle"),
            # Dec 30: "5 fixed codes" passed only because a golf card next to it said "5 courses": count the codes themselves
-           "gta-6-safe-codes": (5, SAFES), "codigos-cajas-fuertes-gta-6": (5, SAFES),
+           "gta-6-safe-codes": (20, SAFES), "codigos-cajas-fuertes-gta-6": (20, SAFES),
            "gta-6-missable-missions": (5, "tourist checking cartel sunset protective"),
            "misiones-perdibles-gta-6": (5, "tourist checking cartel sunset protective"),
            "gta-6-legendary-animals": (9, "bear buck swamp panther coyote fox boar golf crocodile"),

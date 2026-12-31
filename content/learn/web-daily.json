@@ -13726,16 +13726,20 @@
   "2026-12-31": {
    "window_et": [
     "2026-12-31T00:00-05:00",
-    "2026-12-31T13:08-05:00"
+    "2026-12-31T13:31-05:00"
    ],
    "complete": false,
-   "read_at_et": "2026-12-31T13:08-05:00",
+   "read_at_et": "2026-12-31T13:31-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 48,
-   "visits": 31,
+   "page_views": 51,
+   "visits": 33,
    "bot_page_views": 0,
    "pages": {
+    "/guides/gta-6-missable-missions/": [
+     6,
+     6
+    ],
     "/guides/gta-6-ghost-lady/": [
      5,
      0
@@ -13743,10 +13747,6 @@
     "/guides/gta-6-map-leonida-places/": [
      4,
      2
-    ],
-    "/guides/gta-6-missable-missions/": [
-     4,
-     4
     ],
     "/v/gta6-pc-remote-play-es/": [
      3,
@@ -13759,6 +13759,10 @@
     "/guides/": [
      2,
      2
+    ],
+    "/guides/gta-6-secret-missions/": [
+     2,
+     0
     ],
     "/es/guias/gta-6-pc/": [
      2,
@@ -13792,19 +13796,15 @@
      1,
      1
     ],
-    "/guides/gta-6-secret-missions/": [
-     1,
-     0
-    ],
     "/guides/gta-6-rare-car-locations/": [
      1,
      0
     ],
-    "/e/mark/": [
+    "/e/next/": [
      1,
      0
     ],
-    "/e/next/": [
+    "/e/mark/": [
      1,
      0
     ],
@@ -13868,11 +13868,11 @@
    ],
    "refs": {
     "": [
-     28,
-     28
+     30,
+     30
     ],
     "vicereplay.com": [
-     17,
+     18,
      0
     ],
     "chatgpt.com": [
@@ -13886,7 +13886,7 @@
    },
    "devices": {
     "desktop": 33,
-    "mobile": 13,
+    "mobile": 16,
     "tablet": 2
    },
    "countries": {
@@ -13906,6 +13906,10 @@
      5,
      1
     ],
+    "CH": [
+     4,
+     3
+    ],
     "CN": [
      3,
      3
@@ -13914,7 +13918,7 @@
      2,
      1
     ],
-    "NO": [
+    "PL": [
      1,
      1
     ],
@@ -13922,11 +13926,7 @@
      1,
      1
     ],
-    "SE": [
-     1,
-     1
-    ],
-    "PL": [
+    "NO": [
      1,
      1
     ]

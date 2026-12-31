@@ -669,7 +669,7 @@
   "xboxplay.games": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.xboxplay.games": {
@@ -681,7 +681,7 @@
   "gamertweak.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2026-12-31",
    "server": null
   },
   "www.playnews.gg": {
@@ -1865,6 +1865,13 @@
    "tested": "2026-12-31",
    "server": null,
    "via": "www.ign.com"
+  },
+  "shacknews.com": {
+   "status": "readable",
+   "http": 200,
+   "tested": "2026-12-31",
+   "server": null,
+   "via": "www.shacknews.com"
   }
  },
  "owner_change": {

@@ -10236,5 +10236,100 @@
   "heard": "te cambió el clima, dime que sí o que no.",
   "match": 1.0,
   "terms": {}
+ },
+ "2af5596ddb91ec72": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El código del Declasse Vamos en GTA 6 es dos, siete, dos, siete.",
+  "heard": "El código del de clase vamos en GTA 6 es 2, 7, 2, 7.",
+  "match": 0.59,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "959ca90f17a38eb4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El garaje está a las afueras de Grayson, en el condado de Lummox.",
+  "heard": "El garaje está a las afueras de Grayson, en el condado de Lumox.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "cda0d3a2877a44bc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: espera a que Moses te pida este carro.",
+  "heard": "Paso 1. Espera a que Moses te pida el este carro.",
+  "match": 0.86,
+  "terms": {}
+ },
+ "f91e7ee9f7380758": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: escribe el código en la puerta de al lado.",
+  "heard": "Paso 2. Escribe el código de la puerta de al lado.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "e28f986a06f6a5e9": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: oprime el botón de adentro y se abre el portón.",
+  "heard": "Paso 3. Oprime el botón de adentro y se abre el portón.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "f17d6acf4a75d2bf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuidado: hay gente armada en el lugar.",
+  "heard": "Cuidado, hay gente armada en el lugar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "21fec6b5b6d9ee65": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Moses paga cuatro mil doscientos dólares. ¿Ya lo tienes? Comenta que sí.",
+  "heard": "Mos Espada 4200 dólares. Ya lo tienes. Comenta que sí.",
+  "match": 0.64,
+  "terms": {}
+ },
+ "7dd23e2987533349": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "El código del parque Sánraiz en GTA 6 es seis, siete, seis, nueve.",
+  "heard": "El Código del Parque Sandrais en GTA 6 es 6, 7, 6, 9.",
+  "match": 0.62,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "346594ba535e5d05": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Está en la zona de los pantanos, al norte de este lago.",
+  "heard": "Está en la zona de los pantanos al norte de este lago.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "3b9d575c1e633488": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso uno: ve al edificio del muelle, junto al agua.",
+  "heard": "Paso 1. Ve al edificio del muelle, junto al agua.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "d4fe6691134c7148": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso dos: escribe el código. No te hace falta la nota.",
+  "heard": "Paso 2. Escribe el código. No te hace falta la nota.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "91fe2df0c2be93d8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Paso tres: abre también la caja de la oficina. No lleva código: usa un destornillador.",
+  "heard": "Paso 3. Abre también la caja de la oficina. No lleva código. Usa un destornillador.",
+  "match": 0.93,
+  "terms": {}
+ },
+ "8bc435a1fa0e8779": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Se abrió? Comenta que sí.",
+  "heard": "Se abrió, comenta que sí.",
+  "match": 1.0,
+  "terms": {}
  }
 }

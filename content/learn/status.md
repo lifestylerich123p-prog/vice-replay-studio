@@ -1,4 +1,4 @@
-# Vice Replay status (Thu Dec 31, 1:08 PM ET, `python -m studio.status`)
+# Vice Replay status (Thu Dec 31, 1:31 PM ET, `python -m studio.status`)
 
 ## Health
 Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
@@ -9,7 +9,6 @@ Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 - 🟡 Website: live updates page: newest line is from Dec 29, 5 AM ET (2 days ago): add today's news to site/live.json
 
 ## Ops worker (last 26 h, content/learn/ops-alerts.jsonl)
-- Wed 11:25 AM es-director [worker]: ES calendar OK, no empty slot in the window; ES reserves 8 eligible (minimum 7), ES How-To reserves 7; no unreplied ES comments. Nothing produced (no filler).
 - Wed 12:40 PM slot-check [worker]: gta6-hurricane-unlock en (QhyNCfIb63M): verified public; comment posted; gta6-bravado-banshee-where es (Iwyd6Dnjn-w): verified earlier; comment posted; snapshot
 - Wed 1:13 PM daily-report [main]: 1:05 PM report (studio.dailyrun: 24 steps, 0 failed): all published videos public; affiliate, site and calendar checks clean; no affiliate mail. Fixed: webstats
 - Wed 2:29 PM instagram-queue [main]: 2 Reels posted: Red Hulk (DhlQoeDMOw3) and hurricane unlock (DhlXt80t3aL); 4 queued, next 6:05 PM ET
@@ -25,6 +24,7 @@ Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 - Thu 11:26 AM es-director [worker]: Full check: ES reserves 8 eligible and How-To reserves EN 7 / ES 7 (at or above minimum; the quick count at session start showed lower). ES calendar booked ahea
 - Thu 11:32 AM es-director calcheck [worker]: For the main chat: calcheck reports 4 EN bookings the gate will hold (marked trial but booked at 6 PM after the test week): gta6-white-fox-ponds-where Jan 28, g
 - Thu 12:40 PM slot-check [worker]: gta6-ps5-crash-first-steps en (hhYi6G3Tp1U): verified public; comment posted; gta6-pc-remote-play es (PnMvpb46dnc): verified earlier; comment posted; snapshot 2
+- Thu 1:15 PM daily-report [main]: 1:05 PM report (studio.dailyrun: 25 steps, 1 failed: expreadout crashed on the test week's per-Short slots; fixed with a test, reading saved). All published vid
 - Main chat only, run it now: job affiliate-mail in docs/OPS-JOBS.md (Gmail is connected only in the main chat)
 - Map v2: live since 2026-12-07T07:38-05:00
 
@@ -43,11 +43,11 @@ Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 - 36 views: How to get GTA 6 clips from PS5 to your phone 📱
 - 18 views: How long is a day in GTA 6? ⏰ #GTA6
 - 17 views: GTA 6 how to sell watches (you can't) ⌚ #GTA6 #Shorts
-- 8 views: GTA 6 keeps crashing on PS5? Do this first 🛠️
-- 🔥 TAKING OFF: GTA 6 laptop password + pink car garage 💻 #GTA6 #Shorts (764 views, 149/h vs 6/h median): make a follow-up (.claude/commands/momentum.md)
+- 11 views: GTA 6 keeps crashing on PS5? Do this first 🛠️
+- 🔥 TAKING OFF: GTA 6 laptop password + pink car garage 💻 #GTA6 #Shorts (764 views, 138/h vs 6/h median): make a follow-up (.claude/commands/momentum.md)
 - 🔥 TAKING OFF: How to connect a PS5 controller to your PC 🎮 (1,042 views, 26/h vs 6/h median): make a follow-up (.claude/commands/momentum.md)
-- 🧊 NOT TAKING OFF: GTA 6 Ghost Lady: Drive Here Alone at 1 AM (0 views after 6 h): swiped past; check its first 2 seconds
-- Quota: ~7,866 units usable today (~52 uploads), resets 3 AM ET
+- 🧊 NOT TAKING OFF: GTA 6 Ghost Lady: Drive Here Alone at 1 AM (0 views after 7 h): swiped past; check its first 2 seconds
+- Quota: ~7,823 units usable today (~52 uploads), resets 3 AM ET
 
 ## Vice Replay en Español
 - 3 subscribers, 4589 views, 96 videos
@@ -64,12 +64,12 @@ Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 - 40 views: Dónde conseguir el equipo de buceo en GTA 6 🤿 #GTA6
 - 178 views: Cómo conectar el control de PS5 a tu PC 🎮
 - 11 views: ¿Cuánto dura un día en GTA 6? ⏰ #GTA6
-- 31 views: Dónde encontrar el Bravado Banshee en GTA 6 🏎️ #GTA6
+- 30 views: Dónde encontrar el Bravado Banshee en GTA 6 🏎️ #GTA6
 - 1 views: Cuánto cuesta registrar un carro robado en GTA 6: de $0 a $1
 - 43 views: Cómo pasar tu SSD M.2 a otra PS5 sin borrar GTA 6 🔧
-- 8 views: Dónde están las efigies de árbol en GTA 6 🌳 #GTA6
+- 7 views: Dónde están las efigies de árbol en GTA 6 🌳 #GTA6
 - 13 views: Modo rendimiento en PS5: actívalo una sola vez 🎮
-- 1 views: Dónde está el elevador del globo rojo en GTA 6 🎈 #GTA6
+- 2 views: Dónde está el elevador del globo rojo en GTA 6 🎈 #GTA6
 - 4 views: Cómo jugar GTA 6 en PC con Xbox o PS5 (Guía No. 4)
 - ⏰ Thu 2:00 PM: Qué tan grande es el mapa de GTA 6 vs Red Dead 2 y GTA 5 🗺️ 
 - ⏰ Thu 4:00 PM: Cómo guardar dinero en el banco en GTA 6 #GTA6
@@ -83,19 +83,20 @@ Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 - ⏰ Fri 9:00 PM: ¿Laptop lenta en los juegos? Revisa el cargador 🔌
 
 ## Instagram
-- Posted today: 0
-- Next 12-31 08:05: gta6-laptop-password-garage
+- Posted today: 1
+  - gta6-laptop-password-garage: https://www.instagram.com/reel/Dhn1eO0SAA8/
 - Next 12-31 10:05: gta6-sell-watches
 - Next 12-31 12:05: gta6-ps5-crash-first-steps
 - Next 01-01 08:05: gta6-golf-where
 - Next 01-01 10:05: gta6-pegassi-infernus-where
+- Next 01-01 12:05: gta6-scoop-containers
 
 ## Website
 - Website, last 7 complete days ET (Dec 24-Dec 30) ESTIMATE (Cloudflare sampled): 515 page views, 288 visits (arrivals from outside, not people)
 - Previous 7 days (Dec 17-Dec 23): 354 page views, 305 visits; change +45% page views, -6% visits
 - Without verified automated sweeps (Dec 19 21 (unidentified automated loader); Dec 20 95 (unidentified automated loader); Dec 21 73 (unidentified automated loader)): 515 vs 165 page views (+212%), 288 vs 116 visits (+148%); sweep sizes are estimates, small numbers
 - Counter health: OK, 636 main-page views since Nov 29 5:55 PM ET
-- Today (PARTIAL, through 1:08 PM ET): 48 page views, 31 visits
+- Today (PARTIAL, through 1:31 PM ET): 51 page views, 33 visits
 - Visits by source: Direct / none 344, Other 16, Google 9, Bing 2, DuckDuckGo 2, Facebook 2, Instagram 2 (sum 377)
 - Top landing pages (visits): /guides/gta-6-map-leonida-places/ 34, /guides/gta-6-deals/ 19, /es/guias/mapa-gta-6/ 16, / 16, /guides/gta-6-launch-live/ 14, /guides/gta-6-clothing-stores/ 13
 - Spanish pages: 48 page views; redirect clicks (/v/ + typed short paths): 17
@@ -110,7 +111,7 @@ Last check (2026-12-31 18:08 UTC, `python -m studio.doctor`)
 - Corrections after production: 74 claims cut after production (content/learn/cut-claims.json)
 
 ## Credits
-- Everygen: UNVERIFIED. Last provider reading 2026-12-28T01:43:12Z (88.4 h ago); ledger spends since then 0 -> ESTIMATE 465 (read get_credit_balance and record it)
+- Everygen: UNVERIFIED. Last provider reading 2026-12-28T01:43:12Z (88.8 h ago); ledger spends since then 0 -> ESTIMATE 465 (read get_credit_balance and record it)
 - Shared ledger (all projects): today 0, this month 0 credits; 6 paid requests logged
 - per episode: wia:character-refs-motion 10, wia:mantis-shrimp-ref-and-motion 6, gta6-shoe-store-where 4, gta6-giant-crab 4, gta6-bad-bunny-radio-es 2
 - by project (ledger): vice-replay 10, what-if-arena 18

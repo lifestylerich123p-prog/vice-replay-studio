@@ -235,12 +235,47 @@ def garage(code=False):
     text("GARAGE", 0, -1.62, 2.43, .58, mat("#ff2f97", .4, glow=1.4), .008)
 
 
-def keypad():
+def keypad(code="? ? ?"):
     box(0, 0, 0, 1.0, .16, 1.5, mat("#140a28", .4), .06)
     box(0, -.09, 1.08, .8, .04, .3, mat("#0d3b30", .3), .02)
-    text("? ? ?", 0, -.12, 1.23, .24, mat("#3dffb0", .4, glow=1.8), .004)
+    text(code, 0, -.12, 1.23, .24, mat("#3dffb0", .4, glow=1.8), .004)
     for i in range(9):
         box(-.26 + (i % 3) * .26, -.09, .74 - (i // 3) * .27, .2, .06, .2, mat("#ffd23f", .4, glow=.5), .03)
+
+
+def shed_door(code):
+    """The side door of a wooden shed, with its keypad: the answer is on the little screen."""
+    wood, dark = mat("#7a4a2c", .8), mat("#4a2a1c", .8)
+    for i in range(7):
+        box(-1.8 + i * .6, .3, 0, .57, .2, 3.1, wood if i % 2 else mat("#8a5634", .8), .02)
+    box(0, .3, 3.05, 4.5, .9, .18, dark, .03)
+    box(-.75, .14, 0, 1.75, .12, 2.55, dark, .02)
+    box(-.75, .06, .06, 1.5, .1, 2.4, mat("#3f8f8a", .6), .03)
+    ball(-.2, -.06, 1.15, .1, mat("#ffd23f", .3, metal=.7))
+    group(keypad, x=1.15, y=.1, z=.75, s=1.15, code=code)
+    lamp(1.2, -2.6, 2.6, 60, "#ffe2c4", 1.0, (1.1, 0, 1.4))
+
+
+def dock_safe(code):
+    """A tall safe on a wooden dock, water around it, the code on its screen."""
+    for i in range(9):
+        box(-1.9 + i * .475, 0, 0, .45, 3.4, .16, mat("#8a5634" if i % 2 else "#7a4a2c", .8), .02)
+    for x in (-1.9, 1.9):
+        cyl(x, -1.5, -.3, .13, 1.0, mat("#5a3520", .8), bevel=.03)
+        cyl(x, -1.5, .5, .15, .1, mat("#f2e7ff", .6), bevel=.02)
+    steel, edge = mat("#3a4f6e", .35, metal=.6), mat("#22304a", .4, metal=.5)
+    box(0, .1, .16, 2.1, 1.5, 2.75, edge, .08)
+    box(0, -.68, .3, 1.8, .14, 2.47, steel, .06)
+    for z in (.65, 2.2):
+        cyl(-.98, -.7, z, .08, .34, mat("#ffd23f", .3, metal=.7), bevel=.01)
+    group(keypad, x=.32, y=-.8, z=1.3, s=.78, code=code)
+    ring(-.42, -.86, 1.0, .25, .045, mat("#ffd23f", .3, metal=.7), rot=(90, 0, 0))
+    for a in (0, 60, 120):
+        box(-.42, -.86, .975, .5, .05, .05, mat("#ffd23f", .3, metal=.7), .01, rot=(0, a, 0))
+    box(1.95, 1.2, .16, .12, .12, 2.3, mat("#5a3520", .8), .01)
+    box(1.95, 1.08, 1.9, 1.2, .1, .6, mat("#ffd23f", .5), .03)
+    text("DOCK", 1.98, 1.01, 2.2, .4, mat("#1b0b3a", .5), .008)
+    lamp(.3, -3, 3, 90, "#ffe2c4", 1.2, (.2, 0, 1.6))
 
 
 def gift():
@@ -387,6 +422,8 @@ SCENES = {
     "atm": lambda: single(atm, "#33304a", z=.6),
     "garage-car": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12),
     "garage-code": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12, code=True),
+    "shed-2727": lambda: single(shed_door, "#2c6b4f", size=5.2, dist=11.6, z=.75, az=8, el=9, code="2 7 2 7"),
+    "safe-6769": lambda: single(dock_safe, "#1f6fa8", size=5.2, dist=11.2, z=.75, az=-10, el=12, code="6 7 6 9"),
     "gym": lambda: single(gym, "#2c6b4f", z=.3, az=-26, el=20), "free-tag": lambda: single(car, "#33304a", size=5.2, dist=12, z=.25, turn=22, color="#3f7bff", tag="$0"),
     "gift-car": lambda: single(car, size=5.2, dist=12, z=.1, turn=24, color="#c9203f", bow=True), "gift": lambda: single(gift, z=.45), "zero": lambda: single(coins, z=.4),
     "hourglass": lambda: single(hourglass, z=.75, s=1.05), "race": lambda: single(race, "#2c6b4f", size=5.4, dist=12.6, z=.35, az=-20, el=22),
