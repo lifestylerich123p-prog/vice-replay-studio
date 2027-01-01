@@ -2179,9 +2179,7 @@
     "72 h",
     "7 d"
    ],
-   "search_pending": [
-    "7 d"
-   ]
+   "search_pending": []
   },
   {
    "id": "rare-cars-2026-12",
@@ -2316,9 +2314,7 @@
     "72 h",
     "7 d"
    ],
-   "search_pending": [
-    "7 d"
-   ]
+   "search_pending": []
   },
   {
    "id": "rare-cars-video-2026-12",
@@ -2418,7 +2414,8 @@
    ],
    "search_pending": [],
    "video_read_out": [
-    "24 h"
+    "24 h",
+    "72 h"
    ],
    "video_readouts": {
     "24 h": {
@@ -2454,6 +2451,50 @@
       "awOx3dEkSpQ": {
        "placement": "related video pending (owner action related:rare-cars-3)",
        "short_views": 15,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "7XLSoKyp8vE": {
+       "placement": "related video pending (owner action related:rare-cars-3)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      }
+     }
+    },
+    "72 h": {
+     "window": "2026-12-26..2026-12-29 PT",
+     "long": {
+      "views": 15,
+      "estimatedMinutesWatched": 6,
+      "averageViewDuration": 36,
+      "averageViewPercentage": 22.67,
+      "subscribersGained": 0,
+      "subscribersLost": 0,
+      "subs_per_1000_views": 0.0
+     },
+     "sources": {
+      "RELATED_VIDEO": 6,
+      "YT_SEARCH": 5,
+      "SHORTS_CONTENT_LINKS": 2,
+      "NO_LINK_OTHER": 1,
+      "EXT_URL": 1
+     },
+     "related_from": {
+      "5SW7ysau9BU": 1,
+      "FIUHNQK7EH8": 1,
+      "TwSZJPAsMUA": 1,
+      "ic8vsxENI0s": 1,
+      "sF7mwXbYVn8": 1,
+      "z2HpJHU8-Vw": 1
+     },
+     "shorts": {
+      "Av7I7s4uOlk": {
+       "placement": "related video pending (owner action related:rare-cars-3)",
+       "short_views": 0,
+       "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
+      },
+      "awOx3dEkSpQ": {
+       "placement": "related video pending (owner action related:rare-cars-3)",
+       "short_views": 21,
        "evidence": "not seen in the RELATED_VIDEO detail (not proof the link is missing)"
       },
       "7XLSoKyp8vE": {
@@ -3227,9 +3268,7 @@
     "24 h",
     "72 h"
    ],
-   "search_pending": [
-    "72 h"
-   ]
+   "search_pending": []
   }
  ]
 }

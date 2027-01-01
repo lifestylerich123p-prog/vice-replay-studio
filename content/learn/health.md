@@ -1,28 +1,26 @@
-# System health (2026-12-31 18:08 UTC, `python -m studio.doctor`)
+# System health (2027-01-01 18:05 UTC, `python -m studio.doctor`)
 
-- 🟡 13 gate record(s) on a slot within 14 days that the Short doesn't hold in approved_queue.json (0 AUTO_APPROVED): gta6-1010-murals-trigger:en NEEDS_REVIEW 01-02 6:00 PM, gta6-airport-jet-trophy:en NEEDS_REVIEW 01-03 6:00 PM, gta6-mandys-house-where:en NEEDS_REVIEW 01-05 6:00 PM, gta6-peewees-billboards-where:en NEEDS_REVIEW 01-07 6:00 PM (+9 more: python -m studio.approvals status); park each: python -m studio.reserve parking <slug> --lang en|es (prints the evaluate command), or book it
-- 🟡 3 Reels are overdue in reels_queue.json: run studio.instagram_upload --queue
-- 🟡 Website: deal prices last checked Dec 20 (11 days ago): re-check DEALS in tools/site_guides.py
+- 🔴 Booked ES short gta6-1010-murals-trigger (Sun 12:30 PM) isn't ready: not rendered. Render it now: python -m studio.pronounce_check episodes/gta6-1010-murals-trigger.json --whisper, then python -m studio.make_video episodes/gta6-1010-murals-trigger.json --short --es, then read its check frames
+- 🟡 12 gate record(s) on a slot within 14 days that the Short doesn't hold in approved_queue.json (0 AUTO_APPROVED): gta6-mandys-house-where:en NEEDS_REVIEW 01-05 6:00 PM, gta6-peewees-billboards-where:en NEEDS_REVIEW 01-07 6:00 PM, gta6-domestobot-watch-where:en NEEDS_REVIEW 01-08 6:00 PM, gta6-old-goliath-tree-where:en NEEDS_REVIEW 01-09 6:00 PM (+8 more: python -m studio.approvals status); park each: python -m studio.reserve parking <slug> --lang en|es (prints the evaluate command), or book it
+- 🟡 Growth audit STALE: EN growth audit 2026-12-30 02:44 UTC, 2.6 d old: STALE, not current (over 48 h; refresh with python -m studio.growth); ES growth audit 2026-12-30 02:44 UTC, 2.6 d old: STALE, not current (over 48 h; refresh with python -m studio.growth): python -m studio.growth (1:05 PM report) refreshes content/learn/growth-audit.json; until then outcomes/targets/oppscore read it as stale
+- 🟡 Website: deal prices last checked Dec 20 (12 days ago): re-check DEALS in tools/site_guides.py
 - 🟡 Website: patch headlines mention GTA 6 update 1.004 but the patch-notes guides say 1.003.001: verify the notes (2+ sources) and update both guides, the 'latest' lines in tools/site_guides.py and site/live.json
-- 🟡 Website: live updates page: newest line is from Dec 29, 5 AM ET (2 days ago): add today's news to site/live.json
+- 🟡 Description links: 2 link(s) in videos booked in the next 72 h are not on the live site: https://vicereplay.com/v/gta6-settings-change-first/ (gta6-settings-change-first EN 2027-01-03 7:30 PM, built, not pushed); https://vicereplay.com/v/gta6-which-console-has-it/ (gta6-which-console-has-it EN 2027-01-03 1:30 PM, built, not pushed): publish the site before Sat Jan 2 3:45 AM ET (the upload run) (python -m studio.release site; python -m studio.desclinks lists them) (10 booked item(s) NOT checked: pc-laptop-charger-games EN short, ps5-safe-mode-second-beep EN short, gta6-trunk-outfits-how EN short ...)
+- 🟡 Disk: 4.2 GB free
 - 🟢 YouTube connection works
 - 🟢 A map Short is booked every day for the next 7 days
 - 🟢 Map series numbers match the schedule
-- 🟢 Every video booked in the next 48 h is rendered and passed its checks
-- 🟢 Tomorrow's How-To slots hold a How-To (2027-01-01)
-- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Dec 31 10:24 ET]
-- 🟢 Tomorrow's videos without GTA 6 are booked (2027-01-01)
+- 🟢 Tomorrow's How-To slots hold a How-To (2027-01-02)
+- 🟢 How-to reserves: EN 7 / ES 7 (minimum 7) [full check Jan 01 10:23 ET]
+- 🟢 Tomorrow's videos without GTA 6 are booked (2027-01-02)
 - 🟢 No empty publishing slot in the next 21 days
-- 🟢 Growth audit fresh: EN growth audit 2026-12-30 02:44 UTC, 39 h old; ES growth audit 2026-12-30 02:44 UTC, 39 h old
 - 🟢 Learner fresh (0 h old)
 - 🟢 YouTube keys from Nov 22 (Google app in production: no 7-day expiry)
 - 🟢 Spanish channel (Vice Replay en Español) connection works
 - 🟢 Every recent public upload has our comment
-- 🟢 Instagram @vice.replaytv works (132 posts, 43 followers; 3/100 posts used today)
+- 🟢 Instagram @vice.replaytv works (137 posts, 43 followers; 5/100 posts used today)
 - 🟢 Website is up
-- 🟢 Website check: 546 pages, links/canonical/hreflang/sitemap/affiliate OK
-- 🟢 GitHub tests green on 6146c767
-- 🟢 Description links: all 31 vicereplay.com link(s) in the 35 description(s) booked in the next 72 h are pages on the site (1 booked item(s) NOT checked: ps4-controller-on-ps5 EN short)
+- 🟢 Website check: 552 pages, links/canonical/hreflang/sitemap/affiliate OK
+- 🟢 GitHub tests green on cd6ca406
 - 🟢 Dependency advisories (2026-12-28): 136 pinned packages checked, 0 unaccepted (4 accepted risk(s))
 - 🟢 Today's daily run is saved on GitHub and merged
-- 🟢 Disk: 5.1 GB free

@@ -204,14 +204,14 @@
   "registry_est": 1050
  },
  "2027-01-01": {
-  "used": 1857,
+  "used": 2258,
   "calls": {
-   "GET channels": 123,
-   "GET videos": 79,
-   "GET playlistItems": 108,
+   "GET channels": 160,
+   "GET videos": 128,
+   "GET playlistItems": 125,
    "GET playlists": 16,
    "PUT playlistItems": 13,
-   "GET commentThreads": 19,
+   "GET commentThreads": 317,
    "POST commentThreads": 5,
    "POST playlistItems": 7,
    "PUT videos": 3,

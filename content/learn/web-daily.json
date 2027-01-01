@@ -14195,17 +14195,77 @@
   "2027-01-01": {
    "window_et": [
     "2027-01-01T00:00-05:00",
-    "2027-01-01T01:19-05:00"
+    "2027-01-01T13:04-05:00"
    ],
    "complete": false,
-   "read_at_et": "2027-01-01T01:19-05:00",
+   "read_at_et": "2027-01-01T13:04-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 1,
-   "visits": 1,
+   "page_views": 29,
+   "visits": 24,
    "bot_page_views": 0,
    "pages": {
+    "/guides/gta-6-map-leonida-places/": [
+     7,
+     5
+    ],
+    "/guides/": [
+     3,
+     3
+    ],
+    "/v/gta6-golf-where/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-where-is/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-hidden-cars/": [
+     2,
+     2
+    ],
+    "/guides/gta-6-golf-courses/": [
+     2,
+     0
+    ],
+    "/v/gta6-pegassi-infernus-where/": [
+     2,
+     2
+    ],
+    "/es/guias/espacio-gta-6/": [
+     1,
+     1
+    ],
+    "/map/wildlife/": [
+     1,
+     1
+    ],
+    "/night/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-physical-edition/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-secret-missions/": [
+     1,
+     1
+    ],
     "/guides/gta-6-ps5-pro-worth-it/": [
+     1,
+     1
+    ],
+    "/map/vehicles/": [
+     1,
+     1
+    ],
+    "/progress/": [
+     1,
+     0
+    ],
+    "/map/places/": [
      1,
      1
     ]
@@ -14233,20 +14293,74 @@
    ],
    "refs": {
     "": [
-     1,
-     1
+     24,
+     24
+    ],
+    "vicereplay.com": [
+     5,
+     0
     ]
    },
    "devices": {
-    "desktop": 1
+    "desktop": 18,
+    "mobile": 11
    },
    "countries": {
+    "US": [
+     12,
+     8
+    ],
     "CN": [
+     5,
+     5
+    ],
+    "FI": [
+     3,
+     2
+    ],
+    "SG": [
+     2,
+     2
+    ],
+    "FR": [
+     2,
+     2
+    ],
+    "AT": [
+     1,
+     1
+    ],
+    "CH": [
+     1,
+     1
+    ],
+    "IT": [
+     1,
+     1
+    ],
+    "TW": [
+     1,
+     1
+    ],
+    "ES": [
      1,
      1
     ]
    },
-   "clicks": [],
+   "clicks": [
+    [
+     "2027-01-01T13:00:00Z",
+     "/v/gta6-golf-where/",
+     "",
+     2
+    ],
+    [
+     "2027-01-01T15:00:00Z",
+     "/v/gta6-pegassi-infernus-where/",
+     "",
+     2
+    ]
+   ],
    "funnel": [
     [
      "2027-01-01T05:00:00Z",
@@ -14255,9 +14369,121 @@
      "",
      1,
      1
+    ],
+    [
+     "2027-01-01T10:00:00Z",
+     "/progress/",
+     "vicereplay.com",
+     "/guides/gta-6-where-is/",
+     1,
+     0
+    ],
+    [
+     "2027-01-01T11:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-01T12:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-01T13:00:00Z",
+     "/es/guias/espacio-gta-6/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-01T14:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     2,
+     2
+    ],
+    [
+     "2027-01-01T15:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-pegassi-infernus-where/",
+     2,
+     0
+    ],
+    [
+     "2027-01-01T15:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
     ]
    ],
-   "minutes": [],
+   "minutes": [
+    [
+     "2027-01-01T13:00:00Z",
+     "/v/gta6-golf-where/",
+     "",
+     "",
+     "Unknown",
+     "Unknown",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2027-01-01T13:00:00Z",
+     "/v/gta6-golf-where/",
+     "",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     1
+    ],
+    [
+     "2027-01-01T13:00:00Z",
+     "/guides/gta-6-golf-courses/",
+     "vicereplay.com",
+     "/v/gta6-golf-where/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2027-01-01T15:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/v/gta6-pegassi-infernus-where/",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2027-01-01T15:00:00Z",
+     "/v/gta6-pegassi-infernus-where/",
+     "",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ]
+   ],
    "events": []
   }
  }
