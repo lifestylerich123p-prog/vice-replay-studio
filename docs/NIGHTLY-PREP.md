@@ -37,7 +37,9 @@ unverified rumors"); Dec 1 (only quotes that EXPLICITLY state a claim count). `c
      (the night it first appears), so a lead missing from tonight's output was reported on an earlier night.
    - `PC NOISE: n ...` = QUIET (unofficial-port, takedown, piracy and scam/download headlines): never content; never
      name, link or quote those headlines anywhere.
-1. **FACT RE-CHECKS** for the next 2 days' Shorts on BOTH channels (while `python -m studio.spend horizon` shows a
+1. **FACT RE-CHECKS**: the list comes from `python -m studio.factdue` (Jan 1: made by eye it missed two Shorts). Re-check every
+   Short it prints, then run it again: it must say "Nothing to re-check", or the log line names what stays held and why.
+   It covers the next 2 days' Shorts on BOTH channels (while `python -m studio.spend horizon` shows a
    temporary override, every Short booked up to that time: the 3:45 AM run uploads them a day earlier. Concretely,
    owner decision v56: the Dec 17 run re-checks Dec 18 leftovers + Dec 19, the Dec 18 run Dec 20; skip ones already
    uploaded or stamped within 2 days of their slot) (content/learn/approved_queue.json: English slots

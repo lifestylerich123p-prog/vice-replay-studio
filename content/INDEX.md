@@ -5,7 +5,7 @@ Read this first instead of searching the repo.
 ## Where things live
 - Rules: `CLAUDE.md` · settings, links, approvals, chats: `content/owner.md` · plan: `content/launch-plan.md`
 - What was made: `content/log.md` · numbers: `content/performance.md`, `content/learn/channel.json`, `content/learn/analytics.json` · lessons: `content/learn/lessons.md`, `content/learn/patterns.md`
-- Latest market report: `content/learn/market-es-2026-12-01.md`
+- Latest market report: `content/learn/market-2026-12-25.md`
 - Routines: `.claude/commands/` · code: `studio/` · website: `site/` + `tools/site_guides.py` (repo vicereplay-site)
 - Screenshots: `media/official/` (names = place/character/car; 4K copies in `media/official-hd/`, fetched by `studio/officialhd.py`) · gameplay: `media/gameplay/` (+ processed.json)
 - Map (Nov 24): spots `site/map-pins.json` (2+ guides each) · map labels + pictures `studio/mappins.py`, `tools/map_pictures.py` · website tiles `tools/map_tiles.py` · Short card `chart` type `map` · photo picks `studio/cardphotos.py`
@@ -27,6 +27,8 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2027-01-01 | gta6-port-gellhorn-three-codes-how | Short | GTA 6 Kingpin Bowling safe code + 2 more | - |
+| 2027-01-01 | gta6-key-valuables-how | Short | GTA 6 key valuables: why your robbery didn't count | - |
 | 2026-12-31 | gta6-wild-boar-where | Short | GTA 6 wild boar location: Wild Hog Point | - |
 | 2026-12-31 | gta6-white-fox-ponds-where | Short | GTA 6 white fox location: ponds by Howe Dairy | - |
 | 2026-12-31 | gta6-unique-buck-where | Short | GTA 6 buck location: the coast near Grayson | - |
@@ -123,7 +125,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
 | 2026-12-25 | ps5-stop-reading-aloud | Short | How to turn off the PS5 voice | - |
-| 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | - |
+| 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | short: YSDScFuujlg |
 | 2026-12-25 | ps5-ps4-games-usb | Short | Move these games off your PS5 first | - |
 | 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | short: 3ALuk59Q8DU, es short: vuQtyNFJN3U |
 | 2026-12-25 | ps5-password-before-buying | Short | Make your PS5 ask before it buys | - |
@@ -161,7 +163,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-suplex-how | Short | GTA 6: how to do a suplex (PS5 + Xbox) | - |
 | 2026-12-25 | gta6-spiderweb-coquette-where | Short | GTA 6 Spiderweb Coquette location + garage code | - |
 | 2026-12-25 | gta6-six-stars-how | Short | Can you escape 6 stars in GTA 6? | - |
-| 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | - |
+| 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | es short: IVlw08m8HRg |
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
 | 2026-12-25 | gta6-radio-on-foot-how | Short | GTA 6: how to listen to the radio on foot | - |
 | 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
@@ -189,7 +191,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-burnished-alvino-where | Short | GTA 6 fastest motorcycle location (7.6 speed) | - |
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-25 | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
-| 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | es short: zh1x-g2fvnY |
+| 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | short: ms9fBtNpgTQ, es short: zh1x-g2fvnY |
 | 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
 | 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | short: A0PcdGETyMI |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | main: XPy2A-3mPZg |
@@ -640,6 +642,7 @@ Read this first instead of searching the repo.
 | 2026-12-27 | /guides/gta-6-hidden-cars/ | GTA 6 Hidden Cars: Where They Are and How to Keep Them |
 | 2026-11-21 | /guides/gta-6-how-long-to-beat/ | How Long Is GTA 6? Story Length, Real Finish Times and 100% (No Spoilers) |
 | 2026-11-24 | /guides/gta-6-how-to/ | GTA 6 How To: Switch Characters, Key Cloner, Impound and Losing the Cops |
+| 2027-01-01 | /guides/gta-6-illegal-operations/ | GTA 6 Illegal Operations: All 39 Locations, Codes and Loot |
 | 2026-11-30 | /guides/gta-6-jewelry/ | GTA 6 Jewelry: Where to Buy It and Where to Sell It |
 | 2026-11-19 | /es/guias/guia-lanzamiento-gta-6/ | Empezar GTA 6: actualizaciones, 30 FPS y primeros ajustes |
 | 2026-11-19 | /guides/gta-6-launch-day-survival-guide/ | Starting GTA 6: Updates, 30 FPS and First Settings |
@@ -686,6 +689,7 @@ Read this first instead of searching the repo.
 | 2026-12-24 | /es/guias/mujer-fantasma-gta-6/ | Mujer fantasma en GTA 6: dónde, a qué hora y el carro embrujado |
 | 2026-12-30 | /es/guias/no-aparecen-misiones-gta-6/ | ¿No aparecen misiones en GTA 6? 6 cosas que revisar |
 | 2026-11-24 | /es/guias/ofertas-gta-6/ | Ofertas y códigos de GTA 6: lo que es real (revisado) |
+| 2027-01-01 | /es/guias/operaciones-ilegales-gta-6/ | Operaciones ilegales de GTA 6: las 39 ubicaciones y códigos |
 | 2026-12-24 | /es/guias/ovni-gta-6-vice-beach/ | OVNI en GTA 6: el garaje, 3 azoteas y el elevador del payaso |
 | 2026-12-27 | /es/guias/peinados-gta-6/ | Peinados en GTA 6: trenzas, barba, uñas y cambio de look |
 | 2026-11-24 | /es/guias/perfil-criminal-gta-6/ | Perfil criminal de GTA 6: todos los niveles y cómo bajarlo |

@@ -5,7 +5,8 @@
 
 What it does:
 - output/: removes render work folders; removes videos already uploaded (uploaded.json) after 2 days and any other
-  render after 7 days (uploaded.json is always kept, so nothing gets uploaded twice).
+  render after 7 days (uploaded.json is always kept, so nothing gets uploaded twice). A Short with a slot in the next
+  7 days in either language keeps its renders (booked_slugs).
 - media/gameplay/raw/: removes downloaded recordings older than 14 days (their highlights stay in media/gameplay/).
 - content/learn/market-*.md: keeps the newest 14, moves older ones to content/archive/learn/.
 - site/live.json: keeps the newest 40 updates.
@@ -27,15 +28,18 @@ What it does:
   under "Receipt problems" instead of being shown as verified. Nothing here writes to a registry.
 """
 import argparse
+import datetime as dt
 import json
 import re
 import subprocess
 import shutil
 import time
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 DAY = 86400
+ET = ZoneInfo("America/New_York")
 
 
 def age_days(p):
@@ -125,6 +129,22 @@ def queued_files():
     return keep
 
 
+def booked_slugs(today=None, days=7):
+    """Slugs with a slot from today to `days` ahead in either language (approved_queue.json): their renders may still be
+    waiting for the other language's upload. Jan 1: the English upload's cleanup took the Spanish file one step before
+    its own upload. None = the queue can't be read (then no render is deleted)."""
+    today = today or dt.datetime.now(ET).date()
+    last = today + dt.timedelta(days=days)
+    try:
+        items = json.loads((ROOT / "content" / "learn" / "approved_queue.json").read_text())["items"]
+        return {i["slug"] for i in items for lang in ("en", "es")
+                if i.get(lang) and today <= dt.date.fromisoformat(i[lang][0]) <= last}
+    except FileNotFoundError:
+        return set()
+    except (ValueError, KeyError, TypeError, IndexError):
+        return None
+
+
 def clean(dry):
     gone, freed = [], 0
 
@@ -138,6 +158,7 @@ def clean(dry):
 
     out = ROOT / "output"
     keep = queued_files()  # videos still waiting in the Instagram queue
+    booked = booked_slugs()  # and folders with a YouTube slot still ahead
     if out.exists():
         for d in out.iterdir():
             if not d.is_dir():
@@ -149,6 +170,8 @@ def clean(dry):
                 if any(age_days(f) < 1 / 24 for f in [w, *w.rglob("*")]):
                     continue
                 rm(w)
+            if booked is None or d.name in booked:
+                continue
             uploaded = (d / "uploaded.json").exists()
             for f in d.rglob("*"):
                 if f.is_file() and f.name != "uploaded.json" and f.exists() and f.resolve() not in keep:

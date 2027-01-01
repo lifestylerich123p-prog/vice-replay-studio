@@ -1,46 +1,37 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "runs": [
   {
-   "started": "03:46 ET",
+   "started": "02:32 ET",
    "uploaded": [
-    "gta6-alien-base-where:youtube-es",
-    "pc-laptop-charger-games:youtube-en",
-    "pc-laptop-charger-games:youtube-es"
-   ],
-   "held": [],
-   "later": 31,
-   "stopped_before": null
-  },
-  {
-   "started": "18:22 ET",
-   "uploaded": [
-    "gta6-1010-murals-trigger:youtube-en",
-    "gta6-hourglass-missions:youtube-es",
-    "gta6-trunk-outfits-how:youtube-en",
-    "gta6-rita-psychic-where:youtube-en",
-    "gta6-rita-psychic-where:youtube-es",
-    "gta6-huracanes-desbloquear-es:youtube-es",
-    "gta6-zero-dollars:youtube-en"
+    "gta6-satan-fight-where:youtube-es",
+    "ps5-safe-mode-second-beep:youtube-en"
    ],
    "held": [
     "gta6-alien-base-where:youtube-en",
-    "gta6-pegassi-infernus-where:youtube-es"
+    "gta6-pegassi-infernus-where:youtube-es",
+    "ps5-safe-mode-second-beep:youtube-es"
    ],
-   "later": 20,
+   "later": 22,
+   "stopped_before": null
+  },
+  {
+   "started": "02:38 ET",
+   "uploaded": [
+    "gta6-alien-base-where:youtube-en",
+    "gta6-pegassi-infernus-where:youtube-es",
+    "ps5-safe-mode-second-beep:youtube-es"
+   ],
+   "held": [],
+   "later": 24,
    "stopped_before": null
   }
  ],
  "done": {
-  "gta6-alien-base-where:youtube-es": "uploaded",
-  "pc-laptop-charger-games:youtube-en": "uploaded",
-  "pc-laptop-charger-games:youtube-es": "uploaded",
-  "gta6-1010-murals-trigger:youtube-en": "uploaded",
-  "gta6-hourglass-missions:youtube-es": "uploaded",
-  "gta6-trunk-outfits-how:youtube-en": "uploaded",
-  "gta6-rita-psychic-where:youtube-en": "uploaded",
-  "gta6-rita-psychic-where:youtube-es": "uploaded",
-  "gta6-huracanes-desbloquear-es:youtube-es": "uploaded",
-  "gta6-zero-dollars:youtube-en": "uploaded"
+  "gta6-satan-fight-where:youtube-es": "uploaded",
+  "ps5-safe-mode-second-beep:youtube-en": "uploaded",
+  "gta6-alien-base-where:youtube-en": "uploaded",
+  "gta6-pegassi-infernus-where:youtube-es": "uploaded",
+  "ps5-safe-mode-second-beep:youtube-es": "uploaded"
  }
 }

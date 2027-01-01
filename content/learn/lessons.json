@@ -2931,6 +2931,52 @@
    "measurement": "Next pin batch passes the full run the first time",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-render-deleted-before-upload",
+   "date": "2027-01-01",
+   "areas": [
+    "publishing"
+   ],
+   "title": "Spanish render deleted one step before its upload",
+   "what_happened": "On Jan 1 the English upload of ps5-safe-mode-second-beep ran the cleanup, which removed the 3-day-old Spanish render still waiting for its own upload (gta6-zero-dollars lost its Spanish file the same way)",
+   "expected": "A render with a slot still ahead is kept until both languages are up",
+   "evidence": "spend upload run Jan 1 2:32 AM ET: 'skip short: ...-short-es.mp4 not rendered' right after the English upload; studio/tidy.py kept only the Instagram queue's files",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "studio/tidy.py deletes a folder's files older than 2 days as soon as uploaded.json exists, and that file says nothing about the other language"
+   },
+   "correction": "Both files rendered again; the Jan 2 Spanish Short uploaded the same night",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_tidy_retention.py"
+   },
+   "measurement": "No 'not rendered' skip after an upload in the same run",
+   "repeats": [],
+   "status": "fixed"
+  },
+  {
+   "id": "L-prep-list-by-eye",
+   "date": "2027-01-01",
+   "areas": [
+    "publishing"
+   ],
+   "title": "Nightly fact re-check missed two Shorts",
+   "what_happened": "gta6-alien-base-where (EN) and gta6-pegassi-infernus-where (ES), booked Jan 2, were last checked Dec 30 and the Dec 31 prep left them out, so the gate held both",
+   "expected": "Every Short due in 2 days is re-checked by the 2:04 AM prep",
+   "evidence": "ops-alerts Dec 31 '8 episodes stamped, 0 held'; upload run Jan 1: 'facts last re-checked 2026-12-30: re-check within 2 days of the slot'",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The list was made by reading the schedule by eye; a Short with one language already up looked done"
+   },
+   "correction": "Both re-checked (19/19 and 9/9 quotes found) and uploaded Jan 1",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_factdue.py"
+   },
+   "measurement": "python -m studio.factdue says 'Nothing to re-check' after each prep",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }
