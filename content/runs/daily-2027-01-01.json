@@ -1,0 +1,25 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2027-01-01",
+ "checkpoints": [
+  {
+   "at": "2027-01-01T10:14:47.388242+00:00",
+   "step": "topic",
+   "message": "Backlog Jan 7 + 7 edited Jan 4-6 (12): clean. locintel daily: 3 changed (Vice City Pawn) re-verified",
+   "files": 11
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "59615e9fef7cfe20ae81ba0634a767be7b224cedf2c55fdb73b454fe3dc450c5",
+  "content/learn/backlog-demand.json": "dbbf5de5635f456c6abafd660bc22d65f09dc847bfe5f4287bc44f8cb881b79a",
+  "content/learn/evidence-reuse.jsonl": "28c28f69c2a507f95696b3b9c68a9704b2c141e3380a3bebe4e884e108c8c226",
+  "content/learn/location-registry.json": "8241173a26d211552ec740b185792bd4c80828d426b49575d4c48a67d1d23f51",
+  "content/learn/locintel-changes.jsonl": "1f15f0ad1d66899f5bab8187943ad09bdade9316a57ac1664f04cd19197cfa61",
+  "content/learn/locintel-state.json": "fe277d7fe71e784f681d7f67294235daf758d1df2a8932152fea0291f5248073",
+  "content/learn/research-access.json": "b9d6809dc1838f93e4f2c86a60a641ac25a7bf489094864436ae9b4a507b48bb",
+  "content/learn/source-reads.jsonl": "7abac11f49363f405b2c8c898ae9060914b5738cfb61f96040d09f4e845b8dc3",
+  "content/research/2026-12-01/locations/loc-a21.json": "43a4e93b7456768cfca3cd5ba78981e3d6c83150325a9410a16ffa9c51c87b60",
+  "content/research/2026-12-01/locations/loc-a22.json": "e54ce248f91487652f5a25ffc3889301311ef8036115e7480c54d6f3240ebec0",
+  "content/research/videos-registry.json": "575f5e405f08d8cad4385feca0633fb4f253d9509377aa6977a33a903cc3afae"
+ }
+}
