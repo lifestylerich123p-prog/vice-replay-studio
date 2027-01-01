@@ -117,6 +117,9 @@ stays off (its window ended Nov 30; owner Phase 10 #12).
   before). Optional idle-time renders of later Shorts: `python -m studio.spend regen --budget-min N` (never uploads).
   Nov 29 incident: the run hit a 25-min command limit while re-rendering Dec 14-16 Shorts AFTER all 5 due uploads were
   done (recovered: nothing missed, nothing duplicated); fixed by the above.
+- **YouTube's daily limit for new videos** (Jan 1, 2027): the Spanish channel was refused after 10 uploads in 24 h. A full channel
+  only waits: `studio.spend upload` holds its remaining Shorts for the next run, goes on with the other channel, and the
+  refusal never counts toward the two failures that pause a channel. Keep each channel's new uploads at 9 or fewer a day.
 - **Evidence bases** (`studio/sources.py`): official / directly verified gameplay / corroborated reporting (2+ independent
   non-fan outlets) / fan interpretation / conflicting / unverified. Fan-only and conflicting material claims block
   whatever the wording; corroborated reporting needs natural attribution; a hedge is never a way past the gate.

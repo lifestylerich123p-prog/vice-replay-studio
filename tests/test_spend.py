@@ -373,3 +373,29 @@ def test_skip_platform_must_be_a_known_channel():
         with pytest.raises(SystemExit):
             spend._skips(["upload", "--skip", bad])
     assert spend._skips(["upload", "--skip", "gta6-a:b:youtube-es"]) == {"gta6-a:b:youtube-es"}  # last ':' splits
+
+
+def test_a_full_channel_waits_and_the_other_one_goes_on(monkeypatch, tmp_path):
+    """Jan 1, 2027: YouTube refused the Spanish channel's 11th upload in 24 h; the run stopped and the English Shorts
+    behind it stayed down."""
+    from studio import approvals
+    reg = set()
+    calls, _ = _sim(monkeypatch, tmp_path, reg)
+    refused = []
+    monkeypatch.setattr(approvals, "_load_store", lambda: {})
+    monkeypatch.setattr(approvals, "hit_daily_limit", lambda slug, item, platform: (slug, platform) in refused)
+
+    def run(cmd, cwd=None):
+        calls.append(cmd)
+        slug = cmd[3].split("/")[-1][:-5] if len(cmd) > 3 else ""
+        if "studio.youtube_es" in cmd:
+            refused.append((slug, "youtube-es"))
+            return _types.SimpleNamespace(returncode=1)
+        if "--upload" in cmd:
+            reg.add(slug)
+        return _types.SimpleNamespace(returncode=0)
+    es2 = {"slug": "later-es", "item": "short", "es_only": True, "es": ["2026-11-29", "7:00 PM"]}
+    r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(Q[0], False, True), (es2, False, True), (Q[1], True, False)])
+    assert r["uploaded"] == ["tomorrow-en:youtube-en"] and "failed" not in r
+    assert r["held"] == ["today-es:youtube-es", "later-es:youtube-es"]
+    assert not any("later-es" in " ".join(c) for c in calls)   # never rendered or tried once the channel is full

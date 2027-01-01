@@ -510,3 +510,17 @@ def test_f3_reread_reason_is_the_fallback_fact_step():
     from studio import fallback
     import re
     assert re.match(fallback.FACT_STEP, "facts last re-checked 2026-12-27 without reading the pages again: 1 claim(s)")
+
+
+def test_youtubes_daily_limit_waits_and_never_pauses_the_channel(monkeypatch):
+    """Jan 1, 2027: two refusals at the daily limit would have switched Spanish publishing off."""
+    store, counted = {}, []
+    monkeypatch.setattr(ap, "_load_store", lambda: store)
+    monkeypatch.setattr(ap, "set_state", lambda slug, item, platform, new, note="", **info:
+                        store.update({ap.key_of(slug, item, platform): {"state": new, "note": note, **info}}))
+    monkeypatch.setattr(ap, "upload_result", lambda ok, note="", platform="youtube-en": counted.append((ok, platform)))
+    limit = SystemExit('YouTube error 400 on POST https://x/videos: {"errors": [{"reason": "uploadLimitExceeded"}]}')
+    assert ap.upload_failed("a", "short", "youtube-es", limit) and counted == []
+    assert ap.hit_daily_limit("a", "short", "youtube-es")
+    assert not ap.upload_failed("b", "short", "youtube-es", SystemExit("YouTube error 500")) and counted == [(False, "youtube-es")]
+    assert not ap.hit_daily_limit("b", "short", "youtube-es")

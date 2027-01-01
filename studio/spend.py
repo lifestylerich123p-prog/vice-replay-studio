@@ -385,6 +385,8 @@ def reread_pages(it, ne, ns, reread=None, config=None):
 # Dec 23 (upgrade scan round 2 F2-rule-not-binding-from-dec29): why a --skip item is held (the GitHub backup's run)
 SKIP_WHY = ("the backup's machine re-check held it (every quote must be found on the live page, decision "
             "backup-publisher-dec22): never evaluated or uploaded in this run")
+LIMIT_WHY = ("the channel has no new uploads left for now (YouTube counts them over about 24 h); the next upload run "
+             "tries again by itself")
 
 
 def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, clock=time.monotonic, items=None,
@@ -431,7 +433,13 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
         print(f"$ python -m studio.approvals tests ({why})")
         passed, tail = approvals.run_tests()
         print(("tests passed: " if passed else "! tests FAILED (nothing posts until they pass): ") + tail)
-    held, stopped = [], False
+    held, stopped, full = [], False, set()   # full: channels that reached YouTube's daily limit for new videos in this run
+
+    def waits(it, platform):  # Jan 1, 2027: one full channel never stops the other one
+        lang = "es" if platform == "youtube-es" else "en"
+        print(f"! hold {it['slug']} {platform} (DAILY LIMIT): {LIMIT_WHY}")
+        held.append((dict(it, en=it[lang]), LIMIT_WHY))
+        this["held"].append(f"{it['slug']}:{platform}")
     if items is None:
         items, waiting, left = plan(with_rest=True)
         for it, ne, ns in waiting:  # Dec 22 (audit PC-8): a due Short the local unit estimate leaves out is reported
@@ -461,6 +469,12 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
                     ne = False
                 else:
                     ns = False
+        if ne and "youtube-en" in full:
+            waits(it, "youtube-en")
+            ne = False
+        if ns and "youtube-es" in full:
+            waits(it, "youtube-es")
+            ns = False
         if not (ne or ns):
             continue
         if budget_min and (clock() - t0) / 60 >= budget_min:
@@ -533,6 +547,11 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
         for cmd in commands(it, ne, ns):
             print("$", " ".join(cmd))
             r = run(cmd, cwd=ROOT)
+            one = "youtube-es" if "studio.youtube_es" in cmd else "youtube-en"
+            if r.returncode and approvals.hit_daily_limit(it["slug"], it.get("item", "short"), one):
+                full.add(one)
+                waits(it, one)
+                continue
             if r.returncode:
                 print(f"! {it['slug']}: upload step failed (exit {r.returncode}); stopping")
                 this["failed"] = it["slug"]

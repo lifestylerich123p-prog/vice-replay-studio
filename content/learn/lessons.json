@@ -3001,6 +3001,30 @@
    "measurement": "Share staying past the opening and comments per 1,000 views, Shorts from Jan 4 against December's, at matched ages",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-youtube-daily-upload-limit",
+   "date": "2027-01-01",
+   "areas": [
+    "publishing",
+    "scheduling"
+   ],
+   "title": "YouTube also limits how many new videos a channel may upload in about 24 hours",
+   "what_happened": "The upload run stopped at the Spanish channel's 11th upload in 24 h; the English Shorts behind it stayed down and the refusal counted as one of the two failures that pause a channel",
+   "expected": "A full channel waits for the next run and the other channel goes on",
+   "evidence": "Jan 1, 2027 2:07 PM ET: HTTP 400 uploadLimitExceeded after 10 Spanish uploads in 24 h (registry times); 12 English uploads in the same 24 h were accepted",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "Extra test-week Shorts plus early uploads for two days on one day; the code knew only the API unit quota"
+   },
+   "correction": "approvals.upload_failed marks the limit as waiting, spend upload holds only that channel; keep new uploads at 9 or fewer a day per channel",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_spend.py::test_a_full_channel_waits_and_the_other_one_goes_on"
+   },
+   "measurement": "No upload run stops and no channel is paused because of uploadLimitExceeded",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

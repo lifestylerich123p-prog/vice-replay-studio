@@ -140,7 +140,7 @@
       "12:30 PM",
       "7:00 PM"
     ],
-    "consecutive_failures": 0,
+    "consecutive_failures": 1,
     "paused_reason": null,
     "_note": "Owner Nov 26 (Vice Replay en Español autonomous growth directive): Spanish Shorts publish automatically only when studio/approvals.py passes every check for platform youtube-es (destination channel verified by studio.youtube_es, Spanish render + title, facts, QA, duplicates). Pause: python -m studio.approvals pause \"why\" --platform youtube-es.",
     "howto_slots": [

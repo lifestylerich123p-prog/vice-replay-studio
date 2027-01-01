@@ -47,6 +47,18 @@
    "held": [],
    "later": 25,
    "stopped_before": null
+  },
+  {
+   "started": "14:04 ET",
+   "uploaded": [
+    "ps-plus-december-claim:youtube-en",
+    "ps-plus-december-claim:youtube-es",
+    "gta6-ps5-console-sharing:youtube-en"
+   ],
+   "held": [],
+   "later": 0,
+   "stopped_before": null,
+   "failed": "gta6-1010-murals-trigger"
   }
  ],
  "done": {
@@ -61,6 +73,9 @@
   "gta6-choke-bet-1000:youtube-en": "uploaded",
   "gta6-satan-fight-where:youtube-en": "uploaded",
   "gta6-airport-jet-trophy:youtube-en": "uploaded",
-  "gta6-true-false-can-you:youtube-es": "uploaded"
+  "gta6-true-false-can-you:youtube-es": "uploaded",
+  "ps-plus-december-claim:youtube-en": "uploaded",
+  "ps-plus-december-claim:youtube-es": "uploaded",
+  "gta6-ps5-console-sharing:youtube-en": "uploaded"
  }
 }

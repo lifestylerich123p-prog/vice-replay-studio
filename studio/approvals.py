@@ -1069,6 +1069,28 @@ def reconcile_live(ep_path, item="short", platform="youtube-en"):
     return up.reconcile_item(ep, item)
 
 
+DAILY_LIMIT = "uploadLimitExceeded"   # YouTube's own word for "this channel has no uploads left today"
+
+
+def upload_failed(slug, item, platform, error):
+    """Record an upload that ended in an error. YouTube's daily limit for new videos is not a fault (Jan 1, 2027: the
+    Spanish channel was refused after 10 uploads in 24 h): it refuses before anything is sent, so the Short only waits
+    for a later run and the limit never counts toward the two failures that pause a channel. True = it was the limit."""
+    full = DAILY_LIMIT in str(error)
+    set_state(slug, item, platform, "FAILED",
+              "waits: the channel reached YouTube's daily limit for new videos; nothing was sent" if full
+              else f"upload error: {str(error)[:160]}", daily_limit=full)
+    if not full:
+        upload_result(False, f"{slug} {item}: {str(error)[:100]}", platform)
+    return full
+
+
+def hit_daily_limit(slug, item, platform):
+    """Did this Short's last upload attempt end at the channel's daily limit?"""
+    rec = _load_store().get(key_of(slug, item, platform)) or {}
+    return rec.get("state") == "FAILED" and bool(rec.get("daily_limit"))
+
+
 def upload_result(ok, note="", platform="youtube-en"):
     """Count failures in a row; two pause that channel's auto-publishing (directive section 7)."""
     cfg = auto_cfg(platform)

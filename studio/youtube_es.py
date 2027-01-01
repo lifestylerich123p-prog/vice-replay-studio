@@ -396,8 +396,7 @@ def main():
         try:
             v = upload(tok, video, title, desc, tags, publish_at, lang="es", notify=not (ep.get("lane") or ep.get("trial")))
         except BaseException as e:
-            approvals.set_state(slug, key, "youtube-es", "FAILED", f"upload error: {str(e)[:160]}")
-            approvals.upload_result(False, f"{slug} {key}: {str(e)[:100]}", "youtube-es")
+            approvals.upload_failed(slug, key, "youtube-es", e)
             raise
         vid = v["id"]
         approvals.set_state(slug, key, "youtube-es", "SCHEDULED" if publish_at else "PUBLISHED",
