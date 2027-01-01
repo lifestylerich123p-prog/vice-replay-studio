@@ -13,6 +13,12 @@
    "step": "episode",
    "message": "New how-to Short gta6-pool-tables-where (EN + ES): 4 claims, 8/8 direct quotes (The Click, PowerPyx, xboxplay.games); 8-ball rule left out (1 source)",
    "files": 5
+  },
+  {
+   "at": "2027-01-01T10:20:55.794440+00:00",
+   "step": "render",
+   "message": "Rendered gta6-pool-tables-where EN 13s + ES 16s (check sheets read, vice publish); bookings EN 2027-01-29 10:00 AM",
+   "files": 5
   }
  ],
  "files": {
@@ -29,6 +35,11 @@
   "content/research/videos-registry.json": "575f5e405f08d8cad4385feca0633fb4f253d9509377aa6977a33a903cc3afae",
   "content/learn/pronounce-cache.json": "2abcc2d5ff2333400e7b41fa73e5cf69f5c56a32676a58aa9ff456f09262b031",
   "content/learn/proposals.json": "52cc51c8e7440761ddf8d5b53670539c01939c1bf4e5d0d5919fb366b98c6a95",
-  "episodes/gta6-pool-tables-where.json": "36d7939675c10ca2b043b186c8b20fa18786cffcc7af9b7e2f88480d149b0f56"
+  "episodes/gta6-pool-tables-where.json": "36d7939675c10ca2b043b186c8b20fa18786cffcc7af9b7e2f88480d149b0f56",
+  "content/INDEX.md": "8a532835bd09a6e760875837459b4a080a45a24e52448c7f7ba77c28d56a97ee",
+  "content/learn/preflight-log.jsonl": "a094fc85709f88820ea7da812e2e1e12fa02a83e3a719b956270176dd113ceb6",
+  "content/learn/quota.json": "2523b6e4cd537752ac0e9b3775cee1cbab136c3e2216b9faab21c87da203da0e",
+  "content/runs/daily-2027-01-01-bookings.json": "151bf49cba1442ba1b2d776a110b0f8d0f56a92d783929c6c7ac2cba5b505f19",
+  "database/vice.db": "91542a66933a5437cbd4c240ad4c2a8da257fc4ccba91b54752c006f65c6fdf0"
  }
 }
