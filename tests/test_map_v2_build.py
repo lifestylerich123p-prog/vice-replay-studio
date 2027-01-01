@@ -10,6 +10,7 @@ The three builds come from tests/_mapv2_site.py (one set per test session, in te
 import html as _html
 import json
 import re
+import unicodedata
 import unittest
 from pathlib import Path
 from urllib.parse import urlparse
@@ -214,8 +215,19 @@ class FlagOnPages(unittest.TestCase):
         for cat in self.qual:
             self.assertIn("/" + mapv2.category_path(cat, "es"), {i[3] for i in es})
             self.assertIn("/" + mapv2.category_path(cat, "en"), {i[3] for i in en})
-        crab = next(i for i in en if i[3].endswith("#giant-crab"))
-        self.assertIn(self.reg["giant-crab"]["name_es"], crab[4])          # the Spanish name is searchable in English
+        # Every place is found by every word of its English AND Spanish name in both files. The matcher reads the title and
+        # the search words together, word by word (Jan 1: a word already in the title isn't written a second time).
+        fold = lambda x: set(re.findall(r"[a-z0-9$]+", "".join(c for c in unicodedata.normalize("NFD", x.lower()) if not unicodedata.combining(c))))
+        checked = 0
+        for items in (en, es):
+            rows = {i[3].split("#")[1]: fold(i[2] + " " + i[4]) for i in items if i[0] in ("spot", "place")}
+            self.assertIn("giant-crab", rows)
+            for pin, have in rows.items():
+                for name in (self.reg.get(pin) or {}).get("name_en"), (self.reg.get(pin) or {}).get("name_es"):
+                    if name:
+                        checked += 1
+                        self.assertEqual(fold(name) - have, set(), f"{pin}: {name}")
+        self.assertGreater(checked, 200)
         self.assertTrue(all(not i[3].startswith("/es/") for i in en))
         self.assertTrue(all(i[3].startswith("/es/") for i in es))
 
