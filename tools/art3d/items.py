@@ -635,7 +635,86 @@ def single(fn, floor="#4a2a7c", dist=10.2, z=1.15, az=-14, el=14, turn=0, size=4
     return dict(at=(0, 0, z), dist=dist, az=az, el=el, lens=62, shift=0)
 
 
+def calendar(day="4"):
+    """A desk calendar that says one number, and a gamepad in front of it."""
+    paper, red, dark = mat("#fffdf5", .6), mat(PINK, .4, glow=.5, coat=.4), mat("#1b0b3a", .5)
+
+    def block():
+        box(0, .25, .1, 2.5, .34, 2.35, paper, .07)
+        box(0, .24, 1.95, 2.54, .38, .55, red, .07)
+        for k in (-.7, 0, .7):
+            ring(k, .24, 2.52, .15, .035, mat("#d8d0ee", .25, metal=1), rot=(0, 90, 0))
+        text(day, 0, .055, 1.0, 2.3, dark, .02)
+    moves(block, (0, .25, .1), lambda t: {"rot": (0, 3.2 * wave(t, 3) * (1 if t < .67 else 0), 0)})
+    controller(.1, -1.05, 0, .8)
+
+
+def three_games():
+    """Three things for three games, not their art: a skateboard, a lightning bolt and a flashlight, each on a block."""
+    for x, c in ((-1.45, CYAN), (0, GOLD), (1.45, PINK)):
+        box(x, .1, 0, 1.2, 1.2, .5, mat(c, .4, glow=.35, coat=.5), .06)
+
+    def board():
+        box(-1.45, 0, .8, .56, .1, 1.45, mat("#ff6a1f", .4, coat=.6), .05)
+        for z in (.78, 1.78):
+            for k in (-.17, .17):
+                cyl(-1.45 + k * 1.2, -.1, z + .15, .09, .09, mat("#fffdf5", .5), rot=(90, 0, 0), seg=24)
+    moves(board, (-1.45, 0, 1.0), lambda t: {"loc": (0, 0, .07 * wave(t, 2))})
+    pts = [(.12, 2.05), (-.42, 1.18), (-.06, 1.18), (-.22, .58), (.42, 1.48), (.06, 1.48), (.34, 2.05)]
+    n = len(pts)
+    moves(lambda: mesh([(x, -.08, z) for x, z in pts] + [(x, .12, z) for x, z in pts],
+                       [tuple(range(n)), tuple(range(2 * n - 1, n - 1, -1))] + [(i, i + n, (i + 1) % n + n, (i + 1) % n) for i in range(n)],
+                       mat("#ffe45c", .35, glow=2.2), 0), (0, 0, 1.3), lambda t: {"loc": (0, 0, .07 * wave(t, 2, .33))})
+
+    def torch():
+        m = mat("#5c6b7a", .35, metal=.7)
+        cyl(1.45, 0, .62, .17, .95, m, bevel=.02, seg=40)
+        cyl(1.45, 0, 1.55, .18, .34, m, r2=.34, seg=40)
+        cyl(1.45, 0, 1.89, .31, .04, mat("#fff3b0", .3, glow=8), seg=40)
+    moves(torch, (1.45, 0, .62), lambda t: {"loc": (0, 0, .07 * wave(t, 2, .66))})
+
+
+def handheld():
+    """A made-up handheld console: a wide screen between two grips. No real model, no logo."""
+    white, dark = mat("#f4f1fb", .35, coat=.5), mat("#17122a", .4)
+
+    def unit():
+        box(0, 0, .55, 2.5, .16, 1.5, dark, .08)
+        box(0, -.09, .68, 2.28, .02, 1.24, mat("#2b5fd8", .35, glow=.9), .02)
+        ball(-.25, -.12, 1.42, .3, mat("#ffd9a0", .4, glow=2), scale=(1, .08, 1))
+        for i, (x, h) in enumerate(((-.95, .5), (-.6, .75), (.35, .62), (.7, .85), (1.0, .45))):
+            box(x, -.11, .69, .26, .02, h, mat(("#5a2a8c", "#8a3bd1", "#c4106a", "#5a2a8c", "#8a3bd1")[i], .5, glow=.5), .01)
+        for k in (-1, 1):
+            box(k * 1.5, 0, .5, .52, .3, 1.6, white, .14)
+            cyl(k * 1.5, -.2, 1.6 if k < 0 else 1.0, .13, .12, dark, rot=(90, 0, 0), seg=32)
+        for a, (dx, dz) in enumerate(((0, .13), (.13, 0), (0, -.13), (-.13, 0))):
+            cyl(1.5 + dx, -.14, 1.6 + dz, .055, .05, mat((PINK, CYAN, GOLD, VIOLET)[a], .4, glow=1), rot=(90, 0, 0), seg=20)
+        box(-1.5, -.15, .97, .28, .04, .09, dark, .01)
+        box(-1.5, -.15, .875, .09, .04, .28, dark, .01)
+    moves(unit, (0, 0, .5), lambda t: {"rot": (0, 2.2 * wave(t), 0), "loc": (0, 0, .06 * wave(t, 2))})
+
+
+def clearing():
+    """An empty spot in the woods: paw prints that lead to a question mark, and no animal."""
+    for x, y, h, r in ((-1.9, 1.5, 1.7, .7), (1.9, 1.5, 2.0, .75), (.2, 1.9, 1.5, .62), (-2.0, -.2, 1.1, .5)):
+        cyl(x, y, 0, .1, .5, mat("#7a4a2a", .8), seg=20)
+        cyl(x, y, .4, r, h * .6, mat("#1f8a5b", .8), r2=.12, seg=10)
+        cyl(x, y, .4 + h * .36, r * .76, h * .6, mat("#27a56d", .8), r2=.02, seg=10)
+    pad = mat("#1b0b3a", .8)
+    for i in range(5):
+        x, y = -1.15 + .42 * i, -1.5 + .44 * i + (.17 if i % 2 else 0)
+        cyl(x, y, .02, .13, .02, pad, seg=28)
+        for dx, dy in ((-.13, .15), (0, .21), (.13, .15)):
+            cyl(x + dx, y + dy, .02, .052, .02, pad, seg=16)
+    moves(lambda: text("?", .9, .55, 1.05, 1.9, mat("#ffe45c", .35, glow=1.6), .09), (.9, .55, 1.05),
+          lambda t: {"loc": (0, 0, .08 * wave(t, 2)), "rot": (0, 0, 7 * wave(t))})
+
+
 SCENES = {
+    "handheld": lambda: single(handheld, "#5a2a8c", size=5.0, dist=8.6, z=.85, az=-12, el=10),
+    "clearing": lambda: single(clearing, "#2c6b4f", size=5.2, dist=9.4, z=.8, az=-10, el=22),
+    "calendar-4": lambda: single(calendar, "#5a2a8c", size=4.9, dist=8.8, z=.85, az=-12, el=12),
+    "three-games": lambda: single(three_games, "#33304a", size=5.0, dist=8.0, z=.9, az=-8, el=12),
     "pick-fake": lambda: grid("pick-fake"), "pick-true": lambda: grid("pick-true"),
     "bigfoot": lambda: single(bigfoot, "#2c6b4f", turn=-8, z=.75), "crab": lambda: single(lambda: group(crab, z=-.27), "#e0b878", z=.2),
     "jetski-dog": lambda: single(jetski_dog, "#1f4fa8", turn=22, z=.4, dist=10.6), "slots": lambda: single(slots, "#7a1f4f", z=.7),

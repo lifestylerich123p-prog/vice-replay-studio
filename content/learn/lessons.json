@@ -2977,6 +2977,30 @@
    "measurement": "python -m studio.factdue says 'Nothing to re-check' after each prep",
    "repeats": [],
    "status": "fixed"
+  },
+  {
+   "id": "L-cutoff-endings",
+   "date": "2027-01-01",
+   "areas": [
+    "scripting",
+    "editing"
+   ],
+   "title": "Endings that stop on 'because' look like a broken video",
+   "what_happened": "Shorts ended on 'Comment yes, because' / '..., porque' to loop into the first line; several public ones still do",
+   "expected": "A loop that makes viewers watch again",
+   "evidence": "Jan 1, 2027 outside view: the English and the Spanish viewer both reported a cut-off video; the skeptic confirmed the captions end on BECAUSE / PORQUE (content/learn/outside-view-2027-01-01.md)",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The playbook and episode-format asked for an unfinished last line"
+   },
+   "correction": "Both guides now ask for one whole question a player can answer in a word; the booked Shorts that still had it were re-rendered",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_preflight_endings.py"
+   },
+   "measurement": "Share staying past the opening and comments per 1,000 views, Shorts from Jan 4 against December's, at matched ages",
+   "repeats": [],
+   "status": "monitoring"
   }
  ]
 }

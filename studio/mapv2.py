@@ -343,12 +343,20 @@ def category_body(s, lang, pin_videos, video_ok, built):
     return style + "".join(out)
 
 
+def _of(s, lang):
+    """'15 spots, 8 cross-checked': the tracker counts all 15, so both numbers show (Jan 1, outside viewer)."""
+    conf = CATEGORY_TEXT.get(s["cat"], {}).get(lang, {}).get("conf", UI[lang]["confirmed"])
+    if s["reliable"] == s["total"]:
+        return f'{s["total"]} {conf}'
+    return f'{s["total"]}, {s["reliable"]} {conf}'
+
+
 def category_links(qual, lang):
-    """'Map categories: Mod shops (7 cross-checked) · ...' for the map pages (only pages that exist)."""
+    """'Map categories: Mod shops (7 cross-checked) · Easter eggs (15, 8 cross-checked)' for the map pages."""
     if not qual:
         return ""
     T = UI[lang]
-    links = " · ".join(f'<a href="/{category_path(s["cat"], lang)}">{html.escape(s["name"][lang])}</a> ({s["reliable"]} {CATEGORY_TEXT.get(s["cat"], {}).get(lang, {}).get("conf", T["confirmed"])})'
+    links = " · ".join(f'<a href="/{category_path(s["cat"], lang)}">{html.escape(s["name"][lang])}</a> ({_of(s, lang)})'
                        for s in qual)
     return f'<p class="meta vrcats">{T["cats"]}: {links}</p>'
 

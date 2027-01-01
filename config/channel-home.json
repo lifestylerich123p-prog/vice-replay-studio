@@ -1,0 +1,33 @@
+{
+ "_note": "Channel home pages (owner Jan 1, 2027: 'fix what the agents find'): which playlists exist beside the upload's own one, who belongs in them, and the order of the home page rows. Applied by python -m studio.channel_home apply; the map playlist stays first (owner Phase 10).",
+ "en": {
+  "renamed": {"Console Help": "PS5 Help & Fixes"},
+  "playlists": {
+   "GTA 6 Secrets & Easter Eggs": {
+    "description": "Hidden places, strange people and easter eggs in GTA 6, each with where to find it. Night videos run on the game's own clock: press play when your in-game phone says so. No story spoilers.",
+    "slugs": ["gta6-ghost-lady-night", "gta6-ufo-elevator-night", "gta6-ghost-ship-night", "gta6-red-hulk-where", "gta6-laptop-password-garage", "gta6-red-balloon-elevator", "gta6-tree-effigies-where", "gta6-christmas-house-where", "gta6-4-secrets", "gta6-backrooms-where", "gta6-ufo-where", "gta6-skunk-ape-where", "gta6-silent-hill-hotel", "gta6-vercetti-portal", "gta6-ghost-ship-where", "gta6-dexter-apartment-map", "gta6-giant-crab", "gta6-secret-radio-posters", "gta6-2021-house", "gta6-alien-base-where", "gta6-1010-murals-trigger", "gta6-rita-psychic-where", "gta6-satan-fight-where", "gta6-choke-bet-1000"]
+   },
+   "PS5 Help & Fixes": {
+    "description": "Short answers for your console: moving games, making room, controllers, crashes and settings. Most steps come from PlayStation support; anything else is named in the video.",
+    "match": "^(gta6-)?(ps5|ps4|portal|new-ps5)-",
+    "not": ["gta6-ps5-pro-worth-it-buy", "gta6-portal-needs-ps5"]
+   }
+  },
+  "home": ["GTA 6 Map: Where to Find It", "GTA 6 Secrets & Easter Eggs", "PS5 Help & Fixes", "popularuploads", "GTA 6 Shops: Where to Buy Clothes, Shoes, Masks & More", "GTA 6 Money Guide: How to Make Money Fast", "channel:vice-replay-es"]
+ },
+ "es": {
+  "renamed": {"Ayuda para tu consola": "Ayuda para tu PS5"},
+  "playlists": {
+   "GTA 6: Secretos y easter eggs": {
+    "description": "Lugares escondidos, personajes raros y easter eggs de GTA 6, y dónde encontrar cada uno. Sin spoilers de la historia.",
+    "slugs": ["gta6-laptop-password-garage", "gta6-red-balloon-elevator", "gta6-tree-effigies-where", "gta6-christmas-house-where", "gta6-ninja-turtles-where", "gta6-backrooms-where", "gta6-silent-hill-hotel", "gta6-ufo-where", "gta6-dinero-del-loro-es", "gta6-giant-crab", "gta6-skunk-ape-where", "gta6-vercetti-portal", "gta6-carro-paul-walker-es", "gta6-ghost-ship-where", "gta6-dexter-apartment", "gta6-alien-base-where", "gta6-1010-murals-trigger", "gta6-rita-psychic-where", "gta6-satan-fight-where", "gta6-choke-bet-1000"]
+   },
+   "Ayuda para tu PS5": {
+    "description": "Respuestas cortas para tu consola: pasar juegos, hacer espacio, controles, fallas y ajustes. Casi todos los pasos salen del soporte de PlayStation; si no, el video lo dice.",
+    "match": "^(gta6-)?(ps5|ps4|portal|new-ps5)-",
+    "not": ["gta6-ps5-pro-worth-it-buy", "gta6-portal-necesita-ps5-es", "gta6-ps4-xbox-one-es"]
+   }
+  },
+  "home": ["Mapa de GTA 6: Dónde está", "GTA 6: Cómo se hace (guías rápidas)", "GTA 6: Secretos y easter eggs", "Ayuda para tu PS5", "popularuploads", "channel:vice-replay"]
+ }
+}

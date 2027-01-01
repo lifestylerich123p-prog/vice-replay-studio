@@ -279,11 +279,12 @@ def swap(slug_a, slug_b, lang, why, queue=None, uploaded=None, store=None, write
         # owner Dec 23 (decision howto-daily-dec23): a non-How-To never moves into the How-To slot
         if approvals.slot_kind(new[1], cfg) == "howto" and not is_howto(it["slug"]):
             raise ValueError(f"{it['slug']} is not a How-To: it can't take the How-To slot {new[0]} {new[1]}")
-        if (approvals.slot_kind(new[1], cfg) == "lane") != is_lane(it["slug"]):  # Dec 24 (brand-lanes-dec24)
+        from . import trial  # Dec 29 (test-week-dec29)
+        test = trial.is_trial_slug(it["slug"], ROOT / "episodes")   # Jan 1: kept to test slots below, also without GTA 6
+        if not test and (approvals.slot_kind(new[1], cfg) == "lane") != is_lane(it["slug"]):  # Dec 24 (brand-lanes-dec24)
             raise ValueError(f"{it['slug']} can't take {new[0]} {new[1]}: videos without GTA 6 have their own daily slot and "
                              "nothing else goes there")
-        from . import trial  # Dec 29 (test-week-dec29)
-        if (approvals.slot_kind(new[1], cfg) == "trial") != trial.is_trial_slug(it["slug"], ROOT / "episodes"):
+        if (approvals.slot_kind(new[1], cfg) == "trial") != test:
             raise ValueError(f"{it['slug']} can't take {new[0]} {new[1]}: test Shorts and test-week slots belong together")
     for it, new in ((a, b[lang]), (b, a[lang])):
         try:

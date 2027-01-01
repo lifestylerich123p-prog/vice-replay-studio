@@ -70,6 +70,19 @@ def test_the_gate_holds_a_third_test_short_and_a_test_short_elsewhere(tmp_path, 
     assert "goes only in a test-week slot" in reviews("8:00 AM", {})
 
 
+def test_a_deadline_short_without_gta6_fits_the_test_week_and_only_there(monkeypatch):
+    from studio import lanes
+    real = trial.slots
+    monkeypatch.setattr(trial, "slots", lambda lang, config=None, today=None: real(lang, config, IN))
+    test, plain = {"lane": "console", "trial": "size"}, {"lane": "console"}
+    at = lambda h: dt.datetime(2027, 2, 3, h, 0, tzinfo=approvals.ET)
+    assert lanes.slot_problem(test, "en", at(18), CFG) is None
+    assert "test-week slot" in lanes.slot_problem(test, "en", at(21), CFG)      # not the daily slot of the others
+    assert "goes only in its own" in lanes.slot_problem(plain, "en", at(18), CFG)  # an unmarked one still can't
+    assert lanes.week_problem(test, "en", IN, CFG, queue=[]) is None             # the test week has its own cap
+    assert trial.problem(test, "2027-02-20", True, CFG)                          # and its own dates
+
+
 def test_the_views_checker_compares_at_the_same_age_and_never_invents_a_zero(tmp_path):
     ET, H = approvals.ET, dt.timedelta(hours=1)
     for slug, ep in (("t1", {"trial": "size"}), ("t2", {"trial": "size"}), ("late", {"trial": "price"}), ("pc", {"lane": "console"}),

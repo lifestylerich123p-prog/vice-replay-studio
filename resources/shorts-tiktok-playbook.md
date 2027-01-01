@@ -16,7 +16,9 @@ How the `short` block of an episode should be written and posted. Rewritten Nov 
 - One idea per Short. If the main video has seven points, the Short takes the single strongest one.
 - The first `headline` is on screen during the hook, so it must make sense with the sound off. Put the number in it
   (65% kept vs 49% without).
-- End on a line that loops back into the opening ("Tell me, because" -> "GTA 6 is the cheapest GTA ever").
+- End on a whole sentence: a real question a player can answer in a word ("How much was your fee?"). Never stop on "because" /
+  "porque" to force a loop, and not "comment yes" (Jan 1, 2027: outside viewers took the cut for a broken video and the
+  "comment yes" for begging). `studio.preflight` blocks the first and advises on the second.
 
 ## Writing rules
 

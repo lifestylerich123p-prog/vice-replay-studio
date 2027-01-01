@@ -132,8 +132,8 @@ class FlagOnPages(unittest.TestCase):
                 self.assertEqual(len(rows), m)
                 self.assertEqual(sum(1 for _i, st in rows if st in mapv2.RELIABLE), n)
             for lang in ("en", "es"):   # the map pages' category line says the same number
-                self.assertRegex(text((self.on / MAP_PAGES[lang]).read_text()),
-                                 rf"\({n} (cross-checked|contrastad[oa]s)\)")
+                self.assertRegex(text((self.on / MAP_PAGES[lang]).read_text()),   # all of them, then how many are cross-checked
+                                 rf"\({'' if m == n else f'{m}, '}{n} (cross-checked|contrastad[oa]s)\)")
 
     def test_labels_come_only_from_the_registry_status(self):
         for p in self.cat_pages():

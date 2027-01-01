@@ -4,13 +4,13 @@
   "www.gtabase.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.powerpyx.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "egamers.io": {
@@ -22,13 +22,13 @@
   "www.theclick.gg": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "game8.co": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.gamespot.com": {
@@ -406,7 +406,7 @@
   "support.google.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-30",
+   "tested": "2027-01-01",
    "server": null
   },
   "direct.playstation.com": {
@@ -675,7 +675,7 @@
   "www.xboxplay.games": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-08",
+   "tested": "2027-01-01",
    "server": null
   },
   "gamertweak.com": {
@@ -1794,7 +1794,7 @@
   "blog.youtube": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-30",
+   "tested": "2027-01-01",
    "server": null
   },
   "vulkk.com": {
@@ -1898,6 +1898,42 @@
    "server": null
   },
   "criticalhits.com.br": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "www.youtube.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "godisageek.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "www.ggrecon.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "twistedvoxel.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "www.androidheadlines.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "vr.org": {
    "status": "proxy-refused",
    "http": 0,
    "tested": "2027-01-01",

@@ -285,19 +285,19 @@
    }
   },
   {
-   "headline": "GOT ONE?",
-   "headline_es": "¿TE SALIÓ?",
-   "text": "Did it spawn? Comment yes, because",
-   "text_es": "¿Te salió? Escribe sí o no, porque",
+   "headline": "HOW MANY TRIES?",
+   "headline_es": "¿CUÁNTOS INTENTOS?",
+   "text": "How many tries did yours take?",
+   "text_es": "¿Cuántos intentos te tomó a ti?",
    "keep_media": true,
    "chart": {
     "type": "kinetic",
     "lines": [
-     "DID IT SPAWN?",
-     "COMMENT YES"
+     "HOW MANY",
+     "TRIES?"
     ],
     "pink": [
-     "COMMENT YES"
+     "TRIES?"
     ],
     "seed": 1230,
     "bg": "vice"
@@ -305,11 +305,11 @@
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿TE SALIÓ?",
-     "¿SÍ O NO?"
+     "¿CUÁNTOS",
+     "INTENTOS?"
     ],
     "pink": [
-     "¿SÍ O NO?"
+     "INTENTOS?"
     ],
     "seed": 1230,
     "bg": "vice",

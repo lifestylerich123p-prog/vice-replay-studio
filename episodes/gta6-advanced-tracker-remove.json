@@ -54,29 +54,20 @@
  ],
  "short": [
   {
-   "headline": "REMOVE IT",
+   "headline": "ADVANCED TRACKER",
    "text": "GTA 6's Advanced Tracker comes off at any Pay 'n' Spray, from Chapter 4.",
    "chart": {
-    "type": "list",
-    "items": [
-     [
-      "1",
-      "WAIT FOR CHAPTER 4"
-     ],
-     [
-      "2",
-      "ANY PAY 'N' SPRAY"
-     ],
-     [
-      "3",
-      "SERVICES → REGISTER"
-     ]
+    "type": "kinetic",
+    "lines": [
+     "ADVANCED TRACKER?",
+     "TAKE IT OFF HERE"
     ],
-    "good": [
-     "ANY PAY 'N' SPRAY"
+    "pink": [
+     "TAKE IT OFF HERE"
     ],
+    "sub": "any Pay 'n' Spray, from Chapter 4",
     "bg": "photo:media/official/car-grotti-cheetah-01.jpg",
-    "src": "VICE · GamesRadar+ · GTA Base · PowerPyx"
+    "seed": 917
    },
    "keep_media": true,
    "answer": true
@@ -150,16 +141,16 @@
    "keep_media": true
   },
   {
-   "headline": "YOUR TURN",
-   "text": "Got one waiting? Comment yes.",
+   "headline": "YOUR FEE?",
+   "text": "How much was your fee?",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "GOT ONE WAITING?",
-     "COMMENT YES"
+     "HOW MUCH WAS",
+     "YOUR FEE?"
     ],
     "pink": [
-     "COMMENT YES"
+     "YOUR FEE?"
     ],
     "bg": "vice"
    }

@@ -316,7 +316,7 @@ def new(recipe, slug, title, steps=None, place=None, frm=None, photo=None, optio
                           {"type": "kinetic", "lines": [f"{TODO}: IT WORKED"], "pink": [], "bg": _photo(result)},
                           payoff=False, result=True))
         short.append(_seg("YOUR TURN", f"{TODO}: one-tap prompt.",
-                          {"type": "kinetic", "lines": ["WORKED?", "COMMENT YES"], "pink": ["COMMENT YES"]}))
+                          {"type": "kinetic", "lines": ["DID IT WORK", "FIRST TRY?"], "pink": ["FIRST TRY?"]}))
     elif recipe == "diagram-demo":
         st = _steps(steps) or [{"at": "", "label": f"{TODO}: step 1"}]
         img = f"media/diagrams/{TODO}"
@@ -335,7 +335,7 @@ def new(recipe, slug, title, steps=None, place=None, frm=None, photo=None, optio
                           chart_es={"type": "diagram", "img": f"{img}/result-es.png", "bg": "vice", "locale": "es"},
                           payoff=False, result=True))
         short.append(_seg("YOUR TURN", f"{TODO}: one-tap prompt.",
-                          {"type": "kinetic", "lines": ["WORKED?", "COMMENT YES"], "pink": ["COMMENT YES"], "bg": "vice"}))
+                          {"type": "kinetic", "lines": ["DID IT WORK", "FIRST TRY?"], "pink": ["FIRST TRY?"], "bg": "vice"}))
         ep["card_photos"] = False
     elif recipe == "multi-reveal":
         fs = _steps(finds) or [{"at": f"{TODO}: printed map label", "label": f"{TODO}: find {n}"} for n in (1, 2)]

@@ -43,8 +43,8 @@ Moved out of CLAUDE.md so runs that don't write episodes don't load it. Every ru
      when half the spoken words are already on the hook card. Keep `sub` lines for something NEW (they're now white,
      bigger, on a plate). Before writing a new topic, search `content/learn/uploads.json` titles + `episodes/` for it
      (Nov 24: cheats, mission replay and Dog Island had been drafted again by mistake).
-   - Make Shorts loop: the last line should flow back into the first (e.g. ends "...and that's why" while
-     the hook starts with the reason), so replays count as extra watch time.
+   - End on a whole sentence, never cut off on "because" / "porque" (Jan 1, 2027: outside viewers took the loop for a
+     broken video; `studio.preflight` blocks it). A loop is fine only when the sentence is complete.
    - `pinned_comment`: one question for the comments that's easy to answer (pick-one or a number), posted and
      pinned by the owner right after upload.
    - Spanish channel (Vice Replay en Español, Nov 22): `short_es.title` / each Short's `es.title` in the Spanish-market
@@ -116,12 +116,19 @@ guidance plus report-only tools.
   = that pin, 1-based; the renderer places the ring on the pin and shows it no earlier than the camera stops; map cards
   only, an unknown pin draws no ring; never hand-typed x/y on a map card, they miss the pin), a WRONG/RIGHT `versus`
   step in a how-to, or a `meter`. Never `zoom` a map card: it crops the official-map credit and source line.
-- **Closers.** Close on the final reveal, then a one-tap prompt that hands back into line 1, written from THAT Short's
-  hook. Rotate the construction (yes/no, a number, a ✅/😭 reply, "which one first", a line that ends on the reason
-  the hook starts with); no open opinion question and no site plug as the last line. Scaffold closers are text-only
-  ("WORKED?" / "YES OR NO", "¿TE SALIÓ?" / "¿SÍ O NO?"). `python -m studio.formats variety --lang en|es` lists closers
-  and first cards used 3+ times in the newest 12 booked Shorts. This restores the loop rule above; no retention
-  effect is claimed (matched-length data shows no difference).
+- **Openers** (Jan 1, 2027, outside viewers + our own 72 h medians: big two-line lettering ~1,035 views, lists 191):
+  card 1 = two lines of big lettering that NAME the thing ("ADVANCED TRACKER?" / "TAKE IT OFF HERE"), something moving in the
+  first second, never a table, list or diagram. Backgrounds: the place or thing the line talks about, or our own drawing;
+  not the same skyline, pool, jet or round tower again. No card may appear empty while its lettering waits.
+- **Closers.** Close on the final reveal, then ONE real question a player can answer in a word, from THAT Short
+  ("How much was your fee?", "¿Qué carro te salió a ti?"). Rotate the construction (a number, a name, which one, a ✅/😭 reply);
+  not "comment yes" (read as begging), no unfinished sentence, no site plug as the last line. The voice and the card ask the
+  same thing. `python -m studio.formats variety --lang en|es` lists closers and first cards used 3+ times in the newest 12
+  booked Shorts.
+- **Name the button and the thing** (same review): "don't stop pressing" without the button's name sent viewers away.
+- **Spanish that sounds spoken**: "solo vale la pena si vas lejos" (not "solo vale para viajes largos"), "Sáltate el viaje:
+  $100" (not "Salto de $100"), "sin hub" (not "sin concentrador"), "el que te compra lo robado" (not "perista"), "¿Ya lo
+  probaste?" (not "¿Lo probaste?"), "deja presionado arriba en la cruceta" (not "mantén arriba en la cruceta").
 - **Step tutorial (English).** 15-20 s, at most 50 words, at most 3 countdown steps (a longer task becomes a connected
   set). These targets apply to episodes written since Dec 23 (`"recipe_version": 2`, which `studio.formats new`
   writes); an older file upgraded to `"look": 2` keeps 22-29 s / 55-75 words in `formats check` and are

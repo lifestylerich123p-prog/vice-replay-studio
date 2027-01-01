@@ -79,6 +79,8 @@ def answer_lines(ep, lang):
     field = "text_es" if lang == "es" else "text"
     out = []
     for seg in ep.get("short") or []:
+        if seg.get("written") is False:   # a line that only works spoken (a loop or filler): not in the written answer
+            continue
         line = (seg.get(field) or "").strip()
         if not line or line.endswith("?") or CTA[lang].search(line):
             continue

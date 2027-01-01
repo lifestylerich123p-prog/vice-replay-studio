@@ -1,0 +1,334 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "languages": [
+  "en"
+ ],
+ "trial": "new-console",
+ "slug": "gta6-portal-no-ps5",
+ "title": "GTA 6 on PlayStation Portal without a PS5",
+ "hook_type": "immediate-answer",
+ "first_frame": "Our own 3D drawing of a made-up handheld console; lettering GTA 6 ON PORTAL / NO PS5 NEEDED",
+ "short_title": "GTA 6 on PlayStation Portal without a PS5 🎮 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 on PlayStation Portal without a PS5 🎮 #GTA6 #Shorts",
+  "GTA 6 on PS Portal: no PS5 needed, but... #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 on PlayStation Portal without a PS5: PlayStation's US page for the game lists cloud streaming on PS5 and PS Portal, with PlayStation Plus Premium.\n\nWhat you need, from PlayStation's own pages:\n• PlayStation Plus Premium\n• your own digital copy of the game\n• a country where cloud streaming is offered (the list includes the US, Canada, the UK, France, Germany, Italy, Spain, Portugal and Japan; Mexico isn't on it)\n• Wi-Fi: 5 Mbps to start, 13 Mbps for 1080p\n\nCorrection: our December 16 Short said a Portal needs a PS5. That's true for Remote Play, not for cloud streaming. We haven't tested how well it runs.\n\nSources: PlayStation (game page, support, cloud streaming page), read January 1, 2027.\n\nOur own 3D drawings, not game footage. Not affiliated with Rockstar Games or Sony.",
+ "pinned_comment": "GTA 6 on a handheld: yes or no? 🎮",
+ "tags": [
+  "gta 6 playstation portal",
+  "gta 6 ps portal",
+  "ps portal without ps5",
+  "gta 6 cloud streaming",
+  "playstation portal cloud streaming",
+  "gta 6 portal"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#psportal",
+  "#ps5"
+ ],
+ "sources": [
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+  "https://www.playstation.com/en-us/support/subscriptions/psportal-cloud-game-streaming/",
+  "https://www.playstation.com/en-us/editorial/how-playstation-portal-can-expand-your-gaming-horizons/",
+  "https://www.playstation.com/en-us/ps5-game-cloud-streaming/"
+ ],
+ "facts_note": "Jan 1 research run: PlayStation's own US pages read directly. English only: the es-mx game page has no cloud line and Mexico isn't on the country list. Listed compatibility, not our test.",
+ "claims": [
+  {
+   "claim": "PlayStation's GTA 6 page lists cloud streaming on PS Portal with PlayStation Plus Premium",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Portal",
+    "Premium"
+   ],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "US page; the Mexico page doesn't list it",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 2",
+     "quote": "PS5 and PS Portal cloud streaming supported only with Premium subscription",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "a4c4f0334a574cb9",
+      "q": "b2ce323a4767",
+      "fetched": "2027-01-01T17:05:58Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/editorial/how-playstation-portal-can-expand-your-gaming-horizons/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1 and 2",
+     "quote": "cloud streaming select games that you own from your digital library with a PlayStation Plus Premium membership, no console required.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "24c2b5601f85b27d",
+      "q": "ebf662deeca1",
+      "fetched": "2027-01-01T17:05:59Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You need your own digital copy",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "digital"
+   ],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "General Portal rule, from the support page",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/psportal-cloud-game-streaming/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "select digital PS5 games from Your Library",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "0add1b006dcb0823",
+      "q": "e1868b5e1ba3",
+      "fetched": "2027-01-01T17:06:01Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Only in some countries",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "countries"
+   ],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The lists differ slightly between two pages",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/ps5-game-cloud-streaming/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "You must be located in and have a PlayStation account in one of the following regions or countries",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "8e59172dc17bccb2",
+      "q": "1473131a32a4",
+      "fetched": "2027-01-01T17:06:01Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/psportal-cloud-game-streaming/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "Please check whether cloud streaming for PS5 games on PS Portal is supported in your country or region.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "0add1b006dcb0823",
+      "q": "9def88e8fa54",
+      "fetched": "2027-01-01T17:06:01Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "With your own PS5, GTA 6 also supports Remote Play on a Portal",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Remote Play"
+   ],
+   "keywords_es": [],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Needs the PS5 on or in Rest Mode",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/games/grand-theft-auto-vi/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Remote Play supported",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "a4c4f0334a574cb9",
+      "q": "ae72fc83f715",
+      "fetched": "2027-01-01T17:05:58Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "NO PS5 NEEDED",
+   "text": "You can play GTA 6 on a PlayStation Portal with no PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 ON PORTAL",
+     "NO PS5 NEEDED"
+    ],
+    "pink": [
+     "NO PS5 NEEDED"
+    ],
+    "bg": "photo:media/art/mini-handheld.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation",
+    "moving": true
+   },
+   "keep_media": true,
+   "say": "You can play GTA six on a PlayStation Portal with no P S five.",
+   "payoff": false
+  },
+  {
+   "headline": "PS PLUS PREMIUM",
+   "text": "It streams from the cloud, with PlayStation Plus Premium.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "FROM THE CLOUD",
+     "WITH PS PLUS PREMIUM"
+    ],
+    "pink": [
+     "WITH PS PLUS PREMIUM"
+    ],
+    "bg": "photo:media/art/mini-message.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation",
+    "moving": true
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "OWN IT DIGITALLY",
+   "text": "You still have to own the game, as a digital copy.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OWN THE GAME",
+     "DIGITAL COPY"
+    ],
+    "pink": [
+     "DIGITAL COPY"
+    ],
+    "bg": "photo:media/art/mini-no-disc.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHECK YOUR COUNTRY",
+   "text": "And it only works in some countries, so check yours first.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SOME COUNTRIES",
+     "CHECK YOURS"
+    ],
+    "pink": [
+     "CHECK YOURS"
+    ],
+    "bg": "photo:media/art/mini-two-places.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "PORTAL + PS5",
+   "text": "Already have a PS5? Then Remote Play works too.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HAVE A PS5?",
+     "REMOTE PLAY TOO"
+    ],
+    "pink": [
+     "REMOTE PLAY TOO"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation"
+   },
+   "keep_media": true,
+   "say": "Already have a P S five? Then Remote Play works too."
+  },
+  {
+   "headline": "YES OR NO?",
+   "text": "GTA 6 on a handheld: yes or no?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GTA 6 ON A HANDHELD",
+     "YES OR NO?"
+    ],
+    "pink": [
+     "YES OR NO?"
+    ],
+    "bg": "photo:media/art/mini-handheld.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "keep_media": true,
+   "say": "GTA six on a handheld: yes or no?"
+  }
+ ]
+}

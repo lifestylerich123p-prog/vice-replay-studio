@@ -257,7 +257,7 @@ def booked_days(name_or_none, lang, day, skip=None, queue=None, episodes=None):
             ep = json.loads((Path(episodes) / f"{it['slug']}.json").read_text())
         except (OSError, ValueError):
             continue
-        if lane(ep) and name_or_none in (None, lane(ep)):
+        if lane(ep) and not ep.get("trial") and name_or_none in (None, lane(ep)):
             days.append(d)
     return days
 
@@ -272,6 +272,9 @@ def slot_problem(ep, lang, when, config=None):
     """Why this Short may not take the slot `when` (a datetime in New York time), or None: a video without GTA 6 goes only
     in its own daily slot, and nothing else goes there."""
     t, own = when.strftime("%I:%M %p").lstrip("0"), lane_slots(lang, config)
+    from . import trial
+    if lane(ep) and trial.kind_of(ep):   # Jan 1: a time-sensitive one in the test week; trial.problem() keeps it to those dates and times
+        return None if t in trial.slots(lang, config, when.date()) else f"a test Short goes only in a test-week slot, not at {t}"
     if lane(ep) and t not in own:
         return (f"a video without GTA 6 goes only in its own {lang.upper()} slot"
                 f" ({' / '.join(own) or 'none configured'}), not at {t}")
@@ -282,7 +285,8 @@ def slot_problem(ep, lang, when, config=None):
 
 def week_problem(ep, lang, day, config=None, queue=None, episodes=None):
     """Why this lane Short may not take a slot on `day` (the weekly limit), or None."""
-    if not lane(ep):
+    from . import trial
+    if not lane(ep) or trial.kind_of(ep):   # a test-week Short has that week's own cap (trial_per_day)
         return None
     cap, daily = cfg(config)["max_per_week"], cfg(config)["max_per_day"]
     if booked_days(None, lang, day, skip=ep.get("slug"), queue=queue, episodes=episodes).count(day) >= daily:

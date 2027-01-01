@@ -10569,5 +10569,117 @@
    "PS5": true,
    "Xbox": true
   }
+ },
+ "0587ed21ec3f69a6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres juegos de Pe Ese Plus: puedes reclamarlos solo hasta el cuatro de enero.",
+  "heard": "Tres juegos de PS Plus puedes reclamarlos solo hasta el 4 de enero.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "a2aa36ecc8a681d0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tony Hawk tres más cuatro, Dragon Ball Xenoverse dos y Amnesia: The Bunker.",
+  "heard": "Tony, Auke, 3 plus 4, Drabombad, C9rc2 y Amnesia, Tebunker.",
+  "match": 0.26,
+  "terms": {}
+ },
+ "12e037a3db29e345": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sirve cualquier plan, incluso el Essential.",
+  "heard": "sirve cualquier plan, incluso el esencial.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "8ca6030112f1d776": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En tu pe ese cinco: Pléisteishon Plus, Beneficios, Juegos mensuales, y descarga cada uno.",
+  "heard": "En tu PS5, PlayStation Plus, beneficios, juegos mensuales y descarga cada uno.",
+  "match": 1.0,
+  "terms": {
+   "PlayStation": true,
+   "PS5": true
+  }
+ },
+ "d1033d868c6a268e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿No estás en casa? Empieza la descarga desde la app de Pléisteishon.",
+  "heard": "No estás en casa, empieza la descarga desde el app de PlayStation.",
+  "match": 0.92,
+  "terms": {
+   "PlayStation": true
+  }
+ },
+ "2bcca9b2166d0ffe": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Puedes jugarlos mientras seas miembro. ¿Cuál va primero?",
+  "heard": "Puedes jugarlos mientras seas miembro. ¿Cuál va primero?",
+  "match": 1.0,
+  "terms": {}
+ },
+ "2544980d4710b93d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Son Toni Jok, tres más cuatro. Drágon Bol Senovérs, dos. Y Amnesia.",
+  "heard": "Son Tony Hawk, 3 más 4, Dragon Ball Xenoverse, 2, Idamesia.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "8c01b53682f889cf": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Son Toni Jok, tres más cuatro. Drágon Bol Senovérs, dos. Y también, Amnesia.",
+  "heard": "Son Tony Hawk, 3 más 4, Dragon Ball Xenoverse, 2 y también Amesia.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "392b563695a667e5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sin la pista de Bret, el animal legendario no aparece.",
+  "heard": "Sin la pista de Brett, el animal, legendario no aparece.",
+  "match": 0.9,
+  "terms": {}
+ },
+ "2cb8f5881a995c4d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Mira el teléfono de Yéison antes de ir hasta allá.",
+  "heard": "Mira el teléfono de Jason antes de ir hasta ya.",
+  "match": 0.9,
+  "terms": {
+   "Jason": true
+  }
+ },
+ "a7f9e9e85a1914ff": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Nada todavía? Sigue cazando con Bret y espera la pista.",
+  "heard": "Nada todavía, sigue casando con Brett y espera la pista.",
+  "match": 0.8,
+  "terms": {}
+ },
+ "b6440d363a7662dc": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Según las fuentes, estos animales desaparecen si llueve. Vuelve cuando pare.",
+  "heard": "Según las fuentes, estos animales desaparecen si llueve, vuelve cuando pare.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d1d4f8477cd46b0a": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Luego presiona las dos palancas y sigue el rastro.",
+  "heard": "Luego presiona las dos palancas y sigue el rastro.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "699bdd42cef6b526": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Qué animal no te aparece a ti?",
+  "heard": "que animal no te aparece a ti.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "f0b77489c04343ef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Nada todavía? Sigue con las cacerías de Bret y espera la pista.",
+  "heard": "Nada todavía, sigue con las caceridas de Brett y le espera la pista.",
+  "match": 0.8,
+  "terms": {}
  }
 }

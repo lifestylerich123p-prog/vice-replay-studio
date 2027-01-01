@@ -126,6 +126,7 @@ PIN_GUIDES = {
     "christmas-house": {"en": "/guides/gta-6-christmas-house/", "es": "/es/guias/casa-de-navidad-gta-6/"},  # Dec 24
     "ghost-ship-st-lucia-lighthouse": {"en": "/guides/gta-6-ghost-ship/", "es": "/es/guias/barco-fantasma-gta-6/"},  # Dec 24
     "tree-effigies": {"en": "/guides/gta-6-easter-eggs/", "es": "/es/guias/secretos-gta-6/"},
+    "giant-crab": {"en": "/guides/gta-6-safe-codes/", "es": "/es/guias/codigos-cajas-fuertes-gta-6/"},  # Jan 1: its password is there
 }
 from studio.sitelinks import BEACON as CF_LOADER, OLD_BEACON_RE  # Nov 29: counter with a "don't count me" switch
 # Dec 7 map release (website freeze until then; docs/DEC7-RELEASE.md): registry labels, category pages, better search,
@@ -1691,7 +1692,8 @@ VS_JS = r"""<script>(function(){var b=document.querySelector("[data-vs]");if(!b)
 T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind="all",D=null,P=null,tm=0;
 /*find*/
 var SYN={coche:"carro",coches:"carro",auto:"carro",autos:"carro",carros:"carro",vehiculo:"carro",vehiculos:"carro",car:"carro",cars:"carro",vehicle:"carro",vehicles:"carro",
-garaje:"cochera",garajes:"cochera",cocheras:"cochera",garage:"cochera",garages:"cochera",truco:"cheat",trucos:"cheat",cheats:"cheat",codes:"cheat",dinero:"money",plata:"money"};
+garaje:"cochera",garajes:"cochera",cocheras:"cochera",garage:"cochera",garages:"cochera",truco:"cheat",trucos:"cheat",cheats:"cheat",codes:"cheat",dinero:"money",plata:"money",
+transferir:"pasar",transferencia:"pasar",transfiere:"pasar",trasladar:"pasar",migrar:"pasar",mudar:"pasar"};
 var STOP={gta:1,"6":1,vi:1,the:1,a:1,de:1,la:1,el:1,en:1,los:1,las:1,in:1,of:1,to:1,how:1,where:1,donde:1,como:1,is:1,y:1,and:1,un:1,una:1};
 function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9$]+/g," ")}
 function W(s){return n(s).split(" ").filter(Boolean).map(function(w){return SYN[w]||w})}
@@ -2048,7 +2050,8 @@ def tracker_html(lang, n_spots, n_veh):
                 ("Lugares del mapa", "vrme-tr-loc", f"{n_spots} lugares que aparecen en 2+ guías, por categoría abajo"),
                 ("Vehículos", "vrme-tr-veh", f"{n_veh} vehículos con fuentes, de <a href=\"{vurl}\">nuestra guía de carros</a>"))
         head, total, note, nt = ("Registro de progreso", "Total en este sitio",
-            "Esto cuenta lo que hemos cotejado en varias fuentes, no el 100% oficial del juego: Rockstar no ha publicado la lista completa "
+            "Esto cuenta los lugares de nuestro mapa y los vehículos de nuestra guía, no el 100% oficial del juego. En el mapa, cada lugar dice "
+            "qué tan comprobado está. Rockstar no ha publicado la lista completa "
             "y no la inventamos.",
             "Todavía no se registra (sin una lista cotejada): coleccionables, actividades secundarias, misiones, trofeos. "
             "Los añadimos cuando 2+ fuentes coincidan.")
@@ -2057,7 +2060,8 @@ def tracker_html(lang, n_spots, n_veh):
                 ("Map spots", "vrme-tr-loc", f"{n_spots} spots listed by 2+ guides, by category below"),
                 ("Vehicles", "vrme-tr-veh", f"{n_veh} sourced vehicles from <a href=\"{vurl}\">our vehicles guide</a>"))
         head, total, note, nt = ("Completion tracker", "Tracked on this site",
-            "This counts what we've cross-checked in 2+ sources, not the game's official 100%: Rockstar hasn't published the full list and "
+            "This counts the spots on our map and the vehicles in our guide, not the game's official 100%. On the map, each spot says how "
+            "well it's checked. Rockstar hasn't published the full list and "
             "we don't make one up.",
             "Not tracked yet (no cross-checked list): collectibles, side activities, missions, trophies. We add them when 2+ "
             "sources agree.")
@@ -2427,8 +2431,8 @@ def refresh_home():
     k = doc2.find("</p>", k) + 4
     doc2 = doc2[:k] + "\n  " + latest_sec + doc2[k:]
     # Nov 24 review: no menu on the homepage, the YouTube link sat ~2,960 px down, and the deals came before the guides.
-    doc2 = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">Free tools for GTA 6 players: Rockstar\'s official Leonida map with every '
-                   'cross-checked spot pinned, a progress tracker that remembers what you found, and quick sourced guides. No account needed.</p>',
+    doc2 = _re.sub(r'<p class="lede">.*?</p>', '<p class="lede">Free tools for GTA 6 players: Rockstar\'s official Leonida map with spots from '
+                   'the guides pinned and labelled by how well they\'re checked, a progress tracker that remembers what you found, and quick sourced guides. No account needed.</p>',
                    doc2, count=1, flags=_re.S)
     doc2 = _re.sub(r'\s*<div class="hrow">.*?</nav></div>', "", doc2, count=1, flags=_re.S)
     # Nov 29 (owner: traffic + conversion): the first phone screen shows the three things a player comes for. The

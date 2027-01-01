@@ -113,7 +113,7 @@ def check(queue=None, store=None, now=None, year=None):
                                 "(episode \"category\": \"how-to\"); the gate will hold it")
             if future and key == "short" and not already and s[1] in slots[lang] and not (
                     rec and rec.get("state") in ("SCHEDULED", "PUBLISHED")) and (
-                    lanes.is_lane_slug(it["slug"]) != (s[1] in lslots[lang])):
+                    lanes.is_lane_slug(it["slug"]) != (s[1] in lslots[lang])) and not trial.is_trial_slug(it["slug"]):  # a test Short: checked below
                 problems.append(f"{where}: {label(s[0])} {s[1]} " + (
                     f"{lanes.LANE_ONLY}, but {it['slug']} is about GTA 6" if s[1] in lslots[lang] else
                     f"belongs to GTA 6, but {it['slug']} is a video without GTA 6 (its slot: "

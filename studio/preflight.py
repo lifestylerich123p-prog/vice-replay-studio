@@ -98,6 +98,36 @@ def wants_spanish(ep):
                 or all(x.get("text_es") for _, segs, _, _ in _shorts(ep) for x in segs))
 
 
+CUT = re.compile(r"\b(because|so|and|but|that|porque|que|y|pero|as[ií] que)\s*[,.…:]*\s*$", re.I)
+BEG = re.compile(r"\b(comment|comenta|escribe|reply) (yes|no|s[ií])\b|\bcomenta que s[ií]\b", re.I)
+
+
+def cut_off(ep):
+    """Last spoken lines that stop in the middle of a sentence ("Comment yes, because" / "..., porque")."""
+    out = []
+    for key, segs, _, _ in _shorts(ep):
+        last = (segs or [{}])[-1]
+        for f in ("text", "text_es"):
+            t = (last.get(f) or "").strip()
+            if CUT.search(t):
+                out.append(f"{key}: the last line stops mid-sentence («{t[-45:]}»): end on a whole question a viewer can answer")
+    return out
+
+
+def opening_advice(ep):
+    """Advice from the Jan 1 outside viewers and our own 72 h numbers: big lettering opens best; no "comment yes"."""
+    out = []
+    for key, segs, _, _ in _shorts(ep):
+        if not segs:
+            continue
+        kind = (segs[0].get("chart") or {}).get("type")
+        if kind in ("list", "text", "table", "tier", "versus"):
+            out.append(f"{key}: opens on a {kind} card: two lines of big lettering that name the thing did better (kinetic)")
+        if any(BEG.search(segs[-1].get(f) or "") for f in ("text", "text_es")):
+            out.append(f"{key}: ends on 'comment yes': ask something a player wants to answer in a word")
+    return out
+
+
 def check(ep, langs=("en", "es"), today=None):
     """(blockers, advice): what the gate would hold on this script, before rendering it."""
     from . import approvals, sourcecheck, sources
@@ -120,6 +150,9 @@ def check(ep, langs=("en", "es"), today=None):
         from . import pronounce_check
         block += [f"voice: {r['where']}: {b}" for r in pronounce_check.static(ep) for b in r["block"]]
     advice += [f"count: {x}" for x in countcheck.problems(ep)[0]]
+    for x in cut_off(ep):   # Jan 1, 2027: four of five outside viewers took the "because" loop for a broken cut
+        block.append(f"ending: {x}")
+    advice += opening_advice(ep)
     advice += [f"quote: «{x}» starts with the map list's number, which changes: quote it without the number"
                for x in numbered_quotes(ep)[:3]]
     # 1: facts (gate condition 1): 2+ sources, and the claim ledger BEFORE the render (owner Dec 8)

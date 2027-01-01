@@ -1,0 +1,569 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps-plus-december-claim",
+ "title": "PS Plus December games on PS5: claim them by January 4",
+ "hook_type": "immediate-answer",
+ "first_frame": "Our own 3D drawing of a desk calendar showing 4 and a gamepad; lettering PS PLUS: CLAIM 3 GAMES / BY JANUARY 4",
+ "short_title": "PS Plus December games on PS5: claim by Jan 4 🎮",
+ "short_title_options": [
+  "PS Plus December games on PS5: claim by Jan 4 🎮",
+  "3 PS Plus games leave after January 4 (PS5) 🎮",
+  "PS5: claim these 3 PS Plus games by January 4 🎮"
+ ],
+ "short_description": "PS Plus December games 2026: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker. PlayStation Plus members can claim them until Monday, January 4, 2027.\n\nOn PS5: Games home screen > scroll right to PlayStation Plus > Benefits tab > Monthly Games > pick the game > Download. You can also start the download from the PlayStation App.\n\nAny plan works: Essential, Extra or Premium. They're included with the membership, not free for everyone, and you can play them while you're a member. The games can differ in some countries: check the list on your console.\n\nSources: PlayStation Support, VICE, Notebookcheck (read January 1, 2027).\n\nOur own 3D drawings, not game footage.",
+ "pinned_comment": "Which one are you starting with? 🛹 ⚡ 🔦",
+ "short_pinned_comment_es": "¿Con cuál vas a empezar? 🛹 ⚡ 🔦",
+ "tags": [
+  "ps plus december games 2026",
+  "ps plus december 2026",
+  "ps plus monthly games",
+  "ps plus games january 2027",
+  "claim ps plus games ps5",
+  "ps5 tips"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#psplus",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Juegos de PS Plus de diciembre en PS5: hasta el 4 de enero 🎮",
+  "title_options": [
+   "Juegos de PS Plus de diciembre en PS5: hasta el 4 de enero 🎮",
+   "PS5: reclama estos 3 juegos de PS Plus antes del 5 de enero 🎮"
+  ],
+  "description": "Juegos de PS Plus de diciembre 2026: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 y Amnesia: The Bunker. Si eres miembro de PlayStation Plus, puedes reclamarlos hasta el lunes 4 de enero de 2027.\n\nEn PS5: pantalla de inicio de los juegos > a la derecha, PlayStation Plus > pestaña Beneficios > Juegos mensuales > elige el juego > Descargar. También puedes iniciar la descarga desde la PlayStation App.\n\nSirve cualquier plan: Essential, Extra o Deluxe (Premium en algunos países). Vienen con la membresía, no son gratis para todos, y puedes jugarlos mientras seas miembro. Los juegos pueden cambiar según el país: revisa la lista en tu consola.\n\nFuentes: PlayStation, VICE y Notebookcheck (leídas el 1 de enero de 2027).\n\nDibujos 3D nuestros, no son imágenes de los juegos.",
+  "tags": [
+   "ps plus diciembre 2026",
+   "juegos ps plus diciembre",
+   "juegos gratis ps plus diciembre 2026",
+   "juegos mensuales ps plus",
+   "juegos ps plus enero 2027",
+   "ps5 trucos"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/subscriptions/subscribe-ps-plus-download-monthly-games/",
+  "https://www.playstation.com/es-mx/support/subscriptions/subscribe-ps-plus-download-monthly-games/",
+  "https://www.playstation.com/es-mx/ps-plus/whats-new/",
+  "https://www.vice.com/en/article/playstation-plus-reveals-monthly-games-for-december-including-tony-hawks-pro-skater-34/",
+  "https://www.notebookcheck.net/Sony-announces-several-new-games-coming-to-PlayStation-Plus.1459954.0.html"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "time-sensitive: useless after January 4"
+ },
+ "facts_note": "Jan 1: PlayStation's own post (Nov 25, 2026) gives Dec 1 - Jan 4, seen only as a search summary because our reader can't open that site; VICE and Notebookcheck repeat its dates and were read directly. PlayStation Mexico's page lists the same three games. Never publish after January 4.",
+ "claims": [
+  {
+   "claim": "Members can claim the three December monthly games until January 4, 2027",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "January 4"
+   ],
+   "keywords_es": [
+    "4 de enero"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Both outlets report PlayStation's announcement",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/playstation-plus-reveals-monthly-games-for-december-including-tony-hawks-pro-skater-34/",
+     "type": "news",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "cards 1 and 2",
+     "quote": "All PlayStation Plus members will be able to claim these three titles and add them to their libraries from Tuesday, December 1 to Monday January 4.",
+     "publisher": "VICE",
+     "copies": "PlayStation announcement",
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f8d6c13af3ed0702",
+      "q": "72e21860cf4a",
+      "fetched": "2027-01-01T17:06:02Z"
+     }
+    },
+    {
+     "url": "https://www.notebookcheck.net/Sony-announces-several-new-games-coming-to-PlayStation-Plus.1459954.0.html",
+     "type": "news",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "cards 1 and 2",
+     "quote": "all three games will become available starting December 1, and members will have until January 4, 2027 to claim them",
+     "publisher": "Notebookcheck",
+     "copies": "PlayStation announcement",
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "69e4d62b609801e5",
+      "q": "6cc6f09c9735",
+      "fetched": "2027-01-01T17:06:03Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The three games are Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "Tony Hawk",
+    "Xenoverse",
+    "Amnesia"
+   ],
+   "keywords_es": [
+    "Tony Hawk",
+    "Xenoverse",
+    "Amnesia"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Mexico and US lists match; other countries may differ",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/es-mx/ps-plus/whats-new/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Tony Hawk's Pro Skater 3+4 - Cross-Gen Edition",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "1e12f81ddf4d462d",
+      "q": "0e25fb989e00",
+      "fetched": "2027-01-01T17:06:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/ps-plus/whats-new/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Crea tu propio personaje, explora Ciudad Conton",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "1e12f81ddf4d462d",
+      "q": "8bda1a0d2b86",
+      "fetched": "2027-01-01T17:06:04Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/playstation-plus-reveals-monthly-games-for-december-including-tony-hawks-pro-skater-34/",
+     "type": "news",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "card 3",
+     "quote": "Amnesia: The Bunker is a first-person horror game",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f8d6c13af3ed0702",
+      "q": "1e7cf17bbcd1",
+      "fetched": "2027-01-01T17:06:02Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/playstation-plus-reveals-monthly-games-for-december-including-tony-hawks-pro-skater-34/",
+     "type": "news",
+     "published": "2026-11-25",
+     "checked": "direct",
+     "supports": "card 2",
+     "quote": "Dragon Ball Xenoverse 2",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f8d6c13af3ed0702",
+      "q": "d8f1f7df9de8",
+      "fetched": "2027-01-01T17:06:02Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Any PlayStation Plus plan includes the monthly games, and they stay yours while you are a member",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "plan",
+    "member"
+   ],
+   "keywords_es": [
+    "plan",
+    "miembro"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Membership needed",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/es-mx/ps-plus/whats-new/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 4 and 6",
+     "quote": "Disponibles para descargar con cualquier plan de PlayStation Plus. Podrás quedártelos siempre y cuando seas miembro.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "1e12f81ddf4d462d",
+      "q": "17a4cc191921",
+      "fetched": "2027-01-01T17:06:04Z"
+     }
+    },
+    {
+     "url": "https://www.notebookcheck.net/Sony-announces-several-new-games-coming-to-PlayStation-Plus.1459954.0.html",
+     "type": "news",
+     "published": "2026-11-26",
+     "checked": "direct",
+     "supports": "card 4",
+     "quote": "they'll be available to Essential, Extra, and Premium members",
+     "publisher": "Notebookcheck",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "69e4d62b609801e5",
+      "q": "c62a1047da65",
+      "fetched": "2027-01-01T17:06:03Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "On PS5: PlayStation Plus, Benefits tab, Monthly Games, Download; the PlayStation App can start the download",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Monthly Games",
+    "app"
+   ],
+   "keywords_es": [
+    "Juegos mensuales",
+    "app"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "PlayStation's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/subscribe-ps-plus-download-monthly-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "Scroll to the Benefits tab and select Monthly Games . Highlight the game and select Download .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "235551aa7be309a6",
+      "q": "5d12e49340b9",
+      "fetched": "2027-01-01T17:06:04Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/subscriptions/subscribe-ps-plus-download-monthly-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Desplázate hasta la pestaña Beneficios y selecciona Juegos mensuales . Selecciona el juego y, luego, Descargar .",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "66f23d9c6a321ba4",
+      "q": "b27a34601af9",
+      "fetched": "2027-01-01T17:06:05Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/subscriptions/subscribe-ps-plus-download-monthly-games/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "remotely via a web browser or the PlayStation App",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "235551aa7be309a6",
+      "q": "86bd287c323c",
+      "fetched": "2027-01-01T17:06:04Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CLAIM BY JAN 4",
+   "text": "PS Plus has three games you can only claim until January 4.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PS PLUS: 3 GAMES",
+     "CLAIM BY JAN 4"
+    ],
+    "pink": [
+     "CLAIM BY JAN 4"
+    ],
+    "bg": "photo:media/art/mini-calendar-4.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "VICE · Notebookcheck",
+    "moving": true
+   },
+   "headline_es": "HASTA EL 4 DE ENERO",
+   "text_es": "Tres juegos de PS Plus: puedes reclamarlos solo hasta el 4 de enero.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PS PLUS: 3 JUEGOS",
+     "HASTA EL 4 DE ENERO"
+    ],
+    "pink": [
+     "HASTA EL 4 DE ENERO"
+    ],
+    "bg": "photo:media/art/mini-calendar-4.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "VICE · Notebookcheck",
+    "locale": "es",
+    "moving": true
+   },
+   "keep_media": true,
+   "say": "P S Plus has three games you can only claim until January fourth.",
+   "say_es": "Tres juegos de Pe Ese Plus: puedes reclamarlos solo hasta el cuatro de enero.",
+   "payoff": false
+  },
+  {
+   "headline": "3 DECEMBER GAMES",
+   "text": "Tony Hawk's Pro Skater 3 + 4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TONY HAWK 3+4 · XENOVERSE 2",
+     "AMNESIA: THE BUNKER"
+    ],
+    "pink": [
+     "AMNESIA: THE BUNKER"
+    ],
+    "bg": "photo:media/art/mini-three-games.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation"
+   },
+   "headline_es": "3 JUEGOS",
+   "text_es": "Son Tony Hawk 3+4, Dragon Ball Xenoverse 2 y también Amnesia.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TONY HAWK 3+4",
+     "XENOVERSE 2 · AMNESIA"
+    ],
+    "pink": [
+     "XENOVERSE 2 · AMNESIA"
+    ],
+    "bg": "photo:media/art/mini-three-games.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation",
+    "locale": "es"
+   },
+   "keep_media": true,
+   "say": "Tony Hawk's Pro Skater three plus four, Dragon Ball Xenoverse two, and Amnesia: The Bunker.",
+   "say_es": "Son Toni Jok, tres más cuatro. Drágon Bol Senovérs, dos. Y también, Amnesia."
+  },
+  {
+   "headline": "ANY PLAN",
+   "text": "Any PS Plus plan works, even Essential.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ANY PLAN",
+     "EVEN ESSENTIAL"
+    ],
+    "pink": [
+     "EVEN ESSENTIAL"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation · Notebookcheck"
+   },
+   "headline_es": "CUALQUIER PLAN",
+   "text_es": "Sirve cualquier plan, incluso el Essential.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CUALQUIER PLAN",
+     "INCLUSO ESSENTIAL"
+    ],
+    "pink": [
+     "INCLUSO ESSENTIAL"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation · Notebookcheck",
+    "locale": "es"
+   },
+   "keep_media": true,
+   "say": "Any P S Plus plan works, even Essential."
+  },
+  {
+   "headline": "MONTHLY GAMES",
+   "text": "On PS5, open PlayStation Plus, Benefits, Monthly Games, and download each one.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "BENEFITS →",
+     "MONTHLY GAMES"
+    ],
+    "pink": [
+     "MONTHLY GAMES"
+    ],
+    "bg": "photo:media/art/mini-console-update.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "moving": true
+   },
+   "headline_es": "JUEGOS MENSUALES",
+   "text_es": "En tu PS5: PlayStation Plus, Beneficios, Juegos mensuales, y descarga cada uno.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "BENEFICIOS →",
+     "JUEGOS MENSUALES"
+    ],
+    "pink": [
+     "JUEGOS MENSUALES"
+    ],
+    "bg": "photo:media/art/mini-console-update.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es",
+    "moving": true
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "USE THE APP",
+   "text": "Not home? Start the download from the PlayStation app.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NOT HOME?",
+     "USE THE APP"
+    ],
+    "pink": [
+     "USE THE APP"
+    ],
+    "bg": "photo:media/art/mini-message.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "moving": true
+   },
+   "headline_es": "USA LA APP",
+   "text_es": "¿No estás en casa? Empieza la descarga desde la app de PlayStation.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿NO ESTÁS EN CASA?",
+     "USA LA APP"
+    ],
+    "pink": [
+     "USA LA APP"
+    ],
+    "bg": "photo:media/art/mini-message.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es",
+    "moving": true
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "WHICH ONE FIRST?",
+   "text": "You can play them as long as you're a member. Which one goes first?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "PLAY THEM LATER",
+     "WHICH ONE FIRST?"
+    ],
+    "pink": [
+     "WHICH ONE FIRST?"
+    ],
+    "bg": "photo:media/art/mini-three-games.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation"
+   },
+   "headline_es": "¿CUÁL PRIMERO?",
+   "text_es": "Puedes jugarlos mientras seas miembro. ¿Cuál va primero?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "JUÉGALOS DESPUÉS",
+     "¿CUÁL PRIMERO?"
+    ],
+    "pink": [
+     "¿CUÁL PRIMERO?"
+    ],
+    "bg": "photo:media/art/mini-three-games.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation",
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ],
+ "trial": "deadline"
+}

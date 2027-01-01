@@ -26,6 +26,7 @@ import fcntl
 import hashlib
 import json
 import os
+import re
 import secrets
 import subprocess
 import sys
@@ -43,6 +44,9 @@ SITE = ROOT.parent / "vicereplay-site"
 # Meta's newer apps use the unified login (Facebook Login for Business, System User token) on graph.facebook.com;
 # older "Instagram Login" apps use graph.instagram.com. IG_GRAPH_HOST picks one (default: the unified login).
 API = f"https://{os.environ.get('IG_GRAPH_HOST', 'graph.facebook.com')}/v21.0/"
+
+
+CAPTION_MAX = 2200
 
 
 def call(method, path, params=None):
@@ -196,7 +200,7 @@ def post_carousel(uid, images, caption, first_comment="", last_look=None):
     try:
         kids = [call("POST", f"{uid}/media", {"image_url": u, "is_carousel_item": "true"})["id"] for u in urls]
         c = call("POST", f"{uid}/media", {"media_type": "CAROUSEL", "children": ",".join(kids),
-                                          "caption": caption[:2200]})
+                                          "caption": caption[:CAPTION_MAX]})
         for _ in range(30):
             if call("GET", c["id"], {"fields": "status_code"}).get("status_code") == "FINISHED":
                 break
@@ -217,7 +221,7 @@ def post_image(uid, image, caption, first_comment="", last_look=None):
     """Post one JPEG as a single-image post; returns the permalink."""
     urls, dests = host_many([image])
     try:
-        c = call("POST", f"{uid}/media", {"image_url": urls[0], "caption": caption[:2200]})
+        c = call("POST", f"{uid}/media", {"image_url": urls[0], "caption": caption[:CAPTION_MAX]})
         for _ in range(30):
             if call("GET", c["id"], {"fields": "status_code"}).get("status_code") == "FINISHED":
                 break
@@ -380,7 +384,7 @@ def ig_user_id():
 def post_reel(uid, video, caption, first_comment="", last_look=None):
     url, dest = host_publicly(video)
     try:
-        c = call("POST", f"{uid}/media", {"media_type": "REELS", "video_url": url, "caption": caption[:2200],
+        c = call("POST", f"{uid}/media", {"media_type": "REELS", "video_url": url, "caption": caption[:CAPTION_MAX],
                                           "share_to_feed": "true"})
         cid = c["id"]
         for _ in range(60):
@@ -418,7 +422,11 @@ def episode_reel(path, item="short"):
     else:
         sh = next(x for x in ep.get("shorts", []) if x.get("id") == item)
         name, title, desc = f"{slug}-short-{item}", sh.get("title", ep["title"]), sh.get("description", "")
-    title = title.replace("#Shorts", "").strip()
+    # Jan 1, 2027 (outside viewer: "a copy of YouTube"): no hashtags in the title line, no line about a YouTube playlist,
+    # and the title + answer come first, because Instagram shows only about the first two lines. Every other sentence of
+    # the description stays (hedges, disagreements and credits are never cut).
+    title = re.sub(r"\s*#[^\W\d]\w*", "", title).strip()
+    desc = "\n\n".join(p for p in desc.split("\n\n") if not re.search(r"\bMap Spot #\d+ of our\b.*playlist", p)).strip()
     if ep.get("lane"):  # Dec 24 (decision brand-lanes-dec24): no GTA 6 tags on a video that isn't about it
         tags = " ".join(ep.get("tiktok_hashtags") or ["#" + t for t in lanes.hashtags(ep)])
     else:
@@ -426,12 +434,21 @@ def episode_reel(path, item="short"):
     # Meta (help.instagram.com/761121959519495): realistic AI-made audio, e.g. an AI voiceover, must be disclosed; the
     # API can't set the "AI info" label, so the caption says it (Nov 23 research)
     # Nov 24 (studio.ig_stats): our best Reels were practical tips with a save/screenshot nudge ("First 3 settings"
-    # 119 likes, "screenshot this" 41); where-to-find and how-to Reels get the nudge as their first line
+    # 119 likes, "screenshot this" 41); where-to-find and how-to Reels get the nudge (since Jan 1 after the answer)
     save = ""
     if ep.get("series") in ("Map Spots", "How To") or any(w in title.lower() for w in ("where", "how to", "steps")):
-        save = "📌 Save this for when you play.\n\n"
-    caption = (f"{save}{title}\n\n{desc}\n\n🎙️ AI narration · our own graphics and research\n"
-               f"Follow @vice.replaytv for {'more' if ep.get('lane') else 'GTA 6 every day'}.\n{tags}")
+        save = "📌 Save this for when you play.\n"
+    end = (f"\n\n{save}🎙️ AI narration · our own graphics and research\n"
+           f"Follow @vice.replaytv for {'more' if ep.get('lane') else 'GTA 6 every day'}.\n{tags}")
+    room = CAPTION_MAX - len(title) - 2 - len(end)   # Instagram cuts at 2,200: a long description gives way, never the AI line
+    if len(desc) > room:
+        parts = desc.split("\n\n")
+        while len(parts) > 2 and len("\n\n".join(parts)) > room:   # middle paragraphs go first: the last ones hold sources and "not affiliated"
+            parts.pop(len(parts) // 2)
+        desc = "\n\n".join(parts)
+        if len(desc) > room:
+            sys.exit(f"{slug}: the Reel caption doesn't fit {CAPTION_MAX} characters; shorten the description")
+    caption = f"{title}\n\n{desc}{end}"
     return str(ROOT / "output" / slug / f"{name}.mp4"), caption
 
 

@@ -34,13 +34,15 @@ def spot_count(path=PINS):
 def description(spots=None):
     n = spot_count() if spots is None else spots
     return (
-        "GTA 6 answers, pinned on Rockstar's official map: where to find shops, secrets, cars and animals, and how things "
-        "work (cars, money, controls). Every fact checked in 2+ sources; no story spoilers. 🗺️🌴\n\n"
+        "GTA 6 answers, pinned on Rockstar's official map: where to find secrets, cars, shops and animals, and how things "
+        "work. Plus PS5, Xbox and PC fixes for players. No story spoilers. 🗺️🌴\n\n"
         f"🗺️ Free interactive GTA 6 map ({n} spots): https://vicereplay.com/v/channel-map/\n"
         "✅ Track what you've found (free, no account): https://vicereplay.com/v/channel-progress/\n"
         "🚗 Keep, register and sell cars: https://vicereplay.com/v/channel-cars/\n"
         "🔥 All guides: https://vicereplay.com/v/channel-guides/\n\n"
-        "A new GTA 6 Map Spot every morning, how-to tutorials every week.\n\n"
+        "Subscribe: new spots on the map every week.\n\n"
+        "How we check: game facts are compared across guides, and when they disagree we say so. Console steps come mainly from "
+        "PlayStation, Xbox and Microsoft support. The voice is computer-made.\n\n"
         "Español: @vicereplayes\n\n"
         "Independent fan channel. Not affiliated with Rockstar Games or Take-Two Interactive. Map: Rockstar Games' official "
         "Leonida map.")

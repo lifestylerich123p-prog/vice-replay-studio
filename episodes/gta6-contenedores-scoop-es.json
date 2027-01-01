@@ -257,29 +257,29 @@
    }
   },
   {
-   "headline": "FOUND IT?",
-   "headline_es": "¿LO ENCONTRASTE?",
-   "text": "Found it? Comment yes, because",
-   "text_es": "¿Lo encontraste? Comenta que sí, porque",
+   "headline": "WHICH CAR?",
+   "headline_es": "¿QUÉ CARRO?",
+   "text": "Which car was in yours?",
+   "text_es": "¿Qué carro te salió a ti?",
    "chart": {
     "type": "kinetic",
     "lines": [
-     "FOUND IT?",
-     "COMMENT YES"
+     "WHICH CAR",
+     "WAS IN YOURS?"
     ],
     "pink": [
-     "COMMENT YES"
+     "WAS IN YOURS?"
     ],
     "bg": "vice"
    },
    "chart_es": {
     "type": "kinetic",
     "lines": [
-     "¿LO ENCONTRASTE?",
-     "COMENTA SÍ"
+     "¿QUÉ CARRO",
+     "TE SALIÓ?"
     ],
     "pink": [
-     "COMENTA SÍ"
+     "TE SALIÓ?"
     ],
     "bg": "vice",
     "locale": "es"

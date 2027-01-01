@@ -32,6 +32,7 @@
                 fullExit: "Salir de pantalla completa", copyManual: "Copia este enlace:", approx: "zona aproximada",
                 noSave: "Este navegador no está guardando tu progreso: tus marcas duran solo hasta que cierres esta página. Para " +
                   "conservarlas, sal de la ventana privada, permite los datos del sitio o libera espacio.",
+                gotIt: "¡Encontrado!", seeAll: "Ver mi progreso →", progUrl: "/es/progreso/",
                 here: "pines aquí: elige uno", pickAll: "pines en este lugar"}
              : {found: "Found", mark: "Mark as found", unmark: "Unmark", count: "Found", hide: "Hide found",
                 reset: "Reset progress", sure: "Reset your progress?", search: "Search the map…",
@@ -45,6 +46,7 @@
                 fullExit: "Exit full screen", copyManual: "Copy this link:", approx: "approximate area",
                 noSave: "This browser isn't saving your progress: your marks last only until you close this page. To keep them, " +
                   "leave the private window, allow site data or free up storage.",
+                gotIt: "Found!", seeAll: "See my progress →", progUrl: "/progress/",
                 here: "pins here: choose one", pickAll: "pins at this spot"};
   var ST = D.st || {}, PR = D.pr || {};  // status label HTML + precision notes, built from the location registry
   var KEY = "vr-map-found", HIDE = "vr-map-hide-found", FAV = "vr-map-saved", CHAP = "vr-map-chapter";
@@ -94,6 +96,24 @@
       "border:2px solid #ff1f8e;border-radius:10px;padding:8px 10px;font:600 13px/1.4 var(--body,sans-serif)";
     w.textContent = T.noSave;
     L.DomEvent.disableClickPropagation(w);
+  }
+  // Jan 1 (outside viewer): the popup closed after "Mark as found" and nothing said it worked. A small note says so
+  // with the count and a link to the Progress page, then goes away.
+  var said, saidT;
+  function sayFound(n, all) {
+    if (!said) {
+      said = L.DomUtil.create("div", "vrsaid", el);
+      said.setAttribute("role", "status");
+      said.style.cssText = "position:absolute;left:8px;right:8px;bottom:26px;z-index:840;max-width:340px;margin:0 auto;" +
+        "background:#10261f;color:#fff;border:2px solid #00e5d2;border-radius:10px;padding:2px 10px;text-align:center;" +
+        "font:600 14px/1.4 var(--body,sans-serif)";
+      L.DomEvent.disableClickPropagation(said);
+    }
+    said.hidden = false;
+    said.innerHTML = "✓ " + T.gotIt + " " + n + "/" + all + ' · <a href="' + T.progUrl +
+      '" style="color:#7ff5ea;display:inline-block;padding:12px 2px">' + T.seeAll + "</a>";
+    clearTimeout(saidT);
+    saidT = setTimeout(function () { said.hidden = true; }, 7000);
   }
   var found = load(KEY, {}), hideFound = load(HIDE, false), fav = load(FAV, {}), onlyFav = false, myChap = load(CHAP, 0);
   // Dec 27: the story has five chapters (content/research/2026-12-27/checked-answers.json); the menu offered seven. A
@@ -418,7 +438,8 @@
       if (!found[id]) vrEvent("uncompleted");
       if (found[id]) {
         vrEvent("mark");
-      }
+        if (!warned) sayFound(tracked.filter(function (p) { return found[p.id]; }).length, tracked.length);
+      } else if (said) said.hidden = true;
       forced = 0;           // "Hide found" may hide the spot just marked
       map.closePopup();     // its text is built again each time it opens
       refresh();

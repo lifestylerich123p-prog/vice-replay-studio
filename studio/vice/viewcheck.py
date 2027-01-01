@@ -353,7 +353,7 @@ def check_short(ep, key, title, segs, gameplay_available=False):
                             f"words): our real-moment clips held 86-92% at 13-17 s, our ~30 s explainers ~57%")
         elif words > 55:
             warnings.append(f"views: Short '{key}' is {words} words (~{secs} s); target 13-20 s (35-55 words), payoff as the "
-                            f"last line, last line loops into the first")
+                            f"last line, then one whole question a player can answer in a word")
         for k, x in enumerate(segs):  # Nov 22: Spanish Shorts showed the English chart labels and notes
             c = x.get("chart") or {}
             words = [y for y in (c.get("label"), c.get("note"), (c.get("vs") or {}).get("label"), c.get("text"),
