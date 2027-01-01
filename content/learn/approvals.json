@@ -27436,7 +27436,7 @@
   "slug": "ps4-controller-on-ps5",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 05:53 ET",
@@ -27503,6 +27503,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-31 9:00 PM ET"
+   ],
+   [
+    "2026-12-31 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -27524,7 +27530,8 @@
   "slot_kind": "lane",
   "video_sha256": "c32324ec46fd5615b17de3cf3f50a7e66fa674147c4a95439eb9aed5c02b8b0b",
   "sent_description_sha256": "799ffc8a14ee2dcd98c5d84a83e2068ab6d0b1b29b1e9cd9360aa3cf78778bb5",
-  "video_id": "YTUtUgJBzpc"
+  "video_id": "YTUtUgJBzpc",
+  "published_verified": "2026-12-31 21:10 ET"
  },
  "gta6-pegassi-infernus-where:short:youtube-en": {
   "slug": "gta6-pegassi-infernus-where",
@@ -35958,7 +35965,7 @@
   "slug": "ps4-controller-on-ps5",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 23:51 ET",
@@ -35989,6 +35996,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-31 9:00 PM ET"
+   ],
+   [
+    "2026-12-31 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -36009,7 +36022,8 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "88ebba25e0c5d48085ca27383bf4e25aa1cebc732e612b281bfc7d8944f7aeae",
-  "video_id": "kfYIOVOZX1w"
+  "video_id": "kfYIOVOZX1w",
+  "published_verified": "2026-12-31 21:10 ET"
  },
  "gta6-years-until-gta7:short:youtube-es": {
   "slug": "gta6-years-until-gta7",

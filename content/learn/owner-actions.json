@@ -1909,6 +1909,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2027-01-01"
+  },
+  "pin:YTUtUgJBzpc": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on YTUtUgJBzpc",
+   "link": "https://studio.youtube.com/video/YTUtUgJBzpc/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Todavía usas tu control de PS4? SÍ o NO'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-01"
+  },
+  "pin:kfYIOVOZX1w": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on kfYIOVOZX1w",
+   "link": "https://studio.youtube.com/video/kfYIOVOZX1w/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Still using your PS4 controller? YES or '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-01"
   }
  }
 }
