@@ -10647,7 +10647,7 @@
   "slug": "gta6-skip-time-sleep",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-11-29 04:08 ET",
@@ -10804,6 +10804,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 12:30 PM ET"
+   ],
+   [
+    "2027-01-01 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -10822,7 +10828,8 @@
   "evaluated_iso": "2026-12-30T16:28:29-05:00",
   "slot_kind": "routine",
   "sent_description_sha256": "77bc50dd637f299039edec0060e89c1ea52e25b6416ff98a0e57ca1e71e1e9db",
-  "video_id": "54U44FwHb3Q"
+  "video_id": "54U44FwHb3Q",
+  "published_verified": "2027-01-01 12:40 ET"
  },
  "gta6-sell-cars-where:short:youtube-en": {
   "slug": "gta6-sell-cars-where",
@@ -21212,7 +21219,7 @@
   "slug": "gta6-scoop-containers",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-21 21:19 ET",
@@ -21351,6 +21358,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 12:00 PM ET"
+   ],
+   [
+    "2027-01-01 12:40 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -21371,7 +21384,8 @@
   "video_sha256": "f13785b4ea6de16724cf37669911d6f84f831217817b75f088fd35762b39b37b",
   "evaluated_iso": "2026-12-30T16:26:37-05:00",
   "slot_kind": "howto",
-  "video_id": "viqq-LhiK7E"
+  "video_id": "viqq-LhiK7E",
+  "published_verified": "2027-01-01 12:40 ET"
  },
  "gta6-contenedores-scoop-es:short:youtube-es": {
   "slug": "gta6-contenedores-scoop-es",

@@ -4041,6 +4041,56 @@
    "attempts": 0,
    "last_error": null,
    "retry_after": null
+  },
+  "verify:viqq-LhiK7E": {
+   "input": "18247b5a96da745a",
+   "status": "done",
+   "started": "2027-01-01T17:40:36Z",
+   "deps": [],
+   "output": "public",
+   "verification": "YouTube privacyStatus=public",
+   "last_success": "2027-01-01T17:40:36Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:viqq-LhiK7E": {
+   "input": "18247b5a96da745a",
+   "status": "done",
+   "started": "2027-01-01T17:40:36Z",
+   "deps": [],
+   "output": "decisions v82 (2027-01-01, 96 rules, sha d1b30eb7434c) loaded; 2 ended (not standing)",
+   "verification": null,
+   "last_success": "2027-01-01T17:40:40Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "verify:54U44FwHb3Q": {
+   "input": "8e496a772e9244a1",
+   "status": "done",
+   "output": "public (publish-verify.jsonl)",
+   "verification": null,
+   "last_success": "2027-01-01T17:40:40Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:54U44FwHb3Q": {
+   "input": "8e496a772e9244a1",
+   "status": "done",
+   "started": "2027-01-01T17:40:40Z",
+   "deps": [],
+   "output": "decisions v82 (2027-01-01, 96 rules, sha d1b30eb7434c) loaded; 2 ended (not standing)",
+   "verification": null,
+   "last_success": "2027-01-01T17:40:43Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
   }
  }
 }
