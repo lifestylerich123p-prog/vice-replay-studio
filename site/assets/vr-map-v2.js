@@ -155,6 +155,7 @@
   // (place name cut, × unreachable) because the edge limit pulled the map back after Leaflet panned to fit it. While a
   // popup is open the limit is relaxed, the popup keeps clear of those buttons and is never taller than the map.
   var popOpen = null;
+  var asked = 0;   // how often the visitor opened the "Layers & search" panel
   function topBand(only) {   // how far down the map's top buttons reach (only: just those matching that selector)
     var top = el.getBoundingClientRect().top, b = 0;
     [].forEach.call(el.querySelectorAll(".leaflet-top .leaflet-control"), function (c) {
@@ -511,6 +512,8 @@
     L.DomEvent.disableScrollPropagation(box);
     box.querySelector(".vrtoggle").addEventListener("click", function (e) {
       var open = !box.classList.contains("open");
+      // Jan 1: on a small map a popup (open, or a search result's still on its way) hid the panel the visitor had just opened
+      if (open) { asked++; if (compact) map.closePopup(); }
       box.classList.toggle("open", open);
       e.target.setAttribute("aria-expanded", open);
     });
@@ -602,7 +605,8 @@
     if (!map.dragging.enabled()) map.dragging.enable();
     var hn = el.querySelector(".vrhint");
     if (hn) hn.parentNode.removeChild(hn);
-    setTimeout(function () { m.openPopup(); }, smooth ? 850 : 60);
+    var was = asked;
+    setTimeout(function () { if (was === asked) m.openPopup(); }, smooth ? 850 : 60);
     return true;
   }
   [].slice.call(document.querySelectorAll("[data-pin]")).forEach(function (a) {

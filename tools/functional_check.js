@@ -110,6 +110,16 @@ async function mapCheck(page, lang) {
   await page.fill('.vrsearch', '');
   await page.waitForTimeout(400);
   if (await markers(page) !== n) throw new Error('clearing the search did not bring every marker back');
+  // Jan 1: reopening the panel while the map still flew to the only match had that spot's popup hide the panel again
+  await page.fill('.vrsearch', lang === 'es' ? 'cangrejo' : 'crab');
+  if (!await search.isVisible()) {
+    await page.evaluate(() => document.querySelector('.vrlegend .vrtoggle').click());   // at once: no wait for the flight
+    await page.waitForTimeout(1600);   // the popup used to open 0.85 s after the search
+    if (!await search.isVisible()) throw new Error('a popup on its way hid the search panel the visitor had just opened');
+  }
+  await openSearch();
+  await page.fill('.vrsearch', '');
+  await page.waitForTimeout(400);
   await page.evaluate(() => document.querySelector('[data-pin]').click());
   await page.waitForSelector('.leaflet-popup-content', { timeout: 5000 });
   const pop = await page.locator('.leaflet-popup-content').innerHTML();
