@@ -22,7 +22,7 @@ GUIDES = [("gta-6-map-size", "Map size", "How big", "2026-12-01"), ("gta-6-money
           ("gta-6-map-leonida-places", "The map", "Pins", "2026-12-03")]
 GUIDES_ES = [("secretos-gta-6", "Secretos", "Huevos", "2026-12-01"), ("dinero-gta-6", "Dinero", "Plata", "2026-12-02"),
              ("mapa-gta-6", "El mapa", "Pines", "2026-12-03")]
-QUAL = [{"cat": "places", "name": {"en": "Places to know", "es": "Lugares clave"}, "reliable": 12}]
+QUAL = [{"cat": "places", "name": {"en": "Places to know", "es": "Lugares clave"}, "reliable": 12, "total": 12}]
 
 
 def run_related(tc, answers="2026-12-21", map_v2=True, times=1):

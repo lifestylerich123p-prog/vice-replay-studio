@@ -1,6 +1,6 @@
 {
  "passed": false,
- "summary": "1 failed, 1971 passed, 6 skipped, 58 subtests passed in 435s (28 of 35 parts, 266 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline 9e6e3de4; test_app_browser.py:38: no site built from this code (js/vr-map-v2.js): run tools/site_gui; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on | FAIL: FAILED tests/test_quick_jump.py::WordsAndRules::test_under_6_kb_on_a_normal_page: 1 failed, 39 passed in 5.03s",
- "code": "8a20299d154ac80d1e5c3fcb9f0e16b923a711b9a6242355031288460c3598db",
- "at": "2027-01-01T13:20:50-05:00"
+ "summary": "1 failed, 2279 passed, 5 skipped, 291 subtests passed in 745s (30 of 35 parts, 266 files); skipped: ../../../usr/local/lib/python3.13/site-packages/_pytest/unittest.py:523: baseline e4f62f3a; test_clockshift.py:88: FAKE_NOW not set: only the pytest-clockshift CI job runs this probe; test_night_clock.py:206: the night clock is on | FAIL: FAILED tests/test_site_related_links.py::RelatedRows::test_every_guide_links_the_answers_page_in_its_language: 1 failed, 38 passed, 12 subtests passed in 8.56s",
+ "code": "2b4cebc8eb4c079b2f9c2f45bccec3b836a3db33a5917abac6b6cc232e089613",
+ "at": "2027-01-01T13:38:59-05:00"
 }

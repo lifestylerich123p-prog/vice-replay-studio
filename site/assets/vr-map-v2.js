@@ -104,7 +104,7 @@
     if (!said) {
       said = L.DomUtil.create("div", "vrsaid", el);
       said.setAttribute("role", "status");
-      said.style.cssText = "position:absolute;left:8px;right:8px;z-index:840;max-width:340px;margin:0 auto;pointer-events:none;" +
+      said.style.cssText = "position:absolute;left:8px;right:8px;z-index:1001;max-width:340px;margin:0 auto;pointer-events:none;" +
         "background:#10261f;color:#fff;border:2px solid #00e5d2;border-radius:10px;padding:2px 10px;text-align:center;" +
         "font:600 14px/1.4 var(--body,sans-serif)";
       L.DomEvent.disableClickPropagation(said);
