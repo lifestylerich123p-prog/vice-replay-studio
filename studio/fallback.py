@@ -647,7 +647,7 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
     from . import approvals, lanes, publock, spend
     fresh = fresh or (lambda: publock.fresh(ROOT))
     log, held, stamped, placed, failed, notes = [], [], [], [], [], []
-    uploaded, up_held, skip = [], [], set()  # skip: Dec 23 (upgrade scan round 2 F2), see step 2
+    uploaded, up_held, waiting, skip = [], [], [], set()  # skip: Dec 23 (upgrade scan round 2 F2), see step 2
     until_s = None  # Dec 23 (round 2 review, F2-horizon-edge-window): the end of steps 1-2's window, see step 3
     summary = {"ran": True, "why": why}
 
@@ -769,6 +769,7 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
             rec = last_spend_run(progress, now.astimezone(ET).date())
             uploaded += [u for u in rec.get("uploaded") or [] if u not in uploaded]
             up_held += [h for h in rec.get("held") or [] if h not in up_held]
+            waiting += [h for h in rec.get("daily_limit") or [] if h not in waiting]
             if code:
                 failed.append(f"spend upload (exit {code})")
             if rec.get("failed"):
@@ -789,14 +790,17 @@ def run(now=None, force=False, budget_min=20, runner=None, recheck=None, stamp=N
                         "until": until_s})
         # Dec 23 (round 2 review): spend lists the --skip channels among its held ones; they are already under HELD
         # with this run's reason, so "gate held at upload" names only what the gate itself held
-        gate_held = [h for h in up_held if str(h) not in skip]
+        gate_held = [h for h in up_held if str(h) not in skip and h not in waiting]
+        # Jan 1, 2027: a full channel isn't a gate decision; those Shorts go up by themselves in a later run
+        limit = "; waiting for YouTube's daily upload limit: " + ", ".join(map(str, waiting)) if waiting else ""
         if write_alert:
             what = (f"Claude's 3:45 AM publish run left no log line and took no publish lock today, so the GitHub "
                     f"Actions fallback ran it ({why}). Uploaded (scheduled, not yet public): {', '.join(uploaded) or 'none'}. "
                     f"Facts machine-re-checked + stamped: {', '.join(stamped) or 'none due'}. Reserves placed: "
                     f"{', '.join(p['slug'] + ' ' + ' '.join(p['slot']) for p in placed) or 'none'}. HELD: "
                     f"{'; '.join(h['slug'] + ' ' + ' '.join(h['slot']) + ': ' + h['why'][:120] for h in held) or 'none'}"
-                    f"{'; gate held at upload: ' + ', '.join(map(str, gate_held)) if gate_held else ''}. "
+                    f"{'; gate held at upload: ' + ', '.join(map(str, gate_held)) if gate_held else ''}"
+                    f"{limit}. "
                     f"Failed: {', '.join(failed) or 'none'}. {' '.join(notes)}").strip()
             line = {"at": now.isoformat(timespec="seconds"), "job": FALLBACK_JOB, "by": FALLBACK_BY, "what": what,
                     "needs_owner": True}

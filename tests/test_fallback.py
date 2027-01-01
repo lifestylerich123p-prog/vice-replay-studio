@@ -579,6 +579,19 @@ class FallbackRunTest(unittest.TestCase):
         self.assertIn("; gate held at upload: other:youtube-es.", what)
         self.assertNotIn("gate held at upload: res", what)
 
+    def test_a_full_channel_is_named_as_waiting_not_as_held_by_the_gate(self):
+        """Jan 1, 2027: a Short that only waits for YouTube's daily upload limit was reported as held by the gate."""
+        import json
+        data = {"queue": {"items": [{"slug": "other", "item": "short", "es": ["2026-12-22", "7:00 PM"]}]},
+                "reserves": {"reserves": {}}, "en": {}, "es": {}, "channel": {}}
+
+        def fake_spend(cmd):
+            return {"uploaded": [], "held": ["other:youtube-es", "b:youtube-en"], "daily_limit": ["other:youtube-es"],
+                    "stopped_before": None}, "done"
+        self.assertEqual(self._run(data, lambda slug, apply=True: (True, ""), fake_spend, lambda *a: ([], [], {}))[0], 0)
+        what = json.loads(self.alerts.read_text().splitlines()[-1])["what"]
+        self.assertIn("; gate held at upload: b:youtube-en; waiting for YouTube's daily upload limit: other:youtube-es.", what)
+
     def test_machine_recheck_retries_once_only_for_transient_read_errors(self):
         """Dec 23 (upgrade scan round 2 F7-transient-retry): a timeout / no answer / 5xx gets one more full pass after
         30 s (as studio.reserve place recovers once); a block, a 202, a redirect, an empty page or a page read without

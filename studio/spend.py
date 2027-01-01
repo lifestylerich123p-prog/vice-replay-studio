@@ -440,6 +440,7 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
         print(f"! hold {it['slug']} {platform} (DAILY LIMIT): {LIMIT_WHY}")
         held.append((dict(it, en=it[lang]), LIMIT_WHY))
         this["held"].append(f"{it['slug']}:{platform}")
+        this.setdefault("daily_limit", []).append(f"{it['slug']}:{platform}")   # the backup's alert names the real reason
     if items is None:
         items, waiting, left = plan(with_rest=True)
         for it, ne, ns in waiting:  # Dec 22 (audit PC-8): a due Short the local unit estimate leaves out is reported
@@ -548,7 +549,11 @@ def upload(horizon_h=None, budget_min=BUDGET_MIN, now=None, run=subprocess.run, 
             print("$", " ".join(cmd))
             r = run(cmd, cwd=ROOT)
             one = "youtube-es" if "studio.youtube_es" in cmd else "youtube-en"
-            if r.returncode and approvals.hit_daily_limit(it["slug"], it.get("item", "short"), one):
+            try:
+                limit = bool(r.returncode) and approvals.hit_daily_limit(it["slug"], it.get("item", "short"), one)
+            except approvals.Blocked as e:
+                return damaged(e)
+            if limit:
                 full.add(one)
                 waits(it, one)
                 continue

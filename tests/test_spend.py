@@ -398,4 +398,19 @@ def test_a_full_channel_waits_and_the_other_one_goes_on(monkeypatch, tmp_path):
     r = spend.upload(now=NOW, run=run, clock=lambda: 0.0, items=[(Q[0], False, True), (es2, False, True), (Q[1], True, False)])
     assert r["uploaded"] == ["tomorrow-en:youtube-en"] and "failed" not in r
     assert r["held"] == ["today-es:youtube-es", "later-es:youtube-es"]
+    assert r["daily_limit"] == r["held"]
     assert not any("later-es" in " ".join(c) for c in calls)   # never rendered or tried once the channel is full
+
+
+def test_unreadable_gate_records_after_a_failed_upload_end_the_run_cleanly(monkeypatch, tmp_path):
+    """Jan 1, 2027 review: the run must log the failure, not crash."""
+    from studio import approvals
+    calls, _ = _sim(monkeypatch, tmp_path, set())
+    monkeypatch.setattr(approvals, "_load_store", lambda: {})
+
+    def unreadable(*a):
+        raise approvals.Blocked("approvals.json is unreadable")
+    monkeypatch.setattr(approvals, "hit_daily_limit", unreadable)
+    r = spend.upload(now=NOW, run=lambda cmd, cwd=None: _types.SimpleNamespace(returncode=int("--upload" in cmd)),
+                     clock=lambda: 0.0, items=[(Q[1], True, False)])
+    assert r["failed"] == "approvals.json" and r["uploaded"] == []
