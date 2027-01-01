@@ -23303,7 +23303,7 @@
   "slug": "gta6-laptop-password-garage",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-23 13:03 ET",
@@ -23406,6 +23406,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-31 7:00 PM ET"
+   ],
+   [
+    "2026-12-31 19:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -23426,7 +23432,8 @@
   "video_sha256": "9d0dfd231350d692e53ed9d825fd7b255266d9c7127bb789bb20e51a386cf0a9",
   "sent_description_sha256": "459474b78d8592f3ab6562f21ec963589630f376ee1fb44cc2e6e15ac494ab7b",
   "slot_kind": "routine",
-  "video_id": "mnHAtLdtc2Q"
+  "video_id": "mnHAtLdtc2Q",
+  "published_verified": "2026-12-31 19:10 ET"
  },
  "gta6-jewelry-store-rob-how:short:youtube-en": {
   "slug": "gta6-jewelry-store-rob-how",
@@ -35872,7 +35879,7 @@
   "slug": "gta6-red-balloon-elevator",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-29 23:41 ET",
@@ -35921,6 +35928,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2026-12-31 6:00 PM ET"
+   ],
+   [
+    "2026-12-31 19:11 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -35938,7 +35951,8 @@
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "053bbb3f1368c7004a7a1be80c42acf3676ae665aeb484b45719eba33d2f2cec",
-  "video_id": "8KY1r84LaNs"
+  "video_id": "8KY1r84LaNs",
+  "published_verified": "2026-12-31 19:10 ET"
  },
  "ps4-controller-on-ps5:short:youtube-en": {
   "slug": "ps4-controller-on-ps5",
