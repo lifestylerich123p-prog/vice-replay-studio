@@ -4091,6 +4091,80 @@
    "attempts": 0,
    "last_error": null,
    "retry_after": null
+  },
+  "verify:yczNJGicEqo": {
+   "input": "91b245a4a18cdab8",
+   "status": "done",
+   "started": "2027-01-01T21:10:37Z",
+   "deps": [],
+   "output": "public",
+   "verification": "YouTube privacyStatus=public",
+   "last_success": "2027-01-01T21:10:38Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:yczNJGicEqo": {
+   "input": "91b245a4a18cdab8",
+   "status": "done",
+   "started": "2027-01-01T21:10:38Z",
+   "deps": [],
+   "output": "decisions v84 (2027-01-01, 96 rules, sha 1218f17fdc0a) loaded; 2 ended (not standing)",
+   "verification": null,
+   "last_success": "2027-01-01T21:10:41Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "verify:T_JSwfqiBJ8": {
+   "input": "dd50ab45272784b8",
+   "status": "done",
+   "output": "public (publish-verify.jsonl)",
+   "verification": null,
+   "last_success": "2027-01-01T21:10:41Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:T_JSwfqiBJ8": {
+   "input": "dd50ab45272784b8",
+   "status": "done",
+   "started": "2027-01-01T21:10:41Z",
+   "deps": [],
+   "output": "decisions v84 (2027-01-01, 96 rules, sha 1218f17fdc0a) loaded; 2 ended (not standing)",
+   "verification": null,
+   "last_success": "2027-01-01T21:10:44Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "verify:fHMgJTg3xdE": {
+   "input": "90036b6bcf1b06e3",
+   "status": "done",
+   "output": "public (publish-verify.jsonl)",
+   "verification": null,
+   "last_success": "2027-01-01T21:10:44Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
+  },
+  "comment:fHMgJTg3xdE": {
+   "input": "90036b6bcf1b06e3",
+   "status": "done",
+   "started": "2027-01-01T21:10:44Z",
+   "deps": [],
+   "output": "decisions v84 (2027-01-01, 96 rules, sha 1218f17fdc0a) loaded; 2 ended (not standing)",
+   "verification": null,
+   "last_success": "2027-01-01T21:10:47Z",
+   "next_due": null,
+   "attempts": 0,
+   "last_error": null,
+   "retry_after": null
   }
  }
 }

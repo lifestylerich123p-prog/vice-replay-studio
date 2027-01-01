@@ -25916,7 +25916,7 @@
   "slug": "gta6-ps5-crash-first-steps",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-24 04:43 ET",
@@ -26019,6 +26019,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 4:00 PM ET"
+   ],
+   [
+    "2027-01-01 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -26037,7 +26043,8 @@
   "slot_kind": "howto",
   "video_sha256": "5cdd477768a9a174d8a20486523fbdf4958ece27fafa26c6af301a6331098a45",
   "sent_description_sha256": "50c3fbee0c5e1d7dab7b68fb6114e35c6ddcdabc14687e719657bfcdd634d367",
-  "video_id": "fHMgJTg3xdE"
+  "video_id": "fHMgJTg3xdE",
+  "published_verified": "2027-01-01 16:10 ET"
  },
  "gta6-thrax-boone-speedway:short:youtube-en": {
   "slug": "gta6-thrax-boone-speedway",
@@ -36479,7 +36486,7 @@
   "slug": "gta6-which-one-is-fake",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-30 02:25 ET",
@@ -36546,6 +36553,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 2:00 PM ET"
+   ],
+   [
+    "2027-01-01 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -36566,13 +36579,14 @@
   "slot_kind": "trial",
   "video_sha256": "c8f94ed716fd5511d0e1cca9bf02d63ff22d9d8f80a235037828555e4bf07024",
   "sent_description_sha256": "87bd409c415adfb8f20bea853947b682722fe2c4bd1e5bf7000fded934dc3c41",
-  "video_id": "yczNJGicEqo"
+  "video_id": "yczNJGicEqo",
+  "published_verified": "2027-01-01 16:10 ET"
  },
  "gta6-which-one-is-fake:short:youtube-en": {
   "slug": "gta6-which-one-is-fake",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-30 02:25 ET",
@@ -36639,6 +36653,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 3:00 PM ET"
+   ],
+   [
+    "2027-01-01 16:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -36658,7 +36678,8 @@
   ],
   "slot_kind": "trial",
   "video_sha256": "ab652bf59e55b8d2762dfb3b95da674b99d5a64e9f240f07a0356973a81a81fa",
-  "video_id": "T_JSwfqiBJ8"
+  "video_id": "T_JSwfqiBJ8",
+  "published_verified": "2027-01-01 16:10 ET"
  },
  "gta6-hourglass-missions:short:youtube-es": {
   "slug": "gta6-hourglass-missions",
