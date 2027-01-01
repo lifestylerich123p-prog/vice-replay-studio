@@ -11,7 +11,7 @@ import subprocess
 import unittest
 from pathlib import Path
 
-from studio import siteapp
+from studio import mapv2, siteapp
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = Path(os.environ.get("VICEREPLAY_SITE") or ROOT.parent / "vicereplay-site")
@@ -22,7 +22,8 @@ def why_not():
     if not shutil.which("node"):
         return "node is not installed"
     built = {"js/vr-app.js": siteapp.APP_JS, "sw.js": siteapp.sw_js(True)}
-    built.update({f"js/{f}": (ROOT / "site/assets" / f).read_text() for f in ("vr-map-v2.js", "vr-progress.js")})
+    built["js/vr-progress.js"] = (ROOT / "site/assets/vr-progress.js").read_text()
+    built["js/vr-map-v2.js"] = mapv2.without_notes((ROOT / "site/assets/vr-map-v2.js").read_text())
     for rel, want in built.items():
         if not (SITE / rel).exists() or (SITE / rel).read_text() != want:
             return f"no site built from this code ({rel}): run tools/site_guides.py"

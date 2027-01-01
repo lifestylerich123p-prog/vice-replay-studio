@@ -1694,7 +1694,7 @@ T=JSON.parse(b.getAttribute("data-t")),o=document.getElementById("vs-out"),kind=
 /*find*/
 var SYN={coche:"carro",coches:"carro",auto:"carro",autos:"carro",carros:"carro",vehiculo:"carro",vehiculos:"carro",car:"carro",cars:"carro",vehicle:"carro",vehicles:"carro",
 garaje:"cochera",garajes:"cochera",cocheras:"cochera",garage:"cochera",garages:"cochera",truco:"cheat",trucos:"cheat",cheats:"cheat",codes:"cheat",dinero:"money",plata:"money",
-transferir:"pasar",transferencia:"pasar",transfiere:"pasar",trasladar:"pasar",migrar:"pasar",mudar:"pasar"};
+transferir:"pasar",transferencia:"pasar",transfiere:"pasar",migrar:"pasar"};
 var STOP={gta:1,"6":1,vi:1,the:1,a:1,de:1,la:1,el:1,en:1,los:1,las:1,in:1,of:1,to:1,how:1,where:1,donde:1,como:1,is:1,y:1,and:1,un:1,una:1};
 function n(s){return(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9$]+/g," ")}
 function W(s){return n(s).split(" ").filter(Boolean).map(function(w){return SYN[w]||w})}

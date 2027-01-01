@@ -141,7 +141,7 @@ def bundle(lang, site, home_search):
         if js.count(mark) != 1:
             raise SystemExit(f"quick jump: {mark} is not in vr-jump.js exactly once")
         js = js.replace(mark, text)
-    return "/* Vice Replay quick jump: made by studio/quickjump.py, don't edit here */\n" + js + "\n"
+    return "/* made by studio/quickjump.py */\n" + js + "\n"
 
 
 def _write(path, text):
