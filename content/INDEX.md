@@ -5,7 +5,7 @@ Read this first instead of searching the repo.
 ## Where things live
 - Rules: `CLAUDE.md` · settings, links, approvals, chats: `content/owner.md` · plan: `content/launch-plan.md`
 - What was made: `content/log.md` · numbers: `content/performance.md`, `content/learn/channel.json`, `content/learn/analytics.json` · lessons: `content/learn/lessons.md`, `content/learn/patterns.md`
-- Latest market report: `content/learn/market-2027-01-01.md` (before: market-2026-12-25.md)
+- Latest market report: `content/learn/market-2027-01-01.md`
 - Routines: `.claude/commands/` · code: `studio/` · website: `site/` + `tools/site_guides.py` (repo vicereplay-site)
 - Screenshots: `media/official/` (names = place/character/car; 4K copies in `media/official-hd/`, fetched by `studio/officialhd.py`) · gameplay: `media/gameplay/` (+ processed.json)
 - Map (Nov 24): spots `site/map-pins.json` (2+ guides each) · map labels + pictures `studio/mappins.py`, `tools/map_pictures.py` · website tiles `tools/map_tiles.py` · Short card `chart` type `map` · photo picks `studio/cardphotos.py`
@@ -27,9 +27,13 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2027-01-01 | gta6-which-console-has-it | Short | Is GTA 6 on PC, PS4, Switch 2 or Xbox One? 🎮 | es short: 1FtZRkcggPA |
+| 2027-01-01 | gta6-settings-change-first | Short | GTA 6 settings to change first (PS5 + Xbox) ⚙️ | - |
 | 2027-01-01 | gta6-port-gellhorn-three-codes-how | Short | GTA 6 Kingpin Bowling safe code + 2 more | - |
 | 2027-01-01 | gta6-pool-tables-where | Short | GTA 6 Pool: Where to Play (17 Tables) and What Counts for 100% | - |
+| 2027-01-01 | gta6-new-ps5-first-steps | Short | New PS5? Do these 4 things before GTA 6 🎮 | short: pV5tbZyHzpo, es short: 8TIH4V8oSKU |
 | 2027-01-01 | gta6-key-valuables-how | Short | GTA 6 key valuables: why your robbery didn't count | - |
+| 2027-01-01 | gta6-choke-bet-1000 | Short | GTA 6 jiu-jitsu guy: the $1,000 bet 🥋 | short: K4kiAnZ1gS4 |
 | 2026-12-31 | gta6-wild-boar-where | Short | GTA 6 wild boar location: Wild Hog Point | - |
 | 2026-12-31 | gta6-white-fox-ponds-where | Short | GTA 6 white fox location: ponds by Howe Dairy | - |
 | 2026-12-31 | gta6-unique-buck-where | Short | GTA 6 buck location: the coast near Grayson | - |
@@ -164,7 +168,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-suplex-how | Short | GTA 6: how to do a suplex (PS5 + Xbox) | - |
 | 2026-12-25 | gta6-spiderweb-coquette-where | Short | GTA 6 Spiderweb Coquette location + garage code | - |
 | 2026-12-25 | gta6-six-stars-how | Short | Can you escape 6 stars in GTA 6? | - |
-| 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | es short: IVlw08m8HRg |
+| 2026-12-25 | gta6-satan-fight-where | Short | GTA 6 how to beat Satan + where to find him | short: 5qxeyUBTsTY, es short: IVlw08m8HRg |
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
 | 2026-12-25 | gta6-radio-on-foot-how | Short | GTA 6: how to listen to the radio on foot | - |
 | 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
@@ -193,7 +197,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-25 | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
 | 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | short: ms9fBtNpgTQ, es short: zh1x-g2fvnY |
-| 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | - |
+| 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | short: g_-I38UOzEU |
 | 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | short: A0PcdGETyMI |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | main: XPy2A-3mPZg |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |

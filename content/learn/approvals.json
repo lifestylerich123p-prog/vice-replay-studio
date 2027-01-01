@@ -27996,7 +27996,7 @@
   "slug": "gta6-satan-fight-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 12:03 ET",
@@ -28015,6 +28015,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 8:00 AM ET"
    ]
   ],
   "publish": [
@@ -28024,18 +28054,17 @@
   "title": "GTA 6 how to beat Satan + where to find him 🔥 #GTA6 #Shorts",
   "video": "output/gta6-satan-fight-where/gta6-satan-fight-where-short.mp4",
   "duration": 24.0,
-  "spec_hash": "a66691920e620c02a3fec5f47996648661e9272ca192b5705a88a5f2c1712970",
-  "evaluated_at": "2026-12-25 12:03 ET",
-  "evaluated_iso": "2026-12-25T12:03:33-05:00",
+  "spec_hash": "e7b4bfefed68e48b6de56bc19896043a80618da5765f288626e8f71b5a258668",
+  "evaluated_at": "2027-01-01 11:01 ET",
+  "evaluated_iso": "2027-01-01T11:00:47-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "views: Short 'short' is 75 words (~28 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "routine",
-  "video_sha256": "d16ad3d692d33d2d61957edf428b975fc55df5ccf0f708947b56604c1b21ebb7"
+  "video_sha256": "d16ad3d692d33d2d61957edf428b975fc55df5ccf0f708947b56604c1b21ebb7",
+  "video_id": "5qxeyUBTsTY"
  },
  "gta6-satan-fight-where:short:youtube-es": {
   "slug": "gta6-satan-fight-where",
@@ -28163,7 +28192,7 @@
   "slug": "gta6-airport-jet-trophy",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 12:04 ET",
@@ -28182,28 +28211,57 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 11:01 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 10:00 AM ET"
    ]
   ],
   "publish": [
    "2027-01-03",
-   "6:00 PM"
+   "10:00 AM"
   ],
   "title": "GTA 6 airport: steal a jet for a hidden trophy ✈️ #GTA6 #Shorts",
   "video": "output/gta6-airport-jet-trophy/gta6-airport-jet-trophy-short.mp4",
   "duration": 18.7,
-  "spec_hash": "f6ab7181ff74223e88493741741b99223f871059a14b3b65287507c0d6d89529",
-  "evaluated_at": "2026-12-25 12:04 ET",
-  "evaluated_iso": "2026-12-25T12:04:32-05:00",
+  "spec_hash": "117aca7dce579e47ee7a9f0f5bbbef77f80e9bbef27d60edafc28cbacd3cd54b",
+  "evaluated_at": "2027-01-01 11:01 ET",
+  "evaluated_iso": "2027-01-01T11:01:26-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 airport: steal a jet for a hidden trophy ✈️' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
    "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "routine",
-  "video_sha256": "20d111b7e155f014b34c1935566e0b8511b750ed8dfaacdaf1df18161518e4cf"
+  "video_sha256": "20d111b7e155f014b34c1935566e0b8511b750ed8dfaacdaf1df18161518e4cf",
+  "video_id": "g_-I38UOzEU"
  },
  "gta6-airport-jet-trophy:short:youtube-es": {
   "slug": "gta6-airport-jet-trophy",
@@ -37253,7 +37311,7 @@
   "slug": "gta6-true-false-can-you",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 02:32 ET",
@@ -37272,6 +37330,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:02 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 11:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 11:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 11:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 10:00 AM ET"
    ]
   ],
   "publish": [
@@ -37282,8 +37370,8 @@
   "video": "output/gta6-true-false-can-you/gta6-true-false-can-you-short-es.mp4",
   "duration": 22.3,
   "spec_hash": "1afe79b92faca0cd8cc4b25c643515005729f50a17346ef896143354a46e665d",
-  "evaluated_at": "2027-01-01 02:32 ET",
-  "evaluated_iso": "2027-01-01T02:31:50-05:00",
+  "evaluated_at": "2027-01-01 11:02 ET",
+  "evaluated_iso": "2027-01-01T11:01:59-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -37291,7 +37379,8 @@
   ],
   "slot_kind": "trial",
   "video_sha256": "1ac0241ba9346e7ec38789f23eb7c592009958de8ec4e964649c9fab88152dd0",
-  "sent_description_sha256": "0b2fa4b7811be25f14c020f5877f9566692e6fb443ac256fe92b35695516cfea"
+  "sent_description_sha256": "0b2fa4b7811be25f14c020f5877f9566692e6fb443ac256fe92b35695516cfea",
+  "video_id": "vS1vn9XZJvM"
  },
  "ps5-safe-mode-second-beep:short:youtube-en": {
   "slug": "ps5-safe-mode-second-beep",
@@ -37438,7 +37527,7 @@
   "slug": "gta6-new-ps5-first-steps",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:56 ET",
@@ -37457,6 +37546,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 10:58 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 1:30 PM ET"
    ]
   ],
   "publish": [
@@ -37467,21 +37586,22 @@
   "video": "output/gta6-new-ps5-first-steps/gta6-new-ps5-first-steps-short.mp4",
   "duration": 20.5,
   "spec_hash": "55c22c548de988ada211afc73362d3ab57bf9b9bc742393e9a018e1fd046dc4e",
-  "evaluated_at": "2027-01-01 10:56 ET",
-  "evaluated_iso": "2027-01-01T10:56:03-05:00",
+  "evaluated_at": "2027-01-01 10:58 ET",
+  "evaluated_iso": "2027-01-01T10:58:36-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
   ],
   "slot_kind": "trial",
-  "video_sha256": "c09e7be1be5bf84305c92475a71c19c92a2364baccb18bd4e79825adf4ab7fdd"
+  "video_sha256": "c09e7be1be5bf84305c92475a71c19c92a2364baccb18bd4e79825adf4ab7fdd",
+  "video_id": "pV5tbZyHzpo"
  },
  "gta6-choke-bet-1000:short:youtube-en": {
   "slug": "gta6-choke-bet-1000",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:56 ET",
@@ -37500,6 +37620,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 7:30 PM ET"
    ]
   ],
   "publish": [
@@ -37510,13 +37660,14 @@
   "video": "output/gta6-choke-bet-1000/gta6-choke-bet-1000-short.mp4",
   "duration": 17.0,
   "spec_hash": "14885e51d4b18e2f6908bf21e3166cd3d885b2bd28cc6cc113f4c7511a15bae0",
-  "evaluated_at": "2027-01-01 10:56 ET",
-  "evaluated_iso": "2027-01-01T10:56:16-05:00",
+  "evaluated_at": "2027-01-01 11:00 ET",
+  "evaluated_iso": "2027-01-01T11:00:11-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
-  "video_sha256": "d5c37d9b05e8cd97ad85d9e2a893d01e48144a20f40507ffe125bba2377d78a6"
+  "video_sha256": "d5c37d9b05e8cd97ad85d9e2a893d01e48144a20f40507ffe125bba2377d78a6",
+  "video_id": "K4kiAnZ1gS4"
  },
  "gta6-which-console-has-it:short:youtube-en": {
   "slug": "gta6-which-console-has-it",
@@ -37607,7 +37758,7 @@
   "slug": "gta6-which-console-has-it",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:57 ET",
@@ -37626,6 +37777,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 11:00 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 5:30 PM ET"
    ]
   ],
   "publish": [
@@ -37636,20 +37817,21 @@
   "video": "output/gta6-which-console-has-it/gta6-which-console-has-it-short-es.mp4",
   "duration": 21.8,
   "spec_hash": "db89169bf920bf67c8e5caf9b7e12cd7961a3bf3a6c40a796c6788f9ab8f0c4b",
-  "evaluated_at": "2027-01-01 10:57 ET",
-  "evaluated_iso": "2027-01-01T10:56:52-05:00",
+  "evaluated_at": "2027-01-01 11:00 ET",
+  "evaluated_iso": "2027-01-01T10:59:48-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "f7f27bbd33700dc046bf650b2c6758130560c362366135fe2c5d3d7b0a39c6d7",
-  "sent_description_sha256": "b0348ba1407a31894ad1d036af3eec914ebf4cd218e0aa05a1a429938fbc5e08"
+  "sent_description_sha256": "b0348ba1407a31894ad1d036af3eec914ebf4cd218e0aa05a1a429938fbc5e08",
+  "video_id": "1FtZRkcggPA"
  },
  "gta6-new-ps5-first-steps:short:youtube-es": {
   "slug": "gta6-new-ps5-first-steps",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:57 ET",
@@ -37668,6 +37850,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 10:59 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-02 8:00 PM ET"
    ]
   ],
   "publish": [
@@ -37678,8 +37890,8 @@
   "video": "output/gta6-new-ps5-first-steps/gta6-new-ps5-first-steps-short-es.mp4",
   "duration": 29.2,
   "spec_hash": "777e1370755ba4a0fa8d955a480be1edc54547b6be12794f144b87bb45212072",
-  "evaluated_at": "2027-01-01 10:57 ET",
-  "evaluated_iso": "2027-01-01T10:57:11-05:00",
+  "evaluated_at": "2027-01-01 10:59 ET",
+  "evaluated_iso": "2027-01-01T10:58:50-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -37687,7 +37899,8 @@
   ],
   "slot_kind": "trial",
   "video_sha256": "bd008c7bd468c32589defedcc22f02f84cec2978077ee61acaaa8fde2da20d55",
-  "sent_description_sha256": "a675746bf9eabdadb72cc7265cd1c9a985c2ba99b79160c44a303a465d531100"
+  "sent_description_sha256": "a675746bf9eabdadb72cc7265cd1c9a985c2ba99b79160c44a303a465d531100",
+  "video_id": "8TIH4V8oSKU"
  },
  "gta6-settings-change-first:short:youtube-es": {
   "slug": "gta6-settings-change-first",
