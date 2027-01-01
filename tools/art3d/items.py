@@ -352,6 +352,20 @@ def bet():
     box(1.45, -1.02, .05, .55, .05, .16, mat("#d8203a", .6), .01)
 
 
+def two_places():
+    """A strip of beach with two map pins that both say "?": two sources, two places. Not a real map."""
+    box(0, -1.55, .0, 5.1, 2.0, .05, mat("#2fa7c9", .2, coat=.8), .02)
+    box(0, -.52, .02, 5.1, .1, .05, mat("#f4fbff", .5), .03)
+    palm(-2.05, 1.5, 2.5, .3, 3)
+    palm(2.1, 1.6, 2.2, .35, 5)
+    for x, y, col in ((-1.0, .35, PINK), (1.0, .35, "#16c9b6")):
+        m = mat(col, .35, coat=.5, glow=.25)
+        cyl(x, y, .08, .02, 1.15, m, r2=.52, seg=48)
+        ball(x, y, 1.45, .62, m)
+        cyl(x, y - .63, 1.45 - .03, .42, .06, mat("#fffdf5", .6), rot=(90, 0, 0), seg=48)
+        text("?", x, y - .7, 1.45, .72, mat("#1b0b3a", .5), .012)
+
+
 def console(x=0, y=0, s=1.0, color="#f4f1fb", feet=True):
     """A made-up white games console lying flat: no real model, no logo."""
     def one():
@@ -635,6 +649,7 @@ SCENES = {
     "pool": lambda: single(pool, "#5a2a8c", size=5.4, dist=10.8, z=.85, az=-16, el=20),
     "safe-6769": lambda: single(dock_safe, "#1f6fa8", size=5.2, dist=11.2, z=.75, az=-10, el=12, code="6 7 6 9"),
     "bet-1000": lambda: single(bet, "#33304a", size=4.8, dist=8.4, z=.5, az=-12, el=14),
+    "two-places": lambda: single(two_places, "#e0bd86", size=5.4, dist=9.4, z=.95, az=-6, el=14),
     "new-console": lambda: single(newps, "#5a2a8c", size=5.4, dist=9.4, z=.7, az=-14, el=18),
     "console-update": lambda: single(updating, "#33304a", size=5.2, dist=9.0, z=.85, az=-10, el=10),
     "console-move": lambda: single(moving, "#1f6fa8", size=5.6, dist=9.8, z=.6, az=-8, el=18),
