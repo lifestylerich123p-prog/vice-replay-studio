@@ -37433,5 +37433,347 @@
   "video_sha256": "15ec9aad627297ff1b84b5c1fe72b9294c3eb0b74bba2d5904bf731d518d8a68",
   "sent_description_sha256": "8264dca05ad00af97975175c1383248be954eb6bc23e5a552f7296dc87362d93",
   "video_id": "W5HtrSAgp8Q"
+ },
+ "gta6-new-ps5-first-steps:short:youtube-en": {
+  "slug": "gta6-new-ps5-first-steps",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:56 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "1:30 PM"
+  ],
+  "title": "New PS5? Do these 4 things before GTA 6 🎮 #GTA6",
+  "video": "output/gta6-new-ps5-first-steps/gta6-new-ps5-first-steps-short.mp4",
+  "duration": 20.5,
+  "spec_hash": "55c22c548de988ada211afc73362d3ab57bf9b9bc742393e9a018e1fd046dc4e",
+  "evaluated_at": "2027-01-01 10:56 ET",
+  "evaluated_iso": "2027-01-01T10:56:03-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "c09e7be1be5bf84305c92475a71c19c92a2364baccb18bd4e79825adf4ab7fdd"
+ },
+ "gta6-choke-bet-1000:short:youtube-en": {
+  "slug": "gta6-choke-bet-1000",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:56 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "7:30 PM"
+  ],
+  "title": "GTA 6 jiu-jitsu guy: the $1,000 bet 🥋 #GTA6",
+  "video": "output/gta6-choke-bet-1000/gta6-choke-bet-1000-short.mp4",
+  "duration": 17.0,
+  "spec_hash": "14885e51d4b18e2f6908bf21e3166cd3d885b2bd28cc6cc113f4c7511a15bae0",
+  "evaluated_at": "2027-01-01 10:56 ET",
+  "evaluated_iso": "2027-01-01T10:56:16-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "d5c37d9b05e8cd97ad85d9e2a893d01e48144a20f40507ffe125bba2377d78a6"
+ },
+ "gta6-which-console-has-it:short:youtube-en": {
+  "slug": "gta6-which-console-has-it",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:56 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-03",
+   "1:30 PM"
+  ],
+  "title": "Is GTA 6 on PC, PS4, Switch 2 or Xbox One? 🎮 #GTA6",
+  "video": "output/gta6-which-console-has-it/gta6-which-console-has-it-short.mp4",
+  "duration": 19.0,
+  "spec_hash": "a174590a854cacd5ce0ae0db4c048f0663d767d996467bc2c2b1a366f49c79dc",
+  "evaluated_at": "2027-01-01 10:56 ET",
+  "evaluated_iso": "2027-01-01T10:56:27-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "6178c33f88492d69f36a2765a18b2c82259582c46b9482a134b33c4a7b3909fb"
+ },
+ "gta6-settings-change-first:short:youtube-en": {
+  "slug": "gta6-settings-change-first",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:56 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:56 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-03",
+   "7:30 PM"
+  ],
+  "title": "GTA 6 settings to change first (PS5 + Xbox) ⚙️ #GTA6",
+  "video": "output/gta6-settings-change-first/gta6-settings-change-first-short.mp4",
+  "duration": 19.4,
+  "spec_hash": "cc9a5b2727ed40f0083b5046b41507d88d1ba76f29cf5307b4551c10117157e8",
+  "evaluated_at": "2027-01-01 10:56 ET",
+  "evaluated_iso": "2027-01-01T10:56:39-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "title: 'GTA 6 settings to change first (PS5 + Xbox) ⚙️' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "e9db353a7a3b5133a6b2f3c42e0654206dad940e0b420227d78f8d14fa8ba521"
+ },
+ "gta6-which-console-has-it:short:youtube-es": {
+  "slug": "gta6-which-console-has-it",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:57 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "5:30 PM"
+  ],
+  "title": "¿GTA 6 está en PC, Switch 2, PS4 o Xbox One? 🎮 #GTA6",
+  "video": "output/gta6-which-console-has-it/gta6-which-console-has-it-short-es.mp4",
+  "duration": 21.8,
+  "spec_hash": "db89169bf920bf67c8e5caf9b7e12cd7961a3bf3a6c40a796c6788f9ab8f0c4b",
+  "evaluated_at": "2027-01-01 10:57 ET",
+  "evaluated_iso": "2027-01-01T10:56:52-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "f7f27bbd33700dc046bf650b2c6758130560c362366135fe2c5d3d7b0a39c6d7",
+  "sent_description_sha256": "b0348ba1407a31894ad1d036af3eec914ebf4cd218e0aa05a1a429938fbc5e08"
+ },
+ "gta6-new-ps5-first-steps:short:youtube-es": {
+  "slug": "gta6-new-ps5-first-steps",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:57 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-02",
+   "8:00 PM"
+  ],
+  "title": "PS5 nueva: 4 cosas que hacer antes de jugar GTA 6 🎮 #GTA6",
+  "video": "output/gta6-new-ps5-first-steps/gta6-new-ps5-first-steps-short-es.mp4",
+  "duration": 29.2,
+  "spec_hash": "777e1370755ba4a0fa8d955a480be1edc54547b6be12794f144b87bb45212072",
+  "evaluated_at": "2027-01-01 10:57 ET",
+  "evaluated_iso": "2027-01-01T10:57:11-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "bd008c7bd468c32589defedcc22f02f84cec2978077ee61acaaa8fde2da20d55",
+  "sent_description_sha256": "a675746bf9eabdadb72cc7265cd1c9a985c2ba99b79160c44a303a465d531100"
+ },
+ "gta6-settings-change-first:short:youtube-es": {
+  "slug": "gta6-settings-change-first",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:57 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:57 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:57 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-03",
+   "5:30 PM"
+  ],
+  "title": "Configuración de GTA 6: cambia estos 3 ajustes primero ⚙️ #GTA6",
+  "video": "output/gta6-settings-change-first/gta6-settings-change-first-short-es.mp4",
+  "duration": 24.8,
+  "spec_hash": "85f7e6a55ed9c1dfaad325079249d87488b31844cea16ba61d8d6c1ee5948ef4",
+  "evaluated_at": "2027-01-01 10:57 ET",
+  "evaluated_iso": "2027-01-01T10:57:38-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "title: 'GTA 6 settings to change first (PS5 + Xbox) ⚙️' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "258ddf9c8ddf024325e0fe79120ee2a35af32001e9eac55da33ba225b6786992",
+  "sent_description_sha256": "3d4cb7f6a136edba1b210234e5a32c5cd4df108c63477b32cfed535578888b1b"
+ },
+ "gta6-choke-bet-1000:short:youtube-es": {
+  "slug": "gta6-choke-bet-1000",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "AUTO_APPROVED",
+  "history": [
+   [
+    "2027-01-01 10:58 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 10:58 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 10:58 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ]
+  ],
+  "publish": [
+   "2027-01-03",
+   "8:00 PM"
+  ],
+  "title": "El tipo del jiu-jitsu en GTA 6: la apuesta de $1,000 🥋 #GTA6",
+  "video": "output/gta6-choke-bet-1000/gta6-choke-bet-1000-short-es.mp4",
+  "duration": 20.5,
+  "spec_hash": "01aaaa96c4a5186940cde81935ef59281068a99bcf0cff943a2978b320bfafdf",
+  "evaluated_at": "2027-01-01 10:58 ET",
+  "evaluated_iso": "2027-01-01T10:57:59-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [],
+  "slot_kind": "trial",
+  "video_sha256": "e5f6103fe5cf72d023eb0eeb684fecaf6e60f4f998a2c98ef244c68490f699af",
+  "sent_description_sha256": "ca6b23bc2e7bb54e55557dbc3e0e7ac1ce2544213af845e277191d98f46f0552"
  }
 }
