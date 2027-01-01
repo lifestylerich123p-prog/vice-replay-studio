@@ -1,0 +1,446 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-key-valuables-how",
+ "title": "GTA 6 key valuables: why your robbery didn't count",
+ "first_frame": "Our 3D safe marked OK next to a car marked with a question mark, lettering 'HIDEOUT CLEARED / STILL NOT DONE'",
+ "short_title": "GTA 6 key valuables: why your robbery didn't count 👀 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 key valuables: why your robbery didn't count 👀 #GTA6 #Shorts",
+  "GTA 6 illegal operations: take this or it won't count #GTA6 #Shorts",
+  "GTA 6 La Cascara Motel key valuables: all three #GTA6 #Shorts"
+ ],
+ "short_description": "Why a hideout robbery (Illegal Operation) in GTA 6 doesn't show as completed: you left a Key Valuable behind.\n\nA Key Valuable can be a safe, a special gun, a watch or a car. At La Cascara Motel in Port Gellhorn there are three: the safe (code 6969), the Scrapper VF5 and the Firebug Dominator car.\n\nHow to check: open the map and hover over the hideout's icon. A question mark under it means something is still missing (VICE).\n\nAll 39 hideouts and what to take: https://vicereplay.com/guides/gta-6-illegal-operations/\n\nThe safe and car picture is our own drawing, not from the game. Sources: VICE, GTABase, The Click, GamesRadar+, Game8. Vice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.\n\n#GTA6\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Did yours count? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿El tuyo contó? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "gta 6 key valuables",
+  "gta 6 illegal operations",
+  "gta 6 la cascara motel key valuables",
+  "gta 6 robbery opportunity",
+  "gta 6 pest control trophy",
+  "gta 6 illegal operations locations",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Objetos de valor en GTA 6: por qué tu robo no contó 👀 #GTA6",
+  "title_options": [
+   "Objetos de valor en GTA 6: por qué tu robo no contó 👀 #GTA6",
+   "Operaciones ilegales de GTA 6: sin esto no cuentan #GTA6",
+   "Motel La Cascara en GTA 6: los 3 objetos de valor #GTA6"
+  ],
+  "description": "Por qué un robo a una guarida (Illegal Operation) en GTA 6 no sale como completado: dejaste un Key Valuable (objeto de valor).\n\nPuede ser una caja fuerte, un arma especial, un reloj o un carro. En el motel La Cascara, en Port Gellhorn, son tres: la caja fuerte (código 6969), la Scrapper VF5 y el carro Firebug Dominator.\n\nCómo revisar: abre el mapa y pon el cursor sobre el icono de la guarida. Si sale un signo de pregunta debajo, todavía falta algo (VICE).\n\nLas 39 guaridas y qué llevarte: https://vicereplay.com/es/guias/operaciones-ilegales-gta-6/\n\nEl dibujo de la caja fuerte y el carro es nuestro, no del juego. Fuentes: VICE, GTABase, The Click, GamesRadar+, Game8. Vice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.\n\n#GTA6\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "objetos de valor gta 6",
+   "operaciones ilegales gta 6",
+   "motel la cascara gta 6",
+   "gta 6 operaciones ilegales ubicaciones",
+   "guaridas gta 6",
+   "key valuables gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
+  "https://www.theclick.gg/gta-6-how-to-rob-gang-hideouts/",
+  "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+  "https://game8.co/games/GTA-6/archives/638612"
+ ],
+ "facts_note": "Jan 1: follow-up to the laptop password Short (13x baseline); typed in YouTube autocomplete; one researcher read the pages, quotes machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-followup:gta6-key-valuables-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "HIDEOUT CLEARED STILL NO",
+   "text": "You cleared a gang hideout in GTA 6, and it still doesn't count.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "HIDEOUT CLEARED",
+     "STILL NOT DONE"
+    ],
+    "pink": [
+     "STILL NOT DONE"
+    ],
+    "seed": 10221,
+    "src": "VICE · The Click",
+    "bg": "photo:media/art/mini-loot.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "GUARIDA LIMPIA Y NO CUEN",
+   "text_es": "Limpiaste una guarida en GTA 6 y todavía no cuenta.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "GUARIDA LIMPIA",
+     "Y NO CUENTA"
+    ],
+    "pink": [
+     "Y NO CUENTA"
+    ],
+    "seed": 10221,
+    "src": "VICE · The Click",
+    "locale": "es",
+    "bg": "photo:media/art/mini-loot.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "KEY VALUABLES TAKE THEM",
+   "text": "You left a key valuable behind. You need every one of them.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "KEY VALUABLES",
+     "TAKE THEM ALL"
+    ],
+    "pink": [
+     "TAKE THEM ALL"
+    ],
+    "seed": 10222,
+    "src": "VICE · GTABase"
+   },
+   "headline_es": "OBJETOS DE VALOR LLÉVATE",
+   "text_es": "Te faltó un objeto de valor. Tienes que llevártelos todos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "OBJETOS DE VALOR",
+     "LLÉVATELOS TODOS"
+    ],
+    "pink": [
+     "LLÉVATELOS TODOS"
+    ],
+    "seed": 10222,
+    "src": "VICE · GTABase",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "LA CASCARA MOTEL",
+   "text": "At La Cascara Motel that's the safe, one special gun, and even the car.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "title": "KEY VALUABLES",
+    "items": [
+     [
+      "Safe",
+      "TAKE IT"
+     ],
+     [
+      "Scrapper VF5",
+      "TAKE IT"
+     ],
+     [
+      "Firebug Dominator",
+      "THE CAR TOO"
+     ]
+    ],
+    "seed": 10223,
+    "src": "GamesRadar+ · Game8"
+   },
+   "headline_es": "MOTEL LA CASCARA",
+   "text_es": "En el motel La Cascara son la caja fuerte, un arma especial y hasta el carro.",
+   "chart_es": {
+    "type": "list",
+    "title": "OBJETOS DE VALOR",
+    "items": [
+     [
+      "Caja fuerte",
+      "SÍ"
+     ],
+     [
+      "Scrapper VF5",
+      "SÍ"
+     ],
+     [
+      "Firebug Dominator",
+      "EL CARRO TAMBIÉN"
+     ]
+    ],
+    "seed": 10223,
+    "src": "GamesRadar+ · Game8"
+   }
+  },
+  {
+   "headline": "CHECK THE MAP ? = MISSIN",
+   "text": "Check your map. A question mark on the hideout means something's missing.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHECK THE MAP",
+     "? = MISSING"
+    ],
+    "pink": [
+     "? = MISSING"
+    ],
+    "seed": 10224,
+    "src": "VICE",
+    "bg": "photo:media/art/mini-loot.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "MIRA EL MAPA ? = FALTA A",
+   "text_es": "Revisa el mapa. Si la guarida tiene un signo de pregunta, falta algo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "MIRA EL MAPA",
+     "? = FALTA ALGO"
+    ],
+    "pink": [
+     "? = FALTA ALGO"
+    ],
+    "seed": 10224,
+    "src": "VICE",
+    "locale": "es",
+    "bg": "photo:media/art/mini-loot.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   }
+  },
+  {
+   "headline": "DID IT COUNT? YES OR NO",
+   "text": "Did yours count? Comment yes or no.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID IT COUNT?",
+     "YES OR NO"
+    ],
+    "pink": [
+     "YES OR NO"
+    ],
+    "seed": 10225,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "¿CONTÓ? COMENTA SÍ O NO",
+   "text_es": "Dime si el tuyo contó. Comenta que sí o que no.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CONTÓ?",
+     "COMENTA SÍ O NO"
+    ],
+    "pink": [
+     "COMENTA SÍ O NO"
+    ],
+    "seed": 10225,
+    "locale": "es",
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "A hideout robbery only counts as completed when every key valuable is taken",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "still doesn't count",
+    "key valuable behind",
+    "every one of them"
+   ],
+   "keywords_es": [
+    "todavía no cuenta",
+    "objeto de valor",
+    "llevártelos todos"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "You must obtain every Key Valuable at an Illegal Operation for the robbery to count as completed",
+     "quote": "You must obtain every Key Valuable at an Illegal Operation for the robbery to count as completed",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d821eed2f9a13a52",
+      "q": "68e3c31b62f4",
+      "fetched": "2027-01-01T06:34:12Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-how-to-rob-gang-hideouts/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "A missing key valuable can prevent completion even if every enemy has been defeated.",
+     "quote": "A missing key valuable can prevent completion even if every enemy has been defeated.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f0a6f83ca52a63db",
+      "q": "6d58d244f8f2",
+      "fetched": "2027-01-01T06:20:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Take them all to complete it.",
+     "quote": "Take them all to complete it.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "4e6d88f06d248a81",
+      "q": "eebe858f2208",
+      "fetched": "2027-01-01T06:34:13Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "La Cascara Motel's key valuables are a safe, the Scrapper VF5 and the Firebug Dominator car",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "La Cascara Motel",
+    "even the car"
+   ],
+   "keywords_es": [
+    "motel La Cascara",
+    "hasta el carro"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Safe / Vapid Firebug Dominator vehicle / \"Scrapper\" VF5 SMG",
+     "quote": "Safe / Vapid Firebug Dominator vehicle / \"Scrapper\" VF5 SMG",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "4a2c7396888ad493",
+      "q": "fd2b8777e339",
+      "fetched": "2027-01-01T06:34:13Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638612",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Scrapper VF5C Firebug Dominator",
+     "quote": "Scrapper VF5C Firebug Dominator",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2026-12-31",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2026-12-31",
+      "sha": "6895ca165256f248",
+      "q": "34ff8ee677ca",
+      "fetched": "2026-12-31T18:33:50Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A question mark under the hideout icon on the map means a key valuable is missing",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "question mark"
+   ],
+   "keywords_es": [
+    "signo de pregunta"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "If you see a question mark under the icon, you do not have all the key valuables yet.",
+     "quote": "If you see a question mark under the icon, you do not have all the key valuables yet.",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d821eed2f9a13a52",
+      "q": "79c8a4fd1501",
+      "fetched": "2027-01-01T06:34:12Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-how-to-rob-gang-hideouts/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Check the marker before leaving: it indicates how many valuables are required.",
+     "quote": "Check the marker before leaving: it indicates how many valuables are required.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f0a6f83ca52a63db",
+      "q": "c91ec14a5fab",
+      "fetched": "2027-01-01T06:20:10Z"
+     }
+    }
+   ]
+  }
+ ]
+}

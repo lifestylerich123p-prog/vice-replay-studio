@@ -1,0 +1,587 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "series": "How To",
+ "use_gameplay": false,
+ "claim_status": "community-found",
+ "hook_type": "immediate-answer",
+ "hook_type_es": "immediate-answer",
+ "mood": "bright",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "slug": "gta6-port-gellhorn-three-codes-how",
+ "title": "GTA 6 Kingpin Bowling safe code + 2 more",
+ "first_frame": "Our 3D wall map with 6823, 6969 and 0300 pinned on it, lettering 'ONE MAP / 3 SAFE CODES'",
+ "short_title": "GTA 6 Kingpin Bowling safe code + 2 more 🔐 #GTA6 #Shorts",
+ "short_title_options": [
+  "GTA 6 Kingpin Bowling safe code + 2 more 🔐 #GTA6 #Shorts",
+  "GTA 6 Port Gellhorn safe codes: one map, all three 🔐 #GTA6 #Shorts",
+  "GTA 6 safe codes: Kingpin, Brooks, La Cascara #GTA6 #Shorts"
+ ],
+ "short_description": "GTA 6 Port Gellhorn safe codes:\n\nKingpin Bowling: 0300 (small office at the back)\nLa Cascara Motel: 6969 (room on the top floor)\nBrooks Boatworks: 6823 (warehouse safe)\n\nAll three are written on one wall map, upstairs at Brooks Boatworks in north Port Gellhorn. You can also type them without seeing the map (The Click). Type the zeros in 0300.\n\nEach place is a gang hideout with high security, so go in armed.\n\nAll the fixed codes: https://vicereplay.com/guides/gta-6-safe-codes/\n\nMap: Rockstar Games' official Leonida map; the pin marks the area, not the exact door. The wall map with the codes is our own drawing, not the one in the game. Sources: VICE, Game8, The Click, GTABase, GamesRadar+. Vice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.\n\n#GTA6\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+ "pinned_comment": "Which one opened? Reply ✅ — or 😭 👇",
+ "short_pinned_comment_es": "¿Se abrieron? Comenta ✅ — o 😭 👇",
+ "tags": [
+  "gta 6 kingpin bowling safe code",
+  "gta 6 brooks boatworks safe code",
+  "gta 6 la cascara motel safe code",
+  "gta 6 port gellhorn safe codes",
+  "gta 6 kingpin bowling",
+  "gta 6 safe codes",
+  "GTA VI"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi",
+  "#gta6tips"
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "short_es": {
+  "title": "Código de Kingpin Bowling en GTA 6 + 2 cajas más 🔐 #GTA6",
+  "title_options": [
+   "Código de Kingpin Bowling en GTA 6 + 2 cajas más 🔐 #GTA6",
+   "Códigos de Port Gellhorn en GTA 6: tres cajas #GTA6",
+   "GTA 6 La Cascara Motel y Kingpin: los códigos #GTA6"
+  ],
+  "description": "Códigos de las cajas fuertes de Port Gellhorn en GTA 6:\n\nKingpin Bowling (el boliche): 0300 (oficina pequeña al fondo)\nLa Cascara Motel: 6969 (cuarto del último piso)\nBrooks Boatworks: 6823 (la caja del almacén)\n\nLos tres están escritos en un mismo mapa de pared, arriba en Brooks Boatworks, al norte de Port Gellhorn. También puedes escribirlos sin ver el mapa (The Click). En 0300, escribe también los ceros.\n\nCada lugar es la guarida de una banda con seguridad alta: ve con armas.\n\nTodos los códigos fijos: https://vicereplay.com/es/guias/codigos-cajas-fuertes-gta-6/\n\nMapa: el mapa oficial de Leonida de Rockstar Games; el pin marca la zona, no la puerta exacta. El mapa de pared con los códigos es un dibujo nuestro, no el del juego. Fuentes: VICE, Game8, The Click, GTABase, GamesRadar+. Vice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.\n\n#GTA6\nVice Replay es un canal de fans, no afiliado a Rockstar Games ni Take-Two.",
+  "tags": [
+   "kingpin bowling gta 6",
+   "codigo kingpin bowling gta 6",
+   "la cascara motel gta 6",
+   "brooks boatworks gta 6",
+   "codigo caja fuerte gta 6",
+   "cajas fuertes gta 6",
+   "GTA VI"
+  ]
+ },
+ "sources": [
+  "https://www.vice.com/en/article/all-gta-6-safe-codes-illegal-operations/",
+  "https://www.theclick.gg/gta-6-port-gellhorn-safe-codes/",
+  "https://www.gtabase.com/gta-6/map/?feature=safe",
+  "https://game8.co/games/GTA-6/archives/638784",
+  "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
+  "https://www.theclick.gg/gta-6-all-illegal-gang-operations-locations/",
+  "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+  "https://www.gtabase.com/gta-6/map/?feature=gang-operation"
+ ],
+ "facts_note": "Jan 1: follow-up to the laptop password Short (13x baseline); typed in YouTube autocomplete; we read the pages, quotes machine-checked with studio.sourcecheck.",
+ "proposal_id": "dec31-followup:gta6-port-gellhorn-three-codes-how",
+ "recipe_version": 2,
+ "sound": 2,
+ "look": 2,
+ "short": [
+  {
+   "headline": "ONE WALL MAP 3 SAFE CODE",
+   "text": "One wall map in GTA 6 gives you three safe codes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "ONE WALL MAP",
+     "3 SAFE CODES"
+    ],
+    "pink": [
+     "3 SAFE CODES"
+    ],
+    "seed": 10121,
+    "src": "VICE · Game8 · The Click · GTABase",
+    "bg": "photo:media/art/mini-map-3-codes.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "UN SOLO MAPA 3 CÓDIGOS",
+   "text_es": "Un solo mapa en la pared te da tres códigos en GTA 6.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "UN SOLO MAPA",
+     "3 CÓDIGOS"
+    ],
+    "pink": [
+     "3 CÓDIGOS"
+    ],
+    "seed": 10121,
+    "src": "VICE · Game8 · The Click · GTABase",
+    "locale": "es",
+    "bg": "photo:media/art/mini-map-3-codes.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "payoff": false
+  },
+  {
+   "headline": "BROOKS BOATWORKS",
+   "text": "It's upstairs at Brooks Boatworks, in north Port Gellhorn.",
+   "keep_media": true,
+   "chart": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Brooks Boatworks",
+    "n": 1,
+    "src": "VICE · The Click",
+    "dx": 0,
+    "dy": -0.02,
+    "to": 0.28
+   },
+   "headline_es": "BROOKS BOATWORKS",
+   "text_es": "Está arriba, en un taller de barcos al norte de Port Gellhorn.",
+   "chart_es": {
+    "type": "map",
+    "at": "Port Gellhorn",
+    "label": "Brooks Boatworks",
+    "n": 1,
+    "src": "VICE · The Click",
+    "dx": 0,
+    "dy": -0.02,
+    "to": 0.28,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ALL THREE CODES",
+   "text": "Brooks Boatworks: six eight two three. La Cascara Motel: six nine six nine. Kingpin Bowling: zero three zero zero.",
+   "keep_media": true,
+   "chart": {
+    "type": "list",
+    "title": "PORT GELLHORN",
+    "items": [
+     [
+      "Brooks Boatworks",
+      "6823"
+     ],
+     [
+      "La Cascara Motel",
+      "6969"
+     ],
+     [
+      "Kingpin Bowling",
+      "0300"
+     ]
+    ],
+    "seed": 10122,
+    "src": "VICE · Game8 · The Click · GTABase"
+   },
+   "headline_es": "LOS TRES CÓDIGOS",
+   "text_es": "El taller: seis, ocho, dos, tres. El motel: seis, nueve, seis, nueve. Y el boliche: cero, tres, cero, cero.",
+   "chart_es": {
+    "type": "list",
+    "title": "PORT GELLHORN",
+    "items": [
+     [
+      "Brooks Boatworks",
+      "6823"
+     ],
+     [
+      "La Cascara Motel",
+      "6969"
+     ],
+     [
+      "Kingpin Bowling",
+      "0300"
+     ]
+    ],
+    "seed": 10122,
+    "src": "VICE · Game8 · The Click · GTABase"
+   }
+  },
+  {
+   "headline": "TYPE THEM NO MAP NEEDED",
+   "text": "You can type them without seeing the map.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "TYPE THEM",
+     "NO MAP NEEDED"
+    ],
+    "pink": [
+     "NO MAP NEEDED"
+    ],
+    "seed": 10123,
+    "src": "The Click",
+    "bg": "photo:media/art/mini-map-3-codes.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "ESCRÍBELOS SIN VER EL MA",
+   "text_es": "Puedes escribirlos sin ver el mapa.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "ESCRÍBELOS",
+     "SIN VER EL MAPA"
+    ],
+    "pink": [
+     "SIN VER EL MAPA"
+    ],
+    "seed": 10123,
+    "src": "The Click",
+    "locale": "es",
+    "bg": "photo:media/art/mini-map-3-codes.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   }
+  },
+  {
+   "headline": "GOT ONE OPEN? COMMENT YE",
+   "text": "All three places are guarded. Got one open? Comment yes.",
+   "keep_media": true,
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "GOT ONE OPEN?",
+     "COMMENT YES"
+    ],
+    "pink": [
+     "COMMENT YES"
+    ],
+    "seed": 10124,
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   },
+   "headline_es": "¿ABRISTE ALGUNA? COMENTA",
+   "text_es": "Los tres lugares están vigilados. ¿Abriste alguna? Comenta que sí.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿ABRISTE ALGUNA?",
+     "COMENTA SÍ"
+    ],
+    "pink": [
+     "COMENTA SÍ"
+    ],
+    "seed": 10124,
+    "locale": "es",
+    "bg": "photo:media/official/port-gellhorn-06.jpg"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "claim": "Brooks Boatworks is 6823, La Cascara Motel 6969 and Kingpin Bowling 0300",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "three safe codes",
+    "six eight two three",
+    "six nine six nine",
+    "zero three zero zero"
+   ],
+   "keywords_es": [
+    "tres códigos",
+    "seis, ocho, dos, tres",
+    "seis, nueve, seis, nueve",
+    "cero, tres, cero, cero"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/all-gta-6-safe-codes-illegal-operations/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "Kolt & Associates Brooks Boatworks 6823 Kolt & Associates La Cascara Motel 6969 Kolt & Associates Kingpin Bowling 0300",
+     "quote": "Kolt & Associates Brooks Boatworks 6823 Kolt & Associates La Cascara Motel 6969 Kolt & Associates Kingpin Bowling 0300",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "3d8f1e17ab1b82dc",
+      "q": "3217d1717e25",
+      "fetched": "2027-01-01T06:34:09Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-port-gellhorn-safe-codes/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "6823 for Brooks Boatworks, 6969 for La Cascara Motel and 0300 for Kingpin Bowling",
+     "quote": "6823 for Brooks Boatworks, 6969 for La Cascara Motel and 0300 for Kingpin Bowling",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "11bef24c122e2899",
+      "q": "f00295625b9f",
+      "fetched": "2027-01-01T06:34:10Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=safe",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Kingpin Bowling (office): 0300 La Cascara Motel (lieutenant's room): 6969",
+     "quote": "Kingpin Bowling (office): 0300 La Cascara Motel (lieutenant's room): 6969",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "5199ee1c20887b8c",
+      "q": "ecfacf2974e1",
+      "fetched": "2027-01-01T06:34:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "All three codes are on one wall map upstairs at Brooks Boatworks",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "One wall map",
+    "upstairs at Brooks Boatworks"
+   ],
+   "keywords_es": [
+    "Un solo mapa",
+    "Está arriba"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-port-gellhorn-safe-codes/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "All three combinations are written on the upstairs wall map at Brooks Boatworks.",
+     "quote": "All three combinations are written on the upstairs wall map at Brooks Boatworks.",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "11bef24c122e2899",
+      "q": "f56e38c46fb7",
+      "fetched": "2027-01-01T06:34:10Z"
+     }
+    },
+    {
+     "url": "https://game8.co/games/GTA-6/archives/638784",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "Inside the Brooks Boatworks CCTV control room. Written on the Port Gellhorn map on the wall beside the whiteboard.",
+     "quote": "Inside the Brooks Boatworks CCTV control room. Written on the Port Gellhorn map on the wall beside the whiteboard.",
+     "publisher": "Game8",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "b2414882cf767506",
+      "q": "e064583872f4",
+      "fetched": "2027-01-01T06:34:11Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=safe",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "on the wall map upstairs",
+     "quote": "on the wall map upstairs",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "5199ee1c20887b8c",
+      "q": "d14b32a620c4",
+      "fetched": "2027-01-01T06:34:11Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Brooks Boatworks is in north Port Gellhorn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "north Port Gellhorn"
+   ],
+   "keywords_es": [
+    "al norte de Port Gellhorn"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.vice.com/en/article/gta-6-illegal-operations-locations/",
+     "type": "guide",
+     "published": "2026-12-19",
+     "checked": "direct",
+     "supports": "Northern Port Gellhorn – Near Draper Island bridge",
+     "quote": "Northern Port Gellhorn – Near Draper Island bridge",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d821eed2f9a13a52",
+      "q": "378038bbfd05",
+      "fetched": "2027-01-01T06:34:12Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-all-illegal-gang-operations-locations/",
+     "type": "guide",
+     "published": "2026-11-22",
+     "checked": "direct",
+     "supports": "North Port Gellhorn boatyard, beyond Draper bridge",
+     "quote": "North Port Gellhorn boatyard, beyond Draper bridge",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "61c43b55261d50ea",
+      "q": "39674345870f",
+      "fetched": "2027-01-01T06:34:12Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The codes work without seeing the map first",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "without seeing the map"
+   ],
+   "keywords_es": [
+    "sin ver el mapa"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.theclick.gg/gta-6-port-gellhorn-safe-codes/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "so you can enter the right four digits even before visiting the map",
+     "quote": "so you can enter the right four digits even before visiting the map",
+     "publisher": "The Click",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "11bef24c122e2899",
+      "q": "2785a2807bbd",
+      "fetched": "2027-01-01T06:34:10Z"
+     }
+    },
+    {
+     "url": "https://www.vice.com/en/article/all-gta-6-safe-codes-illegal-operations/",
+     "type": "guide",
+     "published": "2026-11-20",
+     "checked": "direct",
+     "supports": "you can just enter it without picking up the clue first",
+     "quote": "you can just enter it without picking up the clue first",
+     "publisher": "VICE",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "3d8f1e17ab1b82dc",
+      "q": "aca885732aec",
+      "fetched": "2027-01-01T06:34:09Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "All three places are guarded",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "guarded"
+   ],
+   "keywords_es": [
+    "vigilados"
+   ],
+   "wording": "fact",
+   "confidence": "medium",
+   "limitations": "Players' guides, not Rockstar; not tested by us; could change with an update",
+   "evidence": [
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "Brooks Boatworks Security: High",
+     "quote": "Brooks Boatworks Security: High",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "4a2c7396888ad493",
+      "q": "12c77526de0b",
+      "fetched": "2027-01-01T06:34:13Z"
+     }
+    },
+    {
+     "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-illegal-operations/",
+     "type": "guide",
+     "published": "2026-12-10",
+     "checked": "direct",
+     "supports": "La Cascara Motel Security: High",
+     "quote": "La Cascara Motel Security: High",
+     "publisher": "GamesRadar+",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "4a2c7396888ad493",
+      "q": "c8867e287d71",
+      "fetched": "2027-01-01T06:34:13Z"
+     }
+    },
+    {
+     "url": "https://www.gtabase.com/gta-6/map/?feature=gang-operation",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Kolt & Associates have a pill operation hidden in the abandoned Kingpin Bowling alley. Gang: Kolt & Associates. Security: High.",
+     "quote": "Kolt & Associates have a pill operation hidden in the abandoned Kingpin Bowling alley. Gang: Kolt & Associates. Security: High.",
+     "publisher": "GTABase",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "4e6d88f06d248a81",
+      "q": "65cdc6aab8cf",
+      "fetched": "2027-01-01T06:34:13Z"
+     }
+    }
+   ]
+  }
+ ]
+}

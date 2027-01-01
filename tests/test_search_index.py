@@ -47,6 +47,15 @@ class SearchIndex(unittest.TestCase):
             self.assertLess(len(json.dumps(rest, ensure_ascii=False, separators=(",", ":")).encode()), 60 * 1024)
             self.assertLess(len(gzip.compress(raw)), 40 * 1024)
 
+    def test_a_place_does_not_repeat_its_own_words(self):
+        """Jan 1: the words a place is found by never repeat its title or each other (they cost 1 KB as sent)."""
+        for lang in ("en", "es"):
+            for it in self.load(lang)["items"]:
+                if it[0] in ("spot", "place"):
+                    words = it[4].lower().split()
+                    self.assertEqual(len(words), len(set(words)), it[:4])
+                    self.assertFalse([w for w in words if w in it[2].lower().split()], it[:4])
+
     def test_an_answer_without_a_title_finds_it_in_its_guide(self):
         """Dec 30: the title isn't repeated in every answer; the page's own row in the same file has it."""
         for lang in ("en", "es"):

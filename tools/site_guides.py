@@ -16,6 +16,7 @@ TAG = "vicereplay-20"
 YT = "https://www.youtube.com/@vicereplaytv-q8s"
 YT_ES = "https://www.youtube.com/@vicereplayes"  # Vice Replay en Español (UCWPnqYqYu9_CLsJ8Bk1MPgQ)
 import re as _re
+import unicodedata as _ud
 from studio import skin as _skin  # Dec 28: the look (docs/SKIN.md). The two hand-made pages go back to their version without it first
 _skin.begin(SITE)
 # Deals shown as direct Amazon buttons on the links page (bio link) and the homepage. Update prices here when they
@@ -610,6 +611,7 @@ TOPIC_RULES = [  # first match wins; slugs in EN and ES
     # Dec 23 (rare-car search gaps): the rare-car pair is a "where to find" page; no other key matched it (it fell to news)
     ("map", ("map", "mapa", "shoe", "zapatos", "easter", "secret", "where", "places", "rare-car", "carros-raros",
              "christmas-house", "casa-de-navidad", "ghost-ship", "barco-fantasma", "ufo", "ovni", "ghost-lady", "mujer-fantasma",
+             "illegal-operations", "operaciones-ilegales",
              "garage-codes", "codigos-de-garajes", "hidden-cars", "carros-escondidos", "donde-esta", "legendary-animals", "animales-legendarios",
              # Dec 30: shops and player guides matched no rule and sat under "News & numbers" (test_no_player_guide_is_news)
              "clothing", "tiendas-de-ropa", "tattoo", "masks", "jewelry", "shopping-guide")),  # Dec 27: codes and hidden cars  # Dec 24: the Christmas house is a "where is it" page (it fell to news)
@@ -2657,6 +2659,18 @@ def shown_answer(a):
     return a[:c if c > 0 else 170] + "…"
 
 
+def new_words(title, words):
+    """Jan 1: a place's search words without the ones its title or an earlier word already has ("Vice City" + "Vice City
+    Vice City"). The matcher reads word by word and ignores capitals and accents, so every search finds the same."""
+    fold = lambda x: _re.findall(r"[a-z0-9$]+", "".join(c for c in _ud.normalize("NFD", x.lower()) if not _ud.combining(c)))
+    seen, out = set(fold(title)), []
+    for w in words.split():
+        if not set(fold(w)) <= seen:
+            seen |= set(fold(w))
+            out.append(w)
+    return " ".join(out)
+
+
 def write_search_index():
     """Nov 30 (owner: universal search over existing structured data, language-specific, spoiler-safe, free, client-side):
     /js/search-<lang>.json = every indexable guide + map pin + vehicle IN THAT LANGUAGE, as [kind, category, title, url,
@@ -2692,7 +2706,7 @@ def write_search_index():
             if MAP_V2:  # Dec 7: EN + ES names from the location registry, so either language finds the spot
                 al = [*al, *_mapv2.search_names(_mapv2.pin_records(_REG).get(p["id"]))]
             items.append(["place" if p["cat"] == "places" else "spot", cats[p["cat"]][lang], p[lang]["t"],
-                          f"{map_url}#{p['id']}", " ".join([p.get("at", ""), *al])])
+                          f"{map_url}#{p['id']}", new_words(p[lang]["t"], " ".join([p.get("at", ""), *al]))])
         for path in (MAP_CAT_PAGES if MAP_V2 else []):  # Dec 7: the map category pages are findable too
             if path.startswith("es/") == (lang == "es"):
                 c = _mapv2.CATEGORY_TEXT[next(k for k in _mapv2.CATEGORY_SLUGS if _mapv2.category_path(k, lang) == path)][lang]

@@ -1,7 +1,7 @@
 {
- "pages": 546,
- "indexable": 168,
- "sitemap": 168,
+ "pages": 548,
+ "indexable": 170,
+ "sitemap": 170,
  "weakly_linked": [
   [
    1,
@@ -19,10 +19,9 @@
   "title over 70 characters on /guides/gta-6-physical-edition/ (71)",
   "title over 70 characters on /guides/gta-6-radio-stations/ (77)",
   "title over 70 characters on /guides/gta-6-ultimate-edition/ (77)",
-  "weakly linked page (1 internal link in): /es/guias/hora-de-lanzamiento-gta-6/"
+  "weakly linked page (1 internal link in): /es/guias/hora-de-lanzamiento-gta-6/",
+  "site checkout has uncommitted changes (40 file(s)): publish or discard them"
  ],
- "site_commit": "1aead76b0c71",
- "live_checked": 14,
- "live_failed": [],
- "checked_at": "2026-12-31T19:18"
+ "site_commit": "7f7979636905",
+ "checked_at": "2027-01-01T06:52"
 }

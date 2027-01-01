@@ -1687,3 +1687,6 @@
 {"at": "2026-12-31T23:24:14+00:00", "slug": "gta6-trunk-outfits-how", "pass": true, "blockers": []}
 {"at": "2026-12-31T23:26:33+00:00", "slug": "gta6-rita-psychic-where", "pass": true, "blockers": []}
 {"at": "2026-12-31T23:27:32+00:00", "slug": "gta6-zero-dollars", "pass": true, "blockers": []}
+{"at": "2027-01-01T06:33:36+00:00", "slug": "gta6-port-gellhorn-three-codes-how", "pass": false, "blockers": ["QA: picture: Short 'short' segment 4 (chart) uses 'port-gellhorn-02', which isn't in the vetted card-photo pool (studio/cardphotos.py SAFE): pick a pool photo o", "QA: picture: Short 'short' segment 4 (chart_es) uses 'port-gellhorn-02', which isn't in the vetted card-photo pool (studio/cardphotos.py SAFE): pick a pool phot", "QA: picture: Short 'short' segment 5 (chart) uses 'port-gellhorn-03', which isn't in the vetted card-photo pool (studio/cardphotos.py SAFE): pick a pool photo o", "QA: picture: Short 'short' segment 5 (chart_es) uses 'port-gellhorn-03', which isn't in the vetted card-photo pool (studio/cardphotos.py SAFE): pick a pool phot"]}
+{"at": "2027-01-01T06:34:14+00:00", "slug": "gta6-port-gellhorn-three-codes-how", "pass": true, "blockers": []}
+{"at": "2027-01-01T06:44:48+00:00", "slug": "gta6-key-valuables-how", "pass": true, "blockers": []}

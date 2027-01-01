@@ -278,6 +278,37 @@ def dock_safe(code):
     lamp(.3, -3, 3, 90, "#ffe2c4", 1.2, (.2, 0, 1.6))
 
 
+def wall_map(codes):
+    """A made-up town map on a cork board (our own shapes, not the game's map): three pins, a code card under each."""
+    box(0, .1, .1, 4.3, .16, 3.1, mat("#7a4a2c", .7), .05)
+    box(0, 0, .22, 4.06, .08, 2.86, mat("#d9b98a", .9), .02)
+    box(0, -.06, .36, 3.8, .04, 2.58, mat("#f6ecd6", .8), .02)
+    box(-1.35, -.09, .36, 1.1, .03, 2.58, mat("#58b9dd", .6), .01)
+    for x, z, w, h in ((-.2, .5, .5, .42), (.55, .5, .7, .42), (1.4, .5, .6, .42), (-.2, 2.3, .5, .5), (.55, 2.3, .7, .5), (1.4, 2.3, .6, .5)):
+        box(x, -.09, z, w, .03, h, mat("#cfe3b4", .8), .01)
+    pin_, ink = mat(PINK, .35, glow=.5), mat("#1b0b3a", .5)
+    for (x, z), code in zip(((-.95, 2.3), (1.05, 1.98), (.1, 1.05)), codes):
+        ball(x, -.28, z + .2, .13, pin_)
+        cyl(x, -.18, z + .2, .025, .2, mat("#e8e0f5", .3, metal=.8), rot=(90, 0, 0), bevel=.005)
+        box(x, -.14, z - .5, 1.55, .05, .64, mat("#fffdf5", .6), .02)
+        text(code, x, -.175, z - .18, .56, ink, .006)
+
+
+def loot():
+    """A safe already opened (OK) and a car still standing there (?): the piece of loot people leave behind."""
+    steel, edge, gold = mat("#3a4f6e", .35, metal=.6), mat("#22304a", .4, metal=.5), mat("#ffd23f", .3, metal=.7)
+    box(-.75, 1.15, .02, 1.7, 1.2, 1.9, edge, .07)
+    box(-.75, .52, .14, 1.45, .12, 1.66, steel, .05)
+    ring(-1.05, .4, .95, .24, .045, gold, rot=(90, 0, 0))
+    for a in (0, 60, 120):
+        box(-1.05, .4, .925, .48, .05, .05, gold, .01, rot=(0, a, 0))
+    for (x, y, z, word, col) in ((-.45, .38, 1.15, "OK", "#3dffb0"), (.95, .45, 1.75, "?", "#ffd23f")):
+        box(x, y, z - .05, .78 if word == "OK" else 1.0, .08, .62 if word == "OK" else 1.0, mat("#140a28", .5), .05)
+        text(word, x, y - .06, z + (.26 if word == "OK" else .45), .44 if word == "OK" else .86, mat(col, .4, glow=1.3), .008)
+    cyl(.95, .5, 0, .035, 1.75, mat("#d8d0ee", .4, metal=.6), seg=12)
+    group(car, x=.25, y=-.85, s=.82, turn=14, color="#ff8a1f")
+
+
 def gift():
     box(0, 0, 0, 1.9, 1.7, 1.35, mat(PINK, .4, coat=.5), .06)
     box(0, 0, 1.3, 2.1, 1.9, .32, mat("#ff5cb0", .4, coat=.5), .06)
@@ -423,6 +454,8 @@ SCENES = {
     "garage-car": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12),
     "garage-code": lambda: single(garage, "#33304a", size=6.2, dist=14.2, z=.55, az=-10, el=12, code=True),
     "shed-2727": lambda: single(shed_door, "#2c6b4f", size=5.2, dist=11.6, z=.75, az=8, el=9, code="2 7 2 7"),
+    "map-3-codes": lambda: single(wall_map, "#5a2a8c", size=5.6, dist=10.6, z=1.6, az=-8, el=6, codes=("6823", "6969", "0300")),
+    "loot": lambda: single(loot, "#5a2a8c", size=5.4, dist=11.6, z=.95, az=-10, el=13),
     "safe-6769": lambda: single(dock_safe, "#1f6fa8", size=5.2, dist=11.2, z=.75, az=-10, el=12, code="6 7 6 9"),
     "gym": lambda: single(gym, "#2c6b4f", z=.3, az=-26, el=20), "free-tag": lambda: single(car, "#33304a", size=5.2, dist=12, z=.25, turn=22, color="#3f7bff", tag="$0"),
     "gift-car": lambda: single(car, size=5.2, dist=12, z=.1, turn=24, color="#c9203f", bow=True), "gift": lambda: single(gift, z=.45), "zero": lambda: single(coins, z=.4),
