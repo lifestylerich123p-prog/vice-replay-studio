@@ -1,0 +1,45 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2027-01-01",
+ "checkpoints": [
+  {
+   "at": "2027-01-01T10:14:47.388242+00:00",
+   "step": "topic",
+   "message": "Backlog Jan 7 + 7 edited Jan 4-6 (12): clean. locintel daily: 3 changed (Vice City Pawn) re-verified",
+   "files": 11
+  },
+  {
+   "at": "2027-01-01T10:18:26.586743+00:00",
+   "step": "episode",
+   "message": "New how-to Short gta6-pool-tables-where (EN + ES): 4 claims, 8/8 direct quotes (The Click, PowerPyx, xboxplay.games); 8-ball rule left out (1 source)",
+   "files": 5
+  },
+  {
+   "at": "2027-01-01T10:20:55.794440+00:00",
+   "step": "render",
+   "message": "Rendered gta6-pool-tables-where EN 13s + ES 16s (check sheets read, vice publish); bookings EN 2027-01-29 10:00 AM",
+   "files": 5
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "59615e9fef7cfe20ae81ba0634a767be7b224cedf2c55fdb73b454fe3dc450c5",
+  "content/learn/backlog-demand.json": "dbbf5de5635f456c6abafd660bc22d65f09dc847bfe5f4287bc44f8cb881b79a",
+  "content/learn/evidence-reuse.jsonl": "28c28f69c2a507f95696b3b9c68a9704b2c141e3380a3bebe4e884e108c8c226",
+  "content/learn/location-registry.json": "8241173a26d211552ec740b185792bd4c80828d426b49575d4c48a67d1d23f51",
+  "content/learn/locintel-changes.jsonl": "1f15f0ad1d66899f5bab8187943ad09bdade9316a57ac1664f04cd19197cfa61",
+  "content/learn/locintel-state.json": "fe277d7fe71e784f681d7f67294235daf758d1df2a8932152fea0291f5248073",
+  "content/learn/research-access.json": "9c24f68e93b419330758b8801bd5ff3d920e9687ad8310add89f15a5c08cab6a",
+  "content/learn/source-reads.jsonl": "3a323099a8a4f6af5f3015c097649f78ca4a63c26cf49d4eb24226469eb49e98",
+  "content/research/2026-12-01/locations/loc-a21.json": "43a4e93b7456768cfca3cd5ba78981e3d6c83150325a9410a16ffa9c51c87b60",
+  "content/research/2026-12-01/locations/loc-a22.json": "e54ce248f91487652f5a25ffc3889301311ef8036115e7480c54d6f3240ebec0",
+  "content/research/videos-registry.json": "575f5e405f08d8cad4385feca0633fb4f253d9509377aa6977a33a903cc3afae",
+  "content/learn/pronounce-cache.json": "2abcc2d5ff2333400e7b41fa73e5cf69f5c56a32676a58aa9ff456f09262b031",
+  "content/learn/proposals.json": "52cc51c8e7440761ddf8d5b53670539c01939c1bf4e5d0d5919fb366b98c6a95",
+  "episodes/gta6-pool-tables-where.json": "36d7939675c10ca2b043b186c8b20fa18786cffcc7af9b7e2f88480d149b0f56",
+  "content/INDEX.md": "8a532835bd09a6e760875837459b4a080a45a24e52448c7f7ba77c28d56a97ee",
+  "content/learn/preflight-log.jsonl": "a094fc85709f88820ea7da812e2e1e12fa02a83e3a719b956270176dd113ceb6",
+  "content/learn/quota.json": "2523b6e4cd537752ac0e9b3775cee1cbab136c3e2216b9faab21c87da203da0e",
+  "content/runs/daily-2027-01-01-bookings.json": "151bf49cba1442ba1b2d776a110b0f8d0f56a92d783929c6c7ac2cba5b505f19",
+  "database/vice.db": "91542a66933a5437cbd4c240ad4c2a8da257fc4ccba91b54752c006f65c6fdf0"
+ }
+}

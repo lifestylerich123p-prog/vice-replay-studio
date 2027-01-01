@@ -28,10 +28,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Hamlet Pawn Hamlet A pawn shop in Hamlet.",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
-     },
      "support": "explicit",
      "support_why": "Hamlet Pawn in Hamlet",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -43,8 +39,8 @@
      "published": "2026-11-23",
      "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "89cdbe3c25c6546f"
+      "at": "2027-01-01",
+      "sha": "c5683b964014ffa9"
      },
      "support": "partial",
      "support_why": "Hamlet Pawn named; Hamlet location only by name",
@@ -63,8 +59,8 @@
      "published": "2026-11-19",
      "quote": "the closest one being in Hamlet",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "2acc641995c44d34"
+      "at": "2027-01-01",
+      "sha": "e0cf7bd5aa91e9ef"
      },
      "support": "partial",
      "support_why": "closest in Hamlet; 'to the start' not in quote",
@@ -83,8 +79,8 @@
      "published": "2026-10-06",
      "quote": "Pawn shops buy your duplicate collectible cards",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
+      "at": "2027-01-01",
+      "sha": "b94b1341dfa88c33"
      },
      "support": "explicit",
      "support_why": "pawn shops buy duplicate cards",
@@ -97,8 +93,8 @@
      "published": "2026-10-06",
      "quote": "Selling a card doesn't remove it from your collection",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
+      "at": "2027-01-01",
+      "sha": "b94b1341dfa88c33"
      },
      "support": "explicit",
      "support_why": "selling card keeps collection",
@@ -111,8 +107,8 @@
      "published": "2026-11-19",
      "quote": "You should sell Collectible Cards at pawnshops",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "2acc641995c44d34"
+      "at": "2027-01-01",
+      "sha": "e0cf7bd5aa91e9ef"
      },
      "support": "partial",
      "support_why": "sell cards at pawnshops; duplicates not stated",
@@ -125,8 +121,8 @@
      "published": "2026-11-19",
      "quote": "Even if you sell your cards, your progress does not reset",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "2acc641995c44d34"
+      "at": "2027-01-01",
+      "sha": "e0cf7bd5aa91e9ef"
      },
      "support": "explicit",
      "support_why": "progress does not reset after selling",
@@ -145,8 +141,8 @@
      "published": "2026-11-23",
      "quote": "Drop-Offs only buy stolen robbery loot",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "89cdbe3c25c6546f"
+      "at": "2027-01-01",
+      "sha": "c5683b964014ffa9"
      },
      "support": "partial",
      "support_why": "drop-offs buy stolen loot; pawn shops not addressed",
@@ -159,8 +155,8 @@
      "published": "2026-11-23",
      "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "89cdbe3c25c6546f"
+      "at": "2027-01-01",
+      "sha": "c5683b964014ffa9"
      },
      "support": "partial",
      "support_why": "legitimate pawn shop for collectibles; inferential",
@@ -173,8 +169,8 @@
      "published": "2026-10-06",
      "quote": "Fences are black-market contacts who turn stolen goods into cash.",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
+      "at": "2027-01-01",
+      "sha": "b94b1341dfa88c33"
      },
      "support": "partial",
      "support_why": "fences buy stolen goods; pawn shops not addressed",
@@ -187,8 +183,8 @@
      "published": "2026-10-06",
      "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
+      "at": "2027-01-01",
+      "sha": "b94b1341dfa88c33"
      },
      "support": "partial",
      "support_why": "fence for jewelry/bills; pawn shops not addressed",
@@ -208,8 +204,8 @@
      "published": "2026-11-23",
      "quote": "Drop-Offs only buy stolen robbery loot",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "89cdbe3c25c6546f"
+      "at": "2027-01-01",
+      "sha": "c5683b964014ffa9"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -230,8 +226,8 @@
      "published": "2026-10-06",
      "quote": "Fences are black-market contacts who turn stolen goods into cash.",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
+      "at": "2027-01-01",
+      "sha": "b94b1341dfa88c33"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -252,8 +248,8 @@
      "published": "2026-10-06",
      "quote": "Yasmani (Little Cuba) for jewelry and marked bills",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
+      "at": "2027-01-01",
+      "sha": "b94b1341dfa88c33"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -274,8 +270,8 @@
      "published": "2026-11-23",
      "quote": "visit a legitimate Pawn Shop such as Hamlet Pawn instead",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "89cdbe3c25c6546f"
+      "at": "2027-01-01",
+      "sha": "c5683b964014ffa9"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -302,10 +298,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Hamlet Pawn Hamlet A pawn shop in Hamlet.",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "05f9fdc48fdd49f6"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"

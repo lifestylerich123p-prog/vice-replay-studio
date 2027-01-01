@@ -10331,5 +10331,65 @@
   "heard": "Se abrió, comenta que sí.",
   "match": 1.0,
   "terms": {}
+ },
+ "e80a594955c5577c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Hay diecisiete mesas de billar en GTA seis.",
+  "heard": "Hay 17 mesas de villar en GTA VI.",
+  "match": 0.62,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "64042341dec38ce7": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Empieza en el bar Rusty Anchor, en Ki Lento.",
+  "heard": "Empieza en el bar Rusty Anchor, en Quilento.",
+  "match": 0.82,
+  "terms": {
+   "Key Lento": false
+  }
+ },
+ "f31276505c3078eb": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Toma un taco del estante de la pared para jugar.",
+  "heard": "Toma un taco del estante de la pared para jugar.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "d96d70409b62cd34": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para el cien por ciento, gánales a cinco rivales distintos.",
+  "heard": "para el 100 % cánales a cinco rivales distintos.",
+  "match": 0.67,
+  "terms": {}
+ },
+ "302e5966f6838baa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste una mesa? Dime que sí o que no.",
+  "heard": "Encontraste una mesa. Dime que sirvo que no.",
+  "match": 0.82,
+  "terms": {}
+ },
+ "62565dc4d39406b8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para el cien por ciento, vence a cinco rivales distintos.",
+  "heard": "Para el 100%, vence a cinco rivales distintos.",
+  "match": 0.78,
+  "terms": {}
+ },
+ "a585fb57e3ad6ac3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Encontraste una mesa? Contesta con un sí o con un no.",
+  "heard": "Encontraste una mesa. Contesta con un silo con un nod.",
+  "match": 0.76,
+  "terms": {}
+ },
+ "5c810ead6d05a514": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Ya encontraste una mesa? Escríbelo abajo.",
+  "heard": "Ya encontraste una mesa, escríbelo abajo.",
+  "match": 1.0,
+  "terms": {}
  }
 }

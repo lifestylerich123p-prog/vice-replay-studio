@@ -28,6 +28,7 @@ Read this first instead of searching the repo.
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
 | 2027-01-01 | gta6-port-gellhorn-three-codes-how | Short | GTA 6 Kingpin Bowling safe code + 2 more | - |
+| 2027-01-01 | gta6-pool-tables-where | Short | GTA 6 Pool: Where to Play (17 Tables) and What Counts for 100% | - |
 | 2027-01-01 | gta6-key-valuables-how | Short | GTA 6 key valuables: why your robbery didn't count | - |
 | 2026-12-31 | gta6-wild-boar-where | Short | GTA 6 wild boar location: Wild Hog Point | - |
 | 2026-12-31 | gta6-white-fox-ponds-where | Short | GTA 6 white fox location: ponds by Howe Dairy | - |
@@ -125,7 +126,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-trophy-videos-choose | Short | PS5 trophy videos: choose which ones it saves | - |
 | 2026-12-25 | ps5-store-refund-download | Short | PS5 refund? Don't download the game yet | - |
 | 2026-12-25 | ps5-stop-reading-aloud | Short | How to turn off the PS5 voice | - |
-| 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | short: YSDScFuujlg |
+| 2026-12-25 | ps5-safe-mode-second-beep | Short | Your PS5 has a hidden repair menu | short: YSDScFuujlg, es short: W5HtrSAgp8Q |
 | 2026-12-25 | ps5-ps4-games-usb | Short | Move these games off your PS5 first | - |
 | 2026-12-25 | ps5-performance-mode-default | Short | Set performance mode once on your PS5 | short: 3ALuk59Q8DU, es short: vuQtyNFJN3U |
 | 2026-12-25 | ps5-password-before-buying | Short | Make your PS5 ask before it buys | - |
@@ -167,7 +168,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-robar-cajero-es | Short | GTA 6: how to steal an ATM with a winch (Spanish) | - |
 | 2026-12-25 | gta6-radio-on-foot-how | Short | GTA 6: how to listen to the radio on foot | - |
 | 2026-12-25 | gta6-phoenix-where | Short | GTA 6 Phoenix location: how to get it back | - |
-| 2026-12-25 | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | short: JE2RlZJzAlA |
+| 2026-12-25 | gta6-pegassi-infernus-where | Short | GTA 6 Pegassi Infernus location + garage code | short: JE2RlZJzAlA, es short: x7pAvWPdz-M |
 | 2026-12-25 | gta6-peewees-billboards-where | Short | GTA 6 Peewees billboards: 4 locations + free food | - |
 | 2026-12-25 | gta6-pawn-shop-safe-code-how | Short | GTA 6 pawn shop safe code: ask for it first | - |
 | 2026-12-25 | gta6-old-goliath-tree-where | Short | GTA 6 tree carving location: Jason and Lucia | - |
