@@ -58,7 +58,7 @@ def _part(files, env, root, base, timeout):
     except subprocess.TimeoutExpired:
         return 1, f"stopped after {timeout} s: {files[0].name} and {len(files) - 1} more", "", []
     lines = r.stdout.strip().splitlines() or [(r.stderr.strip().splitlines() or ["no output"])[-1]]
-    return (r.returncode, lines[-1], next((ln for ln in lines if ln.startswith(("FAILED", "ERROR"))), ""),
+    return (r.returncode, lines[-1], next((ln for ln in lines if ln.startswith(("FAILED", "ERROR", "SUBFAILED"))), ""),
             [ln for ln in lines if ln.startswith("SKIPPED")])
 
 

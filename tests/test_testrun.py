@@ -53,6 +53,14 @@ def test_one_failing_part_fails_the_run_and_is_named(tmp_path):
     assert not ok and "FAIL" in text and "test_bad" in text and "1 failed" in text
 
 
+def test_a_failing_subtest_is_named_too(tmp_path):
+    """Jan 1: a failed subTest prints SUBFAILED, and the summary named only the part's first file."""
+    d = _suite(tmp_path, a="def test_ok(): pass\n", b="import unittest\nclass T(unittest.TestCase):\n    def test_pages(self):\n"
+               "        with self.subTest('page-x'):\n            self.assertEqual(2, 1)\n")
+    ok, text = _run(tmp_path, d)
+    assert not ok and "test_pages" in text and "page-x" in text
+
+
 def test_a_file_that_cannot_be_imported_fails_the_run(tmp_path):
     ok, text = _run(tmp_path, _suite(tmp_path, a="def test_ok(): pass\n", b="import no_such_module_here\n"))
     assert not ok and "FAIL" in text
