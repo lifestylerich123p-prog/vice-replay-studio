@@ -104,14 +104,16 @@
     if (!said) {
       said = L.DomUtil.create("div", "vrsaid", el);
       said.setAttribute("role", "status");
-      said.style.cssText = "position:absolute;left:8px;right:8px;bottom:26px;z-index:840;max-width:340px;margin:0 auto;" +
+      said.style.cssText = "position:absolute;left:8px;right:8px;z-index:840;max-width:340px;margin:0 auto;pointer-events:none;" +
         "background:#10261f;color:#fff;border:2px solid #00e5d2;border-radius:10px;padding:2px 10px;text-align:center;" +
         "font:600 14px/1.4 var(--body,sans-serif)";
       L.DomEvent.disableClickPropagation(said);
     }
+    // under the top buttons, never over the spot just marked (it lands in the lower third); taps go through to the pins
+    said.style.top = topBand() + 8 + "px";
     said.hidden = false;
     said.innerHTML = "✓ " + T.gotIt + " " + n + "/" + all + ' · <a href="' + T.progUrl +
-      '" style="color:#7ff5ea;display:inline-block;padding:12px 2px">' + T.seeAll + "</a>";
+      '" style="color:#7ff5ea;display:inline-block;padding:12px 2px;pointer-events:auto">' + T.seeAll + "</a>";
     clearTimeout(saidT);
     saidT = setTimeout(function () { said.hidden = true; }, 7000);
   }
@@ -178,6 +180,7 @@
   }
   map.on("popupopen", function (e) {
     popOpen = e.popup;
+    if (said) said.hidden = true;
     if (compact) {
       // Always below the "Layers" button (scrolling inside only when very tall); below every button when it fits there,
       // otherwise the zoom / full-screen buttons it overlaps step aside until it closes (uncover). Leaflet keeps 20 px
