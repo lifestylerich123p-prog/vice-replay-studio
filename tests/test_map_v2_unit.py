@@ -76,6 +76,15 @@ def site_literal(name):
 
 
 class SearchMatcherPython(unittest.TestCase):
+    def test_the_site_copy_drops_only_our_notes(self):
+        out = mapv2.without_notes(V2)
+        self.assertNotRegex(out, r"(?m)^\s*//")
+        keep = [x for x in V2.split("\n") if not x.strip().startswith("//")]
+        self.assertEqual(out.split("\n"), keep)                       # every other line is the same, in the same order
+        tpl = "var a = `\n// shown to a visitor\n`;\n"
+        self.assertEqual(mapv2.without_notes(tpl), tpl)
+        self.assertEqual(mapv2.without_notes('var u = "https://x";\n  // note\nb();\n'), 'var u = "https://x";\nb();\n')
+
     def test_fold(self):
         for s, want in FOLD_CASES:
             self.assertEqual(mapv2.fold(s), want, s)

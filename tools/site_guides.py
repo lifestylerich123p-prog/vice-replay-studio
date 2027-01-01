@@ -1521,7 +1521,8 @@ def interactive_map(lang="en", only=None):
     if MAP_V2:
         data.update(_mapv2.map_data_extras(lang))
         for f in ("vr-fold.js", "vr-map-v2.js"):
-            shutil.copy(os.path.join(STUDIO, "site", "assets", f), os.path.join(SITE, "js", f))
+            with open(os.path.join(STUDIO, "site", "assets", f), encoding="utf-8") as src, open(os.path.join(SITE, "js", f), "w", encoding="utf-8") as out:
+                out.write(_mapv2.without_notes(src.read()))
     data = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
     es = lang == "es"
     hint = ("Pellizca o usa la rueda para acercarte hasta las calles; toca un pin para ver qué hay y dónde. Los pines marcan la zona."

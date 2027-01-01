@@ -35,6 +35,14 @@ MAP_URL = {"en": "/guides/gta-6-map-leonida-places/", "es": "/es/guias/mapa-gta-
 ABOUT = {"en": "/about/#how-we-check", "es": "/es/acerca/#como-revisamos"}
 
 
+def without_notes(js):
+    """The script as visitors get it: whole-line // notes stay in our file only (Jan 1, 2027: 3 KB of the map page's
+    118 KB budget). Nothing else is touched; a file with a multi-line string is left as it is."""
+    if "`" in js or re.search(r"\\$", js, re.M):
+        return js
+    return re.sub(r"(?m)^[ \t]*//.*\n", "", js)
+
+
 CONFIG = Path(__file__).resolve().parent.parent / "config" / "map-v2.json"
 
 
