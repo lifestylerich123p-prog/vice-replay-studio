@@ -1,0 +1,443 @@
+{
+  "title": "GTA 6 Pool: Where to Play (17 Tables) and What Counts for 100%",
+  "slug": "gta6-pool-tables-where",
+  "recipe": "step-tutorial",
+  "recipe_version": 2,
+  "format": "tutorial",
+  "category": "how-to",
+  "use_gameplay": false,
+  "mood": "bright",
+  "sound": 2,
+  "look": 2,
+  "claim_status": "community-found",
+  "hook_type": "immediate-answer",
+  "first_frame": "kinetic card '17 POOL TABLES' over card 2's list (Rusty Anchor, Key Lento / beat 5 for 100%)",
+  "short_title": "GTA 6 pool: where to play + what counts for 100% 🎱 #GTA6",
+  "short_title_options": [
+    "GTA 6 pool: where to play + what counts for 100% 🎱 #GTA6",
+    "GTA 6 has 17 pool tables. Start here #GTA6",
+    "Where to play pool in GTA 6 (Key Lento) 🎱 #GTA6"
+  ],
+  "short_description": "Where to play pool in GTA 6: guides count 17 pool tables, and the Rusty Anchor bar in Key Lento is one of the first. Grab a cue from the rack on the wall to start. For the 100% checklist, beat 5 different pool opponents. No story spoilers.\n\nSources: The Click, PowerPyx, xboxplay.games.\n\nVice Replay is a fan channel, not affiliated with Rockstar Games or Take-Two.",
+  "short_es": {
+    "title": "Dónde jugar billar en GTA 6 (17 mesas) #GTA6",
+    "description": "Dónde jugar billar en GTA 6: las fuentes cuentan 17 mesas, y el bar Rusty Anchor en Key Lento es una de las primeras. Toma un taco del estante de la pared para empezar. Para el 100%, gánales a 5 rivales distintos. Sin spoilers. Fuentes: The Click, PowerPyx, xboxplay.games. Canal de fans, sin relación con Rockstar Games ni Take-Two.",
+    "tags": [
+      "GTA 6 billar",
+      "GTA 6 mesas de billar",
+      "GTA 6 100%",
+      "GTA 6 Key Lento",
+      "GTA 6 español"
+    ]
+  },
+  "short_playlist": "GTA 6 Shorts",
+  "pinned_comment": "Pool shark or not? Reply 🎱 or 😭",
+  "short_pinned_comment_es": "¿Eres bueno en el billar? Responde 🎱 o 😭",
+  "sources": [
+    "The Click - GTA 6 pool: https://www.theclick.gg/?p=119077",
+    "PowerPyx - All pool opponent locations: https://www.powerpyx.com/gta-6-all-pool-opponent-locations",
+    "xboxplay.games - How to play pool: https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477"
+  ],
+  "claims": [
+    {
+      "claim": "There are 17 pool tables in GTA 6",
+      "material": true,
+      "kind": "game",
+      "keywords": [
+        "seventeen pool tables",
+        "17 POOL"
+      ],
+      "keywords_es": [
+        "diecisiete mesas",
+        "17 MESAS"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "guides' counts, not tested by us; a search summary mentioned 18, unread",
+      "evidence": [
+        {
+          "url": "https://www.theclick.gg/?p=119077",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "17 tables",
+          "quote": "There are seven counted opponents and 17 tables in total.",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "8cd73e6430a7198f",
+            "q": "e260335ed58c",
+            "fetched": "2027-01-01T10:15:05Z"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "17 tables",
+          "quote": "There are a total of 17 pool tables throughout GTA 6, but not all tables have an opponent present.",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "d0d8271fc581f64c",
+            "q": "d3809e20fa40",
+            "fetched": "2027-01-01T10:15:18Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "One pool table is at the Rusty Anchor bar in Key Lento",
+      "material": true,
+      "kind": "game",
+      "keywords": [
+        "Rusty Anchor",
+        "Key Lento"
+      ],
+      "keywords_es": [
+        "Rusty Anchor",
+        "Key Lento"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "guides, not tested by us",
+      "evidence": [
+        {
+          "url": "https://www.theclick.gg/?p=119077",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "Rusty Anchor, Key Lento",
+          "quote": "Rusty Anchor inside the Key Lento bar",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "8cd73e6430a7198f",
+            "q": "c607d583b7ac",
+            "fetched": "2027-01-01T10:15:05Z"
+          }
+        },
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "Rusty Anchor, Key Lento",
+          "quote": "#1 – The Rusty Anchor Mariana County > Key Lento",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "d0d8271fc581f64c",
+            "q": "4cf304d810bc",
+            "fetched": "2027-01-01T10:15:18Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "To play, take a cue from the rack on the wall",
+      "material": true,
+      "kind": "instruction",
+      "keywords": [
+        "cue from the rack"
+      ],
+      "keywords_es": [
+        "taco del estante"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "button names differ by source coverage; only the rack step is in 2 sources",
+      "evidence": [
+        {
+          "url": "https://www.theclick.gg/?p=119077",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "take a cue at the rack",
+          "quote": "Take a cue with L1/LB at the rack",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "8cd73e6430a7198f",
+            "q": "4b0f71a4c697",
+            "fetched": "2027-01-01T10:15:05Z"
+          }
+        },
+        {
+          "url": "https://xboxplay.games/gta-6/gta-6-how-to-play-pool-locations-controls-guide-77477",
+          "type": "guide",
+          "published": "2026-11-21",
+          "checked": "direct",
+          "supports": "take a pool stick from the wall",
+          "quote": "take a pool stick from the wall and pay a small amount of cash",
+          "publisher": "xboxplay.games",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "1c4d3720c23de105",
+            "q": "9bee102bf5f7",
+            "fetched": "2027-01-01T10:15:35Z"
+          }
+        }
+      ]
+    },
+    {
+      "claim": "Beating 5 different pool opponents counts for the 100% checklist",
+      "material": true,
+      "kind": "game",
+      "keywords": [
+        "five different opponents"
+      ],
+      "keywords_es": [
+        "cinco rivales distintos",
+        "VENCE A 5"
+      ],
+      "wording": "fact",
+      "confidence": "high",
+      "limitations": "guides, not tested by us",
+      "evidence": [
+        {
+          "url": "https://www.powerpyx.com/gta-6-all-pool-opponent-locations",
+          "type": "guide",
+          "published": "2026-11-18",
+          "checked": "direct",
+          "supports": "5 unique opponents for 100%",
+          "quote": "Beating at least 5 unique opponents is required for the 100% Completion Checklist.",
+          "publisher": "PowerPyx",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "d0d8271fc581f64c",
+            "q": "6a4da8240440",
+            "fetched": "2027-01-01T10:15:18Z"
+          }
+        },
+        {
+          "url": "https://www.theclick.gg/?p=119077",
+          "type": "guide",
+          "published": "2026-11-19",
+          "checked": "direct",
+          "supports": "5 different opponents for 100%",
+          "quote": "For 100%, beat five different pool opponents.",
+          "publisher": "The Click",
+          "copies": null,
+          "support": "explicit",
+          "support_why": "quote states the claim",
+          "support_by": "daily run 2027-01-01 (vr-researcher direct read via studio.sourcecheck grep)",
+          "accessed": "2027-01-01",
+          "quote_verified": {
+            "at": "2027-01-01",
+            "sha": "8cd73e6430a7198f",
+            "q": "bd08933bba2e",
+            "fetched": "2027-01-01T10:15:05Z"
+          }
+        }
+      ]
+    }
+  ],
+  "short": [
+    {
+      "headline": "POOL",
+      "headline_es": "BILLAR",
+      "text": "There are seventeen pool tables in GTA 6.",
+      "text_es": "Hay diecisiete mesas de billar en GTA seis.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "17 POOL",
+          "TABLES"
+        ],
+        "pink": [
+          "TABLES"
+        ]
+      },
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "17 MESAS",
+          "DE BILLAR"
+        ],
+        "pink": [
+          "DE BILLAR"
+        ],
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "START HERE",
+      "headline_es": "EMPIEZA AQUÍ",
+      "text": "Start at the Rusty Anchor bar in Key Lento.",
+      "text_es": "Empieza en el bar Rusty Anchor, en Key Lento.",
+      "chart": {
+        "type": "list",
+        "title": "GTA 6 POOL",
+        "items": [
+          [
+            "RUSTY ANCHOR",
+            "KEY LENTO"
+          ],
+          [
+            "17 TABLES",
+            "TOTAL"
+          ],
+          [
+            "BEAT 5",
+            "100%"
+          ]
+        ],
+        "src": "The Click · PowerPyx"
+      },
+      "chart_es": {
+        "type": "list",
+        "title": "BILLAR EN GTA 6",
+        "items": [
+          [
+            "RUSTY ANCHOR",
+            "KEY LENTO"
+          ],
+          [
+            "17 MESAS",
+            "EN TOTAL"
+          ],
+          [
+            "GANA A 5",
+            "100%"
+          ]
+        ],
+        "src": "The Click · PowerPyx",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "STEP 1",
+      "headline_es": "PASO 1",
+      "text": "Grab a cue from the rack on the wall to play.",
+      "text_es": "Toma un taco del estante de la pared para jugar.",
+      "chart": {
+        "type": "countdown",
+        "n": 1,
+        "of": 1,
+        "label": "GRAB A CUE",
+        "sub": "from the rack on the wall"
+      },
+      "chart_es": {
+        "type": "countdown",
+        "n": 1,
+        "of": 1,
+        "label": "TOMA UN TACO",
+        "sub": "del estante de la pared",
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "100%",
+      "headline_es": "100%",
+      "text": "For one hundred percent, beat five different opponents.",
+      "text_es": "Para el cien por ciento, vence a cinco rivales distintos.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "100%?",
+          "BEAT 5 DIFFERENT"
+        ],
+        "pink": [
+          "BEAT 5 DIFFERENT"
+        ]
+      },
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿100%?",
+          "VENCE A 5 DISTINTOS"
+        ],
+        "pink": [
+          "VENCE A 5 DISTINTOS"
+        ],
+        "locale": "es"
+      }
+    },
+    {
+      "headline": "YOUR TURN",
+      "headline_es": "TU TURNO",
+      "text": "Found a table? Reply yes or no.",
+      "text_es": "¿Ya encontraste una mesa? Escríbelo abajo.",
+      "chart": {
+        "type": "kinetic",
+        "lines": [
+          "FOUND A TABLE?",
+          "YES OR NO"
+        ],
+        "pink": [
+          "YES OR NO"
+        ]
+      },
+      "chart_es": {
+        "type": "kinetic",
+        "lines": [
+          "¿ENCONTRASTE UNA?",
+          "ESCRÍBELO ABAJO"
+        ],
+        "pink": [
+          "ESCRÍBELO ABAJO"
+        ],
+        "locale": "es"
+      }
+    }
+  ],
+  "series": "How To",
+  "hashtags": [
+    "GTA6",
+    "GTAVI",
+    "Shorts"
+  ],
+  "title_rule": "search phrase first ('gta 6 pool'; topic-backlog 'sink 8 ball' recurring 17 days: the 8-ball rule itself had one direct source, so it is NOT in the Short)",
+  "tags": [
+    "GTA 6 pool",
+    "GTA 6 pool tables",
+    "GTA 6 where to play pool",
+    "GTA 6 100 percent",
+    "GTA 6 Key Lento",
+    "GTA 6 tips",
+    "GTA 6",
+    "GTA VI"
+  ],
+  "tiktok_hashtags": [
+    "#gta6",
+    "#gtavi",
+    "#gta6tips"
+  ]
+}

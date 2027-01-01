@@ -7,6 +7,12 @@
    "step": "topic",
    "message": "Backlog Jan 7 + 7 edited Jan 4-6 (12): clean. locintel daily: 3 changed (Vice City Pawn) re-verified",
    "files": 11
+  },
+  {
+   "at": "2027-01-01T10:18:26.586743+00:00",
+   "step": "episode",
+   "message": "New how-to Short gta6-pool-tables-where (EN + ES): 4 claims, 8/8 direct quotes (The Click, PowerPyx, xboxplay.games); 8-ball rule left out (1 source)",
+   "files": 5
   }
  ],
  "files": {
@@ -16,10 +22,13 @@
   "content/learn/location-registry.json": "8241173a26d211552ec740b185792bd4c80828d426b49575d4c48a67d1d23f51",
   "content/learn/locintel-changes.jsonl": "1f15f0ad1d66899f5bab8187943ad09bdade9316a57ac1664f04cd19197cfa61",
   "content/learn/locintel-state.json": "fe277d7fe71e784f681d7f67294235daf758d1df2a8932152fea0291f5248073",
-  "content/learn/research-access.json": "b9d6809dc1838f93e4f2c86a60a641ac25a7bf489094864436ae9b4a507b48bb",
-  "content/learn/source-reads.jsonl": "7abac11f49363f405b2c8c898ae9060914b5738cfb61f96040d09f4e845b8dc3",
+  "content/learn/research-access.json": "9c24f68e93b419330758b8801bd5ff3d920e9687ad8310add89f15a5c08cab6a",
+  "content/learn/source-reads.jsonl": "3a323099a8a4f6af5f3015c097649f78ca4a63c26cf49d4eb24226469eb49e98",
   "content/research/2026-12-01/locations/loc-a21.json": "43a4e93b7456768cfca3cd5ba78981e3d6c83150325a9410a16ffa9c51c87b60",
   "content/research/2026-12-01/locations/loc-a22.json": "e54ce248f91487652f5a25ffc3889301311ef8036115e7480c54d6f3240ebec0",
-  "content/research/videos-registry.json": "575f5e405f08d8cad4385feca0633fb4f253d9509377aa6977a33a903cc3afae"
+  "content/research/videos-registry.json": "575f5e405f08d8cad4385feca0633fb4f253d9509377aa6977a33a903cc3afae",
+  "content/learn/pronounce-cache.json": "2abcc2d5ff2333400e7b41fa73e5cf69f5c56a32676a58aa9ff456f09262b031",
+  "content/learn/proposals.json": "52cc51c8e7440761ddf8d5b53670539c01939c1bf4e5d0d5919fb366b98c6a95",
+  "episodes/gta6-pool-tables-where.json": "36d7939675c10ca2b043b186c8b20fa18786cffcc7af9b7e2f88480d149b0f56"
  }
 }

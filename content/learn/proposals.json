@@ -901,6 +901,30 @@
    "category": "how-to",
    "spanish": "Spanish render included (natural title 'Cómo cambiar el clima en GTA 6 (truco)'); booking an ES slot is the Spanish director's call",
    "key": "en-change-weather-cheat"
+  },
+  {
+   "key": "en-pool-tables",
+   "id": "en-pool-tables",
+   "lang": "en",
+   "by": "daily run 2027-01-01 (helper): 2 empty EN routine slots (Jan 28 + Jan 29 10:00 AM; Jan 28 wanted for gta6-change-weather-how) + EN reserves 6/7",
+   "proposed": "2027-01-01",
+   "status": "produced (episodes/gta6-pool-tables-where.json), not booked: wanted slot in content/runs/daily-2027-01-01-bookings.json",
+   "audience": "players who see pool tables and want to know where to play and whether it counts for 100%",
+   "question": "Where do you play pool in GTA 6, and what counts for 100%?",
+   "search_phrase": "gta 6 pool",
+   "demand": {
+    "type": "observed: YouTube autocomplete",
+    "detail": "topic-backlog 'sink 8 ball' ('gta 6 how to sink the 8 ball') recurring 17 days; the 8-ball rule itself had one direct source (The Click), so the Short answers where/how to start/100% instead"
+   },
+   "competition": "no Short of ours on pool; guides list tables",
+   "facts": "3 guides read directly Jan 1 (The Click, PowerPyx, xboxplay.games): 17 tables, Rusty Anchor Key Lento, cue from the wall rack, beat 5 different opponents for 100%; 8/8 quotes found. Left out (1 source): controls, 8-ball-early loss rule",
+   "usefulness": "where to start + the 100% requirement in 43 words",
+   "related": "none yet",
+   "website": "none (a pool section could go in a 100% guide later)",
+   "expected": "labelled guess: below an average EN how-to (the search asks a rule we could not confirm)",
+   "production": "free: lettering cards, Kokoro EN + Piper ES, 0 credits",
+   "primary": "search-demand",
+   "category": "how-to"
   }
  ]
 }
