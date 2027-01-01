@@ -1,0 +1,494 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "statement",
+ "hook_type_es": "statement",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "trial": "new-console",
+ "first_frame": "A TV with three moving sliders (own 3D), lettering CHANGE THESE 3 FIRST",
+ "slug": "gta6-settings-change-first",
+ "title": "GTA 6 settings to change first (PS5 + Xbox) ⚙️",
+ "short_title": "GTA 6 settings to change first (PS5 + Xbox) ⚙️ #GTA6",
+ "short_title_options": [
+  "GTA 6 settings to change first (PS5 + Xbox) ⚙️ #GTA6",
+  "GTA 6 best settings: change these 3 first ⚙️ #GTA6"
+ ],
+ "short_description": "Three GTA 6 settings two guides (Gamer Tweak and Dexerto) tell you to change: Motion Blur Strength to 0 (Display > Visual Effects; on Xbox as low as it goes), Camera Shake off (Camera > Comfort) and HDR Calibration matched to your own TV or monitor. Turning motion blur off doesn't raise the frame rate. HDR Calibration applies with HDR on; with it off, use Brightness Calibration. We didn't test them ourselves.\n\nOur own 3D drawings, not game footage. Not affiliated with Rockstar Games.",
+ "pinned_comment": "Which one did you change first? 👇",
+ "short_pinned_comment_es": "¿Cuál cambiaste primero? 👇",
+ "tags": [
+  "gta 6 best settings",
+  "gta 6 settings ps5",
+  "gta 6 settings to change",
+  "gta 6 camera shake",
+  "gta 6 motion blur"
+ ],
+ "short_es": {
+  "title": "Configuración de GTA 6: cambia estos 3 ajustes primero ⚙️ #GTA6",
+  "title_options": [
+   "Configuración de GTA 6: cambia estos 3 ajustes primero ⚙️ #GTA6",
+   "GTA 6 en PS5 y Xbox: 3 ajustes que conviene cambiar ⚙️ #GTA6"
+  ],
+  "description": "Tres ajustes de GTA 6 que dos fuentes (Gamer Tweak y Dexerto) recomiendan cambiar: Motion Blur Strength en 0 (Display > Visual Effects; en Xbox, lo más bajo que te deje), Camera Shake apagado (Camera > Comfort) y HDR Calibration según tu propia tele o monitor. Quitar el motion blur no sube los cuadros por segundo. HDR Calibration es para cuando tienes HDR encendido; si no, usa Brightness Calibration. Damos los nombres en inglés; en tu juego pueden salir en español. No lo probamos nosotros.\n\nDibujos 3D nuestros, no son imágenes del juego. Sin relación con Rockstar Games.",
+  "tags": [
+   "configuracion gta 6",
+   "ajustes gta 6 ps5",
+   "mejores ajustes gta 6",
+   "motion blur gta 6",
+   "gta 6 xbox ajustes"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29; extra slots: owner Jan 1), kind of video: new-console"
+ },
+ "facts_note": "Jan 1 main chat (test week): only what two guides recommend alike; no brightness numbers, no default values, not tested by us. English menu names in the Spanish version on purpose.",
+ "sources": [
+  "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+  "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+  "https://www.theclick.gg/gta-6-motion-blur/"
+ ],
+ "claims": [
+  {
+   "claim": "Two guides recommend Motion Blur Strength 0, for a sharper image when you turn",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Motion Blur"
+   ],
+   "keywords_es": [
+    "MOTION BLUR",
+    "desenfoque"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "reports differ about the lowest value on Xbox: 'or as low as it goes'; Dexerto's detailed table says 0-2",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "0, sharper image",
+     "quote": "Setting Motion Blur Strength to 0 gives you a sharper image when moving the camera.",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "ecbb3429970985f0",
+      "q": "79003487e8e3",
+      "fetched": "2027-01-01T14:11:21Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "0",
+     "quote": "Motion Blur Strength 0",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "a483c1efadd56296",
+      "q": "efd49e98354a",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Two guides recommend Camera Shake off; it is under Camera > Comfort",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Camera Shake"
+   ],
+   "keywords_es": [
+    "CAMERA SHAKE",
+    "vibración de la cámara"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "not tested by us",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "off, Camera > Comfort",
+     "quote": "Camera Shake Off Camera > Comfort",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "ecbb3429970985f0",
+      "q": "a688ddf6b5fa",
+      "fetched": "2027-01-01T14:11:21Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "off",
+     "quote": "Camera Camera Shake Off",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "a483c1efadd56296",
+      "q": "94c5f80c95db",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Two guides say to match HDR Calibration to your own display",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "HDR"
+   ],
+   "keywords_es": [
+    "HDR"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "only with HDR on",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "match your TV",
+     "quote": "HDR Calibration: Match your TV or monitor",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "ecbb3429970985f0",
+      "q": "c26011b5ab55",
+      "fetched": "2027-01-01T14:11:21Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/best-console-settings/",
+     "type": "guide",
+     "published": "2026-11-19",
+     "checked": "direct",
+     "supports": "match your display",
+     "quote": "HDR Calibration Match your display",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "a483c1efadd56296",
+      "q": "6f4ad0bb3e71",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Turning motion blur off does not raise the frame rate",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "frame rate"
+   ],
+   "keywords_es": [
+    "cuadros por segundo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "not tested by us",
+   "evidence": [
+    {
+     "url": "https://gamertweak.com/best-gta-6-settings-ps5-xbox/",
+     "type": "guide",
+     "published": "2026-12-14",
+     "checked": "direct",
+     "supports": "no higher frame rate",
+     "quote": "changing the visual effects settings won’t unlock a higher frame rate",
+     "publisher": "Gamer Tweak",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "ecbb3429970985f0",
+      "q": "87aad7d8aa63",
+      "fetched": "2027-01-01T14:11:21Z"
+     }
+    },
+    {
+     "url": "https://www.theclick.gg/gta-6-motion-blur/",
+     "type": "guide",
+     "published": "2026-12-28",
+     "checked": "direct",
+     "supports": "no higher frame rate",
+     "quote": "Turning motion blur off does not unlock a higher frame rate.",
+     "publisher": "The Click",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "5eabec86702b65cf",
+      "q": "2dc67b91e0e3",
+      "fetched": "2027-01-01T14:11:23Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "CHANGE THESE 3",
+   "text": "Change these three GTA 6 settings first.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "CHANGE THESE 3",
+     "SETTINGS FIRST"
+    ],
+    "pink": [
+     "SETTINGS FIRST"
+    ],
+    "bg": "photo:media/art/mini-tv-sliders.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2121,
+    "moving": true,
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "headline_es": "CAMBIA ESTOS 3",
+   "text_es": "Cambia primero estos tres ajustes de GTA seis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "CAMBIA ESTOS 3",
+     "AJUSTES PRIMERO"
+    ],
+    "pink": [
+     "AJUSTES PRIMERO"
+    ],
+    "bg": "photo:media/art/mini-tv-sliders.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2122,
+    "moving": true,
+    "locale": "es",
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "1. MOTION BLUR: 0",
+   "text": "One: Motion Blur, down to zero, or as low as it goes. Sharper when you turn.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. MOTION BLUR",
+     "DOWN TO 0"
+    ],
+    "pink": [
+     "DOWN TO 0"
+    ],
+    "bg": "photo:media/art/mini-blur-zero.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2123,
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "headline_es": "1. MOTION BLUR: 0",
+   "text_es": "Uno: el desenfoque, en cero, o lo más bajo que te deje. Se ve más nítido cuando giras.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. MOTION BLUR",
+     "EN CERO"
+    ],
+    "pink": [
+     "EN CERO"
+    ],
+    "bg": "photo:media/art/mini-blur-zero.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2124,
+    "locale": "es",
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "2. CAMERA SHAKE: OFF",
+   "text": "Two: Camera Shake, off. Look under Camera, then Comfort.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. CAMERA SHAKE",
+     "OFF"
+    ],
+    "pink": [
+     "OFF"
+    ],
+    "bg": "photo:media/art/mini-tv-sliders.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2125,
+    "moving": true,
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "headline_es": "2. SHAKE: APAGADA",
+   "text_es": "Dos: la vibración de la cámara, apagada. Está en Camera, luego Comfort.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. CAMERA SHAKE",
+     "APAGADA"
+    ],
+    "pink": [
+     "APAGADA"
+    ],
+    "bg": "photo:media/art/mini-tv-sliders.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2126,
+    "moving": true,
+    "locale": "es",
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "keep_media": true,
+   "say_es": "Dos: la vibración de la cámara, apagada. Está en Cámara, luego Cómfort."
+  },
+  {
+   "headline": "3. HDR: YOUR TV",
+   "text": "Three: HDR Calibration. Match it to your own TV or monitor.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. HDR CALIBRATION",
+     "MATCH YOUR TV"
+    ],
+    "pink": [
+     "MATCH YOUR TV"
+    ],
+    "bg": "photo:media/art/mini-hdr-screen.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2127,
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "headline_es": "3. HDR: TU TELE",
+   "text_es": "Tres: la calibración HDR. Ajústala a tu propia tele.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. HDR CALIBRATION",
+     "SEGÚN TU TELE"
+    ],
+    "pink": [
+     "SEGÚN TU TELE"
+    ],
+    "bg": "photo:media/art/mini-hdr-screen.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2128,
+    "locale": "es",
+    "src": "Gamer Tweak · Dexerto"
+   },
+   "keep_media": true,
+   "answer": true,
+   "say_es": "Tres: la calibración hache de erre. Ajústala a tu propia tele."
+  },
+  {
+   "headline": "SAME FPS",
+   "text": "Turning blur off won't raise the frame rate. Which one did you change first?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NO BLUR:",
+     "SAME FPS"
+    ],
+    "pink": [
+     "SAME FPS"
+    ],
+    "bg": "photo:media/art/mini-tv-sliders.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2129,
+    "moving": true,
+    "src": "Gamer Tweak · The Click"
+   },
+   "headline_es": "MISMOS FPS",
+   "text_es": "Quitar el desenfoque no sube los cuadros por segundo. ¿Cuál cambiaste primero?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SIN DESENFOQUE:",
+     "MISMOS FPS"
+    ],
+    "pink": [
+     "MISMOS FPS"
+    ],
+    "bg": "photo:media/art/mini-tv-sliders.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2130,
+    "moving": true,
+    "locale": "es",
+    "src": "Gamer Tweak · The Click"
+   },
+   "keep_media": true
+  }
+ ],
+ "site_target": "/guides/gta-6-best-settings/"
+}

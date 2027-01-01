@@ -1,0 +1,489 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "confirmed",
+ "hook_type": "statement",
+ "hook_type_es": "statement",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "trial": "new-console",
+ "first_frame": "A white console on its feet in front of its open box, a sign with 1 (own 3D), lettering NEW PS5? DO THESE 4",
+ "slug": "gta6-new-ps5-first-steps",
+ "title": "New PS5? Do these 4 things before GTA 6 🎮",
+ "short_title": "New PS5? Do these 4 things before GTA 6 🎮 #GTA6",
+ "short_title_options": [
+  "New PS5? Do these 4 things before GTA 6 🎮 #GTA6",
+  "New PS5 setup for GTA 6: 4 things first 🎮 #GTA6"
+ ],
+ "short_description": "Four first steps on a new PS5, from PlayStation's own support pages: 1) on a Slim or Pro, attach the feet before you use it; 2) check for an update in Settings > System > System Software; 3) move games and data from your PS4 or old PS5; 4) redeem the code: boxed GTA 6 has no disc. The first PS5 model (CFI-1000) has a base: attach that one instead.\n\nOur own 3D drawings, not game footage. Not affiliated with Rockstar Games.",
+ "pinned_comment": "Did you do all four? 👇",
+ "short_pinned_comment_es": "¿Ya hiciste las cuatro? 👇",
+ "tags": [
+  "new ps5 what to do first",
+  "new ps5 setup",
+  "ps5 first things to do",
+  "gta 6 ps5",
+  "gta 6 disc"
+ ],
+ "short_es": {
+  "title": "PS5 nueva: 4 cosas que hacer antes de jugar GTA 6 🎮 #GTA6",
+  "title_options": [
+   "PS5 nueva: 4 cosas que hacer antes de jugar GTA 6 🎮 #GTA6",
+   "¿PS5 nueva? Haz esto antes de jugar GTA 6 🎮 #GTA6"
+  ],
+  "description": "Cuatro primeros pasos con una PS5 nueva, según las páginas de ayuda de PlayStation: 1) si es Slim o Pro, ponle los pies antes de usarla; 2) busca actualizaciones en Configuración > Sistema > Software del sistema; 3) pasa los juegos y datos de tu PS4 o de tu otra PS5; 4) canjea el código: la caja de GTA 6 no trae disco. El primer modelo de PS5 (CFI-1000) lleva una base: fíjala igual.\n\nDibujos 3D nuestros, no son imágenes del juego. Sin relación con Rockstar Games.",
+  "tags": [
+   "ps5 nueva que hacer",
+   "configurar ps5 nueva",
+   "ps5 primeros pasos",
+   "gta 6 ps5",
+   "gta 6 trae disco"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29; extra slots: owner Jan 1), kind of video: new-console"
+ },
+ "facts_note": "Jan 1 main chat (test week): only PlayStation's own pages.",
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+  "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+  "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+ ],
+ "claims": [
+  {
+   "claim": "Sony says to always attach the feet before using a PS5 Slim or Pro",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "feet"
+   ],
+   "keywords_es": [
+    "pies"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "the first model (CFI-1000) uses a base (description)",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Slim",
+     "quote": "Always attach the feet to your PS5 console before use.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d406c632b548f88c",
+      "q": "5fdbc9fb8b04",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "Pro",
+     "quote": "Always attach the feet to your PS5 Pro console before use.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d406c632b548f88c",
+      "q": "143bb9a82236",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "CFI-1000 base (description)",
+     "quote": "Always attach the base to your PS5 console when setting it up for use.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d406c632b548f88c",
+      "q": "1cb305f19835",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Check for updates in Settings > System > System Software",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "System Software",
+    "Update it"
+   ],
+   "keywords_es": [
+    "Software del sistema",
+    "actualízala"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "path",
+     "quote": "Go to Settings > System > System Software.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d406c632b548f88c",
+      "q": "7125070932cd",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Data can be moved to the new PS5 from a PS4 or another PS5",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "PS4 or old PS5",
+    "old PS5"
+   ],
+   "keywords_es": [
+    "PS4 u otra PS5"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-get-started-set-up/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "transfer",
+     "quote": "How to transfer games and data from a PS4 console or PS5 console",
+     "publisher": "PlayStation",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "d406c632b548f88c",
+      "q": "c57747cde8ec",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "The boxed GTA 6 has a download code and no disc",
+   "material": true,
+   "kind": "fact",
+   "keywords": [
+    "no disc",
+    "code"
+   ],
+   "keywords_es": [
+    "no trae disco",
+    "código"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/games/gta-vi-support/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "no disc",
+     "quote": "Physical (Code-In-Box) versions will only contain a game download code inside the box to support pre-load. A disc will not be included in the box.",
+     "publisher": "PlayStation",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "2bf694a84742a1e5",
+      "q": "18afa58dfbcd",
+      "fetched": "2027-01-01T14:11:23Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "NEW PS5? DO THESE 4",
+   "text": "Do these four things on a new PS5 before GTA 6.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "NEW PS5?",
+     "DO THESE 4 FIRST"
+    ],
+    "pink": [
+     "DO THESE 4 FIRST"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2131,
+    "src": "PlayStation"
+   },
+   "headline_es": "¿PS5 NUEVA? HAZ ESTO",
+   "text_es": "Haz estas cuatro cosas en tu PS5 nueva antes de jugar GTA seis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿PS5 NUEVA?",
+     "HAZ ESTAS 4 COSAS"
+    ],
+    "pink": [
+     "HAZ ESTAS 4 COSAS"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2132,
+    "locale": "es",
+    "src": "PlayStation"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "1. PUT THE FEET ON",
+   "text": "One: on a Slim or Pro, put the feet on. Sony says always.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "1. SLIM OR PRO?",
+     "PUT THE FEET ON"
+    ],
+    "pink": [
+     "PUT THE FEET ON"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2133,
+    "src": "PlayStation"
+   },
+   "headline_es": "1. PONLE LOS PIES",
+   "text_es": "Uno: ¿es Slim o Pro? Ponle los pies. Sony dice que siempre, antes de usarla.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "1. ¿SLIM O PRO?",
+     "PONLE LOS PIES"
+    ],
+    "pink": [
+     "PONLE LOS PIES"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2134,
+    "locale": "es",
+    "src": "PlayStation"
+   },
+   "keep_media": true,
+   "say_es": "Uno: ¿es modelo Eslim, o Pro? Ponle los pies. Sony dice que siempre, antes de usarla."
+  },
+  {
+   "headline": "2. UPDATE IT",
+   "text": "Two: update it. Settings, System, System Software.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "2. UPDATE IT:",
+     "SYSTEM SOFTWARE"
+    ],
+    "pink": [
+     "SYSTEM SOFTWARE"
+    ],
+    "bg": "photo:media/art/mini-console-update.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2135,
+    "moving": true,
+    "src": "PlayStation"
+   },
+   "headline_es": "2. ACTUALÍZALA",
+   "text_es": "Dos: actualízala. Configuración, Sistema, Software del sistema.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "2. ACTUALÍZALA:",
+     "SOFTWARE DEL SISTEMA"
+    ],
+    "pink": [
+     "SOFTWARE DEL SISTEMA"
+    ],
+    "bg": "photo:media/art/mini-console-update.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2136,
+    "moving": true,
+    "locale": "es",
+    "src": "PlayStation"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "3. MOVE YOUR DATA",
+   "text": "Three: move your data from your PS4 or old PS5.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "3. PS4 OR OLD PS5?",
+     "MOVE YOUR DATA"
+    ],
+    "pink": [
+     "MOVE YOUR DATA"
+    ],
+    "bg": "photo:media/art/mini-console-move.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2137,
+    "moving": true,
+    "src": "PlayStation"
+   },
+   "headline_es": "3. PASA TUS DATOS",
+   "text_es": "Tres: ¿tienes una PS4 u otra PS5? Pasa tus juegos y tus datos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "3. ¿PS4 U OTRA PS5?",
+     "PASA TUS DATOS"
+    ],
+    "pink": [
+     "PASA TUS DATOS"
+    ],
+    "bg": "photo:media/art/mini-console-move.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2138,
+    "moving": true,
+    "locale": "es",
+    "src": "PlayStation"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "4. NO DISC INSIDE",
+   "text": "Four: GTA 6 in a box has no disc. Look for the code.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "4. NO DISC INSIDE",
+     "LOOK FOR THE CODE"
+    ],
+    "pink": [
+     "LOOK FOR THE CODE"
+    ],
+    "bg": "photo:media/art/mini-no-disc.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2139,
+    "src": "PlayStation"
+   },
+   "headline_es": "4. NO TRAE DISCO",
+   "text_es": "Cuatro: la caja de GTA seis no trae disco. Busca el código adentro.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "4. NO TRAE DISCO",
+     "BUSCA EL CÓDIGO"
+    ],
+    "pink": [
+     "BUSCA EL CÓDIGO"
+    ],
+    "bg": "photo:media/art/mini-no-disc.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2140,
+    "locale": "es",
+    "src": "PlayStation"
+   },
+   "keep_media": true,
+   "answer": true
+  },
+  {
+   "headline": "DID YOU DO ALL 4?",
+   "text": "Did you do all four? Yes or no.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DID YOU DO",
+     "ALL FOUR?"
+    ],
+    "pink": [
+     "ALL FOUR?"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2141
+   },
+   "headline_es": "¿CUÁL TE FALTA?",
+   "text_es": "¿Cuál te falta? Escríbelo abajo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿CUÁL",
+     "TE FALTA?"
+    ],
+    "pink": [
+     "TE FALTA?"
+    ],
+    "bg": "photo:media/art/mini-new-console.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2142,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ]
+}

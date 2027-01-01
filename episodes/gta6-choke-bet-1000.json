@@ -1,0 +1,428 @@
+{
+ "format": "comparison",
+ "category": "experimental",
+ "use_gameplay": false,
+ "sound": 2,
+ "look": 2,
+ "recipe_version": 2,
+ "mood": "bright",
+ "claim_status": "community-found",
+ "hook_type": "statement",
+ "hook_type_es": "statement",
+ "short_playlist": "GTA 6 Shorts",
+ "hashtags": [
+  "GTA6"
+ ],
+ "tiktok_hashtags": [
+  "#gta6",
+  "#gtavi"
+ ],
+ "trial": "street-encounter",
+ "first_frame": "A pile of bills with $1,000 and a folded black belt (own 3D), lettering $1,000 SAYS YOU CAN'T",
+ "slug": "gta6-choke-bet-1000",
+ "title": "GTA 6 jiu-jitsu guy: the $1,000 bet 🥋",
+ "short_title": "GTA 6 jiu-jitsu guy: the $1,000 bet 🥋 #GTA6",
+ "short_title_options": [
+  "GTA 6 jiu-jitsu guy: the $1,000 bet 🥋 #GTA6",
+  "GTA 6 chokehold guy: win his $1,000 bet 🥋 #GTA6"
+ ],
+ "short_description": "A jiu-jitsu fan on the street in GTA 6 bets you $1,000 that you can't choke him out. Take the bet and keep pressing the button. Guides name different spots, so he may turn up in more than one: GTABase says Ocean Beach, Dexerto says Bayside.\n\nOur own 3D drawings, not game footage. Not affiliated with Rockstar Games.",
+ "pinned_comment": "Did you meet him? Where? 👇",
+ "short_pinned_comment_es": "¿Ya te lo encontraste? ¿Dónde? 👇",
+ "tags": [
+  "gta 6 jiu jitsu guy",
+  "gta 6 chokehold guy",
+  "gta 6 jiu jitsu guy location",
+  "gta 6 random events",
+  "gta 6 $1000 bet"
+ ],
+ "short_es": {
+  "title": "El tipo del jiu-jitsu en GTA 6: la apuesta de $1,000 🥋 #GTA6",
+  "title_options": [
+   "El tipo del jiu-jitsu en GTA 6: la apuesta de $1,000 🥋 #GTA6",
+   "GTA 6: gana $1,000 con esta apuesta en la calle 🥋 #GTA6"
+  ],
+  "description": "Un fanático del jiu-jitsu te apuesta $1,000 en plena calle a que no lo puedes dormir con una llave. Acepta y presiona el botón sin parar. Las fuentes dan lugares distintos, así que puede salir en más de uno: GTABase dice Ocean Beach y Dexerto dice Bayside.\n\nDibujos 3D nuestros, no son imágenes del juego. Sin relación con Rockstar Games.",
+  "tags": [
+   "jiu jitsu gta 6",
+   "apuesta gta 6",
+   "encuentros gta 6",
+   "eventos aleatorios gta 6",
+   "ganar dinero gta 6"
+  ]
+ },
+ "experiment": {
+  "name": "test-week-2026-12",
+  "note": "owner's test week Dec 30 - Jan 3 (decision test-week-dec29; extra slots: owner Jan 1), kind of video: street-encounter"
+ },
+ "facts_note": "Jan 1 main chat (test week): the street and the hour are not said because the guides disagree; no claim about who the man is based on.",
+ "sources": [
+  "https://www.gtabase.com/gta-6/random-events/",
+  "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/choke-challenge/"
+ ],
+ "claims": [
+  {
+   "claim": "A man on the street bets $1,000 that you cannot choke him out",
+   "material": true,
+   "kind": "game",
+   "keywords": [
+    "thousand dollars",
+    "choke him out",
+    "$1,000"
+   ],
+   "keywords_es": [
+    "mil dólares",
+    "$1,000",
+    "dormirlo con una llave"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/random-events/",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "$1,000 choke-out challenge",
+     "quote": "A man challenges you for $1,000 to choke him out.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f69291b07213e23f",
+      "q": "d43df991420a",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/choke-challenge/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "the bet",
+     "quote": "A Brazilian jiu-jitsu enthusiast on the street bets $1,000 that you cannot choke him unconscious.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "36ba262958785f49",
+      "q": "59798f771db4",
+      "fetched": "2027-01-01T14:11:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "You win by pressing the button again and again during the hold",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "pressing the button"
+   ],
+   "keywords_es": [
+    "presiona el botón"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "GTABase: you may not be strong enough; the 30 seconds are Dexerto's only, not said",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/random-events/",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "mash the button",
+     "quote": "Mash the button: you may not be strong enough.",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f69291b07213e23f",
+      "q": "a820e44f6247",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/choke-challenge/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "button presses win the cash",
+     "quote": "Hold the chokehold for around 30 seconds of button presses and the cash is yours",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "36ba262958785f49",
+      "q": "f69e7ad77a5e",
+      "fetched": "2027-01-01T14:11:23Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "GTABase places him in Ocean Beach, Dexerto in Bayside",
+   "material": true,
+   "kind": "location",
+   "keywords": [
+    "Ocean Beach",
+    "Bayside"
+   ],
+   "keywords_es": [
+    "Ocean Beach",
+    "Bayside"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "the guides name different spots and a wiki lists the event several times (Vice Beach, Vice City), so he may have several: never 'only' or 'always' here",
+   "evidence": [
+    {
+     "url": "https://www.gtabase.com/gta-6/random-events/",
+     "type": "guide",
+     "published": "2026-10-06",
+     "checked": "direct",
+     "supports": "Ocean Beach",
+     "quote": "#94 Choke-Out Challenge Ocean Beach",
+     "publisher": "GTABase",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "f69291b07213e23f",
+      "q": "f54a1c805eee",
+      "fetched": "2027-01-01T14:11:22Z"
+     }
+    },
+    {
+     "url": "https://www.dexerto.com/wikis/gta-6/npc-encounters/florida-man-moments/choke-challenge/",
+     "type": "guide",
+     "published": "2026-12-04",
+     "checked": "direct",
+     "supports": "Bayside",
+     "quote": "Street in Bayside, Vice-Dale County.",
+     "publisher": "Dexerto",
+     "copies": null,
+     "support": "explicit",
+     "support_why": "quote states the claim",
+     "support_by": "main chat 2027-01-01 (direct read via studio.sourcecheck)",
+     "accessed": "2027-01-01",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "36ba262958785f49",
+      "q": "29e90054e1f6",
+      "fetched": "2027-01-01T14:11:23Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "$1,000 BET",
+   "text": "This guy in GTA 6 bets you a thousand dollars.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "$1,000 SAYS",
+     "YOU CAN'T"
+    ],
+    "pink": [
+     "YOU CAN'T"
+    ],
+    "bg": "photo:media/art/mini-bet-1000.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2101,
+    "src": "GTABase · Dexerto"
+   },
+   "headline_es": "$1,000 A QUE NO",
+   "text_es": "Este tipo te apuesta mil dólares en GTA seis.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "$1,000",
+     "A QUE NO PUEDES"
+    ],
+    "pink": [
+     "A QUE NO PUEDES"
+    ],
+    "bg": "photo:media/art/mini-bet-1000.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2102,
+    "locale": "es",
+    "src": "GTABase · Dexerto"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "CHOKE HIM OUT",
+   "text": "He's a jiu-jitsu fan, and he says you can't choke him out.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "JIU-JITSU FAN:",
+     "TRY TO CHOKE ME OUT"
+    ],
+    "pink": [
+     "TRY TO CHOKE ME OUT"
+    ],
+    "bg": "photo:media/art/mini-gym.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2103
+   },
+   "headline_es": "EL RETO",
+   "text_es": "Es fanático del jiu-jitsu. El reto: dormirlo con una llave.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "FAN DEL JIU-JITSU:",
+     "DUÉRMEME SI PUEDES"
+    ],
+    "pink": [
+     "DUÉRMEME SI PUEDES"
+    ],
+    "bg": "photo:media/art/mini-gym.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2104,
+    "locale": "es"
+   },
+   "keep_media": true,
+   "say_es": "Es fanático del yiu yitsu. El reto: dormirlo con una llave."
+  },
+  {
+   "headline": "DON'T STOP PRESSING",
+   "text": "Take the bet, and don't stop pressing the button. Win, and the thousand is yours.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "DON'T STOP",
+     "PRESSING"
+    ],
+    "pink": [
+     "PRESSING"
+    ],
+    "bg": "photo:media/art/mini-bet-1000.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2105
+   },
+   "headline_es": "PRESIONA SIN PARAR",
+   "text_es": "Acepta y presiona el botón sin parar. Si ganas, los mil dólares son tuyos.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "PRESIONA",
+     "SIN PARAR"
+    ],
+    "pink": [
+     "SIN PARAR"
+    ],
+    "bg": "photo:media/art/mini-bet-1000.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2106,
+    "locale": "es"
+   },
+   "keep_media": true
+  },
+  {
+   "headline": "WHERE IS HE?",
+   "text": "Where? Guides name different spots: Ocean Beach, and Bayside.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "OCEAN BEACH?",
+     "OR BAYSIDE?"
+    ],
+    "pink": [
+     "OR BAYSIDE?"
+    ],
+    "bg": "photo:media/art/mini-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2107,
+    "src": "GTABase · Dexerto"
+   },
+   "headline_es": "¿DÓNDE ESTÁ?",
+   "text_es": "¿Dónde? Una página dice Ocean Beach. Otra dice Bayside.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿OCEAN BEACH?",
+     "¿O BAYSIDE?"
+    ],
+    "pink": [
+     "¿O BAYSIDE?"
+    ],
+    "bg": "photo:media/art/mini-house.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2108,
+    "locale": "es",
+    "src": "GTABase · Dexerto"
+   },
+   "keep_media": true,
+   "answer": true,
+   "say_es": "¿Dónde? Una página dice Óushan Bich. Otra dice Beisaid."
+  },
+  {
+   "headline": "WOULD YOU TAKE IT?",
+   "text": "Would you take it? Yes or no.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "WOULD YOU",
+     "TAKE IT?"
+    ],
+    "pink": [
+     "TAKE IT?"
+    ],
+    "bg": "photo:media/art/mini-bet-1000.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2109
+   },
+   "headline_es": "¿TÚ ACEPTARÍAS?",
+   "text_es": "¿Tú aceptarías la apuesta? Escríbelo abajo.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿TÚ",
+     "ACEPTARÍAS?"
+    ],
+    "pink": [
+     "ACEPTARÍAS?"
+    ],
+    "bg": "photo:media/art/mini-bet-1000.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "seed": 2110,
+    "locale": "es"
+   },
+   "keep_media": true
+  }
+ ]
+}

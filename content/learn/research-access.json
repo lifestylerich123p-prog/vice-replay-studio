@@ -40,7 +40,7 @@
   "www.ign.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.dexerto.com": {
@@ -52,7 +52,7 @@
   "www.videogameschronicle.com": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.pcgamer.com": {
@@ -76,7 +76,7 @@
   "www.gamesradar.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.shacknews.com": {
@@ -106,7 +106,7 @@
   "games.gg": {
    "status": "bot-protected",
    "http": 403,
-   "tested": "2026-12-24",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.notebookcheck.net": {
@@ -130,7 +130,7 @@
   "www.sportskeeda.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-30",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.thegamer.com": {
@@ -148,7 +148,7 @@
   "www.gfinityesports.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2027-01-01",
    "server": null
   },
   "gamesfuze.com": {
@@ -166,7 +166,7 @@
   "insider-gaming.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.redbull.com": {
@@ -256,7 +256,7 @@
   "www.rockstargames.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2027-01-01",
    "server": null
   },
   "en.wikipedia.org": {
@@ -382,7 +382,7 @@
   "www.playstation.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-30",
+   "tested": "2027-01-01",
    "server": null
   },
   "affiliate-program.amazon.com": {
@@ -418,7 +418,7 @@
   "www.xbox.com": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-26",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.razer.com": {
@@ -460,7 +460,7 @@
   "allthings.how": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "gtaintel.com": {
@@ -657,7 +657,7 @@
   "manuals.playstation.net": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-23",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.pcgamesn.com": {
@@ -687,13 +687,13 @@
   "www.playnews.gg": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.keengamer.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.gtaboss.gg": {
@@ -868,7 +868,7 @@
   "www.theverge.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-10",
+   "tested": "2027-01-01",
    "server": null
   },
   "keengamer.com": {
@@ -949,7 +949,7 @@
   "www.giga.de": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "alcasthq.com": {
@@ -979,13 +979,13 @@
   "www.magicgameworld.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-25",
+   "tested": "2027-01-01",
    "server": null
   },
   "thegameswiki.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2027-01-01",
    "server": null
   },
   "www.gamerant.com": {
@@ -1281,7 +1281,7 @@
   "blog.playstation.com": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-24",
+   "tested": "2027-01-01",
    "server": null
   },
   "contentrewards.com": {
@@ -1415,7 +1415,7 @@
   "gta.wiki": {
    "status": "readable",
    "http": 200,
-   "tested": "2026-12-31",
+   "tested": "2027-01-01",
    "server": null
   },
   "comicbook.com": {
@@ -1728,7 +1728,7 @@
   "www.pcgames.de": {
    "status": "proxy-refused",
    "http": 0,
-   "tested": "2026-12-28",
+   "tested": "2027-01-01",
    "server": null
   },
   "thedroidguy.com": {
@@ -1872,6 +1872,36 @@
    "tested": "2026-12-31",
    "server": null,
    "via": "www.shacknews.com"
+  },
+  "gaminghq.eu": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "vgtimes.ru": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "www.gamingbible.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "www.reddit.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "criticalhits.com.br": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
   }
  },
  "owner_change": {

@@ -27,7 +27,7 @@ non-GTA campaign; What If Arena = AI videos.
 **Owner Phase 10 (Nov 26; applied after the Nov 27 cycle was verified):** English **8:00 AM + 6:00 PM ET** (Dec 31 - Jan 13: 10:00 AM instead of 6:00 PM, owner test, decision en-10am-test-dec29), Spanish
 **12:30 PM + 7:00 PM ET**, **max 2 routine automatic Shorts per channel per day**, only through the publishing gate
 (`config/channel.json` `auto_publish` / `auto_publish_es`: change numbers there, don't restate them elsewhere). Slots are
-opportunities, not quotas: never publish weak content to fill one. **Test week** Dec 30 - Jan 3 (owner Dec 29, decision test-week-dec29): up to 2 extra Shorts a day per channel at `trial_week` times, only new kinds marked `"trial"`; views checker `python -m studio.trial`. **Daily How-To slot** (owner Dec 23, decision howto-daily-dec23,
+opportunities, not quotas: never publish weak content to fill one. **Test week** Dec 30 - Jan 3 (owner Dec 29, decision test-week-dec29): up to 2 (from Jan 2: 4, owner Jan 1) extra Shorts a day per channel at `trial_week` times, only new kinds marked `"trial"`; views checker `python -m studio.trial`. **Daily How-To slot** (owner Dec 23, decision howto-daily-dec23,
 permanent): each channel also has ONE dedicated How-To slot a day (`howto_slots` in config/channel.json) on top of the 2 routine slots: only
 category "how-to" Shorts, every gate check, an empty slot rather than weak content; >= 7 How-To reserves per language
 (`python -m studio.howto status|plan|fill|learn`, docs/HOWTO.md; the Dec 8 review saw no sign a 3rd Short adds views;

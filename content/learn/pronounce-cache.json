@@ -10391,5 +10391,183 @@
   "heard": "Ya encontraste una mesa, escríbelo abajo.",
   "match": 1.0,
   "terms": {}
+ },
+ "483990e0afdc73fa": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Este tipo te apuesta mil dólares en GTA seis.",
+  "heard": "Este tipo te apuesta mil dólares en GTA 6.",
+  "match": 0.89,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "ca78fbb79246dcef": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Es fanático del yiu yitsu. El reto: dormirlo con una llave.",
+  "heard": "Es fanático del Yu Jitsu, el reto, dormirlo con una llave.",
+  "match": 0.91,
+  "terms": {}
+ },
+ "5c3775eda77a44f6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Acepta y presiona el botón sin parar. Si ganas, los mil dólares son tuyos.",
+  "heard": "Acepta y presiona el botón sin parar si ganas los mil dólares son tuyos.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "629b76aec904a253": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Dónde? Una página dice Óushan Bich. Otra dice Beisaid.",
+  "heard": "Donde una página dice Osam Beach, otra dice Bayside.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "7bb37ceb66efef24": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Tú aceptarías la apuesta? Escríbelo abajo.",
+  "heard": "Tú aceptarías la puesta, escríbelo abajo.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "a3cccd5f5c5796e4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Haz estas cuatro cosas en tu pe ese cinco nueva antes de jugar GTA seis.",
+  "heard": "Haz estas cuatro cosas en tu PS5 nueva antes de jugar GTA VI.",
+  "match": 0.92,
+  "terms": {
+   "PS5": true,
+   "GTA": true
+  }
+ },
+ "cb9227a43bbf44a6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Uno: ¿es Slim o Pro? Ponle los pies. Sony dice que siempre, antes de usarla.",
+  "heard": "Uno es Limbo Pro, pone los pies, Sony dice que siempre, antes de usarla.",
+  "match": 0.83,
+  "terms": {}
+ },
+ "c3103c49f4e158a0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dos: actualízala. Configuración, Sistema, Software del sistema.",
+  "heard": "Dos, actualízala, configuración, sistema, software del sistema.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "12c4511fd9e98bfd": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: ¿tienes una PS4 u otra pe ese cinco? Pasa tus juegos y tus datos.",
+  "heard": "3. Tienes una PS4 o otra PS5. Pasa tus juegos y tus datos.",
+  "match": 0.85,
+  "terms": {
+   "PS5": true,
+   "PS4": true
+  }
+ },
+ "7241c2c7656c5db8": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cuatro: la caja de GTA seis no trae disco. Busca el código adentro.",
+  "heard": "4. La caja de GTA 6 no trae disco, busca el código, adentro.",
+  "match": 0.85,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "44c49c7d5e22a710": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál te falta? Escríbelo abajo.",
+  "heard": "¿Cuál te falta?, escríbelo abajo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "264d03119b27223b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No hay GTA seis para pe ce, ni para pe ese cuatro, ni para Suich dos.",
+  "heard": "No hay GTA 6 para PC, ni para PS4, ni para Switch 2.",
+  "match": 0.85,
+  "terms": {
+   "GTA": true,
+   "PS4": true
+  }
+ },
+ "e45ffb232dbc87a4": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Y en Equis box Uan? Ahí sí, con una condición.",
+  "heard": "y en Xbox One, ahí sí, con una condición.",
+  "match": 1.0,
+  "terms": {
+   "Xbox": true,
+   "Xbox One": true
+  }
+ },
+ "c581694c8f572ef0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Se juega por la nube: necesitas comprar el juego y tener horas de nube.",
+  "heard": "Se juega por la nube, necesitas comprar el juego y tener horas de nube.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "9d54db8f6296766c": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Para jugarlo en la consola misma: pe ese cinco, o Equis box Siris equis, o Siris ese.",
+  "heard": "para jugarlo en la consola misma PDC -5 o Xbox Series X o Series S.",
+  "match": 0.9,
+  "terms": {
+   "PS5": false,
+   "Xbox": true
+  }
+ },
+ "64fa1dabc644903b": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuál tienes tú? Escríbelo abajo.",
+  "heard": "¿Cuál tienes tú?, escríbelo abajo.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "b2e499cb19b09cb3": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Cambia primero estos tres ajustes de GTA seis.",
+  "heard": "Cambia primero estos tres ajustes de GTA 6.",
+  "match": 0.88,
+  "terms": {
+   "GTA": true
+  }
+ },
+ "2812ba4002bfefd6": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Uno: el desenfoque, en cero, o lo más bajo que te deje. Se ve más nítido cuando giras.",
+  "heard": "Uno, el desenfoque, en cero o lo más bajo que te deje, se ve más nítido cuando giras.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "ef31d4f547736e3e": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Dos: la vibración de la cámara, apagada. Está en Cámara, luego Cómfort.",
+  "heard": "2. La vibración de la cámara. Apagada. Está en cámara. Luedo confort.",
+  "match": 0.75,
+  "terms": {}
+ },
+ "bc1b60f6600e3aca": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Tres: la calibración hache de erre. Ajústala a tu propia tele.",
+  "heard": "3. La calibración HDR, ajustala a tu propia tele.",
+  "match": 0.89,
+  "terms": {}
+ },
+ "6fbd24eaeac708ad": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Quitar el desenfoque no sube los cuadros por segundo. ¿Cuál cambiaste primero?",
+  "heard": "Quitad el desenfoque no sube los cuadros por segundo, cuál cambiaste primero.",
+  "match": 0.92,
+  "terms": {}
+ },
+ "8c72ef2816194142": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "En la consola misma: en pe ese cinco, en Équisbox Series X y en Series S.",
+  "heard": "En la consola misma, en PS5, en Xbox Series X y en Series S.",
+  "match": 1.0,
+  "terms": {
+   "PS5": true,
+   "Xbox": true
+  }
  }
 }

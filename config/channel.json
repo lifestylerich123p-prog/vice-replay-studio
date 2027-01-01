@@ -157,14 +157,18 @@
     "slots": {
       "en": [
         "3:00 PM",
-        "6:00 PM"
+        "6:00 PM",
+        "1:30 PM",
+        "7:30 PM"
       ],
       "es": [
         "10:00 AM",
-        "2:00 PM"
+        "2:00 PM",
+        "5:30 PM",
+        "8:00 PM"
       ]
     },
-    "per_day": 2,
+    "per_day": 4,
     "types": [
       "true-or-false",
       "size",
@@ -177,10 +181,13 @@
       "silent-loop",
       "before-you",
       "then-and-now",
-      "app"
+      "app",
+      "street-encounter",
+      "quick-answers",
+      "new-console"
     ],
     "decision": "test-week-dec29",
-    "_note": "Owner Dec 29: 'This week we can post more [types] of videos and more video to test them out as we have double weekly usage and next week we go back to normal'. Up to 2 extra Shorts a day per channel, each marked \"trial\": \"<type>\"; the slots disappear after the last day (studio/trial.py). Same gate."
+    "_note": "Owner Dec 29: 'This week we can post more [types] of videos and more video to test them out as we have double weekly usage and next week we go back to normal'. Up to 2 extra Shorts a day per channel, each marked \"trial\": \"<type>\"; the slots disappear after the last day (studio/trial.py). Same gate. Jan 1 (owner: 'Greate new slot if needed for this week and like I said it's a experiment week trying to see what work s'): 2 more times a day per channel, so up to 4 test Shorts a day until Jan 3."
   },
   "auto_publish_longform": {
     "on": true,

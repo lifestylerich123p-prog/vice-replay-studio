@@ -338,6 +338,153 @@ def pool():
     stick.location = (-1.5, -.63, 1.06)
 
 
+def bet():
+    """A street bet: a pile of bills with $1,000 on the front, and a folded martial-arts belt beside it."""
+    bill, band, belt = mat("#2f9e5f", .7), mat("#fff3c8", .6), mat("#15101f", .7)
+    for i, (x, y, n) in enumerate(((-.95, .35, 5), (.05, .45, 8), (1.0, .3, 4))):
+        for k in range(n):
+            box(x + .03 * ((k * 5) % 3 - 1), y, k * .17, .92, .5, .15, bill, .02, rot=(0, 0, 3 * ((k * 7) % 3 - 1)))
+            box(x + .03 * ((k * 5) % 3 - 1), y, k * .17 - .004, .2, .52, .16, band, .01)
+    box(0, -.5, .05, 2.5, .14, .95, mat("#140a28", .5), .06)
+    text("$1,000", 0, -.6, .52, .8, mat(GOLD, .4, glow=1.5), .02)
+    for k in range(3):
+        ring(1.45, -.75, .09 + .15 * k, .3 - .03 * k, .075, belt, rot=(0, 0, 0), scale=(1.25, .8, 1))
+    box(1.45, -1.02, .05, .55, .05, .16, mat("#d8203a", .6), .01)
+
+
+def console(x=0, y=0, s=1.0, color="#f4f1fb", feet=True):
+    """A made-up white games console lying flat: no real model, no logo."""
+    def one():
+        box(0, 0, .16, 2.3, 1.3, .2, mat(color, .35, coat=.5), .09)
+        box(0, 0, .35, 2.2, 1.24, .1, mat("#17122a", .3, coat=.6), .03)
+        box(0, 0, .44, 2.3, 1.3, .2, mat(color, .35, coat=.5), .09)
+        box(0, -.63, .375, 1.9, .02, .035, mat("#54c8ff", .4, glow=4), .005)
+        if feet:
+            for k in (-.75, .75):
+                box(k, 0, 0, .3, 1.0, .18, mat(CYAN, .4, glow=.5), .03)
+    group(one, x=x, y=y, s=s)
+
+
+def controller(x=0, y=0, z=0, s=1.0, color="#f4f1fb"):
+    """A made-up gamepad, lying flat and tipped to the viewer."""
+    def one():
+        body, dark = mat(color, .4, coat=.5), mat("#17122a", .4)
+        box(0, 0, .1, 1.3, .62, .22, body, .1)
+        for k in (-1, 1):
+            ball(k * .62, -.18, .2, .32, body, scale=(.8, 1.25, .5))
+            cyl(k * .28, -.16, .3, .13, .1, dark, bevel=.02, seg=32)
+        box(0, .12, .31, .5, .28, .03, mat("#54c8ff", .4, glow=1.6), .02)
+        for a, (dx, dy) in enumerate(((0, .12), (.12, 0), (0, -.12), (-.12, 0))):
+            cyl(.62 + dx, .08 + dy, .33, .05, .05, mat((PINK, CYAN, GOLD, VIOLET)[a], .4, glow=1), seg=20)
+        box(-.62, .08, .33, .3, .09, .04, dark, .01)
+        box(-.62, .08, .33, .09, .3, .04, dark, .01)
+    group(one, x=x, y=y, z=z, s=s)
+
+
+def screen(draw, w=3.3, h=1.95):
+    """A TV on a stand; draw(face) puts the picture on it (face = the y just in front of the glass)."""
+    dark = mat("#120a20", .35, coat=.6)
+    box(0, .2, 0, 1.3, .7, .07, dark, .03)
+    box(0, .25, .05, .2, .12, .4, dark, .02)
+    box(0, .2, .38, w, .14, h, dark, .05)
+    box(0, .12, .46, w - .16, .02, h - .16, mat("#2a1a6b", .5, glow=.35), .02)
+    draw(.1)
+
+
+def newps():
+    """First day: the console on its feet, its open box behind, a gamepad in front, step 1 on a sign."""
+    card = mat("#c98a4b", .8)
+    box(-.1, 1.15, 0, 2.7, .9, 1.25, card, .03)
+    for k, r in ((-1, 38), (1, -38)):
+        box(-.1 + k * 1.58, 1.15, 1.32, .75, .9, .05, card, .01, rot=(0, r, 0))
+    console(0, .05)
+    controller(.15, -1.05, 0, .72)
+    box(1.55, .75, 1.3, .8, .08, .8, mat("#140a28", .5), .06)
+    cyl(1.55, .8, 0, .035, 1.4, mat("#d8d0ee", .4, metal=.6), seg=12)
+    text("1", 1.55, .69, 1.7, .66, mat(GOLD, .4, glow=1.5), .01)
+
+
+def updating():
+    """A TV with a download arrow and a bar that fills."""
+    def draw(f):
+        arrow = mat(CYAN, .4, glow=2.2)
+        moves(lambda: (box(0, f, 1.55, .26, .03, .46, arrow, .01),
+                       mesh([(-.4, f - .015, 1.56), (.4, f - .015, 1.56), (0, f - .015, 1.12), (-.4, f + .015, 1.56), (.4, f + .015, 1.56), (0, f + .015, 1.12)],
+                            [(0, 2, 1), (3, 4, 5), (0, 1, 4, 3), (1, 2, 5, 4), (2, 0, 3, 5)], arrow, 0)),
+              (0, f, 1.5), lambda t: {"loc": (0, 0, .07 * wave(t, 2))})
+        box(0, f, .78, 2.5, .03, .2, mat("#140a28", .5), .03)
+        box(-.35, f - .02, .81, 1.74, .03, .14, mat(PINK, .4, glow=2), .03)
+    screen(draw)
+    controller(.2, -1.0, 0, .7)
+
+
+def moving():
+    """Two consoles, and blocks of saved data going from the grey one to the white one."""
+    console(-1.3, .55, .78, "#6a628c", feet=False)
+    console(1.3, .55, .78)
+    for i, (x, z, c) in enumerate(((-.95, 1.25, PINK), (-.35, 1.62, GOLD), (.35, 1.62, CYAN), (.95, 1.25, VIOLET))):
+        moves(lambda x=x, z=z, c=c: box(x, .3, z, .36, .36, .36, mat(c, .4, glow=.9, coat=.5), .05), (x, .3, z),
+              lambda t, i=i: {"loc": (0, 0, .08 * wave(t, 2, .2 * i))})
+    controller(0, -.95, 0, .72)
+
+
+def nodisc():
+    """An open game case: a paper code on one side, the disc place empty. Our own case, no cover art."""
+    shell, paper = mat("#2b5fd8", .35, coat=.6), mat("#fff6e6", .7)
+    for k, r in ((-1, 14), (1, -14)):
+        box(k * .78, .1, .1, 1.45, .14, 2.05, shell, .05, rot=(0, 0, r))
+    ring(-.78, -.04, 1.15, .5, .035, mat("#8fb4ff", .4, glow=.5), rot=(90, 0, 14))
+    text("?", -.76, -.08, 1.15, .7, mat("#8fb4ff", .4, glow=.9), .01)
+    box(.76, -.06, .42, 1.1, .03, 1.45, paper, .01, rot=(0, 0, -14))
+    text("CODE", .72, -.17, 1.5, .36, mat(PINK, .5, glow=.9), .01, rot=(90, 0, -14))
+    for i in range(3):
+        box(.74, -.1, 1.12 - i * .22, .82, .03, .11, mat("#3b2468", .6), .01, rot=(0, 0, -14))
+
+
+def sliders():
+    """A TV showing three made-up sliders, each at another place."""
+    def draw(f):
+        for i, (p, c) in enumerate(((-.95, PINK), (-.95, CYAN), (.35, GOLD))):
+            z = 1.84 - i * .46
+            box(0, f, z, 2.3, .03, .09, mat("#140a28", .5), .02)
+            moves(lambda p=p, c=c, z=z: cyl(p, f - .1, z + .045, .17, .1, mat(c, .35, glow=1.8), bevel=.02, rot=(90, 0, 0), seg=40), (p, f, z),
+                  lambda t, i=i: {"loc": ((.12 + .12 * i) * (1 + wave(t, 1, .25 * i - .25)), 0, 0)})
+    screen(draw)
+    controller(.2, -1.0, 0, .7)
+
+
+def blur_zero():
+    """One slider pulled to 0, the car on the screen sharp."""
+    def draw(f):
+        group(car, x=.25, y=f - .28, z=1.15, s=.5, color=PINK)
+        box(.2, f, .78, 1.9, .03, .1, mat("#140a28", .5), .02)
+        cyl(-.75, f - .1, .83, .17, .1, mat(CYAN, .35, glow=1.8), bevel=.02, rot=(90, 0, 0), seg=40)
+        text("0", -1.2, f - .02, .84, .46, mat(CYAN, .4, glow=1.6), .01)
+    screen(draw)
+    controller(.2, -1.0, 0, .7)
+
+
+def hdr_screen():
+    """A TV half night, half sun: the picture you match to your own screen."""
+    def draw(f):
+        box(-.78, f, .48, 1.52, .02, 1.75, mat("#0a0618", .5), .01)
+        box(.78, f, .48, 1.52, .02, 1.75, mat("#ffb347", .5, glow=1.1), .01)
+        ball(.78, f - .03, 1.5, .36, mat("#fff3c8", .4, glow=3), scale=(1, .12, 1))
+        ball(-.78, f - .03, 1.5, .28, mat("#4a3a8c", .5, glow=.5), scale=(1, .12, 1))
+        box(0, f - .03, .48, .05, .03, 1.75, mat("#ffffff", .4, glow=2), 0)
+    screen(draw)
+    controller(.2, -1.0, 0, .7)
+
+
+def machines():
+    """Four screens in a row of two by two: a tick under two of them would give it away, so each only has its sign."""
+    for i, (x, z, c) in enumerate(((-1.05, 1.5, "#3f7bff"), (1.05, 1.5, "#ff3b4e"), (-1.05, .1, "#8fb4ff"), (1.05, .1, "#3dbb5a"))):
+        box(x, .3, z, 1.75, .14, 1.2, mat("#120a20", .35, coat=.6), .05)
+        box(x, .22, z + .07, 1.6, .02, 1.06, mat(c, .5, glow=.55), .02)
+        text("?", x, .16, z + .6, .85, mat("#ffffff", .4, glow=1.5), .01)
+    controller(0, -.95, 0, .8)
+
+
 def gift():
     box(0, 0, 0, 1.9, 1.7, 1.35, mat(PINK, .4, coat=.5), .06)
     box(0, 0, 1.3, 2.1, 1.9, .32, mat("#ff5cb0", .4, coat=.5), .06)
@@ -487,6 +634,15 @@ SCENES = {
     "loot": lambda: single(loot, "#5a2a8c", size=5.4, dist=11.6, z=.95, az=-10, el=13),
     "pool": lambda: single(pool, "#5a2a8c", size=5.4, dist=10.8, z=.85, az=-16, el=20),
     "safe-6769": lambda: single(dock_safe, "#1f6fa8", size=5.2, dist=11.2, z=.75, az=-10, el=12, code="6 7 6 9"),
+    "bet-1000": lambda: single(bet, "#33304a", size=4.8, dist=8.4, z=.5, az=-12, el=14),
+    "new-console": lambda: single(newps, "#5a2a8c", size=5.4, dist=9.4, z=.7, az=-14, el=18),
+    "console-update": lambda: single(updating, "#33304a", size=5.2, dist=9.0, z=.85, az=-10, el=10),
+    "console-move": lambda: single(moving, "#1f6fa8", size=5.6, dist=9.8, z=.6, az=-8, el=18),
+    "no-disc": lambda: single(nodisc, "#5a2a8c", size=4.8, dist=8.6, z=.85, az=-6, el=10),
+    "tv-sliders": lambda: single(sliders, "#5a2a8c", size=5.2, dist=9.0, z=.85, az=-10, el=10),
+    "blur-zero": lambda: single(blur_zero, "#33304a", size=5.2, dist=9.0, z=.85, az=-10, el=10),
+    "hdr-screen": lambda: single(hdr_screen, "#1f6fa8", size=5.2, dist=9.0, z=.85, az=-10, el=10),
+    "which-console": lambda: single(machines, "#5a2a8c", size=5.4, dist=10.0, z=1.05, az=-8, el=10),
     "gym": lambda: single(gym, "#2c6b4f", z=.3, az=-26, el=20), "free-tag": lambda: single(car, "#33304a", size=5.2, dist=12, z=.25, turn=22, color="#3f7bff", tag="$0"),
     "gift-car": lambda: single(car, size=5.2, dist=12, z=.1, turn=24, color="#c9203f", bow=True), "gift": lambda: single(gift, z=.45), "zero": lambda: single(coins, z=.4),
     "hourglass": lambda: single(hourglass, z=.75, s=1.05), "race": lambda: single(race, "#2c6b4f", size=5.4, dist=12.6, z=.35, az=-20, el=22),

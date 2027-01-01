@@ -15,7 +15,7 @@ def test_labels_and_utc():
 
 def test_wrong_weekday_note_and_off_plan_slot_are_flagged():
     q = {"items": [{"slug": "x", "item": "short", "en": ["2026-11-30", "8:00 AM"], "note": "moved to Sun Nov 30"},
-                   {"slug": "y", "item": "short", "en": ["2026-11-29", "1:30 PM"]},
+                   {"slug": "y", "item": "short", "en": ["2026-11-29", "11:11 AM"]},
                    {"slug": "z", "item": "short", "es": ["2026-11-31", "12:30 PM"]}]}
     problems, rows = calcheck.check(queue=q, store={}, now=NOW)
     text = "\n".join(problems)
