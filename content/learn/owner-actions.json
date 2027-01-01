@@ -1942,6 +1942,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2027-01-01"
+  },
+  "pin:JE2RlZJzAlA": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on JE2RlZJzAlA",
+   "link": "https://studio.youtube.com/video/JE2RlZJzAlA/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Got the Infernus? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-01"
+  },
+  "pin:PXASbW8Ex04": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on PXASbW8Ex04",
+   "link": "https://studio.youtube.com/video/PXASbW8Ex04/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Cuántos años vas a tener en 2039? 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-01"
   }
  }
 }

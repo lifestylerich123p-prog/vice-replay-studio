@@ -27538,7 +27538,7 @@
   "slug": "gta6-pegassi-infernus-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 12:02 ET",
@@ -27587,6 +27587,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 10:00 AM ET"
+   ],
+   [
+    "2027-01-01 10:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -27608,7 +27614,8 @@
   ],
   "slot_kind": "routine",
   "video_sha256": "ea0b951f35725fe979ecea59ca91a7e15c05ef01a3e3da2f78ac2340edb5f626",
-  "video_id": "JE2RlZJzAlA"
+  "video_id": "JE2RlZJzAlA",
+  "published_verified": "2027-01-01 10:10 ET"
  },
  "gta6-alien-base-where:short:youtube-es": {
   "slug": "gta6-alien-base-where",
@@ -36153,7 +36160,7 @@
   "slug": "gta6-years-until-gta7",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-30 02:24 ET",
@@ -36220,6 +36227,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 10:00 AM ET"
+   ],
+   [
+    "2027-01-01 10:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -36238,7 +36251,8 @@
   "slot_kind": "trial",
   "video_sha256": "00d65808fc3d8aa18913135fd1971523e271483ec4ba7c4239e9f1bc37e34848",
   "sent_description_sha256": "978841bab942f3f4360c78a8d999f5d88c6263189eaecb8fb2ace47658900bda",
-  "video_id": "PXASbW8Ex04"
+  "video_id": "PXASbW8Ex04",
+  "published_verified": "2027-01-01 10:10 ET"
  },
  "gta6-years-until-gta7:short:youtube-en": {
   "slug": "gta6-years-until-gta7",
