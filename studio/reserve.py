@@ -798,7 +798,8 @@ RUNWAY_DAYS = 60       # how far ahead the runway looks for the first empty slot
 RUNWAY_LOW_DAYS = 5    # below this many days of cover the line says LOW
 
 
-def runway(queue, registries, reserves, elig, now, times, days=RUNWAY_DAYS, howto_times=None, is_howto=None):
+def runway(queue, registries, reserves, elig, now, times, days=RUNWAY_DAYS, howto_times=None, is_howto=None,
+           slot_tests=None):
     """Dec 23 (upgrade scan RUNWAY-1): per language {covered_slots, days_of_cover, first_gap, reserves_used}: booked
     slots ahead plus eligible reserves filling the free slots in order, over EVERY slot of the day (`times`: since the
     Dec 23 How-To slot 3 a day; days of cover = covered slots / slots a day). Offline and pure: the same timeline as `studio.fallback dryrun` (counting only, no
@@ -806,7 +807,8 @@ def runway(queue, registries, reserves, elig, now, times, days=RUNWAY_DAYS, howt
     only reserves `is_howto(slug)` fills there (studio.fallback.timeline)."""
     from . import fallback
     tl = fallback.timeline(queue, registries, reserves, now.astimezone(approvals.ET).date(), days, now, times,
-                           {lang: set(elig.get(lang) or ()) for lang in ("en", "es")}, howto_times, is_howto)
+                           {lang: set(elig.get(lang) or ()) for lang in ("en", "es")}, howto_times, is_howto,
+                           slot_tests=slot_tests)
     out = {}
     for lang, rows in tl.items():
         n, cover_days = fallback.cover(rows, len(set(times.get(lang) or ())) or 2)
@@ -831,7 +833,9 @@ def runway_now(elig, now=None, root=ROOT):
                   {"en": _load(learn / "uploads.json", {}), "es": _load(learn / "uploads-es.json", {})},
                   _load(learn / "reserves.json", {"reserves": {}}), elig, now or dt.datetime.now(approvals.ET),
                   fallback.slot_times(channel), howto_times=fallback.howto_times(channel),
-                  is_howto=lambda s: is_howto_reserve(s, root))
+                  is_howto=lambda s: is_howto_reserve(s, root),
+                  slot_tests={lang: (channel.get(key) or {}).get("slot_test")
+                              for lang, key in (("en", "auto_publish"), ("es", "auto_publish_es"))})
 
 
 def runway_text(rw, days=RUNWAY_DAYS, per_day=None):

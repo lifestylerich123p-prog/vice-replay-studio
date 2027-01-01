@@ -309,6 +309,35 @@ def loot():
     group(car, x=.25, y=-.85, s=.82, turn=14, color="#ff8a1f")
 
 
+def pool():
+    """A pool table under a neon strip, with the cue rack on the wall behind it."""
+    wood, cloth, dark = mat("#7a3d1e", .45, coat=.4), mat("#12a07a", .85), mat("#120a20", .6)
+    cue, tip = mat("#f0c987", .4, coat=.4), mat("#2a1840", .5)
+    box(0, 1.75, 0, 4.3, .12, 2.75, mat("#3b2468", .8), .04)
+    box(-1.05, 1.64, 1.0, 1.35, .1, .14, wood, .03)
+    box(-1.05, 1.64, 1.95, 1.35, .1, .14, wood, .03)
+    for k in range(4):
+        x = -1.5 + .3 * k
+        cyl(x, 1.55, .82, .045, .75, tip, seg=16)
+        cyl(x, 1.55, 1.57, .035, .85, cue, r2=.022, seg=16)
+    box(.95, 1.62, 1.55, 1.5, .1, .62, dark, .04)
+    text("8", .95, 1.55, 1.86, .5, mat(PINK, .4, glow=1.6), .01)
+    for x in (-1.35, 1.35):
+        for y in (-.95, .35):
+            box(x, y, 0, .24, .24, .62, wood, .04)
+    box(0, -.3, .58, 3.3, 1.9, .26, wood, .06)
+    box(0, -.3, .8, 2.86, 1.46, .06, cloth, .01)
+    for x in (-1.4, 0, 1.4):
+        for y in (-1.0, .4):
+            cyl(x, y, .825, .125, .05, dark, seg=32)
+    balls = ("#ffd23f", "#ff3b3b", "#3f7bff", "#ff8a1f", "#a04bff", "#1a1a1a")
+    for i, (r, c) in enumerate(((0, 0), (1, -.5), (1, .5), (2, -1), (2, 1), (2, 0))):
+        ball(.45 + r * .19, -.3 + c * .21, .965, .105, mat(balls[i], .15, coat=.8))
+    ball(-.55, -.42, .965, .105, mat("#ffffff", .15, coat=.8))
+    stick = cyl(-1.45, -.62, 1.02, .035, 1.55, cue, r2=.018, rot=(0, 84, 12), seg=16)
+    stick.location = (-1.5, -.63, 1.06)
+
+
 def gift():
     box(0, 0, 0, 1.9, 1.7, 1.35, mat(PINK, .4, coat=.5), .06)
     box(0, 0, 1.3, 2.1, 1.9, .32, mat("#ff5cb0", .4, coat=.5), .06)
@@ -456,6 +485,7 @@ SCENES = {
     "shed-2727": lambda: single(shed_door, "#2c6b4f", size=5.2, dist=11.6, z=.75, az=8, el=9, code="2 7 2 7"),
     "map-3-codes": lambda: single(wall_map, "#5a2a8c", size=5.6, dist=10.6, z=1.6, az=-8, el=6, codes=("6823", "6969", "0300")),
     "loot": lambda: single(loot, "#5a2a8c", size=5.4, dist=11.6, z=.95, az=-10, el=13),
+    "pool": lambda: single(pool, "#5a2a8c", size=5.4, dist=10.8, z=.85, az=-16, el=20),
     "safe-6769": lambda: single(dock_safe, "#1f6fa8", size=5.2, dist=11.2, z=.75, az=-10, el=12, code="6 7 6 9"),
     "gym": lambda: single(gym, "#2c6b4f", z=.3, az=-26, el=20), "free-tag": lambda: single(car, "#33304a", size=5.2, dist=12, z=.25, turn=22, color="#3f7bff", tag="$0"),
     "gift-car": lambda: single(car, size=5.2, dist=12, z=.1, turn=24, color="#c9203f", bow=True), "gift": lambda: single(gift, z=.45), "zero": lambda: single(coins, z=.4),

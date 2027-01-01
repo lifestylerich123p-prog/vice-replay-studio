@@ -20,7 +20,9 @@ KINDS = (("routine", "routine_slots"), ("How-To", "howto_slots"), ("without GTA 
 
 def gaps(items, today, cfg_by_lang, days=DAYS, lane_days=LANE_DAYS):
     """[(date iso, time, lang, kind)] empty slots from tomorrow on, soonest date first. Pure."""
-    taken = {(l, *list(i[l])[:2]) for i in items for l in ("en", "es")
+    from .approvals import time_on
+    test = {l: cfg_by_lang.get(l, {}).get("slot_test") for l in ("en", "es")}
+    taken = {(l, i[l][0], time_on(i[l][0], i[l][1], test[l])) for i in items for l in ("en", "es")
              if isinstance(i.get(l), (list, tuple)) and len(i[l]) >= 2 and i.get("item", "short") == "short"
              and not (l == "en" and i.get("es_only"))}
     out = []
@@ -29,8 +31,8 @@ def gaps(items, today, cfg_by_lang, days=DAYS, lane_days=LANE_DAYS):
         for lang in ("en", "es"):
             for kind, key in KINDS:
                 if k <= (lane_days if key == "lane_slots" else days):
-                    out += [(day, t, lang, kind) for t in cfg_by_lang.get(lang, {}).get(key) or []
-                            if (lang, day, t) not in taken]
+                    at = [time_on(day, t, test[lang]) for t in cfg_by_lang.get(lang, {}).get(key) or []]
+                    out += [(day, t, lang, kind) for t in at if (lang, day, t) not in taken]
     return out
 
 

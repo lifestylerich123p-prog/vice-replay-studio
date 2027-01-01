@@ -150,14 +150,16 @@ def reserve_pool(reserves, registry, lang, eligible=None):
 
 
 def timeline(queue, registries, reserves, start, days, now, times, eligible=None, howto_times=None, is_howto=None,
-             lane_times=None):
+             lane_times=None, slot_tests=None):
     """{lang: [row]}; row = {slot, kind (uploaded|booked|reserve|gap|passed), slug[, howto]}. Pure: no files, no
     network (`is_howto` is the caller's predicate). Owner Dec 23 (decision howto-daily-dec23): a slot in `howto_times`
     {lang: [time]} is the How-To slot (row "howto": True): a free one takes only a How-To reserve (`is_howto(slug)`,
     oldest first), else it is a GAP (never weaker content); routine slots take non-How-To reserves first, a How-To
     reserve only when no other is left (it may run at a routine slot). Without howto_times every slot is routine.
     `lane_times` {lang: [time]} (Dec 24) adds the slots of the videos without GTA 6 (row "lane": True): booked ones are
-    listed like any other, a free one stays empty (a reserve never fills it)."""
+    listed like any other, a free one stays empty (a reserve never fills it).
+    `slot_tests` {lang: config slot_test} (Jan 1, for day counts further ahead only): after the test's last day the slot is
+    at its old time again and a booking at either time holds it. The backup run itself never passes it."""
     is_howto = is_howto or (lambda slug: False)
     out = {}
     for lang in ("en", "es"):
@@ -168,9 +170,16 @@ def timeline(queue, registries, reserves, start, days, now, times, eligible=None
         hset = set((howto_times or {}).get(lang) or ())
         pool_h = [s for s in pool if hset and is_howto(s)] if hset else []
         pool_r = [s for s in pool if s not in pool_h]
+        test = (slot_tests or {}).get(lang)
+        if test:
+            from . import approvals
+            book = {(d, approvals.time_on(d, t, test)): it for (d, t), it in book.items()}
         rows = []
         lset = [t for t in (lane_times or {}).get(lang) or () if t not in times[lang]]
-        for s in slots(start, days, list(times[lang]) + lset):
+        plan = slots(start, days, list(times[lang]) + lset)
+        if test:
+            plan = sorted(((d, approvals.time_on(d, t, test)) for d, t in plan), key=lambda x: slot_dt(*x))
+        for s in plan:
             it = book.get(s)
             at_howto, at_lane = s[1] in hset, s[1] in lset
             if slot_dt(*s) <= now:

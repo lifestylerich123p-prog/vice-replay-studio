@@ -11,8 +11,8 @@
   "look": 2,
   "claim_status": "community-found",
   "hook_type": "immediate-answer",
-  "first_frame": "kinetic card '17 POOL TABLES' over card 2's list (Rusty Anchor, Key Lento / beat 5 for 100%)",
-  "short_title": "GTA 6 pool: where to play + what counts for 100% 🎱 #GTA6",
+  "first_frame": "kinetic card '17 POOL / TABLES' over our own 3D pool table with the cue rack",
+  "short_title": "GTA 6 where to play pool 🎱 #GTA6",
   "short_title_options": [
     "GTA 6 pool: where to play + what counts for 100% 🎱 #GTA6",
     "GTA 6 has 17 pool tables. Start here #GTA6",
@@ -283,7 +283,10 @@
         ],
         "pink": [
           "TABLES"
-        ]
+        ],
+        "bg": "photo:media/art/mini-pool.jpg",
+        "band": "top",
+        "band_y1": 0.3
       },
       "chart_es": {
         "type": "kinetic",
@@ -294,8 +297,12 @@
         "pink": [
           "DE BILLAR"
         ],
-        "locale": "es"
-      }
+        "locale": "es",
+        "bg": "photo:media/art/mini-pool.jpg",
+        "band": "top",
+        "band_y1": 0.3
+      },
+      "payoff": false
     },
     {
       "headline": "START HERE",
@@ -303,42 +310,20 @@
       "text": "Start at the Rusty Anchor bar in Key Lento.",
       "text_es": "Empieza en el bar Rusty Anchor, en Key Lento.",
       "chart": {
-        "type": "list",
-        "title": "GTA 6 POOL",
-        "items": [
-          [
-            "RUSTY ANCHOR",
-            "KEY LENTO"
-          ],
-          [
-            "17 TABLES",
-            "TOTAL"
-          ],
-          [
-            "BEAT 5",
-            "100%"
-          ]
-        ],
-        "src": "The Click · PowerPyx"
+        "type": "map",
+        "at": "Key Lento",
+        "label": "RUSTY ANCHOR",
+        "src": "The Click · PowerPyx",
+        "style": "area",
+        "r": 60
       },
       "chart_es": {
-        "type": "list",
-        "title": "BILLAR EN GTA 6",
-        "items": [
-          [
-            "RUSTY ANCHOR",
-            "KEY LENTO"
-          ],
-          [
-            "17 MESAS",
-            "EN TOTAL"
-          ],
-          [
-            "GANA A 5",
-            "100%"
-          ]
-        ],
+        "type": "map",
+        "at": "Key Lento",
+        "label": "RUSTY ANCHOR",
         "src": "The Click · PowerPyx",
+        "style": "area",
+        "r": 60,
         "locale": "es"
       }
     },
@@ -348,19 +333,33 @@
       "text": "Grab a cue from the rack on the wall to play.",
       "text_es": "Toma un taco del estante de la pared para jugar.",
       "chart": {
-        "type": "countdown",
-        "n": 1,
-        "of": 1,
-        "label": "GRAB A CUE",
-        "sub": "from the rack on the wall"
+        "type": "kinetic",
+        "lines": [
+          "GRAB A CUE",
+          "FROM THE WALL"
+        ],
+        "pink": [
+          "FROM THE WALL"
+        ],
+        "src": "The Click · XboxPlay",
+        "bg": "photo:media/art/mini-pool.jpg",
+        "band": "top",
+        "band_y1": 0.3
       },
       "chart_es": {
-        "type": "countdown",
-        "n": 1,
-        "of": 1,
-        "label": "TOMA UN TACO",
-        "sub": "del estante de la pared",
-        "locale": "es"
+        "type": "kinetic",
+        "lines": [
+          "TOMA UN TACO",
+          "DE LA PARED"
+        ],
+        "pink": [
+          "DE LA PARED"
+        ],
+        "src": "The Click · XboxPlay",
+        "locale": "es",
+        "bg": "photo:media/art/mini-pool.jpg",
+        "band": "top",
+        "band_y1": 0.3
       }
     },
     {
@@ -371,23 +370,25 @@
       "chart": {
         "type": "kinetic",
         "lines": [
-          "100%?",
+          "FOR 100%",
           "BEAT 5 DIFFERENT"
         ],
         "pink": [
           "BEAT 5 DIFFERENT"
-        ]
+        ],
+        "src": "PowerPyx · The Click"
       },
       "chart_es": {
         "type": "kinetic",
         "lines": [
-          "¿100%?",
+          "PARA EL 100%",
           "VENCE A 5 DISTINTOS"
         ],
         "pink": [
           "VENCE A 5 DISTINTOS"
         ],
-        "locale": "es"
+        "locale": "es",
+        "src": "PowerPyx · The Click"
       }
     },
     {

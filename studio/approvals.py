@@ -171,6 +171,15 @@ def auto_cfg(platform="youtube-en"):
             "slot_test": c.get("slot_test") or {}}
 
 
+def time_on(day, t, test):
+    """The plan time a routine slot has on `day` (ISO date) while the config holds a posting-time test
+    (auto_publish.slot_test): after the test's last day its `new` time is the `old` one again. Jan 1: the 5:13 AM helper
+    booked "empty" 10:00 AM slots on Jan 28 and 29 whose 6:00 PM slots were already taken. Counting only; the gate reads
+    the config's times."""
+    test = test or {}
+    return test["old"] if test.get("old") and t == test.get("new") and str(day) > str(test.get("to")) else t
+
+
 def owner_extra(slug, item, platform, day, config=None, decisions_doc=None):
     """Dec 28 (owner: "Let try to post a how the app works video today"): one named Short the owner asked for in the main
     chat may be posted right away on that one day although the day's two routine places are taken. Returns the entry of
