@@ -320,5 +320,11 @@
 {"name": "wild-gator", "scene": "wild", "opts": {"m": "gator"}},
 {"name": "find-teeth", "scene": "find7", "opts": {"m": "teeth"}},
 {"name": "find-wash", "scene": "find7", "opts": {"m": "wash"}},
-{"name": "find-lure", "scene": "find7", "opts": {"m": "lure"}}
+{"name": "find-lure", "scene": "find7", "opts": {"m": "lure"}},
+{"name": "fit-hook", "scene": "fit", "opts": {"m": "hook"}},
+{"name": "fit-count", "scene": "fit", "opts": {"m": "count"}},
+{"name": "fit-fits", "scene": "fit", "opts": {"m": "fits"}},
+{"name": "fit-short", "scene": "fit", "opts": {"m": "short"}},
+{"name": "fit-cut", "scene": "fit", "opts": {"m": "cut"}},
+{"name": "fit-ask", "scene": "fit", "opts": {"m": "ask"}}
 ]

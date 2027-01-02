@@ -20,14 +20,12 @@ Razer links live on the gear pages · Amazon payment info · #22 storage video p
 
 ## A. Revenue and getting paid (do first)
 
-### 1. Amazon Associates: sign-up date + report export (5 min), our top revenue priority
-**Tell the main chat your sign-up date** (Associates Central; the deadline is that date + 180 days, and we don't know it):
-just the date and the qualifying-sales count, no IDs. We searched the connected Gmail read-only on Nov 30: it has **no
-Amazon Associates email at all**, so the account was probably opened with another email address. The fastest route is the
-"Welcome to Amazon Associates" email in that other inbox (its date = sign-up date). Revenue stays "unavailable" until Amazon's own export is imported;
-Amazon reviews the account after 3 shipped sales within 180 days of sign-up (owner-reported: Nov 29 snapshot 40 clicks, 1 ordered,
-0 shipped; Nov 30 night 41 clicks; payment info submitted. Verified platform records: none until an Associates export is imported). Plan: content/research/2026-11-30/amazon-qualifying-sales-plan.md. Steps (and what is tracked: clicks, ordered, shipped, returns, commissions, separately):
-docs/AMAZON-REPORT-IMPORT.md. Never commit the CSV (public repos). **Dec 7 (owner: "prioritize obtaining the next Amazon Associates report")**: export Earnings + Orders reports for Nov 1, 2026 to the last complete day; we then report Nov, Dec-to-date and the Mon-Sun weeks next to the website weeks.
+### 1. Amazon Associates: export two reports (5 min), our top revenue priority
+The sign-up date is known (kept in the private business record). What's missing is Amazon's own numbers: revenue stays "unavailable" until an export is imported.
+1. Associates Central → **Reports**: set the dates from **November 17, 2026 to yesterday**.
+2. Download the **Earnings** report and the **Orders** report (CSV) and drop both files in the main chat. Never commit them (public repos).
+3. On the same page, read how many **qualifying sales** it shows and whether the item ordered in November was shipped, returned or cancelled.
+What is tracked: clicks, ordered, shipped, returns and commissions, separately (docs/AMAZON-REPORT-IMPORT.md). Verified platform records so far: none.
 
 ### 2. Impact payout settings (5 min, in Impact)
 Razer commissions can only be paid once these are set: Settings → Finance → **Tax Documents** status, **bank account**

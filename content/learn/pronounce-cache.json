@@ -10688,5 +10688,49 @@
   "heard": "Paso 2. Toma fotos de cinco murales. Párate en las marcas de blanco y negro.",
   "match": 0.93,
   "terms": {}
+ },
+ "a1df362ed62c22d5": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Digamos que tu pe ese cinco tiene doscientos cincuenta gigas libres. ¿Cabe un juego de doscientos?",
+  "heard": "Digamos que tu perece 5 tiene 250 gigas libres, cabe un juego de 200.",
+  "match": 0.71,
+  "terms": {
+   "PS5": false
+  }
+ },
+ "c2bce23e0d3f56b0": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "No restes los juegos que ya tienes instalados. Ya están contados.",
+  "heard": "No restes, los juegos que ya tienes instalados, ya están contados.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "e33998bebfb5d225": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Sí cabe. Deja esos últimos cincuenta para actualizaciones.",
+  "heard": "Si cabe, deja esos últimos 50 para actualizaciones.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "a3327f0f24df381f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿El siguiente, de sesenta? Ese ya no cabe.",
+  "heard": "El siguiente, de 60, ese ya no cabe.",
+  "match": 0.88,
+  "terms": {}
+ },
+ "7354b6cef1a46a2f": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "Algunos juegos tienen Personalizar junto a su título. Ahí puedes borrar solo la parte que ya terminaste.",
+  "heard": "Algunos juegos tienen personalizar junto a su título, ahí puedes borrar solo la parte que ya terminaste.",
+  "match": 1.0,
+  "terms": {}
+ },
+ "02fa632706b3746d": {
+  "voice": "piper:es_MX-claude-high",
+  "spoken": "¿Cuántos gigas libres dice la tuya?",
+  "heard": "¿Cuántos gigas libres dice la tuya?",
+  "match": 1.0,
+  "terms": {}
  }
 }

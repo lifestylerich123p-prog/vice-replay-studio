@@ -3525,7 +3525,7 @@
    "id": "site-customization-title-2027-01",
    "lang": "en",
    "variable": "search title + first sentences",
-   "status": "running from the Jan 1, 2027 site release; read after 14 and 28 complete days",
+   "status": "running from the site release confirmed live Jan 1, 2027 8:42 PM ET; read after 14 and 28 complete days",
    "variant": "title 'Can You Change Jason & Lucia in GTA 6? Skin, Hair, Nails'; the opening answers the skin color, face and tattoo questions people search",
    "control": "before: 'GTA 6 Customization: What You Can Change on Jason & Lucia' (title unchanged through Dec)",
    "applies_to": "/guides/gta-6-character-customization/ only",
@@ -3536,13 +3536,19 @@
     "avg_position": "about 11.5"
    },
    "measure": "Search Console clicks and CTR for the page at a comparable position, 14 and 28 complete days after the change",
-   "rules": "one page, one change; no second title test until this is read; n < 50 clicks = preliminary; revert if impressions halve at a similar position"
+   "rules": "one page, one change; no second title test until this is read; n < 50 clicks = preliminary; revert if impressions halve at a similar position",
+   "applied": [
+    {
+     "at": "2027-01-01T20:42:00-05:00",
+     "what": "live and checked (site checks 0 problems, every affiliate page passes the click check)"
+    }
+   ]
   },
   {
    "id": "site-deals-game-first-2027-01",
    "lang": "en+es (evaluated separately)",
    "variable": "order and content of the deals pages: the game answer and where to buy it first, one opt-in space question, accessories after the first section",
-   "status": "running from the Jan 1, 2027 site release",
+   "status": "running from the site release confirmed live Jan 1, 2027 8:42 PM ET",
    "variant": "'Where to buy GTA 6' (official stores, then the two game listings already used on other approved pages, code in a box, region and no-returns stated), the out-of-space question to /gear/#console, accessories below 'Is GTA 6 on sale?'",
    "control": "Dec 28: four accessories right under the opening, no way to buy the game",
    "applies_to": "/guides/gta-6-deals/ and /es/guias/ofertas-gta-6/ only",
@@ -3555,7 +3561,13 @@
     "store_clicks_counted": 0
    },
    "measure": "deals page views, arrivals on /gear/ and /es/equipo/ with our own site as referrer, page views with a store click (/e/aff/); Amazon's own clicks and orders only site-wide, never credited to this page",
-   "rules": "first look after 7 complete days; under 50 usable deals views = keep collecting; at 50 with no gear arrivals = test a better next step; triage only, not proof"
+   "rules": "first look after 7 complete days; under 50 usable deals views = keep collecting; at 50 with no gear arrivals = test a better next step; triage only, not proof",
+   "applied": [
+    {
+     "at": "2027-01-01T20:42:00-05:00",
+     "what": "live and checked (site checks 0 problems, every affiliate page passes the click check)"
+    }
+   ]
   }
  ],
  "results": [

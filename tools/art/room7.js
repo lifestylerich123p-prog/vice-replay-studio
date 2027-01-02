@@ -41,4 +41,31 @@ const lure = () => {
   g.strokeStyle = '#e8fbff'; g.lineWidth = 9; g.beginPath(); g.arc(872, 872, 15, 0, 7); g.stroke();
 };
 A.find7 = o => { g.save(); ({ teeth, wash, lure })[o.m](); g.restore(); };
+// Jan 1 2027: PS5 storage as a box drawn to scale (2 px = 1 GB): two installed games (50 each) under 250 GB of free space.
+A.fit = o => {
+  const X = 250, W = 580, TOP = 590, H = 700, m = o.m || 'hook', red = m === 'short';
+  bg('#150b3f', '#2b1470', red ? 'rgba(255,31,142,.4)' : 'rgba(0,229,210,.3)');
+  g.save(); g.translate(540, 682); g.scale(.7, .7); g.translate(-540, -TOP);        // clear of the headline above and the captions below
+  const num = (t, x, y, px, c) => { g.font = px + 'px Anton'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = c; g.fillText(t, x, y); };
+  const pad = (x, y, k, c) => { g.save(); g.translate(x, y); g.scale(k, k); g.beginPath(); g.moveTo(-46, -26); g.quadraticCurveTo(0, -40, 46, -26); g.quadraticCurveTo(72, 34, 50, 40); g.quadraticCurveTo(36, 40, 24, 12); g.lineTo(-24, 12); g.quadraticCurveTo(-36, 40, -50, 40); g.quadraticCurveTo(-72, 34, -46, -26); g.closePath(); g.fillStyle = c; g.fill(); g.restore(); };
+  const block = (gb, y, a, b, label, dx = 0, rot = 0) => { const h = gb * 2; g.save(); g.translate(X + W / 2 + dx, y + h / 2); g.rotate(rot); rr(-W / 2 + 14, -h / 2 + 7, W - 28, h - 14, 18); g.fillStyle = lin(0, -h / 2, 0, h / 2, [[0, a], [1, b]]); g.fill(); g.strokeStyle = 'rgba(255,255,255,.55)'; g.lineWidth = 4; g.stroke();
+    if (gb > 100 && label) { num(label, 0, 44, 150, '#fff'); pad(0, -104, 1.15, 'rgba(255,255,255,.92)'); } else { pad(-W / 2 + 92, 2, gb > 100 ? 1.25 : .78, 'rgba(255,255,255,.92)'); if (label) num(label, 40, 4, 76, '#fff'); } g.restore(); };
+  const frame = c => { rr(X - 12, TOP - 12, W + 24, H + 24, 34); neon(c, 11); };
+  const free = (y, gb, t, c) => { rr(X + 14, y + 8, W - 28, gb * 2 - 16, 18); g.fillStyle = 'rgba(0,229,210,.12)'; g.fill(); g.save(); g.setLineDash([26, 18]); g.strokeStyle = c; g.lineWidth = 6; g.stroke(); g.restore(); if (t) num(t, X + W / 2, y + gb + 2, gb > 100 ? 170 : 76, c); };
+  rr(X - 12, TOP - 12, W + 24, H + 24, 34); g.fillStyle = '#0a0620'; g.fill();
+  const base = TOP + 500, dim = m === 'count' || m === 'fits' || red;
+  g.save(); if (dim) g.globalAlpha = .6; block(50, base, '#7b5cff', '#4a2fc4', ''); block(50, base + 100, '#7b5cff', '#4a2fc4', ''); g.restore();
+  if (m === 'count') for (const y of [base + 50, base + 150]) { g.beginPath(); g.moveTo(X + 400, y); g.lineTo(X + 430, y + 26); g.lineTo(X + 486, y - 30); neon('#00E5D2', 14); }
+  if (m === 'hook' || m === 'count') free(TOP, 250, '250 GB', '#00E5D2');
+  if (m === 'ask') free(TOP, 250, '? GB', '#00E5D2');
+  if (m === 'fits') { block(200, TOP + 100, '#ff4fa3', '#b3126a', '200 GB'); free(TOP, 50, '50 GB', '#00E5D2'); }
+  if (red) { block(200, TOP + 100, '#ff4fa3', '#b3126a', '200 GB'); free(TOP, 50, '50 GB', '#00E5D2'); }
+  if (m === 'cut') { block(200, TOP + 100, '#ff4fa3', '#b3126a', '');
+    g.save(); g.beginPath(); g.rect(X + W * .58, TOP + 90, W, 420); g.clip(); g.fillStyle = '#0a0620'; g.fillRect(X + W * .58, TOP + 100, W * .42 - 4, 400); g.restore();
+    g.save(); g.setLineDash([22, 16]); g.beginPath(); g.moveTo(X + W * .58, TOP + 92); g.lineTo(X + W * .58, TOP + 508); neon('#fff', 8); g.restore();
+    g.save(); g.translate(X + W * .79, TOP + 290); g.strokeStyle = '#fff'; rr(-58, -50, 116, 150, 16); neon('#00E5D2', 10); g.beginPath(); g.moveTo(-78, -62); g.lineTo(78, -62); g.moveTo(-24, -84); g.lineTo(24, -84); for (const x of [-26, 0, 26]) { g.moveTo(x, -18); g.lineTo(x, 70); } neon('#00E5D2', 9); g.restore(); }
+  frame(red ? '#FF1F8E' : '#00E5D2');
+  if (red) block(60, TOP - 142, '#ffb13d', '#d97500', '60 GB', 50, -.09);
+  g.restore();
+};
 }

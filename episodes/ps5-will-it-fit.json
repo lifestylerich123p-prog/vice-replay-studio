@@ -1,0 +1,482 @@
+{
+ "format": "tutorial",
+ "category": "how-to",
+ "use_gameplay": false,
+ "card_photos": false,
+ "claim_status": "confirmed",
+ "series": "How To",
+ "mood": "bright",
+ "sound": 2,
+ "look": 2,
+ "lane": "console",
+ "slug": "ps5-will-it-fit",
+ "title": "PS5 storage: will a 200 GB game fit?",
+ "hook_type": "problem",
+ "first_frame": "Our drawing of a storage box to scale: two installed games at the bottom, 250 GB free above them; lettering 250 GB FREE / 200 GB GAME?",
+ "short_title": "PS5 storage: will a 200 GB game fit in 250 GB free? 💾",
+ "short_title_options": [
+  "PS5 storage: will a 200 GB game fit in 250 GB free? 💾",
+  "PS5 storage full? Delete just part of a game 💾",
+  "PS5 free space: do installed games count? 💾"
+ ],
+ "short_description": "PS5 storage, the quick way to check if a game fits. The free space your console shows is what's left after the games you already have, so don't subtract them again.\n\nExample: 250 GB free and a 200 GB game = it fits, with about 50 GB left. Keep that for updates. The next 60 GB game doesn't.\n\nSee your free space: Settings > Storage.\n\nNeed room? Settings > Storage > Console Storage > Games and Apps. If a game has Customize next to its title, you can delete parts of it, such as add-ons you don't use or a part you've finished, and still play the rest. If you delete a whole game you own, you can download it again from your game library.\n\nThe numbers are an example, not a real console.\n\nDrawings: our own illustrations, not a real menu. Source: PlayStation Support.",
+ "pinned_comment": "How many GB free does your PS5 say? 👇",
+ "short_pinned_comment_es": "¿Cuántos GB libres dice tu PS5? 👇",
+ "tags": [
+  "ps5 storage full",
+  "ps5 not enough storage",
+  "ps5 storage space",
+  "ps5 free up space",
+  "how to check ps5 storage",
+  "ps5 delete part of a game",
+  "will it fit ps5"
+ ],
+ "tiktok_hashtags": [
+  "#ps5",
+  "#ps5tips",
+  "#gamingtips"
+ ],
+ "short_es": {
+  "title": "Almacenamiento PS5: ¿cabe un juego de 200 GB en 250? 💾",
+  "title_options": [
+   "Almacenamiento PS5: ¿cabe un juego de 200 GB en 250? 💾",
+   "PS5 sin espacio: borra solo una parte de un juego 💾"
+  ],
+  "description": "Almacenamiento de la PS5: la forma rápida de saber si un juego cabe. El espacio libre que muestra tu consola es lo que queda después de los juegos que ya tienes, así que no los restes otra vez.\n\nEjemplo: 250 GB libres y un juego de 200 GB = cabe, y quedan unos 50 GB. Déjalos para actualizaciones. El siguiente, de 60 GB, ya no cabe.\n\nPara ver tu espacio libre: Configuración > Almacenamiento.\n\n¿Necesitas espacio? Configuración > Almacenamiento > Almacenamiento de la consola > Juegos y aplicaciones. Si un juego tiene Personalizar junto a su título, puedes eliminar partes, como complementos que no usas o una parte que ya terminaste, y seguir jugando el resto. Si eliminas un juego entero que es tuyo, puedes volver a descargarlo desde tu biblioteca.\n\nLos números son un ejemplo, no una consola real.\n\nDibujos: ilustraciones propias, no un menú real. Fuente: PlayStation Support.",
+  "tags": [
+   "almacenamiento ps5",
+   "ps5 espacio de almacenamiento",
+   "ps5 sin espacio",
+   "liberar espacio ps5",
+   "ps5 almacenamiento lleno",
+   "cuanto espacio tiene la ps5",
+   "borrar juegos ps5"
+  ]
+ },
+ "sources": [
+  "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+  "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/"
+ ],
+ "experiment": {
+  "name": "beyond-gta6-2026-12",
+  "note": "fourth batch of Shorts without GTA 6 (decision brand-lanes-dec24)"
+ },
+ "facts_note": "Jan 1 2027: PlayStation's storage page read directly in English and Spanish. The sizes are an example and labelled as one. Re-check within 2 days of publishing.",
+ "claims": [
+  {
+   "claim": "The console shows its free storage space, and already counts installed games",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "free"
+   ],
+   "keywords_es": [
+    "libres"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "Free space is by definition what the installed games have left; the 250/200/60 GB sizes are our example",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1-3",
+     "quote": "Your PS5 console monitors how much storage space is used by your games, media content, and saved data.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "6bed6f87aa048957",
+      "q": "631ec963f4cc",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "cards 1-3 (es)",
+     "quote": "En tu consola PS5, se monitorea cuánto espacio de almacenamiento usan tus juegos, contenido multimedia y datos guardados.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "8d55e1ce818125df",
+      "q": "20b97e893bf6",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A game with Customize next to its title lets you delete only part of it",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "Customize"
+   ],
+   "keywords_es": [
+    "Personalizar"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "When a game has Customize next to its title, you can select and manage portions of the game data.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "6bed6f87aa048957",
+      "q": "100cf1a3b73e",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "Cuando un juego tiene la opción Personalizar junto a su título, puedes seleccionar y administrar una parte de los datos del juego.",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "8d55e1ce818125df",
+      "q": "83faf1a5d9e8",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "A finished part can be deleted and the rest still played",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "part you finished"
+   ],
+   "keywords_es": [
+    "la parte que ya terminaste"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5",
+     "quote": "parts of a game that you've already finished, you can delete the data and still play the rest of the game",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "6bed6f87aa048957",
+      "q": "cc809a01af35",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "card 5 (es)",
+     "quote": "porciones de un juego que ya terminaste, puedes eliminar los datos y seguir jugando el resto del juego",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "8d55e1ce818125df",
+      "q": "1494af026a6a",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    }
+   ]
+  },
+  {
+   "claim": "Deleted games can be downloaded again",
+   "material": true,
+   "kind": "instruction",
+   "keywords": [
+    "download it again"
+   ],
+   "keywords_es": [
+    "volver a descargarlo"
+   ],
+   "wording": "fact",
+   "confidence": "high",
+   "limitations": "The maker's own page; not tested by us",
+   "evidence": [
+    {
+     "url": "https://www.playstation.com/en-us/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description",
+     "quote": "you can re-download your purchases from your game library whenever you like",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "6bed6f87aa048957",
+      "q": "7f6710bfd816",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    },
+    {
+     "url": "https://www.playstation.com/es-mx/support/hardware/ps5-manage-storage-space/",
+     "type": "official",
+     "published": null,
+     "checked": "direct",
+     "supports": "description (es)",
+     "quote": "puedes volver a descargar tus compras desde la biblioteca de juegos cuando lo desees",
+     "publisher": "PlayStation Support",
+     "copies": null,
+     "accessed": "2027-01-01",
+     "support": "explicit",
+     "quote_verified": {
+      "at": "2027-01-01",
+      "sha": "8d55e1ce818125df",
+      "q": "07ec28fe5c56",
+      "fetched": "2027-01-02T01:43:34Z"
+     }
+    }
+   ]
+  }
+ ],
+ "short": [
+  {
+   "headline": "200 GB GAME?",
+   "text": "Say your PS5 has two hundred fifty gigs free. Does a two hundred gig game fit?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "250 GB FREE",
+     "200 GB GAME?"
+    ],
+    "pink": [
+     "200 GB GAME?"
+    ],
+    "bg": "photo:media/art/fit-hook.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CABE UNO DE 200?",
+   "text_es": "Digamos que tu PS5 tiene doscientos cincuenta gigas libres. ¿Cabe un juego de doscientos?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "250 GB LIBRES",
+     "¿CABE UNO DE 200?"
+    ],
+    "pink": [
+     "¿CABE UNO DE 200?"
+    ],
+    "bg": "photo:media/art/fit-hook.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "ALREADY COUNTED",
+   "text": "Don't subtract your installed games. They're already counted.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "INSTALLED GAMES?",
+     "ALREADY COUNTED"
+    ],
+    "pink": [
+     "ALREADY COUNTED"
+    ],
+    "bg": "photo:media/art/fit-count.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "our own example"
+   },
+   "headline_es": "YA ESTÁN CONTADOS",
+   "text_es": "No restes los juegos que ya tienes instalados. Ya están contados.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿JUEGOS INSTALADOS?",
+     "YA ESTÁN CONTADOS"
+    ],
+    "pink": [
+     "YA ESTÁN CONTADOS"
+    ],
+    "bg": "photo:media/art/fit-count.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "ejemplo nuestro"
+   }
+  },
+  {
+   "headline": "KEEP 50 FOR UPDATES",
+   "text": "Yes, it fits. Keep the last fifty for updates.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YES, IT FITS",
+     "KEEP 50 FOR UPDATES"
+    ],
+    "pink": [
+     "KEEP 50 FOR UPDATES"
+    ],
+    "bg": "photo:media/art/fit-fits.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "our own example"
+   },
+   "headline_es": "50 PARA ACTUALIZAR",
+   "text_es": "Sí cabe. Deja esos últimos cincuenta para actualizaciones.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "SÍ CABE",
+     "50 PARA ACTUALIZAR"
+    ],
+    "pink": [
+     "50 PARA ACTUALIZAR"
+    ],
+    "bg": "photo:media/art/fit-fits.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es",
+    "src": "ejemplo nuestro"
+   },
+   "payoff": true
+  },
+  {
+   "headline": "60 GB = NO ROOM",
+   "text": "The next one, at sixty? No room.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "THE NEXT ONE",
+     "60 GB = NO ROOM"
+    ],
+    "pink": [
+     "60 GB = NO ROOM"
+    ],
+    "bg": "photo:media/art/fit-short.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "60 GB = NO CABE",
+   "text_es": "¿El siguiente, de sesenta? Ese ya no cabe.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "EL SIGUIENTE",
+     "60 GB = NO CABE"
+    ],
+    "pink": [
+     "60 GB = NO CABE"
+    ],
+    "bg": "photo:media/art/fit-short.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "DELETE ONLY A PART",
+   "text": "Some games have Customize next to the title. There, you can delete just the part you finished.",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "SEE CUSTOMIZE?",
+     "DELETE ONLY A PART"
+    ],
+    "pink": [
+     "DELETE ONLY A PART"
+    ],
+    "bg": "photo:media/art/fit-cut.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support"
+   },
+   "headline_es": "BORRA SOLO UNA PARTE",
+   "text_es": "Algunos juegos tienen Personalizar junto a su título. Ahí puedes borrar solo la parte que ya terminaste.",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "¿VES PERSONALIZAR?",
+     "BORRA SOLO UNA PARTE"
+    ],
+    "pink": [
+     "BORRA SOLO UNA PARTE"
+    ],
+    "bg": "photo:media/art/fit-cut.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "src": "PlayStation Support",
+    "locale": "es"
+   }
+  },
+  {
+   "headline": "HOW MANY GB FREE?",
+   "text": "How many gigs free does yours say?",
+   "chart": {
+    "type": "kinetic",
+    "lines": [
+     "YOUR PS5:",
+     "HOW MANY GB FREE?"
+    ],
+    "pink": [
+     "HOW MANY GB FREE?"
+    ],
+    "bg": "photo:media/art/fit-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3
+   },
+   "headline_es": "¿CUÁNTOS GB LIBRES?",
+   "text_es": "¿Cuántos gigas libres dice la tuya?",
+   "chart_es": {
+    "type": "kinetic",
+    "lines": [
+     "TU PS5:",
+     "¿CUÁNTOS GB LIBRES?"
+    ],
+    "pink": [
+     "¿CUÁNTOS GB LIBRES?"
+    ],
+    "bg": "photo:media/art/fit-ask.jpg",
+    "band": "top",
+    "band_y1": 0.3,
+    "locale": "es"
+   }
+  }
+ ]
+}
