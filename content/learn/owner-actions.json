@@ -2019,6 +2019,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2027-01-01"
+  },
+  "pin:9HRDtftfNNE": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on 9HRDtftfNNE",
+   "link": "https://studio.youtube.com/video/9HRDtftfNNE/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('How old will you be in 2039? 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
+  },
+  "pin:zh1x-g2fvnY": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on zh1x-g2fvnY",
+   "link": "https://studio.youtube.com/video/zh1x-g2fvnY/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Ya lo rescataste? Comenta ✅ — o 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
   }
  }
 }

@@ -27673,7 +27673,7 @@
   "slug": "gta6-alien-base-where",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 12:02 ET",
@@ -27722,6 +27722,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 7:00 PM ET"
+   ],
+   [
+    "2027-01-01 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -27743,7 +27749,8 @@
   "slot_kind": "routine",
   "video_sha256": "f799e0525fecc90760aee74322614d8262ba7eb59cc9854752252dfd4e792d35",
   "sent_description_sha256": "3a73f640d3533e4322993a4cb270f54f07d6e906501b6d10e51e2b4fc6701180",
-  "video_id": "zh1x-g2fvnY"
+  "video_id": "zh1x-g2fvnY",
+  "published_verified": "2027-01-01 19:10 ET"
  },
  "gta6-alien-base-where:short:youtube-en": {
   "slug": "gta6-alien-base-where",
@@ -36396,7 +36403,7 @@
   "slug": "gta6-years-until-gta7",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-30 02:24 ET",
@@ -36463,6 +36470,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 6:00 PM ET"
+   ],
+   [
+    "2027-01-01 19:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -36480,7 +36493,8 @@
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "38e907bca241dec559e0009415c875d2ed87fd6504a6d8d1a158317e0306a565",
-  "video_id": "9HRDtftfNNE"
+  "video_id": "9HRDtftfNNE",
+  "published_verified": "2027-01-01 19:10 ET"
  },
  "gta6-which-one-is-fake:short:youtube-es": {
   "slug": "gta6-which-one-is-fake",
