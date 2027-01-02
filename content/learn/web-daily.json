@@ -14195,21 +14195,29 @@
   "2027-01-01": {
    "window_et": [
     "2027-01-01T00:00-05:00",
-    "2027-01-01T13:04-05:00"
+    "2027-01-01T19:19-05:00"
    ],
    "complete": false,
-   "read_at_et": "2027-01-01T13:04-05:00",
+   "read_at_et": "2027-01-01T19:19-05:00",
    "sample_interval": 1.0,
    "exact": true,
-   "page_views": 29,
-   "visits": 24,
-   "bot_page_views": 0,
+   "page_views": 44,
+   "visits": 38,
+   "bot_page_views": 1,
    "pages": {
     "/guides/gta-6-map-leonida-places/": [
-     7,
-     5
+     10,
+     7
     ],
     "/guides/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-hidden-cars/": [
+     4,
+     4
+    ],
+    "/guides/gta-6-where-is/": [
      3,
      3
     ],
@@ -14217,11 +14225,7 @@
      2,
      2
     ],
-    "/guides/gta-6-where-is/": [
-     2,
-     2
-    ],
-    "/guides/gta-6-hidden-cars/": [
+    "/guides/gta-6-illegal-operations/": [
      2,
      2
     ],
@@ -14233,6 +14237,10 @@
      2,
      2
     ],
+    "/guides/gta-6-best-ssd/": [
+     1,
+     1
+    ],
     "/es/guias/espacio-gta-6/": [
      1,
      1
@@ -14242,6 +14250,10 @@
      1
     ],
     "/night/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-rare-car-locations/": [
      1,
      1
     ],
@@ -14261,11 +14273,27 @@
      1,
      1
     ],
+    "/guides/gta-6-gift-guide/": [
+     1,
+     1
+    ],
     "/progress/": [
      1,
      0
     ],
+    "/es/guias/mujer-fantasma-gta-6/": [
+     1,
+     1
+    ],
     "/map/places/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-easter-eggs/": [
+     1,
+     1
+    ],
+    "/guides/gta-6-garage-codes/": [
      1,
      1
     ]
@@ -14293,56 +14321,60 @@
    ],
    "refs": {
     "": [
-     24,
-     24
+     36,
+     36
     ],
     "vicereplay.com": [
-     5,
+     6,
      0
+    ],
+    "www.facebook.com": [
+     2,
+     2
     ]
    },
    "devices": {
-    "desktop": 18,
-    "mobile": 11
+    "desktop": 26,
+    "mobile": 18
    },
    "countries": {
     "US": [
-     12,
-     8
+     18,
+     14
     ],
     "CN": [
-     5,
-     5
+     6,
+     6
+    ],
+    "SG": [
+     4,
+     4
     ],
     "FI": [
      3,
      2
     ],
-    "SG": [
+    "SI": [
      2,
-     2
+     1
     ],
     "FR": [
      2,
      2
     ],
+    "TR": [
+     1,
+     1
+    ],
+    "DE": [
+     1,
+     1
+    ],
     "AT": [
      1,
      1
     ],
-    "CH": [
-     1,
-     1
-    ],
-    "IT": [
-     1,
-     1
-    ],
-    "TW": [
-     1,
-     1
-    ],
-    "ES": [
+    "PL": [
      1,
      1
     ]
@@ -14425,6 +14457,46 @@
      "",
      1,
      1
+    ],
+    [
+     "2027-01-01T19:00:00Z",
+     "/guides/gta-6-gift-guide/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-01T19:00:00Z",
+     "/guides/gta-6-best-ssd/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-01T20:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-01T21:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "",
+     "",
+     1,
+     1
+    ],
+    [
+     "2027-01-02T00:00:00Z",
+     "/guides/gta-6-map-leonida-places/",
+     "vicereplay.com",
+     "/guides/gta-6-where-is/",
+     1,
+     0
     ]
    ],
    "minutes": [
@@ -14476,6 +14548,17 @@
      "2027-01-01T15:00:00Z",
      "/v/gta6-pegassi-infernus-where/",
      "",
+     "",
+     "Chrome",
+     "Windows",
+     "desktop",
+     "US",
+     2
+    ],
+    [
+     "2027-01-01T18:45:00Z",
+     "/guides/gta-6-illegal-operations/",
+     "www.facebook.com",
      "",
      "Chrome",
      "Windows",
