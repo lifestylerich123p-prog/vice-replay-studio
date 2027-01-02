@@ -148,18 +148,31 @@ class QuickPicks(unittest.TestCase):
 
     def test_dec28_ssd_seller_note_and_controllers_first(self):
         """Dec 28: the SSD whose last read offer was another seller's carries that note on its button, and the two gear
-        pages start with the controllers; the pages in the hardware-bridge test (storage, PS5 Pro) stay as they were."""
+        pages start with the controllers."""
         import re
         block = BUILD[BUILD.index("QUICK_PICKS = {"):BUILD.index("MOVED_UP = {")]
         parts = dict(re.findall(r'(?ms)^    "([a-z0-9/-]+/)": (.*?)(?=^    "|^}|^    #)', block))
         noted = {k for k, v in parts.items() if "QP_SELLER" in v}
-        self.assertEqual(noted, {"guides/gta-6-best-ssd/", "es/guias/mejor-ssd-gta-6/", "gear/", "es/equipo/"})
+        self.assertEqual(noted, {k for k, v in parts.items() if "QP_SSD" in v})  # Jan 1 2027: every page with that SSD
         for k in ("gear/", "es/equipo/"):
             self.assertLess(parts[k].index("QP_DS"), parts[k].index("QP_SSD"))
             self.assertLess(parts[k].index("QP_XCTL"), parts[k].index("QP_XBOX"))
         for k in ("guides/gta-6-deals/", "es/guias/ofertas-gta-6/"):
             self.assertRegex(parts[k], r"regular listings, not deals|no ofertas")
             self.assertNotIn("QP_SSD", parts[k])
+
+    def test_jan1_deals_pages_sell_the_game_honestly(self):
+        """Jan 1 2027: people open the deals pages to buy the game. Official stores first, disclosure before the store
+        links, the two listings other approved pages already carry, and what a buyer must know before paying."""
+        box = BUILD[BUILD.index("def deals_game_box"):BUILD.index("def install_deals_game")]
+        self.assertIn("not on the licensing baseline", BUILD[BUILD.index("def install_deals_game"):BUILD.index("def install_quick_picks")])
+        for part in box.split("return ('<!--GAMEBOX-->")[1:]:
+            self.assertLess(part.index("PlayStation Store"), part.index("QP_DISC[lang]"))
+            self.assertLess(part.index("QP_DISC[lang]"), part.index('a("ps5"'))
+            for words in (r"US or Canada|EE\. UU\. o Canadá", r"non-returnable|no se puede devolver|en caja se puede devolver",
+                          r"price, seller and region|precio, el vendedor y la región", r"Not a deal|No es una oferta", r"no disc|sin disco"):
+                self.assertRegex(part, words)
+            self.assertNotRegex(part, r"[$€]\s?\d|\d+[.,]\d\d\b")
 
 
 if __name__ == "__main__":

@@ -1037,7 +1037,7 @@ CARDS.update({
  "gta-6-launch-live": ("GTA 6 NEWS", "LIVE UPDATES", "vice-city-21.jpg"),
  "trucos-gta-6": ("TRUCOS DE GTA 6", "61 CÓDIGOS PS5 Y XBOX", "car-grotti-cheetah-01.jpg"),
  "espacio-gta-6": ("¿SIN ESPACIO?", "PS5: LIBERA 212 GB", "car-vapid-stanier-01.jpg"),
- "hora-de-lanzamiento-gta-6": ("GTA 6: ¿A QUÉ HORA", "SE DESBLOQUEA?", "vice-city-05.jpg"),
+ "hora-de-lanzamiento-gta-6": ("GTA 6: ¿A QUÉ HORA", "SALIÓ?", "vice-city-05.jpg"),
  "gta-6-pc": ("GTA 6 EN PC", "¿CUÁNDO?", "port-gellhorn-02.jpg"),
  "gta-6-lanzamiento-en-vivo": ("LANZAMIENTO GTA 6", "EN VIVO", "vice-city-21.jpg"),
 })
@@ -1051,8 +1051,9 @@ FAQS = {
  "gta-6-storage": [("How much space does GTA 6 need?", "PlayStation says to clear at least 212 GB on a PS5; the Xbox Store's listing data puts the Xbox install at about 210 GB. Rockstar hasn't published a size."),
                    ("Can I play GTA 6 from a USB drive?", "No. On PS5 and Xbox Series X|S, current-gen games have to run from internal storage, a PS5 M.2 SSD or an Xbox storage expansion card. USB drives can only store them."),
                    ("Can I play PS4 games from a USB drive on PS5?", "Yes. Sony says PS4 games can be played directly from USB extended storage; PS5 games have to be copied back to the console storage or an M.2 SSD first.")],
- "gta-6-unlock-time": [("What time does GTA 6 unlock?", "At midnight local time on November 19, 2026, region by region. New Zealand is first, around 6 AM Eastern on November 18, according to PlayStation Store listings."),
-                       ("When does GTA 6 start on Xbox Cloud Gaming?", "At 1 AM Eastern on November 19, according to Forbes.")],
+ "gta-6-unlock-time": [("What time did GTA 6 unlock?", "At midnight local time on November 19, 2026, region by region. New Zealand was first, around 6 AM Eastern on November 18, according to PlayStation Store listings before launch."),
+   ("Did US players all start at the same time?", "Reports disagreed before launch: some expected one shared unlock the evening of November 18, others midnight in each time zone. We haven't confirmed which one happened."),
+   ("When did GTA 6 start on Xbox Cloud Gaming?", "Forbes reported 1 AM Eastern on November 19, 2026, three days before launch.")],
  # Dec 23 (owner decision pc-coverage-dec23): official pages re-read Dec 23 and Dec 30 (Rockstar /VI, PlayStation, Xbox, Xbox
  # Store, Xbox Wire Nov 23, PlayStation Remote Play support); reports and estimates labelled, never stated as fact
  "gta-6-pc-release-date": [("Is GTA 6 on PC?", "Not yet. GTA 6 launched November 19, 2026 on PS5 and Xbox Series X|S only, and Rockstar hasn't announced a PC version or date."),
@@ -1069,23 +1070,23 @@ FAQS = {
 }
 
 # 1. Unlock time
-guide("gta-6-unlock-time", "GTA 6 Unlock Time: When You Can Play in Every Time Zone",
- "GTA 6 unlocks at midnight local time on November 19, 2026. Here's whose midnight comes first, the US question, Xbox Cloud Gaming and the New Zealand trick.",
+guide("gta-6-unlock-time", "GTA 6 Unlock Time: How the Midnight Launch Worked",
+ "GTA 6 came out at midnight local time on November 19, 2026, so you can play it now. What was reported about who played first, the US, and Xbox Cloud Gaming.",
  "2026-11-17", f"""<h1>GTA 6 unlock time: <span>whose midnight?</span></h1>
 <p class="meta">Updated November 17, 2026 · Vice Replay</p>
-<p class="lede">GTA 6 comes out on Thursday, November 19, 2026, on PS5 and Xbox Series X and S. It unlocks at <b>midnight local time</b> in each region, so not everyone starts at the same moment.</p>
+<p class="lede">GTA 6 came out on Thursday, November 19, 2026, on PS5 and Xbox Series X and S. It unlocked at <b>midnight local time</b> in each region, so not everyone started at the same moment.</p>
 {video("pcoMWOraJA4","GTA 6 Unlock Time in Every Time Zone")}
 <h2>The rule: midnight where you are</h2>
-<p>Rockstar's rule is a regional midnight unlock. Players in the furthest-east time zones get in first, and the unlock rolls west around the world over the following hours.</p>
-<h2>Who plays first</h2>
-<p>New Zealand reaches midnight first. According to PlayStation Store listings, that is around <b>6 AM Eastern on November 18</b>. Australia, Japan and India follow, then Europe and the UK.</p>
+<p>Rockstar's rule was a regional midnight unlock. Players in the furthest-east time zones got in first, and the unlock rolled west around the world over the following hours.</p>
+<h2>Who played first</h2>
+<p>New Zealand reached midnight first. Store listings before launch put that at around <b>6 AM Eastern on November 18</b>. Australia, Japan and India came next, then Europe and the UK.</p>
 <h2>The US: one unlock or four?</h2>
-<p>This is still debated. Some reports say US players get one shared unlock the evening of November 18, while others expect each US time zone to unlock at its own midnight. The safest way to know your exact time is your console's store page: open the GTA 6 listing and look for the release time shown there.</p>
+<p>Reports disagreed before launch. Some said US players would get one shared unlock the evening of November 18, others expected each US time zone to unlock at its own midnight. We haven't confirmed which one happened, so we don't state it as fact.</p>
 <h2>Xbox Cloud Gaming</h2>
-<p>According to Forbes, GTA 6 starts streaming on Xbox Cloud Gaming at <b>1 AM Eastern</b>, not midnight.</p>
+<p>Three days before launch, Forbes reported that GTA 6 would start streaming on Xbox Cloud Gaming at <b>1 AM Eastern</b>, not midnight.</p>
 <h2>The New Zealand trick</h2>
-<p>Some players plan to switch their Xbox region to New Zealand to play early. It's unconfirmed for GTA 6 and it carries account risks. <a href="/guides/gta-6-new-zealand-trick/">Read our full breakdown of the New Zealand trick.</a></p>
-<div class="note">Times change fast before a launch. Everything here is as reported two days before release; your console's store page has the final word.</div>
+<p>Some players planned to switch their Xbox region to New Zealand to play early. It was unconfirmed for GTA 6 and carried account risks. The game is out everywhere it's sold now, so there's no reason to do it. <a href="/guides/gta-6-new-zealand-trick/">Read our full breakdown of the New Zealand trick.</a></p>
+<div class="note">The times on this page are what was reported in the days before release. We keep them as a record of the launch.</div>
 {gearbox(STORAGE)}
 {watchmore("pcoMWOraJA4")}
 {sources([("Rockstar regional release times (as cited by GTA Wiki)","https://grandtheftautowiki.com/articles/gta-6-release-time-unlock"),("Yahoo Tech: US unlock the night before","https://tech.yahoo.com/gaming/articles/gta-6-unlocks-midnight-november-124500352.html"),("Push Square: release times","https://www.pushsquare.com/guides/gta-6-release-times-when-can-you-start-playing"),("Forbes: Xbox Cloud Gaming start time","https://www.forbes.com/sites/brianmazique/2026/11/16/xbox-just-revealed-the-exact-hour-gta-6-starts-streaming-and-it-isnt-midnight/"),("Screen Rant: PS5 region purchases","https://screenrant.com/gta-6-global-launch-times-play-early/")])}""")
@@ -1315,22 +1316,22 @@ guide("espacio-gta-6", "¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox",
       ("¿Puedo jugar juegos de PS4 desde un USB en la PS5?", "Sí. Sony dice que los juegos de PS4 se juegan directo desde el almacenamiento USB extendido; los de PS5 hay que copiarlos de vuelta al almacenamiento de la consola o a un SSD M.2 para jugarlos.")],
  lang="es", modified="2026-11-30")
 
-guide("hora-de-lanzamiento-gta-6", "GTA 6: a qué hora se desbloquea en cada país",
- "GTA 6 se desbloquea a la medianoche hora local el 19 de noviembre de 2026. Quién juega primero, la duda de EE. UU., Xbox Cloud Gaming y el truco de Nueva Zelanda.",
+guide("hora-de-lanzamiento-gta-6", "GTA 6: a qué hora salió y quién jugó primero",
+ "GTA 6 salió a la medianoche hora local el 19 de noviembre de 2026 y ya se puede jugar. Lo que se reportó: quién jugó primero, EE. UU. y Xbox Cloud Gaming.",
  "2026-11-18", f"""<h1>GTA 6: <span>¿qué medianoche?</span></h1>
 <p class="meta">Actualizado el 18 de noviembre de 2026 · Vice Replay</p>
-<p class="lede">GTA 6 sale el jueves 19 de noviembre de 2026 en PS5 y Xbox Series X|S, y se desbloquea a la <b>medianoche hora local</b> en cada región.</p>
-<h2>Quién juega primero</h2>
-<p>Nueva Zelanda llega primero a la medianoche: según las fichas de PlayStation Store, alrededor de las 6 AM hora del Este de EE. UU. del 18 de noviembre. Luego Australia, Japón, India, Europa y Reino Unido.</p>
+<p class="lede">GTA 6 salió el jueves 19 de noviembre de 2026 en PS5 y Xbox Series X|S, y se desbloqueó a la <b>medianoche hora local</b> en cada región.</p>
+<h2>Quién jugó primero</h2>
+<p>Nueva Zelanda llegó primero a la medianoche: según las fichas de las tiendas antes del lanzamiento, alrededor de las 6 AM hora del Este de EE. UU. del 18 de noviembre. Luego Australia, Japón, India, Europa y Reino Unido.</p>
 <h2>Latinoamérica y EE. UU.</h2>
-<p>Algunos reportes dicen que en América se desbloquea la noche del 18 de noviembre; otros esperan la medianoche de cada zona horaria. Lo más seguro: revisa la hora en la página de GTA 6 en la tienda de tu consola.</p>
+<p>Antes del lanzamiento los reportes no coincidían: unos decían que en América se desbloquearía la noche del 18 de noviembre; otros esperaban la medianoche de cada zona horaria. No hemos confirmado cuál de las dos pasó, así que no lo damos como un hecho.</p>
 <h2>Xbox Cloud Gaming</h2>
-<p>Según Forbes, empieza a la <b>1 AM hora del Este</b>, no a la medianoche.</p>
+<p>Tres días antes del lanzamiento, Forbes reportó que empezaría a la <b>1 AM hora del Este</b>, no a la medianoche.</p>
 <h2>El truco de Nueva Zelanda</h2>
-<p>Cambiar la región de tu Xbox a Nueva Zelanda no está confirmado para GTA 6 y puede poner en riesgo tu cuenta. No vale la pena por unas horas.</p>
+<p>Algunos pensaban cambiar la región de su Xbox a Nueva Zelanda para jugar antes. No estaba confirmado para GTA 6 y podía poner en riesgo la cuenta. El juego ya salió, así que no hay razón para hacerlo.</p>
 {gearbox(STORAGE)}
 {sources([("Push Square","https://www.pushsquare.com/guides/gta-6-release-times-when-can-you-start-playing"),("Forbes: Xbox Cloud Gaming","https://www.forbes.com/sites/brianmazique/2026/11/16/xbox-just-revealed-the-exact-hour-gta-6-starts-streaming-and-it-isnt-midnight/")])}""",
- faq=[("¿A qué hora sale GTA 6?", "A la medianoche hora local del 19 de noviembre de 2026, región por región. Revisa la hora exacta en la tienda de tu consola.")], lang="es")
+ faq=[("¿A qué hora salió GTA 6?", "A la medianoche hora local del 19 de noviembre de 2026, región por región. Ya se puede jugar en PS5 y Xbox Series X|S.")], lang="es")
 
 guide("gta-6-pc", "GTA 6 para PC o computadora: cuándo sale (lo que se sabe)",
  "GTA 6 salió solo en PS5 y Xbox Series X|S. Lo oficial sobre PC, el reporte de principios de 2027 y cómo jugarlo hoy en tu PC o computadora desde tu consola.",
@@ -2866,22 +2867,29 @@ def advisor_html(lang="en"):
                    + (f'<p class="sources">{"Fuente" if es else "Source"}: {links} ({"revisado" if es else "checked"} {d["checked"]})</p>' if links else "")
                    + "</div>")
     opts = "".join(f'<option value="{p["id"]}">{html.escape(p[L])}</option>' for p in d["platforms"])
-    lab = (("Consola o plataforma", "Espacio libre ahora (GB)", "Tamaño del juego (GB, míralo en la tienda)", "Otros juegos que quieres conservar",
-            "Tamaño medio de cada uno (GB)", "Espacio extra que quieres dejar libre (GB)") if es else
-           ("Console or platform", "Free space now (GB)", "Game size (GB, as shown on the store page)", "Other games you want to keep",
-            "Average size of each (GB)", "Extra free space you want to keep (GB)"))
+    lab = (("Consola o plataforma", "Espacio libre ahora (GB)", "Lo que quieres descargar ahora (GB, míralo en la tienda)",
+            "Otros juegos que todavía tienes que descargar", "Tamaño medio de cada descarga (GB)", "Espacio extra que quieres dejar libre (GB)") if es else
+           ("Console or platform", "Free space now (GB)", "What you want to download now (GB, as shown on the store page)",
+            "Additional games you still need to download", "Average size of each download (GB)", "Extra free space you want to keep (GB)"))
     ids = ("vr-calc-platform", "vr-free", "vr-game", "vr-n", "vr-avg", "vr-keep")
     fields = f'<label for="{ids[0]}">{lab[0]}</label><select id="{ids[0]}"><option value="">—</option>{opts}</select>'
     fields += "".join(f'<label for="{i}">{t}</label><input id="{i}" type="number" inputmode="decimal" min="0" max="100000" step="1">'
                       for i, t in zip(ids[1:], lab[1:]))
-    assume = ("Cómo calcula: juego + (otros juegos × su tamaño medio) + espacio extra, menos tu espacio libre. Para ir a lo seguro "
+    # Jan 1 2027: "other games you want to keep" counted installed games twice (free space already leaves them out) and sent
+    # people with enough room to a 1 TB drive. Only downloads still to come count now.
+    hint = ("No incluyas los juegos ya instalados: tu espacio libre ya los descuenta. ¿Es una actualización? Escribe lo que falta por descargar, no todo el juego."
+            if es else "Leave out installed games: your free space already accounts for them. Is it an update? Type the download that's left, not the whole game.")
+    fields = f'<p class="fine" id="vr-calc-hint">{hint}</p>' + fields.replace('id="vr-n" ', 'id="vr-n" aria-describedby="vr-calc-hint" ')
+    fields += (f'<div id="vr-freeable-row" hidden><label for="vr-freeable">{"¿Cuánto puedes liberar borrando o moviendo juegos? (GB)" if es else "How much can you free by deleting or moving games? (GB)"}</label>'
+               '<input id="vr-freeable" type="number" inputmode="decimal" min="0" max="100000" step="1"></div>')
+    assume = ("Cómo calcula: lo que descargas ahora + (otras descargas × su tamaño medio) + espacio extra, menos tu espacio libre. Instalar puede pedir algo más de espacio que el tamaño final. Para ir a lo seguro "
               "contamos 1 TB como 931 GB (los fabricantes cuentan 1 TB = 1.000 GB y algunos sistemas muestran menos). Solo "
               "sugerimos un tamaño de disco donde el fabricante de la consola publica un máximo (PS5: 8 TB). Los juegos crecen con "
               "las actualizaciones, así que deja margen. El tamaño de GTA 6 depende de la consola: PlayStation pide liberar al menos "
               "212 GB en una PS5 (también PS5 Pro) y los datos de la tienda de Xbox indican unos 210 GB en Xbox Series X|S "
               "(revisado el 6 de diciembre de 2026). Escribe el que muestre la tienda de tu consola. Nada de lo que escribes sale "
               "de tu navegador." if es else
-              "How it works: game + (other games × their average size) + extra space, minus your free space. To be safe we count "
+              "How it works: this download + (other downloads × their average size) + extra space, minus your free space. Installing can need a bit more room than the final size. To be safe we count "
               "1 TB as 931 GB (drive makers count 1 TB = 1,000 GB and some systems show less). We only suggest a drive size where "
               "the console maker publishes a maximum (PS5: 8 TB). Games grow with updates, so leave headroom. GTA 6's size depends "
               "on the console: PlayStation says to clear at least 212 GB on a PS5 (PS5 Pro too), and the Xbox Store's listing "
@@ -2891,16 +2899,32 @@ def advisor_html(lang="en"):
     for c in d["categories"]:
         t = c[L]
         mlinks = "".join(merchant_link(m, lang, c["id"]) for m in c["merchants"])
-        cards += (f'<div class="vrcat" data-platforms="{" ".join(c["platforms"])}"><h3>{html.escape(t["name"])}</h3><p>{html.escape(t["why"])}</p>'
+        cards += (f'<div class="vrcat" id="vr-cat-{c["id"]}" data-platforms="{" ".join(c["platforms"])}"><h3>{html.escape(t["name"])}</h3><p>{html.escape(t["why"])}</p>'
                   f'<ul class="list"><li><b>{"A favor" if es else "Pros"}:</b> {html.escape(t["pros"])}</li>'
                   f'<li><b>{"En contra" if es else "Cons"}:</b> {html.escape(t["cons"])}</li>'
                   f'<li><b>{"Para quién" if es else "Who it suits"}:</b> {html.escape(t["who"])}</li>'
                   f'<li><b>{"¿Probado por nosotros?" if es else "Tested by us?"}</b> {"No: información del fabricante y de la tienda" if es else "No: maker and store information"}</li></ul>'
                   + (f'<div class="btns">{mlinks}</div>' if mlinks else "") + "</div>")
-    t = {"fill": ("Escribe tu espacio libre y el tamaño del juego." if es else "Enter your free space and the game size."),
-         "enough": ("Te alcanza: te quedarían unos {left} GB libres." if es else "You have enough: about {left} GB would be left."),
-         "short": ("Te faltan unos {need} GB." if es else "You need about {need} GB more."),
-         "size": ("Un disco de {tb} TB los cubre." if es else "A {tb} TB drive covers that."),
+    t = {"fill": ("Escribe tu espacio libre y el tamaño de la descarga." if es else "Enter your free space and the download size."),
+         "bad": ("Revisa los números: usa 0 o más, y juegos enteros." if es else "Check the numbers: use 0 or more, and whole games."),
+         "pair": ("Para las otras descargas hacen falta los dos datos: cuántas son y cuánto pesa cada una." if es else
+                  "Other downloads need both numbers: how many, and the size of each."),
+         "enough": ("Te alcanza: te sobrarían unos {left} GB. No necesitas comprar nada." if es else
+                    "It fits: about {left} GB to spare. You don't need to buy anything."),
+         "exactkept": ("Cabe justo, y te quedan los {keep} GB que quieres dejar libres." if es else "It fits, and leaves exactly the {keep} GB you want to keep free."),
+         "exact": ("Cabe justo, sin margen. Libera un poco antes de instalar." if es else "It fits exactly, with nothing to spare. Free a little before you install."),
+         "kept": ("Aparte quedan los {keep} GB que quieres dejar libres." if es else "That's on top of the {keep} GB you keep free."),
+         "free": ("Te faltan unos {need} GB. Primero lo gratis: borra o mueve juegos que no uses y escribe abajo cuánto liberas." if es else
+                  "You're about {need} GB short. Try free first: delete or move games you don't play, then type below how much that frees."),
+         "freeok": ("Te faltan unos {need} GB y con lo que liberas alcanza. No necesitas comprar nada." if es else
+                    "You're about {need} GB short, and what you can free covers it. You don't need to buy anything."),
+         "fix": "/es/guias/espacio-gta-6/#1-mira-qué-ocupa-espacio" if es else "/guides/gta-6-storage/#free-fix-1-check-what-s-using-space",
+         "fixlabel": ("Ver los arreglos gratis, paso a paso" if es else "See the free fixes, step by step"),
+         "buy": ("Te faltan unos {need} GB y aun liberando eso quedan unos {still} GB por cubrir." if es else
+                 "You're about {need} GB short, and about {still} GB is still missing after what you can free."),
+         "pick": ("Elige tu consola para ver qué almacenamiento le sirve." if es else "Pick your console to see which storage works with it."),
+         "compare": ("Comparar el almacenamiento que le sirve" if es else "Compare storage that works with it"),
+         "size": ("Con tus números, un disco de {tb} TB lo cubre." if es else "By your numbers, a {tb} TB drive covers it."),
          "nomax": ("Revisa en la web del fabricante qué tamaños funcionan con tu equipo." if es else
                    "Check the maker's site for which drive sizes work with your system."),
          "toobig": ("Es más de lo que cabe en una sola unidad compatible: borra algo o usa varias." if es else
@@ -2914,7 +2938,8 @@ def advisor_html(lang="en"):
                   "xss": ("Para juegos optimizados para Series X|S: tarjeta de expansión, no USB." if es else
                           "For games optimized for Series X|S: a Storage Expansion Card, not USB."),
                   "pc": ("Mira qué conexiones libres tiene tu PC." if es else "Check which drive connections your PC has free.")}}
-    data = json.dumps({"lang": L, "t": t, "platforms": [{"id": p["id"], "max_tb": p["max_tb"]} for p in d["platforms"]]},
+    data = json.dumps({"lang": L, "t": t, "platforms": [{"id": p["id"], "max_tb": p["max_tb"], "cat": next(
+        (c["id"] for c in d["categories"] if c["id"].startswith("storage") and p["id"] in c["platforms"]), None)} for p in d["platforms"]]},
                       ensure_ascii=False).replace("</", "<\\/")
     # Dec 7 live audit: /gear/ keeps a hand-made inline-styled menu (links 23 px tall on phones); this rule, shipped with
     # the advisor block the builder already owns, lifts them to 32 px without editing the hand-made page.
@@ -2933,7 +2958,8 @@ def advisor_html(lang="en"):
             + f'<p class="fine">{lead}{generic}{html.escape(disc)}</p>'
             + f'<p><b>{h[1]}:</b></p><div class="vrplat" role="group" aria-label="{h[1]}">{btns}'
             + f'<button type="button" class="vrlinkbtn" data-showall>{h[2]}</button></div>' + panels
-            + f'<h3>{h[3]}</h3><form id="vr-calc">{fields}</form><p id="vr-calc-out" aria-live="polite"></p>'
+            + f'<h3>{h[3]}</h3><form id="vr-calc">{fields}</form><p id="vr-calc-out" aria-live="polite"></p><p id="vr-calc-next"></p>'
+            + f'<noscript><p class="fine">{"La calculadora necesita JavaScript; puedes hacer la misma cuenta a mano:" if es else "The calculator needs JavaScript; you can do the same sum by hand:"}</p></noscript>'
             + f'<p class="fine">{assume}</p><h3>{h[4]}</h3>{cards}</section>'
             + f'<script type="application/json" id="vr-advisor-data">{data}</script><script src="/js/gear-advisor.js" defer></script>'
             + "<!--/ADVISOR-->")
@@ -3184,7 +3210,7 @@ QUICK_PICKS = {
         'Xbox Series X|S? Only an official Storage Expansion Card runs games: <a href="/guides/gta-6-xbox-storage-size/">Xbox storage guide</a>. Not sure? <a href="/gear/#ps5">Storage advisor</a>.'),
     "guides/gta-6-storage/": ("en", "lede", "Quick answer",
         "Try the free fixes below first (check what's using space, delete games you can download again, clear captures). Still full? <b>PS5:</b> an M.2 NVMe SSD (PCIe Gen4) with a heatsink. <b>Xbox Series X|S:</b> an official Storage Expansion Card (a USB drive stores games but can't play them).",
-        [(QP_SSD, "PS5: Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)"),
+        [(QP_SSD, "PS5: Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)", QP_SELLER["en"]),
          (QP_XBOX, "Xbox Series X|S: SanDisk Optimus GX C50 2 TB expansion card (officially licensed)")],
         'Not sure which fits your console? <a href="/gear/#vr-advisor">Storage advisor</a>.'),
     "guides/gta-6-xbox-storage-size/": ("en", "lede", "Quick answer",
@@ -3193,7 +3219,7 @@ QUICK_PICKS = {
         'On PS5? <a href="/guides/gta-6-best-ssd/">Best SSD for GTA 6</a>.'),
     "guides/gta-6-ps5-pro-worth-it/": ("en", "verdict", "Keeping your PS5? The upgrade that fixes a real problem",
         "GTA 6 targets 30 FPS on every console. If your console is full, <b>that's</b> the problem worth fixing: free fixes first, then an M.2 NVMe SSD (PCIe Gen4) with a heatsink, Sony's rule for every PS5.",
-        [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)")],
+        [(QP_SSD, "Samsung 990 PRO with Heatsink 1 TB (Samsung lists it as PS5-compatible)", QP_SELLER["en"])],
         '<a href="#keeping-your-ps5-what-s-worth-buying-and-what-isn-t">What else is (and isn\'t) worth buying ↓</a>'),  # Dec 23 (upgrade scan round 2 SEO-3): the h2's new id (was ...what-x27-s...isn-x27-t)
     "gear/": ("en", "disclosure", "Most asked: the short list",
         "What people ask us about most. Each pick is explained further down the page.",
@@ -3213,7 +3239,7 @@ QUICK_PICKS = {
         '¿Xbox Series X|S? Solo una tarjeta de expansión oficial corre los juegos: <a href="/es/guias/gta-6-xbox-almacenamiento/">guía de Xbox</a>. ¿Dudas? <a href="/es/equipo/#ps5">Asistente de almacenamiento</a>.'),
     "es/guias/espacio-gta-6/": ("es", "lede", "Respuesta rápida",
         "Prueba primero los trucos gratis de abajo (mira qué ocupa espacio, borra juegos que puedes volver a descargar, limpia capturas). ¿Sigue lleno? <b>PS5:</b> un SSD M.2 NVMe (PCIe Gen4) con disipador. <b>Xbox Series X|S:</b> una tarjeta de expansión oficial (un disco USB guarda juegos pero no los corre).",
-        [(QP_SSD, "PS5: Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)"),
+        [(QP_SSD, "PS5: Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)", QP_SELLER["es"]),
          (QP_XBOX, "Xbox Series X|S: tarjeta SanDisk Optimus GX C50 de 2 TB (licencia oficial)")],
         '¿No sabes cuál sirve? <a href="/es/equipo/#vr-advisor">Asistente de almacenamiento</a>.'),
     "es/guias/gta-6-xbox-almacenamiento/": ("es", "lede", "Respuesta rápida",
@@ -3222,7 +3248,7 @@ QUICK_PICKS = {
         '¿Juegas en PS5? <a href="/es/guias/mejor-ssd-gta-6/">Mejor SSD para GTA 6</a>.'),
     "es/guias/ps5-pro-gta-6-vale-la-pena/": ("es", "verdict", "¿Te quedas con tu PS5? La mejora que resuelve un problema real",
         "GTA 6 apunta a 30 FPS en todas las consolas. Si tu consola está llena, <b>ese</b> es el problema que vale la pena resolver: primero lo gratis, luego un SSD M.2 NVMe (PCIe Gen4) con disipador, la regla de Sony para toda PS5.",
-        [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)")],
+        [(QP_SSD, "Samsung 990 PRO con disipador de 1 TB (compatible con PS5 según Samsung)", QP_SELLER["es"])],
         '<a href="#te-quedas-con-tu-ps5-qué-vale-la-pena-comprar-y-qué-no">Qué más vale la pena (y qué no) ↓</a>'),
     "es/equipo/": ("es", "lede", "Lo más pedido: la lista corta",
         "Lo que más nos preguntan. Cada opción se explica más abajo en la página.",
@@ -3232,12 +3258,12 @@ QUICK_PICKS = {
         '¿No sabes qué sirve? <a href="#vr-advisor">Asistente de almacenamiento ↓</a>'),
     # Dec 28: the deals pages (the buying guide real visitors open most) had their first store link > 4 phone screens down.
     # The four picks moved up from the bottom of the same page (MOVED_UP); regular listings, never called deals.
-    "guides/gta-6-deals/": ("en", "lede", "Need an accessory? Match your console",
+    "guides/gta-6-deals/": ("en", "first-section", "Need an accessory? Match your console",
         "<b>PS5:</b> a DualSense controller or Sony's PULSE wireless headset. <b>Xbox Series X|S:</b> an Xbox Wireless Controller or the Xbox Wireless Headset. These are regular listings, not deals: Amazon shows today's price and who sells it.",
         [(QP_DS, "PS5 controller: DualSense (Midnight Black)"), (QP_XCTL, "Xbox controller: Xbox Wireless Controller + USB-C cable"),
          (QP_PULSE, "PS5 headset: PlayStation PULSE wireless"), (QP_XHS, "Xbox headset: Xbox Wireless Headset")],
         'Console full? <a href="/guides/gta-6-storage/">Free fixes first</a>. More picks: <a href="/gear/">gear page</a>.'),
-    "es/guias/ofertas-gta-6/": ("es", "lede", "¿Necesitas un accesorio? El que va con tu consola",
+    "es/guias/ofertas-gta-6/": ("es", "first-section", "¿Necesitas un accesorio? El que va con tu consola",
         "<b>PS5:</b> un control DualSense o los audífonos inalámbricos PULSE de Sony. <b>Xbox Series X|S:</b> un Xbox Wireless Controller o los Xbox Wireless Headset. Son productos del catálogo normal, no ofertas: Amazon muestra el precio de hoy y quién lo vende.",
         [(QP_DS, "Control de PS5: DualSense (Midnight Black)"), (QP_XCTL, "Control de Xbox: Xbox Wireless Controller + cable USB-C"),
          (QP_PULSE, "Audífonos para PS5: PlayStation PULSE inalámbricos"), (QP_XHS, "Audífonos para Xbox: Xbox Wireless Headset")],
@@ -3256,6 +3282,60 @@ def quick_pick_box(lang, title, answer, picks, foot):
             f'<p class="sources" style="margin:10px 0 0">{foot}</p></div><!--/QUICKPICK-->')
 
 
+# Jan 1 2027 (owner's January plan): people open the deals pages to buy the GAME, and the page linked only accessories. The
+# same two listings other approved pages already carry (read Nov 30: code in a box, no disc, non-returnable, the PS5 one
+# for US or Canada accounts), the official stores first, and one opt-in question for people who already own it.
+GAME_ASIN = {k: u.rsplit("/", 1)[1] for k, u in zip(("ps5", "xbox"), (u for _l, u in GAME))}
+DEALS_PAGES = {"guides/gta-6-deals/": "en", "es/guias/ofertas-gta-6/": "es"}
+
+
+def deals_game_box(lang):
+    es = lang == "es"
+    a = lambda k, label: (f'<a class="item" href="https://www.amazon.com/dp/{GAME_ASIN[k]}?tag=vicereplay-20" target="_blank" rel="sponsored noopener">'
+                          f'{label}<span aria-hidden="true">→</span></a>')
+    o = lambda u, label: f'<a class="item" href="{u}" target="_blank" rel="noopener">{label}<span aria-hidden="true">→</span></a>'
+    ps = "https://www.playstation.com/en-us/games/grand-theft-auto-vi/"
+    xb = "https://www.xbox.com/en-US/games/store/grand-theft-auto-vi/9P3H4968GRSM/0017"
+    gear = "/es/equipo/" if es else "/gear/"
+    picks = " · ".join(f'<a href="{gear}#{i}" style="display:inline-block;padding:10px 4px">{n}</a>' for i, n in
+                       (("ps5", "PS5"), ("ps5pro", "PS5 Pro"), ("xsx", "Xbox Series X"), ("xss", "Xbox Series S")))
+    if es:
+        return ('<!--GAMEBOX--><div class="box" id="comprar-el-juego"><h3>Dónde comprar GTA 6</h3><ul class="list">'
+                '<li><b>Digital, tienda oficial:</b> descarga para tu consola y tu país. En EE. UU., las dos tiendas lo tienen a precio completo (revisado el 1 de enero de 2027).</li>'
+                '<li><b>En caja:</b> trae un código de descarga, no un disco. El de PS5 en Amazon EE. UU. es para cuentas de PlayStation de <b>EE. UU. o Canadá</b>: si tu cuenta es de otro país, no te sirve. Amazon indicaba que ninguna de las dos versiones en caja se puede devolver (leído el 30 de noviembre de 2026).</li></ul>'
+                f'<div class="btns">{o(ps, "PlayStation Store (EE. UU.): página oficial")}{o(xb, "Tienda de Xbox (EE. UU.): página oficial")}</div>'
+                f'<p class="sources" style="margin:10px 0 8px">{QP_DISC[lang]}</p>'
+                f'<div class="btns">{a("ps5", "GTA 6 para PS5 (código en caja, sin disco) en Amazon EE. UU.")}{a("xbox", "GTA 6 para Xbox Series X|S (código en caja, sin disco) en Amazon EE. UU.")}</div>'
+                '<p class="sources" style="margin:10px 0 0">No es una oferta. Revisa el precio, el vendedor y la región en Amazon antes de pagar.</p></div>'
+                '<details class="box" id="sin-espacio"><summary style="min-height:44px"><b>¿Ya tienes el juego pero te falta espacio?</b> Revisa qué te sirve antes de comprar.</summary>'
+                '<p>Empieza por <a href="/es/guias/espacio-gta-6/">los arreglos gratis</a>. ¿Sigue sin caber? Elige tu consola y la calculadora te dice cuánto falta:</p>'
+                f'<p>{picks}</p><p class="sources">Esa página tiene enlaces de afiliado.</p></details><!--/GAMEBOX-->')
+    return ('<!--GAMEBOX--><div class="box" id="buy-the-game"><h3>Where to buy GTA 6</h3><ul class="list">'
+            '<li><b>Digital, official store:</b> downloads to your console, for your account\'s country. Both US stores have it at full price (checked January 1, 2027).</li>'
+            '<li><b>Boxed copy:</b> a download code in a box, not a disc. Amazon\'s PS5 listing is for <b>US or Canada</b> PlayStation accounts. Amazon listed both boxed versions as non-returnable (read November 30, 2026).</li></ul>'
+            f'<div class="btns">{o(ps, "PlayStation Store (US): official page")}{o(xb, "Xbox Store (US): official page")}</div>'
+            f'<p class="sources" style="margin:10px 0 8px">{QP_DISC[lang]}</p>'
+            f'<div class="btns">{a("ps5", "GTA 6 for PS5 (code in a box, no disc) on Amazon")}{a("xbox", "GTA 6 for Xbox Series X|S (code in a box, no disc) on Amazon")}</div>'
+            '<p class="sources" style="margin:10px 0 0">Not a deal. Check the price, seller and region on Amazon before you pay.</p></div>'
+            '<details class="box" id="out-of-space"><summary style="min-height:44px"><b>Already own it but out of space?</b> Find out what fits before you buy.</summary>'
+            '<p>Start with <a href="/guides/gta-6-storage/">the free fixes</a>. Still doesn\'t fit? Pick your console and the calculator shows how much is missing:</p>'
+            f'<p>{picks}</p><p class="sources">That page has affiliate links.</p></details><!--/GAMEBOX-->')
+
+
+def install_deals_game():
+    base = set(json.load(open(os.path.join(STUDIO, "rights", "licensing-requests.json")))["commercial_baseline"]["affiliate_pages"])
+    for path, lang in DEALS_PAGES.items():
+        if "/" + path not in base:
+            raise SystemExit(f"game links on {path}: not on the licensing baseline (no new commercial pages)")
+        f = os.path.join(SITE, path, "index.html")
+        doc = _re.sub(r"(?s)<!--GAMEBOX-->.*?<!--/GAMEBOX-->", "", open(f, encoding="utf-8").read())
+        m = _re.search(r'(?s)<p class="lede">.*?</p>', doc)
+        if not m:
+            raise SystemExit(f"game links on {path}: no opening paragraph found")
+        open(f, "w", encoding="utf-8").write(doc[:m.end()] + deals_game_box(lang) + doc[m.end():])
+    return len(DEALS_PAGES)
+
+
 def install_quick_picks():
     base = set(json.load(open(os.path.join(STUDIO, "rights", "licensing-requests.json")))["commercial_baseline"]["affiliate_pages"])
     n = 0
@@ -3271,6 +3351,8 @@ def install_quick_picks():
         box = quick_pick_box(lang, title, answer, picks, foot)
         if where == "verdict":
             m = _re.search(r'(?s)<div class="box verdict">.*?</ul></div>', doc)
+        elif where == "first-section":   # Jan 1 2027: the deals pages answer the game question first
+            m = _re.search(r'(?s)<section[^>]*>.*?</section>|<h2 id=.*?(?=<h2 id=)', doc)
         elif where == "disclosure":
             m = _re.search(r'<p class="fine" id="disclosure-top">.*?</p>', doc)
         else:
@@ -3288,6 +3370,7 @@ print("advisor on", install_advisor())
 print("gift finder on", install_giftfinder())
 print("holiday links on", install_holiday_links())
 print("quick answer + pick on", install_quick_picks(), "buying pages")
+print("game box on", install_deals_game(), "deals pages")
 print("night clock on", _night.install(SITE), "pages")  # Dec 27: links in + play-along bar, after the guides' fingerprints and before fix_lastmod
 print("fonts self-hosted on", self_host_fonts(), "pages")
 

@@ -132,6 +132,26 @@ class SteamHelpPages(unittest.TestCase):
         self.assertEqual(sourcecheck.steam_faq("<html><body>Hello [there]</body></html>"), "")
 
 
+class AccessListSurvivesTwoWriters(unittest.TestCase):
+    """Jan 1 2027: two agents saving at once emptied the host list."""
+
+    def test_saving_keeps_every_other_host(self):
+        import threading
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(sourcecheck, "ACCESS", Path(d) / "a.json"):
+            sourcecheck.save_access({"old.example": {"status": "readable"}}, "note")
+            ts = [threading.Thread(target=sourcecheck.save_access, args=({f"h{i}.example": {"status": "readable"}},)) for i in range(20)]
+            [t.start() for t in ts], [t.join() for t in ts]
+            got = json.loads((Path(d) / "a.json").read_text())
+            self.assertEqual((len(got["hosts"]), got["_note"]), (21, "note"))
+
+    def test_an_unreadable_list_is_never_replaced(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.object(sourcecheck, "ACCESS", Path(d) / "a.json"):
+            (Path(d) / "a.json").write_text('{"hosts": {"old')
+            with self.assertRaises(ValueError):
+                sourcecheck.save_access({"new.example": {}})
+            self.assertEqual((Path(d) / "a.json").read_text(), '{"hosts": {"old')
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -76,3 +76,5 @@ denylist*.txt
 # database/vice.db is the one database in git
 *.db
 !database/vice.db
+content/learn/research-access.lock
+content/learn/research-access.tmp

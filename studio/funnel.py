@@ -98,17 +98,64 @@ def funnel(store=None, now=None, site=SITE):
            if snap else {"source": NA})
     yt = p["ref_groups"].get("YouTube", [0, 0])[1]
     yt_links = sum(c[3] for c in p["clicks"] if "-yt-" in c[1] or "/channel-" in c[1] or "/canal-es-" in c[1])
-    return {"window": f"{p['first']}..{p['last']} ET", "complete": p["complete"], "exact": p["exact"],
+    clicks = site_affiliate_clicks(store.get("days") or {}, p["first"], p["last"])
+    return {"money": money(store, p["first"], p["last"], clicks),
+            "window": f"{p['first']}..{p['last']} ET", "complete": p["complete"], "exact": p["exact"],
             "visits": p["visits"], "page_views": p["page_views"],
             "from_youtube": {"referrer_visits": yt, "counted_link_clicks": yt_links},
             # every counted /v/ link (Shorts, bio, channel): redirect loads vs the arrivals they sent; the larger is the
             # better count of taps (same rule as studio.webcampaigns); only funnel pages report referring paths
             "video_link_taps": {"redirect_loads": sum(c[3] for c in p["clicks"] if c[1].startswith("/v/") and not c[1].startswith("/v/test-")),
                                 "arrivals_from_v_links": p.get("v_referred_page_views", 0)},
-            "site_affiliate_clicks": site_affiliate_clicks(store.get("days") or {}, p["first"], p["last"]),
+            "site_affiliate_clicks": clicks,
             "buying_guide_page_views": sum(bg.values()), "buying_guides": {k: v for k, v in bg.items() if v},
             "buying_guides_without_sweeps": without_sweeps(bg, p["first"], p["last"]),
             "buying_guide_count": len(guides), "hub_page_views_with_picks": hub_pv, "amazon": amz, "period": p}
+
+
+MONEY = {"English": ("/guides/gta-6-deals/", "/gear/"), "Spanish": ("/es/guias/ofertas-gta-6/", "/es/equipo/")}
+DEALS_LIVE = "2027-01-02"   # first complete ET day with the new deals pages (experiments.json site-deals-game-first-2027-01)
+
+
+def money(store, first, last, site_clicks, sweeps=None):
+    """Jan 1 2027 (owner's January plan): the buying path per language, each count with its own base, never one ratio
+    over two sources. Verified automated loads are taken out (web-sweeps.json), a missing day is unavailable, and our
+    store-click count stays "unverified" until it has recorded a click even once: a counter that never counted isn't 0."""
+    days = {k: d for k, d in (store.get("days") or {}).items() if d.get("complete")}
+    sweeps = webstats.load_sweeps() if sweeps is None else sweeps
+    span = [(dt.date.fromisoformat(first) + dt.timedelta(days=i)).isoformat()
+            for i in range((dt.date.fromisoformat(last) - dt.date.fromisoformat(first)).days + 1)]
+    have = [k for k in span if k in days]
+    from .sitelinks import AFF_EVENTS
+    proven = any(e[1] in AFF_EVENTS for d in days.values() for e in d.get("events") or [])
+    views = lambda ks, path: sum(max(0, (days[k].get("pages") or {}).get(path, [0, 0])[0]  # noqa: E731
+                                     - ((sweeps.get(k) or {}).get("paths") or {}).get(path, 0)) for k in ks)
+    out = {"days": len(have), "of": len(span), "languages": {}}
+    for lang, (deals, gear) in MONEY.items():
+        since = [k for k in days if k >= DEALS_LIVE]
+        by = site_clicks["by_page"] if isinstance(site_clicks, dict) else {}
+        out["languages"][lang] = None if not have else {
+            "deals_views": views(have, deals), "gear_views": views(have, gear),
+            "deals_to_gear": sum(r[4] for k in have for r in days[k].get("funnel") or [] if r[1] == gear and r[3] == deals),
+            "deals_views_since_change": views(since, deals) if since else None,
+            "store_click_views": sum(v["amazon"] + v["razer"] for pg, v in by.items() if pg.startswith("/es/") == (lang == "Spanish"))
+            if proven and isinstance(site_clicks, dict) else None}
+    return out
+
+
+def money_lines(m, window):
+    L = []
+    for lang, v in m["languages"].items():
+        if v is None:
+            L.append(f"Money, {lang} ({window}): {NA} (no stored day)")
+            continue
+        part = "" if m["days"] == m["of"] else f", {m['days']} of {m['of']} days stored"
+        since = v["deals_views_since_change"]
+        L.append(f"Money, {lang} ({window}{part}): deals page {v['deals_views']} views, {v['deals_to_gear']} of them went on to the gear page "
+                 f"({v['gear_views']} gear views in all); page views with a store click: "
+                 + ("unverified (our counter has never recorded one)" if v["store_click_views"] is None else str(v["store_click_views"]))
+                 + "; since the deals page changed: " + ("no complete day yet" if since is None else f"{since} of the 50 views needed for a first look"))
+    return L
 
 
 def goals(f):
@@ -177,7 +224,7 @@ def lines(f=None):
          f"Funnel, website side ({win}{'' if f['exact'] else ', ESTIMATE'}): {f['visits']} visits -> "
          f"{f['buying_guide_page_views']} buying-guide page views ({f['buying_guide_count']} guides with affiliate links: {top}{clean_txt}); "
          f"home + links pages, which also carry a few picks: {f['hub_page_views_with_picks']} page views",
-         f"Funnel, on-site affiliate clicks: {sa_txt}",
+         f"Funnel, on-site affiliate clicks: {sa_txt}", *money_lines(f["money"], win),
          amazon_line,
          ("Milestones (experimental, last 7 complete days): " if p["complete"] else f"Milestones (experimental, {win}): ")
          + "; ".join(f"{k}: {v}" for k, v in goals(f))]

@@ -2814,6 +2814,11 @@
      "at": "2026-12-26T05:40:00-05:00",
      "arm": "none (seasonal line only)",
      "what": "the site-wide after-Christmas wording replaced the seasonal line on the PS5 Pro and storage guides; titles, product links and arms untouched"
+    },
+    {
+     "at": "2027-01-01T20:10:00-05:00",
+     "arm": "EN-1, EN-2 and the amazon-recovery batch (accuracy correction, possible small effect on their Jan 5-6 readings)",
+     "what": "(1) the storage calculator on /gear/ and /es/equipo/ counted installed games twice and told people with enough room to buy a 1 TB drive: fixed, free fixes before products; (2) the 'check who sells it' note the SSD already had on four pages was added to the other four that recommend it: /guides/gta-6-storage/, /guides/gta-6-ps5-pro-worth-it/, /es/guias/espacio-gta-6/, /es/guias/ps5-pro-gta-6-vale-la-pena/. Titles, products and their order unchanged"
     }
    ],
    "acceptance": {
@@ -3515,6 +3520,42 @@
    "limits": "11 pairs can only show a big effect (about 10 points); the most likely stage 1 result is NOT PROVEN. The picture and the lettering position change together, so a win supports the whole card, not the drawing alone. Three pairs are loose matches.",
    "read_on": "2027-02-05 (last slot Jan 30 12:00 PM + 4 calendar days, Analytics 2 days late): python -m studio.openread",
    "spanish": "unchanged: the Spanish cards keep their photo"
+  },
+  {
+   "id": "site-customization-title-2027-01",
+   "lang": "en",
+   "variable": "search title + first sentences",
+   "status": "running from the Jan 1, 2027 site release; read after 14 and 28 complete days",
+   "variant": "title 'Can You Change Jason & Lucia in GTA 6? Skin, Hair, Nails'; the opening answers the skin color, face and tattoo questions people search",
+   "control": "before: 'GTA 6 Customization: What You Can Change on Jason & Lucia' (title unchanged through Dec)",
+   "applies_to": "/guides/gta-6-character-customization/ only",
+   "baseline": {
+    "window": "2026-12-03 to 2026-12-30 (search-daily.json)",
+    "impressions": 206,
+    "clicks": 1,
+    "avg_position": "about 11.5"
+   },
+   "measure": "Search Console clicks and CTR for the page at a comparable position, 14 and 28 complete days after the change",
+   "rules": "one page, one change; no second title test until this is read; n < 50 clicks = preliminary; revert if impressions halve at a similar position"
+  },
+  {
+   "id": "site-deals-game-first-2027-01",
+   "lang": "en+es (evaluated separately)",
+   "variable": "order and content of the deals pages: the game answer and where to buy it first, one opt-in space question, accessories after the first section",
+   "status": "running from the Jan 1, 2027 site release",
+   "variant": "'Where to buy GTA 6' (official stores, then the two game listings already used on other approved pages, code in a box, region and no-returns stated), the out-of-space question to /gear/#console, accessories below 'Is GTA 6 on sale?'",
+   "control": "Dec 28: four accessories right under the opening, no way to buy the game",
+   "applies_to": "/guides/gta-6-deals/ and /es/guias/ofertas-gta-6/ only",
+   "baseline": {
+    "window": "2026-12-25 to 2026-12-31 (web-daily.json)",
+    "page_views": {
+     "en": 16,
+     "es": 3
+    },
+    "store_clicks_counted": 0
+   },
+   "measure": "deals page views, arrivals on /gear/ and /es/equipo/ with our own site as referrer, page views with a store click (/e/aff/); Amazon's own clicks and orders only site-wide, never credited to this page",
+   "rules": "first look after 7 complete days; under 50 usable deals views = keep collecting; at 50 with no gear arrivals = test a better next step; triage only, not proof"
   }
  ],
  "results": [

@@ -151,5 +151,38 @@ class SubscriberConversionAge(unittest.TestCase):
         self.assertNotIn("STALE", v)
 
 
+class MoneyPath(unittest.TestCase):
+    """Jan 1 2027: the buying path per language, with its base, and never a 0 from a counter that never counted."""
+
+    def setUp(self):
+        self.st = store()
+        d = self.st["days"]["2026-12-20"]
+        d["pages"].update({"/guides/gta-6-deals/": [9, 5], "/es/guias/ofertas-gta-6/": [2, 2]})
+        d["funnel"] = [["2026-12-20T15:00:00Z", "/gear/", "vicereplay.com", "/guides/gta-6-deals/", 2],
+                       ["2026-12-20T15:00:00Z", "/gear/", "vicereplay.com", "/", 4]]
+
+    def money(self, sweeps=None, clicks=None):
+        return funnel.money(self.st, "2026-12-16", "2026-12-22", clicks or {"by_page": {}}, sweeps or {})
+
+    def test_languages_stay_apart_and_automated_loads_leave(self):
+        m = self.money({"2026-12-20": {"paths": {"/guides/gta-6-deals/": 3}}})["languages"]
+        self.assertEqual((m["English"]["deals_views"], m["English"]["deals_to_gear"]), (6, 2))
+        self.assertEqual((m["Spanish"]["deals_views"], m["Spanish"]["deals_to_gear"]), (2, 0))
+
+    def test_a_counter_that_never_counted_is_unverified_not_zero(self):
+        m = self.money()
+        self.assertIsNone(m["languages"]["English"]["store_click_views"])
+        self.assertIn("unverified", funnel.money_lines(m, "w")[0])
+        self.st["days"]["2026-12-20"]["events"].append(["2026-12-20T15:00:00Z", "/e/aff/", "/gear/", 1])
+        m = self.money(clicks={"by_page": {"/gear/": {"amazon": 1, "razer": 0}}})
+        self.assertEqual((m["languages"]["English"]["store_click_views"], m["languages"]["Spanish"]["store_click_views"]), (1, 0))
+
+    def test_missing_days_are_named_and_no_days_is_unavailable(self):
+        del self.st["days"]["2026-12-18"]
+        self.assertIn("6 of 7 days stored", funnel.money_lines(self.money(), "w")[0])
+        self.st["days"] = {}
+        self.assertTrue(all("not available" in x for x in funnel.money_lines(self.money(), "w")))
+
+
 if __name__ == "__main__":
     unittest.main()

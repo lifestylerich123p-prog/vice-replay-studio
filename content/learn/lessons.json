@@ -3025,6 +3025,29 @@
    "measurement": "No upload run stops and no channel is paused because of uploadLimitExceeded",
    "repeats": [],
    "status": "monitoring"
+  },
+  {
+   "id": "L-calculator-counted-twice",
+   "date": "2027-01-02",
+   "areas": [
+    "website"
+   ],
+   "title": "The storage calculator counted installed games twice and sold drives to people with room",
+   "what_happened": "Since Nov 29 the calculator on /gear/ and /es/equipo/ asked for games 'installed' and added them to what was needed, although free space already leaves them out: 250 GB free and a 200 GB game with two installed games answered '50 GB short, a 1 TB drive covers that'",
+   "expected": "50 GB left, no product",
+   "evidence": "Before-check in a browser Jan 1 2027; the owner's January plan named it. The independent review then found decimal sizes reading 1 GB short, a reload undoing the picked console and a swallowed first tap",
+   "root_cause": {
+    "status": "confirmed",
+    "text": "The sum was never tested with a worked example from a real console screen, only that the page loads"
+   },
+   "correction": "New labels and sum, free fixes before products, rounding, console choice kept, whole link tappable",
+   "prevention": {
+    "kind": "test",
+    "ref": "tests/test_gear_advisor.py"
+   },
+   "measurement": "tools/advisor_check.js 94 checks EN + ES at every release; no store link unless space is still missing",
+   "repeats": [],
+   "status": "fixed"
   }
  ]
 }

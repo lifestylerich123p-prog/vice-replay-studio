@@ -56,7 +56,7 @@ WEB = [  # website and money: no YouTube, own files
     ("site-stale", ["studio.site_stale"], r"stale", None),
     ("pageweight", ["studio.pageweight"], r"LIMIT", None),
     ("webstats", ["studio.webstats"], r"^Website|^Previous|^Without|yesterday|today", None),
-    ("funnel", ["studio.funnel"], r"^Funnel", None),
+    ("funnel", ["studio.funnel"], r"^Funnel|^Money", None),
     ("revenue", ["studio.revenue", "report"], r"only:snapshot|imported|unavailable \(", None),
     ("affiliate", ["studio.affiliate", "status"], r"activation gate", None),
     ("credits", ["studio.credits", "show"], r"only:^Everygen", None),

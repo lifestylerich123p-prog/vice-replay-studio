@@ -1,8 +1,8 @@
 {
  "_note": "Owner decisions, versioned and project-specific (owner Nov 30). Edit a rule, then run python -m studio.decisions bump \"what changed\" (new version, sha, changelog; regenerates docs/CONTINUITY.md section 1). Loaded by studio.release, studio.approvals, studio.comments and studio.everygen_claim.",
- "version": 84,
- "updated": "2027-01-01",
- "sha": "1218f17fdc0a",
+ "version": 85,
+ "updated": "2027-01-02",
+ "sha": "9367cea30f7f",
  "decisions": [
   {
    "id": "publish-through-gate",
@@ -1292,6 +1292,21 @@
     "rights/registry.json",
     "tests/test_owner_art.py"
    ]
+  },
+  {
+   "id": "business-phase-jan1",
+   "project": "vice-replay",
+   "since": "2027-01-01",
+   "source": "owner Jan 1 2027 ~7:34 PM + 7:44 PM ET (main chat): 'I want Vice Replay to enter its next business phase for 2027. Our priority is now measurable audience growth, customer conversion and actual income... I want execution, verification and continuous improvement.'",
+   "scope": "Website buying path, affiliate income, search, YouTube-to-site traffic, new services, the daily report.",
+   "rule": "Measurable income first: verified affiliate commission, qualifying sales, Google and AI-search discovery, YouTube viewers to the site, better tools and buying guides, other legitimate income. Use and improve what exists; no rebuilds, no second publisher or report. No routine approval questions. No additional spending, subscriptions, paid ads or inventory; no self-purchases or incentives. New commercial services are prepared PRIVATELY: no customer is contacted, no offer published and no payment taken before the owner's review. Schedules, both languages, quality gates, licensing and security rules are unchanged. Targets, offers, prices and contract details stay in the private Drive record, never in this repo. The daily report says what changed, what earned money, what failed, what was learned and what is next; unknown is never 0.",
+   "enforced_by": [
+    "studio/funnel.py",
+    "tests/test_funnel.py",
+    "rights/licensing-requests.json",
+    "studio/affiliate.py",
+    "docs/DAILY-REPORT.md"
+   ]
   }
  ],
  "changelog": [
@@ -1714,6 +1729,11 @@
    "version": 84,
    "date": "2027-01-01",
    "why": "the new test-week time is open to any test Short"
+  },
+  {
+   "version": 85,
+   "date": "2027-01-02",
+   "why": "business-phase-jan1: owner's 2027 business phase (income first, services private until reviewed)"
   }
  ],
  "events": []

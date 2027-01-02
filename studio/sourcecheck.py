@@ -21,9 +21,11 @@ Bot-protection pages (Cloudflare 403 challenges) are recorded as "bot-protected"
 """
 import argparse
 import datetime as dt
+import fcntl
 import hashlib
 import html as htmlmod
 import json
+import os
 import re
 import subprocess
 import time
@@ -513,16 +515,13 @@ def access(hosts, fetch=None):
     when a bare two-label host is refused by the proxy, the www. host is tried too and the entry says which host
     was actually tested ("via")."""
     fetch = fetch or fetch_raw
-    try:
-        cur = json.loads(ACCESS.read_text())
-    except (OSError, ValueError):
-        cur = {"_note": "", "hosts": {}}
     # Dec 23 (upgrade scan round 2 F3): 202 challenge pages and empty pages named
-    cur["_note"] = ("One test per host (python -m studio.sourcecheck access). readable = pages load as text; "
-                    "bot-protected = the SITE's own bot check (e.g. Cloudflare 403, or a 202 challenge/queue page), not "
-                    "our network policy: never worked around, use another source; empty-page (page reads only) = a 2xx "
-                    "page with almost no text (JS shell or challenge), nothing to quote; proxy-refused = this "
-                    "environment's network policy.")
+    note = ("One test per host (python -m studio.sourcecheck access). readable = pages load as text; "
+            "bot-protected = the SITE's own bot check (e.g. Cloudflare 403, or a 202 challenge/queue page), not "
+            "our network policy: never worked around, use another source; empty-page (page reads only) = a 2xx "
+            "page with almost no text (JS shell or challenge), nothing to quote; proxy-refused = this "
+            "environment's network policy.")
+    new = {}
     for h in hosts:
         code, body, rc = fetch(f"https://{h}/", timeout=25)
         status, via = classify(code, body, rc), None
@@ -531,11 +530,25 @@ def access(hosts, fetch=None):
             s2 = classify(c2, b2, r2)
             if s2 != "proxy-refused":
                 code, status, via = c2, s2, f"www.{h}"
-        cur["hosts"][h] = {"status": status, "http": code, "tested": today(), "server": None}
+        new[h] = {"status": status, "http": code, "tested": today(), "server": None}
         if via:
-            cur["hosts"][h]["via"] = via
+            new[h]["via"] = via
         print(f"{h:32} {status} (HTTP {code})" + (f" via {via}" if via else ""))
-    ACCESS.write_text(json.dumps(cur, indent=1, ensure_ascii=False) + "\n")
+    return save_access(new, note)
+
+
+def save_access(new, note=""):
+    """Add host results to the saved list. Jan 1 2027: two agents testing hosts at once left the file half-written, the
+    second read it as empty and 200+ hosts were lost. One writer at a time, re-read inside the lock, swapped in whole;
+    a file that can't be read stops the save instead of being replaced."""
+    with open(ACCESS.with_suffix(".lock"), "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        cur = json.loads(ACCESS.read_text()) if ACCESS.exists() else {"_note": "", "hosts": {}}
+        cur["_note"] = note or cur.get("_note", "")
+        cur["hosts"].update(new)
+        tmp = ACCESS.with_suffix(".tmp")
+        tmp.write_text(json.dumps(cur, indent=1, ensure_ascii=False) + "\n")
+        os.replace(tmp, ACCESS)
     return cur
 
 

@@ -1938,6 +1938,18 @@
    "http": 0,
    "tested": "2027-01-01",
    "server": null
+  },
+  "upwork.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
+  },
+  "humblebundle.com": {
+   "status": "proxy-refused",
+   "http": 0,
+   "tested": "2027-01-01",
+   "server": null
   }
  },
  "owner_change": {
