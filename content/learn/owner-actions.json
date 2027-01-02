@@ -2063,6 +2063,17 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2027-01-02"
+  },
+  "pin:ms9fBtNpgTQ": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on ms9fBtNpgTQ",
+   "link": "https://studio.youtube.com/video/ms9fBtNpgTQ/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Did you rescue it? Reply ✅ — or 😭 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
   }
  }
 }

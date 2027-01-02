@@ -27787,7 +27787,7 @@
   "slug": "gta6-alien-base-where",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 12:02 ET",
@@ -27872,6 +27872,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-02 8:00 AM ET"
+   ],
+   [
+    "2027-01-02 08:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -27892,7 +27898,8 @@
   ],
   "slot_kind": "routine",
   "video_sha256": "e03e4d93516973e3de88a84947f76e3b89ac777af0c1ab7483ee67b922aa0d1b",
-  "video_id": "ms9fBtNpgTQ"
+  "video_id": "ms9fBtNpgTQ",
+  "published_verified": "2027-01-02 08:10 ET"
  },
  "gta6-pegassi-infernus-where:short:youtube-es": {
   "slug": "gta6-pegassi-infernus-where",
