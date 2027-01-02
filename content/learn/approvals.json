@@ -28018,7 +28018,7 @@
   "slug": "gta6-1010-murals-trigger",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-25 12:03 ET",
@@ -28067,6 +28067,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-02 10:00 AM ET"
+   ],
+   [
+    "2027-01-02 10:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -28087,7 +28093,8 @@
   ],
   "slot_kind": "routine",
   "video_sha256": "eaee2b822213c441e85b1aa3743c62f8f49effb5361b9625a6c0aa49fd81e6c1",
-  "video_id": "A0PcdGETyMI"
+  "video_id": "A0PcdGETyMI",
+  "published_verified": "2027-01-02 10:10 ET"
  },
  "gta6-satan-fight-where:short:youtube-en": {
   "slug": "gta6-satan-fight-where",
@@ -36832,7 +36839,7 @@
   "slug": "gta6-hourglass-missions",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-31 00:01 ET",
@@ -36899,6 +36906,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-02 10:00 AM ET"
+   ],
+   [
+    "2027-01-02 10:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -36920,7 +36933,8 @@
   "slot_kind": "trial",
   "video_sha256": "43ed1c39e76be067cbf0923790bfd7172c027a4592f9c10a0ba8fc180cc759c9",
   "sent_description_sha256": "66b6596110ecd4d1d542b8bafe7a77c0e2cf5cecffe69211f94206cccec8940f",
-  "video_id": "tgE4foi4JhM"
+  "video_id": "tgE4foi4JhM",
+  "published_verified": "2027-01-02 10:10 ET"
  },
  "gta6-rita-psychic-where:short:youtube-es": {
   "slug": "gta6-rita-psychic-where",

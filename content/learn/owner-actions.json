@@ -2074,6 +2074,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2027-01-02"
+  },
+  "pin:A0PcdGETyMI": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on A0PcdGETyMI",
+   "link": "https://studio.youtube.com/video/A0PcdGETyMI/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('How many murals do you have? 1 to 5 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
+  },
+  "pin:tgE4foi4JhM": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on tgE4foi4JhM",
+   "link": "https://studio.youtube.com/video/tgE4foi4JhM/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Se te fue alguna? Sí o no 👇'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
   }
  }
 }
