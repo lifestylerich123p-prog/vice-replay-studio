@@ -453,12 +453,19 @@
   "GTA 6 Update History, What Each Patch Fixed",
   "Nexus Mods Is Counting Down to a GTA 6 PC Release Rockstar Hasn't Announced",
   "GTA 6 Online ya tendría fecha en el verano de 2027, pero hay una razón para no ilusionarse todavía",
-  "GTA 6 Online: ¿llegará en verano de 2027?"
+  "GTA 6 Online: ¿llegará en verano de 2027?",
+  "GTA 6 relationship system nerf explained: How to maintain Jason and Lucia's romance after Rockstar reportedly cuts affection timer in half?",
+  "Take-Two CEO's January 7 speech fueled anticipation for the announcement of GTA 6 Online and the PC version.",
+  "Fans hope for GTA 6 PC or Online news from Take-Two CEO at CES 2027 keynote",
+  "Take-Two CEO Joins CES 2027 Keynote Amid GTA 6 PC and Online Rumors",
+  "GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer",
+  "GTA 6 PC Ports Pressure Rockstar to Accelerate Its Release",
+  "Los fans esperan que el CEO de Take-Two anuncie novedades sobre GTA 6 para PC o GTA Online en la conferencia inaugural del CES 2027"
  ],
- "checked": "2027-01-01T07:05",
+ "checked": "2027-01-02T07:04",
  "_note": "Baseline set Nov 28: update 1.002.002 (Nov 23) already covered (our Nov 24 Short) and every booked Short is fact-checked within 2 days of its slot. Only headlines/versions not listed here are flagged.",
  "pc": {
-  "checked": "2027-01-01T02:04-05:00",
+  "checked": "2027-01-02T02:04-05:00",
   "rockstar_platforms": [
    "PlayStation 5",
    "Xbox Series X|S"
@@ -473,10 +480,10 @@
   "changes": [],
   "leads": [],
   "problems": [],
-  "rockstar_read": "2027-01-01",
-  "xbox_read": "2027-01-01",
+  "rockstar_read": "2027-01-02",
+  "xbox_read": "2027-01-02",
   "last_ok": {
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "status": "no change",
    "rockstar_platforms": [
     "PlayStation 5",
@@ -490,14 +497,39 @@
   },
   "headline_leads": [
    {
-    "title": "Nexus Mods Is Counting Down to a GTA 6 PC Release Rockstar Hasn't Announced",
-    "source": "GTA BOOM",
+    "title": "Take-Two CEO's January 7 speech fueled anticipation for the announcement of GTA 6 Online and the PC version.",
+    "source": "GameGPU",
+    "date": "2027-01-02"
+   },
+   {
+    "title": "Fans hope for GTA 6 PC or Online news from Take-Two CEO at CES 2027 keynote",
+    "source": "Notebookcheck",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "Take-Two CEO Joins CES 2027 Keynote Amid GTA 6 PC and Online Rumors",
+    "source": "The Mac Observer",
+    "date": "2027-01-02"
+   },
+   {
+    "title": "GTA 6 PC port could be weeks away as Q1 2027 begins and Take-Two trademarks SixM for online multiplayer",
+    "source": "The Times of India",
+    "date": "2027-01-01"
+   },
+   {
+    "title": "GTA 6 PC Ports Pressure Rockstar to Accelerate Its Release",
+    "source": "Peradaban.id",
     "date": "2026-12-28"
+   },
+   {
+    "title": "Los fans esperan que el CEO de Take-Two anuncie novedades sobre GTA 6 para PC o GTA Online en la conferencia inaugural del CES 2027",
+    "source": "Notebookcheck.org",
+    "date": "2027-01-01"
    }
   ]
  },
  "official": {
-  "checked": "2027-01-01T02:04-05:00",
+  "checked": "2027-01-02T02:04-05:00",
   "new": [],
   "problems": [],
   "alerts": [],
@@ -526,21 +558,21 @@
   "single_player": {
    "PlayStation": {
     "line": true,
-    "read": "2027-01-01"
+    "read": "2027-01-02"
    },
    "Xbox": {
     "line": true,
-    "read": "2027-01-01"
+    "read": "2027-01-02"
    }
   },
   "rules": {
    "mod guidelines": {
     "dated": "2026-09-10",
-    "read": "2027-01-01"
+    "read": "2027-01-02"
    },
    "terms of service": {
     "dated": "2025-02-28",
-    "read": "2027-01-01"
+    "read": "2027-01-02"
    }
   },
   "last_news": "2026-12-11"
