@@ -34399,7 +34399,7 @@
   "slug": "ps5-controller-white-lights",
   "item": "short",
   "platform": "youtube-en",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-27 10:30 ET",
@@ -34418,27 +34418,56 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2027-01-02 03:48 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-02 03:48 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-02 03:48 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-02 03:49 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-02 03:49 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 9:00 PM ET"
    ]
   ],
   "publish": [
-   "2027-02-01",
+   "2027-01-03",
    "9:00 PM"
   ],
   "title": "PS5 controller white lights: what they mean 🎮",
   "video": "output/ps5-controller-white-lights/ps5-controller-white-lights-short.mp4",
   "duration": 20.5,
-  "spec_hash": "f3c551da583f5d69ec3fd0706f5085e6b227b81992c71dbecf5738a2703666b8",
-  "evaluated_at": "2026-12-27 10:30 ET",
-  "evaluated_iso": "2026-12-27T10:30:26-05:00",
+  "spec_hash": "d5fe886d692b9d01227ad7f39451761d21c68f5521721825b7babe33cd1e5103",
+  "evaluated_at": "2027-01-02 03:48 ET",
+  "evaluated_iso": "2027-01-02T03:48:23-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
-   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 61 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
   ],
   "slot_kind": "lane",
-  "video_sha256": "325e3c3893fe7710b4fb42140951a79913ffc75a15fe31b5d04413c00f1568a0"
+  "video_sha256": "e39c59a3ebc8064214d38ec6f2edb923e4c9586b8e36f1d1cf6b66cd88005fcc",
+  "video_id": "ofbobKKqbEo"
  },
  "pc-battery-heart:short:youtube-en": {
   "slug": "pc-battery-heart",

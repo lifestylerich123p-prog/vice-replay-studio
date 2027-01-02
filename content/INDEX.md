@@ -37,7 +37,7 @@ Read this first instead of searching the repo.
 | 2027-01-01 | gta6-new-ps5-first-steps | Short | New PS5? Do these 4 things before GTA 6 🎮 | short: pV5tbZyHzpo, es short: 8TIH4V8oSKU |
 | 2027-01-01 | gta6-legendary-animal-not-there | Short | GTA 6 legendary animal not there? Check these | - |
 | 2027-01-01 | gta6-key-valuables-how | Short | GTA 6 key valuables: why your robbery didn't count | - |
-| 2027-01-01 | gta6-choke-bet-1000 | Short | GTA 6 jiu-jitsu guy: the $1,000 bet 🥋 | short: K4kiAnZ1gS4 |
+| 2027-01-01 | gta6-choke-bet-1000 | Short | GTA 6 jiu-jitsu guy: the $1,000 bet 🥋 | short: K4kiAnZ1gS4, es short: W3NWar6sY0c |
 | 2026-12-31 | gta6-wild-boar-where | Short | GTA 6 wild boar location: Wild Hog Point | - |
 | 2026-12-31 | gta6-white-fox-ponds-where | Short | GTA 6 white fox location: ponds by Howe Dairy | - |
 | 2026-12-31 | gta6-unique-buck-where | Short | GTA 6 buck location: the coast near Grayson | - |
@@ -90,7 +90,7 @@ Read this first instead of searching the repo.
 | 2026-12-28 | gta6-80-challenges-unlock | Short | GTA 6 challenges: what you get at 50, 70 and 80 | - |
 | 2026-12-27 | ps5-stand-hidden-screw | Short | PS5 stand screw: the first model hides it in the base | - |
 | 2026-12-27 | ps5-front-usb-slow | Short | PS5 front USB ports: one is slower | - |
-| 2026-12-27 | ps5-controller-white-lights | Short | PS5 controller white lights: what they mean | - |
+| 2026-12-27 | ps5-controller-white-lights | Short | PS5 controller white lights: what they mean | short: ofbobKKqbEo |
 | 2026-12-27 | pc-webcam-light | Short | Webcam light on? What it means on your laptop | - |
 | 2026-12-27 | pc-touchpad-hidden-numbers | Short | ASUS laptop touchpad: turn on the hidden numbers | - |
 | 2026-12-27 | pc-taskbar-corner | Short | Hide every window with one click on Windows 11 | - |
@@ -149,7 +149,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | ps5-discord-voice-chat | Short | Discord on PS5: how to join, and the catch | - |
 | 2026-12-25 | ps5-controller-to-pc | Short | How to connect a PS5 controller to your PC | short: KMfBsmD9R5E, es short: tUE366pqrYQ |
 | 2026-12-25 | ps5-controller-tiny-hole | Short | What is the tiny hole on your PS5 controller? | short: qrNRyig7sZg, es short: 1_QYL1boHH8 |
-| 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | - |
+| 2026-12-25 | ps5-controller-four-devices | Short | One PS5 controller, 4 devices: how to switch | es short: MOwVEVlx4EU |
 | 2026-12-25 | ps5-controller-charge-rest-mode | Short | PS5 off? Your controller won't charge | - |
 | 2026-12-25 | ps5-clean-sony-way | Short | How to clean your PS5 the way Sony says | - |
 | 2026-12-25 | ps4-controller-on-ps5 | Short | Can you use a PS4 controller on a PS5? | short: kfYIOVOZX1w, es short: YTUtUgJBzpc |
@@ -201,7 +201,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-auto-drive-how | Short | GTA 6 how to auto drive on PS5 and Xbox | - |
 | 2026-12-25 | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
 | 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | short: ms9fBtNpgTQ, es short: zh1x-g2fvnY |
-| 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | short: g_-I38UOzEU |
+| 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | short: g_-I38UOzEU, es short: wOqM149xVsc |
 | 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | short: A0PcdGETyMI, es short: hjvWh8HhxPw |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | main: XPy2A-3mPZg |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
