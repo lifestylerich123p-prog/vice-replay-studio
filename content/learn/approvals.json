@@ -37168,7 +37168,7 @@
   "slug": "pc-laptop-charger-games",
   "item": "short",
   "platform": "youtube-en",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-31 03:52 ET",
@@ -37199,6 +37199,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 9:00 PM ET"
+   ],
+   [
+    "2027-01-01 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -37225,13 +37231,14 @@
   ],
   "slot_kind": "lane",
   "video_sha256": "c61d68a01a2717a969fc85fba3111a2ce52cd67e8eab521f8ad88fea538df630",
-  "video_id": "q71cn9haeIs"
+  "video_id": "q71cn9haeIs",
+  "published_verified": "2027-01-01 21:10 ET"
  },
  "pc-laptop-charger-games:short:youtube-es": {
   "slug": "pc-laptop-charger-games",
   "item": "short",
   "platform": "youtube-es",
-  "state": "SCHEDULED",
+  "state": "PUBLISHED",
   "history": [
    [
     "2026-12-31 03:52 ET",
@@ -37262,6 +37269,12 @@
     "UPLOADING",
     "SCHEDULED",
     "uploaded, scheduled 2027-01-01 9:00 PM ET"
+   ],
+   [
+    "2027-01-01 21:10 ET",
+    "SCHEDULED",
+    "PUBLISHED",
+    "verified public on YouTube"
    ]
   ],
   "publish": [
@@ -37289,7 +37302,8 @@
   "slot_kind": "lane",
   "video_sha256": "b7dd290311a4d7e7f7a5a7e13cb744f00b3d0d2f5b0a78662f0b73d1fc6546e6",
   "sent_description_sha256": "6234796df542abbfa4fb9aeb544623ec82561765d400979d914380056cddf04e",
-  "video_id": "lzqc-YNV7B4"
+  "video_id": "lzqc-YNV7B4",
+  "published_verified": "2027-01-01 21:10 ET"
  },
  "gta6-change-weather-how:short:youtube-es": {
   "slug": "gta6-change-weather-how",

@@ -2041,6 +2041,28 @@
    "why": "the API posted it; only Studio can pin it",
    "status": "pending",
    "added": "2027-01-02"
+  },
+  "pin:lzqc-YNV7B4": {
+   "channel": "es",
+   "channel_name": "Vice Replay en Español",
+   "title": "Pin our comment on lzqc-YNV7B4",
+   "link": "https://studio.youtube.com/video/lzqc-YNV7B4/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('¿Cómo juegas: con la laptop conectada o '...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
+  },
+  "pin:q71cn9haeIs": {
+   "channel": "en",
+   "channel_name": "Vice Replay (@ViceReplayTV-q8s)",
+   "title": "Pin our comment on q71cn9haeIs",
+   "link": "https://studio.youtube.com/video/q71cn9haeIs/comments",
+   "steps": "open the link (signed in as this channel), find our comment ('Plugged in or on battery: how do you pla'...), ⋮ > Pin",
+   "priority": 2,
+   "why": "the API posted it; only Studio can pin it",
+   "status": "pending",
+   "added": "2027-01-02"
   }
  }
 }
