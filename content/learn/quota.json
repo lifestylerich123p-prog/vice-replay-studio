@@ -215,11 +215,11 @@
   "registry_est": 1650
  },
  "2027-01-02": {
-  "used": 128,
+  "used": 136,
   "calls": {
-   "GET channels": 16,
-   "GET videos": 7,
-   "GET playlistItems": 51,
+   "GET channels": 20,
+   "GET videos": 9,
+   "GET playlistItems": 53,
    "GET playlists": 2,
    "POST playlistItems": 1,
    "GET commentThreads": 2
