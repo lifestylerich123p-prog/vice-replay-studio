@@ -24516,7 +24516,7 @@
   "slug": "gta6-ps5-console-sharing",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-23 13:54 ET",
@@ -24571,6 +24571,36 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 4:00 PM ET"
    ]
   ],
   "publish": [
@@ -24579,18 +24609,19 @@
   ],
   "title": "¿Se puede compartir GTA 6 en PS5? Así se activa 🎮",
   "video": "output/gta6-ps5-console-sharing/gta6-ps5-console-sharing-short-es.mp4",
-  "duration": 25.2,
-  "spec_hash": "2bd76d2810eab646ab361351b8680e5d3c366f3de9ccd939091004af930a80ae",
-  "evaluated_at": "2026-12-25 12:04 ET",
-  "evaluated_iso": "2026-12-25T12:04:09-05:00",
+  "duration": 27.3,
+  "spec_hash": "3fc1c01cc7f092ad2b5eec94c7cd3ca7ac24f9ed7ffe6b44bc80fd3464b75c99",
+  "evaluated_at": "2027-01-01 21:03 ET",
+  "evaluated_iso": "2027-01-01T21:03:26-05:00",
   "blockers": [],
-  "reviews": [
-   "facts last re-checked 2026-12-25: re-check within 2 days of the slot"
+  "reviews": [],
+  "advice": [
+   "views: Short 'short' is 62 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
   ],
-  "advice": [],
-  "video_sha256": "a15260b3d82d4248e3acaf92ccd4fbdec42fddf62e171da59bb6100df564c34c",
+  "video_sha256": "bbc01659dec91a89d68b6fd86662c5c34520685bbb3e4fb75683945a32564342",
   "sent_description_sha256": "4cc93d1609b57b57dcde9d5747e06b0de27ef263c69f0984942794cb645d158a",
-  "slot_kind": "howto"
+  "slot_kind": "howto",
+  "video_id": "K5kYrpMeV0E"
  },
  "gta6-correr-controles-es:short:youtube-es": {
   "slug": "gta6-correr-controles-es",
@@ -28204,7 +28235,7 @@
   "slug": "gta6-1010-murals-trigger",
   "item": "short",
   "platform": "youtube-es",
-  "state": "FAILED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 12:04 ET",
@@ -28253,6 +28284,42 @@
     "UPLOADING",
     "FAILED",
     "upload error: YouTube error 400 on POST https://www.googleapis.com/upload/youtube/v3/videos: {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number "
+   ],
+   [
+    "2027-01-01 21:01 ET",
+    "FAILED",
+    "AUTO_APPROVED",
+    "reconciled: not on youtube-es; the checked package may be sent once"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 12:30 PM ET"
    ]
   ],
   "publish": [
@@ -28263,8 +28330,8 @@
   "video": "output/gta6-1010-murals-trigger/gta6-1010-murals-trigger-short-es.mp4",
   "duration": 32.1,
   "spec_hash": "9beb18a3b545b1f3d052f76e353c5e93469408d204ae3d9ed0cf6de2855bc0e5",
-  "evaluated_at": "2027-01-01 14:07 ET",
-  "evaluated_iso": "2027-01-01T14:06:43-05:00",
+  "evaluated_at": "2027-01-01 21:02 ET",
+  "evaluated_iso": "2027-01-01T21:01:53-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -28273,7 +28340,8 @@
   ],
   "slot_kind": "routine",
   "video_sha256": "de5b891030cbea141657cca54fe13c59d5ad515fc52b7ff077c6f3517e113a91",
-  "sent_description_sha256": "72aa173455dfc2385768045a2932b39e57f6a0c81dabe23d4f31affd2bd883b2"
+  "sent_description_sha256": "72aa173455dfc2385768045a2932b39e57f6a0c81dabe23d4f31affd2bd883b2",
+  "video_id": "hjvWh8HhxPw"
  },
  "gta6-airport-jet-trophy:short:youtube-en": {
   "slug": "gta6-airport-jet-trophy",
@@ -28354,7 +28422,7 @@
   "slug": "gta6-airport-jet-trophy",
   "item": "short",
   "platform": "youtube-es",
-  "state": "NEEDS_REVIEW",
+  "state": "SCHEDULED",
   "history": [
    [
     "2026-12-25 12:04 ET",
@@ -28373,29 +28441,58 @@
     "QA_PASSED",
     "NEEDS_REVIEW",
     "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "NEEDS_REVIEW",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 7:00 PM ET"
    ]
   ],
   "publish": [
    "2027-01-03",
    "7:00 PM"
   ],
-  "title": "Aeropuerto de GTA 6: roba un jet y gana un trofeo ✈️ #GTA6",
+  "title": "Cómo robar un avión en GTA 6 y ganar el trofeo oculto ✈️ #GTA6",
   "video": "output/gta6-airport-jet-trophy/gta6-airport-jet-trophy-short-es.mp4",
   "duration": 23.9,
-  "spec_hash": "28e978267742abf95f22a6fb5621af3611a54f5eb2bc32559e5afdab00f589f4",
-  "evaluated_at": "2026-12-25 12:04 ET",
-  "evaluated_iso": "2026-12-25T12:04:36-05:00",
+  "spec_hash": "15677a62a6f928c888d827e846d103512e53f4eeea04a089d3531994d958c615",
+  "evaluated_at": "2027-01-01 21:06 ET",
+  "evaluated_iso": "2027-01-01T21:06:18-05:00",
   "blockers": [],
-  "reviews": [
-   "facts not re-checked before posting (python -m studio.approvals factcheck ...)"
-  ],
+  "reviews": [],
   "advice": [
    "title: 'GTA 6 airport: steal a jet for a hidden trophy ✈️' is 49 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 63 words (~23 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
   ],
   "slot_kind": "routine",
-  "video_sha256": "3a0ab4679cb7bca71aa03ddd31b8ebcfc63c7defc7fdcbeeb9976be45feded2e",
-  "sent_description_sha256": "38dea12e5b59293e94a0cef77bb7617909c97a74640e931a94f82c615b637ba7"
+  "video_sha256": "9e014a3960e0c539d830a00fbc62a30c964871820d0e41ef770555ffc735a998",
+  "sent_description_sha256": "3ae7808190445406442080b5f15eb276729550e896627540a25f4107af5a52eb",
+  "video_id": "wOqM149xVsc"
  },
  "gta6-peewees-billboards-where:short:youtube-en": {
   "slug": "gta6-peewees-billboards-where",
@@ -37285,7 +37382,7 @@
   "slug": "gta6-map-vs-red-dead-2",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 02:31 ET",
@@ -37304,6 +37401,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 3:00 PM ET"
    ]
   ],
   "publish": [
@@ -37314,19 +37441,20 @@
   "video": "output/gta6-map-vs-red-dead-2/gta6-map-vs-red-dead-2-short.mp4",
   "duration": 16.7,
   "spec_hash": "ceeb76ed14220baefab55a9b6dd13bc5bb525a51073f7e9b8e85d9de68f9cf02",
-  "evaluated_at": "2027-01-01 02:31 ET",
-  "evaluated_iso": "2027-01-01T02:31:10-05:00",
+  "evaluated_at": "2027-01-01 21:03 ET",
+  "evaluated_iso": "2027-01-01T21:03:00-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
-  "video_sha256": "1f861d0174bce4f38d817d0d9ec5c2da658c4e28c6dd5d94f1d376db3815ceae"
+  "video_sha256": "1f861d0174bce4f38d817d0d9ec5c2da658c4e28c6dd5d94f1d376db3815ceae",
+  "video_id": "Jcy4KNdxH5Y"
  },
  "gta6-hourglass-missions:short:youtube-en": {
   "slug": "gta6-hourglass-missions",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 02:31 ET",
@@ -37345,6 +37473,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:05 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:05 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 6:00 PM ET"
    ]
   ],
   "publish": [
@@ -37355,22 +37513,23 @@
   "video": "output/gta6-hourglass-missions/gta6-hourglass-missions-short.mp4",
   "duration": 22.3,
   "spec_hash": "e1132a3ca804966addb94cc514bad99b47f923f025eeb41ca2bd745efad816d3",
-  "evaluated_at": "2027-01-01 02:31 ET",
-  "evaluated_iso": "2027-01-01T02:31:21-05:00",
+  "evaluated_at": "2027-01-01 21:04 ET",
+  "evaluated_iso": "2027-01-01T21:04:42-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 hourglass icon: do these missions first ⏳' is 47 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 70 words (~26 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
   ],
   "slot_kind": "trial",
-  "video_sha256": "00e8dbbcba8c6110052cdbd6751ad2f3bab8a4abc9ee60d6e9ecb107611c21bc"
+  "video_sha256": "00e8dbbcba8c6110052cdbd6751ad2f3bab8a4abc9ee60d6e9ecb107611c21bc",
+  "video_id": "cm7MR3I6fso"
  },
  "gta6-zero-dollars:short:youtube-es": {
   "slug": "gta6-zero-dollars",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 02:31 ET",
@@ -37389,6 +37548,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 2:00 PM ET"
    ]
   ],
   "publish": [
@@ -37399,8 +37588,8 @@
   "video": "output/gta6-zero-dollars/gta6-zero-dollars-short-es.mp4",
   "duration": 21.9,
   "spec_hash": "651b0193967e183d10be5ebe503ce5bdf076f6a84ba6e68e0e20e69aec53b225",
-  "evaluated_at": "2027-01-01 02:31 ET",
-  "evaluated_iso": "2027-01-01T02:31:34-05:00",
+  "evaluated_at": "2027-01-01 21:02 ET",
+  "evaluated_iso": "2027-01-01T21:02:45-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
@@ -37413,7 +37602,8 @@
   ],
   "slot_kind": "trial",
   "video_sha256": "ea20a8a76ab33cdcad8a6cdc2441e47ee2ea73c430a8cac5ec3ce93d405a92b8",
-  "sent_description_sha256": "faa95bba0e239869b90e523a34a402a8d75de28e44e232329bd0acb56882eb42"
+  "sent_description_sha256": "faa95bba0e239869b90e523a34a402a8d75de28e44e232329bd0acb56882eb42",
+  "video_id": "d4LawC_khCM"
  },
  "gta6-true-false-can-you:short:youtube-es": {
   "slug": "gta6-true-false-can-you",
@@ -37781,7 +37971,7 @@
   "slug": "gta6-which-console-has-it",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:56 ET",
@@ -37800,6 +37990,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:02 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 1:30 PM ET"
    ]
   ],
   "publish": [
@@ -37810,19 +38030,20 @@
   "video": "output/gta6-which-console-has-it/gta6-which-console-has-it-short.mp4",
   "duration": 19.0,
   "spec_hash": "a174590a854cacd5ce0ae0db4c048f0663d767d996467bc2c2b1a366f49c79dc",
-  "evaluated_at": "2027-01-01 10:56 ET",
-  "evaluated_iso": "2027-01-01T10:56:27-05:00",
+  "evaluated_at": "2027-01-01 21:02 ET",
+  "evaluated_iso": "2027-01-01T21:02:20-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
-  "video_sha256": "6178c33f88492d69f36a2765a18b2c82259582c46b9482a134b33c4a7b3909fb"
+  "video_sha256": "6178c33f88492d69f36a2765a18b2c82259582c46b9482a134b33c4a7b3909fb",
+  "video_id": "rNEivXPvFps"
  },
  "gta6-settings-change-first:short:youtube-en": {
   "slug": "gta6-settings-change-first",
   "item": "short",
   "platform": "youtube-en",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:56 ET",
@@ -37841,6 +38062,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 7:30 PM ET"
    ]
   ],
   "publish": [
@@ -37851,16 +38102,17 @@
   "video": "output/gta6-settings-change-first/gta6-settings-change-first-short.mp4",
   "duration": 19.4,
   "spec_hash": "cc9a5b2727ed40f0083b5046b41507d88d1ba76f29cf5307b4551c10117157e8",
-  "evaluated_at": "2027-01-01 10:56 ET",
-  "evaluated_iso": "2027-01-01T10:56:39-05:00",
+  "evaluated_at": "2027-01-01 21:04 ET",
+  "evaluated_iso": "2027-01-01T21:04:02-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 settings to change first (PS5 + Xbox) ⚙️' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
   ],
   "slot_kind": "trial",
-  "video_sha256": "e9db353a7a3b5133a6b2f3c42e0654206dad940e0b420227d78f8d14fa8ba521"
+  "video_sha256": "e9db353a7a3b5133a6b2f3c42e0654206dad940e0b420227d78f8d14fa8ba521",
+  "video_id": "SufXOIo0MLY"
  },
  "gta6-which-console-has-it:short:youtube-es": {
   "slug": "gta6-which-console-has-it",
@@ -38014,7 +38266,7 @@
   "slug": "gta6-settings-change-first",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:57 ET",
@@ -38033,6 +38285,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 5:30 PM ET"
    ]
   ],
   "publish": [
@@ -38043,23 +38325,24 @@
   "video": "output/gta6-settings-change-first/gta6-settings-change-first-short-es.mp4",
   "duration": 24.8,
   "spec_hash": "85f7e6a55ed9c1dfaad325079249d87488b31844cea16ba61d8d6c1ee5948ef4",
-  "evaluated_at": "2027-01-01 10:57 ET",
-  "evaluated_iso": "2027-01-01T10:57:38-05:00",
+  "evaluated_at": "2027-01-01 21:04 ET",
+  "evaluated_iso": "2027-01-01T21:04:10-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [
    "title: 'GTA 6 settings to change first (PS5 + Xbox) ⚙️' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
-   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, last line loops into the first"
+   "views: Short 'short' is 57 words (~21 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
   ],
   "slot_kind": "trial",
   "video_sha256": "258ddf9c8ddf024325e0fe79120ee2a35af32001e9eac55da33ba225b6786992",
-  "sent_description_sha256": "3d4cb7f6a136edba1b210234e5a32c5cd4df108c63477b32cfed535578888b1b"
+  "sent_description_sha256": "3d4cb7f6a136edba1b210234e5a32c5cd4df108c63477b32cfed535578888b1b",
+  "video_id": "aBpghc238vM"
  },
  "gta6-choke-bet-1000:short:youtube-es": {
   "slug": "gta6-choke-bet-1000",
   "item": "short",
   "platform": "youtube-es",
-  "state": "AUTO_APPROVED",
+  "state": "SCHEDULED",
   "history": [
    [
     "2027-01-01 10:58 ET",
@@ -38078,6 +38361,36 @@
     "QA_PASSED",
     "AUTO_APPROVED",
     "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "AUTO_APPROVED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:06 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 8:00 PM ET"
    ]
   ],
   "publish": [
@@ -38088,14 +38401,15 @@
   "video": "output/gta6-choke-bet-1000/gta6-choke-bet-1000-short-es.mp4",
   "duration": 20.5,
   "spec_hash": "01aaaa96c4a5186940cde81935ef59281068a99bcf0cff943a2978b320bfafdf",
-  "evaluated_at": "2027-01-01 10:58 ET",
-  "evaluated_iso": "2027-01-01T10:57:59-05:00",
+  "evaluated_at": "2027-01-01 21:06 ET",
+  "evaluated_iso": "2027-01-01T21:06:36-05:00",
   "blockers": [],
   "reviews": [],
   "advice": [],
   "slot_kind": "trial",
   "video_sha256": "e5f6103fe5cf72d023eb0eeb684fecaf6e60f4f998a2c98ef244c68490f699af",
-  "sent_description_sha256": "ca6b23bc2e7bb54e55557dbc3e0e7ac1ce2544213af845e277191d98f46f0552"
+  "sent_description_sha256": "ca6b23bc2e7bb54e55557dbc3e0e7ac1ce2544213af845e277191d98f46f0552",
+  "video_id": "W3NWar6sY0c"
  },
  "ps-plus-december-claim:short:youtube-en": {
   "slug": "ps-plus-december-claim",
@@ -38247,5 +38561,123 @@
   "video_sha256": "40fbd9307bfbb2bf24523e8a31ef545bda837f10373f45aa187fe7470eac0f32",
   "sent_description_sha256": "1779f6aef769fc9ebbbf2ae6baf6a4094b3af7155b53ab4026052b7eb107e4d2",
   "video_id": "lkP87DtTCbE"
+ },
+ "gta6-portal-no-ps5:short:youtube-en": {
+  "slug": "gta6-portal-no-ps5",
+  "item": "short",
+  "platform": "youtube-en",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2027-01-01 21:03 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:03 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:04 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 4:30 PM ET"
+   ]
+  ],
+  "publish": [
+   "2027-01-03",
+   "4:30 PM"
+  ],
+  "title": "GTA 6 on PlayStation Portal without a PS5 🎮 #GTA6 #Shorts",
+  "video": "output/gta6-portal-no-ps5/gta6-portal-no-ps5-short.mp4",
+  "duration": 19.7,
+  "spec_hash": "3c259129de4f51c6bd3b9f36f82a185a6bc4003042659201c59495b9f51502b3",
+  "evaluated_at": "2027-01-01 21:03 ET",
+  "evaluated_iso": "2027-01-01T21:03:42-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "views: Short 'short' is 60 words (~22 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
+  ],
+  "slot_kind": "trial",
+  "video_sha256": "ac248de08930f5d242cb1b0537f1a06d92c18efafc8f36dc7cf5be19f445e7bc",
+  "video_id": "HihmvCVC4RM"
+ },
+ "ps5-controller-four-devices:short:youtube-es": {
+  "slug": "ps5-controller-four-devices",
+  "item": "short",
+  "platform": "youtube-es",
+  "state": "SCHEDULED",
+  "history": [
+   [
+    "2027-01-01 21:07 ET",
+    "PRODUCED",
+    "RENDERED",
+    "evaluating"
+   ],
+   [
+    "2027-01-01 21:07 ET",
+    "RENDERED",
+    "QA_PASSED",
+    "all technical checks passed"
+   ],
+   [
+    "2027-01-01 21:07 ET",
+    "QA_PASSED",
+    "AUTO_APPROVED",
+    "all 10 publishing conditions passed"
+   ],
+   [
+    "2027-01-01 21:07 ET",
+    "AUTO_APPROVED",
+    "UPLOADING",
+    "upload started"
+   ],
+   [
+    "2027-01-01 21:07 ET",
+    "UPLOADING",
+    "SCHEDULED",
+    "uploaded, scheduled 2027-01-03 9:00 PM ET"
+   ]
+  ],
+  "publish": [
+   "2027-01-03",
+   "9:00 PM"
+  ],
+  "title": "Un control de PS5 para 4 dispositivos: cómo cambiar 🎮",
+  "video": "output/ps5-controller-four-devices/ps5-controller-four-devices-short-es.mp4",
+  "duration": 33.6,
+  "spec_hash": "d051416119e794695c79b0949521776f53bd25a2c379af9bdb084a4a0ceaf36d",
+  "evaluated_at": "2027-01-01 21:07 ET",
+  "evaluated_iso": "2027-01-01T21:06:53-05:00",
+  "blockers": [],
+  "reviews": [],
+  "advice": [
+   "headline: Short 'short' segment 5 headline 'TRIANGLE = USUALLY YOUR PS5' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 5 (Spanish) headline 'TRIÁNGULO CASI SIEMPRE TU PS5' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 headline 'TO SWITCH: PS + THAT DEVICE'S BUTTON' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "headline: Short 'short' segment 6 (Spanish) headline 'PARA CAMBIAR: PS + BOTÓN DEL EQUIPO' wraps to 2 lines and runs into the lettering card; shorten it (about 24 characters max)",
+   "title: 'One PS5 controller, 4 devices: how to switch 🎮' is 46 characters; the top GTA 6 Shorts with titles of 40 or less averaged 95K views/h vs 70K for longer ones",
+   "views: Short 'short' is 72 words (~27 s); target 13-20 s (35-55 words), payoff as the last line, then one whole question a player can answer in a word"
+  ],
+  "slot_kind": "lane",
+  "video_sha256": "0dafffa54d80ed829a31e781c1c69336d355dc5a45b4ba7fef5b5e756fc66951",
+  "sent_description_sha256": "afe6bb8f9d945b760ebdb2a4ebacc33e0c4984f25a0f20553599e62cca09dabb",
+  "video_id": "MOwVEVlx4EU"
  }
 }

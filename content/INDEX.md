@@ -27,10 +27,11 @@ Read this first instead of searching the repo.
 ## Episodes (newest first)
 | Date | Slug | Kind | Title | YouTube ids |
 |---|---|---|---|---|
+| 2027-01-02 | ps5-will-it-fit | Short | PS5 storage: will a 200 GB game fit? | - |
 | 2027-01-01 | ps-plus-december-claim | Short | PS Plus December games on PS5: claim them by January 4 | short: zXJvIvY3Zhs, es short: lkP87DtTCbE |
-| 2027-01-01 | gta6-which-console-has-it | Short | Is GTA 6 on PC, PS4, Switch 2 or Xbox One? 🎮 | es short: 1FtZRkcggPA |
-| 2027-01-01 | gta6-settings-change-first | Short | GTA 6 settings to change first (PS5 + Xbox) ⚙️ | - |
-| 2027-01-01 | gta6-portal-no-ps5 | Short | GTA 6 on PlayStation Portal without a PS5 | - |
+| 2027-01-01 | gta6-which-console-has-it | Short | Is GTA 6 on PC, PS4, Switch 2 or Xbox One? 🎮 | short: rNEivXPvFps, es short: 1FtZRkcggPA |
+| 2027-01-01 | gta6-settings-change-first | Short | GTA 6 settings to change first (PS5 + Xbox) ⚙️ | short: SufXOIo0MLY, es short: aBpghc238vM |
+| 2027-01-01 | gta6-portal-no-ps5 | Short | GTA 6 on PlayStation Portal without a PS5 | short: HihmvCVC4RM |
 | 2027-01-01 | gta6-port-gellhorn-three-codes-how | Short | GTA 6 Kingpin Bowling safe code + 2 more | - |
 | 2027-01-01 | gta6-pool-tables-where | Short | GTA 6 Pool: Where to Play (17 Tables) and What Counts for 100% | - |
 | 2027-01-01 | gta6-new-ps5-first-steps | Short | New PS5? Do these 4 things before GTA 6 🎮 | short: pV5tbZyHzpo, es short: 8TIH4V8oSKU |
@@ -54,7 +55,7 @@ Read this first instead of searching the repo.
 | 2026-12-31 | gta6-car-wash-where | Short | GTA 6 car wash location: the one in Balsero | - |
 | 2026-12-31 | gta6-aim-dot-how | Short | How to change the aim dot in GTA 6 | - |
 | 2026-12-30 | ps5-spotify-while-playing | Short | How to play Spotify on PS5 while gaming | - |
-| 2026-12-30 | gta6-zero-dollars | Short | GTA 6 free car, garage and gym gear 💸 | short: uwMRm8ZceA0 |
+| 2026-12-30 | gta6-zero-dollars | Short | GTA 6 free car, garage and gym gear 💸 | short: uwMRm8ZceA0, es short: d4LawC_khCM |
 | 2026-12-30 | gta6-years-until-gta7 | Short | If GTA 7 takes as long as GTA 6 did 😭 | short: 9HRDtftfNNE, es short: PXASbW8Ex04 |
 | 2026-12-30 | gta6-which-one-is-fake | Short | Bigfoot, giant crab or slots in GTA 6? 🤔 | short: T_JSwfqiBJ8, es short: yczNJGicEqo |
 | 2026-12-30 | gta6-true-false-can-you | Short | Can you buy a house in GTA 6? True or false 🤔 | es short: vS1vn9XZJvM |
@@ -65,8 +66,8 @@ Read this first instead of searching the repo.
 | 2026-12-30 | gta6-point-of-no-return-save | Short | GTA 6 points of no return: save before these 5 💾 | - |
 | 2026-12-30 | gta6-motion-blur-off-how | Short | How to turn off motion blur in GTA 6 | - |
 | 2026-12-30 | gta6-max-health-permanent-how | Short | How to increase max health in GTA 6 permanently | - |
-| 2026-12-30 | gta6-map-vs-red-dead-2 | Short | GTA 6 map size vs GTA 5 and Red Dead 2 🗺️ | es short: Ns1weMaesxE |
-| 2026-12-30 | gta6-hourglass-missions | Short | GTA 6 hourglass icon: do these missions first ⏳ | es short: tgE4foi4JhM |
+| 2026-12-30 | gta6-map-vs-red-dead-2 | Short | GTA 6 map size vs GTA 5 and Red Dead 2 🗺️ | short: Jcy4KNdxH5Y, es short: Ns1weMaesxE |
+| 2026-12-30 | gta6-hourglass-missions | Short | GTA 6 hourglass icon: do these missions first ⏳ | short: cm7MR3I6fso, es short: tgE4foi4JhM |
 | 2026-12-30 | gta6-gain-weight-how | Short | How to gain weight in GTA 6 | - |
 | 2026-12-30 | gta6-day-length-real-life | Short | How long is a day in GTA 6? ⏰ | short: NtYAYgaEJQE, es short: 9d_oyHxgkUg |
 | 2026-12-29 | gta6-save-game-how | Short | How to save your game in GTA 6 | - |
@@ -201,7 +202,7 @@ Read this first instead of searching the repo.
 | 2026-12-25 | gta6-applesauce-bobcat-where | Short | GTA 6 Applesauce Bobcat location + garage code | - |
 | 2026-12-25 | gta6-alien-base-where | Short | GTA 6 where is the alien? Secret base + door code | short: ms9fBtNpgTQ, es short: zh1x-g2fvnY |
 | 2026-12-25 | gta6-airport-jet-trophy | Short | GTA 6 airport: steal a jet for a hidden trophy | short: g_-I38UOzEU |
-| 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | short: A0PcdGETyMI |
+| 2026-12-25 | gta6-1010-murals-trigger | Short | GTA 6 1010 murals: how to trigger it + garage code | short: A0PcdGETyMI, es short: hjvWh8HhxPw |
 | 2026-12-24 | gta6-ufo-elevator-night | video | GTA 6 UFO: Be on This Garage Roof at Midnight | main: XPy2A-3mPZg |
 | 2026-12-24 | gta6-thrax-boone-speedway | Short | GTA 6 Thrax location: check this trailer | - |
 | 2026-12-24 | gta6-revelar-mapa-es | Short | GTA 6: how to reveal the whole map fast (Spanish) | - |
@@ -214,7 +215,7 @@ Read this first instead of searching the repo.
 | 2026-12-23 | gta6-style-magazines-how | Short | How to unlock new hairstyles in GTA 6 | short: HWi6oB8luSw, es short: eX17Isbu4jg |
 | 2026-12-23 | gta6-ps5-redeem-code | Short | How to redeem your GTA 6 code on PS5 | short: JgXxmJOxfkg, es short: wyCahWRRKsA |
 | 2026-12-23 | gta6-ps5-download-rest-mode | Short | How to download GTA 6 in rest mode on PS5 | - |
-| 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | short: TENqYgkJQB4 |
+| 2026-12-23 | gta6-ps5-console-sharing | Short | How to share GTA 6 on your PS5 with family | short: TENqYgkJQB4, es short: K5kYrpMeV0E |
 | 2026-12-23 | gta6-pc-remote-play | Short | How to play GTA 6 on PC with your PS5 or Xbox | short: Eb1Lf1h6ml8, es short: PnMvpb46dnc |
 | 2026-12-23 | gta6-laptop-password-garage | Short | GTA 6 laptop password: free pink car and garage | short: uMX56lT5TKo, es short: mnHAtLdtc2Q |
 | 2026-12-23 | gta6-jewelry-store-rob-how | Short | GTA 6 how to rob a jewelry store | short: vDO2HxGrJeQ, es short: TRVtuQwV4nw |
@@ -634,7 +635,7 @@ Read this first instead of searching the repo.
 | 2026-11-19 | /guides/gta-6-black-friday/ | GTA 6 Black Friday 2026: What Was on Sale (Controllers, Storage) |
 | 2026-12-08 | /guides/gta-6-buy-houses/ | Can You Buy Houses in GTA 6? Garages and Safehouses Explained |
 | 2026-12-28 | /guides/gta-6-challenges/ | GTA 6 Challenges List: All 80 and What They Unlock |
-| 2026-11-30 | /guides/gta-6-character-customization/ | GTA 6 Customization: What You Can Change on Jason & Lucia |
+| 2026-11-30 | /guides/gta-6-character-customization/ | Can You Change Jason & Lucia in GTA 6? Skin, Hair, Nails |
 | 2026-11-18 | /guides/gta-6-characters/ | GTA 6 Characters: The Main Cast Explained (No Spoilers) |
 | 2026-12-24 | /guides/gta-6-christmas-house/ | GTA 6 Christmas House Location: Key Lento + 3 Finds |
 | 2026-11-22 | /es/guias/gta-6-cifras-semana-lanzamiento/ | Ventas y récords de GTA 6: las cifras del lanzamiento |
@@ -718,7 +719,7 @@ Read this first instead of searching the repo.
 | 2026-11-26 | /es/guias/tiendas-de-ropa-gta-6/ | Dónde comprar ropa en GTA 6: tiendas, máscaras y más |
 | 2026-11-19 | /es/guias/trucos-gta-6/ | Trucos de GTA 6: los 61 códigos para PS5 y Xbox |
 | 2026-12-23 | /guides/where-can-you-play-gta-6/ | Where Can You Play GTA 6? PS4, Xbox One, PC and Cloud |
-| built-in | /guides/gta-6-unlock-time/ | GTA 6 Unlock Time: When You Can Play in Every Time Zone |
+| built-in | /guides/gta-6-unlock-time/ | GTA 6 Unlock Time: How the Midnight Launch Worked |
 | built-in | /guides/gta-6-new-zealand-trick/ | GTA 6 New Zealand Trick: Can You Play Early, and Is It Safe? |
 | built-in | /guides/gta-6-launch-checklist/ | GTA 6 Launch Checklist: Download Size, Price and What's Missing on Day One |
 | built-in | /guides/gta-6-storage/ | How Many GB Is GTA 6? 212 GB on PS5, About 210 on Xbox |
@@ -729,7 +730,7 @@ Read this first instead of searching the repo.
 | built-in | /guides/gta-6-game-awards-nominations/ | GTA 6 at The Game Awards 2026: 8 Nominations Including Game of the Year |
 | built-in | /guides/gta-6-launch-live/ | GTA 6 Live Updates: Patches, Records and News After Launch |
 | built-in | /es/guias/espacio-gta-6/ | ¿Sin espacio para GTA 6? Libera espacio en PS5 y Xbox |
-| built-in | /es/guias/hora-de-lanzamiento-gta-6/ | GTA 6: a qué hora se desbloquea en cada país |
+| built-in | /es/guias/hora-de-lanzamiento-gta-6/ | GTA 6: a qué hora salió y quién jugó primero |
 | built-in | /es/guias/gta-6-pc/ | GTA 6 para PC o computadora: cuándo sale (lo que se sabe) |
 | built-in | /es/guias/gta-6-lanzamiento-en-vivo/ | GTA 6 en vivo: parches, récords y noticias tras el lanzamiento |
 
