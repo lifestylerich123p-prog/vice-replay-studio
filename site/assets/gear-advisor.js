@@ -112,5 +112,7 @@ if (typeof module !== "undefined") module.exports = vrStorage;
     if (known(h) || (first && h === "vr-advisor")) { try { root.scrollIntoView(); } catch (e) { /* old browsers */ } }
   }
   addEventListener("hashchange", function () { fromHash(false); });
+  // Back from a guide: the browser puts the typed numbers and console back after this script ran, so answer them again.
+  addEventListener("pageshow", function () { if (sel && known(sel.value)) pick(sel.value, false); else calc(); });
   fromHash(true);
 })();

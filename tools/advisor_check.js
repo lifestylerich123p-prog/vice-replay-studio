@@ -9,7 +9,8 @@ if(f.endsWith('/'))f+='index.html';fs.readFile(f,(e,b)=>{a.writeHead(e?404:200,{
 (async()=>{await new Promise(r=>srv.listen(0,'127.0.0.1',r));const B='http://127.0.0.1:'+srv.address().port;const b=await chromium.launch();let bad=0,n0=0;const jobs=[];const ok=(n,c,x='')=>{if(!c)bad++;if(!c)console.log('FAIL',n,x);n0++};
 for(const [lang,U,fits,D] of [['en','/gear/','fits','/guides/gta-6-deals/'],['es','/es/equipo/','alcanza','/es/guias/ofertas-gta-6/']]){for(const w of [390,320])jobs.push((async()=>{
 const c=await b.newContext({viewport:{width:w,height:844},serviceWorkers:'block'});const p=await c.newPage();const errs=[],ext=[];p.on('pageerror',e=>errs.push(e.message));
-await c.route('**/*',r=>{const u=r.request().url();if(/127\.0\.0\.1/.test(u)&&!/\/e\//.test(u))return r.continue();ext.push(u);r.abort()});
+await c.route('**/*',r=>{const u=r.request().url();if(u.startsWith(B+'/'))return r.continue();ext.push(u);r.abort()});
+await c.route(/cloudflareinsights/,r=>r.abort());await c.route(/\/e\/[a-z-]+/,r=>{ext.push(r.request().url());r.abort()});   // never counted as a visitor
 await p.goto(B+U+'#ps5');
 const out=()=>p.textContent('#vr-calc-out');const fill=async o=>{for(const[k,v]of Object.entries(o))await p.fill('#'+k,String(v));return out()};
 const vis=()=>p.$$eval('#vr-advisor .vrcat',x=>x.filter(e=>!e.hidden).map(e=>e.id));
@@ -28,6 +29,8 @@ const st=()=>p.evaluate(()=>[document.querySelector('#vr-calc-platform').value,[
 await p.reload();ok(lang+w+' reload keeps the picked console',(await st())[0]==='xsx',await st());
 await p.goto(B+U+'#xss');await p.click('[data-pick="ps5"]');await p.reload();ok(lang+w+' button choice survives reload',(await st())[0]==='ps5',await st());
 await p.click('[data-showall]');await p.reload();ok(lang+w+' show all survives reload',(await st())[0]===''&&(await st())[1]===7,await st());
+await fill({'vr-free':250,'vr-game':200});await p.goto(B+D);await p.goBack();await p.waitForTimeout(150);
+ok(lang+w+' after Back the answer matches the restored numbers',(await p.inputValue('#vr-free'))===''||/50/.test(await out()),await out());
 await p.selectOption('#vr-calc-platform','xsx');
 t=await fill({'vr-free':45.6,'vr-game':61.2});await p.fill('#vr-freeable','15.6');t=await out();ok(lang+w+' decimals: freeing exactly enough sells nothing',!(await p.getAttribute('#vr-calc-next a','href')).startsWith('#'),t);
 await p.goto('about:blank');await p.goto(B+U+'#vr-advisor');ok(lang+w+' saved console kept',await p.$eval('#vr-calc-platform',e=>e.value)==='xsx'&&(await vis()).includes('vr-cat-storage_xbox'));
@@ -42,5 +45,5 @@ await p.click('#out-of-space summary,#sin-espacio summary');await p.click('#out-
 ok(lang+w+' question opens the advisor on that console',await p.$eval('#vr-calc-platform',e=>e.value)==='xss'&&p.url().includes(U));
 ok(lang+w+' deals no sideways scroll',await p.goto(B+D).then(()=>p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)));
 ok(lang+w+' no script errors',!errs.length,errs);await c.close()})());
-jobs.push((async()=>{const c=await b.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const p=await c.newPage();await p.goto(B+U);ok(lang+' without JavaScript: note + cards',await p.locator('#vr-advisor noscript p').isVisible()&&await p.locator('.vrcat').count()===7);await c.close()})())}
+jobs.push((async()=>{const c=await b.newContext({javaScriptEnabled:false,viewport:{width:390,height:844}});const p=await c.newPage();await c.route(/cloudflareinsights/,r=>r.abort());await p.goto(B+U);ok(lang+' without JavaScript: note + cards',await p.locator('#vr-advisor noscript p').isVisible()&&await p.locator('.vrcat').count()===7);await c.close()})())}
 await Promise.all(jobs);await b.close();srv.close();console.log(JSON.stringify({checks:n0,bad}));process.exit(bad?1:0)})().catch(e=>{console.log('ERR',e.message.slice(0,400));process.exit(2)})
