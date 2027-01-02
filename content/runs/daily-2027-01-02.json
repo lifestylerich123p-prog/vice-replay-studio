@@ -1,0 +1,28 @@
+{
+ "run": "daily",
+ "branch": "claude/daily-2027-01-02",
+ "checkpoints": [
+  {
+   "at": "2027-01-02T10:14:49.458548+00:00",
+   "step": "report",
+   "message": "No empty slot, no produce_on: backlog Jan 8 + 1 edited (7) clean; locintel daily 3 changed (hunting spots) re-verified",
+   "files": 14
+  }
+ ],
+ "files": {
+  "content/learn/backlog-classes.md": "08fc724c11ebf3e1b2def6bebb7f252b4d174452cdd2e6cfcaec655af4d46203",
+  "content/learn/backlog-demand.json": "6e3db3ab88c96179ac45e68e4c74e99ed7d73ea412711ef81c8537993fd3a4b0",
+  "content/learn/location-registry.json": "eda3490ad23cc0f5150e4cdfa6c097d9a6c50aa1e1a40d900a1483169d315ab5",
+  "content/learn/locintel-changes.jsonl": "ddeb3f8d63ed0a4b734c21fb126586fffe2277219605dd372649679ec48b970c",
+  "content/learn/locintel-state.json": "08adc80d3b71b8e49ed50c3890bf36b6906061d12a10f3c41fcc73c1bea1ed79",
+  "content/learn/source-reads.jsonl": "7b51a17601eea41bdbc888966f0f0a60a4940d173d99b415ced54a64bd990874",
+  "content/research/2026-12-01/locations/loc-b01.json": "c10829c754b5f03b7dc7fe07e2cf8416b762e6d3b01b64918b92d91a0e7af0c6",
+  "content/research/2026-12-01/locations/loc-b02.json": "3188d896d05abafdf4dc079a3609cd72dcb4534916295e94cf8fb901427eadae",
+  "content/research/2026-12-01/locations/loc-b03.json": "b4d16a36f4d542b99ddbbceffd25b51e44589c64ca48daa7bd71d2168404df8f",
+  "content/research/2026-12-01/locations/loc-b04.json": "29505748e372831d6b70fc9a3958286db3342dfbda7ef5f2f7250dc1da0cc9ae",
+  "content/research/2026-12-01/locations/loc-b06.json": "83253bff3ac9568df1775376705fb9e1cdf08f6024bc92f6087d1dca34f62898",
+  "content/research/2026-12-01/locations/loc-b07.json": "b231be9528df2d11a10aa437b2fbb86a0d8665df83df9f68de54159951cc717f",
+  "content/research/videos-registry.json": "b7714d4c83ba6dfd4fc9510b8332453c6fa53df028a500f3ace7a52da4d83d88",
+  "content/runs/daily-2027-01-02-bookings.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+ }
+}

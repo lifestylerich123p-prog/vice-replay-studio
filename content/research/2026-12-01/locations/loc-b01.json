@@ -28,10 +28,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Grassrivers Hunting Spot Watson Bay A hunting magazine said this is a good place to find Leonida panthers.",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "93c03a8f73a451a7"
-     },
      "support": "explicit",
      "support_why": "hunting magazine says good for Leonida panthers",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -65,8 +61,8 @@
      "published": "2026-11-20",
      "quote": "Leonida Panther",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "0d742e2cb2730c46"
+      "at": "2027-01-02",
+      "sha": "713587322fd577f9"
      },
      "support": "context",
      "support_why": "animal name only; huntable not stated",
@@ -78,10 +74,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "A hunting magazine said this is a good place to find Leonida panthers.",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "93c03a8f73a451a7"
-     },
      "support": "partial",
      "support_why": "panthers findable; huntable implied",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -125,8 +117,8 @@
      "published": "2026-11-20",
      "quote": "Leonida Panther",
      "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "0d742e2cb2730c46"
+      "at": "2027-01-02",
+      "sha": "713587322fd577f9"
      },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
@@ -146,10 +138,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "Grassrivers Hunting Spot Watson Bay A hunting magazine said this is a good place to find Leonida panthers.",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "93c03a8f73a451a7"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
@@ -160,10 +148,6 @@
      "origin": "GTABase (own map/guide data)",
      "published": "2026-10-06",
      "quote": "A hunting magazine said this is a good place to find Leonida panthers.",
-     "quote_verified": {
-      "at": "2026-12-15",
-      "sha": "93c03a8f73a451a7"
-     },
      "support": "explicit",
      "support_why": "atomic restatement (semantic-atomic.json)",
      "support_by": "semantic audit 2026-12-01 (content/research/2026-12-01/semantic-audit.jsonl)"
